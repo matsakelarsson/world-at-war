@@ -376,6 +376,8 @@ function buildWar(w, file, ctx) {
     if (!s.title) err(`${sw}: missing title`);
     if (!s.body?.length && w.tier !== 'C') err(`${sw}: missing body`);
     (s.body || []).forEach((b, k) => { if (typeof b !== 'string') err(`${sw}: body paragraph ${k + 1} ${NOT_TEXT}`); });
+    // A fact is [label, value]; an unquoted label with a comma ("75,000") splits into more items.
+    (s.facts || []).forEach((f, k) => { if (!Array.isArray(f) || f.length !== 2) err(`${sw}: fact ${k + 1} is not [label, value] (quote labels that contain a comma)`); });
     for (const v of [s.title, s.date, ...(s.facts || []).flat(), ...(s.markers || []).flatMap((m) => [m.name, m.text, m.date])]) if (isObj(v)) err(`${sw}: "${Object.keys(v)[0]}…" ${NOT_TEXT}`);
     if (s.link) validLink(s.link.href, `${sw} link`, true);
     const bkey = dateKey(s.borders ?? s.date);

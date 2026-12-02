@@ -1,0 +1,183 @@
+# Polities of Central and South America (wave 15). Modern states are in
+# world.yaml (guatemala, belize, el-salvador, honduras, nicaragua, costa-rica,
+# panama, colombia, venezuela, guyana, suriname, ecuador, peru, bolivia,
+# brazil, paraguay, uruguay, argentina, chile; French Guiana is france, the
+# Falklands and South Georgia united-kingdom). Their earlier names are set here
+# with `names` overrides in world.yaml where needed.
+# Colours are set by tools/palette.mjs; names: [[until, earlier name]].
+
+# ---- Before the Spanish conquest
+- id: wari
+  name: Wari Empire
+  color: "#e7dcc6"
+  ink: brown
+  countries: [pe]
+  aliases: [Wari]
+- id: tiwanaku
+  name: Tiwanaku
+  color: "#d9e0f0"
+  ink: slate
+  countries: [bo, pe]
+  aliases: [Tiahuanaco Empire]
+- id: sican
+  name: Sicán (Lambayeque)
+  color: "#f0dcc8"
+  ink: orange
+  countries: [pe]
+- id: chimu
+  name: Kingdom of Chimor (Chimú)
+  color: "#dcead2"
+  ink: teal
+  countries: [pe]
+  aliases: [Chimu Empire]
+- id: chincha
+  name: Chincha kingdom
+  color: "#f3dfe8"
+  ink: magenta
+  countries: [pe]
+- id: chachapoyas
+  name: Chachapoyas
+  color: "#dfe9e3"
+  ink: green
+  countries: [pe]
+- id: aymara-kingdoms
+  name: Aymara kingdoms (Colla and Lupaca)
+  color: "#ece2d0"
+  ink: olive
+  countries: [pe, bo]
+- id: inca-empire
+  name: Inca Empire
+  names: [["1438", Kingdom of Cusco]]
+  color: "#f6dcc0"
+  ink: red
+  countries: [pe, bo, ec, cl, ar, co]
+  aliases: [Inca Empire]
+- id: muisca
+  name: Muisca Confederation
+  color: "#e2e6c8"
+  ink: gold
+  countries: [co]
+- id: kiche
+  name: K’iche’ kingdom
+  color: "#e8d6e9"
+  ink: purple
+  countries: [gt]
+- id: kaqchikel
+  name: Kaqchikel kingdom
+  color: "#d6e6ea"
+  ink: navy
+  countries: [gt]
+- id: tzutujil
+  name: Tz’utujil kingdom
+  color: "#e9e0cf"
+  ink: teal
+  countries: [gt]
+  aliases: [Tzutujil]
+- id: itza
+  name: Itza kingdom (Petén Itzá)
+  color: "#dbe8d3"
+  ink: green
+  countries: [gt]
+- id: cuzcatlan
+  name: Cuzcatlan
+  color: "#f0e0d6"
+  ink: brown
+  countries: [sv]
+
+# ---- Spanish and Portuguese America
+- id: castilla-del-oro
+  name: Castilla de Oro
+  color: "#efe3bd"
+  ink: gold
+  countries: [pa, co]
+- id: viceroyalty-of-peru
+  name: Viceroyalty of Peru
+  names: [["1542-11-20", Governorate of New Castile]]
+  color: "#f2e3b6"
+  ink: gold
+  countries: [pe, bo, ec, ar, py, uy, pa, cl]
+  aliases: [Viceroyalty of Peru]
+- id: new-granada
+  name: Viceroyalty of New Granada
+  names: [["1739-08-20", New Kingdom of Granada]]
+  color: "#ece6b8"
+  ink: gold
+  countries: [co, pa, ec, ve]
+  aliases: [Viceroyalty of New Granada]
+- id: captaincy-general-of-guatemala
+  name: Captaincy General of Guatemala
+  color: "#efe5c0"
+  ink: gold
+  countries: [gt, bz, sv, hn, ni, cr, mx]
+- id: rio-de-la-plata
+  name: Viceroyalty of the Río de la Plata
+  color: "#f0e4bf"
+  ink: gold
+  countries: [ar, bo, py, uy]
+  aliases: [Viceroyalty of the Rio de la Plata]
+- id: grao-para-maranhao
+  name: State of Grão-Pará and Maranhão
+  names: [["1751-07-31", State of Maranhão]]
+  color: "#d8e8cf"
+  ink: green
+  countries: [br]
+- id: dutch-brazil
+  name: Dutch Brazil
+  color: "#f6d8bd"
+  ink: orange
+  countries: [br]
+- id: france-antarctique
+  name: France Antarctique
+  color: "#d9dfec"
+  ink: navy
+  countries: [br]
+- id: dutch-guiana
+  name: Dutch Guiana
+  color: "#f5dcc0"
+  ink: orange
+  countries: [gy, sr]
+  aliases: [Surinam]
+- id: british-guiana
+  name: British Guiana
+  color: "#f2d0d6"
+  ink: red
+  countries: [gy]
+  aliases: [British Guiana]
+- id: french-guiana
+  name: French Guiana
+  color: "#d8deea"
+  ink: navy
+  countries: [gf]
+- id: mosquito-coast
+  name: Mosquito Reserve
+  names: [["1860-01-28", Mosquito Kingdom]]
+  color: "#dfe7dc"
+  ink: teal
+  countries: [ni, hn]
+
+# ---- After independence
+- id: gran-colombia
+  name: Gran Colombia
+  color: "#e4e2c3"
+  ink: gold
+  countries: [co, ve, ec, pa]
+- id: central-america
+  name: Federal Republic of Central America
+  color: "#d6e3ee"
+  ink: blue
+  countries: [gt, sv, hn, ni, cr]
+- id: peru-bolivian-confederation
+  name: Peru–Bolivian Confederation
+  color: "#e6dcef"
+  ink: purple
+  countries: [pe, bo]
+- id: buenos-aires-state
+  name: State of Buenos Aires
+  color: "#dbe7f2"
+  ink: blue
+  countries: [ar]
+- id: panama-canal-zone
+  name: Panama Canal Zone
+  color: "#f2d4cf"
+  ink: navy
+  countries: [pa, us]

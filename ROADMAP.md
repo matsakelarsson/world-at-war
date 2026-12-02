@@ -281,6 +281,12 @@ below are the number of new war entries (tiers A, B and C).
   the site loads right after the first render (`site/topology.js`; a story
   waits for it). First load en 0.72 MB gzip, fr and sv 0.79 (were 1.10 and
   1.17); the rest of the world is 0.39 MB more.*
+- [x] Carry-overs from waves 12–14. *Done: Samori Touré’s state now holds the
+  Wassoulou and Bougouni country (`ML-3~wassoulou`, 1882–1894); Cape Breton is a
+  separate colony from 1784 to 1820; the Mali Empire’s reach into Burkina Faso
+  was checked and left as it is (the sources do not support more). Also fixed:
+  35 war facts whose unquoted labels contained a comma and broke into three
+  parts; the build now rejects facts that are not [label, value].*
 - [ ] Wave 15: Central and South America (~100)
 - [ ] Wave 16: Oceania, and the non-European theatres of the world wars and of
   wars already on the map (Seven Years' War in India, Napoleon in Egypt, the
