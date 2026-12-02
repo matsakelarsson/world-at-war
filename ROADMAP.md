@@ -274,6 +274,13 @@ below are the number of new war entries (tiers A, B and C).
   Breton as a separate colony (1784–1820) and French Plaisance in
   Newfoundland are not shown; Central America follows in wave 15 and
   Hawaii in wave 16. First load 1.10 MB gzip (fr and sv 1.17).*
+- [x] Keep the first load under budget for the last waves: the base map
+  comes in two files. *Done: the atoms of the curated core (Europe, North
+  Africa, the Near East) and the land and water near them stay in
+  `atoms.topo.json`; the rest of the world moves to `atoms-far.json`, which
+  the site loads right after the first render (`site/topology.js`; a story
+  waits for it). First load en 0.72 MB gzip, fr and sv 0.79 (were 1.10 and
+  1.17); the rest of the world is 0.39 MB more.*
 - [ ] Wave 15: Central and South America (~100)
 - [ ] Wave 16: Oceania, and the non-European theatres of the world wars and of
   wars already on the map (Seven Years' War in India, Napoleon in Egypt, the

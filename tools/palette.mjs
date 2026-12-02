@@ -77,7 +77,7 @@ if (!targets.size) { console.error('usage: node tools/palette.mjs <polity id | f
 
 // ---- Neighbours, from the built border timeline
 const B = loadBuiltBorders();
-const topo = JSON.parse(readFileSync(new URL('../dist/data/atoms.topo.json', import.meta.url)));
+const topo = JSON.parse(readFileSync(new URL('../site-data/atoms.topo.json', import.meta.url)));
 const arcAtoms = new Map();
 topo.objects.atoms.geometries.forEach((g, i) => {
   const walk = (x) => { if (typeof x === 'number') { const k = x < 0 ? ~x : x; (arcAtoms.get(k) || arcAtoms.set(k, []).get(k)).push(i); } else x.forEach(walk); };

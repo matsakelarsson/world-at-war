@@ -223,6 +223,32 @@ export class Globe {
     this.base = base; this.lines = lines;
     this.bctx = base.getContext('2d'); this.lctx = lines.getContext('2d');
     this.polityCount = polityCount;
+    this.setTopo(topo);
+    // A ten-degree graticule, as lines of unit vectors.
+    const grat = [];
+    for (let lon = -180; lon < 180; lon += 10) { const l = []; for (let lat = -80; lat <= 80; lat += 1) l.push(...unit(lon, lat)); grat.push(Float64Array.from(l)); }
+    for (let lat = -80; lat <= 80; lat += 10) { const l = []; for (let lon = -180; lon <= 180; lon += 1) l.push(...unit(lon, lat)); grat.push(Float64Array.from(l)); }
+    this.graticule = grat;
+
+    // Fill state: a colour code per atom (-1 land, 2o polity o, 2o+1 polity o muted).
+    this.code = new Int32Array(this.NA).fill(-1);
+    this.fromRGB = new Float32Array(this.NA * 3);
+    this.fading = null; // {t0, atoms: Int32Array}
+    this.borderArcs = new Int32Array(0);
+    this.relief = null;
+    this.reliefAlpha = 0;
+    this.showGraticule = false;
+    this.pj = null; this.dpr = 1;
+    this.drawnView = null; this.raf = 0; this.lastDraw = 0;
+    this.readColors();
+  }
+
+  /**
+   * Prepare the geometry: arcs as unit vectors, shapes, coasts and shared
+   * borders. Called again when the rest of the world arrives (site/topology.js);
+   * atom indices stay the same, so the fill state is kept.
+   */
+  setTopo(topo) {
     const { scale: [kx, ky], translate: [tx, ty] } = topo.transform;
     let n = 0;
     for (const a of topo.arcs) n += a.length;
@@ -303,23 +329,7 @@ export class Globe {
     this.riverMajor = Int32Array.from(rivers.filter((r) => lengths.get(r.name) >= 500).flatMap((r) => r.arcs.map((a) => (a < 0 ? ~a : a))));
     this.riverMinor = Int32Array.from(rivers.filter((r) => !(lengths.get(r.name) >= 500)).flatMap((r) => r.arcs.map((a) => (a < 0 ? ~a : a))));
 
-    // A ten-degree graticule, as lines of unit vectors.
-    const grat = [];
-    for (let lon = -180; lon < 180; lon += 10) { const l = []; for (let lat = -80; lat <= 80; lat += 1) l.push(...unit(lon, lat)); grat.push(Float64Array.from(l)); }
-    for (let lat = -80; lat <= 80; lat += 10) { const l = []; for (let lon = -180; lon <= 180; lon += 1) l.push(...unit(lon, lat)); grat.push(Float64Array.from(l)); }
-    this.graticule = grat;
-
-    // Fill state: a colour code per atom (-1 land, 2o polity o, 2o+1 polity o muted).
-    this.code = new Int32Array(this.NA).fill(-1);
-    this.fromRGB = new Float32Array(this.NA * 3);
-    this.fading = null; // {t0, atoms: Int32Array}
-    this.borderArcs = new Int32Array(0);
-    this.relief = null;
-    this.reliefAlpha = 0;
-    this.showGraticule = false;
-    this.pj = null; this.dpr = 1;
-    this.drawnView = null; this.raf = 0; this.lastDraw = 0;
-    this.readColors();
+    this.drawnView = null;
   }
 
   readColors() {

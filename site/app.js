@@ -9,6 +9,7 @@ import { applyLocale, count, esc, formatDate, locale, number, rich, t } from './
 import { defaultLocale } from './locales/index.js';
 import { localizeMap, localizeWar, translateText } from './localized-content.js';
 import { bucketOf } from './buckets.js';
+import { joinTopology } from './topology.js';
 import { polityCSS } from './colors.js';
 import { Globe, R, capOf, capVisible, fitBox, laeaInvert, linesPath, lonLat, projector, ringsPath, screenLines, screenRings, unit, vecRings } from './globe.js';
 
@@ -272,6 +273,27 @@ if (B.relief) {
   img.src = 'relief.webp';
 }
 new MutationObserver(() => { globe.readColors(); globe.draw(true); }).observe(themeRoot, { attributes: true, attributeFilter: ['data-theme'] });
+// The first file has the atoms of the curated core; the rest of the world
+// comes right after the first render (site/topology.js). Until then those
+// atoms have no shape. A story waits for them, so its areas, legend and list
+// of states are complete; the year view fills them in when they arrive.
+let farGeometry = null;
+function loadFarGeometry() {
+  farGeometry ||= fetchJSON('data/atoms-far.json').then((far) => {
+    joinTopology(topo, far);
+    globe.setTopo(topo);
+    polyCache.clear(); borderArcs.clear();
+    if (curOwners) { const arcs = globe.bordersFor(curOwners); borderArcs.set(curSi, arcs); globe.setBorderArcs(arcs); }
+    globe.invalidate();
+    if (mode === 'explore') {
+      exploreListKey = null;
+      $('exOtherList').innerHTML = otherListHTML(fit(HOME), null);
+      $('exOthers').hidden = !$('exOtherList').innerHTML;
+    }
+    scheduleLabels();
+  }).catch((error) => { farGeometry = null; throw error; });
+  return farGeometry;
+}
 
 const defs = el('defs', null, areasSvg);
 function hatch(key, rot, cls, width, gap) {
@@ -1250,7 +1272,7 @@ async function go(i, instant = false, destination = story, push = false) {
   let war;
   try {
     war = await loadWar(it.w);
-    await bordersReady(war.steps[it.s].borders);
+    await Promise.all([bordersReady(war.steps[it.s].borders), loadFarGeometry()]);
   } catch {
     if (token !== goToken) return;
     if (!mode) explore(year);
@@ -1428,5 +1450,6 @@ cw = svg.clientWidth || 1; ch = svg.clientHeight || 1;
 view = fit(HOME);
 resize();
 route();
+loadFarGeometry().catch(() => setTimeout(() => loadFarGeometry().catch(() => {}), 5000));
 
 document.fonts?.ready.then(() => { capitalWidths.clear(); scheduleLabels(); });

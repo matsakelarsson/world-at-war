@@ -108,8 +108,10 @@ See the [translation guide](CONTENT_GUIDE.md#translations).
 ### Rebuilding the geometry (rarely needed)
 
 The projected geometry (`site-data/atoms.topo.json`, `content/borders/atoms.json`)
-and the keyframes are committed, so a normal build needs no downloads. To change
-the atoms, for example after adding a split:
+and the keyframes are committed, so a normal build needs no downloads. The
+build splits the topology in two (`site/topology.js`): the curated core, which
+a first visit loads, and the rest of the world, which follows right after the
+first render. To change the atoms, for example after adding a split:
 
 ```sh
 npm run fetch-data   # Natural Earth + historical-basemaps into .cache/ (about 100 MB)

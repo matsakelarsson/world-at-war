@@ -1,7 +1,8 @@
 // Validates content/ and emits the static site into dist/.
 //
 //   dist/index.html, app.js, style.css, vendor/…    (copied from site/)
-//   dist/data/atoms.topo.json                      (from site-data/, see build-geo.mjs)
+//   dist/data/atoms.topo.json                      (from site-data/, see build-geo.mjs): the core,
+//   dist/data/atoms-far.json                       and the rest of the world (site/topology.js)
 //   dist/data/borders.json                         polities + the dates of border changes
 //   dist/data/borders/<bucket>.json                those changes and their notes, by date
 //   dist/data/wars.json                            catalogue: names, dates, countries
@@ -24,6 +25,7 @@ import { gzipSync } from 'node:zlib';
 import { ROOT, CONTENT, readJSON, readYAML, listFiles, exists, loadPolities } from './lib.mjs';
 import { loadLocales, prepareLocaleOutput, compileWarTranslations, compileLocaleMaps, emitLocales } from './locales.mjs';
 import { bucketOf, bucketStarts } from '../site/buckets.js';
+import { splitTopology } from '../site/topology.js';
 import { compileCapitals } from './capitals.mjs';
 import { feature } from 'topojson-client';
 import { geoArea } from 'd3-geo';
@@ -621,7 +623,14 @@ async function main() {
   }
   for (const entries of catalogueFiles.values()) entries.sort(([a], [b]) => a.localeCompare(b));
   await emitLocales(locales, borderChunks, catalogueFiles, emit);
-  await emit('data/atoms.topo.json', topoText);
+  // The first visit loads the core atoms; the rest of the world comes right
+  // after the first render (site/topology.js). An atom is in the core when
+  // its interior point is inside DATA_CLIP, where build-geo keeps full detail.
+  const atomIndex = new Map((await readJSON(join(CONTENT, 'borders/atoms.json'))).map((a) => [a.id, a]));
+  const inCore = ({ xy: [x, y] }) => x >= DATA_CLIP.x0 && x <= DATA_CLIP.x1 && y >= DATA_CLIP.y0 && y <= DATA_CLIP.y1;
+  const { first: topoFirst, far: topoFar } = splitTopology(topo, (id) => !inCore(atomIndex.get(id)));
+  await emit('data/atoms.topo.json', JSON.stringify(topoFirst));
+  await emit('data/atoms-far.json', JSON.stringify(topoFar));
   await emit('data/borders.json', JSON.stringify(bordersOut));
   for (const [bucket, chunk] of borderChunks) await emit(`data/borders/${bucket}.json`, JSON.stringify(chunk));
   await emit('data/wars.json', JSON.stringify(wars));
@@ -629,7 +638,7 @@ async function main() {
   await emit('data/labels.json', JSON.stringify(labels));
 
   // Size report: what a first visit downloads.
-  const first = ['index.html', 'app.js', 'globe.js', 'colors.js', 'i18n.js', 'localized-content.js', 'buckets.js', ...(await listFiles(join(ROOT, 'site/locales'), '.js')).map(file => `locales/${file}`), 'style.css', 'relief.webp', 'vendor/topojson-client.min.js', 'data/atoms.topo.json', 'data/borders.json', 'data/wars.json', 'data/labels.json'];
+  const first = ['index.html', 'app.js', 'globe.js', 'colors.js', 'i18n.js', 'localized-content.js', 'buckets.js', 'topology.js', ...(await listFiles(join(ROOT, 'site/locales'), '.js')).map(file => `locales/${file}`), 'style.css', 'relief.webp', 'vendor/topojson-client.min.js', 'data/atoms.topo.json', 'data/borders.json', 'data/wars.json', 'data/labels.json'];
   // A French or Swedish visitor also loads that language's index.
   const size = async (files) => {
     let raw = 0, gz = 0;
@@ -650,7 +659,8 @@ async function main() {
     const base = await size([...first, ...await largestBuckets('data/')]);
     const perLocale = await Promise.all(locales.map(async ({ code }) => [code, await size([...first, `data/locales/${code}/index.json`, ...await largestBuckets(`data/locales/${code}/`)])]));
     const mb = (b) => (b / 1e6).toFixed(2);
-    console.log(`first load: ${mb(base.raw)} MB raw, ${mb(base.gz)} MB gzip` + perLocale.map(([code, s]) => `; ${code} ${mb(s.gz)}`).join(''));
+    console.log(`first load: ${mb(base.raw)} MB raw, ${mb(base.gz)} MB gzip` + perLocale.map(([code, s]) => `; ${code} ${mb(s.gz)}`).join('') +
+      `; then the rest of the world ${mb((await size(['data/atoms-far.json'])).gz)}`);
     // The budget that keeps the site fast and inside GitHub Pages' free bandwidth (ROADMAP.md).
     for (const [code, s] of [['en', base], ...perLocale]) if (s.gz > FIRST_LOAD_BUDGET) err(`first load (${code}) is over budget: ${mb(s.gz)} MB gzip > ${mb(FIRST_LOAD_BUDGET)} MB`);
   }
