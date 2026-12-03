@@ -142,7 +142,8 @@ function sectionStraight() {
   console.log(`${rows.length} atom pairs with straight runs of ${MIN_KM} km or more drawn as a border. Sorted by km × years.\n`);
   for (const r of rows.slice(0, TOP)) {
     const kinds = [...new Set(r.runs.map((x) => x.kind))].join(', ');
-    console.log(`- **${B.atoms[r.a]} | ${B.atoms[r.b]}**: ${r.km} km (${kinds})`);
+    const ll = ([x, y]) => `${x.toFixed(2)},${y.toFixed(2)}`;
+    console.log(`- **${B.atoms[r.a]} | ${B.atoms[r.b]}**: ${r.km} km (${kinds}; ${r.runs.map((x) => `${ll(x.from)}→${ll(x.to)}`).join(' ')})`);
     for (const d of r.drawn) console.log(`  - ${year(d.from)}–${d.to.startsWith('9999') ? '' : year(d.to)}: ${pid(d.oa)} | ${pid(d.ob)}  _${String(d.s).slice(0, 90)}_`);
   }
   if (rows.length > TOP) console.log(`\n…and ${rows.length - TOP} more (--top).`);

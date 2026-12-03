@@ -1,0 +1,108 @@
+# Held land and frontier zones in North America, drawn with tools/held-land.mjs
+# and cut into atoms with tools/split-from-hb.mjs (splits/99f-north-america.geojson).
+# See CONTENT_GUIDE.md, "What counts as a border". Corridors follow rivers
+# and roads between towns, missions and presidios; frontier zones are land a
+# state claimed inside its own borders but did not hold.
+
+# ---- The Spanish north (New Mexico, Arizona, Texas, California, northern Mexico)
+
+# New Mexico: the Rio Grande valley from Taos to Socorro, with Santa Fe and
+# the Pueblos (Pecos, Jemez, Zia, Acoma, Laguna) and Abiquiú (1754).
+- name: riogrande
+  km: 28
+  rivers:
+    - {name: Rio Grande, lat: [33.85, 36.75]}
+  points:
+    - [-105.94, 35.69, 25]
+    - [-105.68, 35.55, 15]
+    - [-105.57, 36.41, 18]
+    - [-106.69, 35.61, 15]
+    - [-106.73, 35.50, 12]
+    - [-107.58, 34.90, 18]
+    - [-107.37, 35.04, 15]
+    - [-106.32, 36.21, 15]
+    - [-105.95, 36.00, 15]
+
+# El Paso valley, north bank: Ysleta, Socorro and San Elizario, founded by
+# refugees of the Pueblo Revolt (1680–1682).
+- name: elpaso
+  km: 12
+  rivers:
+    - {name: Rio Grande, lon: [-106.55, -105.95], lat: [31.2, 31.9]}
+  points:
+    - [-106.30, 31.69, 12]
+    - [-106.27, 31.65, 12]
+    - [-106.27, 31.58, 12]
+
+# Arizona: the Santa Cruz valley, Kino's Pimería Alta missions and the
+# presidios of Tubac (1752) and Tucson (1775).
+- name: pimeria
+  km: 20
+  lines:
+    - {path: [[-110.94, 31.33], [-110.90, 31.41], [-111.05, 31.57], [-111.05, 31.62], [-111.01, 32.11], [-110.97, 32.22]]}
+
+# Texas settled by 1836: the old Spanish towns and the Mexican-era colonies
+# (Austin, DeWitt, Robertson, the Red River settlements). The western edge
+# follows the line of settlement: the Red River posts to about Bonham, Fort
+# Parker on the Navasota, Bastrop and Austin (the capital from 1839),
+# Gonzales, then San Antonio.
+- name: texaseast
+  rings:
+    - [[-93.5, 33.8], [-96.6, 33.95], [-96.35, 33.35], [-95.85, 32.75], [-96.15, 32.05], [-96.65, 31.6], [-96.95, 31.1], [-97.0, 30.7], [-97.5, 30.55], [-97.85, 30.5], [-97.95, 30.15], [-98.15, 29.85], [-98.7, 29.7], [-98.95, 29.2], [-98.4, 28.4], [-97.6, 27.75], [-97.0, 27.5], [-96.0, 27.0], [-93.0, 29.0], [-93.4, 31.0]]
+
+# Spanish Texas: San Antonio (1718) and La Bahía along the San Antonio
+# River, and the Camino Real to Nacogdoches and the Sabine.
+- name: bexar
+  km: 22
+  lines:
+    - {path: [[-98.62, 29.52], [-98.25, 29.12], [-97.75, 28.85], [-97.39, 28.66], [-96.90, 28.45]]}
+    - {path: [[-98.49, 29.42], [-97.95, 29.88], [-97.30, 30.15], [-96.55, 30.55], [-95.90, 31.10], [-95.20, 31.45], [-94.65, 31.60], [-93.85, 31.55]]}
+
+# Alta California: the missions and presidios from San Diego (1769) up the
+# coast and the Salinas valley (San Antonio, Soledad) to Monterey (1770) and
+# San Juan Bautista ...
+- name: missions
+  km: 32
+  lines:
+    - {path: [[-117.16, 32.75], [-117.32, 33.23], [-117.66, 33.50], [-118.10, 34.10], [-118.46, 34.27], [-119.29, 34.28], [-119.70, 34.42], [-120.42, 34.67], [-120.66, 35.28], [-120.69, 35.75], [-121.25, 36.01], [-121.33, 36.42], [-121.92, 36.54], [-121.90, 36.60], [-121.54, 36.85]]}
+# ... and around San Francisco Bay (1776), north to San Rafael and Sonoma.
+- name: bay
+  km: 30
+  lines:
+    - {path: [[-121.54, 36.85], [-121.94, 37.35], [-121.92, 37.53], [-122.42, 37.76], [-122.53, 37.97], [-122.46, 38.29]]}
+
+# Baja California: the central desert missions (Santa Gertrudis 1752,
+# San Borja 1762, Santa María 1767), on both sides of today's state line.
+- name: centralbaja
+  rings:
+    - [[-114.6, 27.85], [-113.9, 27.75], [-113.2, 27.55], [-112.6, 27.45], [-112.4, 28.2], [-113.3, 29.05], [-113.8, 29.35], [-114.6, 29.75], [-115.3, 29.7], [-115.0, 28.6]]
+# The Colorado delta and the deserts east of the sierras, never held.
+- name: bajaeast
+  rings:
+    - [[-116.1, 32.8], [-114.5, 32.8], [-114.4, 31.4], [-114.6, 30.6], [-115.4, 30.9], [-115.9, 31.6], [-116.15, 32.3]]
+
+# Frontier zones of northern New Spain, north of the line of presidios: the
+# Papaguería and the north-east of Sonora, the desert north of Janos, and the
+# Big Bend and the Bolsón de Mapimí, Apache and Comanche country.
+- name: frontier
+  rings:
+    - [[-115.2, 32.6], [-114.8, 32.5], [-111.4, 31.6], [-111.45, 31.0], [-111.85, 30.85], [-112.3, 30.85], [-112.6, 30.45], [-112.95, 29.85], [-113.6, 30.4], [-114.6, 31.3], [-115.2, 31.9]]
+    - [[-110.75, 31.6], [-108.95, 31.6], [-108.95, 31.0], [-109.6, 31.05], [-110.2, 31.1], [-110.75, 31.05]]
+    - [[-109.1, 32.0], [-106.62, 32.0], [-106.7, 31.35], [-107.4, 31.05], [-108.1, 31.05], [-108.6, 31.15], [-109.1, 31.2]]
+    - [[-105.95, 31.35], [-105.0, 30.6], [-104.6, 29.9], [-104.5, 29.7], [-103.2, 28.95], [-102.4, 29.75], [-101.4, 29.75], [-101.3, 28.6], [-102.0, 27.3], [-103.0, 26.4], [-104.2, 26.4], [-104.9, 27.6], [-105.3, 28.9], [-106.0, 30.3]]
+
+# Pimería Alta in Sonora, entered by Kino from 1687.
+- name: alta
+  rings:
+    - [[-112.8, 31.8], [-108.9, 31.8], [-108.9, 30.15], [-109.6, 30.0], [-110.3, 30.05], [-110.9, 30.25], [-111.5, 30.1], [-112.2, 30.35], [-112.8, 30.3]]
+
+# Northern Coahuila, held from the founding of Monclova (1689) and the
+# presidio of San Juan Bautista on the Rio Grande (1700).
+- name: coahuilanorth
+  rings:
+    - [[-102.6, 30.2], [-99.4, 30.2], [-99.5, 27.6], [-100.4, 26.95], [-101.4, 26.7], [-102.0, 26.85], [-102.7, 27.2]]
+
+# Pánuco and Tampico, Spanish from the 1520s, long before Nuevo Santander.
+- name: panuco
+  rings:
+    - [[-98.7, 22.7], [-98.1, 22.95], [-97.6, 22.75], [-97.2, 22.6], [-97.2, 21.7], [-98.7, 21.7]]

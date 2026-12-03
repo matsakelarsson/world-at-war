@@ -747,13 +747,27 @@ they ever border, keeping curated colours.
   `toltec-state` (Tula, about 950–1150), `zapotec-kingdoms`,
   `mixtec-kingdoms`, `tepanec` (about 1370–1428), `aztec-empire`
   (1428–1521), `tarascan-state` and `tlaxcala`. The Native nations north of
-  Mexico are not (the atoms are too coarse for them); they appear in the
-  wars as areas. European colonies are drawn from their first lasting
-  settlement over the province they settled; other land passes at the
-  treaty or formal claim (Saint-Lusson 1671, La Salle 1682, Fontainebleau
-  1762, Paris 1763 and 1783, San Ildefonso 1800, the Louisiana Purchase,
-  the 1818 convention, Adams–Onís 1821, Oregon 1846, Guadalupe Hidalgo 1848,
-  Gadsden 1853). Lands outside any claim, such as the Oregon Country of
+  Mexico fail the state test; they are heat marks in
+  `content/peoples/north-america.yaml` and appear in the wars as areas.
+  The Spanish north follows the [border rules](#what-counts-as-a-border):
+  until Adams–Onís (1821-02-22) New Spain holds only the land in
+  `content/borders/held-land/north-america.yaml`, cut into atoms in
+  `splits/99f-north-america.geojson`. These are the Rio Grande valley of
+  New Mexico (`US-NM~riogrande`, 1598, lost 1680–1692), the El Paso valley
+  (`US-TX~elpaso`, 1682), the Santa Cruz valley (`US-AZ~gadsden~pimeria`,
+  1691), San Antonio and the Camino Real (`US-TX~east~bexar`, 1716), the
+  California missions (`US-CA~missions` 1769, `US-CA~bay` 1776), the Baja
+  missions (`MX-BCS!` 1697, `MX-BCN!` 1769, `~central` 1752), Pimería Alta
+  (`MX-SON~alta`, 1687), northern Coahuila (`MX-COA~north`, 1689) and
+  Pánuco (`MX-TAM~panuco`, 1523). The `~frontier` atoms of Sonora,
+  Chihuahua, Coahuila and Durango (north of the line of presidios) and
+  `MX-BCN~east` stay `none`. From 1821 the treaty limits fill whole. The
+  Republic of Texas and the annexed state hold only `US-TX~east` (the
+  settled east and centre) until Guadalupe Hidalgo (1848). The rest of
+  North America is still being brought in line. Until then, other land
+  passes at the treaty or formal claim (Saint-Lusson 1671, La Salle 1682,
+  Fontainebleau 1762, Paris 1763 and 1783, San Ildefonso 1800, the
+  Louisiana Purchase, the 1818 convention, Oregon 1846, Gadsden 1853). Lands outside any claim, such as the Oregon Country of
   joint occupation (1818–1846), are `none`. Colonies: `new-spain` (with
   Spanish Florida and Louisiana 1762–1800), `new-france` (Canada, Acadia,
   the Great Lakes and Louisiana), `british-america` (the Thirteen Colonies,
@@ -897,7 +911,14 @@ they ever border, keeping curated colours.
   made by an earlier split). To cut along a historical-basemaps border, use
   `node tools/split-from-hb.mjs <file> <year> "<NAME>" <suffix> "<name>" <atoms…>`.
   For a hand-drawn line, pass a GeoJSON file of polygons (each with a `NAME`)
-  instead of the year; the tool folds slivers the same way. The 1783
+  instead of the year; the tool folds slivers the same way. For land held
+  along rivers and roads, describe it in `content/borders/held-land/*.yaml`
+  and run `node tools/held-land.mjs <spec.yaml> <out.geojson>`. Each entry
+  has a `name` and any of `rivers` (a Natural Earth river name with a `lat`
+  or `lon` range and a buffer `km`), `points` (`[lon, lat, km]`), `lines`
+  (`{path, km}`) and `rings` (plain polygons). The entry's `km` is the
+  default buffer. Pass the output to `split-from-hb.mjs` in place of the
+  year. The 1783
   snapshot is unreliable in western Germany (its Prussia, Baden and a second
   "Bavaria" are later shapes); check a snapshot's polygon sizes first.
   Run `npm run geo` and `npm run draft` after adding splits (needs
@@ -975,14 +996,18 @@ placeholders in any order. Catalog messages are plain text.
 
 Historical translations live in `content/locales/<tag>/`. The optional
 `map.yaml` maps English source text to translated text under `polities`
-(including dated names), `labels`, `capitals`, `capitalRoles` and
-`borderSources`. Each optional `wars/<war-id>.yaml` maps source text to its
+(including dated names and the names of peoples), `labels`, `capitals`,
+`capitalRoles`, `borderSources` and `peopleNotes`. Each optional `wars/<war-id>.yaml` maps source text to its
 translation within one war. This covers the name, summary, notes, source titles,
 side names and legend text, step titles, display dates, prose, facts, link
 labels, markers, arrows and areas. The build uses the same translations in both
 the catalogue and the story. Keep YAML keys identical to the parsed source text
 and quote strings that YAML would otherwise interpret. An edited English key
-must be updated or removed in its translations.
+must be updated or removed in its translations. After rewriting map text,
+`node tools/build.mjs --check 2>&1 | node tools/locale-prune.mjs` removes the
+translations the build reports as unknown, and `node tools/locale-todo.mjs
+<tag>` lists what needs a new translation (`tools/locale-merge.mjs` adds
+them).
 
 For example, in `content/locales/sv/wars/first-bremen-war.yaml`:
 

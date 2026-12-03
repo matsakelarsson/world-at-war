@@ -137,6 +137,11 @@
   owners:
     new-spain: [MX-TAB]
 
+- date: "1523"
+  note: "Hernán Cortés conquers the Huastecs of the Pánuco and founds Santiesteban del Puerto; Tampico is founded in 1554. The coast to the north stays outside Spanish rule until Nuevo Santander."
+  owners:
+    new-spain: [MX-TAM~panuco]
+
 - date: "1531"
   note: "Nuño de Guzmán conquers the west of Mexico, which becomes the kingdom of New Galicia, and founds Culiacán; north of the valley of Mexico the Otomí lord Conín, an ally of the Spaniards, founds Querétaro."
   owners:
@@ -203,9 +208,9 @@
     new-spain: [MX-NLE]
 
 - date: "1598-07-11"
-  note: "Juan de Oñate leads settlers up the Rio Grande and founds the province of New Mexico among the Pueblos, with its first capital at San Juan de los Caballeros; Santa Fe follows in about 1610."
+  note: "Juan de Oñate leads settlers up the Rio Grande and founds the province of New Mexico among the Pueblos, with its first capital at San Juan de los Caballeros; Santa Fe follows in about 1610. Spanish New Mexico is the Rio Grande valley from Taos to Socorro: the plateaus, mountains and plains around it remain the land of the Navajo, Apache, Ute and, later, Comanche."
   owners:
-    new-spain: [US-NM!, US-NM~gadsden, US-AZ!]
+    new-spain: [US-NM~riogrande]
 
 - date: "1605"
   note: "Pierre Dugua de Mons and Samuel de Champlain found Port-Royal, the first lasting settlement of French Acadia."
@@ -233,9 +238,9 @@
     england: [BM-DEV, BM-HA, BM-HAM, BM-PAG, BM-PEM, BM-SAN, BM-SG, BM-SGE, BM-SMI, BM-SOU, BM-WAR]
 
 - date: "1617"
-  note: "Jesuit missions among the Mayo and the Yaqui bring southern Sonora under Spanish rule."
+  note: "Jesuit missions among the Mayo and the Yaqui bring southern Sonora under Spanish rule; the valleys of the Ópata to the north follow from the 1630s."
   owners:
-    new-spain: [MX-SON]
+    new-spain: [MX-SON!]
 
 - date: "1620-12"
   note: "The Pilgrims of the Mayflower found Plymouth; the Massachusetts Bay Colony follows at Boston in 1630."
@@ -475,7 +480,7 @@
 - date: "1680-08-21"
   note: "The Pueblo Revolt, led by Popé, drives the Spaniards out of New Mexico; they withdraw to El Paso. The Hopi in the west never come back under Spanish rule."
   owners:
-    none: [US-NM!, US-AZ!]
+    none: [US-NM~riogrande]
 
 - date: "1681"
   note: "Salt rakers from Bermuda begin working the Turks Islands."
@@ -492,15 +497,30 @@
   owners:
     new-france: [US-LA!, US-AR, US-MO, US-IA, US-MN!, US-KS!, US-NE, US-SD, US-ND!, US-MT!, US-WY!, US-CO!, US-OK!, US-KS~southwest, US-OK~panhandle, US-CO~south, US-MS!, US-LA~florida, US-IL, US-IN, US-OH, US-KY, US-TN]
 
-- date: "1691"
-  note: "The Jesuit Eusebio Kino begins founding missions in the Pimería Alta, in what is now southern Arizona."
+- date: "1687-03-13"
+  note: "Eusebio Kino founds the mission of Nuestra Señora de los Dolores, the first of his missions in the Pimería Alta of northern Sonora."
   owners:
-    new-spain: [US-AZ~gadsden]
+    new-spain: [MX-SON~alta]
+
+- date: "1689"
+  note: "Alonso de León founds Monclova as the capital of Coahuila; the presidio of San Juan Bautista on the Rio Grande (1700) becomes the gateway to Texas."
+  owners:
+    new-spain: [MX-COA~north]
+
+- date: "1691"
+  note: "The Jesuit Eusebio Kino begins founding missions in the Santa Cruz valley of the Pimería Alta, in what is now southern Arizona: Guevavi, Tumacácori and San Xavier del Bac. The presidios of Tubac (1752) and Tucson (1775) follow; the rest of Arizona remains O’odham, Apache, Yavapai, Hopi and Navajo land."
+  owners:
+    new-spain: [US-AZ~gadsden~pimeria]
+
+- date: "1682"
+  note: "Spanish settlers and Pueblo refugees from the revolt of 1680 found Ysleta and Socorro on the north bank of the Rio Grande below El Paso del Norte."
+  owners:
+    new-spain: [US-TX~elpaso]
 
 - date: "1692-09-14"
   note: "Diego de Vargas reoccupies Santa Fe, and Spanish rule over the Pueblos is restored by 1696."
   owners:
-    new-spain: [US-NM!]
+    new-spain: [US-NM~riogrande]
 
 - date: "1697-09-20"
   note: "By the Peace of Ryswick Spain recognises French rule in western Hispaniola: Saint-Domingue."
@@ -508,9 +528,9 @@
     saint-domingue: [HT-ND, HT-NE, HT-AR, HT-OU, HT-SE, HT-SD, HT-GA, HT-NI]
 
 - date: "1697-10-25"
-  note: "Juan María de Salvatierra founds the mission of Loreto, the first lasting Spanish settlement in Baja California."
+  note: "Juan María de Salvatierra founds the mission of Loreto, the first lasting Spanish settlement in Baja California; by about 1730 Jesuit missions reach from the Cape to San Ignacio."
   owners:
-    new-spain: [MX-BCS]
+    new-spain: [MX-BCS!]
 
 - date: "1699-04"
   note: "Pierre Le Moyne d’Iberville builds Fort Maurepas on Biloxi Bay, the first settlement of French Louisiana."
@@ -539,9 +559,9 @@
     british-west-indies: [KN-06, KN-09, KN-03, KN-11]
 
 - date: "1716"
-  note: "Spain founds missions and a presidio in East Texas against the French in Louisiana; San Antonio follows in 1718."
+  note: "Spain founds missions and a presidio in East Texas against the French in Louisiana; San Antonio follows in 1718 and La Bahía in 1721. Spanish Texas is the line of towns and missions from San Antonio to Nacogdoches and Los Adaes; the plains around it belong to the Apache, and from the 1740s to the Comanche and the Wichita."
   owners:
-    new-spain: [US-TX!]
+    new-spain: [US-TX~east~bexar]
 
 - date: "1717"
   note: "The French build Fort Toulouse among the Alabama, where the Coosa and the Tallapoosa meet."
@@ -583,6 +603,11 @@
   owners:
     new-spain: [MX-TAM, US-TX~nueces]
 
+- date: "1752"
+  note: "The Jesuits found Santa Gertrudis in the central desert of Baja California; San Borja (1762) and Santa María (1767) follow."
+  owners:
+    new-spain: [MX-BCS~central, MX-BCN~central]
+
 - date: "1762-11-03"
   note: "By the secret Treaty of Fontainebleau France gives Louisiana west of the Mississippi, with New Orleans, to Spain."
   owners:
@@ -618,14 +643,19 @@
     prince-edward-island: [CA-PE]
 
 - date: "1769-07-16"
-  note: "Gaspar de Portolá and Junípero Serra found San Diego, the first of the Spanish presidios and missions of Alta California; missions spread through northern Baja California at the same time."
+  note: "Gaspar de Portolá and Junípero Serra found San Diego, the first of the Spanish presidios and missions of Alta California, and Monterey follows in 1770; on the way they found San Fernando Velicatá, and Dominican missions spread along the Pacific coast of northern Baja California. The interior of California, the Central Valley, the Sierra Nevada and the deserts, remains Native land."
   owners:
-    new-spain: [US-CA, MX-BCN]
+    new-spain: [US-CA~missions, MX-BCN!]
 
 - date: "1774-06-22"
   note: "The Quebec Act extends the Province of Quebec to the Great Lakes and the Ohio country, and to Labrador."
   owners:
     province-of-quebec: [CA-ON~south, US-MI, US-WI, US-MN~east, US-OH, US-IN, US-IL, CA-NL~labrador]
+
+- date: "1776-06-27"
+  note: "Colonists led from Sonora by Juan Bautista de Anza reach San Francisco Bay, where the presidio and the mission of San Francisco are founded; Santa Clara and San José follow, and San Rafael (1817) and Sonoma (1823) north of the bay."
+  owners:
+    new-spain: [US-CA~bay]
 
 - date: "1776-07-04"
   note: "The thirteen colonies declare their independence as the United States. Vermont, claimed by New York and New Hampshire, declares itself an independent republic in 1777 and joins the Union in 1791."
@@ -755,15 +785,15 @@
     nova-scotia: [CA-NS~capebreton]
 
 - date: "1821-02-22"
-  note: "The Adams–Onís Treaty comes into force: Spain cedes Florida to the United States, and their border is fixed along the Sabine, the Red and the Arkansas rivers and the 42nd parallel to the Pacific."
+  note: "The Adams–Onís Treaty comes into force: Spain cedes Florida to the United States, and their border is fixed along the Sabine, the Red and the Arkansas rivers and the 42nd parallel to the Pacific. With its limits agreed, all the land inside them is shown as Spanish from now on, though most of it is still held by the Comanche, Apache, Navajo, Ute and other nations."
   owners:
     united-states: [US-FL]
-    new-spain: [US-NV, US-UT, US-CO~west, US-WY~southwest, US-AZ!]
+    new-spain: [US-NV, US-UT, US-CO~west, US-WY~southwest, US-AZ!, US-AZ~gadsden!, US-NM!, US-NM~gadsden, US-TX!, US-TX~east!, US-CA!, US-CO~south, US-KS~southwest, US-OK~panhandle, MX-SON~frontier, MX-CHH~frontier, MX-COA~frontier, MX-DUR~frontier, MX-BCN~east]
 
 - date: "1821-09-28"
   note: "Mexico declares its independence as the Mexican Empire under Agustín de Iturbide, a month after the last Spanish viceroy accepted it in the Treaty of Córdoba."
   owners:
-    mexico: [MX-DIF, MX-MEX, MX-HID, MX-MOR, MX-PUE, MX-TLA, MX-VER, MX-GRO, MX-OAX~mixteca, MX-OAX!, MX-MIC, MX-COL, MX-JAL, MX-NAY, MX-SIN, MX-QUE, MX-GUA, MX-ZAC, MX-AGU, MX-SLP, MX-DUR, MX-CHH, MX-COA, MX-NLE, MX-SON, MX-TAM, MX-BCS, MX-BCN, MX-TAB, MX-CAM, MX-YUC, "MEX+99?", MX-ROO, US-KS~southwest, US-OK~panhandle, US-CO~south, US-NV, US-UT, US-CO~west, US-WY~southwest, US-CA, US-NM!, US-NM~gadsden, US-AZ!, US-AZ~gadsden, US-TX!, US-TX~nueces]
+    mexico: [MX-DIF, MX-MEX, MX-HID, MX-MOR, MX-PUE, MX-TLA, MX-VER, MX-GRO, MX-OAX~mixteca, MX-OAX!, MX-MIC, MX-COL, MX-JAL, MX-NAY, MX-SIN, MX-QUE, MX-GUA, MX-ZAC, MX-AGU, MX-SLP, MX-DUR, MX-CHH, MX-COA, MX-NLE, MX-SON, MX-TAM, MX-BCS, MX-BCN, MX-TAB, MX-CAM, MX-YUC, "MEX+99?", MX-ROO, US-KS~southwest, US-OK~panhandle, US-CO~south, US-NV, US-UT, US-CO~west, US-WY~southwest, US-CA, US-NM, US-AZ, US-TX!, US-TX~east, US-TX~elpaso, US-TX~nueces]
 
 - date: "1821-12-01"
   note: "José Núñez de Cáceres declares the independence of Spanish Haiti, the east of the island."
@@ -781,9 +811,9 @@
     haiti: [DO-01, DO-02, DO-03, DO-04, DO-05, DO-06, DO-07, DO-08, DO-09, DO-10, DO-11, DO-12, DO-13, DO-14, DO-15, DO-16, DO-17, DO-18, DO-19, DO-20, DO-21, DO-22, DO-23, DO-24, DO-25, DO-26, DO-27, DO-28, DO-29, DO-30, DO-31, DO-32]
 
 - date: "1836-04-21"
-  note: "Sam Houston defeats and captures Santa Anna at San Jacinto, securing the independence of the Republic of Texas, declared on 2 March. Mexico does not recognise it, and the land between the Nueces and the Rio Grande stays disputed."
+  note: "Sam Houston defeats and captures Santa Anna at San Jacinto, securing the independence of the Republic of Texas, declared on 2 March. Mexico does not recognise it, and no border is agreed: the map shows the Republic in the settled east and centre of Texas, while its claim to the Rio Grande and the Comanche plains of the west stays disputed."
   owners:
-    texas: [US-TX!]
+    texas: [US-TX~east]
 
 - date: "1841-02-10"
   note: "Upper and Lower Canada are united as the Province of Canada."
@@ -803,7 +833,7 @@
 - date: "1845-12-29"
   note: "Texas is annexed by the United States."
   owners:
-    united-states: [US-TX!]
+    united-states: [US-TX~east]
 
 - date: "1846-06-15"
   note: "The Oregon Treaty divides the Oregon Country along the 49th parallel; the land south of it passes to the United States."
@@ -813,7 +843,7 @@
 - date: "1848-02-02"
   note: "Treaty of Guadalupe Hidalgo. Mexico recognises the Rio Grande as the border of Texas and cedes California and New Mexico to the United States: with Texas, it loses about half of its territory."
   owners:
-    united-states: [US-CA, US-NV, US-UT, US-CO~west, US-WY~southwest, US-AZ!, US-NM!, US-KS~southwest, US-OK~panhandle, US-CO~south, US-TX~nueces]
+    united-states: [US-CA, US-NV, US-UT, US-CO~west, US-WY~southwest, US-AZ!, US-NM!, US-NM~riogrande, US-KS~southwest, US-OK~panhandle, US-CO~south, US-TX!, US-TX~nueces, US-TX~elpaso]
 
 - date: "1849-01-13"
   note: "Vancouver Island becomes a British colony, granted to the Hudson’s Bay Company."
