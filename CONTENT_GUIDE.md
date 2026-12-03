@@ -763,11 +763,26 @@ they ever border, keeping curated colours.
   Chihuahua, Coahuila and Durango (north of the line of presidios) and
   `MX-BCN~east` stay `none`. From 1821 the treaty limits fill whole. The
   Republic of Texas and the annexed state hold only `US-TX~east` (the
-  settled east and centre) until Guadalupe Hidalgo (1848). The rest of
-  North America is still being brought in line. Until then, other land
-  passes at the treaty or formal claim (Saint-Lusson 1671, La Salle 1682,
-  Fontainebleau 1762, Paris 1763 and 1783, San Ildefonso 1800, the
-  Louisiana Purchase, the 1818 convention, Oregon 1846, Gadsden 1853). Lands outside any claim, such as the Oregon Country of
+  settled east and centre) until Guadalupe Hidalgo (1848). In the east the
+  same rule holds until the Peace of Paris (1763-02-10), which agreed the
+  Mississippi as the border: New France is the St Lawrence valley
+  (`CA-QC~south~valley`) and its posts (`~posts`, `US-NY~niagara`,
+  `US-IL~bottom`, `US-MO~east`), Louisiana the lower Mississippi
+  (`US-LA~lower`, `US-LA~florida~lower`, `US-MS~natchez`) and the Gulf posts
+  (`US-MS~gulf~coast`, `US-AL~gulf~mobile`, `US-AL~toulouse`); Spanish Florida
+  is St Augustine, Pensacola and the mission road (1633–1704); the English
+  colonies hold their settled land, and the backcountry atoms (`US-VA~west`,
+  `US-NC~west`, `US-SC~upcountry`, `US-MD~west`, `US-PA~west`,
+  `US-NH~north`, and the rest of New York, Maine, Georgia, West Virginia and
+  Vermont) fill in 1763. Saint-Lusson (1671) and La Salle (1682) are notes
+  only. Kentucky County and the Washington District (1776) are claims
+  without an agreed line, so the land west of the mountains stays British
+  until 1783. Fontainebleau (1762), San Ildefonso (1800) and the Louisiana
+  Purchase (1803) pass only the lower Mississippi and the posts around
+  St. Louis; the state of Louisiana fills in 1812, and the rest of the
+  Purchase once Adams–Onís closes its limits. Canada, Alaska and the
+  Pacific north-west still pass at the charter or treaty (Rupert's Land
+  1670, the 1818 convention, Oregon 1846). Lands outside any claim, such as the Oregon Country of
   joint occupation (1818–1846), are `none`. Colonies: `new-spain` (with
   Spanish Florida and Louisiana 1762–1800), `new-france` (Canada, Acadia,
   the Great Lakes and Louisiana), `british-america` (the Thirteen Colonies,

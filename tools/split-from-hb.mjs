@@ -93,9 +93,14 @@ for (const id of targets) {
   const zone = near.length ? polygonClipping.intersection(box, polygonClipping.union(...near.map((p) => [p]))) : [];
   let inside = zone.length ? polygonClipping.intersection(geom, zone) : [];
   let outside = zone.length ? polygonClipping.difference(geom, zone) : geom;
-  // Fold slivers into the other side.
-  const inKeep = inside.filter((p) => !small(p)), inDrop = inside.filter(small);
-  const outKeep = outside.filter((p) => !small(p)), outDrop = outside.filter(small);
+  // Fold slivers into the other side, if they touch it (a sliver that does
+  // not touch the other side stays where it is). A hairline left along the
+  // parent's edge by an earlier cut stays with the parent, so it does not
+  // draw a line along that edge.
+  const touches = (p, polys) => polys.length > 0 && polygonClipping.union(...polys.map((q) => [q])).length >= polygonClipping.union(...polys.map((q) => [q]), [p]).length;
+  let inKeep = inside.filter((p) => !small(p)), outKeep = outside.filter((p) => !small(p));
+  const inDrop = inside.filter((p) => small(p) && touches(p, outKeep)), outDrop = outside.filter((p) => small(p) && measure(p).width >= 0.5 && touches(p, inKeep));
+  inKeep = inside.filter((p) => !inDrop.includes(p)); outKeep = outside.filter((p) => !outDrop.includes(p));
   inside = [...inKeep, ...outDrop];
   outside = [...outKeep, ...inDrop];
   if (inDrop.length || outDrop.length) inside = inside.length ? polygonClipping.union(...inside.map((p) => [p])) : [];

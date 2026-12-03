@@ -89,7 +89,7 @@
     - [[-115.2, 32.6], [-114.8, 32.5], [-111.4, 31.6], [-111.45, 31.0], [-111.85, 30.85], [-112.3, 30.85], [-112.6, 30.45], [-112.95, 29.85], [-113.6, 30.4], [-114.6, 31.3], [-115.2, 31.9]]
     - [[-110.75, 31.6], [-108.95, 31.6], [-108.95, 31.0], [-109.6, 31.05], [-110.2, 31.1], [-110.75, 31.05]]
     - [[-109.1, 32.0], [-106.62, 32.0], [-106.7, 31.35], [-107.4, 31.05], [-108.1, 31.05], [-108.6, 31.15], [-109.1, 31.2]]
-    - [[-105.95, 31.35], [-105.0, 30.6], [-104.6, 29.9], [-104.5, 29.7], [-103.2, 28.95], [-102.4, 29.75], [-101.4, 29.75], [-101.3, 28.6], [-102.0, 27.3], [-103.0, 26.4], [-104.2, 26.4], [-104.9, 27.6], [-105.3, 28.9], [-106.0, 30.3]]
+    - [[-105.95, 31.35], [-105.0, 30.6], [-104.6, 29.9], [-104.5, 29.7], [-103.2, 28.95], [-102.4, 29.75], [-101.4, 29.75], [-101.3, 28.6], [-101.5, 27.9], [-102.0, 27.3], [-103.0, 26.4], [-104.2, 26.4], [-104.9, 27.6], [-105.3, 28.9], [-105.5, 29.6], [-106.0, 30.3]]
 
 # Pimería Alta in Sonora, entered by Kino from 1687.
 - name: alta
@@ -106,3 +106,167 @@
 - name: panuco
   rings:
     - [[-98.7, 22.7], [-98.1, 22.95], [-97.6, 22.75], [-97.2, 22.6], [-97.2, 21.7], [-98.7, 21.7]]
+
+# ---- New France and Louisiana before 1763
+
+# Canada: the St Lawrence valley from Montreal to Tadoussac and the
+# Richelieu, the land of the seigneuries.
+- name: stlawrence
+  km: 30
+  points:
+    - [-73.57, 45.50, 25]
+    - [-71.21, 46.81, 25]
+  lines:
+    - {km: 32, path: [[-73.55, 45.50], [-73.10, 46.05], [-72.55, 46.35], [-72.00, 46.55], [-71.20, 46.80], [-70.90, 46.95], [-70.00, 47.45], [-69.72, 48.14]]}
+    - {km: 15, path: [[-73.11, 46.04], [-73.28, 45.45], [-73.25, 45.31]]}
+
+# Posts of the pays d'en haut: Fort Frontenac at Cataraqui (1673) ...
+- name: frontenac
+  points:
+    - [-76.48, 44.23, 15]
+# ... Sault Ste. Marie (1668), St. Ignace and Michilimackinac (1671),
+# La Baie (1671), Fort St. Joseph (1691) and Detroit (1701) ...
+- name: lakesposts
+  points:
+    - [-84.35, 46.50, 12]
+    - [-84.73, 45.85, 15]
+    - [-88.02, 44.50, 15]
+    - [-86.25, 41.83, 10]
+    - [-83.05, 42.33, 18]
+# ... and Fort Niagara (1726).
+- name: niagara
+  points:
+    - [-79.06, 43.26, 16]
+
+# The Illinois Country: Cahokia (1699), Kaskaskia (1703) and Fort de
+# Chartres on the American Bottom ...
+- name: illinois
+  km: 15
+  lines:
+    - {path: [[-90.17, 38.60], [-90.16, 38.08], [-89.92, 37.92]]}
+# ... and west of the river Ste. Genevieve (about 1750), St. Louis (1764)
+# and St. Charles (1769).
+- name: missouri
+  km: 15
+  lines:
+    - {path: [[-90.05, 37.98], [-90.25, 38.40], [-90.19, 38.63], [-90.48, 38.78]]}
+# The Wabash posts: Ouiatenon (1717), Fort Miamis (1722) and Vincennes (1732).
+- name: wabash
+  points:
+    - [-86.98, 40.42, 12]
+    - [-85.13, 41.08, 12]
+    - [-87.53, 38.68, 15]
+
+# Lower Louisiana: the Mississippi from Pointe Coupée to the mouth, with
+# New Orleans (1718), Bayou Lafourche, Natchitoches (1714) on the Red River
+# and the Attakapas and Opelousas posts (1760s).
+- name: lowerla
+  km: 25
+  rivers:
+    - {name: Mississippi, lat: [28.9, 30.8]}
+  points:
+    - [-90.07, 29.95, 25]
+    - [-93.09, 31.76, 18]
+    - [-91.83, 30.13, 18]
+    - [-92.08, 30.53, 15]
+  lines:
+    - {km: 15, path: [[-90.98, 30.07], [-90.70, 29.80], [-90.40, 29.55]]}
+# The Gulf coast: Biloxi and Pascagoula (1699) ...
+- name: mscoast
+  km: 20
+  lines:
+    - {path: [[-89.40, 30.30], [-88.89, 30.40], [-88.55, 30.36]]}
+# ... and Mobile with its bay and river (1702).
+- name: mobile
+  km: 20
+  lines:
+    - {path: [[-88.10, 30.25], [-88.04, 30.69], [-87.98, 30.92]]}
+# Fort Rosalie at Natchez (1716).
+- name: natchez
+  points:
+    - [-91.40, 31.56, 18]
+# Fort Toulouse among the Alabama (1717).
+- name: toulouse
+  points:
+    - [-86.25, 32.51, 15]
+
+# ---- Spanish Florida before 1763
+
+# St. Augustine (1565) and the St. Johns ...
+- name: staug
+  km: 20
+  points:
+    - [-81.31, 29.89, 30]
+  lines:
+    - {path: [[-81.31, 29.89], [-81.40, 30.39]]}
+# ... the Franciscan missions on the road to San Luis de Apalachee
+# (1630s–1704) ...
+- name: floridamissions
+  km: 25
+  lines:
+    - {path: [[-81.31, 29.89], [-82.37, 29.68], [-82.60, 29.90], [-82.76, 29.98], [-83.17, 30.27], [-83.42, 30.47], [-84.32, 30.45]]}
+  points:
+    - [-84.20, 30.15, 12]
+# ... and Pensacola (1698).
+- name: pensacola
+  points:
+    - [-87.22, 30.40, 22]
+
+# ---- The English colonies before 1763: settled land and backcountry
+
+# Georgia: the coast from Savannah to Frederica and the Savannah River up
+# to Augusta.
+- name: georgia
+  km: 25
+  rivers:
+    - {name: Savannah, lat: [32.0, 33.6], km: 20}
+  lines:
+    - {path: [[-81.09, 32.08], [-81.43, 31.37], [-81.39, 31.22], [-81.45, 30.75]]}
+# New Netherland and colonial New York: the Hudson valley to Fort Orange,
+# the lower Mohawk to Schenectady, and Long Island.
+- name: hudson
+  km: 25
+  rivers:
+    - {name: Hudson, lat: [40.6, 42.8]}
+    - {name: Mohawk, lon: [-74.3, -73.7], km: 15}
+  lines:
+    - {path: [[-74.01, 40.70], [-73.93, 41.00], [-73.95, 41.35]]}
+  rings:
+    - [[-74.05, 40.55], [-71.85, 41.05], [-72.3, 41.2], [-73.7, 40.95], [-74.05, 40.75]]
+# Maine: the coast from Kittery to Pemaquid.
+- name: mainecoast
+  km: 22
+  lines:
+    - {path: [[-70.73, 43.08], [-70.60, 43.30], [-70.25, 43.66], [-69.82, 43.90], [-69.52, 43.87]]}
+# West Virginia: the Eastern Panhandle, settled from the 1720s.
+- name: wvpanhandle
+  rings:
+    - [[-78.6, 39.8], [-77.5, 39.8], [-77.5, 39.0], [-78.6, 39.2]]
+# Backcountry still held by the Cherokee, Shawnee, Lenape and Haudenosaunee
+# when Britain gained everything east of the Mississippi in 1763: beyond the
+# Blue Ridge in Virginia and North Carolina, the South Carolina upcountry,
+# western Maryland, Pennsylvania west of the Susquehanna and the northern
+# tier, and northern New Hampshire.
+# Virginia's Southside, south of the James and the Appomattox, filling with
+# settlers as Carolina is founded.
+- name: southside
+  rings:
+    - [[-80.6, 36.3], [-77.25, 36.3], [-77.25, 37.15], [-78.5, 37.35], [-79.6, 37.45], [-80.1, 37.2]]
+- name: vawest
+  rings:
+    - [[-84.0, 36.4], [-80.3, 36.4], [-80.0, 37.3], [-79.7, 38.0], [-79.3, 38.6], [-79.0, 39.5], [-84.0, 39.5]]
+- name: ncwest
+  rings:
+    - [[-84.4, 36.7], [-81.4, 36.7], [-81.5, 35.9], [-81.9, 35.3], [-82.2, 34.9], [-84.4, 34.9]]
+- name: scupcountry
+  rings:
+    - [[-83.6, 35.3], [-81.7, 35.3], [-81.9, 34.8], [-82.5, 34.3], [-83.0, 34.0], [-83.6, 34.3]]
+- name: mdwest
+  rings:
+    - [[-79.6, 39.8], [-77.45, 39.8], [-77.45, 39.2], [-79.6, 39.2]]
+- name: pawest
+  rings:
+    - [[-80.6, 42.4], [-75.0, 42.4], [-75.3, 41.6], [-76.7, 41.2], [-77.6, 40.6], [-78.1, 39.6], [-80.6, 39.6]]
+- name: nhnorth
+  rings:
+    - [[-72.6, 45.4], [-70.6, 45.4], [-70.9, 43.6], [-71.6, 43.4], [-72.6, 43.5]]
