@@ -26,7 +26,7 @@ const out = { map: {}, wars: {} };
 if (wantMap) {
   const borders = loadBuiltBorders();
   const peoplesFile = join(ROOT, 'dist/data/peoples.json');
-  if (existsSync(peoplesFile)) borders.peoples = JSON.parse(readFileSync(peoplesFile, 'utf8')).peoples;
+  if (existsSync(peoplesFile)) Object.assign(borders, (({ peoples, lines }) => ({ peoples, lines }))(JSON.parse(readFileSync(peoplesFile, 'utf8'))));
   const labels = JSON.parse(readFileSync(join(ROOT, 'dist/data/labels.json'), 'utf8'));
   const have = readYAML(join(folder, 'map.yaml'));
   const seen = {};

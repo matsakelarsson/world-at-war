@@ -241,4 +241,4 @@ function countryTable(admin0) {
   return '{\n' + rows.map(([k, v]) => `${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n') + '\n}\n';
 }
 
-main().catch((e) => { console.error(e); process.exit(1); });
+main().then(() => import('./treaty-lines.mjs')).catch((e) => { console.error(e); process.exit(1); });

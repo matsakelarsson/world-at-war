@@ -12,7 +12,7 @@
 // A bucket is a century, or part of a busy one (site/buckets.js).
 //   dist/data/wars/<id>.json                       one per war
 //   dist/data/labels.json                          seas, regions, capitals
-//   dist/data/peoples.json                         peoples without a state (heat marks)
+//   dist/data/peoples.json                         peoples without a state (heat marks) and colonial treaty lines
 //
 // The site draws a globe, so everything it places is in [lon, lat]. Curves and
 // views are worked out here in the authoring projection's km (projection.mjs)
@@ -23,7 +23,7 @@
 import { mkdir, writeFile, cp, rm, readFile, stat, rename } from 'node:fs/promises';
 import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
-import { ROOT, CONTENT, readJSON, readYAML, listFiles, exists, loadPolities } from './lib.mjs';
+import { ROOT, CONTENT, readJSON, readYAML, listFiles, exists, loadPolities, linesHash } from './lib.mjs';
 import { loadLocales, prepareLocaleOutput, compileWarTranslations, compileLocaleMaps, emitLocales } from './locales.mjs';
 import { bucketOf, bucketStarts } from '../site/buckets.js';
 import { splitTopology } from '../site/topology.js';
@@ -112,6 +112,46 @@ async function buildPeoples(pol) {
         ...(p.note ? { note: p.note.trim() } : {}),
         ...(p.sources?.length ? { sources: p.sources.map((s) => ({ title: s.title, ...(s.url ? { url: s.url } : {}) })) } : {}),
         ranges: ranges.filter((r) => r.rings).map(({ k, e, rings }) => ({ k, e, rings })),
+      });
+    }
+  }
+  return list.sort((a, b) => a.id.localeCompare(b.id));
+}
+
+// ---------------------------------------------------------------- colonial treaty lines
+// Lines named by colonial treaties over land neither side held, drawn dashed in
+// the colours of the two sides (CONTENT_GUIDE.md, "Colonial treaty lines").
+// Their geometry comes from site-data/treaty-lines.json (tools/treaty-lines.mjs).
+async function buildTreatyLines(pol) {
+  const list = [];
+  const dir = join(CONTENT, 'treaty-lines');
+  if (!(await exists(join(ROOT, 'site-data/treaty-lines.json')))) return list;
+  const geo = await readJSON(join(ROOT, 'site-data/treaty-lines.json'));
+  const seen = new Set();
+  for (const f of await listFiles(dir, '.yaml')) {
+    for (const e of (await readYAML(join(dir, f))) || []) {
+      const where = `treaty-lines/${f}: ${e.id}`;
+      if (!/^[a-z0-9-]+$/.test(e.id || '')) { err(`${where}: bad id`); continue; }
+      if (seen.has(e.id) || pol.index.has(e.id)) err(`${where}: duplicate id`);
+      seen.add(e.id);
+      if (typeof e.name !== 'string' || !e.name.trim()) err(`${where}: name is not plain text`);
+      if (e.note != null && typeof e.note !== 'string') err(`${where}: note ${NOT_TEXT}`);
+      for (const s of e.sources || []) { if (!isObj(s) || typeof s.title !== 'string') err(`${where}: a source needs a title`); else if (s.url) validLink(s.url, where); }
+      const sides = (e.sides || []).map((id) => (pol.index.has(id) ? pol.list[pol.index.get(id)] : (err(`${where}: unknown side ${id}`), null)));
+      if (sides.length !== 2) err(`${where}: needs two sides`);
+      const periods = (e.periods || [[e.from, e.until]]).map(([a, b], i) => {
+        const k = dateKey(a), x = b != null ? dateKey(b) : null;
+        if (!k || (b != null && !x) || (x && x <= k)) err(`${where}: period ${i + 1}: bad dates ${a}–${b}`);
+        return [k, x];
+      });
+      const g = geo[e.id];
+      if (!g || g.hash !== linesHash(e.lines || [])) { err(`${where}: geometry out of date; run node tools/treaty-lines.mjs`); continue; }
+      if (sides.some((x) => !x)) continue;
+      list.push({
+        id: e.id, name: e.name.trim(), colors: sides.map((x) => x.color.toLowerCase()), periods,
+        ...(e.note ? { note: e.note.trim() } : {}),
+        ...(e.sources?.length ? { sources: e.sources.map((s) => ({ title: s.title, ...(s.url ? { url: s.url } : {}) })) } : {}),
+        lines: g.lines,
       });
     }
   }
@@ -580,6 +620,7 @@ async function main() {
   const topo = JSON.parse(topoText);
   const pol = await buildPolities();
   const peoples = await buildPeoples(pol);
+  const treatyLines = await buildTreatyLines(pol);
   const borders = await buildBorders(pol, topo);
   const labels = await buildLabels(pol, borders, topo);
   // The site needs only the polities it can draw: owners in the border
@@ -647,7 +688,7 @@ async function main() {
   // Translations are checked against every polity (a key for a war actor is
   // not an error), then the indexes keep only the names of shipped ones.
   const politiesOut = (list) => list.map((p) => ({ name: p.name, names: (p.names || []).map(([until, n]) => [dateKey(until), n]) }));
-  compileLocaleMaps(locales, { polities: politiesOut(pol.list), timeline, peoples: structuredClone(peoples) }, labels, err);
+  compileLocaleMaps(locales, { polities: politiesOut(pol.list), timeline, peoples: structuredClone(peoples), lines: structuredClone(treatyLines) }, labels, err);
   const shippedNames = new Set(bordersOut.polities.flatMap((p) => [p.name, ...(p.names || []).map(([, n]) => n)]));
   for (const { translatedMap } of locales) if (translatedMap.polities) translatedMap.polities = Object.fromEntries(Object.entries(translatedMap.polities).filter(([k]) => shippedNames.has(k)));
   // Buckets are sized by their largest language, so each language's copy of a
@@ -680,7 +721,7 @@ async function main() {
     catalogueFiles.get(bucket).push([id, detail]);
   }
   for (const entries of catalogueFiles.values()) entries.sort(([a], [b]) => a.localeCompare(b));
-  await emitLocales(locales, borderChunks, catalogueFiles, emit, peoples);
+  await emitLocales(locales, borderChunks, catalogueFiles, emit, peoples, treatyLines);
   // The first visit loads the core atoms; the rest of the world comes right
   // after the first render (site/topology.js). An atom is in the core when
   // its interior point is inside DATA_CLIP, where build-geo keeps full detail.
@@ -695,7 +736,7 @@ async function main() {
   for (const [bucket, entries] of catalogueFiles) await emit(`data/catalogue/${bucket}.json`, JSON.stringify(Object.fromEntries(entries)));
   await emit('data/labels.json', JSON.stringify(labels));
   // Heat marks load after the first render, like the far atoms.
-  await emit('data/peoples.json', JSON.stringify({ peoples }));
+  await emit('data/peoples.json', JSON.stringify({ peoples, lines: treatyLines }));
 
   // Size report: what a first visit downloads.
   const first = ['index.html', 'app.js', 'globe.js', 'colors.js', 'i18n.js', 'localized-content.js', 'buckets.js', 'topology.js', ...(await listFiles(join(ROOT, 'site/locales'), '.js')).map(file => `locales/${file}`), 'style.css', 'relief.webp', 'vendor/topojson-client.min.js', 'data/atoms.topo.json', 'data/borders.json', 'data/wars.json', 'data/labels.json'];
@@ -705,7 +746,7 @@ async function main() {
     for (const f of files) { try { const b = await readFile(join(OUT, f)); raw += b.length; gz += gzipSync(b).length; } catch {} }
     return { raw, gz };
   };
-  console.log(`peoples ${peoples.length} (${peoples.reduce((n, p) => n + p.ranges.length, 0)} ranges)`);
+  console.log(`peoples ${peoples.length} (${peoples.reduce((n, p) => n + p.ranges.length, 0)} ranges), colonial treaty lines ${treatyLines.length}`);
   console.log(`polities ${pol.list.length} (${shipped.length} on the map), atoms ${borders.order.length}, timeline entries ${borders.timeline.length}, wars ${wars.length}`);
   if (!CHECK) {
     // Showing a year also takes one bucket of borders and one of the

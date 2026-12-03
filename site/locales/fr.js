@@ -21,6 +21,8 @@ export default {
   people: 'Peuple sans État',
   peoplesKey: 'Peuples (approximatif)',
   peopleSources: 'Sources',
+  treatyLine: 'Ligne de traité colonial',
+  treatyKey: 'Ligne de traité colonial',
   loading: 'Chargement de la carte…',
   mapError: 'Impossible de charger la carte.',
   warsAndStory: 'Guerres et récit',

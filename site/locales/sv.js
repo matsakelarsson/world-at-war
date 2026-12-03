@@ -21,6 +21,8 @@ export default {
   people: 'Folk utan stat',
   peoplesKey: 'Folk (ungefärligt)',
   peopleSources: 'Källor',
+  treatyLine: 'Kolonial fördragslinje',
+  treatyKey: 'Kolonial fördragslinje',
   loading: 'Läser in kartan…',
   mapError: 'Det gick inte att läsa in kartan.',
   warsAndStory: 'Krig och berättelse',

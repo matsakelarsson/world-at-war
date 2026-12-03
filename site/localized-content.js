@@ -48,6 +48,11 @@ export function localizeMap(borders, labels, translate) {
     people.name = translate('polities', people.name);
     if (people.note) people.note = translate('peopleNotes', people.note);
   }
+  // Colonial treaty lines travel with the peoples.
+  for (const line of borders.lines || []) {
+    line.name = translate('treatyLines', line.name);
+    if (line.note) line.note = translate('treatyNotes', line.note);
+  }
   // On the site, border notes are translated as their century loads.
   for (const row of borders.timeline || []) row.s = translate('borderSources', row.s);
   for (const label of labels.labels) label.t = translate('labels', label.t);

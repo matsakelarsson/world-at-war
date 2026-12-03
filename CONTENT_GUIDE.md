@@ -219,6 +219,36 @@ whatever fills the land below it.
   confinement to a reservation, or the end of armed resistance. Say which in
   the note.
 
+## Colonial treaty lines: `content/treaty-lines/*.yaml`
+
+A line that colonial powers agreed over land neither of them held. It is not
+a border and fills nothing; the map draws it dashed, alternating the inks of
+the two sides, and a click on it opens its note.
+
+```yaml
+- id: madrid-1750
+  name: Treaty of Madrid
+  sides: [portugal, spain]           # two polity ids; their inks alternate
+  from: "1750-01-13"
+  until: "1761-02-12"                # or periods: [[from, until], …]
+  note: Short, neutral text for the popup.
+  sources:
+    - {title: "…"}
+  lines:
+    - path: [[-53.85, -34.25], …]    # drawn as it is, [lon, lat]
+    - {river: Guaporé, lon: [-65.5, -59.9]}   # a Natural Earth river, the part
+    - {river: Madeira, lat: [-10.4, -6.87]}   #   between these longitudes or latitudes
+```
+
+- `node tools/treaty-lines.mjs` (also run by `npm run geo`) resolves `lines`
+  into `site-data/treaty-lines.json`; the build stops if that file is out of
+  date. YAML anchors (`&name`, `*name`) let several entries share a part.
+- End a line when a treaty between the independent states replaces it.
+  Split a line into entries where its parts were replaced on different
+  dates (San Ildefonso: Peru 1851, Bolivia 1867, Paraguay 1872, …).
+- Names and notes are translated in `map.yaml` under `treatyLines` and
+  `treatyNotes`.
+
 ## Borders
 
 ### What counts as a border
@@ -262,6 +292,13 @@ The rules that follow from this:
   hands over a claim without limits passes on only the land actually held.
   Examples: Fontainebleau in 1762 and San Ildefonso in 1800 for Louisiana.
 - **One-sided claims** do not move borders. Mention them in the event notes.
+- **Colonial treaties and treaties between independent states** are told
+  apart in Latin America. A line that the independent states agreed (a
+  treaty or an arbitration) moves the fill as above. A line that two colonial
+  powers agreed over land neither held (Tordesillas, Madrid 1750, San
+  Ildefonso 1777) does not fill anything: it is drawn as a dashed line in
+  the inks of the two sides (see
+  [Colonial treaty lines](#colonial-treaty-lines-contenttreaty-linesyaml)).
 
 So far the North America pilot applies these rules in full. The Latin America
 paragraph already follows the "held land" half of the rule. Other regions are

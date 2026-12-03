@@ -21,6 +21,8 @@ export default {
   people: 'People without a state',
   peoplesKey: 'Peoples (approximate)',
   peopleSources: 'Sources',
+  treatyLine: 'Colonial treaty line',
+  treatyKey: 'Colonial treaty line',
   loading: 'Loading map…',
   mapError: 'The map could not be loaded.',
   warsAndStory: 'Wars and story',

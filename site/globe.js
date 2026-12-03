@@ -267,6 +267,7 @@ export class Globe {
     this.fading = null; // {t0, atoms: Int32Array}
     this.borderArcs = new Int32Array(0);
     this.peoples = [];
+    this.treatyLines = [];
     this.peopleCanvas = null;
     this.relief = null;
     this.reliefAlpha = 0;
@@ -430,6 +431,8 @@ export class Globe {
   setBorderArcs(arcs) { this.borderArcs = arcs; this.drawnView = null; this.invalidate(); }
   /** Heat marks to draw: [{rings (flat unit vectors), cap, light: [r, g, b], dark: [r, g, b]}]. */
   setPeoples(list) { this.peoples = list; this.drawnView = null; this.invalidate(); }
+  /** Colonial treaty lines: [{lines (flat unit vectors), cap, light: [ink, ink], dark: [ink, ink]}]. */
+  setTreatyLines(list) { this.treatyLines = list; this.drawnView = null; this.invalidate(); }
   setRelief(img, bounds) {
     // Halved copies, so that a zoomed-out globe samples a raster about as
     // coarse as its pixels instead of picking scattered source pixels.
@@ -608,6 +611,28 @@ export class Globe {
     lc.strokeStyle = C.bline; lc.lineWidth = 0.95; lc.stroke();
     lc.beginPath(); this.strokeArcs(lc, this.coastArcs, vis);
     lc.strokeStyle = C.coast; lc.lineWidth = 0.95; lc.stroke();
+    if (this.treatyLines.length) this.drawTreatyLines(lc);
+  }
+
+  /**
+   * Colonial treaty lines: dashes that alternate between the inks of the two
+   * sides, so they read as something other than a border.
+   */
+  drawTreatyLines(lc) {
+    const pj = this.pj, dark = document.documentElement.dataset.theme === 'dark', D = 6, G = 3;
+    lc.save();
+    lc.lineWidth = 1.7; lc.lineCap = 'butt';
+    for (const l of this.treatyLines) {
+      if (!capVisible(pj, l.cap, 4)) continue;
+      const inks = dark ? l.dark : l.light;
+      lc.beginPath();
+      for (const piece of screenLines(pj, l.lines)) { lc.moveTo(piece[0][0], piece[0][1]); for (let i = 1; i < piece.length; i++) lc.lineTo(piece[i][0], piece[i][1]); }
+      // A dash of each side's ink with a short gap after each: a, gap, b, gap.
+      lc.setLineDash([D, D + 2 * G]);
+      lc.lineDashOffset = 0; lc.strokeStyle = inks[0]; lc.stroke();
+      lc.lineDashOffset = -(D + G); lc.strokeStyle = inks[1]; lc.stroke();
+    }
+    lc.restore();
   }
 
   /**

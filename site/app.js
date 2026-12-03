@@ -300,16 +300,23 @@ function loadFarGeometry() {
 // (data/peoples.json, loaded after the first render; a translated copy for
 // other languages). Each range's shape holds from k until e.
 let PEOPLES = [], curPeoples = [], peoplesKey = null, peoplesLoad = null, borderKey = null;
+// Colonial treaty lines come in the same file: lines a treaty named over land
+// neither side held, drawn dashed in the inks of the two sides.
+let TREATY_LINES = [], curLines = [];
 const peopleStyle = document.createElement('style');
 document.head.appendChild(peopleStyle);
 function loadPeoples() {
-  peoplesLoad ||= bucketFile('peoples.json').then(({ peoples }) => {
+  peoplesLoad ||= bucketFile('peoples.json').then(({ peoples, lines = [] }) => {
     const colors = peoples.map((p) => peopleColors(p.color));
     peopleStyle.textContent = peopleCSS(colors);
     PEOPLES = peoples.map((p, i) => ({
       ...p, i, ...colors[i], light: rgbOf(colors[i].light), dark: rgbOf(colors[i].dark),
       ranges: p.ranges.map((r) => { const rings = vecRings(r.rings); return { ...r, rings, ll: r.rings, cap: capOf(rings) }; }),
     }));
+    TREATY_LINES = lines.map((l) => {
+      const vec = vecRings(l.lines), inks = l.colors.map((c) => peopleColors(c));
+      return { ...l, vec, cap: capOf(vec), light: inks.map((c) => c.inkLight), dark: inks.map((c) => c.inkDark) };
+    });
     peoplesKey = null;
     if (borderKey && updatePeoples(borderKey)) scheduleLabels();
   }).catch((error) => { peoplesLoad = null; throw error; });
@@ -333,7 +340,23 @@ function updatePeoples(key) {
     globe.setPeoples(next.map(({ p, r }) => ({ rings: r.rings, cap: r.cap, light: p.light, dark: p.dark })));
     wrap.querySelector('.people-key').hidden = !next.length;
   }
+  const lines = TREATY_LINES.filter((l) => l.periods.some(([k, e]) => k <= key && (!e || key < e)));
+  if (lines.length !== curLines.length || lines.some((l, i) => l !== curLines[i])) {
+    curLines = lines;
+    globe.setTreatyLines(lines.map((l) => ({ lines: l.vec, cap: l.cap, light: l.light, dark: l.dark })));
+    wrap.querySelector('.treaty-key').hidden = !lines.length;
+  }
   return changed;
+}
+/** Colonial treaty lines within a few pixels of screen point (x, y). */
+function treatyLinesAt(x, y) {
+  if (!pj) return [];
+  const near = (a, b) => {
+    const dx = b[0] - a[0], dy = b[1] - a[1], l2 = dx * dx + dy * dy;
+    const t = l2 ? Math.max(0, Math.min(1, ((x - a[0]) * dx + (y - a[1]) * dy) / l2)) : 0;
+    return Math.hypot(a[0] + t * dx - x, a[1] + t * dy - y) <= 6;
+  };
+  return curLines.filter((l) => capVisible(pj, l.cap, 6) && screenLines(pj, l.vec).some((piece) => piece.some((p, i) => i && near(piece[i - 1], p))));
 }
 function peopleAt(lon, lat) {
   const hit = [];
@@ -910,18 +933,22 @@ svg.addEventListener('click', (e) => {
   const [x, y] = clientPoint(e.clientX, e.clientY);
   const ll = pj ? pj.invert(x, y) : null;
   const hit = ll ? peopleAt(ll[0], ll[1]) : [];
-  if (!hit.length) { closePop(); return; }
-  openPeople(hit, x, y);
+  const lines = treatyLinesAt(x, y);
+  if (!hit.length && !lines.length) { closePop(); return; }
+  openPeople(hit, x, y, lines);
 });
 /** A popover for the peoples at a clicked point, anchored to a point of its own. */
 let peopleAnchor = null;
-function openPeople(hit, x, y) {
+function openPeople(hit, x, y, lines = []) {
   peopleAnchor ||= el('g', { class: 'people-anchor' }, svg);
   peopleAnchor.innerHTML = '<circle class="hit" r="1" fill="none"/>';
   peopleAnchor.setAttribute('transform', `translate(${x.toFixed(1)},${y.toFixed(1)})`);
-  const html = hit.map(({ p }) => `<p class="pk">${esc(t('people'))}</p><h3>${esc(p.name)}</h3>` +
-    (p.note ? `<p>${esc(p.note)}</p>` : '') +
-    (p.sources?.length ? `<p class="psrc">${esc(t('peopleSources'))}: ${p.sources.map((s) => s.url ? `<a href="${esc(s.url)}">${esc(s.title)}</a>` : esc(s.title)).join(' · ')}</p>` : '')).join('');
+  const sources = (list) => (list?.length ? `<p class="psrc">${esc(t('peopleSources'))}: ${list.map((s) => s.url ? `<a href="${esc(s.url)}">${esc(s.title)}</a>` : esc(s.title)).join(' · ')}</p>` : '');
+  const years = (l) => l.periods.map(([k, e]) => number(+k.slice(0, 4)) + '–' + (e ? number(+e.slice(0, 4)) : '')).join(', ');
+  const html = lines.map((l) => `<p class="pk">${esc(t('treatyLine'))} · ${esc(years(l))}</p><h3>${esc(l.name)}</h3>` +
+    (l.note ? `<p>${esc(l.note)}</p>` : '') + sources(l.sources)).join('') +
+    hit.map(({ p }) => `<p class="pk">${esc(t('people'))}</p><h3>${esc(p.name)}</h3>` +
+    (p.note ? `<p>${esc(p.note)}</p>` : '') + sources(p.sources)).join('');
   showPopover(peopleAnchor, html);
 }
 

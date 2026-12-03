@@ -1,4 +1,5 @@
 // Shared helpers for the build tools.
+import { createHash } from 'node:crypto';
 import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -60,3 +61,5 @@ export function hashColor(s) {
 }
 
 export async function writeText(p, s) { await writeFile(p, s); }
+/** A short hash of a colonial treaty line's `lines` spec (tools/treaty-lines.mjs). */
+export const linesHash = (lines) => createHash('sha1').update(JSON.stringify(lines)).digest('hex').slice(0, 12);

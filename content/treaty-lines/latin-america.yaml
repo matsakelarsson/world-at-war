@@ -1,0 +1,124 @@
+# Colonial treaty lines in South America (CONTENT_GUIDE.md, "Colonial treaty
+# lines"): limits that Spain and Portugal agreed over land that neither held.
+# They are drawn as dashed lines, not borders; the land is filled only where a
+# state held it, or after the independent states agreed a line.
+
+- id: tordesillas
+  name: Line of Tordesillas
+  sides: [portugal, spain]
+  periods: [["1494-06-07", "1750-01-13"], ["1761-02-12", "1777-10-01"]]
+  note: Castile and Portugal divide the lands found and to be found along a meridian 370 leagues west of the Cape Verde islands, Portugal taking the east. The line was never fixed on the ground, since neither the length of the league nor the island to count from was agreed; it is drawn at about 48°40′ W, from Belém to Laguna, where Portuguese maps placed it. The Treaty of Madrid replaces it in 1750, and the Treaty of El Pardo restores it from 1761 to 1777.
+  sources:
+    - {title: "Tamar Herzog, Frontiers of Possession: Spain and Portugal in Europe and the Americas (2015)"}
+  lines:
+    - path: [[-48.7, -0.9], [-48.7, -28.5]]
+
+- id: madrid-1750
+  name: Treaty of Madrid
+  sides: [portugal, spain]
+  from: "1750-01-13"
+  until: "1761-02-12"
+  note: Spain and Portugal replace Tordesillas with lines along rivers and watersheds, close to the land each held. Portugal keeps the Amazon and the gold country of Mato Grosso and gets the Seven Missions east of the Uruguay; Spain gets Colonia do Sacramento. The Guaraní of the missions resisted the exchange in the Guaraní War of 1754–1756, the survey stalled, and the Treaty of El Pardo annulled the treaty in 1761.
+  sources:
+    - {title: "Tamar Herzog, Frontiers of Possession: Spain and Portugal in Europe and the Americas (2015)"}
+    - {title: "Synesio Sampaio Goes Filho, Navegantes, bandeirantes, diplomatas (1991)"}
+  lines: &madrid
+    - path: [[-53.85, -34.25], [-54.2, -33.6], [-54.4, -32.8], [-54.3, -31.8], [-54.0, -30.6], [-53.86, -29.56]]
+    - {river: Ibicuí, lon: [-56.8, -53.8]}
+    - {river: Uruguay, lat: [-29.42, -27.15], lon: [-56.8, -53.8]}
+    - &pepiri {path: [[-53.81, -27.15], [-53.75, -26.75], [-53.65, -26.25], [-53.75, -25.85], [-53.85, -25.6], [-54.2, -25.55], [-54.6, -25.59]]}
+    - &parana {river: Paraná, lat: [-25.6, -24.0], lon: [-54.7, -54.0]}
+    - &igurey {path: [[-54.18, -24.0], [-54.6, -23.7], [-55.2, -23.55], [-55.55, -23.45], [-56.3, -23.0], [-57.1, -22.6], [-57.9, -22.1], [-57.95, -21.3], [-58.1, -20.6], [-58.15, -20.1]]}
+    - &paraguay {path: [[-58.15, -20.1], [-57.85, -19.6], [-57.65, -19.0], [-57.5, -18.3], [-57.6, -17.6], [-57.5, -17.0], [-57.75, -16.4], [-59.91, -15.04]]}
+    - &guapore {river: Guaporé, lon: [-65.5, -59.9]}
+    - &madeira {river: Madeira, lat: [-10.4, -6.87]}
+    - &parallel {path: [[-62.66, -6.87], [-73.79, -7.05]]}
+    - &javari {river: Javari}
+    - &amazon {river: Amazonas, lon: [-69.95, -64.75]}
+    - &japura {river: Japurá}
+    - &apaporis {path: [[-69.45, -1.2], [-69.4, -0.1], [-69.6, 0.6], [-69.1, 1.1], [-67.9, 1.7], [-67.1, 1.2], [-66.9, 1.25]]}
+    - &parima {path: [[-66.9, 1.25], [-66.0, 0.9], [-65.0, 1.1], [-64.2, 1.6], [-64.0, 2.3], [-64.6, 3.0], [-64.2, 3.9], [-63.3, 3.9], [-62.7, 4.1], [-61.6, 4.3], [-60.9, 4.6], [-60.73, 5.2]]}
+
+- id: san-ildefonso-rio-grande
+  name: Treaty of San Ildefonso
+  sides: [portugal, spain]
+  from: "1777-10-01"
+  until: "1801-06-06"
+  note: After the war of 1776–1777 the Treaty of San Ildefonso restores most of the Madrid line, but Spain keeps Colonia and the Seven Missions, and the line in the south runs from the Chuí along the heights west of Lagoa Mirim to the Pepiri-Guaçu. Portugal took the Seven Missions in the war of 1801 and kept them, and regarded the treaty as void from then on.
+  sources:
+    - {title: "Tamar Herzog, Frontiers of Possession: Spain and Portugal in Europe and the Americas (2015)"}
+    - {title: "Synesio Sampaio Goes Filho, Navegantes, bandeirantes, diplomatas (1991)"}
+  lines:
+    - path: [[-53.37, -33.74], [-53.6, -33.0], [-53.9, -32.4], [-54.2, -31.4], [-54.0, -30.6], [-53.6, -29.9], [-53.2, -29.2], [-53.4, -28.4], [-53.6, -27.6], [-53.81, -27.15]]
+
+- id: san-ildefonso-misiones
+  name: Treaty of San Ildefonso
+  sides: [portugal, spain]
+  from: "1777-10-01"
+  until: "1895-02-05"
+  note: The San Ildefonso line by the Pepiri-Guaçu, the Santo Antônio and the Iguaçu stays the limit claimed by both sides after independence; Argentina and Brazil disagree over which river is the Pepiri-Guaçu, until the award of President Grover Cleveland in 1895.
+  sources:
+    - {title: "Synesio Sampaio Goes Filho, Navegantes, bandeirantes, diplomatas (1991)"}
+  lines:
+    - *pepiri
+
+- id: san-ildefonso-paraguay
+  name: Treaty of San Ildefonso
+  sides: [portugal, spain]
+  from: "1777-10-01"
+  until: "1872-01-09"
+  note: The San Ildefonso line by the Paraná, the Igurey and the rivers flowing into the Paraguay is the limit between Paraguay and Brazil until their treaty of 1872, after the Paraguayan War.
+  sources:
+    - {title: "Synesio Sampaio Goes Filho, Navegantes, bandeirantes, diplomatas (1991)"}
+  lines:
+    - *parana
+    - *igurey
+
+- id: san-ildefonso-bolivia
+  name: Treaty of San Ildefonso
+  sides: [portugal, spain]
+  from: "1777-10-01"
+  until: "1867-03-27"
+  note: The San Ildefonso line by the Paraguay, the Jauru, the Guaporé, the Mamoré and the Madeira, and then due west from the middle of the Madeira to the Javari, is the limit between Bolivia and Brazil until the Treaty of Ayacucho of 1867.
+  sources:
+    - {title: "Synesio Sampaio Goes Filho, Navegantes, bandeirantes, diplomatas (1991)"}
+  lines:
+    - *paraguay
+    - *guapore
+    - *madeira
+    - *parallel
+
+- id: san-ildefonso-peru
+  name: Treaty of San Ildefonso
+  sides: [portugal, spain]
+  from: "1777-10-01"
+  until: "1851-10-23"
+  note: The San Ildefonso line down the Javari, along the Amazon and up the Japurá is the limit between Peru and Brazil until their treaty of 1851, which keeps the Javari and draws a line from Tabatinga to the Apaporis.
+  sources:
+    - {title: "Synesio Sampaio Goes Filho, Navegantes, bandeirantes, diplomatas (1991)"}
+  lines:
+    - *javari
+    - *amazon
+    - *japura
+
+- id: san-ildefonso-colombia
+  name: Treaty of San Ildefonso
+  sides: [portugal, spain]
+  from: "1777-10-01"
+  until: "1907-04-24"
+  note: The San Ildefonso line from the Japurá to the Rio Negro is the limit claimed between Colombia and Brazil until their treaty of 1907.
+  sources:
+    - {title: "Synesio Sampaio Goes Filho, Navegantes, bandeirantes, diplomatas (1991)"}
+  lines:
+    - *apaporis
+
+- id: san-ildefonso-venezuela
+  name: Treaty of San Ildefonso
+  sides: [portugal, spain]
+  from: "1777-10-01"
+  until: "1859-05-05"
+  note: The San Ildefonso line along the watershed between the Orinoco and the Amazon, from the Rio Negro to Mount Roraima, is the limit between Venezuela and Brazil until their treaty of 1859.
+  sources:
+    - {title: "Synesio Sampaio Goes Filho, Navegantes, bandeirantes, diplomatas (1991)"}
+  lines:
+    - *parima
