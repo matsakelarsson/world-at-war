@@ -168,7 +168,93 @@ A polity is anything that owns land on the map.
   polities, add the aliases to the one you keep, then run
   `node tools/rename-polity.mjs <old> <kept>`.
 
+## Peoples: `content/peoples/*.yaml`
+
+A people is a group without a state in the sense of the state test (see
+[What counts as a border](#what-counts-as-a-border)). It is drawn as a heat
+mark, a soft, faint glow in its own colour with an italic name, on top of
+whatever fills the land below it.
+
+```yaml
+- id: comanche
+  name: Comanche
+  color: "#e3b48f"                     # light pastel; dark mode is derived
+  countries: [us, mx]                  # modern countries (for country views)
+  note: Short, neutral text for the popup.
+  sources:
+    - {title: "Pekka Hämäläinen, The Comanche Empire (2008)", url: "https://…"}
+  ranges:                              # each shape holds from its date until the next one
+    - from: "1700"
+      shape: [[-105.0, 41.0], [-101.5, 40.0], …]   # one ring, or a list of rings
+    - from: "1750"
+      shape: […]
+  until: "1875-06-02"                  # optional: the heat mark ends here
+```
+
+- Ids must be unique across polities and peoples.
+- Shapes are rough on purpose: the edge is blurred about 100 km wide when
+  drawn. Keep them to about 10–60 points, in longitude and latitude. Draw
+  where the people lived and hunted at that date, not every place they
+  reached.
+- Each range holds until the next range's `from`, and the last one until
+  `until` (or for good). `"-"` as a shape hides the people for that range,
+  for example between a removal and a return.
+- `node tools/draft-peoples.mjs` writes drafts from the historical-basemaps
+  snapshots to `content/peoples/drafts/`. Curate a draft and move it into a
+  topic file; the build reads only `content/peoples/*.yaml`.
+- After adding peoples, `node tools/palette.mjs --peoples --auto` (after a
+  build) colours the new ones apart from their neighbours.
+
 ## Borders
+
+### What counts as a border
+
+A border on the base map must be a line that existed on the date shown. A line
+**existed** if it was either
+
+- **the edge of the land a state held**: its towns, missions, presidios, forts
+  and the valleys and roads between them, or
+- **a line agreed between states**: by treaty, arbitration or survey.
+
+A line that was neither is **anachronistic**. It usually comes about in one of
+three ways:
+
+1. **A whole modern atom goes to a state that held only part of it.** The
+   modern line then shows centuries early, and is often a straight survey
+   line. Example: New Spain given all of Arizona and New Mexico in 1598. The
+   37th parallel dates from 1850–1861 and the Arizona–New Mexico line from
+   1863. Spain held the Rio Grande valley and, from 1691, the Santa Cruz
+   valley.
+2. **A people without a state is drawn as a state with hard borders.**
+3. **A one-sided paper claim is drawn as a border.** Examples: La Salle
+   claiming the Mississippi basin in 1682, Saint-Lusson the Great Lakes in
+   1671, or a royal charter granting a drainage basin.
+
+The rules that follow from this:
+
+- **Who gets a border (the state test).** A polity gets a fill and a border if
+  a central ruler or council governed a territory. Its rule (tribute, taxes,
+  law) must reach beyond a single community. The Aztec Empire, the Tarascan
+  state, the Maya states, the Inca and Hawaiʻi pass. Tribes and confederations
+  do not, strong ones included (the Haudenosaunee, Comanche, Lakota, Powhatan,
+  Cahokia). Their land is `none` on the base map, and the peoples are shown as
+  **heat marks** (see [Peoples](#peoples-contentpeoplesyaml)).
+- **Before an agreed line**, a state's fill covers only the land it held.
+  Split the atom when that land is much smaller than the atom.
+- **After an agreed line**, fill the area the treaty assigned, if the treaty
+  named its limits: a river, a parallel, a watershed, a coast, or another
+  agreed line. Peoples who still held the land, such as the Comanche between
+  1821 and 1875, keep their heat marks on top of the fill. A treaty that
+  hands over a claim without limits passes on only the land actually held.
+  Examples: Fontainebleau in 1762 and San Ildefonso in 1800 for Louisiana.
+- **One-sided claims** do not move borders. Mention them in the event notes.
+
+So far the North America pilot applies these rules in full. The Latin America
+paragraph already follows the "held land" half of the rule. Other regions are
+brought in line in later rounds; `node tools/audit-anachronisms.mjs` lists
+the candidates.
+
+### Owners and dates
 
 The owner of an atom on a date is the most recent assignment on or before that
 date, from two sources merged by date:

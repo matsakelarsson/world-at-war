@@ -57,6 +57,14 @@ The same rules apply to every border and every war:
   state they are recognised as part of. The few exceptions, where an occupation
   lasted long enough to be the map of its time, are listed under
   [Borders](CONTENT_GUIDE.md#borders) in the content guide.
+- **No borders before they existed.** A state is filled only where it held
+  land (its towns, missions and forts), or up to a line it agreed with
+  another state. A one-sided claim is not enough. Peoples without a state,
+  such as the Native nations of North America, are drawn as soft heat marks
+  in their own colours, not as states with hard borders. See
+  [What counts as a border](CONTENT_GUIDE.md#what-counts-as-a-border). So far
+  North America follows this rule in full; other regions follow in later
+  rounds.
 - **Neutral wording.** Wars are described plainly, giving every side its due,
   without national framing. The stories migrated from Sweden at War are told
   from Sweden's side and say so.
