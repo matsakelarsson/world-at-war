@@ -199,6 +199,11 @@ whatever fills the land below it.
 - Each range holds until the next range's `from`, and the last one until
   `until` (or for good). `"-"` as a shape hides the people for that range,
   for example between a removal and a return.
+- `until` is when the people lost control of its land: a removal, a
+  reservation or reserve, a treaty ceding the land, the end of armed
+  resistance, or for peoples that kept their land into modern times a land
+  claims settlement (Alaska 1971, Nunavut 1993). A people that has never
+  ceded its land (the Innu) has no `until`. Say in the note what ended it.
 - `node tools/draft-peoples.mjs <name> <box> [years…]` writes drafts from the
   historical-basemaps snapshots to `content/peoples/drafts/`. Their shapes
   are coarse and sometimes in the wrong place (it puts the Comanche of 1500 in

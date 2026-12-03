@@ -16,7 +16,7 @@
     - from: "1750"
       shape: [[-104.6, 38.4], [-101.0, 38.7], [-98.6, 37.8], [-97.6, 36.0], [-97.5, 33.5], [-97.8, 31.5], [-98.8, 30.1], [-100.5, 29.7], [-102.0, 30.3], [-103.2, 31.6], [-104.5, 33.5], [-105.1, 35.5], [-105.1, 37.2]]
   until: "1875-06-02"
-  color: "#c5e2b7"
+  color: "#fdc6d6"
 
 - id: apache
   note: Apachean peoples, who came south from the subarctic before 1500, lived on the southern Plains and in the mountains of the Southwest. Pushed off the Plains by the Comanche in the early 1700s, the Western Apache, Chiricahua, Mescalero, Jicarilla and Lipan held Apachería, the mountains and deserts on both sides of today's border, against Spain, Mexico and the United States. Geronimo's band surrendered in 1886.
@@ -46,7 +46,7 @@
     - from: "1750"
       shape: [[-111.5, 37.0], [-107.0, 37.0], [-106.8, 36.0], [-107.6, 35.2], [-109.5, 35.0], [-111.3, 35.6]]
   until: "1864-01"
-  color: "#aae1f8"
+  color: "#bae4c1"
 
 - id: hopi
   note: The Hopi have lived in towns on the mesas of north-eastern Arizona since about 1100; Oraibi is among the oldest continuously inhabited towns in North America. Spanish friars built missions among them in 1629, but after the Pueblo Revolt of 1680 the Hopi never came back under Spanish rule. A United States reservation was set aside around them in 1882.
@@ -56,4 +56,866 @@
     - from: "1100"
       shape: [[-111.3, 36.45], [-110.4, 36.6], [-109.7, 36.2], [-109.7, 35.5], [-110.5, 35.25], [-111.3, 35.5]]
   until: "1882-12-16"
+  color: "#e8cbf6"
+
+- id: pueblo-peoples
+  note: The Pueblo peoples, heirs of the Ancestral Puebloans, lived in walled farming towns along the Rio Grande and at Acoma and Zuni, each governed by its own council. Spanish rule from 1598 brought missions and forced labour; in 1680 the Pueblos rose together, drove the Spaniards out for twelve years, and kept their lands and councils after Diego de Vargas returned in 1692.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 9: Southwest (1979)"}
+  ranges:
+    - from: "1300"
+      shape: [[-106.2, 36.6], [-105.4, 36.5], [-105.6, 35.4], [-106.3, 34.2], [-106.9, 33.9], [-107.3, 34.6], [-107.9, 34.8], [-109.0, 35.0], [-109.1, 35.3], [-107.8, 35.3], [-106.9, 35.8], [-106.6, 36.3]]
+    - from: "1598-07-11"
+      shape: "-"
+    - from: "1680-08-21"
+      shape: [[-106.2, 36.6], [-105.4, 36.5], [-105.6, 35.4], [-106.3, 34.2], [-106.9, 33.9], [-107.3, 34.6], [-107.9, 34.8], [-109.0, 35.0], [-109.1, 35.3], [-107.8, 35.3], [-106.9, 35.8], [-106.6, 36.3]]
+  until: "1692-09-14"
+  color: "#fdc6d6"
+
+- id: ancestral-puebloans
+  name: Ancestral Puebloans
+  countries: [us]
+  note: Farmers of the Colorado Plateau who built the great houses of Chaco Canyon (about 850–1150), linked by roads across the San Juan basin, and later the cliff dwellings of Mesa Verde. After the great drought of 1276–1299 they left the Four Corners for the Rio Grande, Acoma, Zuni and the Hopi mesas.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 9: Southwest (1979)"}
+    - {title: "Stephen H. Lekson, A History of the Ancient Southwest (2008)"}
+  ranges:
+    - from: "0800"
+      shape: [[-112.0, 37.8], [-109.0, 38.4], [-107.0, 37.9], [-106.2, 36.8], [-106.5, 35.2], [-107.8, 34.6], [-109.6, 34.6], [-111.5, 35.3], [-112.4, 36.5]]
+  until: "1300"
+  color: "#aae1f8"
+
+- id: hohokam
+  name: Hohokam
+  countries: [us, mx]
+  note: Farmers of the Sonoran Desert who dug hundreds of kilometres of irrigation canals along the Salt and Gila rivers, around today's Phoenix, and built ball courts and platform mounds. Their towns emptied in the 1400s; the O’odham regard them as their ancestors.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 9: Southwest (1979)"}
+  ranges:
+    - from: "0800"
+      shape: [[-113.0, 33.9], [-111.3, 34.0], [-110.6, 33.2], [-110.5, 32.0], [-111.4, 31.6], [-112.4, 32.3], [-113.2, 33.0]]
+  until: "1450"
+  color: "#f8cead"
+
+- id: mogollon
+  name: Mogollon
+  countries: [us, mx]
+  note: Farming peoples of the mountains of eastern Arizona and south-western New Mexico, known for the painted bowls of the Mimbres valley (about 1000–1130). Their villages were given up or drawn into the Pueblo world by the 1400s.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 9: Southwest (1979)"}
+  ranges:
+    - from: "0800"
+      shape: [[-110.4, 34.4], [-108.0, 34.4], [-107.0, 33.4], [-106.5, 32.2], [-107.2, 31.2], [-108.9, 31.3], [-109.9, 32.4], [-110.6, 33.5]]
+  until: "1450"
   color: "#c5e2b7"
+
+- id: paquime
+  name: Casas Grandes (Paquimé)
+  countries: [mx]
+  note: Paquimé, in north-western Chihuahua, was a town of multi-storey adobe compounds, ball courts and macaw pens that traded copper, shell and feathers between Mesoamerica and the Southwest. It was burned and abandoned around 1450.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 9: Southwest (1979)"}
+  ranges:
+    - from: "1200"
+      shape: [[-108.6, 31.2], [-107.2, 31.2], [-106.9, 30.0], [-107.5, 29.4], [-108.4, 29.6], [-108.9, 30.4]]
+  until: "1450"
+  color: "#b1deff"
+
+- id: fremont
+  name: Fremont
+  countries: [us]
+  note: Farmers and foragers of Utah and western Colorado who grew maize in the valleys and left rock art and clay figurines. The Fremont way of life ended between 1300 and 1500, as Numic-speaking peoples spread over the Great Basin.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 11: Great Basin (1986)"}
+  ranges:
+    - from: "0800"
+      shape: [[-114.0, 41.8], [-110.5, 41.6], [-108.8, 40.4], [-109.2, 38.6], [-110.8, 37.9], [-113.3, 38.0], [-114.1, 39.5]]
+  until: "1300"
+  color: "#e8d6a7"
+
+- id: oodham
+  name: O’odham
+  countries: [us, mx]
+  note: The Akimel O’odham farmed with irrigation on the Gila, and the Tohono O’odham lived in the desert to the south, moving between summer fields and winter wells. Kino's missions reached them from the 1690s; the Gila River reservation was set aside for the Akimel O’odham and the Maricopa in 1859.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 10: Southwest (1983)"}
+  ranges:
+    - from: "1450"
+      shape: [[-113.8, 33.2], [-111.4, 33.4], [-110.6, 32.6], [-110.6, 31.4], [-111.6, 30.6], [-112.9, 30.6], [-114.0, 31.6], [-114.3, 32.6]]
+  until: "1859-02-28"
+  color: "#c7d6ff"
+
+- id: yaqui
+  note: The Yaqui (Yoeme) lived in eight towns along the Yaqui River in southern Sonora. They defeated Spanish expeditions and accepted Jesuit missionaries in 1617 on their own terms, and fought Mexico for their land until the last campaign of 1926–1927.
+  sources:
+    - {title: "Edward H. Spicer, The Yaquis: A Cultural History (1980)"}
+  ranges:
+    - from: "1500"
+      shape: [[-110.6, 28.2], [-109.4, 28.3], [-109.0, 27.4], [-109.6, 26.9], [-110.4, 27.2], [-110.9, 27.7]]
+  until: "1927"
+  color: "#bae4c1"
+
+- id: ute
+  note: The Ute (Núuchi-u) lived in the mountains and parks of Colorado and the valleys of eastern Utah, and were among the first peoples of the region to take up the horse in the 1600s. After the Meeker fight of 1879 the United States removed most of them from Colorado to a reservation in Utah in 1881.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 11: Great Basin (1986)"}
+  ranges:
+    - from: "1500"
+      shape: [[-112.3, 40.8], [-109.0, 41.0], [-105.2, 40.6], [-104.9, 39.0], [-105.5, 37.2], [-107.4, 36.9], [-109.5, 37.3], [-111.6, 38.3], [-112.5, 39.6]]
+  until: "1881-09-07"
+  color: "#e8d6a7"
+
+- id: southern-paiute
+  name: Southern Paiute
+  countries: [us]
+  note: Bands of foragers and farmers in southern Utah, southern Nevada and the Mojave Desert, who grew maize and squash along the streams. Settlers took their springs in the 1850s and 1860s, and the Moapa reservation was set aside in 1873.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 11: Great Basin (1986)"}
+  ranges:
+    - from: "1300"
+      shape: [[-116.6, 37.6], [-113.4, 38.3], [-111.6, 37.4], [-112.0, 36.4], [-114.0, 35.9], [-115.6, 35.4], [-117.0, 36.2]]
+  until: "1873"
+  color: "#aae1f8"
+
+- id: northern-paiute
+  name: Northern Paiute
+  countries: [us]
+  note: Bands of the western Great Basin, from Owens Valley to central Oregon, who lived by fishing the desert lakes, gathering pine nuts and hunting. After the Paiute War of 1860 and the Bannock War of 1878, many were sent to the Yakama reservation in 1879.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 11: Great Basin (1986)"}
+  ranges:
+    - from: "1300"
+      shape: [[-121.0, 44.4], [-117.6, 44.2], [-116.5, 42.8], [-117.0, 40.4], [-117.8, 38.4], [-119.4, 38.0], [-120.4, 39.5], [-121.4, 41.5]]
+  until: "1879-01"
+  color: "#fdc6d6"
+
+- id: western-shoshone
+  name: Western Shoshone (Newe)
+  countries: [us]
+  note: Shoshone bands of central and eastern Nevada who moved between valleys and mountain ranges with the seasons. The Treaty of Ruby Valley of 1863 let the overland trails and mines through their land, which they never ceded.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 11: Great Basin (1986)"}
+  ranges:
+    - from: "1300"
+      shape: [[-117.5, 42.0], [-114.0, 42.0], [-113.8, 40.0], [-114.6, 38.0], [-116.6, 37.2], [-117.4, 38.6], [-117.0, 40.4]]
+  until: "1863-10-01"
+  color: "#c7d6ff"
+
+- id: shoshone
+  note: The Eastern and Northern Shoshone lived on the upper Snake River and in the basins of Wyoming, and hunted bison on the Plains with horses from the late 1600s. Under Washakie the Eastern Shoshone accepted the Wind River reservation in the Treaty of Fort Bridger of 1868.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 11: Great Basin (1986)"}
+  ranges:
+    - from: "1500"
+      shape: [[-114.5, 44.8], [-110.8, 45.2], [-107.0, 44.0], [-106.6, 42.4], [-108.2, 41.0], [-111.0, 41.3], [-113.2, 42.2]]
+  until: "1868-07-03"
+  color: "#c5e2b7"
+
+- id: mojave
+  name: Mojave
+  countries: [us]
+  note: The Mojave (Aha Makhav) farmed the floodplain of the Colorado River above today's Needles and travelled widely to trade. The United States Army built Fort Mojave among them in 1859.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 10: Southwest (1983)"}
+  ranges:
+    - from: "1300"
+      shape: [[-115.0, 35.4], [-114.3, 35.3], [-114.2, 34.2], [-114.6, 33.8], [-115.0, 34.4]]
+  until: "1859-04"
+  color: "#d2deaf"
+
+- id: quechan
+  name: Quechan
+  countries: [us, mx]
+  note: The Quechan farmed the Colorado River at its junction with the Gila and controlled the crossing on the road to California. They destroyed the Spanish missions there in 1781; Fort Yuma was built on their land in 1850–1852.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 10: Southwest (1983)"}
+  ranges:
+    - from: "1300"
+      shape: [[-115.1, 33.2], [-114.3, 33.1], [-114.3, 32.4], [-114.9, 32.2], [-115.2, 32.6]]
+  until: "1852"
+  color: "#f1c9ec"
+
+# ---- The Plains
+
+- id: lakota
+  note: The Lakota, the western division of the Očhéthi Šakówiŋ, moved from the Minnesota woodlands onto the Plains in the 1700s and took the Black Hills from the Kiowa and Cheyenne by about 1776. They defeated the United States Army in Red Cloud's War (1866–1868) and at the Little Bighorn in 1876; Crazy Horse surrendered in May 1877.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
+    - {title: "Pekka Hämäläinen, Lakota America (2019)", url: "https://yalebooks.yale.edu/book/9780300215595/lakota-america/"}
+  ranges:
+    - from: "1650"
+      shape: [[-99.5, 47.5], [-96.0, 47.3], [-95.8, 45.0], [-97.0, 43.8], [-99.6, 44.0], [-100.4, 45.8]]
+    - from: "1776"
+      shape: [[-106.8, 46.0], [-101.0, 46.4], [-99.2, 45.0], [-99.6, 43.0], [-101.5, 42.0], [-104.5, 41.2], [-106.6, 42.6], [-107.3, 44.5]]
+  until: "1877-05-06"
+  color: "#fdcbb5"
+
+- id: dakota
+  note: The Dakota, the eastern division of the Očhéthi Šakówiŋ, lived along the upper Mississippi and the Minnesota River, hunting, fishing and gathering wild rice. After the treaties of 1851 and the Dakota War of 1862, the United States expelled them from Minnesota.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
+  ranges:
+    - from: "1500"
+      shape: [[-95.6, 47.5], [-92.4, 47.0], [-92.0, 45.0], [-93.0, 43.6], [-95.8, 43.5], [-96.6, 45.5]]
+  until: "1862-12-26"
+  color: "#d2d2ff"
+
+- id: cheyenne
+  note: The Cheyenne (Tsétsėhéstȧhese) farmed on the Minnesota and Sheyenne rivers before moving west to the Black Hills in the 1700s and taking up the horse. By the 1830s they ranged from the North Platte to the Arkansas with the Arapaho; the last free bands surrendered in 1877.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
+  ranges:
+    - from: "1650"
+      shape: [[-97.6, 47.4], [-95.0, 46.8], [-94.8, 45.3], [-96.5, 45.0], [-97.8, 46.0]]
+    - from: "1760"
+      shape: [[-104.6, 45.0], [-101.6, 45.0], [-101.0, 43.4], [-102.4, 42.6], [-104.4, 43.0]]
+    - from: "1825"
+      shape: [[-106.0, 43.6], [-102.0, 43.8], [-100.0, 40.4], [-99.8, 38.0], [-101.8, 37.4], [-104.6, 38.2], [-105.4, 40.4]]
+  until: "1877-04"
+  color: "#aae1f8"
+
+- id: arapaho
+  note: The Arapaho (Hinono’eino) moved from the Red River country to the western Plains in the 1700s and allied with the Cheyenne between the North Platte and the Arkansas. The treaties of 1867–1868 put them on reservations in Indian Territory and, for the northern Arapaho, later at Wind River.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
+  ranges:
+    - from: "1780"
+      shape: [[-106.0, 42.8], [-103.2, 43.0], [-102.4, 41.2], [-103.0, 39.0], [-105.0, 38.6], [-105.6, 40.4]]
+  until: "1869"
+  color: "#c7d6ff"
+
+- id: kiowa
+  note: The Kiowa (Gáuigú) lived near the Black Hills until the Lakota pushed them south, and made peace with the Comanche in about 1790, sharing the southern Plains with them. They surrendered at Fort Sill in 1875, after the Red River War.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
+  ranges:
+    - from: "1700"
+      shape: [[-105.0, 45.5], [-103.0, 45.5], [-102.7, 43.6], [-104.4, 43.4]]
+    - from: "1790"
+      shape: [[-102.8, 38.2], [-99.6, 38.0], [-98.4, 36.0], [-99.0, 34.4], [-101.4, 34.6], [-103.0, 36.3]]
+  until: "1875-02"
+  color: "#e8cbf6"
+
+- id: pawnee
+  name: Pawnee
+  countries: [us]
+  note: The Pawnee (Chatiks si chatiks) lived in earth-lodge towns on the Platte and Loup rivers, farming maize and going out on summer and winter bison hunts. Weakened by epidemics and Lakota raids, they ceded their land and moved to Indian Territory in 1874–1875.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
+  ranges:
+    - from: "1500"
+      shape: [[-101.0, 42.6], [-97.0, 42.6], [-96.2, 41.0], [-97.6, 39.6], [-100.4, 39.8], [-101.4, 41.2]]
+  until: "1875-10"
+  color: "#e8d6a7"
+
+- id: osage
+  name: Osage
+  countries: [us]
+  note: The Osage (Ni-u-kon-ska) lived in towns on the Osage River and dominated the trade and hunting grounds between the Missouri and the Arkansas in the 1700s. They ceded most of their land in 1808 and 1825 and moved to a reservation in Kansas.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
+    - {title: "Willard H. Rollings, The Osage (1992)"}
+  ranges:
+    - from: "1650"
+      shape: [[-95.8, 39.4], [-92.4, 39.0], [-91.6, 37.4], [-93.2, 36.2], [-96.6, 36.3], [-97.2, 37.8]]
+  until: "1825-06-02"
+  color: "#c5e2b7"
+
+- id: wichita
+  name: Wichita
+  countries: [us]
+  note: The Wichita lived in grass-house towns on the Arkansas River in Kansas, the Quivira that Coronado reached in 1541, and moved south to the Red River in the 1700s, where they traded French goods to the Comanche. They were moved to a reservation in Indian Territory in 1859.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
+  ranges:
+    - from: "1500"
+      shape: [[-99.2, 38.8], [-96.6, 38.8], [-96.4, 37.2], [-98.5, 36.9], [-99.6, 37.8]]
+    - from: "1750"
+      shape: [[-99.6, 35.0], [-96.6, 34.9], [-96.4, 33.3], [-98.4, 33.0], [-99.8, 33.8]]
+  until: "1859-08"
+  color: "#a9e6d9"
+
+- id: crow
+  note: The Crow (Apsáalooke) split from the Hidatsa and settled in the Yellowstone valley and the Bighorn Mountains, which they held against the Lakota and the Blackfoot. The Fort Laramie treaty of 1868 confined them to a reservation in Montana.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
+  ranges:
+    - from: "1650"
+      shape: [[-111.4, 46.6], [-106.0, 47.2], [-104.6, 45.6], [-106.2, 44.2], [-109.0, 44.2], [-110.8, 45.0]]
+  until: "1868-05-07"
+  color: "#e8d6a7"
+
+- id: blackfoot
+  name: Blackfoot (Niitsitapi)
+  countries: [ca, us]
+  note: The Blackfoot Confederacy, the Siksika, Kainai and Piikani, held the northern Plains from the North Saskatchewan to the Missouri, and kept American trappers out for decades. Treaty 7 of 1877 and the end of the bison put them on reserves in Canada and a reservation in Montana.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
+  ranges:
+    - from: "1650"
+      shape: [[-115.6, 54.0], [-110.0, 54.2], [-109.4, 51.0], [-108.0, 48.6], [-109.8, 46.8], [-112.6, 46.6], [-114.2, 48.6], [-115.4, 51.6]]
+  until: "1877-09-22"
+  color: "#d2d2ff"
+
+- id: assiniboine
+  note: The Assiniboine (Nakoda), allies of the Cree, traded furs to the Hudson's Bay posts and hunted bison between the Saskatchewan and the Missouri. They signed treaties with the United States in 1851 and with Canada in Treaty 4 in 1874.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
+  ranges:
+    - from: "1650"
+      shape: [[-107.0, 53.0], [-101.5, 53.0], [-99.5, 50.6], [-100.8, 48.6], [-104.4, 47.6], [-107.6, 48.4], [-108.0, 50.6]]
+  until: "1874-09-15"
+  color: "#fdc6d6"
+
+- id: plains-cree
+  name: Plains Cree
+  countries: [ca]
+  note: Cree who moved out of the forests onto the parkland and Plains of Saskatchewan and Alberta in the 1700s, with horses and guns from the fur trade. They signed Treaty 6 in 1876; Big Bear surrendered in 1885, after the North-West Resistance.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
+  ranges:
+    - from: "1750"
+      shape: [[-114.0, 55.0], [-108.0, 55.0], [-101.0, 53.8], [-101.5, 51.6], [-106.0, 51.4], [-111.0, 52.2], [-114.2, 53.5]]
+  until: "1885-07-02"
+  color: "#a5e4ef"
+
+- id: mandan-hidatsa
+  name: Mandan and Hidatsa
+  countries: [us]
+  note: The Mandan and Hidatsa lived in fortified earth-lodge towns on the Missouri in North Dakota, the great trading centre of the northern Plains where Lewis and Clark wintered in 1804–1805. Smallpox in 1837 killed most of the Mandan; the Fort Laramie treaty of 1851 set out their lands.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
+  ranges:
+    - from: "1300"
+      shape: [[-102.4, 48.0], [-100.6, 47.8], [-100.4, 46.4], [-101.6, 46.2], [-102.6, 47.0]]
+  until: "1851-09-17"
+  color: "#c7d6ff"
+
+- id: caddo
+  name: Caddo
+  countries: [us]
+  note: The Caddo lived in farming hamlets and mound centres on the Red River and in East Texas, grouped in the Kadohadacho and Hasinai confederacies; their ancestors built Spiro and other mound centres from about 800. Texas drove them out, and the Brazos reserve was moved to Indian Territory in 1859.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 14: Southeast (2004)"}
+  ranges:
+    - from: "0800"
+      shape: [[-95.8, 35.8], [-93.0, 35.4], [-92.4, 32.6], [-93.4, 31.0], [-95.6, 31.0], [-96.0, 32.6]]
+    - from: "1500"
+      shape: [[-95.8, 34.2], [-93.0, 34.4], [-92.4, 32.6], [-93.4, 31.0], [-95.6, 31.0], [-96.0, 32.6]]
+  until: "1859-08"
+  color: "#aae1f8"
+
+# ---- The Mississippian world, 800–1600
+
+- id: cahokia
+  name: Cahokia
+  countries: [us]
+  note: Cahokia, on the American Bottom of the Mississippi across from today's St. Louis, was the largest town north of Mexico, with perhaps 10,000–20,000 people around 1100 and Monks Mound, the largest earthwork in North America. It ruled the farming villages around it as a paramount chiefdom, declined after 1200 and was empty by about 1350.
+  sources:
+    - {title: "Timothy R. Pauketat, Cahokia: Ancient America's Great City on the Mississippi (2009)"}
+  ranges:
+    - from: "1050"
+      shape: [[-90.8, 39.4], [-89.4, 39.2], [-89.2, 38.0], [-90.0, 37.6], [-90.9, 38.4]]
+  until: "1350"
+  color: "#fdcbb5"
+
+- id: moundville
+  name: Moundville
+  countries: [us]
+  note: Moundville, on the Black Warrior River in Alabama, was the centre of a Mississippian chiefdom with 29 platform mounds around a great plaza. It was at its height about 1200–1400 and was largely abandoned by 1450.
+  sources:
+    - {title: "Vernon James Knight Jr. and Vincas P. Steponaitis (eds.), Archaeology of the Moundville Chiefdom (1998)"}
+  ranges:
+    - from: "1120"
+      shape: [[-88.2, 33.6], [-87.2, 33.6], [-87.2, 32.6], [-88.0, 32.5]]
+  until: "1450"
+  color: "#fdc6d6"
+
+- id: coosa
+  name: Coosa
+  countries: [us]
+  note: Coosa, a paramount chiefdom centred on the Coosawattee valley of north-west Georgia, drew tribute from towns stretching some 600 km along the ridges and valleys to central Alabama when Hernando de Soto passed through in 1540. Epidemics broke it up by 1600, and its peoples joined the Creek.
+  sources:
+    - {title: "Charles Hudson, Knights of Spain, Warriors of the Sun (1997)"}
+  ranges:
+    - from: "1350"
+      shape: [[-85.6, 35.2], [-84.4, 35.2], [-84.0, 34.0], [-85.4, 33.0], [-86.6, 32.6], [-86.6, 33.6]]
+  until: "1600"
+  color: "#a9e6d9"
+
+# ---- The East and the Great Lakes
+
+- id: haudenosaunee
+  note: The Haudenosaunee, the Mohawk, Oneida, Onondaga, Cayuga and Seneca, joined by the Tuscarora in 1722, lived in longhouse towns across central New York and were governed by the Grand Council of the League. After the Revolution they lost most of their land; the Treaty of Big Tree of 1797 sold the Seneca lands in western New York except for reservations.
+  sources:
+    - {title: "Daniel K. Richter, The Ordeal of the Longhouse (1992)"}
+    - {title: "Handbook of North American Indians, vol. 15: Northeast (1978)"}
+  ranges:
+    - from: "1450"
+      shape: [[-79.6, 43.3], [-76.0, 43.6], [-73.8, 43.0], [-74.2, 42.2], [-77.5, 42.0], [-79.6, 42.2]]
+  until: "1797-09-15"
+  color: "#fdcbb5"
+
+- id: wendat
+  name: Wendat (Huron)
+  note: The Wendat, a confederacy of four nations, lived in some twenty towns in Huronia between Georgian Bay and Lake Simcoe and were the centre of the French fur trade. Epidemics in the 1630s and Haudenosaunee attacks in 1649 destroyed their towns; the survivors fled to Quebec and the west.
+  sources:
+    - {title: "Bruce G. Trigger, The Children of Aataentsic (1976)"}
+  ranges:
+    - from: "1400"
+      shape: [[-80.2, 44.9], [-79.3, 44.9], [-79.1, 44.4], [-79.7, 44.2], [-80.3, 44.5]]
+  until: "1649-03-16"
+  color: "#c5e2b7"
+
+- id: susquehannock
+  note: The Susquehannock lived in fortified towns on the lower Susquehanna River and traded furs with the Dutch, Swedes and English. Wars with the Haudenosaunee and with Maryland and Virginia broke them in 1675.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 15: Northeast (1978)"}
+  ranges:
+    - from: "1500"
+      shape: [[-77.4, 41.2], [-76.0, 41.2], [-75.9, 39.8], [-76.8, 39.5], [-77.6, 40.2]]
+  until: "1675"
+  color: "#c5e2b7"
+
+- id: lenape
+  note: The Lenape (Delaware) lived in the Delaware valley, New Jersey and the lower Hudson. They sold land to Dutch, Swedish and English settlers, and the fraudulent Walking Purchase of 1737 took the last of their land in the Delaware valley, driving them west.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 15: Northeast (1978)"}
+  ranges:
+    - from: "1300"
+      shape: [[-75.8, 41.6], [-74.0, 41.6], [-73.8, 40.6], [-74.0, 39.0], [-75.2, 38.6], [-75.9, 39.6]]
+  until: "1737-09-19"
+  color: "#aae1f8"
+
+- id: wampanoag
+  note: The Wampanoag of south-eastern Massachusetts helped the Plymouth colonists survive their first winter in 1620–1621. Pressure on their land led to Metacom's (King Philip's) War, which ended with his death in August 1676 and the loss of most of their land.
+  sources:
+    - {title: "Lisa Brooks, Our Beloved Kin: A New History of King Philip's War (2018)"}
+  ranges:
+    - from: "1300"
+      shape: [[-71.4, 42.1], [-70.6, 42.1], [-69.9, 41.9], [-70.0, 41.3], [-71.0, 41.4], [-71.4, 41.7]]
+  until: "1676-08-12"
+  color: "#e8cbf6"
+
+- id: narragansett
+  note: The Narragansett, the strongest people of southern New England in the early 1600s, lived west of Narragansett Bay. Colonial forces destroyed their main fort in the Great Swamp Fight of December 1675, and the war of 1675–1676 broke their power.
+  sources:
+    - {title: "Lisa Brooks, Our Beloved Kin: A New History of King Philip's War (2018)"}
+  ranges:
+    - from: "1300"
+      shape: [[-71.9, 42.0], [-71.4, 42.0], [-71.3, 41.4], [-71.9, 41.3]]
+  until: "1676-07"
+  color: "#fdc6d6"
+
+- id: pequot
+  note: The Pequot controlled the wampum and fur trade of eastern Connecticut. The Pequot War of 1636–1638 and the Mystic massacre ended their power; the Treaty of Hartford of 1638 divided the survivors between the Mohegan and Narragansett.
+  sources:
+    - {title: "Alfred A. Cave, The Pequot War (1996)"}
+  ranges:
+    - from: "1500"
+      shape: [[-72.4, 41.8], [-71.8, 41.8], [-71.8, 41.3], [-72.4, 41.25]]
+  until: "1638-09-21"
+  color: "#e8d6a7"
+
+- id: wabanaki
+  name: Wabanaki
+  note: The Wabanaki, "People of the Dawnland", the Abenaki, Penobscot, Passamaquoddy, Wolastoqiyik (Maliseet) and Mi’kmaq, held northern New England and the Maritimes, allied with the French and formed a confederacy around 1680. The Peace and Friendship Treaties of 1760–1761 ended their wars with Britain.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 15: Northeast (1978)"}
+  ranges:
+    - from: "1500"
+      shape: [[-72.6, 45.4], [-68.0, 47.4], [-64.6, 48.4], [-61.4, 47.2], [-59.8, 46.0], [-63.0, 44.4], [-66.0, 43.6], [-69.6, 43.8], [-71.6, 43.2], [-72.8, 44.2]]
+  until: "1760-03-10"
+  color: "#c5e2b7"
+
+- id: beothuk
+  name: Beothuk
+  countries: [ca]
+  note: The Beothuk of Newfoundland avoided the European fishermen and settlers who took over the coasts, and were pushed into the interior along the Exploits River. Hunger, disease and violence destroyed them; Shanawdithit, the last known Beothuk, died in St. John's in 1829.
+  sources:
+    - {title: "Ingeborg Marshall, A History and Ethnography of the Beothuk (1996)"}
+  ranges:
+    - from: "1500"
+      shape: [[-57.6, 50.0], [-55.4, 49.8], [-54.4, 49.2], [-55.4, 48.2], [-57.2, 48.4]]
+  until: "1829-06-06"
+  color: "#ffc8be"
+
+- id: powhatan
+  note: Wahunsenacawh (Powhatan) ruled some thirty Algonquian-speaking peoples of the Virginia tidewater as a paramount chief, taking tribute in corn and skins. After the wars of 1622 and 1644 the treaty of 1646 made the Powhatan tributaries of Virginia and confined them north of the York River.
+  sources:
+    - {title: "Helen C. Rountree, Pocahontas, Powhatan, Opechancanough (2005)"}
+  ranges:
+    - from: "1570"
+      shape: [[-77.6, 38.3], [-76.3, 38.0], [-75.9, 37.0], [-76.6, 36.9], [-77.6, 37.2]]
+  until: "1646-10"
+  color: "#fdc6d6"
+
+- id: tuscarora
+  note: The Tuscarora lived in towns along the rivers of the North Carolina coastal plain. After the Tuscarora War of 1711–1713 and the fall of Fort Neoheroka, most of them went north to join the Haudenosaunee.
+  sources:
+    - {title: "David La Vere, The Tuscarora War (2013)"}
+  ranges:
+    - from: "1500"
+      shape: [[-78.4, 36.2], [-76.8, 36.2], [-76.8, 35.2], [-78.0, 35.0]]
+  until: "1713-03-23"
+  color: "#dddba9"
+
+- id: timucua
+  name: Timucua
+  countries: [us]
+  note: Timucua-speaking chiefdoms covered north-east and north-central Florida. Most were drawn into the Spanish missions in the 1600s, and epidemics and the Carolina and Creek raids of 1702–1706 destroyed them.
+  sources:
+    - {title: "Jerald T. Milanich, The Timucua (1996)"}
+  ranges:
+    - from: "1500"
+      shape: [[-83.2, 30.8], [-81.4, 30.7], [-81.2, 29.2], [-82.6, 29.0], [-83.4, 29.8]]
+  until: "1706"
+  color: "#fdc6d6"
+
+- id: calusa
+  name: Calusa
+  countries: [us]
+  note: The Calusa of south-west Florida built a chiefdom on fishing alone, without farming, ruled from Mound Key in Estero Bay, and took tribute from much of southern Florida. They resisted Spanish missions, but slave raids from Carolina broke them in the early 1700s.
+  sources:
+    - {title: "William H. Marquardt, The Calusa and Their Legacy (2004)"}
+  ranges:
+    - from: "0800"
+      shape: [[-82.4, 27.4], [-81.4, 27.4], [-80.8, 25.4], [-81.4, 25.2], [-82.2, 26.4]]
+  until: "1711"
+  color: "#a9e6d9"
+
+- id: natchez
+  note: The Natchez, the last Mississippian chiefdom, were ruled by the Great Sun from the Grand Village near today's Natchez. Their rising of 1729 against Fort Rosalie led to French reprisals that destroyed them as a people in 1731.
+  sources:
+    - {title: "George Edward Milne, Natchez Country (2015)"}
+  ranges:
+    - from: "1500"
+      shape: [[-91.6, 31.8], [-91.1, 31.8], [-91.0, 31.3], [-91.5, 31.2]]
+  until: "1731-01"
+  color: "#c5e2b7"
+
+- id: cherokee
+  note: The Cherokee (Aniyunwiya) lived in towns in the southern Appalachians, from the Overhill towns on the Little Tennessee to the Lower towns of South Carolina. Cession after cession shrank their land; it was taken in the forced removal along the Trail of Tears in 1838–1839.
+  sources:
+    - {title: "Theda Perdue and Michael D. Green, The Cherokee Nation and the Trail of Tears (2007)"}
+  ranges:
+    - from: "1600"
+      shape: [[-85.6, 36.6], [-82.0, 36.6], [-81.6, 35.0], [-83.0, 34.2], [-85.4, 33.8], [-86.2, 35.0]]
+    - from: "1785-11-28"
+      shape: [[-85.8, 35.6], [-83.4, 35.8], [-83.0, 34.6], [-85.0, 33.9], [-86.0, 34.5]]
+  until: "1838-05-23"
+  color: "#a5e4ef"
+
+- id: muscogee
+  note: The Muscogee (Creek) Confederacy joined the Upper and Lower towns of Alabama and Georgia, heirs of Coosa and other chiefdoms. The Treaty of Fort Jackson after the Creek War of 1813–1814 took half their land, and they were removed to Indian Territory in 1836.
+  sources:
+    - {title: "Steven C. Hahn, The Invention of the Creek Nation (2004)"}
+  ranges:
+    - from: "1600"
+      shape: [[-87.6, 34.0], [-84.0, 33.8], [-83.0, 32.0], [-84.6, 31.2], [-87.4, 31.4], [-88.0, 32.6]]
+    - from: "1814-08-09"
+      shape: [[-87.0, 33.6], [-85.0, 33.6], [-85.0, 32.4], [-86.6, 32.2]]
+  until: "1836-07"
+  color: "#c5e2b7"
+
+- id: choctaw
+  note: The Choctaw lived in some fifty towns in central and southern Mississippi and played the French, British and Spanish off against each other. The Treaty of Dancing Rabbit Creek of 1830 ceded their land, and most were removed to Indian Territory in 1831–1833.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 14: Southeast (2004)"}
+  ranges:
+    - from: "1600"
+      shape: [[-90.6, 33.6], [-88.4, 33.6], [-88.0, 31.4], [-89.8, 31.2], [-91.0, 32.2]]
+  until: "1830-09-27"
+  color: "#fdc6d6"
+
+- id: chickasaw
+  note: The Chickasaw of northern Mississippi, allies of the British, defeated French invasions in 1736 and 1740. The Treaty of Pontotoc Creek of 1832 ceded their land, and they moved to Indian Territory in 1837.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 14: Southeast (2004)"}
+  ranges:
+    - from: "1600"
+      shape: [[-90.0, 35.6], [-87.8, 35.6], [-87.8, 33.8], [-89.6, 33.8]]
+  until: "1832-10-20"
+  color: "#f8cead"
+
+- id: seminole
+  note: The Seminole formed in Florida in the 1700s from Creek migrants, the remnants of Florida's peoples and people who had escaped slavery. After the Treaty of Moultrie Creek of 1823 they held central Florida; the Second Seminole War ended in 1842 with most of them removed, a few hundred staying in the Everglades.
+  sources:
+    - {title: "John K. Mahon, History of the Second Seminole War (1967)"}
+  ranges:
+    - from: "1750"
+      shape: [[-83.8, 30.6], [-81.6, 30.4], [-81.2, 28.6], [-82.4, 27.6], [-83.0, 29.0]]
+    - from: "1823-09-18"
+      shape: [[-82.6, 29.0], [-81.4, 29.0], [-80.6, 26.4], [-81.6, 25.6], [-82.0, 27.0]]
+  until: "1842-08-14"
+  color: "#e8cbf6"
+
+- id: shawnee
+  note: The Shawnee, scattered by the Beaver Wars, regathered in the Ohio country in the 1720s and 1730s and led the resistance to settlement north of the Ohio. After their defeat at Fallen Timbers, the Treaty of Greenville of 1795 ceded most of Ohio.
+  sources:
+    - {title: "Colin G. Calloway, The Shawnees and the War for America (2007)"}
+  ranges:
+    - from: "1730"
+      shape: [[-84.8, 40.8], [-82.0, 40.8], [-81.4, 39.2], [-82.8, 38.5], [-84.8, 39.1]]
+  until: "1795-08-03"
+  color: "#d2deaf"
+
+- id: miami
+  name: Miami (Myaamia)
+  countries: [us]
+  note: The Miami lived on the upper Wabash and the Maumee, around their town of Kekionga at today's Fort Wayne. Under Little Turtle they defeated two American armies in 1790 and 1791; after a string of cessions most were removed to Kansas in 1846.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 15: Northeast (1978)"}
+  ranges:
+    - from: "1700"
+      shape: [[-87.4, 41.6], [-84.6, 41.6], [-84.6, 40.2], [-87.0, 40.0]]
+  until: "1846-10"
+  color: "#fdc6d6"
+
+- id: odawa
+  note: The Odawa (Ottawa), traders of the upper Great Lakes, lived on Manitoulin Island and moved to Michilimackinac and the northern Lower Peninsula of Michigan after the Beaver Wars. Pontiac led the rising of 1763; the Treaty of Washington of 1836 ceded their land in Michigan.
+  sources:
+    - {title: "Helen Hornbeck Tanner (ed.), Atlas of Great Lakes Indian History (1987)"}
+  ranges:
+    - from: "1500"
+      shape: [[-83.2, 46.1], [-81.4, 46.0], [-80.6, 45.0], [-81.6, 44.6], [-83.0, 45.4]]
+    - from: "1700"
+      shape: [[-86.4, 46.0], [-84.0, 45.9], [-83.4, 44.6], [-85.6, 43.6], [-86.6, 44.6]]
+  until: "1836-03-28"
+  color: "#aae1f8"
+
+- id: ojibwe
+  name: Ojibwe (Anishinaabe)
+  countries: [us, ca]
+  note: The Ojibwe spread out from Sault Ste. Marie along both shores of Lake Superior in the 1600s and 1700s, pushing the Dakota out of northern Wisconsin and Minnesota. The Robinson Treaties of 1850 in Canada and the Treaty of La Pointe of 1854 in the United States ceded most of their land around the lake.
+  sources:
+    - {title: "Helen Hornbeck Tanner (ed.), Atlas of Great Lakes Indian History (1987)"}
+  ranges:
+    - from: "1500"
+      shape: [[-88.0, 48.4], [-84.0, 48.0], [-83.6, 46.2], [-87.0, 46.2], [-88.6, 47.2]]
+    - from: "1750"
+      shape: [[-95.0, 49.0], [-88.0, 49.2], [-84.0, 48.2], [-83.6, 46.2], [-88.0, 46.0], [-92.6, 45.6], [-95.0, 46.6]]
+  until: "1854-09-30"
+  color: "#f8c7e1"
+
+- id: potawatomi
+  name: Potawatomi
+  countries: [us]
+  note: The Potawatomi moved south around Lake Michigan in the late 1600s and held the country from Detroit to Chicago and Milwaukee. The Treaty of Chicago of 1833 ceded the last of it, and the Potawatomi of Indiana were marched west on the Trail of Death in 1838.
+  sources:
+    - {title: "Helen Hornbeck Tanner (ed.), Atlas of Great Lakes Indian History (1987)"}
+  ranges:
+    - from: "1700"
+      shape: [[-88.6, 42.6], [-85.6, 42.6], [-85.0, 41.2], [-87.6, 40.8], [-88.8, 41.6]]
+  until: "1838-09"
+  color: "#e8cbf6"
+
+- id: ho-chunk
+  name: Ho-Chunk
+  countries: [us]
+  note: The Ho-Chunk (Winnebago) lived around Green Bay and Lake Winnebago and later in south-western Wisconsin, mining lead for trade. The treaty of 1837 ceded the last of their land in Wisconsin and they were sent west, though many returned.
+  sources:
+    - {title: "Helen Hornbeck Tanner (ed.), Atlas of Great Lakes Indian History (1987)"}
+  ranges:
+    - from: "1500"
+      shape: [[-90.4, 44.6], [-88.0, 44.6], [-88.4, 42.8], [-90.6, 42.6]]
+  until: "1837-11-01"
+  color: "#c5e2b7"
+
+- id: sauk
+  name: Sauk and Meskwaki
+  note: The Sauk and Meskwaki (Fox) left Wisconsin for the Rock River and the Mississippi in the 1730s, after their wars with the French. A disputed treaty of 1804 ceded their land east of the Mississippi; Black Hawk's attempt to return ended in the massacre at Bad Axe in August 1832.
+  sources:
+    - {title: "Helen Hornbeck Tanner (ed.), Atlas of Great Lakes Indian History (1987)"}
+  ranges:
+    - from: "1735"
+      shape: [[-91.6, 43.0], [-89.0, 42.6], [-89.2, 41.0], [-91.2, 40.6], [-91.8, 41.6]]
+  until: "1832-08-02"
+  color: "#f8cead"
+
+# ---- The Pacific coast and the Plateau
+
+- id: tlingit
+  note: The Tlingit held the coast and islands of south-eastern Alaska, rich from salmon and trade. They destroyed the Russian fort at Sitka in 1802 and kept their villages after Russia sold Alaska; the Organic Act of 1884 brought American civil government and the mining claims that took their land.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 7: Northwest Coast (1990)"}
+  ranges:
+    - from: "1300"
+      shape: [[-139.8, 59.8], [-137.0, 59.6], [-135.0, 59.4], [-133.0, 57.2], [-131.6, 55.4], [-130.8, 55.6], [-132.0, 57.6], [-134.4, 59.6], [-137.4, 60.0]]
+  until: "1884-05-17"
+  color: "#a5e4ef"
+
+- id: haida
+  name: Haida
+  countries: [ca, us]
+  note: The Haida of Haida Gwaii, known for their cedar canoes, plank houses and carved poles, raided and traded along the whole coast. The smallpox epidemic of 1862 killed most of them, and British Columbia laid out their reserves in 1882, claiming the rest of the islands.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 7: Northwest Coast (1990)"}
+  ranges:
+    - from: "1300"
+      shape: [[-133.2, 54.2], [-131.6, 54.1], [-131.0, 52.2], [-131.6, 52.0], [-133.0, 53.0]]
+  until: "1882"
+  color: "#d2d2ff"
+
+- id: coast-salish
+  name: Coast Salish
+  countries: [ca, us]
+  note: Coast Salish peoples lived in cedar plank-house villages around Puget Sound, the Strait of Georgia and the lower Fraser. In the United States the treaties of Medicine Creek and Point Elliott of 1854–1855 ceded their land; in British Columbia, most of their land was taken without a treaty.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 7: Northwest Coast (1990)"}
+  ranges:
+    - from: "1300"
+      shape: [[-124.6, 50.0], [-122.4, 50.0], [-121.6, 49.2], [-121.8, 47.0], [-123.0, 46.9], [-123.6, 48.0], [-124.6, 48.4], [-125.0, 49.4]]
+  until: "1855-01-22"
+  color: "#dddba9"
+
+- id: nez-perce
+  note: The Nez Perce (Nimiipuu) lived along the Snake, Clearwater and Salmon rivers and bred horses on the Plateau. The treaty of 1863 took most of their land; the bands that refused it fled under Chief Joseph and surrendered in Montana in October 1877.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 12: Plateau (1998)"}
+  ranges:
+    - from: "1500"
+      shape: [[-117.6, 46.8], [-115.0, 46.6], [-114.6, 45.2], [-116.4, 44.8], [-117.6, 45.4]]
+  until: "1877-10-05"
+  color: "#f8cead"
+
+- id: yakama
+  name: Yakama
+  note: The Yakama and their Plateau neighbours fished the Columbia and its tributaries and gathered roots in the uplands. They signed the treaty of 1855 at Walla Walla, but went to war as miners crossed their land; their defeat in 1858 confined them to the Yakama reservation.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 12: Plateau (1998)"}
+  ranges:
+    - from: "1500"
+      shape: [[-121.6, 47.4], [-119.2, 47.4], [-119.0, 46.0], [-121.0, 45.8]]
+  until: "1858-09"
+  color: "#a5e4ef"
+
+- id: modoc
+  note: The Modoc lived around Tule Lake and Lower Klamath Lake on the California–Oregon border. Moved onto the Klamath reservation in 1864, a band under Kintpuash (Captain Jack) returned home and held out in the lava beds until 1873.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 12: Plateau (1998)"}
+  ranges:
+    - from: "1500"
+      shape: [[-122.2, 42.4], [-120.8, 42.4], [-120.8, 41.4], [-122.0, 41.4]]
+  until: "1873-06-01"
+  color: "#a9e6d9"
+
+- id: chumash
+  name: Chumash
+  countries: [us]
+  note: The Chumash lived in large villages on the Santa Barbara Channel and its islands and crossed to them in plank canoes. The Spanish missions of San Luis Obispo (1772), San Buenaventura (1782), Santa Barbara (1786) and La Purísima took in most of them.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 8: California (1978)"}
+  ranges:
+    - from: "1300"
+      shape: [[-121.0, 35.4], [-119.4, 35.0], [-118.7, 34.1], [-120.6, 34.4]]
+  until: "1786-12-04"
+  color: "#dddba9"
+
+- id: ohlone
+  name: Ohlone
+  countries: [us]
+  note: The Ohlone lived in some fifty independent village communities around San Francisco Bay and Monterey Bay. By the early 1800s the missions of San Francisco, Santa Clara, San José, Santa Cruz and Carmel had taken in nearly all of them.
+  sources:
+    - {title: "Randall Milliken, A Time of Little Choice (1995)"}
+  ranges:
+    - from: "1300"
+      shape: [[-122.6, 37.9], [-121.6, 37.9], [-121.2, 36.6], [-122.0, 36.5]]
+  until: "1797-06-11"
+  color: "#bbdaff"
+
+- id: yokuts
+  name: Yokuts
+  countries: [us]
+  note: The Yokuts lived around the lakes and rivers of the San Joaquin valley, one of the most densely settled regions of North America without farming. The gold rush, the Mariposa War of 1850–1851 and the unratified treaties of 1851 took their land.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 8: California (1978)"}
+  ranges:
+    - from: "1300"
+      shape: [[-120.6, 37.6], [-119.4, 37.6], [-118.6, 35.4], [-119.6, 35.2], [-120.4, 36.4]]
+  until: "1851"
+  color: "#b0e6cd"
+
+# ---- The Subarctic and the Arctic
+
+- id: cree
+  note: The Cree hunted and trapped across the forests and muskeg from the Hudson Bay lowlands to Lake Winnipeg and the Churchill River, and were the main partners of the Hudson's Bay Company posts. Treaties 5 (1875) and 6 (1876) and, in Ontario, Treaty 9 (1905–1906) ceded their land.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 6: Subarctic (1981)"}
+  ranges:
+    - from: "1500"
+      shape: [[-101.0, 56.6], [-94.0, 57.6], [-88.0, 56.4], [-82.4, 55.0], [-79.0, 52.6], [-80.0, 50.4], [-85.0, 50.0], [-92.0, 51.4], [-98.0, 53.0], [-102.0, 54.6]]
+  until: "1905-07-12"
+  color: "#bae4c1"
+
+- id: innu
+  note: The Innu hunted caribou and trapped across the interior of the Quebec–Labrador peninsula and traded at the posts on the St Lawrence and Labrador coasts. They signed no treaty and have never ceded most of their land, so their mark runs to the present.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 6: Subarctic (1981)"}
+  ranges:
+    - from: "1500"
+      shape: [[-74.0, 53.0], [-70.0, 54.6], [-66.0, 55.4], [-61.6, 54.6], [-59.4, 53.4], [-58.0, 52.0], [-60.0, 50.6], [-64.0, 50.2], [-67.0, 49.4], [-70.0, 48.4], [-72.6, 49.0], [-73.8, 51.0]]
+  color: "#d2d2ff"
+
+- id: dene
+  name: Dene
+  countries: [ca, us]
+  note: Dene (Athabaskan) peoples, among them the Chipewyan, Dogrib, Slavey, Gwich’in, Koyukon and Dena’ina, hunted moose and caribou across the forests of the Mackenzie and Yukon basins. In Canada Treaties 8 (1899) and 11 (1921) ceded their land; in Alaska the Gold Rush brought towns and roads into it.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 6: Subarctic (1981)"}
+  ranges:
+    - from: "1300"
+      shape: [[-158.0, 66.4], [-150.0, 67.6], [-141.0, 68.4], [-128.0, 68.4], [-120.0, 67.0], [-110.0, 64.0], [-102.0, 60.0], [-104.0, 57.0], [-112.0, 56.0], [-121.0, 56.8], [-128.0, 58.4], [-136.0, 60.4], [-145.0, 61.6], [-152.0, 60.6], [-156.0, 62.0], [-159.0, 64.0]]
+  until: "1921-06-27"
+  color: "#fdc6d6"
+
+- id: dorset
+  name: Dorset (Tuniit)
+  countries: [ca]
+  note: The Dorset people, remembered by the Inuit as the Tuniit, lived on the coasts of the eastern Arctic for some 2,000 years, hunting seals at breathing holes. They disappeared between about 1200 and 1400, as the ancestors of the Inuit spread east from Alaska.
+  sources:
+    - {title: "Robert McGhee, Ancient People of the Arctic (1996)"}
+  ranges:
+    - from: "0800"
+      shape: [[-96.0, 72.0], [-86.0, 76.6], [-75.0, 78.0], [-64.0, 72.0], [-62.0, 66.0], [-64.0, 60.0], [-60.6, 55.4], [-64.0, 58.6], [-70.0, 61.8], [-78.0, 62.6], [-78.6, 58.4], [-83.0, 64.0], [-90.0, 66.0], [-95.0, 68.0]]
+  until: "1300"
+  color: "#fdcbb5"
+
+- id: inuit
+  name: Inuit
+  countries: [ca]
+  note: The Inuit descend from the Thule people, whale hunters who spread east from Alaska across the Arctic from about 1000 to 1300, reaching Labrador and Greenland. Canada claimed the Arctic islands in 1880, but the Inuit kept their land until the Nunavut Land Claims Agreement of 1993.
+  sources:
+    - {title: "Robert McGhee, Ancient People of the Arctic (1996)"}
+    - {title: "Handbook of North American Indians, vol. 5: Arctic (1984)"}
+  ranges:
+    - from: "1150"
+      shape: [[-141.0, 69.6], [-128.0, 70.4], [-115.0, 70.0], [-110.0, 68.6], [-120.0, 68.0], [-128.0, 69.0]]
+    - from: "1300"
+      shape: [[-141.0, 69.6], [-128.0, 70.4], [-115.0, 70.0], [-100.0, 72.0], [-90.0, 74.6], [-80.0, 74.0], [-66.0, 68.0], [-64.0, 61.0], [-60.6, 55.4], [-64.0, 58.6], [-70.0, 61.8], [-78.0, 62.6], [-78.6, 58.4], [-77.4, 55.8], [-80.0, 57.8], [-88.0, 57.2], [-94.4, 59.0], [-94.6, 63.0], [-102.0, 64.6], [-115.0, 67.0], [-128.0, 68.6], [-139.0, 68.8]]
+  until: "1993-05-25"
+  color: "#f1d2a8"
+
+- id: inupiat
+  name: Iñupiat
+  countries: [us]
+  note: The Iñupiat of northern and north-western Alaska hunted bowhead whales from the coast and caribou inland. Russian rule never reached them; the Alaska Native Claims Settlement Act of 1971 extinguished their title to most of their land.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 5: Arctic (1984)"}
+  ranges:
+    - from: "1000"
+      shape: [[-166.0, 68.8], [-156.0, 71.4], [-141.0, 69.8], [-141.0, 68.8], [-150.0, 68.0], [-158.0, 66.6], [-162.0, 64.6], [-166.6, 65.4]]
+  until: "1971-12-18"
+  color: "#a5e4ef"
+
+- id: yupik
+  name: Yup’ik
+  countries: [us]
+  note: The Yup’ik lived on the Yukon–Kuskokwim delta and the coasts of south-western Alaska, the most numerous people of Alaska. Russian posts on the Kuskokwim and missions from the 1880s came among them; the Alaska Native Claims Settlement Act of 1971 extinguished their title to most of their land.
+  sources:
+    - {title: "Handbook of North American Indians, vol. 5: Arctic (1984)"}
+  ranges:
+    - from: "1000"
+      shape: [[-166.0, 64.0], [-160.6, 64.6], [-157.0, 62.6], [-156.0, 59.8], [-158.8, 58.4], [-162.4, 59.6], [-165.0, 61.0], [-166.4, 62.6]]
+  until: "1971-12-18"
+  color: "#dddba9"
