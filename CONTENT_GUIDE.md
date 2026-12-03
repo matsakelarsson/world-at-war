@@ -780,9 +780,23 @@ they ever border, keeping curated colours.
   until 1783. Fontainebleau (1762), San Ildefonso (1800) and the Louisiana
   Purchase (1803) pass only the lower Mississippi and the posts around
   St. Louis; the state of Louisiana fills in 1812, and the rest of the
-  Purchase once Adams–Onís closes its limits. Canada, Alaska and the
-  Pacific north-west still pass at the charter or treaty (Rupert's Land
-  1670, the 1818 convention, Oregon 1846). Lands outside any claim, such as the Oregon Country of
+  Purchase once Adams–Onís closes its limits. In the north the Hudson's
+  Bay Company holds only its posts on the bay (`CA-QC~jamesbay`,
+  `CA-ON~bay`, `CA-MB~bay`) and Russia its coastal posts (`US-AK~coast`)
+  until the Anglo-Russian Convention (1825-02-28) closes the last open
+  limit. From then on Russian America is whole, and Rupert's Land, the
+  North-Western Territory, mainland Nunavut (`CA-NU~mainland`) and New
+  Caledonia north of 54°40′ (`CA-BC~north`) are one fill, `ruperts-land`,
+  named "Hudson's Bay Company Territories" from 1825; this avoids the 60th
+  parallel and the Nunavut lines, which date from 1863–1999. The rest of
+  British Columbia joins it at the Oregon Treaty (1846); `CA-BC~north`
+  joins the colony in 1863. The Arctic islands (`CA-NU!`, `CA-NT~islands`)
+  are `none` until 1880. Quebec reaches the Hudson Bay watershed
+  (`CA-QC~laurentian`) from the Quebec Act (1774). In Labrador only the
+  coast (`CA-NL~labrador~coast`) is Newfoundland's until the Privy Council
+  decision of 1927; the interior and the Quebec land beside the straight
+  lines of that border (`CA-QC~labrador`, `CA-QC~south~labrador`) are
+  `none` until then. Lands outside any claim, such as the Oregon Country of
   joint occupation (1818–1846), are `none`. Colonies: `new-spain` (with
   Spanish Florida and Louisiana 1762–1800), `new-france` (Canada, Acadia,
   the Great Lakes and Louisiana), `british-america` (the Thirteen Colonies,
