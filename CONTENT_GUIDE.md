@@ -988,8 +988,10 @@ they ever border, keeping curated colours.
   has a `name` and any of `rivers` (a Natural Earth river name with a `lat`
   or `lon` range and a buffer `km`), `points` (`[lon, lat, km]`), `lines`
   (`{path, km}`) and `rings` (plain polygons). The entry's `km` is the
-  default buffer. Pass the output to `split-from-hb.mjs` in place of the
-  year. The 1783
+  default buffer. `--wobble 8` (or `wobble: 8` on an entry) bends the outline
+  by up to about 8 km along its length, so the straight sides of rings and
+  roads do not read as surveyed lines; Latin America uses it. Pass the output
+  to `split-from-hb.mjs` in place of the year. The 1783
   snapshot is unreliable in western Germany (its Prussia, Baden and a second
   "Bavaria" are later shapes); check a snapshot's polygon sizes first.
   Run `npm run geo` and `npm run draft` after adding splits (needs
