@@ -12,6 +12,7 @@
 // A bucket is a century, or part of a busy one (site/buckets.js).
 //   dist/data/wars/<id>.json                       one per war
 //   dist/data/labels.json                          seas, regions, capitals
+//   dist/data/peoples.json                         peoples without a state (heat marks)
 //
 // The site draws a globe, so everything it places is in [lon, lat]. Curves and
 // views are worked out here in the authoring projection's km (projection.mjs)
@@ -62,6 +63,59 @@ async function buildPolities() {
     if (p.id === 'none') err('polity id "none" is reserved (it means no state in border events)');
   }
   return { list, index };
+}
+
+// ---------------------------------------------------------------- peoples
+// Peoples without a state, drawn as heat marks (CONTENT_GUIDE.md, "Peoples").
+// Each range's shape holds from its date until the next range, or `until`.
+// A people may share its id with a polity that never holds land (a war side),
+// and then takes its name and colour unless it gives its own.
+async function buildPeoples(pol) {
+  const list = [];
+  const seen = new Set();
+  const r2 = (v) => Math.round(v * 100) / 100;
+  for (const f of await listFiles(join(CONTENT, 'peoples'), '.yaml')) {
+    for (const p of (await readYAML(join(CONTENT, 'peoples', f))) || []) {
+      const where = `peoples/${f}: ${p.id}`;
+      if (!/^[a-z0-9-]+$/.test(p.id || '')) { err(`${where}: bad id`); continue; }
+      if (seen.has(p.id)) err(`${where}: duplicate people id`);
+      seen.add(p.id);
+      const polity = pol.index.has(p.id) ? pol.list[pol.index.get(p.id)] : null;
+      const name = p.name ?? polity?.name, color = p.color ?? polity?.color;
+      if (typeof name !== 'string' || !name.trim()) err(`${where}: name is not plain text`);
+      if (!/^#[0-9a-f]{6}$/i.test(color || '')) err(`${where}: bad color ${color}`);
+      if (p.note != null && typeof p.note !== 'string') err(`${where}: note ${NOT_TEXT}`);
+      for (const s of p.sources || []) if (!isObj(s) || typeof s.title !== 'string') err(`${where}: a source needs a title`);
+      if (!Array.isArray(p.ranges) || !p.ranges.length) { err(`${where}: no ranges`); continue; }
+      const until = p.until != null ? dateKey(p.until) : null;
+      if (p.until != null && !until) err(`${where}: bad until ${p.until}`);
+      const ranges = [];
+      p.ranges.forEach((r, i) => {
+        const k = dateKey(r.from);
+        if (!k) { err(`${where}: range ${i + 1}: bad from ${r.from}`); return; }
+        if (ranges.length && k <= ranges[ranges.length - 1].k) err(`${where}: range ${i + 1}: from ${r.from} is not after the range before`);
+        if (until && k >= until) err(`${where}: range ${i + 1}: from ${r.from} is not before until`);
+        if (r.shape === '-') { ranges.push({ k, rings: null }); return; }
+        const rings = Array.isArray(r.shape?.[0]?.[0]) ? r.shape : [r.shape];
+        const out = [];
+        for (const ring of rings) {
+          if (!Array.isArray(ring) || ring.length < 3) { err(`${where}: range ${i + 1}: a ring needs at least 3 points`); continue; }
+          if (!ring.every((c) => validLonLat(c, `${where}: range ${i + 1}`))) return;
+          out.push(ring.map(([lon, lat]) => [r2(lon), r2(lat)]));
+        }
+        ranges.push({ k, rings: out });
+      });
+      ranges.forEach((r, i) => { r.e = i + 1 < ranges.length ? ranges[i + 1].k : until; });
+      for (const s of p.sources || []) if (s.url) validLink(s.url, where);
+      list.push({
+        id: p.id, name: String(name).trim(), color: String(color).toLowerCase(), countries: p.countries || polity?.countries || [],
+        ...(p.note ? { note: p.note.trim() } : {}),
+        ...(p.sources?.length ? { sources: p.sources.map((s) => ({ title: s.title, ...(s.url ? { url: s.url } : {}) })) } : {}),
+        ranges: ranges.filter((r) => r.rings).map(({ k, e, rings }) => ({ k, e, rings })),
+      });
+    }
+  }
+  return list.sort((a, b) => a.id.localeCompare(b.id));
 }
 
 // ---------------------------------------------------------------- borders
@@ -525,6 +579,7 @@ async function main() {
   const topoText = await readFile(join(ROOT, 'site-data/atoms.topo.json'), 'utf8');
   const topo = JSON.parse(topoText);
   const pol = await buildPolities();
+  const peoples = await buildPeoples(pol);
   const borders = await buildBorders(pol, topo);
   const labels = await buildLabels(pol, borders, topo);
   // The site needs only the polities it can draw: owners in the border
@@ -536,6 +591,7 @@ async function main() {
   const onMap = new Set();
   for (const t of borders.timeline) for (let j = 1; j < t.c.length; j += 2) if (t.c[j] >= 0) onMap.add(t.c[j]);
   for (const c of labels.capitals) if (c.owner >= 0) onMap.add(c.owner);
+  for (const p of peoples) if (pol.index.has(p.id) && onMap.has(pol.index.get(p.id))) err(`people ${p.id}: shares its id with a polity that holds land on the map`);
   const shipped = pol.list.map((_, i) => i).filter((i) => onMap.has(i));
   const renumber = new Map(shipped.map((old, i) => [old, i]));
   const shipIndex = (v) => (v < 0 ? v : renumber.get(v));
@@ -591,7 +647,7 @@ async function main() {
   // Translations are checked against every polity (a key for a war actor is
   // not an error), then the indexes keep only the names of shipped ones.
   const politiesOut = (list) => list.map((p) => ({ name: p.name, names: (p.names || []).map(([until, n]) => [dateKey(until), n]) }));
-  compileLocaleMaps(locales, { polities: politiesOut(pol.list), timeline }, labels, err);
+  compileLocaleMaps(locales, { polities: politiesOut(pol.list), timeline, peoples: structuredClone(peoples) }, labels, err);
   const shippedNames = new Set(bordersOut.polities.flatMap((p) => [p.name, ...(p.names || []).map(([, n]) => n)]));
   for (const { translatedMap } of locales) if (translatedMap.polities) translatedMap.polities = Object.fromEntries(Object.entries(translatedMap.polities).filter(([k]) => shippedNames.has(k)));
   // Buckets are sized by their largest language, so each language's copy of a
@@ -624,7 +680,7 @@ async function main() {
     catalogueFiles.get(bucket).push([id, detail]);
   }
   for (const entries of catalogueFiles.values()) entries.sort(([a], [b]) => a.localeCompare(b));
-  await emitLocales(locales, borderChunks, catalogueFiles, emit);
+  await emitLocales(locales, borderChunks, catalogueFiles, emit, peoples);
   // The first visit loads the core atoms; the rest of the world comes right
   // after the first render (site/topology.js). An atom is in the core when
   // its interior point is inside DATA_CLIP, where build-geo keeps full detail.
@@ -638,6 +694,8 @@ async function main() {
   await emit('data/wars.json', JSON.stringify(wars));
   for (const [bucket, entries] of catalogueFiles) await emit(`data/catalogue/${bucket}.json`, JSON.stringify(Object.fromEntries(entries)));
   await emit('data/labels.json', JSON.stringify(labels));
+  // Heat marks load after the first render, like the far atoms.
+  await emit('data/peoples.json', JSON.stringify({ peoples }));
 
   // Size report: what a first visit downloads.
   const first = ['index.html', 'app.js', 'globe.js', 'colors.js', 'i18n.js', 'localized-content.js', 'buckets.js', 'topology.js', ...(await listFiles(join(ROOT, 'site/locales'), '.js')).map(file => `locales/${file}`), 'style.css', 'relief.webp', 'vendor/topojson-client.min.js', 'data/atoms.topo.json', 'data/borders.json', 'data/wars.json', 'data/labels.json'];
@@ -647,6 +705,7 @@ async function main() {
     for (const f of files) { try { const b = await readFile(join(OUT, f)); raw += b.length; gz += gzipSync(b).length; } catch {} }
     return { raw, gz };
   };
+  console.log(`peoples ${peoples.length} (${peoples.reduce((n, p) => n + p.ranges.length, 0)} ranges)`);
   console.log(`polities ${pol.list.length} (${shipped.length} on the map), atoms ${borders.order.length}, timeline entries ${borders.timeline.length}, wars ${wars.length}`);
   if (!CHECK) {
     // Showing a year also takes one bucket of borders and one of the
@@ -662,7 +721,7 @@ async function main() {
     const perLocale = await Promise.all(locales.map(async ({ code }) => [code, await size([...first, `data/locales/${code}/index.json`, ...await largestBuckets(`data/locales/${code}/`)])]));
     const mb = (b) => (b / 1e6).toFixed(2);
     console.log(`first load: ${mb(base.raw)} MB raw, ${mb(base.gz)} MB gzip` + perLocale.map(([code, s]) => `; ${code} ${mb(s.gz)}`).join('') +
-      `; then the rest of the world ${mb((await size(['data/atoms-far.json'])).gz)}`);
+      `; then the rest of the world ${mb((await size(['data/atoms-far.json'])).gz)}, peoples ${mb((await size(['data/peoples.json'])).gz)}`);
     // The budget that keeps the site fast and inside GitHub Pages' free bandwidth (ROADMAP.md).
     for (const [code, s] of [['en', base], ...perLocale]) if (s.gz > FIRST_LOAD_BUDGET) err(`first load (${code}) is over budget: ${mb(s.gz)} MB gzip > ${mb(FIRST_LOAD_BUDGET)} MB`);
   }

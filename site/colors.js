@@ -43,3 +43,18 @@ export function polityCSS(colors) {
   const dark = colors.map((c, i) => `--p${i}:${darkFill(c)};--q${i}:${mutedFill(c, true)};`).join('');
   return `:root{${light}}\n:root[data-theme="dark"]{${dark}}\n`;
 }
+
+/** A people's heat-mark fill and label ink, light and dark, from its pastel `color`. */
+export function peopleColors(hex) {
+  const [, C, H] = hexToOklch(hex);
+  const c = Math.min(0.12, Math.max(0.07, C * 1.6));
+  return {
+    light: oklchToHex(0.74, c, H), dark: oklchToHex(0.52, c * 0.85, H),
+    inkLight: oklchToHex(0.42, Math.min(0.13, c), H), inkDark: oklchToHex(0.85, Math.min(0.09, c), H),
+  };
+}
+/** CSS custom properties for people i's label ink: --pp<i>, light and dark. */
+export function peopleCSS(colors) {
+  return `:root{--people-key:#c9a27e;${colors.map((c, i) => `--pp${i}:${c.inkLight};`).join('')}}\n` +
+    `:root[data-theme="dark"]{--people-key:#8a6a4e;${colors.map((c, i) => `--pp${i}:${c.inkDark};`).join('')}}\n`;
+}

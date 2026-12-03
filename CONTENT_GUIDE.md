@@ -199,11 +199,20 @@ whatever fills the land below it.
 - Each range holds until the next range's `from`, and the last one until
   `until` (or for good). `"-"` as a shape hides the people for that range,
   for example between a removal and a return.
-- `node tools/draft-peoples.mjs` writes drafts from the historical-basemaps
-  snapshots to `content/peoples/drafts/`. Curate a draft and move it into a
+- `node tools/draft-peoples.mjs <name> <box> [years…]` writes drafts from the
+  historical-basemaps snapshots to `content/peoples/drafts/`. Their shapes
+  are coarse and sometimes in the wrong place (it puts the Comanche of 1500 in
+  central Texas), so use them as a checklist of names and draw the shapes from
+  the sources. Curate a draft and move it into a
   topic file; the build reads only `content/peoples/*.yaml`.
-- After adding peoples, `node tools/palette.mjs --peoples --auto` (after a
-  build) colours the new ones apart from their neighbours.
+- After adding peoples, `node tools/palette-peoples.mjs` colours the new ones
+  (those without a `color`) apart from the peoples near them at the same time.
+- A people may share its id with a polity that never holds land, such as a war
+  side (`comanche`, `apache`). It then takes that polity's name and its
+  translations, and wars and heat marks name it the same way.
+- A heat mark ends when the people lost control of its land: by removal,
+  confinement to a reservation, or the end of armed resistance. Say which in
+  the note.
 
 ## Borders
 

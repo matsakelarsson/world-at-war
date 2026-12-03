@@ -116,6 +116,9 @@ export function compileLocaleMaps(locales, borders, labels, err) {
     }
     locale.notes = new Map(Object.entries(locale.translatedMap.borderSources || {}));
     delete locale.translatedMap.borderSources;
+    // People names and notes go to the language's copy of data/peoples.json.
+    locale.peopleText = { polities: { ...locale.translatedMap.polities }, peopleNotes: locale.translatedMap.peopleNotes || {} };
+    delete locale.translatedMap.peopleNotes;
   }
 }
 
@@ -124,9 +127,12 @@ export function compileLocaleMaps(locales, borders, labels, err) {
  * copies of the bucket files: the border changes with translated notes, and
  * the catalogue details, translated where there is a translation.
  */
-export async function emitLocales(locales, borderChunks, catalogueFiles, emit) {
+export async function emitLocales(locales, borderChunks, catalogueFiles, emit, peoples = []) {
   const sorted = (object) => Object.fromEntries(Object.entries(object).sort(([a], [b]) => a.localeCompare(b)));
-  for (const { code, translatedMap, names, details, notes, stories } of locales) {
+  for (const { code, translatedMap, names, details, notes, stories, peopleText } of locales) {
+    const translated = { polities: [], peoples: structuredClone(peoples) };
+    localizeMap(translated, { labels: [] }, (category, value) => translateText(peopleText?.[category], value));
+    await emit(`data/locales/${code}/peoples.json`, JSON.stringify(translated));
     await emit(`data/locales/${code}/index.json`, JSON.stringify({ map: translatedMap, names: sorted(names), stories: stories.sort() }));
     for (const [bucket, chunk] of borderChunks) {
       const entries = chunk.entries.map((entry) => (notes.has(entry.s) ? { ...entry, s: notes.get(entry.s) } : entry));

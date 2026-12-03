@@ -14,6 +14,9 @@ const RAD = Math.PI / 180;
 // Vertices whose Visvalingam area is under this many square pixels are left
 // out: a coarser cut while the globe moves, a finer one once it settles.
 const AREA_MOVING = 0.6, AREA_SETTLED = 0.12;
+// Heat marks (peoples without a state): the width of their soft edge on the
+// ground, and how strongly they tint the land below.
+const PEOPLE_EDGE_KM = 60, PEOPLE_ALPHA = { light: 0.5, dark: 0.6 };
 
 export function unit(lon, lat) {
   const l = lon * RAD, p = lat * RAD, c = Math.cos(p);
@@ -214,6 +217,34 @@ const hexRgb = (s) => {
 };
 const rgbText = (c) => `rgb(${c[0] | 0},${c[1] | 0},${c[2] | 0})`;
 
+/** Blur RGBA pixels in place: premultiply, three box passes each way, unpremultiply. */
+function boxBlur(px, w, h, r) {
+  const n = w * h, f = new Float32Array(n * 4), t = new Float32Array(n * 4);
+  for (let i = 0; i < n; i++) {
+    const a = px[4 * i + 3] / 255;
+    f[4 * i] = px[4 * i] * a; f[4 * i + 1] = px[4 * i + 1] * a; f[4 * i + 2] = px[4 * i + 2] * a; f[4 * i + 3] = px[4 * i + 3];
+  }
+  const pass = (src, dst, len, lines, step, lineStep) => {
+    const d = 2 * r + 1;
+    for (let l = 0; l < lines; l++) {
+      const o = l * lineStep;
+      for (let c = 0; c < 4; c++) {
+        let sum = 0;
+        for (let i = -r; i <= r; i++) sum += src[o + Math.min(len - 1, Math.max(0, i)) * step + c];
+        for (let i = 0; i < len; i++) {
+          dst[o + i * step + c] = sum / d;
+          sum += src[o + Math.min(len - 1, i + r + 1) * step + c] - src[o + Math.max(0, i - r) * step + c];
+        }
+      }
+    }
+  };
+  for (let k = 0; k < 3; k++) { pass(f, t, w, h, 4, 4 * w); pass(t, f, h, w, 4 * w, 4); }
+  for (let i = 0; i < n; i++) {
+    const a = f[4 * i + 3], m = a > 0 ? 255 / a : 0;
+    px[4 * i] = f[4 * i] * m; px[4 * i + 1] = f[4 * i + 1] * m; px[4 * i + 2] = f[4 * i + 2] * m; px[4 * i + 3] = a;
+  }
+}
+
 export class Globe {
   /**
    * base: canvas under the step areas (sea, land, relief, rivers, lakes);
@@ -235,6 +266,8 @@ export class Globe {
     this.fromRGB = new Float32Array(this.NA * 3);
     this.fading = null; // {t0, atoms: Int32Array}
     this.borderArcs = new Int32Array(0);
+    this.peoples = [];
+    this.peopleCanvas = null;
     this.relief = null;
     this.reliefAlpha = 0;
     this.showGraticule = false;
@@ -395,6 +428,8 @@ export class Globe {
     return Int32Array.from(out);
   }
   setBorderArcs(arcs) { this.borderArcs = arcs; this.drawnView = null; this.invalidate(); }
+  /** Heat marks to draw: [{rings (flat unit vectors), cap, light: [r, g, b], dark: [r, g, b]}]. */
+  setPeoples(list) { this.peoples = list; this.drawnView = null; this.invalidate(); }
   setRelief(img, bounds) {
     // Halved copies, so that a zoomed-out globe samples a raster about as
     // coarse as its pixels instead of picking scattered source pixels.
@@ -548,6 +583,7 @@ export class Globe {
     }
     for (const [key, list] of groups) fillGroup(list, typeof key === 'string' ? key : rgbText(this.rgb(key)));
 
+    if (this.peoples.length) this.drawPeoples(ctx);
     if (this.relief && this.reliefAlpha > 0) this.drawRelief(ctx);
 
     const vis = this.arcVisibility();
@@ -572,6 +608,46 @@ export class Globe {
     lc.strokeStyle = C.bline; lc.lineWidth = 0.95; lc.stroke();
     lc.beginPath(); this.strokeArcs(lc, this.coastArcs, vis);
     lc.strokeStyle = C.coast; lc.lineWidth = 0.95; lc.stroke();
+  }
+
+  /**
+   * Heat marks: each people's shape filled in its colour on a small canvas,
+   * blurred so that it has no edge, and laid over the land half transparent.
+   * The blur is a box blur on premultiplied pixels (three passes each way,
+   * close to a Gaussian); the canvas is a fraction of the screen's size, so it
+   * stays cheap while the globe moves, and is smoothed when drawn back.
+   */
+  drawPeoples(ctx) {
+    const pj = this.pj, { k, w, h } = pj;
+    const blur = Math.max(2, PEOPLE_EDGE_KM * k / R); // edge width in CSS pixels
+    const s = Math.max(2, Math.min(10, blur / (this.settled ? 3 : 2)));
+    const pad = Math.ceil(blur);
+    const visible = this.peoples.filter((p) => capVisible(pj, p.cap, pad));
+    if (!visible.length) return;
+    const ow = Math.ceil((w + 2 * pad) / s), oh = Math.ceil((h + 2 * pad) / s);
+    let pc = this.peopleCanvas;
+    if (!pc) pc = this.peopleCanvas = { canvas: document.createElement('canvas') };
+    if (pc.canvas.width !== ow || pc.canvas.height !== oh) { pc.canvas.width = ow; pc.canvas.height = oh; pc.ctx = pc.canvas.getContext('2d', { willReadFrequently: true }); }
+    const g = pc.ctx;
+    g.setTransform(1, 0, 0, 1, 0, 0);
+    g.clearRect(0, 0, ow, oh);
+    g.setTransform(1 / s, 0, 0, 1 / s, pad / s, pad / s);
+    const dark = document.documentElement.dataset.theme === 'dark';
+    for (const p of visible) {
+      g.beginPath();
+      for (const r of screenRings(pj, p.rings, s / 2)) { g.moveTo(r[0][0], r[0][1]); for (let i = 1; i < r.length; i++) g.lineTo(r[i][0], r[i][1]); g.closePath(); }
+      g.fillStyle = rgbText(dark ? p.dark : p.light);
+      g.fill('evenodd');
+    }
+    const img = g.getImageData(0, 0, ow, oh);
+    boxBlur(img.data, ow, oh, Math.max(1, Math.round(blur / s / 2)));
+    g.putImageData(img, 0, 0);
+    ctx.save();
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = 'high';
+    ctx.globalAlpha = PEOPLE_ALPHA[dark ? 'dark' : 'light'];
+    ctx.drawImage(pc.canvas, -pad, -pad, ow * s, oh * s);
+    ctx.restore();
   }
 
   /**

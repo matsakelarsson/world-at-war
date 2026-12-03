@@ -10,7 +10,7 @@ import { defaultLocale } from './locales/index.js';
 import { localizeMap, localizeWar, translateText } from './localized-content.js';
 import { bucketOf } from './buckets.js';
 import { joinTopology } from './topology.js';
-import { polityCSS } from './colors.js';
+import { peopleCSS, peopleColors, polityCSS } from './colors.js';
 import { Globe, R, capOf, capVisible, fitBox, laeaInvert, linesPath, lonLat, projector, ringsPath, screenLines, screenRings, unit, vecRings } from './globe.js';
 
 applyLocale();
@@ -293,6 +293,52 @@ function loadFarGeometry() {
     scheduleLabels();
   }).catch((error) => { farGeometry = null; throw error; });
   return farGeometry;
+}
+
+// ---------- Peoples (heat marks) ----------
+// Peoples without a state, drawn as soft heat marks under the borders
+// (data/peoples.json, loaded after the first render; a translated copy for
+// other languages). Each range's shape holds from k until e.
+let PEOPLES = [], curPeoples = [], peoplesKey = null, peoplesLoad = null, borderKey = null;
+const peopleStyle = document.createElement('style');
+document.head.appendChild(peopleStyle);
+function loadPeoples() {
+  peoplesLoad ||= bucketFile('peoples.json').then(({ peoples }) => {
+    const colors = peoples.map((p) => peopleColors(p.color));
+    peopleStyle.textContent = peopleCSS(colors);
+    PEOPLES = peoples.map((p, i) => ({
+      ...p, i, ...colors[i], light: rgbOf(colors[i].light), dark: rgbOf(colors[i].dark),
+      ranges: p.ranges.map((r) => { const rings = vecRings(r.rings); return { ...r, rings, ll: r.rings, cap: capOf(rings) }; }),
+    }));
+    peoplesKey = null;
+    if (borderKey && updatePeoples(borderKey)) scheduleLabels();
+  }).catch((error) => { peoplesLoad = null; throw error; });
+  return peoplesLoad;
+}
+const rgbOf = (hex) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+/** Show the peoples of date `key`; true when the set changed. */
+function updatePeoples(key) {
+  if (key === peoplesKey) return false;
+  peoplesKey = key;
+  const next = [];
+  for (const p of PEOPLES) {
+    const r = p.ranges.find((x) => x.k <= key && (!x.e || key < x.e));
+    if (r) next.push({ p, r });
+  }
+  // Large areas first, so that a small people inside a larger one stays on top.
+  next.sort((a, b) => b.r.cap[3] - a.r.cap[3]);
+  const changed = next.length !== curPeoples.length || next.some((x, i) => x.r !== curPeoples[i].r);
+  curPeoples = next;
+  if (changed) {
+    globe.setPeoples(next.map(({ p, r }) => ({ rings: r.rings, cap: r.cap, light: p.light, dark: p.dark })));
+    wrap.querySelector('.people-key').hidden = !next.length;
+  }
+  return changed;
+}
+function peopleAt(lon, lat) {
+  const hit = [];
+  for (const x of curPeoples) if (inRings(x.r.ll, lon, lat)) hit.push(x);
+  return hit;
 }
 
 const defs = el('defs', null, areasSvg);
@@ -744,6 +790,25 @@ function placeLabels() {
     // globe radius, so the test still holds while zooming.
     polScalables.push({ g, v: unit(ll[0], ll[1]), wr: Math.min(bw, 4.4 * r) / view.k, hr: 2.6 * r / view.k, tw: chars * (fs * 0.62 + ls), th: lines.length * fs * 1.15 });
   }
+  // People names come after the states', so they give way where both fit.
+  for (const { p, r } of curPeoples) {
+    if (!capVisible(pj, r.cap)) continue;
+    const full = screenRings(pj, r.rings, 1);
+    const box = [0, 0, cw, ch];
+    let best = null;
+    for (const ring of full) { const c = clipRing(ring, box); if (c.length >= 3) { const a = ringArea(c); if (!best || a > best.a) best = { a, rings: [c], poly: [ring] }; } }
+    if (!best || best.a < 1800) continue;
+    const [x, y, rad] = polylabel(best.rings, Math.max(1.5, Math.sqrt(best.a) / 60));
+    const ll = pj.invert(x, y);
+    if (!ll) continue;
+    const tier = best.a > 90000 ? 1 : best.a > 20000 ? 2 : 3;
+    const fs = tier === 1 ? 13 : tier === 2 ? 11 : 9.5;
+    const g = el('g', null, gPLbl);
+    const tx = el('text', { class: `pplbl l${tier}`, 'text-anchor': 'middle', y: fs * 0.35, style: `fill:var(--pp${p.i})` }, g);
+    tx.textContent = p.name;
+    let bw = 0; { let x0 = Infinity, x1 = -Infinity; for (const [px] of best.rings[0]) { if (px < x0) x0 = px; if (px > x1) x1 = px; } bw = x1 - x0; }
+    polScalables.push({ g, v: unit(ll[0], ll[1]), wr: Math.min(bw, 4.4 * rad) / view.k, hr: 2.6 * rad / view.k, tw: p.name.length * fs * 0.56, th: fs * 1.15 });
+  }
   for (const l of staticLabels) l.coll = false;
   apply(view);
   cullLabels();
@@ -763,8 +828,10 @@ function setBorders(key, focus, nameKey = key, deferLabels = false) {
   const namesChanged = curKey !== nameKey && datedPolities.some(p => polName(p, curKey) !== polName(p, nameKey));
   curKey = nameKey;
   if (namesChanged || labelDatesChanged) syncCapitals();
+  borderKey = key;
+  const peoplesChanged = updatePeoples(key);
   if (si === curSi && fk === curFocusKey) {
-    if (!deferLabels && (namesChanged || labelDatesChanged)) placeLabels();
+    if (!deferLabels && (namesChanged || labelDatesChanged || peoplesChanged)) placeLabels();
     return own;
   }
   const codes = new Int32Array(NA);
@@ -838,7 +905,25 @@ function showPopover(g, html) {
   pop.style.left = left + 'px'; pop.style.top = Math.max(8, top) + 'px';
 }
 pop.addEventListener('click', (e) => e.stopPropagation());
-svg.addEventListener('click', () => { if (!dragMoved) closePop(); });
+svg.addEventListener('click', (e) => {
+  if (dragMoved) return;
+  const [x, y] = clientPoint(e.clientX, e.clientY);
+  const ll = pj ? pj.invert(x, y) : null;
+  const hit = ll ? peopleAt(ll[0], ll[1]) : [];
+  if (!hit.length) { closePop(); return; }
+  openPeople(hit, x, y);
+});
+/** A popover for the peoples at a clicked point, anchored to a point of its own. */
+let peopleAnchor = null;
+function openPeople(hit, x, y) {
+  peopleAnchor ||= el('g', { class: 'people-anchor' }, svg);
+  peopleAnchor.innerHTML = '<circle class="hit" r="1" fill="none"/>';
+  peopleAnchor.setAttribute('transform', `translate(${x.toFixed(1)},${y.toFixed(1)})`);
+  const html = hit.map(({ p }) => `<p class="pk">${esc(t('people'))}</p><h3>${esc(p.name)}</h3>` +
+    (p.note ? `<p>${esc(p.note)}</p>` : '') +
+    (p.sources?.length ? `<p class="psrc">${esc(t('peopleSources'))}: ${p.sources.map((s) => s.url ? `<a href="${esc(s.url)}">${esc(s.title)}</a>` : esc(s.title)).join(' · ')}</p>` : '')).join('');
+  showPopover(peopleAnchor, html);
+}
 
 // ---------- Step layers (arrows, markers, areas) ----------
 let arrowItems = [], stepAreas = [], stepFronts = [];
@@ -1451,5 +1536,6 @@ view = fit(HOME);
 resize();
 route();
 loadFarGeometry().catch(() => setTimeout(() => loadFarGeometry().catch(() => {}), 5000));
+loadPeoples().catch(() => setTimeout(() => loadPeoples().catch(() => {}), 5000));
 
 document.fonts?.ready.then(() => { capitalWidths.clear(); scheduleLabels(); });

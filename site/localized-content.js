@@ -42,6 +42,12 @@ export function localizeMap(borders, labels, translate) {
     polity.name = translate('polities', polity.name);
     for (const name of polity.names || []) name[1] = translate('polities', name[1]);
   }
+  // Peoples come in their own file (data/peoples.json), translated as a whole;
+  // their names share the polities' dictionary (many are also war sides).
+  for (const people of borders.peoples || []) {
+    people.name = translate('polities', people.name);
+    if (people.note) people.note = translate('peopleNotes', people.note);
+  }
   // On the site, border notes are translated as their century loads.
   for (const row of borders.timeline || []) row.s = translate('borderSources', row.s);
   for (const label of labels.labels) label.t = translate('labels', label.t);

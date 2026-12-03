@@ -293,6 +293,13 @@ footer li { margin: 0 0 2px; }
 .caplabel { pointer-events: none; }
 .capital-key { position: absolute; inset-block-end: 10px; inset-inline-start: 10px; display: flex; align-items: center; gap: 6px; padding: 3px 8px; color: var(--muted); font-size: 0.75rem; pointer-events: none; }
 .capital-key i { width: 7px; height: 7px; border: 1.4px solid var(--ink); border-radius: 50%; }
+.people-key { display: flex; align-items: center; gap: 6px; margin-inline-start: 8px; font-weight: inherit; }
+.people-key[hidden] { display: none; }
+.capital-key .people-key i { width: 14px; height: 9px; border: 0; border-radius: 50%; background: radial-gradient(closest-side, var(--people-key) 35%, transparent); }
+.pplbl { font-style: italic; font-weight: 500; letter-spacing: 0.04em; paint-order: stroke; stroke: var(--halo); stroke-width: 2.5px; stroke-opacity: 0.6; stroke-linejoin: round; }
+.pplbl.l1 { font-size: 13px; }
+.pplbl.l2 { font-size: 11px; }
+.pplbl.l3 { font-size: 9.5px; }
 
 @media (max-width: 899px) and (pointer: coarse) {
   .mapwrap { --map-footer-height: 54px; aspect-ratio: auto; padding-block-end: var(--map-footer-height); background: var(--surface); }
