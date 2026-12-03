@@ -299,8 +299,8 @@ below are the number of new war entries (tiers A, B and C).
   18 splits): Wari, Tiwanaku, Chimor, the Inca stages and the Muisca, the
   Maya kingdoms, the viceroyalties, Gran Colombia, the Central American
   federation and the Peru–Bolivian Confederation. Every war and every
-  border note was fact-checked by a second agent. Catalogue and step texts
-  are not yet in French and Swedish.*
+  border note was fact-checked by a second agent. All texts, polity names,
+  border notes, capitals and labels are in French and Swedish.*
 - [x] Wave 16: Oceania, and the non-European theatres of the world wars and of
   wars already on the map (~40 new, plus new steps). *Done: 58 wars: the
   Pacific War (14 steps) and its campaigns (New Guinea, Guadalcanal, the
@@ -317,7 +317,7 @@ below are the number of new war entries (tiers A, B and C).
   kingdoms, Tahiti, each Australian colony). Fact-checked like wave 15.
   Known limits: Hawaii and the islands lie outside the full-detail core,
   so close-up steps there look coarse; the Gilberts have no atom of their
-  own; French and Swedish texts follow.*
+  own. All texts are in French and Swedish.*
 
 That is about 850 new wars, roughly 1,300 in all. More can follow at the same
 cost per war (about 50 KB of site each, in three languages).
