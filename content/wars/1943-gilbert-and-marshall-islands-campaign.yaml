@@ -1,0 +1,147 @@
+id: gilbert-and-marshall-islands-campaign
+name: Gilbert and Marshall Islands campaign
+start: "1943-11-20"
+end: "1944-02-23"
+tier: B
+summary: "The opening of the US Central Pacific offensive across the atolls of Micronesia in November 1943 to February 1944. Japan had seized the British Gilbert Islands in December 1941 and fortified Tarawa and Makin; the Marshall Islands had been a Japanese mandate since the First World War. In Operation Galvanic, on 20 November 1943, the 2nd Marine Division landed on Betio, the main island of Tarawa atoll. The landing craft stuck on the reef and the Marines waded ashore under fire; in 76 hours about 1,000 Americans and nearly all of the 4,700 Japanese and Korean defenders were killed. Army troops took Makin at the same time. Applying the lessons of Tarawa, in Operation Flintlock at the end of January 1944 the Americans bypassed the outer atolls, took Majuro unopposed and seized Kwajalein, with its airfields and great lagoon, in a few days, then Eniwetok in February, while carrier aircraft wrecked the Japanese fleet base at Truk. The atolls became the bases for the next leap, to the Marianas."
+countries: [ki, mh, fm, us, jp]
+sides:
+  - id: us
+    name: United States (in the British Gilbert Islands colony)
+    polities: [united-states, gilbert-and-ellice-islands]
+    ink: blue
+    moves: US moves
+    success: US success
+  - id: jp
+    name: Japan
+    polities: [japan, south-seas-mandate]
+    ink: red
+    moves: Japanese moves
+    success: Japanese success
+notes:
+  - "Dates are local. The Gilberts and Marshalls lie west of the international date line, a day ahead of Hawaii. Japanese names are given family name first."
+  - "Figures vary slightly between sources. At Tarawa about 1,000 Marines and sailors were killed and 2,100 wounded; of about 4,700 defenders, including some 1,200 Korean labourers, 17 Japanese and 129 Koreans were taken alive. At Makin about 66 US soldiers were killed ashore and 644 sailors died when a Japanese submarine sank the escort carrier Liscome Bay. On Kwajalein atoll about 370 Americans and some 7,900 Japanese and Koreans were killed; on Eniwetok about 350 Americans and some 3,400 Japanese."
+  - "The islanders were caught between the two sides. In October 1942 the Japanese beheaded 17 New Zealand coastwatchers and 5 civilians on Betio. Gilbertese on Tarawa and Makin helped the Marines as guides and labourers. On the Marshall atolls that the Americans bypassed, such as Mili, Jaluit, Wotje and Maloelap, Japanese garrisons were cut off until 1945, and Marshallese there suffered hunger, forced labour and killings. The Gilbert Islands are today part of Kiribati; the Marshalls are the Republic of the Marshall Islands."
+sources:
+  - title: Gilbert and Marshall Islands campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Gilbert_and_Marshall_Islands_campaign
+  - title: Battle of Tarawa (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Tarawa
+  - title: Battle of Tarawa (Britannica)
+    url: https://www.britannica.com/event/Battle-of-Tarawa
+  - title: Battle of Makin (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Makin
+  - title: Battle of Kwajalein (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Kwajalein
+  - title: Battle of Eniwetok (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Eniwetok
+  - title: Operation Hailstone (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Operation_Hailstone
+steps:
+  - title: Tarawa and Makin
+    date: 20–23 November 1943
+    when: "1943-11-20"
+    borders: "1943-11-23"
+    countries: [ki, us, jp]
+    view: { center: [173.2, 2.2], size: [420, 400] }
+    body:
+      - "Admiral Chester Nimitz’s Central Pacific drive began with the Gilberts, the nearest Japanese outpost to Hawaii and the US bases in the South Pacific. On Betio, a flat island about 3 kilometres long at the south-west corner of Tarawa atoll, Rear Admiral Shibasaki Keiji’s garrison of naval landing troops, with Korean and Japanese labourers, had built an airfield ringed by bunkers, coastal guns and log walls. A three-hour bombardment failed to destroy them. On the morning of 20 November an unusually low neap tide left too little water over the reef, and only the tracked amphibian tractors could cross it; men in the landing boats had to wade some 500 metres to the beach under machine-gun fire."
+      - "By nightfall about 5,000 Marines held a narrow strip of beach, with 1,500 killed or wounded. Shibasaki was killed on the first day, which broke Japanese communications, and over the next two days the Marines took the island bunker by bunker, defeating the last counter-attacks in the night of 22–23 November. Photographs and film of the dead on Betio’s beaches shocked the American public. On Butaritari in Makin atoll the Army’s 165th Infantry needed four days to overcome some 400 defenders, and on 24 November a Japanese submarine sank the escort carrier Liscome Bay offshore. Marines also occupied Abemama with little fighting."
+    facts:
+      - [Landing on Betio, "20 November 1943"]
+      - [Betio secured, "23 November 1943"]
+      - [Losses on Tarawa, "about 1,000 US killed; about 4,600 defenders killed"]
+    markers:
+      - kind: battle
+        side: us
+        name: Tarawa (Betio)
+        date: 20–23 November 1943
+        text: The 2nd Marine Division took the fortified island in 76 hours of some of the hardest fighting of the war.
+        lonlat: [172.93, 1.35]
+      - kind: taken
+        side: us
+        name: Makin (Butaritari)
+        date: 20–23 November 1943
+        text: The 165th Infantry took the island against a small garrison.
+        lonlat: [172.79, 3.07]
+      - kind: naval
+        side: jp
+        name: Liscome Bay sunk
+        date: 24 November 1943
+        text: The Japanese submarine I-175 torpedoed the escort carrier, which blew up; 644 men died.
+        lonlat: [172.55, 2.85]
+        lp: l
+      - kind: taken
+        side: us
+        name: Abemama
+        date: 21–26 November 1943
+        text: Occupied by Marine scouts after a small fight; an airfield was built there.
+        lonlat: [173.85, 0.40]
+    arrows:
+      - side: us
+        label: 2nd Marine Division
+        via: [[174.5, 3.5], [173.6, 2.0], [172.97, 1.38]]
+      - side: us
+        label: 165th Infantry
+        via: [[174.3, 4.5], [173.4, 3.5], [172.83, 3.08]]
+  - title: Kwajalein, Eniwetok and Truk
+    date: 31 January – 23 February 1944
+    when: "1944-01-31"
+    borders: "1944-02-23"
+    countries: [mh, fm, us, jp]
+    body:
+      - "Instead of fighting through the eastern Marshalls, where the Japanese expected them, the Americans struck at the centre. On 31 January 1944 they occupied Majuro, whose lagoon became a fleet anchorage, and the 4th Marine Division landed on Roi-Namur at the north of Kwajalein atoll while the Army’s 7th Infantry Division landed on Kwajalein Island in the south. After a much heavier and longer bombardment than at Tarawa, both were taken by 3 February, at far lower cost. Carrier aircraft destroyed Japanese air power in the Marshalls."
+      - "The success let Nimitz move his next step forward by months. On 17–18 February, in Operation Hailstone, US carrier aircraft struck Truk in the Carolines, Japan’s main fleet base in the central Pacific, sinking two cruisers, four destroyers and more than 30 merchant ships and destroying some 250 aircraft; the Combined Fleet had already withdrawn to Palau. At the same time Marines and soldiers took Eniwetok atoll, 600 kilometres to the north-west, in fighting on Engebi, Eniwetok and Parry islands from 17 to 23 February. The Japanese-held atolls of Mili, Jaluit, Wotje and Maloelap were left behind, bombed and cut off until the end of the war."
+    facts:
+      - [Landings on Kwajalein atoll and Majuro, "31 January 1944"]
+      - [Operation Hailstone against Truk, "17–18 February 1944"]
+      - [Eniwetok taken, "17–23 February 1944"]
+    markers:
+      - kind: taken
+        side: us
+        name: Majuro
+        date: 31 January 1944
+        text: Occupied without a fight; its lagoon became the forward anchorage of the US Fast Carrier Task Force.
+        lonlat: [171.38, 7.09]
+      - kind: battle
+        side: us
+        name: Roi-Namur
+        date: 1–2 February 1944
+        text: The 4th Marine Division took the twin islands and their airfield in two days.
+        lonlat: [167.47, 9.40]
+      - kind: battle
+        side: us
+        name: Kwajalein Island
+        date: 1–3 February 1944
+        text: The 7th Infantry Division took the main island of the atoll, where the Japanese had their headquarters.
+        lonlat: [167.73, 8.72]
+      - kind: battle
+        side: us
+        name: Eniwetok
+        date: 17–23 February 1944
+        text: Marines and soldiers took Engebi, Eniwetok and Parry islands; the atoll became a base for the attack on the Marianas.
+        lonlat: [162.33, 11.48]
+        lp: l
+      - kind: air
+        side: us
+        name: Truk
+        date: 17–18 February 1944
+        text: US carrier aircraft wrecked shipping and aircraft at Japan’s fleet base; the lagoon is now known for its wrecks.
+        lonlat: [151.85, 7.42]
+      - kind: held
+        side: jp
+        name: Jaluit
+        date: 1944–1945
+        text: One of the Japanese-held atolls bypassed and cut off until September 1945.
+        lonlat: [169.57, 5.92]
+    arrows:
+      - side: us
+        label: 4th Marine and 7th Infantry Divisions
+        via: [[172.8, 4.0], [170.0, 7.0], [167.8, 8.6]]
+      - side: us
+        via: [[173.0, 4.5], [172.0, 6.0], [171.4, 7.0]]
+      - side: us
+        via: [[167.7, 8.9], [165.0, 10.5], [162.4, 11.45]]
+      - side: us
+        label: Fast Carrier Task Force
+        via: [[171.3, 7.2], [160.0, 7.8], [152.3, 7.5]]

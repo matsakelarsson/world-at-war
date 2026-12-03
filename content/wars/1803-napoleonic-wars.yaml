@@ -388,6 +388,83 @@ steps:
         label: Nelson
         phase: 3
         via: [[-7.1, 36.3], [-6.7, 36.27], [-6.27, 36.25]]
+  - title: The war beyond Europe
+    date: 1798–1815
+    when: "1806-01-08"
+    borders: "1811-09-18"
+    countries: [eg, ht, za, ar, uy, br, fr, mu, id, ve, mx, us, ca, gb, es, pt, nl]
+    body:
+      - "Britain’s command of the sea, sealed at the Nile in 1798 and at Trafalgar in 1805, let it fight France and its allies all around the world, while their colonies were cut off. Bonaparte’s own attempt to strike east ended in Egypt (see French campaign in Egypt and Syria), and his expedition of 1802 to restore French rule and slavery in Saint-Domingue was destroyed by the island’s Black army and by yellow fever; Haiti declared its independence on 1 January 1804 (see Haitian Revolution). After 1803 the British took the colonies of France and of the Dutch, its unwilling ally: the Cape after the Battle of Blaauwberg in January 1806 (see British conquest of the Cape), the French and Danish islands of the Caribbean, among them Martinique in 1809 and Guadeloupe in 1810, and French Guiana, taken by a Portuguese and British force in 1809 (see Portuguese conquest of French Guiana)."
+      - "In the Indian Ocean the frigate and privateer bases of Réunion and Mauritius fell in 1810 (see Mauritius campaign of 1809–1811), and in 1811 an army from India took Java from its Franco-Dutch governor, Jan Willem Janssens, who had already lost the Cape to the British (see British invasion of Java). Not every expedition succeeded. Sir Home Popham sailed from the Cape without orders and took Buenos Aires in June 1806, but its people and militia under Santiago de Liniers drove the British out in August, and General John Whitelocke’s larger attack failed in the streets of the city in July 1807 (see British invasions of the Río de la Plata). A British force that landed at Alexandria in 1807 was beaten at Rosetta and withdrew (see Anglo-Turkish War of 1807–1809)."
+      - "The war in Spain and Portugal changed the Americas. When French troops entered Portugal in November 1807, the royal family sailed under British escort to Brazil, and Rio de Janeiro became the capital of the Portuguese empire. Napoleon’s seizure of the Spanish crown in 1808 left Spain’s American colonies without a legitimate king; from 1809 juntas formed in La Paz, Quito, Caracas, Buenos Aires, Bogotá and Santiago, and in September 1810 Miguel Hidalgo’s revolt began in Mexico, the start of the Spanish American wars of independence. British restrictions on neutral trade and the impressment of American sailors also led the United States to declare war on Britain in 1812 (see War of 1812). The peace of 1814–1815 returned most conquests to France and the Netherlands, but Britain kept, among others, the Cape, Mauritius, the Seychelles, Ceylon, Malta, Trinidad, Tobago, Saint Lucia and Demerara."
+    facts:
+      - [Haitian independence, 1 January 1804]
+      - [Cape taken, "January 1806 (Blaauwberg, 8 January)"]
+      - [Buenos Aires, "taken June 1806, retaken August 1806; British attack fails July 1807"]
+      - [Mauritius and Java, "taken December 1810 and September 1811"]
+    markers:
+      - kind: battle
+        side: gb
+        name: Blaauwberg
+        date: 8 January 1806
+        text: Sir David Baird’s army defeated Governor Janssens north of Cape Town; the colony capitulated on 18 January.
+        lonlat: [18.48, -33.80]
+      - kind: battle
+        name: Buenos Aires
+        date: 1806–1807
+        text: Taken by William Carr Beresford’s small force on 27 June 1806 and won back by Liniers on 12 August; Whitelocke’s assault failed on 5 July 1807.
+        lonlat: [-58.37, -34.61]
+      - kind: taken
+        side: gb
+        name: Montevideo
+        date: 3 February 1807
+        text: Stormed by the British, who gave it up after Whitelocke’s defeat at Buenos Aires.
+        lonlat: [-56.20, -34.91]
+        lp: b
+      - kind: event
+        name: Rio de Janeiro
+        date: March 1808
+        text: The Portuguese court, which had left Lisbon on 29 November 1807, arrived here and made the city the capital of the empire until 1821.
+        lonlat: [-43.18, -22.90]
+      - kind: event
+        name: Cap-Français
+        date: 1802–1803
+        text: Leclerc’s French expedition landed here in 1802; the last French troops surrendered to Jean-Jacques Dessalines in November 1803.
+        lonlat: [-72.20, 19.76]
+      - kind: taken
+        side: gb
+        name: Martinique
+        date: 24 February 1809
+        text: The French island surrendered to a British expedition after the bombardment of Fort Desaix.
+        lonlat: [-61.07, 14.60]
+      - kind: taken
+        side: gb
+        name: Cayenne
+        date: 12 January 1809
+        text: French Guiana surrendered to Portuguese troops from Brazil and a British naval force, and stayed Portuguese until 1817.
+        lonlat: [-52.33, 4.93]
+      - kind: event
+        name: Caracas
+        date: 19 April 1810
+        text: The town council deposed the Spanish captain-general, one of the juntas that opened the wars of independence.
+        lonlat: [-66.90, 10.50]
+      - kind: taken
+        side: gb
+        name: Île de France
+        date: 3 December 1810
+        text: Today’s Mauritius, the last French base in the Indian Ocean, capitulated to a British army from India and the Cape.
+        lonlat: [57.50, -20.16]
+      - kind: taken
+        side: gb
+        name: Batavia
+        date: August – September 1811
+        text: The British took the city on 8 August, stormed the lines of Meester Cornelis on 26 August, and received Janssens’s capitulation on 18 September.
+        lonlat: [106.81, -6.13]
+      - kind: battle
+        name: Alexandria and Rosetta
+        date: March – September 1807
+        text: A British force under Alexander Mackenzie Fraser occupied Alexandria, but its attacks on Rosetta failed and it left in September.
+        lonlat: [30.18, 31.30]
   - title: Jena, Auerstedt and the end of the Empire
     date: July 1806 – July 1807
     when: "1806-07-12"

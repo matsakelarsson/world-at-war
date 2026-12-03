@@ -1,0 +1,873 @@
+# Central America and northern South America from 800: Guatemala, Belize, El
+# Salvador, Honduras, Nicaragua, Costa Rica, Panama, Colombia, Venezuela, Guyana,
+# Suriname, French Guiana and Ecuador, and Chiapas (MX-CHP, moved here from
+# north-america.yaml). Written for wave 15; edit directly.
+#
+# Rules, in addition to CONTENT_GUIDE "Borders":
+# - Pre-Columbian states that held territory are shown (Maya city-states to about
+#   900, the K’iche’, Kaqchikel and Tz’utujil kingdoms, the Itza, Cuzcatlan, the
+#   Muisca, the Inca Empire); peoples without a state are none.
+# - Spanish rule starts with the conquest or the first lasting town of the
+#   province. Colonial polities follow the audiencia/viceroyalty the province
+#   belonged to: Honduras and Nicaragua are their own governorates (honduras,
+#   nicaragua under earlier names) until the Audiencia de los Confines (1544);
+#   Popayán, Cali and Pasto go with Quito (Peru) from 1563 to 1739; Panama is
+#   castilla-del-oro until the Viceroyalty of Peru (1542). In Venezuela the
+#   provinces of Venezuela (venezuela), New Andalusia/Cumaná with Guayana
+#   (nueva-andalucia), Margarita (spanish-west-indies) and Mérida–Maracaibo
+#   (new-granada) are kept apart until the Captaincy General of 1777.
+# - Interior lands with no colonial town, mission or post stay none until a
+#   state set one up or a treaty or arbitration fixed the border there
+#   (Colombian Amazon 1891/1907/1930, Suriname interior 1891, Guyana 1899/1904,
+#   southern Belize 1859, Guna Yala 1915).
+# - Short-lived rebel states are war areas, except those that held their land
+#   for a year or more as a recognised government: the United Provinces of New
+#   Granada and Cundinamarca (1811–1816), Guayaquil (1820–1822), the Chiapas
+#   junta (1823–1824), Los Altos (1838–1840) and the Free State of the Isthmus
+#   (1840–1841). Venezuela’s First and Second Republics are not separate
+#   changes: the venezuela polity covers the colony and the republic.
+# - Napoleonic-war occupations of colonies that were handed back at the peace
+#   are war areas (Demerara–Essequibo and Berbice 1781–1784 and 1796–1802,
+#   Suriname 1799–1802 and 1804–1816, Cayenne 1809–1817); the British Guiana
+#   colonies change hands at the 1814 cession.
+
+- date: "0800"
+  note: "Central America and northern South America about 800. In the Maya lowlands of Petén, Belize, Copán and Chiapas the great Classic city-states, among them Tikal, Caracol, Copán, Quiriguá, Palenque and Toniná, are near the end of their history, while the Guatemalan highlands, the Pacific coast and the isthmus are divided among many chiefdoms. In the eastern Andes of Colombia the Muisca are forming the chiefdoms that will become their confederation; elsewhere, from the Caribbean coast to the Andes of Ecuador and the Amazon and Orinoco basins, peoples live in chiefdoms and villages that no state ruled."
+  owners:
+    maya-city-states: [GT-PE, GT-IZ, BZ-BZ, BZ-CY, BZ-CZL, BZ-OW, BZ-SC, BZ-TOL, HN-CP, MX-CHP]
+    muisca: [CO-CUN, COL-1398, CO-BOY]
+    none: [GT-AV, GT-BV, GT-CM, GT-CQ, GT-ES, GT-GU, GT-HU, GT-JA, GT-JU, GT-PR, GT-QC, GT-QZ, GT-RE, GT-SA, GT-SM, GT-SO, GT-SR, GT-SU, GT-TO, GT-ZA, SV-AH, SV-CA, SV-CH, SV-CU, SV-LI, SV-MO, SV-PA, SV-SA, SV-SM, SV-SO, SV-SS, SV-SV, SV-UN, SV-US, HN-AT, HN-CH, HN-CL, HN-CM, HN-CR, HN-EP, HN-FM, HN-GD, HN-IB, HN-IN, HN-LE, HN-LP, HN-OC, HN-OL, HN-SB, HN-VA, HN-YO, NI-AN, NI-AS, NI-BO, NI-CA, NI-CI, NI-CO, NI-ES, NI-GR, NI-JI, NI-LE, NI-MD, NI-MN, NI-MS, NI-MT, NI-NS, NI-RI, NI-SJ, CR-A, CR-C, CR-G, CR-H, CR-L, CR-P, CR-SJ, PA-1, PA-2, PA-3, PA-4, PA-5, PA-6, PA-7, PA-8, PA-9, PA-EM, PA-KY, PA-NB, CO-AMA, CO-ANT, CO-ARA, CO-ATL, CO-BOL, CO-CAL, CO-CAQ, CO-CAS, CO-CAU, CO-CES, CO-CHO, CO-COR, CO-GUA, CO-GUV, CO-HUI, CO-LAG, CO-MAG, CO-MET, CO-NAR, CO-NSA, CO-PUT, CO-QUI, CO-RIS, CO-SAN, CO-SAP, CO-SUC, CO-TOL, CO-VAC, CO-VAU, CO-VID, "COL+99?", VE-A, VE-B, VE-C, VE-D, VE-E, VE-F, VE-G, VE-H, VE-I, VE-J, VE-K, VE-L, VE-M, VE-N, VE-O, VE-P, VE-R, VE-S, VE-T, VE-U, VE-V, VE-W, VE-X, VE-Y, VE-Z, "VEN+99?", GY-BA, GY-CU, GY-DE, GY-EB, GY-ES, GY-MA, GY-PM, GY-PT, GY-UD, GY-UT, SR-BR, SR-CM, SR-CR, SR-MA, SR-NI, SR-PM, SR-PR, SR-SA, SR-SI, SR-WA, FR-GF, EC-A, EC-B, EC-C, EC-D, EC-E, EC-F, EC-G, EC-H, EC-I, EC-L, EC-M, EC-N, EC-O, EC-P, EC-R, EC-S, EC-SD, EC-SE, EC-T, EC-U, EC-W, EC-X, EC-Y, EC-Z]
+
+- date: "0900"
+  note: "By about 900 the Classic Maya cities of the southern lowlands have collapsed: Copán’s last king is recorded in 822, Tikal’s last monument dates from 869 and Toniná’s from 909. Smaller towns such as Lamanai in Belize live on, but no great state holds the lowlands."
+  owners:
+    none: [GT-PE, GT-IZ, BZ-BZ, BZ-CY, BZ-CZL, BZ-OW, BZ-SC, BZ-TOL, HN-CP, MX-CHP]
+
+- date: "1200"
+  note: "By about 1200 the Nahua-speaking Pipil, who had migrated from Mexico in earlier centuries, rule western and central El Salvador from the Paz to the Lempa river as the lordship of Cuzcatlan. East of the Lempa live the Lenca."
+  owners:
+    cuzcatlan: [SV-AH, SV-SA, SV-SO, SV-CH, SV-LI, SV-SS, SV-CU, SV-PA, SV-CA, SV-SV]
+
+- date: "1400"
+  note: "About 1400 the K’iche’ move their capital to Q’umarkaj in the highlands of Quiché and become the strongest kingdom of highland Guatemala. The Tz’utujil rule the southern shore of Lake Atitlán and the cacao lands of the Pacific slope below it."
+  owners:
+    kiche: [GT-QC, GT-TO]
+    tzutujil: [GT-SO, GT-SU]
+
+- date: "1441"
+  note: "After the fall of Mayapan, the Maya province of Chetumal (Chactemal), with its capital near Santa Rita, rules the coast of northern Belize and southern Quintana Roo."
+  owners:
+    maya-provinces: [BZ-CZL, BZ-OW]
+
+- date: "1450"
+  note: "Under K’iq’ab (about 1425–1475) the K’iche’ kingdom reaches its greatest extent, ruling the Mam of Quetzaltenango and San Marcos, the Pacific coast and the Kaqchikel, who live under K’iche’ overlordship."
+  owners:
+    kiche: [GT-QZ, GT-RE, GT-SM, GT-CM, GT-SA]
+
+- date: "1450"
+  note: "By the mid-1400s the Itza, who by their own traditions came from northern Yucatán, rule central Petén from their island capital Nojpetén on Lake Petén Itzá."
+  owners:
+    itza: [GT-PE]
+
+- date: "1463"
+  note: "About 1463 (in Rowe’s chronology) Topa Inca Yupanqui, commanding for his father Pachacuti, conquers the Palta and Cañari lands of southern Ecuador, builds Tomebamba and pushes north along the Andes to Quito."
+  owners:
+    inca-empire: [EC-L, EC-A, EC-F, EC-H, EC-B, EC-T, EC-X, EC-P]
+
+- date: "1470"
+  note: "About 1470 the Kaqchikel break away from the K’iche’ and found their own capital at Iximche. After K’iq’ab’s death the K’iche’ kingdom loses ground; at the Spanish conquest it still holds Quiché, Totonicapán and the Mam lands of Quetzaltenango and the coast."
+  owners:
+    kaqchikel: [GT-CM, GT-SA, GT-GU]
+
+- date: "1500"
+  note: "From about 1500 Huayna Capac conquers the Caranqui and Cayambe of northern Ecuador after years of war, ending at the lake of Yahuarcocha, and extends Inca rule over the Pastos to the Ancasmayo river in southern Colombia."
+  owners:
+    inca-empire: [EC-I, EC-C, CO-NAR]
+
+- date: "1510"
+  note: "Martín Fernández de Enciso and Vasco Núñez de Balboa found Santa María la Antigua del Darién on the Gulf of Urabá, one of the first Spanish towns on the American mainland and from 1514 the seat of Castilla de Oro."
+  owners:
+    castilla-del-oro: [CO-CHO]
+
+- date: "1519-08-15"
+  note: "Pedrarias Dávila founds Panama City on the Pacific, which becomes the capital of Castilla de Oro; on the Caribbean side Nombre de Dios is refounded the same year as the port of the isthmus."
+  owners:
+    castilla-del-oro: [PA-8, PA-3]
+
+- date: "1522"
+  note: "Jácome de Castellón builds a fort at the mouth of the Manzanares river, the beginning of lasting Spanish settlement at Cumaná after earlier missions were destroyed. It becomes the capital of the province of New Andalusia."
+  owners:
+    nueva-andalucia: [VE-R]
+
+- date: "1522-05-20"
+  note: "Gaspar de Espinosa founds Natá on the Pacific plains west of Panama, which becomes the base for Spanish settlement of the Azuero peninsula."
+  owners:
+    castilla-del-oro: [PA-2, PA-6, PA-7]
+
+- date: "1524"
+  note: "Francisco Hernández de Córdoba, sent by Pedrarias Dávila from Panama, founds Granada on Lake Nicaragua and León near Lake Managua and subdues the Nicarao and Chorotega lands of the Pacific side, including Nicoya."
+  owners:
+    castilla-del-oro: [NI-GR, NI-LE, NI-MN, NI-MS, NI-CA, NI-RI, NI-CI, CR-G]
+
+- date: "1524"
+  note: "Santa María la Antigua del Darién, whose settlers had moved to Panama, is abandoned and burned. The Chocó stays outside Spanish rule for another century and a half."
+  owners:
+    none: [CO-CHO]
+
+- date: "1524-03"
+  note: "Pedro de Alvarado, coming from Mexico with Tlaxcalan and other Native allies, defeats the K’iche’ near Xelaju (Quetzaltenango) and burns their capital Q’umarkaj."
+  owners:
+    captaincy-general-of-guatemala: [GT-QC, GT-TO, GT-QZ, GT-RE, GT-SM]
+
+- date: "1524-04"
+  note: "Alvarado and his Kaqchikel allies defeat the Tz’utujil of Lake Atitlán, who submit."
+  owners:
+    captaincy-general-of-guatemala: [GT-SO, GT-SU]
+
+- date: "1524-05"
+  note: "On his way to Cuzcatlan Alvarado takes the Pipil town of Panacal (Escuintla) and crosses the Xinca lands of the Pacific coast."
+  owners:
+    captaincy-general-of-guatemala: [GT-ES, GT-SR, GT-JU]
+
+- date: "1524-07-25"
+  note: "Alvarado founds the first Spanish town of Guatemala, Santiago, at the Kaqchikel capital Iximche. A month later the Kaqchikel rise against Spanish demands; their war lasts until 1530, and the capital moves to the valley of Almolonga in 1527."
+  owners:
+    captaincy-general-of-guatemala: [GT-CM, GT-SA, GT-GU]
+
+- date: "1525"
+  note: "Marcelo de Villalobos receives the right to settle Margarita, the island off the pearl beds of Cubagua, where Spaniards had fished pearls with enslaved Native divers since the 1510s."
+  owners:
+    spanish-west-indies: [VE-O]
+
+- date: "1525-05-18"
+  note: "Trujillo is founded on the Caribbean coast of Honduras after the expeditions of Gil González Dávila and Cristóbal de Olid and the rivalry between their captains and Hernán Cortés, who comes himself in 1525–1526."
+  owners:
+    honduras: [HN-CL, HN-AT]
+
+- date: "1525-07-29"
+  note: "Rodrigo de Bastidas founds Santa Marta, the oldest surviving Spanish town in Colombia."
+  owners:
+    new-granada: [CO-MAG]
+
+- date: "1525-10"
+  note: "After a siege of several months the Mam capital Zaculeu surrenders to Gonzalo de Alvarado."
+  owners:
+    captaincy-general-of-guatemala: [GT-HU]
+
+- date: "1527"
+  note: "Nicaragua becomes a governorate of its own, separate from Castilla de Oro, with Pedrarias Dávila as its governor; he moves from Panama to León in 1528."
+  owners:
+    nicaragua: [NI-GR, NI-LE, NI-MN, NI-MS, NI-CA, NI-RI, NI-CI, CR-G]
+
+- date: "1527-07-26"
+  note: "Juan de Ampíes founds Coro, the first capital of the Province of Venezuela, which Charles V leases to the Welser banking house of Augsburg the next year (until 1546)."
+  owners:
+    venezuela: [VE-I]
+
+- date: "1528"
+  note: "After years of Pipil resistance San Salvador, first founded in 1525, is refounded in the heart of Cuzcatlan, and the lordship passes under Spanish rule."
+  owners:
+    captaincy-general-of-guatemala: [SV-AH, SV-SA, SV-SO, SV-CH, SV-LI, SV-SS, SV-CU, SV-PA, SV-CA, SV-SV]
+
+- date: "1528-03-31"
+  note: "Diego de Mazariegos founds Villa Real (San Cristóbal de las Casas) and completes the conquest of highland Chiapas."
+  owners:
+    new-spain: [MX-CHP]
+
+- date: "1530"
+  note: "Spanish captains subdue the Ch’orti’ of Chiquimula and Copán after their revolt, and eastern Guatemala comes under Spanish rule."
+  owners:
+    captaincy-general-of-guatemala: [GT-CQ, GT-ZA, GT-JA, GT-PR, HN-CP]
+
+- date: "1530-05-08"
+  note: "Luis de Moscoso founds San Miguel in the Lenca lands east of the Lempa."
+  owners:
+    captaincy-general-of-guatemala: [SV-SM, SV-US, SV-MO, SV-UN]
+
+- date: "1533-06-01"
+  note: "Pedro de Heredia founds Cartagena de Indias, which becomes the chief Spanish port of the Caribbean coast."
+  owners:
+    new-granada: [CO-BOL, CO-ATL]
+
+- date: "1534"
+  note: "After the fall of the Inca Empire Sebastián de Benalcázar, Pizarro’s lieutenant, defeats Rumiñahui and takes Quito; San Francisco de Quito is founded on 6 December 1534. The northern Inca lands, with Pasto, pass to Pizarro’s governorate of New Castile."
+  owners:
+    viceroyalty-of-peru: [EC-L, EC-A, EC-F, EC-H, EC-B, EC-T, EC-X, EC-P, EC-I, EC-C, EC-SD, CO-NAR]
+
+- date: "1535"
+  note: "Cristóbal de la Cueva founds Jerez de la Choluteca on the Gulf of Fonseca."
+  owners:
+    honduras: [HN-CH, HN-VA]
+
+- date: "1535"
+  note: "After Heredia’s raids on the Zenú, Santiago de Tolú is founded on the Gulf of Morrosquillo."
+  owners:
+    new-granada: [CO-SUC, CO-COR]
+
+- date: "1535-03-12"
+  note: "Francisco Pacheco founds Portoviejo on the coast of Manabí."
+  owners:
+    viceroyalty-of-peru: [EC-M]
+
+- date: "1536-06-27"
+  note: "Pedro de Alvarado founds San Pedro (San Pedro Sula) in the Sula valley; the same year his brother Gonzalo founds Gracias a Dios in the western highlands of Honduras."
+  owners:
+    honduras: [HN-CR, HN-SB, HN-YO, HN-LE, HN-OC, HN-IN]
+
+- date: "1536-07-25"
+  note: "Benalcázar, advancing north from Quito, founds Cali, and Popayán follows in January 1537."
+  owners:
+    viceroyalty-of-peru: [CO-VAC, "COL+99?", CO-CAU]
+
+- date: "1537-12-07"
+  note: "Alonso de Cáceres founds Comayagua in central Honduras. The great Lenca revolt led by Lempira is crushed in 1537–1538."
+  owners:
+    honduras: [HN-CM, HN-LP]
+
+- date: "1538"
+  note: "Francisco de Orellana refounds Guayaquil on the Guayas river, after earlier attempts since 1534."
+  owners:
+    viceroyalty-of-peru: [EC-G, EC-SE, EC-R, EC-O]
+
+- date: "1538"
+  note: "Pedro de Añasco founds Timaná in the upper Magdalena valley for Benalcázar."
+  owners:
+    viceroyalty-of-peru: [CO-HUI]
+
+- date: "1538-08-06"
+  note: "Gonzalo Jiménez de Quesada, who had entered the Muisca highlands in 1537, founds Santa Fe de Bogotá on the lands of the zipa: the New Kingdom of Granada."
+  owners:
+    new-granada: [CO-CUN, COL-1398]
+
+- date: "1539-08-06"
+  note: "Gonzalo Suárez Rendón founds Tunja at Hunza, the seat of the zaque; Vélez, to the north, was founded in June. The last zaque, Aquiminzaque, is executed in 1540."
+  owners:
+    new-granada: [CO-BOY, CO-SAN]
+
+- date: "1540"
+  note: "From about 1540 the Spaniards settle the gold-bearing valleys of Olancho in eastern Honduras."
+  owners:
+    honduras: [HN-OL]
+
+- date: "1541-12-04"
+  note: "Jorge Robledo, Benalcázar’s captain, founds Antioquia, after Anserma (1539) and Cartago (1540) in the middle Cauca valley."
+  owners:
+    viceroyalty-of-peru: [CO-ANT, CO-CAL, CO-RIS, CO-QUI]
+
+- date: "1542-11-20"
+  note: "The New Laws create the Viceroyalty of Peru, which includes Panama; its Audiencia is abolished in 1543 and restored in 1563."
+  owners:
+    viceroyalty-of-peru: [PA-8, PA-3, PA-2, PA-6, PA-7]
+
+- date: "1543"
+  note: "The Spaniards found Nueva Segovia in the northern highlands of Nicaragua and settle the central valleys; the Caribbean lowlands stay outside their rule."
+  owners:
+    nicaragua: [NI-NS, NI-MD, NI-ES, NI-JI, NI-MT, NI-BO, NI-CO, NI-SJ]
+
+- date: "1543"
+  note: "With the Pachecos’ conquest of Chetumal (1543–1544) northern Belize comes under the Spanish town of Salamanca de Bacalar, and Franciscan missions follow at Lamanai and Tipu."
+  owners:
+    new-spain: [BZ-CZL, BZ-OW]
+
+- date: "1543"
+  note: "Dominican friars under Bartolomé de las Casas, who had been allowed in 1537 to convert the unconquered land of Tezulutlán peacefully, found Cobán; the land is renamed Verapaz."
+  owners:
+    captaincy-general-of-guatemala: [GT-AV, GT-BV]
+
+- date: "1544-05"
+  note: "The Audiencia de los Confines, created by the New Laws, opens at Gracias a Dios and brings Guatemala, Chiapas, Honduras and Nicaragua under one court; it moves to Santiago de Guatemala in 1549. Chiapas, conquered from Mexico, stays with Guatemala for the rest of the colonial period."
+  owners:
+    captaincy-general-of-guatemala: [MX-CHP, HN-CL, HN-AT, HN-CH, HN-VA, HN-CR, HN-SB, HN-YO, HN-LE, HN-OC, HN-IN, HN-CM, HN-LP, HN-OL, NI-GR, NI-LE, NI-MN, NI-MS, NI-CA, NI-RI, NI-CI, NI-NS, NI-MD, NI-ES, NI-JI, NI-MT, NI-BO, NI-CO, NI-SJ, CR-G]
+
+- date: "1545"
+  note: "Juan de Carvajal founds El Tocuyo, the base for the settlement of western Venezuela; Barquisimeto follows in 1552."
+  owners:
+    venezuela: [VE-K]
+
+- date: "1545"
+  note: "Pearl fishers from Cabo de la Vela found Riohacha on the coast of La Guajira; the Wayuu of the peninsula stay independent."
+  owners:
+    new-granada: [CO-LAG]
+
+- date: "1549-11-01"
+  note: "Pedro de Ursúa and Ortún Velázquez found Pamplona in the eastern Andes."
+  owners:
+    new-granada: [CO-NSA]
+
+- date: "1550-01-06"
+  note: "Valledupar is founded in the valley of the Cesar."
+  owners:
+    new-granada: [CO-CES]
+
+- date: "1550-04-07"
+  note: "The Audiencia of Santa Fe opens in Bogotá, and the governorate of Popayán, from Antioquia to Pasto, comes under it."
+  owners:
+    new-granada: [CO-VAC, "COL+99?", CO-CAU, CO-NAR, CO-HUI, CO-ANT, CO-CAL, CO-RIS, CO-QUI]
+
+- date: "1550-10-14"
+  note: "Andrés López de Galarza founds Ibagué; Mariquita follows in 1551."
+  owners:
+    new-granada: [CO-TOL]
+
+- date: "1555"
+  note: "Valencia is founded near Lake Valencia, and the gold mines of Buría draw settlers to Yaracuy."
+  owners:
+    venezuela: [VE-G, VE-U]
+
+- date: "1557"
+  note: "Diego García de Paredes founds Trujillo in the Andes of western Venezuela."
+  owners:
+    venezuela: [VE-T]
+
+- date: "1558"
+  note: "Spanish settlers found Santa Fe and Concepción in Veraguas, west of Natá."
+  owners:
+    viceroyalty-of-peru: [PA-9]
+
+- date: "1558-10-09"
+  note: "Juan Rodríguez Suárez, coming from Pamplona, founds Mérida in the Venezuelan Andes, which is governed from the New Kingdom of Granada."
+  owners:
+    new-granada: [VE-L]
+
+- date: "1560"
+  note: "East of the Andes of Quito the Spaniards found Baeza (1559), Archidona and other towns in the lands of the Quijos and Macas; Zamora had been founded in 1549."
+  owners:
+    viceroyalty-of-peru: [EC-N, EC-S, EC-Z]
+
+- date: "1561-03-31"
+  note: "Juan Maldonado founds San Cristóbal in Táchira for the New Kingdom of Granada."
+  owners:
+    new-granada: [VE-S]
+
+- date: "1563"
+  note: "Juan Vázquez de Coronado completes the conquest of the central valley of Costa Rica and founds Cartago, its capital."
+  owners:
+    captaincy-general-of-guatemala: [CR-C, CR-SJ, CR-H, CR-A, CR-P!]
+
+- date: "1563-08-29"
+  note: "Philip II creates the Audiencia of Quito under the Viceroyalty of Peru; it receives the governorate of Popayán, with Cali, Pasto and the upper Cauca valley, as well as the Putumayo, where Mocoa is founded in the 1560s."
+  owners:
+    viceroyalty-of-peru: [CO-VAC, "COL+99?", CO-CAU, CO-NAR, CO-RIS, CO-QUI, CO-PUT]
+
+- date: "1567-07-25"
+  note: "Diego de Losada founds Santiago de León de Caracas after defeating Guaicaipuro and the peoples of the valley; Caracas becomes the capital of the Province of Venezuela in 1578."
+  owners:
+    venezuela: [VE-A, VE-M, VE-X, VE-D, VE-W]
+
+- date: "1574"
+  note: "Pedro Maldonado refounds Maracaibo on the strait of its lake, after Ambrosius Ehinger’s first settlement of 1529 had been abandoned."
+  owners:
+    venezuela: [VE-V]
+
+- date: "1577"
+  note: "Barinas is founded on the edge of the llanos by settlers from Mérida."
+  owners:
+    new-granada: [VE-E]
+
+- date: "1578-09-29"
+  note: "Silver mines are opened at Tegucigalpa, in the south-central highlands of Honduras."
+  owners:
+    captaincy-general-of-guatemala: [HN-FM, HN-EP]
+
+- date: "1588"
+  note: "Santiago de las Atalayas is founded on the llanos of Casanare, after San Juan de los Llanos (1555) on the plains of Meta; Jesuit missions later spread across the plains to Arauca."
+  owners:
+    new-granada: [CO-MET, CO-CAS, CO-ARA]
+
+- date: "1591"
+  note: "Alanje is founded on the plains of Chiriquí, the westernmost Spanish town of Panama; David follows in 1602."
+  owners:
+    viceroyalty-of-peru: [PA-4, PA-NB]
+
+- date: "1591-11-03"
+  note: "Juan Fernández de León founds Guanare on the western llanos."
+  owners:
+    venezuela: [VE-P]
+
+- date: "1595"
+  note: "The Spaniards fortify the entrance to Lake Izabal, at the later Castillo de San Felipe, to guard the Caribbean port of the Golfo Dulce."
+  owners:
+    captaincy-general-of-guatemala: [GT-IZ]
+
+- date: "1595-12-21"
+  note: "Antonio de Berrío founds Santo Tomé de Guayana near the mouth of the Caroní, the Spanish post on the lower Orinoco. The province of Guayana is governed with Trinidad at first and with New Andalusia from 1731 to 1762."
+  owners:
+    nueva-andalucia: [VE-F, VE-Y]
+
+- date: "1599"
+  note: "The maroon leaders of Esmeraldas, descendants of Africans shipwrecked in the 1550s, visit Quito and submit to the Audiencia, bringing the coast of Esmeraldas under nominal Spanish rule."
+  owners:
+    viceroyalty-of-peru: [EC-E]
+
+- date: "1616"
+  note: "Dutch traders from Zeeland build the fort of Kyk-over-al where the Cuyuni and Mazaruni join the Essequibo: the colony of Essequibo, run by the Dutch West India Company from 1621."
+  owners:
+    dutch-guiana: [GY-PM, GY-CU, GY-DE]
+
+- date: "1627"
+  note: "Abraham van Peere of Vlissingen founds the colony of Berbice on the Berbice river."
+  owners:
+    dutch-guiana: [GY-MA, GY-ES]
+
+- date: "1631"
+  note: "English Puritans of the Providence Island Company settle Providencia and San Andrés."
+  owners:
+    british-west-indies: [CO-SAP]
+
+- date: "1638"
+  note: "The Maya of Tipu and northern Belize rise and drive out the Spanish missionaries; Salamanca de Bacalar is sacked by pirates in 1642 and 1648, and Spanish rule over Belize ends."
+  owners:
+    none: [BZ-CZL, BZ-OW]
+
+- date: "1638"
+  note: "Jesuits from Quito begin the missions of Mainas along the Napo, the Pastaza and the Marañón, the main Spanish presence in the Amazon lowlands."
+  owners:
+    viceroyalty-of-peru: [EC-Y, EC-D, EC-U]
+
+- date: "1641-05"
+  note: "A Spanish fleet from Cartagena under Francisco Díaz Pimienta takes Providence Island and deports its English colonists. The islands are later left to buccaneers and, in the 1700s, to settlers from Jamaica."
+  owners:
+    none: [CO-SAP]
+
+- date: "1650"
+  note: "From about 1650 Spanish settlers plant cacao in the valley of Matina on the Caribbean coast of Costa Rica; Talamanca to the south stays independent."
+  owners:
+    captaincy-general-of-guatemala: [CR-L]
+
+- date: "1650"
+  note: "Settlers sent by Lord Willoughby, the governor of Barbados, found an English colony on the Suriname river."
+  owners:
+    british-west-indies: [SR-PM, SR-WA, SR-CM, SR-PR]
+
+- date: "1655"
+  note: "Oldman, the first known king of the Miskito, visits England about 1655 and allies his people with the English. The Mosquito Kingdom, a protégé of English Jamaica, comes to rule much of the Caribbean coast of Honduras and Nicaragua."
+  owners:
+    mosquito-coast: [NI-AN, NI-AS, HN-GD]
+
+- date: "1664-05"
+  note: "Antoine Lefèbvre de La Barre retakes Cayenne from its Dutch settlers for the French West India Company: the lasting French colony of Guiana, after failed French attempts in 1643 and 1652."
+  owners:
+    french-guiana: [FR-GF]
+
+- date: "1665"
+  note: "In the second half of the 1600s Spanish miners open the gold mines of Cana in the Darién, worked with enslaved Africans under the Audiencia of Panama."
+  owners:
+    viceroyalty-of-peru: [PA-5, PA-EM]
+
+- date: "1667-02"
+  note: "A Zeeland fleet under Abraham Crijnssen takes the English colony on the Suriname river, renaming Fort Willoughby Fort Zeelandia. The Treaty of Breda (31 July 1667) leaves Suriname to the Dutch, who claim the coast from the Corantijn to the Marowijne."
+  owners:
+    dutch-guiana: [SR-PM, SR-WA, SR-CM, SR-PR, SR-SA, SR-CR, SR-NI, SR-MA, SR-BR]
+
+- date: "1671"
+  note: "Nueva Barcelona is refounded on the Neveri, and Capuchin missions spread through the lands of the Cumanagoto and Chaima inland from Cumaná."
+  owners:
+    nueva-andalucia: [VE-B, VE-N]
+
+- date: "1676"
+  note: "The Crown joins Maracaibo to the province of Mérida, governed from the New Kingdom of Granada."
+  owners:
+    new-granada: [VE-V]
+
+- date: "1678"
+  note: "Capuchin missionaries found San Carlos in Cojedes."
+  owners:
+    venezuela: [VE-H]
+
+- date: "1690"
+  note: "By about 1690 the Spaniards have subdued the Citará and Nóvita lands of the Chocó, where gold is mined with enslaved Africans."
+  owners:
+    new-granada: [CO-CHO]
+
+- date: "1697-03-13"
+  note: "Martín de Ursúa, governor of Yucatán, storms Nojpetén, the island capital of the Itza, the last independent Maya kingdom. Petén is placed under Guatemala."
+  owners:
+    captaincy-general-of-guatemala: [GT-PE]
+
+- date: "1717"
+  note: "From the late 1710s British logwood cutters, the Baymen, settle for good on the Belize coast and the cays, visited by buccaneers and woodcutters since the mid-1600s. Spain keeps its claim to sovereignty."
+  owners:
+    british-honduras: [BZ-BZ]
+
+- date: "1717-05-27"
+  note: "Philip V creates the Viceroyalty of New Granada, taking the New Kingdom of Granada, Venezuela, Quito and Panama from the Viceroyalty of Peru."
+  owners:
+    new-granada: [EC-A, EC-B, EC-C, EC-D, EC-E, EC-F, EC-G, EC-H, EC-I, EC-L, EC-M, EC-N, EC-O, EC-P, EC-R, EC-S, EC-SD, EC-SE, EC-T, EC-U, EC-X, EC-Y, EC-Z, CO-VAC, "COL+99?", CO-CAU, CO-NAR, CO-RIS, CO-QUI, CO-PUT, PA-2, PA-3, PA-4, PA-5, PA-6, PA-7, PA-8, PA-9, PA-EM, PA-NB]
+
+- date: "1723-11-05"
+  note: "The Viceroyalty of New Granada is suppressed for its cost; Quito, Popayán and Panama return to the Viceroyalty of Peru."
+  owners:
+    viceroyalty-of-peru: [EC-A, EC-B, EC-C, EC-D, EC-E, EC-F, EC-G, EC-H, EC-I, EC-L, EC-M, EC-N, EC-O, EC-P, EC-R, EC-S, EC-SD, EC-SE, EC-T, EC-U, EC-X, EC-Y, EC-Z, CO-VAC, "COL+99?", CO-CAU, CO-NAR, CO-RIS, CO-QUI, CO-PUT, PA-2, PA-3, PA-4, PA-5, PA-6, PA-7, PA-8, PA-9, PA-EM, PA-NB]
+
+- date: "1724"
+  note: "Calabozo is founded in the central llanos of Guárico."
+  owners:
+    venezuela: [VE-J]
+
+- date: "1739-08-20"
+  note: "The Viceroyalty of New Granada is restored for good, with its capital at Bogotá; Quito, with Popayán, and Panama pass to it from Peru."
+  owners:
+    new-granada: [EC-A, EC-B, EC-C, EC-D, EC-E, EC-F, EC-G, EC-H, EC-I, EC-L, EC-M, EC-N, EC-O, EC-P, EC-R, EC-S, EC-SD, EC-SE, EC-T, EC-U, EC-X, EC-Y, EC-Z, CO-VAC, "COL+99?", CO-CAU, CO-NAR, CO-RIS, CO-QUI, CO-PUT, PA-2, PA-3, PA-4, PA-5, PA-6, PA-7, PA-8, PA-9, PA-EM, PA-NB]
+
+- date: "1742"
+  note: "During the War of Jenkins’ Ear British troops from Jamaica fortify Port Royal on Roatán, in the Bay Islands."
+  owners:
+    british-west-indies: [HN-IB]
+
+- date: "1746"
+  note: "The Dutch open the Demerara river to planters, many of them British from the islands; Demerara, made a separate colony in 1745, gets its own commander in 1750."
+  owners:
+    dutch-guiana: [GY-EB, GY-UT]
+
+- date: "1749"
+  note: "Under the Peace of Aix-la-Chapelle the British garrison leaves Roatán, and the Bay Islands are left almost empty."
+  owners:
+    none: [HN-IB]
+
+- date: "1759"
+  note: "The Spanish boundary expedition under José Solano founds San Fernando de Atabapo and San Carlos de Río Negro on the upper Orinoco and the Río Negro, to hold the frontier against Portuguese Brazil."
+  owners:
+    nueva-andalucia: [VE-Z]
+
+- date: "1777-09-08"
+  note: "Charles III creates the Captaincy General of Venezuela, joining the provinces of Cumaná, Guayana, Maracaibo (with Mérida, Barinas and Táchira), Margarita and Trinidad to the Province of Venezuela under the governor in Caracas."
+  owners:
+    venezuela: [VE-R, VE-B, VE-N, VE-F, VE-Y, VE-Z, VE-O, VE-V, VE-L, VE-S, VE-E]
+
+- date: "1779-09-15"
+  note: "When Spain joins the American War of Independence, Spanish forces from Bacalar take St George’s Caye and carry the Baymen off to Havana; the Belize settlement stays abandoned until the peace."
+  owners:
+    none: [BZ-BZ]
+
+- date: "1783-09-03"
+  note: "The Peace of Versailles allows the British to cut logwood between the Hondo and the Belize rivers under Spanish sovereignty, and the Baymen return in 1784; the Convention of London (1786) extends the area south to the Sibun."
+  owners:
+    british-honduras: [BZ-BZ, BZ-CZL, BZ-OW]
+
+- date: "1788-02-28"
+  note: "San Fernando de Apure is founded on the Apure river, in the llanos of the province of Barinas."
+  owners:
+    venezuela: [VE-C]
+
+- date: "1797-05"
+  note: "On 12 April 1797 the British land about 2,000 Garifuna, deported from St Vincent after the Second Carib War, on Roatán. A Spanish force from Trujillo takes the island in May and moves most of them to the mainland, where they spread along the coast of Honduras, Guatemala and Belize; Garifuna are recorded in Belize by 1802, and the large migration of 1832 is remembered there on Settlement Day (19 November)."
+  owners:
+    captaincy-general-of-guatemala: [HN-IB]
+
+- date: "1803-07-07"
+  note: "A royal order places Guayaquil, for its defence and trade, under the Viceroyalty of Peru."
+  owners:
+    viceroyalty-of-peru: [EC-G, EC-SE, EC-R, EC-O, EC-M]
+
+- date: "1803-11-30"
+  note: "A royal order places San Andrés and Providencia and the Mosquito Coast as far as Bocas del Toro under the Viceroyalty of New Granada; Tomás O’Neille governs the islands for Spain. The Mosquito Kingdom itself stays independent."
+  owners:
+    new-granada: [CO-SAP, PA-1]
+
+- date: "1811-04-04"
+  note: "After the Bogotá revolt of 20 July 1810 the province of Santa Fe proclaims itself the State of Cundinamarca under a constitution; Antonio Nariño becomes its president in September."
+  owners:
+    cundinamarca: [CO-CUN, COL-1398, CO-TOL]
+
+- date: "1811-11-27"
+  note: "Cartagena, Antioquia, Tunja, Pamplona, Neiva and other provinces form the United Provinces of New Granada by an act of federation. Cundinamarca refuses to join, and Santa Marta, Popayán, Pasto and Panama stay loyal to Spain."
+  owners:
+    united-provinces-of-new-granada: [CO-BOL, CO-ATL, CO-SUC, CO-COR, CO-ANT, CO-CAL, CO-RIS, CO-QUI, CO-BOY, CO-SAN, CO-NSA, CO-HUI, CO-CAS, CO-MET, CO-ARA, CO-CHO, CO-VAC, "COL+99?"]
+
+- date: "1814-08-13"
+  note: "In the Anglo-Dutch Convention of London the Netherlands cedes Demerara, Essequibo and Berbice, held by Britain since 1803, to Britain; the colonies are joined as British Guiana in 1831. Suriname is returned to the Dutch in 1816."
+  owners:
+    british-guiana: [GY-PM, GY-CU, GY-DE, GY-MA, GY-ES, GY-EB, GY-UT]
+
+- date: "1814-12-12"
+  note: "Simón Bolívar, in the service of the United Provinces, takes Bogotá, and Cundinamarca joins the federation."
+  owners:
+    united-provinces-of-new-granada: [CO-CUN, COL-1398, CO-TOL]
+
+- date: "1815-12-06"
+  note: "Cartagena surrenders to Pablo Morillo’s army after a siege of more than three months."
+  owners:
+    new-granada: [CO-BOL, CO-ATL, CO-SUC, CO-COR]
+
+- date: "1816-05-06"
+  note: "Morillo’s troops enter Bogotá, and the United Provinces collapse; patriot guerrillas hold out only on the llanos of Casanare."
+  owners:
+    new-granada: [CO-CUN, COL-1398, CO-TOL, CO-ANT, CO-CAL, CO-RIS, CO-QUI, CO-BOY, CO-SAN, CO-NSA, CO-HUI, CO-CAS, CO-MET, CO-ARA, CO-CHO, CO-VAC, "COL+99?"]
+
+- date: "1819-12-17"
+  note: "Four months after the patriot victory at Boyacá (7 August), the Congress of Angostura proclaims the Republic of Colombia, uniting New Granada and Venezuela: Gran Colombia. It holds central New Granada and, in Venezuela, Guayana, the Apure llanos and Margarita."
+  owners:
+    gran-colombia: [CO-CUN, COL-1398, CO-BOY, CO-SAN, CO-NSA, CO-TOL, CO-HUI, CO-ANT, CO-CAL, CO-RIS, CO-QUI, CO-VAC, "COL+99?", CO-CHO, CO-MET, CO-CAS, CO-ARA, VE-F, VE-Y, VE-Z, VE-C, VE-O]
+
+- date: "1820-10-09"
+  note: "Guayaquil rises against Spain and forms the Free Province of Guayaquil under José Joaquín de Olmedo."
+  owners:
+    guayaquil-free-province: [EC-G, EC-SE, EC-R, EC-O, EC-M]
+
+- date: "1821-06-24"
+  note: "Bolívar’s victory at Carabobo frees most of Venezuela; Caracas is taken five days later, though royalists hold Puerto Cabello until 1823 and retake Maracaibo in 1822–1823."
+  owners:
+    gran-colombia: [VE-A, VE-B, VE-D, VE-E, VE-G, VE-H, VE-I, VE-J, VE-K, VE-L, VE-M, VE-N, VE-P, VE-R, VE-S, VE-T, VE-U, VE-V, VE-W, VE-X]
+
+- date: "1821-09-15"
+  note: "In Guatemala City the leaders of the Captaincy General sign the Act of Independence from Spain and set up a provisional junta. Comayagua in Honduras and León in Nicaragua declare instead for union with Mexico."
+  owners:
+    central-america: [GT-AV, GT-BV, GT-CM, GT-CQ, GT-ES, GT-GU, GT-HU, GT-IZ, GT-JA, GT-JU, GT-PE, GT-PR, GT-QC, GT-QZ, GT-RE, GT-SA, GT-SM, GT-SO, GT-SR, GT-SU, GT-TO, GT-ZA, SV-AH, SV-CA, SV-CH, SV-CU, SV-LI, SV-MO, SV-PA, SV-SA, SV-SM, SV-SO, SV-SS, SV-SV, SV-UN, SV-US, HN-AT, HN-CH, HN-CL, HN-CM, HN-CP, HN-CR, HN-EP, HN-FM, HN-IB, HN-IN, HN-LE, HN-LP, HN-OC, HN-OL, HN-SB, HN-VA, HN-YO, NI-BO, NI-CA, NI-CI, NI-CO, NI-ES, NI-GR, NI-JI, NI-LE, NI-MD, NI-MN, NI-MS, NI-MT, NI-NS, NI-RI, NI-SJ, CR-G]
+
+- date: "1821-09-28"
+  note: "Chiapas becomes part of the Mexican Empire, proclaimed this day: Comitán (28 August), Ciudad Real and Tuxtla had already declared it independent of Spain and joined to Mexico under the Plan of Iguala, separating it from Guatemala."
+  owners:
+    mexico: [MX-CHP]
+
+- date: "1821-10-10"
+  note: "The royalist garrison of Cartagena surrenders to Mariano Montilla; with Santa Marta and Riohacha, taken in 1820, the Caribbean coast of New Granada joins Gran Colombia."
+  owners:
+    gran-colombia: [CO-BOL, CO-ATL, CO-SUC, CO-COR, CO-MAG, CO-CES, CO-LAG]
+
+- date: "1821-10-29"
+  note: "Costa Rica declares its independence from Spain at Cartago; its town councils agree on a provisional government in the Pacto de Concordia (1 December). It nominally accepts union with Mexico in 1822 but governs itself."
+  owners:
+    costa-rica: [CR-A, CR-C, CR-H, CR-L, CR-P!, CR-SJ]
+
+- date: "1821-11-28"
+  note: "Panama declares its independence from Spain and joins Gran Colombia."
+  owners:
+    gran-colombia: [PA-1, PA-2, PA-3, PA-4, PA-5, PA-6, PA-7, PA-8, PA-9, PA-EM, PA-NB]
+
+- date: "1822-01-05"
+  note: "The provisional junta in Guatemala City approves the annexation of Central America to Agustín de Iturbide’s Mexican Empire. El Salvador refuses and keeps its own government."
+  owners:
+    mexico: [GT-AV, GT-BV, GT-CM, GT-CQ, GT-ES, GT-GU, GT-HU, GT-IZ, GT-JA, GT-JU, GT-PE, GT-PR, GT-QC, GT-QZ, GT-RE, GT-SA, GT-SM, GT-SO, GT-SR, GT-SU, GT-TO, GT-ZA, HN-AT, HN-CH, HN-CL, HN-CM, HN-CP, HN-CR, HN-EP, HN-FM, HN-IB, HN-IN, HN-LE, HN-LP, HN-OC, HN-OL, HN-SB, HN-VA, HN-YO, NI-BO, NI-CA, NI-CI, NI-CO, NI-ES, NI-GR, NI-JI, NI-LE, NI-MD, NI-MN, NI-MS, NI-MT, NI-NS, NI-RI, NI-SJ, CR-G]
+    el-salvador: [SV-AH, SV-CA, SV-CH, SV-CU, SV-LI, SV-MO, SV-PA, SV-SA, SV-SM, SV-SO, SV-SS, SV-SV, SV-UN, SV-US]
+
+- date: "1822-05-24"
+  note: "Antonio José de Sucre defeats the royalists on the slopes of Pichincha, and Quito, with the highlands and the Amazon lands of the Audiencia, joins Gran Colombia."
+  owners:
+    gran-colombia: [EC-A, EC-B, EC-C, EC-D, EC-E, EC-F, EC-H, EC-I, EC-L, EC-N, EC-P, EC-S, EC-SD, EC-T, EC-U, EC-X, EC-Y, EC-Z]
+
+- date: "1822-06-08"
+  note: "After the battles of Bomboná and Pichincha the royalist commander of Pasto capitulates, and Popayán, Pasto and the Putumayo pass to Gran Colombia; Pasto’s royalist guerrillas fight on until 1824."
+  owners:
+    gran-colombia: [CO-NAR, CO-CAU, CO-PUT]
+
+- date: "1822-06-23"
+  note: "San Andrés and Providencia adhere to the Constitution of Cúcuta and join Gran Colombia."
+  owners:
+    gran-colombia: [CO-SAP]
+
+- date: "1822-07-13"
+  note: "Bolívar, arriving with his army, proclaims the annexation of Guayaquil to Gran Colombia; its electoral college confirms it on 31 July."
+  owners:
+    gran-colombia: [EC-G, EC-SE, EC-R, EC-O, EC-M]
+
+- date: "1823-02-09"
+  note: "The Mexican general Vicente Filísola takes San Salvador, and El Salvador is annexed by force to the Mexican Empire."
+  owners:
+    mexico: [SV-AH, SV-CA, SV-CH, SV-CU, SV-LI, SV-MO, SV-PA, SV-SA, SV-SM, SV-SO, SV-SS, SV-SV, SV-UN, SV-US]
+
+- date: "1823-06-04"
+  note: "After Iturbide’s abdication, a general junta of the representatives of Chiapas declares the province independent of Mexico; its Provisional Junta governs Chiapas while the province decides between Mexico and Central America."
+  owners:
+    chiapas: [MX-CHP]
+
+- date: "1823-07-01"
+  note: "The Central American congress declares the provinces of the former Kingdom of Guatemala absolutely independent of Mexico, Spain and any other power: the United Provinces of Central America, renamed the Federal Republic of Central America by the constitution of 22 November 1824. In 1824 the people of Nicoya choose to join Costa Rica."
+  owners:
+    central-america: [GT-AV, GT-BV, GT-CM, GT-CQ, GT-ES, GT-GU, GT-HU, GT-IZ, GT-JA, GT-JU, GT-PE, GT-PR, GT-QC, GT-QZ, GT-RE, GT-SA, GT-SM, GT-SO, GT-SR, GT-SU, GT-TO, GT-ZA, SV-AH, SV-CA, SV-CH, SV-CU, SV-LI, SV-MO, SV-PA, SV-SA, SV-SM, SV-SO, SV-SS, SV-SV, SV-UN, SV-US, HN-AT, HN-CH, HN-CL, HN-CM, HN-CP, HN-CR, HN-EP, HN-FM, HN-IB, HN-IN, HN-LE, HN-LP, HN-OC, HN-OL, HN-SB, HN-VA, HN-YO, NI-BO, NI-CA, NI-CI, NI-CO, NI-ES, NI-GR, NI-JI, NI-LE, NI-MD, NI-MN, NI-MS, NI-MT, NI-NS, NI-RI, NI-SJ, CR-A, CR-C, CR-G, CR-H, CR-L, CR-P!, CR-SJ]
+
+- date: "1824-09-14"
+  note: "After a count of the votes of its districts, Chiapas proclaims its union with the Mexican federation. Soconusco, on the Pacific slope, had declared for Central America in July; Mexico and Central America agree to leave it neutral under its own local authorities until the question is settled."
+  owners:
+    mexico: [MX-CHP!]
+    none: [MX-CHP~soconusco]
+
+- date: "1830-01-13"
+  note: "José Antonio Páez sets up a provisional government in Venezuela, which had broken away from Gran Colombia in November 1829; the Congress of Valencia, meeting from May, confirms the separation."
+  owners:
+    venezuela: [VE-A, VE-B, VE-C, VE-D, VE-E, VE-F, VE-G, VE-H, VE-I, VE-J, VE-K, VE-L, VE-M, VE-N, VE-O, VE-P, VE-R, VE-S, VE-T, VE-U, VE-V, VE-W, VE-X, VE-Y, VE-Z]
+
+- date: "1830-05-13"
+  note: "An assembly in Quito separates the southern departments of Gran Colombia, which become the State of Ecuador under Juan José Flores. Its attempt to take Popayán and Pasto fails, and the Treaty of Pasto (8 December 1832) fixes the border on the Carchi."
+  owners:
+    ecuador: [EC-A, EC-B, EC-C, EC-D, EC-E, EC-F, EC-G, EC-H, EC-I, EC-L, EC-M, EC-N, EC-O, EC-P, EC-R, EC-S, EC-SD, EC-SE, EC-T, EC-U, EC-X, EC-Y, EC-Z]
+
+- date: "1831-11-17"
+  note: "After Gran Colombia breaks up, a convention in Bogotá constitutes the central departments, with Panama, as the State of New Granada (the Republic of New Granada from 1832)."
+  owners:
+    colombia: [CO-ANT, CO-ARA, CO-ATL, CO-BOL, CO-BOY, CO-CAL, CO-CAS, CO-CAU, CO-CES, CO-CHO, CO-COR, CO-CUN, COL-1398, CO-HUI, CO-LAG, CO-MAG, CO-MET, CO-NAR, CO-NSA, CO-PUT, CO-QUI, CO-RIS, CO-SAN, CO-SAP, CO-SUC, CO-TOL, CO-VAC, "COL+99?", PA-1, PA-2, PA-3, PA-4, PA-5, PA-6, PA-7, PA-8, PA-9, PA-EM, PA-NB]
+
+- date: "1832-02-12"
+  note: "Ecuador takes possession of the Galápagos Islands."
+  owners:
+    ecuador: [EC-W]
+
+- date: "1838-02-02"
+  note: "The western highlands of Guatemala, led by Quetzaltenango, proclaim the State of Los Altos; the federal congress recognises it as the sixth state of the federation on 5 June."
+  owners:
+    los-altos: [GT-QZ, GT-TO, GT-HU, GT-SM, GT-QC, GT-SO, GT-RE, GT-SU]
+
+- date: "1838-04-30"
+  note: "Nicaragua is the first state to leave the Federal Republic of Central America, after the federal congress allowed the states to organise themselves as they wished."
+  owners:
+    nicaragua: [NI-BO, NI-CA, NI-CI, NI-CO, NI-ES, NI-GR, NI-JI, NI-LE, NI-MD, NI-MN, NI-MS, NI-MT, NI-NS, NI-RI, NI-SJ]
+
+- date: "1838-10-26"
+  note: "Honduras declares its independence from the federation."
+  owners:
+    honduras: [HN-AT, HN-CH, HN-CL, HN-CM, HN-CP, HN-CR, HN-EP, HN-FM, HN-IB, HN-IN, HN-LE, HN-LP, HN-OC, HN-OL, HN-SB, HN-VA, HN-YO]
+
+- date: "1838-11-14"
+  note: "Costa Rica leaves the federation, keeping Nicoya (Guanacaste), which it had annexed from Nicaragua in 1824."
+  owners:
+    costa-rica: [CR-A, CR-C, CR-G, CR-H, CR-L, CR-P!, CR-SJ]
+
+- date: "1839-04-17"
+  note: "Under the rule of Rafael Carrera, who had taken Guatemala City from the federal forces, Guatemala resumes its sovereignty as an independent state; the federation survives only in El Salvador, under Francisco Morazán."
+  owners:
+    guatemala: [GT-AV, GT-BV, GT-CM, GT-CQ, GT-ES, GT-GU, GT-IZ, GT-JA, GT-JU, GT-PE, GT-PR, GT-SA, GT-SR, GT-ZA]
+
+- date: "1840-01"
+  note: "Carrera defeats the army of Los Altos and reincorporates the western highlands into Guatemala. A second Altense revolt in 1848–1849 is also crushed."
+  owners:
+    guatemala: [GT-QZ, GT-TO, GT-HU, GT-SM, GT-QC, GT-SO, GT-RE, GT-SU]
+
+- date: "1840-11-18"
+  note: "During New Granada’s War of the Supremes the provinces of Panama and Veraguas proclaim the Free State of the Isthmus under Tomás Herrera."
+  owners:
+    panama: [PA-1, PA-2, PA-3, PA-4, PA-5, PA-6, PA-7, PA-8, PA-9, PA-EM, PA-NB]
+
+- date: "1841-01-30"
+  note: "With the federation gone, El Salvador declares itself a sovereign and independent state."
+  owners:
+    el-salvador: [SV-AH, SV-CA, SV-CH, SV-CU, SV-LI, SV-MO, SV-PA, SV-SA, SV-SM, SV-SO, SV-SS, SV-SV, SV-UN, SV-US]
+
+- date: "1841-12-31"
+  note: "After the end of the civil war in New Granada the Isthmus returns to the republic, on promises of autonomy."
+  owners:
+    colombia: [PA-1, PA-2, PA-3, PA-4, PA-5, PA-6, PA-7, PA-8, PA-9, PA-EM, PA-NB]
+
+- date: "1842-09-11"
+  note: "Santa Anna decrees the incorporation of Soconusco into Mexico, and Mexican troops from Oaxaca occupy it. Guatemala protests but accepts the border in the Herrera–Mariscal Treaty of 27 September 1882."
+  owners:
+    mexico: [MX-CHP~soconusco]
+
+- date: "1852"
+  note: "Britain proclaims the Colony of the Bay Islands, where settlers from the Cayman Islands had lived since the 1830s, under the governor of Jamaica."
+  owners:
+    british-west-indies: [HN-IB]
+
+- date: "1859-04-30"
+  note: "In the Wyke–Aycinena Treaty Guatemala recognises the border of the British settlement of Belize from the Hondo to the Sarstoon, the area British woodcutters had in practice held since the early 1800s, after the Baymen repulsed a Spanish attack at St George’s Caye in 1798. Its unfulfilled clause on a road to the Caribbean later underlies Guatemala’s claim to Belize."
+  owners:
+    british-honduras: [BZ-CY, BZ-SC, BZ-TOL]
+
+- date: "1859-11-28"
+  note: "In the Wyke–Cruz Treaty Britain recognises Honduran sovereignty over the part of the Mosquito Coast within Honduras and agrees to return the Bay Islands."
+  owners:
+    honduras: [HN-GD!]
+
+- date: "1860-01-28"
+  note: "In the Treaty of Managua Britain recognises Nicaraguan sovereignty over the rest of the Mosquito Coast. The Miskito keep self-government in the Mosquito Reserve, from the Rama river to the Hueso, while Greytown (San Juan del Norte) becomes a free port of Nicaragua. North of the Reserve Nicaragua governs the coast around Cape Gracias a Dios directly, and its administration reaches north of the Coco to the Cruta, a border Honduras disputes; this date is chosen over the 1894 reincorporation, which concerned only the Reserve."
+  owners:
+    mosquito-coast: [NI-AN, NI-AS]
+    nicaragua: [HN-GD~south]
+
+- date: "1861"
+  note: "Britain hands the Bay Islands over to Honduras under the Wyke–Cruz Treaty."
+  owners:
+    honduras: [HN-IB]
+
+- date: "1865-06-30"
+  note: "Queen Isabella II of Spain, arbitrating between Venezuela and the Netherlands, awards Isla de Aves to Venezuela."
+  owners:
+    venezuela: ["VEN+99?"]
+
+- date: "1867-04-25"
+  note: "Peru founds the river post of San Antonio, later Leticia, on the Amazon."
+  owners:
+    peru: [CO-AMA~leticia]
+
+- date: "1891-03-16"
+  note: "The Queen Regent of Spain’s award fixes the border between Colombia and Venezuela, leaving the lands west of the Orinoco and the Atabapo, Vichada and Guainía, to Colombia."
+  owners:
+    colombia: [CO-VID, CO-GUA]
+
+- date: "1891-05-25"
+  note: "Tsar Alexander III, arbitrating between the Netherlands and France, makes the Lawa the border of Suriname and French Guiana, fixing the Dutch claim to the interior, home to Maroon and Indigenous peoples."
+  owners:
+    dutch-guiana: [SR-SI]
+
+- date: "1894-11-20"
+  note: "After Nicaraguan troops occupied Bluefields in February, a Miskito convention accepts the reincorporation of the Mosquito Reserve into Nicaragua as the department of Zelaya."
+  owners:
+    nicaragua: [NI-AN, NI-AS]
+
+- date: "1899-10-03"
+  note: "The arbitral tribunal in Paris settles the boundary between Venezuela and British Guiana, giving Britain most of the disputed land west of the Essequibo, including the Barima and Waini coast, while Venezuela keeps the mouth of the Orinoco. Venezuela has disputed the award since 1962; the Essequibo stays under Guyana."
+  owners:
+    british-guiana: [GY-BA]
+
+- date: "1903-11-03"
+  note: "Panama declares its independence from Colombia with the backing of the United States, whose warships prevent Colombian troops from landing. Panama also administers the Coto region on the Pacific side of its disputed border with Costa Rica, settled from Chiriquí, although the Loubet award of 1900 had placed it in Costa Rica."
+  owners:
+    panama: [CR-P~coto, PA-1, PA-2, PA-3, PA-4, PA-5, PA-6, PA-7, PA-8, PA-9, PA-EM, PA-NB]
+
+- date: "1904-02-26"
+  note: "The Hay–Bunau-Varilla Treaty comes into force: Panama grants the United States a zone ten miles wide across the isthmus, in perpetuity, to build and run a canal, opened in 1914. Panama City and Colón remain Panamanian."
+  owners:
+    panama-canal-zone: [PA-3~canalzone, PA-8~canalzone]
+
+- date: "1904-06-06"
+  note: "King Victor Emmanuel III of Italy, arbitrating the Pirara dispute, divides the disputed land between British Guiana and Brazil, and the British colony’s southern interior, the Rupununi, is settled."
+  owners:
+    british-guiana: [GY-PT, GY-UD]
+
+- date: "1907-04-24"
+  note: "Colombia and Brazil fix their border from the Río Negro to the Apaporis; in the rubber boom Colombian posts such as Florencia, founded about 1902, are set up in the Caquetá, Guaviare and Vaupés lowlands."
+  owners:
+    colombia: [CO-VAU, CO-GUV, CO-CAQ]
+
+- date: "1915-03-06"
+  note: "Panama creates the district of San Blas, with its seat at El Porvenir, extending its rule over the Guna lands; after the Guna revolt of 1925 the Guna keep wide autonomy, a comarca from 1938."
+  owners:
+    panama: [PA-KY]
+
+- date: "1921-09"
+  note: "After the brief Coto War of February–March 1921, the United States presses Panama to accept the White award of 1914, and Costa Rica takes over the Coto region; Panama recognises the border only in the Echandi Montero–Fernández Jaén Treaty of 1941."
+  owners:
+    costa-rica: [CR-P~coto]
+
+- date: "1930-08-17"
+  note: "Peru hands over Leticia and the lands between the Putumayo and the Caquetá to Colombia under the Salomón–Lozano Treaty of 1922. Peruvian irregulars seize Leticia in 1932, but it is returned in 1934 after the Colombia–Peru war."
+  owners:
+    colombia: [CO-AMA]
+
+- date: "1946-03-19"
+  note: "French Guiana becomes an overseas department of France."
+  owners:
+    france: [FR-GF]
+
+- date: "1961"
+  note: "After the International Court of Justice upholds the King of Spain’s award of 1906, which made the Coco the border, in November 1960, Nicaragua hands the land between the Coco and the Cruta over to Honduras under the supervision of an inter-American commission."
+  owners:
+    honduras: [HN-GD~south]
+
+- date: "1966-05-26"
+  note: "British Guiana becomes independent as Guyana."
+  owners:
+    guyana: [GY-BA, GY-CU, GY-DE, GY-EB, GY-ES, GY-MA, GY-PM, GY-PT, GY-UD, GY-UT]
+
+- date: "1975-11-25"
+  note: "Suriname becomes independent from the Netherlands."
+  owners:
+    suriname: [SR-BR, SR-CM, SR-CR, SR-MA, SR-NI, SR-PM, SR-PR, SR-SA, SR-SI, SR-WA]
+
+- date: "1979-10-01"
+  note: "Under the Torrijos–Carter Treaties the Panama Canal Zone is abolished and its land returns to Panama; the United States runs the canal until 31 December 1999."
+  owners:
+    panama: [PA-3~canalzone, PA-8~canalzone]
+
+- date: "1981-09-21"
+  note: "British Honduras, renamed Belize in 1973, becomes independent. Guatemala recognises it in 1991 but keeps its territorial claim, now before the International Court of Justice."
+  owners:
+    belize: [BZ-BZ, BZ-CY, BZ-CZL, BZ-OW, BZ-SC, BZ-TOL]

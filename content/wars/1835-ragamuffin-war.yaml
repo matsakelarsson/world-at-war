@@ -1,0 +1,185 @@
+id: ragamuffin-war
+name: Ragamuffin War
+start: "1835-09-20"
+end: "1845-03-01"
+tier: B
+summary: "The ten-year republican revolt of Rio Grande do Sul against the Brazilian empire, the Guerra dos Farrapos or Revolução Farroupilha, the longest of the revolts of the Regency period. The ranchers and charque (salted beef) producers of the southern frontier resented taxes and salt duties that let cheaper Uruguayan and Argentine beef undercut theirs, and the presidents sent from Rio de Janeiro. Liberal leaders, called farrapos (“ragamuffins”) by their opponents, took Porto Alegre on 20 September 1835 under the rancher and militia colonel Bento Gonçalves da Silva. Loyalists retook the city in June 1836, but after beating an imperial force at Seival, Antônio de Sousa Neto proclaimed the Riograndense Republic on 11 September 1836, with its capital at Piratini. The republic held most of the countryside for years with its gaucho cavalry, including Black lancer corps of enslaved men promised freedom. With the Italian exile Giuseppe Garibaldi it carried the war to Santa Catarina, where it set up the short-lived Juliana Republic at Laguna in 1839. From 1842 the Baron (later Duke) of Caxias wore the rebels down, and at Porongos in November 1844 imperial troops surprised a republican camp and killed many of the Black lancers. The Peace of Ponche Verde of 1 March 1845 granted an amnesty and took the republican officers into the imperial army."
+countries: [br]
+sides:
+  - id: rr
+    name: Riograndense Republic (the farrapos) and the Juliana Republic
+    polities: [riograndense-republic]
+    ink: red
+    moves: Republican moves
+    success: Republican success
+  - id: br
+    name: Empire of Brazil (the Regency, from 1840 Pedro II’s government)
+    polities: [brazil]
+    ink: green
+    moves: Imperial moves
+    success: Imperial success
+notes:
+  - "The republic is shown with areas in the steps rather than on the base map: it held much of the interior of Rio Grande do Sul for most of 1836–1845, but its borders shifted constantly, and the empire held Porto Alegre, Rio Grande and the coast for most of the war."
+  - "Estimates of the dead range from about 3,000 to more than 4,000. Whether the republic was abolitionist is debated: it freed the enslaved men who fought for it, but most of its leaders were slaveholders and its draft constitution of 1843 kept slavery. Historians also disagree over whether Davi Canabarro betrayed the lancers at Porongos, as an imperial letter attributed to Caxias suggests."
+sources:
+  - title: Ragamuffin War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ragamuffin_War
+  - title: Revolução Farroupilha (Portuguese Wikipedia)
+    url: https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Farroupilha
+  - title: Riograndense Republic (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Riograndense_Republic
+  - title: Juliana Republic (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Juliana_Republic
+  - title: Porongos Massacre (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Porongos_Massacre
+  - title: Lanceiros Negros (Portuguese Wikipedia)
+    url: https://pt.wikipedia.org/wiki/Lanceiros_Negros
+steps:
+  - title: Porto Alegre and the Riograndense Republic
+    date: September 1835 – 1837
+    when: "1835-09-20"
+    borders: "1836-10-04"
+    countries: [br]
+    body:
+      - "Rio Grande do Sul was a frontier province of great cattle ranches, whose owners, the estancieiros, commanded the militia cavalry that had fought Spain, Artigas and Argentina for half a century. They complained that the empire taxed their charque, salted beef made with enslaved labour, more heavily than imports from the Río de la Plata, and that Rio sent presidents who ignored them. On 20 September 1835 militia under Bento Gonçalves da Silva rode into Porto Alegre and drove out the president, Antônio Rodrigues Fernandes Braga. The rebels said at first that they fought the president, not the empire."
+      - "The Regency answered with force. On the night of 15 June 1836 loyal officers retook Porto Alegre, which the rebels then besieged on and off for four years without taking it. On 10 September 1836 Antônio de Sousa Neto routed a loyalist column at Seival, and the next day, before his troops, he proclaimed the Riograndense Republic; Piratini became its capital and Bento Gonçalves its president. Bento had just been caught: on 4 October 1836 his army surrendered on the island of Fanfa in the Jacuí river, and he was sent as a prisoner to Rio and then to the Forte do Mar in Salvador, from which he escaped on 10 September 1837 by swimming out to a waiting boat. By the end of 1837 he was back in Piratini."
+    facts:
+      - [Porto Alegre taken, "20 September 1835"]
+      - [Porto Alegre retaken by loyalists, "15 June 1836"]
+      - [Battle of Seival, "10 September 1836"]
+      - [Republic proclaimed, "11 September 1836"]
+      - [Bento Gonçalves captured at Fanfa, "4 October 1836"]
+    markers:
+      - kind: taken
+        side: br
+        name: Porto Alegre
+        date: 20 September 1835 and 15 June 1836
+        text: Taken by the farrapos in September 1835 and retaken by loyalists in June 1836; the empire held it for the rest of the war against repeated sieges.
+        lonlat: [-51.22, -30.03]
+      - kind: battle
+        side: rr
+        name: Seival
+        date: 10 September 1836
+        text: Neto routed a loyalist column; the next day he proclaimed the Riograndense Republic nearby (marker approximate).
+        lonlat: [-53.67, -31.40]
+      - kind: capital
+        side: rr
+        name: Piratini
+        date: 1836–1839
+        text: The first capital of the Riograndense Republic.
+        lonlat: [-53.10, -31.45]
+      - kind: battle
+        side: br
+        name: Fanfa
+        date: 3–4 October 1836
+        text: Bento Gonçalves’s army, trapped on the river island, surrendered to imperial forces.
+        lonlat: [-51.63, -29.93]
+        lp: t
+      - kind: held
+        side: br
+        name: Rio Grande
+        date: 1835–1845
+        text: The port at the mouth of the Lagoa dos Patos stayed in imperial hands throughout the war.
+        lonlat: [-52.10, -32.03]
+    arrows:
+      - side: rr
+        label: Bento Gonçalves
+        via: [[-51.50, -30.40], [-51.35, -30.20], [-51.24, -30.06]]
+    areas:
+      - style: occupied
+        side: rr
+        label: Largely held by the republic (approximate; the empire held Porto Alegre and the coast)
+        atoms: [BR-RS]
+  - title: Garibaldi and the Juliana Republic
+    date: 1838–1840
+    when: "1839-07-22"
+    borders: "1839-11-15"
+    countries: [br]
+    body:
+      - "The republic was at its height in 1838–1839. On 30 April 1838 its army defeated an imperial force at Rio Pardo, and the capital moved to Caçapava in 1839. Lacking a port, it turned to the sea. Giuseppe Garibaldi, an Italian revolutionary in exile, built two armed launches on the Lagoa dos Patos, and in July 1839, unable to pass the imperial forts at Rio Grande, had them hauled some 80 km overland on carts drawn by oxen from the Capivari to the ocean at Tramandaí. One was wrecked on the way north, but Garibaldi joined the army of Davi Canabarro, which took the port of Laguna in Santa Catarina on 22 July 1839."
+      - "On 29 July a republican assembly at Laguna proclaimed the Juliana Republic, allied to the Riograndense one. At Laguna Garibaldi met Ana Maria de Jesus Ribeiro, Anita, who joined him and fought beside him. The new republic found little support inland, and on 15 November 1839 an imperial squadron forced its way into the lagoon and destroyed the republican boats while imperial troops advanced from the north; Canabarro and Garibaldi retreated to Rio Grande do Sul. An attack on Porto Alegre and the siege of São José do Norte in 1840 also failed, and the empire began to win back the coast and the river towns."
+    facts:
+      - [Battle of Rio Pardo, "30 April 1838"]
+      - [Laguna taken, "22 July 1839"]
+      - [Juliana Republic proclaimed, "29 July 1839"]
+      - [Laguna retaken, "15 November 1839"]
+    markers:
+      - kind: battle
+        side: rr
+        name: Rio Pardo
+        date: 30 April 1838
+        text: The republican army defeated an imperial force at the river town.
+        lonlat: [-52.38, -29.99]
+      - kind: capital
+        side: rr
+        name: Caçapava
+        date: 1839–1840
+        text: The republic’s second capital.
+        lonlat: [-53.49, -30.51]
+      - kind: event
+        side: rr
+        name: Tramandaí
+        date: July 1839
+        text: Garibaldi’s launches, dragged overland from the Lagoa dos Patos, were put to sea here.
+        lonlat: [-50.13, -29.98]
+        lp: t
+      - kind: taken
+        side: br
+        name: Laguna
+        date: 22 July and 15 November 1839
+        text: Taken by Canabarro and Garibaldi and made capital of the Juliana Republic; an imperial squadron retook it in November.
+        lonlat: [-48.78, -28.48]
+    arrows:
+      - side: rr
+        label: Garibaldi’s launches
+        phase: 1
+        via: [[-50.70, -30.40], [-50.51, -30.14], [-50.13, -29.98], [-49.40, -29.10], [-48.80, -28.55]]
+      - side: rr
+        label: Canabarro
+        phase: 1
+        via: [[-50.40, -29.60], [-49.70, -29.10], [-49.10, -28.70], [-48.82, -28.50]]
+      - side: br
+        phase: 2
+        via: [[-48.55, -27.60], [-48.62, -28.00], [-48.75, -28.40]]
+    areas:
+      - style: occupied
+        side: rr
+        label: Juliana Republic, July – November 1839 (approximate)
+        polygon: [[-48.62, -28.10], [-49.20, -28.10], [-49.40, -28.60], [-49.00, -28.90], [-48.70, -28.70]]
+  - title: Caxias, Porongos and Ponche Verde
+    date: 1840 – March 1845
+    when: "1844-11-14"
+    borders: "1845-03-01"
+    countries: [br]
+    body:
+      - "When Pedro II was declared of age in 1840, his government offered an amnesty that the republicans refused. In November 1842 it sent Luís Alves de Lima e Silva, Baron of Caxias, who had just put down the Balaiada and revolts in São Paulo and Minas Gerais, as president and commander with some 12,000 men. He combined pursuit of the republican cavalry with offers to its leaders, and kept Argentina’s Juan Manuel de Rosas and Uruguay’s factions from helping them. The republic, now governed from Alegrete, split between Bento Gonçalves and his rivals; in 1844 Bento fought a duel in which he killed Onofre Pires, his former comrade."
+      - "On 14 November 1844 an imperial force under Colonel Francisco Pedro de Abreu surprised Canabarro’s camp at Porongos. The Black lancers, enslaved men who had joined the republic for their freedom, had been camped apart and disarmed, and many were killed; others were captured and sent to Rio as slaves. Talks were already under way, and on 1 March 1845 the Peace of Ponche Verde ended the war. The republic was dissolved; its soldiers received an amnesty and its officers ranks in the imperial army, the empire took over its debts, and the province got its own choice of president and a 25 per cent duty on foreign charque. The freed lancers were, by the terms, to remain free, but the empire bought some back from their former owners and sent others to Rio."
+    facts:
+      - [Caxias takes command, "November 1842"]
+      - [Porongos, "14 November 1844"]
+      - [Peace of Ponche Verde, "1 March 1845"]
+      - [Dead in the war, "about 3,000 or more (estimates)"]
+    link: { href: "#/war/balaiada", text: The Balaiada }
+    markers:
+      - kind: capital
+        side: rr
+        name: Alegrete
+        date: 1842–1845
+        text: The last capital of the Riograndense Republic.
+        lonlat: [-55.79, -29.78]
+      - kind: battle
+        side: br
+        name: Porongos
+        date: 14 November 1844
+        text: Imperial troops surprised the republican camp and killed many of the Black lancers (marker approximate).
+        lonlat: [-53.45, -31.45]
+      - kind: treaty
+        name: Ponche Verde
+        date: 1 March 1845
+        text: The peace that dissolved the republic, with an amnesty for its soldiers (marker approximate).
+        lonlat: [-54.55, -31.05]
+        lp: b
+    arrows:
+      - side: br
+        label: Caxias
+        via: [[-51.22, -30.03], [-52.40, -30.10], [-53.50, -30.50], [-54.60, -30.90]]

@@ -1,0 +1,184 @@
+id: te-kootis-war
+name: Te Kooti’s War
+start: "1868-07-10"
+end: "1872-05-15"
+tier: B
+summary: "The last of the New Zealand Wars, fought from 1868 to 1872 on the East Coast and in the central North Island between the colonial government and its Māori allies and the followers of Te Kooti Arikirangi Te Turuki. Te Kooti, of Rongowhakaata of Poverty Bay, had fought on the government side in 1865 but was arrested without trial as a spy and sent with Pai Mārire prisoners to the Chatham Islands. There he founded the Ringatū faith, and in July 1868 he led nearly 300 people, prisoners and their families, in a daring escape on the schooner Rifleman. Landing south of Poverty Bay, he defeated the forces sent to stop him and on 10 November 1868 raided Matawhero, killing some 30 settlers and about 20 to 37 Māori. Besieged at Ngātapa, he escaped, but over 100 of his followers taken prisoner were executed. In 1869 he struck at Whakatāne, Mohaka and Taupō, sheltered by Tūhoe in the Urewera, until colonial troops and kūpapa defeated him at Te Pōrere on 4 October 1869, the last real battle of the wars. Ngāti Porou under Rāpata Wahawaha and Te Arawa under Gilbert Mair hunted him through the Urewera for over two years, wasting Tūhoe’s settlements, until he found refuge with the Māori King in May 1872. He was pardoned in 1883."
+countries: [nz]
+sides:
+  - id: tk
+    name: Te Kooti’s forces (the whakarau escaped from the Chatham Islands and their followers), sheltered by Ngāi Tūhoe
+    polities: [te-kooti-forces, tuhoe]
+    ink: purple
+    moves: Te Kooti’s moves
+    success: Te Kooti’s success
+  - id: cr
+    name: Colony of New Zealand (Armed Constabulary, militia), with kūpapa allies from Ngāti Porou, Te Arawa, Ngāti Kahungunu and Whanganui
+    polities: [new-zealand, ngati-porou, te-arawa]
+    ink: red
+    moves: Colonial and allied moves
+    success: Colonial and allied success
+notes:
+  - "Casualty figures differ between sources, especially for Matawhero, Ngātapa and the Urewera campaigns; the numbers here follow Wikipedia’s summary of NZHistory and the main historians (James Belich, Judith Binney). The Waitangi Tribunal found in 2004 that the Crown had wrongly imprisoned Rongowhakaata and others on the Chatham Islands without trial and that its actions on the East Coast caused disproportionate Māori deaths; the Crown apologised in its settlements."
+  - "The Chatham Islands, where Te Kooti and the prisoners were held in 1866–1868, lie across the 180° meridian, about 800 km east of the mainland, and are not marked on the map."
+sources:
+  - title: Te Kooti’s War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Te_Kooti%27s_War
+  - title: Te Kooti (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Te_Kooti
+  - title: The New Zealand Wars (NZHistory, Ministry for Culture and Heritage)
+    url: https://nzhistory.govt.nz/war/the-new-zealand-wars
+  - title: Battle of Te Pōrere (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Te_P%C5%8Drere
+steps:
+  - title: The escape and Matawhero
+    date: July – November 1868
+    when: "1868-11-10"
+    borders: "1868-11-30"
+    countries: [nz]
+    view:
+      center: [177.70, -38.75]
+      size: [100, 75]
+    body:
+      - "On 4 July 1868 Te Kooti and the prisoners on the Chatham Islands seized the schooner Rifleman and sailed for the mainland with 298 people, men, women and children; they landed at Whareongaonga, south of Poverty Bay, on 10 July. Te Kooti said he wanted only to go inland in peace, but militia and Armed Constabulary went after him. He beat Captain Charles Westrupp’s militia at Paparatu on 20 July, taking their arms, horses and supplies, and on 8 August he held off Colonel George Whitmore’s column in the Ruakituri gorge, then went into the hills."
+      - "On the night of 9–10 November 1868 Te Kooti came down on the settlements of Matawhero in Poverty Bay, on land he regarded as taken from his people, and killed about 30 settlers, among them Major Reginald Biggs, the officer who had sent him into exile, and his family, and some 20 to 37 Māori, mostly Rongowhakaata and others he saw as enemies or traitors. Settlers called it the Poverty Bay massacre. It was the largest killing of settlers in the wars, and it brought large forces against him."
+    facts:
+      - [Escape on the Rifleman, "July 1868, 298 people"]
+      - [Landing at Whareongaonga, "10 July 1868"]
+      - [Paparatu, "20 July 1868"]
+      - [Matawhero, "9–10 November 1868"]
+    markers:
+      - kind: event
+        side: tk
+        name: Whareongaonga
+        date: 10 July 1868
+        text: The escaped prisoners landed here from the Rifleman (location approximate).
+        lonlat: [177.970, -38.865]
+      - kind: battle
+        side: tk
+        name: Paparatu
+        date: 20 July 1868
+        text: Te Kooti defeated Westrupp’s militia and took their horses, arms and food (location approximate).
+        lonlat: [177.730, -38.720]
+        lp: l
+      - kind: battle
+        side: tk
+        name: Ruakituri
+        date: 8 August 1868
+        text: Whitmore’s column was held off in the gorge (location approximate).
+        lonlat: [177.430, -38.770]
+        lp: l
+      - kind: toll
+        side: tk
+        name: Matawhero
+        date: 9–10 November 1868
+        text: Te Kooti’s raid killed about 30 settlers and some 20 to 37 Māori.
+        lonlat: [177.965, -38.645]
+    arrows:
+      - side: tk
+        label: Te Kooti
+        phase: 1
+        via: [[177.970, -38.865], [177.850, -38.800], [177.735, -38.725], [177.550, -38.760], [177.440, -38.770]]
+      - side: tk
+        phase: 2
+        via: [[177.500, -38.700], [177.700, -38.640], [177.950, -38.645]]
+  - title: Ngātapa and the raids of 1869
+    date: December 1868 – October 1869
+    when: "1869-01-05"
+    borders: "1869-10-04"
+    countries: [nz]
+    body:
+      - "Ngāti Porou under Rāpata Wahawaha and Te Arawa, with Whitmore’s Armed Constabulary, followed Te Kooti to Ngātapa, a hilltop pā inland from Poverty Bay, and besieged it from 31 December 1868. On 5 January 1869 the defenders, out of water, escaped down a cliff in the night. Rāpata and the colonial forces hunted down the fugitives, and over 100 men taken prisoner, about 130 by some counts, were shot in the following days. Te Kooti himself escaped to the Urewera, where Tūhoe gave him shelter and fighters."
+      - "In March 1869 Te Kooti raided Whakatāne and in April Mohaka in northern Hawke’s Bay, where some 60 people, Māori and settlers, were killed. Colonial columns invaded the Urewera in May, burning Tūhoe settlements and crops. Te Kooti moved to the Taupō district to seek allies, but on 4 October 1869 Lieutenant-Colonel Thomas McDonnell’s Armed Constabulary and Māori allies, among them Ngāti Kahungunu and Whanganui, stormed his earthwork redoubt at Te Pōrere, near Lake Rotoaira, killing some 37 to 52 of his men. Te Kooti escaped again, reportedly wounded in the hand. It was the last major battle of the New Zealand Wars."
+    facts:
+      - [Siege of Ngātapa, "31 December 1868 – 5 January 1869"]
+      - [Prisoners executed after Ngātapa, "over 100"]
+      - [Mohaka raid, "10 April 1869"]
+      - [Battle of Te Pōrere, "4 October 1869"]
+    markers:
+      - kind: taken
+        side: cr
+        name: Ngātapa
+        date: 5 January 1869
+        text: The defenders escaped down a cliff; over 100 prisoners were later executed.
+        lonlat: [177.680, -38.570]
+      - kind: toll
+        side: tk
+        name: Mohaka
+        date: 10 April 1869
+        text: Te Kooti’s raid killed some 60 people, Māori and settlers.
+        lonlat: [177.200, -39.115]
+      - kind: taken
+        side: tk
+        name: Whakatāne
+        date: March 1869
+        text: Te Kooti raided the Bay of Plenty settlement and mill.
+        lonlat: [176.990, -37.955]
+      - kind: battle
+        side: cr
+        name: Te Pōrere
+        date: 4 October 1869
+        text: McDonnell’s forces stormed Te Kooti’s redoubt in the last major battle of the wars.
+        lonlat: [175.600, -39.060]
+      - kind: held
+        side: tk
+        name: Ruatāhuna
+        date: 1869–1872
+        text: The heart of Tūhoe country in the Urewera, where Te Kooti found shelter.
+        lonlat: [176.960, -38.620]
+    arrows:
+      - side: tk
+        label: Te Kooti
+        phase: 1
+        via: [[177.650, -38.560], [177.300, -38.500], [176.960, -38.600]]
+      - side: tk
+        phase: 2
+        via: [[176.960, -38.620], [177.000, -38.300], [176.990, -37.970]]
+      - side: tk
+        phase: 2
+        via: [[176.970, -38.650], [177.100, -38.900], [177.190, -39.100]]
+      - side: tk
+        phase: 3
+        via: [[176.900, -38.700], [176.400, -38.850], [175.900, -38.950], [175.610, -39.055]]
+  - title: The hunt in the Urewera and the King Country
+    date: 1870 – 1872
+    when: "1871"
+    borders: "1872-05-15"
+    countries: [nz]
+    body:
+      - "After the last British regiments left in 1870, the colony relied on its Māori allies. Ngāti Porou under Rāpata Wahawaha and Te Arawa under Gilbert Mair, a settler who spoke Māori and led the Arawa Flying Column, pursued Te Kooti through the forests and gorges of the Urewera in a long series of expeditions, while the government forced Tūhoe to come out of the ranges and surrender. Tūhoe settlements were destroyed and many people died of hunger. Te Kooti eluded every column; the last shots of the wars were fired at Waiau and Mangaone on 14 February 1872."
+      - "On 15 May 1872 Te Kooti crossed into the King Country and was given refuge by Tāwhiao, the Māori King, behind the aukati boundary. He lived there as a religious leader, building up the Ringatū church, which still has thousands of members. The government pardoned him in February 1883. When he tried to return to Poverty Bay in 1889 he was arrested to stop him, and he died at Ōhiwa in the Bay of Plenty on 17 April 1893."
+    facts:
+      - [Last shots of the wars, "14 February 1872"]
+      - [Refuge in the King Country, "15 May 1872"]
+      - [Pardon, "February 1883"]
+      - [Death of Te Kooti, "17 April 1893"]
+    markers:
+      - kind: held
+        side: tk
+        name: Ruatāhuna
+        date: 1870–1872
+        text: The colonial columns and kūpapa ranged through the Urewera in search of Te Kooti.
+        lonlat: [176.960, -38.620]
+      - kind: capital
+        side: tk
+        name: Te Kūiti
+        date: 1872–1883
+        text: In the King Country Te Kooti found refuge with the Māori King and built up the Ringatū church; the meeting house Te Tokanganui-a-Noho here was built for him.
+        lonlat: [175.165, -38.335]
+      - kind: event
+        side: cr
+        name: Ōhiwa
+        date: 17 April 1893
+        text: Te Kooti died here.
+        lonlat: [177.150, -38.000]
+    arrows:
+      - side: cr
+        label: Rāpata Wahawaha
+        via: [[178.000, -38.300], [177.500, -38.400], [177.000, -38.600]]
+      - side: cr
+        label: Mair
+        via: [[176.250, -38.130], [176.600, -38.350], [176.940, -38.600]]
+      - side: tk
+        label: Te Kooti
+        via: [[176.900, -38.650], [176.400, -38.600], [175.800, -38.450], [175.200, -38.340]]

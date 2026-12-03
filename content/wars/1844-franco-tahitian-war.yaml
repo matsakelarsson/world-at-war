@@ -1,0 +1,149 @@
+id: franco-tahitian-war
+name: Franco-Tahitian War
+start: "1844-03"
+end: "1847-02"
+tier: B
+summary: "The war of 1844–1847 in which the Tahitians and their allies in the Leeward Islands of the Society group resisted the French takeover of the Kingdom of Tahiti. Queen Pōmare IV, advised by British Protestant missionaries such as George Pritchard, had expelled French Catholic missionaries in 1836. The French admiral Abel Aubert du Petit-Thouars came back to demand redress, in 1842 had several chiefs sign a request for a French protectorate, and in November 1843, when the queen refused to give up her own flag, deposed her and annexed the island. Pōmare fled to a British ship and then to Raiatea, Pritchard was arrested and expelled, and the affair nearly brought Britain and France to war. From March 1844 Tahitians took up arms. They lost the battle of Mahaena in April 1844 to Governor Armand Joseph Bruat’s troops but held fortified camps in the valleys of Tahiti for more than two years, and at Maeva on Huahine in 1846 the islanders of Queen Teriitaria II defeated a French landing. After the fall of the mountain fort of Fautaua in December 1846 the Tahitian chiefs submitted, and in February 1847 Pōmare returned to rule under the French protectorate. By the Jarnac Convention of 1847 France and Britain recognised the independence of Huahine, Raiatea and Bora Bora."
+countries: [pf, fr]
+sides:
+  - id: fr
+    name: France (with Tahitian chiefs who took the French side, among them Paraita, Tati and Hitoti)
+    polities: [france, french-polynesia]
+    ink: blue
+    moves: French moves
+    success: French success
+  - id: th
+    name: Kingdom of Tahiti (Pōmare IV) and its allies in the Leeward Islands
+    polities: [kingdom-of-tahiti, leeward-islands-kingdoms]
+    ink: red
+    moves: Tahitian moves
+    success: Tahitian success
+notes:
+  - "French and Tahitian losses are known mainly from French reports and missionary letters, and the dates and names of the smaller engagements differ between accounts. At Mahaena the French reported 15 dead on their side and 102 Tahitians killed."
+  - Britain did not intervene, though its consul-missionary George Pritchard sided with the queen and British warships carried her into exile; France agreed in 1844 to compensate Pritchard, which settled the diplomatic quarrel. Tahiti remained a French protectorate until Pōmare V ceded it to France in 1880, and the Leeward Islands were annexed in 1888–1897 after the War of the Leeward Islands.
+sources:
+  - title: Franco-Tahitian War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Franco-Tahitian_War
+  - title: Pōmare IV (Wikipedia)
+    url: https://en.wikipedia.org/wiki/P%C5%8Dmare_IV
+  - title: Pritchard affair (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Pritchard_affair
+  - title: Jarnac Convention (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jarnac_Convention
+  - title: Abel Aubert du Petit-Thouars (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Abel_Aubert_du_Petit-Thouars
+steps:
+  - title: Protectorate, annexation and the rising
+    date: 1842 – April 1844
+    when: "1844-04-17"
+    borders: "1844-04-17"
+    countries: [pf, fr]
+    view:
+      center: [-149.45, -17.65]
+      size: [90, 70]
+    body:
+      - "Tahiti had been united under the Pōmare family with the help of muskets and missionaries of the London Missionary Society, and by the 1830s it was a Protestant kingdom with a written law code. In 1836 Queen Pōmare IV, on the advice of George Pritchard, missionary and British consul, expelled two French Catholic priests. In 1838 the French admiral Abel Aubert du Petit-Thouars forced her to pay an indemnity and promise to admit Frenchmen, and in September 1842, while she was absent, he had four leading chiefs sign a request for a French protectorate, which he proclaimed. When he returned in November 1843 and found the queen still flying her own flag, he deposed her, annexed Tahiti and landed troops; Armand Joseph Bruat became governor."
+      - "Pōmare took refuge on a British warship and later went to Raiatea, where her kinsmen ruled. In March 1844 the French arrested Pritchard and deported him, and the news set off a diplomatic crisis in Europe; Britain demanded redress, and the governments of Robert Peel and François Guizot settled it only when France promised compensation. On Tahiti, the people of the Taiarapu peninsula and the east coast rose in March 1844. On 17 April at Mahaena, on the north-east coast, Bruat with 441 soldiers and marines stormed the Tahitians’ entrenched camp; the French reported 15 dead and 102 Tahitians killed. The insurgents, led by chiefs such as Fanaue, Utami and Maiʻo, withdrew into the mountain valleys."
+    facts:
+      - [French protectorate proclaimed, "9 September 1842"]
+      - [Pōmare IV deposed and Tahiti annexed, "November 1843"]
+      - [Pritchard deported, "March 1844"]
+      - [Battle of Mahaena, "17 April 1844"]
+    markers:
+      - kind: capital
+        side: fr
+        name: Papeete
+        date: 1843–1847
+        text: The port and seat of the French governor, with its fort and garrison.
+        lonlat: [-149.567, -17.535]
+        lp: l
+      - kind: battle
+        side: fr
+        name: Mahaena
+        date: 17 April 1844
+        text: Bruat’s troops stormed the entrenched Tahitian camp, the largest battle of the war.
+        lonlat: [-149.33, -17.56]
+      - kind: event
+        side: th
+        name: Taiarapu
+        date: March 1844
+        text: The people of the peninsula of Tahiti Iti were among the first to take up arms (marker approximate).
+        lonlat: [-149.22, -17.80]
+        lp: b
+      - kind: held
+        side: fr
+        name: Taravao
+        date: 1844
+        text: The French built a fort on the isthmus between Tahiti Nui and Tahiti Iti.
+        lonlat: [-149.31, -17.735]
+        lp: l
+    arrows:
+      - side: fr
+        label: Bruat
+        via: [[-149.56, -17.53], [-149.47, -17.50], [-149.38, -17.53], [-149.335, -17.555]]
+      - side: th
+        via: [[-149.31, -17.57], [-149.38, -17.62], [-149.45, -17.64]]
+  - title: The valley war, Maeva and Fautaua
+    date: 1844 – February 1847
+    when: "1846-12-17"
+    borders: "1847-06-19"
+    countries: [pf, fr]
+    body:
+      - "For more than two years the Tahitians held fortified camps in the deep valleys of Papenoo, Punaruʻu and Fautaua, behind the narrow coastal plain where the French and their Tahitian allies held the villages. The French blockaded the coasts, burned plantations and fought a series of skirmishes; in May 1846 they took the Tahitian positions in the Punaruʻu valley. The war spread to the Leeward Islands, where the chiefs of Huahine, Raiatea and Bora Bora backed Pōmare and refused French rule. In 1846 (often dated 17 January) a French landing at Maeva on Huahine was beaten back by the islanders under Queen Teriitaria II, with 18 marines killed and 43 wounded, and the French lifted their blockade of Raiatea."
+      - "The last Tahitian stronghold was the fort of Fautaua, high in the valley behind Papeete, reached only by a narrow path. On 17 December 1846 Bruat’s troops, guided by Tahitian allies who climbed the cliffs above it, took it with few losses, and the remaining chiefs submitted. Pōmare returned to Papeete in February 1847 and accepted the protectorate, under which she kept her title while the French governor held real power. On 19 June 1847 France and Britain signed the Jarnac Convention, recognising the independence of Huahine, Raiatea and Bora Bora and agreeing that neither would take possession of them; France annexed them only after a further war in 1888–1897."
+    facts:
+      - [Battle of Maeva (Huahine), "1846, French landing repulsed"]
+      - [Punaruʻu valley taken, "May 1846"]
+      - [Fort Fautaua taken, "17 December 1846"]
+      - [Pōmare IV returns, "February 1847"]
+      - [Jarnac Convention, "19 June 1847"]
+    markers:
+      - kind: taken
+        side: fr
+        name: Fautaua
+        date: 17 December 1846
+        text: French troops and Tahitian allies climbed the cliffs above the mountain fort and took it; the last chiefs submitted.
+        lonlat: [-149.53, -17.585]
+        lp: r
+      - kind: taken
+        side: fr
+        name: Punaruʻu
+        date: May 1846
+        text: The French took the Tahitian camp in the valley on the west coast.
+        lonlat: [-149.60, -17.65]
+        lp: l
+      - kind: held
+        side: th
+        name: Papenoo
+        date: 1844–1846
+        text: One of the fortified valleys held by the Tahitians (marker approximate).
+        lonlat: [-149.42, -17.51]
+        lp: t
+      - kind: battle
+        side: th
+        name: Maeva (Huahine)
+        date: "1846"
+        text: The islanders of Queen Teriitaria II defeated a French landing, killing 18 marines and wounding 43.
+        lonlat: [-150.98, -16.72]
+      - kind: held
+        side: th
+        name: Raiatea
+        date: 1844–1847
+        text: Pōmare’s refuge during the war; the French blockade was lifted after Maeva.
+        lonlat: [-151.44, -16.73]
+        lp: l
+      - kind: treaty
+        name: Bora Bora
+        date: 19 June 1847
+        text: The Jarnac Convention recognised the independence of Bora Bora, Raiatea and Huahine.
+        lonlat: [-151.75, -16.50]
+        lp: t
+    arrows:
+      - side: fr
+        label: French landing at Huahine
+        via: [[-149.60, -17.50], [-150.20, -17.10], [-150.70, -16.82], [-150.95, -16.73]]
+    areas:
+      - style: outline
+        side: th
+        label: Independence recognised by the Jarnac Convention, 1847
+        atoms: [PYF-4964]

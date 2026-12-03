@@ -1,0 +1,165 @@
+id: first-central-american-civil-war
+name: First Central American Civil War
+start: "1826-09-06"
+end: "1829-04-13"
+tier: B
+summary: "The war of 1826–1829 between the federal government of the Federal Republic of Central America, allied with the conservatives of Guatemala, and the liberal governments of El Salvador, Honduras and Nicaragua, which ended with the victory of Francisco Morazán. The federation, formed in 1823 after independence from Spain and Mexico, was divided between liberals, who wanted a loose federation, lay schools and a weaker Church, and conservatives tied to the merchant families and clergy of Guatemala City. President Manuel José Arce, elected in 1825 with conservative votes, arrested the liberal head of state of Guatemala, Juan Barrundia, on 6 September 1826 and dissolved the federal congress. El Salvador refused to recognise him, and in March 1827 its army was beaten outside Guatemala City at Arrazola. A Honduran officer, Morazán, defeated a federal army at La Trinidad on 11 November 1827, took over Honduras and in 1828 led the “Protective Allied Army of the Law” into El Salvador, where the federal forces surrendered in September and October. In early 1829 he marched on Guatemala City, which capitulated on 12–13 April. The conservative leaders, the archbishop and the religious orders were expelled, and Morazán became president of the federation in 1830."
+countries: [gt, sv, hn, ni]
+sides:
+  - id: fed
+    name: Federal government (President Arce) and the conservative government of Guatemala
+    polities: [central-america, guatemala]
+    ink: green
+    moves: Federal and Guatemalan moves
+    success: Federal and Guatemalan success
+  - id: lib
+    name: Liberals of El Salvador, Honduras and Nicaragua (Morazán’s Protective Allied Army of the Law)
+    polities: [central-american-liberals, el-salvador, honduras, nicaragua]
+    ink: navy
+    moves: Liberal moves
+    success: Liberal success
+notes:
+  - "Central American historians call the war the “Federal War” or the first of the civil wars of the federation. Losses are uncertain: the Guatemalan liberal historian Alejandro Marure counted 2,748 soldiers killed in action, most of them Salvadorans; other estimates, which include civilians and deaths from disease, run much higher."
+  - "On the base map the federation is shown as one state; its five member states (Guatemala, El Salvador, Honduras, Nicaragua and Costa Rica) each had their own government and army. Costa Rica took little part in the fighting."
+sources:
+  - title: First Central American Civil War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/First_Central_American_Civil_War
+  - title: Battle of La Trinidad (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_La_Trinidad
+  - title: Protective Allied Army of the Law (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Protective_Allied_Army_of_the_Law
+  - title: Francisco Morazán (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Francisco_Moraz%C3%A1n
+  - title: Federal Republic of Central America (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Federal_Republic_of_Central_America
+steps:
+  - title: Arce, El Salvador and La Trinidad
+    date: September 1826 – November 1827
+    when: "1826-09-06"
+    borders: "1827-11-11"
+    countries: [gt, sv, hn]
+    body:
+      - "The Federal Republic of Central America had its capital in Guatemala City, where the federal government shared the city with the government of the State of Guatemala. Its first president, Manuel José Arce, a Salvadoran elected in 1825 with conservative support, soon fell out with the liberals who governed Guatemala. On 6 September 1826 he had the state’s head, Juan Barrundia, arrested, and in October he dissolved the federal congress. Guatemalan liberals withdrew to Quetzaltenango, where the acting head of state, Cirilo Flores, was killed by a crowd on 13 October, and a conservative government under Mariano Aycinena took over the state."
+      - "El Salvador’s liberal government under Mariano Prado called on the other states to restore constitutional order, and Honduras and Nicaragua answered. In March 1827 a Salvadoran army marched on Guatemala City and was defeated by Arce’s federal troops at Arrazola on its outskirts on 23 March; federal forces then advanced into El Salvador and besieged San Salvador, without taking it. In Honduras the federal general José Justo Milla took Comayagua in May 1827 and deposed the liberal head of state, Dionisio de Herrera."
+      - "Francisco Morazán, a Honduran official who had escaped from Milla, gathered Honduran, Salvadoran and Nicaraguan volunteers at Sabanagrande. On 11 November 1827, in the valley of La Trinidad, his roughly 650 men routed Milla’s federal force, about 1,500 strong by most accounts. Morazán entered Comayagua on 26 November and was made head of state of Honduras."
+    facts:
+      - [Barrundia arrested, "6 September 1826"]
+      - [Battle of Arrazola, "23 March 1827, federal victory"]
+      - [Battle of La Trinidad, "11 November 1827, liberal victory"]
+    markers:
+      - kind: capital
+        side: fed
+        name: Guatemala City
+        date: 1826–1829
+        text: Capital of the federation and of the State of Guatemala, held by Arce and the Aycinena government.
+        lonlat: [-90.513, 14.642]
+      - kind: battle
+        side: fed
+        name: Arrazola
+        date: 23 March 1827
+        text: Arce’s federal troops defeated the Salvadoran army on the outskirts of Guatemala City (marker approximate).
+        lonlat: [-90.45, 14.58]
+        lp: b
+      - kind: held
+        side: lib
+        name: San Salvador
+        date: "1827"
+        text: The liberal capital of El Salvador, besieged by federal troops, held out.
+        lonlat: [-89.191, 13.699]
+      - kind: taken
+        side: fed
+        name: Comayagua
+        date: May 1827
+        text: Milla’s federal troops took the Honduran capital and captured the head of state, Dionisio de Herrera.
+        lonlat: [-87.637, 14.452]
+      - kind: battle
+        side: lib
+        name: La Trinidad
+        date: 11 November 1827
+        text: Morazán’s volunteers routed Milla’s federal army between Sabanagrande and Ojojona (marker approximate).
+        lonlat: [-87.27, 13.87]
+      - kind: event
+        name: Quetzaltenango
+        date: 13 October 1826
+        text: The acting liberal head of state of Guatemala, Cirilo Flores, was killed by a crowd here.
+        lonlat: [-91.518, 14.834]
+    arrows:
+      - side: lib
+        label: Salvadoran army
+        phase: 1
+        via: [[-89.19, 13.70], [-89.56, 13.99], [-90.05, 14.30], [-90.45, 14.58]]
+      - side: fed
+        label: Milla
+        phase: 1
+        via: [[-88.90, 14.70], [-88.20, 14.60], [-87.64, 14.45]]
+      - side: lib
+        label: Morazán
+        phase: 2
+        via: [[-87.26, 13.81], [-87.27, 13.87], [-87.45, 14.15], [-87.64, 14.43]]
+  - title: The Allied Army of the Law takes Guatemala City
+    date: April 1828 – April 1829
+    when: "1828-07-06"
+    borders: "1829-04-13"
+    countries: [gt, sv, hn, ni]
+    body:
+      - "Arce sent General Manuel Arzú with about 2,000 men to occupy El Salvador. In April 1828 Morazán crossed into El Salvador with some 1,400 Hondurans and Nicaraguans, the Protective Allied Army of the Law, and joined the Salvadorans. He beat a federal column under Vicente Domínguez at the hacienda of El Gualcho on 6 July; on 20 September the federal troops before San Salvador capitulated at Mejicanos, Arzú fled to Guatemala, and on 9 October the last federal force surrendered at San Antonio. Morazán entered San Salvador on 23 October."
+      - "Early in 1829 he invaded Guatemala. One of his divisions was beaten at Mixco in February, but a liberal column under Juan Prem took Chiquimula, and Morazán won at San Miguelito and Las Charcas in March and besieged Guatemala City. The Aycinena government capitulated on 12 April, and his troops occupied the central square on 13 April. Arce, Aycinena and other conservative leaders were imprisoned and their property confiscated; in July the archbishop, Ramón Casáus, and the friars of the religious orders were expelled. The liberal José Francisco Barrundia served as interim federal president until Morazán himself was elected in 1830. The conservatives, and the Guatemalan countryside, did not forget, and the federation’s next war came within a decade."
+    facts:
+      - [Battle of El Gualcho, "6 July 1828"]
+      - [Federal capitulation at Mejicanos, "20 September 1828"]
+      - [Guatemala City capitulates, "12–13 April 1829"]
+      - [Soldiers killed, "2,748 by Marure’s count"]
+    link: { href: "#/war/second-central-american-civil-war", text: The Second Central American Civil War }
+    markers:
+      - kind: battle
+        side: lib
+        name: El Gualcho
+        date: 6 July 1828
+        text: Morazán defeated Vicente Domínguez’s federal column at this hacienda in eastern El Salvador (marker approximate).
+        lonlat: [-88.57, 13.67]
+      - kind: taken
+        side: lib
+        name: Mejicanos
+        date: 20 September 1828
+        text: Arzú’s federal army besieging San Salvador capitulated here.
+        lonlat: [-89.213, 13.740]
+        lp: t
+      - kind: event
+        side: lib
+        name: San Salvador
+        date: 23 October 1828
+        text: Morazán entered the Salvadoran capital after the last federal force surrendered.
+        lonlat: [-89.191, 13.699]
+        lp: b
+      - kind: battle
+        side: lib
+        name: Las Charcas
+        date: 15 March 1829
+        text: Morazán defeated federal troops south of Guatemala City (marker approximate).
+        lonlat: [-90.53, 14.58]
+        lp: b
+      - kind: taken
+        side: lib
+        name: Guatemala City
+        date: 12–13 April 1829
+        text: The Aycinena government capitulated after a siege; Morazán’s troops occupied the central square.
+        lonlat: [-90.513, 14.642]
+      - kind: taken
+        side: lib
+        name: Chiquimula
+        date: January 1829
+        text: Taken by Colonel Juan Prem’s liberal column.
+        lonlat: [-89.544, 14.800]
+    arrows:
+      - side: lib
+        label: Morazán
+        phase: 1
+        via: [[-87.64, 14.10], [-88.20, 13.80], [-88.57, 13.67], [-89.19, 13.70]]
+      - side: lib
+        label: Morazán
+        phase: 2
+        via: [[-89.19, 13.70], [-89.56, 13.99], [-90.10, 14.30], [-90.53, 14.58]]
+      - side: lib
+        label: Prem
+        phase: 2
+        via: [[-88.90, 14.40], [-89.54, 14.80], [-90.10, 14.75], [-90.48, 14.65]]

@@ -1,0 +1,172 @@
+id: flagstaff-war
+name: Flagstaff War
+start: "1845-03-11"
+end: "1846-01-11"
+tier: B
+summary: "The first of the New Zealand Wars, fought in the Bay of Islands and the inland north in 1845–1846, also called the Northern War or Hōne Heke’s War. Five years after the Treaty of Waitangi, the Ngāpuhi rangatira Hōne Heke Pōkai had come to see the British flag above Kororāreka as the sign that the Crown meant to take away Māori authority; the move of the capital to Auckland and new customs duties had also hurt the trade of the Bay. Heke and his men cut down the flagstaff four times, and on 11 March 1845, with Te Ruki Kawiti, they attacked and sacked Kororāreka. British troops, with Ngāpuhi allies under Tāmati Wāka Nene, then marched inland against the pā of Heke and Kawiti. They were beaten back at Puketutu in May and suffered a bloody repulse at Ōhaeawai on 1 July, while Nene’s men defeated Heke at Te Ahuahu. In January 1846 Governor George Grey brought a larger force and heavy guns against Kawiti’s pā at Ruapekapeka and took it on 11 January. Heke and Kawiti were left at liberty, no land was confiscated and the flagstaff was not put up again in Heke’s lifetime; historians see the war as a stalemate rather than a British victory."
+countries: [nz, gb]
+sides:
+  - id: hk
+    name: Hōne Heke and Te Ruki Kawiti (Ngāpuhi hapū of the Bay of Islands and inland north)
+    polities: [ngapuhi]
+    ink: purple
+    moves: Heke’s and Kawiti’s moves
+    success: Heke’s and Kawiti’s success
+  - id: cr
+    name: British Empire and the Colony of New Zealand (British regiments, Royal Navy, volunteers), with Ngāpuhi allies under Tāmati Wāka Nene
+    polities: [united-kingdom, new-zealand]
+    ink: red
+    moves: British and allied moves
+    success: British and allied success
+notes:
+  - "This was also a war among Ngāpuhi: Tāmati Wāka Nene, Eruera Patuone, Makoare Te Taonui and other rangatira fought Heke, partly to defend the treaty they had signed and partly for reasons of their own, and their warriors did much of the fighting. They are shown on the British side."
+  - "Casualty figures differ. Wikipedia’s summary of the sources gives about 82 British killed and 164 wounded in the whole war, and between 60 (Heke’s and Kawiti’s own count) and 94 (the British estimate) of their men killed; losses of Nene’s warriors are unknown."
+sources:
+  - title: Flagstaff War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Flagstaff_War
+  - title: Northern War (NZHistory, Ministry for Culture and Heritage)
+    url: https://nzhistory.govt.nz/war/northern-war
+  - title: Hōne Heke (Wikipedia)
+    url: https://en.wikipedia.org/wiki/H%C5%8Dne_Heke
+  - title: Te Ruki Kawiti (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Te_Ruki_Kawiti
+  - title: Battle of Ruapekapeka (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Ruapekapeka
+steps:
+  - title: The flagstaff and the sack of Kororāreka
+    date: July 1844 – March 1845
+    when: "1845-03-11"
+    borders: "1845-03-13"
+    countries: [nz, gb]
+    view:
+      center: [174.05, -35.30]
+      size: [60, 45]
+    body:
+      - "Hōne Heke had been the first to sign the Treaty of Waitangi in 1840, but by 1844 he believed that the British flag flying on Maiki Hill above Kororāreka (Russell) stood for the loss of Māori authority over the land, a belief encouraged by American and other traders in the Bay. The capital had moved from the Bay of Islands to Auckland in 1841, and customs duties drove away the whaling ships on which Ngāpuhi trade depended. On 8 July 1844 Te Haratua, one of Heke’s allies, cut the flagstaff down. Governor Robert FitzRoy brought troops from Sydney and met Ngāpuhi leaders at Waimate in September, and for a while the trouble seemed over."
+      - "Heke cut the flagstaff down again on 10 January 1845 and once more after it had been re-erected and sheathed in iron, and the British built a blockhouse to guard the next one. Before dawn on 11 March 1845 about 600 warriors attacked: Heke’s men took the blockhouse and felled the flagstaff for the fourth time, while Kawiti’s attacked the town from the south to draw off the defenders. After hours of fighting a powder magazine blew up, and the British commander had the townspeople taken off to the ships in the harbour. Ngāpuhi then sacked the town and much of it burned. Some 11 sailors, marines and soldiers and 13 civilians were killed."
+    facts:
+      - [First felling of the flagstaff, "8 July 1844"]
+      - [Battle of Kororāreka, "11 March 1845"]
+      - [Warriors in the attack, "about 600"]
+      - [British and settler dead, "about 24"]
+    markers:
+      - kind: taken
+        side: hk
+        name: Kororāreka (Russell)
+        date: 11 March 1845
+        text: Heke’s men took the blockhouse on Maiki Hill and cut down the flagstaff; the town was evacuated, sacked and partly burned.
+        lonlat: [174.122, -35.262]
+      - kind: event
+        name: Waimate
+        date: 2 September 1844
+        text: FitzRoy met Ngāpuhi leaders at the mission station, and the troops went back to Sydney.
+        lonlat: [173.880, -35.312]
+        lp: l
+      - kind: capital
+        side: cr
+        name: Ōkiato (Old Russell)
+        date: 1840–1841
+        text: The first capital of the colony, abandoned for Auckland in 1841.
+        lonlat: [174.110, -35.305]
+        lp: b
+    arrows:
+      - side: hk
+        label: Heke
+        via: [[174.090, -35.230], [174.105, -35.245], [174.118, -35.255]]
+      - side: hk
+        label: Kawiti
+        via: [[174.140, -35.300], [174.130, -35.280], [174.124, -35.266]]
+  - title: Puketutu, Te Ahuahu and Ōhaeawai
+    date: April – July 1845
+    when: "1845-07-01"
+    borders: "1845-07-08"
+    countries: [nz, gb]
+    view:
+      center: [173.94, -35.34]
+      size: [65, 45]
+    body:
+      - "Troops arrived from Sydney under Lieutenant-Colonel William Hulme. They seized Pōmare II, who had not fought, at Otuihu and burned his pā, and then marched inland with Nene’s warriors to Heke’s new pā at Puketutu (Te Mawhe), near Lake Ōmāpere. On 8 May 1845 they tried to storm it without artillery; Kawiti attacked them from behind, and after a day’s fighting Hulme withdrew with 13 killed and 39 wounded. On 12 June Nene’s men, without British help, defeated Heke at Te Ahuahu, where Heke was badly wounded."
+      - "Colonel Henry Despard now took command. With some 600 soldiers, sailors and volunteers, four guns and Nene’s warriors, he besieged the pā of Pene Taui at Ōhaeawai, where Kawiti had joined the defenders. The pā was built to withstand artillery, with a palisade screened by flax, firing trenches and dugouts, and a week of bombardment did little harm. On 1 July Despard ordered a frontal assault on the undamaged wall: in a few minutes about 33 men were killed and 66 wounded, among them Lieutenant George Phillpotts of HMS Hazard. On 8 July the defenders left the pā, having made their point. The British destroyed it and withdrew."
+    facts:
+      - [Battle of Puketutu, "8 May 1845"]
+      - [Battle of Te Ahuahu, "12 June 1845"]
+      - [Assault on Ōhaeawai, "1 July 1845"]
+      - [British losses at Ōhaeawai, "about 33 killed, 66 wounded"]
+    markers:
+      - kind: battle
+        side: hk
+        name: Puketutu (Te Mawhe)
+        date: 8 May 1845
+        text: Hulme’s attack on Heke’s pā failed after a day’s fighting (location approximate).
+        lonlat: [173.800, -35.330]
+        lp: l
+      - kind: battle
+        side: cr
+        name: Te Ahuahu
+        date: 12 June 1845
+        text: Tāmati Wāka Nene’s warriors defeated Heke, who was badly wounded (location approximate).
+        lonlat: [173.840, -35.375]
+        lp: b
+      - kind: battle
+        side: hk
+        name: Ōhaeawai
+        date: 1 July 1845
+        text: Despard’s assault on Pene Taui’s pā was beaten back with heavy loss; the defenders left a week later.
+        lonlat: [173.885, -35.350]
+      - kind: taken
+        side: cr
+        name: Otuihu
+        date: 29–30 April 1845
+        text: British troops seized Pōmare II and burned his pā; Nene later had him released.
+        lonlat: [174.110, -35.320]
+    arrows:
+      - side: cr
+        label: Hulme
+        phase: 1
+        via: [[174.000, -35.230], [173.920, -35.270], [173.850, -35.310], [173.805, -35.325]]
+      - side: cr
+        label: Despard
+        phase: 2
+        via: [[173.950, -35.220], [173.920, -35.280], [173.895, -35.330], [173.887, -35.345]]
+  - title: Ruapekapeka and the peace
+    date: December 1845 – January 1846
+    when: "1846-01-11"
+    borders: "1846-01-31"
+    countries: [nz, gb]
+    view:
+      center: [174.08, -35.38]
+      size: [60, 45]
+    body:
+      - "Governor George Grey, who replaced FitzRoy in November 1845, assembled the largest force yet: some 1,100 soldiers, sailors and marines with heavy naval guns and mortars, and about 450 of Nene’s and other allied warriors. The target was Ruapekapeka, the “bats’ nest”, a new pā that Kawiti had built in the hills south of Kawakawa, far from the coast, with a double palisade and bombproof shelters. The British dragged their guns up through the bush, and from 27 December 1845 they bombarded it for some ten days. Heke came to join Kawiti with a small party."
+      - "On 11 January 1846, a Sunday, British troops and allied Māori found the pā almost empty and entered it; Kawiti and a few dozen men who had stayed fought from the bush behind it before withdrawing. Some said the defenders had been at prayer outside the walls, others that they had already decided to leave. Kawiti and Heke then made peace through Nene. Grey pardoned them and took no land, and the flagstaff was not raised again until Kawiti’s son Maihi Paraone Kawiti put one up in 1858 as a gesture of goodwill. British accounts called Ruapekapeka a victory; Māori and many later historians saw the war as one that neither side had lost."
+    facts:
+      - [Bombardment of Ruapekapeka, "from 27 December 1845"]
+      - [Ruapekapeka taken, "11 January 1846"]
+      - [British force, "about 1,100, with about 450 Māori allies"]
+      - [Land confiscated, "none"]
+    markers:
+      - kind: taken
+        side: cr
+        name: Ruapekapeka
+        date: 11 January 1846
+        text: British troops and allied Māori entered Kawiti’s almost empty pā after a ten-day bombardment.
+        lonlat: [174.085, -35.462]
+      - kind: event
+        side: cr
+        name: Kawakawa
+        date: December 1845
+        text: The British force marched inland from the Kawakawa River to the pā.
+        lonlat: [174.065, -35.380]
+        lp: l
+      - kind: treaty
+        name: Kororāreka (Russell)
+        date: 1858
+        text: Maihi Paraone Kawiti and his people raised a new flagstaff on Maiki Hill as a sign of reconciliation.
+        lonlat: [174.122, -35.262]
+    arrows:
+      - side: cr
+        label: Despard and Grey
+        via: [[174.100, -35.320], [174.075, -35.370], [174.080, -35.420], [174.085, -35.455]]
+      - side: hk
+        label: Kawiti
+        via: [[174.087, -35.466], [174.070, -35.480], [174.040, -35.490]]

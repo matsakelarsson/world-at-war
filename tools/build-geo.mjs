@@ -24,7 +24,7 @@ import { projectRaw, unproject, mapCoords, DATA_CLIP } from './projection.mjs';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 // Natural Earth names that are wrong for the polygon they label.
 // Natural Earth's Eritrean regions carry each other's names (ER-DU holds Massawa, ER-SK Keren).
-const NAME_FIX = { 'MD-RE': 'Rîbnița', 'AZ-LAN': 'Lachin', 'ER-DU': 'Northern Red Sea', 'ER-AN': 'Maekel', 'ER-MA': 'Debub', 'ER-SK': 'Anseba' };
+const NAME_FIX = { 'MD-RE': 'Rîbnița', 'AZ-LAN': 'Lachin', 'ER-DU': 'Northern Red Sea', 'ER-AN': 'Maekel', 'ER-MA': 'Debub', 'ER-SK': 'Anseba', 'GY-UD': 'Upper Takutu-Upper Essequibo', 'GY-UT': 'Upper Demerara-Berbice', 'PA-1': 'Bocas del Toro' };
 const CACHE = join(ROOT, '.cache');
 const PREFILTER = [-75, 0, 130, 90]; // lon/lat box that covers DATA_CLIP
 // Simplification in metres: atoms in the curated core and the water near them,

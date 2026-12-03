@@ -1,0 +1,258 @@
+id: argentine-civil-wars
+name: Argentine Civil Wars
+start: "1814"
+end: "1880"
+tier: B
+summary: "The long series of wars, from the break-up of the independence movement to 1880, over how the former Viceroyalty of the Río de la Plata should be governed and how much power Buenos Aires, with its port and customs revenue, should have over the provinces. Unitarians wanted a centralised state led from Buenos Aires; Federalists, led by provincial strongmen (caudillos) with irregular gaucho cavalry (montoneras), wanted autonomous provinces in a loose union. José Gervasio Artigas’s Federal League broke with the Buenos Aires Directory in 1814, and at Cepeda in 1820 the federal caudillos of Santa Fe and Entre Ríos brought the central government down. After Juan Lavalle had the Federalist governor Manuel Dorrego shot in 1828, Juan Manuel de Rosas, governor of Buenos Aires in 1829–1832 and 1835–1852, defeated the Unitarians and ruled the Argentine Confederation by force until Justo José de Urquiza overthrew him at Caseros in 1852. Buenos Aires then broke away from Urquiza’s Confederation, defeated it at Pavón in 1861 and united the country under Bartolomé Mitre. Provincial uprisings went on until 1880, when the city of Buenos Aires was made a federal capital after a last short war. Tens of thousands died in battles, executions and reprisals over the period."
+countries: [ar, uy]
+sides:
+  - id: un
+    name: Unitarians and the Buenos Aires-centred governments (the Directory, Lavalle, the Unitarian League; later the State of Buenos Aires and Mitre’s national government)
+    polities: [argentine-unitarians, buenos-aires-state]
+    ink: blue
+    moves: Unitarian and Buenos Aires moves
+    success: Unitarian and Buenos Aires success
+  - id: fe
+    name: Federalists (Artigas’s Federal League, the provincial caudillos, Rosas’s Confederation, Urquiza’s Argentine Confederation and the later montoneras)
+    polities: [argentine-federalists, federal-league, entre-rios]
+    ink: red
+    moves: Federalist moves
+    success: Federalist success
+notes:
+  - "The labels Unitarian and Federalist cover shifting coalitions. Rosas, a Federalist, ruled from Buenos Aires and kept its customs revenue for the province; Urquiza, also a Federalist, overthrew him; after 1861 the conflict was between the national government, led by Buenos Aires liberals, and provincial Federalist risings. Sides changed often, and the same caudillo could fight on both."
+  - "Casualty figures for the civil wars as a whole were never compiled. Numbers for single battles vary widely between sources, and many prisoners were executed after battles by both sides."
+  - "The wars overlapped with the wars of the Banda Oriental (Uruguay), with the Cisplatine War against Brazil (1825–1828), with the Guerra Grande in Uruguay (1839–1851), the Anglo-French blockade (1845–1850), the Platine War (1851–1852) and the Paraguayan War (1864–1870), which have their own stories."
+  - "The map shows Argentina within its modern provinces; in this period much of the Pampas south of the Salado River, Patagonia and the Chaco was still held by Indigenous peoples."
+sources:
+  - title: Argentine Civil Wars (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Argentine_Civil_Wars
+  - title: Juan Manuel de Rosas (Britannica)
+    url: https://www.britannica.com/biography/Juan-Manuel-de-Rosas
+  - title: Battle of Cepeda (1820) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Cepeda_(1820)
+  - title: Juan Manuel de Rosas (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Juan_Manuel_de_Rosas
+  - title: Battle of Pavón (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Pav%C3%B3n
+  - title: Batalla de Quebracho Herrado (Spanish Wikipedia)
+    url: https://es.wikipedia.org/wiki/Batalla_de_Quebracho_Herrado
+  - title: Batalla de Pago Largo (Spanish Wikipedia)
+    url: https://es.wikipedia.org/wiki/Batalla_de_Pago_Largo
+  - title: Batalla de La Verde (Spanish Wikipedia)
+    url: https://es.wikipedia.org/wiki/Batalla_de_La_Verde
+steps:
+  - title: Artigas, Cepeda and the war of the leagues
+    date: 1814–1831
+    when: "1820-02-01"
+    borders: "1830-12-31"
+    countries: [ar, uy]
+    body:
+      - "The revolution of May 1810 in Buenos Aires claimed to speak for the whole viceroyalty, but the interior provinces and the Banda Oriental resented rule from the port city. In 1814 José Gervasio Artigas, leader of the Banda Oriental, broke with the Supreme Director in Buenos Aires and formed the Federal League (Liga Federal), joined by Entre Ríos, Santa Fe, Corrientes, Misiones and for a time Córdoba. While Portugal conquered the Banda Oriental from 1816, Artigas’s allies Estanislao López of Santa Fe and Francisco Ramírez of Entre Ríos fought the Directory. On 1 February 1820 their cavalry, with the Chilean exile José Miguel Carrera, routed the army of the Director José Rondeau at the Cañada de Cepeda. The Directory and Congress dissolved, and by the Treaty of Pilar (23 February 1820) each province became in effect self-governing, the “anarchy of the year XX”."
+      - "Buenos Aires, under Martín Rodríguez and his minister Bernardino Rivadavia, recovered in the 1820s, but the unitary constitution of 1826, drawn up during the war with Brazil, was rejected by the provinces. In December 1828 the Unitarian general Juan Lavalle, back from that war, overthrew the Federalist governor of Buenos Aires, Manuel Dorrego, and had him shot at Navarro without trial. The rancher and militia commander Juan Manuel de Rosas raised the countryside, beat Lavalle at Puente de Márquez in April 1829 and became governor in December."
+      - "In the interior the Unitarian general José María Paz defeated the caudillo Juan Facundo Quiroga at La Tablada (June 1829) and Oncativo (February 1830) and formed the Unitarian League of nine interior provinces. Buenos Aires, Santa Fe and Entre Ríos answered with the Federal Pact of 4 January 1831, which Corrientes joined. In May 1831 Paz was captured by López’s scouts, and Quiroga crushed the League’s army at La Ciudadela near Tucumán on 4 November 1831. The interior provinces fell to Federalist governors, and the Federal Pact, which left each province sovereign and gave Buenos Aires charge of foreign relations, became the loose basis of the Argentine Confederation until 1853."
+    facts:
+      - [Battle of Cepeda, "1 February 1820, Federalist victory"]
+      - [Dorrego shot, "13 December 1828, at Navarro"]
+      - [Federal Pact, "4 January 1831"]
+      - [Battle of La Ciudadela, "4 November 1831, Federalist victory"]
+    markers:
+      - kind: battle
+        side: fe
+        name: Cepeda
+        date: 1 February 1820
+        text: López and Ramírez routed Rondeau’s army in a few minutes; the Directory fell.
+        lonlat: [-60.58, -33.38]
+      - kind: event
+        side: un
+        name: Navarro
+        date: 13 December 1828
+        text: Lavalle had the deposed Federalist governor Manuel Dorrego shot here without trial.
+        lonlat: [-59.28, -35.00]
+        lp: b
+      - kind: battle
+        side: fe
+        name: Puente de Márquez
+        date: 26 April 1829
+        text: Rosas and López defeated Lavalle west of Buenos Aires.
+        lonlat: [-58.78, -34.62]
+        lp: l
+      - kind: battle
+        side: un
+        name: La Tablada
+        date: 22–23 June 1829
+        text: Paz defeated Quiroga outside Córdoba.
+        lonlat: [-64.21, -31.38]
+        lp: l
+      - kind: battle
+        side: un
+        name: Oncativo
+        date: 25 February 1830
+        text: Paz defeated Quiroga again and built the Unitarian League.
+        lonlat: [-63.68, -31.91]
+      - kind: battle
+        side: fe
+        name: La Ciudadela
+        date: 4 November 1831
+        text: Quiroga destroyed the Unitarian League’s last army under Gregorio Aráoz de Lamadrid.
+        lonlat: [-65.22, -26.83]
+    arrows:
+      - side: fe
+        label: López and Ramírez
+        phase: 1
+        via: [[-60.52, -31.73], [-60.70, -32.30], [-60.60, -32.95], [-60.58, -33.35]]
+      - side: fe
+        label: Quiroga
+        phase: 2
+        via: [[-66.85, -29.41], [-66.20, -28.40], [-65.70, -27.40], [-65.25, -26.86]]
+    areas:
+      - style: outline
+        side: un
+        label: Unitarian League (Liga del Interior), 1830
+        atoms: [AR-X, AR-T, AR-A, AR-Y, AR-K, AR-F, AR-D, AR-M, AR-J, AR-G]
+      - style: outline
+        side: fe
+        label: Provinces of the Federal Pact, 1831
+        atoms: [AR-B!, AR-C, AR-S, AR-E, AR-W]
+  - title: The age of Rosas
+    date: 1831–1852
+    when: "1840-11-28"
+    borders: "1851-12-31"
+    countries: [ar, uy]
+    body:
+      - "Rosas returned to power in Buenos Aires in 1835, after Quiroga was murdered at Barranca Yaco on 16 February, with the “sum of public power”. He ran the foreign affairs of the Argentine Confederation, kept the port’s customs revenue and enforced loyalty with the red Federalist ribbon, purges and the Mazorca, a political police that killed opponents. Unitarian exiles gathered in Montevideo, where Rosas’s ally Manuel Oribe had been ousted by Fructuoso Rivera, and the wars of the two banks of the Plata merged."
+      - "In 1839–1841 Rosas faced risings on every side. Corrientes rose under Genaro Berón de Astrada, who was killed when Pascual Echagüe and Urquiza destroyed his army at Pago Largo on 31 March 1839, with hundreds of prisoners executed afterwards. Ranchers of southern Buenos Aires province rose at Chascomús in November 1839 and were crushed. Lavalle, with French help during the French blockade, invaded Entre Ríos and came within reach of Buenos Aires in 1840, then turned back. The northern provinces formed the Coalition of the North, but Oribe, commanding Rosas’s army, beat Lavalle at Quebracho Herrado (28 November 1840) and Famaillá (19 September 1841). Lavalle was shot dead in Jujuy on 9 October 1841 while retreating to Bolivia."
+      - "Paz won for Corrientes at Caaguazú in November 1841, but Rosas’s armies held the Confederation, and Oribe besieged Montevideo from 1843. In 1851 Urquiza, governor of Entre Ríos, broke with Rosas and allied himself with Brazil and the Uruguayan Colorados. His Grand Army of over 20,000 men defeated Rosas at Caseros, just west of Buenos Aires, on 3 February 1852, and Rosas sailed into exile in England, where he died in 1877. The Platine War that ended his rule is told in its own story."
+    facts:
+      - [Rosas governor of Buenos Aires, "1829–1832 and 1835–1852"]
+      - [Battle of Pago Largo, "31 March 1839, Federalist victory"]
+      - [Battle of Quebracho Herrado, "28 November 1840, Federalist victory"]
+      - [Battle of Caseros, "3 February 1852, Rosas overthrown"]
+    markers:
+      - kind: event
+        side: none
+        name: Barranca Yaco
+        date: 16 February 1835
+        text: Facundo Quiroga was ambushed and killed on his way back from a peace mission to the north.
+        lonlat: [-64.08, -30.83]
+      - kind: battle
+        side: fe
+        name: Pago Largo
+        date: 31 March 1839
+        text: Echagüe and Urquiza destroyed the Corrientes army; Berón de Astrada was killed (location approximate, south of Curuzú Cuatiá).
+        lonlat: [-58.10, -30.00]
+      - kind: battle
+        side: fe
+        name: Chascomús
+        date: 7 November 1839
+        text: The rising of the ranchers of southern Buenos Aires, the “Libres del Sur”, was crushed.
+        lonlat: [-58.01, -35.58]
+        lp: b
+      - kind: battle
+        side: fe
+        name: Quebracho Herrado
+        date: 28 November 1840
+        text: Oribe routed Lavalle’s army in Córdoba province.
+        lonlat: [-62.23, -31.55]
+      - kind: battle
+        side: fe
+        name: Famaillá
+        date: 19 September 1841
+        text: Oribe defeated Lavalle and the Coalition of the North.
+        lonlat: [-65.40, -27.05]
+        lp: l
+      - kind: event
+        side: fe
+        name: San Salvador de Jujuy
+        date: 9 October 1841
+        text: Lavalle was shot dead in a house in the town by a Federalist patrol.
+        lonlat: [-65.30, -24.19]
+      - kind: battle
+        side: un
+        name: Caseros
+        date: 3 February 1852
+        text: Urquiza’s Grand Army, with Brazilian and Uruguayan troops, defeated Rosas, ending his rule.
+        lonlat: [-58.60, -34.61]
+        lp: l
+    arrows:
+      - side: un
+        label: Lavalle
+        phase: 1
+        via: [[-58.80, -32.50], [-59.70, -33.60], [-58.95, -34.55], [-62.20, -31.55], [-65.40, -27.05]]
+      - side: un
+        label: Urquiza
+        phase: 2
+        via: [[-60.52, -31.73], [-60.70, -32.95], [-59.60, -34.20], [-58.62, -34.60]]
+  - title: Buenos Aires against the Confederation, and the last risings
+    date: 1852–1880
+    when: "1861-09-17"
+    borders: "1880-09-30"
+    countries: [ar]
+    body:
+      - "Buenos Aires refused to accept Urquiza’s leadership and seceded on 11 September 1852 as the State of Buenos Aires, while the other thirteen provinces adopted the federal constitution of 1853, with their capital at Paraná. Urquiza beat the Buenos Aires army under Bartolomé Mitre at Cepeda on 23 October 1859, and Buenos Aires agreed to rejoin, but the quarrel broke out again. At Pavón on 17 September 1861 Urquiza left the field with his Entre Ríos cavalry still unbeaten, and Mitre won. The Confederation’s government dissolved, and Mitre became president of a united Argentina in 1862."
+      - "Mitre’s armies replaced Federalist governors in the interior, which rose again. The caudillo Ángel Vicente “Chacho” Peñaloza of La Rioja was killed after surrendering at Olta in November 1863; Felipe Varela’s rising of 1866–1867 against the Paraguayan War was beaten at Pozo de Vargas outside La Rioja. In Entre Ríos Ricardo López Jordán had Urquiza assassinated in his palace of San José on 11 April 1870 and fought national troops until 1876. Mitre himself rose after losing the presidential election of 1874 and was defeated at La Verde."
+      - "The last war came in June 1880, when Carlos Tejedor, governor of Buenos Aires province, armed the province against the election of Julio Argentino Roca. National troops won at Barracas, Puente Alsina and Los Corrales on the edge of the city; estimates of the dead range from about 1,000 to 3,000. By a law passed by Congress on 20 September 1880 the city of Buenos Aires became the federal capital, separated from its province, which built a new capital at La Plata."
+    facts:
+      - [Battle of Cepeda, "23 October 1859, Confederation victory"]
+      - [Battle of Pavón, "17 September 1861, Buenos Aires victory"]
+      - [Urquiza assassinated, "11 April 1870"]
+      - [Buenos Aires federalised, "law of 20 September 1880"]
+    markers:
+      - kind: capital
+        side: fe
+        name: Paraná
+        date: 1853–1861
+        text: Capital of the Argentine Confederation while Buenos Aires was a separate state.
+        lonlat: [-60.52, -31.73]
+      - kind: battle
+        side: fe
+        name: Cepeda
+        date: 23 October 1859
+        text: Urquiza defeated Mitre, and Buenos Aires agreed by the Pact of San José de Flores to rejoin the Confederation.
+        lonlat: [-60.58, -33.38]
+        lp: l
+      - kind: battle
+        side: un
+        name: Pavón
+        date: 17 September 1861
+        text: Mitre won when Urquiza withdrew; Buenos Aires took the lead of a united Argentina.
+        lonlat: [-60.49, -33.34]
+      - kind: event
+        side: un
+        name: Olta
+        date: 12 November 1863
+        text: Chacho Peñaloza was killed by national troops after he had surrendered.
+        lonlat: [-66.27, -30.63]
+      - kind: battle
+        side: un
+        name: Pozo de Vargas
+        date: 10 April 1867
+        text: Antonino Taboada’s national troops defeated Felipe Varela’s montonera.
+        lonlat: [-66.85, -29.40]
+        lp: l
+      - kind: event
+        side: fe
+        name: Palacio San José
+        date: 11 April 1870
+        text: Urquiza was killed by followers of López Jordán in his palace near Concepción del Uruguay.
+        lonlat: [-58.47, -32.36]
+      - kind: battle
+        side: none
+        name: La Verde
+        date: 26 November 1874
+        text: National troops defeated Mitre’s revolution of 1874.
+        lonlat: [-60.72, -35.83]
+      - kind: battle
+        side: none
+        name: Barracas, Puente Alsina and Los Corrales
+        date: 20–21 June 1880
+        text: National troops defeated Tejedor’s Buenos Aires militia on the southern edge of the city.
+        lonlat: [-58.40, -34.65]
+    arrows:
+      - side: un
+        label: Mitre
+        phase: 1
+        via: [[-58.80, -34.40], [-59.70, -33.90], [-60.20, -33.55], [-60.47, -33.35]]
+      - side: fe
+        label: Urquiza
+        phase: 1
+        via: [[-60.52, -31.73], [-60.70, -32.40], [-60.65, -33.00], [-60.52, -33.32]]

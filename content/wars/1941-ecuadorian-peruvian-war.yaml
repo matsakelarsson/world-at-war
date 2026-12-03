@@ -1,0 +1,154 @@
+id: ecuadorian-peruvian-war
+name: Ecuadorian–Peruvian War
+start: "1941-07-05"
+end: "1942-01-29"
+tier: B
+summary: "The war of July 1941 between Ecuador and Peru over their long-disputed border, which ended with Ecuador giving up its claims to most of the Amazon lands it had sought since independence. Both countries claimed the vast forests between the Andes and the Amazon, and border incidents had grown through the 1930s. On 5 July 1941 fighting broke out on the Zarumilla River on the Pacific coast; on 23 July Peru’s Northern Army under General Eloy G. Ureta, some 10,000 to 13,000 men with tanks, artillery and aircraft, crossed the river into the Ecuadorian province of El Oro, defended by a few thousand poorly armed troops. In little more than a week it took Huaquillas, Arenillas, Santa Rosa and Machala, and Peruvian paratroopers seized the port of Puerto Bolívar, the first airborne operation in the Americas. A ceasefire took effect on 31 July, but Peru occupied El Oro and fighting went on at Ecuadorian posts in the Amazon. Under pressure from the United States, Argentina, Brazil and Chile, which wanted hemispheric unity after Pearl Harbor, Ecuador signed the Rio Protocol on 29 January 1942, recognising a border that left some 200,000 km² it had claimed to Peru. Ecuador later declared the protocol void, and the dispute led to new wars in 1981 and 1995."
+countries: [ec, pe]
+sides:
+  - id: pe
+    name: Peru
+    polities: [peru]
+    ink: red
+    moves: Peruvian moves
+    success: Peruvian success
+  - id: ec
+    name: Ecuador
+    polities: [ecuador]
+    ink: gold
+    moves: Ecuadorian moves
+    success: Ecuadorian success
+notes:
+  - "Ecuador and Peru still disagree on who started the fighting on 5 July 1941: each says the other’s troops crossed the Zarumilla first. Casualty figures are uncertain and differ widely between Ecuadorian and Peruvian sources, as do the sizes of the forces; dates for some actions, including the paratroop landing at Puerto Bolívar (27 or 31 July), also vary."
+  - "Ecuador long called the war an invasion and the Rio Protocol a treaty imposed by force; Peru regarded the border as settled. The dispute over the 78 km of the Cordillera del Cóndor left unmarked was settled only by the Brasília agreement of 1998."
+sources:
+  - title: Ecuadorian–Peruvian War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ecuadorian%E2%80%93Peruvian_War
+  - title: Rio Protocol (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Rio_Protocol
+  - title: Ecuadorian–Peruvian territorial dispute (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ecuadorian%E2%80%93Peruvian_territorial_dispute
+  - title: Battle of Jambelí (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Jambel%C3%AD
+steps:
+  - title: Zarumilla and the occupation of El Oro
+    date: July 1941
+    when: "1941-07-23"
+    borders: "1941-07-31"
+    countries: [ec, pe]
+    view:
+      center: [-80.05, -3.80]
+      size: [190, 170]
+    body:
+      - "After talks in Washington broke down in 1938, Ecuador and Peru reinforced their frontier, and Peru formed a Northern Army Detachment under General Eloy G. Ureta in Tumbes. Ecuador, governed by President Carlos Arroyo del Río amid political unrest, kept much of its army in Quito; its troops in El Oro, formed into the 5th Infantry Brigade on 6 July, were poorly armed and had no air cover. Shooting broke out along the Zarumilla River, the coastal border, on 5 July 1941, and both sides accused the other of crossing first."
+      - "On 23 July the Peruvian army, some 10,000 to 13,000 men with light tanks, artillery and air support, crossed the Zarumilla. It took Huaquillas, and at Chacras on 25 July Lieutenant Alberto Chiriboga and some 25 Ecuadorian soldiers were killed; Arenillas and Santa Rosa fell as the Ecuadorian troops fell back into the hills. Further inland a Peruvian column fought its way into Macará, in Loja, on 28 July and withdrew two days later. On 25 July the Ecuadorian gunboat Abdón Calderón fought the Peruvian destroyer Almirante Villar in the Jambelí channel off Puerto Bolívar; each side says its ship had the better of the exchange of about 20 minutes. Peruvian paratroopers dropped on Puerto Bolívar, the port of Machala, in the first airborne operation in the Americas, and Peruvian troops entered Machala and Pasaje."
+      - "The mediating countries, the United States, Argentina and Brazil, arranged a ceasefire that took effect on 31 July. By then Peru held almost all of El Oro, and thousands of civilians had fled north towards Guayaquil, whose approaches Peruvian warships began to blockade."
+    facts:
+      - [Fighting begins on the Zarumilla, "5 July 1941"]
+      - [Peruvian offensive, "23 July 1941"]
+      - [Paratroopers at Puerto Bolívar, "27 July 1941"]
+      - [Ceasefire, "31 July 1941"]
+      - [Peruvian Northern Army, "about 10,000–13,000 men"]
+    markers:
+      - kind: battle
+        side: pe
+        name: Zarumilla River
+        date: 5 and 23–24 July 1941
+        text: The coastal border, where fighting broke out on 5 July and the Peruvian army crossed on 23 July, taking Huaquillas and Chacras.
+        lonlat: [-80.24, -3.49]
+        lp: l
+      - kind: taken
+        side: pe
+        name: Arenillas
+        date: late July 1941
+        text: Peruvian troops took the town as the Ecuadorian defenders fell back; at nearby Chacras Lieutenant Chiriboga and some 25 soldiers were killed on 25 July.
+        lonlat: [-80.07, -3.55]
+        lp: b
+      - kind: taken
+        side: pe
+        name: Santa Rosa
+        date: late July 1941
+        text: Taken by the advancing Peruvian army.
+        lonlat: [-79.96, -3.45]
+      - kind: naval
+        name: Jambelí channel
+        date: 25 July 1941
+        text: The Ecuadorian gunboat Abdón Calderón and the Peruvian destroyer Almirante Villar exchanged fire; both sides claim success.
+        lonlat: [-80.10, -3.20]
+        lp: l
+      - kind: taken
+        side: pe
+        name: Puerto Bolívar and Machala
+        date: late July 1941
+        text: Peruvian paratroopers landed at the port, and Peruvian troops entered Machala, the provincial capital.
+        lonlat: [-79.97, -3.26]
+      - kind: taken
+        side: pe
+        name: Pasaje
+        date: late July 1941
+        text: The inland town was occupied by Peruvian troops.
+        lonlat: [-79.81, -3.33]
+      - kind: capital
+        side: pe
+        name: Tumbes
+        date: 1941
+        text: The headquarters of the Peruvian Northern Army Detachment.
+        lonlat: [-80.45, -3.57]
+        lp: b
+      - kind: battle
+        side: pe
+        name: Macará
+        date: 25–28 July 1941
+        text: A Peruvian column took the border town in Loja after three days of fighting and withdrew on 30 July.
+        lonlat: [-79.96, -4.38]
+    arrows:
+      - side: pe
+        label: Ureta
+        via: [[-80.45, -3.57], [-80.24, -3.49], [-80.07, -3.55], [-79.96, -3.45], [-79.96, -3.28]]
+      - side: pe
+        via: [[-80.07, -3.55], [-79.92, -3.45], [-79.82, -3.34]]
+    areas:
+      - style: occupied
+        side: pe
+        label: Occupied by Peru
+        atoms: [EC-O]
+  - title: The Amazon posts and the Rio Protocol
+    date: August 1941 – February 1942
+    when: "1942-01-29"
+    borders: "1942-01-29"
+    countries: [ec, pe]
+    body:
+      - "Despite the ceasefire, fighting continued in August and September 1941 in the Amazon lowlands (the Oriente), where Peruvian river and jungle forces attacked small Ecuadorian garrisons. In the Yaupi–Santiago offensive of 31 July to 11 August, Peruvian troops overran the Ecuadorian posts on the Santiago River; Lieutenant Hugo Ortiz Garcés, killed on 2 August when his post fell, became a national hero in Ecuador. Peru also took posts on the Napo and other rivers. On 2 October an agreement at Talara ended the fighting and set up a demilitarised zone between the armies in El Oro, which Peru continued to occupy."
+      - "After the Japanese attack on Pearl Harbor, the foreign ministers of the Americas met in Rio de Janeiro in January 1942, and the United States, Argentina, Brazil and Chile pressed for a quick settlement. On 29 January 1942 Ecuador and Peru signed the Protocol of Peace, Friendship and Boundaries, with the four as guarantors. It fixed a border that gave Peru almost all the Amazon territory Ecuador had claimed, about 200,000 km², and left Ecuador without access to the Marañón and the Amazon. Peruvian troops withdrew from El Oro on 12 February 1942."
+      - "The Rio Protocol was ratified by both congresses, but it remained deeply resented in Ecuador. When demarcation stopped in the Cordillera del Cóndor, where a US aerial survey of 1943–1946 showed the Cenepa River ran where the protocol assumed a watershed, Ecuador argued that the treaty could not be carried out, and in 1960 President José María Velasco Ibarra declared it void. The dispute led to the Paquisha War of 1981 and the Cenepa War of 1995."
+    facts:
+      - [Yaupi–Santiago offensive, "31 July – 11 August 1941"]
+      - [Talara agreement, "2 October 1941"]
+      - [Rio Protocol, "29 January 1942"]
+      - [Territory Ecuador gave up claims to, "about 200,000 km²"]
+      - [Guarantors, "Argentina, Brazil, Chile, United States"]
+    link: { href: "#/war/cenepa-war", text: The Cenepa War of 1995 }
+    markers:
+      - kind: battle
+        side: pe
+        name: Yaupi–Santiago
+        date: 31 July – 11 August 1941
+        text: Peruvian troops overran the Ecuadorian posts on the Santiago River; Lieutenant Hugo Ortiz Garcés was killed on 2 August (marker approximate).
+        lonlat: [-77.95, -3.05]
+      - kind: event
+        side: pe
+        name: Machala
+        date: until February 1942
+        text: Peru occupied El Oro until after the Rio Protocol.
+        lonlat: [-79.96, -3.26]
+      - kind: capital
+        side: ec
+        name: Quito
+        date: 1941–1942
+        text: Ecuador’s capital, where most of its army had been kept during the war.
+        lonlat: [-78.51, -0.22]
+    areas:
+      - style: occupied
+        side: pe
+        label: Occupied by Peru until February 1942
+        atoms: [EC-O]

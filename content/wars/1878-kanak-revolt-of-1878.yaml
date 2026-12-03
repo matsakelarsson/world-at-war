@@ -1,0 +1,155 @@
+id: kanak-revolt-of-1878
+name: Kanak revolt of 1878
+start: "1878-06-25"
+end: "1879-06"
+tier: B
+summary: "The largest rising of the Kanak against French colonial rule in New Caledonia, led by the high chief Ataï of Komalé, and often called the War of Ataï. France had annexed New Caledonia in 1853 and from 1864 used it as a penal colony; by the 1870s free settlers and freed convicts were taking the valleys of the west coast of the Grande Terre for cattle stations, and herds of tens of thousands of cattle trampled the Kanak yam and taro gardens. On 25 June 1878 Kanak warriors attacked the gendarmerie and settlers around La Foa, and the next day at Boulouparis, killing more than 100 Europeans in the first days. The revolt spread along the west coast from Boulouparis to Poya. The French, under Governor Jean-Baptiste Olry and, from July, Commandant Henri Rivière, burned villages and crops and armed Kanak allies from Canala and other districts, who on 1 September killed and beheaded Ataï. Fighting went on until early 1879. About 200 Europeans and somewhere between 600 and 1,600 Kanak were killed, more than 1,000 Kanak were deported to other islands, and the lands of the insurgent clans were confiscated. Ataï’s skull, taken to Paris, was returned to New Caledonia in 2014."
+countries: [nc, fr]
+sides:
+  - id: fr
+    name: France (with Kanak allies from Canala and other districts)
+    polities: [france, new-caledonia]
+    ink: blue
+    moves: French moves
+    success: French success
+  - id: kn
+    name: Kanak insurgents (Ataï and allied chiefs)
+    polities: [kanak]
+    ink: red
+    moves: Kanak moves
+    success: Kanak success
+notes:
+  - "Casualty figures differ widely: about 200 Europeans (settlers, convicts, soldiers and gendarmes) were killed; Kanak deaths are estimated at about 600 in fighting and from 800 to 1,600 in all, including those who died of hunger and in deportation. Most accounts come from French officials, soldiers and settlers."
+  - Kanak who fought on the French side, notably the warriors of Canala under the chiefs Gélina and Kaké and the war chief Nondo, had their own rivalries with the insurgent districts; historians stress that the war was also fought between Kanak groups.
+  - The end of the war is dated variously to December 1878, when the last insurgent strongholds fell, or June 1879, when the state of siege was lifted.
+sources:
+  - title: 1878 Kanak revolt (Wikipedia)
+    url: https://en.wikipedia.org/wiki/1878_Kanak_revolt
+  - title: Ataï (Wikipedia, in French)
+    url: https://fr.wikipedia.org/wiki/Ata%C3%AF
+  - title: Grande révolte kanak de 1878 (Wikipedia, in French)
+    url: https://fr.wikipedia.org/wiki/Grande_r%C3%A9volte_kanak_de_1878
+  - title: History of New Caledonia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/History_of_New_Caledonia
+steps:
+  - title: La Foa and Boulouparis
+    date: June – September 1878
+    when: "1878-06-25"
+    borders: "1878-09-01"
+    countries: [nc, fr]
+    view:
+      center: [165.85, -21.65]
+      size: [120, 90]
+    body:
+      - "When France took possession of New Caledonia in 1853, perhaps 40,000 to 60,000 Kanak lived on the Grande Terre and the Loyalty Islands, in chiefdoms of clans linked by alliances and exchange. From 1864 the colony received convicts, and after 1872 thousands of Communards deported from Paris. The administration declared most land outside native reserves to be state property and granted it to settlers, and between 1870 and 1877 the number of cattle rose from about 30,000 to 80,000. Ataï, high chief of Komalé near La Foa, protested to Governor Olry that the settlers’ cattle were destroying his people’s gardens; in a remark the Kanak still remember, he said that when his taro went to eat the settlers’ cattle, he would put up fences."
+      - "The attack was prepared in secret among several chiefdoms. On 25 June 1878 warriors killed the gendarmes at La Foa and settlers and their families on the surrounding stations, and on 26 June at Boulouparis some 40 people. More than 100 Europeans died in the first days; the survivors fled to the posts at Téremba, Boulouparis and Nouméa. The rising spread to the Thio valley and northwards. Lieutenant-Colonel François Gally-Passebosc was killed in an ambush on 3 July, and Commandant Henri Rivière took charge of the columns, which burned villages, gardens and canoes."
+      - "The French armed Kanak from Canala, rivals of the insurgents, and promised them rewards. On 1 September 1878 a party of Canala warriors led by Segou, accompanying a column of Lieutenant Senan, surprised Ataï in the hills; Segou killed him with spears and cut off his head, which was preserved and sent to Paris for study. Ataï’s son and his adviser, the healer Andia, were killed with him. The French paid the Canala men a bounty and paraded the heads; for the colonists Ataï’s death seemed to mark the end of the danger, but for many Kanak it made him the symbol of resistance to land seizure."
+    facts:
+      - [Attack at La Foa, "25 June 1878"]
+      - [Attack at Boulouparis, "26 June 1878"]
+      - [Ataï killed, "1 September 1878"]
+      - [Cattle in the colony, "about 30,000 in 1870, 80,000 in 1877"]
+    markers:
+      - kind: taken
+        side: kn
+        name: La Foa
+        date: 25 June 1878
+        text: Kanak warriors killed the gendarmes and the settlers of the surrounding stations, the opening attack of the revolt.
+        lonlat: [165.83, -21.71]
+        lp: l
+      - kind: taken
+        side: kn
+        name: Boulouparis
+        date: 26 June 1878
+        text: About 40 people were killed in the settlement and on the nearby stations.
+        lonlat: [166.05, -21.865]
+      - kind: held
+        side: fr
+        name: Téremba
+        date: 1878
+        text: The fortified post near Moindou where settlers took refuge.
+        lonlat: [165.72, -21.75]
+        lp: l
+      - kind: event
+        side: fr
+        name: Death of Ataï
+        date: 1 September 1878
+        text: Ataï was killed by Canala warriors led by Segou in the hills above La Foa (marker approximate).
+        lonlat: [165.86, -21.63]
+        lp: t
+      - kind: event
+        side: fr
+        name: Canala
+        date: 1878
+        text: Home of the Kanak warriors under Gélina, Kaké and Nondo who fought on the French side.
+        lonlat: [165.96, -21.52]
+      - kind: capital
+        side: fr
+        name: Nouméa
+        date: "1878"
+        text: The colonial capital and penal settlement.
+        lonlat: [166.45, -22.27]
+        lp: b
+      - kind: event
+        side: kn
+        name: Thio
+        date: July 1878
+        text: The revolt spread to the mining valley on the east coast.
+        lonlat: [166.21, -21.61]
+    arrows:
+      - side: fr
+        label: Rivière
+        via: [[166.44, -22.25], [166.25, -22.05], [166.05, -21.87], [165.86, -21.72]]
+      - side: fr
+        label: Canala warriors
+        via: [[165.96, -21.52], [165.92, -21.58], [165.87, -21.62]]
+  - title: Bourail, Poya and the repression
+    date: September 1878 – June 1879
+    when: "1878-10"
+    borders: "1879-06"
+    countries: [nc, fr]
+    body:
+      - "Ataï’s death did not end the war. In September the revolt spread north to the districts of Poya and Bourail, where settlers were killed and stations burned, and the Kanak of the mountains held out in fortified positions. French columns with Kanak auxiliaries hunted down the insurgent chiefs one by one; the last strongholds, among them Adio, fell in December 1878, and the remaining leaders were killed or captured in early 1879. The state of siege was lifted in June 1879."
+      - "The punishment was severe. More than 1,000 Kanak, perhaps 1,500, were deported to the Isle of Pines, the Belep Islands and other islands, and some as far as Tahiti and Obock; their lands were confiscated and handed to settlers, and the surviving clans of the La Foa and Boulouparis region were crowded into small reserves. An official inquiry by Arthur de Trentinian named the dispossession of Kanak land as a cause of the revolt. Ataï’s skull was kept in the collections of the Société d’anthropologie and later the Muséum in Paris until France returned it to his descendants in 2014. The war of 1878 remains a founding memory of Kanak resistance and of the independence movement."
+    facts:
+      - [Last strongholds taken, "December 1878"]
+      - [State of siege lifted, "June 1879"]
+      - [Kanak deported, "1,000–1,500"]
+      - [Ataï’s skull returned, "2014"]
+    markers:
+      - kind: taken
+        side: kn
+        name: Bourail
+        date: September 1878
+        text: Settlers were killed and stations burned when the revolt spread north.
+        lonlat: [165.50, -21.57]
+      - kind: taken
+        side: kn
+        name: Poya
+        date: September 1878
+        text: The northern limit of the rising on the west coast.
+        lonlat: [165.16, -21.35]
+      - kind: event
+        side: fr
+        name: Isle of Pines
+        date: 1878–1879
+        text: One of the islands to which insurgent Kanak were deported.
+        lonlat: [167.47, -22.62]
+      - kind: held
+        side: fr
+        name: La Foa
+        date: 1878–1879
+        text: The lands of the insurgent clans around La Foa were confiscated and given to settlers.
+        lonlat: [165.83, -21.71]
+        lp: l
+    arrows:
+      - side: kn
+        via: [[165.80, -21.65], [165.62, -21.58], [165.35, -21.45], [165.18, -21.36]]
+      - side: fr
+        label: Deportations
+        via: [[166.45, -22.30], [166.85, -22.50], [167.40, -22.60]]
+    areas:
+      - style: contested
+        side: kn
+        label: Area of the revolt (approximate)
+        polygon: [[165.10, -21.25], [165.45, -21.40], [165.85, -21.45], [166.25, -21.55], [166.30, -21.70], [166.15, -21.95], [165.95, -21.95], [165.65, -21.80], [165.35, -21.65], [165.05, -21.42]]

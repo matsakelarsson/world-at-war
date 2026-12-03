@@ -1,0 +1,364 @@
+id: guatemalan-civil-war
+name: Guatemalan Civil War
+start: "1960-11-13"
+end: "1996-12-29"
+tier: A
+summary: "The 36-year internal armed conflict between Guatemala’s military governments and left-wing guerrillas, the longest and deadliest of the Central American civil wars. It began with a failed revolt of young officers on 13 November 1960, six years after the CIA-backed coup that ended the reforms of Jacobo Árbenz. The first guerrillas, in the east, were crushed in the late 1960s in a counterinsurgency campaign that killed thousands of civilians, while death squads killed opponents in the cities. In the 1970s new guerrilla groups, the EGP and ORPA, took root among the Maya peoples of the western highlands, and by 1981 they had tens of thousands of supporters. The army answered with scorched-earth campaigns under Generals Romeo Lucas García and Efraín Ríos Montt in 1981–1983, destroying hundreds of Maya villages, forcing the men into civil patrols and driving some 150,000 people into Mexico. After a return to civilian rule in 1986, talks mediated by the United Nations led to peace accords signed on 29 December 1996. The UN-backed truth commission estimated that more than 200,000 people were killed or disappeared, 83 per cent of the identified victims Maya; it attributed 93 per cent of the violations to the state and concluded that the army had committed acts of genocide against Maya communities."
+countries: [gt, mx, us]
+sides:
+  - id: gov
+    name: Guatemala (army, police, civil patrols and death squads; supported by the United States until 1977 and again in the 1980s)
+    polities: [guatemala]
+    ink: blue
+    moves: Government moves
+    success: Government success
+  - id: urng
+    name: Guerrillas (MR-13, FAR, PGT, EGP, ORPA; from 1982 united as the URNG)
+    polities: [urng]
+    ink: red
+    moves: Guerrilla moves
+    success: Guerrilla success
+notes:
+  - "Casualty figures come mainly from the Commission for Historical Clarification (CEH), set up under the peace accords, whose report Guatemala, Memory of Silence (1999) documented 42,275 named victims and estimated the total killed or disappeared at more than 200,000. Of the violations it registered, 93 per cent were attributed to state forces and allied paramilitary groups and 3 per cent to the guerrillas. The Catholic Church’s REMHI project reached similar conclusions in 1998."
+  - "The CEH found that agents of the state committed acts of genocide against Maya groups in four regions (the Ixil area, Zacualpa, northern Huehuetenango and Rabinal) in 1981–1983. Whether the state as a whole committed genocide remains contested in Guatemalan politics; Efraín Ríos Montt was convicted of genocide in 2013, but the verdict was annulled ten days later and he died in 2018 before a retrial ended."
+  - "The guerrilla groups changed names and alliances several times; the map shows them under one actor, the URNG, which they formed in 1982. Numbers of displaced people are estimates: the CEH gives between 500,000 and 1.5 million for 1981–1983, including about 150,000 who fled to Mexico, of whom some 45,000 lived in UN-registered camps."
+sources:
+  - title: Guatemalan Civil War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Guatemalan_Civil_War
+  - title: "Guatemala: Memory of Silence, report of the Commission for Historical Clarification (conclusions and recommendations, English)"
+    url: https://hrdag.org/wp-content/uploads/2013/01/CEHreport-english.pdf
+  - title: History of Guatemala (Britannica)
+    url: https://www.britannica.com/topic/history-of-Guatemala
+  - title: Guatemalan genocide (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Guatemalan_genocide
+  - title: Commission for Historical Clarification (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Commission_for_Historical_Clarification
+  - title: Guatemalan Peace Process (1994–1996) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Guatemalan_Peace_Process_(1994%E2%80%931996)
+  - title: Guatemalan National Revolutionary Unity (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Guatemalan_National_Revolutionary_Unity
+  - title: Guerrilla Army of the Poor (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Guerrilla_Army_of_the_Poor
+  - title: Burning of the Spanish Embassy (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Burning_of_the_Spanish_Embassy
+  - title: Río Negro massacres (Wikipedia)
+    url: https://en.wikipedia.org/wiki/R%C3%ADo_Negro_massacres
+  - title: Dos Erres massacre (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Dos_Erres_massacre
+  - title: United Nations Verification Mission in Guatemala (MINUGUA) (United Nations)
+    url: https://peacekeeping.un.org/sites/default/files/past/minugua.htm
+steps:
+  - title: The officers’ revolt and the first guerrillas
+    date: 1960–1966
+    when: "1960-11-13"
+    borders: "1965-12-31"
+    countries: [gt, us]
+    body:
+      - "After the coup of 1954 Guatemala was ruled by anti-communist governments that reversed the land reform of Jacobo Árbenz. On 13 November 1960 a group of junior officers, angered by corruption under President Miguel Ydígoras Fuentes and by the training of Cuban exiles for the Bay of Pigs invasion on Guatemalan soil, rose in revolt and seized the Zacapa garrison and Puerto Barrios. The revolt was put down within days, with the help of aircraft flown by Cuban exile pilots from the CIA’s base at Retalhuleu."
+      - "Two of the rebel officers, Marco Antonio Yon Sosa and Luis Augusto Turcios Lima, took to the hills of Izabal and Zacapa and in 1962 founded, with the communist Guatemalan Party of Labour (PGT) and student militants, the Rebel Armed Forces (FAR). The guerrillas, a few hundred fighters in all, operated in the Sierra de las Minas and the mostly ladino east, where they won support among poor farmers. In March 1963 the defence minister, Colonel Enrique Peralta Azurdia, overthrew Ydígoras to prevent the return of the reformist former president Juan José Arévalo, and the army began to build up its counterinsurgency forces with US aid."
+    facts:
+      - [Officers’ revolt, "13 November 1960"]
+      - [Rebel Armed Forces (FAR) founded, "1962"]
+      - [Peralta Azurdia coup, "31 March 1963"]
+    markers:
+      - kind: taken
+        side: gov
+        name: Zacapa
+        date: November 1960
+        text: The rebel officers seized the garrison; the army retook it within days.
+        lonlat: [-89.529, 14.972]
+        lp: l
+      - kind: taken
+        side: gov
+        name: Puerto Barrios
+        date: November 1960
+        text: The port, held briefly by the rebels in November 1960.
+        lonlat: [-88.594, 15.727]
+      - kind: event
+        side: gov
+        name: Retalhuleu
+        date: 1960–1961
+        text: The CIA airbase where Cuban exiles trained for the Bay of Pigs invasion; its aircraft helped crush the revolt.
+        lonlat: [-91.680, 14.540]
+      - kind: held
+        side: urng
+        name: Sierra de las Minas
+        date: 1962–1967
+        text: The mountain range where the FAR’s fronts operated in the 1960s.
+        lonlat: [-89.667, 15.167]
+      - kind: capital
+        side: gov
+        name: Guatemala City
+        date: 1960–1996
+        text: The capital, scene of urban guerrilla attacks and of death-squad killings throughout the war.
+        lonlat: [-90.513, 14.642]
+    arrows:
+      - side: urng
+        label: MR-13 and FAR
+        via: [[-89.53, 14.97], [-89.60, 15.08], [-89.67, 15.17]]
+    areas:
+      - style: contested
+        side: urng
+        label: Guerrilla zones of the 1960s
+        atoms: [GT-ZA, GT-IZ]
+  - title: Counterinsurgency in the east and the death squads
+    date: 1966–1971
+    when: "1966-10-01"
+    borders: "1970-12-31"
+    countries: [gt, us]
+    body:
+      - "In 1966 a civilian, Julio César Méndez Montenegro, was elected president, but he gave the army a free hand against the guerrillas. Colonel Carlos Arana Osorio, commander in Zacapa, led a campaign in Zacapa and Izabal in 1966–1968, with US advisers, aircraft and money, and with armed civilian commissioners and right-wing death squads such as the Mano Blanca. The guerrillas lost their rural bases, and Turcios Lima had already died in a car crash in October 1966. Estimates of the people killed in the campaign, most of them peasants, range from about 3,000 to 8,000. Arana became known as the “butcher of Zacapa”."
+      - "The surviving guerrillas turned to the cities. The FAR killed the US ambassador, John Gordon Mein, in an attempted kidnapping on 28 August 1968, and in 1970 kidnapped and killed the West German ambassador, Count Karl von Spreti, when the government refused to release prisoners in exchange. Arana won the presidency in 1970 and declared a state of siege; death squads and the security forces killed or disappeared thousands of suspected leftists, students, trade unionists and politicians in the early 1970s. Guatemala became one of the first countries where “disappearance” was used systematically as a tool of repression."
+    facts:
+      - [Arana’s Zacapa campaign, "1966–1968"]
+      - [Killed in the campaign, "about 3,000–8,000 (estimates)"]
+      - [US ambassador Mein killed, "28 August 1968"]
+      - [Arana president, "1970–1974"]
+    markers:
+      - kind: event
+        side: gov
+        name: Zacapa
+        date: 1966–1968
+        text: Headquarters of Colonel Arana’s counterinsurgency campaign in the east.
+        lonlat: [-89.529, 14.972]
+        lp: l
+      - kind: event
+        side: urng
+        name: Guatemala City
+        date: 1968–1970
+        text: The FAR killed the US ambassador in 1968 and the West German ambassador in 1970; death squads killed thousands in the capital in these years.
+        lonlat: [-90.513, 14.642]
+    arrows:
+      - side: gov
+        label: Arana
+        via: [[-89.53, 14.97], [-89.40, 15.15], [-89.10, 15.35], [-88.85, 15.55]]
+    areas:
+      - style: occupied
+        side: gov
+        label: Arana’s counterinsurgency campaign, 1966–1968
+        atoms: [GT-ZA, GT-IZ]
+  - title: The guerrillas move to the highlands
+    date: 1972–1979
+    when: "1972-01-19"
+    borders: "1979-12-31"
+    countries: [gt, mx]
+    body:
+      - "Survivors of the 1960s drew a lesson from their defeat: they had to win the support of the Maya majority of the western highlands, where most people lived as small farmers or seasonal labourers on the coffee and cotton plantations of the Pacific coast. On 19 January 1972 a small group of the new Guerrilla Army of the Poor (EGP) crossed from Mexico into the rainforest of the Ixcán, in northern Quiché, and spent years building support in the Ixil area and the highlands. The Organisation of the People in Arms (ORPA), founded in 1971, did the same in San Marcos and around Lake Atitlán, and announced itself in 1979."
+      - "Highland communities were also organising peacefully, through Catholic Action, cooperatives and, after the earthquake of 4 February 1976, which killed about 23,000 people, reconstruction committees. In 1978 the Committee of Peasant Unity (CUC) united Maya and ladino rural workers. The army saw all this as subversion. On 29 May 1978 soldiers fired on Q’eqchi’ farmers who had come to the town square of Panzós to press land claims, killing dozens; estimates range from about 35 to over 100. Under General Romeo Lucas García, president from July 1978, killings of community leaders, priests and catechists spread through the highlands."
+    facts:
+      - [EGP enters the Ixcán, "19 January 1972"]
+      - [Guatemala earthquake, "4 February 1976, about 23,000 dead"]
+      - [Panzós massacre, "29 May 1978"]
+    markers:
+      - kind: event
+        side: urng
+        name: Ixcán
+        date: 19 January 1972
+        text: The first EGP fighters crossed from Mexico into the rainforest here.
+        lonlat: [-90.782, 15.988]
+      - kind: held
+        side: urng
+        name: Nebaj (Ixil area)
+        date: 1970s
+        text: The Ixil Maya towns of Nebaj, Chajul and Cotzal became a centre of EGP support.
+        lonlat: [-91.147, 15.408]
+        lp: l
+      - kind: event
+        side: gov
+        name: Panzós
+        date: 29 May 1978
+        text: Soldiers fired on Q’eqchi’ farmers gathered in the town square to press land claims, killing dozens.
+        lonlat: [-89.667, 15.400]
+      - kind: held
+        side: urng
+        name: San Marcos
+        date: 1971–1979
+        text: ORPA built its base in the mountains of San Marcos and around Lake Atitlán.
+        lonlat: [-91.794, 14.963]
+        lp: l
+    arrows:
+      - side: urng
+        label: EGP
+        via: [[-91.10, 16.25], [-90.90, 16.10], [-90.78, 15.99], [-90.95, 15.70], [-91.10, 15.45]]
+  - title: The Spanish embassy fire and the guerrilla high tide
+    date: 1979–1981
+    when: "1980-01-31"
+    borders: "1981-06-30"
+    countries: [gt, es]
+    body:
+      - "In the cities the government of Lucas García had leaders of the democratic opposition killed, among them the social democrats Alberto Fuentes Mohr and Manuel Colom Argueta in 1979, together with hundreds of students, union leaders and university teachers. On 31 January 1980 a group of K’iche’ and Ixil peasants from Quiché, with student supporters, occupied the Spanish embassy in Guatemala City to draw attention to army killings in their villages. Against the wishes of the Spanish ambassador, the police stormed the building, and a fire broke out that killed 37 people, among them Vicente Menchú, the father of Rigoberta Menchú; the one surviving occupier was abducted from his hospital bed and murdered. Spain broke off diplomatic relations."
+      - "The guerrillas grew fast in 1980 and 1981, as repression drove young Maya men and women to join them. The EGP, ORPA, the FAR, now based in Petén, and the PGT may have had 6,000 to 8,000 fighters and perhaps 250,000 to 500,000 active supporters, and controlled or contested large parts of Quiché, Huehuetenango, Chimaltenango, San Marcos, Sololá and Petén. Their leaders spoke of a coming victory, as in Nicaragua in 1979, but they were poorly armed and could not protect the communities that backed them."
+    facts:
+      - [Spanish embassy fire, "31 January 1980, 37 dead"]
+      - [Guerrilla fighters, "about 6,000–8,000 at the peak (estimates)"]
+    markers:
+      - kind: event
+        side: gov
+        name: Spanish embassy, Guatemala City
+        date: 31 January 1980
+        text: Police stormed the embassy occupied by peasants from Quiché; 37 people died in the fire.
+        lonlat: [-90.513, 14.642]
+      - kind: held
+        side: urng
+        name: Chajul
+        date: 1980–1981
+        text: One of the Ixil towns where the EGP had wide support.
+        lonlat: [-91.035, 15.487]
+      - kind: held
+        side: urng
+        name: Huehuetenango
+        date: 1980–1981
+        text: The EGP was active across the north of Huehuetenango department.
+        lonlat: [-91.476, 15.315]
+        lp: l
+    areas:
+      - style: contested
+        side: urng
+        label: Guerrilla areas, 1981
+        atoms: [GT-QC, GT-HU, GT-CM, GT-SM, GT-SO, GT-PE, GT-AV]
+  - title: Scorched earth
+    date: 1981–1983
+    when: "1982-03-23"
+    borders: "1983-08-08"
+    countries: [gt, mx]
+    body:
+      - "From mid-1981 the army went over to an all-out campaign against the guerrillas’ social base. It began under Lucas García, whose troops destroyed guerrilla safe houses in the capital and then swept through Chimaltenango and Quiché, and continued after a group of young officers overthrew him on 23 March 1982 and installed General Efraín Ríos Montt. His Plan Victoria 82 combined “rifles and beans”: food and work for communities that submitted, and death for those suspected of helping the guerrillas. Soldiers, often with civil patrols from neighbouring villages, surrounded Maya communities, killed men, women and children, burned houses and crops and slaughtered animals. The truth commission later counted 626 massacres by the state."
+      - "Among the worst were Río Negro, near Rabinal, where 177 women and children were killed on 13 March 1982, the San Francisco estate in Nentón, where about 350 people died on 17 July 1982, and Las Dos Erres in Petén, where special forces (Kaibiles) killed some 200 people in December 1982. Between 1981 and 1983 the army destroyed about 440 villages, and hundreds of thousands of people fled to the mountains, the cities or Mexico, where some 150,000 found refuge. All men in the highlands were forced to serve in civil defence patrols, which numbered up to about a million members in 1983."
+      - "The guerrillas, who had united in the Guatemalan National Revolutionary Unity (URNG) on 7 February 1982, lost most of their support base and were pushed back into remote mountains and forests. The truth commission concluded that in the Ixil area, Zacualpa, northern Huehuetenango and Rabinal, state agents had committed acts of genocide against the Maya people. The United States, whose military aid had stopped in 1977 over human rights, resumed some sales and aid under President Reagan, who said in December 1982 that Ríos Montt had been given “a bum rap”."
+    facts:
+      - [Ríos Montt coup, "23 March 1982"]
+      - [URNG founded, "7 February 1982"]
+      - [Massacres counted by the truth commission, "626 by state forces"]
+      - [Refugees in Mexico, "about 150,000 (estimate)"]
+    markers:
+      - kind: event
+        side: gov
+        name: Río Negro and Plan de Sánchez (Rabinal)
+        date: 13 March and 18 July 1982
+        text: The army and civil patrols killed 177 women and children of Río Negro and over 250 people at Plan de Sánchez.
+        lonlat: [-90.489, 15.068]
+      - kind: event
+        side: gov
+        name: San Francisco (Nentón)
+        date: 17 July 1982
+        text: Soldiers killed about 350 people on the estate of San Francisco.
+        lonlat: [-91.750, 15.800]
+      - kind: event
+        side: gov
+        name: Las Dos Erres (La Libertad)
+        date: 6–8 December 1982
+        text: Kaibil special forces killed some 200 people in the village; several were convicted in 2011.
+        lonlat: [-90.117, 16.783]
+      - kind: event
+        side: gov
+        name: Nebaj (Ixil area)
+        date: 1981–1983
+        text: The army destroyed most Ixil villages; the truth commission found acts of genocide against the Ixil.
+        lonlat: [-91.147, 15.408]
+        lp: l
+      - kind: event
+        side: none
+        name: Comitán (refugee camps)
+        date: 1982–1993
+        text: Refugees from Guatemala lived in camps across Chiapas, and later in Campeche and Quintana Roo.
+        lonlat: [-92.133, 16.250]
+    arrows:
+      - side: none
+        label: Refugees to Mexico
+        via: [[-91.15, 15.45], [-91.50, 15.80], [-91.85, 16.05], [-92.10, 16.22]]
+      - side: gov
+        via: [[-90.51, 14.64], [-90.80, 14.75], [-91.00, 15.05], [-91.12, 15.38]]
+    areas:
+      - style: outline
+        side: gov
+        label: Regions where the truth commission found acts of genocide, 1981–1983 (Ixil, Zacualpa, northern Huehuetenango, Rabinal)
+        atoms: [GT-QC, GT-HU, GT-BV]
+  - title: Model villages and the return to civilian rule
+    date: 1983–1993
+    when: "1986-01-14"
+    borders: "1990-12-31"
+    countries: [gt, mx]
+    body:
+      - "General Óscar Mejía Víctores overthrew Ríos Montt in August 1983 and continued the counterinsurgency by other means: survivors were resettled in army-built “model villages” and “development poles” under military control, and the civil patrols stayed. Some displaced communities refused to surrender and lived for years hidden in the forests of the Ixcán, the Sierra and Petén as Communities of Population in Resistance, under army attack. The guerrillas, reduced to perhaps 1,000 to 3,000 fighters, kept up a smaller war in the north and on the Pacific slopes."
+      - "Under international and domestic pressure the army allowed a return to civilian rule. A new constitution was adopted in 1985, and the Christian Democrat Vinicio Cerezo took office as president in January 1986, though the army kept real power. Killings continued: the anthropologist Myrna Mack, who studied the displaced, was stabbed to death in September 1990, and on 2 December 1990 soldiers fired on unarmed residents of Santiago Atitlán, killing 13; the townspeople forced the army to leave. In 1992 the K’iche’ activist Rigoberta Menchú won the Nobel Peace Prize, and in January 1993 the first organised group of refugees returned from Mexico to the Ixcán."
+    facts:
+      - [Mejía Víctores coup, "8 August 1983"]
+      - [Cerezo takes office, "14 January 1986"]
+      - [Santiago Atitlán massacre, "2 December 1990"]
+      - ["Rigoberta Menchú, Nobel Peace Prize", "1992"]
+    markers:
+      - kind: event
+        side: gov
+        name: Santiago Atitlán
+        date: 2 December 1990
+        text: Soldiers killed 13 unarmed residents; the town expelled the army garrison.
+        lonlat: [-91.233, 14.633]
+      - kind: held
+        side: urng
+        name: Ixcán
+        date: 1983–1993
+        text: Communities of Population in Resistance hid in the forests here; the first organised return of refugees from Mexico came in January 1993.
+        lonlat: [-90.782, 15.988]
+      - kind: capital
+        side: gov
+        name: Guatemala City
+        date: 1986
+        text: Vinicio Cerezo became the first civilian president in 16 years.
+        lonlat: [-90.513, 14.642]
+    arrows:
+      - side: none
+        label: Refugees return, 1993
+        via: [[-92.10, 16.22], [-91.60, 16.20], [-91.10, 16.10], [-90.80, 16.00]]
+  - title: The peace accords
+    date: 1990–1996
+    when: "1996-12-29"
+    borders: "1996-12-29"
+    countries: [gt, mx, no]
+    body:
+      - "Talks between the government’s reconciliation commission and the URNG began in Oslo in March 1990, under the regional peace process launched at Esquipulas in 1987, and from 1994 were mediated by the United Nations, with Mexico, Norway, Spain, Colombia, the United States and Venezuela as “friends” of the process. A series of accords followed: on human rights in March 1994, which brought a UN verification mission (MINUGUA); on the resettlement of the displaced; on a truth commission; on the identity and rights of indigenous peoples in March 1995; and on social and economic questions and the role of the army in 1996. Violence went on during the talks: on 5 October 1995 an army patrol killed 11 returned refugees at Xamán in Alta Verapaz."
+      - "President Álvaro Arzú, who took office in January 1996, and the URNG commanders signed a definitive ceasefire in Oslo on 4 December and the Accord for a Firm and Lasting Peace in the National Palace in Guatemala City on 29 December 1996. About 3,000 URNG fighters demobilised under UN supervision in early 1997, and the URNG became a political party. The civil patrols were dissolved, the army was reduced by a third and its role limited to external defence, and the accords promised land, tax and judicial reforms and recognition of Guatemala as a multi-ethnic, multilingual nation, though many of these promises were never fulfilled."
+    facts:
+      - [Talks begin in Oslo, "March 1990"]
+      - [Human rights accord, "29 March 1994"]
+      - [Xamán massacre, "5 October 1995"]
+      - [Accord for a Firm and Lasting Peace, "29 December 1996"]
+    markers:
+      - kind: event
+        side: gov
+        name: Xamán (Chisec)
+        date: 5 October 1995
+        text: An army patrol killed 11 returned refugees in the community of Aurora 8 de Octubre.
+        lonlat: [-90.322, 15.812]
+      - kind: treaty
+        side: none
+        name: Guatemala City
+        date: 29 December 1996
+        text: The Accord for a Firm and Lasting Peace was signed in the National Palace, ending the war.
+        lonlat: [-90.513, 14.642]
+  - title: Memory and justice
+    date: 1998–2016
+    when: "1999-02-25"
+    borders: "1999-02-25"
+    countries: [gt, us]
+    body:
+      - "On 24 April 1998 the Catholic Church’s Recovery of Historical Memory project (REMHI) published its report, Guatemala: Never Again; two days later its director, Bishop Juan Gerardi, was beaten to death in his garage, and in 2001 a retired army colonel and his son, an army captain, a former presidential guard and a priest were convicted of the murder. On 25 February 1999 the UN-backed Commission for Historical Clarification presented Guatemala, Memory of Silence. It estimated that more than 200,000 people had been killed or disappeared, found that 83 per cent of the identified victims were Maya, attributed 93 per cent of the violations to the state and 3 per cent to the guerrillas, and concluded that acts of genocide had been committed. In March 1999 President Bill Clinton, in Guatemala City, said that US support for the forces responsible had been wrong."
+      - "Prosecutions came slowly. Former soldiers were convicted for the Río Negro, Dos Erres and Plan de Sánchez massacres, and in 2016 two former officers were convicted for the sexual slavery of Q’eqchi’ women at the Sepur Zarco outpost. On 10 May 2013 Ríos Montt was found guilty of genocide and crimes against humanity against the Ixil Maya and sentenced to 80 years, the first former head of state convicted of genocide by a court of his own country; the Constitutional Court annulled the verdict ten days later, and he died in 2018 during a retrial. Exhumations of clandestine graves continue across the highlands."
+    facts:
+      - [REMHI report; Bishop Gerardi killed, "24 and 26 April 1998"]
+      - [Truth commission report, "25 February 1999"]
+      - [Killed or disappeared, "more than 200,000 (CEH estimate)"]
+      - [Ríos Montt verdict, "10 May 2013, annulled 20 May 2013"]
+    markers:
+      - kind: event
+        side: none
+        name: Guatemala City
+        date: 1998–2013
+        text: Where the REMHI and CEH reports were presented, and where Ríos Montt was tried.
+        lonlat: [-90.513, 14.642]
+      - kind: event
+        side: none
+        name: Nebaj (Ixil area)
+        date: 2013
+        text: Ixil survivors testified at Ríos Montt’s trial.
+        lonlat: [-91.147, 15.408]
+        lp: l

@@ -1,0 +1,172 @@
+# Polities of Oceania (wave 16): Australia, New Zealand, Melanesia,
+# Micronesia, Polynesia and Hawaii. Modern states are in world.yaml
+# (australia, new-zealand, papua-new-guinea, solomon-islands, vanuatu, fiji,
+# samoa, tonga, kiribati, tuvalu, nauru, micronesia, marshall-islands,
+# palau); their colonial names belong in world.yaml as `names`. Guam, the
+# Northern Marianas, American Samoa, the minor outlying islands and Hawaii
+# after 1898 are united-states, Pitcairn united-kingdom, Norfolk Island
+# australia, Tokelau new-zealand. The Marianas and Carolines before 1899 are
+# spanish-east-indies (southeast-asia.yaml).
+# Colours are placeholders for tools/palette.mjs; names: [[until, earlier name]].
+
+# ---- Before the colonies
+- id: saudeleur
+  name: Saudeleur dynasty
+  color: "#cbe9df"
+  ink: brown
+  countries: [fm]
+- id: kingdom-of-hawaii
+  name: Republic of Hawaii
+  names: [["1795-02", Hawaiʻi], ["1893-01-17", Kingdom of Hawaii], ["1894-07-04", Provisional Government of Hawaii]]
+  color: "#f0dfc0"
+  ink: orange
+  countries: [us, um]
+  aliases: [Kingdom of Hawaii]
+- id: maui-chiefdom
+  name: Maui
+  color: "#ffd7c2"
+  ink: green
+  countries: [us]
+- id: oahu-chiefdom
+  name: Oʻahu
+  color: "#e9d0ea"
+  ink: blue
+  countries: [us]
+- id: kauai-chiefdom
+  name: Kauaʻi
+  color: "#f9cbd7"
+  ink: magenta
+  countries: [us]
+- id: kingdom-of-tahiti
+  name: Kingdom of Tahiti
+  color: "#b4dfdd"
+  ink: red
+  countries: [pf]
+- id: leeward-islands-kingdoms
+  name: Kingdoms of the Leeward Islands
+  color: "#f6d8e0"
+  ink: teal
+  countries: [pf]
+
+# ---- Australian colonies (one polity per colony; all become australia on 1901-01-01)
+- id: new-south-wales
+  name: New South Wales
+  color: "#d2e8d5"
+  ink: red
+  countries: [au, nz, nf]
+  aliases: [New South Wales]
+- id: tasmania
+  name: Tasmania
+  names: [["1856-01-01", Van Diemen’s Land]]
+  color: "#e3e4c9"
+  ink: navy
+  countries: [au, nf]
+- id: western-australia
+  name: Western Australia
+  names: [["1832", Swan River Colony]]
+  color: "#f7dcc3"
+  ink: gold
+  countries: [au]
+- id: south-australia
+  name: South Australia
+  color: "#ead1e0"
+  ink: purple
+  countries: [au]
+- id: victoria
+  name: Victoria
+  color: "#ffdbc6"
+  ink: teal
+  countries: [au]
+- id: queensland
+  name: Queensland
+  color: "#ffd9cd"
+  ink: brown
+  countries: [au]
+
+# ---- New Guinea and the Solomons
+- id: papua
+  name: Territory of Papua
+  names: [["1888-09-04", British New Guinea Protectorate], ["1906-09-01", British New Guinea]]
+  color: "#bcdfcc"
+  ink: red
+  countries: [pg]
+- id: german-new-guinea
+  name: German New Guinea
+  color: "#ebd9f8"
+  ink: slate
+  countries: [pg, sb, fm, mp, pw, mh, nr]
+- id: german-marshall-islands
+  name: Marshall Islands Protectorate
+  color: "#cbe9df"
+  ink: slate
+  countries: [mh, nr]
+- id: territory-of-new-guinea
+  name: Territory of New Guinea
+  names: [["1921-05-09", Australian military administration of German New Guinea]]
+  color: "#f4d8e5"
+  ink: orange
+  countries: [pg]
+
+# ---- Micronesia under Japan and the United States
+- id: south-seas-mandate
+  name: South Seas Mandate
+  names: [["1920-12-17", Japanese-occupied German Micronesia]]
+  color: "#dbe6cd"
+  ink: teal
+  countries: [fm, pw, mp, mh]
+- id: trust-territory-pacific-islands
+  name: Trust Territory of the Pacific Islands
+  names: [["1947-07-18", United States Navy military government]]
+  color: "#dbe6cd"
+  ink: navy
+  countries: [fm, pw, mp, mh]
+
+# ---- Polynesia
+- id: german-samoa
+  name: German Samoa
+  color: "#dbe6cd"
+  ink: slate
+  countries: [ws]
+- id: french-polynesia
+  name: French Polynesia
+  names: [["1957", French Establishments in Oceania]]
+  color: "#eed3c6"
+  ink: navy
+  countries: [pf]
+- id: wallis-and-futuna
+  name: Wallis and Futuna
+  color: "#e6d1bd"
+  ink: purple
+  countries: [wf]
+- id: cook-islands
+  name: Cook Islands
+  names: [["1901-06-11", Cook Islands (British protectorate)]]
+  color: "#b4dfdd"
+  ink: green
+  countries: [ck]
+- id: niue
+  name: Niue
+  color: "#ead1e0"
+  ink: gold
+  countries: [nu]
+  aliases: [Niue]
+- id: gilbert-and-ellice-islands
+  name: Gilbert Islands
+  names: [["1916-01-12", Gilbert and Ellice Islands Protectorate], ["1975-10-01", Gilbert and Ellice Islands Colony]]
+  color: "#dbdbc1"
+  ink: red
+  countries: [ki, tv, tk]
+
+# ---- Melanesia under France and the condominium
+- id: new-caledonia
+  name: New Caledonia
+  color: "#d1dab9"
+  ink: navy
+  countries: [nc]
+  aliases: [New Caledonia]
+- id: new-hebrides
+  name: New Hebrides
+  color: "#cbe9df"
+  ink: purple
+  countries: [vu]
+  aliases: [New Hebrides]

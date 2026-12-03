@@ -1,0 +1,491 @@
+id: chilean-war-of-independence
+name: Chilean War of Independence
+start: "1810-09-18"
+end: "1826-01-19"
+tier: A
+summary: "The war by which Chile won its independence from Spain. On 18 September 1810 a town meeting in Santiago set up a governing junta, still in the name of King Ferdinand VII, and under José Miguel Carrera the patriots moved towards self-rule. The viceroy of Peru, José Fernando de Abascal, sent expeditions that raised armies among the royalists of Concepción, Valdivia and Chiloé; after two years of fighting the royalists under Mariano Osorio crushed the patriots at Rancagua on 1–2 October 1814, and the leaders who escaped fled across the Andes to Mendoza. There José de San Martín built the Army of the Andes, which crossed the mountains with Chilean exiles under Bernardo O’Higgins and won at Chacabuco on 12 February 1817. O’Higgins became Supreme Director and proclaimed independence on 12 February 1818, and after a night defeat at Cancha Rayada the patriots won the decisive battle of Maipú on 5 April 1818. A Chilean navy under Lord Cochrane took Valdivia in 1820 and carried San Martín’s expedition to Peru. Royalist bands and Mapuche allies fought on in the south in the “war to the death” until the 1820s, and the last royalist stronghold, the island of Chiloé, surrendered in January 1826."
+countries: [cl, ar, pe, es]
+sides:
+  - id: cl
+    name: Patriots (Chile, with the Army of the Andes of the United Provinces of the Río de la Plata)
+    polities: [chile, argentina]
+    ink: blue
+    moves: Patriot moves
+    success: Patriot success
+  - id: ro
+    name: Royalists (the Viceroyalty of Peru and Spain, with Chilean royalists and Mapuche allies)
+    polities: [viceroyalty-of-peru, spain, mapuche]
+    ink: red
+    moves: Royalist moves
+    success: Royalist success
+notes:
+  - "Chilean historians divide the period into the Patria Vieja (Old Fatherland, 1810–1814), the Reconquista (Spanish reconquest, 1814–1817) and the Patria Nueva (New Fatherland, from 1817). The war is often dated from 1812 or 1813, when the fighting began."
+  - "Most royalist soldiers were Chileans, many from Concepción, Valdivia and Chiloé, and Peruvians; only a few units, such as the Talavera regiment of 1814, came from Spain. Many Mapuche lineages fought for the king, who had recognised their land in the colonial parliaments, while others sided with the patriots."
+  - "Troop numbers and losses differ between sources, and Chilean, Argentine and Spanish accounts weigh the roles of O’Higgins, Carrera and San Martín differently."
+sources:
+  - title: Chilean War of Independence (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Chilean_War_of_Independence
+  - title: Chile, the struggle for independence (Britannica)
+    url: https://www.britannica.com/place/Chile/The-struggle-for-independence
+  - title: Revolución y Guerra de Independencia en Chile (1808–1826) (Memoria Chilena, Biblioteca Nacional de Chile)
+    url: https://www.memoriachilena.gob.cl/602/w3-article-692.html
+  - title: Disaster of Rancagua (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Disaster_of_Rancagua
+  - title: Crossing of the Andes (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Crossing_of_the_Andes
+  - title: Battle of Chacabuco (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Chacabuco
+  - title: Battle of Maipú (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Maip%C3%BA
+  - title: Capture of Valdivia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Capture_of_Valdivia
+  - title: Guerra a muerte (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Guerra_a_muerte
+  - title: Battle of Bellavista (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Bellavista
+  - title: Tratado de Tantauco (text, Wikisource)
+    url: https://es.wikisource.org/wiki/Tratado_de_Tantauco
+  - title: Bernardo O’Higgins (Britannica)
+    url: https://www.britannica.com/biography/Bernardo-OHiggins
+steps:
+  - title: The junta and the Patria Vieja
+    date: 1810–1812
+    when: "1810-09-18"
+    borders: "1812-10-27"
+    countries: [cl, es]
+    body:
+      - "When news came that the French had overrun Spain, the creole elite of Santiago forced the unpopular governor, Francisco Antonio García Carrasco, to resign in July 1810, and on 18 September an open town meeting set up a governing junta under the elderly Count Mateo de Toro y Zambrano, which swore to rule for the captive Ferdinand VII. Chileans celebrate the day as their national holiday. The junta opened the ports to foreign trade and called a congress, which met in July 1811 after a royalist mutiny led by Colonel Tomás de Figueroa had been put down on 1 April."
+      - "José Miguel Carrera, a young officer back from the war in Spain, took power with his brothers in a series of coups in September–December 1811 and dissolved the congress. His government adopted a national flag, founded the first newspaper, La Aurora de Chile, and in 1812 issued a provisional constitution that recognised Ferdinand but declared that no order from outside Chile was to be obeyed. Congress had already passed a law freeing the children of enslaved mothers. In Lima, Viceroy Abascal decided to put an end to the Chilean government by force."
+    facts:
+      - [First Government Junta, "18 September 1810"]
+      - [Figueroa mutiny, "1 April 1811"]
+      - [Carrera’s coups, "September–December 1811"]
+      - [Provisional constitution, "October 1812"]
+    markers:
+      - kind: capital
+        side: cl
+        name: Santiago
+        date: 18 September 1810
+        text: The open town meeting set up the first junta.
+        lonlat: [-70.650, -33.438]
+      - kind: event
+        side: ro
+        name: Concepción
+        date: 1810–1817
+        text: Capital of the southern intendancy, where royalist feeling was strong among the clergy, garrison and landowners.
+        lonlat: [-73.050, -36.827]
+      - kind: event
+        side: ro
+        name: Valdivia
+        date: 1810–1820
+        text: The royalist fortress in the south, which sent troops against the junta.
+        lonlat: [-73.245, -39.814]
+  - title: Pareja’s invasion and the siege of Chillán
+    date: March – November 1813
+    when: "1813-04-27"
+    borders: "1813-10-17"
+    countries: [cl, pe, es]
+    body:
+      - "In March 1813 Abascal sent Brigadier Antonio Pareja with a few officers, some troops and money to the south of Chile, where royalist feeling was strong. He landed near Talcahuano on 26 March, took Concepción, raised an army of several thousand among the garrisons of Valdivia and Chiloé and the people of the south, and marched north. On the night of 27 April a patriot force surprised his camp at Yerbas Buenas, and an indecisive battle at San Carlos on 15 May stopped his advance. Pareja fell ill and died at Chillán, where the royalists dug in under Juan Francisco Sánchez."
+      - "Carrera besieged Chillán in July and August 1813 in the southern winter, but failed to take it, and his army suffered from rain, hunger and desertion. On 17 October at El Roble, on the Itata, the royalists surprised the patriot camp; Bernardo O’Higgins, son of a former viceroy of Peru and a landowner from the south, rallied the troops, and the attack was beaten off. Blaming Carrera for the failures, the junta replaced him with O’Higgins in November 1813."
+    facts:
+      - [Pareja lands, "26 March 1813"]
+      - [Battle of Yerbas Buenas, "27 April 1813"]
+      - [Battle of San Carlos, "15 May 1813"]
+      - [Siege of Chillán, "July – August 1813"]
+      - [Battle of El Roble, "17 October 1813"]
+    markers:
+      - kind: taken
+        side: ro
+        name: Concepción
+        date: March 1813
+        text: Taken by Pareja soon after his landing; the royalist base in the south.
+        lonlat: [-73.050, -36.827]
+      - kind: battle
+        side: cl
+        name: Yerbas Buenas
+        date: 27 April 1813
+        text: A patriot night attack surprised Pareja’s camp, the first battle of the war.
+        lonlat: [-71.580, -35.750]
+      - kind: battle
+        name: San Carlos
+        date: 15 May 1813
+        text: An indecisive battle that halted Pareja’s advance.
+        lonlat: [-71.958, -36.424]
+      - kind: siege
+        side: ro
+        name: Chillán
+        date: July – August 1813
+        text: Carrera’s winter siege failed.
+        lonlat: [-72.103, -36.606]
+      - kind: battle
+        side: cl
+        name: El Roble
+        date: 17 October 1813
+        text: O’Higgins rallied the patriots against a royalist surprise attack (marker approximate).
+        lonlat: [-72.40, -36.70]
+        lp: l
+    arrows:
+      - side: ro
+        label: Pareja
+        phase: 1
+        via: [[-73.05, -36.80], [-72.40, -36.55], [-72.00, -36.30], [-71.62, -35.80]]
+      - side: cl
+        label: Carrera
+        phase: 2
+        via: [[-71.65, -35.43], [-71.80, -35.90], [-71.96, -36.40], [-72.08, -36.58]]
+  - title: Gaínza and the Treaty of Lircay
+    date: January – May 1814
+    when: "1814-05-03"
+    borders: "1814-05-03"
+    countries: [cl, pe, es, gb]
+    body:
+      - "In January 1814 Abascal sent Brigadier Gabino Gaínza with reinforcements from Peru, who landed at Arauco and marched north. A royalist column took Talca on 4 March, opening the road to Santiago. O’Higgins and Juan Mackenna held off Gaínza at El Membrillar and Quechereguas, but a patriot force was routed at Cancha Rayada near Talca, and Carrera was captured by the royalists. The royalists held the south, where many towns and the frontier favoured the king, and the patriots the centre; both armies were exhausted."
+      - "The British commodore James Hillyar, whose ships were in the Pacific to hunt an American frigate, offered to mediate. On 3 May 1814, on the banks of the Lircay River near Talca, Gaínza, O’Higgins and Mackenna signed a treaty by which Chile would recognise Ferdinand VII and the Spanish regency and send deputies to the Cortes, while keeping its own government; Gaínza was to withdraw his army within weeks. Neither side trusted the agreement. Carrera, escaping his captors, overthrew the junta in July, and Abascal rejected the treaty and sent a new army."
+    facts:
+      - [Gaínza lands at Arauco, "January 1814"]
+      - [Talca taken by the royalists, "4 March 1814"]
+      - [Battle of El Membrillar, "20 March 1814"]
+      - [Treaty of Lircay, "3 May 1814"]
+    markers:
+      - kind: treaty
+        name: Lircay (Talca)
+        date: 3 May 1814
+        text: The treaty mediated by Commodore Hillyar; a patriot force had been routed at Cancha Rayada nearby in March.
+        lonlat: [-71.655, -35.427]
+      - kind: battle
+        side: cl
+        name: El Membrillar
+        date: 20 March 1814
+        text: O’Higgins’s and Mackenna’s forces held against the royalists (marker approximate).
+        lonlat: [-72.43, -36.55]
+      - kind: battle
+        side: cl
+        name: Quechereguas
+        date: 8 April 1814
+        text: The patriots stopped Gaínza’s advance on the road north of Talca (marker approximate).
+        lonlat: [-71.33, -35.13]
+      - kind: event
+        side: ro
+        name: Arauco
+        date: January 1814
+        text: Gaínza landed here with the reinforcements from Peru.
+        lonlat: [-73.317, -37.246]
+    arrows:
+      - side: ro
+        label: Gaínza
+        via: [[-73.32, -37.25], [-72.90, -36.90], [-72.30, -36.40], [-71.66, -35.45]]
+  - title: Rancagua
+    date: August – October 1814
+    when: "1814-10-01"
+    borders: "1814-10-09"
+    countries: [cl, pe, es]
+    body:
+      - "Abascal sent Brigadier Mariano Osorio with about 600 soldiers, among them the Talavera regiment from Spain, who landed at Talcahuano in August 1814, took command of the royalist army of the south, some 5,000 men, and marched on Santiago. The patriots were divided: Carrera and O’Higgins had come close to fighting each other, and joined forces only when Osorio was across the Maule. Abascal knew by then that Ferdinand VII had returned to the throne in Spain in March 1814, and saw no reason to accept a Chilean government of its own."
+      - "O’Higgins, with about 1,700 men, shut himself up in the town of Rancagua, south of Santiago, expecting Carrera to come to his aid. On 1 October Osorio’s army attacked from all sides. The defenders fought from barricades around the main square for more than a day, without water and with their powder running out, while Carrera’s division withdrew. On 2 October O’Higgins broke out with a few hundred horsemen. The royalists killed many of the wounded and prisoners. Osorio entered Santiago days later, and some 2,000 to 3,000 patriots, with Carrera and O’Higgins, fled across the Andes to Mendoza."
+    facts:
+      - [Osorio lands at Talcahuano, "August 1814"]
+      - [Battle of Rancagua, "1–2 October 1814"]
+      - [Patriot force at Rancagua, "about 1,700"]
+      - [Royalist army, "about 5,000"]
+    markers:
+      - kind: battle
+        side: ro
+        name: Rancagua
+        date: 1–2 October 1814
+        text: Osorio’s army stormed the town; O’Higgins broke out with a few hundred men.
+        lonlat: [-70.744, -34.170]
+      - kind: taken
+        side: ro
+        name: Santiago
+        date: October 1814
+        text: Osorio entered the capital, ending the Patria Vieja.
+        lonlat: [-70.650, -33.438]
+      - kind: event
+        side: cl
+        name: Mendoza
+        date: October 1814
+        text: The patriot exiles found refuge with San Martín, governor of Cuyo.
+        lonlat: [-68.845, -32.890]
+    arrows:
+      - side: ro
+        label: Osorio
+        phase: 1
+        via: [[-73.10, -36.72], [-72.10, -36.20], [-71.40, -35.20], [-70.80, -34.25]]
+      - side: cl
+        label: Exiles
+        phase: 2
+        via: [[-70.70, -33.80], [-70.60, -33.20], [-70.10, -32.85], [-69.35, -32.60], [-68.85, -32.89]]
+  - title: The Reconquista and the Army of the Andes
+    date: 1814–1816
+    when: "1815-12"
+    borders: "1816-12-31"
+    countries: [cl, ar, es]
+    body:
+      - "Osorio and, from December 1815, Governor Casimiro Marcó del Pont restored royal rule. Leading patriots were sent to the island of Juan Fernández, property of exiles was seized, and a tribunal judged those suspected of disloyalty; the harshness of the Talavera regiment turned many Chileans against the Crown. The lawyer Manuel Rodríguez, in contact with San Martín, led guerrilla raids in the central valley and spread false reports of the patriots’ plans. Forced loans and seizures fell on the families of exiles, and suspected sympathisers in the towns were watched and punished."
+      - "In Mendoza, San Martín, who had concluded that Peru could be reached only through Chile and the sea, built the Army of the Andes with the support of the government in Buenos Aires and the people of Cuyo: about 5,000 men, many of them formerly enslaved soldiers freed for service, with Chilean exiles under O’Higgins. Fray Luis Beltrán ran workshops for cannon and arms, and mules, food and clothing were gathered for the crossing. San Martín sided with O’Higgins against the Carreras, who left for Buenos Aires and the United States."
+    facts:
+      - [Marcó del Pont governor, "December 1815 – February 1817"]
+      - [Army of the Andes, "about 5,000 soldiers, 10,000 mules"]
+    markers:
+      - kind: capital
+        side: cl
+        name: Mendoza
+        date: 1814–1817
+        text: San Martín’s base, where the Army of the Andes was raised and trained at the camp of El Plumerillo.
+        lonlat: [-68.845, -32.890]
+      - kind: capital
+        side: ro
+        name: Santiago
+        date: 1814–1817
+        text: Seat of the restored royal government.
+        lonlat: [-70.650, -33.438]
+      - kind: event
+        side: ro
+        name: Juan Fernández
+        date: 1814–1817
+        text: Leading patriots were held on the island.
+        lonlat: [-78.830, -33.640]
+      - kind: event
+        side: cl
+        name: Melipilla
+        date: January 1817
+        text: One of the towns raided by Manuel Rodríguez’s guerrillas.
+        lonlat: [-71.215, -33.687]
+        lp: l
+  - title: The crossing of the Andes and Chacabuco
+    date: January – February 1817
+    when: "1817-02-12"
+    borders: "1817-02-14"
+    countries: [cl, ar, es]
+    body:
+      - "In January 1817 the Army of the Andes crossed the mountains by several passes, to keep the royalists guessing where it would strike. The main force under San Martín, with divisions led by Miguel Estanislao Soler and O’Higgins, took the long route through the Los Patos pass, while Juan Gregorio de Las Heras led a smaller column through the Uspallata pass; small detachments went by northern and southern passes towards Copiapó, Coquimbo and Talca, where local patriots rose. The columns climbed to over 4,000 metres; many mules and horses died, and men suffered from cold and altitude sickness, but the army came down into the Aconcagua valley on schedule in early February."
+      - "Marcó del Pont had spread his troops along the country. A royalist force of some 2,000 under Rafael Maroto met the patriots at the hacienda of Chacabuco, north of Santiago, on 12 February 1817. O’Higgins attacked before Soler’s division was in place, and the royalists, attacked in front and flank, broke; about 500 were killed and 600 captured. Marcó del Pont was taken as he fled to the coast. A town meeting in Santiago offered the government to San Martín, who declined, and O’Higgins became Supreme Director on 16 February."
+    facts:
+      - [Crossing of the Andes, "January – February 1817"]
+      - [Battle of Chacabuco, "12 February 1817"]
+      - [Royalist losses, "about 500 killed and 600 captured"]
+      - [O’Higgins Supreme Director, "16 February 1817"]
+    link: { href: "#/war/argentine-war-of-independence", text: The Argentine War of Independence }
+    markers:
+      - kind: battle
+        side: cl
+        name: Chacabuco
+        date: 12 February 1817
+        text: The Army of the Andes defeated Maroto’s royalists and opened the road to Santiago.
+        lonlat: [-70.680, -33.030]
+        lp: l
+      - kind: taken
+        side: cl
+        name: Santiago
+        date: 14 February 1817
+        text: The patriots entered the capital; O’Higgins became Supreme Director.
+        lonlat: [-70.650, -33.438]
+      - kind: event
+        side: cl
+        name: Putaendo
+        date: 8 February 1817
+        text: The main column came down from the Los Patos pass into the Aconcagua valley.
+        lonlat: [-70.716, -32.627]
+      - kind: event
+        side: cl
+        name: Los Andes
+        date: February 1817
+        text: Las Heras’s column came down from the Uspallata pass.
+        lonlat: [-70.598, -32.834]
+        lp: l
+    arrows:
+      - side: cl
+        label: San Martín (Los Patos)
+        phase: 1
+        via: [[-68.85, -32.89], [-69.25, -32.20], [-69.95, -32.30], [-70.70, -32.62]]
+      - side: cl
+        label: Las Heras (Uspallata)
+        phase: 1
+        via: [[-68.85, -32.89], [-69.35, -32.59], [-70.08, -32.82], [-70.60, -32.83]]
+      - side: cl
+        phase: 2
+        via: [[-70.70, -32.70], [-70.69, -32.90], [-70.68, -33.02]]
+  - title: Talcahuano, Cancha Rayada and Maipú
+    date: April 1817 – April 1818
+    when: "1818-04-05"
+    borders: "1818-04-05"
+    countries: [cl, ar, pe, es]
+    body:
+      - "The royalists who escaped fell back on Talcahuano under José Ordóñez. Las Heras took Concepción in April 1817, but an assault on the fortified port on 6 December 1817 failed; Las Heras and Ramón Freire had beaten royalist sorties at Curapaligüe and Gavilán in April and May. In January 1818 Osorio arrived from Peru with 3,000 more men, and with the troops of the south marched north with some 5,000. O’Higgins proclaimed Chile’s independence, dated 1 January, in ceremonies across the country on 12 February 1818, the anniversary of Chacabuco."
+      - "On the night of 19 March 1818, at Cancha Rayada near Talca, Osorio’s army surprised the patriot camp and scattered it; O’Higgins was wounded, and panic spread in Santiago until Manuel Rodríguez rallied the city. San Martín regrouped some 5,000 men. On 5 April 1818, on the plain of Maipú south-west of the capital, the two armies of about the same strength met; after hours of fighting the royalist infantry was broken and the last units were destroyed around the farmhouse of Lo Espejo. The royalists lost some 2,000 killed and more than 2,000 captured, the patriots about 1,000 killed and wounded. Osorio escaped to Talcahuano and Peru. Royalist rule in central Chile was over."
+    facts:
+      - [Failed assault on Talcahuano, "6 December 1817"]
+      - [Independence proclaimed, "12 February 1818"]
+      - [Battle of Cancha Rayada, "19 March 1818, royalist victory"]
+      - [Battle of Maipú, "5 April 1818, patriot victory"]
+    markers:
+      - kind: battle
+        side: cl
+        name: Maipú
+        date: 5 April 1818
+        text: San Martín’s army destroyed Osorio’s; the last royalist units died at Lo Espejo.
+        lonlat: [-70.766, -33.511]
+      - kind: battle
+        side: ro
+        name: Cancha Rayada
+        date: 19 March 1818
+        text: Osorio’s night attack scattered the patriot army near Talca.
+        lonlat: [-71.620, -35.400]
+      - kind: held
+        side: ro
+        name: Talcahuano
+        date: 1817–1818
+        text: The fortified port beat off the patriot assault of 6 December 1817 and received Osorio’s army from Peru.
+        lonlat: [-73.117, -36.725]
+      - kind: taken
+        side: cl
+        name: Concepción
+        date: April 1817
+        text: Taken by Las Heras after the battle of Curapaligüe.
+        lonlat: [-73.050, -36.827]
+        lp: b
+      - kind: capital
+        side: cl
+        name: Santiago
+        date: 1818
+        text: O’Higgins’s capital.
+        lonlat: [-70.650, -33.438]
+        lp: r
+    arrows:
+      - side: ro
+        label: Osorio
+        phase: 1
+        via: [[-73.10, -36.72], [-72.30, -36.30], [-71.80, -35.70], [-71.63, -35.42]]
+      - side: ro
+        phase: 2
+        via: [[-71.60, -35.35], [-71.20, -34.60], [-70.90, -33.90], [-70.78, -33.53]]
+      - side: cl
+        label: San Martín
+        phase: 2
+        via: [[-70.65, -33.44], [-70.72, -33.48], [-70.76, -33.51]]
+  - title: Cochrane and the capture of Valdivia
+    date: 1818–1820
+    when: "1820-02-03"
+    borders: "1820-02-04"
+    countries: [cl, pe, es, gb]
+    body:
+      - "To carry the war to Peru, O’Higgins’s government built a navy from bought and captured ships. In October 1818 Manuel Blanco Encalada captured the Spanish frigate Reina María Isabel in Talcahuano bay with the transports carrying troops from Spain. In November the Scottish admiral Thomas Cochrane, dismissed from the Royal Navy, arrived to take command, and in 1819 raided the coast of Peru and attacked Callao. The new navy was manned by Chilean sailors and by British and American officers and seamen, many of them veterans of the Napoleonic Wars."
+      - "In January 1820 Cochrane sailed for Valdivia, Spain’s fortress in southern Chile, whose forts around Corral Bay were among the strongest in the Americas. On the night of 3–4 February he landed some 300 marines and soldiers under William Miller and Jorge Beauchef, who stormed the forts one after another from the landward side, and the garrison abandoned the town. Osorno was taken soon after. Only Chiloé remained to the royalists in Chile. On 20 August 1820 Cochrane’s fleet sailed from Valparaíso carrying San Martín’s Liberating Expedition to Peru."
+    facts:
+      - [Reina María Isabel captured, "28 October 1818"]
+      - [Cochrane takes command, "November 1818"]
+      - [Capture of Valdivia, "3–4 February 1820"]
+      - [Expedition to Peru sails, "20 August 1820"]
+    link: { href: "#/war/peruvian-war-of-independence", text: The Peruvian War of Independence }
+    markers:
+      - kind: taken
+        side: cl
+        name: Corral Bay forts
+        date: 3–4 February 1820
+        text: Cochrane’s landing party stormed the forts at night from the landward side.
+        lonlat: [-73.432, -39.887]
+        lp: l
+      - kind: taken
+        side: cl
+        name: Valdivia
+        date: February 1820
+        text: The royalist garrison abandoned the town after the fall of the forts.
+        lonlat: [-73.245, -39.814]
+      - kind: naval
+        side: cl
+        name: Talcahuano
+        date: 28 October 1818
+        text: Blanco Encalada captured the frigate Reina María Isabel.
+        lonlat: [-73.117, -36.725]
+      - kind: event
+        side: cl
+        name: Valparaíso
+        date: 20 August 1820
+        text: The Liberating Expedition sailed for Peru.
+        lonlat: [-71.627, -33.046]
+    arrows:
+      - side: cl
+        label: Cochrane
+        via: [[-73.40, -37.00], [-74.00, -38.40], [-73.70, -39.70], [-73.45, -39.88]]
+  - title: The war to the death
+    date: 1819–1824
+    when: "1820-10-10"
+    borders: "1822-02-23"
+    countries: [cl, ar, es]
+    body:
+      - "After Maipú royalist officers carried on a brutal irregular war on the southern frontier and beyond the Biobío, where many Mapuche lineages took their side. Vicente Benavides, a Chilean soldier who had changed sides and survived a firing squad, raised an army of royalists, Mapuche warriors and outlaws, raided towns and estates between the Biobío and the Maule, and gave and received no quarter, which earned the conflict its name. He beat the patriots at Tarpellanca in September 1820, but was defeated by Joaquín Prieto at Las Vegas de Saldías on 10 October 1820."
+      - "Benavides tried to escape by sea to Peru, was captured and hanged in Santiago on 23 February 1822. Ramón Freire, governor of Concepción, slowly pacified the frontier, and peace with the Mapuche was made at Tapihue in 1825. The Pincheira brothers, royalist guerrillas with Pehuenche allies in the Andes, raided on both sides of the mountains until they were destroyed in 1832. The years of raids left much of the land between the Maule and the Biobío ruined and its people impoverished."
+    facts:
+      - [Battle of Tarpellanca, "26 September 1820, royalist victory"]
+      - [Battle of Las Vegas de Saldías, "10 October 1820, patriot victory"]
+      - [Benavides hanged, "23 February 1822"]
+      - [The Pincheiras destroyed, "1832"]
+    link: { href: "#/war/arauco-war", text: The Arauco War }
+    markers:
+      - kind: battle
+        side: ro
+        name: Tarpellanca
+        date: 26 September 1820
+        text: Benavides beat a patriot force near the meeting of the Laja and Biobío (marker approximate).
+        lonlat: [-72.43, -37.20]
+      - kind: battle
+        side: cl
+        name: Las Vegas de Saldías
+        date: 10 October 1820
+        text: Prieto defeated Benavides (marker approximate).
+        lonlat: [-71.85, -36.90]
+      - kind: capital
+        side: cl
+        name: Concepción
+        date: 1819–1824
+        text: Headquarters of the patriot army in the south under Freire.
+        lonlat: [-73.050, -36.827]
+      - kind: event
+        side: ro
+        name: Arauco
+        date: 1819–1821
+        text: Benavides’s base on the coast south of the Biobío.
+        lonlat: [-73.317, -37.246]
+        lp: l
+    areas:
+      - style: contested
+        side: ro
+        label: Royalist and Mapuche raids, 1819–1822 (approximate)
+        atoms: [CL-BI, CL-NB]
+  - title: Chiloé, the last royalist stronghold
+    date: 1824–1826
+    when: "1826-01-14"
+    borders: "1826-01-19"
+    countries: [cl, es]
+    body:
+      - "The archipelago of Chiloé, loyal to the Crown and governed by Antonio de Quintanilla, held out with a garrison of local militia and served as a base for royalist privateers. Its people, many of them Huilliche and mestizo farmers and fishermen, had little contact with the patriot north and saw the king as the guarantor of their way of life. In 1824 Freire, now Supreme Director, led an expedition of some 2,000 to 2,500 men; a column under Jorge Beauchef landed and was beaten at Mocopulli on 1 April 1824, and the expedition withdrew."
+      - "In January 1826, after the royalists had been defeated in Peru, Freire sailed again with about 2,500 men and the fleet under Blanco Encalada. On 14 January the patriots defeated Quintanilla’s forces at Pudeto and Bellavista, near the fortified port of San Carlos de Ancud, while the ships forced the narrows. Quintanilla capitulated, and the Treaty of Tantauco, signed by commissioners of both sides on 18 January and ratified on 19 January 1826, incorporated Chiloé into Chile, with its royalist soldiers and officials given safe conduct and their property respected. With the surrender of Callao a few days later, Spain lost its last foothold in South America."
+    facts:
+      - [Battle of Mocopulli, "1 April 1824, royalist victory"]
+      - [Battles of Pudeto and Bellavista, "14 January 1826"]
+      - [Treaty of Tantauco ratified, "19 January 1826"]
+    markers:
+      - kind: battle
+        side: cl
+        name: Pudeto and Bellavista
+        date: 14 January 1826
+        text: Freire’s army defeated Quintanilla near San Carlos de Ancud; the Treaty of Tantauco was ratified on 19 January.
+        lonlat: [-73.80, -41.90]
+      - kind: battle
+        side: ro
+        name: Mocopulli
+        date: 1 April 1824
+        text: The royalist militia beat the first patriot expedition (marker approximate).
+        lonlat: [-73.68, -42.37]
+      - kind: event
+        side: ro
+        name: Castro
+        date: 1824–1826
+        text: The old capital of Chiloé.
+        lonlat: [-73.762, -42.480]
+        lp: b
+    arrows:
+      - side: cl
+        label: Freire, 1826
+        via: [[-73.40, -41.50], [-73.65, -41.70], [-73.80, -41.88]]

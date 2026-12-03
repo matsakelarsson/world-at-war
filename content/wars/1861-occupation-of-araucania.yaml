@@ -1,0 +1,198 @@
+id: occupation-of-araucania
+name: Occupation of Araucanía
+start: "1861"
+end: "1883-01-01"
+tier: B
+summary: "The military conquest by Chile of the Mapuche lands between the Biobío and Toltén rivers, which the Mapuche had kept independent through three centuries of Spanish rule and the first decades of the republic. In Chile it was long called the “Pacification of Araucanía”. From 1861 Colonel Cornelio Saavedra advanced the frontier with lines of forts, first to the Malleco River, founding or refounding towns such as Angol, Mulchén and Lebu. The Arribano Mapuche under the lonko Quilapán fought back in 1868–1871 and were answered with a scorched-earth campaign that, with famine and smallpox, devastated their communities. After the War of the Pacific, Chile resumed the advance, founded Temuco in 1881 and put down a general Mapuche uprising in November 1881; the refounding of Villarrica on 1 January 1883 marked the end of the campaign. The Mapuche were confined to some 3,000 reserves (reducciones) with about 500,000 hectares, a small fraction of their former lands, and the rest was auctioned or given to Chilean and European settlers. Mapuche organisations today regard the occupation as the root of their land claims."
+countries: [cl, ar]
+sides:
+  - id: cl
+    name: Chile (with allied Mapuche lonkos)
+    polities: [chile]
+    ink: red
+    moves: Chilean moves
+    success: Chilean success
+  - id: ma
+    name: Mapuche (the Arribanos under Quilapán, later the Wenteche, Nagche, Lafkenche and Pehuenche of the 1881 uprising)
+    polities: [mapuche]
+    ink: teal
+    moves: Mapuche moves
+    success: Mapuche success
+notes:
+  - "In Chile the campaign was officially called the Pacification of Araucanía (Pacificación de la Araucanía); many historians and Mapuche organisations today call it the occupation or the invasion of Wallmapu, the Mapuche country."
+  - "Mapuche losses from fighting, famine and smallpox were never counted, and estimates vary widely; some figures in circulation are far higher than the evidence supports. Mapuche communities were divided, and several lonkos, such as Venancio Coñoepán, sided with Chile."
+  - "The map shows the Mapuche lands as unclaimed (not part of Chile) until the occupation; the provinces of Biobío south of the river and Araucanía stand for them approximately."
+sources:
+  - title: Occupation of Araucanía (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Occupation_of_Araucan%C3%ADa
+  - title: Ocupación militar y colonización de la Araucanía (1851–1883) (Memoria Chilena, Biblioteca Nacional de Chile)
+    url: https://www.memoriachilena.gob.cl/602/w3-article-3630.html
+  - title: Campañas de la ocupación militar de la Araucanía (1862–1883) (Memoria Chilena)
+    url: https://www.memoriachilena.gob.cl/602/w3-article-96470.html
+  - title: Quilapán (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Quilap%C3%A1n
+  - title: Cornelio Saavedra Rodríguez (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Cornelio_Saavedra_Rodr%C3%ADguez
+  - title: Mapuche uprising of 1881 (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mapuche_uprising_of_1881
+steps:
+  - title: Saavedra’s plan and the Malleco line
+    date: 1861–1868
+    when: "1862-12-02"
+    borders: "1867-12-31"
+    countries: [cl]
+    body:
+      - "After the Spanish wars, the Mapuche south of the Biobío had kept their independence by war and by treaties (parlamentos). By the mid-nineteenth century Chilean landowners and settlers were pressing across the river, wheat exports made the land valuable, and Mapuche lonkos had joined the losing rebels of 1851 and 1859. In 1860 a French lawyer, Orélie-Antoine de Tounens, proclaimed himself king of Araucanía and Patagonia among the Mapuche; he was arrested in 1862 and deported, but the episode alarmed Santiago."
+      - "Colonel Cornelio Saavedra proposed to move the frontier south to the Malleco River with a line of forts, to sell the land between the rivers and settle it, and to “reduce” the Mapuche. With about 800 men he refounded Angol on 2 December 1862, while forts rose at Mulchén and on the coast at Lebu. The government hesitated, and Saavedra left in 1864, but he returned in 1866 to occupy the coast at Queule and Toltén and in 1867 told a parliament of Mapuche lonkos that the Malleco would be fortified. Forts at Collipulli and along the river followed, and the Arribano and Abajino Mapuche, often at odds, began to make common cause."
+    facts:
+      - [Angol refounded, "2 December 1862"]
+      - [Chilean force, "about 800 men under Saavedra (1862)"]
+      - [Malleco line, "fortified 1867–1868"]
+    markers:
+      - kind: taken
+        side: cl
+        name: Angol
+        date: 2 December 1862
+        text: Refounded by Saavedra on the site of the colonial town, the base of the advance.
+        lonlat: [-72.71, -37.80]
+        lp: l
+      - kind: taken
+        side: cl
+        name: Mulchén
+        date: 1861–1862
+        text: A fort built by Pedro Lagos on land ceded by the lonko Manuel Nampai.
+        lonlat: [-72.24, -37.72]
+      - kind: taken
+        side: cl
+        name: Lebu
+        date: 1862
+        text: Coastal fort at the mouth of the Lebu River.
+        lonlat: [-73.65, -37.61]
+      - kind: taken
+        side: cl
+        name: Collipulli
+        date: 1867
+        text: One of the forts of the Malleco line.
+        lonlat: [-72.43, -37.95]
+      - kind: taken
+        side: cl
+        name: Toltén
+        date: 1866–1867
+        text: Occupied from the south to close the coast.
+        lonlat: [-73.23, -39.20]
+    arrows:
+      - side: cl
+        label: Saavedra
+        via: [[-72.35, -37.35], [-72.55, -37.60], [-72.71, -37.78]]
+    areas:
+      - style: outline
+        side: ma
+        label: Mapuche lands south of the Biobío, 1861 (approximate)
+        atoms: [CL-BI~arauco, CL-AR]
+      - style: front
+        side: cl
+        label: The Malleco line, 1868
+        line: [[-73.40, -37.75], [-72.95, -37.85], [-72.43, -37.95], [-72.00, -37.95], [-71.60, -37.95]]
+  - title: Quilapán’s war
+    date: 1868–1871
+    when: "1869"
+    borders: "1871-03-31"
+    countries: [cl, ar]
+    body:
+      - "In 1868 the Arribano lonko Quilapán, son of Mañil, attacked the new forts and outposts along the Malleco; one raiding party killed 23 of a detachment of 28 soldiers, and the warriors killed the Abajino lonkos Catrileo and Pinolevi, who had sided with Chile. The government sent General José Manuel Pinto, who in the summer of 1869 waged a campaign of burning homes and crops and driving off livestock in huge numbers. Famine followed in the winter of 1869, made worse by smallpox."
+      - "Tounens returned in 1869, promised Quilapán arms from Argentina and fled again in 1870. Mapuche from across the Andes came to help, but on 25 January 1871 a charge by Quilapán’s cavalry broke on Chilean troopers armed with repeating carbines, with heavy losses. Quilapán sought peace in March 1871; no treaty was signed, but the fighting stopped, and Chile kept the Malleco line. An uneasy truce lasted for ten years, with abuses by settlers and soldiers and Mapuche raids on the frontier."
+    facts:
+      - [Quilapán’s attacks, "from April 1868"]
+      - [Pinto’s scorched-earth campaign, "summer 1869"]
+      - [Truce, "from March 1871"]
+    markers:
+      - kind: event
+        side: cl
+        name: Malleco forts
+        date: 1868–1871
+        text: The line of forts along the Malleco, attacked by Quilapán’s warriors.
+        lonlat: [-72.43, -37.95]
+      - kind: event
+        side: ma
+        name: Arribano country
+        date: 1868–1871
+        text: The lands of Quilapán’s Arribanos between the Malleco and the Cautín, burned by Pinto’s columns.
+        lonlat: [-72.40, -38.30]
+        lp: b
+    arrows:
+      - side: ma
+        label: Quilapán
+        via: [[-72.30, -38.40], [-72.40, -38.20], [-72.43, -38.00]]
+      - side: cl
+        label: Pinto
+        via: [[-72.71, -37.82], [-72.60, -38.05], [-72.45, -38.30]]
+  - title: The advance to the Cautín and the uprising of 1881
+    date: 1878–1883
+    when: "1881-11-05"
+    borders: "1883-01-01"
+    countries: [cl, ar]
+    body:
+      - "Chile moved its forts forward to Traiguén in 1878, and in 1880–1881, with the Argentine army sweeping the Pampas and Patagonia and pushing Mapuche groups west, the frontier flared again; warriors attacked Traiguén, Lumaco and Collipulli. Having won the War of the Pacific’s battles before Lima in January 1881, the government sent its veterans south. Manuel Recabarren’s columns founded Temuco on the Cautín River on 24 February 1881 and Victoria in March, against the protests of the lonkos, and Colonel Gregorio Urrutia burned the communities that resisted."
+      - "Mapuche leaders agreed on a general rising for 5 November 1881. Warriors attacked Lumaco, Temuco, Toltén and other forts and settlements; most held, and only some were overrun. Hundreds died in the attacks and the reprisals that followed, and further lines of forts were built at Cunco, Curacautín and Lonquimay, closing the passes to Argentina. On 1 January 1883 Urrutia refounded Villarrica, abandoned since the Mapuche destroyed the Spanish town in 1602, and in June President Domingo Santa María declared Araucanía subdued. The land commission then confined the Mapuche to reserves and auctioned the rest; settlers from Chile, Italy, Switzerland, Germany and elsewhere took up the land."
+    facts:
+      - [Temuco founded, "24 February 1881"]
+      - [General Mapuche uprising, "5 November 1881"]
+      - [Villarrica refounded, "1 January 1883"]
+      - [Mapuche reserves, "about 3,000 títulos de merced, some 500,000 hectares"]
+    markers:
+      - kind: taken
+        side: cl
+        name: Traiguén
+        date: 1878
+        text: The new line of forts; attacked by about 1,000 warriors in 1880.
+        lonlat: [-72.67, -38.25]
+        lp: l
+      - kind: held
+        side: cl
+        name: Lumaco
+        date: 5 November 1881
+        text: The fort held against the Mapuche attack.
+        lonlat: [-72.91, -38.16]
+        lp: l
+      - kind: taken
+        side: cl
+        name: Victoria
+        date: March 1881
+        text: Founded by Urrutia during Recabarren’s advance.
+        lonlat: [-72.33, -38.23]
+      - kind: held
+        side: cl
+        name: Temuco
+        date: 24 February 1881; November 1881
+        text: Founded as a fort on the Cautín and held against the uprising.
+        lonlat: [-72.59, -38.74]
+      - kind: held
+        side: cl
+        name: Toltén
+        date: 5 November 1881
+        text: The coastal fort held against the attack.
+        lonlat: [-73.23, -39.20]
+      - kind: taken
+        side: cl
+        name: Villarrica
+        date: 1 January 1883
+        text: Refounded by Urrutia, the formal end of the occupation.
+        lonlat: [-72.23, -39.28]
+    arrows:
+      - side: cl
+        label: Recabarren
+        phase: 1
+        via: [[-72.67, -38.25], [-72.60, -38.45], [-72.59, -38.70]]
+      - side: ma
+        label: Uprising of 1881
+        phase: 2
+        via: [[-72.75, -38.50], [-72.85, -38.30], [-72.90, -38.18]]
+      - side: cl
+        label: Urrutia
+        phase: 3
+        via: [[-72.59, -38.76], [-72.30, -38.95], [-72.23, -39.25]]
+    areas:
+      - style: gained
+        side: cl
+        label: Occupied by Chile, 1861–1883
+        atoms: [CL-BI~arauco, CL-AR]

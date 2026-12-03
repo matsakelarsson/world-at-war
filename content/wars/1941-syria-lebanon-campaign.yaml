@@ -1,0 +1,202 @@
+id: syria-lebanon-campaign
+name: Syria–Lebanon campaign
+start: "1941-06-08"
+end: "1941-07-14"
+tier: B
+summary: "The Allied invasion of the French mandate of Syria and Lebanon in June and July 1941, during the Second World War, code-named Operation Exporter. After the Vichy French authorities let German aircraft use Syrian airfields on their way to support Rashid Ali’s revolt in Iraq, British, Australian, Indian and Free French troops, with the Arab Legion of Transjordan, attacked from Palestine, Transjordan and Iraq on 8 June 1941. General Henri Dentz’s Army of the Levant, about 35,000 French and colonial troops and Syrian and Lebanese units, fought hard for five weeks: Australians crossed the Litani and fought along the Lebanese coast to Damour, Free French and Indian troops took Damascus on 21 June, and columns from Iraq took Palmyra and Deir ez-Zor. Dentz asked for terms, and the armistice of Saint Jean d’Acre was signed on 14 July. It was a bitter fight between Frenchmen; most of the Vichy troops chose repatriation to France over joining de Gaulle. Free France took over the mandate and promised Syria and Lebanon independence, which they won fully only in 1943–1946."
+countries: [sy, lb, il, jo, iq, gb, au, in, fr]
+sides:
+  - id: al
+    name: Allies (Britain, Australia, India, Free France and the Arab Legion)
+    polities: [united-kingdom, australia, british-india, free-france, jordan]
+    ink: red
+    moves: Allied moves
+    success: Allied success
+  - id: vf
+    name: Vichy France (Army of the Levant)
+    polities: [vichy-france, syria-france]
+    ink: purple
+    moves: Vichy French moves
+    success: Vichy French success
+notes:
+  - The Allied force numbered about 34,000–36,000 men, about half of them Australian, with British, Indian, Free French, Transjordanian and Czechoslovak units and Jewish scouts from the Palmach. The Army of the Levant had about 35,000 men, among them French regulars, the Foreign Legion, Senegalese and North African troops and the Troupes spéciales du Levant raised in Syria and Lebanon. German aircraft attacked Allied ships off the coast, but Germany sent no troops.
+  - Losses are estimates. The Allies counted about 4,600 casualties, among them about 1,550 Australians and some 1,300 Free French; Vichy figures give about 6,350 casualties of their own, British estimates nearly 9,000. About 5,700 Vichy soldiers joined the Free French after the armistice; some 37,500 soldiers and civilians were shipped back to France.
+  - The mandate is shown on the base map under its own polity throughout; the ground the Allies took is drawn as approximate areas.
+sources:
+  - title: Syria–Lebanon campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Syria%E2%80%93Lebanon_campaign
+  - title: Battle of the Litani River (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Litani_River
+  - title: Battle of Damascus (1941) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Damascus_(1941)
+  - title: Battle of Damour (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Damour
+  - title: Armistice of Saint Jean d’Acre (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Armistice_of_Saint_Jean_d%27Acre
+  - title: Paris Protocols (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Paris_Protocols
+steps:
+  - title: Across the Litani
+    date: 8–17 June 1941
+    when: "1941-06-08"
+    borders: "1941-06-17"
+    countries: [lb, sy, il, jo, gb, au, in, fr]
+    body:
+      - In May 1941 Admiral François Darlan agreed with Germany, in the Paris Protocols, to let German aircraft use bases in Syria, and German and Italian planes refuelled there on their way to Iraq. Although the Iraqi revolt had collapsed by the end of the month, the British commander in the Middle East, General Archibald Wavell, was pressed by London and by de Gaulle to occupy the mandate before Germany could. General Henry Maitland Wilson’s force crossed the border before dawn on 8 June 1941, and General Georges Catroux promised Syria and Lebanon their independence in the name of Free France.
+      - On the coast the 7th Australian Division, with British commandos landing from the sea, forced the crossing of the Litani on 9 June; a Palmach scout guiding the Australians, Moshe Dayan, lost an eye there the day before. The Australians took Sidon on 15 June and fought in the hills at Jezzine and Merdjayoun. Inland, the 5th Indian Brigade and General Paul Legentilhomme’s Free French division advanced from Palestine and Transjordan by Kuneitra and Deraa towards Damascus. The Vichy forces resisted strongly and counter-attacked on 15–17 June, retaking Merdjayoun and forcing a British battalion to surrender at Kuneitra before the Allies recovered both.
+    facts:
+      - [Invasion begins, "8 June 1941"]
+      - [Battle of the Litani River, "9 June 1941"]
+      - [Sidon taken, "15 June 1941"]
+      - [Vichy counter-attacks, "15–17 June 1941"]
+    markers:
+      - kind: battle
+        side: al
+        name: Litani River
+        date: 9 June 1941
+        text: Australian infantry and No. 11 (Scottish) Commando forced the river crossing on the coast road under fire.
+        lonlat: [35.245, 33.335]
+        lp: l
+      - kind: taken
+        side: al
+        name: Sidon
+        date: 15 June 1941
+        text: The coastal town fell to the Australians after a week of fighting.
+        lonlat: [35.371, 33.561]
+        lp: l
+      - kind: battle
+        side: vf
+        name: Merdjayoun
+        date: 15–24 June 1941
+        text: Retaken by a Vichy counter-attack and fought over for ten days before the Australians held it again.
+        lonlat: [35.592, 33.360]
+      - kind: battle
+        side: vf
+        name: Kuneitra
+        date: 16 June 1941
+        text: A Vichy counter-attack with armour forced a battalion of the Royal Fusiliers to surrender; the town was soon retaken.
+        lonlat: [35.824, 33.126]
+      - kind: battle
+        name: Jezzine
+        date: 13 June – July 1941
+        text: Australians held the mountain town against repeated Vichy attacks.
+        lonlat: [35.584, 33.542]
+        lp: r
+      - kind: taken
+        side: al
+        name: Deraa
+        date: 8 June 1941
+        text: Indian troops took the railway town on the first day, opening the road north to Damascus.
+        lonlat: [36.103, 32.625]
+    arrows:
+      - side: al
+        label: 7th Australian Division
+        phase: 1
+        via: [[35.15, 33.08], [35.22, 33.25], [35.3, 33.42], [35.36, 33.55]]
+      - side: al
+        phase: 1
+        via: [[35.57, 33.12], [35.6, 33.25], [35.6, 33.35]]
+      - side: al
+        label: Free French and Indian troops
+        phase: 1
+        via: [[35.95, 32.5], [36.1, 32.65], [36.15, 32.95], [36.23, 33.3]]
+      - side: vf
+        phase: 2
+        via: [[36.1, 33.45], [35.95, 33.3], [35.84, 33.15]]
+    areas:
+      - style: occupied
+        side: al
+        label: Held by the Allies, mid-June 1941 (approximate)
+        atoms: [LB-JA, LB-NA, SY-QU, SYR-5261, SY-DR]
+  - title: Damascus, Palmyra and the Euphrates
+    date: 15 June – 3 July 1941
+    when: "1941-06-15"
+    borders: "1941-07-03"
+    countries: [sy, iq, jo, gb, au, in, fr]
+    body:
+      - After hard fighting at Kissoué and Mezzeh, on the southern edge of the city, Free French and Indian troops with Australian support entered Damascus on 21 June 1941. Catroux installed himself there, and the Vichy forces withdrew to the north and to the Lebanese mountains. From Iraq, where the revolt had just been put down, two more columns entered Syria. Habforce, with the Arab Legion under John Bagot Glubb, crossed the desert to Palmyra, where a small garrison of the Foreign Legion and Vichy aircraft held it up from 21 June until the garrison surrendered on 3 July. The Arab Legion took the desert fort of Seba’ Biyar on 1 July. Further north the 10th Indian Division, Iraqforce, advanced up the Euphrates and took Deir ez-Zor on 3 July, opening the way to Raqqa and Aleppo.
+    facts:
+      - [Damascus taken, "21 June 1941"]
+      - [Palmyra surrenders, "3 July 1941"]
+      - [Deir ez-Zor taken, "3 July 1941"]
+    markers:
+      - kind: battle
+        side: al
+        name: Kissoué
+        date: 15–17 June 1941
+        text: Indian and Free French troops broke the Vichy line on the hills south of Damascus.
+        lonlat: [36.236, 33.360]
+        lp: l
+      - kind: taken
+        side: al
+        name: Damascus
+        date: 21 June 1941
+        text: Entered by Free French and Indian troops after the fighting at Mezzeh on the city’s western edge.
+        lonlat: [36.292, 33.513]
+      - kind: siege
+        side: al
+        name: Palmyra
+        date: 21 June – 3 July 1941
+        text: A few hundred legionnaires held the oasis and its old fort against Habforce for almost two weeks.
+        lonlat: [38.268, 34.560]
+      - kind: taken
+        side: al
+        name: Deir ez-Zor
+        date: 3 July 1941
+        text: The 10th Indian Division took the town on the Euphrates after a flanking march through the desert.
+        lonlat: [40.141, 35.336]
+    arrows:
+      - side: al
+        label: Habforce
+        phase: 1
+        via: [[40.3, 33.4], [39.5, 33.9], [38.9, 34.3], [38.3, 34.54]]
+      - side: al
+        label: Iraqforce
+        phase: 2
+        via: [[41.9, 34.2], [41.0, 34.42], [40.5, 34.9], [40.16, 35.31]]
+      - side: al
+        phase: 1
+        via: [[36.23, 33.32], [36.26, 33.42], [36.29, 33.5]]
+    areas:
+      - style: occupied
+        side: al
+        label: Held by the Allies, early July 1941 (approximate)
+        atoms: [LB-JA, LB-NA, SY-QU, SYR-5261, SY-DR, SY-SU, SY-DI, SY-DY]
+  - title: Damour and the armistice of Acre
+    date: 5–14 July 1941
+    when: "1941-07-05"
+    borders: "1941-07-14"
+    countries: [lb, sy, il, gb, au, fr]
+    body:
+      - The decisive fight came on the coast road south of Beirut. From 5 July the 7th Australian Division attacked the Vichy positions on the Damour river, crossing the gorge and the steep hills inland, and took the town of Damour on 9 July. Beirut lay open, Vichy reinforcements could not get through from France, and on 10 July Dentz asked for a ceasefire, which took effect at one minute past midnight on 12 July.
+      - The armistice was signed at Acre in Palestine on 14 July 1941, Bastille Day. Its terms gave the Vichy soldiers the choice of joining the Free French or going home. To de Gaulle’s anger, the British let the Vichy officers keep their units together while the troops chose, and only about 5,700 joined him; most went back to France by sea. Catroux proclaimed the independence of Syria in September and of Lebanon in November 1941, but France kept control until the crisis of 1943 in Lebanon and the last French troops left Syria and Lebanon only in 1946.
+    facts:
+      - [Damour taken, "9 July 1941"]
+      - [Ceasefire, "12 July 1941, 00:01"]
+      - [Armistice of Saint Jean d’Acre, "14 July 1941"]
+      - [Vichy troops who joined Free France, "about 5,700"]
+    markers:
+      - kind: battle
+        side: al
+        name: Damour
+        date: 5–9 July 1941
+        text: The Australians broke the last Vichy line south of Beirut after five days in the hills and the river gorge.
+        lonlat: [35.452, 33.730]
+        lp: l
+      - kind: event
+        side: vf
+        name: Beirut
+        date: 12 July 1941
+        text: Seat of Dentz’s government; Allied troops entered after the ceasefire.
+        lonlat: [35.502, 33.894]
+        lp: l
+      - kind: treaty
+        name: Acre
+        date: 14 July 1941
+        text: The armistice was signed at the Sidney Smith Barracks outside the town.
+        lonlat: [35.077, 32.927]
+        lp: l
+    arrows:
+      - side: al
+        label: 7th Australian Division
+        via: [[35.37, 33.57], [35.42, 33.66], [35.45, 33.73], [35.49, 33.84]]

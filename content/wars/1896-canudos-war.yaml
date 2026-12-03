@@ -1,0 +1,143 @@
+id: canudos-war
+name: Canudos War
+start: "1896-11-21"
+end: "1897-10-05"
+tier: B
+summary: "The war of 1896–1897 in which the army of the young Brazilian republic destroyed Canudos, a religious community in the dry backlands (sertão) of Bahia. In 1893 the lay preacher Antônio Vicente Mendes Maciel, Antônio Conselheiro (“the Counsellor”), settled with his followers at an abandoned ranch on the Vaza-Barris river and named it Belo Monte. Poor cowherds and farmers, freed slaves and Indigenous people flocked there, and within a few years it had perhaps 20,000 or more inhabitants, one of the largest towns in Bahia. Conselheiro rejected the republic’s civil marriage and taxes, and landowners and the church, who lost labourers and parishioners, called the community a monarchist threat. After a quarrel over timber for a church, a police and army detachment was attacked and driven back at Uauá in November 1896. Two further expeditions were defeated, the third, about 1,300 men under Colonel Antônio Moreira César, in March 1897, with Moreira César killed. The republic then sent some 10,000 soldiers with heavy artillery under General Artur Oscar. After a three-month siege, in which Conselheiro died on 22 September, Canudos fell on 5 October 1897 and was razed. Many prisoners were killed. Estimates of the dead range from about 15,000 to 30,000. Euclides da Cunha, who reported on the campaign, made it famous in his book Os Sertões (1902)."
+countries: [br]
+sides:
+  - id: ca
+    name: Canudos (Belo Monte), the followers of Antônio Conselheiro
+    polities: [canudos]
+    ink: orange
+    moves: Canudos moves
+    success: Canudos success
+  - id: br
+    name: Brazil (the federal army and the Bahia state police)
+    polities: [brazil]
+    ink: green
+    moves: Government moves
+    success: Government success
+notes:
+  - "Almost all contemporary accounts come from the army and the newspapers of the coast, which portrayed the people of Canudos as fanatics and monarchists; historians since the 1980s, using the memories of survivors and their descendants, describe a community of poor rural people seeking land, work and a religious life outside the control of landowners. Population and casualty figures are estimates and vary widely."
+  - "The site of Belo Monte has been under the reservoir of the Cocorobó dam since 1969; the marker shows its approximate location. A new town of Canudos stands nearby, and the Canudos State Park (1986) protects the battlefields."
+sources:
+  - title: War of Canudos (Wikipedia)
+    url: https://en.wikipedia.org/wiki/War_of_Canudos
+  - title: Guerra de Canudos (Portuguese Wikipedia)
+    url: https://pt.wikipedia.org/wiki/Guerra_de_Canudos
+  - title: Antônio Conselheiro (Britannica)
+    url: https://www.britannica.com/biography/Antonio-Conselheiro
+  - title: Os Sertões (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Os_Sert%C3%B5es
+steps:
+  - title: Belo Monte and the first three expeditions
+    date: 1893 – March 1897
+    when: "1897-03-03"
+    borders: "1897-03-04"
+    countries: [br]
+    body:
+      - "Antônio Conselheiro had wandered the backlands of the north-east for some twenty years, preaching, repairing churches and cemeteries and drawing crowds of poor followers. When the republic, proclaimed in 1889, separated church and state and introduced civil marriage and new municipal taxes, he denounced it, and after a clash with police at Masseté in 1893 he settled with his followers at Canudos, a ranch on the Vaza-Barris. They named the town Belo Monte. Its people built houses of mud and wattle, two churches, and farmed, kept goats and traded. Landowners lost workers to it and the archbishop’s envoys found no welcome; newspapers in Salvador and Rio called it a nest of fanatics and monarchists."
+      - "In late 1896 the town paid in advance for timber from Juazeiro for its new church, and when it was not delivered rumours spread that Conselheiro’s followers would march on the town to take it. The governor of Bahia sent about 100 soldiers under Lieutenant Manuel da Silva Pires Ferreira, who were attacked at dawn on 21 November at Uauá by followers armed with old guns, machetes and wooden crosses; after heavy losses, most of them among the attackers, the soldiers retreated. A second expedition of some 550 men under Major Febrônio de Brito was ambushed in the hills of Cambaio in January 1897 and turned back. The government in Rio then sent Colonel Antônio Moreira César, notorious for the executions he had carried out in Santa Catarina in 1894, with about 1,300 men and artillery. On 3 March 1897 he threw them into the narrow streets of Belo Monte; he was mortally wounded, and his force broke and fled, abandoning weapons and ammunition along the road. Its second-in-command, Colonel Pedro Nunes Tamarindo, was killed in the retreat."
+    facts:
+      - [Belo Monte founded, "1893"]
+      - [Uauá, "21 November 1896"]
+      - [Second expedition turned back, "January 1897"]
+      - [Moreira César’s expedition routed, "3–4 March 1897"]
+    markers:
+      - kind: held
+        side: ca
+        name: Canudos (Belo Monte)
+        date: 1893–1897
+        text: The town founded by Antônio Conselheiro’s followers on the Vaza-Barris; Moreira César’s assault failed here on 3 March 1897 (location approximate, now under a reservoir).
+        lonlat: [-39.03, -9.95]
+      - kind: battle
+        side: ca
+        name: Uauá
+        date: 21 November 1896
+        text: Followers of Conselheiro attacked Pires Ferreira’s detachment, which retreated.
+        lonlat: [-39.48, -9.84]
+        lp: l
+      - kind: battle
+        side: ca
+        name: Cambaio
+        date: January 1897
+        text: Febrônio de Brito’s column was ambushed in the hills and turned back (marker approximate).
+        lonlat: [-39.18, -10.17]
+        lp: l
+      - kind: event
+        side: br
+        name: Monte Santo
+        date: 1897
+        text: The pilgrimage town that served as the army’s forward base for each expedition.
+        lonlat: [-39.33, -10.44]
+        lp: l
+      - kind: event
+        side: br
+        name: Queimadas
+        date: 1896–1897
+        text: The railhead on the line from Salvador where the expeditions began their march.
+        lonlat: [-39.63, -10.98]
+        lp: l
+    arrows:
+      - side: br
+        label: Pires Ferreira
+        phase: 1
+        via: [[-40.50, -9.42], [-40.00, -9.60], [-39.50, -9.83]]
+      - side: br
+        label: Febrônio de Brito
+        phase: 2
+        via: [[-39.33, -10.44], [-39.25, -10.30], [-39.19, -10.18]]
+      - side: br
+        label: Moreira César
+        phase: 3
+        via: [[-39.63, -10.98], [-39.38, -10.50], [-39.20, -10.20], [-39.05, -9.98]]
+  - title: The fourth expedition and the end of Canudos
+    date: April – October 1897
+    when: "1897-10-05"
+    borders: "1897-10-05"
+    countries: [br]
+    body:
+      - "The rout of Moreira César shocked the capital: crowds in Rio attacked monarchist newspapers, and the government of Prudente de Morais raised a far larger army from across the country. In June 1897 two columns, together about 4,000–5,000 men, marched on Canudos under General Artur Oscar de Andrade Guimarães, one from Monte Santo and one under General Cláudio do Amaral Savaget from Sergipe by way of Jeremoabo. Both were badly mauled in the approaches and reached the town at the end of June, where they were themselves pinned down and short of food. Reinforcements followed, and in September the minister of war, Marshal Carlos Machado Bittencourt, came to Monte Santo to organise supplies; in all some 10,000 or more soldiers took part."
+      - "The army ringed Belo Monte with artillery, including a heavy Whitworth gun the soldiers called the Matadeira (“the Killer”), and bombarded the town while closing the siege lines. Conselheiro died on 22 September, probably of dysentery. In the last days hundreds of women, children and old people surrendered, and many of the men who gave up with them were taken out and killed by throat-cutting. The last defenders fought on in the ruins until the army stormed the final square with dynamite and kerosene; Canudos fell on 5 October 1897, and soldiers razed it house by house. Conselheiro’s body was dug up and his head taken to Salvador for study."
+      - "Estimates of the dead run from about 15,000 to 30,000, most of them people of Canudos; the army lost perhaps 5,000 dead and wounded. Surviving children were taken away and some were given or sold to families on the coast. Euclides da Cunha, who covered the campaign for the newspaper O Estado de S. Paulo, turned it into Os Sertões (1902), which called the war a crime of the coast against the backlands and became one of the classics of Brazilian literature."
+    facts:
+      - [Fourth expedition, "June – October 1897"]
+      - [Troops in the fourth expedition, "about 10,000 or more"]
+      - [Death of Antônio Conselheiro, "22 September 1897"]
+      - [Fall of Canudos, "5 October 1897"]
+      - [Dead, "about 15,000–30,000 (estimates)"]
+    markers:
+      - kind: taken
+        side: br
+        name: Canudos (Belo Monte)
+        date: 5 October 1897
+        text: The army took the last houses after a three-month siege and razed the town (location approximate).
+        lonlat: [-39.03, -9.95]
+      - kind: event
+        side: br
+        name: Monte Santo
+        date: September 1897
+        text: Marshal Bittencourt organised the army’s supply lines from here.
+        lonlat: [-39.33, -10.44]
+        lp: l
+      - kind: event
+        side: br
+        name: Jeremoabo
+        date: June 1897
+        text: Savaget’s column from Sergipe passed through the town on its way to Canudos.
+        lonlat: [-38.35, -10.07]
+    arrows:
+      - side: br
+        label: Artur Oscar
+        phase: 1
+        via: [[-39.33, -10.44], [-39.25, -10.30], [-39.15, -10.13], [-39.05, -9.98]]
+      - side: br
+        label: Savaget
+        phase: 1
+        via: [[-37.60, -10.70], [-38.35, -10.07], [-38.70, -10.00], [-39.00, -9.96]]
+    areas:
+      - style: front
+        side: br
+        label: Army siege lines, July – October 1897 (approximate)
+        line: [[-39.06, -9.93], [-39.00, -9.92], [-38.99, -9.97], [-39.05, -9.98]]

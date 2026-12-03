@@ -1,0 +1,152 @@
+id: acre-war
+name: Acre War
+start: "1899-04-30"
+end: "1903-11-17"
+tier: B
+summary: "The conflict of 1899–1903 over Acre, a remote region of rainforest on the upper Purus and Acre rivers that the Treaty of Ayacucho of 1867 had left to Bolivia, but which tens of thousands of Brazilian rubber tappers, most of them from the drought-stricken north-east, had settled during the rubber boom. When Bolivia set up a customs post at Puerto Alonso in 1899, the settlers revolted, and the Spanish adventurer Luis Gálvez, backed by the governor of Amazonas, proclaimed an Independent State of Acre; the Brazilian government, which still recognised Bolivian sovereignty, removed him in 1900. Bolivia’s lease of Acre to an Anglo-American company, the Bolivian Syndicate, in 1901 alarmed Brazil. In August 1902 José Plácido de Castro, a veteran of Brazil’s Federalist Revolution, led the rubber tappers in a new rising that took Puerto Alonso in January 1903. Brazil, under its foreign minister the Baron of Rio Branco, then sent troops into Acre while Bolivia’s president, José Manuel Pando, marched north with an army. War between the two states was avoided, and by the Treaty of Petrópolis of 17 November 1903 Bolivia ceded Acre to Brazil for £2 million, a strip of land in Mato Grosso and a railway around the rapids of the Madeira."
+countries: [bo, br, pe]
+sides:
+  - id: ac
+    name: Acrean revolutionaries (Brazilian rubber tappers; the Independent State of Acre)
+    polities: [acrean-revolutionaries]
+    ink: green
+    moves: Acrean moves
+    success: Acrean success
+  - id: bo
+    name: Bolivia
+    polities: [bolivia]
+    ink: red
+    moves: Bolivian moves
+    success: Bolivian success
+  - id: br
+    name: Brazil
+    polities: [brazil]
+    ink: gold
+    moves: Brazilian moves
+    success: Brazilian success
+notes:
+  - "In Brazil the conflict is called the Acrean Revolution (Revolução Acreana). The numbers of rubber tappers in Acre are uncertain; estimates range from 15,000 to 60,000. The Indigenous peoples of the region, whose lands the rubber trade invaded, are seldom mentioned in the accounts of either side."
+  - "Peru also claimed much of Acre; its dispute with Brazil was settled by a treaty in 1909. On the map Acre passes from Bolivia to Brazil with the Treaty of Petrópolis."
+sources:
+  - title: Acre War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Acre_War
+  - title: Treaty of Petrópolis (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Treaty_of_Petr%C3%B3polis
+  - title: Plácido de Castro (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Pl%C3%A1cido_de_Castro
+  - title: Republic of Acre (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Republic_of_Acre
+  - title: Luis Gálvez (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Luis_G%C3%A1lvez_Rodr%C3%ADguez_de_Arias
+steps:
+  - title: Puerto Alonso and Gálvez’s Independent State of Acre
+    date: January 1899 – December 1900
+    when: "1899-07-14"
+    borders: "1900-03-15"
+    countries: [bo, br]
+    body:
+      - "Rubber, tapped from the wild trees of the Amazon forest, was booming in the 1890s, and Acre had some of the richest stands. Its rubber was shipped down the rivers to Manaus and Belém, and Brazil’s state of Amazonas taxed it, although the land was Bolivian. On 2 January 1899 Bolivia set up a customs house and a post at Puerto Alonso on the Acre river to collect the duties itself. The Brazilian settlers rose on 30 April 1899 and drove the Bolivian officials out."
+      - "Luis Gálvez Rodríguez de Arias, a Spanish journalist and former diplomat, came up the rivers from Manaus with men and money from the governor of Amazonas, and on 14 July 1899 proclaimed the Independent State of Acre at Puerto Alonso, renamed Porto Acre, with himself as president. But Brazil’s federal government held to the treaty with Bolivia, and in March 1900 a Brazilian flotilla arrested Gálvez and dissolved his state. Bolivian troops returned. At the end of 1900 a second expedition from Manaus, which Brazilians remember as the Expedition of the Poets for the journalists and writers who led it, attacked Puerto Alonso and was driven off by the garrison."
+    facts:
+      - [Bolivian customs post, "2 January 1899"]
+      - [Independent State of Acre proclaimed, "14 July 1899"]
+      - [Gálvez removed by Brazil, "March 1900"]
+    markers:
+      - kind: event
+        side: ac
+        name: Puerto Alonso (Porto Acre)
+        date: 14 July 1899
+        text: Gálvez proclaimed the Independent State of Acre at the Bolivian customs post.
+        lonlat: [-67.533, -9.588]
+      - kind: event
+        side: none
+        name: Manaus
+        date: 1899–1900
+        text: Capital of Amazonas, whose governors backed the Acrean expeditions.
+        lonlat: [-60.025, -3.119]
+    arrows:
+      - side: ac
+        label: Gálvez
+        via: [[-60.03, -3.12], [-62.50, -4.50], [-64.80, -6.80], [-66.80, -8.60], [-67.50, -9.55]]
+  - title: Plácido de Castro’s rising
+    date: June 1901 – January 1903
+    when: "1902-08-06"
+    borders: "1903-01-24"
+    countries: [bo, br]
+    body:
+      - "Unable to govern Acre itself, Bolivia leased it on 11 June 1901 for 30 years to the Bolivian Syndicate, a New York company of British and American investors, with powers to collect taxes, keep armed forces and administer the territory. Brazil saw a foreign chartered company taking root in the Amazon and closed the river to Bolivian trade. The rubber barons of Acre hired José Plácido de Castro, a 28-year-old surveyor from Rio Grande do Sul who had fought in the Federalist Revolution, to lead their men."
+      - "At dawn on 6 August 1902, Bolivia’s national day, Plácido de Castro and some 30 men took the Bolivian post at Xapuri by surprise. On 18 September a Bolivian column under Rosendo Rojas beat his small force at Volta da Empresa, but he raised a much larger army of rubber tappers. On 11 October Bolivian volunteers of the Columna Porvenir, raised by the rubber magnate Nicolás Suárez, beat the rebels at Bahía (today’s Cobija); Bolivians remember the Tacana fighter Bruno Racua, who is said to have set the rebels’ camp alight with burning arrows. The Acreans took Empresa on 15 October and won at Santa Rosa and elsewhere, and besieged Puerto Alonso, where the Bolivian garrison surrendered on 24 January 1903. Plácido de Castro proclaimed the Independent State of Acre for a third time on 27 January."
+    facts:
+      - [Bolivian Syndicate lease, "11 June 1901"]
+      - [Xapuri taken, "6 August 1902"]
+      - [Battle of Bahía (Cobija), "11 October 1902, Bolivian victory"]
+      - [Puerto Alonso surrenders, "24 January 1903"]
+    markers:
+      - kind: taken
+        side: ac
+        name: Xapuri
+        date: 6 August 1902
+        text: Plácido de Castro’s men took the Bolivian post by surprise on Bolivia’s national day.
+        lonlat: [-68.504, -10.652]
+      - kind: battle
+        side: bo
+        name: Bahía (Cobija)
+        date: 11 October 1902
+        text: Bolivian volunteers of the Columna Porvenir beat the rebels.
+        lonlat: [-68.733, -11.033]
+        lp: l
+      - kind: taken
+        side: ac
+        name: Empresa
+        date: 15 October 1902
+        text: The Bolivian post at Volta da Empresa, today’s Rio Branco, capitulated.
+        lonlat: [-67.810, -9.975]
+      - kind: siege
+        side: ac
+        name: Siege of Puerto Alonso
+        date: late 1902 – 24 January 1903
+        text: The Bolivian garrison surrendered to Plácido de Castro.
+        lonlat: [-67.533, -9.588]
+    arrows:
+      - side: ac
+        label: Plácido de Castro
+        via: [[-68.50, -10.65], [-68.10, -10.30], [-67.81, -9.98], [-67.55, -9.62]]
+    areas:
+      - style: occupied
+        side: ac
+        label: Held by the Acrean revolutionaries, January 1903 (approximate)
+        atoms: [BR-AC]
+  - title: Rio Branco, Pando and the Treaty of Petrópolis
+    date: January – November 1903
+    when: "1903-03-21"
+    borders: "1903-11-17"
+    countries: [bo, br, pe]
+    body:
+      - "Bolivia’s president, José Manuel Pando, set out from La Paz in person with an army to retake Acre, a march of months across the Andes and down into the Amazon lowlands. Brazil’s foreign minister, José Maria da Silva Paranhos Júnior, Baron of Rio Branco, decided that Brazil should take Acre itself rather than leave it to a rebel republic or to the syndicate. He declared the territory in dispute, and Brazilian troops under General Olímpio da Silveira occupied it in March 1903. With Pando’s army facing the Brazilians across the rivers of the northern Bolivian lowlands, the two governments signed a modus vivendi on 21 March, before any serious fighting between them."
+      - "By the Treaty of Petrópolis, signed on 17 November 1903, Bolivia ceded Acre, some 190,000 km², to Brazil. In return Brazil paid £2 million, ceded a smaller strip of land along the Bolivian border in Mato Grosso, and promised to build a railway around the rapids of the Madeira and Mamoré rivers to give Bolivia an outlet to the Atlantic; the Madeira–Mamoré Railway was completed in 1912, just as the Amazon rubber boom collapsed. Brazil also paid the Bolivian Syndicate £110,000 to give up its lease. Plácido de Castro was murdered in Acre in 1908. Peru’s claims to part of Acre were settled with Brazil in 1909."
+    facts:
+      - [Modus vivendi, "21 March 1903"]
+      - [Treaty of Petrópolis, "17 November 1903"]
+      - [Terms, "Acre to Brazil; £2 million, land in Mato Grosso and a railway to Bolivia"]
+    markers:
+      - kind: event
+        side: br
+        name: Rio Branco (Empresa)
+        date: March 1903
+        text: Brazilian troops occupied Acre while the treaty was negotiated.
+        lonlat: [-67.810, -9.975]
+      - kind: event
+        side: bo
+        name: Riberalta
+        date: early 1903
+        text: Pando’s Bolivian army reached the northern lowlands.
+        lonlat: [-66.057, -11.013]
+    arrows:
+      - side: bo
+        label: Pando
+        via: [[-68.13, -16.50], [-67.50, -14.80], [-66.80, -13.00], [-66.20, -11.30], [-67.20, -11.00]]
+    areas:
+      - style: gained
+        side: br
+        label: Ceded by Bolivia to Brazil, 1903
+        atoms: [BR-AC]

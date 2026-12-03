@@ -1,0 +1,121 @@
+id: cabanagem
+name: Cabanagem
+start: "1835-01-07"
+end: "1840-08"
+tier: B
+summary: "A popular revolt in the province of Grão-Pará, the Brazilian Amazon, and one of the deadliest in Brazil’s history. Its name comes from the cabanas, the riverside huts of the poor: the rebels, the cabanos, were mostly Indigenous people, caboclos of mixed descent, free Black people and escaped slaves, led by members of the local elite who resented the presidents sent from Rio de Janeiro and the power of Portuguese-born merchants. On 7 January 1835 they stormed Belém, killed the provincial president, Bernardo Lobo de Sousa, and made the landowner Félix Malcher president. Malcher was soon killed by his own followers, his successor Francisco Vinagre handed Belém back to the Regency’s new president, and in August 1835 the cabanos under Eduardo Angelim took the city again after nine days of street fighting. An imperial expedition under General Francisco de Andréa retook Belém on 13 May 1836, but the war spread up the Amazon to Santarém, Óbidos and Barra (Manaus). Andréa fought it with mass arrests and summary killings, and the last rebel bands surrendered after the amnesty of 1840. Estimates of the dead run from about 30,000 to 40,000, a quarter to two-fifths of the province’s people."
+countries: [br]
+sides:
+  - id: ca
+    name: Cabanos (Cabanagem rebels)
+    polities: [cabanos]
+    ink: red
+    moves: Cabano moves
+    success: Cabano success
+  - id: br
+    name: Empire of Brazil (the Regency government and loyalists of Pará)
+    polities: [brazil]
+    ink: green
+    moves: Imperial moves
+    success: Imperial success
+notes:
+  - "The death toll is an estimate: the province had perhaps 100,000 to 150,000 people outside the Indigenous nations of the interior, and historians’ figures for the dead range from about 30,000 to more than 40,000, most of them killed in the repression of 1836–1840 or dead of hunger and disease."
+  - "The leaders of 1835 called themselves loyal to the boy emperor Pedro II and against the Regency; whether the movement aimed at independence for Pará is debated. Grão-Pará then included today’s states of Pará, Amazonas and Amapá."
+sources:
+  - title: Cabanagem (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Cabanagem
+  - title: Cabanagem (Portuguese Wikipedia)
+    url: https://pt.wikipedia.org/wiki/Cabanagem
+  - title: Cabanagem (Encyclopedia.com)
+    url: https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/cabanagem
+  - title: "Mark Harris, Rebellion on the Amazon: The Cabanagem, Race, and Popular Culture in the North of Brazil, 1798–1840 (Cambridge University Press, 2010)"
+    url: https://research-portal.st-andrews.ac.uk/en/publications/rebellion-on-the-amazon-the-cabanagem-race-and-popular-culture-in/
+steps:
+  - title: The cabanos take Belém
+    date: January 1835 – May 1836
+    when: "1835-01-07"
+    borders: "1835-08-23"
+    countries: [br]
+    body:
+      - "Pará had joined independent Brazil only in 1823, and the deaths in the brig Palhaço that year had left deep bitterness. In the 1830s, under the Regency that governed for the child emperor Pedro II, politics in Belém was a feud between the presidents sent from Rio, Portuguese-born merchants and local liberals, while most of the province’s people, Indigenous, mixed-race and Black, lived from fishing, gathering and forced labour on the rivers. When President Bernardo Lobo de Sousa had opponents arrested and press-ganged into the army, the landowner Félix Clemente Malcher and the brothers Francisco and Antônio Vinagre gathered followers on the Acará river."
+      - "On the night of 6–7 January 1835 the rebels entered Belém, took the barracks and killed Lobo de Sousa and the military commander. Malcher was made president, but he declared loyalty to the empire and moved against the more radical leaders; in February he was deposed and killed. Francisco Vinagre, his successor, handed the city to Manuel Jorge Rodrigues, the new president sent by the Regency, in return for a promise of amnesty that was not kept. On 14 August 1835 Antônio Vinagre and Eduardo Angelim led thousands of cabanos back into Belém; after nine days of fighting, in which Antônio Vinagre was killed, Rodrigues and the loyalists fled to the ships, and Angelim, aged 21, became president."
+    facts:
+      - [Belém taken, "7 January 1835"]
+      - [Malcher deposed, "19 February 1835"]
+      - [Belém retaken by the cabanos, "14–23 August 1835"]
+    link: { href: "#/war/brazilian-war-of-independence", text: The Brazilian War of Independence }
+    markers:
+      - kind: taken
+        side: ca
+        name: Belém
+        date: 7 January 1835 and 23 August 1835
+        text: The cabanos took the capital of Pará twice, killing the president in January and driving out the loyalists after nine days of fighting in August.
+        lonlat: [-48.49, -1.46]
+      - kind: event
+        side: ca
+        name: Acará
+        date: 1834–1835
+        text: Malcher’s estate on the Acará river, where the rebels gathered before the attack (marker approximate).
+        lonlat: [-48.20, -1.96]
+        lp: b
+    arrows:
+      - side: ca
+        label: Malcher and the Vinagres
+        via: [[-48.20, -1.96], [-48.35, -1.75], [-48.47, -1.50]]
+  - title: Andréa and the war on the rivers
+    date: May 1836 – 1840
+    when: "1836-05-13"
+    borders: "1837-01-01"
+    countries: [br]
+    body:
+      - "The Regency sent General Francisco José de Sousa Soares de Andréa with troops and warships, and the cabanos, short of food and divided, left Belém on 13 May 1836. The war moved up the rivers. Cabano bands took Santarém, Óbidos and other towns along the Amazon and, in 1836, Barra do Rio Negro, today’s Manaus, while loyalists held out in Cametá and other towns. Andréa declared martial law, armed loyalist volunteers, and sent columns and gunboats along the rivers. Angelim was captured in the forest in October 1836 and deported to the island of Fernando de Noronha."
+      - "The repression was savage. Prisoners were held in prison ships where many died, and soldiers and loyalist militias killed suspected cabanos without trial; whole villages of Indigenous and mixed-race people were destroyed. Fighting went on in the interior for four more years, and the last bands gave up after the amnesty granted when Pedro II was declared of age in 1840. Recruitment into the army and labour corps followed for many survivors. The province had lost perhaps a third of its people. In 1985, at the 150th anniversary, the state of Pará opened a memorial to the Cabanagem in Belém designed by Oscar Niemeyer."
+    facts:
+      - [Belém retaken by imperial forces, "13 May 1836"]
+      - [Angelim captured, "October 1836"]
+      - [End of the revolt, "1840, after an amnesty"]
+      - [Dead, "about 30,000–40,000 (estimates)"]
+    markers:
+      - kind: taken
+        side: br
+        name: Belém
+        date: 13 May 1836
+        text: The cabanos left the city as Andréa’s expedition arrived.
+        lonlat: [-48.49, -1.46]
+      - kind: taken
+        side: ca
+        name: Barra do Rio Negro (Manaus)
+        date: 1836
+        text: Cabano forces took the town at the mouth of the Rio Negro.
+        lonlat: [-60.02, -3.12]
+      - kind: taken
+        side: ca
+        name: Santarém
+        date: 1836
+        text: Cabano bands took the town at the mouth of the Tapajós.
+        lonlat: [-54.71, -2.44]
+      - kind: event
+        side: ca
+        name: Óbidos
+        date: 1836
+        text: One of the towns on the Amazon held for a time by cabano bands.
+        lonlat: [-55.52, -1.90]
+        lp: t
+      - kind: held
+        side: br
+        name: Cametá
+        date: 1835–1836
+        text: The town on the Tocantins held out for the government against the cabanos.
+        lonlat: [-49.50, -2.24]
+        lp: b
+    arrows:
+      - side: ca
+        via: [[-49.00, -1.50], [-51.50, -1.60], [-54.00, -2.20], [-56.50, -2.60], [-59.80, -3.10]]
+      - side: br
+        label: Andréa
+        via: [[-46.00, -0.50], [-47.40, -0.60], [-48.45, -1.40]]
+    areas:
+      - style: contested
+        side: ca
+        label: Fighting between cabanos and imperial forces (approximate)
+        atoms: [BR-PA, BR-AM]

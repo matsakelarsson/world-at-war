@@ -1,0 +1,163 @@
+id: anglo-spanish-war-in-central-america
+name: Anglo-Spanish war in Central America
+start: "1779-09"
+end: "1783"
+tier: B
+summary: "The Central American theatre of Spain’s war with Britain during the American Revolutionary War. Spain declared war in June 1779, and in September troops from Bacalar raided the British logwood settlement at St George’s Caye in Belize and carried its settlers off as prisoners. In October 1779 a British squadron and troops from Jamaica, with Baymen and Miskito allies, took the great Spanish fortress of San Fernando de Omoa in Honduras, but evacuated it at the end of November when the captain general of Guatemala, Matías de Gálvez, besieged it. In 1780 Britain tried to cut Spanish Central America in two by seizing the San Juan River and Lake Nicaragua: an expedition under John Polson, with the young Captain Horatio Nelson, took the fort of Inmaculada Concepción on 29 April, but disease killed more than 2,500 of its men and the survivors withdrew in November, the costliest British disaster of the war. In 1782 Gálvez took Roatán and the British settlement at Black River on the Mosquito Shore; Edward Despard and the settlers recaptured Black River in August. The peace of 1783 confirmed British logwood rights in Belize but required Britain to leave the rest of the coast."
+countries: [hn, ni, bz, cr, gb, es, jm]
+sides:
+  - id: gb
+    name: Great Britain (troops and ships from Jamaica, with the Baymen and Miskito allies)
+    polities: [united-kingdom, british-west-indies, baymen, miskito]
+    ink: red
+    moves: British and allied moves
+    success: British success
+  - id: esp
+    name: Spain (Captaincy General of Guatemala under Matías de Gálvez, and Yucatán)
+    polities: [spain, captaincy-general-of-guatemala, new-spain]
+    ink: gold
+    moves: Spanish moves
+    success: Spanish success
+notes:
+  - "Numbers for the San Juan expedition differ: perhaps 3,000 men took part in all, counting reinforcements and sailors, and estimates of the dead run from about 2,500 to more than 2,800, nearly all of disease. Spanish and British dates for the end of the expedition differ (8 or 30 November 1780)."
+  - The wider war between Britain and Spain, with the sieges of Gibraltar and Minorca, is told in the Anglo-Spanish War (1779–1783).
+sources:
+  - title: San Juan Expedition (1780) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/San_Juan_Expedition_(1780)
+  - title: Battle of San Fernando de Omoa (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_San_Fernando_de_Omoa
+  - title: Battle of Roatán (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Roat%C3%A1n
+  - title: Battle of the Black River (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Black_River
+  - title: Matías de Gálvez y Gallardo (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mat%C3%ADas_de_G%C3%A1lvez_y_Gallardo
+steps:
+  - title: St George’s Caye and Omoa
+    date: September – November 1779
+    when: "1779-10-20"
+    borders: "1779-11"
+    countries: [hn, bz, gb, es]
+    body:
+      - "Spain entered the war against Britain on 21 June 1779. In Central America the first blow fell on the Baymen, the British logwood cutters on the coast of Belize, whose settlements Spain tolerated by treaty but did not recognise. On 15 September 1779 a Spanish force from Bacalar surprised St George’s Caye, the settlers’ main base, and took the people there, settlers and the people they held in slavery, as prisoners to Mérida and later Havana; the rest of the Baymen fled to the Mosquito Shore and Roatán."
+      - "From Jamaica, Commodore John Luttrell’s squadron and Captain William Dalrymple’s troops, joined by Baymen and Miskito, struck back at San Fernando de Omoa, the new stone fortress guarding the Gulf of Honduras. After a short siege they stormed it on the night of 20 October 1779 and seized two ships in the harbour carrying more than three million pesos in silver. But the garrison left behind was weakened by fever, and when Matías de Gálvez, captain general of Guatemala, laid siege to Omoa on 25 November, the British evacuated it by sea on 29 November, and the Spaniards reoccupied the fortress."
+    facts:
+      - [St George’s Caye raided, "15 September 1779"]
+      - [Omoa stormed by the British, "20 October 1779"]
+      - [British evacuate Omoa, "29 November 1779"]
+    markers:
+      - kind: taken
+        side: esp
+        name: St George’s Caye
+        date: 15 September 1779
+        text: Spanish troops from Bacalar captured the settlers of the Baymen’s main base.
+        lonlat: [-88.07, 17.56]
+      - kind: event
+        side: esp
+        name: Bacalar
+        date: September 1779
+        text: The Spanish fort in southern Yucatán from which the raid set out.
+        lonlat: [-88.39, 18.68]
+      - kind: siege
+        side: gb
+        name: San Fernando de Omoa
+        date: 16–20 October 1779
+        text: British sailors and soldiers stormed the fortress; they evacuated it on 29 November when Gálvez besieged it.
+        lonlat: [-88.04, 15.775]
+    arrows:
+      - side: esp
+        via: [[-88.39, 18.65], [-88.20, 18.20], [-88.10, 17.80], [-88.07, 17.59]]
+      - side: gb
+        label: Luttrell and Dalrymple
+        via: [[-87.30, 16.60], [-87.70, 16.10], [-88.00, 15.80]]
+      - side: esp
+        label: Gálvez
+        via: [[-90.50, 14.60], [-89.80, 15.00], [-89.00, 15.40], [-88.10, 15.75]]
+  - title: The San Juan expedition
+    date: February – November 1780
+    when: "1780-04-29"
+    borders: "1780-05"
+    countries: [ni, cr, gb, es]
+    body:
+      - "The governor of Jamaica, John Dalling, planned to send an expedition up the San Juan River to Lake Nicaragua and take Granada and León, cutting Spanish Central America in two and perhaps opening a route to the Pacific. The force sailed from Jamaica on 3 February 1780 under Captain John Polson, escorted by Captain Horatio Nelson in HMS Hinchinbrook. After waiting in vain for most of the Miskito bowmen it had counted on, it reached San Juan del Norte on 24 March and worked its way upriver in boats. On 9 April Nelson led the capture of a Spanish battery on Bartola Island."
+      - "On 13 April the British besieged the fort of Inmaculada Concepción (El Castillo), which guarded the river below the lake. Its commander, Juan de Ayssa, held out until 29 April, when food, water and ammunition ran out. By then the rains had begun, and fever and dysentery tore through the expedition; Nelson himself, desperately ill, was carried downriver on 28 April. Reinforcements arrived in May but could not advance. In November the British were ordered to withdraw, blowing up the fort as they left. More than 2,500 men had died, nearly all of disease, and Gálvez strengthened the defences of the lake."
+    facts:
+      - [Expedition sails from Jamaica, "3 February 1780"]
+      - [Siege of the fort, "13–29 April 1780"]
+      - [British dead, "more than 2,500, mostly of disease"]
+    markers:
+      - kind: siege
+        side: gb
+        name: Inmaculada Concepción (El Castillo)
+        date: 13–29 April 1780
+        text: Juan de Ayssa surrendered the fort when supplies ran out; disease then destroyed the British force.
+        lonlat: [-84.40, 11.016]
+      - kind: taken
+        side: gb
+        name: Bartola
+        date: 9 April 1780
+        text: Nelson led the capture of a Spanish battery on the river (marker approximate).
+        lonlat: [-84.33, 10.99]
+        lp: b
+      - kind: event
+        side: gb
+        name: San Juan del Norte
+        date: 24 March 1780
+        text: The expedition anchored at the mouth of the San Juan.
+        lonlat: [-83.70, 10.92]
+      - kind: held
+        side: esp
+        name: Granada
+        date: "1780"
+        text: The expedition’s goal on Lake Nicaragua, never reached.
+        lonlat: [-85.956, 11.930]
+    arrows:
+      - side: gb
+        label: Polson and Nelson
+        via: [[-83.70, 10.93], [-83.95, 10.85], [-84.20, 10.90], [-84.39, 11.01]]
+  - title: Roatán and Black River
+    date: 1782–1783
+    when: "1782-03-16"
+    borders: "1782-08-23"
+    countries: [hn, gb, es]
+    body:
+      - "In 1782 Gálvez went over to the offensive against the British settlements on the Bay Islands and the Mosquito Shore. On 16 March 1782 his ships and troops attacked Port Royal on Roatán, where Baymen and others had settled, destroyed its defences and deported its people. In April Spanish forces took the main British settlement on the Mosquito Shore at Black River, near today’s Palacios in Honduras."
+      - "The settlers and their Miskito allies answered. Edward Despard, who had served at San Juan, and James Lawrie, superintendent of the Shore, led a force of settlers, Miskito and enslaved men that recaptured Black River, the Spanish garrison surrendering on 23 August 1782; it stayed in British hands until the end of the war. The peace treaty of 1783 confirmed the Baymen’s right to cut logwood between the Hondo and Belize rivers but required Britain to give up its other settlements on the coast, and the Convention of London of 1786 led to the evacuation of the Mosquito Shore in 1787."
+    facts:
+      - [Battle of Roatán, "16 March 1782"]
+      - [Black River taken by Spain, "April 1782"]
+      - [Black River recaptured, "23 August 1782"]
+      - [Peace of Versailles, "3 September 1783"]
+    link: { href: "#/war/anglo-spanish-war-1779", text: The Anglo-Spanish War (1779–1783) }
+    markers:
+      - kind: taken
+        side: esp
+        name: Roatán
+        date: 16 March 1782
+        text: Gálvez’s forces destroyed the British settlement at Port Royal on the island.
+        lonlat: [-86.35, 16.40]
+      - kind: taken
+        side: gb
+        name: Black River
+        date: April and 23 August 1782
+        text: Taken by Spain in April and recaptured by Despard, Lawrie and the settlers in August.
+        lonlat: [-84.93, 15.95]
+      - kind: held
+        side: esp
+        name: Trujillo
+        date: "1782"
+        text: The Spanish base on the north coast of Honduras for the campaign.
+        lonlat: [-85.95, 15.917]
+        lp: b
+    arrows:
+      - side: esp
+        label: Gálvez
+        phase: 1
+        via: [[-85.95, 15.95], [-86.15, 16.20], [-86.33, 16.38]]
+      - side: esp
+        phase: 2
+        via: [[-85.95, 15.93], [-85.50, 16.00], [-85.10, 15.98], [-84.95, 15.96]]
+      - side: gb
+        label: Despard
+        phase: 3
+        via: [[-84.20, 15.30], [-84.50, 15.70], [-84.90, 15.94]]

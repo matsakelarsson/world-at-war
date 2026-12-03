@@ -1,0 +1,509 @@
+id: argentine-war-of-independence
+name: Argentine War of Independence
+start: "1810-05-25"
+end: "1821-06"
+tier: A
+summary: "The war in which the provinces of the Río de la Plata broke away from Spain. On 25 May 1810, after news that Napoleon’s armies had overrun Spain, Buenos Aires replaced the viceroy with a junta, which sent armies to win over the rest of the viceroyalty. A royalist rising in Córdoba was crushed and its leaders shot. In Upper Peru (today’s Bolivia) the patriots won at Suipacha in 1810 but were routed at Huaqui in 1811, and armies from Peru twice invaded the north: Manuel Belgrano defeated them at Tucumán and Salta in 1812–1813, but lost at Vilcapugio and Ayohuma, and a third patriot army was crushed at Sipe-Sipe in 1815. Belgrano’s expedition to Paraguay in 1811 was beaten, and Paraguay went its own way. In the Banda Oriental (Uruguay) José Artigas’s rising and two sieges led to the surrender of royalist Montevideo in June 1814. From 1815 Martín Miguel de Güemes’s gaucho militias held the northern frontier against repeated royalist invasions. The Congress of Tucumán declared independence on 9 July 1816, and José de San Martín led the Army of the Andes across the mountains to free Chile in 1817–1818 and Peru from 1820. The war, fought alongside civil wars, killed tens of thousands; the last royalist invasion of the north was turned back in 1821."
+countries: [ar, bo, uy, py, cl, es]
+sides:
+  - id: pa
+    name: Patriots (the juntas and governments of Buenos Aires, from 1816 the United Provinces of South America)
+    polities: [argentina]
+    ink: blue
+    moves: Patriot moves
+    success: Patriot success
+  - id: ro
+    name: Royalists (the viceroys in Montevideo and Lima, with Paraguay’s militia in 1811 and Portuguese troops in the Banda Oriental in 1811–1812)
+    polities: [rio-de-la-plata, viceroyalty-of-peru, spain]
+    ink: red
+    moves: Royalist moves
+    success: Royalist success
+notes:
+  - "The governments in Buenos Aires governed in the name of King Ferdinand VII until the declaration of independence of 1816, though most of their leaders aimed at independence. The country was called the United Provinces of the Río de la Plata, or of South America in the declaration of 1816. The war is followed here to 1821, when the last royalist invasion of today’s Argentina was turned back; the fighting in Upper Peru went on until 1825 and is told in the Bolivian War of Independence."
+  - "The struggle overlapped with civil wars between Buenos Aires and the provinces, which began in 1814 when Artigas broke with Buenos Aires, and with the Portuguese conquest of the Banda Oriental from 1816. Numbers of troops and losses are uncertain and often exaggerated in contemporary reports."
+  - "The armies on both sides were made up mostly of American-born soldiers: creoles, mestizos, Indigenous people, and enslaved and free people of African descent, many of whom were promised freedom for service."
+sources:
+  - title: Argentine War of Independence (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Argentine_War_of_Independence
+  - title: Argentina, the independence era (Britannica)
+    url: https://www.britannica.com/place/Argentina/The-independence-era
+  - title: May Revolution (Wikipedia)
+    url: https://en.wikipedia.org/wiki/May_Revolution
+  - title: First Upper Peru campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/First_Upper_Peru_campaign
+  - title: Paraguay campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Paraguay_campaign
+  - title: Second Upper Peru campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Second_Upper_Peru_campaign
+  - title: Third Upper Peru campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Third_Upper_Peru_campaign
+  - title: Siege of Montevideo (1812–1814) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Montevideo_(1812%E2%80%931814)
+  - title: Manuel Belgrano (Britannica)
+    url: https://www.britannica.com/biography/Manuel-Belgrano
+  - title: José Gervasio Artigas (Britannica)
+    url: https://www.britannica.com/biography/Jose-Gervasio-Artigas
+  - title: Martín Miguel de Güemes (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mart%C3%ADn_Miguel_de_G%C3%BCemes
+  - title: Argentine Declaration of Independence (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Argentine_Declaration_of_Independence
+steps:
+  - title: The May Revolution and Córdoba
+    date: May – August 1810
+    when: "1810-05-25"
+    borders: "1810-08-26"
+    countries: [ar, es]
+    body:
+      - "In May 1810 news reached Buenos Aires that French armies had taken Seville and that the Supreme Central Junta, which ruled Spain in the captive King Ferdinand VII’s name, had dissolved. Creole leaders, backed by the militia regiments raised during the British invasions, forced the viceroy, Baltasar Hidalgo de Cisneros, to call an open town meeting on 22 May, which voted to remove him. On 25 May the Primera Junta took power under Cornelio Saavedra, commander of the Patricians, with Mariano Moreno and Juan José Castelli among its leading members. It claimed to govern for the king and called on the other cities of the viceroyalty to send deputies."
+      - "Montevideo, Paraguay, Upper Peru and the viceroy of Peru refused, and in Córdoba the former viceroy Santiago de Liniers and the governor, Juan Gutiérrez de la Concha, raised troops against the junta. A patriot army of about 1,000 men, the Army of the North, marched inland; the royalists’ troops melted away, and the leaders were captured. On 26 August 1810, on the junta’s orders, Castelli had Liniers, Concha and three others shot at Cabeza de Tigre, a decision that shocked many, since Liniers had been the hero of 1806–1807."
+    facts:
+      - [Open town meeting, "22 May 1810"]
+      - [Primera Junta, "25 May 1810"]
+      - [Liniers and others shot at Cabeza de Tigre, "26 August 1810"]
+    markers:
+      - kind: capital
+        side: pa
+        name: Buenos Aires
+        date: 25 May 1810
+        text: The Primera Junta took power in the Cabildo on the main square.
+        lonlat: [-58.372, -34.608]
+      - kind: taken
+        side: pa
+        name: Córdoba
+        date: August 1810
+        text: The royalist rising collapsed as the patriot army approached.
+        lonlat: [-64.183, -31.417]
+      - kind: event
+        side: pa
+        name: Cabeza de Tigre
+        date: 26 August 1810
+        text: Liniers and the other leaders of the Córdoba rising were shot here (marker approximate).
+        lonlat: [-62.03, -32.40]
+        lp: b
+      - kind: capital
+        side: ro
+        name: Montevideo
+        date: 1810–1814
+        text: The royalist stronghold on the river and base of the Spanish naval squadron.
+        lonlat: [-56.205, -34.906]
+    arrows:
+      - side: pa
+        label: Army of the North
+        via: [[-58.40, -34.55], [-60.60, -33.00], [-62.60, -32.50], [-64.10, -31.45]]
+  - title: Suipacha, Huaqui and the first Upper Peru campaign
+    date: October 1810 – June 1811
+    when: "1810-11-07"
+    borders: "1811-06-20"
+    countries: [ar, bo, pe, es]
+    body:
+      - "The Army of the North under Antonio González Balcarce, with Castelli as the junta’s representative, advanced into Upper Peru. Repulsed at Cotagaita on 27 October 1810, it beat the royalists at Suipacha on 7 November, its first victory. Potosí, Chuquisaca, Cochabamba and La Paz declared for the junta, and on 14 November Cochabamba’s own patriots beat a royalist force at Aroma. Castelli had the royalist commanders Vicente Nieto, José de Córdoba and the intendant of Potosí, Francisco de Paula Sanz, shot in Potosí’s main square in December."
+      - "At the ruins of Tiwanaku on 25 May 1811 Castelli proclaimed the abolition of Indigenous tribute and forced labour and the equality of the Indigenous peoples with other citizens. But his army’s anticlericalism and plundering alienated many in Upper Peru, and he did not press on against the royalist army of José Manuel de Goyeneche, sent by the viceroy of Peru, while a truce lasted. On 20 June 1811 Goyeneche attacked at Huaqui, near the southern shore of Lake Titicaca, and the patriot army broke and fled south. Juan Martín de Pueyrredón saved part of the Potosí treasury in the retreat; Upper Peru was lost."
+    facts:
+      - [Battle of Cotagaita, "27 October 1810, patriots repulsed"]
+      - [Battle of Suipacha, "7 November 1810, patriot victory"]
+      - [Tiwanaku proclamation, "25 May 1811"]
+      - [Battle of Huaqui, "20 June 1811, royalist victory"]
+    markers:
+      - kind: battle
+        side: ro
+        name: Cotagaita
+        date: 27 October 1810
+        text: The royalists beat off Balcarce’s first attack.
+        lonlat: [-65.660, -20.818]
+      - kind: battle
+        side: pa
+        name: Suipacha
+        date: 7 November 1810
+        text: The first patriot victory; Upper Peru declared for the junta.
+        lonlat: [-65.604, -21.573]
+      - kind: event
+        side: pa
+        name: Potosí
+        date: December 1810
+        text: Castelli had the royalist leaders Nieto, Córdoba and Sanz shot here.
+        lonlat: [-65.753, -19.589]
+      - kind: event
+        side: pa
+        name: Tiwanaku
+        date: 25 May 1811
+        text: Castelli proclaimed the end of Indigenous tribute among the ruins.
+        lonlat: [-68.673, -16.555]
+        lp: t
+      - kind: battle
+        side: ro
+        name: Huaqui
+        date: 20 June 1811
+        text: Goyeneche routed the patriot army, which fled south.
+        lonlat: [-68.901, -16.643]
+        lp: b
+    arrows:
+      - side: pa
+        label: Balcarce and Castelli
+        phase: 1
+        via: [[-65.30, -24.20], [-65.60, -22.20], [-65.66, -20.82], [-65.75, -19.60], [-68.20, -16.75]]
+      - side: ro
+        label: Goyeneche
+        phase: 2
+        via: [[-70.00, -15.80], [-69.40, -16.30], [-68.95, -16.62]]
+      - side: pa
+        label: Retreat
+        phase: 3
+        via: [[-68.80, -16.80], [-66.50, -18.80], [-65.75, -19.70], [-65.40, -22.50]]
+  - title: Belgrano’s expedition to Paraguay
+    date: December 1810 – May 1811
+    when: "1811-01-19"
+    borders: "1811-05-15"
+    countries: [ar, py, es]
+    body:
+      - "Paraguay’s governor, Bernardo de Velasco, and a meeting of the province’s notables refused to recognise the junta, which sent Manuel Belgrano with about 1,000 men to win it over. He crossed the Paraná at Candelaria on 19 December 1810, beating the outposts at Campichuelo, and marched on Asunción, expecting the Paraguayans to welcome him. Instead the militia gathered against him, and on 19 January 1811 at Paraguarí his small army, after early success, was defeated by forces led by Manuel Atanasio Cabañas and other Paraguayan officers; Velasco had fled the field."
+      - "Belgrano fell back south, and on 9 March 1811 at Tacuarí, attacked from several sides, he negotiated an honourable withdrawal, urging the Paraguayan officers to throw off Spanish rule themselves. On 14–15 May 1811 they did, deposing Velasco in Asunción. Paraguay agreed an alliance with Buenos Aires in October but kept its own government, and under José Gaspar Rodríguez de Francia it withdrew into isolation as an independent state, never to rejoin the United Provinces. Buenos Aires did not recognise its independence until 1852, and the break cut the United Provinces off from the upper Paraná."
+    facts:
+      - [Crossing of the Paraná, "19 December 1810"]
+      - [Battle of Paraguarí, "19 January 1811, Paraguayan victory"]
+      - [Battle of Tacuarí, "9 March 1811, Paraguayan victory"]
+      - [Paraguayan revolution, "14–15 May 1811"]
+    markers:
+      - kind: battle
+        side: pa
+        name: Campichuelo
+        date: 19 December 1810
+        text: Belgrano’s men crossed the Paraná and drove off the Paraguayan outposts (marker approximate).
+        lonlat: [-55.75, -27.42]
+      - kind: battle
+        side: ro
+        name: Paraguarí
+        date: 19 January 1811
+        text: The Paraguayan militia defeated Belgrano’s army.
+        lonlat: [-57.150, -25.633]
+      - kind: battle
+        side: ro
+        name: Tacuarí
+        date: 9 March 1811
+        text: Surrounded, Belgrano agreed to leave Paraguay (marker approximate).
+        lonlat: [-56.25, -27.15]
+        lp: b
+      - kind: event
+        name: Asunción
+        date: 14–15 May 1811
+        text: Paraguayan officers deposed Governor Velasco; Paraguay became self-governing.
+        lonlat: [-57.635, -25.282]
+        lp: l
+    arrows:
+      - side: pa
+        label: Belgrano
+        phase: 1
+        via: [[-55.75, -27.45], [-56.30, -26.80], [-56.90, -26.10], [-57.12, -25.66]]
+      - side: pa
+        phase: 2
+        via: [[-57.10, -25.75], [-56.80, -26.40], [-56.30, -27.10]]
+  - title: Artigas and the first siege of Montevideo
+    date: February – October 1811
+    when: "1811-05-18"
+    borders: "1811-10-20"
+    countries: [uy, ar, br, es, pt]
+    body:
+      - "Francisco Javier de Elío, named viceroy by the Spanish regency, made Montevideo his capital and declared war on the junta in February 1811. On 28 February rural people of the Banda Oriental rose at Asencio, near Mercedes on the Río Negro, and José Gervasio Artigas, a captain of the frontier cavalry who had gone over to Buenos Aires, returned to lead them. On 18 May 1811 Artigas’s gauchos and militia defeated the royalists at Las Piedras, north of Montevideo, taking hundreds of prisoners, and in June patriot forces under Artigas and José Rondeau laid siege to the city. Montevideo’s ships bombarded Buenos Aires."
+      - "Elío called on the Portuguese, and in July an army from Brazil under Diego de Souza invaded the Banda Oriental. Weakened by the defeat at Huaqui, Buenos Aires signed an armistice with Elío on 20 October 1811, which handed the Banda Oriental back to the viceroy. Artigas refused to accept it, and led thousands of country people, with their carts and cattle, across the Uruguay to camp at Ayuí in Entre Ríos, an event remembered in Uruguay as the Exodus of the Oriental People. The Portuguese withdrew in 1812 under British pressure."
+    facts:
+      - [Cry of Asencio, "28 February 1811"]
+      - [Battle of Las Piedras, "18 May 1811, patriot victory"]
+      - [Portuguese invasion, "July 1811 – 1812"]
+      - [Armistice with Elío, "20 October 1811"]
+    markers:
+      - kind: battle
+        side: pa
+        name: Las Piedras
+        date: 18 May 1811
+        text: Artigas’s forces defeated the royalists from Montevideo.
+        lonlat: [-56.220, -34.727]
+        lp: l
+      - kind: siege
+        side: ro
+        name: Montevideo
+        date: June – October 1811
+        text: The first patriot siege, lifted by the armistice of October.
+        lonlat: [-56.205, -34.906]
+        lp: b
+      - kind: event
+        side: pa
+        name: Asencio
+        date: 28 February 1811
+        text: The rising of the country people of the Banda Oriental began here (marker approximate).
+        lonlat: [-58.05, -33.25]
+      - kind: event
+        side: pa
+        name: Ayuí
+        date: December 1811
+        text: Artigas’s camp in Entre Ríos, where thousands of Orientales followed him (marker approximate).
+        lonlat: [-57.95, -31.20]
+    arrows:
+      - side: pa
+        label: Artigas
+        phase: 1
+        via: [[-58.05, -33.25], [-57.40, -34.00], [-56.70, -34.55], [-56.24, -34.72]]
+      - side: ro
+        label: Portuguese army
+        phase: 2
+        via: [[-53.40, -33.60], [-54.20, -33.20], [-55.20, -32.60], [-56.20, -31.80]]
+      - side: pa
+        label: Exodus
+        phase: 3
+        via: [[-56.25, -34.60], [-56.80, -33.50], [-57.50, -32.20], [-57.95, -31.25]]
+  - title: The exodus of Jujuy, Tucumán and Salta
+    date: 1812–1813
+    when: "1812-09-24"
+    borders: "1813-11-14"
+    countries: [ar, bo, es]
+    body:
+      - "In 1812 a royalist army under Pío Tristán, Goyeneche’s cousin, advanced south from Upper Peru. Belgrano, now commanding the Army of the North, ordered the people of Jujuy to leave with him on 23 August 1812, burning crops and driving off cattle so that the enemy would find nothing. Disobeying orders from Buenos Aires to retreat to Córdoba, he turned and fought at Tucumán on 24–25 September and, with the help of the local militia and gaucho cavalry, beat Tristán’s larger army. On 20 February 1813 at Salta he defeated Tristán again and took the surrender of his whole army, releasing the men on parole."
+      - "Belgrano advanced into Upper Peru, but the royalists, now under Joaquín de la Pezuela, surprised him at Vilcapugio on 1 October 1813 and beat him again at Ayohuma on 14 November. The remnants of the Army of the North fell back to Jujuy and Tucumán, where José de San Martín took command and set up a fortified camp. Earlier, in February 1812, Belgrano had raised the blue and white flag that became Argentina’s on the banks of the Paraná at Rosario."
+    facts:
+      - [Exodus of Jujuy, "23 August 1812"]
+      - [Battle of Tucumán, "24–25 September 1812, patriot victory"]
+      - [Battle of Salta, "20 February 1813, royalist army surrendered"]
+      - [Battle of Vilcapugio, "1 October 1813, royalist victory"]
+      - [Battle of Ayohuma, "14 November 1813, royalist victory"]
+    markers:
+      - kind: event
+        side: pa
+        name: Jujuy
+        date: 23 August 1812
+        text: Its people left with Belgrano’s army, burning what they could not take.
+        lonlat: [-65.300, -24.186]
+        lp: l
+      - kind: battle
+        side: pa
+        name: Tucumán
+        date: 24–25 September 1812
+        text: Belgrano’s army and the local militia beat Tristán’s larger force.
+        lonlat: [-65.217, -26.830]
+      - kind: battle
+        side: pa
+        name: Salta
+        date: 20 February 1813
+        text: Tristán surrendered with his whole army.
+        lonlat: [-65.411, -24.790]
+      - kind: battle
+        side: ro
+        name: Vilcapugio
+        date: 1 October 1813
+        text: Pezuela surprised and defeated Belgrano.
+        lonlat: [-66.559, -19.039]
+        lp: l
+      - kind: battle
+        side: ro
+        name: Ayohuma
+        date: 14 November 1813
+        text: Pezuela defeated Belgrano again; the patriots left Upper Peru.
+        lonlat: [-66.127, -18.855]
+      - kind: event
+        side: pa
+        name: Rosario
+        date: 27 February 1812
+        text: Belgrano first raised the blue and white flag here, on the Paraná.
+        lonlat: [-60.639, -32.947]
+    arrows:
+      - side: pa
+        label: Exodus
+        phase: 1
+        via: [[-65.30, -24.20], [-65.20, -25.30], [-65.22, -26.70]]
+      - side: ro
+        label: Tristán
+        phase: 1
+        via: [[-65.60, -22.20], [-65.40, -24.00], [-65.15, -25.60], [-65.18, -26.75]]
+      - side: pa
+        label: Belgrano
+        phase: 2
+        via: [[-65.22, -26.80], [-65.41, -24.85], [-65.70, -21.80], [-65.80, -19.80], [-66.50, -19.05]]
+  - title: San Lorenzo and the fall of Montevideo
+    date: October 1812 – June 1814
+    when: "1814-06-20"
+    borders: "1814-06-23"
+    countries: [uy, ar, es]
+    body:
+      - "In October 1812 the patriots laid siege to Montevideo again, first under Rondeau and then with Artigas’s forces, and on 31 December beat a sortie by the royalist governor, Gaspar de Vigodet, on the hill of Cerrito. The royalist squadron still ruled the rivers, raiding the shores of the Paraná. On 3 February 1813 at San Lorenzo, north of Rosario, San Martín’s newly formed Regiment of Mounted Grenadiers charged a landing party from the ships and drove it back to the river, in a brief fight that made his name."
+      - "Artigas, who wanted a federation of equal provinces, broke with the government in Buenos Aires and left the siege in January 1814, and was declared an outlaw. Buenos Aires then built a squadron of merchant ships under the Irish-born William Brown, which took the island of Martín García in March and in a running battle off Montevideo on 14–17 May 1814 defeated the royalist squadron. With the city cut off by land and sea, Vigodet capitulated to Carlos María de Alvear on 20 June 1814, and the patriots entered on 23 June, taking thousands of prisoners and large stores of arms. The war for the Banda Oriental then turned into a war between Buenos Aires and Artigas."
+    facts:
+      - [Second siege of Montevideo, "October 1812 – June 1814"]
+      - [Battle of Cerrito, "31 December 1812"]
+      - [Battle of San Lorenzo, "3 February 1813"]
+      - [Naval battle of Montevideo, "14–17 May 1814"]
+      - [Montevideo capitulates, "20 June 1814"]
+    markers:
+      - kind: taken
+        side: pa
+        name: Montevideo
+        date: 20–23 June 1814
+        text: Vigodet capitulated to Alvear after a siege of 20 months.
+        lonlat: [-56.205, -34.906]
+        lp: b
+      - kind: battle
+        side: pa
+        name: Cerrito
+        date: 31 December 1812
+        text: The besiegers beat a royalist sortie on the hill north of the bay.
+        lonlat: [-56.170, -34.857]
+        lp: t
+      - kind: naval
+        side: pa
+        name: Naval battle of Montevideo
+        date: 14–17 May 1814
+        text: Brown’s squadron defeated the royalist ships off the city (also called the battle of Buceo).
+        lonlat: [-56.05, -34.98]
+      - kind: taken
+        side: pa
+        name: Martín García
+        date: March 1814
+        text: Brown took the island commanding the mouths of the Uruguay and Paraná.
+        lonlat: [-58.250, -34.182]
+      - kind: battle
+        side: pa
+        name: San Lorenzo
+        date: 3 February 1813
+        text: San Martín’s grenadiers drove a royalist landing party back to its ships.
+        lonlat: [-60.737, -32.746]
+    arrows:
+      - side: pa
+        label: Brown
+        via: [[-58.25, -34.18], [-57.70, -34.55], [-56.90, -34.90], [-56.15, -34.95]]
+  - title: Sipe-Sipe and the guerrillas of Upper Peru
+    date: 1815–1816
+    when: "1815-11-29"
+    borders: "1816-11-21"
+    countries: [bo, ar, es]
+    body:
+      - "A third patriot army under Rondeau advanced into Upper Peru in 1815, after Güemes’s gaucho cavalry won at Puesto del Marqués on 17 April. It reached Potosí and Chuquisaca, but was badly led and divided by quarrels; Güemes, after falling out with Rondeau, took his gauchos back to Salta. Pezuela beat its vanguard at Venta y Media in October and routed it at Sipe-Sipe (Viluma), near Cochabamba, on 29 November 1815. Upper Peru was lost to the government in Buenos Aires for good."
+      - "In the valleys and hills of Upper Peru local leaders kept up a guerrilla war in small, shifting zones the historians call republiquetas. Manuel Ascencio Padilla and his wife Juana Azurduy led bands of mestizo and Indigenous fighters around Chuquisaca, Ignacio Warnes held Santa Cruz de la Sierra, and others fought around Ayopaya and Tarija. The royalists hunted them down: Padilla was killed in September 1816 and Warnes at El Pari in November 1816. Azurduy fought on and later joined Güemes in Salta."
+    facts:
+      - [Battle of Puesto del Marqués, "17 April 1815, patriot victory"]
+      - [Battle of Sipe-Sipe (Viluma), "29 November 1815, royalist victory"]
+      - [Padilla killed, "September 1816"]
+      - [Warnes killed at El Pari, "21 November 1816"]
+    link: { href: "#/war/bolivian-war-of-independence", text: The Bolivian War of Independence }
+    markers:
+      - kind: battle
+        side: ro
+        name: Sipe-Sipe
+        date: 29 November 1815
+        text: Pezuela routed Rondeau’s army.
+        lonlat: [-66.348, -17.456]
+      - kind: battle
+        side: pa
+        name: Puesto del Marqués
+        date: 17 April 1815
+        text: Güemes’s gauchos and Rondeau’s vanguard beat a royalist outpost in the puna (marker approximate).
+        lonlat: [-65.68, -22.53]
+      - kind: battle
+        side: ro
+        name: Venta y Media
+        date: 20 October 1815
+        text: The royalists beat the patriot vanguard (marker approximate).
+        lonlat: [-66.75, -18.65]
+        lp: l
+      - kind: event
+        side: pa
+        name: La Laguna
+        date: 1814–1816
+        text: Centre of Padilla’s and Azurduy’s guerrilla, south-east of Chuquisaca (marker approximate).
+        lonlat: [-64.38, -19.67]
+      - kind: event
+        side: pa
+        name: Santa Cruz de la Sierra
+        date: 1813–1816
+        text: Held for the patriots by Ignacio Warnes, killed at El Pari nearby in November 1816.
+        lonlat: [-63.182, -17.784]
+    arrows:
+      - side: pa
+        label: Rondeau
+        phase: 1
+        via: [[-65.30, -24.20], [-65.65, -22.00], [-65.75, -19.70], [-66.10, -18.30], [-66.30, -17.50]]
+      - side: ro
+        label: Pezuela
+        phase: 2
+        via: [[-68.10, -16.60], [-67.20, -17.10], [-66.40, -17.45]]
+  - title: Güemes and the war of the gauchos
+    date: 1814–1821
+    when: "1817-04"
+    borders: "1821-06-17"
+    countries: [ar, bo, es]
+    body:
+      - "Martín Miguel de Güemes, a creole officer from Salta, organised the people of the countryside, the gauchos, into irregular cavalry, the Infernales and other militia, who fought on their own land, raiding columns, cutting off supplies and stampeding herds. As governor of Salta from 1815 he held the northern frontier, the route from Peru to Buenos Aires, while the national government turned to other fronts. Royalist armies came south from Upper Peru again and again: in 1814 under Pezuela, in 1817 under José de la Serna, who took Jujuy and Salta but had to withdraw after months of harassment, and in 1819–1820."
+      - "Güemes’s militias depended on forced contributions from Salta’s landowners, and his rule made him enemies at home. In June 1821 a royalist raiding force under José María Valdés, guided by his local opponents, entered Salta by night; Güemes was shot while escaping and died of his wound on 17 June 1821 in a ravine outside the city. The royalists soon withdrew; it was the last royalist invasion of the north. The last royalist forces in Upper Peru were defeated in 1825."
+    facts:
+      - [Güemes governor of Salta, "1815–1821"]
+      - [La Serna takes Jujuy and Salta, "January – April 1817"]
+      - [Güemes dies, "17 June 1821"]
+    markers:
+      - kind: held
+        side: pa
+        name: Salta
+        date: 1815–1821
+        text: Güemes’s capital, taken briefly by the royalists in 1817 and 1821; Güemes died of his wounds outside the city in June 1821.
+        lonlat: [-65.411, -24.790]
+      - kind: taken
+        side: ro
+        name: Jujuy
+        date: January 1817
+        text: Taken by La Serna’s army, which withdrew in May under constant gaucho attacks.
+        lonlat: [-65.300, -24.186]
+        lp: l
+      - kind: event
+        side: ro
+        name: Tupiza
+        date: 1814–1821
+        text: The royalist base for the invasions of the north.
+        lonlat: [-65.716, -21.443]
+    arrows:
+      - side: ro
+        label: La Serna, 1817
+        via: [[-65.72, -21.44], [-65.60, -22.70], [-65.32, -24.10], [-65.40, -24.75]]
+    areas:
+      - style: front
+        side: pa
+        label: Güemes’s frontier (approximate)
+        line: [[-66.80, -22.80], [-65.80, -23.00], [-64.80, -23.10], [-64.00, -23.40]]
+  - title: Independence and the Army of the Andes
+    date: 1816–1818
+    when: "1816-07-09"
+    borders: "1818-04-05"
+    countries: [ar, cl, es]
+    body:
+      - "With Ferdinand VII restored in Spain since 1814 and an army sent to reconquer Venezuela, the cause of independence looked desperate in 1815–1816. The deputies of the provinces met in a congress at Tucumán, and on 9 July 1816 declared the independence of the United Provinces of South America from Spain and any other foreign power. Juan Martín de Pueyrredón, the new Supreme Director, backed San Martín’s plan to strike at Peru not through Upper Peru but by way of Chile and the sea."
+      - "In Mendoza, as governor of Cuyo since 1814, San Martín built the Army of the Andes, about 5,000 men including Chilean exiles and many formerly enslaved soldiers, with its own workshops for arms and clothing. In January 1817 it crossed the Andes in several columns and on 12 February 1817 won at Chacabuco, opening Santiago. After a night defeat at Cancha Rayada, San Martín and Bernardo O’Higgins destroyed the royalist army of Chile at Maipú on 5 April 1818. From Chile, San Martín sailed with a Chilean fleet to Peru in 1820."
+    facts:
+      - [Declaration of independence, "9 July 1816, Tucumán"]
+      - [Army of the Andes, "about 5,000 men"]
+      - [Battle of Chacabuco, "12 February 1817"]
+      - [Battle of Maipú, "5 April 1818"]
+    link: { href: "#/war/chilean-war-of-independence", text: The Chilean War of Independence }
+    markers:
+      - kind: treaty
+        side: pa
+        name: Tucumán
+        date: 9 July 1816
+        text: The Congress of Tucumán declared independence.
+        lonlat: [-65.217, -26.830]
+      - kind: capital
+        side: pa
+        name: Mendoza
+        date: 1814–1817
+        text: San Martín raised and trained the Army of the Andes here.
+        lonlat: [-68.845, -32.890]
+      - kind: battle
+        side: pa
+        name: Chacabuco
+        date: 12 February 1817
+        text: The Army of the Andes defeated the royalists and opened the road to Santiago.
+        lonlat: [-70.680, -33.030]
+        lp: l
+      - kind: battle
+        side: pa
+        name: Maipú
+        date: 5 April 1818
+        text: San Martín destroyed the royalist army of Chile.
+        lonlat: [-70.766, -33.511]
+        lp: l
+    arrows:
+      - side: pa
+        label: Army of the Andes
+        via: [[-68.85, -32.89], [-69.30, -32.40], [-69.90, -32.40], [-70.55, -32.70], [-70.68, -33.00]]

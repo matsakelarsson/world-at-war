@@ -1,0 +1,128 @@
+id: gran-colombia-peru-war
+name: Gran Colombia–Peru War
+start: "1828-07-03"
+end: "1829-09-22"
+tier: B
+summary: "The first war between independent South American states, fought in 1828–1829 between the Republic of Colombia (Gran Colombia) and Peru. After Bolívar left Peru in 1826, Peruvian leaders turned against his influence: they rejected his constitution, in 1828 a Peruvian army under Agustín Gamarra marched into Bolivia and forced Sucre to leave, and Peru’s president José de La Mar, born in Cuenca, claimed the provinces of Jaén and Maynas and hoped to win Guayaquil. Bolívar declared war in July 1828. The Peruvian navy blockaded Guayaquil, whose defenders killed the Peruvian admiral Martin Guise in November, and occupied the port in early 1829. La Mar invaded the Ecuadorian highlands with some 7,500 men, but on 27 February 1829 Sucre and Juan José Flores defeated his vanguard at the Portete de Tarqui, near Cuenca. The Girón agreement the next day was not carried out at once; La Mar was overthrown by Gamarra in June, an armistice followed in July, and Peru returned Guayaquil. The Treaty of Guayaquil of 22 September 1829 restored the pre-war boundaries and left the frontier to be settled later, a dispute between Ecuador and Peru that lasted until 1998."
+countries: [co, ec, pe, bo]
+sides:
+  - id: gc
+    name: Republic of Colombia (Bolívar, Sucre, Flores)
+    polities: [gran-colombia]
+    ink: gold
+    moves: Colombian moves
+    success: Colombian success
+  - id: pe
+    name: Peru (La Mar, Gamarra)
+    polities: [peru]
+    ink: red
+    moves: Peruvian moves
+    success: Peruvian success
+notes:
+  - "Peruvian and Ecuadorian historians judge Tarqui differently: in Ecuador it is a great victory, while Peruvian accounts stress that only La Mar’s vanguard under José de La Plaza was engaged, and that the Peruvian army withdrew in order. Numbers vary: the Colombians are usually put at about 4,500 to 5,000; estimates of the Peruvians engaged range from about 900 (Peruvian accounts, counting only the vanguard’s infantry) to some 5,000."
+sources:
+  - title: Gran Colombia–Peru War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Gran_Colombia%E2%80%93Peru_War
+  - title: Battle of Tarqui (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Tarqui
+  - title: José de La Mar (Britannica)
+    url: https://www.britannica.com/biography/Jose-de-La-Mar
+  - title: Guerra grancolombo-peruana (Spanish Wikipedia)
+    url: https://es.wikipedia.org/wiki/Guerra_grancolombo-peruana
+steps:
+  - title: Bolivia, the blockade and Guayaquil
+    date: 1828 – February 1829
+    when: "1828-11-24"
+    borders: "1829-02-01"
+    countries: [ec, pe, bo]
+    body:
+      - "Relations broke down quickly after independence. A mutiny of Colombian troops in Lima in January 1827 sent them home, Peru elected La Mar president, and in April 1828 a rising in Chuquisaca wounded Sucre, Bolivia’s president. Gamarra’s Peruvian army then entered Bolivia, and by the Treaty of Piquiza of 6 July 1828 the Colombian troops had to leave and Sucre resigned. Bolívar, who also accused Peru of debts unpaid and of claiming Colombian territory, had already declared war on 3 July."
+      - "Peru had the stronger navy. Its corvette Libertad fought two Colombian ships off Punta Malpelo on 31 August 1828, and in November Admiral Martin Guise, a British veteran in Peruvian service, blockaded and bombarded Guayaquil; he was killed on his flagship on 24 November. The port held out until January 1829, when its garrison capitulated, and Peruvian troops occupied it from 1 February. The fall of Guayaquil gave Peru the main port and shipyard of the Pacific coast of Colombia and a base for supplying its army, and it raised fears in Bogotá that Peru meant to annex the whole south."
+    facts:
+      - [Treaty of Piquiza, "6 July 1828"]
+      - [Bolívar declares war, "3 July 1828"]
+      - [Punta Malpelo, "31 August 1828"]
+      - [Guise killed at Guayaquil, "24 November 1828"]
+      - [Guayaquil occupied, "1 February 1829"]
+    markers:
+      - kind: naval
+        side: pe
+        name: Punta Malpelo
+        date: 31 August 1828
+        text: The Peruvian corvette Libertad beat off two Colombian ships, the Pichincha and the Guayaquileña, off the Tumbes coast.
+        lonlat: [-80.55, -3.48]
+      - kind: siege
+        side: pe
+        name: Guayaquil
+        date: November 1828 – January 1829
+        text: Blockaded and bombarded by Guise’s squadron; occupied by the Peruvians from 1 February 1829.
+        lonlat: [-79.89, -2.19]
+      - kind: event
+        side: pe
+        name: Chuquisaca
+        date: 18 April 1828
+        text: A mutiny in the Bolivian capital wounded Sucre; Gamarra’s invasion followed, and by the Treaty of Piquiza (6 July) the Colombian troops left Bolivia.
+        lonlat: [-65.26, -19.05]
+    arrows:
+      - side: pe
+        label: Guise
+        via: [[-81.30, -3.80], [-80.70, -3.00], [-80.20, -2.60], [-79.92, -2.25]]
+  - title: Tarqui and the peace of Guayaquil
+    date: February – September 1829
+    when: "1829-02-27"
+    borders: "1829-09-22"
+    countries: [ec, pe]
+    body:
+      - "La Mar crossed the frontier late in 1828 and occupied Loja and Cuenca. Sucre, called back from Bolivia, took command with Flores as his second, and on the night of 12–13 February 1829 a Colombian raid surprised a Peruvian detachment at Saraguro. On 27 February at the Portete de Tarqui, a pass south of Cuenca, Sucre attacked La Mar’s vanguard under José de La Plaza and drove it back in a few hours of fighting, before the main Peruvian army could come up."
+      - "On 28 February the two sides signed the Girón agreement: the Peruvians would withdraw and return Guayaquil. La Mar delayed, but in June Gamarra overthrew him in a coup, and an armistice signed at Piura on 10 July 1829 ended the fighting; Guayaquil was handed back that month. The Treaty of Guayaquil of 22 September 1829 restored the old viceregal boundaries and set up a commission to mark them, which never finished its work."
+    facts:
+      - [Saraguro, "13 February 1829"]
+      - [Battle of Tarqui, "27 February 1829"]
+      - [Girón agreement, "28 February 1829"]
+      - [Armistice of Piura, "10 July 1829"]
+      - [Treaty of Guayaquil, "22 September 1829"]
+    markers:
+      - kind: battle
+        side: gc
+        name: Saraguro
+        date: 13 February 1829
+        text: A Colombian night raid surprised a Peruvian detachment.
+        lonlat: [-79.23, -3.62]
+      - kind: battle
+        side: gc
+        name: Portete de Tarqui
+        date: 27 February 1829
+        text: Sucre and Flores defeated the Peruvian vanguard under La Plaza.
+        lonlat: [-79.05, -3.05]
+        lp: l
+      - kind: treaty
+        side: gc
+        name: Girón
+        date: 28 February 1829
+        text: The agreement by which the Peruvians were to withdraw and return Guayaquil.
+        lonlat: [-79.15, -3.16]
+        lp: b
+      - kind: treaty
+        side: none
+        name: Guayaquil
+        date: 22 September 1829
+        text: The peace treaty that restored the pre-war boundaries.
+        lonlat: [-79.89, -2.19]
+      - kind: taken
+        side: pe
+        name: Cuenca
+        date: January 1829
+        text: Occupied by La Mar’s army before the battle.
+        lonlat: [-79.00, -2.90]
+    arrows:
+      - side: pe
+        label: La Mar
+        phase: 1
+        via: [[-79.20, -4.00], [-79.23, -3.62], [-79.15, -3.25], [-79.05, -3.08]]
+      - side: gc
+        label: Sucre
+        phase: 1
+        via: [[-78.90, -2.75], [-79.00, -2.95], [-79.04, -3.03]]
+      - side: pe
+        phase: 2
+        via: [[-79.10, -3.15], [-79.23, -3.62], [-79.50, -4.30], [-80.63, -5.19]]

@@ -1,0 +1,233 @@
+id: musket-wars
+name: Musket Wars
+start: "1807"
+end: "1842"
+tier: B
+summary: "A long series of wars among Māori iwi and hapū, fought with newly acquired muskets across most of New Zealand from the first years of the nineteenth century to around 1840. Muskets bought from traders and whalers, and the potato, which fed war parties on long expeditions, changed the old patterns of utu (reciprocity and revenge). From about 1818 Ngāpuhi of the Bay of Islands under Hongi Hika, armed with hundreds of muskets, raided far to the south, destroying the pā of Ngāti Pāoa at Tāmaki and of Ngāti Maru at Thames in 1821, Waikato at Matakitaki in 1822 and Te Arawa at Mokoia Island in 1823, and defeating Ngāti Whātua at Te Ika-a-Ranganui in 1825. Other iwi armed themselves in turn. Te Rauparaha led Ngāti Toa and allies from Kāwhia to Kapiti and conquered much of the lower North Island and the north of the South Island, taking Kaiapoi from Ngāi Tahu; Waikato drove Te Āti Awa from northern Taranaki, and in 1835 Ngāti Mutunga and Ngāti Tama invaded the Chatham Islands and enslaved the Moriori. Historians estimate that 20,000 or more people died, perhaps as many as 40,000, and tens of thousands were enslaved or driven from their lands. The wars reshaped tribal boundaries just before the Treaty of Waitangi of 1840."
+countries: [nz]
+sides:
+  - id: nga
+    name: Ngāpuhi (Hongi Hika, Pōmare I, Te Morenga, Te Wera Hauraki and allied hapū)
+    polities: [ngapuhi]
+    ink: purple
+    moves: Ngāpuhi moves
+    success: Ngāpuhi success
+  - id: toa
+    name: Ngāti Toa and allies (Te Rauparaha, Te Pēhi Kupe; Ngāti Raukawa, Te Āti Awa, Ngāti Tama, Ngāti Mutunga)
+    polities: [ngati-toa, te-ati-awa]
+    ink: orange
+    moves: Ngāti Toa and allied moves
+    success: Ngāti Toa and allied success
+  - id: wai
+    name: Waikato–Tainui and Ngāti Maniapoto (Te Wherowhero)
+    polities: [waikato-tainui]
+    ink: green
+    moves: Waikato moves
+    success: Waikato success
+  - id: oth
+    name: Other iwi who fought these and one another (Ngāti Whātua, the Hauraki iwi, Te Arawa, Ngāti Kahungunu, Ngāi Tahu, Muaūpoko, Rangitāne and many more)
+    polities: [ngati-whatua, te-arawa, ngai-tahu]
+    ink: teal
+    moves: Other iwi’s moves
+    success: Other iwi’s success
+notes:
+  - "The wars were not one war but hundreds of campaigns and raids between shifting alliances; the four sides here are only a way of grouping the main actors. Iwi that appear as victims in one step were attackers in another. The historian Angela Ballara and others question the name “Musket Wars”, since the fighting continued older patterns of warfare and muskets were only one cause of its scale."
+  - "Dates are approximate and sources differ: Moremonui is dated 1807 or 1808 and Te Ika-a-Ranganui 1824 or 1825. Some writers end the wars in the late 1830s, others with the last tribal confrontations in the early 1840s, the latest at Te Ihupuku in Taranaki in 1845. Death tolls are rough estimates, from about 20,000 to 40,000, out of a Māori population of perhaps 100,000 to 150,000."
+  - "The Chatham Islands (Rēkohu), where Ngāti Mutunga and Ngāti Tama invaded in 1835, lie about 800 km east of the mainland, across the 180° meridian; they are not marked on the map."
+sources:
+  - title: Musket Wars (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Musket_Wars
+  - title: Hongi Hika (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Hongi_Hika
+  - title: Te Rauparaha (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Te_Rauparaha
+  - title: Moriori (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Moriori
+  - title: Pōtatau Te Wherowhero (Wikipedia)
+    url: https://en.wikipedia.org/wiki/P%C5%8Dtatau_Te_Wherowhero
+steps:
+  - title: Hongi Hika and the northern raids
+    date: 1807 – 1828
+    when: "1821-09"
+    borders: "1825-12-31"
+    countries: [nz]
+    body:
+      - "Muskets reached northern Māori through the whalers and traders who called at the Bay of Islands from about 1800, and at first they were few and clumsy. At Moremonui, on the west coast north of Kaipara, Ngāti Whātua defeated a Ngāpuhi war party in 1807 or 1808, killing two of Hongi Hika’s brothers, although Ngāpuhi had some muskets. Hongi drew the lesson. Allied with the missionaries he let settle at Kerikeri and Rangihoua, he travelled to England in 1820 with the missionary Thomas Kendall, and on the way home he traded his gifts in Sydney for some 300 to 500 muskets."
+      - "From 1821 Ngāpuhi war parties under Hongi, Pōmare I, Te Morenga and others raided south with these guns. In 1821 they stormed the Ngāti Pāoa pā of Mauinaina and Mokoia at Tāmaki, killing hundreds, perhaps more than a thousand, and then the Ngāti Maru pā of Te Tōtara at Thames, where up to 2,000 people were said to have been taken captive. In 1822 they went up the Waikato River and took Matakitaki near Pirongia, where many defenders died in the panic at the ditches. In 1823 they dragged their canoes overland to the Rotorua lakes and took the Te Arawa stronghold on Mokoia Island. In 1825 Hongi destroyed a Ngāti Whātua army at Te Ika-a-Ranganui near Kaiwaka, avenging Moremonui, though his eldest son was killed."
+      - "Captives taken as slaves worked the fields and flax plantations of the north, and the trade in muskets grew. Hongi was shot through the chest in a fight in the Hokianga in January 1827 and died at Whangaroa in March 1828. By then the iwi he had attacked had muskets of their own, bought with flax, pigs and potatoes that captives and whole communities laboured to produce, and the age of one-sided raids was over. Ngāpuhi war parties still went south, and Pōmare I and Te Wera Hauraki raided the East Coast, Hawke’s Bay and the Bay of Plenty in the mid-1820s, but the balance of power had begun to even out."
+    facts:
+      - [Battle of Moremonui, "1807 or 1808"]
+      - [Hongi Hika in England, "1820"]
+      - [Mauinaina and Te Tōtara, "1821"]
+      - [Matakitaki, "1822"]
+      - [Te Ika-a-Ranganui, "1825"]
+    markers:
+      - kind: capital
+        side: nga
+        name: Kerikeri (Kororipo)
+        date: 1810s–1820s
+        text: Hongi Hika’s pā at Kororipo, beside the mission station at Kerikeri.
+        lonlat: [173.951, -35.215]
+      - kind: battle
+        side: oth
+        name: Moremonui
+        date: 1807 or 1808
+        text: Ngāti Whātua defeated a Ngāpuhi war party that had a few muskets (location approximate).
+        lonlat: [173.580, -35.770]
+        lp: l
+      - kind: taken
+        side: nga
+        name: Mauinaina and Mokoia (Tāmaki)
+        date: 1821
+        text: Ngāpuhi stormed the Ngāti Pāoa pā at Tāmaki; hundreds of people were killed.
+        lonlat: [174.857, -36.903]
+        lp: l
+      - kind: taken
+        side: nga
+        name: Te Tōtara (Thames)
+        date: 1821
+        text: The Ngāti Maru pā fell after Ngāpuhi had pretended to make peace; many were killed or enslaved.
+        lonlat: [175.545, -37.165]
+      - kind: taken
+        side: nga
+        name: Matakitaki
+        date: 1822
+        text: Ngāpuhi took the Waikato pā near Pirongia; Te Wherowhero escaped and later defeated a Ngāpuhi party.
+        lonlat: [175.205, -37.985]
+      - kind: taken
+        side: nga
+        name: Mokoia Island
+        date: 1823
+        text: Ngāpuhi hauled their canoes overland to Lake Rotorua and took the Te Arawa island stronghold.
+        lonlat: [176.284, -38.083]
+      - kind: battle
+        side: nga
+        name: Te Ika-a-Ranganui
+        date: 1825
+        text: Hongi Hika defeated Ngāti Whātua near Kaiwaka; estimates of the dead range from about 100 to 1,000.
+        lonlat: [174.430, -36.160]
+    arrows:
+      - side: nga
+        label: Hongi Hika
+        phase: 1
+        via: [[174.050, -35.300], [174.450, -35.900], [174.700, -36.500], [174.850, -36.890]]
+      - side: nga
+        phase: 2
+        via: [[174.900, -36.880], [175.250, -36.950], [175.540, -37.150]]
+      - side: nga
+        phase: 3
+        via: [[174.850, -36.950], [175.000, -37.300], [175.150, -37.650], [175.200, -37.970]]
+      - side: nga
+        phase: 4
+        via: [[175.550, -37.200], [176.000, -37.600], [176.200, -37.900], [176.280, -38.070]]
+  - title: Te Rauparaha and the conquest of the south
+    date: 1819 – 1834
+    when: "1824"
+    borders: "1832-12-31"
+    countries: [nz]
+    body:
+      - "Ngāti Toa of Kāwhia, under pressure from Waikato and Ngāti Maniapoto, left their homeland in 1821–1822 under Te Rauparaha in a fighting migration down the west coast, the heke Tātarakihi, with Ngāti Tama, Te Āti Awa and later Ngāti Raukawa following. Ngāti Toa took Kapiti Island from Muaūpoko, and in 1824 at Waiorua on Kapiti they beat off a great alliance of the iwi of the region, among them Muaūpoko, Rangitāne and Ngāti Apa, which secured their hold on the coast. From Kapiti, a base for trade with whalers, Te Rauparaha and his allies dominated the lower North Island; Te Āti Awa and Ngāti Tama took the Wellington harbour."
+      - "From about 1828 Ngāti Toa crossed Cook Strait and conquered the north of the South Island from Rangitāne, Ngāti Kuia and Ngāti Apa, and then attacked Ngāi Tahu. In 1830 Te Rauparaha hired the brig Elizabeth and its captain, John Stewart, to carry his war party to Akaroa, where they seized the Ngāi Tahu chief Te Maiharanui at Takapūneke and killed many of his people; Te Maiharanui was later killed at Kapiti. In 1831–1832 Ngāti Toa took the great Ngāi Tahu pā of Kaiapoi after a siege of about three months and then Ōnawe on Banks Peninsula. Ngāi Tahu, under Tūhawaiki, Taiaroa and others, struck back from the south in the 1830s, and in 1836–1837 they destroyed a raid led by the Ngāti Tama chief Te Pūoho at Tuturau in Southland."
+    facts:
+      - [Heke from Kāwhia, "1821–1822"]
+      - [Battle of Waiorua, "1824"]
+      - [Elizabeth affair at Akaroa, "1830"]
+      - [Kaiapoi taken, "1831–1832"]
+      - [Tuturau, "1837"]
+    markers:
+      - kind: event
+        side: toa
+        name: Kāwhia
+        date: 1821
+        text: The homeland of Ngāti Toa, which they left under Te Rauparaha.
+        lonlat: [174.820, -38.065]
+      - kind: battle
+        side: toa
+        name: Kapiti and Waiorua
+        date: 1824
+        text: Ngāti Toa, holding the island, defeated an alliance of the iwi of the lower North Island at Waiorua.
+        lonlat: [174.920, -40.850]
+        lp: l
+      - kind: toll
+        side: toa
+        name: Takapūneke (Akaroa)
+        date: November 1830
+        text: Te Rauparaha’s war party, carried by the brig Elizabeth, seized Te Maiharanui and killed many Ngāi Tahu.
+        lonlat: [172.985, -43.817]
+      - kind: taken
+        side: toa
+        name: Kaiapoi
+        date: 1831–1832
+        text: Ngāti Toa took the Ngāi Tahu pā after a siege of about three months.
+        lonlat: [172.700, -43.340]
+      - kind: battle
+        side: oth
+        name: Tuturau
+        date: 1837
+        text: Ngāi Tahu under Tūhawaiki destroyed Te Pūoho’s Ngāti Tama raiding party.
+        lonlat: [168.960, -46.220]
+    arrows:
+      - side: toa
+        label: Te Rauparaha
+        phase: 1
+        via: [[174.820, -38.100], [174.500, -38.800], [174.300, -39.400], [174.900, -40.000], [175.000, -40.800]]
+      - side: toa
+        phase: 2
+        via: [[174.900, -40.900], [174.300, -41.200], [173.700, -41.900], [173.000, -42.800], [172.720, -43.320]]
+      - side: toa
+        label: Te Pūoho’s raid
+        phase: 3
+        via: [[172.700, -40.900], [171.500, -42.000], [169.800, -43.800], [169.000, -45.000], [168.960, -46.200]]
+  - title: Waikato, Taranaki and the last wars
+    date: 1821 – 1842
+    when: "1831"
+    borders: "1840-02-06"
+    countries: [nz]
+    body:
+      - "Waikato, led by Te Wherowhero and other rangatira, became the strongest power in the central North Island once it had muskets. In 1831 a Waikato army besieged the Te Āti Awa pā of Pukerangiora on the Waitara River and killed hundreds of its people when it fell. In 1832 they attacked Ōtaka pā at Ngāmotu (New Plymouth), but its defenders, helped by a few European whalers with cannon, held out for weeks and the attackers withdrew. Most of northern Te Āti Awa then moved south to join their kin around Kapiti and Wellington, leaving the land almost empty, a fact the New Zealand Company later used to claim it."
+      - "Among the migrants on the Kapiti coast the alliances broke apart: in 1834 Ngāti Raukawa and Te Āti Awa fought at Haowhenua near Ōtaki. In 1835 some 900 people of Ngāti Mutunga and Ngāti Tama seized the brig Rodney in Wellington harbour and sailed to the Chatham Islands, where they killed about 300 of the Moriori, whose tradition forbade killing, and enslaved the rest. In the north, Ngāpuhi fought among themselves in the Girls’ War at Kororāreka in 1830. Missionaries, the spread of Christianity, the cost of war and the even balance of muskets slowly ended the fighting; the last confrontations came in the early 1840s, as British rule began under the Treaty of Waitangi of 1840."
+    facts:
+      - [Pukerangiora, "1831"]
+      - [Ōtaka, "1832"]
+      - [Haowhenua, "1834"]
+      - [Invasion of the Chatham Islands, "1835"]
+      - [Estimated deaths in the wars, "20,000–40,000"]
+    markers:
+      - kind: taken
+        side: wai
+        name: Pukerangiora
+        date: 1831
+        text: Waikato took the Te Āti Awa pā after a long siege; hundreds were killed.
+        lonlat: [174.245, -39.085]
+      - kind: battle
+        side: toa
+        name: Ōtaka (Ngāmotu)
+        date: 1832
+        text: Te Āti Awa, with a few whalers and their cannon, held the pā against Waikato.
+        lonlat: [174.040, -39.060]
+        lp: l
+      - kind: battle
+        name: Haowhenua
+        date: 1834
+        text: Ngāti Raukawa and Te Āti Awa fought each other on the Kapiti coast (location approximate).
+        lonlat: [175.150, -40.800]
+      - kind: event
+        name: Wellington harbour
+        date: November 1835
+        text: Ngāti Mutunga and Ngāti Tama seized the brig Rodney here to sail to the Chatham Islands.
+        lonlat: [174.800, -41.270]
+      - kind: treaty
+        name: Waitangi
+        date: 6 February 1840
+        text: The Treaty of Waitangi was first signed here. Nearby Kororāreka had seen Ngāpuhi hapū fight one another in the Girls’ War of 1830.
+        lonlat: [174.080, -35.270]
+        lp: l
+    arrows:
+      - side: wai
+        label: Waikato
+        phase: 1
+        via: [[175.200, -37.800], [174.900, -38.300], [174.500, -38.800], [174.250, -39.070]]
+      - side: toa
+        label: Te Āti Awa migration
+        phase: 2
+        via: [[174.200, -39.100], [174.500, -39.700], [175.000, -40.300], [174.950, -40.900]]

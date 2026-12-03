@@ -1,0 +1,178 @@
+id: new-caledonian-events
+name: New Caledonia’s “Events” (Les Événements)
+start: "1984-11-18"
+end: "1988-06-26"
+tier: B
+summary: "The years of violent conflict in New Caledonia between 1984 and 1988 over the territory’s independence from France, known there simply as “les Événements”, the Events. The Kanak, the Indigenous people, were by then about 43 per cent of the population; most of them wanted independence, while most Europeans, Wallisians and others did not. In September 1984 the pro-independence parties formed the Kanak and Socialist National Liberation Front (FLNKS) under Jean-Marie Tjibaou, and on 18 November it “actively” boycotted the territorial elections with roadblocks across the main island; on 1 December it proclaimed a Provisional Government of Kanaky. Settlers killed ten Kanak in an ambush at Hienghène on 5 December, and gendarmes shot the FLNKS leader Éloi Machoro in January 1985. Paris tried regional autonomy under the Socialists and a firmer line under Jacques Chirac’s government from 1986; the FLNKS boycotted a referendum in September 1987 in which 98 per cent of voters chose to stay French. In April 1988 militants on Ouvéa killed four gendarmes and took others hostage; the army’s assault on their cave on 5 May killed nineteen Kanak and two soldiers. In the shock that followed, Tjibaou and the loyalist leader Jacques Lafleur signed the Matignon Agreements on 26 June 1988, which brought ten years of peace. Tjibaou was assassinated by a Kanak opponent of the agreements in 1989."
+countries: [nc, fr]
+sides:
+  - id: fl
+    name: FLNKS (Kanak independence movement)
+    polities: [kanak]
+    ink: red
+    moves: FLNKS moves
+    success: FLNKS success
+  - id: fr
+    name: France (the High Commission, gendarmerie and army)
+    polities: [france, new-caledonia]
+    ink: navy
+    moves: French moves
+    success: French success
+  - id: loy
+    name: Loyalists (the RPCR and settler groups)
+    polities: [new-caledonian-loyalists]
+    ink: slate
+    moves: Loyalist moves
+    success: Loyalist success
+notes:
+  - "There is no official total of the dead of the Events; French accounts count about 90 deaths between 1984 and 1988, in a population of about 150,000–160,000, most of them Kanak. Accounts differ on some details, such as where Yves Tual was killed (near La Foa or near Thio)."
+  - "Whether some of the Kanak captured at the Ouvéa cave were killed after the assault is disputed. Captain Philippe Legorjus, the former head of the GIGN, and Kanak witnesses said that some were executed and that Alphonse Dianou was left untreated until he died; the Defence Minister, Jean-Pierre Chevènement, said in 1988 that the inquiry had found no summary executions. The amnesty of the Matignon Agreements ended all prosecutions on both sides."
+  - "On the base map New Caledonia is a French overseas territory throughout. The Provisional Government of Kanaky of 1984 had no territory of its own."
+sources:
+  - title: Ouvéa cave hostage taking (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ouv%C3%A9a_cave_hostage_taking
+  - title: Kanak and Socialist National Liberation Front (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kanak_and_Socialist_National_Liberation_Front
+  - title: Éloi Machoro (Wikipedia)
+    url: https://en.wikipedia.org/wiki/%C3%89loi_Machoro
+  - title: Jean-Marie Tjibaou (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jean-Marie_Tjibaou
+  - title: 1987 New Caledonian independence referendum (Wikipedia)
+    url: https://en.wikipedia.org/wiki/1987_New_Caledonian_independence_referendum
+  - title: Matignon Agreements (1988) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Matignon_Agreements_(1988)
+  - title: Événements politiques de 1984 à 1988 en Nouvelle-Calédonie (French Wikipedia)
+    url: https://fr.wikipedia.org/wiki/%C3%89v%C3%A9nements_politiques_de_1984_%C3%A0_1988_en_Nouvelle-Cal%C3%A9donie
+  - title: 22 avril – 5 mai 1988, la prise d’otages d’Ouvéa (Hérodote)
+    url: https://www.herodote.net/22_avril_5_mai_1988-evenement-19880422.php
+steps:
+  - title: The active boycott and the Provisional Government of Kanaky
+    date: November 1984 – January 1985
+    when: "1984-11-18"
+    borders: "1985-01-12"
+    countries: [nc, fr]
+    body:
+      - "France had annexed New Caledonia in 1853 and confined the Kanak to reserves after the great revolts of 1878 and 1917; they gained French citizenship only after 1946. In the 1970s, as the nickel boom drew in thousands of settlers from France and Wallis and Futuna, the Kanak became a minority in their own country, and the movement for independence grew. Pierre Declercq, secretary-general of the Union Calédonienne, was murdered in 1981. A round table at Nainville-les-Roches in 1983 recognised the Kanak people’s “innate and active right to independence” but also the right of other communities, the “victims of history”, to take part in any vote. In September 1984 the pro-independence parties united as the FLNKS, led by Jean-Marie Tjibaou."
+      - "The FLNKS rejected a new statute and called an active boycott of the territorial elections of 18 November 1984. Militants blocked roads across the main island, and at Canala the Union Calédonienne’s secretary-general, Éloi Machoro, smashed a ballot box with an axe in a photograph that went round the world. Machoro’s men disarmed the gendarmes at Thio and took over the mining town. About half the electorate stayed away, and the loyalist RPCR of Jacques Lafleur won a large majority of the seats. On 1 December the FLNKS proclaimed the Provisional Government of Kanaky, with Tjibaou as president and Machoro as minister of security, and raised its flag."
+      - "On 5 December 1984 settlers of the Hienghène valley ambushed a convoy of FLNKS militants returning to the tribe of Tiendanite at Wan’yaat, killing ten men, two of them Tjibaou’s brothers. Tjibaou called off the roadblocks. Paris sent Edgard Pisani, who in January proposed independence in association with France. On 11 January 1985 Yves Tual, the 17-year-old son of a settler family, was shot dead on his parents’ property, and loyalists rioted in Nouméa. The next morning gendarme marksmen shot dead Machoro and his aide Marcel Nonnaro at a farm near La Foa where they and other militants were holding out, and a state of emergency was declared."
+    facts:
+      - [FLNKS founded, "24 September 1984"]
+      - [Active boycott, "18 November 1984"]
+      - [Provisional Government of Kanaky, "1 December 1984"]
+      - [Hienghène ambush, "5 December 1984, 10 Kanak killed"]
+      - [Éloi Machoro killed, "12 January 1985"]
+    markers:
+      - kind: event
+        side: fl
+        name: Canala
+        date: 18 November 1984
+        text: Éloi Machoro smashed the ballot box at the town hall with an axe on election day.
+        lonlat: [165.96, -21.52]
+        lp: l
+      - kind: taken
+        side: fl
+        name: Thio
+        date: late November – December 1984
+        text: Machoro’s militants disarmed the gendarmes and occupied the nickel-mining town.
+        lonlat: [166.22, -21.61]
+      - kind: toll
+        side: loy
+        name: Wan’yaat (Hienghène)
+        date: 5 December 1984
+        text: Settlers ambushed FLNKS militants returning to Tiendanite, killing ten, among them two brothers of Tjibaou (position approximate).
+        lonlat: [164.90, -20.75]
+        lp: l
+      - kind: toll
+        side: fr
+        name: La Foa
+        date: 12 January 1985
+        text: Gendarme marksmen killed Machoro and Marcel Nonnaro at a farm near La Foa held by FLNKS militants.
+        lonlat: [165.83, -21.71]
+        lp: b
+      - kind: capital
+        side: fr
+        name: Nouméa
+        date: 1984–1985
+        text: The capital and the loyalists’ stronghold, where the High Commissioner sat and where loyalists rioted after Tual’s death.
+        lonlat: [166.45, -22.27]
+  - title: Regions, Pons and the referendum of 1987
+    date: 1985–1987
+    when: "1985-09-29"
+    borders: "1987-10-31"
+    countries: [nc, fr]
+    body:
+      - "Laurent Fabius’s Socialist government shelved Pisani’s plan and in 1985 divided New Caledonia into four regions with elected councils. At the regional elections of 29 September 1985, in which the FLNKS took part, it won three of the four, the North, the Centre and the Loyalty Islands, while the loyalists kept the South with Nouméa, where most of the people and the wealth were. The Kanak regions started development and land programmes, and the state bought back settler land for Kanak clans."
+      - "After the French elections of March 1986 Jacques Chirac’s government and its overseas minister, Bernard Pons, cut back the regions’ powers and money, stopped the land reform and sent thousands of soldiers to be stationed among the Kanak tribes. On 2 December 1986 the UN General Assembly put New Caledonia back on its list of non-self-governing territories. The FLNKS boycotted the referendum of 13 September 1987, in which 98.3 per cent of those who voted, on a turnout of 59 per cent, chose to stay in France. On 29 October 1987 an all-European jury at the assize court in Nouméa acquitted the seven men accused of the Hienghène killings, accepting their plea of self-defence, and many Kanak concluded that French justice would not protect them."
+    facts:
+      - [Regional elections, "29 September 1985, FLNKS wins 3 of 4 regions"]
+      - [UN decolonisation list, "2 December 1986"]
+      - [Referendum, "13 September 1987, 98.3% to stay French, 59% turnout"]
+      - [Hienghène accused acquitted, "29 October 1987"]
+    markers:
+      - kind: capital
+        side: fr
+        name: Nouméa
+        date: 1985–1987
+        text: Seat of the High Commission and of the loyalist South region.
+        lonlat: [166.45, -22.27]
+      - kind: event
+        side: fl
+        name: Hienghène
+        date: 1985–1987
+        text: Tjibaou’s home commune and seat of the FLNKS-led North region’s leaders.
+        lonlat: [164.94, -20.69]
+      - kind: event
+        side: fl
+        name: Lifou (Loyalty Islands)
+        date: September 1985
+        text: The Islands region, almost wholly Kanak, was won by the FLNKS.
+        lonlat: [167.25, -20.92]
+    areas:
+      - style: gained
+        side: fl
+        label: Regions won by the FLNKS in September 1985 (approximate; the Centre region is not shown separately)
+        atoms: [NCL-559, NCL-1258]
+  - title: Ouvéa and the Matignon Agreements
+    date: April 1988 – May 1989
+    when: "1988-04-22"
+    borders: "1988-06-26"
+    countries: [nc, fr]
+    view:
+      center: [166.53, -20.58]
+      size: [80, 80]
+    body:
+      - "The FLNKS called for a new boycott and “mobilisation” for the regional elections held together with the first round of the French presidential election on 24 April 1988, in which the prime minister, Chirac, stood against President François Mitterrand. On 22 April militants from the tribe of Gossanah on Ouvéa, led by Alphonse Dianou, attacked the gendarmerie at Fayaoué. Four gendarmes were killed and 27 taken hostage. One group of hostages was taken to the south of the island and soon freed; the other was held in a cave near Gossanah, where the militants also took a magistrate and members of the GIGN who came to negotiate. The government refused to negotiate and sealed off the island with hundreds of soldiers and gendarmes."
+      - "On 5 May, three days before the second round, special forces of the army and the gendarmerie, ordered in by Chirac’s government with Mitterrand’s agreement, stormed the cave in “Operation Victor”. All the hostages were freed; two soldiers and nineteen Kanak were killed. Witnesses later accused soldiers of killing some of the militants after they had surrendered, and Dianou died of an untreated wound."
+      - "Mitterrand was re-elected, and his new prime minister, Michel Rocard, sent a mission of mediators. On 26 June 1988 Tjibaou and Lafleur shook hands at the Hôtel Matignon in Paris on the Matignon Agreements: ten years of transition with three provinces, two of them Kanak-majority, money to rebalance development, an amnesty, and a vote on self-determination in 1998. French voters approved them in a referendum on 6 November 1988. On 4 May 1989, at Wadrilla on Ouvéa, at a ceremony ending the mourning for the nineteen dead, Tjibaou and his deputy Yeiwéné Yeiwéné were shot dead by Djubelly Wéa, a Kanak who opposed the agreements; Wéa was killed by Tjibaou’s bodyguard. The Nouméa Accord of 1998 extended the agreements; independence was rejected in referendums in 2018, 2020 and 2021, the last of them boycotted by the independence parties, and the dispute flared again in the unrest of 2024."
+    facts:
+      - [Attack on the Fayaoué gendarmerie, "22 April 1988, 4 gendarmes killed"]
+      - [Assault on the cave, "5 May 1988, 19 Kanak and 2 soldiers killed"]
+      - [Matignon Agreements, "26 June 1988"]
+      - [Tjibaou and Yeiwéné killed, "4 May 1989"]
+    link: { href: "#/war/new-caledonia-unrest-2024", text: The 2024 New Caledonia unrest }
+    markers:
+      - kind: taken
+        side: fl
+        name: Fayaoué gendarmerie
+        date: 22 April 1988
+        text: FLNKS militants attacked the gendarmerie, killing four gendarmes and taking 27 hostage.
+        lonlat: [166.54, -20.65]
+        lp: l
+      - kind: battle
+        side: fr
+        name: Gossanah cave
+        date: 5 May 1988
+        text: Special forces stormed the cave where the hostages were held; nineteen Kanak and two soldiers were killed and all the hostages freed (position approximate).
+        lonlat: [166.62, -20.45]
+      - kind: event
+        side: fl
+        name: Mouli
+        date: April 1988
+        text: The second group of hostages was taken towards the south of the island and freed within days (position approximate).
+        lonlat: [166.41, -20.72]
+        lp: l
+      - kind: toll
+        name: Wadrilla
+        date: 4 May 1989
+        text: Tjibaou and Yeiwéné Yeiwéné were assassinated at the ceremony ending the mourning for the dead of 1988 (position approximate).
+        lonlat: [166.58, -20.56]

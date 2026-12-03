@@ -1,0 +1,257 @@
+id: persian-campaign
+name: Persian campaign (First World War)
+start: "1914-12"
+end: "1918-10-30"
+tier: B
+summary: The First World War in neutral Persia, fought from December 1914 to the armistice of Mudros in October 1918 by Russia and the British Empire against the Ottoman Empire and German agents, with Persian gendarmes, tribes and movements on both sides. Russian troops already held the north and British troops the oil fields of the south. Ottoman forces invaded Persian Azerbaijan in the winter of 1914–1915 and were driven out; in 1915–1916 a Russian corps under Nikolai Baratov advanced to Hamadan and Kermanshah, pro-German Persians set up a rival government, and German agents such as Wilhelm Wassmuss roused the tribes of the south against the British, who raised the South Persia Rifles. After the Russian revolution the Ottomans returned to Tabriz and Urmia in 1918, while a small British force, Dunsterforce, crossed Persia to defend Baku and lost it in September. The war and the famine of 1917–1919 that came with it killed a large share of Persia’s people, by estimates that range from several hundred thousand to two million.
+countries: [ir, iq, az, tr, gb, ru, in, de]
+sides:
+  - id: en
+    name: Russia and the British Empire
+    polities: [russia, united-kingdom, british-india]
+    ink: green
+    moves: Russian and British moves
+    success: Russian and British success
+  - id: ot
+    name: Ottoman Empire and Germany (with pro-German Persians and tribes)
+    polities: [ottoman, germany, tangistanis]
+    ink: teal
+    moves: Ottoman and German moves
+    success: Ottoman and pro-German success
+  - id: jg
+    name: Jangalis
+    polities: [jangalis]
+    ink: olive
+    moves: Jangali moves
+    success: Jangali success
+notes:
+  - Persia declared its neutrality on 1 November 1914, but its government had little power over the provinces, and Russian troops had been in the north since 1909–1911. The Persian side is not shown as a combatant; Persians fought on both sides, in the Swedish-officered gendarmerie that largely went over to the Germans in 1915, the Russian-officered Persian Cossack Brigade, the British-raised South Persia Rifles, and many tribal and local forces.
+  - The death toll of the famine of 1917–1919 is disputed. Older estimates put it in the hundreds of thousands; some recent writers argue for two million or more, figures that other historians reject as too high. The causes included drought, requisitioning by the occupying armies, the collapse of trade and the 1918 influenza.
+  - The Assyrian and Armenian Christians of the Urmia plain suffered massacres by Ottoman troops and Kurdish irregulars in 1915 and again in 1918, part of the wider genocides in the Ottoman Empire. The Jangali movement of Gilan has its own story.
+sources:
+  - title: Persian campaign (World War I) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Persian_campaign_(World_War_I)
+  - title: Dunsterforce (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Dunsterforce
+  - title: Battle of Baku (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Baku
+  - title: Persian famine of 1917–1919 (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Persian_famine_of_1917%E2%80%931919
+  - title: South Persia Rifles (Wikipedia)
+    url: https://en.wikipedia.org/wiki/South_Persia_Rifles
+  - title: Wilhelm Wassmuss (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Wilhelm_Wassmuss
+  - title: Persia/Iran (International Encyclopedia of the First World War)
+    url: https://encyclopedia.1914-1918-online.net/article/persiairan/
+steps:
+  - title: Azerbaijan and the south, 1914–1915
+    date: December 1914 – August 1915
+    when: "1914-12"
+    borders: "1915-04-15"
+    countries: [ir, tr, ru, gb, in]
+    body:
+      - At the end of 1914, while Enver Pasha attacked the Russians at Sarikamish, Ottoman troops and Kurdish irregulars crossed into Persian Azerbaijan, which Russian troops had held since 1909. The Russians withdrew, and the Ottomans took Urmia on 4 January 1915 and Tabriz about a week later. Russian troops under General Fyodor Chernozubov beat them at Sufian on 26–28 January and were back in Tabriz on 30 January. In April Halil Bey’s expeditionary force attacked Dilman (Salmas) and was beaten on 15 April by Russian troops and Armenian volunteers under General Foma Nazarbekov. In the months the Ottomans held the Urmia plain, thousands of Assyrian and Armenian Christians were killed or died as refugees.
+      - In the south, Arab tribesmen stirred up by Ottoman agents cut the Anglo-Persian Oil Company’s pipeline in Khuzestan in February 1915, and the British sent troops from Basra to guard Ahvaz and the oil fields. On the Gulf coast the German consul Wilhelm Wassmuss, who had slipped away from British arrest, encouraged the Tangistani and Dashti tribesmen to fight the British. They attacked the British at Bushehr on 12 July 1915, and on 8 August British and Indian troops occupied the port; the Tangistani leader Rais Ali Delvari was killed in the fighting that followed.
+    facts:
+      - [Persian neutrality declared, "1 November 1914"]
+      - [Urmia taken by the Ottomans, "4 January 1915"]
+      - [Russians retake Tabriz, "30 January 1915"]
+      - [Bushehr occupied by Britain, "8 August 1915"]
+    markers:
+      - kind: taken
+        side: ot
+        name: Urmia
+        date: 4 January 1915
+        text: Taken by Ottoman volunteers and Kurdish irregulars after the Russians withdrew; many of the plain’s Christians were killed or fled.
+        lonlat: [45.070, 37.550]
+        lp: b
+      - kind: taken
+        side: en
+        name: Tabriz
+        date: 30 January 1915
+        text: The Ottomans held the city for about three weeks before the Russian victory at Sufian brought the Russians back.
+        lonlat: [46.290, 38.080]
+      - kind: battle
+        side: en
+        name: Dilman
+        date: 15 April 1915
+        text: Nazarbekov’s Russian and Armenian troops beat Halil Bey’s Ottoman force at Salmas.
+        lonlat: [44.770, 38.200]
+        lp: l
+      - kind: event
+        side: ot
+        name: Khuzestan pipeline
+        date: February 1915
+        text: Arab tribesmen cut the oil pipeline from the Bakhtiari fields to Abadan.
+        lonlat: [48.669, 31.318]
+      - kind: battle
+        side: ot
+        name: Bushehr
+        date: 12 July – 8 August 1915
+        text: Tangistani fighters attacked the British post; the British then occupied the port and fought the tribes inland.
+        lonlat: [50.838, 28.969]
+        lp: l
+    arrows:
+      - side: ot
+        phase: 1
+        via: [[44.4, 37.6], [44.8, 37.6], [45.05, 37.56]]
+      - side: ot
+        phase: 1
+        via: [[45.1, 37.65], [45.6, 37.95], [46.25, 38.07]]
+      - side: en
+        label: Chernozubov
+        phase: 2
+        via: [[45.8, 38.9], [46.0, 38.5], [46.25, 38.12]]
+    areas:
+      - style: occupied
+        side: ot
+        label: Ottoman advance, January 1915 (approximate)
+        atoms: [IR-02, IR-01]
+      - style: occupied
+        side: en
+        label: Russian troops in northern Persia (approximate)
+        atoms: [IR-03, IR-19, IR-28, IR-21]
+  - title: Baratov, the rival government and the South Persia Rifles
+    date: November 1915 – March 1917
+    when: "1915-11"
+    borders: "1916-08-10"
+    countries: [ir, iq, tr, ru, gb, in, de]
+    body:
+      - In 1915 German agents and money, and the gendarmes under their Swedish officers, made much of Persia pro-German. In November 1915 Russian troops advanced on Tehran; the young Ahmad Shah stayed, but pro-German deputies and gendarmes left for Qom and then Kermanshah, where Nizam al-Saltaneh set up a Provisional National Government backed by Germany and the Ottomans. General Nikolai Baratov’s Russian corps, landed at Anzali, took Hamadan on 15 December and Kermanshah on 26 February 1916, and pushed on to Kharind, but it came too late to help the British at Kut.
+      - After Kut, Ali Ihsan Bey’s Ottoman XIII Corps invaded Persia, took Kermanshah on 2 July and Hamadan on 10 August 1916, and drove Baratov back to the passes. The Ottomans withdrew in early 1917, after Maude took Baghdad, and the Russians followed them to the Iraqi border. In the south the gendarmes seized Shiraz on 10 November 1915 and captured the British consul. Britain answered by raising the South Persia Rifles under Sir Percy Sykes, who landed at Bandar Abbas in March 1916, reached Kerman in June and Shiraz in November, and restored British influence across the south.
+    facts:
+      - [Hamadan taken by Russia, "15 December 1915"]
+      - [Kermanshah taken by Russia, "26 February 1916"]
+      - [Kermanshah and Hamadan retaken by the Ottomans, "2 July and 10 August 1916"]
+      - [Shiraz seized by the gendarmes, "10 November 1915"]
+    markers:
+      - kind: taken
+        side: ot
+        name: Kermanshah
+        date: 26 February 1916 – 2 July 1916
+        text: Seat of the pro-German Provisional National Government; taken by Baratov, then retaken by the Ottoman XIII Corps.
+        lonlat: [47.065, 34.314]
+      - kind: taken
+        side: ot
+        name: Hamadan
+        date: 10 August 1916
+        text: Taken by Baratov in December 1915 and lost to Ali Ihsan Bey’s Ottoman corps in August 1916.
+        lonlat: [48.515, 34.799]
+      - kind: event
+        side: ot
+        name: Qom
+        date: November 1915
+        text: Pro-German deputies and gendarmes who left Tehran formed a Committee of National Defence here.
+        lonlat: [50.876, 34.640]
+      - kind: event
+        side: en
+        name: Anzali
+        date: October – November 1915
+        text: Baratov’s Russian troops landed at the Caspian port for the advance into central Persia.
+        lonlat: [49.462, 37.473]
+      - kind: taken
+        side: ot
+        name: Shiraz
+        date: 10 November 1915
+        text: Pro-German gendarmes took the city and the British consul; Sykes’s South Persia Rifles arrived a year later.
+        lonlat: [52.531, 29.610]
+      - kind: event
+        side: en
+        name: Bandar Abbas
+        date: March 1916
+        text: Sykes landed here to raise the South Persia Rifles.
+        lonlat: [56.266, 27.183]
+      - kind: taken
+        side: en
+        name: Kerman
+        date: 12 June 1916
+        text: Reached by Sykes’s column, which went on to Shiraz in November.
+        lonlat: [57.079, 30.283]
+    arrows:
+      - side: en
+        label: Baratov
+        phase: 1
+        via: [[49.46, 37.45], [49.9, 36.6], [50.0, 36.27], [48.55, 34.82], [47.1, 34.33]]
+      - side: ot
+        label: Ali Ihsan Bey
+        phase: 2
+        via: [[45.6, 34.4], [46.3, 34.3], [47.06, 34.32], [48.5, 34.79]]
+      - side: en
+        label: Sykes
+        phase: 2
+        via: [[56.27, 27.2], [56.9, 28.6], [57.07, 30.25], [54.6, 29.7], [52.56, 29.62]]
+    areas:
+      - style: occupied
+        side: ot
+        label: Held by the Ottomans, August 1916 (approximate)
+        atoms: [IR-17, IR-24, IR-05]
+      - style: occupied
+        side: en
+        label: Held by Russia, 1916 (approximate)
+        atoms: [IR-01, IR-03, IR-19, IR-21, IR-28, IR-11, IR-07, IRN-5490, IR-26, IR-27]
+  - title: Tabriz, Dunsterforce and Baku
+    date: 1918
+    when: "1918-01-18"
+    borders: "1918-09-15"
+    countries: [ir, az, iq, tr, ru, gb, in]
+    body:
+      - After the revolutions of 1917 the Russian army in Persia melted away, and the road to the Caspian lay open. Britain sent General Lionel Dunsterville with a small force of picked officers and men, Dunsterforce, from Baghdad in January 1918 to raise local forces and hold the Caucasus against the Turks. Mirza Kuchik Khan’s Jangalis blocked the road to Anzali, but with the help of the Russian Cossacks of Lazar Bicherakhov the British beat them at Manjil on 12 June. Ottoman troops meanwhile took Tabriz on 8 June and Urmia on 31 July; tens of thousands of Assyrians and Armenians fled south to the British at Hamadan, and many died on the way.
+      - In August the Centrocaspian Dictatorship in Baku asked for British help, and about 1,000 British soldiers landed there to stiffen the Armenian and Russian defenders against the Ottoman Army of Islam under Nuri Pasha and its Azerbaijani allies. After the main assault on 14 September the British withdrew by sea, and the Ottoman and Azerbaijani forces took the city on 15 September, followed by the killing of thousands of Armenians. Ottoman troops still held Tabriz when the armistice of Mudros, signed on 30 October, ended the war. British troops stayed on in northern Persia into 1921.
+    facts:
+      - [Dunsterville reaches Baghdad, "18 January 1918"]
+      - [Battle of Manjil, "12 June 1918"]
+      - [Ottomans take Tabriz, "8 June 1918"]
+      - [Baku taken by the Army of Islam, "15 September 1918"]
+    markers:
+      - kind: battle
+        side: en
+        name: Manjil
+        date: 12 June 1918
+        text: Dunsterforce and Bicherakhov’s Cossacks forced the bridge held by the Jangalis on the road to the Caspian.
+        lonlat: [49.400, 36.740]
+      - kind: taken
+        side: ot
+        name: Tabriz
+        date: 8 June 1918
+        text: The Ottoman IV Corps occupied the city after the Russian withdrawal.
+        lonlat: [46.290, 38.080]
+      - kind: taken
+        side: ot
+        name: Urmia
+        date: 31 July 1918
+        text: The Assyrian and Armenian population fled south towards Hamadan as Ottoman troops arrived.
+        lonlat: [45.070, 37.550]
+        lp: b
+      - kind: taken
+        side: ot
+        name: Baku
+        date: 15 September 1918
+        text: The British left by sea after the assault of 14 September; the Army of Islam took the city, and thousands of Armenians were killed.
+        lonlat: [49.867, 40.409]
+      - kind: event
+        side: en
+        name: Hamadan
+        date: 1918
+        text: Dunsterforce’s base in Persia, where Assyrian and Armenian refugees from Urmia sought British protection.
+        lonlat: [48.515, 34.799]
+    arrows:
+      - side: en
+        label: Dunsterforce
+        phase: 1
+        via: [[45.4, 34.5], [47.06, 34.32], [48.5, 34.8], [50.0, 36.27], [49.4, 36.74], [49.46, 37.45]]
+      - side: en
+        phase: 2
+        via: [[49.5, 37.6], [49.8, 38.6], [49.95, 39.6], [49.87, 40.35]]
+      - side: ot
+        label: Army of Islam
+        phase: 2
+        via: [[46.4, 40.68], [47.8, 40.6], [49.3, 40.5], [49.8, 40.42]]
+    areas:
+      - style: occupied
+        side: ot
+        label: Held by the Ottomans, summer 1918 (approximate)
+        atoms: [IR-01, IR-02]
+      - style: occupied
+        side: en
+        label: British forces in Persia, autumn 1918 (approximate)
+        atoms: [IR-17, IR-24, IR-28, IR-05, IR-14, IR-15, IR-06, IR-23, IR-10]

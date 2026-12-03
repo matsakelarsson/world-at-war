@@ -1,0 +1,139 @@
+id: guarani-war
+name: Guarani War
+start: "1754"
+end: "1756-05"
+tier: B
+summary: "The war in which the Guarani of seven Jesuit missions east of the Uruguay River resisted their forced removal under the Treaty of Madrid of 1750. To settle their American borders Spain agreed to give Portugal the land of the seven missions, in today’s Rio Grande do Sul, in exchange for Colonia do Sacramento, and ordered some 30,000 Guarani to leave their towns, churches, herds and fields and move west of the river. Many refused. In 1753 they turned back the boundary commissioners, and in 1754 they attacked the Portuguese fort at Rio Pardo and halted a Spanish and a Portuguese army, which made truces and withdrew. In 1756 a combined army of about 3,000 Spanish and Portuguese soldiers under José de Andonaegui and Gomes Freire de Andrade marched again. The Guarani leader Sepé Tiaraju was killed on 7 February, and on 10 February at Caiboaté the allies, with guns and cavalry, killed some 1,500 Guarani for the loss of a handful of men. They occupied the missions in May. The exchange was never completed: the treaty was annulled in 1761 and the missions returned to Spain, but many Guarani had died or fled. Sepé Tiaraju is remembered in southern Brazil as a folk hero."
+countries: [br, ar, uy, py, es, pt]
+sides:
+  - id: gu
+    name: Guarani of the seven missions
+    polities: [guarani]
+    ink: green
+    moves: Guarani moves
+    success: Guarani success
+  - id: al
+    name: Spain and Portugal
+    polities: [spain, viceroyalty-of-peru, portugal, brazil]
+    ink: gold
+    moves: Spanish and Portuguese moves
+    success: Spanish and Portuguese success
+notes:
+  - "The Spanish and Portuguese accused the Jesuits of inciting the resistance; the order officially accepted the treaty and ordered the move, though some priests in the missions sympathised with the Guarani. The charge was one of the reasons given for the expulsion of the Jesuits from Portugal and its empire in 1759 and from Spain’s in 1767."
+  - "The numbers come mostly from Spanish and Portuguese reports. Caiboaté is given as 1,511 Guarani killed and 152 captured, against 3 or 4 killed and some 30 wounded on the allied side."
+  - "The seven missions were São Miguel, São Borja, São Nicolau, São Luiz Gonzaga, São Lourenço Mártir, São João Batista and Santo Ângelo (in Spanish San Miguel, San Borja, San Nicolás, San Luis Gonzaga, San Lorenzo Mártir, San Juan Bautista and Santo Ángel). The ruins of São Miguel are a World Heritage Site."
+sources:
+  - title: Guarani War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Guarani_War
+  - title: Sepé Tiaraju (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sep%C3%A9_Tiaraju
+  - title: Treaty of Madrid (1750) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Treaty_of_Madrid_(13_January_1750)
+  - title: Jesuit Missions of the Guaranis (UNESCO World Heritage Centre)
+    url: https://whc.unesco.org/en/list/275/
+steps:
+  - title: The Treaty of Madrid and the first resistance
+    date: 1750–1754
+    when: "1754-04"
+    borders: "1754-11-30"
+    countries: [br, ar, uy, es, pt]
+    body:
+      - "The Treaty of Madrid of January 1750 drew the boundary between Spanish and Portuguese America along rivers, giving Portugal the land of the seven missions east of the Uruguay in exchange for Colonia. The Guarani of these towns, founded by the Jesuits in the 1680s and 1690s and home to some 30,000 people, were told to move across the river with what they could carry. They protested that the land was theirs, given by God and held for the king, whose soldiers they had been against the Portuguese. In February 1753 warriors from São Miguel stopped the boundary commissioners at Santa Tecla and made them turn back."
+      - "In 1754 the two crowns sent armies. Guarani from the missions attacked the Portuguese fort of Jesus-Maria-José at Rio Pardo in April and were beaten off. The Spanish governor of Buenos Aires, José de Andonaegui, marched north along the Uruguay but ran short of horses and supplies and turned back; Gomes Freire de Andrade, governor of Rio de Janeiro, advanced up the Jacuí and in November agreed a truce with Guarani leaders and withdrew. The Jesuit superiors, under orders from Rome and Madrid, urged the Guarani to obey, but the people of the seven towns would not leave."
+    facts:
+      - [Treaty of Madrid, "13 January 1750"]
+      - [Commissioners turned back at Santa Tecla, "February 1753"]
+      - [Attack on Rio Pardo, "April 1754"]
+      - [People of the seven missions, "about 30,000 (Jesuit census, 26,362 in 1750)"]
+    markers:
+      - kind: capital
+        side: gu
+        name: São Miguel
+        date: 1750–1756
+        text: The largest of the seven missions and centre of the resistance; the corregidor Sepé Tiaraju led its warriors.
+        lonlat: [-54.555, -28.553]
+      - kind: event
+        side: gu
+        name: Santa Tecla
+        date: February 1753
+        text: Guarani warriors stopped the boundary commissioners here (marker approximate).
+        lonlat: [-54.10, -31.30]
+      - kind: held
+        side: al
+        name: Rio Pardo
+        date: April 1754
+        text: The Portuguese fort of Jesus-Maria-José beat off a Guarani attack.
+        lonlat: [-52.378, -29.990]
+      - kind: event
+        side: gu
+        name: São Borja
+        date: 1750–1756
+        text: The westernmost of the seven missions, across the Uruguay from the Spanish missions.
+        lonlat: [-56.004, -28.660]
+      - kind: event
+        side: gu
+        name: São Nicolau
+        date: 1750–1756
+        text: One of the seven missions.
+        lonlat: [-55.266, -28.183]
+      - kind: event
+        side: gu
+        name: Santo Ângelo
+        date: 1750–1756
+        text: The youngest of the seven missions, founded in 1706.
+        lonlat: [-54.263, -28.299]
+        lp: t
+    arrows:
+      - side: gu
+        phase: 1
+        via: [[-54.55, -28.60], [-53.80, -29.30], [-52.90, -29.80], [-52.42, -29.98]]
+      - side: al
+        label: Gomes Freire
+        phase: 1
+        via: [[-51.80, -30.00], [-52.30, -29.95], [-52.90, -29.85], [-53.30, -29.75]]
+      - side: al
+        label: Andonaegui
+        phase: 1
+        via: [[-58.20, -33.00], [-58.00, -31.80], [-57.60, -30.70], [-57.20, -30.10]]
+    areas:
+      - style: contested
+        side: gu
+        label: The seven missions, ceded to Portugal in 1750
+        atoms: [BR-RS~missoes]
+  - title: Caiboaté and the occupation of the missions
+    date: January – May 1756
+    when: "1756-02-10"
+    borders: "1756-05-31"
+    countries: [br, es, pt]
+    body:
+      - "In January 1756 the Spanish and Portuguese armies, some 1,600 Spaniards and 1,200 Portuguese with guns, cavalry and Indigenous auxiliaries, joined forces in the south and marched north. On 7 February Sepé Tiaraju, the corregidor of São Miguel, was killed in a skirmish with an allied patrol. Three days later, on 10 February, the allied army found the Guarani force, about 1,700 warriors led by Nicolau Nhenguiru, entrenched on the hill of Caiboaté. Cannon fire and a cavalry charge broke it; by the allies’ count 1,511 Guarani were killed and 152 captured, while the allies lost only 3 or 4 dead."
+      - "The army moved slowly north through the spring rains, fighting smaller bands, and entered São Miguel in mid-May 1756, finding it partly burned by its people; the other missions were occupied in the following weeks. Thousands of Guarani fled to the forests or to the missions west of the Uruguay. Portugal and Spain then quarrelled over the rest of the exchange, and in 1761 the Treaty of El Pardo annulled the Treaty of Madrid; the missions returned to Spain, until Portuguese irregulars seized them in 1801."
+    facts:
+      - [Sepé Tiaraju killed, "7 February 1756"]
+      - [Battle of Caiboaté, "10 February 1756"]
+      - [Guarani losses at Caiboaté, "1,511 killed, 152 captured (allied report)"]
+      - [São Miguel occupied, "May 1756"]
+      - [Treaty of El Pardo, "12 February 1761"]
+    link: { href: "#/war/war-of-the-oranges", text: The War of the Oranges and the seizure of the missions in 1801 }
+    markers:
+      - kind: battle
+        side: al
+        name: Caiboaté
+        date: 10 February 1756
+        text: The allied army destroyed the Guarani force entrenched on the hill; Sepé Tiaraju had been killed nearby three days before (marker approximate).
+        lonlat: [-54.25, -30.25]
+      - kind: taken
+        side: al
+        name: São Miguel
+        date: May 1756
+        text: The allied army entered the mission, partly burned by its inhabitants.
+        lonlat: [-54.555, -28.553]
+    arrows:
+      - side: al
+        label: Andonaegui and Gomes Freire
+        via: [[-54.60, -32.40], [-54.35, -31.20], [-54.25, -30.30], [-54.40, -29.40], [-54.55, -28.60]]
+    areas:
+      - style: occupied
+        side: al
+        label: Occupied by Spain and Portugal, May 1756
+        atoms: [BR-RS~missoes]

@@ -287,13 +287,37 @@ below are the number of new war entries (tiers A, B and C).
   was checked and left as it is (the sources do not support more). Also fixed:
   35 war facts whose unquoted labels contained a comma and broke into three
   parts; the build now rejects facts that are not [label, value].*
-- [ ] Wave 15: Central and South America (~100)
-- [ ] Wave 16: Oceania, and the non-European theatres of the world wars and of
-  wars already on the map (Seven Years' War in India, Napoleon in Egypt, the
-  Pacific War, the First World War in the Middle East and Africa) (~40 new,
-  plus new steps); the Second World War in Burma, Malaya, the Dutch East
-  Indies and the Philippines came with wave 11, and the French and Indian War
-  with wave 14
+- [x] Wave 15: Central and South America (~100). *Done: 155 wars (13
+  tier A among them: the conquests of Guatemala and the Inca Empire, the
+  Arauco War, the Dutch in Brazil, Túpac Amaru II, the independence wars of
+  Venezuela, Colombia, Argentina, Chile and Peru, the Paraguayan War, the
+  War of the Pacific, the Thousand Days’ War, the Chaco War, the Central
+  American civil wars of 1960–1996, the Colombian conflict, and the
+  Falklands War, upgraded), plus new steps in the Anglo-Spanish War of 1585
+  and the War of the Oranges. The base map of the region is curated from
+  800 (`latin-america-north.yaml`, `latin-america-south.yaml`, 329 events,
+  18 splits): Wari, Tiwanaku, Chimor, the Inca stages and the Muisca, the
+  Maya kingdoms, the viceroyalties, Gran Colombia, the Central American
+  federation and the Peru–Bolivian Confederation. Every war and every
+  border note was fact-checked by a second agent. Catalogue and step texts
+  are not yet in French and Swedish.*
+- [x] Wave 16: Oceania, and the non-European theatres of the world wars and of
+  wars already on the map (~40 new, plus new steps). *Done: 58 wars: the
+  Pacific War (14 steps) and its campaigns (New Guinea, Guadalcanal, the
+  Solomons, the Gilberts and Marshalls, the Marianas, Iwo Jima, Okinawa,
+  the air raids on Japan), Napoleon in Egypt and Syria, the First World
+  War in Mesopotamia, Sinai and Palestine and Persia, the Arab Revolt,
+  Syria–Lebanon, Dakar, Gabon and Madagascar in 1940–1942, the Australian
+  frontier wars, the New Zealand wars, the wars of Hawaii, Tahiti, Samoa,
+  Tonga, Fiji, Guam and New Caledonia, and modern Bougainville, Fiji, the
+  Solomons and New Caledonia; new steps in the Seven Years’ War (the war
+  outside Europe), the Napoleonic Wars and the First World War (Africa,
+  Asia and the Pacific). Oceania’s base map is curated from 800
+  (`oceania.yaml`, 111 events; Tonga, the Saudeleur, the Hawaiian
+  kingdoms, Tahiti, each Australian colony). Fact-checked like wave 15.
+  Known limits: Hawaii and the islands lie outside the full-detail core,
+  so close-up steps there look coarse; the Gilberts have no atom of their
+  own; French and Swedish texts follow.*
 
 That is about 850 new wars, roughly 1,300 in all. More can follow at the same
 cost per war (about 50 KB of site each, in three languages).

@@ -1,0 +1,141 @@
+id: fijian-coups
+name: Fijian coups of 1987, 2000 and 2006
+start: "1987-05-14"
+end: "2006-12-05"
+tier: B
+summary: "Four seizures of power in Fiji between 1987 and 2006, rooted in the rivalry between Indigenous Fijians (iTaukei) and Indo-Fijians, the descendants of indentured labourers brought from India by the British, who in 1987 were about half the population. On 14 May 1987 Lieutenant Colonel Sitiveni Rabuka and soldiers of the Royal Fiji Military Forces removed the newly elected, mainly Indo-Fijian-supported government of Timoci Bavadra; when a compromise was agreed, he struck again on 25 September and declared Fiji a republic, which left the Commonwealth. A constitution of 1990 reserved power for Indigenous Fijians, and tens of thousands of Indo-Fijians emigrated. After a fairer constitution of 1997 brought Mahendra Chaudhry to power as Fiji’s first Indo-Fijian prime minister, the businessman George Speight and a group of special-forces soldiers held him and his ministers hostage in Parliament for 56 days in 2000, while the army under Commodore Frank Bainimarama took over and then arrested Speight; a mutiny in November failed. On 5 December 2006 Bainimarama overthrew the government of Laisenia Qarase, whose policies towards the 2000 coup-makers he opposed, and ruled until elections in 2014 kept him in office. The coups were largely bloodless, but riots, mutiny and reprisals cost lives in 2000. Rabuka returned as an elected prime minister in 2022."
+countries: [fj]
+sides:
+  - id: mil
+    name: Fiji military forces (Rabuka in 1987, Bainimarama in 2000 and 2006)
+    polities: [fiji-military-forces]
+    ink: olive
+    moves: Military moves
+    success: Military success
+  - id: spe
+    name: George Speight’s group (2000)
+    polities: [speight-group]
+    ink: red
+    moves: Speight’s moves
+    success: Speight’s success
+  - id: gov
+    name: Elected governments of Fiji (Bavadra 1987, Chaudhry 2000, Qarase 2006)
+    polities: [fiji]
+    ink: blue
+    moves: Government moves
+    success: Government success
+notes:
+  - "In 2000 the army was both an actor in the coup and Speight’s opponent: soldiers of its Counter Revolutionary Warfare unit took part in the seizure of Parliament, while Bainimarama’s command imposed martial law, abrogated the constitution, negotiated the hostages’ release and then arrested Speight. Accounts of the mutiny of 2 November 2000 differ; loyal soldiers were killed in the fighting and four captured rebels were beaten to death afterwards."
+  - "Population figures: Indo-Fijians were about 49 per cent and Indigenous Fijians about 46 per cent of the population in 1987; after emigration Indo-Fijians were about 38 per cent by the census of 2007."
+  - "In December 2024 the government of Sitiveni Rabuka set up a Truth and Reconciliation Commission to examine the coups."
+sources:
+  - title: 1987 Fijian coups d’état (Wikipedia)
+    url: https://en.wikipedia.org/wiki/1987_Fijian_coups_d%27%C3%A9tat
+  - title: 2000 Fijian coup d’état (Wikipedia)
+    url: https://en.wikipedia.org/wiki/2000_Fijian_coup_d%27%C3%A9tat
+  - title: 2006 Fijian coup d’état (Wikipedia)
+    url: https://en.wikipedia.org/wiki/2006_Fijian_coup_d%27%C3%A9tat
+  - title: 2009 Fijian constitutional crisis (Wikipedia)
+    url: https://en.wikipedia.org/wiki/2009_Fijian_constitutional_crisis
+  - title: George Speight (Wikipedia)
+    url: https://en.wikipedia.org/wiki/George_Speight
+  - title: Fiji coup leader George Speight granted presidential pardon (RNZ, 20 September 2024)
+    url: https://www.rnz.co.nz/international/pacific-news/528473/fiji-coup-leader-george-speight-granted-presidential-pardon
+steps:
+  - title: Rabuka’s two coups
+    date: May – October 1987
+    when: "1987-05-14"
+    borders: "1987-10-07"
+    countries: [fj]
+    view:
+      center: [178.44, -18.13]
+      size: [40, 40]
+    body:
+      - "At independence in 1970 Fiji’s constitution balanced its communities, and Ratu Sir Kamisese Mara’s Alliance Party, backed by the chiefs and most Indigenous Fijians, governed for seventeen years. In April 1987 it lost the election to a coalition of the new multiracial Labour Party and the mainly Indo-Fijian National Federation Party, led by Timoci Bavadra, an Indigenous Fijian doctor; most of his cabinet were Indo-Fijians. Indigenous nationalists of the Taukei Movement protested that land and power would pass out of Fijian hands."
+      - "On the morning of 14 May 1987 Lieutenant Colonel Sitiveni Rabuka, third in command of the army, walked into the House of Representatives with about ten masked, armed soldiers and took Bavadra and his ministers into custody. The Governor-General, Ratu Sir Penaia Ganilau, refused to recognise the coup but then granted Rabuka an amnesty and sought a compromise; the Deuba Accord of 23 September provided for a government of national unity. Two days later, on 25 September, Rabuka staged a second coup, and on 7 October he revoked the constitution and declared Fiji a republic. Its membership of the Commonwealth lapsed. Ganilau became president in December, with Mara as prime minister. The constitution of 1990 reserved the presidency, the premiership and a majority of seats for Indigenous Fijians; Rabuka himself was elected prime minister in 1992. Tens of thousands of Indo-Fijians, many of them skilled, emigrated."
+    facts:
+      - [Election, "April 1987"]
+      - [First coup, "14 May 1987"]
+      - [Second coup, "25 September 1987"]
+      - [Republic declared, "7 October 1987"]
+    markers:
+      - kind: taken
+        side: mil
+        name: Government Buildings (Parliament)
+        date: 14 May 1987
+        text: Rabuka and masked soldiers entered the House of Representatives and detained Bavadra’s government.
+        lonlat: [178.424, -18.146]
+        lp: l
+      - kind: held
+        side: mil
+        name: Queen Elizabeth Barracks
+        date: 1987
+        text: The army’s headquarters at Nabua, from where the coups were organised.
+        lonlat: [178.460, -18.111]
+  - title: Speight’s coup and the mutiny
+    date: May – November 2000
+    when: "2000-05-19"
+    borders: "2000-11-02"
+    countries: [fj]
+    view:
+      center: [178.44, -18.13]
+      size: [40, 40]
+    body:
+      - "A new constitution of 1997, agreed between Rabuka and the opposition, removed most of the racial reservations, and at the election of May 1999 the Labour Party of Mahendra Chaudhry won, making him the first Indo-Fijian prime minister. Indigenous nationalists campaigned against his government, especially over the renewal of leases of Fijian-owned land to Indo-Fijian farmers. On 19 May 2000, the first anniversary of the government, George Speight, a failed businessman, and gunmen from the army’s Counter Revolutionary Warfare unit stormed Parliament and took Chaudhry and some thirty ministers and MPs hostage. Suva’s centre was looted and burned that afternoon, and Indo-Fijian villages, such as Muaniweni, were attacked in the weeks that followed."
+      - "On 29 May President Mara stepped aside, and Commodore Frank Bainimarama, the army commander, declared martial law and abrogated the 1997 constitution. The army appointed Laisenia Qarase interim prime minister on 3 July and, after the Muanikau Accord with Speight, the last hostages were released on 13 July, after 56 days. Speight was arrested on 26 July. On 2 November soldiers of the Counter Revolutionary Warfare unit mutinied at Queen Elizabeth Barracks and tried to kill Bainimarama; the mutiny was put down with loss of life, and four captured rebels were beaten to death. In 2001 the courts restored the constitution, and Qarase won the elections. Speight, sentenced to death for treason in 2002, had his sentence commuted to life imprisonment and was pardoned and released in September 2024."
+    facts:
+      - [Parliament seized, "19 May 2000"]
+      - [Martial law, "29 May 2000"]
+      - [Hostages released, "13 July 2000 (56 days)"]
+      - [Mutiny at Queen Elizabeth Barracks, "2 November 2000"]
+    markers:
+      - kind: taken
+        side: spe
+        name: Parliament complex (Veiuto)
+        date: 19 May – 13 July 2000
+        text: Speight’s gunmen held Chaudhry and other MPs hostage here for 56 days.
+        lonlat: [178.437, -18.152]
+        lp: b
+      - kind: toll
+        side: spe
+        name: Suva city centre
+        date: 19 May 2000
+        text: Crowds looted and burned shops, many of them Indo-Fijian-owned, on the day of the coup.
+        lonlat: [178.425, -18.140]
+        lp: l
+      - kind: battle
+        side: mil
+        name: Queen Elizabeth Barracks
+        date: 2 November 2000
+        text: Loyal soldiers put down a mutiny by the Counter Revolutionary Warfare unit.
+        lonlat: [178.460, -18.111]
+  - title: Bainimarama’s coup
+    date: December 2006 – 2014
+    when: "2006-12-05"
+    borders: "2006-12-05"
+    countries: [fj]
+    view:
+      center: [178.44, -18.13]
+      size: [40, 40]
+    body:
+      - "Bainimarama, who had backed Qarase in 2000, turned against his government over bills to offer amnesty to people involved in the 2000 coup and to give Indigenous Fijian clans control of coastal fishing grounds, and over its treatment of the army. After months of public ultimatums, on 5 December 2006 the army disarmed the police, surrounded government offices and dismissed Qarase, without bloodshed. Bainimarama, who said he was acting to end corruption and racial politics, made himself interim prime minister in January 2007."
+      - "When the Court of Appeal ruled on 9 April 2009 that his government was unlawful, President Josefa Iloilo abrogated the constitution, dismissed the judges and reappointed Bainimarama; the media was censored under emergency regulations. Fiji was suspended from the Pacific Islands Forum in 2009 and from the Commonwealth on 1 September 2009. A new constitution of 2013 abolished the communal electoral rolls, and Bainimarama’s FijiFirst party won the elections of 2014 and 2018. He lost office after the election of December 2022, when Sitiveni Rabuka, the coup leader of 1987, became prime minister at the head of a coalition."
+    facts:
+      - [Coup, "5 December 2006"]
+      - [Constitution abrogated, "10 April 2009"]
+      - [Suspended from the Commonwealth, "1 September 2009"]
+      - [Elections restored, "September 2014"]
+    markers:
+      - kind: taken
+        side: mil
+        name: Government Buildings
+        date: 5 December 2006
+        text: Soldiers surrounded government offices and the prime minister’s residence, and Bainimarama announced that he had taken power.
+        lonlat: [178.424, -18.146]
+        lp: l
+      - kind: held
+        side: mil
+        name: Queen Elizabeth Barracks
+        date: 2006
+        text: The army headquarters from where Bainimarama directed the coup.
+        lonlat: [178.460, -18.111]

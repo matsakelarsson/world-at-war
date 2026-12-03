@@ -1,0 +1,162 @@
+id: conquest-of-castilla-de-oro
+name: Conquest of Castilla de Oro
+start: "1510"
+end: "1531"
+tier: B
+summary: "The Spanish conquest of the Isthmus of Panama and the Darién, called Castilla de Oro (“Golden Castile”), the first Spanish colony on the American mainland. In 1510, after Alonso de Ojeda’s colony on the Gulf of Urabá failed, Martín Fernández de Enciso and Vasco Núñez de Balboa defeated the Cueva chief Cémaco and founded Santa María la Antigua del Darién. Balboa, who took control of the colony, made alliances with chiefs such as Careta and Comagre as well as war, and in September 1513 crossed the isthmus and became the first European to see the Pacific from the Americas. In 1514 Pedrarias Dávila arrived as governor with some 1,500 men; his captains raided the chiefdoms for gold and slaves, and in January 1519 he had Balboa beheaded at Acla. Pedrarias founded Panama City on the Pacific in August 1519. In the west the Ngäbe chief Urracá united rival chiefdoms and fought the Spaniards for some nine years, until his death in 1531. The Cueva, perhaps a few hundred thousand people in 1510, had almost disappeared by the 1530s."
+countries: [pa, co]
+sides:
+  - id: esp
+    name: Spain (Balboa, Pedrarias Dávila, Gaspar de Espinosa)
+    polities: [spain, castilla-del-oro]
+    ink: gold
+    moves: Spanish moves
+    success: Spanish success
+  - id: ist
+    name: Chiefdoms of the Isthmus (Cueva, Ngäbe and others; Cémaco, Urracá)
+    polities: [isthmus-chiefdoms]
+    ink: green
+    moves: Indigenous moves
+    success: Indigenous success
+notes:
+  - "The main accounts are those of Gonzalo Fernández de Oviedo, who lived in Castilla de Oro, Pietro Martire d’Anghiera and Bartolomé de las Casas, all of them partisan; Las Casas and Oviedo accused Pedrarias’s captains of great cruelty. The population of the isthmus before the conquest is unknown, and estimates for the Cueva alone run from tens of thousands to more than 200,000."
+  - "Balboa first saw the Pacific on 25 or 27 September 1513, by different accounts; the founding of Natá is dated 1520 or 1522."
+sources:
+  - title: Castilla de Oro (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Castilla_de_Oro
+  - title: Vasco Núñez de Balboa (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Vasco_N%C3%BA%C3%B1ez_de_Balboa
+  - title: Vasco Núñez de Balboa (Britannica)
+    url: https://www.britannica.com/biography/Vasco-Nunez-de-Balboa
+  - title: Pedrarias Dávila (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Pedrarias_D%C3%A1vila
+  - title: Urracá (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Urrac%C3%A1
+steps:
+  - title: Santa María and the South Sea
+    date: 1510–1513
+    when: "1513-09-25"
+    borders: "1513-12"
+    countries: [pa, co]
+    body:
+      - "In 1510 Alonso de Ojeda’s colony of San Sebastián, on the eastern shore of the Gulf of Urabá, was failing under attack from the local people, who used poisoned arrows. Martín Fernández de Enciso arrived with reinforcements and Vasco Núñez de Balboa, who had stowed away on his ship to escape his creditors. On Balboa’s advice the Spaniards crossed to the western shore of the gulf, defeated the warriors of the Cueva chief Cémaco and founded Santa María la Antigua del Darién in his town. Balboa soon pushed Enciso aside and sent away Diego de Nicuesa, governor of the coast to the west, who was lost at sea."
+      - "Balboa combined raids with alliances. He allied with the chiefs Careta and Comagre, whose son told him of a great sea to the south and lands rich in gold. On 1 September 1513 he set out with about 190 Spaniards, dogs and hundreds of Cueva guides and porters. At Quarequa the chief Torecha resisted and was killed with hundreds of his people, some of them torn apart by the Spaniards’ dogs. On 25 September Balboa saw the Pacific from a ridge, and on 29 September he waded into the Gulf of San Miguel and claimed the “South Sea” and its shores for the king of Castile."
+    facts:
+      - [Santa María la Antigua founded, "1510"]
+      - [Balboa’s expedition sets out, "1 September 1513"]
+      - [Pacific sighted, "25 September 1513"]
+      - [Balboa’s force, "about 190 Spaniards and hundreds of Cueva"]
+    markers:
+      - kind: capital
+        side: esp
+        name: Santa María la Antigua del Darién
+        date: 1510–1524
+        text: The first lasting Spanish town on the American mainland, founded in the town of the chief Cémaco (marker approximate).
+        lonlat: [-77.08, 8.20]
+      - kind: event
+        side: esp
+        name: San Sebastián de Urabá
+        date: 1510
+        text: Ojeda’s short-lived colony, abandoned for Santa María (marker approximate).
+        lonlat: [-76.75, 8.45]
+      - kind: battle
+        side: esp
+        name: Quarequa
+        date: September 1513
+        text: The chief Torecha and hundreds of his people were killed (marker approximate).
+        lonlat: [-78.15, 8.85]
+      - kind: event
+        side: esp
+        name: Gulf of San Miguel
+        date: 29 September 1513
+        text: Balboa claimed the Pacific for Castile (marker approximate).
+        lonlat: [-78.35, 8.42]
+        lp: b
+    arrows:
+      - side: esp
+        label: Balboa
+        via: [[-77.08, 8.20], [-77.60, 8.75], [-78.00, 8.88], [-78.20, 8.75], [-78.33, 8.45]]
+  - title: Pedrarias, Balboa and Panama
+    date: 1514–1519
+    when: "1519-01"
+    borders: "1519-08-15"
+    countries: [pa, co]
+    body:
+      - "In June 1514 Pedrarias Dávila arrived at Santa María as governor of the new province of Castilla de Oro, with some 1,500 settlers and soldiers, far more than the colony could feed. Hundreds died of hunger and disease within months. To find food, gold and slaves, Pedrarias sent captains such as Juan de Ayora and Gaspar de Espinosa through the isthmus; they read the Requerimiento, a summons to submit, in Spanish, burned villages, tortured chiefs for gold and enslaved their people, undoing Balboa’s alliances. Espinosa’s expeditions of 1515–1519 reached the Pacific chiefdoms of Natá and Parita, where he took great quantities of gold from the burial of the chief Parita (París)."
+      - "Balboa, named Adelantado of the South Sea by the crown and betrothed to Pedrarias’s daughter, built ships at Acla to explore the Pacific. Pedrarias distrusted him, and in January 1519 had him arrested, tried for treason and beheaded at Acla with four companions. On 15 August 1519 Pedrarias founded Panama City on the Pacific coast, and Nombre de Dios was refounded on the Caribbean side, making the road across the isthmus the link between Spain and the Pacific."
+    facts:
+      - [Pedrarias arrives, "June 1514"]
+      - [Balboa beheaded at Acla, "January 1519"]
+      - [Panama City founded, "15 August 1519"]
+    markers:
+      - kind: capital
+        side: esp
+        name: Santa María la Antigua del Darién
+        date: 1514–1524
+        text: The seat of Pedrarias’s government until it moved to Panama.
+        lonlat: [-77.08, 8.20]
+      - kind: event
+        side: esp
+        name: Acla
+        date: January 1519
+        text: Balboa was beheaded here with four companions (marker approximate).
+        lonlat: [-77.70, 8.83]
+      - kind: capital
+        side: esp
+        name: Panama
+        date: 15 August 1519
+        text: Founded by Pedrarias on the Pacific; the capital of Castilla de Oro from 1524.
+        lonlat: [-79.485, 9.006]
+      - kind: event
+        side: esp
+        name: Nombre de Dios
+        date: "1519"
+        text: The Caribbean end of the road across the isthmus.
+        lonlat: [-79.475, 9.578]
+      - kind: taken
+        side: esp
+        name: Parita
+        date: 1515–1519
+        text: Espinosa took the gold buried with the chief Parita (marker approximate).
+        lonlat: [-80.52, 7.99]
+    arrows:
+      - side: esp
+        label: Espinosa
+        via: [[-79.50, 8.95], [-80.00, 8.55], [-80.40, 8.30], [-80.52, 8.02]]
+  - title: Urracá’s war
+    date: 1520–1531
+    when: "1522"
+    borders: "1531"
+    countries: [pa]
+    body:
+      - "West of Panama the Spaniards met their hardest resistance in Veraguas, from Urracá, a Ngäbe chief of the mountains. He united rival chiefs, among them Ponca and others, and repeatedly defeated Espinosa’s men. When the Spaniards founded Natá, on the plain between his country and the Pacific, Urracá besieged it, and Hernán Ponce de León had to break the siege with reinforcements. Francisco de Compañón invited Urracá to talks at Natá, seized him and sent him in chains to Nombre de Dios to be shipped to Spain; he escaped and returned to the mountains."
+      - "For years afterwards Urracá waged a guerrilla war from the highlands of Veraguas, defeating a column under Diego de Albites, and the Spaniards never captured him again. He died free in 1531. Meanwhile Santa María la Antigua was abandoned in 1524, and Pedrarias moved on in 1527 to govern Nicaragua. The chiefdoms of the isthmus were shattered by war, enslavement and epidemics; the Cueva people disappeared as a distinct group, and enslaved Africans were brought to work the isthmus in their place. Urracá is remembered in Panama as a national hero, and his image appeared on the one-centésimo coin."
+    facts:
+      - [Natá founded, "1522 (some sources 1520)"]
+      - [Urracá’s death, "1531"]
+      - [Santa María abandoned, "1524"]
+    markers:
+      - kind: siege
+        side: esp
+        name: Natá
+        date: 1520s
+        text: The Spanish town besieged by Urracá and relieved by Hernán Ponce de León.
+        lonlat: [-80.52, 8.333]
+      - kind: event
+        side: ist
+        name: Veraguas highlands
+        date: 1520–1531
+        text: Urracá’s country, from where he fought the Spaniards until his death in 1531 (marker approximate).
+        lonlat: [-81.05, 8.55]
+      - kind: event
+        side: esp
+        name: Nombre de Dios
+        date: 1520s
+        text: Urracá was brought here in chains to be shipped to Spain, and escaped.
+        lonlat: [-79.475, 9.578]
+    arrows:
+      - side: ist
+        label: Urracá
+        via: [[-81.00, 8.55], [-80.80, 8.45], [-80.55, 8.35]]
+      - side: esp
+        via: [[-79.50, 8.98], [-79.95, 8.60], [-80.48, 8.34]]

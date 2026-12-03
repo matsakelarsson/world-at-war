@@ -1,0 +1,148 @@
+id: comunero-revolt-of-new-granada
+name: Revolt of the Comuneros of New Granada
+start: "1781-03-16"
+end: "1782-02-01"
+tier: B
+summary: "A popular rising in the Viceroyalty of New Granada against new taxes and monopolies imposed under the Bourbon reforms. The regent-visitor Juan Francisco Gutiérrez de Piñeres raised the alcabala sales tax, revived the Armada de Barlovento tax and tightened the tobacco and brandy monopolies to pay for the war with Britain. On 16 March 1781 Manuela Beltrán tore down the tax edict in the market of Socorro, and the towns of the region rose and elected councils (“el común”) under a supreme council led by Juan Francisco Berbeo. Some 15,000–20,000 comuneros marched on Bogotá, routed a small government force at Puente Real on 8 May and camped at Zipaquirá, where on 8 June the archbishop, Antonio Caballero y Góngora, signed capitulations that granted almost all their demands. The rising spread to the Venezuelan Andes and the Indigenous towns of the Llanos. Once the comuneros had gone home, the viceroy refused to honour the terms and troops arrived from Cartagena. José Antonio Galán, who had carried the revolt to the Magdalena valley and freed enslaved workers, was captured in October and executed in Bogotá on 1 February 1782."
+countries: [co, ve]
+sides:
+  - id: es
+    name: Viceroyalty of New Granada (and, in the Andes of Maracaibo, the Captaincy General of Venezuela)
+    polities: [new-granada, venezuela]
+    ink: gold
+    moves: Royal moves
+    success: Royal success
+  - id: cm
+    name: Comuneros
+    polities: [comuneros-new-granada]
+    ink: purple
+    moves: Comunero moves
+    success: Comunero success
+notes:
+  - "Estimates of the comunero army at Zipaquirá range from about 10,000 to over 20,000. Historians differ on the revolt’s aims: most now see it as a protest against new taxes and the loss of local self-government, loyal to the king, rather than a bid for independence, though some 19th-century writers saw it as a forerunner of independence."
+  - The rising coincided with the rebellion of Túpac Amaru II in Peru, whose name was invoked in the Llanos; that rebellion has its own story.
+sources:
+  - title: Revolt of the Comuneros (New Granada) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Revolt_of_the_Comuneros_(New_Granada)
+  - title: José Antonio Galán (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jos%C3%A9_Antonio_Gal%C3%A1n
+  - title: Manuela Beltrán (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Manuela_Beltr%C3%A1n
+  - title: Comunero Revolt (Britannica)
+    url: https://www.britannica.com/event/Comunero-Revolt
+steps:
+  - title: From Socorro to Zipaquirá
+    date: March – June 1781
+    when: "1781-03-16"
+    borders: "1781-06-08"
+    countries: [co, ve]
+    body:
+      - "The Bourbon reforms came hard to the densely settled towns of Socorro and San Gil in the north-east, where small farmers and weavers grew tobacco and cotton. In 1780–1781 Gutiérrez de Piñeres raised the alcabala, collected the Armada de Barlovento tax again and restricted tobacco growing to set districts. On market day, 16 March 1781, Manuela Beltrán tore the new edict from the wall in Socorro to the crowd’s cheers. Riots spread from town to town, each electing captains; in April the leaders formed a supreme council under Juan Francisco Berbeo, a Creole landowner, which some notables joined in the hope of controlling the movement."
+      - "In May the comuneros marched south towards the capital, gathering men in every town. On 8 May they routed a small force under the oidor José Osorio at Puente Real, near Vélez, and seized its arms. Gutiérrez de Piñeres fled Bogotá for Cartagena, and the Audiencia sent the archbishop, Antonio Caballero y Góngora, to negotiate. Some 15,000–20,000 comuneros camped outside Zipaquirá. On 8 June the archbishop and the Audiencia’s commissioners signed the capitulations of Zipaquirá: lower taxes, an end to the new levies, Creoles to be preferred for office, and a pardon. The archbishop said Mass to seal the agreement, and most of the comuneros went home."
+      - "The rising had spread well beyond Socorro. In the Llanos of Casanare, Indigenous towns rose in the name of Túpac Amaru, whose rebellion in Peru was known there, seized Pore and drove out royal officials and missionaries. Across the border in the Andes of the province of Maracaibo, in the Captaincy General of Venezuela, Mérida, Timotes and other towns rose in June and took up the comuneros’ demands against the tobacco and brandy monopolies. Militia raised in Barinas and Maracaibo dispersed them that summer, and Barinas was later rewarded with a coat of arms."
+    facts:
+      - [Rising in Socorro, "16 March 1781"]
+      - [Puente Real, "8 May 1781, comunero victory"]
+      - [Capitulations of Zipaquirá, "8 June 1781"]
+      - [Comunero army, "about 15,000–20,000 (estimates range from 10,000)"]
+    markers:
+      - kind: event
+        side: cm
+        name: Socorro
+        date: 16 March 1781
+        text: Manuela Beltrán tore down the tax edict on market day, and the town rose.
+        lonlat: [-73.26, 6.47]
+      - kind: battle
+        side: cm
+        name: Puente Real
+        date: 8 May 1781
+        text: The comuneros routed the small force sent from Bogotá under the oidor José Osorio.
+        lonlat: [-73.68, 5.88]
+        lp: l
+      - kind: treaty
+        side: cm
+        name: Zipaquirá
+        date: 8 June 1781
+        text: The archbishop signed capitulations granting nearly all the comuneros’ demands.
+        lonlat: [-74.00, 5.02]
+        lp: l
+      - kind: capital
+        side: es
+        name: Bogotá
+        date: 1781
+        text: Capital of the viceroyalty; the regent-visitor fled to Cartagena as the comuneros approached.
+        lonlat: [-74.07, 4.60]
+        lp: l
+      - kind: taken
+        side: cm
+        name: Pore
+        date: May 1781
+        text: Indigenous rebels of the Llanos seized the town in the name of Túpac Amaru.
+        lonlat: [-71.99, 5.73]
+      - kind: event
+        side: cm
+        name: Mérida
+        date: June 1781
+        text: The comunero rising spread to the towns of the Venezuelan Andes.
+        lonlat: [-71.15, 8.59]
+    arrows:
+      - side: cm
+        label: Comuneros
+        phase: 1
+        via: [[-73.26, 6.45], [-73.55, 6.10], [-73.68, 5.90], [-73.85, 5.45], [-74.00, 5.05]]
+    areas:
+      - style: contested
+        side: cm
+        label: Comunero risings (approximate)
+        atoms: [CO-SAN, CO-BOY, CO-CAS, CO-NSA]
+  - title: Galán’s revolt and the repression
+    date: June 1781 – February 1782
+    when: "1781-06"
+    borders: "1782-02-01"
+    countries: [co]
+    body:
+      - "José Antonio Galán, a mestizo labourer from Charalá, had been sent by the council with a band of men to cut the road to the Magdalena river. He went further, raising the towns of the hot country around Mariquita, Honda and Ambalema, abolishing the monopolies and tribute, and freeing enslaved workers on haciendas and in the mines. His radical turn frightened the Creole leaders, who had made their peace at Zipaquirá. Meanwhile the viceroy, Manuel Antonio Flórez, in Cartagena, declared that the capitulations had been signed under duress and would not be honoured, and sent regular troops up the Magdalena to Bogotá."
+      - "Galán tried to raise the north-east again, but most of the towns now stood aside. In October 1781 he was captured at Onzaga by a party under Salvador Plata, one of the former comunero captains. On 1 February 1782 he was hanged in Bogotá with three companions; their bodies were quartered and displayed in the towns that had rebelled, and their houses were razed and the ground salted. Berbeo kept his freedom, other leaders were jailed or banished, and the archbishop, who became viceroy that year, offered a general amnesty but kept most of the taxes. The comuneros were later claimed as forerunners of independence, and Galán and Manuela Beltrán are national heroes in Colombia."
+    facts:
+      - [Galán captured, "October 1781, at Onzaga"]
+      - [Galán executed, "1 February 1782, Bogotá"]
+      - [Capitulations, "repudiated by the viceroy, Manuel Antonio Flórez"]
+    markers:
+      - kind: taken
+        side: cm
+        name: Mariquita
+        date: June – July 1781
+        text: Galán raised the towns of the upper Magdalena and freed enslaved workers.
+        lonlat: [-74.89, 5.20]
+      - kind: event
+        side: cm
+        name: Ambalema
+        date: July 1781
+        text: Galán’s men seized the royal tobacco stores of the Magdalena valley.
+        lonlat: [-74.76, 4.78]
+        lp: l
+      - kind: taken
+        side: es
+        name: Onzaga
+        date: October 1781
+        text: Galán was captured by Salvador Plata’s men.
+        lonlat: [-72.82, 6.34]
+      - kind: event
+        side: es
+        name: Bogotá
+        date: 1 February 1782
+        text: Galán and three companions were hanged and their bodies quartered.
+        lonlat: [-74.07, 4.60]
+        lp: b
+    arrows:
+      - side: cm
+        label: Galán
+        phase: 1
+        via: [[-74.00, 5.00], [-74.40, 5.10], [-74.75, 5.20], [-74.80, 4.85]]
+      - side: cm
+        phase: 2
+        via: [[-74.70, 5.30], [-74.00, 5.90], [-73.30, 6.30], [-72.85, 6.35]]
+      - side: es
+        label: Royal troops from Cartagena
+        phase: 2
+        via: [[-74.80, 7.60], [-74.75, 6.40], [-74.70, 5.30], [-74.15, 4.65]]

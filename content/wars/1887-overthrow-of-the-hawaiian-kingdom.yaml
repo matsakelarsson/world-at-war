@@ -1,0 +1,170 @@
+id: overthrow-of-the-hawaiian-kingdom
+name: Overthrow of the Hawaiian Kingdom
+start: "1887-06-30"
+end: "1895-01-24"
+tier: B
+summary: "The overthrow of Queen Liliʻuokalani in January 1893 by a group of mostly American-descended businessmen and lawyers in Honolulu, backed by the landing of US sailors and marines, and the royalist risings before and after it. In 1887 the Hawaiian League, a secret society of sugar planters and merchants with its own militia, forced King Kalākaua to accept the “Bayonet Constitution”, which stripped the crown of most of its powers and took the vote from most Asian residents and poorer Native Hawaiians. Robert Wilcox’s attempt to restore the old constitution failed in July 1889. When Liliʻuokalani, queen from 1891, moved to proclaim a new constitution in January 1893, the annexationists formed a Committee of Safety; on 16 January the US minister John L. Stevens landed 162 men from USS Boston, and on 17 January the committee proclaimed a Provisional Government under Sanford B. Dole. The queen yielded under protest to the United States. President Grover Cleveland’s inquiry condemned the American role, but the Provisional Government refused to restore her and in 1894 proclaimed the Republic of Hawaii. A royalist rising in January 1895 was crushed within days; Liliʻuokalani was arrested and abdicated on 24 January. The United States annexed Hawaii in 1898."
+countries: [us]
+sides:
+  - id: roy
+    name: Kingdom of Hawaii (Kalākaua, Liliʻuokalani) and royalists
+    polities: [kingdom-of-hawaii, hawaiian-royalists]
+    ink: red
+    moves: Royalist moves
+    success: Royalist success
+  - id: ann
+    name: Hawaiian League, Committee of Safety, Provisional Government and Republic of Hawaii (with US forces in 1893)
+    polities: [hawaiian-annexationists, united-states]
+    ink: navy
+    moves: Annexationist moves
+    success: Annexationist and government success
+notes:
+  - "The map polity of Hawaii carries the names Provisional Government (from 17 January 1893) and Republic of Hawaii (from 4 July 1894); it is listed with the royalist side because the war is about the kingdom. In July 1889 the government that Wilcox rose against was the king’s own Reform cabinet, whose ministers were leaders of the Hawaiian League; its forces are counted with the annexationist side."
+  - "Whether the US landing force made the overthrow possible is the central dispute. The Blount Report of July 1893, written for President Cleveland, found that it did; the Morgan Report of the Senate in 1894 found that the troops had been neutral. In 1993 the US Congress passed the Apology Resolution, which acknowledged the participation of US agents and forces."
+  - "Numbers in the 1889 and 1895 risings differ between accounts: seven or eight rebels were killed in 1889; in 1895 one government volunteer and several royalists were killed, and some 190 to 220 royalists were captured."
+sources:
+  - title: Overthrow of the Hawaiian Kingdom (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Overthrow_of_the_Hawaiian_Kingdom
+  - title: 1887 Constitution of the Hawaiian Kingdom (Wikipedia)
+    url: https://en.wikipedia.org/wiki/1887_Constitution_of_the_Hawaiian_Kingdom
+  - title: Wilcox rebellion of 1889 (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Wilcox_rebellion_of_1889
+  - title: 1895 Counter-Revolution in Hawaii (Wikipedia)
+    url: https://en.wikipedia.org/wiki/1895_Counter-Revolution_in_Hawaii
+  - title: Liliuokalani (Britannica)
+    url: https://www.britannica.com/biography/Liliuokalani
+  - title: Hawaii (US Department of State, Office of the Historian, guide to recognition and relations)
+    url: https://history.state.gov/countries/hawaii
+  - title: Apology Resolution (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Apology_Resolution
+steps:
+  - title: The Bayonet Constitution and Wilcox’s rising
+    date: 1887–1889
+    when: "1889-07-30"
+    borders: "1889-07-30"
+    countries: [us]
+    view:
+      center: [-157.85, 21.31]
+      size: [44, 34]
+    body:
+      - "By the 1880s sugar grown on plantations owned mostly by Americans and their Hawaiian-born descendants, and worked by contract labourers from China, Japan and Portugal, dominated the kingdom’s economy; a reciprocity treaty of 1876 let it into the United States duty-free, and its renewal in 1887 gave the US Navy the use of Pearl Harbor. The Native Hawaiian population had fallen from perhaps 300,000 or more in 1778 to about 40,000, mainly through introduced diseases. King Kalākaua, elected in 1874, promoted Hawaiian culture and a Pacific policy of his own, and his opponents accused his government of corruption and extravagance."
+      - "In 1887 the Hawaiian League, a secret society of businessmen and lawyers led by Lorrin A. Thurston and others, with the Honolulu Rifles as its armed wing, held a mass meeting on 30 June and forced the king to dismiss his cabinet and sign, on 6 July, a new constitution drafted by them. The “Bayonet Constitution” left the king a figurehead, made the upper house elective with high property qualifications, and gave the vote to resident Americans and Europeans but not to Asians, while many Native Hawaiians lost it through the income and property rules."
+      - "On 30 July 1889 Robert William Wilcox, a Native Hawaiian officer trained in Italy, and Robert Boyd led some 80 to 150 men, Hawaiians, Europeans and Chinese, to occupy the grounds of ʻIolani Palace, hoping to force the king to restore the constitution of 1864. Kalākaua stayed away, the Reform cabinet called out the Honolulu Rifles, and US marines landed from USS Adams to guard the legation. After the government’s riflemen bombed the palace bungalow with dynamite, the rebels surrendered; seven or eight were killed. Wilcox was tried for treason and acquitted by a Hawaiian jury."
+    facts:
+      - [Bayonet Constitution signed, "6 July 1887"]
+      - [Wilcox rising, "30 July 1889"]
+      - [Rebels killed, "7–8"]
+      - [Native Hawaiian population, "about 40,000 by the 1890 census"]
+    markers:
+      - kind: battle
+        side: ann
+        name: ʻIolani Palace
+        date: 30 July 1889
+        text: Wilcox’s men held the palace grounds and bungalow until government riflemen forced them out; in 1887 the king had signed the Bayonet Constitution here.
+        lonlat: [-157.8589, 21.3069]
+        lp: r
+      - kind: event
+        side: ann
+        name: Honolulu Harbor
+        date: 30 July 1889
+        text: US marines landed from USS Adams to guard the American legation.
+        lonlat: [-157.873, 21.302]
+        lp: l
+      - kind: event
+        name: Pearl Harbor
+        date: "1887"
+        text: The renewal of the reciprocity treaty gave the United States the exclusive right to use the harbour as a naval station.
+        lonlat: [-157.97, 21.36]
+        lp: l
+  - title: The overthrow of Liliʻuokalani
+    date: January 1893 – July 1894
+    when: "1893-01-17"
+    borders: "1893-01-18"
+    countries: [us]
+    view:
+      center: [-157.85, 21.31]
+      size: [44, 34]
+    body:
+      - "Liliʻuokalani succeeded her brother in January 1891. Supported by petitions from tens of thousands of Hawaiians, she prepared a new constitution to restore the crown’s powers and the vote of Native Hawaiians. On 14 January 1893, after the legislature was prorogued, she told her ministers she meant to proclaim it; they refused to sign, and she put it off. Thurston and other annexationists formed a thirteen-member Committee of Safety the same day to depose her and seek annexation by the United States, and asked the US minister, John L. Stevens, for support."
+      - "On the afternoon of 16 January Stevens had 162 sailors and marines landed from the cruiser USS Boston, officially to protect American lives and property; they took up positions at the legation, the consulate and Arion Hall, close to the palace and the government building. On 17 January, after a Hawaiian policeman was shot trying to stop a wagon of arms, the committee read a proclamation at the government building abolishing the monarchy and setting up a Provisional Government under Sanford B. Dole. Stevens recognised it at once. The queen, whose guard of a few hundred men faced the committee’s volunteers and the US troops, yielded her authority “to the superior force of the United States of America”, under protest, until the US government should restore her."
+      - "President Grover Cleveland withdrew the annexation treaty and sent James H. Blount to investigate; his report of July 1893 found that Stevens and the landing had made the overthrow possible. Cleveland asked Dole to restore the queen, but the Provisional Government refused, and Cleveland left the matter to Congress, which took no action. On 4 July 1894 the Provisional Government proclaimed the Republic of Hawaii, with Dole as president and a constitution that kept power with a small electorate."
+    facts:
+      - [US landing force, "162 men from USS Boston, 16 January 1893"]
+      - [Provisional Government proclaimed, "17 January 1893"]
+      - [Blount Report, "17 July 1893"]
+      - [Republic of Hawaii proclaimed, "4 July 1894"]
+    markers:
+      - kind: taken
+        side: ann
+        name: Government building (Aliʻiōlani Hale)
+        date: 17 January 1893
+        text: The Committee of Safety read its proclamation here, abolishing the monarchy and setting up the Provisional Government.
+        lonlat: [-157.8597, 21.3049]
+        lp: b
+      - kind: event
+        side: roy
+        name: ʻIolani Palace
+        date: 17 January 1893
+        text: Liliʻuokalani yielded her authority here under protest, to the United States rather than to the Provisional Government.
+        lonlat: [-157.8589, 21.3069]
+        lp: r
+      - kind: event
+        side: ann
+        name: USS Boston
+        date: 16 January 1893
+        text: The cruiser landed 162 sailors and marines, who took up positions near the palace.
+        lonlat: [-157.873, 21.302]
+        lp: l
+    arrows:
+      - side: ann
+        label: US landing force
+        via: [[-157.873, 21.302], [-157.866, 21.305], [-157.861, 21.307]]
+  - title: The rising of 1895 and the queen’s abdication
+    date: January 1895 – August 1898
+    when: "1895-01-06"
+    borders: "1895-01-24"
+    countries: [us]
+    view:
+      center: [-157.83, 21.29]
+      size: [44, 34]
+    body:
+      - "Royalists led by Robert Wilcox and Samuel Nowlein smuggled arms into Oʻahu by sea and planned to seize Honolulu. On 6 January 1895 police searching for arms at Henry Bertelmann’s house near Diamond Head ran into armed royalists, and the volunteer Charles L. Carter was killed. Over the next days government troops and citizen guards, with artillery and a cannon mounted on the tug Eleu, drove the royalists from Diamond Head on 7 January, broke them at Mōʻiliʻili and pursued them into Mānoa Valley, where the last fight took place on 9 January. Several royalists were killed and some 190 to 220 captured; Nowlein was taken on 14 January and Wilcox soon after."
+      - "Arms were found in the garden of Washington Place, Liliʻuokalani’s home. She was arrested on 16 January and held in a room of ʻIolani Palace, and on 24 January she signed a letter of abdication, to save, she later wrote, the lives of the imprisoned royalists. A military commission sentenced Wilcox and others to death, commuted to prison terms, and convicted the queen of misprision of treason; all were released by 1896–1898. Native Hawaiians collected more than 21,000 signatures in 1897 on petitions against annexation, which helped defeat a treaty in the US Senate, but after the outbreak of war with Spain Congress annexed Hawaii by the Newlands Resolution of July 1898. The flag of the United States was raised over ʻIolani Palace on 12 August 1898."
+    facts:
+      - [Royalist rising, "6–9 January 1895"]
+      - [Royalists captured, "about 190–220"]
+      - [Liliʻuokalani abdicates, "24 January 1895"]
+      - [Annexation by the United States, "Newlands Resolution 7 July 1898; flag raised 12 August 1898"]
+    markers:
+      - kind: battle
+        side: ann
+        name: Diamond Head (Bertelmann’s house)
+        date: 6–7 January 1895
+        text: Police met armed royalists while searching for weapons; Charles L. Carter was killed, and government forces drove the royalists out the next day.
+        lonlat: [-157.795, 21.257]
+        lp: r
+      - kind: battle
+        side: ann
+        name: Mōʻiliʻili
+        date: 7 January 1895
+        text: Government forces broke the royalists under Wilcox and Nowlein; some surrendered here.
+        lonlat: [-157.823, 21.294]
+        lp: l
+      - kind: battle
+        side: ann
+        name: Mānoa Valley
+        date: 9 January 1895
+        text: The last fight of the rising; the remaining royalists escaped up the ridge at nightfall.
+        lonlat: [-157.80, 21.325]
+        lp: r
+      - kind: event
+        side: ann
+        name: ʻIolani Palace
+        date: 16 January 1895
+        text: Liliʻuokalani was imprisoned in the palace and signed her abdication on 24 January.
+        lonlat: [-157.8589, 21.3069]
+        lp: l
+    arrows:
+      - side: roy
+        label: Wilcox, Nowlein
+        via: [[-157.795, 21.26], [-157.81, 21.28], [-157.82, 21.30], [-157.805, 21.32]]

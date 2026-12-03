@@ -1,0 +1,198 @@
+id: bolivian-war-of-independence
+name: Bolivian War of Independence
+start: "1809-05-25"
+end: "1825-08-06"
+tier: B
+summary: "The sixteen-year struggle that ended Spanish rule in Upper Peru (Charcas), today’s Bolivia. It began with the first juntas of Spanish South America, at Chuquisaca on 25 May 1809 and at La Paz on 16 July 1809, which royalist troops from Peru crushed within months. After 1810 Upper Peru, with the silver of Potosí, became the battleground between the revolutionary government of Buenos Aires and the viceroys of Peru: three Auxiliary Armies of the United Provinces of the Río de la Plata marched north, won at Suipacha in 1810 and were defeated at Huaqui, Vilcapugio, Ayohuma and Sipe Sipe. In the countryside guerrilla bands held small zones known as republiquetas under leaders such as Juana Azurduy and Manuel Ascencio Padilla, Ignacio Warnes and José Miguel Lanza; most were destroyed by 1816. The end came from the north. In 1824 the royalist commander in Upper Peru, Pedro Antonio de Olañeta, rebelled against the viceroy, and after Ayacucho Antonio José de Sucre’s army marched in; Olañeta was killed at Tumusla on 1 April 1825, and an assembly in Chuquisaca declared the independence of the Republic of Bolívar, soon renamed Bolivia, on 6 August 1825."
+countries: [bo, ar, pe]
+sides:
+  - id: pat
+    name: Patriots (juntas and republiquetas of Upper Peru, the Auxiliary Armies of the Río de la Plata, and in 1825 Sucre’s army)
+    polities: [upper-peru-patriots, argentina, gran-colombia, peru]
+    ink: red
+    moves: Patriot moves
+    success: Patriot success
+  - id: rl
+    name: Royalists (the royal authorities of Charcas and the army of the Viceroyalty of Peru)
+    polities: [viceroyalty-of-peru, rio-de-la-plata, spain]
+    ink: blue
+    moves: Royalist moves
+    success: Royalist success
+notes:
+  - "Upper Peru (the Audiencia of Charcas) belonged to the Viceroyalty of the Río de la Plata from 1776; after the May Revolution of 1810 in Buenos Aires the viceroy of Peru, José Fernando de Abascal, annexed it to Peru, and it was governed and defended from Lima until 1825."
+  - "Bolivian historians count about a hundred republiquetas; the number depends on what is counted as one. Only Lanza’s in Ayopaya survived until 1825."
+  - "Many Indigenous communities took part on both sides, and the royalist armies were made up largely of soldiers from Upper Peru and Peru."
+sources:
+  - title: Bolivian War of Independence (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Bolivian_War_of_Independence
+  - title: Chuquisaca Revolution (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Chuquisaca_Revolution
+  - title: La Paz revolution (Wikipedia)
+    url: https://en.wikipedia.org/wiki/La_Paz_revolution
+  - title: Republiquetas (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Republiquetas
+  - title: Juana Azurduy de Padilla (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Juana_Azurduy_de_Padilla
+  - title: Bolivian Declaration of Independence (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Bolivian_Declaration_of_Independence
+  - title: History of Bolivia (Britannica)
+    url: https://www.britannica.com/topic/history-of-Bolivia
+steps:
+  - title: The juntas of Chuquisaca and La Paz
+    date: May 1809 – January 1810
+    when: "1809-07-16"
+    borders: "1809-10-25"
+    countries: [bo, pe]
+    body:
+      - "Napoleon’s capture of the Spanish king Ferdinand VII in 1808 left Spain’s American officials without a clear master. In Chuquisaca (La Plata, today’s Sucre), seat of the Audiencia of Charcas and of a university that trained much of the creole elite, the judges and students suspected the president of the Audiencia, Ramón García de León y Pizarro, of plotting to hand the province to Portugal’s Princess Carlota, and on 25 May 1809 they deposed him and governed in the king’s name. On 16 July 1809 in La Paz creoles led by Pedro Domingo Murillo went further, deposing the governor and bishop and setting up a Junta Tuitiva (Protective Junta) whose proclamation called for a new system of government."
+      - "The viceroy of Peru, José Fernando de Abascal, sent an army of about 5,000 men from Cusco under José Manuel de Goyeneche, a general born in Arequipa. The La Paz junta split, and on 25 October its forces were dispersed at Chacaltaya above the city. Murillo and eight other leaders were hanged in La Paz on 29 January 1810; according to tradition Murillo said that the torch he had lit would never be put out. Chuquisaca submitted to troops sent from Buenos Aires under Vicente Nieto in December 1809."
+    facts:
+      - [Chuquisaca revolution, "25 May 1809"]
+      - [La Paz junta, "16 July 1809"]
+      - [Chacaltaya, "25 October 1809, royalist victory"]
+      - [Murillo hanged, "29 January 1810"]
+    markers:
+      - kind: event
+        side: pat
+        name: Chuquisaca
+        date: 25 May 1809
+        text: The Audiencia and the university town deposed the president of Charcas.
+        lonlat: [-65.259, -19.048]
+      - kind: event
+        side: pat
+        name: La Paz
+        date: 16 July 1809
+        text: Murillo’s Junta Tuitiva took power; he and eight others were hanged here in January 1810.
+        lonlat: [-68.133, -16.496]
+        lp: b
+      - kind: battle
+        side: rl
+        name: Chacaltaya
+        date: 25 October 1809
+        text: The La Paz forces were dispersed by Goyeneche’s army.
+        lonlat: [-68.127, -16.350]
+        lp: l
+    arrows:
+      - side: rl
+        label: Goyeneche
+        via: [[-71.979, -13.517], [-70.90, -14.70], [-70.00, -15.80], [-69.00, -16.50], [-68.20, -16.45]]
+  - title: The Auxiliary Armies and the republiquetas
+    date: 1810 – 1817
+    when: "1810-11-07"
+    borders: "1815-11-29"
+    countries: [bo, ar, pe]
+    body:
+      - "After the May Revolution of 1810 Buenos Aires sent an army north to win Upper Peru. Its first victory, at Suipacha on 7 November 1810, and a rising in Cochabamba brought the whole province over, but the army, under the political commissioner Juan José Castelli, alienated many with its anticlerical radicalism, and on 20 June 1811 Goyeneche routed it at Huaqui on the Peruvian border. In May 1812 the people of Cochabamba resisted Goyeneche’s return; on 27 May women of the city defended the hill of La Coronilla and were killed in large numbers, a day Bolivia now keeps as Mother’s Day. A second army under Manuel Belgrano entered Potosí in 1813 but was beaten at Vilcapugio on 1 October and Ayohuma on 14 November; a third under José Rondeau was destroyed at Sipe Sipe (Viluma) on 29 November 1815."
+      - "Between the armies, guerrilla bands held parts of the countryside, the republiquetas. Juana Azurduy and her husband Manuel Ascencio Padilla fought around La Laguna east of Chuquisaca; Ignacio Warnes held Santa Cruz; Vicente Camargo held Cinti, Eustaquio Méndez the country around Tarija, and José Miguel Lanza the valleys of Ayopaya. Many of their fighters were Indigenous and mestizo peasants. The royalists hunted them down one by one: Camargo was killed in 1816, Padilla at El Villar on 14 September 1816, and Warnes at El Pari near Santa Cruz on 21 November 1816. Azurduy escaped south and fought on under Martín Miguel de Güemes in Salta. After 1817 Buenos Aires turned to San Martín’s plan to reach Lima by way of Chile."
+    facts:
+      - [Suipacha, "7 November 1810, patriot victory"]
+      - [Huaqui, "20 June 1811, royalist victory"]
+      - [Vilcapugio and Ayohuma, "1 October and 14 November 1813, royalist victories"]
+      - [Sipe Sipe, "29 November 1815, royalist victory"]
+    markers:
+      - kind: battle
+        side: pat
+        name: Suipacha
+        date: 7 November 1810
+        text: The first victory of the Buenos Aires army.
+        lonlat: [-65.604, -21.573]
+      - kind: battle
+        side: rl
+        name: Huaqui
+        date: 20 June 1811
+        text: Goyeneche routed Castelli’s army on the Peruvian border.
+        lonlat: [-68.901, -16.643]
+      - kind: battle
+        side: rl
+        name: La Coronilla
+        date: 27 May 1812
+        text: Women of Cochabamba defended the hill against Goyeneche’s army.
+        lonlat: [-66.168, -17.401]
+      - kind: battle
+        side: rl
+        name: Vilcapugio
+        date: 1 October 1813
+        text: Belgrano’s army was defeated by Joaquín de la Pezuela.
+        lonlat: [-66.559, -19.039]
+        lp: l
+      - kind: battle
+        side: rl
+        name: Ayohuma
+        date: 14 November 1813
+        text: Belgrano was defeated again and retreated to Argentina.
+        lonlat: [-66.127, -18.855]
+      - kind: battle
+        side: rl
+        name: Sipe Sipe (Viluma)
+        date: 29 November 1815
+        text: Rondeau’s army was destroyed, ending the Buenos Aires campaigns in Upper Peru.
+        lonlat: [-66.348, -17.456]
+        lp: l
+      - kind: event
+        side: rl
+        name: El Villar
+        date: 14 September 1816
+        text: Manuel Ascencio Padilla was killed; Juana Azurduy escaped.
+        lonlat: [-64.311, -19.629]
+      - kind: event
+        side: rl
+        name: El Pari
+        date: 21 November 1816
+        text: Ignacio Warnes was killed near Santa Cruz.
+        lonlat: [-63.195, -17.811]
+    arrows:
+      - side: pat
+        label: Auxiliary Armies
+        via: [[-65.30, -24.80], [-65.60, -22.50], [-65.70, -21.00], [-65.75, -19.60], [-66.50, -18.20]]
+    areas:
+      - style: occupied
+        side: pat
+        label: Main republiqueta zones (approximate)
+        polygons:
+          - [[-64.70, -19.10], [-63.90, -19.00], [-63.80, -19.70], [-64.50, -19.90]]
+          - [[-63.60, -17.40], [-62.80, -17.40], [-62.80, -18.20], [-63.60, -18.20]]
+          - [[-67.10, -16.70], [-66.40, -16.70], [-66.40, -17.30], [-67.10, -17.30]]
+          - [[-64.30, -21.20], [-63.40, -21.20], [-63.40, -22.00], [-64.30, -22.00]]
+  - title: Olañeta, Sucre and the founding of Bolivia
+    date: January 1824 – August 1825
+    when: "1825-04-01"
+    borders: "1825-08-06"
+    countries: [bo, pe]
+    body:
+      - "Upper Peru stayed royalist until 1824, when its commander, General Pedro Antonio de Olañeta, a conservative merchant-soldier from Salta, rebelled against Viceroy José de la Serna and his liberal officers in the name of King Ferdinand VII’s restored absolute rule. The royalist civil war drew Jerónimo Valdés and some of the viceroy’s best troops away from the decisive campaign in Peru. After Ayacucho Olañeta refused to surrender, and Sucre crossed the Desaguadero into Upper Peru early in 1825. Lanza’s guerrillas took La Paz on 29 January, and garrison after garrison went over to the patriots."
+      - "On 1 April 1825, at Tumusla, Olañeta was mortally wounded fighting one of his own colonels, Carlos Medinaceli, who had gone over to the patriots; he died the next day. Sucre had already called an assembly of the provinces of Upper Peru by a decree of 9 February. Meeting in Chuquisaca, it rejected union with either Peru or the United Provinces and on 6 August 1825, the anniversary of Junín, declared the independence of the Republic of Bolívar, renamed Bolivia in October. Bolívar, its first president, wrote its first constitution, and Sucre succeeded him as president at the end of 1825."
+    facts:
+      - [Olañeta’s rebellion, "January 1824"]
+      - [La Paz taken by Lanza, "29 January 1825"]
+      - [Battle of Tumusla, "1 April 1825"]
+      - [Declaration of independence, "6 August 1825, Chuquisaca"]
+    markers:
+      - kind: battle
+        side: pat
+        name: Tumusla
+        date: 1 April 1825
+        text: Olañeta was mortally wounded fighting Medinaceli’s troops, who had gone over to the patriots.
+        lonlat: [-65.620, -20.491]
+      - kind: taken
+        side: pat
+        name: La Paz
+        date: 29 January 1825
+        text: Taken by José Miguel Lanza’s guerrillas before Sucre’s army arrived.
+        lonlat: [-68.133, -16.496]
+      - kind: treaty
+        side: pat
+        name: Chuquisaca
+        date: 6 August 1825
+        text: The assembly of Upper Peru declared the independence of the Republic of Bolívar.
+        lonlat: [-65.259, -19.048]
+      - kind: taken
+        side: pat
+        name: Potosí
+        date: April 1825
+        text: The silver city, entered by Sucre’s army.
+        lonlat: [-65.753, -19.589]
+        lp: l
+    arrows:
+      - side: pat
+        label: Sucre
+        via: [[-70.02, -15.84], [-69.03, -16.57], [-68.15, -16.50], [-67.12, -17.97], [-65.80, -19.55]]

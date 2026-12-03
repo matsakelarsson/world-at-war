@@ -1,0 +1,222 @@
+id: calchaqui-wars
+name: Calchaquí Wars
+start: "1560"
+end: "1667-01-02"
+tier: B
+summary: "A century of wars between the Spanish colonists of the governorate of Tucumán, in what is now north-western Argentina, and the Diaguita peoples of the Andean valleys, above all the Calchaquí valleys, who resisted the encomienda, the Spanish system of forced labour and tribute. In the first war, from 1560, the curaca Juan Calchaquí drove the Spaniards out of their new towns in the valleys, and for decades the valleys and the Quebrada de Humahuaca stayed independent; the Omaguaca leader Viltipoco besieged Jujuy in 1594. The second war, the Great Rebellion of 1630–1643, began when the curaca Chalimín of Hualfín rose against the governor’s insults; the Diaguita besieged La Rioja and forced the Spaniards to abandon the town of Londres, but they were worn down by years of campaigns and terror, and Chalimín was executed in 1637. The third war, in 1658–1667, began under Pedro Bohórquez, an Andalusian adventurer who passed himself off as an Inca, and ended when the governor Alonso de Mercado y Villacorta conquered the valleys. The Spaniards broke up the valley peoples and deported them; the Quilmes were marched some 1,200 km to a reduction near Buenos Aires, where the city of Quilmes now bears their name."
+countries: [ar]
+sides:
+  - id: sp
+    name: Spanish governorate of Tucumán (Viceroyalty of Peru), with Indigenous auxiliaries and help from Chile
+    polities: [viceroyalty-of-peru, spain]
+    ink: gold
+    moves: Spanish moves
+    success: Spanish success
+  - id: cal
+    name: Calchaquí and other Diaguita peoples (with the Omaguaca and others)
+    polities: [calchaqui]
+    ink: teal
+    moves: Calchaquí and Diaguita moves
+    success: Calchaquí and Diaguita success
+notes:
+  - "“Diaguita” is a broad name for the Kakán-speaking peoples of the valleys of north-western Argentina and north-central Chile; “Calchaquí” was first the name the Spaniards gave to the followers of Juan Calchaquí and then to the peoples of the valleys named after him. Each community had its own name, among them the Quilmes, Tolombones, Pulares, Hualfines, Yocaviles and Acalianes."
+  - "The wars are known almost only from Spanish sources, such as governors’ reports and Jesuit letters. Numbers of warriors, deaths and deported people are uncertain; estimates of the Quilmes deported to Buenos Aires range from about 1,000 to several thousand, and some accounts give as many as 11,000."
+sources:
+  - title: Calchaquí Wars (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Calchaqu%C3%AD_Wars
+  - title: Guerras calchaquíes (Wikipedia, Spanish)
+    url: https://es.wikipedia.org/wiki/Guerras_calchaqu%C3%ADes
+  - title: Diaguita (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Diaguita
+  - title: Pedro Bohórquez (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Pedro_Bohorquez
+  - title: Quilmes people (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Quilmes_people
+  - title: "Roxana Boixadós, “El fin de las guerras calchaquíes. La desnaturalización de la nación yocavil a La Rioja (1667)”, Corpus 1 (2011)"
+    url: https://journals.openedition.org/corpusarchivos/920
+steps:
+  - title: Juan Calchaquí and the first war
+    date: 1560–1594
+    when: "1561"
+    borders: "1563"
+    countries: [ar]
+    body:
+      - "Spaniards coming from Peru and Chile began to settle the region they called Tucumán in the 1550s. In 1559–1560 the governor Juan Pérez de Zurita founded three towns, Londres, Córdoba de Calchaquí and Cañete, and expected the valley peoples to serve the settlers. Zurita’s men captured the curaca Chumbicha and used him to win over his brother, the curaca of Tolombón, who was baptised as Juan Calchaquí. But in 1560–1561 Juan Calchaquí rose against the encomienda and led the valley peoples in attacks that drove the Spaniards out of all three towns; the Omaguaca of the Quebrada de Humahuaca destroyed the town of Nieva in Jujuy. For a time the Spaniards of Tucumán were confined to Santiago del Estero."
+      - "Rather than attack the valleys, the governors surrounded them with new towns, among them San Miguel de Tucumán (1565), Salta (1582), La Rioja (1591) and San Salvador de Jujuy (1593). The valleys and the Quebrada remained free and took in people fleeing the encomienda. In 1594 Viltipoco, curaca of Purmamarca, gathered warriors from the Quebrada, with Calchaquí and others, to destroy Jujuy, but the town’s founder, Francisco de Argañaraz, surprised his camp and captured him."
+    facts:
+      - [Juan Calchaquí’s rising, "1560–1561"]
+      - [Spanish towns abandoned, "Londres, Córdoba de Calchaquí, Cañete and Nieva"]
+      - [Viltipoco captured, "1594"]
+    markers:
+      - kind: capital
+        side: cal
+        name: Tolombón
+        date: 1560s
+        text: The town of Juan Calchaquí, curaca of the Tolombones, who led the rising of 1560–1561.
+        lonlat: [-65.940, -26.200]
+      - kind: taken
+        side: cal
+        name: Córdoba de Calchaquí
+        date: 1560–1562
+        text: Zurita’s town in the Calchaquí valley (its exact site is uncertain), abandoned under Calchaquí attack.
+        lonlat: [-66.050, -25.800]
+        lp: l
+      - kind: taken
+        side: cal
+        name: Londres
+        date: 1560–1562
+        text: The first Spanish town of Tucumán, near present-day Belén, abandoned in the rising.
+        lonlat: [-67.120, -27.720]
+        lp: l
+      - kind: taken
+        side: cal
+        name: Nieva (Jujuy)
+        date: 1563
+        text: The Spanish town in the valley of Jujuy, destroyed by the Omaguaca.
+        lonlat: [-65.300, -24.190]
+      - kind: capital
+        side: sp
+        name: Santiago del Estero
+        date: 1553–1560s
+        text: The capital of Spanish Tucumán, where the settlers took refuge.
+        lonlat: [-64.260, -27.790]
+      - kind: event
+        side: sp
+        name: Viltipoco captured
+        date: "1594"
+        text: Argañaraz surprised the camp of the Omaguaca leader Viltipoco in the Quebrada de Humahuaca and captured him.
+        lonlat: [-65.500, -23.740]
+    arrows:
+      - side: cal
+        label: Juan Calchaquí
+        via: [[-66.000, -26.100], [-66.300, -26.800], [-67.000, -27.600]]
+      - side: sp
+        label: Spaniards withdraw
+        via: [[-65.700, -27.000], [-65.000, -27.400], [-64.350, -27.750]]
+    areas:
+      - style: occupied
+        side: cal
+        label: Independent Calchaquí valleys
+        polygon: [[-66.45, -24.90], [-65.85, -24.90], [-65.70, -26.30], [-65.80, -26.90], [-66.30, -26.90], [-66.55, -25.80]]
+  - title: Chalimín and the Great Rebellion
+    date: 1630–1643
+    when: "1631"
+    borders: "1637"
+    countries: [ar]
+    body:
+      - "In 1630 the governor Felipe de Albornoz had a party of Diaguita from Hualfín, who had come to greet him in Santiago del Estero, flogged and their hair cut, a grave insult. Their curaca, Chalimín, called the communities to war; they exchanged arrows as a sign of alliance and killed or expelled their encomenderos, beginning with the killing of an encomendero and his family at Malcachisco in July 1630. The Diaguita of what are now Catamarca and La Rioja rose with the Calchaquí and others. They destroyed the fort Albornoz built in the Calchaquí valley in 1631, forced the Spaniards to abandon Londres, and besieged La Rioja, attacking it three times without taking it."
+      - "With troops from Chile and from other towns, the Spaniards waged a war of attrition against the villages and fields, displaying the bodies of those they executed along the roads. Londres was refounded at Pomán in 1633. In 1637 Pedro Ramírez de Contreras captured Chalimín in the Hualfín valley; he was hanged and quartered. Albornoz’s campaigns of the following years forced most of the valley peoples to accept the encomienda, at least in name, and survivors of the Hualfines and Abaucanes were sent as forced labourers to Córdoba. Fighting died down by 1643."
+    facts:
+      - [Rebellion begins, "July 1630"]
+      - [Siege of La Rioja, "1631–1632"]
+      - [Chalimín executed, "1637"]
+      - [End of the rebellion, "about 1643"]
+    markers:
+      - kind: capital
+        side: cal
+        name: Hualfín
+        date: 1630–1637
+        text: The home of Chalimín, who led the Great Rebellion; he was captured here in 1637 and executed.
+        lonlat: [-66.830, -27.230]
+      - kind: taken
+        side: cal
+        name: Londres
+        date: "1631"
+        text: The Spaniards abandoned the town under Diaguita attack and fled to La Rioja.
+        lonlat: [-67.120, -27.720]
+        lp: l
+      - kind: siege
+        side: sp
+        name: La Rioja
+        date: 1631–1632
+        text: The Diaguita attacked the town three times but could not take it.
+        lonlat: [-66.850, -29.410]
+      - kind: event
+        side: sp
+        name: Pomán (Londres refounded)
+        date: 15 September 1633
+        text: The Spaniards refounded Londres here as a base against the rebels.
+        lonlat: [-66.220, -28.390]
+      - kind: taken
+        side: cal
+        name: Guadalupe de Calchaquí
+        date: "1631"
+        text: The fort Albornoz built in the Calchaquí valley was attacked and most of its garrison killed.
+        lonlat: [-66.050, -25.950]
+        lp: l
+    arrows:
+      - side: cal
+        label: Chalimín
+        via: [[-66.800, -27.300], [-67.000, -28.200], [-66.880, -29.300]]
+      - side: sp
+        label: Ramírez de Contreras
+        via: [[-66.300, -28.300], [-66.700, -27.800], [-66.820, -27.300]]
+    areas:
+      - style: occupied
+        side: cal
+        label: Areas in revolt
+        polygon: [[-66.45, -24.90], [-65.85, -24.90], [-65.70, -26.30], [-66.20, -28.00], [-67.30, -28.40], [-67.60, -27.40], [-66.55, -25.80]]
+  - title: Bohórquez, the “false Inca”, and the end of the valleys
+    date: 1657–1667
+    when: "1665"
+    borders: "1667-01-02"
+    countries: [ar]
+    body:
+      - "Pedro Bohórquez, an Andalusian adventurer who had lived among the Calchaquí, persuaded them that he was a descendant of the Incas, and they accepted him as their leader under the name Hualpa Inca. In 1657, at Pomán, the governor Alonso de Mercado y Villacorta, hoping Bohórquez would deliver the valleys and their rumoured mines, recognised him as his lieutenant. But in 1658 Bohórquez led the valley peoples, some 6,000 warriors by Spanish counts, against the Spaniards, who drove off his attack on San Miguel de Tucumán. In 1659 he surrendered on a promise of pardon; he was sent to Lima and executed there in 1667."
+      - "The valley peoples fought on under their own leaders. Mercado y Villacorta, back as governor, led campaigns from Salta and Tucumán in 1664–1666 with the aim of ending their independence for good. One by one the communities were defeated, and the Spaniards uprooted them: they divided the people among encomenderos across Tucumán and sent the Quilmes, the strongest of the valley peoples, on a march of some 1,200 km to Buenos Aires, where they were settled in the reduction of Santa Cruz de los Quilmes in 1666. The last stronghold, of the Acalianes near Amaicha, fell on 2 January 1667. The valleys were left almost empty, and many of the deported died of disease."
+    facts:
+      - [Bohórquez recognised at Pomán, "1657"]
+      - [Rising, "1658"]
+      - [Quilmes deported, "1665–1666"]
+      - [Last stronghold taken, "2 January 1667"]
+    markers:
+      - kind: event
+        side: none
+        name: Pomán
+        date: "1657"
+        text: Governor Mercado y Villacorta met Bohórquez, the self-styled Inca, and recognised him as his lieutenant.
+        lonlat: [-66.220, -28.390]
+      - kind: battle
+        side: sp
+        name: San Miguel de Tucumán
+        date: "1658"
+        text: The Spaniards beat off an attack by Bohórquez’s forces on the town, then at Ibatín.
+        lonlat: [-65.620, -27.080]
+      - kind: taken
+        side: sp
+        name: Quilmes
+        date: 1665
+        text: The fortified town of the Quilmes, the strongest of the valley peoples, was taken and its people deported.
+        lonlat: [-66.032, -26.468]
+        lp: l
+      - kind: taken
+        side: sp
+        name: Acalianes stronghold
+        date: 2 January 1667
+        text: The last Calchaquí stronghold, near Amaicha del Valle, fell to the Spaniards.
+        lonlat: [-65.920, -26.590]
+      - kind: event
+        side: sp
+        name: Santa Cruz de los Quilmes
+        date: "1666"
+        text: The reduction near Buenos Aires where the deported Quilmes were settled; the city of Quilmes grew from it.
+        lonlat: [-58.270, -34.720]
+        lp: l
+      - kind: capital
+        side: sp
+        name: Salta
+        date: 1660s
+        text: The base of Mercado y Villacorta’s campaigns.
+        lonlat: [-65.410, -24.790]
+    arrows:
+      - side: sp
+        label: Mercado y Villacorta
+        via: [[-65.420, -24.900], [-65.800, -25.500], [-66.000, -26.300]]
+      - side: sp
+        label: Quilmes deported
+        via: [[-65.950, -26.600], [-64.000, -29.500], [-61.000, -32.800], [-58.400, -34.650]]
+    areas:
+      - style: occupied
+        side: sp
+        label: Conquered by the Spaniards
+        polygon: [[-66.45, -24.90], [-65.85, -24.90], [-65.70, -26.30], [-65.80, -26.90], [-66.30, -26.90], [-66.55, -25.80]]

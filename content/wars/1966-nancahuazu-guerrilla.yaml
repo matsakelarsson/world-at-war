@@ -1,0 +1,175 @@
+id: nancahuazu-guerrilla
+name: Ñancahuazú guerrilla (Che Guevara in Bolivia)
+start: "1966-11-07"
+end: "1967-10-09"
+tier: B
+summary: "The guerrilla campaign led by Ernesto “Che” Guevara in south-eastern Bolivia in 1966–1967, which ended with his capture and execution. After the Congo, Guevara chose Bolivia, then ruled by General René Barrientos, as the base for a guerrilla “foco” that he hoped would spread revolution to Argentina, Peru and the rest of South America. He arrived in disguise in November 1966 and set up camp on a farm by the Ñancahuazú River, with some 50 fighters: Bolivians, Cuban veterans, a few Peruvians and the East German-Argentine Tamara Bunke (“Tania”). The group, which called itself the National Liberation Army (ELN), never won support from the Bolivian Communist Party or from the local peasants. Discovered by the army after its first ambush in March 1967, it was split in two, lost its contacts with the cities and was hunted through the dry hills by Bolivian troops, including a Ranger battalion trained by US Special Forces. The rearguard was wiped out at a ford on the Río Grande on 31 August. On 8 October Guevara was wounded and captured in the Yuro ravine near La Higuera, and on 9 October he was shot on the orders of the Bolivian high command. Five survivors escaped to Chile."
+countries: [bo, cu, us]
+sides:
+  - id: eln
+    name: ELN guerrillas (Che Guevara’s band, with Cuban support)
+    polities: [eln-bolivia]
+    ink: red
+    moves: Guerrilla moves
+    success: Guerrilla success
+  - id: bo
+    name: Bolivia (with US military advisers and CIA officers)
+    polities: [bolivia]
+    ink: olive
+    moves: Bolivian army moves
+    success: Bolivian army success
+notes:
+  - "The number of guerrillas is given differently, from 47 to about 60, depending on who is counted (fighters, those who deserted or left early, the urban network). Most accounts based on Guevara’s diary count about 50 fighters, of whom 29 were Bolivians and about 17 Cubans."
+  - "Who decided on the execution is disputed in detail. Most accounts, including that of the CIA officer Félix Rodríguez, who was present, say the order came from President Barrientos and the army high command and was passed on by Colonel Joaquín Zenteno Anaya; the US government had preferred that Guevara be kept alive for interrogation."
+  - "Positions of the camp, the Vado del Yeso and other places in the hills are approximate."
+sources:
+  - title: Ñancahuazú Guerrilla (Wikipedia)
+    url: https://en.wikipedia.org/wiki/%C3%91ancahuaz%C3%BA_Guerrilla
+  - title: Che Guevara (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Che_Guevara
+  - title: Che Guevara (Britannica)
+    url: https://www.britannica.com/biography/Che-Guevara
+  - title: National Liberation Army (Bolivia) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/National_Liberation_Army_(Bolivia)
+  - title: Tamara Bunke (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tamara_Bunke
+  - title: Régis Debray (Wikipedia)
+    url: https://en.wikipedia.org/wiki/R%C3%A9gis_Debray
+  - title: Gary Prado Salmón (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Gary_Prado_Salm%C3%B3n
+  - title: René Barrientos (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ren%C3%A9_Barrientos
+  - title: “The Death of Che Guevara”, National Security Archive Electronic Briefing Book No. 5
+    url: https://nsarchive2.gwu.edu/NSAEBB/NSAEBB5/
+steps:
+  - title: The camp at Ñancahuazú
+    date: November 1966 – April 1967
+    when: "1967-03-23"
+    borders: "1967-04-20"
+    countries: [bo, cu]
+    body:
+      - "Guevara arrived in La Paz on 3 November 1966 on a Uruguayan passport as “Adolfo Mena González”, supposedly on a mission for the Organization of American States, with his head partly shaved and his appearance changed. On 7 November he reached a farm with a tin-roofed house, the “Casa de Calamina”, by the Ñancahuazú River in the dry, broken hills of the province of Cordillera, some 250 km south-west of Santa Cruz. Cuban veterans of the Sierra Maestra and the Congo joined him there, with Bolivian recruits, a few Peruvians and Tamara Bunke, who had prepared the ground in La Paz. On 31 December Mario Monje, leader of the pro-Soviet Bolivian Communist Party, came to the camp and refused to support the guerrilla unless he led it; the party gave no help."
+      - "From February to March 1967 Guevara led most of the group on a training march north to the Río Grande, which went badly: two men drowned and the guerrillas came back hungry and exhausted. Meanwhile the army, alerted by deserters and suspicious neighbours, found the camp. On 23 March the guerrillas ambushed an army patrol in the Ñancahuazú canyon, killing seven soldiers and taking more than a dozen prisoners, whom they released; on 10 April they ambushed another column at Iripití. Barrientos’s government declared the south-east a military zone and asked the United States for help."
+      - "On 20 April the French writer Régis Debray and the Argentine painter Ciro Bustos, who had visited the camp and were trying to leave, were arrested at Muyupampa. Their interrogation confirmed that Guevara led the guerrilla; Debray was sentenced to 30 years in a trial at Camiri that drew world attention, and released in 1970."
+    facts:
+      - [Guevara arrives in La Paz, "3 November 1966"]
+      - [First ambush, "23 March 1967, 7 soldiers killed"]
+      - [Debray and Bustos arrested, "20 April 1967"]
+      - [Guerrilla strength, "about 50"]
+    markers:
+      - kind: capital
+        side: eln
+        name: Ñancahuazú camp (Casa de Calamina)
+        date: November 1966 – March 1967
+        text: The guerrillas’ base camp; the first ambush took place in the canyon nearby on 23 March 1967. (Position approximate.)
+        lonlat: [-63.70, -19.45]
+      - kind: battle
+        side: eln
+        name: Iripití
+        date: 10 April 1967
+        text: The guerrillas ambushed a second army column on the Ñancahuazú. (Position approximate.)
+        lonlat: [-63.66, -19.30]
+        lp: t
+      - kind: event
+        side: bo
+        name: Muyupampa
+        date: 20 April 1967
+        text: Régis Debray, Ciro Bustos and the journalist George Roth were arrested on leaving the guerrilla zone.
+        lonlat: [-63.75, -19.87]
+      - kind: event
+        side: bo
+        name: Camiri
+        date: 1967
+        text: Headquarters of the army’s 4th Division and scene of Debray’s trial.
+        lonlat: [-63.52, -20.04]
+      - kind: capital
+        side: bo
+        name: La Paz
+        text: Seat of Barrientos’s government, where Tamara Bunke had built a network of contacts.
+        lonlat: [-68.15, -16.50]
+    arrows:
+      - side: eln
+        label: Training march
+        phase: 1
+        via: [[-63.70, -19.45], [-63.67, -19.20], [-63.67, -19.06], [-63.80, -18.95], [-63.90, -19.15]]
+  - title: Hunted in the hills, the end of the rearguard
+    date: April – August 1967
+    when: "1967-08-31"
+    borders: "1967-08-31"
+    countries: [bo, us]
+    body:
+      - "In April the guerrillas split: a rearguard under the Cuban Juan Vitalio Acuña (“Joaquín”), with the sick and with Tania, was to wait while Guevara’s main group escorted the visitors out. The two groups never met again, and for months each wandered through the scrub and canyons between the Río Grande and the Parapetí looking for the other. The main group raided the town of Samaipata on 6 July for medicines, which it did not find. Guevara, who suffered from asthma, recorded in his diary that not a single peasant had joined them."
+      - "The United States sent a team of some 16 Special Forces instructors under Major Ralph Shelton, who from late April trained the new Bolivian 2nd Ranger Battalion at La Esperanza near Santa Cruz, and CIA officers of Cuban origin, among them Félix Rodríguez, joined the Bolivian staff. In the mining camps of Siglo XX and Catavi, where the unions had spoken of supporting the guerrilla, troops opened fire on the miners at dawn on 24 June, the feast of San Juan, killing at least 20 people."
+      - "On 31 August Joaquín’s group, guided by a peasant, Honorato Rojas, who had informed the army, waded across the Río Grande at the Vado del Yeso near Puerto Mauricio and was caught in an ambush; Tania and most of the others were killed in the water, and the last survivors were hunted down in the following days."
+    facts:
+      - [Samaipata raid, "6 July 1967"]
+      - [Massacre of San Juan at Siglo XX and Catavi, "24 June 1967"]
+      - [Vado del Yeso, "31 August 1967"]
+    markers:
+      - kind: taken
+        side: eln
+        name: Samaipata
+        date: 6 July 1967
+        text: Guevara’s group briefly took the town on the Santa Cruz road to look for medicines.
+        lonlat: [-63.88, -18.18]
+      - kind: battle
+        side: bo
+        name: Vado del Yeso
+        date: 31 August 1967
+        text: The army ambushed Joaquín’s rearguard at a ford on the Río Grande; Tamara Bunke was among the dead. (Position approximate.)
+        lonlat: [-63.80, -18.95]
+      - kind: event
+        side: bo
+        name: Siglo XX and Catavi
+        date: 24 June 1967
+        text: Troops fired on the mining camps on the night of San Juan, killing at least 20 people.
+        lonlat: [-66.57, -18.41]
+      - kind: event
+        side: bo
+        name: La Esperanza
+        date: from April 1967
+        text: US Special Forces trained the Bolivian 2nd Ranger Battalion at a former sugar mill north of Santa Cruz. (Position approximate.)
+        lonlat: [-63.20, -17.50]
+    arrows:
+      - side: eln
+        label: Guevara
+        phase: 1
+        via: [[-63.70, -19.40], [-63.95, -19.10], [-64.00, -18.60], [-63.88, -18.22]]
+      - side: eln
+        label: Joaquín
+        phase: 2
+        via: [[-63.70, -19.40], [-63.62, -19.20], [-63.70, -19.05], [-63.80, -18.97]]
+  - title: The Yuro ravine and La Higuera
+    date: September – October 1967
+    when: "1967-10-08"
+    borders: "1967-10-09"
+    countries: [bo, cu, us]
+    view:
+      center: [-64.15, -18.70]
+      size: [80, 70]
+    body:
+      - "Guevara’s band, by then some 22 men, moved west across the Río Grande into the hills of the province of Vallegrande. On 26 September, as it left the village of La Higuera, it ran into an army ambush; three guerrillas were killed, among them the Bolivian Coco Peredo. On 8 October, betrayed by a peasant, the remaining group was surrounded in the Yuro (Churo) ravine by Rangers under Captain Gary Prado Salmón. Guevara, wounded in the leg and with his rifle disabled, was captured and taken to the schoolhouse in La Higuera."
+      - "On 9 October, on orders from La Paz passed on by Colonel Joaquín Zenteno Anaya, Sergeant Mario Terán shot Guevara in the schoolhouse; the CIA officer Félix Rodríguez was present in the village. His body was flown to Vallegrande and shown to the press in the laundry of the hospital, and then secretly buried; his hands were cut off for identification. The remains were found under the Vallegrande airstrip in 1997 and buried in Santa Clara, Cuba. Five guerrillas, three Cubans and the Bolivians Inti Peredo and David Adriazola, broke through and crossed the Andes into Chile in February 1968. The ELN fought on under Inti Peredo, killed in 1969, and his brother Chato, whose Teoponte campaign of 1970 was also crushed."
+    facts:
+      - [Ambush at La Higuera, "26 September 1967"]
+      - [Guevara captured, "8 October 1967, Yuro ravine"]
+      - [Guevara executed, "9 October 1967, La Higuera"]
+      - [Survivors reaching Chile, "5, in February 1968"]
+    markers:
+      - kind: battle
+        side: bo
+        name: Yuro ravine and La Higuera
+        date: 8–9 October 1967
+        text: Rangers under Gary Prado captured the wounded Guevara in the Yuro ravine; he was shot the next day in the La Higuera schoolhouse.
+        lonlat: [-64.20, -18.79]
+      - kind: event
+        side: bo
+        name: Vallegrande
+        date: 9–10 October 1967
+        text: Guevara’s body was shown to the press in the hospital laundry and secretly buried by the airstrip; the remains were found in 1997.
+        lonlat: [-64.11, -18.49]
+    arrows:
+      - side: eln
+        label: Guevara
+        phase: 1
+        via: [[-63.85, -18.95], [-63.98, -18.92], [-64.10, -18.85], [-64.19, -18.80]]

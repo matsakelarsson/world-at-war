@@ -1,0 +1,398 @@
+id: invasion-of-the-waikato
+name: Invasion of the Waikato
+start: "1863-07-12"
+end: "1864-06-21"
+tier: A
+summary: "The largest campaign of the New Zealand Wars, in which British and colonial troops invaded the lands of the Kīngitanga, the Māori King movement, in 1863–1864. Waikato–Tainui, Ngāti Maniapoto and their allies had made Pōtatau Te Wherowhero king in 1858 to stop land sales and keep their own authority under the Crown. Governor George Grey saw the movement as a threat to British sovereignty; he built a military road south from Auckland and on 12 July 1863 General Duncan Cameron’s army crossed the Mangatāwhiri Stream. With river steamers and some 14,000 soldiers and militia over the campaign, against perhaps 4,000 Kīngitanga fighters who could never all be in the field at once, Cameron took Meremere, stormed Rangiriri in November, occupied the king’s town of Ngāruawāhia and outflanked the Pāterangi line by attacking Rangiaowhia, a village of women, children and old men. After the siege of Ōrākau in April 1864 the Kīngitanga withdrew south of the Pūniu River into what became the King Country. A side campaign at Tauranga brought a British defeat at Gate Pā and a victory at Te Ranga. Under the New Zealand Settlements Act the government confiscated about 1.2 million acres of Waikato land; the Crown apologised for this in 1995."
+countries: [nz, gb]
+sides:
+  - id: cr
+    name: British Empire and the Colony of New Zealand (British regiments, Royal Navy, colonial militia, Forest Rangers and Waikato Militia), with kūpapa Māori allies
+    polities: [united-kingdom, new-zealand]
+    ink: red
+    moves: British and colonial moves
+    success: British and colonial success
+  - id: kt
+    name: Kīngitanga (Waikato–Tainui, Ngāti Maniapoto, Ngāti Hauā and allies from many iwi), with Ngāi Te Rangi at Tauranga
+    polities: [kingitanga, ngai-te-rangi]
+    ink: green
+    moves: Kīngitanga moves
+    success: Kīngitanga success
+notes:
+  - "Numbers are estimates. Cameron had some 14,000 British and colonial troops in the Waikato and Tauranga over the whole campaign, with up to about 6,000–8,000 effectives at a time; the Kīngitanga could field perhaps 4,000 fighters in all, but seldom more than 1,500–2,000 together, since men had to return to grow food. Casualty figures, especially for Māori, differ between the official returns, Māori accounts and modern historians (James Belich, Chris Pugsley, Vincent O’Malley)."
+  - "The Waitangi Tribunal found in 1985 that Waikato–Tainui had not rebelled but were forced into a defensive war. The Waikato Raupatu Claims Settlement Act 1995 recorded the Crown’s apology for the invasion and the confiscations."
+  - "The colonial government, then in Auckland, is shown with the base-map polity of New Zealand. Pā, villages and confiscation lines on the map are approximate."
+sources:
+  - title: Invasion of the Waikato (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Invasion_of_the_Waikato
+  - title: War in Waikato (NZHistory, Ministry for Culture and Heritage)
+    url: https://nzhistory.govt.nz/war/war-in-waikato
+  - title: The New Zealand Wars (NZHistory)
+    url: https://nzhistory.govt.nz/war/the-new-zealand-wars
+  - title: Kīngitanga (Wikipedia)
+    url: https://en.wikipedia.org/wiki/K%C4%ABngitanga
+  - title: Battle of Rangiriri (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Rangiriri
+  - title: Battle of Ōrākau (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_%C5%8Cr%C4%81kau
+  - title: Tauranga campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tauranga_campaign
+  - title: Battle of Gate Pā (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Gate_P%C4%81
+  - title: New Zealand Settlements Act 1863 (Wikipedia)
+    url: https://en.wikipedia.org/wiki/New_Zealand_Settlements_Act_1863
+  - title: Waikato Raupatu Claims Settlement Act 1995 (New Zealand Legislation)
+    url: https://www.legislation.govt.nz/act/public/1995/0058/latest/whole.html
+steps:
+  - title: The Kīngitanga and Grey’s ultimatum
+    date: 1858 – July 1863
+    when: "1863-07-09"
+    borders: "1863-07-11"
+    countries: [nz, gb]
+    body:
+      - "By the 1850s settlers outnumbered Māori in New Zealand, and the pressure to sell land grew. In 1858 a gathering of iwi made the Waikato rangatira Pōtatau Te Wherowhero the first Māori King, with his seat at Ngāruawāhia, where the Waikato and Waipā rivers meet. The Kīngitanga was meant to unite iwi, hold the land against further sales and keep Māori authority alongside the Queen’s; Wiremu Tamihana of Ngāti Hauā, its chief advocate, became known as the “kingmaker”. Pōtatau died in 1860 and his son Tāwhiao succeeded him. Kīngitanga fighters had joined Te Āti Awa in the First Taranaki War of 1860–1861."
+      - "Governor George Grey, who returned for a second term in 1861, at first offered local self-government through rūnanga, but he also had the Great South Road built from Auckland to the Mangatāwhiri Stream, the Kīngitanga’s northern boundary, and placed troops at the Queen’s Redoubt at Pōkeno. In March 1863 Rewi Maniapoto’s men expelled the magistrate John Gorst from Te Awamutu, and the renewed fighting in Taranaki in May gave Grey his reason. On 9 July he ordered Māori living north of the Waikato to swear allegiance or leave south of the river; many were driven out of their villages around Auckland. On 11 July he ordered the invasion, and his proclamation to the Waikato chiefs, accusing them of planning to attack Auckland, was dated that day but reached them only after the troops had crossed."
+    facts:
+      - [First Māori King, "Pōtatau Te Wherowhero, 1858"]
+      - [Second King, "Tāwhiao, from 1860"]
+      - [Oath-of-allegiance order, "9 July 1863"]
+      - [Invasion ordered, "11 July 1863"]
+    markers:
+      - kind: capital
+        side: kt
+        name: Ngāruawāhia
+        date: 1858–1863
+        text: The seat of the Māori King at the meeting of the Waikato and Waipā rivers.
+        lonlat: [175.148, -37.668]
+      - kind: capital
+        side: cr
+        name: Auckland
+        date: 1841–1865
+        text: The colonial capital, where Grey and Cameron gathered the army.
+        lonlat: [174.765, -36.848]
+      - kind: held
+        side: cr
+        name: Queen’s Redoubt, Pōkeno
+        date: 1862–1863
+        text: The British base at the end of the Great South Road, a few kilometres from the Mangatāwhiri Stream.
+        lonlat: [175.020, -37.245]
+      - kind: event
+        side: kt
+        name: Te Awamutu
+        date: March 1863
+        text: Rewi Maniapoto’s men drove out the magistrate John Gorst and seized his press.
+        lonlat: [175.325, -38.008]
+      - kind: event
+        side: kt
+        name: Peria
+        date: 1862
+        text: Wiremu Tamihana’s village near Matamata, where Kīngitanga gatherings debated war and peace (location approximate).
+        lonlat: [175.700, -37.760]
+    arrows:
+      - side: cr
+        label: Great South Road
+        via: [[174.770, -36.870], [174.880, -37.000], [174.930, -37.100], [175.010, -37.235]]
+  - title: Koheroa, Meremere and the war in the bush
+    date: July – October 1863
+    when: "1863-07-17"
+    borders: "1863-10-31"
+    countries: [nz, gb]
+    view:
+      center: [175.02, -37.27]
+      size: [70, 55]
+    body:
+      - "Cameron’s first troops crossed the Mangatāwhiri on 12 July 1863. On 17 July he led some 550 men up the Koheroa ridge against an unfinished Māori entrenchment held by 100 to 150 men, drove them out and killed about 15, among them the leader Te Huirama, for the loss of one soldier. The same day a Māori party ambushed a supply convoy at Martin’s Farm on the Great South Road, killing five soldiers."
+      - "The Kīngitanga did not wait to be attacked on the river. Its main army held a line of fortifications around Meremere, and smaller parties from Ngāti Maniapoto, Ngāti Pāoa and other iwi struck at Cameron’s long supply line through the Hunua forest and at settlers south of Auckland. The colonists formed the Forest Rangers, under William Jackson and Gustavus von Tempsky, to fight in the bush. On 7 September Kīngitanga fighters overran the depot at Camerontown on the lower Waikato, killing the magistrate James Armitage; on 14 September about 200 men attacked the stockaded church at Pukekohe East and were beaten off, losing about 40."
+      - "The Meremere line, some 22 kilometres of trenches and pā on the ridges above the river and the swamps, was held by up to 1,500 men with a few old ship’s guns, and Cameron would not attack it head on. By late October he had some 8,000 effectives. He had armed river steamers brought from Sydney and built for the war, the Avon and the Pioneer, and on 31 October he used them to land 600 men behind the Meremere line. The defenders, out-flanked, slipped away by canoe and through the swamps on 1 November, and the British took Meremere without a fight."
+    facts:
+      - [Mangatāwhiri crossed, "12 July 1863"]
+      - [Battle of Koheroa, "17 July 1863"]
+      - [Pukekohe East, "14 September 1863"]
+      - [Meremere abandoned, "1 November 1863"]
+    markers:
+      - kind: battle
+        side: cr
+        name: Koheroa
+        date: 17 July 1863
+        text: Cameron’s troops stormed the unfinished entrenchment on the ridge just across the Mangatāwhiri.
+        lonlat: [175.065, -37.275]
+      - kind: battle
+        side: kt
+        name: Martin’s Farm
+        date: 17 July 1863
+        text: An ambush of a supply convoy on the Great South Road killed five soldiers (location approximate).
+        lonlat: [174.990, -37.150]
+        lp: l
+      - kind: battle
+        side: kt
+        name: Camerontown
+        date: 7 September 1863
+        text: Kīngitanga fighters overran the supply depot on the lower Waikato and killed the magistrate James Armitage.
+        lonlat: [174.900, -37.290]
+        lp: l
+      - kind: battle
+        side: cr
+        name: Pukekohe East
+        date: 14 September 1863
+        text: About 200 Kīngitanga fighters attacked the stockaded church and were driven off.
+        lonlat: [174.950, -37.200]
+        lp: l
+      - kind: taken
+        side: cr
+        name: Meremere
+        date: 31 October – 1 November 1863
+        text: Cameron landed troops by steamer behind the line, and its defenders withdrew.
+        lonlat: [175.070, -37.320]
+    arrows:
+      - side: cr
+        label: Cameron
+        phase: 1
+        via: [[175.020, -37.245], [175.045, -37.265], [175.065, -37.275]]
+      - side: cr
+        label: Steamers
+        phase: 2
+        via: [[175.050, -37.280], [175.065, -37.300], [175.080, -37.330]]
+      - side: kt
+        phase: 2
+        via: [[175.070, -37.320], [175.100, -37.370], [175.130, -37.420]]
+  - title: Rangiriri and Ngāruawāhia
+    date: November – December 1863
+    when: "1863-11-20"
+    borders: "1863-12-08"
+    countries: [nz, gb]
+    body:
+      - "The Kīngitanga fell back about 15 kilometres upriver to Rangiriri, where a line of earthworks ran between the Waikato River and Lake Waikare, with a strong central redoubt. Its defences were not finished, and perhaps 500 men held them. On 20 November 1863 Cameron attacked with about 850 men from the front, while some 320 men of the 40th Regiment were landed by steamer to cut off the retreat. The outer line fell, but the central redoubt beat off repeated assaults by infantry, artillerymen and sailors armed with revolvers, with heavy loss."
+      - "During the night many defenders, Wiremu Tamihana and others among them, got away across the swamp. At dawn on 21 November the remaining garrison raised a white flag, probably to negotiate; British troops entered the redoubt and took about 180 men prisoner. Māori have regarded this as a breach of the custom of truce ever since. British losses were about 110 to 130 killed and wounded, the most of any single engagement of the wars; some 35 to 50 Māori were killed, including some women and children."
+      - "The loss of Rangiriri and of so many fighters opened the river. Tāwhiao and his people abandoned Ngāruawāhia, and Cameron occupied the king’s capital on 8 December 1863 without a fight. Kīngitanga leaders, Wiremu Tamihana among them, sent word that they were ready to make peace, and some of Grey’s officers favoured talks. But the colonial ministry of Frederick Whitaker and William Fox demanded the surrender of arms and land, and Cameron’s supply flotilla moved on up the Waipā. The Kīngitanga withdrew south to defend the farms and villages of the upper Waikato."
+    facts:
+      - [Battle of Rangiriri, "20–21 November 1863"]
+      - [Prisoners taken, "about 180"]
+      - [British casualties, "about 110–130 killed and wounded"]
+      - [Ngāruawāhia occupied, "8 December 1863"]
+    markers:
+      - kind: battle
+        side: cr
+        name: Rangiriri
+        date: 20–21 November 1863
+        text: The central redoubt held out through the day; the garrison was taken prisoner under a white flag the next morning.
+        lonlat: [175.133, -37.430]
+      - kind: taken
+        side: cr
+        name: Ngāruawāhia
+        date: 8 December 1863
+        text: The king’s town, abandoned by Tāwhiao and his people, was occupied by Cameron.
+        lonlat: [175.148, -37.668]
+      - kind: event
+        side: cr
+        name: Meremere
+        date: November 1863
+        text: Cameron’s base for the advance upriver.
+        lonlat: [175.070, -37.320]
+        lp: l
+    arrows:
+      - side: cr
+        label: Cameron
+        phase: 1
+        via: [[175.070, -37.320], [175.090, -37.370], [175.120, -37.420]]
+      - side: cr
+        label: 40th Regiment by steamer
+        phase: 1
+        via: [[175.060, -37.330], [175.110, -37.390], [175.140, -37.440]]
+      - side: cr
+        phase: 2
+        via: [[175.135, -37.440], [175.160, -37.520], [175.150, -37.600], [175.148, -37.660]]
+      - side: kt
+        label: Withdrawal
+        phase: 2
+        via: [[175.150, -37.680], [175.200, -37.800], [175.260, -37.930]]
+  - title: The Pāterangi line and Rangiaowhia
+    date: January – February 1864
+    when: "1864-02-21"
+    borders: "1864-02-22"
+    countries: [nz, gb]
+    view:
+      center: [175.30, -37.98]
+      size: [60, 45]
+    body:
+      - "In the upper Waikato the Kīngitanga built its strongest fortifications of the war, the Pāterangi line: four or more large pā covering the approaches to Rangiaowhia and Te Awamutu, the rich farming district that fed the movement, held by perhaps 1,200 to 2,000 men. Cameron, with his headquarters at Te Rore, about 5 kilometres away, did not attack. On 11 February 1864 soldiers bathing in the Mangapiko Stream at Waiari were ambushed, and in the fighting that followed about 40 Māori and six British were killed."
+      - "On the night of 20–21 February Cameron marched some 1,230 men around the Pāterangi line, guided by men who knew the tracks, and at dawn fell on Rangiaowhia, an undefended settlement of mainly women, children and old men, with two churches. Some people were killed in a whare (house) that was set on fire; witnesses said that a man who came out with his hands raised was shot. The official count was 12 Māori killed and 30 captured; Māori accounts and later historians put the dead much higher. Colonel Marmaduke Nixon was mortally wounded in the cavalry charge. Many historians now describe the attack as one of the gravest wrongs of the wars."
+      - "The Kīngitanga hurried back to defend the district and began a trench at Hairini, but on 22 February about 1,000 British troops with artillery drove them out. The Pāterangi pā, now outflanked, were abandoned without a fight, and Cameron took the rich farmland, flour mills and orchards around Te Awamutu and Rangiaowhia, which had fed the Kīngitanga. Its forces divided: some went east to Maungatautari, others south towards the Pūniu and the Ngāti Maniapoto country."
+    facts:
+      - [Waiari ambush, "11 February 1864"]
+      - [Attack on Rangiaowhia, "21 February 1864"]
+      - [Battle of Hairini, "22 February 1864"]
+      - [Defenders of the Pāterangi line, "about 1,200–2,000"]
+    markers:
+      - kind: held
+        side: kt
+        name: Pāterangi
+        date: January – February 1864
+        text: The strongest of the Kīngitanga pā, by-passed by Cameron’s night march.
+        lonlat: [175.270, -37.955]
+        lp: t
+      - kind: event
+        side: cr
+        name: Te Rore
+        date: January – February 1864
+        text: Cameron’s headquarters on the Waipā.
+        lonlat: [175.215, -37.960]
+        lp: l
+      - kind: toll
+        side: cr
+        name: Rangiaowhia
+        date: 21 February 1864
+        text: British troops attacked the undefended village at dawn; women, children and old men were among those killed, some in a burning whare.
+        lonlat: [175.385, -37.995]
+      - kind: battle
+        side: cr
+        name: Hairini
+        date: 22 February 1864
+        text: British troops with artillery drove the Kīngitanga from its new trench.
+        lonlat: [175.360, -38.020]
+        lp: b
+      - kind: event
+        side: cr
+        name: Te Awamutu
+        date: February 1864
+        text: Occupied by Cameron and made his base.
+        lonlat: [175.325, -38.008]
+        lp: l
+    arrows:
+      - side: cr
+        label: Night march
+        phase: 1
+        via: [[175.215, -37.960], [175.260, -37.990], [175.320, -38.000], [175.380, -37.995]]
+      - side: kt
+        phase: 2
+        via: [[175.275, -37.955], [175.320, -37.980], [175.355, -38.015]]
+  - title: Ōrākau
+    date: 31 March – 2 April 1864
+    when: "1864-03-31"
+    borders: "1864-04-02"
+    countries: [nz, gb]
+    view:
+      center: [175.36, -38.03]
+      size: [45, 35]
+    body:
+      - "Against the advice of other leaders, Rewi Maniapoto of Ngāti Maniapoto agreed to fight with Tūhoe and Ngāti Raukawa warriors who had come to join the war, and in late March 1864 they began a pā at Ōrākau, a few kilometres east of Kihikihi. It was still unfinished, short of water and food, when British surveyors saw it on 30 March. Some 200 to 300 people were inside, about 50 of them women and children."
+      - "Brigadier-General George Carey surrounded the pā with 1,100 men, later reinforced to about 1,800. Assault after assault on 31 March and 1 April was beaten back, five in all by NZHistory’s count, and the British began to dig a sap towards the walls. On 2 April Cameron arrived and offered the defenders the chance to surrender, or to send out the women and children. Tradition gives the answer as “Ka whawhai tonu mātou, ake, ake, ake!” (We will fight on for ever and ever), though the words are attributed to different people. That afternoon the garrison broke out in a body across the swamp to the south-east. Cavalry and infantry pursued them, and many, women among them, were killed in the flight. British losses were 16 killed and 53 wounded; Māori dead are estimated at 80 to 160. Rewi escaped."
+      - "Ōrākau ended the Waikato campaign. The Kīngitanga abandoned its pā at Maungatautari and withdrew south of the Pūniu River, and Cameron, short of supplies and doubtful of the colonists’ aims, did not follow; he turned instead to Tauranga. Belich called the siege the British army’s “cruellest disappointment” of the war, because it had not destroyed the Kīngitanga; others see it as the decisive battle. Its stand became a legend in New Zealand."
+    facts:
+      - [Siege of Ōrākau, "31 March – 2 April 1864"]
+      - [Defenders, "about 200–300, some 50 of them women and children"]
+      - [British force, "about 1,100 rising to 1,800"]
+      - [Losses, "British 16 killed, 53 wounded; Māori about 80–160 killed"]
+    markers:
+      - kind: battle
+        side: cr
+        name: Ōrākau
+        date: 31 March – 2 April 1864
+        text: Rewi Maniapoto’s unfinished pā withstood repeated assaults before the garrison broke out; many were killed in the pursuit.
+        lonlat: [175.385, -38.050]
+      - kind: event
+        side: cr
+        name: Kihikihi
+        date: April 1864
+        text: British post near the pā.
+        lonlat: [175.345, -38.040]
+        lp: l
+      - kind: event
+        side: cr
+        name: Te Awamutu
+        date: March 1864
+        text: Carey’s column set out from here on the night of 30 March.
+        lonlat: [175.325, -38.008]
+        lp: t
+    arrows:
+      - side: cr
+        label: Carey
+        phase: 1
+        via: [[175.325, -38.008], [175.350, -38.030], [175.380, -38.048]]
+      - side: kt
+        label: Breakout
+        phase: 2
+        via: [[175.388, -38.053], [175.400, -38.068], [175.420, -38.085]]
+    areas:
+      - style: front
+        side: kt
+        label: Pūniu River, the Kīngitanga’s new boundary (aukati) (approximate)
+        line: [[175.160, -38.030], [175.250, -38.050], [175.330, -38.060], [175.420, -38.080], [175.520, -38.110]]
+  - title: Tauranga, Gate Pā and Te Ranga
+    date: January – June 1864
+    when: "1864-04-29"
+    borders: "1864-06-21"
+    countries: [nz, gb]
+    view:
+      center: [176.14, -37.73]
+      size: [45, 35]
+    body:
+      - "Cameron believed that men and supplies were reaching the Kīngitanga from the Bay of Plenty, and in January 1864 he sent a force by sea to Te Papa, the mission station at Tauranga. Ngāi Te Rangi, many of whom had fought in the Waikato, built a pā on the ridge of Pukehinahina, by the gate of the mission’s fence, and challenged the British to attack. Their leader Rāwiri Puhirake drew up rules of conduct for his men, to spare the wounded and those who did not fight."
+      - "Cameron came in person with some 1,700 men and the heaviest artillery used in the wars. After a day’s bombardment, on 29 April 1864 about 300 soldiers and sailors stormed the breach. Inside the battered pā, in the hidden trenches, the attack collapsed into a rout, and the British fell back with about 31 killed and 80 wounded. Defenders gave water to wounded enemies, an act later remembered in the story of Hēni Te Kiri Karamū. That night the garrison left the pā. The defeat shocked the colony and led Grey to promise moderation."
+      - "Ngāi Te Rangi and their allies began new entrenchments at Te Ranga, a few kilometres inland. On 21 June 1864 Colonel Henry Greer attacked them before they were finished, and in fierce fighting between 83 and 120 Māori were killed, Rāwiri Puhirake among them. In July and August most of Ngāi Te Rangi surrendered and gave up 81 guns and land; the Crown took about 50,000 acres around Tauranga, of which it later returned a large part, keeping the best land for settlement. One hapū, Piri Rakau, refused to surrender and withdrew inland."
+    facts:
+      - [Landing at Te Papa, "21 January 1864"]
+      - [Battle of Gate Pā, "29 April 1864"]
+      - [British losses at Gate Pā, "about 31 killed, 80 wounded"]
+      - [Battle of Te Ranga, "21 June 1864"]
+    markers:
+      - kind: battle
+        side: kt
+        name: Gate Pā (Pukehinahina)
+        date: 29 April 1864
+        text: The British assault after a heavy bombardment ended in a rout; the defenders left the pā that night.
+        lonlat: [176.152, -37.705]
+        lp: r
+      - kind: event
+        side: cr
+        name: Te Papa
+        date: January 1864
+        text: The mission station where the British force landed and made its camp.
+        lonlat: [176.168, -37.683]
+        lp: t
+      - kind: battle
+        side: cr
+        name: Te Ranga
+        date: 21 June 1864
+        text: Greer’s troops stormed the unfinished entrenchments; Rāwiri Puhirake was killed.
+        lonlat: [176.110, -37.765]
+        lp: l
+    arrows:
+      - side: cr
+        label: Cameron
+        phase: 1
+        via: [[176.168, -37.683], [176.162, -37.693], [176.154, -37.702]]
+      - side: cr
+        label: Greer
+        phase: 2
+        via: [[176.150, -37.712], [176.130, -37.740], [176.112, -37.762]]
+  - title: Raupatu, the confiscations
+    date: December 1863 – 1995
+    when: "1865-05-16"
+    borders: "1865-12-31"
+    countries: [nz, gb]
+    body:
+      - "In December 1863 the colonial Parliament passed the New Zealand Settlements Act, which let the government confiscate the land of any tribe that had been “in rebellion” to settle military settlers on it and pay for the war. In 1865 proclamations took about 1.2 million acres, almost half a million hectares, in the Waikato, from the Mangatāwhiri to the Pūniu, including land of iwi and hapū that had not fought. Military settlers and later farmers took it up; Waikato people became landless on their own land, and many lived for years as refugees in the King Country."
+      - "Tāwhiao and the Kīngitanga lived behind the aukati, the boundary that Europeans could not cross, until Tāwhiao made peace with the government in 1881. Confiscations also followed the wars in Taranaki, the Bay of Plenty and the East Coast. A Royal Commission under William Sim found in 1927 that the Waikato confiscations had been excessive, and a small annual payment followed. In 1995, after the Waitangi Tribunal’s findings, the Crown settled with Waikato–Tainui for land and money worth about NZ$170 million, and the Waikato Raupatu Claims Settlement Act, given royal assent by Queen Elizabeth II in person, recorded the Crown’s apology for the invasion and the confiscations."
+    facts:
+      - [New Zealand Settlements Act, "December 1863"]
+      - [Waikato land confiscated, "about 1.2 million acres (about 486,000 ha)"]
+      - [Sim Commission, "1927"]
+      - [Settlement and Crown apology, "1995"]
+    markers:
+      - kind: capital
+        side: kt
+        name: Te Kūiti
+        date: 1864–1881
+        text: Tāwhiao and the Kīngitanga lived in the King Country, behind the aukati, after the war (Tāwhiao moved between several settlements).
+        lonlat: [175.165, -38.335]
+      - kind: event
+        side: cr
+        name: Hamilton
+        date: 1864
+        text: Founded as a military settlement of the Waikato Militia on confiscated land at Kirikiriroa.
+        lonlat: [175.280, -37.787]
+    areas:
+      - style: lost
+        side: kt
+        label: Waikato land confiscated in 1865 (approximate)
+        polygon: [[174.950, -37.230], [175.250, -37.250], [175.450, -37.550], [175.560, -37.850], [175.520, -38.050], [175.400, -38.080], [175.250, -38.050], [175.050, -37.970], [174.850, -37.800], [174.780, -37.550], [174.750, -37.350]]

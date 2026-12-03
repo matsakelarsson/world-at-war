@@ -1,0 +1,143 @@
+id: separation-of-panama-from-colombia
+name: Separation of Panama from Colombia
+start: "1903-11-03"
+end: "1903-11-18"
+tier: B
+summary: "The secession of Panama from Colombia on 3 November 1903, carried out by a small group of Panamanian notables with the backing of the United States, which wanted to build a canal across the isthmus. Panama, a department of Colombia, had a long history of separatist risings, and had just been a battleground of Colombia’s Thousand Days’ War. In January 1903 Colombia and the United States signed the Hay–Herrán Treaty, leasing a canal zone to the United States, but on 12 August the Colombian Senate rejected it. Panamanian conspirators led by Manuel Amador Guerrero, in touch with the French canal promoter Philippe Bunau-Varilla, prepared a revolt, and President Theodore Roosevelt sent warships. On 3 November the American-run Panama Railroad kept Colombian reinforcements landed at Colón from reaching Panama City, where the garrison commander, Esteban Huertas, arrested their generals; the junta declared independence that evening. US marines landed at Colón, the remaining Colombian troops left on 5 November, and the United States recognised the new republic on 6 November. On 18 November Bunau-Varilla, acting for Panama, signed the Hay–Bunau-Varilla Treaty granting the United States the Panama Canal Zone in perpetuity. Colombia recognised Panama only in 1921."
+countries: [pa, co, us]
+sides:
+  - id: pa
+    name: Panamanian separatists (the revolutionary junta, from 3 November the Republic of Panama)
+    polities: [panama]
+    ink: red
+    moves: Panamanian moves
+    success: Panamanian success
+  - id: us
+    name: United States
+    polities: [united-states]
+    ink: navy
+    moves: US moves
+    success: US success
+  - id: co
+    name: Colombia
+    polities: [colombia]
+    ink: gold
+    moves: Colombian moves
+    success: Colombian success
+notes:
+  - "There was almost no fighting: the only deaths were caused by the shelling of Panama City by the Colombian gunboat Bogotá on the night of 3 November, which killed a Chinese shopkeeper and, by most accounts, a donkey. Historians differ on how far the Roosevelt administration planned the revolt in advance; it certainly knew of it and positioned its ships to prevent Colombia from putting it down."
+  - "The Panama Canal Zone, created by the treaty of 1903 and transferred to the United States in 1904, is shown on the base map from that time. Panama took control of the canal under the Torrijos–Carter Treaties on 31 December 1999."
+sources:
+  - title: Separation of Panama from Colombia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Separation_of_Panama_from_Colombia
+  - title: Building the Panama Canal, 1903–1914 (US Department of State, Office of the Historian)
+    url: https://history.state.gov/milestones/1899-1913/panama-canal
+  - title: Hay–Bunau-Varilla Treaty (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Hay%E2%80%93Bunau-Varilla_Treaty
+  - title: Hay–Herrán Treaty (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Hay%E2%80%93Herr%C3%A1n_Treaty
+  - title: Thomson–Urrutia Treaty (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Thomson%E2%80%93Urrutia_Treaty
+steps:
+  - title: The canal treaty and the conspiracy
+    date: January – October 1903
+    when: "1903-08-12"
+    borders: "1903-10-31"
+    countries: [pa, co, us]
+    body:
+      - "After the failure of Ferdinand de Lesseps’s French canal company in 1889, the United States considered routes across both Nicaragua and Panama. In 1902 Congress chose Panama, on condition that a treaty could be made with Colombia, and the new French company’s rights were bought for $40 million. On 22 January 1903 the US Secretary of State John Hay and the Colombian chargé d’affaires Tomás Herrán signed a treaty leasing a strip across the isthmus to the United States for $10 million and a yearly rent. Many in Colombia, just emerging from the ruinous Thousand Days’ War, saw it as giving away sovereignty too cheaply, and on 12 August 1903 the Colombian Senate rejected it unanimously."
+      - "In Panama, where the canal promised prosperity and separatist feeling ran deep, a group of conspirators formed around Dr Manuel Amador Guerrero, a physician of the Panama Railroad, and the politician José Agustín Arango, with railroad officials among them. Amador went to New York and Washington in September, where Philippe Bunau-Varilla, former chief engineer of the French company, promised money, a constitution, a flag and American protection, in return for being named Panama’s minister in Washington. Roosevelt, who called the Colombian leaders blackmailers, ordered warships to both coasts of the isthmus under an 1846 treaty obliging the United States to keep the transit open."
+    facts:
+      - [Hay–Herrán Treaty signed, "22 January 1903"]
+      - [Rejected by the Colombian Senate, "12 August 1903"]
+      - [Price for the French company’s rights, "$40 million"]
+    markers:
+      - kind: capital
+        side: co
+        name: Bogotá
+        date: 12 August 1903
+        text: The Colombian Senate rejected the Hay–Herrán Treaty here.
+        lonlat: [-74.072, 4.711]
+      - kind: event
+        side: pa
+        name: Panama City
+        date: September – October 1903
+        text: The conspirators around Amador and Arango prepared the revolt here.
+        lonlat: [-79.535, 8.953]
+      - kind: event
+        name: Colón
+        date: "1903"
+        text: The Caribbean terminus of the Panama Railroad and of the abandoned French canal works.
+        lonlat: [-79.901, 9.358]
+  - title: The third of November
+    date: 2–6 November 1903
+    when: "1903-11-03"
+    borders: "1903-11-06"
+    countries: [pa, co, us]
+    view: { center: [-79.70, 9.15], size: [140, 110] }
+    body:
+      - "The gunboat USS Nashville reached Colón on 2 November. Early on 3 November the Colombian transport Cartagena landed about 500 soldiers of the Tiradores battalion under Generals Juan Tovar and Ramón Amaya. The railroad’s superintendent, James Shaler, persuaded the generals to go ahead by special train to Panama City, while he kept back the cars for their troops. In Panama City that afternoon the commander of the Colombian garrison, General Esteban Huertas, whom the conspirators had won over with promises of money, had Tovar and Amaya arrested. Crowds gathered, and that evening the town council and the junta of Arango, Federico Boyd and Tomás Arias proclaimed the independence of the isthmus. During the night the Colombian gunboat Bogotá fired a few shells into the city, killing one man."
+      - "At Colón the Tiradores, under Colonel Eliseo Torres, threatened to kill American residents unless their generals were released, and on 4 November marines from the Nashville landed to protect the railway. Torres was persuaded, with a payment of some $8,000, to sail away with his men on 5 November. On 6 November the United States recognised the de facto government of the Republic of Panama; France and other states followed within days."
+    facts:
+      - [Independence proclaimed, "3 November 1903"]
+      - [Colombian troops landed at Colón, "about 500"]
+      - [Colombian troops leave Colón, "5 November 1903"]
+      - [US recognition, "6 November 1903"]
+    markers:
+      - kind: taken
+        side: pa
+        name: Panama City
+        date: 3 November 1903
+        text: Huertas arrested the Colombian generals and the junta proclaimed the independence of the isthmus.
+        lonlat: [-79.535, 8.953]
+        lp: l
+      - kind: event
+        side: us
+        name: Colón
+        date: 2–5 November 1903
+        text: The USS Nashville lay off the port; Colombian troops landed but were held back by the railroad and left on 5 November after marines landed.
+        lonlat: [-79.901, 9.358]
+      - kind: naval
+        side: co
+        name: Gunboat Bogotá
+        date: night of 3 November 1903
+        text: The Colombian gunboat shelled Panama City from the bay, killing one man.
+        lonlat: [-79.52, 8.90]
+        lp: b
+    arrows:
+      - side: co
+        label: Tovar and Amaya by train
+        via: [[-79.90, 9.35], [-79.80, 9.20], [-79.68, 9.08], [-79.54, 8.96]]
+      - side: co
+        label: Torres leaves
+        via: [[-79.90, 9.37], [-79.80, 9.50], [-79.65, 9.62]]
+  - title: The canal treaty and Colombia’s response
+    date: November 1903 – 1921
+    when: "1903-11-18"
+    borders: "1904-05-04"
+    countries: [pa, co, us]
+    body:
+      - "On 18 November 1903, before Panama’s own delegates could reach Washington, Bunau-Varilla signed the Hay–Bunau-Varilla Treaty with Hay. It gave the United States in perpetuity a zone ten miles wide across the isthmus, in which it would act “as if it were sovereign”, and the right to intervene to keep order, in return for $10 million and $250,000 a year; the United States guaranteed Panama’s independence. The junta ratified it on 2 December under the threat that otherwise US protection would be withdrawn, and the US Senate in February 1904. The Canal Zone was handed over on 4 May 1904, and the canal opened in 1914."
+      - "Colombia sent General Rafael Reyes to Washington to protest and assembled troops on the Gulf of Urabá, but US warships off both coasts made an attack on Panama impossible, and the troops were withdrawn early in 1904. Colombia refused to recognise the new state for nearly two decades. In the Thomson–Urrutia Treaty, signed in 1914 and ratified in 1921, the United States paid Colombia $25 million, and Colombia recognised Panama’s independence."
+    facts:
+      - [Hay–Bunau-Varilla Treaty, "18 November 1903"]
+      - [Canal Zone handed over, "4 May 1904"]
+      - [Thomson–Urrutia Treaty ratified, "1921 ($25 million to Colombia)"]
+    markers:
+      - kind: event
+        side: co
+        name: Gulf of Urabá
+        date: December 1903 – January 1904
+        text: Colombian troops assembled here for an expedition against Panama that never set out (marker approximate).
+        lonlat: [-76.85, 8.30]
+      - kind: capital
+        side: pa
+        name: Panama City
+        date: from 1903
+        text: Capital of the Republic of Panama.
+        lonlat: [-79.535, 8.953]
+    areas:
+      - style: gained
+        side: us
+        label: Panama Canal Zone, granted to the United States
+        atoms: [PA-3~canalzone, PA-8~canalzone]

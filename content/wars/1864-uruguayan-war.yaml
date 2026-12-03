@@ -1,0 +1,30 @@
+id: uruguayan-war
+name: Uruguayan War
+start: "1864-08"
+end: "1865-02-20"
+tier: C
+summary: "The war of 1864–1865 in which the Empire of Brazil, allied with the Colorado leader Venancio Flores, overthrew Uruguay’s Blanco government. Flores had risen in 1863 with the tacit support of Argentina, and Brazilian ranchers in Uruguay complained of abuses by the government of Atanasio Aguirre. After an ultimatum in August 1864, Brazil’s army crossed the border in October while Admiral Tamandaré’s squadron blockaded the Uruguayan ports. Salto fell in November, and Paysandú, defended by Leandro Gómez, was stormed on 2 January 1865 after a month’s siege; Gómez was shot after his surrender. As the allies besieged Montevideo, Tomás Villalba, who had replaced Aguirre, agreed on 20 February 1865 to hand power to Flores. Paraguay’s Francisco Solano López treated the invasion as cause for war, and the Uruguayan War led straight into the Paraguayan War."
+countries: [uy, br, ar]
+sides:
+  - id: br
+    name: Empire of Brazil and Flores’s Colorados
+    polities: [brazil, uruguay-colorados]
+    ink: green
+    moves: Brazilian and Colorado moves
+    success: Brazilian and Colorado success
+  - id: uy
+    name: Uruguay (Blanco government)
+    polities: [uruguay, uruguay-blancos]
+    ink: navy
+    moves: Uruguayan government moves
+    success: Uruguayan government success
+notes:
+  - "Flores’s rising of 1863 is known as the Cruzada Libertadora. Argentina stayed formally neutral but let Flores organise and supply his forces from its territory."
+  - "In Uruguay the defence of Paysandú became a symbol of Blanco resistance; the number of defenders and of dead is given differently by Brazilian and Uruguayan sources."
+sources:
+  - title: Uruguayan War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Uruguayan_War
+  - title: Siege of Paysandú (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Paysand%C3%BA
+  - title: Venancio Flores (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Venancio_Flores

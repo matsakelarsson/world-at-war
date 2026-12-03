@@ -1,0 +1,588 @@
+# Oceania from 800: Australia, New Zealand, Papua New Guinea, the Solomon
+# Islands, Vanuatu, New Caledonia, Fiji, Micronesia, Polynesia, Hawaii, Rapa
+# Nui and the United States Minor Outlying Islands (Navassa in the Caribbean
+# included). Splits in splits/99h-oceania.geojson (US-HI~kauai, US-HI~oahu,
+# US-HI~maui; US-HI! is the island of Hawaiʻi; CL-VS~rapanui). Written for
+# wave 16; edit directly.
+#
+# Rules:
+# - Most of Oceania had no states in the base map's sense: Aboriginal
+#   Australia, New Guinea, Melanesia, New Zealand and most of Polynesia and
+#   Micronesia are `none` until a colony or treaty takes them; their peoples
+#   appear in the wars as sides and areas. States shown before the colonies:
+#   the Tongan maritime chiefdom (`tonga`, from about 950, with Samoa in the
+#   13th century and ʻUvea about 1450–1600 as Tongan tradition and the
+#   archaeology of ʻUvea's forts have it), the Saudeleur of Pohnpei (about
+#   1100–1628), the Hawaiian island kingdoms (from about 1600, when Kirch and
+#   others see archaic states on Hawaiʻi and Maui), the Kingdom of Tahiti
+#   (from Pōmare II's victory at Te Feipī, 1815) and the Leeward Islands
+#   kingdoms (from the Jarnac Convention of 1847, which recognised them).
+#   Yap's sawei network, Kosrae's paramount chiefdom at Leluh, the Samoan
+#   titles and the Fijian confederacies before 1871 are not shown.
+# - Colonies start with the first lasting settlement or a formal annexation
+#   that was acted on, and take the land their formal claim covered, as
+#   north-america.yaml does for Rupert's Land: New South Wales takes the
+#   eastern half of Australia on 1788-01-26 (Phillip's commission ran to
+#   135° E; South Australia's atom goes with Adelaide, east of that line), the
+#   north coast with Bremer's claim of 1824 and the west with the settlement
+#   at King George Sound (1826), not the moving settled frontier. New Zealand
+#   is British from Hobson's proclamations of 1840-05-21 (a dependency of New
+#   South Wales until 1841-05-03); the King Country of the Kīngitanga, outside
+#   colonial control until 1883, is an area in the war files. New Guinea's
+#   interior passes with the protectorates of 1884, though it was not
+#   explored until the 1930s.
+# - Each Australian colony is its own polity (Van Diemen's Land/Tasmania,
+#   Western Australia, South Australia, Victoria, Queensland), so that the
+#   frontier wars and the gold rushes sit in the right colony; all become
+#   `australia` on 1901-01-01, and later internal changes (the Northern
+#   Territory and the Capital Territory to the Commonwealth in 1911) do not
+#   change the map.
+# - Protectorates keep their own polity (Kingdom of Tahiti 1842–1880, Cook
+#   Islands 1888–1901, Wallis and Futuna, Hawaiʻi's vassal Kauaʻi 1810–1821);
+#   Tonga stays `tonga` as a British protected state (1900–1970).
+# - Treaty transfers take effect on the signing date; military occupation is
+#   an area in the war files, except where it became the administration of
+#   the time: Australia in German New Guinea and Nauru (1914), New Zealand in
+#   Samoa (1914), Japan in Micronesia (1914), the United States in Micronesia
+#   from Japan's surrender (1945-09-02). The Japanese occupations of 1941–1945
+#   are areas.
+# - Free association: the Cook Islands (1965) and Niue (1974) are shown as
+#   their own polities from self-government, since they govern themselves
+#   and conduct their own foreign relations; Tokelau stays New Zealand.
+#   New Caledonia, French Polynesia and Wallis and Futuna keep their own
+#   polities to today (like the British Overseas Territories in the
+#   Caribbean), while American territories are `united-states`, as Puerto
+#   Rico is in north-america.yaml.
+# - Changes of status without a change of ruler (colony names, mandates,
+#   trusteeship, independence of an already separate unit) are note-only
+#   events; the names are in the polities' `names`.
+
+- date: "0800"
+  note: "Oceania about 800. Aboriginal Australians have lived on the continent for more than 50,000 years, and farming peoples in the New Guinea highlands for thousands; Melanesia, western Micronesia and western Polynesia (Fiji, Tonga, Samoa) were settled long before. The voyages that reach eastern Polynesia, Hawaiʻi, Rapa Nui and New Zealand are only beginning or still to come. No part of the region is shown as a state at this date."
+  owners:
+    none: [AU-NSW, AU-QLD, AU-VIC, AU-TAS, AU-ACT, AU-SA, AU-WA, AU-NT, AUS-1932, AUS-2659, "AUS+00?", "NFK+00?", NZ-AUK, NZ-BOP, NZ-CAN, NZ-CIT, NZ-GIS, NZ-HKB, NZ-MBH, NZ-MWT, NZ-NSN, NZ-NTL, NZ-OTA, NZ-STL, NZ-TAS, NZ-TKI, NZ-WGN, NZ-WKO, NZ-WTC, NZL-5471, NZL-5472, NZL-5476, NZL-5477, NZL-5478, NZL-5479, NZL-5480, PG-CPK, PG-CPM, PG-EBR, PG-EHG, PG-EPW, PG-ESW, PG-GPK, PG-MBA, PG-MPL, PG-MPM, PG-MRL, PG-NCD, PG-NIK, PG-NPP, PG-NSB, PG-SAN, PG-SHM, PG-WBK, PG-WHM, PG-WPD, SB-CE, SB-CH, SB-CT, SB-GU, SB-IS, SB-MK, SB-ML, SB-RB, SB-TE, SLB-3508, VU-MAP, VU-PAM, VU-SAM, VU-SEE, VU-TAE, VU-TOB, NCL-559, NCL-1258, NCL-1259, FJ-C, FJ-E, FJ-N, FJ-R, FJ-W, TO-01, TO-02, TO-03, TO-04, TO-05, WS-AA, WS-AL, WS-AT, WS-FA, WS-GE, WS-GI, WS-PA, WS-SA, WS-TU, WS-VF, WS-VS, ASM-4998, ASM-4999, ASM-5000, ASM-5001, ASM-5002, WF-AL, WF-SG, WF-UV, NIU-5481, COK-4950, COK-4951, COK-4952, COK-4953, COK-4954, COK-4955, COK-4956, COK-4959, COK-4960, COK-4961, COK-4962, PYF-4963, PYF-4964, PYF-4965, PYF-4966, PYF-4967, "PCN+00?", CL-VS~rapanui, US-HI, "KIR+00?", "KIR+99?", "TUV+00?", NR-01, NR-02, NR-03, NR-04, NR-05, NR-06, NR-07, NR-08, NR-09, NR-10, NR-11, NR-12, NR-13, NR-14, FM-KSA, FM-PNI, FM-TRK, FM-YAP, MH-L, MH-T, PW-002, PW-004, PW-010, PW-050, PW-100, PW-150, PW-212, PW-214, PW-218, PW-222, PW-224, PW-226, PW-227, PW-228, PW-350, PW-370, "GUM+00?", MNP-4937, MNP-4938, MNP-4939, MNP-4940, UM-67, UM-71, UM-76, UM-79, UM-81, UM-84, UM-86, UM-95]
+
+- date: "0950"
+  note: "By tradition ʻAhoʻeitu, son of the sky god Tangaloa, becomes the first Tuʻi Tonga about 950. The Tuʻi Tonga line builds a maritime chiefdom over the Tongan islands, with its centre on Tongatapu (later at Lapaha, Muʻa)."
+  owners:
+    tonga: [TO-01, TO-02, TO-03, TO-04, TO-05]
+
+- date: "1100"
+  note: "About 1100 the Saudeleur dynasty unites Pohnpei under one ruler, governing from Nan Madol, the city of basalt islets built off the island’s east coast."
+  owners:
+    saudeleur: [FM-PNI]
+
+- date: "1200"
+  note: "In the 13th century, by Tongan and Samoan tradition, the Tuʻi Tonga rule much of Samoa. The traditions are oral and their dates approximate."
+  owners:
+    tonga: [WS-AA, WS-AL, WS-AT, WS-FA, WS-GE, WS-GI, WS-PA, WS-SA, WS-TU, WS-VF, WS-VS]
+
+- date: "1300"
+  note: "By about 1300 the Samoans have driven out the Tongans: in Samoan tradition the brothers Tuna and Fata defeat the Tuʻi Tonga Talakaifaiki, and the Malietoa title arises from the victory. Samoa is divided among its own chiefly titles."
+  owners:
+    none: [WS-AA, WS-AL, WS-AT, WS-FA, WS-GE, WS-GI, WS-PA, WS-SA, WS-TU, WS-VF, WS-VS]
+
+- date: "1450"
+  note: "About 1450 Tongan invaders conquer ʻUvea (Wallis) and build forts such as Talietumu; the island’s later kingship descends from Tongan rulers."
+  owners:
+    tonga: [WF-UV]
+
+- date: "1600"
+  note: "By about 1600 ʻUvea is ruled by its own chiefs, outside Tongan control, though ties with Tonga remain close."
+  owners:
+    none: [WF-UV]
+
+- date: "1600"
+  note: "By about 1600 the main Hawaiian islands are ruled as island kingdoms: ʻUmi-a-Līloa has united Hawaiʻi Island and Piʻilani rules Maui and its neighbours, while Oʻahu and Kauaʻi have ruling lines of their own. Their rulers wage frequent wars for land and tribute."
+  owners:
+    kingdom-of-hawaii: [US-HI!]
+    maui-chiefdom: [US-HI~maui]
+    oahu-chiefdom: [US-HI~oahu]
+    kauai-chiefdom: [US-HI~kauai]
+
+- date: "1628"
+  note: "By tradition about 1628 the invader Isokelekel overthrows the last Saudeleur ruler. Pohnpei is divided among chiefdoms under the Nahnmwarki title."
+  owners:
+    none: [FM-PNI]
+
+- date: "1668-06"
+  note: "The Jesuit Diego Luis de San Vitores lands on Guam in June 1668 and founds a mission at Hagåtña, with a small garrison: the beginning of Spanish rule in the Mariana Islands, governed from Manila."
+  owners:
+    spanish-east-indies: ["GUM+00?"]
+
+- date: "1695"
+  note: "After the Spanish–Chamorro wars, José de Quiroga’s campaigns of 1695 subdue the islands north of Guam. By 1698 most of their people have been moved to Guam."
+  owners:
+    spanish-east-indies: [MNP-4937, MNP-4938, MNP-4939, MNP-4940]
+
+- date: "1783"
+  note: "Kahekili, ruler of Maui, conquers Oʻahu from its ruler Kahahana and takes Molokaʻi."
+  owners:
+    maui-chiefdom: [US-HI~oahu]
+
+- date: "1788-01-26"
+  note: "The First Fleet under Arthur Phillip founds a British penal colony at Sydney Cove. New South Wales, as Phillip’s commission defined it, takes in the eastern half of the continent to 135° E with the adjacent Pacific islands; a second settlement follows on Norfolk Island in March."
+  owners:
+    new-south-wales: [AU-NSW, AU-QLD, AU-VIC, AU-TAS, AU-ACT, AU-SA, AUS-1932, AUS-2659, "NFK+00?"]
+
+- date: "1795-02"
+  note: "Kamehameha, who has united Hawaiʻi Island by 1791, invades Maui and Molokaʻi early in 1795, after Kahekili’s death."
+  owners:
+    kingdom-of-hawaii: [US-HI~maui]
+
+- date: "1795-05"
+  note: "Kamehameha defeats Kalanikūpule at the battle of Nuʻuanu and takes Oʻahu: the founding of the Kingdom of Hawaii."
+  owners:
+    kingdom-of-hawaii: [US-HI~oahu]
+
+- date: "1810-07-11"
+  note: "The sealer Frederick Hasselborough discovers Macquarie Island and claims it for Britain; it is attached to New South Wales."
+  owners:
+    new-south-wales: ["AUS+00?"]
+
+- date: "1815-11-12"
+  note: "Pōmare II defeats the chiefs opposed to him at Te Feipī and becomes king of all Tahiti and Moorea. His father Pōmare I had risen to the first place on Tahiti in the 1790s with the help of European firearms."
+  owners:
+    kingdom-of-tahiti: [PYF-4963]
+
+- date: "1821-09-16"
+  note: "Kaumualiʻi of Kauaʻi, who had accepted Kamehameha I as overlord in 1810 and kept his kingdom as a vassal, is taken to Honolulu by Kamehameha II. Kauaʻi is ruled directly from then on; a rising there after Kaumualiʻi’s death in 1824 is put down."
+  owners:
+    kingdom-of-hawaii: [US-HI~kauai]
+
+- date: "1824-09"
+  note: "Gordon Bremer takes possession of the north coast of Australia between 129° and 135° E for New South Wales and founds Fort Dundas on Melville Island, abandoned in 1829."
+  owners:
+    new-south-wales: [AU-NT]
+
+- date: "1825-12-03"
+  note: "Van Diemen’s Land, settled from Sydney since 1803, becomes a colony separate from New South Wales."
+  owners:
+    tasmania: [AU-TAS]
+
+- date: "1826-12-25"
+  note: "Edmund Lockyer founds a settlement for New South Wales at King George Sound (Albany) and claims the western third of Australia for Britain in January 1827."
+  owners:
+    new-south-wales: [AU-WA]
+
+- date: "1829-06-18"
+  note: "James Stirling proclaims the Swan River Colony, centred on Perth and Fremantle; King George Sound passes to it in 1831. The colony is renamed Western Australia in 1832."
+  owners:
+    western-australia: [AU-WA]
+
+- date: "1836-12-28"
+  note: "The Province of South Australia is proclaimed at Glenelg, a colony of free settlers on the plan of Edward Gibbon Wakefield, with Adelaide as its capital."
+  owners:
+    south-australia: [AU-SA]
+
+- date: "1838-11-30"
+  note: "The British naval captain Russell Elliott gives the Pitcairn Islanders, descendants of the Bounty mutineers and their Tahitian companions, a written constitution; Pitcairn dates its status as a British colony from this day."
+  owners:
+    united-kingdom: ["PCN+00?"]
+
+- date: "1840-05-21"
+  note: "After the Treaty of Waitangi (6 February), signed by William Hobson and over 500 Māori chiefs, Hobson proclaims British sovereignty over the North Island by cession and the South Island by discovery. New Zealand is a dependency of New South Wales; the treaty’s meaning, in its English and Māori texts, is contested to this day."
+  owners:
+    new-south-wales: [NZ-AUK, NZ-BOP, NZ-CAN, NZ-GIS, NZ-HKB, NZ-MBH, NZ-MWT, NZ-NSN, NZ-NTL, NZ-OTA, NZ-STL, NZ-TAS, NZ-TKI, NZ-WGN, NZ-WKO, NZ-WTC]
+
+- date: "1841-05-03"
+  note: "New Zealand becomes a Crown colony separate from New South Wales, with Hobson as governor and Auckland as capital."
+  owners:
+    new-zealand: [NZ-AUK, NZ-BOP, NZ-CAN, NZ-GIS, NZ-HKB, NZ-MBH, NZ-MWT, NZ-NSN, NZ-NTL, NZ-OTA, NZ-STL, NZ-TAS, NZ-TKI, NZ-WGN, NZ-WKO, NZ-WTC]
+
+- date: "1842-04"
+  note: "New letters patent widen the colony of New Zealand’s boundaries to take in the Chatham Islands, where Māori from Taranaki had subjugated the Moriori since 1835, the Three Kings and the subantarctic islands."
+  owners:
+    new-zealand: [NZ-CIT, NZL-5476, NZL-5477, NZL-5478, NZL-5479, NZL-5480]
+
+- date: "1842-05"
+  note: "Admiral Abel Dupetit-Thouars takes possession of the Marquesas Islands for France, beginning at Tahuata on 1 May 1842."
+  owners:
+    french-polynesia: [PYF-4967]
+
+- date: "1842-09-09"
+  note: "Dupetit-Thouars obtains a French protectorate over the Kingdom of Tahiti, which takes in its dependencies in the Tuamotus and the Austral Islands; Queen Pōmare IV keeps her throne. Tahitian resistance leads to the Franco-Tahitian War of 1844–1847."
+  owners:
+    kingdom-of-tahiti: [PYF-4965, PYF-4966]
+
+- date: "1844-09-29"
+  note: "The penal settlement on Norfolk Island, refounded in 1825, is transferred from New South Wales to Van Diemen’s Land."
+  owners:
+    tasmania: ["NFK+00?"]
+
+- date: "1847-06-19"
+  note: "By the Jarnac Convention Britain and France recognise the independence of the Leeward Islands of the Society group, the kingdoms of Raiatea–Tahaa, Huahine and Bora Bora, and agree that neither will annex them."
+  owners:
+    leeward-islands-kingdoms: [PYF-4964]
+
+- date: "1851-07-01"
+  note: "The Port Phillip District separates from New South Wales as the colony of Victoria; gold is found there weeks later."
+  owners:
+    victoria: [AU-VIC]
+
+- date: "1853-09-24"
+  note: "Admiral Auguste Febvrier-Despointes takes possession of New Caledonia for France at Balade. Nouméa (Port-de-France) is founded in 1854, and the colony becomes a penal settlement from 1864."
+  owners:
+    new-caledonia: [NCL-559, NCL-1259]
+
+- date: "1856-06"
+  note: "The last convicts having left Norfolk Island in 1855, the Pitcairn Islanders are resettled there; the island becomes a separate settlement administered by the governor of New South Wales."
+  owners:
+    united-kingdom: ["NFK+00?"]
+
+- date: "1857"
+  note: "American guano companies claim Baker and Howland Islands under the Guano Islands Act of 1856."
+  owners:
+    united-states: [UM-81, UM-84]
+
+- date: "1857-09-19"
+  note: "The American sea captain Peter Duncan claims Navassa Island in the Caribbean under the Guano Islands Act; Haiti protests and still claims the island."
+  owners:
+    united-states: [UM-76]
+
+- date: "1858"
+  note: "Jarvis Island and Johnston Atoll are claimed for the United States under the Guano Islands Act; the Kingdom of Hawaii also claims Johnston in 1858."
+  owners:
+    united-states: [UM-86, UM-67]
+
+- date: "1859-12-10"
+  note: "Queensland, the old Moreton Bay district, separates from New South Wales; George Bowen proclaims the colony at Brisbane."
+  owners:
+    queensland: [AU-QLD]
+
+- date: "1862-04-15"
+  note: "Palmyra Atoll is annexed to the Kingdom of Hawaii."
+  owners:
+    kingdom-of-hawaii: [UM-95]
+
+- date: "1863-07-06"
+  note: "The Northern Territory, the part of New South Wales north of South Australia, is annexed to South Australia, which founds Palmerston (Darwin) in 1869."
+  owners:
+    south-australia: [AU-NT]
+
+- date: "1864"
+  note: "France takes possession of the Loyalty Islands and attaches them to New Caledonia."
+  owners:
+    new-caledonia: [NCL-1258]
+
+- date: "1866"
+  note: "Britain takes possession of Starbuck Island, also claimed by the United States, for its guano."
+  owners:
+    united-kingdom: ["KIR+99?"]
+
+- date: "1867-08-28"
+  note: "Captain William Reynolds of the USS Lackawanna takes formal possession of Midway Atoll for the United States."
+  owners:
+    united-states: [UM-71]
+
+- date: "1871-06-05"
+  note: "Seru Epenisa Cakobau, the Vunivalu of Bau, is proclaimed king of a united Kingdom of Fiji, with a cabinet led by European settlers; Maʻafu, the Tongan chief who dominates the Lau Islands, joins it."
+  owners:
+    fiji: [FJ-C, FJ-E, FJ-N, FJ-W]
+
+- date: "1874-10-10"
+  note: "Cakobau and the leading chiefs cede Fiji to Britain by the Deed of Cession at Levuka: the Kingdom of Fiji becomes the Colony of Fiji."
+
+- date: "1880-06-17"
+  note: "Letters patent make Macquarie Island part of Tasmania."
+  owners:
+    tasmania: ["AUS+00?"]
+
+- date: "1880-06-29"
+  note: "Pōmare V cedes the Kingdom of Tahiti and its dependencies to France, which annexes them to its Establishments in Oceania; the Gambier Islands follow in 1881."
+  owners:
+    french-polynesia: [PYF-4963, PYF-4965, PYF-4966]
+
+- date: "1881-05-13"
+  note: "The chiefs of Rotuma cede their island to Britain; it is joined to the Colony of Fiji."
+  owners:
+    fiji: [FJ-R]
+
+- date: "1884-11-03"
+  note: "The German flag is raised in the Bismarck Archipelago, and in the following weeks on the north-east coast of New Guinea: the German protectorate later named Kaiser-Wilhelmsland and the Bismarck Archipelago, run by the New Guinea Company from 1885. Britain and Germany agree the line between their claims in 1885."
+  owners:
+    german-new-guinea: [PG-SAN, PG-ESW, PG-MPM, PG-MPL, PG-EHG, PG-CPK, PG-WHM, PG-EPW, PG-EBR, PG-WBK, PG-NIK, PG-MRL]
+
+- date: "1884-11-06"
+  note: "Commodore James Erskine proclaims a British protectorate over the south-eastern coast of New Guinea at Port Moresby, a year after Britain disallowed Queensland’s attempt to annex it."
+  owners:
+    papua: [PG-WPD, PG-GPK, PG-CPM, PG-NCD, PG-NPP, PG-MBA, PG-SHM]
+
+- date: "1885-10-15"
+  note: "Germany proclaims a protectorate over the Marshall Islands at Jaluit, where German trading firms are established; the Jaluit Company administers it from 1888."
+  owners:
+    german-marshall-islands: [MH-L, MH-T]
+
+- date: "1885-12-17"
+  note: "After a German landing on Yap provoked the Carolines crisis, a protocol signed in Rome after papal mediation recognises Spain’s sovereignty over the Caroline and Palau Islands, with trading rights for Germany. Spain posts governors on Yap in 1886 and on Pohnpei in 1887."
+  owners:
+    spanish-east-indies: [FM-KSA, FM-PNI, FM-TRK, FM-YAP, PW-002, PW-004, PW-010, PW-050, PW-100, PW-150, PW-212, PW-214, PW-218, PW-222, PW-224, PW-226, PW-227, PW-228, PW-350, PW-370]
+
+- date: "1886"
+  note: "Under the Anglo-German declarations of April 1886, Germany extends its protectorate to the northern Solomon Islands (Bougainville, Buka, Choiseul and Santa Isabel) and gives up its claims to the southern ones."
+  owners:
+    german-new-guinea: [PG-NSB, SLB-3508, SB-IS]
+
+- date: "1887"
+  note: "The kingdom of ʻUvea (Wallis) comes under French protection, at the request of its queen, Amelia Tokagahahau; the Lavelua kings keep their throne."
+  owners:
+    wallis-and-futuna: [WF-UV]
+
+- date: "1887-01-18"
+  note: "The Kermadec Islands, annexed for Britain by HMS Diamond in August 1886, are made part of the colony of New Zealand."
+  owners:
+    new-zealand: [NZL-5471]
+
+- date: "1888-02-16"
+  note: "The kingdoms of Sigave and Alo on Futuna and Alofi come under French protection."
+  owners:
+    wallis-and-futuna: [WF-AL, WF-SG]
+
+- date: "1888-03"
+  note: "Governor Théodore Lacascade proclaims the French annexation of the Leeward Islands after Britain gives up the Jarnac guarantee. Raiatea resists under the chief Teraupoʻo until 1897, and Huahine and Bora Bora keep their queens until 1895."
+  owners:
+    french-polynesia: [PYF-4964]
+
+- date: "1888-03-17"
+  note: "Britain annexes Christmas Island (Kiritimati) in the Line Islands."
+  owners:
+    united-kingdom: ["KIR+00?"]
+
+- date: "1888-09-04"
+  note: "Britain annexes its protectorate in south-eastern New Guinea as the colony of British New Guinea, administered with funds from the Australian colonies."
+
+- date: "1888-09-09"
+  note: "Policarpo Toro signs a deed of annexation of Rapa Nui (Easter Island) to Chile with the island’s chiefs led by Atamu Tekena; the texts in Spanish and Rapa Nui differ on what was ceded."
+  owners:
+    chile: [CL-VS~rapanui]
+
+- date: "1888-09-27"
+  note: "A British protectorate is proclaimed over the southern Cook Islands, where the ariki of Rarotonga and the other islands keep their authority; the northern atolls follow in 1888–1889, and the islands form a federation in 1891."
+  owners:
+    cook-islands: [COK-4950, COK-4951, COK-4952, COK-4953, COK-4954, COK-4955, COK-4956, COK-4959, COK-4960, COK-4961, COK-4962]
+
+- date: "1888-10"
+  note: "Germany annexes Nauru, landing marines from the gunboat Eber, and attaches it to the Marshall Islands Protectorate."
+  owners:
+    german-marshall-islands: [NR-01, NR-02, NR-03, NR-04, NR-05, NR-06, NR-07, NR-08, NR-09, NR-10, NR-11, NR-12, NR-13, NR-14]
+
+- date: "1889"
+  note: "A British protectorate is declared over Tokelau (the Union Islands)."
+  owners:
+    united-kingdom: [NZL-5472]
+
+- date: "1889-06-14"
+  note: "The General Act of Berlin between Germany, Britain and the United States recognises Samoa as an independent and neutral kingdom under Malietoa Laupepa, under the three powers’ supervision, after a civil war in which they had taken sides."
+  owners:
+    samoa: [WS-AA, WS-AL, WS-AT, WS-FA, WS-GE, WS-GI, WS-PA, WS-SA, WS-TU, WS-VF, WS-VS, ASM-4998, ASM-4999, ASM-5002]
+
+- date: "1892-10"
+  note: "Captain Herbert Gibson of HMS Curacoa declares a British protectorate over the Ellice Islands (Tuvalu), following Captain Davis’s proclamation over the Gilbert Islands in May. The two groups are governed together."
+  owners:
+    gilbert-and-ellice-islands: ["TUV+00?"]
+
+- date: "1893-01-17"
+  note: "American and European businessmen, backed by marines from the USS Boston, overthrow Queen Liliʻuokalani and set up a Provisional Government of Hawaii."
+
+- date: "1893-06"
+  note: "Captain Gibson of HMS Curacoa proclaims a British protectorate over the southern Solomon Islands: Guadalcanal, Malaita, Makira, Nggela and New Georgia."
+  owners:
+    solomon-islands: [SB-GU, SB-CT, SB-ML, SB-MK, SB-CH, SB-CE]
+
+- date: "1894-07-04"
+  note: "The Provisional Government proclaims the Republic of Hawaii, with Sanford Dole as president."
+
+- date: "1897"
+  note: "Rennell, Bellona and Sikaiana are added to the British Solomon Islands Protectorate."
+  owners:
+    solomon-islands: [SB-RB]
+
+- date: "1898-08-12"
+  note: "The Republic of Hawaii is formally transferred to the United States at ʻIolani Palace, under a joint resolution of Congress; Palmyra comes with it. It becomes the Territory of Hawaii in 1900 and a state in 1959."
+  owners:
+    united-states: [US-HI, UM-95]
+
+- date: "1898-08-18"
+  note: "The Santa Cruz Islands and their neighbours (Temotu) are added to the British Solomon Islands Protectorate by proclamations of 1898–1899."
+  owners:
+    solomon-islands: [SB-TE]
+
+- date: "1898-12-10"
+  note: "By the Treaty of Paris, which ends the Spanish–American War, Spain cedes Guam to the United States, whose forces had seized it on 21 June 1898. Guam is governed by the US Navy until 1950."
+  owners:
+    united-states: ["GUM+00?"]
+
+- date: "1899-01-17"
+  note: "Commander Edward Taussig of the USS Bennington takes possession of Wake Island for the United States."
+  owners:
+    united-states: [UM-79]
+
+- date: "1899-02-12"
+  note: "By the German–Spanish Treaty Spain sells the Caroline, Palau and Northern Mariana Islands to Germany for 25 million pesetas; they are attached to German New Guinea and handed over later in 1899."
+  owners:
+    german-new-guinea: [FM-KSA, FM-PNI, FM-TRK, FM-YAP, PW-002, PW-004, PW-010, PW-050, PW-100, PW-150, PW-212, PW-214, PW-218, PW-222, PW-224, PW-226, PW-227, PW-228, PW-350, PW-370, MNP-4937, MNP-4938, MNP-4939, MNP-4940]
+
+- date: "1899-11-14"
+  note: "In the Anglo-German convention on Samoa, Germany gives up Choiseul, Santa Isabel, the Shortlands and Ontong Java to Britain, which extends the Solomon Islands Protectorate to them in 1900."
+  owners:
+    solomon-islands: [SLB-3508, SB-IS]
+
+- date: "1899-12-02"
+  note: "The Tripartite Convention, signed after the Second Samoan Civil War, partitions Samoa: the islands west of 171° W, Upolu and Savaiʻi, go to Germany as German Samoa, and those to the east, Tutuila and Manuʻa, to the United States. Their chiefs cede Tutuila in 1900 and Manuʻa in 1904."
+  owners:
+    german-samoa: [WS-AA, WS-AL, WS-AT, WS-FA, WS-GE, WS-GI, WS-PA, WS-SA, WS-TU, WS-VF, WS-VS]
+    united-states: [ASM-4998, ASM-4999, ASM-5000, ASM-5002]
+
+- date: "1901-01-01"
+  note: "The six Australian colonies federate as the Commonwealth of Australia, a dominion of the British Empire. The Northern Territory passes from South Australia to the Commonwealth in 1911, as does the site of Canberra from New South Wales."
+  owners:
+    australia: [AU-NSW, AU-QLD, AU-VIC, AU-TAS, AU-ACT, AU-SA, AU-WA, AU-NT, AUS-1932, AUS-2659, "AUS+00?"]
+
+- date: "1901-06-11"
+  note: "The Cook Islands, whose chiefs had signed deeds of cession in October 1900, and Niue, a British protectorate since 1900, are annexed to New Zealand."
+  owners:
+    new-zealand: [COK-4950, COK-4951, COK-4952, COK-4953, COK-4954, COK-4955, COK-4956, COK-4959, COK-4960, COK-4961, COK-4962, NIU-5481]
+
+- date: "1906-04-01"
+  note: "The Marshall Islands Protectorate, with Nauru, is merged into German New Guinea."
+  owners:
+    german-new-guinea: [MH-L, MH-T, NR-01, NR-02, NR-03, NR-04, NR-05, NR-06, NR-07, NR-08, NR-09, NR-10, NR-11, NR-12, NR-13, NR-14]
+
+- date: "1906-09-01"
+  note: "British New Guinea passes to the Commonwealth of Australia as the Territory of Papua."
+
+- date: "1906-10-20"
+  note: "Britain and France sign the convention that makes the New Hebrides a condominium under their joint rule, with parallel British and French administrations."
+  owners:
+    new-hebrides: [VU-MAP, VU-PAM, VU-SAM, VU-SEE, VU-TAE, VU-TOB]
+
+- date: "1907-09-26"
+  note: "New Zealand becomes a dominion of the British Empire."
+
+- date: "1914-07-01"
+  note: "Norfolk Island, a dependency of New South Wales since 1897, becomes a territory of the Commonwealth of Australia."
+  owners:
+    australia: ["NFK+00?"]
+
+- date: "1914-08-29"
+  note: "A New Zealand expeditionary force occupies German Samoa without resistance at the request of Britain; New Zealand governs it from then on, under a League of Nations mandate from 1920."
+  owners:
+    samoa: [WS-AA, WS-AL, WS-AT, WS-FA, WS-GE, WS-GI, WS-PA, WS-SA, WS-TU, WS-VF, WS-VS]
+
+- date: "1914-09-17"
+  note: "After the battle of Bita Paka, the acting German governor, Eduard Haber, agrees to surrender German New Guinea to the Australian Naval and Military Expeditionary Force. Australia keeps it under military administration until the mandate."
+  owners:
+    territory-of-new-guinea: [PG-SAN, PG-ESW, PG-MPM, PG-MPL, PG-EHG, PG-CPK, PG-WHM, PG-EPW, PG-EBR, PG-WBK, PG-NIK, PG-MRL, PG-NSB]
+
+- date: "1914-10"
+  note: "The Japanese Navy occupies Germany’s Micronesian islands, the Marshalls, Carolines, Palaus and Northern Marianas, in late September and October 1914, and governs them as a naval administration."
+  owners:
+    south-seas-mandate: [MH-L, MH-T, FM-KSA, FM-PNI, FM-TRK, FM-YAP, PW-002, PW-004, PW-010, PW-050, PW-100, PW-150, PW-212, PW-214, PW-218, PW-222, PW-224, PW-226, PW-227, PW-228, PW-350, PW-370, MNP-4937, MNP-4938, MNP-4939, MNP-4940]
+
+- date: "1914-11-06"
+  note: "Australian forces occupy Nauru. After the war it becomes a mandate of the British Empire, administered by Australia on behalf of Australia, Britain and New Zealand."
+  owners:
+    nauru: [NR-01, NR-02, NR-03, NR-04, NR-05, NR-06, NR-07, NR-08, NR-09, NR-10, NR-11, NR-12, NR-13, NR-14]
+
+- date: "1916-01-12"
+  note: "The Gilbert and Ellice Islands Protectorate is annexed as a British colony, with Tokelau added."
+  owners:
+    gilbert-and-ellice-islands: [NZL-5472]
+
+- date: "1919"
+  note: "Christmas Island (Kiritimati) is added to the Gilbert and Ellice Islands Colony."
+  owners:
+    gilbert-and-ellice-islands: ["KIR+00?"]
+
+- date: "1920-12-17"
+  note: "The League of Nations confers its Class C mandates in the Pacific: German New Guinea on Australia, Western Samoa on New Zealand, Nauru on the British Empire and the Micronesian islands north of the equator on Japan, which sets up a civil South Seas Government at Koror in 1922."
+
+- date: "1921-05-09"
+  note: "Australian military rule in former German New Guinea gives way to a civil administration of the mandated Territory of New Guinea, with its capital at Rabaul."
+
+- date: "1925-03-04"
+  note: "Swains Island, owned by an American family since the 1850s, is made part of American Samoa."
+  owners:
+    united-states: [ASM-5001]
+
+- date: "1926-02-11"
+  note: "Tokelau is separated from the Gilbert and Ellice Islands Colony and placed under New Zealand administration; it formally becomes part of New Zealand in 1949."
+  owners:
+    new-zealand: [NZL-5472]
+
+- date: "1945-09-02"
+  note: "Japan surrenders. The islands of the South Seas Mandate, most of them taken by American forces in 1944 and the rest bypassed until the surrender, are governed by the United States Navy."
+  owners:
+    trust-territory-pacific-islands: [MH-L, MH-T, FM-KSA, FM-PNI, FM-TRK, FM-YAP, PW-002, PW-004, PW-010, PW-050, PW-100, PW-150, PW-212, PW-214, PW-218, PW-222, PW-224, PW-226, PW-227, PW-228, PW-350, PW-370, MNP-4937, MNP-4938, MNP-4939, MNP-4940]
+
+- date: "1947-07-18"
+  note: "The United Nations makes the former Japanese mandate a strategic trusteeship under the United States: the Trust Territory of the Pacific Islands."
+
+- date: "1949-07-01"
+  note: "Australia joins the Territory of Papua and the trust Territory of New Guinea in an administrative union, the Territory of Papua and New Guinea, governed from Port Moresby."
+  owners:
+    papua-new-guinea: [PG-SAN, PG-ESW, PG-MPM, PG-MPL, PG-EHG, PG-CPK, PG-WHM, PG-EPW, PG-EBR, PG-WBK, PG-NIK, PG-MRL, PG-NSB, PG-WPD, PG-GPK, PG-CPM, PG-NCD, PG-NPP, PG-MBA, PG-SHM]
+
+- date: "1962-01-01"
+  note: "Western Samoa becomes independent, the first Pacific island country to do so in the 20th century; it shortens its name to Samoa in 1997."
+
+- date: "1965-08-04"
+  note: "The Cook Islands become self-governing in free association with New Zealand, which keeps responsibilities for defence and foreign affairs, exercised in consultation with the Cook Islands; the Cook Islands now conduct most of their own foreign relations."
+  owners:
+    cook-islands: [COK-4950, COK-4951, COK-4952, COK-4953, COK-4954, COK-4955, COK-4956, COK-4959, COK-4960, COK-4961, COK-4962]
+
+- date: "1968-01-31"
+  note: "Nauru, a United Nations trust territory since 1947, becomes independent."
+
+- date: "1970-10-10"
+  note: "Fiji becomes independent within the Commonwealth, 96 years to the day after the cession to Britain."
+
+- date: "1972-01-01"
+  note: "Starbuck and the other Central and Southern Line Islands are added to the Gilbert and Ellice Islands Colony."
+  owners:
+    gilbert-and-ellice-islands: ["KIR+99?"]
+
+- date: "1974-10-19"
+  note: "Niue becomes self-governing in free association with New Zealand."
+  owners:
+    niue: [NIU-5481]
+
+- date: "1975-09-16"
+  note: "Papua New Guinea becomes independent. Bougainville’s leaders had declared a Republic of the North Solomons two weeks earlier; it was reconciled with the new state in 1976."
+
+- date: "1975-10-01"
+  note: "The Ellice Islands, which voted in 1974 to separate from the Gilberts, become the British colony of Tuvalu; the Gilbert Islands remain a colony on their own."
+  owners:
+    tuvalu: ["TUV+00?"]
+
+- date: "1978-07-07"
+  note: "The Solomon Islands become independent."
+
+- date: "1978-10-01"
+  note: "Tuvalu becomes independent."
+
+- date: "1979-07-12"
+  note: "The Gilbert Islands, with the Phoenix and Line Islands, become independent as Kiribati."
+  owners:
+    kiribati: ["KIR+00?", "KIR+99?"]
+
+- date: "1980-07-30"
+  note: "The New Hebrides become independent as Vanuatu, amid a secessionist revolt on Espiritu Santo, which is put down weeks later with help from Papua New Guinea."
+  owners:
+    vanuatu: [VU-MAP, VU-PAM, VU-SAM, VU-SEE, VU-TAE, VU-TOB]
+
+- date: "1986-10-21"
+  note: "The Compact of Free Association between the Marshall Islands and the United States enters into force, ending the trusteeship for the Marshall Islands, which had governed themselves under their own constitution since 1979."
+  owners:
+    marshall-islands: [MH-L, MH-T]
+
+- date: "1986-11-03"
+  note: "The Federated States of Micronesia become independent in free association with the United States, and the Northern Mariana Islands, self-governing since 1978, become a commonwealth of the United States."
+  owners:
+    micronesia: [FM-KSA, FM-PNI, FM-TRK, FM-YAP]
+    united-states: [MNP-4937, MNP-4938, MNP-4939, MNP-4940]
+
+- date: "1994-10-01"
+  note: "Palau, the last part of the Trust Territory, becomes independent in free association with the United States."
+  owners:
+    palau: [PW-002, PW-004, PW-010, PW-050, PW-100, PW-150, PW-212, PW-214, PW-218, PW-222, PW-224, PW-226, PW-227, PW-228, PW-350, PW-370]

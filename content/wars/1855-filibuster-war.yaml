@@ -1,0 +1,477 @@
+id: filibuster-war
+name: Filibuster War (National War of Nicaragua)
+start: "1855-06-16"
+end: "1857-05-01"
+tier: A
+summary: "The war of 1855–1857 in which the armies of Costa Rica, Guatemala, El Salvador, Honduras and Nicaragua drove out William Walker, an American adventurer who had made himself president of Nicaragua. Walker, a Tennessee-born “filibuster” who had already tried to seize Baja California, was hired in 1855 by Nicaragua’s Democratic (liberal) faction of León in its civil war against the Legitimists (conservatives) of Granada. He landed at El Realejo with 57 followers in June, took Granada by surprise in October and became the real ruler of the country behind a puppet president, recruiting American and European volunteers who arrived by the transit route that carried gold-rush travellers across Nicaragua. In 1856 he had himself elected president, made English an official language and re-legalised slavery. Costa Rica declared war in February 1856 and beat his men at Santa Rosa and Rivas; Guatemala, El Salvador and Honduras sent armies, and the Nicaraguans of both factions turned against him. After the battles of San Jacinto and Masaya, the burning of Granada by his men and the Costa Rican capture of the San Juan River, Walker was besieged in Rivas and surrendered to a US naval officer on 1 May 1857. Central Americans remember it as the National War; he was shot in Honduras in 1860."
+countries: [ni, cr, gt, sv, hn, us]
+sides:
+  - id: wk
+    name: William Walker’s filibusters (his government of Nicaragua)
+    polities: [walker-filibusters]
+    ink: red
+    moves: Filibuster moves
+    success: Filibuster success
+  - id: dem
+    name: Nicaraguan Democrats of León (Walker’s allies in 1855–1856, then members of the alliance)
+    polities: [nicaraguan-liberals]
+    ink: purple
+    moves: Democrat moves
+    success: Democrat success
+  - id: ca
+    name: Allied Central American armies (Costa Rica, Guatemala, El Salvador, Honduras and the Nicaraguan Legitimists)
+    polities: [costa-rica, guatemala, el-salvador, honduras, nicaraguan-conservatives, nicaragua]
+    ink: blue
+    moves: Allied Central American moves
+    success: Allied Central American success
+notes:
+  - "“Filibuster” (from the Spanish filibustero, freebooter) was the name given in the 1850s to private American adventurers who raised armies to seize land in Latin America. Walker’s recruits came mostly from the United States, with Germans, Irish, French and other Europeans; many were attracted by promises of land and pay, and many deserted. Historians link his venture to the expansion of slavery and to Southern interest in new slave territory, though Walker himself only turned openly to slavery in September 1856."
+  - "Numbers differ widely. By the count of Walker’s general Charles Frederick Henningsen, some 2,500 men served under Walker, of whom about 1,000 died in action or of disease; the Central American armies lost several thousand killed and wounded. The cholera that Costa Rican soldiers brought home from Rivas in 1856 killed some 9,600 people in Costa Rica, close to a tenth of the population."
+  - "In Costa Rica and Nicaragua the war is the Campaña Nacional or Guerra Nacional; Costa Rica’s national hero Juan Santamaría and Nicaragua’s Andrés Castro and José Dolores Estrada come from it. The Nicaraguan Legitimists and Democrats, the later Conservative and Liberal parties, are shown as war actors; Nicaragua itself is on the base map."
+sources:
+  - title: Filibuster War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Filibuster_War
+  - title: William Walker (filibuster) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/William_Walker_(filibuster)
+  - title: William Walker (Britannica)
+    url: https://www.britannica.com/biography/William-Walker
+  - title: Second Battle of Rivas (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Second_Battle_of_Rivas
+  - title: Battle of San Jacinto (1856) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_San_Jacinto_(1856)
+  - title: Battle of Santa Rosa (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Santa_Rosa
+  - title: Juan Santamaría (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Juan_Santamar%C3%ADa
+  - title: Accessory Transit Company (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Accessory_Transit_Company
+  - title: Juan Rafael Mora Porras (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Juan_Rafael_Mora_Porras
+steps:
+  - title: The transit route and the American Phalanx
+    date: May 1854 – September 1855
+    when: "1855-06-16"
+    borders: "1855-09-03"
+    countries: [ni, us]
+    body:
+      - "From 1851 the Accessory Transit Company of the New York shipping magnate Cornelius Vanderbilt carried thousands of travellers between the American east coast and the California goldfields across Nicaragua: by river steamer up the San Juan River from Greytown (San Juan del Norte), across Lake Nicaragua to La Virgen, and by carriage road over a narrow neck of land to San Juan del Sur on the Pacific. Nicaragua itself was divided between two rival cities and parties, the Legitimists (conservatives) of Granada and the Democrats (liberals) of León. In May 1854 a civil war broke out between the Legitimist president Fruto Chamorro and the Democrats under Francisco Castellón."
+      - "Castellón’s agents signed a contract with Byron Cole, an American journalist, to bring in American “colonists” to fight for the Democrats, and Cole passed it to William Walker, a doctor, lawyer and journalist from Tennessee who had led a failed filibuster expedition to Baja California and Sonora in 1853–1854. Walker sailed from San Francisco on the brig Vesta with 57 men and landed at El Realejo on 16 June 1855. Castellón made him a colonel of the “American Phalanx”."
+      - "On 29 June Walker’s men and Democrat troops attacked the Legitimist garrison at Rivas, on the transit road, and were beaten back with the loss of two of his officers. Recruits kept coming on the transit steamers, and on 3 September 1855 Walker beat off a much larger Legitimist force at La Virgen, the transit company’s lake port, which gave him control of the transit road. Castellón died of cholera days later, and Walker, still nominally in the Democrats’ service, began to act on his own."
+    facts:
+      - [Walker lands at El Realejo, "16 June 1855, with 57 men"]
+      - [First Battle of Rivas, "29 June 1855, Legitimist victory"]
+      - [Battle of La Virgen, "3 September 1855, Walker’s victory"]
+    markers:
+      - kind: event
+        side: wk
+        name: El Realejo
+        date: 16 June 1855
+        text: Walker and his 57 men landed at this Pacific port near León.
+        lonlat: [-87.166, 12.543]
+        lp: l
+      - kind: capital
+        side: dem
+        name: León
+        date: 1854–1856
+        text: The Democrats’ city and seat of Castellón’s government.
+        lonlat: [-86.878, 12.435]
+      - kind: capital
+        side: ca
+        name: Granada
+        date: 1854–1855
+        text: The Legitimists’ city on Lake Nicaragua and seat of their government.
+        lonlat: [-85.956, 11.930]
+      - kind: battle
+        side: ca
+        name: Rivas
+        date: 29 June 1855
+        text: The Legitimist garrison beat off the attack of Walker’s Phalanx and Democrat troops.
+        lonlat: [-85.826, 11.437]
+        lp: l
+      - kind: battle
+        side: wk
+        name: La Virgen
+        date: 3 September 1855
+        text: Walker’s men beat off a larger Legitimist force at the transit company’s lake port.
+        lonlat: [-85.735, 11.383]
+        lp: b
+      - kind: event
+        name: San Juan del Sur
+        date: 1851–1856
+        text: The Pacific end of the transit route, where steamers from San Francisco called.
+        lonlat: [-85.871, 11.253]
+      - kind: event
+        name: Greytown (San Juan del Norte)
+        date: 1851–1856
+        text: The Caribbean end of the transit route at the mouth of the San Juan River, under British protection as part of the Mosquito Kingdom.
+        lonlat: [-83.705, 10.920]
+    arrows:
+      - side: wk
+        label: Walker
+        phase: 1
+        via: [[-87.17, 12.54], [-86.88, 12.43], [-86.40, 12.00], [-85.83, 11.45]]
+      - side: wk
+        phase: 2
+        via: [[-85.85, 11.40], [-85.87, 11.26], [-85.80, 11.30], [-85.74, 11.38]]
+  - title: Granada, the Rivas government and Corral’s execution
+    date: October 1855 – February 1856
+    when: "1855-10-13"
+    borders: "1855-11-08"
+    countries: [ni, us]
+    body:
+      - "On the night of 12–13 October 1855 Walker took a lake steamer of the transit company from La Virgen, landed north of Granada and seized the Legitimist capital by surprise, almost without a fight; he held the families of Legitimist leaders as hostages. When the steamer Virgen was fired on by the Legitimist fort of San Carlos, killing passengers, he had a Legitimist minister, Mateo Mayorga, shot in reprisal. The Legitimist commander, Ponciano Corral, came to terms on 23 October: a coalition government was set up with Patricio Rivas, a moderate, as provisional president, Corral as minister of war, and Walker as commander-in-chief of the army."
+      - "Days later letters from Corral to Legitimist leaders in Honduras, asking for help to get rid of the Americans, were intercepted; Walker had him tried by court-martial and shot in Granada’s main square on 8 November 1855. From then on Walker held real power. The US minister in Nicaragua, John H. Wheeler, recognised the Rivas government, and recruits, adventurers and would-be settlers arrived on every steamer, drawn by offers of land; Walker’s newspaper El Nicaraguense was printed in English and Spanish. The other Central American governments, Costa Rica above all, watched with alarm."
+      - "In February 1856 Walker allied himself with two of Vanderbilt’s former partners, Cornelius Garrison and Charles Morgan, who were fighting Vanderbilt for control of the transit company. On 18 February the Rivas government annulled the company’s charter and seized its property, handing the route to Garrison and Morgan. Vanderbilt stopped his ships and became one of Walker’s most determined enemies."
+    facts:
+      - [Granada taken, "13 October 1855"]
+      - [Agreement with Corral, "23 October 1855"]
+      - [Corral shot, "8 November 1855"]
+      - [Transit company charter annulled, "18 February 1856"]
+    markers:
+      - kind: taken
+        side: wk
+        name: Granada
+        date: 13 October 1855
+        text: Walker surprised and took the Legitimist capital from the lake.
+        lonlat: [-85.956, 11.930]
+      - kind: event
+        side: wk
+        name: Granada, main square
+        date: 8 November 1855
+        text: Ponciano Corral, the Legitimist commander turned minister of war, was shot here after a court-martial.
+        lonlat: [-85.956, 11.930]
+        lp: b
+      - kind: held
+        side: ca
+        name: Fort San Carlos
+        date: October 1855
+        text: The Legitimist fort at the outflow of the San Juan River fired on a transit steamer, killing passengers.
+        lonlat: [-84.782, 11.124]
+      - kind: event
+        side: wk
+        name: La Virgen
+        date: 12 October 1855
+        text: Walker embarked his men on the transit company’s lake steamer for the attack on Granada.
+        lonlat: [-85.735, 11.383]
+        lp: b
+    arrows:
+      - side: wk
+        label: Walker
+        via: [[-85.73, 11.38], [-85.75, 11.60], [-85.88, 11.85], [-85.94, 11.94]]
+    areas:
+      - style: occupied
+        side: wk
+        label: Held by Walker’s forces and the Rivas government (approximate)
+        atoms: [NI-GR, NI-RI, NI-MS, NI-CA, NI-MN]
+  - title: Costa Rica marches to Santa Rosa and Rivas
+    date: February – May 1856
+    when: "1856-04-11"
+    borders: "1856-04-11"
+    countries: [ni, cr]
+    body:
+      - "Costa Rica’s congress authorised war at the end of February 1856, and on 1 March the president, Juan Rafael Mora Porras, called Costa Ricans to arms against the filibusters, not against Nicaragua. Walker sent a column of a few hundred men (estimates range from about 270 to 400) under Louis Schlessinger into the Costa Rican province of Guanacaste. On 20 March, at the cattle hacienda of Santa Rosa, a larger Costa Rican force attacked them and routed them in a few minutes; the survivors fled back into Nicaragua, and a number of prisoners were shot."
+      - "Mora advanced with some 3,000 men into Nicaragua and took Rivas and La Virgen, where several American employees of the transit company were killed. On 11 April 1856 Walker attacked Rivas with about 550 men and fought his way into the town; the battle went on all day from house to house. Filibusters firing from a large wooden inn (the mesón) held up the Costa Ricans until a young drummer from Alajuela, Juan Santamaría, set fire to it with a torch and was shot dead; he became Costa Rica’s national hero. Walker withdrew to Granada that night. Losses were heavy on both sides; accounts differ widely."
+      - "Mora held Rivas, but cholera broke out among his troops, and with no help from the other Central American states he withdrew to Costa Rica in late April and May. The soldiers carried the disease home, where it killed some 9,600 people, among them many of the soldiers’ families; Mora had to wait months to fight again."
+    facts:
+      - [Costa Rica goes to war, "27 February – 1 March 1856"]
+      - [Battle of Santa Rosa, "20 March 1856, Costa Rican victory"]
+      - [Second Battle of Rivas, "11 April 1856, Costa Rican victory"]
+      - [Cholera deaths in Costa Rica, "about 9,600"]
+    markers:
+      - kind: battle
+        side: ca
+        name: Santa Rosa
+        date: 20 March 1856
+        text: Costa Rican troops routed Schlessinger’s filibuster column at this cattle hacienda in Guanacaste.
+        lonlat: [-85.618, 10.838]
+      - kind: battle
+        side: ca
+        name: Rivas
+        date: 11 April 1856
+        text: Walker attacked Mora’s army in the town and was driven off after a day of street fighting; Juan Santamaría was killed setting fire to the mesón.
+        lonlat: [-85.826, 11.437]
+        lp: l
+      - kind: taken
+        side: ca
+        name: La Virgen
+        date: 7 April 1856
+        text: Costa Rican troops took the transit company’s lake port.
+        lonlat: [-85.735, 11.383]
+        lp: b
+      - kind: capital
+        side: ca
+        name: San José
+        date: "1856"
+        text: The Costa Rican capital, from which Mora set out with the army.
+        lonlat: [-84.083, 9.933]
+      - kind: event
+        side: ca
+        name: Alajuela
+        date: "1856"
+        text: Juan Santamaría’s home town.
+        lonlat: [-84.214, 10.016]
+        lp: l
+    arrows:
+      - side: wk
+        label: Schlessinger
+        phase: 1
+        via: [[-85.82, 11.43], [-85.70, 11.10], [-85.63, 10.85]]
+      - side: ca
+        label: Mora
+        phase: 1
+        via: [[-84.08, 9.93], [-84.80, 10.15], [-85.45, 10.60], [-85.62, 10.84]]
+      - side: ca
+        label: Mora
+        phase: 2
+        via: [[-85.62, 10.84], [-85.70, 11.10], [-85.82, 11.42]]
+      - side: wk
+        label: Walker
+        phase: 3
+        via: [[-85.95, 11.92], [-85.95, 11.70], [-85.86, 11.47]]
+  - title: President Walker, slavery and San Jacinto
+    date: June – September 1856
+    when: "1856-07-12"
+    borders: "1856-09-14"
+    countries: [ni, us, gt, sv]
+    body:
+      - "In June 1856 President Rivas broke with Walker and fled to León, then joined the Legitimists. Walker held an election in the areas he controlled, was declared elected, and was inaugurated president of Nicaragua in Granada on 12 July 1856. His government decreed the confiscation of the property of his opponents, made English an official language alongside Spanish, and on 22 September 1856 repealed Nicaragua’s laws against slavery, opening the way to bring enslaved people into Nicaragua; the decree won Walker support in the American South. In May the government of President Franklin Pierce had received the envoy of the Rivas–Walker government, the priest Agustín Vijil, in Washington."
+      - "The other Central American states now acted together. Guatemala sent some 500 men under Mariano Paredes and El Salvador about 700 under Ramón Belloso; they reached León in July, where Democrats and Legitimists agreed to make common cause, and on 12 September 1856 the Nicaraguan factions and their allies signed a pact to fight together. Honduran troops joined later in the year."
+      - "On the cattle hacienda of San Jacinto, north-east of Managua, a Legitimist detachment of about 160 men under Colonel José Dolores Estrada held a corral wall across the road to Chontales. On 14 September 1856 some 300 filibusters under Byron Cole attacked and were routed after several hours; Cole was killed in the pursuit. A soldier, Andrés Castro, is remembered for felling an attacker with a stone when his musket misfired. San Jacinto became Nicaragua’s national day of victory."
+    facts:
+      - [Walker inaugurated president, "12 July 1856"]
+      - [Slavery decree, "22 September 1856"]
+      - [Battle of San Jacinto, "14 September 1856, Nicaraguan victory"]
+    markers:
+      - kind: battle
+        side: ca
+        name: San Jacinto
+        date: 14 September 1856
+        text: Estrada’s Legitimist detachment routed Byron Cole’s filibusters at this hacienda (marker approximate).
+        lonlat: [-86.02, 12.26]
+      - kind: capital
+        side: wk
+        name: Granada
+        date: July 1856
+        text: Walker was inaugurated president of Nicaragua here on 12 July 1856.
+        lonlat: [-85.956, 11.930]
+      - kind: held
+        side: ca
+        name: León
+        date: July 1856
+        text: Guatemalan and Salvadoran troops arrived here and joined the Democrats, who had broken with Walker.
+        lonlat: [-86.878, 12.435]
+      - kind: event
+        side: wk
+        name: Managua
+        date: "1856"
+        text: Held by Walker’s forces, between León and Granada.
+        lonlat: [-86.273, 12.136]
+        lp: l
+    arrows:
+      - side: ca
+        label: Paredes and Belloso
+        phase: 1
+        via: [[-87.30, 13.10], [-87.15, 12.75], [-86.88, 12.45]]
+      - side: wk
+        label: Cole
+        phase: 2
+        via: [[-86.27, 12.13], [-86.10, 12.19], [-86.03, 12.25]]
+  - title: Masaya and the burning of Granada
+    date: October – December 1856
+    when: "1856-11-22"
+    borders: "1856-12-14"
+    countries: [ni, cr, gt, sv, hn]
+    body:
+      - "The allied armies moved south from León and occupied Masaya in late September 1856. While Walker attacked them there in October, Legitimist troops broke into Granada; he hurried back and retook it, but a second assault on Masaya in mid-November also failed with heavy losses. Costa Rica had re-entered the war under General José María Cañas and retaken the transit road at La Virgen and San Juan del Sur. On 23 November, in the war’s only naval action, Walker’s schooner Granada blew up the Costa Rican brig Once de Abril off San Juan del Sur."
+      - "Walker decided to abandon Granada and move his base to Rivas, near the transit route. He ordered Charles Frederick Henningsen, a British-born veteran of wars in Spain and Hungary, to destroy the city. From 22 November Henningsen’s men burned and blew up Granada, the old colonial capital of the Legitimists, building by building, while allied troops of all five states closed in. Besieged around the church of Guadalupe and hit by cholera and hunger, the garrison held out until Walker landed a relief force from the lake, and on 14 December Henningsen embarked the survivors. On a lance by the ruins his men left a sign: “Aquí fue Granada” (“Here was Granada”)."
+    facts:
+      - [Battles of Masaya, "October and 15–18 November 1856"]
+      - [Naval action off San Juan del Sur, "23 November 1856"]
+      - [Burning and siege of Granada, "22 November – 14 December 1856"]
+    markers:
+      - kind: battle
+        side: ca
+        name: Masaya
+        date: October and November 1856
+        text: The allied armies held the town against two attacks by Walker.
+        lonlat: [-86.094, 11.975]
+        lp: l
+      - kind: siege
+        side: wk
+        name: Granada
+        date: 22 November – 14 December 1856
+        text: Henningsen’s men burned the city and held out round the church of Guadalupe until evacuated across the lake.
+        lonlat: [-85.956, 11.930]
+      - kind: naval
+        side: wk
+        name: Off San Juan del Sur
+        date: 23 November 1856
+        text: Walker’s schooner Granada sank the Costa Rican brig Once de Abril.
+        lonlat: [-85.92, 11.23]
+        lp: l
+      - kind: taken
+        side: ca
+        name: La Virgen
+        date: November 1856
+        text: Cañas’s Costa Rican troops retook the transit road.
+        lonlat: [-85.735, 11.383]
+      - kind: held
+        side: wk
+        name: Rivas
+        date: December 1856
+        text: Walker’s new base near the transit road.
+        lonlat: [-85.826, 11.437]
+        lp: l
+    arrows:
+      - side: ca
+        phase: 1
+        via: [[-86.88, 12.43], [-86.55, 12.20], [-86.27, 12.10], [-86.10, 11.98]]
+      - side: ca
+        label: Cañas
+        phase: 1
+        via: [[-85.62, 10.84], [-85.75, 11.15], [-85.74, 11.37]]
+      - side: wk
+        label: Walker
+        phase: 2
+        via: [[-85.82, 11.44], [-85.75, 11.65], [-85.90, 11.90]]
+      - side: wk
+        label: Henningsen
+        phase: 3
+        via: [[-85.94, 11.92], [-85.85, 11.75], [-85.80, 11.55], [-85.82, 11.45]]
+  - title: The San Juan River campaign
+    date: December 1856 – April 1857
+    when: "1856-12-22"
+    borders: "1857-01-15"
+    countries: [ni, cr, us]
+    body:
+      - "Walker’s lifeline was the San Juan River, up which recruits and supplies came from New York and New Orleans by the transit steamers he controlled. Vanderbilt’s agent Sylvanus H. Spencer, who knew the river, offered his help to Costa Rica. In December 1856 a Costa Rican force under Colonel Pedro Barillier and Major Máximo Blanco, with Spencer, went down the San Carlos River by canoe from the Costa Rican highlands. At La Trinidad, where the Sarapiquí joins the San Juan, it overran Walker’s post on 22 December, and at Greytown it captured the river steamers."
+      - "Using the captured steamers, the Costa Ricans went up the river, took the fort at Castillo Viejo and Fort San Carlos at the lake’s outflow at the turn of the year, and seized Walker’s lake steamers, cutting his base at Rivas off from the Caribbean. Reinforcements for Walker arriving at Greytown under Samuel Lockridge tried for months to fight their way up the river, but were stopped at Castillo Viejo and gave up in April 1857 after a boiler explosion killed many of them."
+    facts:
+      - [La Trinidad (Hipp’s Point) taken, "22 December 1856"]
+      - [River and lake steamers captured, "December 1856 – January 1857"]
+      - [Lockridge’s relief fails, "April 1857"]
+    markers:
+      - kind: taken
+        side: ca
+        name: La Trinidad (Hipp’s Point)
+        date: 22 December 1856
+        text: Costa Rican troops overran Walker’s post where the Sarapiquí joins the San Juan.
+        lonlat: [-83.94, 10.72]
+        lp: b
+      - kind: taken
+        side: ca
+        name: Greytown (San Juan del Norte)
+        date: December 1856
+        text: Spencer and the Costa Ricans captured the transit company’s river steamers here.
+        lonlat: [-83.705, 10.920]
+      - kind: taken
+        side: ca
+        name: Castillo Viejo
+        date: December 1856 – January 1857
+        text: The old Spanish fort on the San Juan rapids, taken by the Costa Ricans and held against Lockridge’s relief force.
+        lonlat: [-84.400, 11.016]
+      - kind: taken
+        side: ca
+        name: Fort San Carlos
+        date: January 1857
+        text: The fort at the outflow of Lake Nicaragua, taken with Walker’s lake steamers.
+        lonlat: [-84.782, 11.124]
+        lp: t
+    arrows:
+      - side: ca
+        label: Barillier and Spencer
+        phase: 1
+        via: [[-84.45, 10.45], [-84.30, 10.65], [-84.10, 10.75], [-83.94, 10.72]]
+      - side: ca
+        phase: 2
+        via: [[-83.94, 10.72], [-83.80, 10.85], [-83.71, 10.92]]
+      - side: ca
+        phase: 3
+        via: [[-83.94, 10.72], [-84.20, 10.85], [-84.40, 11.01], [-84.78, 11.12]]
+      - side: wk
+        label: Lockridge
+        phase: 4
+        via: [[-83.71, 10.92], [-83.94, 10.73], [-84.20, 10.87], [-84.38, 11.01]]
+    areas:
+      - style: occupied
+        side: ca
+        label: San Juan River held by Costa Rica (approximate)
+        atoms: [NI-SJ]
+  - title: The siege of Rivas and Walker’s surrender
+    date: January – May 1857
+    when: "1857-05-01"
+    borders: "1857-05-01"
+    countries: [ni, cr, gt, sv, hn, us]
+    body:
+      - "Cut off at Rivas with a few hundred men, many of them sick, Walker kept up the fight for four more months. The allied armies, commanded from early 1857 by the Costa Rican general José Joaquín Mora, the president’s brother, closed in from San Jorge on the lake shore and from the transit road; Henningsen and Walker attacked their lines at San Jorge in January and March and were repulsed with losses. The allies offered free passage home to deserters, and many took it."
+      - "On 1 May 1857, with food and ammunition almost gone, Walker surrendered, not to the Central Americans but to Commander Charles Henry Davis of the US Navy sloop St. Mary’s, who had arranged the terms with the allies. Walker and his officers were taken off at San Juan del Sur, and the remaining men, many wounded or sick, were shipped home through Greytown and Panama. Nicaragua emerged ruined and with Granada in ashes; the Legitimist general Tomás Martínez and the Democrat Máximo Jerez shared power, and from 1857 Martínez governed as president from Managua, chosen as capital as a compromise between León and Granada."
+    facts:
+      - [Battles of San Jorge, "January – March 1857"]
+      - [Walker surrenders, "1 May 1857, to Commander Davis, US Navy"]
+      - [Walker’s men in Rivas at the end, "a few hundred"]
+    markers:
+      - kind: siege
+        side: ca
+        name: Rivas
+        date: March – 1 May 1857
+        text: The allied armies besieged Walker here until he surrendered to Commander Davis of the US Navy.
+        lonlat: [-85.826, 11.437]
+        lp: l
+      - kind: battle
+        side: ca
+        name: San Jorge
+        date: January – March 1857
+        text: The allies’ lake-shore base beat off filibuster attacks.
+        lonlat: [-85.800, 11.455]
+        lp: t
+      - kind: event
+        side: wk
+        name: San Juan del Sur
+        date: May 1857
+        text: Walker and his officers embarked here after the surrender.
+        lonlat: [-85.871, 11.253]
+      - kind: capital
+        side: ca
+        name: Managua
+        date: from 1857
+        text: Chosen as Nicaragua’s capital after the war, a compromise between León and Granada.
+        lonlat: [-86.273, 12.136]
+    arrows:
+      - side: ca
+        label: J. J. Mora
+        phase: 1
+        via: [[-85.95, 11.75], [-85.85, 11.58], [-85.80, 11.46]]
+      - side: wk
+        label: Walker
+        phase: 2
+        via: [[-85.83, 11.43], [-85.86, 11.33], [-85.87, 11.26]]
+  - title: Walker’s last expeditions
+    date: November 1857 – September 1860
+    when: "1860-09-12"
+    borders: "1860-09-12"
+    countries: [ni, hn, cr, us]
+    body:
+      - "Received as a hero in New Orleans and the South, Walker sailed again in November 1857 and landed at Punta Arenas opposite Greytown with a few hundred men, but on 8 December Commodore Hiram Paulding of the US Navy landed sailors and marines, arrested him and sent him back to the United States for violating the neutrality laws. President James Buchanan disowned Paulding’s action but did not support Walker. In 1858 Costa Rica and Nicaragua settled their border in the Cañas–Jerez Treaty, along the San Juan River and the southern shore of Lake Nicaragua."
+      - "In 1860 Walker tried once more, this time through Honduras, hoping to reach Nicaragua with the help of the English-speaking settlers of the Bay Islands, which Britain was handing over to Honduras. He took the port of Trujillo on 6 August 1860, but the British commander Nowell Salmon of HMS Icarus demanded his surrender. Walker fled east along the coast and then gave himself up to Salmon, believing he would be protected; Salmon handed him over to the Honduran authorities, and he was shot at Trujillo on 12 September 1860, aged 36."
+    facts:
+      - [Arrested by Commodore Paulding, "8 December 1857"]
+      - [Cañas–Jerez Treaty, "15 April 1858"]
+      - [Trujillo taken, "6 August 1860"]
+      - [Walker executed, "12 September 1860, Trujillo"]
+    markers:
+      - kind: event
+        side: ca
+        name: Punta Arenas (Greytown)
+        date: 8 December 1857
+        text: Commodore Paulding’s sailors and marines arrested Walker and his men here.
+        lonlat: [-83.70, 10.93]
+      - kind: taken
+        side: wk
+        name: Trujillo
+        date: 6 August 1860
+        text: Walker’s last expedition took the Honduran port; he was shot here on 12 September 1860.
+        lonlat: [-85.954, 15.917]
+    arrows:
+      - side: wk
+        label: Walker
+        via: [[-86.40, 16.40], [-86.15, 16.10], [-85.96, 15.93]]

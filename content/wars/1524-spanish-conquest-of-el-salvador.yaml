@@ -1,0 +1,151 @@
+id: spanish-conquest-of-el-salvador
+name: Spanish conquest of El Salvador
+start: "1524-06"
+end: "1539"
+tier: B
+summary: "The fifteen-year conquest of Cuzcatlan, the land of the Nahua-speaking Pipil between the Paz and Lempa rivers, and of the Lenca east of the Lempa, in today’s El Salvador. In June 1524 Pedro de Alvarado crossed from Guatemala with some 250 Spaniards and thousands of Guatemalan and Mexican allies, won hard battles at Acajutla, where he was lamed for life, and Tacuzcalco, and reached the town of Cuzcatlan, but its people had fled to the hills and he withdrew after 17 days. A Spanish town, San Salvador, founded in 1525, was destroyed in a general Pipil rising, and it took Diego and Pedro de Alvarado two years of campaigning against fortified mountain strongholds before San Salvador was re-established on 1 April 1528. In 1529–1530 Spaniards from Pedrarias Dávila’s Nicaragua tried to take the province and were driven out. East of the Lempa, San Miguel was founded in 1530; in 1537 the Lenca besieged it as part of the rising led by Lempira in Honduras, and only by 1539 was the region considered pacified. Epidemics, war, slaving and forced labour sharply reduced the Indigenous population."
+countries: [sv, gt, hn]
+sides:
+  - id: esp
+    name: Spain (Pedro, Gonzalo and Diego de Alvarado, with Guatemalan and Mexican allies)
+    polities: [spain, captaincy-general-of-guatemala, tlaxcala]
+    ink: gold
+    moves: Spanish and allied moves
+    success: Spanish success
+  - id: pip
+    name: Pipil of Cuzcatlan
+    polities: [cuzcatlan]
+    ink: brown
+    moves: Pipil moves
+    success: Pipil success
+  - id: len
+    name: Lenca
+    polities: [lenca]
+    ink: olive
+    moves: Lenca moves
+    success: Lenca success
+notes:
+  - "The course of Alvarado’s 1524 campaign is known mainly from his own letter to Cortés of July 1524; the rest of the conquest comes from Spanish legal records and later chroniclers. Atlácatl, often named as the Pipil leader who resisted Alvarado, does not appear in the earliest sources and may be a later tradition; the warrior Atonal, said to have wounded Alvarado, is likewise known from later accounts."
+  - "Estimates of the population of El Salvador at contact range from about 130,000 to a million; an epidemic, probably smallpox, may already have killed a large part of it in 1520–1521, before the Spaniards arrived."
+sources:
+  - title: Spanish conquest of El Salvador (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Spanish_conquest_of_El_Salvador
+  - title: Pipil people (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Pipil_people
+  - title: Pedro de Alvarado (Britannica)
+    url: https://www.britannica.com/biography/Pedro-de-Alvarado
+  - title: Ciudad Vieja, El Salvador (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ciudad_Vieja,_El_Salvador
+steps:
+  - title: Acajutla and Tacuzcalco
+    date: June – July 1524
+    when: "1524-06-08"
+    borders: "1524-06-30"
+    countries: [sv, gt]
+    body:
+      - "After conquering the K’iche’ and the coastal Pipil of Guatemala, Pedro de Alvarado marched into Cuzcatlan in June 1524 with about 250 Spaniards, 100 of them mounted, and some 5,000 Kaqchikel and Mexican allies. He crossed the Río Paz on 6 June and found the first towns abandoned. On 8 June, at Acajutla near the coast, a large Pipil army armoured in thick cotton met him on the plain. Alvarado feigned a retreat to draw it into open ground, then turned his horsemen on it; the Pipil were cut down, but an arrow pierced Alvarado’s thigh and left him with a limp for the rest of his life."
+      - "About a week later, at Tacuzcalco, near today’s Sonsonate, a second Pipil army was routed by the cavalry under Alvarado’s brothers. The Pipil then changed their tactics: when the Spaniards marched on through Miahuatlan to the town of Cuzcatlan, they found it empty, its people gone to the mountains, from where they raided the invaders. Alvarado summoned the lords to submit, condemned them in their absence as rebels and enslaved those his men captured. After 17 days, with the rains setting in, he returned to Guatemala."
+    facts:
+      - [Battle of Acajutla, "8 June 1524"]
+      - [Battle of Tacuzcalco, "about 13 June 1524"]
+      - [Alvarado’s army, "about 250 Spaniards and 5,000 allies"]
+    markers:
+      - kind: battle
+        side: esp
+        name: Acajutla
+        date: 8 June 1524
+        text: Alvarado defeated the Pipil army but was wounded in the leg.
+        lonlat: [-89.828, 13.592]
+        lp: b
+      - kind: battle
+        side: esp
+        name: Tacuzcalco
+        date: about 13 June 1524
+        text: The Spanish cavalry routed a second Pipil army (marker approximate).
+        lonlat: [-89.72, 13.70]
+      - kind: event
+        side: pip
+        name: Cuzcatlan
+        date: June 1524
+        text: The Pipil capital, abandoned by its people; Alvarado stayed 17 days and withdrew.
+        lonlat: [-89.252, 13.673]
+    arrows:
+      - side: esp
+        label: Alvarado
+        phase: 1
+        via: [[-90.40, 13.95], [-90.12, 13.78], [-89.95, 13.66], [-89.83, 13.60]]
+      - side: esp
+        phase: 2
+        via: [[-89.82, 13.61], [-89.72, 13.70], [-89.50, 13.70], [-89.27, 13.68]]
+  - title: San Salvador and the Pipil rising
+    date: 1525–1530
+    when: "1528-04-01"
+    borders: "1530-04"
+    countries: [sv, gt]
+    body:
+      - "In early 1525 Gonzalo de Alvarado founded a Spanish town, San Salvador, in Cuzcatlan; its exact site is unknown. In 1526 a general Pipil rising destroyed it. Diego de Alvarado led an expedition to retake the province, and Pedro de Alvarado came himself in 1526 and again in 1528. The Pipil fought from fortified hilltops, the peñoles; at one of them, Cinacantan, the Spaniards built a siege tower to storm it. On 1 April 1528 Diego de Alvarado re-established San Salvador in the valley of La Bermuda, south of today’s Suchitoto, at the site now called Ciudad Vieja, and gave its people in encomienda."
+      - "Spaniards from Nicaragua also wanted the province. In 1529 Pedrarias Dávila, governor of Nicaragua, sent Martín Estete, who seized Diego de Rojas, a captain from Guatemala fighting the Pipil, and in early 1530 camped at Perulapán, near San Salvador, which he called Ciudad de los Caballeros. San Salvador’s settlers would not support him, and when Francisco López arrived from Guatemala with 30 horsemen and some foot soldiers in March 1530, Estete fled east with some 2,000 Pipil captives to sell as slaves. López caught up with him beyond the Lempa and freed the captured captain, Diego de Rojas; Pedrarias’s claim came to nothing, and the province stayed under Guatemala."
+    facts:
+      - [San Salvador founded, "1525"]
+      - [Pipil rising, "1526"]
+      - [San Salvador re-established, "1 April 1528"]
+      - [Estete driven out, "March 1530"]
+    markers:
+      - kind: capital
+        side: esp
+        name: San Salvador (Ciudad Vieja)
+        date: 1528–1545
+        text: The Spanish town re-established by Diego de Alvarado; it moved to its present site in 1545.
+        lonlat: [-89.03, 13.86]
+      - kind: event
+        side: pip
+        name: Cuzcatlan
+        date: 1526
+        text: The Pipil rose and destroyed the first San Salvador, whose site is unknown.
+        lonlat: [-89.252, 13.673]
+        lp: b
+      - kind: event
+        name: Perulapán
+        date: early 1530
+        text: Martín Estete, sent from Nicaragua by Pedrarias Dávila, camped here and tried to claim the province.
+        lonlat: [-89.05, 13.77]
+        lp: l
+    arrows:
+      - side: esp
+        label: Diego de Alvarado
+        via: [[-90.40, 14.10], [-89.80, 14.00], [-89.30, 13.90], [-89.05, 13.86]]
+      - side: esp
+        label: Estete’s retreat
+        via: [[-89.05, 13.77], [-88.80, 13.65], [-88.40, 13.55], [-87.90, 13.40]]
+  - title: San Miguel and the Lenca rising
+    date: 1530–1539
+    when: "1537-03-27"
+    borders: "1538"
+    countries: [sv, hn]
+    body:
+      - "East of the Lempa lived the Lenca. On 21 November 1530, on Pedro de Alvarado’s orders, Luis de Moscoso founded San Miguel there, to guard the province against Nicaragua and to serve as a base against the Lenca. The town was poorly held and was refounded by Cristóbal de la Cueva on 15 April 1535 as San Miguel de la Frontera."
+      - "In 1537 the Lenca rose, as part of the great rising led by Lempira in Honduras. On 27 March 1537 a Lenca army besieged San Miguel for three days and killed some 50 to 60 colonists before reinforcements from Guatemala and a troop from San Salvador under Antonio de Quintanilla drove it off. Men from San Salvador then helped Francisco de Montejo, governor of Honduras, against Lempira’s stronghold, which fell in 1538. By 1539 the Spaniards considered Cuzcatlan pacified; in 1546 San Salvador, moved in 1545 to its present site, was made a city."
+    facts:
+      - [San Miguel founded, "21 November 1530"]
+      - [Lenca siege of San Miguel, "27 March 1537"]
+      - [Region considered pacified, "1539"]
+    link: { href: "#/war/spanish-conquest-of-honduras", text: The Spanish conquest of Honduras and Lempira’s war }
+    markers:
+      - kind: siege
+        side: esp
+        name: San Miguel
+        date: 27–29 March 1537
+        text: The Lenca besieged the Spanish town for three days before reinforcements arrived.
+        lonlat: [-88.177, 13.483]
+      - kind: held
+        side: esp
+        name: San Salvador
+        date: "1537"
+        text: Antonio de Quintanilla led a troop from here to relieve San Miguel.
+        lonlat: [-89.03, 13.86]
+    arrows:
+      - side: len
+        via: [[-88.30, 13.95], [-88.25, 13.70], [-88.19, 13.50]]
+      - side: esp
+        label: Quintanilla
+        via: [[-89.03, 13.86], [-88.70, 13.70], [-88.40, 13.55], [-88.20, 13.49]]

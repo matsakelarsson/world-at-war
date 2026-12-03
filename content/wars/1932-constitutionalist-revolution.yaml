@@ -1,0 +1,144 @@
+id: constitutionalist-revolution
+name: Constitutionalist Revolution
+start: "1932-07-09"
+end: "1932-10-02"
+tier: B
+summary: "The armed uprising of the state of São Paulo against the provisional government of Getúlio Vargas from July to October 1932, the largest military conflict in Brazil in the twentieth century. Vargas, who had come to power in the Revolution of 1930, ruled by decree, had closed Congress and the state assemblies and sent federal interventors to govern São Paulo, Brazil’s richest state and the home of the old coffee elite. Paulistas of all parties demanded a constitution and a civilian governor from São Paulo. On 23 May 1932 four young men were shot dead in a demonstration in the city, and their initials, MMDC, named the movement that organised the revolt. It broke out on 9 July under Generals Isidoro Dias Lopes and Bertoldo Klinger and Colonel Euclides Figueiredo, with the state’s militia, the Força Pública, and tens of thousands of volunteers. The expected support of Minas Gerais and Rio Grande do Sul never came, and only the south of Mato Grosso joined. Blockaded by sea and outnumbered perhaps two to one, the Paulistas fought on three fronts for nearly three months before the Força Pública signed a separate armistice at Cruzeiro on 2 October. Official figures put the dead at some 2,000 on the two sides; other estimates are higher. Vargas called elections to a Constituent Assembly in 1933, and Brazil received a new constitution in 1934."
+countries: [br]
+sides:
+  - id: sp
+    name: São Paulo constitutionalists (with the south of Mato Grosso)
+    polities: [paulista-constitutionalists]
+    ink: red
+    moves: Constitutionalist moves
+    success: Constitutionalist success
+  - id: br
+    name: Brazil (Vargas’s provisional government, with Minas Gerais and Rio Grande do Sul)
+    polities: [brazil]
+    ink: green
+    moves: Federal moves
+    success: Federal success
+notes:
+  - "Numbers differ between sources: the constitutionalists fielded some 35,000 to 40,000 volunteers and about 10,000 men of the Força Pública, against federal forces estimated at 80,000 to 100,000 by the end. Official death tolls (934 Paulistas, about 1,050 federal soldiers) are disputed; some estimates for São Paulo reach 2,200 to 2,500."
+  - "São Paulo commemorates 9 July as a state holiday; Paulistas often call the conflict the Revolução Constitucionalista, while it is also known as the Guerra Paulista. São Paulo and the south of Mato Grosso are shown as held by the constitutionalists for the duration of the war."
+sources:
+  - title: Constitutionalist Revolution (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Constitutionalist_Revolution
+  - title: Revolução Constitucionalista de 1932 (Portuguese Wikipedia)
+    url: https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Constitucionalista_de_1932
+  - title: Getúlio Vargas (Britannica)
+    url: https://www.britannica.com/biography/Getulio-Vargas
+  - title: MMDC (Wikipedia)
+    url: https://en.wikipedia.org/wiki/MMDC
+steps:
+  - title: São Paulo rises
+    date: May – July 1932
+    when: "1932-07-09"
+    borders: "1932-07-15"
+    countries: [br]
+    body:
+      - "The Revolution of 1930 had ended the dominance of São Paulo’s coffee planters, and the Depression had ruined coffee prices. Vargas’s provisional government ruled without a constitution, and the interventors he sent to São Paulo, first the tenente João Alberto Lins de Barros, offended the state’s parties and its middle class alike. In February 1932 the two main Paulista parties, old rivals, formed a United Front to demand a constitution and self-government. Vargas named a civilian Paulista, Pedro de Toledo, as interventor and set a date for elections, but too late to calm the state. On 23 May, during demonstrations in the city of São Paulo, supporters of the government fired on a crowd attacking their offices; four young men, Martins, Miragaia, Dráusio and Camargo, were killed, and the secret organisation MMDC, named after them, began to recruit and arm volunteers."
+      - "The conspirators counted on Minas Gerais and on Flores da Cunha, interventor of Rio Grande do Sul, and on General Bertoldo Klinger, commander in Mato Grosso, who was dismissed for insubordination days before the rising. The revolt began that night: on 9 July the Força Pública and the army garrison of São Paulo declared for the constitution, and Pedro de Toledo was acclaimed governor. But Minas Gerais and Rio Grande do Sul stayed loyal to Vargas, and São Paulo found itself alone, with only the south of Mato Grosso, where Klinger’s supporters proclaimed a State of Maracaju with its capital at Campo Grande. A column sent towards Rio along the Paraíba valley stopped near the state border while the federal government gathered its forces."
+    facts:
+      - [Deaths in the demonstration (MMDC), "23 May 1932"]
+      - [Revolt begins, "9 July 1932"]
+      - [Constitutionalist forces, "some 35,000–40,000 volunteers and 10,000 Força Pública (estimates)"]
+    markers:
+      - kind: capital
+        side: sp
+        name: São Paulo
+        date: 9 July 1932
+        text: The Força Pública and the army garrison declared for the constitution, and Pedro de Toledo was acclaimed governor.
+        lonlat: [-46.63, -23.55]
+      - kind: capital
+        side: br
+        name: Rio de Janeiro
+        date: 1932
+        text: The federal capital, seat of Vargas’s provisional government.
+        lonlat: [-43.18, -22.91]
+      - kind: event
+        side: sp
+        name: Campo Grande
+        date: July 1932
+        text: Supporters of the revolt in the south of Mato Grosso proclaimed a State of Maracaju here.
+        lonlat: [-54.62, -20.47]
+      - kind: event
+        side: br
+        name: Belo Horizonte
+        date: July 1932
+        text: The government of Minas Gerais, which the Paulistas had counted on, stayed with Vargas.
+        lonlat: [-43.94, -19.92]
+    arrows:
+      - side: sp
+        label: Euclides Figueiredo
+        via: [[-46.63, -23.55], [-45.90, -23.18], [-45.20, -22.80], [-44.80, -22.55]]
+    areas:
+      - style: occupied
+        side: sp
+        label: Held by the constitutionalists
+        atoms: [BR-SP, BR-MS]
+  - title: Three fronts and the Cruzeiro armistice
+    date: July – October 1932
+    when: "1932-10-02"
+    borders: "1932-10-02"
+    countries: [br]
+    body:
+      - "The federal army under General Pedro Aurélio de Góis Monteiro, with state forces from Minas Gerais and Rio Grande do Sul, attacked from three sides. In the Paraíba valley, the main front, federal troops pushed the Paulistas back from the Rio border towards Cruzeiro and Lorena in weeks of trench fighting, while the defenders held the railway tunnel through the Serra da Mantiqueira on the Minas border for weeks. On the southern front, troops from Rio Grande do Sul and Paraná took Itararé and fought their way to Buri and Capão Bonito. On the eastern front, along the border with Minas Gerais, federal forces advanced towards Campinas. The navy blockaded Santos, and aircraft on both sides bombed and strafed troops and towns."
+      - "São Paulo’s industry turned to war production, making armoured trains, shells and even a wooden rattle, the matraca, that imitated machine-gun fire; in the “Gold for the Good of São Paulo” campaign people gave their wedding rings to pay for the war. But the state was short of weapons and ammunition and could not replace its losses. At the end of September, with federal troops closing in, Klinger asked for an armistice; on 2 October 1932 the commander of the Força Pública, Colonel Herculano de Carvalho e Silva, signed a separate convention with Góis Monteiro at Cruzeiro, and the revolt collapsed. Its leaders were exiled to Portugal. Vargas appointed a Paulista civilian interventor, held elections to a Constituent Assembly in May 1933 and accepted a new constitution in July 1934, before closing Congress again in the Estado Novo coup of 1937."
+    facts:
+      - [Convention of Cruzeiro, "2 October 1932"]
+      - [Paulista dead, "934 (official); up to about 2,500 (estimates)"]
+      - [Federal dead, "about 1,050 (reported)"]
+      - [New constitution, "16 July 1934"]
+    markers:
+      - kind: treaty
+        side: br
+        name: Cruzeiro
+        date: 2 October 1932
+        text: The commander of the Força Pública signed a separate armistice with the federal army, ending the revolt.
+        lonlat: [-44.96, -22.58]
+      - kind: battle
+        side: sp
+        name: Túnel da Mantiqueira
+        date: July – August 1932
+        text: Constitutionalist troops held the railway tunnel on the border with Minas Gerais for weeks (marker approximate).
+        lonlat: [-45.03, -22.42]
+        lp: t
+      - kind: taken
+        side: br
+        name: Itararé
+        date: July 1932
+        text: Federal troops from the south entered São Paulo state here.
+        lonlat: [-49.33, -24.11]
+      - kind: battle
+        side: br
+        name: Buri
+        date: August – September 1932
+        text: Federal forces fought their way through the constitutionalist lines on the southern front.
+        lonlat: [-48.59, -23.80]
+      - kind: event
+        side: br
+        name: Santos
+        date: July – October 1932
+        text: The federal navy blockaded the port, cutting São Paulo off from imports of arms.
+        lonlat: [-46.33, -23.96]
+        lp: b
+      - kind: event
+        side: sp
+        name: Campinas
+        date: September 1932
+        text: The main city behind the eastern front, bombed by federal aircraft.
+        lonlat: [-47.06, -22.91]
+    arrows:
+      - side: br
+        label: Góis Monteiro
+        via: [[-44.45, -22.47], [-44.70, -22.55], [-44.95, -22.60], [-45.20, -22.75]]
+      - side: br
+        via: [[-49.80, -24.60], [-49.33, -24.11], [-48.90, -23.90], [-48.40, -23.70]]
+      - side: br
+        via: [[-46.20, -21.80], [-46.60, -22.20], [-46.90, -22.60]]
+    areas:
+      - style: occupied
+        side: sp
+        label: Held by the constitutionalists
+        atoms: [BR-SP, BR-MS]

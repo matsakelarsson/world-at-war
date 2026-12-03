@@ -304,6 +304,102 @@ steps:
         side: central
         label: Luxembourg, occupied by Germany from 2 August 1914
         atoms: [LU-D, LU-G, LU-L]
+  - title: Africa, Asia and the Pacific
+    date: August 1914 – November 1918
+    when: "1914-08-06"
+    borders: "1914-08-05"
+    countries: [tg, gh, bj, cm, ng, na, za, tz, ke, mz, mw, zm, rw, bi, cn, jp, pg, ws, nz, au, mh, fm, pw, mp, in, my, gb, de, fr, be, pt]
+    side_names:
+      entente: Allied success
+      central: German success
+    move_names:
+      entente: Allied moves
+      central: German moves
+    body:
+      - The war reached every German colony within weeks. In West Africa, British and French troops overran Togoland, whose powerful radio station at Kamina linked Berlin with the colonies, and the Germans there surrendered on 26 August 1914. Kamerun took longer; British, French and Belgian forces took the port of Duala on 27 September, but the last German troops held out in the interior until February 1916, when most crossed into Spanish Guinea. South Africa’s invasion of German South West Africa was delayed by a rising of Boer rebels, and Louis Botha’s army took Windhoek on 12 May 1915 and received the German surrender on 9 July. These are told as the Togoland, Kamerun and South West Africa campaigns.
+      - In German East Africa a British and Indian landing at Tanga was beaten off on 2–5 November 1914. Paul von Lettow-Vorbeck’s Schutztruppe, most of them African soldiers (askaris), then fought a long war of movement against British, South African, Indian, African, Belgian and Portuguese forces, crossed into Portuguese Mozambique in 1917 and back into Northern Rhodesia, and surrendered at Abercorn only on 25 November 1918, two weeks after the armistice. Hundreds of thousands of African carriers were pressed into service on both sides, and they and the civilians of the region died in great numbers of disease and hunger, as the story of the East African campaign tells.
+      - Japan, Britain’s ally, declared war on Germany on 23 August 1914, and with a small British force it took the German naval base of Tsingtao in China on 7 November, after a siege. Its navy occupied Germany’s islands in Micronesia in October. New Zealand troops landed unopposed in German Samoa on 29 August, and an Australian force fought its way to the radio station at Bita Paka on 11 September and took German New Guinea within days. At sea, the cruiser Emden raided the Indian Ocean, shelling Madras and sinking ships at Penang, until HMAS Sydney destroyed it at the Cocos Islands on 9 November; Maximilian von Spee’s squadron beat the British at Coronel off Chile on 1 November and was destroyed off the Falklands on 8 December 1914.
+    facts:
+      - [Togoland surrenders, "26 August 1914"]
+      - [Tsingtao taken, "7 November 1914"]
+      - [German South West Africa surrenders, "9 July 1915"]
+      - [Lettow-Vorbeck surrenders, "25 November 1918"]
+    markers:
+      - kind: taken
+        side: entente
+        name: Kamina
+        date: 26 August 1914
+        text: The Germans destroyed their radio station and surrendered Togoland to British and French troops.
+        lonlat: [1.171, 7.506]
+      - kind: taken
+        side: entente
+        name: Duala
+        date: 27 September 1914
+        text: The main port of Kamerun surrendered to a British and French naval and land force.
+        lonlat: [9.700, 4.050]
+      - kind: taken
+        side: entente
+        name: Windhoek
+        date: 12 May 1915
+        text: Botha’s South African army entered the capital of German South West Africa.
+        lonlat: [17.084, -22.570]
+      - kind: battle
+        side: central
+        name: Tanga
+        date: 2–5 November 1914
+        text: A British and Indian landing was beaten off by Lettow-Vorbeck’s much smaller force.
+        lonlat: [39.100, -5.070]
+      - kind: event
+        side: entente
+        name: Abercorn
+        date: 25 November 1918
+        text: Lettow-Vorbeck surrendered his undefeated force here, two weeks after the armistice in Europe.
+        lonlat: [31.330, -8.840]
+      - kind: taken
+        side: entente
+        name: Tsingtao
+        date: 7 November 1914
+        text: The German naval base in China fell to Japanese and British troops after a siege of two months.
+        lonlat: [120.318, 36.064]
+      - kind: taken
+        side: entente
+        name: Rabaul and Bita Paka
+        date: 11–17 September 1914
+        text: The Australian Naval and Military Expeditionary Force took the radio station and the capital of German New Guinea.
+        lonlat: [152.180, -4.200]
+      - kind: naval
+        side: central
+        name: Madras
+        date: 22 September 1914
+        text: The raider Emden set the oil tanks of the port on fire in a night bombardment.
+        lonlat: [80.290, 13.090]
+      - kind: naval
+        side: central
+        name: Penang
+        date: 28 October 1914
+        text: Emden slipped into the harbour and sank the Russian cruiser Zhemchug and a French destroyer.
+        lonlat: [100.360, 5.420]
+      - kind: naval
+        side: entente
+        name: Cocos Islands
+        date: 9 November 1914
+        text: HMAS Sydney caught Emden and drove it, wrecked, onto the reef of North Keeling.
+        lonlat: [96.820, -11.830]
+    arrows:
+      - side: entente
+        label: Botha
+        via: [[14.5, -22.95], [15.3, -22.6], [16.4, -22.55], [17.05, -22.57]]
+      - side: central
+        label: Lettow-Vorbeck
+        via: [[37.6, -3.4], [38.0, -8.0], [37.5, -14.5], [35.0, -10.5], [31.4, -8.9]]
+      - side: central
+        label: Emden
+        via: [[80.3, 13.0], [92.0, 9.0], [100.3, 5.5], [97.5, -3.0], [96.85, -11.8]]
+    areas:
+      - style: occupied
+        side: entente
+        label: German colonies taken by the Allies, 1914–1916 (approximate)
+        atoms: [TG-S, TG-K, TG-C, TG-P, TG-M, CM-SU, CM-EN, CM-NO, CM-AD, CM-NW, CM-SW, CM-ES, CM-LT, CM-OU, CM-CE, NA-KA, NA-KU, NA-OK, NA-CA, NA-HA, NA-OD, NA-OH, NA-ER, NA-KH]
   - title: "Serbia, 1914: Cer and the Kolubara"
     date: August – December 1914
     when: "1914-08-12"

@@ -1,0 +1,180 @@
+id: france-antarctique-and-the-tamoio-war
+name: France Antarctique and the Tamoio War
+start: "1555-11"
+end: "1567-01-20"
+tier: B
+summary: "The struggle for Guanabara Bay, where Rio de Janeiro now stands, between the Portuguese of the State of Brazil and their Temiminó allies on one side and the French colony of France Antarctique and the Tamoio Confederation on the other. The Tupinambá of the coast between Cabo Frio and Bertioga, whom the Portuguese called Tamoio, had traded brazilwood with French ships for decades, and around 1554 their villages joined in a league against Portuguese slave raids from São Vicente, led by Cunhambebe and later by Aimberê. In November 1555 Nicolas Durand de Villegaignon landed in the bay with a few hundred French colonists, built Fort Coligny and allied with the Tamoio. In March 1560 Governor-General Mem de Sá destroyed the fort, but the French survivors stayed with their Tamoio allies, whose canoe fleets raided the Portuguese captaincies. The Jesuits Manuel da Nóbrega and José de Anchieta made peace with the northern Tamoio at Iperoig in 1563. In 1565 Mem de Sá’s nephew Estácio de Sá founded São Sebastião do Rio de Janeiro at the mouth of the bay, and on 20 January 1567 the Portuguese and the Temiminó of Arariboia stormed the Tamoio strongholds of Uruçumirim and Paranapuã. Estácio died of an arrow wound a month later. The Tamoio of Cabo Frio were crushed in 1575."
+countries: [br, fr, pt]
+sides:
+  - id: pt
+    name: Portugal and the State of Brazil (with the Temiminó of Arariboia)
+    polities: [brazil, portugal, temimino]
+    ink: green
+    moves: Portuguese moves
+    success: Portuguese success
+  - id: fr
+    name: France Antarctique (Villegaignon’s colony and the French traders)
+    polities: [france-antarctique, france]
+    ink: navy
+    moves: French moves
+    success: French success
+  - id: tm
+    name: Tamoio Confederation (Tupinambá villages of the coast)
+    polities: [tamoio]
+    ink: red
+    moves: Tamoio moves
+    success: Tamoio success
+notes:
+  - "“Tamoio” was the name the Portuguese used for the Tupinambá of the coast between Cabo Frio and São Paulo’s north shore; whether the alliance of their villages was a lasting “confederation” or a series of war leagues is debated. The story is known mainly from European writers: the Jesuits Nóbrega and Anchieta, the French Franciscan André Thevet, the Calvinist Jean de Léry and the German gunner Hans Staden, who was a captive of the Tupinambá in 1554–1555."
+  - Numbers of colonists, soldiers and Indigenous warriors vary greatly between the accounts. Villegaignon’s expedition is given as anything from about 200 to 600 people.
+sources:
+  - title: France Antarctique (Wikipedia)
+    url: https://en.wikipedia.org/wiki/France_Antarctique
+  - title: Confederação dos Tamoios (Portuguese Wikipedia)
+    url: https://pt.wikipedia.org/wiki/Confedera%C3%A7%C3%A3o_dos_Tamoios
+  - title: Estácio de Sá (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Est%C3%A1cio_de_S%C3%A1
+  - title: Mem de Sá (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mem_de_S%C3%A1
+  - title: Nicolas Durand de Villegaignon (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Nicolas_Durand_de_Villegaignon
+  - title: Arariboia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Arariboia
+steps:
+  - title: Fort Coligny and the Tamoio alliance
+    date: 1555 – March 1560
+    when: "1555-11"
+    borders: "1560-03-17"
+    countries: [br, fr, pt]
+    body:
+      - "French ships had loaded brazilwood on the coast for half a century, trading with the Tupinambá, while the Portuguese, from their captaincy of São Vicente, raided Tupinambá villages for slaves and allied with the Tupinambá’s enemies, the Tupiniquim and the Temiminó. Around 1554 the Tupinambá villages from Cabo Frio to Bertioga made a war league against the Portuguese; its best-known leader, Cunhambebe of the Ubatuba coast, whom the German gunner Hans Staden met as a captive of the Tupinambá in 1554, died in an epidemic soon afterwards, and Aimberê, Pindobuçu and Coaquira led the fighting later."
+      - "In November 1555 Nicolas Durand de Villegaignon, a Knight of Malta backed by Admiral Gaspard de Coligny and King Henry II, sailed into Guanabara Bay with two ships and founded France Antarctique. His people built Fort Coligny on the small island of Serigipe and began a town, Henriville, on the mainland, depending on the Tupinambá for food. In March 1557 some 300 more colonists arrived, among them fourteen Calvinists sent from Geneva and the young Jean de Léry. Villegaignon quarrelled with them over the Eucharist and drove them off the island; in February 1558 three who had come back were executed. Villegaignon sailed home in 1559, leaving his nephew Bois-le-Comte in charge."
+      - "The new governor-general of Brazil, Mem de Sá, sailed south from Salvador with some 26 ships and about 2,000 men, Portuguese and Indigenous allies. On 15 March 1560 he attacked Fort Coligny; after two days of bombardment and assault the defenders slipped across to the mainland in Tupinambá canoes. Mem de Sá razed the fort but had too few men to hold the bay, and sailed on to São Vicente. The French went on living and trading among the Tamoio, some of them as interpreters who had married into Tupinambá families, and French ships kept calling at the bay and at Cabo Frio for brazilwood."
+    facts:
+      - [France Antarctique founded, "November 1555"]
+      - [Calvinists from Geneva arrive, "March 1557"]
+      - [Mem de Sá takes Fort Coligny, "15–17 March 1560"]
+    markers:
+      - kind: taken
+        side: pt
+        name: Fort Coligny
+        date: 15–17 March 1560
+        text: Villegaignon’s fort on the island of Serigipe (today’s Villegagnon Island), taken and razed by Mem de Sá; the French escaped to the mainland.
+        lonlat: [-43.165, -22.911]
+      - kind: capital
+        side: pt
+        name: Salvador
+        date: 1549–1763
+        text: The capital of the State of Brazil, from which Mem de Sá sailed.
+        lonlat: [-38.510, -12.971]
+      - kind: event
+        side: fr
+        name: Cabo Frio
+        date: 1550s–1570s
+        text: The main French brazilwood trading place on the coast, among the Tamoio villages.
+        lonlat: [-42.020, -22.880]
+      - kind: event
+        side: tm
+        name: Ubatuba
+        date: 1554
+        text: Cunhambebe’s village; Hans Staden, captured near Bertioga, was held among the Tupinambá of this coast for about nine months.
+        lonlat: [-45.071, -23.434]
+      - kind: held
+        side: pt
+        name: São Vicente
+        date: 1532–1560s
+        text: The oldest Portuguese town in Brazil, from which slave raids were made on the Tupinambá; it and the fort at Bertioga were the targets of Tamoio attacks.
+        lonlat: [-46.392, -23.963]
+        lp: b
+    arrows:
+      - side: pt
+        label: Mem de Sá
+        via: [[-38.40, -13.20], [-37.80, -17.50], [-40.00, -21.30], [-42.40, -23.15], [-43.15, -22.95]]
+  - title: The peace of Iperoig and the founding of Rio
+    date: 1563–1565
+    when: "1563-09"
+    borders: "1565-03-01"
+    countries: [br, pt]
+    body:
+      - "Tamoio canoe fleets, with French guns and advisers, attacked the Portuguese around São Vicente, Santos and Bertioga in the early 1560s. In May 1563 the Jesuits Manuel da Nóbrega and José de Anchieta went by sea to Iperoig (today’s Ubatuba) to negotiate with the northern Tamoio villages, and stayed as hostages; Nóbrega left after two months, while Anchieta stayed some five months, writing, by tradition, a long Latin poem to the Virgin in the sand of the beach. The peace of Iperoig of September 1563 took the Tamoio of the north coast out of the war, but the villages of Guanabara Bay, the core of the alliance, did not accept it."
+      - "The crown sent Estácio de Sá, Mem de Sá’s nephew, with ships from Portugal. Reinforced in Bahia and at São Vicente, where Nóbrega and Anchieta joined him, he entered Guanabara Bay and on 1 March 1565 founded the city of São Sebastião do Rio de Janeiro on the narrow neck of land between the Sugarloaf and the hill of Cara de Cão, at the mouth of the bay. For two years the small stockaded town held out against Tamoio and French attacks by land and in canoes, helped by the Temiminó, who had been driven from the bay by the Tamoio and were led by Arariboia."
+    facts:
+      - [Nóbrega and Anchieta at Iperoig, "May – September 1563"]
+      - [Rio de Janeiro founded, "1 March 1565"]
+    markers:
+      - kind: treaty
+        name: Iperoig
+        date: September 1563
+        text: The Jesuits Nóbrega and Anchieta made peace here with the Tamoio villages of the north coast.
+        lonlat: [-45.071, -23.434]
+      - kind: capital
+        side: pt
+        name: São Sebastião do Rio de Janeiro
+        date: 1 March 1565
+        text: Founded by Estácio de Sá at the foot of the Sugarloaf and the hill of Cara de Cão; the town was moved inland to the Morro do Castelo in 1567.
+        lonlat: [-43.158, -22.938]
+      - kind: held
+        side: pt
+        name: São Vicente
+        date: 1564–1565
+        text: Estácio de Sá’s force gathered here before sailing to Guanabara Bay.
+        lonlat: [-46.392, -23.963]
+        lp: b
+      - kind: held
+        side: pt
+        name: São Paulo de Piratininga
+        date: 1554–1560s
+        text: The Jesuit village on the plateau, besieged in July 1562 by Tupi villages hostile to the Portuguese and defended by the Tupiniquim leader Tibiriçá.
+        lonlat: [-46.634, -23.548]
+    arrows:
+      - side: pt
+        label: Estácio de Sá
+        via: [[-46.30, -24.05], [-45.40, -23.85], [-44.30, -23.25], [-43.16, -22.95]]
+  - title: Uruçumirim and Paranapuã
+    date: January 1567
+    when: "1567-01-20"
+    borders: "1567-01-20"
+    countries: [br, fr, pt]
+    view:
+      center: [-43.17, -22.88]
+      size: [44, 40]
+    body:
+      - "In January 1567 Mem de Sá arrived from Salvador with a relief fleet. On 20 January, the feast of Saint Sebastian, the Portuguese and Temiminó attacked the fortified Tamoio village of Uruçumirim, on the hill now crowned by the church of Glória, where French survivors were fighting alongside them, and then the stronghold of Paranapuã on today’s Ilha do Governador. Both fell, and many of their defenders were killed or enslaved. Estácio de Sá was struck in the face by an arrow at Uruçumirim and died about a month later, on 20 February."
+      - "Mem de Sá moved the city to the Morro do Castelo, a hill further inside the bay, and made his nephew Salvador Correia de Sá its governor. Arariboia, baptised Martim Afonso, was rewarded in 1573 with land across the bay, where his people founded the village of São Lourenço dos Índios, the origin of Niterói. The Tamoio of Cabo Frio, where French ships still traded, held out until 1575, when Governor Antônio Salema led an expedition against them; thousands were killed or enslaved, and the survivors fled inland."
+    facts:
+      - [Uruçumirim and Paranapuã taken, "20 January 1567"]
+      - [Estácio de Sá dies, "20 February 1567"]
+      - [Salema’s campaign at Cabo Frio, "1575"]
+    markers:
+      - kind: battle
+        side: pt
+        name: Uruçumirim
+        date: 20 January 1567
+        text: The fortified Tamoio village on the hill of Glória, stormed by the Portuguese and Temiminó; Estácio de Sá was mortally wounded here.
+        lonlat: [-43.176, -22.921]
+        lp: l
+      - kind: battle
+        side: pt
+        name: Paranapuã
+        date: January 1567
+        text: The Tamoio stronghold on today’s Ilha do Governador, taken after Uruçumirim.
+        lonlat: [-43.205, -22.800]
+      - kind: held
+        side: pt
+        name: São Sebastião (first town)
+        date: 1565–1567
+        text: Estácio de Sá’s stockaded town at the mouth of the bay.
+        lonlat: [-43.158, -22.938]
+        lp: b
+      - kind: event
+        side: pt
+        name: São Lourenço dos Índios
+        date: 1573
+        text: The village founded by Arariboia’s Temiminó on land granted across the bay, the origin of Niterói.
+        lonlat: [-43.110, -22.890]
+    arrows:
+      - side: pt
+        label: Mem de Sá
+        via: [[-43.14, -22.97], [-43.155, -22.945], [-43.172, -22.925]]
+      - side: pt
+        via: [[-43.172, -22.915], [-43.185, -22.86], [-43.20, -22.81]]

@@ -56,7 +56,7 @@ sides:
 notes:
   - Dates are New Style (Gregorian). Russia used the Julian calendar, eleven days behind, so Russian sources date Elizabeth’s death 25 December 1761.
   - Sweden’s part in the war is told separately, as the Pomeranian War.
-  - The steps follow the war in central Europe, between Prussia and Austria and on the Russian front, with an outline of the war in western Germany. The war at sea, in North America, the Caribbean, West Africa and India is not yet told here.
+  - The steps follow the war in central Europe, between Prussia and Austria and on the Russian front, with an outline of the war in western Germany. The last step outlines the war at sea, in North America, the Caribbean, West Africa, India and the Philippines, each of which has its own entry.
   - Places in Silesia, Bohemia and Moravia are named in their German forms of the time; the markers give today’s names.
 sources:
   - title: Seven Years’ War (Wikipedia)
@@ -614,3 +614,93 @@ steps:
         side: gb
         label: Minorca, back to Britain in 1763
         atoms: [ES-PM~menorca]
+  - title: "A world war: India, America, the Caribbean, West Africa and Manila"
+    date: 1756–1763
+    when: "1756"
+    borders: "1763-02-10"
+    countries: [in, ca, us, cu, fr, ph, sn, gb, es]
+    body:
+      - "Outside Europe the war was fought between Britain and France, and from 1762 Spain, for trade and colonies, and often by the East India companies, colonial militias and Native and Indian allies as much as by regular troops. In North America fighting had begun in 1754 (see French and Indian War). After early French successes under the Marquis de Montcalm, Britain’s war minister William Pitt poured troops and money into America: Louisbourg fell in July 1758, James Wolfe defeated Montcalm on the Plains of Abraham outside Quebec on 13 September 1759, where both commanders were killed, and Montreal capitulated on 8 September 1760, ending New France."
+      - "In India the Nawab of Bengal, Siraj ud-Daulah, took Calcutta from the British in June 1756; Robert Clive retook it and on 23 June 1757 won the Battle of Plassey with the help of the Nawab’s commander Mir Jafar, who changed sides and was made Nawab (see British conquest of Bengal). In the south Eyre Coote defeated the Comte de Lally at Wandiwash on 22 January 1760, and Pondicherry fell in January 1761 (see Carnatic Wars). In West Africa a small British expedition took the French post of Saint-Louis in Senegal in 1758, and Augustus Keppel took Gorée in December. In the Caribbean the British took Guadeloupe in 1759 and Martinique in 1762, and once Spain had joined the war, Havana in August 1762 (see Seven Years’ War in the Caribbean) and Manila in October (see British occupation of Manila)."
+      - "By the Treaty of Paris of 10 February 1763 France ceded Canada and its land east of the Mississippi to Britain, having already given Louisiana west of the river to Spain, and kept only fishing rights and the islands of Saint-Pierre and Miquelon in the north. Britain returned Guadeloupe, Martinique and Gorée but kept Senegal, Dominica, Grenada, Saint Vincent and Tobago; France kept its trading posts in India but could not fortify them. Spain recovered Havana and Manila and gave Florida to Britain. The war left Britain the leading colonial and naval power, with debts that led it to tax its American colonies."
+    facts:
+      - [Battle of Plassey, "23 June 1757, British victory"]
+      - [Plains of Abraham, "13 September 1759; Quebec surrenders 18 September"]
+      - [Havana and Manila taken, "August and October 1762"]
+      - [Treaty of Paris, "10 February 1763: Canada and Florida to Britain"]
+    markers:
+      - kind: taken
+        side: gb
+        name: Louisbourg
+        date: 26 July 1758
+        text: The French fortress on Cape Breton Island surrendered after a seven-week siege, opening the St Lawrence to the British.
+        lonlat: [-59.99, 45.90]
+      - kind: battle
+        side: gb
+        name: Quebec
+        date: 13 September 1759
+        text: Wolfe’s army climbed the cliffs above the St Lawrence and defeated Montcalm on the Plains of Abraham; the city surrendered five days later.
+        lonlat: [-71.22, 46.80]
+        lp: l
+      - kind: taken
+        side: gb
+        name: Montreal
+        date: 8 September 1760
+        text: The Marquis de Vaudreuil, governor of New France, surrendered the colony to Jeffery Amherst.
+        lonlat: [-73.55, 45.50]
+        lp: b
+      - kind: taken
+        side: gb
+        name: Guadeloupe
+        date: 1 May 1759
+        text: The sugar island capitulated after a three-month campaign; Britain gave it back in 1763.
+        lonlat: [-61.73, 16.00]
+      - kind: siege
+        side: gb
+        name: Havana
+        date: June – August 1762
+        text: The Spanish capital of Cuba surrendered on 13 August after a siege in which disease killed far more British soldiers than the fighting.
+        lonlat: [-82.36, 23.14]
+      - kind: taken
+        side: gb
+        name: Saint-Louis
+        date: May 1758
+        text: The French fort at the mouth of the Senegal River surrendered to a squadron under Henry Marsh; Senegal stayed British until 1779.
+        lonlat: [-16.50, 16.03]
+      - kind: taken
+        side: gb
+        name: Gorée
+        date: 29 December 1758
+        text: Keppel’s squadron bombarded the island off Cape Verde into surrender; it was returned to France in 1763.
+        lonlat: [-17.40, 14.67]
+        lp: b
+      - kind: battle
+        side: gb
+        name: Plassey
+        date: 23 June 1757
+        text: Clive’s army of about 3,000 defeated Siraj ud-Daulah’s much larger army when Mir Jafar’s troops held back.
+        lonlat: [88.25, 23.80]
+      - kind: battle
+        side: gb
+        name: Wandiwash
+        date: 22 January 1760
+        text: Eyre Coote defeated Lally’s French and Indian army, the decisive battle for southern India.
+        lonlat: [79.62, 12.50]
+      - kind: taken
+        side: gb
+        name: Pondicherry
+        date: 15 January 1761
+        text: The capital of French India surrendered after a long siege and blockade, and its fortifications were razed.
+        lonlat: [79.83, 11.93]
+        lp: b
+      - kind: taken
+        side: gb
+        name: Manila
+        date: 6 October 1762
+        text: An expedition from Madras under William Draper and Samuel Cornish stormed the capital of the Spanish Philippines.
+        lonlat: [120.97, 14.59]
+      - kind: treaty
+        name: Treaty of Paris
+        date: 10 February 1763
+        text: Britain, France and Spain made peace, with Portugal acceding.
+        lonlat: [2.35, 48.86]

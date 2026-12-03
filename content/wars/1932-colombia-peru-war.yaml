@@ -1,0 +1,128 @@
+id: colombia-peru-war
+name: Colombia–Peru War
+start: "1932-09-01"
+end: "1933-05-24"
+tier: B
+summary: "The undeclared war between Colombia and Peru in 1932–1933 over Leticia, a small river port on the Amazon. By the Salomón–Lozano Treaty of 1922, ratified in 1928, Peru had ceded to Colombia the Leticia Trapezium, a strip of forest that gave Colombia a frontage on the Amazon, in exchange for Colombian recognition of Peruvian claims elsewhere. Many in Peru’s Amazon department of Loreto, where rubber and timber merchants had interests in the area, rejected the treaty. On 1 September 1932 a band of armed Peruvian civilians from Loreto seized Leticia and expelled the Colombian officials, and the Peruvian government of Luis Sánchez Cerro came to support them. Colombia sent a river expedition from the Atlantic up the Amazon under General Alfredo Vásquez Cobo, which took the Peruvian-held post of Tarapacá in mid-February 1933 and Güepí on the Putumayo in March, while both sides’ aircraft fought over the rivers. After Sánchez Cerro was assassinated on 30 April 1933, his successor Óscar Benavides agreed to a ceasefire on 24 May. A League of Nations commission administered Leticia for a year, the first time an international force served under the League’s flag, and the Rio de Janeiro Protocol of 24 May 1934 confirmed the Leticia Trapezium as Colombian."
+countries: [co, pe]
+sides:
+  - id: co
+    name: Colombia
+    polities: [colombia]
+    ink: blue
+    moves: Colombian moves
+    success: Colombian success
+  - id: pe
+    name: Peru (the Loreto occupiers of Leticia, backed by the Peruvian government)
+    polities: [peru]
+    ink: red
+    moves: Peruvian moves
+    success: Peruvian success
+notes:
+  - "Neither country declared war. Casualties were low: each side had some 40 combat casualties, and some 150 to 250 Peruvians and 140 to 200 Colombians died, most of them of tropical disease; the figures in the sources vary. Sources also differ on whether the ceasefire took effect on 24 or 25 May 1933."
+  - "The map shows the Leticia Trapezium as Colombian under the treaty of 1922 (in force from 1928); the Peruvian occupation of September 1932 to June 1933 is drawn as an area in the steps."
+sources:
+  - title: Colombia–Peru War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Colombia%E2%80%93Peru_War
+  - title: Leticia (Britannica)
+    url: https://www.britannica.com/place/Leticia
+  - title: Salomón–Lozano Treaty (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Salom%C3%B3n%E2%80%93Lozano_Treaty
+  - title: Leticia, Colombia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Leticia,_Amazonas
+steps:
+  - title: The seizure of Leticia
+    date: 1922 – December 1932
+    when: "1932-09-01"
+    borders: "1932-12-31"
+    countries: [co, pe]
+    body:
+      - "The border between Colombia and Peru in the Amazon was disputed from independence. In the Salomón–Lozano Treaty, signed in 1922 and ratified only in 1928, Peru recognised the Putumayo River as most of the boundary and ceded the Leticia Trapezium, about 100 km of land running south from the Putumayo to the Amazon, which gave Colombia a port on the great river. The treaty was unpopular in Peru’s Amazon department of Loreto, whose capital Iquitos lay downriver, and among merchants who had rubber, sugar and timber interests in the trapezium."
+      - "A civilian “Patriotic Junta” formed in Iquitos in August 1932 by Oscar Ordóñez, Juan La Rosa Guevara and others organised a band of 48 armed men at Caballococha, and on 1 September 1932 they seized Leticia, which had a Colombian population of a few hundred, and sent the Colombian officials and police across the river into Brazil. President Luis Sánchez Cerro, who first called it a local action, soon backed the occupiers and sent army regiments and river gunboats to hold Leticia and Tarapacá."
+      - "In Colombia the seizure provoked a wave of patriotism: citizens gave money and jewellery to a national defence fund, and the Liberal president Enrique Olaya Herrera, with the support of the Conservative opposition leader Laureano Gómez, bought ships and aircraft abroad. With no road or river link from the Andes to the Amazon, Colombia had to send its forces by sea and up the Amazon through Brazil, while a smaller force built up a base at Caucayá (today Puerto Leguízamo) on the upper Putumayo."
+    facts:
+      - [Salomón–Lozano Treaty, "signed 24 March 1922, ratified 1928"]
+      - [Leticia seized, "1 September 1932, by 48 armed civilians"]
+      - [Peruvian president, Luis Sánchez Cerro]
+      - [Colombian president, Enrique Olaya Herrera]
+    markers:
+      - kind: taken
+        side: pe
+        name: Leticia
+        date: 1 September 1932
+        text: Armed Peruvian civilians and soldiers from Loreto seized the Colombian river port and expelled its officials.
+        lonlat: [-69.94, -4.21]
+      - kind: capital
+        side: pe
+        name: Iquitos
+        date: 1932
+        text: The capital of the Peruvian department of Loreto, where the occupation was planned and from where it was reinforced.
+        lonlat: [-73.25, -3.75]
+      - kind: event
+        side: co
+        name: Caucayá
+        date: 1932–1933
+        text: Colombia’s forward base on the upper Putumayo, today Puerto Leguízamo.
+        lonlat: [-74.78, -0.19]
+    arrows:
+      - side: pe
+        via: [[-73.25, -3.75], [-72.30, -3.50], [-71.00, -4.00], [-69.95, -4.20]]
+    areas:
+      - style: occupied
+        side: pe
+        label: Leticia Trapezium, occupied by Peru
+        atoms: [CO-AMA~leticia]
+  - title: Tarapacá, Güepí and the League of Nations
+    date: February 1933 – June 1934
+    when: "1933-02-14"
+    borders: "1933-05-24"
+    countries: [co, pe]
+    body:
+      - "Colombia’s expedition under General Alfredo Vásquez Cobo, with gunboats and transports bought abroad, aircraft and some 1,700 men, sailed from the Caribbean to Belém and up the Amazon through Brazil, then turned up the Putumayo (in Brazil the Içá), avoiding Leticia itself. On 14 February 1933 Peruvian aircraft attacked the Colombian ships off Tarapacá, a Peruvian-held post on the lower Putumayo, without effect; Colombian troops took the post and Colombia broke off diplomatic relations. On 26 March Colombian troops supported by aircraft and river boats stormed the Peruvian post of Güepí, upriver near Caucayá, after a hard fight. Smaller clashes followed along the Putumayo and its tributaries through April and May."
+      - "Peru was preparing a larger counter-offensive when, on 30 April 1933, President Sánchez Cerro was shot dead in Lima after reviewing troops bound for the Amazon. His successor, General Óscar R. Benavides, was a friend of Alfonso López Pumarejo, leader of Colombia’s Liberal Party and president from 1934, and the two met in Lima. On 24 May 1933 both governments accepted a League of Nations plan: a ceasefire, Peruvian withdrawal and a League commission, with Colombian troops under its flag, to administer Leticia from 23 June 1933."
+      - "The talks that followed in Rio de Janeiro ended with a protocol signed on 24 May 1934, in which Peru expressed regret for the seizure and recognised the 1922 treaty. The League commission handed Leticia back to Colombia on 19 June 1934, and the border has remained unchanged since."
+    facts:
+      - [Tarapacá taken, "mid-February 1933"]
+      - [Battle of Güepí, "26 March 1933, Colombian victory"]
+      - [Sánchez Cerro assassinated, "30 April 1933"]
+      - [Ceasefire, "24 May 1933"]
+      - [League of Nations administration of Leticia, "23 June 1933 – 19 June 1934"]
+      - [Rio de Janeiro Protocol, "24 May 1934"]
+    markers:
+      - kind: taken
+        side: co
+        name: Tarapacá
+        date: February 1933
+        text: Vásquez Cobo’s expedition, attacked by Peruvian aircraft on 14 February, took the Peruvian-held post on the lower Putumayo.
+        lonlat: [-69.75, -2.87]
+      - kind: battle
+        side: co
+        name: Güepí
+        date: 26 March 1933
+        text: Colombian troops with air and river support stormed the Peruvian post on the Putumayo.
+        lonlat: [-75.24, -0.12]
+        lp: l
+      - kind: event
+        side: co
+        name: Leticia
+        date: 23 June 1933
+        text: A League of Nations commission took over the town for a year and returned it to Colombia on 19 June 1934.
+        lonlat: [-69.94, -4.21]
+      - kind: event
+        side: co
+        name: Caucayá
+        date: March 1933
+        text: The Colombian base from which Güepí was attacked.
+        lonlat: [-74.78, -0.19]
+        lp: b
+    arrows:
+      - side: co
+        label: Vásquez Cobo
+        via: [[-60.02, -3.10], [-64.00, -3.40], [-67.50, -3.10], [-69.75, -2.87]]
+      - side: co
+        via: [[-74.78, -0.19], [-75.00, -0.15], [-75.22, -0.12]]
+    areas:
+      - style: occupied
+        side: pe
+        label: Leticia Trapezium, occupied by Peru until June 1933
+        atoms: [CO-AMA~leticia]

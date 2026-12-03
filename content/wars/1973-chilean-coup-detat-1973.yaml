@@ -1,0 +1,182 @@
+id: chilean-coup-detat-1973
+name: 1973 Chilean coup d’état
+start: "1973-09-11"
+end: "1973-09-11"
+tier: B
+summary: "The military coup of 11 September 1973 that overthrew the elected socialist government of Salvador Allende and began the seventeen-year dictatorship of General Augusto Pinochet. Allende’s Popular Unity coalition, elected in 1970 with 36.6 per cent of the vote, nationalised copper, banks and large firms and sped up land reform; it faced fierce opposition from the right, the Christian Democrats, business and the truckers’ strikes, and a covert campaign by the United States to undermine it, while inflation soared and shortages spread. On the morning of 11 September the navy seized Valparaíso, the army and Carabineros took Santiago, and air force jets bombed the presidential palace, La Moneda. Allende made a last radio address and shot himself as soldiers entered the palace. Resistance was scattered and quickly crushed. The junta of Pinochet, Admiral José Toribio Merino, General Gustavo Leigh and General César Mendoza closed Congress, banned parties and launched a campaign of arrests, torture, killings and disappearances. Chile’s official commissions have recognised more than 3,000 people killed or disappeared and some 38,000 survivors of political imprisonment and torture under the dictatorship, which ended in 1990 after Pinochet lost the plebiscite of 1988."
+countries: [cl, us]
+sides:
+  - id: jun
+    name: Chilean armed forces and Carabineros (the junta)
+    polities: [chilean-military-junta]
+    ink: slate
+    moves: Junta moves
+    success: Junta success
+  - id: up
+    name: Popular Unity government and its supporters (Allende’s guard, the GAP, and left-wing workers and militants)
+    polities: [chile]
+    ink: red
+    moves: Popular Unity moves
+    success: Popular Unity resistance
+notes:
+  - "The role of the United States is documented in declassified records: from 1970 the Nixon administration funded opponents of Allende, squeezed Chile’s credit and backed a failed plot to block his inauguration, which led to the killing of the army commander René Schneider. Declassified documents show that US officials knew of the plans for the coup in the days before it; whether the United States took a direct part in planning it remains disputed among historians."
+  - "Allende’s death was ruled a suicide by a judicial inquiry after his body was exhumed in 2011."
+  - "Figures for the dictatorship come from the Rettig commission (1991), which recognised 2,279 killed, and the Valech commissions (2004 and 2011), which together with it recognised 40,018 victims, among them 3,065 killed or disappeared. Some 200,000 Chileans went into exile."
+sources:
+  - title: 1973 Chilean coup d’état (Wikipedia)
+    url: https://en.wikipedia.org/wiki/1973_Chilean_coup_d%27%C3%A9tat
+  - title: Salvador Allende (Britannica)
+    url: https://www.britannica.com/biography/Salvador-Allende
+  - title: Chile and the United States – Declassified documents (National Security Archive)
+    url: https://nsarchive.gwu.edu/project/chile-documentation-project
+  - title: Rettig Report (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Rettig_Report
+  - title: Valech Report (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Valech_Report
+  - title: Caravan of Death (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Caravan_of_Death
+steps:
+  - title: Popular Unity and the road to the coup
+    date: 1970 – August 1973
+    when: "1973-06-29"
+    borders: "1973-08-31"
+    countries: [cl, us]
+    body:
+      - "Salvador Allende, a Socialist doctor and senator, won the presidential election of 4 September 1970 with 36.6 per cent of the vote, and Congress confirmed him on 24 October after his Popular Unity coalition promised to respect the constitution. In between, a group of officers backed by the CIA tried to kidnap the army commander, General René Schneider, who opposed any coup; he was shot on 22 October and died three days later. Allende’s government nationalised the copper mines, with the unanimous vote of Congress, as well as banks and many firms, and expropriated large estates, while workers and peasants occupied factories and farms beyond the government’s programme."
+      - "By 1972 high spending, falling copper prices, a credit squeeze led by the United States, and hoarding had brought shortages and runaway inflation. Lorry owners and shopkeepers struck in October 1972, the opposition won most of the vote in the congressional elections of March 1973, and the country split into hostile camps, with the far-right group Patria y Libertad and the far-left MIR on the extremes. On 29 June 1973 a tank regiment surrounded La Moneda in a failed coup, the Tanquetazo, put down by loyal troops under General Carlos Prats. On 22 August the Chamber of Deputies passed a resolution accusing the government of breaking the constitution; Prats, under pressure from fellow officers, resigned the next day, and Allende appointed General Augusto Pinochet commander of the army."
+    facts:
+      - [Allende elected, "4 September 1970, 36.6 per cent"]
+      - [Copper nationalised, "July 1971"]
+      - [Tanquetazo, "29 June 1973"]
+      - [Pinochet army commander, "23 August 1973"]
+    markers:
+      - kind: event
+        side: up
+        name: Santiago
+        date: 1970–1973
+        text: Capital of Allende’s government; the Tanquetazo of 29 June 1973 was beaten off at La Moneda.
+        lonlat: [-70.654, -33.443]
+      - kind: event
+        side: up
+        name: Chuquicamata
+        date: July 1971
+        text: The great copper mine of the US firm Anaconda, nationalised in 1971; compensation was largely withheld on the grounds of “excess profits”.
+        lonlat: [-68.90, -22.29]
+  - title: 11 September 1973
+    date: 11 September 1973
+    when: "1973-09-11"
+    borders: "1973-09-12"
+    countries: [cl]
+    view:
+      center: [-71.10, -33.25]
+      size: [130, 100]
+    body:
+      - "The coup began before dawn, when the navy, which had put to sea the day before for joint exercises with the US Navy and turned back overnight, occupied Valparaíso. Allende drove to La Moneda with his bodyguard, the Group of Personal Friends (GAP). By 8:30 a.m. the armed forces and Carabineros had declared that he must hand over power; the Carabineros guarding the palace withdrew, and troops and tanks surrounded it. Allende refused offers of a plane to leave the country, and at about 9:10 a.m. he made his last speech on Radio Magallanes, the only loyal station still on the air: “Long live Chile! Long live the people! Long live the workers!”"
+      - "After an exchange of fire with snipers, Hawker Hunter jets of the air force fired rockets into La Moneda shortly before noon and attacked Allende’s residence on Tomás Moro street. Soldiers under General Javier Palacios stormed the burning palace in the early afternoon; Allende sent out his companions and shot himself with a rifle. Pockets of resistance held out for a few days in industrial belts and working-class districts such as La Legua and at the State Technical University, where the singer Víctor Jara was arrested; he was tortured and killed in the Chile Stadium days later. A curfew was imposed, and thousands of people were taken to the National Stadium."
+    facts:
+      - [Valparaíso seized, "before 6 a.m., 11 September 1973"]
+      - [Allende’s last speech, "about 9:10 a.m."]
+      - [La Moneda bombed, "about noon"]
+      - [Junta, "Pinochet (army), Merino (navy), Leigh (air force), Mendoza (Carabineros)"]
+    markers:
+      - kind: taken
+        side: jun
+        name: Valparaíso
+        date: before 6 a.m., 11 September
+        text: The navy seized the port, where the coup began.
+        lonlat: [-71.62, -33.04]
+      - kind: air
+        side: jun
+        name: La Moneda
+        date: 11 September 1973
+        text: The presidential palace, bombed by Hawker Hunters and stormed; Allende died inside.
+        lonlat: [-70.654, -33.443]
+        lp: l
+      - kind: air
+        side: jun
+        name: Tomás Moro
+        date: 11 September 1973
+        text: Allende’s residence in Las Condes, attacked by the air force.
+        lonlat: [-70.569, -33.408]
+      - kind: event
+        side: jun
+        name: National Stadium
+        date: September–November 1973
+        text: Used as a detention and torture centre for thousands of prisoners.
+        lonlat: [-70.611, -33.465]
+        lp: r
+      - kind: held
+        side: up
+        name: La Legua
+        date: 11–16 September 1973
+        text: A working-class district where armed resistance held out for days.
+        lonlat: [-70.630, -33.505]
+        lp: b
+    arrows:
+      - side: jun
+        label: Navy
+        via: [[-71.75, -33.00], [-71.68, -33.02], [-71.63, -33.04]]
+      - side: jun
+        label: Air force from Concepción
+        via: [[-71.10, -34.20], [-70.85, -33.80], [-70.66, -33.46]]
+  - title: The junta’s repression
+    date: September 1973 – 1974
+    when: "1973-10"
+    borders: "1973-12-31"
+    countries: [cl]
+    body:
+      - "The junta dissolved Congress, banned the left-wing parties and suspended the others, burned books and took over the universities. Its troops rounded up tens of thousands of people, held in stadiums, camps such as Chacabuco in the Atacama desert and Dawson Island in the Strait of Magellan, and secret centres. In October 1973 a military mission led by General Sergio Arellano Stark flew by helicopter from Santiago to the north, and at Cauquenes, La Serena, Copiapó, Antofagasta and Calama took prisoners from their cells and shot them; the “Caravan of Death” killed some 75 to 97 people."
+      - "In 1974 the secret police, the DINA, began a systematic campaign against the MIR and other left-wing groups, with torture centres such as Villa Grimaldi and many “disappearances”; its agents killed General Prats in Buenos Aires in 1974 and the former minister Orlando Letelier in Washington in 1976. Pinochet made himself president, and his government imposed sweeping free-market reforms. He ruled until 1990, when he handed power to Patricio Aylwin after losing the plebiscite of 5 October 1988, and remained army commander until 1998. Arrested in London in 1998 on a Spanish warrant, he died in 2006 without being tried."
+    facts:
+      - [Caravan of Death, "October 1973, some 75–97 killed"]
+      - [DINA, "1974–1977"]
+      - [Killed or disappeared, "3,065 recognised by official commissions (1973–1990)"]
+    markers:
+      - kind: event
+        side: jun
+        name: Chacabuco
+        date: 1973–1975
+        text: A former nitrate town in the Atacama used as a prison camp.
+        lonlat: [-69.87, -23.12]
+      - kind: event
+        side: jun
+        name: Calama
+        date: 19 October 1973
+        text: The Caravan of Death killed 26 prisoners here, the most at any stop.
+        lonlat: [-68.93, -22.46]
+      - kind: event
+        side: jun
+        name: Antofagasta
+        date: 19 October 1973
+        text: Prisoners were taken and shot by the Caravan of Death.
+        lonlat: [-70.40, -23.65]
+        lp: l
+      - kind: event
+        side: jun
+        name: Copiapó
+        date: 17 October 1973
+        text: Prisoners were taken and shot by the Caravan of Death.
+        lonlat: [-70.33, -27.37]
+      - kind: event
+        side: jun
+        name: La Serena
+        date: 16 October 1973
+        text: Prisoners were taken and shot by the Caravan of Death.
+        lonlat: [-71.25, -29.90]
+        lp: l
+      - kind: event
+        side: jun
+        name: Villa Grimaldi
+        date: 1974–1978
+        text: The main DINA torture and extermination centre in Santiago.
+        lonlat: [-70.53, -33.47]
+      - kind: event
+        side: jun
+        name: Dawson Island
+        date: 1973–1974
+        text: Prison camp for Allende’s ministers and officials in the Strait of Magellan.
+        lonlat: [-70.60, -53.95]
+    arrows:
+      - side: jun
+        label: Caravan of Death
+        via: [[-70.65, -33.45], [-71.25, -29.90], [-70.33, -27.37], [-70.40, -23.65], [-68.93, -22.46]]

@@ -1,0 +1,117 @@
+id: federal-war
+name: Federal War
+start: "1859-02-20"
+end: "1863-04-24"
+tier: B
+summary: "Venezuela’s bloodiest civil war, fought in 1859–1863 between the Conservative governments in Caracas and the Federalists, liberals who wanted a federal state with autonomous provinces. Behind the constitutional quarrel lay deep social grievances in the countryside, where slavery had been abolished only in 1854 and landowners and creditors held the peasants and llaneros in debt. The war began with the seizure of the barracks of Coro on 20 February 1859. Ezequiel Zamora, the Federalists’ most popular general, raised the llanos with the cry “Tierra y hombres libres” (“Land and free men”) and won the battle of Santa Inés in December 1859, but was killed by a bullet at the siege of San Carlos on 10 January 1860. His successor Juan Crisóstomo Falcón was beaten at Coplé in February 1860, and the war became a guerrilla war fought by hundreds of bands across the country. José Antonio Páez, recalled from exile, ruled as dictator from 1861 but could not end it, and the Treaty of Coche of 24 April 1863 handed power to Falcón. The constitution of 1864 renamed the country the United States of Venezuela. Estimates of the dead range from about 30,000 to over 100,000, out of fewer than two million people."
+countries: [ve]
+sides:
+  - id: fe
+    name: Federalists (Zamora, Falcón, Antonio Guzmán Blanco)
+    polities: [venezuelan-federalists]
+    ink: gold
+    moves: Federalist moves
+    success: Federalist success
+  - id: go
+    name: Conservative government (Julián Castro, Manuel Felipe de Tovar, from 1861 Páez)
+    polities: [venezuela]
+    ink: blue
+    moves: Government moves
+    success: Government success
+notes:
+  - "The death toll is very uncertain. Falcón spoke of 30,000 dead in 1861; later estimates run from about 50,000 to 100,000 or even 200,000, counting disease and hunger. The often cited count of Manuel Landaeta Rosales lists some 2,467 actions, among them 327 battles."
+  - "Zamora’s death, by a shot fired from a house in San Carlos, has long been the subject of claims that he was killed by his own side; historians have found no proof."
+sources:
+  - title: Federal War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Federal_War
+  - title: Guerra Federal (Spanish Wikipedia)
+    url: https://es.wikipedia.org/wiki/Guerra_Federal
+  - title: Ezequiel Zamora (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ezequiel_Zamora
+  - title: Battle of Santa Inés (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Santa_In%C3%A9s
+steps:
+  - title: Coro, Zamora and Santa Inés
+    date: February 1859 – January 1860
+    when: "1859-12-10"
+    borders: "1860-01-10"
+    countries: [ve]
+    body:
+      - "The March Revolution of 1858 had overthrown the liberal regime of José Tadeo Monagas, but the coalition that replaced it broke apart, and Julián Castro’s government exiled the leading liberals. On 20 February 1859 a group under Tirso Salaverría seized the barracks of Coro with some 900 rifles and proclaimed the Federation. Zamora, a former cattle dealer who had led a peasant rising in 1846, landed from the Antilles in March and marched south into the llanos, where poor plainsmen and freedmen joined him in thousands."
+      - "Zamora avoided pitched battle until he could choose the ground. At Santa Inés in the plains of Barinas, on 10 December 1859, he drew the government army of Pedro Estanislao Ramos into a series of prepared trenches along the road and destroyed it. He then marched north towards the central valleys, but at the siege of San Carlos, on 10 January 1860, he was shot in the head and killed; his death was kept secret for days."
+    facts:
+      - [Seizure of Coro, "20 February 1859"]
+      - [Zamora lands, "March 1859"]
+      - [Battle of Santa Inés, "10 December 1859"]
+      - [Zamora killed at San Carlos, "10 January 1860"]
+    markers:
+      - kind: taken
+        side: fe
+        name: Coro
+        date: 20 February 1859
+        text: Salaverría’s men seized the barracks and proclaimed the Federation.
+        lonlat: [-69.67, 11.40]
+      - kind: battle
+        side: fe
+        name: Santa Inés
+        date: 10 December 1859
+        text: Zamora destroyed the government army of Ramos in a defence in depth on the plains.
+        lonlat: [-70.43, 8.40]
+      - kind: siege
+        side: go
+        name: San Carlos
+        date: January 1860
+        text: Zamora was killed while besieging the town.
+        lonlat: [-68.60, 9.66]
+      - kind: capital
+        side: go
+        name: Caracas
+        date: 1859–1863
+        text: Seat of the Conservative governments.
+        lonlat: [-66.92, 10.50]
+      - kind: held
+        side: fe
+        name: Barinas
+        date: 1859
+        text: The plains province where Zamora found his strongest support.
+        lonlat: [-70.21, 8.62]
+        lp: t
+    arrows:
+      - side: fe
+        label: Zamora
+        phase: 1
+        via: [[-69.67, 11.40], [-69.32, 10.07], [-69.70, 9.20], [-70.21, 8.62]]
+      - side: fe
+        phase: 2
+        via: [[-70.43, 8.40], [-69.80, 8.95], [-69.20, 9.40], [-68.65, 9.64]]
+  - title: Coplé, the guerrilla war and the Treaty of Coche
+    date: February 1860 – 1864
+    when: "1863-04-24"
+    borders: "1863-04-24"
+    countries: [ve]
+    body:
+      - "Falcón took command after Zamora’s death, but on 17 February 1860 the government army of León de Febres Cordero defeated him at the lagoon of Coplé near Calabozo, and he left the country. The Federalists broke up into regional bands that controlled much of the countryside, fighting a war of raids and ambushes in which both sides plundered the herds, and Falcón returned in July 1861. Leaders such as Juan Antonio Sotillo in the east, José Desiderio Trías in the west and many local chiefs fought their own campaigns, and the government held the cities and main roads but little else."
+      - "In 1861 the aged José Antonio Páez came back from New York and made himself dictator, but his armies could not destroy the guerrillas, and the treasury was empty. In 1862–1863 his government negotiated with Falcón’s envoy Antonio Guzmán Blanco, and on 24 April 1863 they signed the Treaty of Coche, near Caracas: Páez stepped down and an assembly chose Falcón as president. The federal constitution of 1864 created the United States of Venezuela, but power passed to regional caudillos, and civil wars went on for decades."
+    facts:
+      - [Battle of Coplé, "17 February 1860"]
+      - [Páez dictator, "1861–1863"]
+      - [Treaty of Coche, "24 April 1863"]
+      - [Federal constitution, "1864"]
+    markers:
+      - kind: battle
+        side: go
+        name: Coplé
+        date: 17 February 1860
+        text: Febres Cordero’s government army defeated Falcón near Calabozo.
+        lonlat: [-67.35, 8.80]
+      - kind: treaty
+        side: fe
+        name: Coche (Caracas)
+        date: 24 April 1863
+        text: Páez’s government and the Federalists agreed to end the war, and Falcón came to power.
+        lonlat: [-66.93, 10.45]
+    areas:
+      - style: contested
+        side: fe
+        label: Federalist guerrilla country (approximate)
+        atoms: [VE-E, VE-P, VE-H, VE-J, VE-C, VE-K, VE-I]

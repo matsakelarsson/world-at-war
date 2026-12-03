@@ -1,0 +1,219 @@
+id: brazilian-war-of-independence
+name: Brazilian War of Independence
+start: "1822-02-19"
+end: "1824-03-08"
+tier: B
+summary: "The war in which Brazil broke away from Portugal. After the Portuguese court fled Napoleon to Rio de Janeiro in 1808, Brazil became a kingdom joined with Portugal in 1815. When King John VI returned to Lisbon in 1821, the Cortes there tried to bring Brazil back under Lisbon’s control; his son and regent Pedro refused to follow, declared independence near São Paulo on 7 September 1822 and was acclaimed emperor in October. The centre and south rallied to him; Portuguese garrisons held Salvador da Bahia, the northern provinces of Piauí, Maranhão and Pará, and Montevideo in the Cisplatine Province. In Bahia militias and volunteers from the Recôncavo, joined by an army under the French general Pierre Labatut, besieged Salvador and fought off the garrison at Pirajá in November 1822; the British admiral Thomas Cochrane, hired to command a new Brazilian navy, blockaded the port, and on 2 July 1823 the Portuguese troops sailed away. In the north the Portuguese commander Fidié won at Jenipapo in March 1823 but surrendered at Caxias in July; Cochrane’s ships then brought Maranhão and Pará over to the empire. The last Portuguese troops left Montevideo in March 1824. Portugal recognised the Empire of Brazil by the Treaty of Rio de Janeiro of 29 August 1825, mediated by Britain, in return for compensation of £2 million."
+countries: [br, pt, uy]
+sides:
+  - id: br
+    name: Brazil (Pedro I’s government, provincial juntas, militias and volunteers)
+    polities: [brazil]
+    ink: green
+    moves: Brazilian moves
+    success: Brazilian success
+  - id: pt
+    name: Portugal (the Cortes’ garrisons and loyal provincial governments)
+    polities: [portugal]
+    ink: red
+    moves: Portuguese moves
+    success: Portuguese success
+notes:
+  - "Brazilian historians have long described independence as almost bloodless; recent work stresses that the fighting in Bahia, Piauí, Maranhão, Pará and Cisplatina was a real war, fought largely by local militias, freedmen and enslaved men promised their freedom, and by Indigenous and mixed-race volunteers. Estimates of the dead range widely, from about 2,000–3,000 to 5,000 or more."
+  - "Numbers for the Portuguese garrisons and the Brazilian armies differ between sources. The map shows Brazil as a whole on the base map; the Portuguese-held towns are shown by markers and areas in the steps."
+  - "Bahia celebrates 2 July, the day the Portuguese left Salvador, as its own independence day."
+sources:
+  - title: Brazilian War of Independence (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Brazilian_War_of_Independence
+  - title: Guerra da Independência do Brasil (Portuguese Wikipedia)
+    url: https://pt.wikipedia.org/wiki/Guerra_da_Independ%C3%AAncia_do_Brasil
+  - title: Independence of Bahia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Independence_of_Bahia
+  - title: Batalha do Jenipapo (Portuguese Wikipedia)
+    url: https://pt.wikipedia.org/wiki/Batalha_do_Jenipapo
+  - title: Treaty of Rio de Janeiro (1825) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Treaty_of_Rio_de_Janeiro_(1825)
+  - title: Pedro I (Britannica)
+    url: https://www.britannica.com/biography/Pedro-I
+steps:
+  - title: The Cry of Ipiranga and the war for Bahia
+    date: February 1822 – July 1823
+    when: "1822-09-07"
+    borders: "1823-07-02"
+    countries: [br, pt]
+    body:
+      - "The Portuguese royal family had ruled from Rio de Janeiro since 1808, and in 1815 Brazil was raised to a kingdom equal with Portugal. After the liberal revolution of 1820 in Porto, the Cortes in Lisbon recalled King John VI, who sailed in April 1821 and left his son Pedro as regent. The Cortes then moved to abolish the institutions of Rio and to make the provinces answer to Lisbon directly, and ordered Pedro home. On 9 January 1822 he announced that he would stay (the “Dia do Fico”), and on 7 September 1822, by the Ipiranga brook near São Paulo, he declared Brazil independent. He was acclaimed Emperor Pedro I in Rio on 12 October."
+      - "In Salvador, the old capital and the largest city of the north-east, Brigadier Inácio Luís Madeira de Melo, named military governor by Lisbon, took the city in street fighting on 19 February 1822; Portuguese soldiers broke into the Lapa convent and killed its abbess, Joana Angélica. The towns of the Recôncavo, the sugar country around the Bay of All Saints, rose for Pedro: Cachoeira set up a provisional government in June. Volunteers, militias and freedmen besieged Salvador by land; among them was Maria Quitéria de Jesus, who disguised herself as a man to enlist. On 8 November 1822 they beat off a Portuguese sortie at Pirajá, north of the city, and in January 1823 the islanders of Itaparica repulsed Portuguese landings."
+      - "Pedro sent the French veteran Pierre Labatut to organise the besiegers into an army; after quarrels with the Bahian leaders he was removed in May 1823 and replaced by José Joaquim de Lima e Silva. The British admiral Thomas Cochrane, hired to build a Brazilian navy, arrived off Salvador in May and cut the sea route. Hungry and blockaded, Madeira de Melo embarked some 4,500 soldiers and many Portuguese civilians on about 80 ships and left on the night of 1–2 July 1823; the Brazilian army entered the city on 2 July. Cochrane’s frigates followed the convoy across the Atlantic and took a number of its ships."
+    facts:
+      - [Dia do Fico, "9 January 1822"]
+      - [Declaration of independence, "7 September 1822, Ipiranga, São Paulo"]
+      - [Battle of Pirajá, "8 November 1822"]
+      - [Portuguese leave Salvador, "2 July 1823"]
+    markers:
+      - kind: capital
+        side: br
+        name: Rio de Janeiro
+        date: 12 October 1822
+        text: Pedro I was acclaimed emperor here and crowned on 1 December 1822.
+        lonlat: [-43.18, -22.91]
+      - kind: event
+        side: br
+        name: Ipiranga
+        date: 7 September 1822
+        text: Pedro declared independence by the Ipiranga brook, on the road from Santos to São Paulo.
+        lonlat: [-46.61, -23.585]
+      - kind: battle
+        side: br
+        name: Pirajá
+        date: 8 November 1822
+        text: The Brazilian besiegers repulsed a Portuguese attack from Salvador; accounts give some 80 dead on each side or fewer.
+        lonlat: [-38.46, -12.90]
+        lp: t
+      - kind: taken
+        side: br
+        name: Salvador
+        date: 2 July 1823
+        text: Madeira de Melo’s garrison sailed away during the night and the Brazilian army entered the city.
+        lonlat: [-38.51, -12.97]
+        lp: b
+      - kind: capital
+        side: br
+        name: Cachoeira
+        date: June 1822 – July 1823
+        text: The Recôncavo town that set up a provisional government loyal to Pedro.
+        lonlat: [-38.955, -12.618]
+        lp: l
+      - kind: battle
+        side: br
+        name: Itaparica
+        date: January 1823
+        text: The island’s defenders beat off Portuguese landings that tried to break the siege.
+        lonlat: [-38.68, -12.89]
+        lp: l
+    arrows:
+      - side: br
+        label: Labatut
+        via: [[-35.74, -9.67], [-36.80, -10.60], [-37.80, -11.70], [-38.45, -12.85]]
+      - side: pt
+        label: Madeira de Melo
+        via: [[-38.51, -12.97], [-37.50, -13.50], [-35.50, -13.60], [-33.00, -13.00]]
+    areas:
+      - style: occupied
+        side: pt
+        label: Held by the Portuguese garrison (approximate)
+        polygon: [[-38.53, -13.01], [-38.44, -12.99], [-38.43, -12.93], [-38.48, -12.90], [-38.53, -12.93]]
+  - title: Jenipapo, Caxias and the north
+    date: October 1822 – October 1823
+    when: "1823-03-13"
+    borders: "1823-08-15"
+    countries: [br, pt]
+    body:
+      - "The northern provinces, closer to Lisbon than to Rio by sea, stayed loyal to the Cortes. When the town of Parnaíba in Piauí declared for Pedro on 19 October 1822, Major João José da Cunha Fidié, the Portuguese commander, marched from the capital Oeiras to crush it, and the capital itself then declared for Brazil behind him. Turning back south, Fidié met an army of some 2,000 men from Piauí, Ceará and Maranhão, mostly cowherds and farmers armed with old muskets and machetes, on the Jenipapo river near Campo Maior on 13 March 1823. His trained troops and artillery won the day, killing some 200 of them, but the Brazilians seized his baggage train."
+      - "Fidié retreated into Maranhão and held the town of Caxias, where Brazilian forces from Piauí and Ceará besieged him until he surrendered on 31 July 1823. Cochrane, sailing north after Bahia, appeared off São Luís on 26 July with his flagship flying false colours and let the authorities believe a great fleet was behind him; the junta accepted the empire on 28 July. He sent his subordinate John Pascoe Grenfell on to Belém, where Pará joined the empire on 15 August."
+      - "The change of flag did not end the conflict in Pará. When soldiers and townspeople rioted in October 1823 demanding the removal of Portuguese officials, Grenfell had the leaders shot and some 256 prisoners shut in the hold of the brig Palhaço in Belém harbour; all but four of them suffocated in a single night. The episode embittered politics in Pará and is remembered as one of the roots of the Cabanagem twelve years later."
+    facts:
+      - [Parnaíba declares for Pedro, "19 October 1822"]
+      - [Battle of Jenipapo, "13 March 1823"]
+      - [Fidié surrenders at Caxias, "31 July 1823"]
+      - [Maranhão joins the empire, "28 July 1823"]
+      - [Pará joins the empire, "15 August 1823"]
+    link: { href: "#/war/cabanagem", text: The Cabanagem }
+    markers:
+      - kind: battle
+        side: pt
+        name: Jenipapo
+        date: 13 March 1823
+        text: Fidié’s troops defeated the army of Piauí, Ceará and Maranhão volunteers near Campo Maior, but lost their baggage.
+        lonlat: [-42.17, -4.83]
+        lp: l
+      - kind: event
+        side: br
+        name: Parnaíba
+        date: 19 October 1822
+        text: The town’s council declared for Pedro, the first in Piauí.
+        lonlat: [-41.78, -2.90]
+      - kind: event
+        side: br
+        name: Oeiras
+        date: 24 January 1823
+        text: The capital of Piauí declared for Brazil while Fidié was away in the north.
+        lonlat: [-42.13, -7.02]
+      - kind: siege
+        side: br
+        name: Caxias
+        date: until 31 July 1823
+        text: Fidié surrendered here after a siege by forces from Piauí and Ceará.
+        lonlat: [-43.36, -4.86]
+        lp: l
+      - kind: taken
+        side: br
+        name: São Luís
+        date: 28 July 1823
+        text: Cochrane bluffed the junta of Maranhão into accepting the empire.
+        lonlat: [-44.30, -2.53]
+      - kind: taken
+        side: br
+        name: Belém
+        date: 15 August 1823
+        text: Pará joined the empire after Grenfell’s arrival; in October some 250 prisoners died in the hold of the brig Palhaço here.
+        lonlat: [-48.49, -1.46]
+    arrows:
+      - side: pt
+        label: Fidié
+        phase: 1
+        via: [[-42.13, -7.02], [-42.00, -5.50], [-41.80, -3.80], [-41.78, -2.95]]
+      - side: pt
+        phase: 2
+        via: [[-41.78, -2.95], [-42.00, -3.90], [-42.17, -4.80], [-42.80, -4.85], [-43.33, -4.86]]
+      - side: br
+        label: Cochrane
+        phase: 3
+        via: [[-38.51, -12.97], [-35.00, -8.00], [-38.50, -2.80], [-44.20, -2.40]]
+      - side: br
+        label: Grenfell
+        phase: 4
+        via: [[-44.20, -2.40], [-46.00, -0.80], [-48.00, -0.70], [-48.49, -1.40]]
+  - title: Montevideo and recognition
+    date: January 1823 – November 1825
+    when: "1823-01-20"
+    borders: "1824-03-08"
+    countries: [br, pt, uy]
+    body:
+      - "Portugal had occupied the Banda Oriental, today’s Uruguay, in 1816–1820 and annexed it in 1821 as the Cisplatine Province. Its commander, General Carlos Frederico Lecor, sided with Pedro in 1822, but most of the Portuguese regulars, under Dom Álvaro da Costa de Sousa de Macedo, held Montevideo for Lisbon. Lecor withdrew into the countryside with the Brazilian troops and from January 1823 besieged the city, while many Uruguayan patriots hoped both armies would leave. A small Brazilian squadron fought the Portuguese ships off Montevideo in October 1823, and Dom Álvaro agreed to leave; the last Portuguese troops sailed in early March 1824, and the Brazilians took over the city on 8 March. Cisplatina remained a Brazilian province until the war of 1825–1828."
+      - "With no Portuguese garrison left in the Americas, Pedro’s government sought recognition. The United States recognised Brazil in May 1824. Britain, which wanted the trade of Brazil and an end to the slave trade, mediated with Lisbon, and by the Treaty of Rio de Janeiro of 29 August 1825 Portugal recognised the independent Empire of Brazil. John VI kept the title of emperor for life, and Brazil took over a Portuguese debt of £1.4 million and paid £600,000 for royal property, £2 million in all, financed by a loan in London."
+    facts:
+      - [Siege of Montevideo, "20 January 1823 – 8 March 1824"]
+      - [Recognition by the United States, "26 May 1824"]
+      - [Treaty of Rio de Janeiro, "29 August 1825"]
+      - [Compensation to Portugal, "£2 million"]
+    link: { href: "#/war/cisplatine-war", text: The Cisplatine War }
+    markers:
+      - kind: siege
+        side: br
+        name: Montevideo
+        date: January 1823 – March 1824
+        text: Lecor’s Brazilian troops besieged Dom Álvaro’s Portuguese garrison, which left in March 1824.
+        lonlat: [-56.19, -34.90]
+      - kind: capital
+        side: br
+        name: Canelones
+        date: 1823
+        text: Lecor’s headquarters during the siege (marker approximate).
+        lonlat: [-56.28, -34.52]
+        lp: l
+      - kind: treaty
+        side: br
+        name: Rio de Janeiro
+        date: 29 August 1825
+        text: Portugal recognised the independence of the Empire of Brazil, through British mediation.
+        lonlat: [-43.18, -22.91]
+    arrows:
+      - side: br
+        label: Lecor
+        via: [[-56.28, -34.52], [-56.25, -34.70], [-56.20, -34.85]]
+    areas:
+      - style: occupied
+        side: pt
+        label: Held by Portuguese troops until March 1824
+        atoms: [UY-MO]

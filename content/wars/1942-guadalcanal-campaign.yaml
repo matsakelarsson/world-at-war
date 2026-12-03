@@ -1,0 +1,215 @@
+id: guadalcanal-campaign
+name: Guadalcanal campaign
+start: "1942-08-07"
+end: "1943-02-09"
+tier: B
+summary: "The six-month struggle for Guadalcanal in the British Solomon Islands Protectorate, the first Allied offensive of the Pacific War. In July 1942 Japanese troops began building an airfield on the island’s north coast, from which aircraft could threaten the sea route between the United States and Australia. On 7 August the 1st Marine Division under Major General Alexander Vandegrift landed on Guadalcanal and on Tulagi across the strait and took the unfinished airfield, which they named Henderson Field. Japan sent reinforcements by night in fast destroyers, the “Tokyo Express”, and threw them against the Marine perimeter at the Tenaru, on Edson’s Ridge and in the battle for Henderson Field in October, while the two navies fought seven major sea battles in the waters around the island, so many ships sinking off Savo Island that the strait was called Ironbottom Sound. In November the Naval Battle of Guadalcanal ended Japan’s last big effort to retake the island. Weakened by hunger and disease, the Japanese held on in the hills until Imperial General Headquarters ordered a withdrawal; destroyers took off some 10,600 men in early February 1943. About 7,100 Allied and 19,000 to 20,000 Japanese servicemen died, and Japan lost the initiative in the South Pacific."
+countries: [sb, us, au, nz, gb, jp]
+sides:
+  - id: al
+    name: Allies (United States, with Australia, New Zealand and the Solomon Islands Protectorate)
+    polities: [united-states, australia, new-zealand, united-kingdom, solomon-islands]
+    ink: blue
+    moves: Allied moves
+    success: Allied success
+  - id: jp
+    name: Japan
+    polities: [japan]
+    ink: red
+    moves: Japanese moves
+    success: Japanese success
+notes:
+  - "Dates are local (Solomon Islands time). Japanese names are given family name first. The larger campaign that followed, in New Georgia and Bougainville, is told in the Solomon Islands campaign; the war as a whole in the Pacific War."
+  - "Losses are usually given as about 7,100 Allied dead, more than 4,900 of them sailors, with 29 ships and some 615 aircraft lost; and about 19,200 Japanese dead, of whom perhaps 8,500 were killed in combat and the rest died of disease and starvation, with 38 ships and between 683 and 880 aircraft. About 1,000 Japanese, many of them Korean labourers, were taken prisoner."
+  - "Solomon Islanders were at the heart of the campaign. Islanders scouted and guided for the Marines and served in the Solomon Islands Defence Force under the British district officer Martin Clemens; Sergeant Major Jacob Vouza, captured and stabbed by Japanese soldiers in August 1942, escaped to warn the Marines before the battle at the Tenaru. Some 3,000 men served in the Solomon Islands Labour Corps. Coastwatchers on the islands, Australian, British and islander, radioed warnings of Japanese aircraft and ships. Villages were bombed, gardens destroyed and many islanders fled to the bush; after the war the experience fed the Maasina Rule movement on Malaita."
+sources:
+  - title: Guadalcanal campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Guadalcanal_campaign
+  - title: Guadalcanal campaign (Britannica)
+    url: https://www.britannica.com/event/Battle-of-Guadalcanal
+  - title: Battle of Savo Island (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Savo_Island
+  - title: Battle of the Tenaru (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Tenaru
+  - title: Battle of Edson’s Ridge (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Edson%27s_Ridge
+  - title: Battle for Henderson Field (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_for_Henderson_Field
+  - title: Naval Battle of Guadalcanal (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Naval_Battle_of_Guadalcanal
+  - title: Operation Ke (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Operation_Ke
+  - title: Jacob Vouza (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jacob_C._Vouza
+  - title: Battle of the Santa Cruz Islands (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Santa_Cruz_Islands
+steps:
+  - title: The landing and the first battles
+    date: August – September 1942
+    when: "1942-08-07"
+    borders: "1942-09-14"
+    countries: [sb, us, au, jp]
+    view: { center: [160.05, -9.30], size: [130, 90] }
+    body:
+      - "Japan occupied Tulagi, the capital of the protectorate, in May 1942 and began an airfield at Lunga Point on Guadalcanal in July. The United States answered with Operation Watchtower. On 7 August about 11,000 Marines landed unopposed on Guadalcanal and seized the airfield, while others fought for two days to take Tulagi and the small islands of Gavutu and Tanambogo, killing almost all of their garrisons. In the night of 8–9 August a Japanese cruiser force under Vice Admiral Mikawa Gunichi surprised the Allied screen off Savo Island and sank four heavy cruisers, three American and the Australian Canberra, killing more than 1,000 sailors. The transports withdrew the next day, leaving the Marines short of supplies."
+      - "The Marines finished the airfield, and from 20 August the aircraft of the “Cactus Air Force” flew from it. The next night about 900 Japanese soldiers under Colonel Ichiki Kiyonao, landed by destroyers at Taivu Point, attacked the perimeter at Alligator Creek, which the Marines called the Tenaru, and nearly all were killed. In the Battle of the Eastern Solomons on 24–25 August carrier aircraft sank the Japanese light carrier Ryūjō and turned back a reinforcement convoy. On 12–14 September Major General Kawaguchi Kiyotake’s brigade of some 6,000 men attacked the ridge south of the airfield in the dark and was beaten off by Lieutenant Colonel Merritt Edson’s raiders and paratroops, at a cost of some 850 Japanese and 100 Marines killed."
+    facts:
+      - [Landings on Guadalcanal and Tulagi, "7 August 1942"]
+      - [Battle of Savo Island, "8–9 August 1942"]
+      - [Battle of the Tenaru, "21 August 1942"]
+      - [Battle of Edson’s Ridge, "12–14 September 1942"]
+    markers:
+      - kind: taken
+        side: al
+        name: Henderson Field
+        date: 7–8 August 1942
+        text: The Marines took the unfinished Japanese airfield at Lunga Point and named it after Major Lofton Henderson, killed at Midway.
+        lonlat: [160.05, -9.43]
+        lp: l
+      - kind: taken
+        side: al
+        name: Tulagi and Gavutu
+        date: 7–9 August 1942
+        text: Marine raiders and paratroops took the islands against fierce resistance; few of the Japanese defenders survived.
+        lonlat: [160.16, -9.10]
+      - kind: naval
+        side: jp
+        name: Battle of Savo Island
+        date: 8–9 August 1942
+        text: Japanese cruisers sank the Quincy, Vincennes, Astoria and HMAS Canberra in a night action, one of the worst defeats in US naval history.
+        lonlat: [159.81, -9.13]
+        lp: l
+      - kind: battle
+        side: al
+        name: Tenaru
+        date: 21 August 1942
+        text: The Ichiki Detachment charged across the sandbar at the creek mouth and was destroyed.
+        lonlat: [160.10, -9.41]
+      - kind: battle
+        side: al
+        name: Edson’s Ridge
+        date: 12–14 September 1942
+        text: Kawaguchi’s night attacks came within a kilometre of the airfield.
+        lonlat: [160.05, -9.47]
+        lp: b
+      - kind: taken
+        side: jp
+        name: Taivu Point
+        date: 18 August 1942
+        text: Landing place of the Ichiki Detachment, brought by destroyers of the “Tokyo Express”.
+        lonlat: [160.31, -9.37]
+    arrows:
+      - side: al
+        label: 1st Marine Division
+        via: [[160.3, -9.0], [160.20, -9.25], [160.13, -9.39]]
+      - side: jp
+        label: Ichiki Detachment
+        via: [[160.31, -9.37], [160.20, -9.40], [160.11, -9.41]]
+      - side: jp
+        label: Mikawa’s cruisers
+        via: [[159.4, -8.6], [159.7, -9.0], [159.95, -9.15]]
+    areas:
+      - style: front
+        side: al
+        label: Marine perimeter around Henderson Field, September 1942 (approximate)
+        line: [[159.98, -9.41], [159.99, -9.46], [160.04, -9.48], [160.10, -9.46], [160.11, -9.41]]
+  - title: The battles for Henderson Field and the sea around it
+    date: October – November 1942
+    when: "1942-10-11"
+    borders: "1942-11-30"
+    countries: [sb, us, jp]
+    view: { center: [159.92, -9.32], size: [180, 120] }
+    body:
+      - "In October both sides poured in reinforcements. In the Battle of Cape Esperance on 11–12 October a US cruiser force sank a Japanese cruiser and a destroyer, but two nights later the battleships Kongō and Haruna shelled Henderson Field for an hour and a half and destroyed about half its aircraft. Lieutenant General Hyakutake Harukichi’s 17th Army landed the 2nd (Sendai) Division, which marched through the jungle south of the airfield and attacked on 23–26 October. The attacks, made piecemeal in heavy rain, broke against the Marines and the US Army’s 164th Infantry; the Japanese lost some 2,200 to 3,000 men. At sea, in the Battle of the Santa Cruz Islands on 26 October, Japanese carrier aircraft sank the USS Hornet, but Japan lost many of its experienced aircrew."
+      - "The decisive battle came in mid-November. In the Naval Battle of Guadalcanal on 12–15 November, a US cruiser force under Rear Admiral Daniel Callaghan met a Japanese bombardment force in a confused night action in which Callaghan and Rear Admiral Norman Scott were killed and the battleship Hiei was sunk; the cruiser Juneau, with the five Sullivan brothers aboard, was torpedoed as it withdrew. On 14 November aircraft from Henderson Field and the carrier Enterprise sank seven of Rear Admiral Tanaka Raizō’s eleven transports, and that night the US battleships Washington and South Dakota sank the battleship Kirishima. Only some 2,000 troops and a fraction of their supplies reached the island. At Tassafaronga on 30 November Tanaka’s destroyers sank one US cruiser and badly damaged three, but Japan could no longer supply its army on Guadalcanal properly."
+    facts:
+      - [Battle for Henderson Field, "23–26 October 1942"]
+      - [Battle of the Santa Cruz Islands, "26 October 1942"]
+      - [Naval Battle of Guadalcanal, "12–15 November 1942"]
+    markers:
+      - kind: naval
+        side: al
+        name: Cape Esperance
+        date: 11–12 October 1942
+        text: US cruisers surprised a Japanese bombardment force off the north-west tip of Guadalcanal.
+        lonlat: [159.71, -9.25]
+        lp: l
+      - kind: battle
+        side: al
+        name: Battle for Henderson Field
+        date: 23–26 October 1942
+        text: The Japanese 2nd Division attacked the southern perimeter; Sergeant John Basilone’s machine guns held one sector.
+        lonlat: [160.05, -9.45]
+      - kind: naval
+        side: al
+        name: Naval Battle of Guadalcanal
+        date: 12–15 November 1942
+        text: Two night actions and two days of air attacks in which Japan lost two battleships and most of a troop convoy.
+        lonlat: [159.92, -9.24]
+        lp: t
+      - kind: naval
+        side: jp
+        name: Tassafaronga
+        date: 30 November 1942
+        text: Japanese destroyers with Long Lance torpedoes sank the cruiser Northampton and damaged three others.
+        lonlat: [159.85, -9.36]
+        lp: b
+    arrows:
+      - side: jp
+        label: Tanaka’s transports
+        via: [[159.30, -8.75], [159.55, -9.00], [159.80, -9.27]]
+  - title: “Starvation Island” and the Japanese withdrawal
+    date: December 1942 – 9 February 1943
+    when: "1942-12-09"
+    borders: "1943-02-09"
+    countries: [sb, us, nz, jp]
+    view: { center: [159.95, -9.40], size: [120, 80] }
+    body:
+      - "On 9 December the worn-out 1st Marine Division handed over to the US Army under Major General Alexander Patch, whose force, organised as the XIV Corps in January, comprised the Americal and 25th Infantry Divisions and the 2nd Marine Division. The Japanese, who now called Guadalcanal Gatō, “Starvation Island”, still held the hills west of the Matanikau River and the Gifu strongpoint on Mount Austen, but thousands of their men were sick or starving. The Americans took Mount Austen, the Gifu and the Galloping Horse and Sea Horse ridges in late December and January in hard fighting."
+      - "On 31 December Imperial General Headquarters decided to give up the island. In Operation Ke, Japanese destroyers came in on three nights between 1 and 7 February 1943 and took off 10,652 men from Cape Esperance and Kamimbo Bay, so quietly that the Americans realised only afterwards that the enemy had gone. On 9 February Patch reported that the Japanese forces on Guadalcanal had been destroyed. The island became a vast Allied base for the advance through the Solomons, and Japan, which had lost hundreds of aircraft and their crews, never regained the initiative in the South Pacific."
+    facts:
+      - [Army takes over from the Marines, "9 December 1942"]
+      - [Operation Ke evacuations, "1, 4 and 7 February 1943"]
+      - [Japanese evacuated, "10,652"]
+    markers:
+      - kind: battle
+        side: al
+        name: Mount Austen and the Gifu
+        date: December 1942 – January 1943
+        text: The US 132nd and 35th Infantry took the hill and the Japanese strongpoint called the Gifu after weeks of fighting.
+        lonlat: [160.01, -9.48]
+        lp: b
+      - kind: battle
+        side: al
+        name: Matanikau
+        date: September 1942 – January 1943
+        text: The river west of the Marine perimeter, scene of repeated battles from September onwards.
+        lonlat: [159.97, -9.42]
+        lp: t
+      - kind: event
+        side: jp
+        name: Cape Esperance
+        date: 1–7 February 1943
+        text: Japanese destroyers evacuated the survivors of the 17th Army from the beaches at the island’s north-west tip.
+        lonlat: [159.71, -9.25]
+        lp: l
+      - kind: event
+        side: jp
+        name: Kamimbo Bay
+        date: 1–7 February 1943
+        text: The last Japanese troops were taken off from here.
+        lonlat: [159.63, -9.31]
+        lp: l
+      - kind: held
+        side: al
+        name: Henderson Field
+        date: 1943
+        text: By 1943 a group of airfields and a great base for the advance up the Solomons.
+        lonlat: [160.05, -9.43]
+    arrows:
+      - side: al
+        label: XIV Corps
+        via: [[160.00, -9.44], [159.85, -9.38], [159.75, -9.30]]
+      - side: jp
+        label: Japanese withdrawal
+        via: [[159.95, -9.45], [159.82, -9.38], [159.70, -9.28]]

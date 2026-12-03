@@ -1,0 +1,562 @@
+id: colombian-conflict
+name: Colombian conflict
+start: "1964-05-27"
+end: ongoing
+tier: A
+summary: "The armed conflict between the Colombian state, left-wing guerrillas, right-wing paramilitaries and drug-trafficking groups, the longest war in the Americas. It grew out of La Violencia: in 1964 the army attacked the communist peasant zone of Marquetalia, whose fighters founded the FARC, while students inspired by the Cuban revolution founded the ELN; the EPL and the urban M-19 followed. In the 1980s the cocaine trade financed every side. Drug lords and landowners, often with army support, raised paramilitary groups, united in 1997 as the AUC, which massacred villagers they accused of aiding the guerrillas; thousands of members of the FARC’s legal party, the Patriotic Union, were murdered. The FARC grew to some 20,000 fighters by 2000, but under President Álvaro Uribe’s Democratic Security policy and with US aid through Plan Colombia the army pushed it back, while most paramilitaries demobilised in 2003–2006. After four years of talks in Havana the FARC signed a peace agreement in 2016 and disarmed in 2017. The ELN, FARC dissident groups and the paramilitary successor Clan del Golfo fought on over coca, mining and smuggling routes. The Truth Commission estimated that about 450,000 people were killed between 1985 and 2018; some 8 million have been displaced. (Last updated 3 December 2026.)"
+countries: [co, ve, ec]
+sides:
+  - id: gov
+    name: Colombian state (armed forces and police, with US aid and advisers)
+    polities: [colombia]
+    ink: blue
+    moves: Government moves
+    success: Government success
+  - id: farc
+    name: FARC-EP (until 2017)
+    polities: [farc]
+    ink: red
+    moves: FARC moves
+    success: FARC success
+  - id: eln
+    name: ELN
+    polities: [eln]
+    ink: brown
+    moves: ELN moves
+    success: ELN success
+  - id: oth
+    name: Other guerrillas (M-19, EPL, Quintín Lame; demobilised 1990–1991)
+    polities: [colombian-minor-guerrillas]
+    ink: orange
+    moves: Guerrilla moves
+    success: Guerrilla success
+  - id: para
+    name: Paramilitaries (MAS, ACCU, AUC) and successor groups (Clan del Golfo and others)
+    polities: [auc]
+    ink: slate
+    moves: Paramilitary moves
+    success: Paramilitary success
+  - id: dis
+    name: FARC dissidents (EMC, Segunda Marquetalia and splinter groups, from 2016)
+    polities: [farc-dissidents]
+    ink: magenta
+    moves: Dissident moves
+    success: Dissident success
+notes:
+  - "The conflict has no agreed start: the FARC dates its founding to the attack on Marquetalia on 27 May 1964, others begin with the National Front of 1958 or the guerrillas of La Violencia. The figures for victims come from the Truth Commission (Comisión de la Verdad), the National Centre for Historical Memory and the government’s Victims’ Unit, and are estimates: the Truth Commission’s final report (2022) estimated 450,664 people killed from 1985 to 2018, 121,768 disappeared, 50,770 kidnapped and 7.7 million displaced. It attributed about 45 per cent of the killings to paramilitaries, 27 per cent to guerrillas and 12 per cent to state agents."
+  - "Paramilitary groups operated with the support, tolerance or participation of parts of the armed forces, politicians and businessmen, as courts, the Truth Commission and the Special Jurisdiction for Peace (JEP) have found; the AUC is shown as a separate side. Drug-trafficking organisations such as the Medellín and Cali cartels fought the state and the guerrillas at various times and financed paramilitaries; they are described in the text but not shown as a side. Guerrillas also financed themselves through the drug trade, kidnapping and extortion."
+  - "The last step describes events up to 3 December 2026 as reported by Colombian and international media, the UN, the Ombudsman’s Office (Defensoría del Pueblo) and research groups such as Indepaz; figures for recent events are provisional."
+sources:
+  - title: Colombian conflict (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Colombian_conflict
+  - title: FARC (Britannica)
+    url: https://www.britannica.com/topic/FARC
+  - title: Revolutionary Armed Forces of Colombia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Revolutionary_Armed_Forces_of_Colombia
+  - title: National Liberation Army (Colombia) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/National_Liberation_Army_(Colombia)
+  - title: 19th of April Movement (Wikipedia)
+    url: https://en.wikipedia.org/wiki/19th_of_April_Movement
+  - title: Palace of Justice siege (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Palace_of_Justice_siege
+  - title: Patriotic Union (Colombia) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Patriotic_Union_(Colombia)
+  - title: United Self-Defense Forces of Colombia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/United_Self-Defense_Forces_of_Colombia
+  - title: Plan Colombia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Plan_Colombia
+  - title: Bojayá massacre (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Bojay%C3%A1_massacre
+  - title: False positives scandal (Wikipedia)
+    url: https://en.wikipedia.org/wiki/False_positives_scandal
+  - title: Operation Jaque (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Operation_Jaque
+  - title: 2008 Andean diplomatic crisis (Wikipedia)
+    url: https://en.wikipedia.org/wiki/2008_Andean_diplomatic_crisis
+  - title: Colombian peace process (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Colombian_peace_process
+  - title: FARC dissidents (Wikipedia)
+    url: https://en.wikipedia.org/wiki/FARC_dissidents
+  - title: Clan del Golfo (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Clan_del_Golfo
+  - title: Total Peace (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Total_Peace
+  - title: Final report of the Truth Commission (Comisión de la Verdad)
+    url: https://www.comisiondelaverdad.co/hay-futuro-si-hay-verdad
+  - title: "Civilians in Colombia face less deadly — but more pervasive — violence during Petro’s presidency (ACLED)"
+    url: https://acleddata.com/report/civilians-colombia-face-less-deadly-more-pervasive-violence-during-petros-presidency
+  - title: "Far-right lawyer De La Espriella wins Colombia’s tight presidential race (Al Jazeera, 22 June 2026)"
+    url: https://www.aljazeera.com/news/2026/6/22/colombian-right-wing-candidate-de-la-espriella-wins-tight-presidential-race
+  - title: "Venezuela’s airstrike on the ELN tests decades of Chavista tolerance (InSight Crime, November 2026)"
+    url: https://insightcrime.org/news/venezuelas-airstrike-the-eln-tests-decades-chavista-tolerance/
+steps:
+  - title: Marquetalia and the first guerrillas
+    date: 1964 – 1974
+    when: "1964-05-27"
+    borders: "1966-12-31"
+    countries: [co]
+    body:
+      - "When La Violencia ended in 1958, groups of communist peasants who had fought the Conservative governments kept their arms in remote parts of Tolima, Huila and Cauca. Conservative politicians called these “independent republics”, and in May 1964 the army launched Operation Marquetalia, an assault by some 16,000 troops, according to most accounts, on the settlement of that name in southern Tolima, defended by a few dozen fighters under Pedro Antonio Marín, known as Manuel Marulanda Vélez or “Tirofijo”. The fighters escaped into the mountains. The FARC dates its founding to 27 May 1964, the first day of the attack; it took the name Revolutionary Armed Forces of Colombia in 1966, with Marulanda and the communist organiser Jacobo Arenas as its leaders."
+      - "On 4 July 1964 a group of students who had trained in Cuba, led by Fabio Vásquez Castaño, founded the National Liberation Army (ELN) in Santander. Its first action was the seizure of the town of Simacota on 7 January 1965. The priest and sociologist Camilo Torres Restrepo joined it and was killed in his first fight, at Patio Cemento, on 15 February 1966, becoming a symbol for Latin American revolutionary Christians. In 1967 the Maoist Communist Party (Marxist–Leninist) formed the Popular Liberation Army (EPL) in the Alto Sinú and San Jorge valleys of Córdoba."
+      - "For a decade the guerrillas remained small, a few hundred fighters each, in remote areas of peasant colonisation. The army nearly destroyed the ELN in Operation Anorí in Antioquia in 1973, killing two of Vásquez’s brothers. The National Front, which shared power between Liberals and Conservatives until 1974, left little room for other parties, and the guerrillas drew support from land conflicts and the absence of the state."
+    facts:
+      - [Operation Marquetalia, "from 27 May 1964"]
+      - [ELN founded, "4 July 1964"]
+      - [Camilo Torres killed, "15 February 1966"]
+      - [EPL founded, "1967"]
+      - [Operation Anorí, "1973"]
+    markers:
+      - kind: battle
+        side: gov
+        name: Marquetalia
+        date: May – June 1964
+        text: The army took the communist peasant settlement; its defenders escaped and founded the FARC.
+        lonlat: [-75.85, 3.15]
+      - kind: taken
+        side: eln
+        name: Simacota
+        date: 7 January 1965
+        text: The ELN’s first action, the seizure of the town.
+        lonlat: [-73.34, 6.44]
+      - kind: battle
+        side: gov
+        name: Patio Cemento
+        date: 15 February 1966
+        text: The priest Camilo Torres was killed in his first fight with the ELN (marker approximate).
+        lonlat: [-73.45, 6.95]
+        lp: t
+      - kind: event
+        side: oth
+        name: Alto Sinú
+        date: 1967
+        text: The area of Córdoba where the Maoist EPL began its war.
+        lonlat: [-76.10, 7.70]
+      - kind: battle
+        side: gov
+        name: Anorí
+        date: August – October 1973
+        text: The army nearly destroyed the ELN in a long operation in north-eastern Antioquia.
+        lonlat: [-75.15, 7.07]
+    arrows:
+      - side: farc
+        via: [[-75.85, 3.15], [-75.70, 2.90], [-75.90, 2.65], [-76.10, 2.55]]
+  - title: M-19, the Palace of Justice and the Patriotic Union
+    date: 1974 – 1991
+    when: "1985-11-06"
+    borders: "1991-07-04"
+    countries: [co]
+    body:
+      - "The 19th of April Movement (M-19), founded by members of the populist ANAPO after the disputed presidential election of 19 April 1970, was an urban guerrilla that sought publicity: in January 1974 it stole Simón Bolívar’s sword from a Bogotá museum, in 1979 it took some 5,000 weapons from an army depot, and in 1980 it held 14 ambassadors hostage in the Dominican Republic’s embassy for two months. President Belisario Betancur opened peace talks, and in 1984 the FARC agreed a ceasefire at La Uribe. In 1985 it founded a legal party, the Patriotic Union (UP), which won seats in Congress and town halls. Paramilitaries, drug traffickers and state agents then murdered thousands of its members, among them two presidential candidates, Jaime Pardo Leal (1987) and Bernardo Jaramillo (1990); the Special Jurisdiction for Peace counts more than 5,700 killed or disappeared. The truce collapsed by 1987."
+      - "On 6 November 1985 some 35 M-19 fighters seized the Palace of Justice in Bogotá and took the Supreme Court hostage. The army stormed the building with tanks; in 27 hours of fighting and the fire that followed about 100 people died, among them 11 of the court’s justices and almost all the guerrillas, and several people who left the building alive later disappeared. Courts later held army officers responsible for disappearances."
+      - "Weakened, the M-19 signed a peace agreement and disarmed on 9 March 1990 and became a political party; its leader Carlos Pizarro, a presidential candidate, was shot dead on a plane on 26 April 1990. Most of the EPL, the Indigenous Quintín Lame movement and smaller groups demobilised in 1991. Former guerrillas helped write the constitution of 4 July 1991. On 9 December 1990, the day the constituent assembly was elected, the army attacked the FARC’s headquarters at Casa Verde in La Uribe; the FARC and the ELN fought on."
+    facts:
+      - [Bolívar’s sword stolen, "17 January 1974"]
+      - [La Uribe ceasefire, "28 March 1984"]
+      - [Palace of Justice siege, "6–7 November 1985"]
+      - [M-19 disarms, "9 March 1990"]
+      - [Attack on Casa Verde, "9 December 1990"]
+      - [New constitution, "4 July 1991"]
+    markers:
+      - kind: event
+        side: oth
+        name: Palace of Justice, Bogotá
+        date: 6–7 November 1985
+        text: M-19 fighters seized the building; the army retook it, and about 100 people died, 11 justices among them.
+        lonlat: [-74.08, 4.60]
+      - kind: treaty
+        side: farc
+        name: La Uribe (Casa Verde)
+        date: 28 March 1984 and 9 December 1990
+        text: The FARC headquarters, where the ceasefire of 1984 was agreed and which the army attacked in 1990.
+        lonlat: [-74.35, 3.24]
+      - kind: treaty
+        side: oth
+        name: Santo Domingo (Cauca)
+        date: 9 March 1990
+        text: The M-19 handed over its weapons at its camp in Toribío, Cauca (marker approximate).
+        lonlat: [-76.17, 2.95]
+    areas:
+      - style: contested
+        side: farc
+        label: Main FARC areas in the 1980s (approximate)
+        atoms: [CO-MET, CO-CAQ, CO-HUI, CO-TOL, CO-GUV]
+  - title: Drug lords and paramilitaries
+    date: 1981 – 1997
+    when: "1989-08-18"
+    borders: "1993-12-02"
+    countries: [co]
+    body:
+      - "The boom in cocaine exports to the United States in the late 1970s made traffickers such as Pablo Escobar of the Medellín cartel enormously rich. When the M-19 kidnapped the sister of the Ochoa brothers in 1981, the traffickers founded Death to Kidnappers (MAS). In the Magdalena Medio, around Puerto Boyacá, landowners, traffickers and army officers organised “self-defence” groups that killed suspected guerrilla supporters, union members and UP activists, trained in the late 1980s by foreign mercenaries. The Castaño brothers built a private army in Córdoba and Urabá, the ACCU."
+      - "Escobar waged war on the state to stop extradition to the United States. His gunmen killed the justice minister Rodrigo Lara Bonilla in 1984 and the Liberal presidential frontrunner Luis Carlos Galán on 18 August 1989; his bombers brought down Avianca Flight 203 on 27 November 1989, killing all 107 aboard and three on the ground, and bombed the security service (DAS) headquarters in Bogotá in December, killing more than 60. After escaping from the prison he had built for himself, Escobar was hunted by police, the Cali cartel and the vigilantes of Los Pepes, some of them later paramilitary leaders, and was shot dead on a Medellín rooftop on 2 December 1993."
+      - "The Cali cartel’s leaders were arrested in 1995, and the cocaine trade passed to smaller networks, to the paramilitaries and to the guerrillas, who taxed the coca growers of the south as cultivation shifted from Peru and Bolivia to Colombia. In April 1997 Carlos Castaño united regional groups into the United Self-Defence Forces of Colombia (AUC), financed by drug trafficking and extortion. In July 1997 AUC fighters flown from Urabá to San José del Guaviare killed dozens of people at Mapiripán in Meta, beginning a campaign of massacres to drive the guerrillas from their areas."
+    facts:
+      - [MAS founded, "December 1981"]
+      - [Luis Carlos Galán assassinated, "18 August 1989"]
+      - [Avianca Flight 203, "27 November 1989, 110 killed"]
+      - [Pablo Escobar killed, "2 December 1993"]
+      - [AUC founded, "April 1997"]
+    markers:
+      - kind: event
+        side: para
+        name: Puerto Boyacá
+        date: 1980s
+        text: The centre of the Magdalena Medio self-defence groups, organised by landowners, traffickers and army officers.
+        lonlat: [-74.59, 5.98]
+      - kind: event
+        name: Soacha
+        date: 18 August 1989
+        text: Luis Carlos Galán was shot dead at a rally, on the orders of the Medellín cartel and its allies.
+        lonlat: [-74.22, 4.58]
+        lp: l
+      - kind: event
+        name: Medellín
+        date: 2 December 1993
+        text: Pablo Escobar was shot dead by police on a rooftop.
+        lonlat: [-75.57, 6.25]
+      - kind: event
+        side: para
+        name: Mapiripán
+        date: 15–20 July 1997
+        text: AUC fighters killed dozens of villagers; the Inter-American Court later found the Colombian state responsible for its collaboration.
+        lonlat: [-72.13, 2.89]
+    arrows:
+      - side: para
+        via: [[-76.63, 7.88], [-75.20, 5.80], [-73.60, 3.60], [-72.64, 2.57], [-72.13, 2.89]]
+  - title: The FARC offensive and the AUC massacres
+    date: 1996 – 2002
+    when: "1998-03-02"
+    borders: "2002-05-02"
+    countries: [co]
+    body:
+      - "Strengthened by taxing the coca boom in the south and by kidnapping, the FARC grew from some 3,600 fighters in the mid-1980s to perhaps 17,000 to 20,000 by 2000, organised in blocs and fronts, and moved from guerrilla raids to attacks on army bases. It overran the army base at Las Delicias in August 1996, killing between 27 and 34 soldiers (accounts differ) and capturing some 60, destroyed an elite army battalion at El Billar in Caquetá on 2–3 March 1998, killing 62 soldiers, and took the departmental capital Mitú on 1 November 1998. Hundreds of soldiers and police were held prisoner for years. Kidnappings by all groups peaked at some 3,500 a year around 2000. The ELN blew up oil pipelines and kidnapped airline passengers and churchgoers in 1999; at Machuca in Antioquia in October 1998 a pipeline it bombed set fire to the village, killing some 84 people."
+      - "The AUC, which grew to tens of thousands of members, answered with massacres of villagers it accused of supporting the guerrillas, often with the complicity of local army units: at El Salado in the Montes de María in February 2000 its men killed some 60 people over three days. Millions fled the countryside. On 2 May 2002, during fighting between the FARC and the AUC at Bojayá on the Atrato River, a FARC gas-cylinder bomb hit the church where villagers had taken refuge, killing some 80 people, many of them children; some counts give 119 dead."
+    facts:
+      - [El Billar, "2–3 March 1998, 62 soldiers killed"]
+      - [Mitú taken, "1 November 1998"]
+      - [FARC strength, "perhaps 17,000–20,000 by 2000"]
+      - [El Salado massacre, "16–21 February 2000"]
+      - [Bojayá, "2 May 2002"]
+    markers:
+      - kind: battle
+        side: farc
+        name: El Billar
+        date: 2–3 March 1998
+        text: The FARC destroyed an army counter-guerrilla battalion, killing 62 soldiers and capturing dozens (marker approximate).
+        lonlat: [-74.85, 1.05]
+      - kind: taken
+        side: farc
+        name: Mitú
+        date: 1–3 November 1998
+        text: The FARC took the capital of Vaupés and held it until the army retook it.
+        lonlat: [-70.23, 1.25]
+      - kind: event
+        side: para
+        name: El Salado
+        date: 16–21 February 2000
+        text: AUC fighters killed some 60 villagers over several days.
+        lonlat: [-75.05, 9.78]
+      - kind: event
+        side: farc
+        name: Bojayá
+        date: 2 May 2002
+        text: A FARC gas-cylinder bomb hit the church where villagers sheltered from the fighting, killing some 80.
+        lonlat: [-76.88, 6.56]
+      - kind: event
+        side: eln
+        name: Machuca
+        date: 18 October 1998
+        text: Fire from a pipeline bombed by the ELN swept through the village, killing some 84 people.
+        lonlat: [-74.84, 7.04]
+    areas:
+      - style: contested
+        side: farc
+        label: Main FARC areas around 2000 (approximate)
+        atoms: [CO-MET, CO-CAQ, CO-PUT, CO-GUV, CO-HUI, CO-TOL, CO-CAU, CO-VAU]
+      - style: contested
+        side: para
+        label: Main AUC areas around 2000 (approximate)
+        atoms: [CO-COR, CO-SUC, CO-ANT, CO-CES, CO-MAG]
+  - title: The Caguán talks and Plan Colombia
+    date: 1998 – 2002
+    when: "1998-11-07"
+    borders: "2002-02-20"
+    countries: [co]
+    body:
+      - "President Andrés Pastrana, elected in 1998 on a promise of peace, withdrew the army from five municipalities in Meta and Caquetá, some 42,000 km², and on 7 January 1999 opened talks with the FARC at San Vicente del Caguán; Marulanda failed to appear, leaving an empty chair beside the president. The talks dragged on for three years without a ceasefire. The FARC used the zone to rest and train its fighters, hold hostages and organise coca production, while fighting continued elsewhere."
+      - "At the same time Pastrana and the United States agreed Plan Colombia, a programme to fight drug production and strengthen the state. The US Congress approved an aid package of about US$1.3 billion in 2000, mostly military, including helicopters, training and the aerial spraying of coca fields with herbicide; US aid totalled some US$10 billion over the following 15 years. After the FARC hijacked an airliner and kidnapped a senator, Pastrana ended the talks on 20 February 2002 and ordered the army back into the zone. Three days later the FARC kidnapped the presidential candidate Íngrid Betancourt."
+    facts:
+      - [Demilitarised zone, "7 November 1998 – 20 February 2002, about 42,000 km²"]
+      - [Talks opened, "7 January 1999"]
+      - [Plan Colombia aid package, "about US$1.3 billion (2000)"]
+      - [Íngrid Betancourt kidnapped, "23 February 2002"]
+    markers:
+      - kind: treaty
+        side: farc
+        name: San Vicente del Caguán
+        date: 1999–2002
+        text: The main town of the demilitarised zone, near which the talks were held at Los Pozos.
+        lonlat: [-74.77, 2.12]
+      - kind: capital
+        side: gov
+        name: Bogotá
+        date: 1998–2002
+        text: Pastrana opened and ended the talks; Plan Colombia was agreed with the United States in 1999–2000.
+        lonlat: [-74.07, 4.71]
+    areas:
+      - style: outline
+        side: farc
+        label: Demilitarised zone of the Caguán talks, 1998–2002 (approximate)
+        polygon: [[-74.10, 3.60], [-73.50, 3.30], [-73.40, 2.60], [-73.80, 2.10], [-74.50, 1.70], [-75.10, 1.75], [-75.20, 2.30], [-74.70, 2.90], [-74.40, 3.40]]
+  - title: Democratic Security and the paramilitary demobilisation
+    date: 2002 – 2007
+    when: "2002-08-07"
+    borders: "2006-12-31"
+    countries: [co]
+    body:
+      - "Álvaro Uribe won the 2002 election promising to defeat the guerrillas; at his inauguration on 7 August the FARC fired mortars at the presidential palace, killing 21 people in the streets nearby. His Democratic Security policy expanded the army and police, put police back in every municipality and formed networks of civilian informants. In October 2002 the army and police took the western districts of Medellín from urban militias in Operation Orión, with paramilitaries following them in. From 2004 Plan Patriota sent some 18,000 troops into the FARC’s southern heartlands. Kidnappings and homicides fell sharply, and the FARC retreated to the borders and the jungle."
+      - "The AUC declared a ceasefire and in July 2003 agreed at Santa Fe de Ralito to demobilise. Between 2003 and 2006 some 31,000 people handed in weapons, and under the Justice and Peace Law of 2005 leaders who confessed received reduced sentences. Their confessions revealed thousands of killings and mass graves, and links with politicians: in the “parapolitics” scandal dozens of members of Congress were convicted. In 2008 fourteen AUC leaders were extradited to the United States for drug trafficking. Many mid-level fighters regrouped in new armed groups."
+      - "Pressure on army units to show results led to the “false positives”: soldiers murdered civilians, often poor young men lured with offers of work, and presented them as guerrillas killed in combat to earn leave and bonuses. The scandal broke in 2008 when the bodies of young men from Soacha were found in Norte de Santander. The Special Jurisdiction for Peace has found that at least 6,402 people were killed in this way between 2002 and 2008."
+    facts:
+      - [Uribe inaugurated, "7 August 2002"]
+      - [Operation Orión, "16–17 October 2002"]
+      - [Santa Fe de Ralito agreement, "15 July 2003"]
+      - [Paramilitaries demobilised, "about 31,000 (2003–2006)"]
+      - [False positives found by the JEP, "at least 6,402 (2002–2008)"]
+    markers:
+      - kind: event
+        side: farc
+        name: Bogotá
+        date: 7 August 2002
+        text: FARC mortars fired at the presidential palace during Uribe’s inauguration killed 21 people nearby.
+        lonlat: [-74.07, 4.60]
+      - kind: taken
+        side: gov
+        name: Comuna 13, Medellín
+        date: 16–17 October 2002
+        text: Army and police drove guerrilla militias from the district in Operation Orión; paramilitaries took control after them.
+        lonlat: [-75.62, 6.25]
+      - kind: treaty
+        side: para
+        name: Santa Fe de Ralito
+        date: 15 July 2003
+        text: The AUC agreed to demobilise by the end of 2005.
+        lonlat: [-75.75, 8.15]
+      - kind: event
+        side: gov
+        name: Ocaña
+        date: 2008
+        text: The bodies of young men from Soacha, killed by soldiers and presented as guerrillas, were found in this area, exposing the false positives (marker approximate).
+        lonlat: [-73.36, 8.24]
+    arrows:
+      - side: gov
+        label: Plan Patriota
+        via: [[-74.40, 3.80], [-74.30, 3.00], [-74.30, 2.30], [-74.20, 1.70]]
+  - title: Fénix, Jaque and the FARC’s lost leaders
+    date: 2008 – 2011
+    when: "2008-03-01"
+    borders: "2011-11-04"
+    countries: [co, ec, ve]
+    body:
+      - "In 2008 the FARC suffered its worst year. On 1 March Colombian aircraft bombed a camp just inside Ecuador, 1.8 km from the border, killing Raúl Reyes, the FARC’s spokesman and second-in-command, and some 20 others; troops landed to collect his body and computers. Ecuador broke off relations, Venezuela expelled Colombia’s diplomats, and both sent troops to their borders, and the crisis was settled at a Rio Group summit a week later. Days later the Secretariat member Iván Ríos was killed by his own bodyguard, and on 26 March Manuel Marulanda died of a heart attack after 44 years leading the FARC; Alfonso Cano succeeded him."
+      - "On 2 July 2008, in Operation Jaque, army intelligence agents posing as members of a humanitarian group flew to a FARC camp in Guaviare and tricked its guards into handing over 15 hostages, among them Íngrid Betancourt and three US contractors, without a shot being fired. Thousands of fighters deserted. On 22 September 2010 aircraft bombed the camp of Jorge Briceño, “Mono Jojoy”, the FARC’s military commander, in La Macarena, killing him, and on 4 November 2011 troops killed Alfonso Cano in Cauca. Rodrigo Londoño, “Timochenko”, became the FARC’s leader. By then it had perhaps 8,000 fighters."
+    facts:
+      - [Operation Fénix, "1 March 2008"]
+      - [Marulanda dies, "26 March 2008"]
+      - [Operation Jaque, "2 July 2008, 15 hostages freed"]
+      - [Mono Jojoy killed, "22 September 2010"]
+      - [Alfonso Cano killed, "4 November 2011"]
+    markers:
+      - kind: air
+        side: gov
+        name: Santa Rosa de Yanamaru (Ecuador)
+        date: 1 March 2008
+        text: Colombian aircraft and troops destroyed the camp of Raúl Reyes just inside Ecuador (marker approximate).
+        lonlat: [-76.34, 0.14]
+      - kind: event
+        side: gov
+        name: Operation Jaque
+        date: 2 July 2008
+        text: Army agents tricked the FARC into handing over 15 hostages, among them Íngrid Betancourt (marker approximate).
+        lonlat: [-72.30, 2.20]
+      - kind: air
+        side: gov
+        name: La Macarena
+        date: 22 September 2010
+        text: The FARC’s military commander, Mono Jojoy, was killed when aircraft bombed his camp (marker approximate).
+        lonlat: [-74.00, 2.70]
+      - kind: battle
+        side: gov
+        name: Suárez (Cauca)
+        date: 4 November 2011
+        text: Troops killed the FARC leader Alfonso Cano (marker approximate).
+        lonlat: [-76.69, 2.95]
+  - title: Havana and the peace agreement
+    date: 2012 – 2017
+    when: "2016-11-24"
+    borders: "2017-06-27"
+    countries: [co]
+    body:
+      - "President Juan Manuel Santos, Uribe’s defence minister, opened secret talks with the FARC, and formal negotiations began in Oslo on 18 October 2012 and continued in Havana, with Cuba and Norway as guarantors. Over four years the sides agreed on rural reform, political participation, illicit crops, the rights of victims and transitional justice, and the end of the conflict. A bilateral ceasefire was signed on 23 June 2016, and the agreement on 26 September in Cartagena."
+      - "On 2 October 2016 voters narrowly rejected the agreement in a referendum, by 50.2 to 49.8 per cent, after a campaign led by Uribe against what he called impunity for the guerrillas. Santos, who received the Nobel Peace Prize that month, renegotiated parts of the deal, and a revised agreement was signed at the Teatro Colón in Bogotá on 24 November and approved by Congress on 30 November."
+      - "Some 13,000 FARC members, about 7,000 of them fighters, gathered in 26 zones, and the UN mission certified the handover of their weapons in June 2017. In September 2017 the FARC became a political party, today called Comunes, with ten guaranteed seats in Congress. A Special Jurisdiction for Peace (JEP) began to try the crimes of the war, a Truth Commission investigated it, and a unit began searching for the disappeared. Some FARC fronts refused to disarm."
+    facts:
+      - [Talks open in Oslo, "18 October 2012"]
+      - [Referendum, "2 October 2016, 50.2% no"]
+      - [Revised agreement signed, "24 November 2016"]
+      - [Weapons handover completed, "27 June 2017"]
+      - [FARC members in the process, "about 13,000"]
+    markers:
+      - kind: treaty
+        name: Cartagena
+        date: 26 September 2016
+        text: Santos and Timochenko signed the first agreement, which voters rejected a week later.
+        lonlat: [-75.51, 10.39]
+      - kind: treaty
+        name: Teatro Colón, Bogotá
+        date: 24 November 2016
+        text: The revised peace agreement was signed and sent to Congress for approval.
+        lonlat: [-74.07, 4.60]
+      - kind: event
+        name: Mesetas
+        date: 27 June 2017
+        text: The ceremony ending the handover of FARC weapons to the UN mission (marker approximate).
+        lonlat: [-74.04, 3.38]
+  - title: The ELN, the dissidents and the Clan del Golfo
+    date: 2017 – 2022
+    when: "2019-01-17"
+    borders: "2022-08-07"
+    countries: [co, ve]
+    body:
+      - "The ELN, with perhaps 2,500 to 5,000 fighters, opened talks with Santos in Quito in 2017 and observed a ceasefire from October 2017 to January 2018. Under President Iván Duque, who took office in August 2018 promising to revise the peace deal, the ELN set off a car bomb at the General Santander police academy in Bogotá on 17 January 2019, killing 22 people including the bomber, and Duque ended the talks. The ELN expanded in Arauca, Catatumbo, Chocó and the south of Bolívar, and across the border in Venezuela, where it operated with the tolerance of the Maduro government."
+      - "Fronts that rejected the agreement, the largest under Gentil Duarte and Iván Mordisco, formed the Estado Mayor Central (EMC). On 29 August 2019 the former chief negotiator Iván Márquez and Jesús Santrich announced a return to arms as the Segunda Marquetalia, from Venezuela. In the territories the FARC left, these dissidents, the ELN and the Clan del Golfo, a successor of the AUC that calls itself the Gaitanist Army of Colombia, fought over coca, illegal gold mining and smuggling routes. Hundreds of social leaders and more than 400 former FARC combatants who had signed the agreement were killed, according to Indepaz and the UN. The Clan del Golfo’s leader Otoniel was captured in October 2021 and extradited to the United States."
+    facts:
+      - [Police academy bombing, "17 January 2019"]
+      - [Segunda Marquetalia announced, "29 August 2019"]
+      - [Otoniel captured, "23 October 2021"]
+      - [Former FARC combatants killed since 2016, "more than 400 (UN, 2025)"]
+    markers:
+      - kind: event
+        side: eln
+        name: Police academy, Bogotá
+        date: 17 January 2019
+        text: An ELN car bomb killed 22 people, most of them police cadets, and ended the talks.
+        lonlat: [-74.12, 4.59]
+      - kind: held
+        side: eln
+        name: Arauca
+        date: 2017–2022
+        text: An ELN stronghold on the Venezuelan border, where it fought FARC dissidents in 2022 (23 killed in the first days of January).
+        lonlat: [-70.76, 7.08]
+      - kind: held
+        side: dis
+        name: Tumaco
+        date: 2017–2022
+        text: Pacific coast port and coca region contested by dissident groups.
+        lonlat: [-78.79, 1.81]
+      - kind: held
+        side: para
+        name: Urabá
+        date: 2017–2022
+        text: The Clan del Golfo’s heartland, on the Gulf of Urabá.
+        lonlat: [-76.63, 7.88]
+    areas:
+      - style: contested
+        side: eln
+        label: Main ELN areas (approximate)
+        atoms: [CO-ARA, CO-NSA, CO-CHO]
+      - style: contested
+        side: dis
+        label: Main dissident areas (approximate)
+        atoms: [CO-CAU, CO-NAR, CO-GUV, CO-CAQ, CO-MET]
+  - title: Total Peace and Catatumbo
+    date: 2022 – 2025
+    when: "2025-01-16"
+    borders: "2025-12-31"
+    countries: [co, ve]
+    body:
+      - "Gustavo Petro, a former M-19 guerrilla and Colombia’s first left-wing president, took office on 7 August 2022 promising “Total Peace”: talks with every armed group at once. Talks with the ELN, held in Caracas, Mexico and Havana, produced a six-month bilateral ceasefire from 3 August 2023, extended until August 2024. The EMC split in April 2024, when Iván Mordisco’s faction left the talks and the faction of Calarcá continued. The Segunda Marquetalia also split, and talks began with the Clan del Golfo and urban gangs. Homicides fell slightly, but armed groups extended their control over communities, recruited children and confined villagers."
+      - "On 16 January 2025 the ELN launched an offensive in the Catatumbo region of Norte de Santander against the 33rd Front of the FARC dissidents and civilians it accused of supporting them, including former FARC combatants. Some 80 people were killed in the first days, and by January 2026 the Ombudsman’s Office counted more than 100,000 people displaced, the largest mass displacement in Colombia in 27 years. Petro suspended the talks with the ELN and declared a state of internal disturbance."
+      - "Violence spread through 2025. On 7 June the senator and presidential hopeful Miguel Uribe Turbay was shot at a rally in Bogotá by a teenage gunman; he died on 11 August. On 21 August a drone attack brought down a police helicopter at Amalfi in Antioquia, killing 13 officers, and a truck bomb outside the air force school in Cali killed six civilians; the government blamed EMC fronts. In September 2025 the United States decertified Colombia as a partner in the fight against drugs for the first time since 1997."
+    facts:
+      - [Petro inaugurated, "7 August 2022"]
+      - [ELN bilateral ceasefire, "3 August 2023 – 3 August 2024"]
+      - [Catatumbo offensive begins, "16 January 2025"]
+      - [Displaced in Catatumbo, "more than 100,000 by January 2026 (Ombudsman)"]
+      - [Amalfi and Cali attacks, "21 August 2025"]
+    markers:
+      - kind: battle
+        side: eln
+        name: Catatumbo (Tibú)
+        date: from 16 January 2025
+        text: The ELN attacked the 33rd Front of the FARC dissidents and civilians; more than 100,000 people fled.
+        lonlat: [-72.73, 8.64]
+      - kind: event
+        side: dis
+        name: Amalfi
+        date: 21 August 2025
+        text: A drone attack brought down a police helicopter on a coca-eradication mission, killing 13 officers.
+        lonlat: [-75.08, 6.91]
+      - kind: event
+        side: dis
+        name: Cali
+        date: 21 August 2025
+        text: A truck bomb outside the Marco Fidel Suárez military aviation school killed six civilians and injured dozens.
+        lonlat: [-76.50, 3.46]
+      - kind: event
+        name: Bogotá
+        date: 7 June 2025
+        text: The senator Miguel Uribe Turbay was shot at a campaign rally; he died on 11 August.
+        lonlat: [-74.14, 4.67]
+    arrows:
+      - side: eln
+        via: [[-72.20, 7.90], [-72.50, 8.20], [-72.73, 8.55]]
+    areas:
+      - style: contested
+        side: eln
+        label: Catatumbo, contested by the ELN and the 33rd Front
+        polygon: [[-73.30, 9.10], [-72.80, 9.20], [-72.40, 8.80], [-72.40, 8.30], [-72.80, 8.10], [-73.30, 8.40], [-73.45, 8.80]]
+  - title: The election of 2026 and the end of Total Peace
+    date: 2026
+    when: "2026-08-07"
+    borders: "2026-12-03"
+    countries: [co, ve]
+    body:
+      - "Last updated 3 December 2026. On 25 April 2026 a bomb that hit a bus on the Pan-American Highway at Cajibío in Cauca killed 20 people by the official count the next day (early reports gave 7 to 14); the army blamed the Jaime Martínez column of Iván Mordisco’s dissidents. The ELN and the EMC declared short pauses in their operations around the presidential election. On 21 June the right-wing lawyer Abelardo de la Espriella, an outsider endorsed by US President Donald Trump, narrowly won the runoff against the left-wing senator Iván Cepeda, by 49.7 to 48.7 per cent, and he was sworn in on 7 August in Cali."
+      - "De la Espriella promised “the recovery of order”. On 4 September he announced the end of the talks with the ELN and the Clan del Golfo, and on 9 September his government revoked the appointment of its negotiators, offering the armed groups only surrender to justice, and announced offensives against the Clan del Golfo in Sucre and Córdoba and against the ELN and the dissidents. On 30 October drones and helicopters struck an ELN camp in Venezuela’s Apure state near the Colombian border; an NGO and a source close to the operation told AFP at least 19 people were killed, and the New York Times reported US assistance. It was the first major Venezuelan attack on the ELN, which had long found refuge there."
+      - "Fighting between the ELN and the 33rd Front continued in Catatumbo, where a peace caravan of some 2,000 people from Tibú was fired on, without injuries, on 30 November. Cauca, Arauca, the south of Bolívar and the Pacific coast remained the areas of heaviest violence. By the estimates of the armed forces and research groups, the Clan del Golfo was by then the largest armed group, with several thousand members, followed by the ELN and the dissident factions."
+    facts:
+      - [Cajibío bombing, "25 April 2026, 20 killed (official count; early reports lower)"]
+      - [Presidential runoff, "21 June 2026, De la Espriella 49.7%, Cepeda 48.7%"]
+      - [De la Espriella sworn in, "7 August 2026, in Cali"]
+      - [Talks with the ELN and Clan del Golfo ended, "announced 4 September, negotiators revoked 9 September 2026"]
+      - [Strike on an ELN camp in Apure, "30 October 2026"]
+    markers:
+      - kind: event
+        side: dis
+        name: Cajibío
+        date: 25 April 2026
+        text: A bomb that hit a bus on the Pan-American Highway killed 20 people; the army blamed Mordisco’s dissidents.
+        lonlat: [-76.57, 2.62]
+      - kind: capital
+        side: gov
+        name: Cali
+        date: 7 August 2026
+        text: De la Espriella was sworn in here, the first president in a century to take office outside Bogotá.
+        lonlat: [-76.53, 3.43]
+        lp: l
+      - kind: air
+        name: Apure (Venezuela)
+        date: 30 October 2026
+        text: Venezuelan drones and helicopters struck an ELN camp near the Colombian border; at least 19 were reported killed. Neither government had confirmed it in early November (marker approximate).
+        lonlat: [-68.40, 6.25]
+      - kind: event
+        side: eln
+        name: Tibú
+        date: 30 November 2026
+        text: A peace caravan of some 2,000 people was fired on amid fighting between the ELN and the 33rd Front.
+        lonlat: [-72.73, 8.64]
+    areas:
+      - style: contested
+        side: eln
+        label: Main areas of fighting, 2026 (approximate)
+        atoms: [CO-NSA, CO-ARA, CO-CAU, CO-BOL]

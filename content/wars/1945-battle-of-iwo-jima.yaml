@@ -1,0 +1,125 @@
+id: battle-of-iwo-jima
+name: Battle of Iwo Jima
+start: "1945-02-19"
+end: "1945-03-26"
+tier: B
+summary: "The five-week battle in February and March 1945 in which US Marines took Iwo Jima, a small volcanic island in the Volcano Islands some 1,200 kilometres south of Tokyo and administratively part of Tokyo Prefecture. The Americans wanted its airfields as an emergency landing ground for B-29 bombers flying between the Marianas and Japan and as a base for escort fighters, and to deny it to Japanese fighters and early-warning radar. Lieutenant General Kuribayashi Tadamichi had evacuated the civilians and turned the island into a fortress of tunnels, bunkers and caves, with orders to his roughly 21,000 men to make the Americans pay in blood rather than charge to their deaths. Three Marine divisions landed on 19 February 1945 and raised the US flag on Mount Suribachi on 23 February, a moment made famous by Joe Rosenthal’s photograph, but fought for another month to clear the north of the island. Almost the whole Japanese garrison died. With about 6,800 Americans killed and 19,000 wounded, it was the only battle of the Pacific War in which US casualties outnumbered Japanese."
+countries: [jp, us]
+sides:
+  - id: us
+    name: United States
+    polities: [united-states]
+    ink: blue
+    moves: US moves
+    success: US success
+  - id: jp
+    name: Japan
+    polities: [japan]
+    ink: red
+    moves: Japanese moves
+    success: Japanese success
+notes:
+  - "Dates are local. Japanese names are given family name first. The island’s name was usually read Iō-tō before the war and is officially Iōtō again since 2007; the US forces used Iwo Jima."
+  - "Figures vary slightly. About 6,800 Americans were killed and some 19,200 wounded; of about 21,000 Japanese defenders, around 18,000 were killed and only 216 were captured during the battle, many of them unconscious or badly wounded. Others surrendered over the following months, and the last two holdouts gave themselves up in 1949."
+  - "Before the war about 1,000 Japanese lived on the island, farming and mining sulphur; they were evacuated to the home islands in 1944. Iwo Jima stayed under US administration until 1968 and today has no civilian population, only a Japanese Self-Defense Forces base."
+sources:
+  - title: Battle of Iwo Jima (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Iwo_Jima
+  - title: Battle of Iwo Jima (Britannica)
+    url: https://www.britannica.com/event/Battle-of-Iwo-Jima
+  - title: Raising the Flag on Iwo Jima (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Raising_the_Flag_on_Iwo_Jima
+  - title: Tadamichi Kuribayashi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tadamichi_Kuribayashi
+steps:
+  - title: The landing and Mount Suribachi
+    date: 19–23 February 1945
+    when: "1945-02-19"
+    borders: "1945-02-23"
+    countries: [jp, us]
+    view: { center: [141.31, 24.78], size: [40, 32] }
+    body:
+      - "For seventy-four days US aircraft bombed Iwo Jima, and for three days before the landing battleships and cruisers shelled it, but most of Kuribayashi’s defences, dug deep into the volcanic rock and linked by some 18 kilometres of tunnels, survived. On the morning of 19 February 1945 the 4th and 5th Marine Divisions of Major General Harry Schmidt’s V Amphibious Corps landed on the black volcanic sand of the south-east beaches. Kuribayashi let them crowd onto the beaches, where vehicles bogged down in the soft ash, before opening fire from Mount Suribachi and the high ground to the north. By nightfall some 30,000 Marines were ashore, and about 2,400 had been killed or wounded."
+      - "On the first day the Marines crossed the narrow southern neck of the island, cutting off Suribachi, the 169-metre extinct volcano at its southern tip. The 28th Marines fought their way up its slopes, and on the morning of 23 February a patrol raised a small flag on the summit. A larger flag was raised later that day, and Associated Press photographer Joe Rosenthal’s picture of it became one of the most reproduced images of the war. Three of the six men in the photograph were killed in the fighting that followed."
+    facts:
+      - [Landing, "19 February 1945"]
+      - [Flag raised on Mount Suribachi, "23 February 1945"]
+      - [Marines ashore on the first day, "about 30,000"]
+    markers:
+      - kind: battle
+        side: us
+        name: Landing beaches
+        date: 19 February 1945
+        text: Two Marine divisions landed on 3 km of soft volcanic sand under fire from the flanks.
+        lonlat: [141.305, 24.765]
+      - kind: taken
+        side: us
+        name: Mount Suribachi
+        date: 23 February 1945
+        text: The 28th Marines took the summit after four days; the flag raising was photographed by Joe Rosenthal.
+        lonlat: [141.289, 24.751]
+        lp: l
+      - kind: battle
+        side: us
+        name: Airfield No. 1
+        date: 19–20 February 1945
+        text: The southern airfield was taken in the first two days; the first damaged B-29 landed on 4 March.
+        lonlat: [141.318, 24.778]
+    arrows:
+      - side: us
+        label: 4th and 5th Marine Divisions
+        via: [[141.37, 24.74], [141.34, 24.755], [141.31, 24.765]]
+      - side: us
+        label: 28th Marines
+        via: [[141.30, 24.762], [141.295, 24.757], [141.29, 24.753]]
+  - title: The north of the island
+    date: 24 February – 26 March 1945
+    when: "1945-02-24"
+    borders: "1945-03-26"
+    countries: [jp, us]
+    view: { center: [141.32, 24.785], size: [40, 32] }
+    body:
+      - "With the 3rd Marine Division committed in the centre, the Marines attacked north across the Motoyama plateau and the second airfield into the main Japanese defences, a maze of ridges, ravines and caves that they named the Meat Grinder, Hill 382, the Amphitheater and Turkey Knob. Progress was measured in hundreds of metres a day, and each cave had to be cleared with flamethrowers, grenades and explosives. Kuribayashi forbade wasteful banzai charges, though a naval officer led one on 8 March. The island was declared secure on 16 March, but fighting went on in the north, at Kitano Point and in the gorge the Marines called Cushman’s Pocket."
+      - "Before dawn on 26 March some 300 Japanese made a last attack on the Army and Marine air units camped near the western beaches, and were wiped out; Kuribayashi died in the last days, though how is not known. In killed and wounded, the battle cost the Marines about a third of the men who landed, and 27 Medals of Honor were awarded. Iwo Jima’s airfields were used by escort fighters and by B-29s in trouble; some 2,200 B-29 landings were recorded there by the end of the war, though historians debate how many lives this saved. The cost of Iwo Jima, followed by Okinawa, weighed heavily on American plans to invade Japan."
+    facts:
+      - [Island declared secure, "16 March 1945"]
+      - [Last Japanese attack, "26 March 1945"]
+      - [US losses, "about 6,800 killed, 19,200 wounded"]
+      - [Japanese losses, "about 18,000 killed, 216 captured during the battle"]
+    markers:
+      - kind: battle
+        side: us
+        name: Hill 382 and the Meat Grinder
+        date: late February – early March 1945
+        text: The 4th Marine Division’s hardest fighting, east of the second airfield.
+        lonlat: [141.335, 24.79]
+      - kind: taken
+        side: us
+        name: Airfield No. 2
+        date: 27 February 1945
+        text: Taken by the 3rd Marine Division in the centre of the island.
+        lonlat: [141.318, 24.792]
+        lp: l
+      - kind: battle
+        side: us
+        name: Kitano Point
+        date: 16–25 March 1945
+        text: The last Japanese pocket at the north tip of the island, where Kuribayashi made his last stand.
+        lonlat: [141.335, 24.815]
+      - kind: battle
+        side: us
+        name: Last attack
+        date: 26 March 1945
+        text: About 300 Japanese attacked sleeping airmen and engineers near the western beaches.
+        lonlat: [141.300, 24.785]
+        lp: l
+    arrows:
+      - side: us
+        label: 3rd Marine Division
+        via: [[141.315, 24.775], [141.318, 24.79], [141.322, 24.805]]
+      - side: us
+        label: 4th Marine Division
+        via: [[141.33, 24.77], [141.338, 24.785], [141.34, 24.80]]
+      - side: us
+        label: 5th Marine Division
+        via: [[141.30, 24.775], [141.305, 24.795], [141.325, 24.812]]

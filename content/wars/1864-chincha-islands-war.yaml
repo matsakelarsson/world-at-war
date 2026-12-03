@@ -1,0 +1,130 @@
+id: chincha-islands-war
+name: Chincha Islands War
+start: "1864-04-14"
+end: "1866-05-02"
+tier: B
+summary: "The naval war of 1864–1866 between Spain and its former colonies Peru and Chile, joined by Ecuador and Bolivia, also called the Spanish–South American War. A Spanish squadron on a scientific and diplomatic voyage in the Pacific took up the cause of Spanish settlers attacked at the Talambo estate in Peru in 1863 and of Peru’s debts from the War of Independence, and on 14 April 1864 seized the Chincha Islands, whose guano supplied most of the Peruvian state’s revenue. Peru’s president Juan Antonio Pezet agreed to pay an indemnity in 1865, which cost him his office. When Chile refused to sell coal to the Spanish ships, Admiral José Manuel Pareja blockaded its ports, and Chile declared war in September 1865; Chilean ships took the Spanish schooner Covadonga at Papudo and Pareja shot himself. Peru, Ecuador and Bolivia joined Chile. After an indecisive clash at Abtao in the channels of Chiloé, Admiral Casto Méndez Núñez bombarded the undefended port of Valparaíso on 31 March 1866 and attacked the forts of Callao on 2 May; both sides claimed victory there, and the Spanish squadron left the Pacific. A truce was agreed in 1871, and Spain made peace with Peru and Bolivia in 1879, Chile in 1883 and Ecuador in 1885."
+countries: [pe, cl, ec, bo, es]
+sides:
+  - id: es
+    name: Spain (the Pacific Squadron)
+    polities: [spain]
+    ink: gold
+    moves: Spanish moves
+    success: Spanish success
+  - id: al
+    name: Peru and Chile (allied from December 1865, with Ecuador and Bolivia)
+    polities: [peru, chile, ecuador, bolivia]
+    ink: red
+    moves: Peruvian and Chilean moves
+    success: Peruvian and Chilean success
+notes:
+  - "Ecuador and Bolivia declared war on Spain early in 1866 as allies of Peru and Chile but took no part in the fighting."
+  - "The outcome at Callao is disputed to this day: Spanish accounts call it a victory because the squadron silenced many of the forts’ guns and withdrew in good order, Peruvian accounts because the attack failed and the fleet left. The 2 May is a national commemoration in Peru."
+sources:
+  - title: Chincha Islands War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Chincha_Islands_War
+  - title: Battle of Callao (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Callao
+  - title: Bombardment of Valparaíso (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Bombardment_of_Valpara%C3%ADso
+  - title: Battle of Papudo (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Papudo
+  - title: Battle of Abtao (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Abtao
+steps:
+  - title: The seizure of the Chincha Islands
+    date: August 1863 – November 1865
+    when: "1864-04-14"
+    borders: "1864-04-14"
+    countries: [pe, es]
+    body:
+      - "Under Queen Isabella II Spain sought to restore its influence abroad, in Morocco, Mexico and the Dominican Republic, which it reoccupied in 1861. In 1862 it sent a squadron under Admiral Luis Hernández-Pinzón to the Pacific with a party of scientists and the quieter aim of backing the claims of Spanish subjects in the Americas. On 4 August 1863 a fight between Basque settlers and local people at the Talambo estate in northern Peru left one Spaniard dead. Spain, which had never recognised Peru’s independence, demanded reparations and payment of old debts and sent Eusebio Salazar y Mazarredo with the title of royal commissary, a colonial office that Peru took as an insult."
+      - "On 14 April 1864 the squadron seized the lightly held Chincha Islands off Pisco, landing some 400 marines and arresting the Peruvian governor. The islands’ guano, exported as fertiliser, provided more than half of Peru’s revenue. The seizure caused outrage across South America. A new Spanish commander, Vice-Admiral José Manuel Pareja, negotiated the Vivanco–Pareja Treaty of 27 January 1865, by which Peru agreed to pay three million pesos in return for the islands. The Peruvian congress refused to ratify it, and a rising led by Colonel Mariano Ignacio Prado overthrew President Pezet in November 1865."
+    facts:
+      - [Talambo incident, "4 August 1863"]
+      - [Chincha Islands seized, "14 April 1864"]
+      - [Vivanco–Pareja Treaty, "27 January 1865"]
+    markers:
+      - kind: taken
+        side: es
+        name: Chincha Islands
+        date: 14 April 1864
+        text: Seized by the Spanish squadron with some 400 marines; their guano provided most of Peru’s revenue.
+        lonlat: [-76.400, -13.640]
+      - kind: event
+        side: none
+        name: Talambo
+        date: 4 August 1863
+        text: A fight between Basque settlers and local people left one Spaniard dead.
+        lonlat: [-79.400, -7.242]
+      - kind: capital
+        side: al
+        name: Lima
+        date: 1865
+        text: Pezet’s government was overthrown in November 1865 for accepting the treaty with Spain.
+        lonlat: [-77.030, -12.046]
+  - title: Chile, Papudo and Abtao
+    date: September 1865 – February 1866
+    when: "1865-11-26"
+    borders: "1866-02-07"
+    countries: [cl, pe, es]
+    body:
+      - "Chile, sympathetic to Peru, declared coal a war supply that could not be sold to the Spanish ships, and Chilean volunteers sailed to Peru. Pareja came to Valparaíso and demanded a 21-gun salute to the Spanish flag on the eve of Chile’s national day, 18 September 1865. Chile refused and declared war a week later, and Pareja blockaded its ports with his few wooden ships, too few to cover the long coast."
+      - "On 26 November 1865 the Chilean corvette Esmeralda, under Juan Williams Rebolledo, surprised and captured the Spanish schooner Covadonga off Papudo, north of Valparaíso. Pareja, humiliated, shot himself in his cabin two days later, and Casto Méndez Núñez took command. Peru signed an alliance with Chile on 5 December and declared war on 14 January 1866, and Ecuador and Bolivia followed. On 7 February 1866 two Spanish frigates found the allied Chilean and Peruvian ships sheltering behind Abtao Island in the channels near Chiloé; after an exchange of fire at long range across the shoals neither side could close, and the Spanish withdrew."
+    facts:
+      - [Chile declares war, "September 1865"]
+      - [Battle of Papudo, "26 November 1865, Chilean victory"]
+      - [Peru declares war, "14 January 1866"]
+      - [Battle of Abtao, "7 February 1866, indecisive"]
+    markers:
+      - kind: naval
+        side: al
+        name: Papudo
+        date: 26 November 1865
+        text: The Chilean Esmeralda captured the Spanish schooner Covadonga.
+        lonlat: [-71.447, -32.499]
+      - kind: event
+        side: es
+        name: Valparaíso
+        date: September 1865
+        text: Pareja demanded a salute to the Spanish flag; Chile refused and declared war.
+        lonlat: [-71.627, -33.047]
+      - kind: naval
+        side: none
+        name: Abtao
+        date: 7 February 1866
+        text: Spanish frigates and the allied Chilean and Peruvian ships exchanged fire at long range; neither side could close.
+        lonlat: [-73.299, -41.795]
+    arrows:
+      - side: es
+        via: [[-72.60, -36.50], [-73.70, -39.50], [-73.60, -41.20], [-73.40, -41.70]]
+  - title: Valparaíso and Callao
+    date: March – May 1866
+    when: "1866-05-02"
+    borders: "1866-05-02"
+    countries: [cl, pe, es]
+    body:
+      - "Méndez Núñez, ordered to punish the allies, sailed to Valparaíso, Chile’s main port, which had no fortifications. Despite the protests of the British and US naval commanders on the spot, who refused to intervene, the Spanish squadron bombarded the port on 31 March 1866 for about three hours, after giving notice so that the city could be cleared. Few people were killed, but warehouses, the customs house and ships were destroyed, with losses put at some 10 to 15 million pesos, much of it borne by foreign merchants."
+      - "The squadron then sailed north to Callao, which Peru had fortified with new heavy guns. On 2 May 1866 seven Spanish warships led by the ironclad Numancia attacked the forts. For about five hours they exchanged fire; the Spanish ships were damaged and Méndez Núñez was wounded, while several Peruvian batteries were silenced and the Peruvian war minister, José Gálvez, was killed when a tower blew up. The squadron withdrew, and soon after left the Pacific, part of it sailing on round the world. A truce was agreed in Washington in 1871; Spain signed peace treaties with Peru and Bolivia in 1879, with Chile in 1883 and with Ecuador in 1885."
+    facts:
+      - [Bombardment of Valparaíso, "31 March 1866"]
+      - [Battle of Callao, "2 May 1866, both sides claimed victory"]
+      - [Truce, "1871, Washington"]
+    markers:
+      - kind: event
+        side: es
+        name: Bombardment of Valparaíso
+        date: 31 March 1866
+        text: The Spanish squadron shelled the undefended port for about three hours.
+        lonlat: [-71.627, -33.047]
+      - kind: naval
+        side: none
+        name: Battle of Callao
+        date: 2 May 1866
+        text: The Spanish squadron attacked the forts for about five hours and withdrew; both sides claimed victory.
+        lonlat: [-77.154, -12.048]
+    arrows:
+      - side: es
+        label: Méndez Núñez
+        via: [[-71.80, -33.00], [-73.20, -28.00], [-73.50, -20.00], [-78.00, -14.50], [-77.25, -12.10]]

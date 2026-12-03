@@ -1,0 +1,170 @@
+id: guerra-grande
+name: Guerra Grande (Uruguayan Civil War)
+start: "1839-03"
+end: "1851-10-08"
+tier: B
+summary: "The long war of 1839–1851 in Uruguay between the Colorados of Fructuoso Rivera and the Blancos of Manuel Oribe, which became a regional war drawing in Juan Manuel de Rosas’s Argentine Confederation, the Argentine Unitarian exiles, France, Britain and finally Brazil. Rivera drove Oribe from the presidency in 1838 with French and Unitarian help, and declared war on Rosas, Oribe’s ally. Oribe, commanding the armies of the Confederation, crushed Rivera at Arroyo Grande in December 1842 and in February 1843 laid siege to Montevideo, which held out for more than eight years, defended by Colorados, freed slaves and foreign legions, one of them led by Giuseppe Garibaldi, while Oribe’s Government of the Cerrito ruled the rest of the country. Britain and France, in the name of free navigation of the rivers, blockaded Buenos Aires from 1845 and forced the Paraná at Vuelta de Obligado, but made peace with Rosas in 1849–1850. In 1851 Justo José de Urquiza of Entre Ríos turned against Rosas and allied himself with Brazil and Montevideo, and on 8 October 1851 Oribe accepted a peace with “neither victors nor vanquished”. The war continued as the Platine War against Rosas."
+countries: [uy, ar, fr, gb, br]
+sides:
+  - id: col
+    name: Colorados and the Government of Montevideo (with Argentine Unitarians, France and Britain 1845–1850, and in 1851 Brazil and Entre Ríos)
+    polities: [uruguay, uruguay-colorados, argentine-unitarians, france, united-kingdom, brazil, entre-rios]
+    ink: red
+    moves: Colorado and allied moves
+    success: Colorado and allied success
+  - id: bl
+    name: Blancos and the Argentine Confederation of Rosas
+    polities: [uruguay-blancos, argentina, argentine-federalists]
+    ink: navy
+    moves: Blanco and Federal moves
+    success: Blanco and Federal success
+notes:
+  - "The Blancos and Colorados took their names from the white and red bands their followers wore at the battle of Carpintería in 1836, the first clash between Oribe and Rivera. Both Oribe and the Government of Defence in Montevideo claimed to be Uruguay’s lawful government during the siege."
+  - "The French writer Alexandre Dumas called besieged Montevideo “a new Troy”. Numbers of dead are unknown; estimates of the war’s total cost to Uruguay’s small population, through battle, disease, emigration and the ruin of the cattle herds, vary widely."
+  - "Several battle sites, such as Palmar, Cagancha and Arroyo Grande, are known only roughly; their markers are approximate."
+sources:
+  - title: Uruguayan Civil War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Uruguayan_Civil_War
+  - title: Anglo-French blockade of the Río de la Plata (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Anglo-French_blockade_of_the_R%C3%ADo_de_la_Plata
+  - title: Battle of Vuelta de Obligado (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Vuelta_de_Obligado
+  - title: Great Siege of Montevideo (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Great_Siege_of_Montevideo
+  - title: Manuel Oribe (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Manuel_Oribe
+steps:
+  - title: Rivera against Oribe and Rosas
+    date: 1838 – December 1842
+    when: "1838-06-15"
+    borders: "1842-12-06"
+    countries: [uy, ar, fr]
+    body:
+      - "Manuel Oribe, a Blanco and veteran of the Thirty-Three, became Uruguay’s second president in 1835, and soon quarrelled with his predecessor Fructuoso Rivera, the country’s most powerful caudillo, who rose against him in 1836. With the help of Argentine Unitarian exiles under Juan Lavalle, and of a French squadron then blockading Buenos Aires in a dispute with Rosas, Rivera defeated Oribe’s forces at Palmar in June 1838 and besieged Montevideo. Oribe resigned in October and went to Buenos Aires, still claiming to be the lawful president. Rivera took office in 1839 and declared war on Rosas, Oribe’s protector."
+      - "Rosas sent an army from Entre Ríos under Pascual Echagüe into Uruguay, which Rivera destroyed at Cagancha on 29 December 1839, while Lavalle’s Unitarians invaded Argentina. But Oribe, now commanding the Confederation’s armies, beat the Unitarian forces in the interior of Argentina in 1840–1841, and Lavalle was killed. On 6 December 1842 Oribe crushed Rivera’s Colorado and Unitarian army at Arroyo Grande in Entre Ríos, opening the way to Uruguay. Rivera’s army lost its infantry, its artillery and much of its cavalry, and Montevideo, which had no army left to defend it, prepared for a siege."
+    facts:
+      - [Battle of Palmar, "15 June 1838"]
+      - [Battle of Cagancha, "29 December 1839"]
+      - [Battle of Arroyo Grande, "6 December 1842"]
+    markers:
+      - kind: battle
+        side: col
+        name: Palmar
+        date: 15 June 1838
+        text: Rivera, with Unitarian allies, defeated Oribe’s government army.
+        lonlat: [-57.65, -33.00]
+      - kind: battle
+        side: col
+        name: Cagancha
+        date: 29 December 1839
+        text: Rivera destroyed Echagüe’s invading army from Entre Ríos.
+        lonlat: [-56.62, -34.38]
+      - kind: battle
+        side: bl
+        name: Arroyo Grande
+        date: 6 December 1842
+        text: Oribe, at the head of the Confederation’s army, routed Rivera, who lost his infantry and artillery.
+        lonlat: [-58.45, -31.55]
+      - kind: capital
+        side: bl
+        name: Buenos Aires
+        date: 1838–1842
+        text: Seat of Rosas, governor of Buenos Aires and leader of the Argentine Confederation, blockaded by France in 1838–1840.
+        lonlat: [-58.38, -34.60]
+        lp: b
+    arrows:
+      - side: bl
+        label: Echagüe
+        phase: 1
+        via: [[-58.10, -32.50], [-57.40, -33.40], [-56.62, -34.30]]
+      - side: col
+        label: Rivera
+        phase: 2
+        via: [[-57.10, -32.40], [-57.80, -31.90], [-58.40, -31.60]]
+  - title: The Great Siege and the Anglo-French intervention
+    date: February 1843 – 1850
+    when: "1843-02-16"
+    borders: "1846-02-08"
+    countries: [uy, ar, fr, gb]
+    body:
+      - "Oribe crossed the Uruguay and on 16 February 1843 laid siege to Montevideo, where the Government of Defence under Joaquín Suárez held out behind its walls and the sea. The city, swollen with immigrants and refugees, was defended by Colorados and Argentine Unitarians, by slaves freed by the government in December 1842 and enlisted as soldiers, and by legions of French and Italian residents; the Italian Legion was led by Giuseppe Garibaldi. From his camp at the Cerrito, a hill outside the city, Oribe ruled the rest of the country as the Government of the Cerrito, with its port at Buceo. Rivera kept up the fight in the countryside until Urquiza beat him at India Muerta on 27 March 1845 and he fled to Brazil."
+      - "Britain and France, whose merchants traded with Montevideo and wanted the rivers open, intervened in 1845: their fleets seized Rosas’s squadron, blockaded Buenos Aires from September, and on 20 November forced a convoy up the Paraná past Lucio Mansilla’s batteries at Vuelta de Obligado, at heavy cost to both sides. Garibaldi’s legion and flotilla took Colonia and raided up the Uruguay, winning at San Antonio del Salto on 8 February 1846. But the blockade could not break Rosas, and the powers made peace with him, Britain in 1849 and France in 1850, leaving Montevideo dependent on a French subsidy."
+    facts:
+      - [Siege of Montevideo, "16 February 1843 – 8 October 1851"]
+      - [Battle of India Muerta, "27 March 1845"]
+      - [Battle of Vuelta de Obligado, "20 November 1845"]
+      - [Peace with Rosas, "Britain 24 November 1849, France 31 August 1850"]
+    markers:
+      - kind: siege
+        side: col
+        name: Montevideo
+        date: 1843–1851
+        text: Held by the Government of Defence throughout the siege; Oribe’s camp and government were at the Cerrito, a few kilometres outside the walls.
+        lonlat: [-56.19, -34.90]
+      - kind: battle
+        side: bl
+        name: India Muerta
+        date: 27 March 1845
+        text: Urquiza, then Rosas’s governor of Entre Ríos, routed Rivera’s last army.
+        lonlat: [-54.30, -34.09]
+      - kind: battle
+        side: bl
+        name: Vuelta de Obligado
+        date: 20 November 1845
+        text: The Anglo-French squadron broke through the chains and batteries on the Paraná after a day-long fight, at heavy cost to both sides.
+        lonlat: [-59.80, -33.60]
+      - kind: battle
+        side: col
+        name: San Antonio del Salto
+        date: 8 February 1846
+        text: Garibaldi’s Italian Legion held off a much larger Blanco force near Salto.
+        lonlat: [-57.93, -31.38]
+      - kind: taken
+        side: col
+        name: Colonia
+        date: August–September 1845
+        text: Taken by the Anglo-French squadron and Garibaldi’s legion.
+        lonlat: [-57.84, -34.47]
+    arrows:
+      - side: col
+        label: Anglo-French convoy
+        phase: 1
+        via: [[-58.30, -34.40], [-58.90, -34.10], [-59.50, -33.80], [-59.80, -33.62]]
+      - side: col
+        label: Garibaldi
+        phase: 1
+        via: [[-57.84, -34.47], [-58.20, -33.90], [-58.10, -32.70], [-57.95, -31.45]]
+    areas:
+      - style: occupied
+        side: bl
+        label: Held by Oribe’s Government of the Cerrito
+        atoms: [UY-AR, UY-CA, UY-CL, UY-DU, UY-FD, UY-FS, UY-LA, UY-MA, UY-PA, UY-RN, UY-RO, UY-RV, UY-SA, UY-SJ, UY-SO, UY-TA, UY-TT]
+  - title: Urquiza changes sides
+    date: May – October 1851
+    when: "1851-05-01"
+    borders: "1851-10-08"
+    countries: [uy, ar, br]
+    body:
+      - "On 1 May 1851 Justo José de Urquiza, governor of Entre Ríos and Rosas’s best general, publicly withdrew from Rosas the conduct of the Confederation’s foreign affairs. On 29 May he signed an alliance with the Empire of Brazil and the Government of Montevideo to drive Oribe out of Uruguay. In July Urquiza crossed the Uruguay River with the armies of Entre Ríos and Corrientes, and in September a Brazilian army under the Count of Caxias entered from Rio Grande do Sul, while the Brazilian fleet controlled the rivers."
+      - "Oribe’s soldiers deserted to Urquiza in large numbers, and on 8 October 1851 Oribe capitulated. The peace declared that there were “neither victors nor vanquished”, recognised both sides’ officers and left Oribe free; the Siege of Montevideo was over. On 12 October Montevideo signed treaties with Brazil that fixed the border along the Quaraí (Cuareim) and the Jaguarão, giving up Uruguay’s claims to the north, and accepted Brazilian loans. The allies then turned against Rosas himself in the Platine War."
+    facts:
+      - [Urquiza’s pronouncement, "1 May 1851"]
+      - [Alliance with Brazil and Montevideo, "29 May 1851"]
+      - [Oribe capitulates, "8 October 1851"]
+      - [Border treaties with Brazil, "12 October 1851"]
+    markers:
+      - kind: treaty
+        side: col
+        name: Peace of 8 October 1851
+        date: 8 October 1851
+        text: Oribe capitulated outside Montevideo; the peace proclaimed “neither victors nor vanquished”.
+        lonlat: [-56.19, -34.90]
+    arrows:
+      - side: col
+        label: Urquiza
+        phase: 1
+        via: [[-58.23, -32.48], [-57.80, -32.70], [-57.00, -33.60], [-56.30, -34.75]]
+      - side: col
+        label: Caxias
+        phase: 2
+        via: [[-55.53, -30.89], [-55.85, -32.20], [-56.15, -33.60], [-56.25, -34.60]]

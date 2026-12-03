@@ -1,0 +1,188 @@
+id: cisplatine-war
+name: Cisplatine War
+start: "1825-04-19"
+end: "1828-08-27"
+tier: B
+summary: "The war of 1825–1828 between the Empire of Brazil and the United Provinces of the Río de la Plata over the Banda Oriental, which Brazil held as its Cisplatine Province, and which ended with the creation of an independent Uruguay. In April 1825 a small band of exiles, the Thirty-Three Orientals under Juan Antonio Lavalleja, landed on the Uruguay River and raised the countryside; Fructuoso Rivera, who had served the Brazilians, joined them. An assembly at Florida declared the province free of Brazil and united with the other provinces, and after Oriental victories at Rincón and Sarandí the congress in Buenos Aires accepted it, whereupon Brazil declared war in December 1825. The Brazilian navy blockaded the Río de la Plata, which William Brown’s small Argentine squadron fought at Juncal and elsewhere; an Argentine-Oriental army under Carlos María de Alvear invaded Rio Grande do Sul and fought the Brazilians at Ituzaingó in February 1827, a battle that settled nothing. The blockade ruined Buenos Aires’s trade, the war was unpopular in Brazil, and Britain, whose commerce suffered, mediated a peace: by the Preliminary Peace Convention of 27 August 1828 both powers recognised the independence of the Eastern State of Uruguay."
+countries: [uy, ar, br]
+sides:
+  - id: br
+    name: Empire of Brazil
+    polities: [brazil]
+    ink: green
+    moves: Brazilian moves
+    success: Brazilian success
+  - id: ar
+    name: United Provinces of the Río de la Plata and the Orientals
+    polities: [argentina, thirty-three-orientals]
+    ink: blue
+    moves: Argentine and Oriental moves
+    success: Argentine and Oriental success
+notes:
+  - "In Brazil the war is called the Guerra da Cisplatina; in Argentina and Uruguay it is also called the war with Brazil (Guerra del Brasil). The Orientals were the people of the Banda Oriental (the east bank of the Uruguay River)."
+  - "Ituzaingó is called the Battle of Passo do Rosário in Brazil. Both sides claimed it: the Brazilian army withdrew from the field, but the republican army was too weak to follow up."
+  - "Whether the Thirty-Three Orientals sought union with the United Provinces or independence from the start is still debated in Uruguay; the Florida assembly of 25 August 1825, now Uruguay’s independence day, declared both independence from Brazil and union with the provinces."
+sources:
+  - title: Cisplatine War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Cisplatine_War
+  - title: Thirty-Three Orientals (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Thirty-Three_Orientals
+  - title: Battle of Ituzaingó (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Ituzaing%C3%B3
+  - title: Battle of Juncal (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Juncal
+  - title: Treaty of Montevideo (1828) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Treaty_of_Montevideo_(1828)
+steps:
+  - title: The Thirty-Three Orientals
+    date: April – December 1825
+    when: "1825-04-19"
+    borders: "1825-12-10"
+    countries: [uy, ar, br]
+    body:
+      - "On 19 April 1825 Juan Antonio Lavalleja, Manuel Oribe and some thirty companions, exiles from the Banda Oriental, crossed the Uruguay River from Argentina by night and landed at the beach of La Agraciada. Supported by ranchers and merchants in Buenos Aires and greeted by the country people, they quickly raised a force of gaucho cavalry. Fructuoso Rivera, then a general in the Brazilian service, met them and changed sides. The Brazilians held Montevideo and Colonia, but the countryside rose, and on 25 August an assembly of Oriental deputies at Florida declared the province free of Brazil and united with the United Provinces of the Río de la Plata."
+      - "Rivera surprised and destroyed a Brazilian cavalry force at Rincón de las Gallinas on 24 September, and on 12 October Lavalleja’s army of some 2,000 or more defeated a Brazilian force under Bento Manuel Ribeiro at Sarandí; accounts of the Brazilian strength vary from about 1,400 to 2,000. On 25 October the congress in Buenos Aires accepted the Banda Oriental as a province of the union, and on 10 December Emperor Pedro I declared war on the United Provinces. The Brazilians still held Montevideo and Colonia, which the Orientals besieged by land, but the countryside was lost to them, and the war now became a struggle between the two largest states of the region."
+    facts:
+      - [Landing at La Agraciada, "19 April 1825"]
+      - [Florida assembly, "25 August 1825"]
+      - [Battles of Rincón and Sarandí, "24 September and 12 October 1825"]
+      - [Brazil declares war, "10 December 1825"]
+    markers:
+      - kind: event
+        side: ar
+        name: La Agraciada
+        date: 19 April 1825
+        text: The landing place of the Thirty-Three Orientals on the Uruguay River.
+        lonlat: [-58.32, -33.80]
+      - kind: event
+        side: ar
+        name: Florida
+        date: 25 August 1825
+        text: The Oriental assembly declared the province free of Brazil and united with the other provinces of the Río de la Plata.
+        lonlat: [-56.21, -34.10]
+      - kind: battle
+        side: ar
+        name: Rincón
+        date: 24 September 1825
+        text: Rivera surprised a Brazilian cavalry force at Rincón de las Gallinas, near the mouth of the Río Negro.
+        lonlat: [-58.06, -33.21]
+        lp: l
+      - kind: battle
+        side: ar
+        name: Sarandí
+        date: 12 October 1825
+        text: Lavalleja’s cavalry defeated the Brazilians under Bento Manuel Ribeiro.
+        lonlat: [-56.29, -33.67]
+      - kind: held
+        side: br
+        name: Montevideo
+        date: 1825–1828
+        text: Held by a Brazilian garrison and besieged by the Orientals by land throughout the war.
+        lonlat: [-56.19, -34.90]
+      - kind: held
+        side: br
+        name: Colonia
+        date: 1825–1828
+        text: The other Brazilian stronghold on the Río de la Plata.
+        lonlat: [-57.84, -34.47]
+    arrows:
+      - side: ar
+        label: Lavalleja
+        phase: 1
+        via: [[-58.32, -33.80], [-57.60, -33.95], [-56.90, -34.05], [-56.25, -34.08]]
+      - side: ar
+        label: Lavalleja
+        phase: 2
+        via: [[-56.21, -34.10], [-56.25, -33.90], [-56.29, -33.69]]
+  - title: The blockade and the war at sea
+    date: 1826 – 1827
+    when: "1826-01"
+    borders: "1827-04-08"
+    countries: [ar, uy, br]
+    body:
+      - "The Brazilian navy, far stronger than anything Buenos Aires could put to sea, blockaded the Río de la Plata from December 1825, cutting off the customs revenue on which the Argentine government lived. William Brown, an Irish-born sailor who had commanded the patriot squadron in the war of independence, fought it with a handful of converted merchant ships and gunboats, helped by privateers who raided Brazilian shipping as far as the coast of Brazil. He beat off Brazilian attacks on Buenos Aires at Los Pozos on 11 June 1826, and on 8–9 February 1827 he destroyed a Brazilian flotilla in the delta at Juncal, his greatest victory."
+      - "In February 1827 a Brazilian expedition sent to seize Carmen de Patagones, a base for privateers on the Río Negro in Patagonia, was defeated on 7 March by the town’s militia, gauchos and sailors. But at Monte Santiago, off Ensenada, on 7–8 April 1827, the blockading squadron caught Brown’s best ships and destroyed two of them. After that the blockade held, and the economy of Buenos Aires was strangled: customs revenue collapsed, the currency lost much of its value, and opposition to the war and to President Bernardino Rivadavia’s centralist government grew in the provinces."
+    facts:
+      - [Brazilian blockade, "from 21 December 1825"]
+      - [Battle of Juncal, "8–9 February 1827"]
+      - [Carmen de Patagones, "7 March 1827"]
+      - [Battle of Monte Santiago, "7–8 April 1827"]
+    markers:
+      - kind: naval
+        side: ar
+        name: Los Pozos
+        date: 11 June 1826
+        text: Brown beat off a Brazilian squadron in the anchorage off Buenos Aires.
+        lonlat: [-58.30, -34.56]
+      - kind: naval
+        side: ar
+        name: Juncal
+        date: 8–9 February 1827
+        text: Brown destroyed or captured most of a Brazilian flotilla near Juncal Island at the mouth of the Uruguay River.
+        lonlat: [-58.40, -33.95]
+        lp: l
+      - kind: naval
+        side: br
+        name: Monte Santiago
+        date: 7–8 April 1827
+        text: The blockading squadron caught Brown’s best ships off Ensenada and destroyed two of them.
+        lonlat: [-57.88, -34.80]
+      - kind: battle
+        side: ar
+        name: Carmen de Patagones
+        date: 7 March 1827
+        text: A Brazilian landing force was defeated by the town’s defenders.
+        lonlat: [-62.98, -40.80]
+      - kind: capital
+        side: ar
+        name: Buenos Aires
+        date: 1826–1827
+        text: Seat of the government of Bernardino Rivadavia, cut off from its trade by the blockade.
+        lonlat: [-58.38, -34.60]
+        lp: b
+  - title: Ituzaingó and the peace
+    date: 1827 – 1828
+    when: "1827-02-20"
+    borders: "1828-10-04"
+    countries: [uy, ar, br]
+    body:
+      - "At the end of 1826 the republican army, some 7,000 to 8,000 Argentine and Oriental troops under Carlos María de Alvear, marched north from its camp in the Banda Oriental into Rio Grande do Sul to carry the war into Brazil. On 20 February 1827 it met a Brazilian army of roughly equal size under the Marquis of Barbacena at Ituzaingó, which the Brazilians call Passo do Rosário. After a day of charges the Brazilians retreated in good order, but Alvear was too weak to follow, and the campaign petered out. Rivadavia sent Manuel José García to make peace, but the convention he signed in Rio in May 1827, which gave up the Banda Oriental, was rejected in Buenos Aires, and Rivadavia resigned."
+      - "In April 1828 Rivera, on his own initiative, invaded and took the Seven Missions east of the Uruguay. By then both governments were exhausted and Britain, whose trade the war was harming, pressed them through its envoy Lord Ponsonby to accept a buffer state. By the Preliminary Peace Convention signed in Rio de Janeiro on 27 August 1828 and ratified at Montevideo on 4 October, Brazil and the United Provinces recognised the independence of the Banda Oriental, which gave itself a constitution as the Eastern State of Uruguay in 1830. Rivera had to give the Missions back to Brazil."
+    facts:
+      - [Battle of Ituzaingó (Passo do Rosário), "20 February 1827"]
+      - [Rivera takes the Missions, "April–May 1828"]
+      - [Preliminary Peace Convention, "27 August 1828; ratified 4 October 1828"]
+      - [Uruguay’s first constitution, "18 July 1830"]
+    markers:
+      - kind: battle
+        side: ar
+        name: Ituzaingó (Passo do Rosário)
+        date: 20 February 1827
+        text: Alvear’s republican army fought Barbacena’s Brazilians to a standstill; the Brazilians withdrew, but the campaign ended there.
+        lonlat: [-54.80, -30.24]
+      - kind: taken
+        side: ar
+        name: São Borja
+        date: April 1828
+        text: Rivera’s force overran the Seven Missions, which were returned to Brazil at the peace.
+        lonlat: [-56.00, -28.66]
+      - kind: treaty
+        side: none
+        name: Montevideo
+        date: 4 October 1828
+        text: Ratification of the Preliminary Peace Convention, signed in Rio de Janeiro on 27 August, which made Uruguay independent.
+        lonlat: [-56.19, -34.90]
+    arrows:
+      - side: ar
+        label: Alvear
+        phase: 1
+        via: [[-56.10, -33.05], [-55.00, -32.20], [-54.10, -31.33], [-54.80, -30.26]]
+      - side: ar
+        label: Rivera
+        phase: 2
+        via: [[-57.60, -30.30], [-57.00, -29.40], [-56.10, -28.70]]
+    areas:
+      - style: occupied
+        side: ar
+        label: The Seven Missions, taken by Rivera in 1828
+        atoms: [BR-RS~missoes]

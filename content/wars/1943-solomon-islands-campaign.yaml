@@ -1,0 +1,230 @@
+id: solomon-islands-campaign
+name: Solomon Islands campaign
+start: "1943-02-21"
+end: "1945-09-08"
+tier: B
+summary: "The Allied advance up the Solomon Islands after Guadalcanal, from February 1943 to the end of the war, part of the plan to encircle the great Japanese base at Rabaul. US Army, Marine and New Zealand forces under Admiral William Halsey took the Russell Islands unopposed and in June 1943 landed in New Georgia, where the Japanese held the Munda airfield until August in costly jungle fighting; the two navies fought a series of night battles in Kula Gulf and Vella Gulf. Bypassing Kolombangara, the Allies took Vella Lavella, and in October and November 1943 New Zealanders landed in the Treasury Islands and US Marines at Cape Torokina on Bougainville, the largest island of the chain, where they built airfields within striking range of Rabaul. A Japanese counter-offensive against the Torokina perimeter in March 1944 failed. From late 1944 Australian troops took over and fought a slow offensive against the remaining Japanese army on Bougainville until the surrender in September 1945. Most of the Japanese who died in the northern Solomons died of disease and hunger. The earlier fight for Guadalcanal has its own entry."
+countries: [sb, pg, us, nz, au, fj, to, jp]
+sides:
+  - id: al
+    name: Allies (United States, New Zealand and Australia, with Fijian and Solomon Islands troops)
+    polities: [united-states, new-zealand, australia, united-kingdom, solomon-islands, territory-of-new-guinea, fiji]
+    ink: blue
+    moves: Allied moves
+    success: Allied success
+  - id: jp
+    name: Japan
+    polities: [japan]
+    ink: red
+    moves: Japanese moves
+    success: Japanese success
+notes:
+  - "Dates are local. Japanese names are given family name first. New Georgia, Vella Lavella, Choiseul and the Treasury Islands belonged to the British Solomon Islands Protectorate; Bougainville and Buka were part of the Australian mandated Territory of New Guinea and are today the Autonomous Region of Bougainville in Papua New Guinea."
+  - "Losses vary by source. In New Georgia about 1,195 Americans and some 1,700 to 2,500 Japanese were killed. On Bougainville about 730 Americans and 516 Australians were killed; Japanese deaths there are estimated at between 18,500 and more than 20,000, most from disease and starvation, and some estimates for the whole of the northern Solomons are far higher. About 23,000 Japanese surrendered on Bougainville in September 1945."
+  - "Islanders served as scouts, guides and labourers on both sides, and coastwatchers in the hills of New Georgia and Bougainville, helped by islanders, reported Japanese movements throughout. On Bougainville many villagers suffered from the Japanese occupation, Allied bombing and the hunger of the last year, and some fought with Japanese or Allied forces. Fijian and Tongan soldiers served on Bougainville with the Americans in 1944; Corporal Sefanaia Sukanaivalu of the Fiji Infantry Regiment was awarded a posthumous Victoria Cross there in June 1944."
+sources:
+  - title: Solomon Islands campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Solomon_Islands_campaign
+  - title: New Georgia campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/New_Georgia_campaign
+  - title: Battle of Vella Lavella (land) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Vella_Lavella_(land)
+  - title: Battle of the Treasury Islands (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Treasury_Islands
+  - title: Bougainville campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Bougainville_campaign
+  - title: Operation Vengeance (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Operation_Vengeance
+  - title: Battle of Slater’s Knoll (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Slater%27s_Knoll
+  - title: Battle of Empress Augusta Bay (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Empress_Augusta_Bay
+  - title: Operation Cartwheel (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Operation_Cartwheel
+steps:
+  - title: New Georgia and Vella Lavella
+    date: February – October 1943
+    when: "1943-02-21"
+    borders: "1943-10-07"
+    countries: [sb, pg, us, nz, jp]
+    view: { center: [157.4, -7.9], size: [520, 340] }
+    body:
+      - "After Guadalcanal the Allies moved up the chain in short steps under the cover of land-based aircraft. US troops occupied the Russell Islands without a fight on 21 February 1943. On 18 April, acting on decoded Japanese signals, US Army P-38 fighters from Guadalcanal shot down the aircraft carrying Admiral Yamamoto Isoroku, commander of the Combined Fleet, over the jungle near Buin on Bougainville; he was killed. On 30 June US troops under Major General John Hester began landing on Rendova and at points on New Georgia, aiming at the Japanese airfield at Munda."
+      - "The advance on Munda through swamp and jungle bogged down against Major General Sasaki Minoru’s bunkers, and the green 43rd Division suffered heavily from exhaustion and combat fatigue; Major General Oscar Griswold took command and brought in two more divisions, and Munda fell on 5 August. At sea, US and Japanese destroyers and cruisers fought at night in Kula Gulf (6 July), off Kolombangara (13 July) and in Vella Gulf (6–7 August). Instead of attacking the 12,000 Japanese on Kolombangara, Halsey landed on lightly held Vella Lavella on 15 August, and the New Zealand 3rd Division cleared it in September and October. The Japanese took off their troops from Kolombangara and Vella Lavella by barge and destroyer by 7 October."
+    facts:
+      - [Death of Yamamoto, "18 April 1943, near Buin"]
+      - [Landings on Rendova and New Georgia, "30 June 1943"]
+      - [Munda airfield taken, "5 August 1943"]
+      - [Vella Lavella landing, "15 August 1943"]
+    markers:
+      - kind: taken
+        side: al
+        name: Rendova
+        date: 30 June 1943
+        text: The first landing of the New Georgia campaign; US artillery on Rendova shelled Munda across the lagoon.
+        lonlat: [157.33, -8.42]
+        lp: b
+      - kind: taken
+        side: al
+        name: Munda
+        date: 5 August 1943
+        text: The Japanese airfield fell after five weeks of jungle fighting; it was rebuilt within days for Allied aircraft.
+        lonlat: [157.26, -8.33]
+        lp: l
+      - kind: naval
+        side: al
+        name: Kula Gulf
+        date: 6 July 1943
+        text: A night action in which the US cruiser Helena and two Japanese destroyers were sunk.
+        lonlat: [157.15, -7.95]
+      - kind: naval
+        side: al
+        name: Vella Gulf
+        date: 6–7 August 1943
+        text: US destroyers sank three Japanese destroyers carrying troops to Kolombangara.
+        lonlat: [156.90, -7.80]
+        lp: t
+      - kind: taken
+        side: al
+        name: Vella Lavella
+        date: 15 August 1943
+        text: US troops landed at Barakoma, bypassing Kolombangara; the New Zealand 3rd Division cleared the island.
+        lonlat: [156.71, -7.92]
+        lp: l
+      - kind: air
+        side: al
+        name: Yamamoto shot down
+        date: 18 April 1943
+        text: US P-38s intercepted Yamamoto’s bomber on an inspection flight; it crashed in the jungle north of Buin.
+        lonlat: [155.47, -6.76]
+        lp: l
+    arrows:
+      - side: al
+        label: 43rd Division
+        via: [[159.1, -9.1], [158.2, -8.8], [157.35, -8.45]]
+      - side: al
+        via: [[157.38, -8.36], [157.32, -8.33], [157.27, -8.33]]
+      - side: al
+        via: [[157.25, -8.40], [157.00, -8.20], [156.75, -7.95]]
+  - title: Treasury Islands, Bougainville and the ring around Rabaul
+    date: October 1943 – March 1944
+    when: "1943-10-27"
+    borders: "1944-03-25"
+    countries: [sb, pg, us, nz, jp]
+    body:
+      - "On 27 October 1943 the New Zealand 8th Brigade landed on Mono and Stirling in the Treasury Islands, the first opposed landing by New Zealand troops since Gallipoli, and the next night US Marine paratroops raided Choiseul as a diversion. On 1 November the 3rd Marine Division landed at Cape Torokina in Empress Augusta Bay, on the west coast of Bougainville, far from the main Japanese forces in the south around Buin. In the night of 1–2 November a US cruiser force turned back a Japanese force sent from Rabaul in the Battle of Empress Augusta Bay, and on 5 and 11 November US carrier aircraft struck the Japanese cruisers gathered at Rabaul."
+      - "The Americans did not try to conquer Bougainville. They built a perimeter around Torokina with three airfields, from which fighters and bombers attacked Rabaul daily. In February 1944 the New Zealand 3rd Division took the Green Islands, completing the ring around Rabaul with the landings on New Britain and in the Admiralties. In March Lieutenant General Hyakutake Harukichi’s 17th Army, some 15,000 men, attacked the perimeter at Hill 700 and Hill 260 and along the Torokina River; the attacks, from 9 to 25 March, were beaten off by the US XIV Corps with heavy Japanese losses, perhaps 5,000 dead, against about 260 Americans."
+    facts:
+      - [Treasury Islands landing, "27 October 1943"]
+      - [Landing at Cape Torokina, "1 November 1943"]
+      - [Japanese counter-offensive, "9–25 March 1944"]
+    markers:
+      - kind: taken
+        side: al
+        name: Treasury Islands
+        date: 27 October 1943
+        text: The New Zealand 8th Brigade and US troops took Mono and Stirling Islands; about 40 New Zealanders and some 200 Japanese were killed.
+        lonlat: [155.56, -7.37]
+      - kind: taken
+        side: al
+        name: Cape Torokina
+        date: 1 November 1943
+        text: The 3rd Marine Division landed in Empress Augusta Bay and built a perimeter with three airfields.
+        lonlat: [155.04, -6.24]
+        lp: l
+      - kind: naval
+        side: al
+        name: Empress Augusta Bay
+        date: 1–2 November 1943
+        text: US cruisers and destroyers sank a Japanese cruiser and a destroyer and turned back the attack on the beachhead.
+        lonlat: [154.75, -6.45]
+        lp: l
+      - kind: battle
+        side: al
+        name: Hill 700
+        date: 9–25 March 1944
+        text: The main Japanese attacks on the Torokina perimeter broke down here and at Hill 260.
+        lonlat: [155.11, -6.19]
+      - kind: taken
+        side: al
+        name: Green Islands
+        date: 15 February 1944
+        text: The New Zealand 3rd Division landed on Nissan atoll and built an airfield 200 km from Rabaul.
+        lonlat: [154.21, -4.49]
+      - kind: air
+        side: al
+        name: Rabaul
+        date: from November 1943
+        text: Bombed almost daily from the Solomons and New Guinea until its air and naval power was broken.
+        lonlat: [152.18, -4.20]
+      - kind: held
+        side: jp
+        name: Buin
+        date: 1943–1945
+        text: The main Japanese base in southern Bougainville.
+        lonlat: [155.69, -6.83]
+    arrows:
+      - side: al
+        label: New Zealand 8th Brigade
+        via: [[156.8, -8.0], [156.1, -7.6], [155.6, -7.40]]
+      - side: al
+        label: 3rd Marine Division
+        via: [[156.0, -7.6], [155.4, -6.9], [155.07, -6.30]]
+      - side: jp
+        label: 17th Army counter-offensive
+        via: [[155.65, -6.75], [155.40, -6.45], [155.13, -6.22]]
+      - side: al
+        via: [[155.3, -5.6], [154.7, -4.9], [154.25, -4.52]]
+  - title: The Australians on Bougainville
+    date: November 1944 – September 1945
+    when: "1944-11-22"
+    borders: "1945-09-08"
+    countries: [pg, au, nz, jp]
+    body:
+      - "In late 1944 the Australian II Corps under Lieutenant General Stanley Savige took over Bougainville from the Americans, who were needed for the Philippines. The Australians estimated the Japanese at about 17,500; in fact there were some 40,000 left. Ordered to destroy them rather than wait, the Australians, with Papuan and New Guinean troops, advanced on three fronts: north towards the Bonis Peninsula, across the centre at Pearl Ridge, taken at the end of 1944, and, in the main effort, south towards Buin."
+      - "In the south the 3rd Division pushed along the Buin Road; at Slater’s Knoll in late March and early April 1945 the Japanese attacked and lost more than 600 men. The advance went on across the Hongorai, Hari and Mivo Rivers through heavy rain until operations were halted in August 1945. The campaign was controversial in Australia, where many questioned the cost of attacking an enemy who was cut off and starving; 516 Australians were killed. On 8 September 1945 Lieutenant General Kanda Masatane surrendered the Japanese forces on Bougainville to Savige at Torokina."
+    facts:
+      - [Australians take command, "22 November 1944"]
+      - [Battle of Slater’s Knoll, "28 March – 6 April 1945"]
+      - [Japanese surrender at Torokina, "8 September 1945"]
+    markers:
+      - kind: battle
+        side: al
+        name: Pearl Ridge
+        date: 30–31 December 1944
+        text: The 7th Brigade took the ridge in the centre of the island, overlooking both coasts.
+        lonlat: [155.21, -6.14]
+      - kind: battle
+        side: al
+        name: Slater’s Knoll
+        date: 28 March – 6 April 1945
+        text: The Japanese attacks on the Australian positions on the Buin Road failed with heavy losses.
+        lonlat: [155.30, -6.50]
+      - kind: battle
+        side: al
+        name: Ratsua
+        date: May – June 1945
+        text: The northern advance stalled in front of the Japanese lines at the base of the Bonis Peninsula.
+        lonlat: [154.75, -5.55]
+        lp: l
+      - kind: treaty
+        side: al
+        name: Torokina
+        date: 8 September 1945
+        text: Kanda Masatane surrendered some 23,000 Japanese troops to Stanley Savige.
+        lonlat: [155.04, -6.24]
+        lp: l
+      - kind: held
+        side: jp
+        name: Buin
+        date: 1945
+        text: The Australian advance never reached the main Japanese base.
+        lonlat: [155.69, -6.83]
+    arrows:
+      - side: al
+        label: 3rd Division
+        via: [[155.10, -6.30], [155.30, -6.50], [155.50, -6.68]]
+      - side: al
+        via: [[155.04, -6.20], [154.90, -5.90], [154.78, -5.60]]
+      - side: al
+        via: [[155.08, -6.22], [155.21, -6.15], [155.35, -6.10]]

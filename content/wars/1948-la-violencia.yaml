@@ -1,0 +1,129 @@
+id: la-violencia
+name: La Violencia
+start: "1948-04-09"
+end: "1958-08-07"
+tier: B
+summary: "The decade of civil war between Colombia’s Liberal and Conservative parties, in which some 200,000 people were killed, most of them peasants in the countryside. Partisan killings began after the Conservatives returned to power in 1946, and exploded after the popular Liberal leader Jorge Eliécer Gaitán was shot dead in Bogotá on 9 April 1948: the riot that followed, the Bogotazo, destroyed much of the city centre and left thousands dead. Under the Conservative presidents Mariano Ospina Pérez and Laureano Gómez, police and gunmen loyal to the party, the “chulavitas” and “pájaros”, drove Liberals from their land, while Liberal guerrillas rose in the eastern plains (the Llanos), Tolima and Antioquia, and communist self-defence groups formed in Tolima and Sumapaz. Massacres, mutilations and expulsions marked a war fought village by village. General Gustavo Rojas Pinilla seized power in June 1953 and offered an amnesty that most Liberal guerrillas accepted, but violence returned in 1954–1955. After Rojas fell in May 1957, the two parties agreed to share power in a National Front, approved by plebiscite in December 1957; its first president, Alberto Lleras Camargo, took office on 7 August 1958. Bandit gangs fought on into the 1960s, and peasant self-defence zones of the communists became the seed of the FARC."
+countries: [co]
+sides:
+  - id: con
+    name: Conservative governments (army, police and Conservative irregulars, the chulavitas and pájaros); from 1953 the military government
+    polities: [colombia]
+    ink: blue
+    moves: Government and Conservative moves
+    success: Government and Conservative success
+  - id: lib
+    name: Liberal guerrillas and communist self-defence groups
+    polities: [liberal-guerrillas]
+    ink: red
+    moves: Guerrilla moves
+    success: Guerrilla success
+notes:
+  - "Historians date La Violencia differently: some from the change of government in 1946, most from Gaitán’s assassination in April 1948, and its end at the start of the National Front in 1958 or with the defeat of the last bandit gangs in the mid-1960s. Death tolls rest on estimates: 180,000 to 300,000 are cited, with about 200,000 the most common figure."
+  - "Much of the killing was done not by organised armies but by local police, party gunmen and neighbours, and was bound up with disputes over land and coffee harvests. Both parties’ supporters committed atrocities; most studies find that the Conservative state and its irregulars killed most of the victims, especially in 1949–1953."
+sources:
+  - title: La Violencia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/La_Violencia
+  - title: "Colombia: La Violencia, dictatorship and democratic restoration (Britannica)"
+    url: https://www.britannica.com/place/Colombia/La-Violencia-dictatorship-and-democratic-restoration
+  - title: Bogotazo (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Bogotazo
+  - title: National Front (Colombia) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/National_Front_(Colombia)
+steps:
+  - title: Gaitán, the Bogotazo and the Conservative terror
+    date: 1946 – 1953
+    when: "1948-04-09"
+    borders: "1950-08-07"
+    countries: [co]
+    body:
+      - "In 1946 the Liberals split between two candidates, and the Conservative Mariano Ospina Pérez won the presidency with a minority of the vote. As Conservatives took over local offices and the police, partisan killings spread in Boyacá, Santander and the coffee regions. Jorge Eliécer Gaitán, a lawyer and orator who had become the leader of the Liberal Party and the hope of the urban poor, led mass protests against the violence, including the “March of Silence” in Bogotá in February 1948."
+      - "On 9 April 1948 Gaitán was shot dead outside his office in central Bogotá, during the Pan-American Conference. His killer, Juan Roa Sierra, was lynched by the crowd. Rioters burned government buildings, churches, trams and shops; police units joined the crowds, and the army retook the city centre over several days. The Bogotazo, as it was called, and risings in other cities left between about 1,000 and several thousand dead. Liberal leaders briefly joined the government, but left it in 1949."
+      - "In November 1949 Ospina closed Congress and declared a state of siege, and the Conservative Laureano Gómez was elected unopposed. Police recruited from the Conservative village of Chulavita in Boyacá, the “chulavitas”, and hired gunmen, the “pájaros” of the Valle del Cauca led by figures such as León María Lozano, “El Cóndor”, killed and expelled Liberal peasants. Liberals formed guerrilla bands in the eastern plains under Guadalupe Salcedo and others, in southern Tolima, in Antioquia and Santander; communists organised peasant self-defence groups in Tolima and Sumapaz. At their peak the Llanos guerrillas numbered perhaps 10,000 and held much of the plains."
+    facts:
+      - [Gaitán assassinated, "9 April 1948"]
+      - [Congress closed, "9 November 1949"]
+      - [Laureano Gómez elected unopposed, "27 November 1949"]
+      - [Llanos guerrillas, "perhaps 10,000 at their height"]
+    markers:
+      - kind: event
+        side: lib
+        name: Bogotá
+        date: 9–11 April 1948
+        text: Gaitán was shot dead in the city centre; the riot that followed, the Bogotazo, destroyed much of it and left perhaps thousands dead.
+        lonlat: [-74.07, 4.60]
+      - kind: event
+        side: con
+        name: Chulavita (Boavita)
+        date: 1949–1953
+        text: The Boyacá village whose Conservative men were recruited as police, giving the name chulavitas to Conservative police and irregulars.
+        lonlat: [-72.58, 6.33]
+      - kind: event
+        side: con
+        name: Tuluá
+        date: 1949–1956
+        text: The town in the Valle del Cauca where León María Lozano, “El Cóndor”, led the Conservative gunmen known as pájaros.
+        lonlat: [-76.20, 4.08]
+      - kind: held
+        side: lib
+        name: Llanos (Casanare)
+        date: 1949–1953
+        text: The eastern plains, where Liberal guerrillas under Guadalupe Salcedo and others held much of the countryside.
+        lonlat: [-71.60, 5.40]
+      - kind: held
+        side: lib
+        name: Southern Tolima
+        date: 1949–1953
+        text: An area of Liberal guerrillas and communist peasant self-defence groups around Chaparral and Rioblanco.
+        lonlat: [-75.60, 3.55]
+    areas:
+      - style: contested
+        side: lib
+        label: Main areas of guerrilla activity, 1949–1953 (approximate)
+        atoms: [CO-CAS, CO-MET, CO-TOL]
+  - title: Rojas Pinilla and the National Front
+    date: 1953 – 1958
+    when: "1953-06-13"
+    borders: "1958-08-07"
+    countries: [co]
+    body:
+      - "On 13 June 1953, with the backing of most Liberals and moderate Conservatives, General Gustavo Rojas Pinilla overthrew Laureano Gómez. He offered an amnesty, and in the following months several thousand guerrillas surrendered their weapons, among them the Llanos commanders, who laid down arms in September 1953. Guadalupe Salcedo was killed by police in Bogotá in 1957."
+      - "Violence soon returned. The communist self-defence groups did not disarm, and in 1955 the army attacked their zone around Villarrica in eastern Tolima with aircraft and artillery; the peasants and fighters withdrew in armed columns to Sumapaz and the forests of the Ariari and El Pato. Conservative pájaros went on killing Liberals in the coffee country, and new Liberal bands arose. Rojas’s rule became more repressive: troops killed students in Bogotá in June 1954, and the press was censored."
+      - "The two parties’ leaders, Alberto Lleras Camargo for the Liberals and Laureano Gómez for the Conservatives, met in exile in Spain and agreed at Benidorm (July 1956) and Sitges (July 1957) to share power. After a general strike Rojas left office on 10 May 1957, and a military junta ruled until the National Front took office. In a plebiscite on 1 December 1957 voters approved alternating the presidency between the two parties and dividing all offices equally for 16 years. Lleras Camargo was inaugurated on 7 August 1958. Killings fell sharply, but gangs of former guerrillas and pájaros fought on into the mid-1960s, and the army’s attack on the communist peasant zone of Marquetalia in 1964 marked the start of the FARC."
+    facts:
+      - [Rojas Pinilla takes power, "13 June 1953"]
+      - [Llanos guerrillas lay down arms, "September 1953"]
+      - [Villarrica campaign, "1955"]
+      - [Rojas leaves office, "10 May 1957"]
+      - [Plebiscite on the National Front, "1 December 1957"]
+      - [Lleras Camargo inaugurated, "7 August 1958"]
+    link: { href: "#/war/colombian-conflict", text: The Colombian conflict from 1964 }
+    markers:
+      - kind: treaty
+        side: lib
+        name: Monterrey (Casanare)
+        date: September 1953
+        text: Where the Llanos guerrillas under Guadalupe Salcedo surrendered their arms under Rojas’s amnesty (marker approximate).
+        lonlat: [-72.90, 4.88]
+      - kind: battle
+        side: con
+        name: Villarrica
+        date: 1955
+        text: The army attacked the communist peasant zone with aircraft and artillery; its people withdrew in armed columns to Sumapaz and the Ariari.
+        lonlat: [-74.60, 3.94]
+      - kind: held
+        side: lib
+        name: Sumapaz (Cabrera)
+        date: 1950s
+        text: The high páramo south of Bogotá, held by peasant self-defence groups under Juan de la Cruz Varela.
+        lonlat: [-74.48, 3.99]
+        lp: l
+      - kind: capital
+        side: con
+        name: Bogotá
+        date: 1953–1958
+        text: Rojas Pinilla took power here on 13 June 1953 and left on 10 May 1957; Lleras Camargo was inaugurated on 7 August 1958.
+        lonlat: [-74.07, 4.60]
+    arrows:
+      - side: lib
+        via: [[-74.60, 3.94], [-74.45, 3.85], [-74.20, 3.65], [-73.95, 3.40]]

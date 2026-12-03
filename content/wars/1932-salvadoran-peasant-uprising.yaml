@@ -1,0 +1,152 @@
+id: salvadoran-peasant-uprising
+name: 1932 Salvadoran peasant uprising (La Matanza)
+start: "1932-01-22"
+end: "1932-02"
+tier: B
+summary: "The rising of Indigenous and ladino peasants in western El Salvador in January 1932, and the mass killing that followed, remembered as La Matanza (“the slaughter”). In the coffee country of Sonsonate, Ahuachapán and La Libertad, the communal lands of the Nahua-Pipil towns had been privatised since the 1880s, and the collapse of coffee prices in the Depression brought wage cuts, hunger and evictions. The Communist Party of El Salvador, founded in 1930, and Indigenous leaders built a large following among plantation workers. After a military coup in December 1931 brought General Maximiliano Hernández Martínez to power and municipal elections in January 1932 were annulled where the Communists had done well, the party and local leaders planned a revolt. Its leaders in San Salvador, among them Agustín Farabundo Martí, were arrested on 18 January, but on the night of 22 January thousands of rebels, most armed with machetes, took Juayúa, Izalco, Nahuizalco, Tacuba and other towns, killing several dozen people. The army retook them within three days. In the weeks after, the army, the National Guard and civil guards of landowners killed between about 10,000 and 30,000 people, by different estimates, most of them Indigenous peasants. Martí was shot on 1 February. Martínez ruled until 1944."
+countries: [sv]
+sides:
+  - id: reb
+    name: Indigenous and peasant insurgents (Nahua-Pipil communities and the Communist Party of El Salvador)
+    polities: [salvadoran-insurgents-1932]
+    ink: red
+    moves: Insurgent moves
+    success: Insurgent success
+  - id: sv
+    name: Government of El Salvador (General Hernández Martínez; the army, National Guard and civil guards)
+    polities: [el-salvador]
+    ink: navy
+    moves: Government moves
+    success: Government success
+notes:
+  - "The number killed in the repression has never been established. Contemporary and later estimates run from under 10,000 to 40,000; the historians Jeffrey Gould and Aldo Lauria-Santiago, who studied local records and gathered testimony, consider about 10,000 most likely, while 30,000 is the figure most often repeated in El Salvador. The rebels killed fewer than a hundred people by most estimates."
+  - "Historians disagree on how far the Communist Party led the rising and how far it was a movement of the Indigenous communities and their own leaders, such as Feliciano Ama of Izalco and Francisco Sánchez of Juayúa. Both played a part. After 1932 many Nahua-Pipil people stopped speaking Nahuat and wearing traditional dress in public, out of fear."
+sources:
+  - title: 1932 Salvadoran peasant massacre (Wikipedia)
+    url: https://en.wikipedia.org/wiki/1932_Salvadoran_peasant_massacre
+  - title: Farabundo Martí (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Farabundo_Mart%C3%AD
+  - title: Maximiliano Hernández Martínez (Britannica)
+    url: https://www.britannica.com/biography/Maximiliano-Hernandez-Martinez
+  - title: Feliciano Ama (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Feliciano_Ama
+steps:
+  - title: The rising of 22 January
+    date: December 1931 – 25 January 1932
+    when: "1932-01-22"
+    borders: "1932-01-23"
+    countries: [sv]
+    view: { center: [-89.55, 13.80], size: [110, 80] }
+    body:
+      - "El Salvador’s first freely elected president, Arturo Araujo, took office in March 1931 promising reform, but with coffee prices collapsing his government could not pay soldiers or teachers, and on 2 December 1931 young officers overthrew him. His vice-president and war minister, General Maximiliano Hernández Martínez, became president. In the western coffee districts, Indigenous Nahua-Pipil communities that had lost their common lands, and plantation workers whose wages had been cut, had joined unions and the Communist Party in large numbers. When the municipal and legislative elections of early January 1932 were suspended or annulled in towns where Communist candidates had won, and strikes on the plantations were put down with killings, the party and local leaders prepared an insurrection."
+      - "The government learned of the plans. On 18 January police arrested the party leader Agustín Farabundo Martí and two students, Alfonso Luna and Mario Zapata, in San Salvador, and a planned mutiny in the capital’s barracks failed. In the west the rising went ahead on the night of 22–23 January. Thousands of peasants, most armed with machetes and a few guns, many led by the cofradías (religious brotherhoods) of the Indigenous towns, took Juayúa, Izalco, Nahuizalco, Salcoatitán, Tacuba and Colón, attacked the barracks of Sonsonate and Ahuachapán, and killed local officials, landowners, merchants and soldiers, several dozen people in all. In Juayúa, under Francisco “Chico” Sánchez, they held the town for three days. Army columns under General José Tomás Calderón retook the towns between 23 and 25 January; the attacks on Sonsonate and Ahuachapán had already been beaten off."
+    facts:
+      - [Coup that brought Martínez to power, "2 December 1931"]
+      - ["Martí, Luna and Zapata arrested", "18 January 1932"]
+      - [Rising, "night of 22–23 January 1932"]
+      - [Killed by the rebels, "several dozen (estimates of about 20 to 100)"]
+    markers:
+      - kind: taken
+        side: reb
+        name: Juayúa
+        date: 23–25 January 1932
+        text: Rebels under Francisco Sánchez took and held the town for three days.
+        lonlat: [-89.745, 13.841]
+      - kind: taken
+        side: reb
+        name: Izalco
+        date: 23 January 1932
+        text: Rebels led by the Indigenous community and Feliciano Ama took the town.
+        lonlat: [-89.673, 13.745]
+        lp: r
+      - kind: taken
+        side: reb
+        name: Nahuizalco
+        date: 23 January 1932
+        text: The Nahua-Pipil town rose and took the municipal hall.
+        lonlat: [-89.737, 13.777]
+        lp: l
+      - kind: taken
+        side: reb
+        name: Tacuba
+        date: 23 January 1932
+        text: Rebels took the town in the hills above Ahuachapán.
+        lonlat: [-89.931, 13.902]
+      - kind: held
+        side: sv
+        name: Sonsonate
+        date: 23 January 1932
+        text: The garrison beat off the rebels’ attack on the departmental capital.
+        lonlat: [-89.724, 13.718]
+        lp: b
+      - kind: held
+        side: sv
+        name: Ahuachapán
+        date: 23 January 1932
+        text: The garrison beat off the rebels’ attack.
+        lonlat: [-89.845, 13.921]
+      - kind: taken
+        side: reb
+        name: Colón
+        date: 23 January 1932
+        text: Rebels took the town west of the capital, on the road to Santa Tecla.
+        lonlat: [-89.372, 13.718]
+      - kind: event
+        side: sv
+        name: San Salvador
+        date: 18 January 1932
+        text: Martí, Luna and Zapata were arrested here, and the planned barracks mutiny failed.
+        lonlat: [-89.191, 13.699]
+    arrows:
+      - side: reb
+        phase: 1
+        via: [[-89.70, 13.78], [-89.71, 13.75], [-89.72, 13.73]]
+      - side: reb
+        phase: 1
+        via: [[-89.93, 13.90], [-89.89, 13.91], [-89.85, 13.92]]
+      - side: sv
+        label: Calderón
+        phase: 2
+        via: [[-89.28, 13.67], [-89.45, 13.70], [-89.62, 13.73], [-89.73, 13.80]]
+  - title: La Matanza
+    date: January – February 1932
+    when: "1932-01-28"
+    borders: "1932-02-01"
+    countries: [sv]
+    view: { center: [-89.55, 13.80], size: [110, 80] }
+    body:
+      - "Once the towns were retaken, the army, the National Guard and civil guards formed by landowners and townspeople began a campaign of killing across the western departments. Men were shot in groups in town squares, at roadsides and in coffee groves; soldiers took anyone carrying a machete, dressed in Indigenous clothing or with “Indian” features, and lists of people who had voted Communist were used to pick victims. In Izalco, Feliciano Ama, the leader of the Indigenous community, was hanged from a tree in the square on 28 January; Francisco Sánchez was executed in Juayúa. Martí, Luna and Zapata were tried by a court-martial and shot in San Salvador on 1 February 1932. Most of the killing was over within weeks, but executions continued for months."
+      - "British, Canadian and US warships came to Acajutla in the first days, and a Canadian landing party went briefly ashore, but Martínez assured them that the government had matters in hand. Estimates of the dead range from under 10,000 to 30,000 or more, mostly Indigenous people, in a country of about 1.4 million. The repression strengthened Martínez, who ruled as dictator until 1944, and the armed forces dominated El Salvador for half a century. For decades the events were barely spoken of in public; the guerrilla coalition of the 1980s took Farabundo Martí’s name."
+    facts:
+      - [Feliciano Ama hanged, "28 January 1932, Izalco"]
+      - ["Martí, Luna and Zapata shot", "1 February 1932"]
+      - [Dead in the repression, "estimates from about 10,000 to 30,000 or more"]
+    markers:
+      - kind: event
+        side: sv
+        name: Izalco
+        date: 28 January 1932
+        text: Feliciano Ama was hanged in the town square; many of the town’s Indigenous people were shot.
+        lonlat: [-89.673, 13.745]
+      - kind: event
+        side: sv
+        name: Juayúa
+        date: late January 1932
+        text: Francisco Sánchez was executed; men of the town were shot in groups.
+        lonlat: [-89.745, 13.841]
+      - kind: event
+        side: sv
+        name: San Salvador
+        date: 1 February 1932
+        text: Farabundo Martí, Alfonso Luna and Mario Zapata were shot after a court-martial.
+        lonlat: [-89.191, 13.699]
+      - kind: event
+        name: Acajutla
+        date: 23–24 January 1932
+        text: British, Canadian and US warships arrived off the port; a Canadian landing party went briefly ashore.
+        lonlat: [-89.828, 13.592]
+    areas:
+      - style: occupied
+        side: sv
+        label: Main area of the repression (approximate)
+        atoms: [SV-SO, SV-AH]

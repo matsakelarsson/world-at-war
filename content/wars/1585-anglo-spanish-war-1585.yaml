@@ -4,7 +4,7 @@ start: "1585-08-20"
 end: "1604-08-28"
 tier: B
 summary: An undeclared war between Elizabeth I’s England and Philip II’s Spain, fought over religion, English help for the Dutch revolt and English raids on Spain’s Atlantic trade. Its best-known episode is the defeat of the Spanish Armada in 1588; England’s counter-attack failed in 1589, Cádiz was sacked in 1596, and Spanish troops landed in Ireland in 1601. James I made peace in the Treaty of London in 1604, restoring the position before the war.
-countries: [gb, es, pt, ie, nl, be, fr]
+countries: [gb, es, pt, ie, nl, be, fr, cv, do, co, us]
 sides:
   - id: en
     name: England
@@ -56,6 +56,12 @@ sources:
     url: https://folgerpedia.folger.edu/The_Elizabethan_Court_Day_by_Day
   - title: "The Kinsale battlefield and the 1601 siege (Cork County Council)"
     url: https://www.corkcoco.ie/sites/default/files/2022-10/heritage_centenary_sites_of_rebel_county_cork_2016.pdf
+  - title: Battle of Cartagena de Indias (1586) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Cartagena_de_Indias_(1586)
+  - title: "The Caribbean raid (Library of Congress, Sir Francis Drake collection)"
+    url: https://www.loc.gov/collections/sir-francis-drake/articles-and-essays/drake-biography/the-caribbean-raid/
+  - title: Raid on St. Augustine (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Raid_on_St._Augustine
 steps:
   - title: The Armada
     date: 1585–1588
@@ -144,6 +150,80 @@ steps:
         label: Armada’s return
         phase: 4
         via: [[-1.6, 59.6], [-7.5, 59.0], [-11.0, 55.5], [-10.8, 52.0]]
+  - title: Drake’s West Indies voyage
+    date: September 1585 – August 1586
+    when: "1585-09-24"
+    borders: "1586-02-20"
+    countries: [gb, es, cv, do, co, us]
+    body:
+      - "In September 1585, weeks after the Treaty of Nonsuch, Francis Drake sailed from Plymouth with more than 20 ships, among them two of the Queen’s, and some 2,300 sailors and soldiers, the soldiers under Christopher Carleill, with Martin Frobisher as his vice-admiral. It was a private venture licensed by Elizabeth to strike at the sources of Philip II’s wealth. Drake stopped at Bayona and Vigo in Galicia to take on water and seize goods, and in November landed on Santiago in the Cape Verde Islands, where he burned the town of Santiago (Ribeira Grande) and São Domingos after the Portuguese refused to ransom them. A fever caught there, probably typhus, killed hundreds of his men on the crossing."
+      - "On 11 January 1586 (1 January in the English calendar) Carleill’s soldiers landed west of Santo Domingo, the oldest Spanish city in the Americas, while the fleet bombarded its walls; the garrison fled, and Drake held the city for a month, burning a part of it each day until its people paid a ransom of 25,000 ducats. He then crossed to Cartagena, the main port of the Spanish Main. On the night of 19–20 February the English landed on the spit to the north-east, broke through the defences between the sea and the inner harbour, and took the city from the governor, Pedro Fernández de Busto. They held it for two months, burned part of it, and left in April with a ransom of about 107,000 ducats, as most accounts give it."
+      - "Too weakened by disease to attempt Panama or Havana, Drake sailed home through the Florida Strait. On 6–7 June he took and burned San Agustín, the Spanish fort and town in Florida, and then called at Roanoke Island, where Sir Walter Raleigh’s first colony was short of food; after a storm wrecked the ships he offered them, the colonists sailed home with him. The fleet reached Portsmouth early in August 1586 (late July in the English calendar). Some 750 men had died, most of them of disease, and the plunder barely repaid the investors, but the voyage exposed the weakness of Spain’s Caribbean defences and helped persuade Philip to send the Armada. Spain rebuilt the fortifications of Cartagena, San Juan and Havana on a far larger scale."
+    facts:
+      - [Fleet, "more than 20 ships, about 2,300 men (estimates differ)"]
+      - [Santo Domingo, "taken 11 January 1586; ransom 25,000 ducats"]
+      - [Cartagena, "taken 19–20 February 1586; held two months"]
+      - [English dead, "about 750, mostly from disease"]
+    markers:
+      - kind: event
+        side: en
+        name: Plymouth
+        date: September 1585
+        text: Drake sailed with some 2,300 men; he returned to Portsmouth in August 1586.
+        lonlat: [-4.142, 50.37]
+      - kind: taken
+        side: en
+        name: Vigo and Bayona
+        date: October 1585
+        text: Drake stopped in Galicia for water and supplies and plundered churches and shipping.
+        lonlat: [-8.72, 42.24]
+      - kind: taken
+        side: en
+        name: Santiago (Cape Verde)
+        date: November 1585
+        text: The English burned the town of Ribeira Grande and São Domingos when no ransom was paid.
+        lonlat: [-23.60, 14.92]
+      - kind: taken
+        side: en
+        name: Santo Domingo
+        date: 11 January 1586
+        text: The garrison fled; Drake held the city for a month and burned part of it before a ransom of 25,000 ducats was paid.
+        lonlat: [-69.89, 18.47]
+      - kind: taken
+        side: en
+        name: Cartagena
+        date: 19–20 February 1586
+        text: Carleill’s soldiers stormed the defences on the night of 19–20 February; the city paid a ransom of about 107,000 ducats.
+        lonlat: [-75.55, 10.42]
+      - kind: taken
+        side: en
+        name: San Agustín
+        date: 6–7 June 1586
+        text: The Spanish abandoned the fort and town, which the English burned.
+        lonlat: [-81.31, 29.89]
+      - kind: event
+        side: en
+        name: Roanoke Island
+        date: June 1586
+        text: Drake took off Raleigh’s colonists, who had asked to leave.
+        lonlat: [-75.70, 35.90]
+    arrows:
+      - side: en
+        label: Drake
+        phase: 1
+        via: [[-4.6, 49.9], [-9.4, 42.0], [-17.5, 25.0], [-23.4, 15.2]]
+      - side: en
+        phase: 2
+        via: [[-24.0, 15.6], [-45.0, 15.5], [-62.0, 16.5], [-69.7, 18.2]]
+      - side: en
+        phase: 3
+        via: [[-70.3, 17.9], [-73.5, 13.5], [-75.6, 10.7]]
+      - side: en
+        phase: 4
+        via: [[-76.0, 11.2], [-82.0, 20.5], [-80.2, 25.5], [-81.0, 29.8], [-75.6, 35.6]]
+      - side: en
+        phase: 5
+        via: [[-75.0, 36.4], [-50.0, 44.0], [-25.0, 49.0], [-4.6, 50.1]]
   - title: The English Armada and Cádiz
     date: 1589–1597
     when: "1589-05-04"

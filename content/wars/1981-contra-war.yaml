@@ -1,0 +1,340 @@
+id: contra-war
+name: Contra War
+start: "1981"
+end: "1990-06-27"
+tier: A
+summary: "The war of the 1980s between Nicaragua’s Sandinista government and the Contras, rebel forces armed, trained and financed by the United States. After the revolution of 1979, former National Guardsmen regrouped in Honduras, and from late 1981 the Reagan administration, which saw the Sandinistas as a Soviet and Cuban outpost aiding the guerrillas in El Salvador, funded them through the CIA. The Nicaraguan Democratic Force (FDN) raided from Honduras, Edén Pastora’s forces from Costa Rica, and Miskito fighters on the Caribbean coast, where the government’s forced relocations had driven many Miskito into revolt. The CIA mined Nicaragua’s harbours in 1984, for which the International Court of Justice later found the United States in breach of international law. When Congress cut off military aid, officials in the White House kept the Contras supplied with money from secret arms sales to Iran, which came to light in the Iran–Contra affair of 1986. The Sandinista army, built up with Soviet and Cuban help and a military draft, contained the Contras, but the war and a US embargo ruined the economy. The Esquipulas peace plan of 1987, a ceasefire at Sapoá in 1988 and the election of February 1990, which Violeta Chamorro won, ended the war; the Contras disarmed by June 1990. About 30,000 people were killed."
+countries: [ni, hn, cr, us]
+sides:
+  - id: con
+    name: Contras (FDN, ARDE and Miskito fighters; supported by the United States, with bases in Honduras and Costa Rica)
+    polities: [contras, miskito, united-states]
+    ink: blue
+    moves: Contra moves
+    success: Contra success
+  - id: ni
+    name: Nicaragua (Sandinista government and Sandinista Popular Army; supported by Cuba and the Soviet Union)
+    polities: [nicaragua, fsln]
+    ink: red
+    moves: Sandinista moves
+    success: Sandinista success
+notes:
+  - "About 30,000 dead is the usual estimate for the war, most of them combatants and rural civilians; Nicaraguan government figures counted more, and some estimates of all those killed, wounded and kidnapped exceed 60,000. Human rights groups documented killings, kidnappings and torture of civilians by the Contras, and abuses by Sandinista forces, especially against the Miskito and suspected Contra supporters."
+  - "The Contras were never one organisation. The largest, the Nicaraguan Democratic Force (FDN), was founded in 1981 by former National Guardsmen and conservative opponents of the revolution, but most of its later fighters were peasants from the northern and central highlands. The Democratic Revolutionary Alliance (ARDE) of Edén Pastora fought in the south, and Miskito, Mayangna and Rama groups (MISURA, MISURASATA, later KISAN and YATAMA) on the Caribbean coast. They were grouped under the United Nicaraguan Opposition (UNO) in 1985 and the Nicaraguan Resistance in 1987."
+  - "Peaks of strength are uncertain: the Contras had perhaps 10,000 to 15,000 fighters at their height, the Sandinista Popular Army and militias more than 100,000 men and women under arms."
+sources:
+  - title: Contras (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Contras
+  - title: Nicaraguan Revolution (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Nicaraguan_Revolution
+  - title: History of Nicaragua (Britannica)
+    url: https://www.britannica.com/topic/history-of-Nicaragua
+  - title: Iran–Contra affair (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Iran%E2%80%93Contra_affair
+  - title: "Military and Paramilitary Activities in and against Nicaragua (Nicaragua v. United States of America), International Court of Justice"
+    url: https://www.icj-cij.org/case/70
+  - title: Central America, 1981–1993 (US Office of the Historian)
+    url: https://history.state.gov/milestones/1981-1988/central-america
+  - title: Esquipulas Peace Agreement (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Esquipulas_Peace_Agreement
+  - title: United Nations Observer Group in Central America (ONUCA) (United Nations)
+    url: https://peacekeeping.un.org/sites/default/files/past/onucabackgr.html
+steps:
+  - title: From the National Guard to the FDN
+    date: 1979 – early 1982
+    when: "1981-12-01"
+    borders: "1982-02-28"
+    countries: [ni, hn, us]
+    body:
+      - "After Somoza’s fall, several thousand National Guardsmen fled to Honduras and El Salvador. Some formed small armed bands, among them the 15th of September Legion of Colonel Enrique Bermúdez, which raided across the Honduran border from 1980. Argentine military advisers, veterans of their own country’s “dirty war”, trained them. Ronald Reagan took office in January 1981 determined to stop what he saw as Soviet and Cuban expansion in Central America, and accused the Sandinistas of arming the guerrillas in El Salvador. With the help of the CIA and Argentina’s intelligence service, the exile groups merged in 1981 into the Nicaraguan Democratic Force (FDN), led militarily by Bermúdez and politically by the businessman Adolfo Calero."
+      - "On 23 November 1981 Reagan signed a directive authorising the CIA to support the Contras (from contrarrevolucionarios, counter-revolutionaries), with an initial $19.95 million. On the Caribbean coast, the Sandinistas’ attempts to bring the Miskito under central control had led to clashes. In December 1981 Miskito fighters based in Honduras attacked villages and posts along the Río Coco, and in January and February 1982 the government forcibly moved some 8,500 Miskito from the river villages to inland settlements at Tasba Pri, burning the villages behind them; about 10,000 more fled to Honduras, where refugee camps at Mocorón became bases for the Miskito group MISURA."
+    facts:
+      - [Reagan authorises CIA support, "23 November 1981"]
+      - [Initial CIA funding, "$19.95 million"]
+      - [Miskito relocated from the Río Coco, "January – February 1982, about 8,500"]
+    markers:
+      - kind: capital
+        side: ni
+        name: Managua
+        date: 1979–1990
+        text: Capital of the Sandinista government.
+        lonlat: [-86.251, 12.136]
+      - kind: capital
+        side: con
+        name: Tegucigalpa
+        date: 1981
+        text: The FDN had its political leadership in Honduras, whose army and government supported the Contras throughout the war.
+        lonlat: [-87.205, 14.106]
+      - kind: held
+        side: con
+        name: Mocorón
+        date: from 1982
+        text: The camps of Miskito refugees in Honduras, where MISURA organised its fighters.
+        lonlat: [-84.280, 15.025]
+      - kind: event
+        side: ni
+        name: Puerto Cabezas
+        date: 1982
+        text: The main town of the north Caribbean coast; the relocated Miskito were taken to settlements on the road inland from here.
+        lonlat: [-83.381, 14.028]
+    arrows:
+      - side: con
+        label: Miskito fighters
+        via: [[-84.28, 15.02], [-84.10, 14.80], [-83.90, 14.62], [-83.70, 14.50]]
+      - side: ni
+        label: Relocation to Tasba Pri
+        via: [[-83.95, 14.70], [-83.85, 14.40], [-83.80, 14.15]]
+  - title: The war spreads
+    date: 1982–1983
+    when: "1982-03-14"
+    borders: "1983-12-31"
+    countries: [ni, hn, cr, us]
+    body:
+      - "On 14 March 1982 CIA-trained saboteurs blew up two bridges in the north, near Somotillo and Ocotal, and the government declared a state of emergency that restricted civil liberties for most of the decade. In April Edén Pastora, the hero of the National Palace raid, who had broken with the Sandinista leadership, announced that he would fight them from Costa Rica; with Alfonso Robelo he formed the Democratic Revolutionary Alliance (ARDE), which raided across the Río San Juan. In December 1982 Congress passed the first Boland Amendment, which barred the use of US funds to overthrow the Nicaraguan government, but not support for the Contras as such."
+      - "In 1983 the FDN, grown to several thousand fighters, launched offensives from its camps in Honduras into Nueva Segovia and Jinotega, trying to take the town of Jalapa and other places to set up a provisional government; it failed, but it ambushed troops, burned cooperatives and killed civilians it accused of collaborating. US forces began large manoeuvres in Honduras, and the US invasion of Grenada in October 1983 made the Sandinistas expect an invasion of their own country. On 10 October CIA operatives set fire to the fuel tanks at Corinto, forcing the town’s evacuation. In September the government introduced a military draft, the Patriotic Military Service, and began forming irregular warfare battalions to hunt the Contras."
+    facts:
+      - [Bridges blown; state of emergency, "14–15 March 1982"]
+      - [First Boland Amendment, "December 1982"]
+      - [Corinto fuel tanks attacked, "10 October 1983"]
+      - [Military draft introduced, "September 1983"]
+    markers:
+      - kind: event
+        side: con
+        name: Somotillo
+        date: 14 March 1982
+        text: One of the bridges blown up by CIA-trained saboteurs.
+        lonlat: [-86.917, 13.033]
+      - kind: event
+        side: con
+        name: Ocotal
+        date: 14 March 1982
+        text: A bridge on the road to Honduras was blown up near here.
+        lonlat: [-86.483, 13.633]
+        lp: l
+      - kind: held
+        side: ni
+        name: Jalapa
+        date: 1983
+        text: The FDN tried and failed to take the town and set up a provisional government.
+        lonlat: [-86.133, 13.917]
+      - kind: event
+        side: con
+        name: Corinto
+        date: 10 October 1983
+        text: A CIA-directed raid set fire to the port’s fuel tanks.
+        lonlat: [-87.183, 12.483]
+      - kind: battle
+        side: none
+        name: San Carlos
+        date: 1983
+        text: ARDE fighters raided across the Río San Juan from Costa Rica.
+        lonlat: [-84.783, 11.133]
+    arrows:
+      - side: con
+        label: FDN
+        via: [[-86.00, 14.07], [-86.10, 13.95], [-86.13, 13.92]]
+      - side: con
+        label: FDN
+        via: [[-85.98, 14.07], [-85.95, 13.80], [-86.03, 13.57]]
+      - side: con
+        label: ARDE
+        via: [[-84.40, 10.75], [-84.60, 10.95], [-84.77, 11.12]]
+    areas:
+      - style: contested
+        side: con
+        label: Main areas of Contra activity
+        atoms: [NI-NS, NI-JI, NI-MD, NI-AN, NI-SJ]
+  - title: Mined harbours and the World Court
+    date: 1984–1986
+    when: "1984-03-01"
+    borders: "1986-06-27"
+    countries: [ni, us, cr]
+    body:
+      - "Between January and April 1984 CIA teams laid mines in the approaches to Corinto, Puerto Sandino and El Bluff, damaging several merchant ships, among them a Soviet tanker. When the mining became public, the US Senate condemned it, and Nicaragua took the United States to the International Court of Justice. On 30 May 1984 a bomb at a press conference given by Pastora at La Penca, on the Río San Juan, killed seven people, among them three journalists. In October Congress passed a stricter Boland Amendment that banned any military aid to the Contras, and the same month a CIA manual on “psychological operations” that advised “neutralising” officials became public."
+      - "On 4 November 1984 Daniel Ortega was elected president with 67 per cent of the vote, in an election boycotted by the main opposition coalition; most foreign observers found the voting itself fair, while the Reagan administration called it a sham. The United States imposed a trade embargo on Nicaragua in May 1985 and resumed “humanitarian” aid to the Contras. On 27 June 1986 the International Court of Justice ruled that by training, arming and financing the Contras and mining Nicaragua’s ports the United States had violated international law and should pay reparations. The United States, which had refused to take part in the case, rejected the ruling."
+    facts:
+      - [Harbours mined, "January – April 1984"]
+      - [La Penca bombing, "30 May 1984"]
+      - [Ortega elected, "4 November 1984"]
+      - [ICJ judgment, "27 June 1986"]
+    markers:
+      - kind: event
+        side: con
+        name: Corinto
+        date: January – April 1984
+        text: The CIA mined the approaches to Nicaragua’s main Pacific port.
+        lonlat: [-87.183, 12.483]
+      - kind: event
+        side: con
+        name: Puerto Sandino
+        date: March 1984
+        text: A Soviet tanker was damaged by a CIA mine here.
+        lonlat: [-86.763, 12.199]
+      - kind: event
+        side: con
+        name: El Bluff
+        date: 1984
+        text: The Caribbean port near Bluefields, also mined by the CIA.
+        lonlat: [-83.683, 12.000]
+      - kind: capital
+        side: ni
+        name: Managua
+        date: 4 November 1984
+        text: Daniel Ortega was elected president.
+        lonlat: [-86.251, 12.136]
+  - title: The Sandinista counter-offensive and the Atlantic coast
+    date: 1985–1986
+    when: "1985-06-01"
+    borders: "1986-12-31"
+    countries: [ni, hn, us]
+    body:
+      - "With Soviet arms, among them Mi-24 helicopter gunships, and Cuban advisers, the Sandinista Popular Army grew into the largest in Central America. Its irregular warfare battalions, drafted young men who lived in the mountains for weeks, pushed the FDN back towards Honduras in 1985, while the government moved tens of thousands of peasants out of the war zones into resettlement camps and handed out land titles and rifles to cooperatives. In March 1986 Sandinista troops attacked FDN camps in the Las Vegas salient inside Honduras, and the United States flew Honduran soldiers to the border in its helicopters."
+      - "On the Caribbean coast the government changed course. From 1984 it held talks with Miskito leaders, let the relocated communities return to the Río Coco from 1985, and offered autonomy; the Autonomy Statute of September 1987 created two self-governing regions on the coast. Many Miskito fighters accepted ceasefires, although others, grouped from 1987 in YATAMA, fought on. Meanwhile, the war was taking a heavy toll: by 1986 more than half the national budget went on defence, and shortages and inflation grew."
+    facts:
+      - [Sandinista Popular Army, "over 100,000 under arms with the militias (estimate)"]
+      - [Sandinista attack on camps in Honduras, "March 1986"]
+      - [Autonomy Statute for the Caribbean coast, "September 1987"]
+    markers:
+      - kind: held
+        side: con
+        name: Contra camps near Trojes
+        date: 1983–1990
+        text: The FDN’s main camps lay in the hills of the Las Vegas salient and the Yamales valley in Honduras, close to the border.
+        lonlat: [-85.983, 14.067]
+      - kind: battle
+        side: ni
+        name: Quilalí
+        date: 1985
+        text: The Sandinista army drove the FDN out of much of the northern highlands.
+        lonlat: [-86.033, 13.567]
+      - kind: event
+        side: ni
+        name: Puerto Cabezas
+        date: 1985–1987
+        text: Talks with Miskito leaders led to the return of relocated communities and to autonomy for the coast.
+        lonlat: [-83.381, 14.028]
+    arrows:
+      - side: ni
+        label: Irregular warfare battalions
+        via: [[-86.00, 13.10], [-86.05, 13.40], [-86.03, 13.70], [-86.00, 14.00]]
+      - side: none
+        label: Return to the Río Coco
+        via: [[-83.80, 14.15], [-83.85, 14.45], [-83.95, 14.72]]
+  - title: Iran–Contra
+    date: 1985–1987
+    when: "1986-10-05"
+    borders: "1986-11-25"
+    countries: [ni, us, sv, cr]
+    body:
+      - "When the second Boland Amendment cut off US military aid, a member of the National Security Council staff, Lieutenant Colonel Oliver North, with the knowledge of the national security adviser, organised a private supply network for the Contras. It was paid for by donations from foreign governments and private Americans and, from 1986, by profits from secret sales of US missiles to Iran, made in the hope of freeing American hostages in Lebanon. Aircraft flew arms from the Ilopango air base in El Salvador and a secret airstrip in northern Costa Rica to Contra units inside Nicaragua."
+      - "On 5 October 1986 a Sandinista soldier shot down one of the network’s C-123 cargo planes over southern Nicaragua. Three crew members died, and the survivor, the American Eugene Hasenfus, was captured and told reporters that he worked for the CIA. In November the arms sales to Iran became known, and on 25 November Attorney General Edwin Meese announced that money from them had been diverted to the Contras. Congressional hearings followed in 1987; North and others were convicted, though some convictions were overturned on appeal and President George H. W. Bush pardoned six officials in 1992. Congress had meanwhile voted $100 million for the Contras in June 1986."
+    facts:
+      - [US Congress approves $100 million, "June 1986"]
+      - [Hasenfus shot down, "5 October 1986"]
+      - [Diversion announced, "25 November 1986"]
+    markers:
+      - kind: air
+        side: ni
+        name: Southern Nicaragua
+        date: 5 October 1986
+        text: A Sandinista missile shot down a C-123 of North’s supply network; Eugene Hasenfus survived and was captured.
+        lonlat: [-84.700, 11.400]
+      - kind: event
+        side: con
+        name: Ilopango
+        date: 1985–1986
+        text: The Salvadoran air base from which the private network flew supplies to the Contras.
+        lonlat: [-89.126, 13.692]
+    arrows:
+      - side: con
+        label: Supply flights
+        via: [[-89.13, 13.69], [-87.50, 12.80], [-85.80, 12.00], [-84.70, 11.40]]
+  - title: Esquipulas and Sapoá
+    date: 1987–1988
+    when: "1987-08-07"
+    borders: "1988-03-23"
+    countries: [ni, hn, cr, gt, us]
+    body:
+      - "Central America’s presidents, led by Óscar Arias of Costa Rica, took up the search for peace that the Contadora Group of Mexico, Colombia, Venezuela and Panama had begun in 1983. On 7 August 1987 they signed the Esquipulas II agreement in Guatemala City, committing their governments to ceasefires, amnesties, democratisation and an end to support for insurgents in neighbouring countries; Arias won the Nobel Peace Prize. The Contras answered with their largest offensive: on 20 December 1987 Contra fighters, between 1,500 and 7,000 by different accounts, attacked the mining towns of Siuna, Bonanza and Rosita, using US-supplied Redeye missiles against the government’s helicopters."
+      - "In February 1988 the US House of Representatives voted down further military aid. In March the Sandinista army attacked Contra bases along the Bocay river and pursued them across the Honduran border; the United States answered by flying 3,200 troops to Honduras in Operation Golden Pheasant. Days later, on 23 March 1988, government and Contra leaders signed a ceasefire at Sapoá near the Costa Rican border, the first direct agreement between them, which provided for a 60-day truce, talks on a permanent settlement, an amnesty for political prisoners and humanitarian aid for the Contras in the ceasefire zones."
+    facts:
+      - [Esquipulas II agreement, "7 August 1987"]
+      - ["Siuna, Bonanza and Rosita attacked", "20 December 1987"]
+      - [Operation Golden Pheasant, "March 1988"]
+      - [Sapoá ceasefire, "23 March 1988"]
+    markers:
+      - kind: treaty
+        side: none
+        name: Guatemala City (Esquipulas II)
+        date: 7 August 1987
+        text: The five Central American presidents signed the Arias peace plan.
+        lonlat: [-90.513, 14.642]
+      - kind: battle
+        side: con
+        name: Siuna
+        date: 20 December 1987
+        text: The Contras’ largest raid hit the mining towns of Siuna, Bonanza and Rosita.
+        lonlat: [-84.767, 13.733]
+      - kind: battle
+        side: con
+        name: Bonanza
+        date: 20 December 1987
+        text: One of the three mining towns attacked by the Contras.
+        lonlat: [-84.583, 14.017]
+      - kind: battle
+        side: con
+        name: Rosita
+        date: 20 December 1987
+        text: One of the three mining towns attacked by the Contras.
+        lonlat: [-84.400, 13.883]
+        lp: b
+      - kind: event
+        side: con
+        name: Palmerola air base
+        date: March 1988
+        text: US troops flown to Honduras in Operation Golden Pheasant were based here.
+        lonlat: [-87.621, 14.383]
+      - kind: treaty
+        side: none
+        name: Sapoá
+        date: 23 March 1988
+        text: Government and Contra leaders signed a ceasefire.
+        lonlat: [-85.627, 11.257]
+    arrows:
+      - side: con
+        via: [[-85.00, 14.60], [-84.85, 14.30], [-84.72, 14.05], [-84.70, 13.80]]
+      - side: ni
+        label: Sandinista attack on the Bocay bases
+        via: [[-85.60, 13.70], [-85.55, 13.95], [-85.50, 14.20]]
+  - title: Elections and disarmament
+    date: 1989–1990
+    when: "1990-02-25"
+    borders: "1990-06-27"
+    countries: [ni, hn, us]
+    body:
+      - "At meetings in El Salvador in February 1989 and at Tela in Honduras in August 1989, the Central American presidents agreed on a plan to disband the Contras, verified by a UN observer group (ONUCA) and an OAS mission, while Ortega brought the elections forward to February 1990. Fighting flared again in late 1989, and Ortega ended the ceasefire in November after Contra attacks. The United States funded the opposition coalition, the National Opposition Union (UNO), whose candidate was Violeta Barrios de Chamorro."
+      - "On 25 February 1990, in an election watched by thousands of foreign observers, Chamorro won 55 per cent of the vote to Ortega’s 41 per cent, as Nicaraguans voted for an end to the war, the draft and the economic crisis; inflation had reached tens of thousands of per cent in 1988. The Sandinistas accepted the result, and Chamorro took office on 25 April. In May and June some 22,000 Contras handed in their weapons to UN troops in security zones, and on 27 June 1990 the last commanders disarmed at San Pedro de Lóvago in Chontales in the presence of the president. The war had killed about 30,000 people. Some former Contras and Sandinista soldiers, the recontras and recompas, took up arms again in the early 1990s over land and broken promises."
+    facts:
+      - [Tela accord, "7 August 1989"]
+      - [Election, "25 February 1990; Chamorro 55%, Ortega 41%"]
+      - [Contras disarmed, "about 22,000 by 27 June 1990"]
+      - [Dead, "about 30,000 (estimate)"]
+    markers:
+      - kind: treaty
+        side: none
+        name: Tela
+        date: 7 August 1989
+        text: The Central American presidents agreed on a plan to disband the Contras.
+        lonlat: [-87.467, 15.783]
+      - kind: capital
+        side: none
+        name: Managua
+        date: 25 February 1990
+        text: Violeta Chamorro won the election and took office on 25 April 1990.
+        lonlat: [-86.251, 12.136]
+      - kind: event
+        side: none
+        name: San Pedro de Lóvago
+        date: 27 June 1990
+        text: The last Contra commanders handed in their weapons here.
+        lonlat: [-85.117, 12.133]

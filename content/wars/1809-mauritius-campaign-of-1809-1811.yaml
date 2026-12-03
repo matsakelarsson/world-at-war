@@ -1,0 +1,187 @@
+id: mauritius-campaign-of-1809-1811
+name: Mauritius campaign of 1809–1811
+start: "1809-08"
+end: "1811-05-20"
+tier: B
+summary: "The British conquest of France’s islands in the Indian Ocean during the Napoleonic Wars. Île de France (Mauritius) and Île Bonaparte (Réunion, earlier and later called Bourbon) were the bases from which French frigates and privateers such as Robert Surcouf took dozens of East India Company ships. In 1809 a Royal Navy squadron under Commodore Josias Rowley, with troops from India under Lieutenant-Colonel Henry Keating, occupied the island of Rodrigues as a base and raided Saint-Paul on Réunion. In July 1810 they took Réunion. In August the French won their greatest naval victory of the wars at Grand Port on Mauritius, where all four British frigates engaged were lost, but Rowley regained control of the sea in September, and on 29 November about 7,000 to 10,000 British and Indian troops landed in the north of Mauritius. Governor Charles Decaen capitulated on 3 December 1810. A last French squadron was beaten off Tamatave in Madagascar in May 1811. At the peace of 1814 Britain kept Mauritius, Rodrigues and the Seychelles and gave Réunion back to France."
+countries: [mu, fr, gb, in, mg]
+sides:
+  - id: gb
+    name: Great Britain (with the East India Company’s Indian troops)
+    polities: [united-kingdom]
+    ink: red
+    moves: British moves
+    success: British success
+  - id: fr
+    name: France
+    polities: [france]
+    ink: navy
+    moves: French moves
+    success: French success
+notes:
+  - "Mauritius was called Île de France under French rule (1715–1810), and its capital Port Louis was renamed Port Napoléon in 1806. Réunion was called Île Bonaparte from 1806 to 1810 and Île Bourbon under the British and again after 1815. Both islands had large enslaved populations, who outnumbered the free colonists several times over; slavery continued under British rule until 1835 on Mauritius and under French rule until 1848 on Réunion."
+  - "Sources give different numbers for the invasion of Mauritius in November 1810, from about 7,000 to about 10,000 men, according to whether sailors, marines and the Indian regiments are counted. The French had some 1,300 regular troops and a larger militia."
+  - "The British held Réunion from July 1810 to April 1815, when it was handed back to France under the Treaty of Paris of 1814."
+sources:
+  - title: Mauritius campaign of 1809–1811 (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mauritius_campaign_of_1809%E2%80%931811
+  - title: Raid on Saint-Paul (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Raid_on_Saint-Paul
+  - title: Invasion of Isle Bonaparte (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Invasion_of_Isle_Bonaparte
+  - title: Battle of Grand Port (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Grand_Port
+  - title: Invasion of Isle de France (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Invasion_of_Isle_de_France
+  - title: Battle of Tamatave (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Tamatave
+steps:
+  - title: Rodrigues, Saint-Paul and Réunion
+    date: August 1809 – July 1810
+    when: "1809-08"
+    borders: "1810-07-09"
+    countries: [mu, fr, gb, in]
+    body:
+      - "From Île de France the French governor-general, Charles Decaen, sent frigates and licensed privateers against British shipping in the Indian Ocean, and between 1807 and 1809 they took East India Company ships worth millions of pounds. A British squadron blockaded the islands from 1809 under Commodore Josias Rowley, and in August troops from India under Lieutenant-Colonel Henry Keating occupied Rodrigues, a small island some 560 km east of Mauritius, as a base with water and food. On 21 September 1809 more than 600 soldiers, sailors and marines landed near Saint-Paul on Réunion, stormed the batteries, and took or burned the ships in the harbour, among them the French frigate Caroline and two captured East Indiamen. They held the town for a week under a truce and left on 28 September."
+      - "In July 1810 Rowley and Keating returned with more than 3,000 troops from India and Rodrigues. On 7 July they landed on both sides of Saint-Denis, at La Grande Chaloupe to the west and near Sainte-Marie to the east, though surf wrecked several boats and drowned some of the men. The governor, General Chrysostôme de Sainte-Suzanne, had too few troops to resist and capitulated on 8 July. Réunion, renamed Bourbon, gave the British a harbour and supplies within 200 km of Mauritius, and Rowley could now blockade Île de France closely."
+    facts:
+      - [Rodrigues occupied, August 1809]
+      - [Raid on Saint-Paul, "21–28 September 1809"]
+      - [Réunion invaded, "7 July 1810; capitulation 8 July"]
+    markers:
+      - kind: taken
+        side: gb
+        name: Rodrigues
+        date: August 1809
+        text: Keating’s troops occupied the island, then lightly settled, as the base for the blockade and the later invasions.
+        lonlat: [63.42, -19.68]
+      - kind: battle
+        side: gb
+        name: Saint-Paul
+        date: 21 September 1809
+        text: The British raiders stormed the shore batteries and took the frigate Caroline and her prizes in the roads.
+        lonlat: [55.27, -21.01]
+        lp: l
+      - kind: taken
+        side: gb
+        name: Saint-Denis
+        date: 7–8 July 1810
+        text: The capital of Réunion, taken by Keating’s troops landed on both sides of the town. Sainte-Suzanne capitulated the next day.
+        lonlat: [55.45, -20.88]
+        lp: t
+      - kind: held
+        side: fr
+        name: Port Napoléon
+        date: 1810
+        text: Today’s Port Louis, capital of Île de France and base of the French frigates.
+        lonlat: [57.50, -20.16]
+    arrows:
+      - side: gb
+        label: Keating
+        phase: 1
+        via: [[63.3, -19.7], [60.5, -20.2], [57.8, -20.6], [55.4, -20.95]]
+    areas:
+      - style: occupied
+        side: gb
+        label: Réunion, occupied by Britain
+        atoms: [FR-RE]
+      - style: occupied
+        side: gb
+        label: Rodrigues, occupied by Britain
+        atoms: [MU-RO]
+  - title: Grand Port
+    date: August – September 1810
+    when: "1810-08-13"
+    borders: "1810-09-18"
+    countries: [mu, gb, fr]
+    view:
+      center: [57.62, -20.22]
+      size: [90, 80]
+    body:
+      - "On 13 August 1810 a British party under Captain Nesbit Willoughby stormed the Île de la Passe, the fortified islet at the entrance of Grand Port, the harbour on the south-east coast of Mauritius. Willoughby raided along the coast and called for help when a French squadron under Captain Guy-Victor Duperré, the frigates Bellone and Minerve with the corvette Victor and a captured East Indiaman, ran into the harbour on 20 August. Captain Samuel Pym brought up three more frigates, and on 22–23 August the British attacked the French ships, anchored in a line inside the reef. In the narrow channels Sirius and Magicienne ran aground, Néréide was battered into surrender after a fight in which most of her crew were killed or wounded, and the two stranded frigates were burned. Iphigenia, trapped in the bay, surrendered on 28 August to a second French squadron under Commodore Jacques Hamelin, which also retook the Île de la Passe."
+      - "Grand Port was the only French naval victory of the Napoleonic Wars that is inscribed on the Arc de Triomphe. But the French ships were badly damaged, and Rowley, with fresh frigates from the Cape and India, soon turned the balance. In a series of chases off Réunion and Mauritius in September the French took the newly arrived Africaine and the transport frigate Ceylon, but Rowley retook both, and on 18 September he captured Hamelin with his flagship, Vénus. From then on the British had more ships than the French on the station, and the invasion could go ahead."
+    facts:
+      - [Île de la Passe stormed, 13 August 1810]
+      - [Battle of Grand Port, "20–28 August 1810, French victory"]
+      - [British losses, "4 frigates: Sirius and Magicienne burned, Néréide and Iphigenia taken"]
+      - [Hamelin and Vénus captured, 18 September 1810]
+    markers:
+      - kind: taken
+        side: gb
+        name: Île de la Passe
+        date: 13 August 1810
+        text: Willoughby’s seamen and marines took the fort at the entrance to Grand Port; the French recovered it on 28 August.
+        lonlat: [57.74, -20.43]
+        lp: r
+      - kind: naval
+        side: fr
+        name: Battle of Grand Port
+        date: 20–28 August 1810
+        text: Duperré’s squadron, anchored inside the reef off today’s Mahébourg, destroyed or took all four British frigates engaged.
+        lonlat: [57.70, -20.39]
+        lp: l
+      - kind: held
+        side: fr
+        name: Port Napoléon
+        date: 1810
+        text: Hamelin’s squadron sailed from here to cut off the British in Grand Port.
+        lonlat: [57.50, -20.16]
+        lp: l
+    arrows:
+      - side: fr
+        label: Duperré
+        phase: 1
+        via: [[57.95, -20.5], [57.82, -20.46], [57.71, -20.40]]
+      - side: gb
+        label: Pym
+        phase: 2
+        via: [[57.86, -20.30], [57.80, -20.38], [57.73, -20.41]]
+      - side: fr
+        label: Hamelin
+        phase: 3
+        via: [[57.48, -20.12], [57.62, -20.04], [57.82, -20.2], [57.78, -20.42]]
+  - title: The fall of Île de France
+    date: November 1810 – May 1811
+    when: "1810-11-29"
+    borders: "1810-12-03"
+    countries: [mu, gb, fr, mg]
+    view:
+      center: [57.58, -20.12]
+      size: [90, 80]
+    body:
+      - "Troops from Madras, Bengal, Bombay and the Cape gathered at Rodrigues in November 1810 under Major-General John Abercromby, with a fleet under Vice-Admiral Albemarle Bertie. On 29 November they began landing at Grande Baie and the bay of Mapou near Cap Malheureux, at the island’s northern tip, which the French had thought too exposed for a landing. Decaen had about 1,300 regulars and an unreliable militia against perhaps 7,000 to 10,000 men. The British marched south towards Port Napoléon, and after fighting on its outskirts on 1 December Decaen asked for terms. Under the capitulation of 3 December 1810 the French troops were shipped home with their arms and colours, and the colonists kept their property, laws and religion."
+      - "The last French ships in the Indian Ocean, three frigates sent from France with reinforcements, arrived to find Mauritius lost and were defeated by a British squadron under Captain Charles Schomberg off Tamatave, on the east coast of Madagascar, on 20 May 1811; the British then took the French post there. Java followed in August–September 1811 (see British invasion of Java). The Treaty of Paris of 30 May 1814 left Mauritius, Rodrigues and the Seychelles to Britain, and Mauritius stayed British until its independence in 1968; Réunion went back to France in April 1815."
+    facts:
+      - [Landing at Grande Baie, 29 November 1810]
+      - [Capitulation of Île de France, 3 December 1810]
+      - [Battle of Tamatave, "20 May 1811, British victory"]
+      - [Treaty of Paris, "30 May 1814: Mauritius stays British"]
+    markers:
+      - kind: event
+        side: gb
+        name: Grande Baie landing
+        date: 29 November 1810
+        text: The British landed through gaps in the reef on the northern coast, unopposed.
+        lonlat: [57.60, -20.00]
+        lp: t
+      - kind: battle
+        side: gb
+        name: Port Napoléon
+        date: 1–3 December 1810
+        text: After fighting outside the town Decaen agreed a ceasefire on 2 December and capitulated on 3 December.
+        lonlat: [57.50, -20.16]
+        lp: l
+    arrows:
+      - side: gb
+        label: Abercromby
+        phase: 1
+        via: [[57.72, -19.80], [57.62, -19.95], [57.59, -20.02]]
+      - side: gb
+        label: Abercromby
+        phase: 2
+        via: [[57.58, -20.03], [57.56, -20.08], [57.52, -20.14]]
+    areas:
+      - style: gained
+        side: gb
+        label: Île de France, taken by Britain
+        atoms: [MU-BL, MU-BR, MU-CU, MU-FL, MU-GP, MU-MO, MU-PA, MU-PL, MU-PW, MU-QB, MU-RR, MU-SA, MU-VP, MUS-5189]

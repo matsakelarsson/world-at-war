@@ -1,0 +1,426 @@
+id: spanish-conquest-of-guatemala
+name: Spanish conquest of Guatemala
+start: "1523-12"
+end: "1541"
+tier: A
+summary: "The conquest of the Maya kingdoms of the Guatemalan highlands and the Pipil and Xinca of the Pacific coast by Spaniards and their Nahua allies from Mexico. In December 1523 Pedro de Alvarado, sent by Hernán Cortés, marched south from Tenochtitlan with some 400 Spaniards and several thousand Tlaxcalan, Mexica and other auxiliaries. In February 1524 he defeated the K’iche’ at Xetulul and Olintepeque, where tradition places the death of the K’iche’ captain Tecun Uman, and in March burned the K’iche’ kings and their capital, Q’umarkaj. The Kaqchikel of Iximche, enemies of the K’iche’, welcomed him in April and helped him defeat the Tz’utujil, and he fought the Pipil and Xinca of the coast. On 25 or 27 July 1524 he declared Iximche the Spanish capital, Santiago, but his demands for gold drove the Kaqchikel to abandon the city in August and fight a six-year guerrilla war, which ended only in 1530. Gonzalo de Alvarado took the Mam capital Zaculeu in 1525, the Poqomam stronghold of Mixco Viejo fell, and the Uspantek and Ixil of the Cuchumatanes were subdued in 1530. Epidemics, war and enslavement cut the highland population by more than half; the conquest left the Captaincy General of Guatemala, while Verapaz and Petén long remained outside Spanish rule."
+countries: [gt, mx, sv]
+sides:
+  - id: esp
+    name: Spain (Pedro de Alvarado, with Tlaxcalan, Mexica and other Nahua allies; and Kaqchikel allies in 1524)
+    polities: [spain, new-spain, tlaxcala, captaincy-general-of-guatemala]
+    ink: gold
+    moves: Spanish and allied moves
+    success: Spanish success
+  - id: kic
+    name: K’iche’ kingdom of Q’umarkaj
+    polities: [kiche]
+    ink: purple
+    moves: K’iche’ moves
+    success: K’iche’ success
+  - id: kaq
+    name: Kaqchikel kingdom of Iximche (allied with Spain April–August 1524, then in revolt)
+    polities: [kaqchikel]
+    ink: navy
+    moves: Kaqchikel moves
+    success: Kaqchikel success
+  - id: oth
+    name: Tz’utujil, Mam, Poqomam, Pipil, Xinca and other peoples
+    polities: [tzutujil, mam]
+    ink: teal
+    moves: Other Indigenous moves
+    success: Other Indigenous success
+notes:
+  - "The main sources are Alvarado’s two letters to Cortés of April and July 1524, Bernal Díaz del Castillo and other Spanish chroniclers, and the Maya accounts, above all the Annals of the Kaqchikels and the K’iche’ títulos. They disagree on numbers, on many dates and on the place of the battle in which Tecun Uman died (Olintepeque, El Pinar or the Llanos de Urbina); the K’iche’ hero is known mainly from títulos written decades later."
+  - "Spanish numbers often leave out the Indigenous allies, who did most of the fighting. Estimates of Alvarado’s auxiliaries range from a few thousand to some 20,000; estimates of the highland population before the epidemics of 1519–1521 and the conquest range widely, and all agree it fell by more than half within a few decades."
+  - "Santiago de los Caballeros was founded at Iximche on 25 July 1524 according to the traditional date (the feast of Saint James) or 27 July according to the Annals of the Kaqchikels; it was moved to the Almolonga valley in 1527 and, after the flood of 1541, to the Panchoy valley (today’s Antigua)."
+  - The Captaincy General of Guatemala is drawn on the base map once Spanish rule was set up; the highland kingdoms are drawn approximately.
+sources:
+  - title: Spanish conquest of Guatemala (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Spanish_conquest_of_Guatemala
+  - title: Pedro de Alvarado (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Pedro_de_Alvarado
+  - title: Pedro de Alvarado (Britannica)
+    url: https://www.britannica.com/biography/Pedro-de-Alvarado
+  - title: Tecun Uman (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tecun_Uman
+  - title: Iximche (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Iximche
+  - title: Qʼumarkaj (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Q%CA%BCumarkaj
+  - title: Zaculeu (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Zaculeu
+  - title: Mixco Viejo (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mixco_Viejo
+  - title: Ciudad Vieja (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ciudad_Vieja
+  - title: Annals of the Cakchiquels (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Annals_of_the_Cakchiquels
+steps:
+  - title: Alvarado marches south
+    date: 1521 – February 1524
+    when: "1523-12"
+    borders: "1524-01"
+    countries: [gt, mx]
+    body:
+      - "The highland Maya knew of the Spaniards before they saw them. An epidemic, probably smallpox, swept the highlands in 1519–1521, and after the fall of Tenochtitlan in 1521 both the Kaqchikel and the K’iche’ sent envoys to Hernán Cortés. In the Soconusco, the cacao coast on the Pacific that paid tribute to the Mexica, Cortés’s Nahua allies met delegations from Iximche and Q’umarkaj. The K’iche’, whose kingdom was the largest in the highlands, were accused of attacking towns in the Soconusco that had submitted to Spain."
+      - "Cortés gave the conquest to Pedro de Alvarado, one of his most trusted and most ruthless captains, who had ordered the massacre in the Great Temple of Tenochtitlan in 1520. In December 1523 Alvarado left Mexico City with some 400 Spaniards, about 120 to 180 of them mounted, a few cannon and several thousand Indigenous auxiliaries: Tlaxcalans, Cholulans, Mexica and others, joined by more on the way. It was the Nahuatl name used by these allies, Quauhtemallan, the “place of many trees”, that became Guatemala. The army marched down the Pacific side through Tehuantepec and the Soconusco and in early February 1524 crossed into K’iche’ lands."
+    facts:
+      - [Alvarado leaves Mexico City, "December 1523"]
+      - [Spaniards, "about 400, some 120–180 mounted"]
+      - [Nahua and other allies, "several thousand (estimates up to 20,000)"]
+    markers:
+      - kind: event
+        side: esp
+        name: Soconusco
+        date: 1522–1524
+        text: The cacao coast where Cortés’s allies met envoys from Iximche and Q’umarkaj, and through which Alvarado marched (marker approximate).
+        lonlat: [-92.26, 14.90]
+      - kind: capital
+        side: kic
+        name: Q’umarkaj
+        date: "1524"
+        text: The capital of the K’iche’ kingdom.
+        lonlat: [-91.172, 15.023]
+      - kind: capital
+        side: kaq
+        name: Iximche
+        date: "1524"
+        text: The capital of the Kaqchikel, rivals of the K’iche’, whose kings had offered Cortés an alliance in 1521.
+        lonlat: [-90.996, 14.736]
+    arrows:
+      - side: esp
+        label: Alvarado
+        via: [[-95.20, 16.32], [-94.00, 16.00], [-93.20, 15.50], [-92.60, 15.10], [-91.90, 14.70]]
+  - title: Xetulul, Xelaju and Olintepeque
+    date: February 1524
+    when: "1524-02-18"
+    borders: "1524-02-20"
+    countries: [gt]
+    view: { center: [-91.55, 14.80], size: [160, 140] }
+    body:
+      - "On 8 February 1524 Alvarado stormed Xetulul (Zapotitlán), a K’iche’ town in the cacao lands of the piedmont, after a hard fight in which many of his allies fell to K’iche’ archers. He then climbed the steep pass towards the highlands. On 12 February K’iche’ warriors ambushed his Mexican allies in the pass; a charge of Spanish horsemen broke them, and the army came down into the valley of Xelaju (Quetzaltenango), which it found abandoned."
+      - "The K’iche’ gathered a great army, by a later K’iche’ account some 30,000 warriors, from their towns and tributaries. In a series of battles around Xelaju, ending at Olintepeque on the river later called Xequijel, “river of blood”, the Spanish cavalry and the allies’ numbers wore them down. Many K’iche’ nobles were killed. K’iche’ títulos of the mid-sixteenth century tell of a captain, Tecun Uman, grandson of the king, who fought Alvarado hand to hand and was killed by his lance; Alvarado himself wrote only that one or two of the lords of Q’umarkaj died. Tecun Uman has since become a national hero of Guatemala, but the place of his death, Olintepeque, El Pinar or the Llanos de Urbina, is uncertain. Quetzaltenango submitted."
+    facts:
+      - [Battle of Xetulul, "8 February 1524"]
+      - [Ambush in the pass, "12 February 1524"]
+      - [Battle of Olintepeque, "18 February 1524 (traditional date)"]
+      - [K’iche’ army, "up to 30,000 by a K’iche’ account"]
+    markers:
+      - kind: taken
+        side: esp
+        name: Xetulul (Zapotitlán)
+        date: 8 February 1524
+        text: Alvarado’s army stormed the K’iche’ town after a hard fight.
+        lonlat: [-91.521, 14.587]
+      - kind: battle
+        side: esp
+        name: Ambush in the pass
+        date: 12 February 1524
+        text: K’iche’ warriors ambushed Alvarado’s Mexican allies on the climb to the highlands (marker approximate).
+        lonlat: [-91.55, 14.70]
+        lp: l
+      - kind: taken
+        side: esp
+        name: Xelaju (Quetzaltenango)
+        date: February 1524
+        text: The Spaniards found the K’iche’ town abandoned and made it their base.
+        lonlat: [-91.518, 14.835]
+        lp: l
+      - kind: battle
+        side: esp
+        name: Olintepeque
+        date: 18 February 1524
+        text: The decisive defeat of the K’iche’ army; tradition places the death of Tecun Uman here.
+        lonlat: [-91.512, 14.885]
+    arrows:
+      - side: esp
+        label: Alvarado
+        phase: 1
+        via: [[-91.90, 14.62], [-91.70, 14.58], [-91.53, 14.59]]
+      - side: esp
+        phase: 2
+        via: [[-91.53, 14.60], [-91.56, 14.70], [-91.53, 14.80], [-91.515, 14.875]]
+      - side: kic
+        label: K’iche’ army
+        phase: 2
+        via: [[-91.25, 15.00], [-91.38, 14.96], [-91.49, 14.90]]
+  - title: The burning of Q’umarkaj
+    date: March – April 1524
+    when: "1524-03-07"
+    borders: "1524-03-31"
+    countries: [gt]
+    body:
+      - "Defeated in the field, the K’iche’ invited Alvarado to their capital, Q’umarkaj, a fortified city on a plateau cut off by ravines. Alvarado, fearing a trap in the narrow city, camped on the plain outside, called the two kings, Oxib Keh and Beleheb Tzy, to his camp and seized them. He accused them of plotting to burn his army inside the city, and after extracting what gold he could he had them burned alive, in early March 1524. Then he burned Q’umarkaj."
+      - "K’iche’ warriors fought on in the country around, and Alvarado asked the Kaqchikel of Iximche, their old enemies, for help; they sent warriors, 4,000 by his account but only 400 by the Kaqchikel record, and the Spaniards and their allies laid waste to K’iche’ lands. Alvarado set up two sons of the dead kings as rulers under Spanish control. On 11 April he wrote the first of his surviving letters to Cortés from the K’iche’ country, boasting of the war he had made, and soon afterwards he marched to Iximche."
+    facts:
+      - [Kings burned, "March 1524"]
+      - [K’iche’ kings, "Oxib Keh and Beleheb Tzy"]
+      - [Alvarado’s first letter, "11 April 1524"]
+    markers:
+      - kind: taken
+        side: esp
+        name: Q’umarkaj
+        date: March 1524
+        text: Alvarado had the K’iche’ kings Oxib Keh and Beleheb Tzy burned alive and burned their capital.
+        lonlat: [-91.172, 15.023]
+      - kind: held
+        side: esp
+        name: Xelaju
+        date: February – March 1524
+        text: The Spanish base before the march on Q’umarkaj.
+        lonlat: [-91.518, 14.835]
+        lp: l
+      - kind: event
+        side: kaq
+        name: Iximche
+        date: March – April 1524
+        text: The Kaqchikel sent warriors to help Alvarado against the K’iche’.
+        lonlat: [-90.996, 14.736]
+    arrows:
+      - side: esp
+        label: Alvarado
+        via: [[-91.50, 14.86], [-91.40, 14.96], [-91.28, 15.01], [-91.18, 15.02]]
+      - side: kaq
+        label: Kaqchikel warriors
+        via: [[-91.00, 14.75], [-91.06, 14.88], [-91.15, 15.00]]
+  - title: Iximche and the war on the Tz’utujil
+    date: April 1524
+    when: "1524-04-18"
+    borders: "1524-04-30"
+    countries: [gt]
+    view: { center: [-91.12, 14.70], size: [110, 90] }
+    body:
+      - "On 14 April 1524 Alvarado entered Iximche, where the Kaqchikel kings Kaji’ Imox and B’eleje’ K’at received him with honour. The Kaqchikel asked for help against their enemies, the Tz’utujil of Lake Atitlán, who had killed messengers Alvarado sent to them. On 18 April Alvarado marched to the lake with horsemen, foot soldiers and Kaqchikel warriors. The Tz’utujil met them on a rocky point and a fortified island in the lake; the Spaniards stormed it, but the Kaqchikel canoes that were to cut off the defenders arrived too late, and many swam away."
+      - "The next day the Spaniards and their allies entered Tecpán Atitlán, the Tz’utujil capital Chiya’ on the south shore, and found it deserted. The Tz’utujil lords sent gifts and submitted, and the Spaniards later counted them among the most peaceful of the highland peoples. With the K’iche’ and the Tz’utujil broken, Alvarado turned to the Pacific coast, where the Pipil and Xinca had not submitted."
+    facts:
+      - [Alvarado enters Iximche, "14 April 1524"]
+      - [Battle on Lake Atitlán, "18 April 1524"]
+      - [Kaqchikel kings, "Kaji’ Imox and B’eleje’ K’at"]
+    markers:
+      - kind: held
+        side: kaq
+        name: Iximche
+        date: 14 April 1524
+        text: The Kaqchikel kings received Alvarado as an ally.
+        lonlat: [-90.996, 14.736]
+      - kind: battle
+        side: esp
+        name: Battle on Lake Atitlán
+        date: 18 April 1524
+        text: The Spaniards and Kaqchikel stormed the Tz’utujil position on the lake shore and island (marker approximate).
+        lonlat: [-91.21, 14.68]
+        lp: t
+      - kind: taken
+        side: esp
+        name: Chiya’ (Tecpán Atitlán)
+        date: 19 April 1524
+        text: The Tz’utujil capital, found deserted; its lords then submitted.
+        lonlat: [-91.241, 14.643]
+        lp: b
+    arrows:
+      - side: esp
+        label: Alvarado and Kaqchikel allies
+        via: [[-91.00, 14.73], [-91.08, 14.74], [-91.16, 14.71], [-91.21, 14.68]]
+  - title: The Pipil and Xinca of the coast
+    date: May – July 1524
+    when: "1524-05-09"
+    borders: "1524-06-30"
+    countries: [gt, sv]
+    body:
+      - "In May 1524 Alvarado went down to the Pacific lowlands with some 250 Spaniards and thousands of Kaqchikel and Mexican allies. The Pipil, Nahua-speaking peoples of the coast, held Izcuintepeque (Escuintla, called Panacal by the Kaqchikel); Alvarado surprised the town in a rainstorm, defeated its warriors on 9 May and burned it, and its lords submitted. Marching east, he was fought at every river by the Xinca, who used poisoned arrows, and on 26 May took their town of Atiquipaque, near today’s Taxisco."
+      - "In June Alvarado crossed the Río Paz into Cuzcatlan, the Pipil country of today’s El Salvador, where he won the battles of Acajutla and Tacuzcalco but was lamed by an arrow and found the people gone from their towns. After 17 days at Cuzcatlan he returned, and on 23 July the army was back at Iximche."
+    facts:
+      - [Izcuintepeque taken, "9 May 1524"]
+      - [Atiquipaque taken, "26 May 1524"]
+      - [Return to Iximche, "23 July 1524"]
+    link: { href: "#/war/spanish-conquest-of-el-salvador", text: The Spanish conquest of El Salvador }
+    markers:
+      - kind: taken
+        side: esp
+        name: Izcuintepeque (Escuintla)
+        date: 9 May 1524
+        text: Alvarado surprised the Pipil town in a storm, defeated its defenders and burned it.
+        lonlat: [-90.785, 14.305]
+      - kind: taken
+        side: esp
+        name: Atiquipaque
+        date: 26 May 1524
+        text: The Xinca town near today’s Taxisco, taken after fighting in which the defenders used poisoned arrows (marker approximate).
+        lonlat: [-90.46, 14.07]
+        lp: b
+      - kind: battle
+        side: esp
+        name: Acajutla
+        date: 8 June 1524
+        text: Alvarado defeated the Pipil but was wounded in the leg and limped for the rest of his life.
+        lonlat: [-89.828, 13.592]
+        lp: b
+      - kind: held
+        side: kaq
+        name: Iximche
+        date: 23 July 1524
+        text: The army returned to the Kaqchikel capital.
+        lonlat: [-90.996, 14.736]
+    arrows:
+      - side: esp
+        label: Alvarado
+        phase: 1
+        via: [[-90.99, 14.72], [-90.85, 14.50], [-90.79, 14.31]]
+      - side: esp
+        phase: 2
+        via: [[-90.78, 14.30], [-90.60, 14.15], [-90.30, 14.00], [-89.90, 13.80], [-89.83, 13.61]]
+  - title: Santiago and the Kaqchikel revolt
+    date: July 1524 – 1526
+    when: "1524-08-28"
+    borders: "1525-01"
+    countries: [gt]
+    body:
+      - "In late July 1524 Alvarado declared Iximche the capital of the new province, Santiago de los Caballeros de Guatemala, and gave his men towns in encomienda. He then demanded gold from the Kaqchikel, by the Annals a thousand gold leaves of a set size, and threatened the kings with burning. On 28 August the Kaqchikel abandoned Iximche and went to the forests and mountains; about ten days later the Spaniards declared war on them. The Annals remember the harshness of the following years, the forced labour and the tribute of gold."
+      - "The Kaqchikel fought a guerrilla war, digging concealed pits with sharpened stakes to kill horses and raiding Spanish camps and allies. The Spaniards held a base near Iximche, at Tecpán, but could not end the revolt. On 9 February 1526 sixteen Spanish deserters burned the palaces and temples of Iximche. Other peoples rose too: in 1526 the Chajoma north of the Valley of Guatemala rebelled and were defeated at their stronghold, and their survivors were moved to new towns around San Juan and San Pedro Sacatepéquez."
+    facts:
+      - [Santiago founded at Iximche, "25 or 27 July 1524"]
+      - [Kaqchikel abandon Iximche, "28 August 1524"]
+      - [Iximche burned by deserters, "9 February 1526"]
+    markers:
+      - kind: capital
+        side: esp
+        name: Santiago de los Caballeros (Iximche)
+        date: July 1524
+        text: Alvarado declared the Kaqchikel capital the first Spanish capital of Guatemala; the Kaqchikel left it a month later.
+        lonlat: [-90.996, 14.736]
+      - kind: held
+        side: esp
+        name: Tecpán
+        date: 1524–1527
+        text: The Spanish base near Iximche during the revolt.
+        lonlat: [-90.994, 14.762]
+        lp: t
+      - kind: battle
+        side: esp
+        name: Chajoma revolt
+        date: "1526"
+        text: The Chajoma rose and were defeated; the survivors were resettled (marker approximate).
+        lonlat: [-90.66, 14.76]
+    areas:
+      - style: contested
+        side: kaq
+        label: Kaqchikel revolt (approximate)
+        atoms: [GT-CM, GT-SA]
+  - title: Zaculeu and Mixco Viejo
+    date: 1525–1526
+    when: "1525-10"
+    borders: "1525-10-15"
+    countries: [gt]
+    body:
+      - "In July 1525 Pedro de Alvarado’s brother Gonzalo marched against the Mam of the north-west, whose capital, Zaculeu, stood on a plateau near today’s Huehuetenango. He had some 40 horsemen, 80 foot soldiers and about 2,000 Mexican and K’iche’ allies. He defeated Mam forces at Momostenango and on the approach to Zaculeu, where the Mam leader Canil Acab was killed, and laid siege to the city. The Mam king, Kayb’il B’alam, held out for several months, until hunger forced him to surrender in mid-October 1525; the Spaniards found some 1,800 dead inside."
+      - "In 1525 Alvarado sent a force against the Poqomam, whose stronghold, Mixco Viejo, stood on a fortified hilltop north of the Valley of Guatemala; it is now identified with the ruins of Chinautla Viejo. After a siege of about a month the Spaniards and their allies took it, reportedly when its defenders came out to fight or by a hidden path revealed to them; the city was burned and its people moved to a new town, Mixco, near today’s Guatemala City. Zaculeu is now an archaeological park; the ruins long called Mixco Viejo, further north, are now thought to have been the capital of the Chajoma."
+    facts:
+      - [Siege of Zaculeu, "July – October 1525"]
+      - [Mam king, "Kayb’il B’alam"]
+      - [Dead found in Zaculeu, "about 1,800"]
+      - [Mixco Viejo taken, "1525 or 1526 (sources differ)"]
+    markers:
+      - kind: siege
+        side: esp
+        name: Zaculeu
+        date: July – October 1525
+        text: Gonzalo de Alvarado besieged the Mam capital until Kayb’il B’alam surrendered.
+        lonlat: [-91.492, 15.335]
+      - kind: battle
+        side: esp
+        name: Momostenango
+        date: "1525"
+        text: Gonzalo de Alvarado defeated a Mam force on his march north.
+        lonlat: [-91.408, 15.044]
+        lp: r
+      - kind: siege
+        side: esp
+        name: Mixco Viejo
+        date: 1525–1526
+        text: The Poqomam stronghold, identified with Chinautla Viejo, fell after a siege of about a month and was burned (marker approximate).
+        lonlat: [-90.50, 14.72]
+    arrows:
+      - side: esp
+        label: Gonzalo de Alvarado
+        via: [[-91.17, 15.00], [-91.41, 15.05], [-91.48, 15.20], [-91.49, 15.32]]
+      - side: esp
+        via: [[-90.85, 14.60], [-90.68, 14.66], [-90.51, 14.71]]
+  - title: Ciudad Vieja and the end of the revolt
+    date: 1527–1530
+    when: "1530-05-09"
+    borders: "1530-05-10"
+    countries: [gt]
+    body:
+      - "Unable to hold Tecpán, the Spaniards moved their capital in 1527 to the Almolonga valley at the foot of the Volcán de Agua, where Jorge de Alvarado, acting for his brother, refounded Santiago on 22 November 1527, at the site of today’s Ciudad Vieja. The Kaqchikel war went on. Spanish expeditions burned fields and took slaves, while the Kaqchikel, worn down by hunger, disease and forced labour, struck at the roads and settlements."
+      - "In 1529–1530 the residencia, an official inquiry into Alvarado’s rule held while he was in Spain, heard many charges against him, among them the burning of the K’iche’ kings and the provoking of the Kaqchikel war. On 9 and 10 May 1530, by the Annals, the two Kaqchikel kings came in from the wilderness and their people surrendered at the new capital. They were put to work: the Annals record that B’eleje’ K’at died in 1532 while washing gold for the Spaniards."
+    facts:
+      - [Santiago refounded at Almolonga, "22 November 1527"]
+      - [Kaqchikel kings surrender, "9–10 May 1530"]
+      - [Length of the revolt, "nearly six years"]
+    markers:
+      - kind: capital
+        side: esp
+        name: Santiago (Ciudad Vieja)
+        date: 1527–1541
+        text: The second Spanish capital, in the Almolonga valley, where the Kaqchikel kings surrendered in May 1530.
+        lonlat: [-90.767, 14.523]
+      - kind: event
+        side: kaq
+        name: Iximche
+        date: 1524–1530
+        text: The abandoned Kaqchikel capital, burned in 1526.
+        lonlat: [-90.996, 14.736]
+    arrows:
+      - side: kaq
+        label: Kaqchikel kings surrender
+        via: [[-90.98, 14.70], [-90.88, 14.62], [-90.78, 14.53]]
+  - title: Uspantán, Chiquimula and the end of the conquest
+    date: 1529–1541
+    when: "1530-12"
+    borders: "1541-09-11"
+    countries: [gt, mx]
+    body:
+      - "The peoples of the Cuchumatanes mountains held out longest. In 1529 the Uspantek routed an expedition under Gaspar Arias and Pedro de Olmos at Uspantán; in December 1530 Francisco de Castellanos, with 32 horsemen, 40 foot soldiers and several hundred allies, defeated the Ixil at Nebaj, branding the survivors as slaves, and then took Uspantán. In 1531–1532 Jorge de Bocanegra completed the conquest of Chiquimula in the east, among the Ch’orti’. The rain-forested lands north of the highlands, which the Spaniards called Tezulutlán, the “land of war”, resisted every expedition until 1537, when the Dominican Bartolomé de las Casas obtained a promise that no soldiers would enter them and began a peaceful mission; the region was renamed Verapaz, “true peace”."
+      - "The Kaqchikel king Kaji’ Imox, who had stayed a figure of resistance, was hanged by Alvarado in 1540 before he left on a new expedition. Alvarado died in July 1541, crushed by a horse while fighting in the Mixtón War in western Mexico. On the night of 10–11 September 1541 a flood of mud and water from the Volcán de Agua destroyed Santiago in the Almolonga valley, killing his widow, Beatriz de la Cueva, who had just been made governor; the capital was moved to the Panchoy valley, today’s Antigua Guatemala. By then war, epidemics and the slave trade had cut the Maya population of the highlands to a fraction of what it had been."
+    facts:
+      - [Uspantán and Nebaj taken, "December 1530"]
+      - [Chiquimula conquered, "1531–1532"]
+      - [Las Casas in Verapaz, "from 1537"]
+      - [Ciudad Vieja destroyed, "11 September 1541"]
+    markers:
+      - kind: taken
+        side: esp
+        name: Uspantán
+        date: December 1530
+        text: Castellanos took the town after the Uspantek had routed an earlier expedition in 1529.
+        lonlat: [-90.869, 15.346]
+      - kind: battle
+        side: esp
+        name: Nebaj
+        date: December 1530
+        text: Castellanos defeated the Ixil and burned the town.
+        lonlat: [-91.147, 15.406]
+        lp: l
+      - kind: taken
+        side: esp
+        name: Chiquimula
+        date: 1531–1532
+        text: Jorge de Bocanegra’s campaign brought the Ch’orti’ east under Spanish rule.
+        lonlat: [-89.545, 14.800]
+      - kind: event
+        name: Verapaz
+        date: from 1537
+        text: The “land of war” of Tezulutlán, opened to the Dominicans’ peaceful mission and renamed Verapaz; Cobán was founded in 1543.
+        lonlat: [-90.371, 15.470]
+      - kind: event
+        name: Santiago (Ciudad Vieja)
+        date: 11 September 1541
+        text: The capital was destroyed by a mudflow from the Volcán de Agua.
+        lonlat: [-90.767, 14.523]
+    arrows:
+      - side: esp
+        label: Castellanos
+        via: [[-90.77, 14.55], [-90.95, 14.95], [-91.10, 15.30], [-91.14, 15.40]]
+      - side: esp
+        via: [[-91.14, 15.40], [-91.00, 15.40], [-90.88, 15.35]]

@@ -1,0 +1,200 @@
+id: air-raids-on-japan
+name: Air raids on Japan
+start: "1942-04-18"
+end: "1945-08-15"
+tier: B
+summary: "The American bombing of Japan’s home islands in the Second World War, from the Doolittle raid of April 1942 to the last raids on the night before Japan announced its surrender on 15 August 1945. After a token raid in 1942 and costly high-altitude B-29 attacks on aircraft factories from bases in China in 1944 and from the Mariana Islands from November 1944, Major General Curtis LeMay turned in March 1945 to low-level night attacks with incendiary bombs on Japan’s cities, built largely of wood. The fire raid on Tokyo on the night of 9–10 March killed some 80,000 to 100,000 people, the deadliest air raid in history, and in the following five months more than sixty cities were burned, while US and British carrier aircraft struck airfields, ports and the remains of the fleet and mines closed Japan’s shipping lanes. On 6 and 9 August 1945 the United States dropped atomic bombs on Hiroshima and Nagasaki, killing perhaps 130,000 to 220,000 people by the end of the year. Estimates of all Japanese killed by the bombing range from about 240,000 to 900,000; the figure most often cited is 333,000, with some 8.5 million people made homeless."
+countries: [jp, us, cn, gb]
+sides:
+  - id: us
+    name: United States (with the British Pacific Fleet)
+    polities: [united-states, united-kingdom]
+    ink: blue
+    moves: US moves
+    success: US success
+  - id: jp
+    name: Japan
+    polities: [japan]
+    ink: red
+    moves: Japanese moves
+    success: Japanese success
+notes:
+  - "Dates are local Japanese time. The Doolittle raid, the atomic bombings and Japan’s surrender are also told in the Pacific War. The raids on Japanese-held cities outside the home islands are not covered here."
+  - "Casualty figures for the air raids are uncertain and much disputed. The figure most often cited, 333,000 killed and 473,000 wounded, comes from the US Strategic Bombing Survey of 1946–1947; other estimates range from 241,000 to 900,000 killed. For the atomic bombings, deaths by the end of 1945 are usually estimated at 90,000 to 146,000 in Hiroshima and 39,000 to 80,000 in Nagasaki; many more died later of injuries and radiation sickness. Tens of thousands of the victims were Korean forced labourers and residents; Chinese labourers and Allied prisoners of war were also killed."
+  - "The US Twentieth Air Force lost 414 B-29s and more than 2,600 airmen. Hundreds of Allied airmen were captured; many were executed or died in captivity, and at Kyushu Imperial University eight were killed in medical experiments. Whether the fire raids and the atomic bombings were necessary or justified to end the war has been argued over by historians ever since."
+sources:
+  - title: Air raids on Japan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Air_raids_on_Japan
+  - title: Doolittle Raid (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Doolittle_Raid
+  - title: Bombing of Tokyo (10 March 1945) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Bombing_of_Tokyo_(10_March_1945)
+  - title: Atomic bombings of Hiroshima and Nagasaki (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki
+  - title: Atomic bombings of Hiroshima and Nagasaki (Britannica)
+    url: https://www.britannica.com/event/atomic-bombings-of-Hiroshima-and-Nagasaki
+  - title: Operation Matterhorn (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Operation_Matterhorn
+  - title: Operation Starvation (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Operation_Starvation
+  - title: Hiroshima Peace Memorial Museum
+    url: https://hpmmuseum.jp/?lang=eng
+steps:
+  - title: From the Doolittle raid to the first B-29 raids
+    date: April 1942 – February 1945
+    when: "1942-04-18"
+    borders: "1945-02-28"
+    countries: [jp, us, cn]
+    view: { center: [128.5, 26.5], size: [5400, 3400] }
+    body:
+      - "On 18 April 1942, four months after Pearl Harbor, sixteen US Army B-25 bombers under Lieutenant Colonel James Doolittle took off from the carrier Hornet some 1,200 kilometres east of Japan and bombed Tokyo, Yokohama, Nagoya, Kobe and other cities, killing about 50 people. The aircraft flew on to China, where most crashed or their crews bailed out; of the eight men captured by the Japanese, three were executed. The raid did little damage but shook Japan’s leaders, who pressed ahead with the attack on Midway, and in the Zhejiang–Jiangxi campaign that followed Japanese troops killed an estimated 250,000 Chinese civilians in the areas where the airmen had landed."
+      - "The long-range B-29 Superfortress brought Japan within reach. From bases around Chengdu in China, supplied by air over the Himalayas, B-29s of Operation Matterhorn bombed the Yawata steel works in Kyushu on 15–16 June 1944, the first raid on the home islands since 1942. After the capture of Saipan, Tinian and Guam, the XXI Bomber Command began raids from the Marianas, striking the Nakajima aircraft factory at Musashino near Tokyo on 24 November 1944. Daylight precision bombing from 9,000 metres achieved little: the jet stream scattered the bombs and clouds hid the targets. In January 1945 Major General Curtis LeMay took command."
+    facts:
+      - [Doolittle raid, "18 April 1942"]
+      - ["First B-29 raid, on Yawata", "15–16 June 1944"]
+      - [First B-29 raid on Tokyo from the Marianas, "24 November 1944"]
+    markers:
+      - kind: air
+        side: us
+        name: Tokyo
+        date: 18 April 1942; from 24 November 1944
+        text: Bombed by Doolittle’s B-25s in 1942 and by B-29s from the Marianas from November 1944, at first aiming at aircraft factories.
+        lonlat: [139.69, 35.69]
+      - kind: air
+        side: us
+        name: Yawata
+        date: 15–16 June 1944
+        text: The first B-29 raid on Japan, by aircraft from Chengdu, against the Imperial Steel Works.
+        lonlat: [130.80, 33.87]
+        lp: l
+      - kind: event
+        side: us
+        name: Chengdu airfields
+        date: 1944
+        text: Forward bases of the XX Bomber Command, supplied by air from India over “the Hump”.
+        lonlat: [104.07, 30.67]
+      - kind: event
+        side: us
+        name: Saipan and Tinian
+        date: from October 1944
+        text: The B-29 bases of the XXI Bomber Command, some 2,400 km from Tokyo.
+        lonlat: [145.70, 15.10]
+    arrows:
+      - side: us
+        label: Doolittle raid
+        via: [[153.9, 35.6], [146.0, 36.2], [139.8, 35.7], [132.0, 32.0], [121.5, 29.5]]
+      - side: us
+        label: B-29s from China
+        via: [[104.1, 30.7], [117.0, 33.5], [130.7, 33.85]]
+      - side: us
+        label: B-29s from the Marianas
+        via: [[145.7, 15.1], [143.0, 25.0], [139.8, 35.5]]
+  - title: The fire raids
+    date: March – August 1945
+    when: "1945-03-09"
+    borders: "1945-08-01"
+    countries: [jp, us, gb]
+    view: { center: [135.5, 34.8], size: [1300, 900] }
+    body:
+      - "LeMay stripped his B-29s of most of their guns, loaded them with incendiary bombs and sent them in at night at low altitude. On the night of 9–10 March 1945, in Operation Meetinghouse, 279 B-29s dropped about 1,665 tons of napalm and other incendiaries on the crowded wooden districts of eastern Tokyo. Driven by strong winds, the fires burned some 41 square kilometres of the city. The Tokyo police counted 83,793 dead, and later estimates range from 80,000 to more than 100,000, most of them burned or suffocated or drowned in the canals; about a million people lost their homes. Within ten days the same tactics were used against Nagoya, Osaka and Kobe."
+      - "From May the raids were extended from the six largest cities to more than sixty smaller ones, such as Toyama, almost wholly destroyed on 1–2 August. Leaflets warned the population of coming attacks. Fighters from Iwo Jima escorted the bombers by day, US and British carrier aircraft attacked airfields and the remains of the Japanese fleet at Kure in July, and in Operation Starvation B-29s mined harbours and the Shimonoseki Strait, all but stopping Japan’s coastal shipping. Japan’s air defences were weak and short of fuel; millions of people fled the cities, and food ran short."
+    facts:
+      - [Fire raid on Tokyo, "night of 9–10 March 1945"]
+      - [Deaths in the Tokyo raid, "about 80,000–100,000"]
+      - [Cities heavily burned, "more than 60"]
+    markers:
+      - kind: air
+        side: us
+        name: Tokyo
+        date: 9–10 March and 23–26 May 1945
+        text: The fire raid of 9–10 March, the deadliest air raid in history, burned the eastern districts; the May raids burned much of the rest.
+        lonlat: [139.80, 35.69]
+      - kind: air
+        side: us
+        name: Nagoya
+        date: 11–12 March 1945
+        text: Centre of Japan’s aircraft industry, bombed repeatedly.
+        lonlat: [136.91, 35.18]
+        lp: t
+      - kind: air
+        side: us
+        name: Osaka
+        date: 13–14 March 1945
+        text: The first fire raid on Osaka burned some 21 square kilometres.
+        lonlat: [135.50, 34.69]
+        lp: b
+      - kind: air
+        side: us
+        name: Kobe
+        date: 16–17 March 1945
+        text: The port city was burned in March and again in June.
+        lonlat: [135.19, 34.69]
+        lp: l
+      - kind: air
+        side: us
+        name: Toyama
+        date: 1–2 August 1945
+        text: Almost the whole city was destroyed in a single night, one of more than sixty smaller cities burned.
+        lonlat: [137.21, 36.70]
+      - kind: air
+        side: us
+        name: Kure
+        date: 24–28 July 1945
+        text: US carrier aircraft sank most of the remaining Japanese battleships and carriers in the naval base.
+        lonlat: [132.56, 34.24]
+        lp: l
+      - kind: naval
+        side: us
+        name: Shimonoseki Strait
+        date: from March 1945
+        text: Mines dropped by B-29s in Operation Starvation closed the strait to most shipping.
+        lonlat: [130.95, 33.96]
+        lp: l
+    arrows:
+      - side: us
+        label: B-29s from the Marianas
+        via: [[140.5, 30.0], [139.9, 33.5], [139.8, 35.6]]
+      - side: us
+        via: [[139.5, 30.0], [137.5, 33.0], [136.9, 35.1]]
+      - side: us
+        via: [[138.5, 30.0], [136.0, 32.8], [135.4, 34.6]]
+  - title: Hiroshima and Nagasaki
+    date: 6–15 August 1945
+    when: "1945-08-06"
+    borders: "1945-08-15"
+    countries: [jp, us]
+    view: { center: [133.0, 33.8], size: [700, 520] }
+    body:
+      - "At 8:15 on the morning of 6 August 1945 the B-29 Enola Gay, flying from Tinian, dropped the uranium bomb “Little Boy” on Hiroshima, a city of some 300,000 people and the headquarters of the 2nd General Army. It exploded about 600 metres above the centre of the city, destroying almost everything within two kilometres. Some 70,000 to 80,000 people were killed instantly or within the day, and by the end of the year the deaths reached an estimated 90,000 to 146,000, from burns, injuries and radiation sickness. On 8 August the Soviet Union declared war on Japan, and early on 9 August it invaded Manchuria."
+      - "The same morning the B-29 Bockscar, finding its primary target, Kokura, hidden by smoke and haze, dropped the plutonium bomb “Fat Man” on Nagasaki at 11:02. The hills of the Urakami valley contained the blast, but an estimated 39,000 to 80,000 people had died by the end of the year. Conventional raids continued; the last, on Kumagaya, Isesaki and the oil refinery at Tsuchizaki near Akita, struck on the night of 14–15 August. At noon on 15 August Emperor Hirohito’s recorded broadcast announced that Japan accepted the Allied terms. The survivors of the bombs, the hibakusha, lived with injuries, illness and discrimination for decades."
+    facts:
+      - [Hiroshima, "6 August 1945, 8:15"]
+      - [Nagasaki, "9 August 1945, 11:02"]
+      - [Deaths by the end of 1945, "Hiroshima about 90,000–146,000; Nagasaki about 39,000–80,000"]
+      - [Surrender broadcast, "15 August 1945"]
+    markers:
+      - kind: air
+        side: us
+        name: Hiroshima
+        date: 6 August 1945
+        text: The first atomic bomb used in war exploded over the city centre near the Aioi Bridge.
+        lonlat: [132.454, 34.395]
+      - kind: air
+        side: us
+        name: Nagasaki
+        date: 9 August 1945
+        text: The second atomic bomb exploded over the Urakami district, near the cathedral and the Mitsubishi works.
+        lonlat: [129.864, 32.774]
+        lp: l
+      - kind: event
+        name: Kokura
+        date: 9 August 1945
+        text: The primary target of the second bomb, spared because smoke and haze hid the aiming point.
+        lonlat: [130.88, 33.88]
+    arrows:
+      - side: us
+        label: Enola Gay
+        via: [[134.5, 30.0], [133.6, 32.8], [132.5, 34.35]]
+      - side: us
+        label: Bockscar
+        via: [[132.0, 30.5], [131.2, 33.0], [130.9, 33.85], [129.9, 32.8]]

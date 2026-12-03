@@ -1,0 +1,123 @@
+id: venezuelan-crisis-of-1902-1903
+name: Venezuelan crisis of 1902–1903
+start: "1902-12-09"
+end: "1903-02-13"
+tier: B
+summary: "The naval blockade of Venezuela by Britain, Germany and Italy in December 1902 – February 1903, to force the government of Cipriano Castro to pay its foreign debts and compensate foreigners for losses in Venezuela’s civil wars. When Castro refused their claims, British and German warships seized Venezuela’s small navy from 9 December 1902, bombarded the forts of Puerto Cabello on 13 December after the crew of a British merchant ship was arrested, and declared a blockade of the main ports, which Italy joined. Castro quickly offered arbitration, and the United States, whose public and government were alarmed by German warships in the Caribbean, pressed the powers to accept. While talks went on in Washington, the German gunboat Panther fought Fort San Carlos at the entrance to Lake Maracaibo on 17 January 1903, and the cruiser Vineta destroyed it on 21 January, causing outrage in the United States. The Washington protocols of 13 February 1903 ended the blockade. In 1904 the Hague court ruled that the blockading powers should be paid first, which led Theodore Roosevelt to proclaim his “Corollary” to the Monroe Doctrine: the United States would itself police the debts and disorders of Latin American states. Argentina’s foreign minister answered the crisis with the Drago Doctrine against collecting public debts by force."
+countries: [ve, gb, de, it, us]
+sides:
+  - id: ve
+    name: Venezuela (Cipriano Castro)
+    polities: [venezuela]
+    ink: gold
+    moves: Venezuelan moves
+    success: Venezuelan success
+  - id: gb
+    name: United Kingdom
+    polities: [united-kingdom]
+    ink: red
+    moves: British moves
+    success: British success
+  - id: de
+    name: German Empire
+    polities: [germany]
+    ink: slate
+    moves: German moves
+    success: German success
+  - id: it
+    name: Italy
+    polities: [italy]
+    ink: green
+    moves: Italian moves
+    success: Italian success
+notes:
+  - "How close the crisis came to a clash between the United States and Germany is debated. Roosevelt later claimed he had threatened the Kaiser with Admiral Dewey’s fleet, then exercising in the Caribbean; historians disagree over whether such an ultimatum was given, and no evidence of a formal ultimatum has been found."
+  - "Venezuela was at the same time fighting the Revolución Libertadora, a rising of regional caudillos and bankers under Manuel Antonio Matos (1901–1903) against Castro, which the blockade helped Castro to defeat by rallying the country behind him."
+sources:
+  - title: Venezuelan crisis of 1902–1903 (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Venezuelan_crisis_of_1902%E2%80%931903
+  - title: Roosevelt Corollary to the Monroe Doctrine (US Office of the Historian)
+    url: https://history.state.gov/milestones/1899-1913/roosevelt-and-monroe-doctrine
+  - title: Bombardment of Fort San Carlos (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Bombardment_of_Fort_San_Carlos
+  - title: Drago Doctrine (Britannica)
+    url: https://www.britannica.com/topic/Drago-Doctrine
+  - title: Cipriano Castro (Britannica)
+    url: https://www.britannica.com/biography/Cipriano-Castro
+steps:
+  - title: The ultimatum and the blockade
+    date: December 1902
+    when: "1902-12-09"
+    borders: "1902-12-20"
+    countries: [ve, gb, de, it]
+    body:
+      - "Venezuela owed large sums to British and German bondholders, and foreign merchants and companies claimed damages for property seized or destroyed in the civil wars. Castro, a caudillo from Táchira who had seized power in 1899, refused to accept foreign claims except through Venezuelan courts. After Britain and Germany agreed on joint action, their ultimatums of 7 December 1902 went unanswered. From 9 December their ships seized the Venezuelan gunboats at La Guaira and elsewhere, almost the whole of Venezuela’s navy within two days; the Germans sank two that could not be towed away. Castro had British and German nationals in Caracas arrested, then released them, and called on Venezuelans to resist."
+      - "When a British merchant ship was boarded at Puerto Cabello and its crew briefly arrested, British warships, helped by the German cruiser Vineta, bombarded the town’s forts on 13 December. Italy sent its own ultimatum on 11 December and its cruisers arrived soon after, and the blockade of the main ports was formally proclaimed from 20 December. Castro had already, on 13 December, asked the United States to propose arbitration."
+    facts:
+      - [Ultimatums, "7 December 1902"]
+      - [Venezuelan gunboats seized, "9 December 1902"]
+      - [Bombardment of Puerto Cabello, "13 December 1902"]
+      - [Blockade declared, "20 December 1902"]
+    markers:
+      - kind: taken
+        side: de
+        name: La Guaira
+        date: 9 December 1902
+        text: British and German ships seized the Venezuelan gunboats; the Germans sank two.
+        lonlat: [-66.93, 10.60]
+      - kind: naval
+        side: gb
+        name: Puerto Cabello
+        date: 13 December 1902
+        text: British warships, with the German Vineta, shelled the forts after the crew of a British merchant ship was arrested.
+        lonlat: [-68.01, 10.48]
+      - kind: capital
+        side: ve
+        name: Caracas
+        date: 1902–1903
+        text: Castro rallied the country against the blockade.
+        lonlat: [-66.92, 10.50]
+        lp: b
+    arrows:
+      - side: gb
+        label: Blockade squadrons
+        via: [[-65.50, 11.60], [-66.40, 11.00], [-66.90, 10.66]]
+      - side: de
+        via: [[-67.20, 11.60], [-67.70, 11.00], [-68.00, 10.55]]
+  - title: Fort San Carlos and the Washington protocols
+    date: January 1903 – February 1904
+    when: "1903-01-21"
+    borders: "1903-02-13"
+    countries: [ve, gb, de, it, us]
+    body:
+      - "The powers accepted arbitration in principle in late December, and talks opened in Washington, with the US minister to Venezuela, Herbert Bowen, representing Castro. The blockade went on meanwhile. On 17 January 1903 the German gunboat Panther tried to enter Lake Maracaibo and exchanged fire with Fort San Carlos at its mouth, then withdrew; on 21 January the cruiser Vineta came back and shelled the fort into ruins, killing some 25 civilians in the nearby village, by the usual count. The attack caused anger in the United States and embarrassed the British government, already under attack at home for acting with Germany."
+      - "On 13 February 1903 the Washington protocols ended the blockade, which was lifted on 19 February: Venezuela agreed to set aside 30 per cent of the customs revenue of La Guaira and Puerto Cabello for foreign claims, and mixed commissions would judge them. Other creditor states claimed equal treatment, and the Permanent Court of Arbitration at The Hague ruled on 22 February 1904 that the three blockading powers should be paid first. In December 1904 Roosevelt announced that the United States would act as an “international police power” in the Western Hemisphere, a policy used to justify later US interventions in the Caribbean."
+    facts:
+      - [Panther at Fort San Carlos, "17 January 1903"]
+      - [Fort destroyed by Vineta, "21 January 1903"]
+      - [Washington protocols, "13 February 1903"]
+      - [Hague ruling, "22 February 1904"]
+      - [Roosevelt Corollary, "6 December 1904"]
+    markers:
+      - kind: naval
+        side: ve
+        name: Fort San Carlos
+        date: 17 January 1903
+        text: The fort’s guns drove off the German gunboat Panther; on 21 January the Vineta destroyed it.
+        lonlat: [-71.61, 10.99]
+      - kind: held
+        side: ve
+        name: Maracaibo
+        date: January 1903
+        text: The city behind the bar that the Germans tried to blockade from inside the lake.
+        lonlat: [-71.64, 10.65]
+      - kind: treaty
+        side: none
+        name: La Guaira
+        date: 13 February 1903
+        text: The Washington protocols assigned 30 per cent of the customs of La Guaira and Puerto Cabello to the foreign claims.
+        lonlat: [-66.93, 10.60]
+    arrows:
+      - side: de
+        label: Panther and Vineta
+        via: [[-71.20, 11.80], [-71.45, 11.30], [-71.58, 11.03]]

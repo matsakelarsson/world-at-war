@@ -1,0 +1,190 @@
+id: spanish-chamorro-wars
+name: Spanish–Chamorro Wars
+start: "1668"
+end: "1698"
+tier: B
+summary: "The wars by which Spain conquered the Mariana Islands and their Chamorro (CHamoru) people in the late seventeenth century. Spanish galleons sailing from Acapulco to Manila had called at Guam since the 1560s, but Spain only settled the islands in June 1668, when the Jesuit Diego Luis de San Vitores founded a mission at Hagåtña with a small guard of soldiers and helpers from Mexico and the Philippines. Chamorro chiefs resented the missionaries’ attacks on their customs and the soldiers’ behaviour; the chief Hurao led a siege of the mission in 1671 (some accounts say 1670), and in April 1672 the chief Matå’pang killed San Vitores at Tumon. A long war of raids, village burnings and sieges followed. From 1680 the Spanish captain José de Quiroga y Losada and governor Antonio de Saravia forced the people of Guam into a few mission towns, put down a rising led by Yula in 1684, and between 1684 and 1698 conquered Rota, Tinian, Saipan and the northern islands, whose people were shipped to Guam. War, flight and above all introduced diseases reduced a population of perhaps 35,000–50,000 on Guam alone in 1668 (estimates vary widely) to about 3,500 in the islands by 1710."
+countries: [gu, mp]
+sides:
+  - id: es
+    name: Spain (the Jesuit mission and its garrison, with Filipino, Mexican and Chamorro auxiliaries)
+    polities: [spain, spanish-east-indies]
+    ink: gold
+    moves: Spanish moves
+    success: Spanish success
+  - id: ch
+    name: Chamorro chiefs and villages
+    polities: [chamorro]
+    ink: teal
+    moves: Chamorro moves
+    success: Chamorro success
+notes:
+  - "The sources are almost all Spanish and Jesuit, written to justify the mission and the conquest; Chamorro motives are known mostly through them. Dates of the early fighting differ: the first siege of Hagåtña is dated 1671 in most older histories and 1670 in some recent ones."
+  - "Population figures are uncertain: estimates for the Marianas at contact range from about 30,000 to more than 100,000, and for Guam in 1668 from about 35,000 to 50,000. Historians agree that epidemics of smallpox, influenza and other diseases killed far more people than the fighting."
+  - The Marianas were governed from the Philippines as part of the Spanish East Indies, and the map shows them so; the spelling CHamoru is now official on Guam, Chamorro is used here as in most English histories.
+sources:
+  - title: Spanish–Chamorro Wars (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Spanish%E2%80%93Chamorro_Wars
+  - title: Diego Luis de San Vitores (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Diego_Luis_de_San_Vitores
+  - title: Hurao (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Hurao
+  - title: Chief Hurao (Guampedia)
+    url: https://www.guampedia.com/chiefs-hurao/
+  - title: History of Guam (Wikipedia)
+    url: https://en.wikipedia.org/wiki/History_of_Guam
+steps:
+  - title: The mission and the first sieges of Hagåtña
+    date: 1668–1676
+    when: "1668-06-15"
+    borders: "1672-04-02"
+    countries: [gu]
+    view:
+      center: [144.79, 13.45]
+      size: [80, 70]
+    body:
+      - "The Chamorro had lived in the Marianas for some 3,500 years. They lived in villages of matrilineal clans led by chiefs (maga’låhi), divided into a high caste (chamorri) and a low caste (manachang), and traded and feuded among themselves. Magellan’s ships had called in 1521, and from 1565 the Manila galleons stopped at Guam for water and supplies. On 15 June 1668 the Spanish Jesuit Diego Luis de San Vitores landed at Hagåtña with five other priests, a few lay helpers and a guard of about 30 soldiers and catechists from Mexico and the Philippines; the chief Kepuha gave them land for a church, and they claimed thousands of baptisms in the first year."
+      - "Resistance grew quickly. Chamorro healers (makåhna) told people that baptism water killed sick infants, and the missionaries attacked the young men’s houses (guma’ uritao) and the authority of the chiefs. After a Mexican helper was killed in 1671, the Hagåtña chief Hurao, in a speech recorded by the Jesuits, called on the Chamorro to drive out the strangers who had brought sickness and taken their land, and led some 2,000 warriors in a siege of the mission’s stockade that lasted about forty days. The Spanish, with muskets and a few small cannon, held out until a typhoon and a truce ended it."
+      - "On 2 April 1672 San Vitores baptised the infant daughter of Matå’pang, a chief of Tumon, against his wishes, and Matå’pang and a companion killed him and his Visayan catechist Pedro Calungsod. Hurao was shot by a soldier in May. The garrison under Captain Juan de Santa Cruz and later Damián de Esplana burned the villages of those held responsible; in 1676 the chief Agualin led a second siege of Hagåtña, with some 1,500 men against about 40 soldiers, which lasted into 1677."
+    facts:
+      - [Mission founded at Hagåtña, "15 June 1668"]
+      - [First siege of Hagåtña, "1671 (some accounts say 1670), about 40 days"]
+      - [San Vitores killed at Tumon, "2 April 1672"]
+      - [Second siege of Hagåtña, "1676–1677, led by Agualin"]
+    markers:
+      - kind: siege
+        side: es
+        name: Hagåtña
+        date: 1671 and 1676–1677
+        text: The Jesuit mission and its stockade, besieged by Hurao’s warriors in 1671 and by Agualin’s in 1676–1677; the Spanish held out both times.
+        lonlat: [144.752, 13.476]
+        lp: l
+      - kind: event
+        side: ch
+        name: Tumon
+        date: 2 April 1672
+        text: San Vitores and his catechist Pedro Calungsod were killed here by the chief Matå’pang and his companion.
+        lonlat: [144.803, 13.513]
+        lp: r
+      - kind: event
+        name: Umatac
+        date: from 1565
+        text: The anchorage on the south-west coast where the Manila galleons called for water and food.
+        lonlat: [144.661, 13.299]
+        lp: l
+      - kind: event
+        side: ch
+        name: Pago
+        date: 1670s
+        text: One of the large villages on the east coast whose people joined the attacks on the mission (marker approximate).
+        lonlat: [144.776, 13.426]
+        lp: r
+    arrows:
+      - side: ch
+        label: Hurao, Agualin
+        via: [[144.84, 13.44], [144.80, 13.46], [144.765, 13.473]]
+  - title: Reduction of Guam and Yula’s rising
+    date: 1676–1684
+    when: "1680"
+    borders: "1684-07-23"
+    countries: [gu, mp]
+    view:
+      center: [144.95, 13.75]
+      size: [130, 120]
+    body:
+      - "Reinforcements from Mexico and Manila turned the mission into a military conquest. Captain José de Quiroga y Losada, a veteran of the wars in Flanders, arrived in 1679, was left in command on Guam in 1680 and campaigned against the villages that refused to submit, burning them; Matå’pang, wounded and in flight, died in 1680 and his body was handed over to the Spanish. Antonio de Saravia, the first governor appointed by the crown, arrived in 1681. Many Chamorro fled to Rota and the northern islands rather than submit. Under the policy of reducción, the people of Guam were moved from some 180 scattered villages into a handful of mission towns around churches, where they could be taught, taxed and watched. The people of Rota were gathered into two towns in 1682."
+      - "On 23 July 1684 (some accounts say 13 July 1683), while Quiroga was campaigning on Saipan, the chief Yula (Yura) led a surprise attack on Hagåtña. The rebels wounded Governor Esplana and killed the Jesuit superior Manuel Solórzano and several soldiers and helpers, and besieged the presidio. Quiroga returned in November, lifted the siege and hunted down the leaders. Some Chamorro chiefs, such as Antonio Ayhi of Hagåtña and Ignacio Hineti, fought for the Spanish, and Chamorro auxiliaries took part in later campaigns."
+    facts:
+      - [Quiroga’s campaigns on Guam, "1680"]
+      - [Governor Antonio de Saravia arrives, "1681"]
+      - [Yula’s attack on Hagåtña, "23 July 1684 (some accounts say 13 July 1683)"]
+      - [Villages on Guam before reducción, "about 180"]
+    markers:
+      - kind: siege
+        side: es
+        name: Hagåtña
+        date: July – November 1684
+        text: Yula’s men attacked the town, wounded the governor and killed the Jesuit superior; Quiroga lifted the siege in November.
+        lonlat: [144.752, 13.476]
+        lp: l
+      - kind: taken
+        side: es
+        name: Rota
+        date: 1680–1682
+        text: Quiroga campaigned on Rota from late 1680; its people were gathered into two mission towns.
+        lonlat: [145.20, 14.15]
+      - kind: event
+        side: es
+        name: Umatac
+        date: 1680s
+        text: One of the mission towns (reducciones) into which the people of Guam were moved.
+        lonlat: [144.661, 13.299]
+        lp: l
+    arrows:
+      - side: es
+        label: Quiroga
+        via: [[144.80, 13.52], [144.95, 13.80], [145.12, 14.08]]
+    areas:
+      - style: occupied
+        side: es
+        label: Under Spanish control by 1684
+        atoms: [GUM+00?]
+  - title: The northern islands and the end of resistance
+    date: 1684–1698
+    when: "1695"
+    borders: "1698-09"
+    countries: [gu, mp]
+    body:
+      - "Chamorro resistance continued on the islands north of Guam. Quiroga, who became governor, campaigned on Tinian and Saipan from 1684, but the islanders retreated to the hills and cliffs and fought back for another decade. He took Saipan in 1694; the people of Tinian took refuge on the small, cliff-bound island of Aguijan, which Spanish forces stormed in 1696, and Tinian was emptied of its inhabitants. In September 1698 the Spanish sailed to the Gani islands, the small volcanic islands north of Saipan, and shipped some 1,900 people to Saipan and then, by 1699, to Guam."
+      - "By then almost all the surviving Chamorro lived on Guam and Rota in mission towns under Spanish rule. Wars, forced removals, flight and above all epidemics had destroyed most of the population: a census of 1710 counted about 3,500 people in the islands. The Chamorro of the following centuries intermarried with Filipinos, Mexicans and Spaniards and took Catholicism as their own, but kept their language and many customs. Guam remained Spanish until the United States took it in 1898; the Northern Marianas were sold to Germany in 1899."
+    facts:
+      - [Saipan taken, "1694"]
+      - [Aguijan stormed, "1696"]
+      - [People of the Gani islands removed, "September 1698, about 1,900 people"]
+      - [Census of 1710, "about 3,500 Chamorro"]
+    markers:
+      - kind: taken
+        side: es
+        name: Saipan
+        date: "1694"
+        text: Quiroga’s forces took the island after a decade of resistance; its people were later moved to Guam.
+        lonlat: [145.75, 15.19]
+      - kind: taken
+        side: es
+        name: Tinian
+        date: 1694–1696
+        text: The islanders withdrew to Aguijan; Tinian was left empty.
+        lonlat: [145.63, 15.00]
+        lp: r
+      - kind: battle
+        side: es
+        name: Aguijan
+        date: "1696"
+        text: Spanish forces stormed the small cliff island where the people of Tinian had taken refuge.
+        lonlat: [145.55, 14.85]
+        lp: l
+      - kind: event
+        side: es
+        name: Gani islands (Pagan)
+        date: September 1698
+        text: Spanish ships removed some 1,900 people from the northern islands to Saipan and Guam.
+        lonlat: [145.78, 18.12]
+      - kind: capital
+        side: es
+        name: Hagåtña
+        date: 1668–1898
+        text: The seat of the Spanish governors of the Marianas.
+        lonlat: [144.752, 13.476]
+        lp: l
+    arrows:
+      - side: es
+        label: Quiroga
+        via: [[144.80, 13.52], [145.15, 14.20], [145.55, 14.80], [145.72, 15.15]]
+      - side: es
+        label: Removals to Guam
+        via: [[145.78, 18.05], [145.85, 16.60], [145.70, 15.30], [145.10, 14.20], [144.80, 13.55]]
+    areas:
+      - style: occupied
+        side: es
+        label: Under Spanish control by 1698
+        atoms: [GUM+00?, MNP-4937, MNP-4938, MNP-4939, MNP-4940]

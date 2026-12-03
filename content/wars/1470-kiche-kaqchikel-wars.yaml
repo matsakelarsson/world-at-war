@@ -1,0 +1,122 @@
+id: kiche-kaqchikel-wars
+name: K’iche’–Kaqchikel wars
+start: "1470"
+end: "1524"
+tier: B
+summary: "The wars between the K’iche’ kingdom of Q’umarkaj and the Kaqchikel, its former allies, for the highlands of Guatemala in the half-century before the Spanish conquest. Under King K’iq’ab in the mid-fifteenth century the K’iche’ were the strongest power of the Maya highlands, with the Kaqchikel as their junior partners. After a revolt at Q’umarkaj in the last years of K’iq’ab’s reign, about 1470, the Kaqchikel lords left and founded their own capital at Iximche, and the two peoples became enemies. In about 1491 the Kaqchikel kings Oxlajuj Tz’i’ and Kab’lajuj Tijax defeated a K’iche’ invasion and captured the K’iche’ kings Tepepul and Itzayul, who were sacrificed. The Kaqchikel put down a rising of the Akajal and Tukuchee lineages in 1493 and fought the Tz’utujil of Lake Atitlán, while epidemics, probably smallpox, struck the highlands in 1519–1521. When the Spaniards came, the Kaqchikel offered Hernán Cortés an alliance, and in 1524 their warriors marched with Pedro de Alvarado against the K’iche’ and the Tz’utujil; the rivalry shaped the first months of the Spanish conquest of Guatemala."
+countries: [gt]
+sides:
+  - id: kaq
+    name: Kaqchikel kingdom of Iximche
+    polities: [kaqchikel]
+    ink: navy
+    moves: Kaqchikel moves
+    success: Kaqchikel success
+  - id: kic
+    name: K’iche’ kingdom of Q’umarkaj
+    polities: [kiche]
+    ink: purple
+    moves: K’iche’ moves
+    success: K’iche’ success
+  - id: tzu
+    name: Tz’utujil kingdom
+    polities: [tzutujil]
+    ink: teal
+    moves: Tz’utujil moves
+    success: Tz’utujil success
+notes:
+  - "The history of these wars comes almost entirely from the Maya highland chronicles written down in the Latin alphabet in the sixteenth century, above all the Annals of the Kaqchikels (Xajil Chronicle) and the K’iche’ Título de Totonicapán and Popol Vuh, which tell it from each side. Their dates are counted in the Kaqchikel calendar, and modern conversions differ: the founding of Iximche is put between about 1470 and 1485, the defeat of Tepepul and Itzayul at about 1491."
+  - "How the kingdoms are drawn on the base map is approximate; their borders shifted with tribute and alliance rather than following fixed lines."
+sources:
+  - title: Iximche (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Iximche
+  - title: Kʼicheʼ kingdom of Qʼumarkaj (Wikipedia)
+    url: https://en.wikipedia.org/wiki/K%CA%BCiche%CA%BC_kingdom_of_Q%CA%BCumarkaj
+  - title: Qʼumarkaj (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Q%CA%BCumarkaj
+  - title: Annals of the Cakchiquels (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Annals_of_the_Cakchiquels
+steps:
+  - title: The Kaqchikel break away
+    date: c. 1470 – c. 1491
+    when: "1470"
+    borders: "1490"
+    countries: [gt]
+    body:
+      - "In the fifteenth century the K’iche’ of Q’umarkaj, near today’s Santa Cruz del Quiché, built the largest kingdom of the Guatemalan highlands. Under K’iq’ab, who ruled for much of the middle of the century, they took tribute from the Tz’utujil around Lake Atitlán, the Mam to the west and the cacao lands of the Pacific coast, with the Kaqchikel fighting at their side as allies and junior partners. Late in K’iq’ab’s reign, about 1470, K’iche’ lineages, led by the king’s own sons, rose against him at Q’umarkaj and forced him to share power, and the Kaqchikel lords, who had stood by him, left the capital."
+      - "The Kaqchikel founded a new city, Iximche, on a ridge between ravines near today’s Tecpán, and their kings ruled from there in a pair, the Ajpop Sotz’il and the Ajpop Xajil. The K’iche’ treated them as rebels. According to the Annals of the Kaqchikels, in about 1491 the K’iche’ kings Tepepul and Itzayul marched against Iximche with a large army; the Kaqchikel under Oxlajuj Tz’i’ and Kab’lajuj Tijax routed them, captured both kings and the K’iche’ idol, and sacrificed the captives. The defeat broke the K’iche’ hold on the central highlands."
+    facts:
+      - [Iximche founded, "c. 1470 (estimates to 1485)"]
+      - [Defeat of Tepepul and Itzayul, "c. 1491"]
+      - [Kaqchikel kings, "Oxlajuj Tz’i’ and Kab’lajuj Tijax"]
+    markers:
+      - kind: capital
+        side: kic
+        name: Q’umarkaj
+        date: 15th century
+        text: The capital of the K’iche’ kingdom, called Utatlán by the Spaniards’ Nahua allies.
+        lonlat: [-91.172, 15.023]
+      - kind: capital
+        side: kaq
+        name: Iximche
+        date: from c. 1470
+        text: The new Kaqchikel capital, on a defensible ridge between ravines.
+        lonlat: [-90.996, 14.736]
+      - kind: battle
+        side: kaq
+        name: Defeat of Tepepul and Itzayul
+        date: c. 1491
+        text: The Kaqchikel routed a K’iche’ invasion and captured the two K’iche’ kings, who were sacrificed (place approximate, near Iximche).
+        lonlat: [-91.05, 14.80]
+        lp: l
+      - kind: capital
+        side: tzu
+        name: Chiya’
+        date: 15th century
+        text: The Tz’utujil capital on Lake Atitlán, below the San Pedro volcano.
+        lonlat: [-91.241, 14.643]
+        lp: b
+    arrows:
+      - side: kaq
+        label: Kaqchikel lords leave
+        via: [[-91.16, 15.01], [-91.10, 14.88], [-91.00, 14.75]]
+      - side: kic
+        label: Tepepul and Itzayul
+        via: [[-91.16, 14.99], [-91.12, 14.88], [-91.06, 14.81]]
+  - title: Rebels, rivals and the coming of the Spaniards
+    date: 1493–1524
+    when: "1493-05-20"
+    borders: "1523"
+    countries: [gt]
+    body:
+      - "The Kaqchikel kingdom was itself divided. On 20 May 1493, by the usual reading of the Annals, the kings crushed a rising of the Akajal and the Tukuchee lineages, who were driven from Iximche. The Kaqchikel fought the K’iche’ along their western border and the Tz’utujil of Lake Atitlán to the south-west, with whom they were at war again in the early 1520s. A locust plague and a fire at Iximche in 1513–1514 were followed in 1519–1521 by an epidemic, probably smallpox carried from Mexico before any Spaniard arrived, which the Annals remember as killing great numbers, among them the kings Jun Iq’ and Lajuj No’j."
+      - "In 1521, after the fall of Tenochtitlan, the new Kaqchikel kings, Kaji’ Imox and B’eleje’ K’at, sent messengers to Hernán Cortés offering alliance; the K’iche’ also sent envoys, but prepared to fight. When Pedro de Alvarado invaded in February 1524, the K’iche’ met him alone. Their rulers were burned and Q’umarkaj destroyed in March, and in April Alvarado was welcomed at Iximche, where Kaqchikel warriors joined him against the Tz’utujil. Within months the Kaqchikel themselves had turned against the Spaniards."
+    facts:
+      - [Revolt of the Akajal and Tukuchee, "20 May 1493"]
+      - [Epidemic, "1519–1521"]
+      - [Kaqchikel embassy to Cortés, "1521"]
+      - [Alvarado at Iximche, "14 April 1524"]
+    link: { href: "#/war/spanish-conquest-of-guatemala", text: The Spanish conquest of Guatemala }
+    markers:
+      - kind: held
+        side: kaq
+        name: Iximche
+        date: 20 May 1493
+        text: The kings crushed the rising of the Akajal and Tukuchee lineages in the city.
+        lonlat: [-90.996, 14.736]
+      - kind: capital
+        side: kic
+        name: Q’umarkaj
+        date: until March 1524
+        text: The K’iche’ capital, burned by Alvarado in March 1524.
+        lonlat: [-91.172, 15.023]
+      - kind: capital
+        side: tzu
+        name: Chiya’
+        date: early 1520s
+        text: The Tz’utujil, at war with the Kaqchikel, were attacked by Alvarado and his Kaqchikel allies on 18 April 1524.
+        lonlat: [-91.241, 14.643]
+        lp: b
+    arrows:
+      - side: kaq
+        via: [[-91.00, 14.73], [-91.12, 14.70], [-91.22, 14.66]]

@@ -1,0 +1,137 @@
+id: contestado-war
+name: Contestado War
+start: "1912-10-22"
+end: "1916-08"
+tier: B
+summary: "A war of 1912–1916 between the caboclos, the poor mixed-race farmers and herb-gatherers of the Contestado, a forest and grassland region claimed by both Paraná and Santa Catarina in southern Brazil, and the state police and federal army. The Brazil Railway Company of the American financier Percival Farquhar received a strip of land 15 km wide on each side of its new São Paulo–Rio Grande line, and its timber company, Southern Brazil Lumber, cleared the forests; many caboclo families were driven off land they had held without title. Around the healer and preacher José Maria, who spoke of a holy monarchy, followers gathered in 1912; he was killed with the police commander João Gualberto in a clash at Irani on 22 October 1912. His followers, awaiting his return, built fortified “holy cities” (redutos) at Taquaruçu, Caraguatá and later Santa Maria, which at their height held perhaps 20,000 people, and from 1914 attacked railway stations, sawmills and towns. General Fernando Setembrino de Carvalho, with some 7,000 soldiers, artillery and Brazil’s first military aircraft, starved and stormed the redutos in 1915; the last leader, Adeodato, was captured in August 1916. Estimates of the dead range from about 5,000 to 20,000, most of them caboclos. In October 1916 the two states agreed a border."
+countries: [br]
+sides:
+  - id: co
+    name: Contestado rebels (the followers of José Maria and their holy cities)
+    polities: [contestado-rebels]
+    ink: orange
+    moves: Rebel moves
+    success: Rebel success
+  - id: br
+    name: Brazil (the federal army, the police of Paraná and Santa Catarina, and landowners’ irregulars)
+    polities: [brazil]
+    ink: green
+    moves: Government moves
+    success: Government success
+notes:
+  - "The rebels called themselves pelados (“shaven ones”) and their opponents peludos (“hairy ones”). Their own accounts survive mainly in oral tradition; most written sources come from the army and the press, who called them fanatics and bandits. Casualty figures are estimates and vary widely."
+  - "The Contestado was the area disputed between Paraná and Santa Catarina, which the Supreme Court had awarded largely to Santa Catarina in 1904–1910; the agreement of 20 October 1916 divided it, roughly along today’s state border. The base map shows the modern provinces; the redutos are marked approximately."
+sources:
+  - title: Contestado War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Contestado_War
+  - title: Guerra do Contestado (Portuguese Wikipedia)
+    url: https://pt.wikipedia.org/wiki/Guerra_do_Contestado
+  - title: "Todd A. Diacon, Millenarian Vision, Capitalist Reality: Brazil’s Contestado Rebellion, 1912–1916 (Duke University Press, 1991)"
+    url: https://muse.jhu.edu/book/68764
+steps:
+  - title: The railway, José Maria and Irani
+    date: 1908 – February 1914
+    when: "1912-10-22"
+    borders: "1914-02-08"
+    countries: [br]
+    body:
+      - "The plateau between the Iguaçu and Uruguay rivers was a land of araucaria pine forest and natural grassland where caboclo families raised pigs, grew maize and gathered erva-mate, mostly without title deeds, alongside the great cattle ranches of the colonels who ran local politics. Paraná and Santa Catarina had disputed it for decades. From 1908 the Brazil Railway Company built the line from São Paulo to Rio Grande do Sul across the region; it received land on either side of the track, which it sold to European immigrants, and its subsidiary Southern Brazil Lumber built the largest sawmill in South America and cleared the forest. When the line was finished in 1910 thousands of workers, many brought from other states, were laid off there."
+      - "In 1912 a healer calling himself José Maria drew crowds at Taquaruçu, near Curitibanos, as earlier wandering monks (monges) of the region had done; he read to them from a romance of Charlemagne and named a guard of “twelve peers”. When the local colonel denounced him as a monarchist he moved with his followers across the disputed line to Irani, which Paraná took as an invasion by Santa Catarina. On 22 October 1912 a Paraná police force under Colonel João Gualberto attacked them; Gualberto and José Maria were both killed. His followers believed he would return with an army of St Sebastian, and in late 1913 they gathered again at Taquaruçu as a holy city. They beat off a first attack of police and soldiers on 29 December 1913, but a larger force with artillery shelled and destroyed Taquaruçu in February 1914."
+    facts:
+      - [Railway completed through the region, "1910"]
+      - [Battle of Irani, "22 October 1912"]
+      - [First attack on Taquaruçu repulsed, "29 December 1913"]
+      - [Taquaruçu destroyed, "February 1914"]
+    markers:
+      - kind: battle
+        side: co
+        name: Irani
+        date: 22 October 1912
+        text: Paraná police attacked José Maria’s followers; both José Maria and the police commander João Gualberto were killed.
+        lonlat: [-51.90, -27.03]
+      - kind: taken
+        side: br
+        name: Taquaruçu
+        date: 29 December 1913 – February 1914
+        text: The first holy city beat off an attack in December 1913 and was shelled and destroyed in February 1914 (marker approximate).
+        lonlat: [-50.85, -27.10]
+      - kind: event
+        side: br
+        name: Curitibanos
+        date: 1912–1914
+        text: The ranching town whose colonel denounced José Maria; the rebels attacked it in September 1914.
+        lonlat: [-50.58, -27.28]
+        lp: b
+      - kind: event
+        side: br
+        name: Porto União – União da Vitória
+        date: 1910–1916
+        text: The railway town on the Iguaçu, split between Paraná and Santa Catarina after 1916.
+        lonlat: [-51.08, -26.24]
+    arrows:
+      - side: co
+        label: José Maria
+        phase: 1
+        via: [[-50.85, -27.10], [-51.20, -27.00], [-51.60, -27.00], [-51.88, -27.03]]
+      - side: br
+        label: João Gualberto
+        phase: 1
+        via: [[-51.08, -26.24], [-51.40, -26.50], [-51.75, -26.80], [-51.88, -27.00]]
+  - title: The holy cities and Setembrino’s campaign
+    date: 1914 – August 1916
+    when: "1915-04"
+    borders: "1916-10-20"
+    countries: [br]
+    body:
+      - "The survivors of Taquaruçu moved deeper into the forest, to Caraguatá, where Maria Rosa, a teenage girl who said she received visions of José Maria, led them for a time; a government attack there failed in March 1914. New leaders, among them the young Adeodato Manoel Ramos, organised the redutos as armed communities with their own rituals and strict discipline, and thousands of caboclo families joined them. In September 1914 rebel bands burned the Calmon station and the Southern Brazil Lumber sawmill there, raided other stations and towns along the railway and attacked Curitibanos. The largest holy city, Santa Maria, in the valley of that name, may have held 20,000 people."
+      - "In September 1914 the federal government gave General Fernando Setembrino de Carvalho command of some 7,000 soldiers, about half the army’s active strength, with artillery, machine guns and armed civilian irregulars (vaqueanos) recruited by the colonels. He encircled the region, cut off the redutos’ supplies and offered land to those who surrendered; thousands came out, starving. Lieutenant Ricardo Kirk flew the first Brazilian military aircraft in reconnaissance before he was killed in a crash on 1 March 1915. Columns stormed Santa Maria in early April 1915 and burned its thousands of houses, and the last redutos were destroyed by the end of 1915. Vaqueanos and soldiers killed many prisoners. Adeodato was captured in August 1916 and later killed in prison. On 20 October 1916 the governors of Paraná and Santa Catarina signed an agreement dividing the Contestado."
+    facts:
+      - [Calmon station burned, "5 September 1914"]
+      - [Setembrino takes command, "September 1914"]
+      - [Santa Maria taken, "April 1915"]
+      - [Adeodato captured, "August 1916"]
+      - [Border agreement, "20 October 1916"]
+    markers:
+      - kind: taken
+        side: br
+        name: Santa Maria
+        date: April 1915
+        text: The largest holy city, in today’s municipality of Timbó Grande, stormed and burned by army columns (marker approximate).
+        lonlat: [-50.66, -26.61]
+      - kind: battle
+        side: co
+        name: Caraguatá
+        date: March 1914
+        text: The second holy city, where the rebels beat off a government attack (marker approximate).
+        lonlat: [-50.82, -26.86]
+        lp: l
+      - kind: taken
+        side: co
+        name: Calmon
+        date: 5 September 1914
+        text: Rebels burned the railway station and the sawmill of Southern Brazil Lumber.
+        lonlat: [-51.10, -26.60]
+        lp: l
+      - kind: battle
+        side: br
+        name: Curitibanos
+        date: 26 September 1914
+        text: Rebels attacked and burned part of the town.
+        lonlat: [-50.58, -27.28]
+        lp: b
+    arrows:
+      - side: br
+        label: Setembrino
+        phase: 1
+        via: [[-51.08, -26.24], [-50.95, -26.40], [-50.75, -26.55]]
+      - side: br
+        phase: 1
+        via: [[-50.39, -26.18], [-50.50, -26.40], [-50.62, -26.57]]
+      - side: br
+        phase: 1
+        via: [[-50.58, -27.28], [-50.65, -27.00], [-50.68, -26.70]]
+    areas:
+      - style: contested
+        side: co
+        label: Area of the redutos, 1914–1915 (approximate)
+        polygon: [[-51.20, -26.45], [-50.40, -26.40], [-50.30, -27.00], [-50.60, -27.35], [-51.10, -27.15]]

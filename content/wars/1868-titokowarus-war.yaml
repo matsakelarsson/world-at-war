@@ -1,0 +1,143 @@
+id: titokowarus-war
+name: Tītokowaru’s War
+start: "1868-06-09"
+end: "1869-03-24"
+tier: B
+summary: "A war in South Taranaki in 1868–1869 between the colonial government and Ngāti Ruanui and Ngāruahine under the prophet and war leader Riwha Tītokowaru. After the wars of the 1860s the government had confiscated most of Taranaki, and in 1868 it began to settle military settlers on the land between the Waingongoro and Waitōtara rivers. Tītokowaru, who had led a campaign of peace in 1867, turned to war in June 1868. With seldom more than a few hundred warriors he destroyed the redoubt at Turuturu Mōkai and defeated the Armed Constabulary and their allies twice at his pā of Te Ngutu o te Manu, where Major Gustavus von Tempsky was killed in September. He then advanced south, beat Colonel George Whitmore at Moturoa in November and by January 1869 held a great pā at Tauranga-ika, less than 30 km from Whanganui. Colonists feared for the town, and the historian James Belich has called Tītokowaru perhaps the greatest threat to European dominance in New Zealand’s history. Then, early in February 1869, for reasons still debated, his followers abandoned Tauranga-ika and the movement fell apart. Whitmore’s pursuit, in which heads of Māori were taken for a bounty, ended with surrenders in March. Tītokowaru later joined the peaceful resistance at Parihaka."
+countries: [nz]
+sides:
+  - id: ti
+    name: Tītokowaru’s forces (Ngāti Ruanui, Ngāruahine and Ngā Rauru hapū)
+    polities: [ngati-ruanui]
+    ink: brown
+    moves: Tītokowaru’s moves
+    success: Tītokowaru’s success
+  - id: cr
+    name: Colony of New Zealand (Armed Constabulary, militia and volunteers), with Whanganui kūpapa allies
+    polities: [new-zealand, whanganui-iwi]
+    ink: red
+    moves: Colonial moves
+    success: Colonial success
+notes:
+  - "British regular troops were being withdrawn from New Zealand and took no part in the fighting; the colony fought with its own Armed Constabulary, militia, volunteers and Māori allies, many of them from the Whanganui River iwi."
+  - "Tītokowaru’s numbers are uncertain: perhaps 60 to 80 warriors at the start, and 150 to 400 at the height of his success. Why Tauranga-ika was abandoned is not known for certain; Māori tradition links it to a breach of tapu by Tītokowaru himself, and historians have suggested a loss of mana or of support among his allies."
+sources:
+  - title: Tītokowaru’s War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/T%C4%ABtokowaru%27s_War
+  - title: Tītokowaru’s war (NZHistory, Ministry for Culture and Heritage)
+    url: https://nzhistory.govt.nz/war/titokowarus-war
+  - title: Tītokowaru, Riwha (Dictionary of New Zealand Biography, Te Ara)
+    url: https://teara.govt.nz/en/biographies/1t101/titokowaru-riwha
+  - title: Tītokowaru (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Titokowaru
+steps:
+  - title: Turuturu Mōkai and Te Ngutu o te Manu
+    date: June – September 1868
+    when: "1868-09-07"
+    borders: "1868-09-30"
+    countries: [nz]
+    view:
+      center: [174.27, -39.55]
+      size: [55, 40]
+    body:
+      - "Tītokowaru, a Ngāti Ruanui rangatira who had fought in the 1860s and lost an eye at Sentry Hill in 1864, became a prophet and in 1867 led a year of peace, travelling the district with his followers and calling on Māori and Pākehā to end the fighting. When military settlers moved onto confiscated land around his settlements in 1868, he warned them off, and in June three settlers were killed near the Waingongoro River. On 12 July 1868 about 60 Ngāruahine warriors attacked the redoubt at Turuturu Mōkai, near Hāwera, before dawn, killing 10 of its 25 Armed Constabulary and wounding 6."
+      - "Lieutenant-Colonel Thomas McDonnell attacked Tītokowaru’s village and pā at Te Ngutu o te Manu, in the forest north-west of Hāwera, on 21 August and burned part of it. On 7 September he came again with 360 men, Armed Constabulary, volunteers and Whanganui kūpapa. In the bush, the defenders, at first only about 60 but soon reinforced, fired from hidden positions and among the trees; the column broke up and fled. Von Tempsky, the famous commander of the Forest Rangers, and four other officers were killed, with 24 Europeans dead and 26 wounded in all. The government abandoned its camps north of the Waingongoro and Pātea, and many volunteers deserted."
+    facts:
+      - [Turuturu Mōkai, "12 July 1868"]
+      - [Second battle of Te Ngutu o te Manu, "7 September 1868"]
+      - [Colonial losses on 7 September, "24 killed, 26 wounded"]
+    markers:
+      - kind: taken
+        side: ti
+        name: Turuturu Mōkai
+        date: 12 July 1868
+        text: Ngāruahine warriors attacked the redoubt before dawn and killed 10 of its garrison.
+        lonlat: [174.276, -39.565]
+      - kind: battle
+        side: ti
+        name: Te Ngutu o te Manu
+        date: 7 September 1868
+        text: McDonnell’s column was routed in the forest; von Tempsky was killed.
+        lonlat: [174.170, -39.500]
+        lp: l
+      - kind: event
+        side: cr
+        name: Waihi redoubt
+        date: 1868
+        text: The government’s main camp in South Taranaki, abandoned after the defeat in September.
+        lonlat: [174.265, -39.530]
+        lp: t
+      - kind: event
+        side: cr
+        name: Pātea
+        date: September 1868
+        text: The colonial forces fell back here.
+        lonlat: [174.480, -39.755]
+    arrows:
+      - side: cr
+        label: McDonnell
+        phase: 1
+        via: [[174.265, -39.530], [174.220, -39.515], [174.180, -39.502]]
+      - side: cr
+        phase: 2
+        via: [[174.260, -39.540], [174.380, -39.650], [174.475, -39.745]]
+  - title: Moturoa, Tauranga-ika and the collapse
+    date: November 1868 – March 1869
+    when: "1868-11-07"
+    borders: "1869-03-24"
+    countries: [nz]
+    view:
+      center: [174.65, -39.72]
+      size: [100, 70]
+    body:
+      - "Tītokowaru moved south into Ngā Rauru country, and his forces grew. Colonel George Whitmore attacked his pā at Moturoa, near Waverley, on 7 November 1868 with some 550 men, but many of his kūpapa allies would not enter the bush, and the assault failed against the hidden trenches; Whitmore lost 19 killed or missing and 20 wounded, the defenders reportedly one. Whitmore withdrew to the Kai Iwi Stream, and settlers abandoned the farms north of Whanganui. Tītokowaru’s people, perhaps 400 strong, built Tauranga-ika, a large and well-designed pā near Nukumaru. In the same months Te Kooti was raiding on the East Coast, and the colony’s small forces were stretched to their limit."
+      - "Whitmore came back from the east with reinforcements and began shelling Tauranga-ika on 2 February 1869, but the next morning the pā was empty: its defenders had left in the night. The reason is still debated; Māori tradition speaks of a breach of tapu by Tītokowaru that cost him the support of his followers. Whitmore pursued north. The government offered rewards for Māori heads, and troops and kūpapa killed stragglers and took heads. After a fight at Otautu on 13 March, a group of Tītokowaru’s followers surrendered at Ngaere on 24 March 1869. Tītokowaru escaped to the upper Waitara; he was never captured, later worked for peace with Te Whiti at Parihaka and was arrested there in 1881."
+    facts:
+      - [Battle of Moturoa, "7 November 1868"]
+      - [Colonial losses at Moturoa, "19 killed or missing, 20 wounded"]
+      - [Tauranga-ika abandoned, "night of 2–3 February 1869"]
+      - [Surrender at Ngaere, "24 March 1869"]
+    markers:
+      - kind: battle
+        side: ti
+        name: Moturoa
+        date: 7 November 1868
+        text: Whitmore’s assault on the pā failed (location approximate).
+        lonlat: [174.640, -39.730]
+      - kind: held
+        side: ti
+        name: Tauranga-ika
+        date: January – February 1869
+        text: Tītokowaru’s great pā near Nukumaru, abandoned in the night of 2–3 February.
+        lonlat: [174.800, -39.830]
+      - kind: event
+        side: cr
+        name: Whanganui
+        date: November 1868 – February 1869
+        text: The town and its outlying farms seemed threatened; Whitmore gathered his forces here.
+        lonlat: [175.050, -39.930]
+      - kind: event
+        side: cr
+        name: Ngaere
+        date: 24 March 1869
+        text: A group of Tītokowaru’s followers surrendered here.
+        lonlat: [174.300, -39.380]
+      - kind: battle
+        side: cr
+        name: Otautu
+        date: 13 March 1869
+        text: Whitmore’s pursuit caught up with Tītokowaru’s people (location approximate).
+        lonlat: [174.430, -39.620]
+        lp: l
+    arrows:
+      - side: ti
+        label: Tītokowaru
+        phase: 1
+        via: [[174.200, -39.510], [174.400, -39.650], [174.630, -39.725]]
+      - side: ti
+        phase: 2
+        via: [[174.645, -39.735], [174.720, -39.790], [174.795, -39.825]]
+      - side: cr
+        label: Whitmore
+        phase: 3
+        via: [[174.820, -39.840], [174.600, -39.740], [174.440, -39.620], [174.310, -39.390]]

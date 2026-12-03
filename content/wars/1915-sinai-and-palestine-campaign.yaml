@@ -1,0 +1,497 @@
+id: sinai-and-palestine-campaign
+name: Sinai and Palestine campaign
+start: "1915-01-26"
+end: "1918-10-31"
+tier: A
+summary: The First World War between Egypt and Syria, fought from January 1915 to the armistice of Mudros in October 1918 between the British Empire, with French and Italian detachments and the Arab forces of the Hejaz, and the Ottoman Empire with its German and Austro-Hungarian allies. Ottoman attacks on the Suez Canal failed in February 1915 and at Romani in August 1916, and the British then crossed Sinai behind a railway and a water pipeline. Two frontal attacks on Gaza failed in the spring of 1917, but under Edmund Allenby the Egyptian Expeditionary Force broke the Gaza–Beersheba line at the end of October, took Jaffa, and received the surrender of Jerusalem on 9 December 1917. After two failed raids across the Jordan in 1918, Allenby’s offensive at Megiddo in September destroyed the Ottoman armies in Palestine, and his cavalry and the Arab Northern Army went on to Damascus and Aleppo. The campaign ended four centuries of Ottoman rule in the Levant. The Balfour Declaration and the secret Anglo-French plans for the region, made while it was fought, shaped the mandates that followed.
+countries: [eg, il, ps, jo, sy, lb, sa, tr, gb, au, nz, in, fr]
+sides:
+  - id: al
+    name: British Empire (with France and Italy)
+    polities: [united-kingdom, australia, new-zealand, british-india, egypt, france]
+    ink: red
+    moves: British and Commonwealth moves
+    success: British and Commonwealth success
+  - id: ar
+    name: Arab Revolt (Sharifian army)
+    polities: [hejaz]
+    ink: green
+    moves: Arab moves
+    success: Arab success
+  - id: ot
+    name: Ottoman Empire (with Germany and Austria-Hungary)
+    polities: [ottoman, germany, austria-hungary]
+    ink: teal
+    moves: Ottoman and German moves
+    success: Ottoman success
+notes:
+  - The Egyptian Expeditionary Force was made up of British, Australian, New Zealand and Indian troops, with a small French detachment and Italian troops, the Jewish battalions of the Royal Fusiliers and Armenian volunteers of the French Légion d’Orient. Egypt, a British protectorate from December 1914, did not fight as a state, but its Labour Corps and Camel Transport Corps, often raised by compulsion, supplied hundreds of thousands of workers. The Ottoman armies included Turkish, Arab and Kurdish soldiers with German and Austro-Hungarian units, among them the German Asia Corps.
+  - Losses are estimates. British Empire figures give about 62,000 battle casualties, of them about 17,000 killed or missing, and over 100,000 men evacuated sick; Ottoman battle casualties, including some 79,000 prisoners, are usually put at about 190,000, with about 40,000 more dead of disease. War, requisitions, blockade and locusts brought famine to Syria and Lebanon, where by some estimates up to 200,000 people died in Mount Lebanon alone.
+  - Places are named as in most English accounts of the war, with today’s names where useful. The Arab Revolt in the Hejaz and east of the Jordan is told in its own story; here it appears where it met the British advance.
+sources:
+  - title: Sinai and Palestine campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sinai_and_Palestine_campaign
+  - title: Raid on the Suez Canal (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Raid_on_the_Suez_Canal
+  - title: Battle of Romani (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Romani
+  - title: Battle of Beersheba (1917) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Beersheba_(1917)
+  - title: Battle of Jerusalem (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Jerusalem
+  - title: Battle of Megiddo (1918) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Megiddo_(1918)
+  - title: Capture of Damascus (1918) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Capture_of_Damascus_(1918)
+  - title: Sinai Palestine, 1916–17 (Australian War Memorial)
+    url: https://www.awm.gov.au/visit/exhibitions/anzac-voices/sinai-palestine
+  - title: Warfare 1914–1918 (Ottoman Empire/Middle East) (International Encyclopedia of the First World War)
+    url: https://encyclopedia.1914-1918-online.net/article/warfare-1914-1918-ottoman-empiremiddle-east/
+steps:
+  - title: The raid on the Suez Canal
+    date: January – February 1915
+    when: "1915-01-26"
+    borders: "1915-02-04"
+    countries: [eg, il, ps, tr, gb, in]
+    body:
+      - When the Ottoman Empire entered the war in November 1914, Britain, which had occupied Egypt since 1882, declared it a protectorate on 18 December, deposed the pro-Ottoman Khedive Abbas Hilmi and made his uncle Hussein Kamel sultan. The Suez Canal, the route for troops from India, Australia and New Zealand, became the target of Ahmed Djemal Pasha, the Ottoman minister of the navy who commanded the Fourth Army in Syria. His chief of staff, the German colonel Friedrich Kress von Kressenstein, planned the crossing of Sinai.
+      - Some 20,000 to 25,000 Ottoman soldiers marched across the desert from Beersheba in January 1915, carrying steel pontoons and finding water in the winter rains. In the night of 2–3 February they tried to bridge the canal at Tussum and Serapeum, south of Ismailia. Indian infantry, Egyptian gunners and British and French warships in the canal stopped them; only a few boatloads reached the western bank. Djemal withdrew in good order, but the hope that Egypt would rise against the British had come to nothing. Small Ottoman raids into Sinai went on through 1915, while Egypt became the great base for the landings at Gallipoli and, in the west, the British fought the Senussi.
+    facts:
+      - [British protectorate over Egypt, "18 December 1914"]
+      - [Attack on the canal, "2–3 February 1915, Ottoman repulse"]
+      - [Ottoman force, "about 20,000–25,000 men"]
+    markers:
+      - kind: battle
+        side: al
+        name: Tussum and Serapeum
+        date: 3 February 1915
+        text: Ottoman troops tried to launch pontoons across the canal at night; Indian troops and warships drove them back.
+        lonlat: [32.340, 30.520]
+      - kind: event
+        side: al
+        name: Ismailia
+        date: February 1915
+        text: Headquarters of the canal defences, held by Indian brigades with Egyptian artillery.
+        lonlat: [32.272, 30.596]
+        lp: l
+      - kind: event
+        side: ot
+        name: Beersheba
+        date: January 1915
+        text: The Ottoman expedition set out from here across Sinai, by the central desert route.
+        lonlat: [34.791, 31.252]
+      - kind: event
+        side: al
+        name: Cairo
+        date: 18 December 1914
+        text: Britain proclaimed its protectorate over Egypt and deposed Khedive Abbas Hilmi.
+        lonlat: [31.236, 30.044]
+    arrows:
+      - side: ot
+        label: Djemal and Kress
+        via: [[34.75, 31.2], [33.9, 30.7], [33.1, 30.55], [32.4, 30.52]]
+  - title: Romani and the crossing of Sinai
+    date: April 1916 – January 1917
+    when: "1916-04-23"
+    borders: "1917-01-09"
+    countries: [eg, ps, tr, gb, au, nz]
+    body:
+      - In 1916 General Archibald Murray’s Egyptian Expeditionary Force moved east from the canal into Sinai, laying a railway and a water pipeline from Qantara behind it. Kress struck first, surprising British yeomanry at Oghratina and Katia on 23 April. In August he came back with about 16,000 Ottoman and German troops, with German machine-gunners and Austrian artillery, to attack the British base at Romani. In the battle of 3–5 August the 52nd Division and the Anzac Mounted Division under the Australian general Harry Chauvel held the sand hills and then drove the attackers back across the desert, taking about 4,000 prisoners.
+      - The British followed the railway east. They entered El Arish on 21 December after its garrison had left, and the mounted troops of the Desert Column, Australians, New Zealanders and British yeomanry with the Imperial Camel Corps, stormed the Ottoman posts at Magdhaba on 23 December and Rafa, on the old border of Egypt, on 9 January 1917. Each time the defenders were overwhelmed in a single day, and Sinai was cleared. Behind the advance worked tens of thousands of Egyptian labourers and camel drivers, recruited at first as volunteers and later more and more by compulsion. Their treatment, with the requisitioning of crops and animals in Egypt, fed the anger that broke out in the Egyptian revolution of 1919.
+    facts:
+      - [Battle of Romani, "3–5 August 1916, British victory"]
+      - [Magdhaba, "23 December 1916"]
+      - [Rafa, "9 January 1917"]
+    markers:
+      - kind: battle
+        side: ot
+        name: Katia and Oghratina
+        date: 23 April 1916
+        text: Kress’s surprise attack overran British yeomanry squadrons guarding the oases.
+        lonlat: [32.750, 30.950]
+        lp: b
+      - kind: battle
+        side: al
+        name: Battle of Romani
+        date: 3–5 August 1916
+        text: The last Ottoman attempt on the canal was beaten in the dunes, and the Anzac Mounted Division pursued the retreating force.
+        lonlat: [32.633, 30.983]
+        lp: t
+      - kind: taken
+        side: al
+        name: El Arish
+        date: 21 December 1916
+        text: The main town of northern Sinai was occupied after the Ottoman garrison withdrew.
+        lonlat: [33.800, 31.130]
+      - kind: battle
+        side: al
+        name: Magdhaba
+        date: 23 December 1916
+        text: The mounted troops surrounded and stormed the Ottoman redoubts on the Wadi el Arish, taking about 1,300 prisoners.
+        lonlat: [33.950, 30.900]
+        lp: b
+      - kind: battle
+        side: al
+        name: Rafa
+        date: 9 January 1917
+        text: The last Ottoman post in Sinai fell at dusk, just as the attackers were about to withdraw for lack of water.
+        lonlat: [34.250, 31.290]
+    arrows:
+      - side: ot
+        label: Kress
+        phase: 1
+        via: [[33.3, 30.95], [33.0, 30.98], [32.68, 30.99]]
+      - side: al
+        label: Desert Column
+        phase: 2
+        via: [[32.6, 30.98], [33.2, 31.05], [33.8, 31.12], [34.22, 31.28]]
+  - title: The first and second battles of Gaza
+    date: March – June 1917
+    when: "1917-03-26"
+    borders: "1917-04-19"
+    countries: [ps, il, tr, gb, au, nz]
+    body:
+      - Gaza, an old town on the coast surrounded by cactus hedges and orchards, was the western end of an Ottoman line that ran inland towards Beersheba. On 26 March 1917 General Charles Dobell’s force attacked it. The mounted divisions rode round the town and were fighting in its streets by evening, but the commanders, short of water and fearing Ottoman reinforcements, called them back at nightfall, and the next day the attack was given up. Kress had meanwhile hurried reinforcements towards the town from Beersheba and the inland posts.
+      - Murray reported the battle as a near success, and London ordered him to try again. In the second battle, on 17–19 April, the infantry attacked the strengthened Ottoman trenches head-on, with eight tanks and gas shells, and lost about 6,000 men without gaining the town. Murray and Dobell were dismissed. General Edmund Allenby, a cavalryman from the Western Front, took command on 28 June 1917 with orders to take Jerusalem by Christmas, and was given more divisions, guns and aircraft. On the Ottoman side Germany formed the Yildirim (“Lightning”) Army Group under Erich von Falkenhayn, at first to retake Baghdad. Meanwhile, on 6 July, the Arab forces took Aqaba.
+    facts:
+      - [First Battle of Gaza, "26 March 1917, Ottoman success"]
+      - [Second Battle of Gaza, "17–19 April 1917, Ottoman success"]
+      - [Allenby takes command, "28 June 1917"]
+    markers:
+      - kind: battle
+        side: ot
+        name: First Battle of Gaza
+        date: 26 March 1917
+        text: The town was nearly surrounded when the British commanders ordered a withdrawal at nightfall.
+        lonlat: [34.460, 31.500]
+        lp: l
+      - kind: battle
+        side: ot
+        name: Second Battle of Gaza
+        date: 17–19 April 1917
+        text: Frontal attacks with tanks and gas failed against the Ottoman trenches south of the town.
+        lonlat: [34.470, 31.450]
+        lp: b
+      - kind: event
+        side: ot
+        name: Beersheba
+        date: 1917
+        text: The eastern end of the Ottoman line, with the only good wells in the area.
+        lonlat: [34.791, 31.252]
+    arrows:
+      - side: al
+        label: Desert Column, 26 March
+        via: [[34.3, 31.36], [34.45, 31.4], [34.5, 31.47], [34.48, 31.52]]
+    areas:
+      - style: front
+        side: ot
+        label: Gaza–Beersheba line, summer 1917 (approximate)
+        line: [[34.44, 31.53], [34.48, 31.46], [34.55, 31.4], [34.62, 31.36], [34.7, 31.32], [34.78, 31.27]]
+  - title: Beersheba and the Gaza line
+    date: October – November 1917
+    when: "1917-10-31"
+    borders: "1917-11-16"
+    countries: [ps, il, tr, gb, au, nz, in]
+    body:
+      - Allenby decided to break the line at its eastern end. While Gaza was bombarded from land and sea, and a staged loss of false papers suggested the main attack would come there, his XX Corps attacked Beersheba from the west on 31 October 1917 and the Desert Mounted Corps rode round it in a wide night march from the east. Late in the day, with the horses needing water, the 4th and 12th Australian Light Horse Regiments charged across the open ground, jumped the trenches and took the town with most of its wells intact.
+      - The Ottoman line was rolled up from the east. After fighting at Tel el Khuweilfe and at Hareira and Sheria on 6 November, the Ottoman Eighth Army abandoned Gaza in the night of 6–7 November and fell back up the coast. At Huj on 8 November two squadrons of British yeomanry charged and captured an Ottoman and Austrian battery. The infantry and yeomanry took Mughar Ridge on 13 November and Junction Station, on the railway to Jerusalem, the next day, and Jaffa was occupied on 16 November.
+      - On 2 November 1917, while the battle was being fought, the British foreign secretary Arthur Balfour wrote to Lord Rothschild that the government viewed “with favour the establishment in Palestine of a national home for the Jewish people”, without prejudice to the civil and religious rights of the existing non-Jewish communities. It sat uneasily beside the promises made to Sharif Hussein and the Anglo-French plans for the region. The declaration shaped the mandate for Palestine and the conflict over it.
+    facts:
+      - [Battle of Beersheba, "31 October 1917, British victory"]
+      - [Gaza abandoned, "night of 6–7 November 1917"]
+      - [Jaffa occupied, "16 November 1917"]
+      - [Balfour Declaration, "2 November 1917"]
+    markers:
+      - kind: battle
+        side: al
+        name: Battle of Beersheba
+        date: 31 October 1917
+        text: The charge of the Australian Light Horse at dusk took the town and its wells and turned the flank of the Gaza line.
+        lonlat: [34.791, 31.252]
+      - kind: taken
+        side: al
+        name: Gaza
+        date: 7 November 1917
+        text: The Ottoman army left the ruined town after six days of bombardment and the break-in at Hareira and Sheria.
+        lonlat: [34.460, 31.500]
+        lp: l
+      - kind: battle
+        side: al
+        name: Huj
+        date: 8 November 1917
+        text: The Warwickshire and Worcestershire Yeomanry charged and took a battery covering the Ottoman retreat.
+        lonlat: [34.610, 31.500]
+      - kind: battle
+        side: al
+        name: Mughar Ridge
+        date: 13 November 1917
+        text: The capture of the ridge cut the Ottoman forces in two and opened the coastal plain.
+        lonlat: [34.780, 31.810]
+      - kind: taken
+        side: al
+        name: Jaffa
+        date: 16 November 1917
+        text: The port was occupied by New Zealand mounted riflemen without a fight.
+        lonlat: [34.752, 32.054]
+        lp: l
+    arrows:
+      - side: al
+        label: Desert Mounted Corps
+        phase: 1
+        via: [[34.5, 31.25], [34.65, 31.15], [34.85, 31.2], [34.82, 31.26]]
+      - side: al
+        label: XX Corps
+        phase: 1
+        via: [[34.55, 31.32], [34.68, 31.28], [34.77, 31.26]]
+      - side: al
+        phase: 2
+        via: [[34.5, 31.52], [34.62, 31.68], [34.75, 31.82], [34.76, 32.02]]
+      - side: ot
+        label: Eighth Army
+        phase: 2
+        via: [[34.48, 31.53], [34.65, 31.75], [34.8, 31.95], [34.85, 32.12]]
+  - title: The surrender of Jerusalem
+    date: November – December 1917
+    when: "1917-11-17"
+    borders: "1917-12-30"
+    countries: [il, ps, tr, gb, au, nz]
+    body:
+      - From the coastal plain the British advanced into the Judean hills in rain and cold, on roads cut by Ottoman demolitions. Falkenhayn’s troops held the heights around Jerusalem; in late November they fought for Nebi Samwil, the hill north-west of the city, and counter-attacked along the whole front. Allenby, who had ordered that the holy places be spared, brought up fresh divisions and attacked again on 8 December. The Ottoman soldiers, many of them hungry, ill-clothed and short of ammunition, fought hard in the stony hills, and the advance slowed to a crawl.
+      - The Ottoman forces withdrew from Jerusalem in the night of 8–9 December. In the morning the mayor, Hussein Salim al-Husseini, came out with a white flag and, after offering the city’s surrender to several surprised British soldiers and officers, handed it over. On 11 December Allenby entered on foot through the Jaffa Gate and read a proclamation promising to protect the holy places of the three faiths. Lloyd George had asked for Jerusalem as a Christmas present for the British people. An Ottoman counter-attack to retake the city on 26–30 December failed, and on the coast British troops crossed the Auja river north of Jaffa in the night of 20–21 December. The front then settled on a line from north of Jaffa to north of Jerusalem.
+    facts:
+      - [Nebi Samwil, "17–24 November 1917"]
+      - [Jerusalem surrenders, "9 December 1917"]
+      - [Allenby’s entry, "11 December 1917"]
+    markers:
+      - kind: battle
+        name: Nebi Samwil
+        date: 17–24 November 1917
+        text: The hilltop mosque and tomb changed hands several times in the fighting for the heights north-west of the city.
+        lonlat: [35.181, 31.833]
+        lp: l
+      - kind: taken
+        side: al
+        name: Jerusalem
+        date: 9 December 1917
+        text: The mayor handed over the city after the Ottoman troops withdrew; Allenby entered on foot two days later.
+        lonlat: [35.229, 31.777]
+      - kind: battle
+        side: al
+        name: Crossing of the Auja
+        date: 20–21 December 1917
+        text: British troops crossed the river at night, pushing the front out of artillery range of Jaffa.
+        lonlat: [34.800, 32.100]
+        lp: l
+      - kind: battle
+        side: al
+        name: Defence of Jerusalem
+        date: 26–30 December 1917
+        text: The Ottoman attempt to retake the city was beaten off north and east of it.
+        lonlat: [35.230, 31.870]
+    arrows:
+      - side: al
+        phase: 1
+        via: [[34.88, 31.84], [35.02, 31.84], [35.17, 31.83]]
+      - side: al
+        phase: 2
+        via: [[35.05, 31.7], [35.15, 31.74], [35.22, 31.77]]
+    areas:
+      - style: occupied
+        side: al
+        label: Held by the British, end of 1917 (approximate)
+        polygon: [[34.22, 31.32], [34.8, 32.13], [34.95, 32.12], [35.1, 31.98], [35.25, 31.9], [35.35, 31.75], [35.2, 31.4], [35.0, 31.2], [34.9, 30.9], [34.3, 31.2]]
+  - title: Jericho and the raids across the Jordan
+    date: February – May 1918
+    when: "1918-02-19"
+    borders: "1918-05-04"
+    countries: [ps, il, jo, tr, gb, au, nz, in]
+    body:
+      - In February 1918 Allenby pushed east down to the Jordan valley, and Australian and New Zealand horsemen entered Jericho on 21 February. He then tried to help the Arab Northern Army, which had taken Tafilah in January and was moving north from Aqaba, by cutting the Hejaz railway at Amman. In the first raid across the Jordan, from 21 March to 2 April, Anzac and Camel Corps troops reached Amman in heavy rain but failed to destroy the railway viaduct and tunnel and fell back. A second raid, from 30 April to 4 May, took Es Salt but had to withdraw when Ottoman forces threatened to cut it off; many of the town’s Christians left with the British. The German spring offensive in France in March changed everything. Allenby had to send about 60,000 British troops to the Western Front and received Indian divisions from Mesopotamia and France in their place. Through the summer his mounted troops held the hot, malarial Jordan valley, while the Arab forces attacked Ma’an and the railway further south.
+    facts:
+      - [Jericho taken, "21 February 1918"]
+      - [First Transjordan attack (Amman), "21 March – 2 April 1918"]
+      - [Second Transjordan attack (Es Salt), "30 April – 4 May 1918"]
+    markers:
+      - kind: taken
+        side: al
+        name: Jericho
+        date: 21 February 1918
+        text: Australian and New Zealand mounted troops entered the town in the Jordan valley.
+        lonlat: [35.444, 31.857]
+        lp: l
+      - kind: battle
+        side: ot
+        name: Amman
+        date: 27–31 March 1918
+        text: The raiders attacked the town and the Hejaz railway in rain and mud but were driven back by Ottoman and German reinforcements.
+        lonlat: [35.930, 31.950]
+      - kind: battle
+        side: ot
+        name: Es Salt
+        date: 30 April – 4 May 1918
+        text: The town was held for three days before the mounted troops withdrew across the Jordan.
+        lonlat: [35.727, 32.039]
+        lp: t
+    arrows:
+      - side: al
+        label: First raid
+        phase: 1
+        via: [[35.45, 31.86], [35.58, 31.9], [35.75, 31.97], [35.9, 31.96]]
+      - side: al
+        label: Second raid
+        phase: 2
+        via: [[35.5, 31.85], [35.6, 31.95], [35.72, 32.03]]
+    areas:
+      - style: front
+        side: al
+        label: Front, summer 1918 (approximate)
+        line: [[34.82, 32.2], [34.95, 32.13], [35.08, 32.07], [35.22, 32.03], [35.38, 32.0], [35.5, 31.97], [35.56, 31.88], [35.55, 31.75]]
+  - title: Megiddo
+    date: September 1918
+    when: "1918-09-19"
+    borders: "1918-09-27"
+    countries: [il, ps, jo, sy, tr, gb, au, nz, in, fr]
+    body:
+      - By September 1918 Allenby’s force, now largely Indian, greatly outnumbered the three weakened Ottoman armies of the Yildirim group, commanded since March by the German general Otto Liman von Sanders. Allenby massed his infantry and cavalry in secret on the coastal plain, while dummy camps, horses made of canvas and false orders made the Ottomans expect an attack across the Jordan. Arab forces and British armoured cars cut the railways around Deraa on 16–17 September.
+      - At dawn on 19 September the infantry broke through the coastal line in a few hours, and the Desert Mounted Corps rode north up the plain of Sharon, crossed the Carmel ridge and reached the Jezreel valley at Megiddo and El Afule the next morning. A raid on Nazareth on 20 September nearly captured Liman von Sanders, who by most accounts fled in his pyjamas. British aircraft caught the retreating Ottoman Seventh Army in the narrow Wadi el Far’a on 21 September and destroyed it. Indian lancers of the Jodhpur and Mysore regiments took Haifa on 23 September, Australians stormed Samakh on the Sea of Galilee on 25 September, and Chaytor’s Force took Amman the same day. In a week the Ottoman Seventh and Eighth Armies ceased to exist, and the Fourth Army east of the Jordan was in full retreat. Around 75,000 prisoners were taken in the offensive and the pursuit that followed. Among the retreating troops Ottoman soldiers killed villagers at Tafas, and Arab fighters and the villagers took revenge on the Ottoman column, killing many prisoners.
+    facts:
+      - [Breakthrough at Sharon, "19 September 1918"]
+      - [Haifa taken, "23 September 1918"]
+      - [Samakh and Amman taken, "25 September 1918"]
+      - [Prisoners in the offensive, "about 75,000"]
+    markers:
+      - kind: battle
+        side: al
+        name: Battle of Sharon
+        date: 19 September 1918
+        text: The infantry broke through the Ottoman lines on the coast at dawn, opening the way for the cavalry.
+        lonlat: [34.900, 32.200]
+        lp: l
+      - kind: battle
+        side: al
+        name: Megiddo
+        date: 20 September 1918
+        text: British and Indian cavalry came through the pass to the Jezreel valley, behind the Ottoman armies.
+        lonlat: [35.184, 32.585]
+        lp: l
+      - kind: event
+        side: al
+        name: Nazareth
+        date: 20 September 1918
+        text: Cavalry raided Liman von Sanders’s headquarters; he escaped, but many of his staff were captured.
+        lonlat: [35.297, 32.700]
+      - kind: battle
+        side: al
+        name: Wadi el Far’a
+        date: 21 September 1918
+        text: British and Australian aircraft bombed the retreating Ottoman Seventh Army in the valley road east of Nablus.
+        lonlat: [35.400, 32.270]
+      - kind: taken
+        side: al
+        name: Haifa
+        date: 23 September 1918
+        text: The Jodhpur and Mysore Lancers charged up the slopes of Mount Carmel and took the town.
+        lonlat: [34.990, 32.794]
+        lp: l
+      - kind: taken
+        side: al
+        name: Samakh
+        date: 25 September 1918
+        text: Australian Light Horse stormed the railway station, held by German and Ottoman troops, in hand-to-hand fighting.
+        lonlat: [35.585, 32.705]
+      - kind: taken
+        side: al
+        name: Amman
+        date: 25 September 1918
+        text: Chaytor’s Force of Anzac and Indian troops took the town on the Hejaz railway.
+        lonlat: [35.930, 31.950]
+      - kind: battle
+        side: ar
+        name: Tafas
+        date: 27 September 1918
+        text: Arab fighters attacked the retreating Ottoman column after it had killed villagers; few prisoners were spared.
+        lonlat: [36.000, 32.740]
+    arrows:
+      - side: al
+        label: Desert Mounted Corps
+        phase: 1
+        via: [[34.88, 32.15], [34.92, 32.4], [35.05, 32.52], [35.2, 32.6]]
+      - side: al
+        phase: 2
+        via: [[34.88, 32.42], [34.95, 32.65], [34.99, 32.78]]
+      - side: al
+        label: Chaytor’s Force
+        phase: 2
+        via: [[35.5, 31.9], [35.7, 31.95], [35.9, 31.95]]
+      - side: ot
+        label: Seventh Army
+        phase: 1
+        via: [[35.25, 32.2], [35.38, 32.26], [35.52, 32.27]]
+    areas:
+      - style: front
+        side: al
+        label: Front, 18 September 1918 (approximate)
+        line: [[34.82, 32.2], [34.95, 32.13], [35.08, 32.07], [35.22, 32.03], [35.38, 32.0], [35.5, 31.97], [35.56, 31.88], [35.55, 31.75]]
+  - title: Damascus, Aleppo and the armistice
+    date: September – October 1918
+    when: "1918-09-30"
+    borders: "1918-10-31"
+    countries: [sy, lb, jo, tr, gb, au, in, fr]
+    body:
+      - The Desert Mounted Corps and the Arab Northern Army raced each other to Damascus. Arab nationalists in the city raised the flag of the Hejaz as the Ottoman troops left on 30 September. Australian Light Horse passed through early on 1 October 1918, and the Arab forces, with Lawrence, rode in later that morning; which side entered first was long disputed. Faisal arrived on 3 October. Allenby met Faisal that day and told him that, under the agreements with France, he could administer the interior of Syria but that Lebanon and the coast would go to French officers.
+      - Indian divisions marched up the coast and took Beirut on 8 October and Tripoli soon after, and the cavalry, much reduced by malaria and influenza, went north to Homs on 16 October. Arab troops and British armoured cars entered Aleppo on 25–26 October; north of the city, at Haritan, Mustafa Kemal’s rearguard stopped the advance on 26 October. The armistice of Mudros, signed on 30 October, came into force at noon the next day. Britain and France divided the region between them as Occupied Enemy Territory, and the mandates of 1920 followed. Faisal’s Arab kingdom in Damascus was crushed by France in July 1920, and Palestine, Transjordan, Syria and Lebanon took the borders that the war had drawn.
+    facts:
+      - [Damascus taken, "1 October 1918"]
+      - [Beirut taken, "8 October 1918"]
+      - [Aleppo taken, "25–26 October 1918"]
+      - [Armistice of Mudros, "30 October 1918, in force 31 October"]
+    markers:
+      - kind: taken
+        side: al
+        name: Damascus
+        date: 1 October 1918
+        text: Australian Light Horse passed through the city in the early morning; Faisal’s Arab forces took over its government.
+        lonlat: [36.292, 33.513]
+      - kind: taken
+        side: al
+        name: Beirut
+        date: 8 October 1918
+        text: Indian troops entered the city, and French sailors landed about the same time.
+        lonlat: [35.502, 33.894]
+        lp: l
+      - kind: taken
+        side: al
+        name: Homs
+        date: 16 October 1918
+        text: Reached by the cavalry on the road north, many of its men down with malaria and influenza.
+        lonlat: [36.716, 34.731]
+      - kind: taken
+        side: ar
+        name: Aleppo
+        date: 25–26 October 1918
+        text: Arab forces and British armoured cars entered the city as the Ottoman troops withdrew north.
+        lonlat: [37.160, 36.200]
+        lp: b
+      - kind: battle
+        side: ot
+        name: Haritan
+        date: 26 October 1918
+        text: Mustafa Kemal’s rearguard stopped the Indian cavalry north-west of Aleppo, the last battle of the campaign.
+        lonlat: [37.080, 36.260]
+        lp: l
+    arrows:
+      - side: al
+        label: Desert Mounted Corps
+        phase: 1
+        via: [[35.6, 32.7], [35.85, 33.0], [36.05, 33.3], [36.27, 33.49]]
+      - side: ar
+        label: Northern Army
+        phase: 1
+        via: [[36.1, 32.62], [36.15, 32.95], [36.25, 33.25], [36.3, 33.48]]
+      - side: al
+        phase: 2
+        via: [[36.3, 33.55], [36.55, 34.1], [36.72, 34.7], [36.9, 35.4], [37.15, 36.17]]
+      - side: al
+        label: Indian divisions
+        phase: 2
+        via: [[35.0, 32.85], [35.2, 33.27], [35.38, 33.56], [35.5, 33.88]]

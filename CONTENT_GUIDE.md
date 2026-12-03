@@ -233,6 +233,10 @@ they ever border, keeping curated colours.
   | 800–today | Myanmar, Thailand, Laos, Cambodia, Vietnam, Malaysia, Singapore, Brunei, Indonesia, the Philippines and Timor-Leste | `southeast-asia.yaml` |
   | 800–today | Morocco, Western Sahara, Algeria, Tunisia, Libya, Mauritania, Mali, Niger, Burkina Faso, Chad, Sudan, South Sudan, Eritrea, Ethiopia, Djibouti, Somalia and Somaliland | `north-africa-horn.yaml` |
   | 1236–today | Western Kazakhstan (West Kazakhstan, Atyrau, Aktobe, Mangystau, Kostanay) | `east-asia.yaml`, `rus-and-russia.yaml` (1242, 1440), `russia.yaml` |
+  | 800–today | Africa south of the Sahara, Madagascar, Mauritius, Réunion, the Comoros, Seychelles, Cabo Verde, São Tomé and Príncipe | `africa-south.yaml` |
+  | 800–today | Canada, the United States (without Hawaii), Mexico (without Chiapas), Bermuda, Saint Pierre and Miquelon and the Caribbean | `north-america.yaml` |
+  | 800–today | Central America, Chiapas, South America, the Falklands and South Georgia (without Rapa Nui) | `latin-america-north.yaml`, `latin-america-south.yaml` |
+  | 800–today | Australia, New Zealand, Melanesia, Micronesia, Polynesia, Hawaii and Rapa Nui | `oceania.yaml` |
 
   Other event files (`central-europe.yaml`) correct drafts outside any curated range; there, the next keyframe can
   still override an event. `central-europe.yaml` is a first pass made for the
@@ -642,8 +646,8 @@ they ever border, keeping curated colours.
   is Dagbon), `GH-CP~fante`, `NG-OY~ibadan` (south of 7.62° N),
   `NG-OG~ijebu` and `BJ-AQ~whydah`. Neukamerun (1911–1920) is
   approximated by `CF-SE`, `CF-HS`, `CG-13` and `GA-9`.
-- **North America and the Caribbean** (`north-america.yaml`; Hawaii is
-  left to wave 16). Mesoamerican states are on the map: `maya-city-states`,
+- **North America and the Caribbean** (`north-america.yaml`; Hawaii is in
+  `oceania.yaml`, Chiapas in `latin-america-north.yaml`). Mesoamerican states are on the map: `maya-city-states`,
   `chichen-itza` (about 900–1220), `mayapan` (to 1441), `maya-provinces`,
   `toltec-state` (Tula, about 950–1150), `zapotec-kingdoms`,
   `mixtec-kingdoms`, `tepanec` (about 1370–1428), `aztec-empire`
@@ -688,6 +692,59 @@ they ever border, keeping curated colours.
   Florida), `CA-QC~south` (the St Lawrence valley; the rest of Quebec is
   Rupert's Land), `CA-ON~south` (Upper Canada), `CA-NL~labrador`,
   `CA-NS~capebreton`, `CA-BC~island` and `MX-OAX~mixteca`.
+- **Central and South America** (`latin-america-north.yaml` for Central
+  America, Chiapas, Colombia, Venezuela, the Guianas and Ecuador;
+  `latin-america-south.yaml` for the rest). Pre-Columbian states that held
+  territory are shown: `wari` and `tiwanaku` (to about 1000), `sican`,
+  `chimu`, `chincha`, `chachapoyas`, `aymara-kingdoms`, `inca-empire` (the
+  Kingdom of Cusco before 1438, then its stages of expansion), `muisca`,
+  `kiche`, `kaqchikel`, `tzutujil`, `itza` (to 1697) and `cuzcatlan`; peoples
+  without a state (Tupi, Guarani, Mapuche, Amazonian, Chaco and Patagonian
+  peoples) are `none` until a state took their land. Spanish and Portuguese
+  rule starts with the conquest or the first lasting town of a province;
+  interiors without a town, mission or post stay `none` even where a treaty
+  assigned them, until a state set one up or an arbitration fixed the border.
+  Colonial polities: `castilla-del-oro`, `viceroyalty-of-peru` (New Castile
+  before 1542), `new-granada`, `captaincy-general-of-guatemala`,
+  `rio-de-la-plata` (from 1776), `venezuela` and `nueva-andalucia` (until the
+  Captaincy General of 1777), `chile`, `brazil` and `grao-para-maranhao`,
+  `dutch-brazil` (1630–1654), `france-antarctique` (1555–1567),
+  `dutch-guiana`, `british-guiana`, `french-guiana` (France from 1946),
+  `british-honduras` and the protected `mosquito-coast` (to 1894). After
+  independence: `gran-colombia` (1819–1831), `central-america`
+  (1823–1841), `peru-bolivian-confederation` (1836–1839),
+  `buenos-aires-state` (1852–1861) and the `panama-canal-zone`
+  (1904–1979); rebel states that held their land for a year or more as a
+  recognised government (Cundinamarca and the United Provinces of New
+  Granada, Guayaquil, the Chiapas junta, Los Altos, the Free State of the
+  Isthmus, Artigas's Provincia Oriental) are shown; other rebel states,
+  wartime occupations and colonies taken in the Napoleonic wars and handed
+  back are war areas. Splits (`99g-latin-america.geojson`):
+  `PA-3~canalzone`, `PA-8~canalzone`, `CO-AMA~leticia`, `BR-RS~missoes`,
+  `CL-BI~arauco`, `AR-B~south`, `MX-CHP~soconusco`, `CR-P~coto`,
+  `HN-GD~south`, `UY-CO~colonia`, `CL-LL~chiloe`, `BR-PR~guaira`,
+  `BR-MS~apa`, the Puna de Atacama (`AR-A~puna`, `AR-Y~puna`, `AR-K~puna`),
+  `PE-TAC~tarata` and `PY-15~occidental`.
+- **Oceania** (`oceania.yaml`). Most of Oceania had no states in the base
+  map's sense: Aboriginal Australia, New Guinea, Melanesia, New Zealand and
+  most of Polynesia and Micronesia are `none` until a colony or treaty took
+  them, and their peoples appear in the wars. Shown before the colonies:
+  `tonga` (from about 950), the Saudeleur of Pohnpei (about 1100–1628), the
+  Hawaiian island kingdoms (from about 1600, then `kingdom-of-hawaii`), the
+  `kingdom-of-tahiti` (from 1815) and the `leeward-islands-kingdoms` (from
+  1847). Colonies take the land their formal claim covered from the first
+  lasting settlement (New South Wales the eastern half of Australia from
+  1788); each Australian colony is its own polity until `australia` (1901).
+  Protectorates keep their own polity (Tahiti 1842–1880, the Cook Islands,
+  Wallis and Futuna, Kauaʻi under Hawaiʻi 1810–1821). Military occupations
+  are war areas, except those that became the administration of the time
+  (Australia in German New Guinea and Nauru, New Zealand in Samoa and Japan
+  in Micronesia from 1914, the United States in Micronesia from 1945). The
+  Cook Islands and Niue are their own polities from self-government; New
+  Caledonia, French Polynesia and Wallis and Futuna keep theirs to today;
+  American territories are `united-states`. Splits
+  (`99h-oceania.geojson`): `US-HI~kauai`, `US-HI~oahu`, `US-HI~maui`
+  (`US-HI!` is the island of Hawaiʻi) and `CL-VS~rapanui`.
 - **Checking borders.** After a build, `node tools/owners-at.mjs <date>
   [polities…] [--atoms <regex>]` lists who owns what on a date, and
   `node tools/owner-history.mjs <regex> [from] [to]` lists every change to the

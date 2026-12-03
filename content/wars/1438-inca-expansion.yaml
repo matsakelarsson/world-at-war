@@ -1,0 +1,209 @@
+id: inca-expansion
+name: Inca expansion
+start: "1438"
+end: "1527"
+tier: B
+summary: "The wars and conquests by which the Incas of Cusco built Tawantinsuyu, the largest state of the pre-Columbian Americas, in less than a century. According to the Inca accounts recorded by Spanish chroniclers, the expansion began after Cusi Yupanqui defeated the Chanka around 1438 and took the name Pachacuti. He and his brother Cápac Yupanqui conquered the central Andes and the kingdoms around Lake Titicaca. His son Topa Inca Yupanqui, commander from about 1463 and ruler from 1471 to 1493, took the north as far as Quito, conquered the coastal kingdom of Chimor and pushed south through what are now Bolivia and north-western Argentina to the Maule river in central Chile. Huayna Capac (1493–1527) put down revolts and fought long wars on the northern frontier against the Caranqui, Cayambe and Pasto, and on the south-eastern frontier against Chiriguano raiders. The Incas combined force with diplomacy: rulers who submitted kept their positions, while those who resisted were killed and their peoples resettled as mitmaq colonists elsewhere. By the 1520s the empire stretched some 4,000 km along the Andes and ruled perhaps 6 to 14 million people."
+countries: [pe, bo, ec, cl, ar, co]
+sides:
+  - id: inca
+    name: Inca Empire (Tawantinsuyu)
+    polities: [inca-empire]
+    ink: red
+    moves: Inca moves
+    success: Inca success
+  - id: an
+    name: Andean states and peoples (Chanka, Colla, Lupaca, Chincha, Chimor, Chachapoya, Cañari, Caranqui and Cayambe, Mapuche, Chiriguano and others)
+    polities: [chanka, aymara-kingdoms, chincha, chimu, chachapoyas, canari, caranqui-cayambe, mapuche, chiriguano]
+    ink: slate
+    moves: Moves of the Incas’ opponents
+    success: Success of the Incas’ opponents
+notes:
+  - "The dates follow the chronology John Rowe drew in 1945 from the chronicler Miguel Cabello Valboa, which most general histories still use. They are uncertain: the Inca accounts were kept in quipus and oral histories by rival royal lineages and written down by Spaniards after the conquest, and radiocarbon dates from Inca sites suggest that the expansion began decades earlier, perhaps around 1400. Which ruler conquered which region also differs between the chronicles."
+  - "The conquest of the Quito region and the Caranqui war are told in more detail in the separate story of the Inca conquest of Quito; the Chanka war and the conquest of Chimor have their own catalogue entries."
+sources:
+  - title: Inca Empire (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Inca_Empire
+  - title: Pachacuti (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Pachacuti
+  - title: Topa Inca Yupanqui (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Topa_Inca_Yupanqui
+  - title: Huayna Capac (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Huayna_Capac
+  - title: Inca (Britannica)
+    url: https://www.britannica.com/topic/Inca
+steps:
+  - title: Pachacuti and the conquest of the central Andes
+    date: about 1438–1463
+    when: "1438"
+    borders: "1463"
+    countries: [pe, bo]
+    body:
+      - "Before the 15th century the Incas were one of many small polities in the southern highlands of Peru, centred on the valley of Cusco. By their own account, they became an empire after the Chanka attacked Cusco and Cusi Yupanqui, a younger son of the ruler Viracocha Inca, defeated them. He took the name Pachacuti (“turner of the world”), rebuilt Cusco as an imperial capital and began to conquer his neighbours, together with his brother Cápac Yupanqui."
+      - "The Incas subdued the peoples of the Apurímac and the Vilcas region, the Soras and Lucanas, and then turned to the rich kingdoms of the Aymara-speaking Colla and Lupaca around Lake Titicaca, playing one against the other. The Colla, defeated at the battle of Ayaviri and in their capital Hatun Colla, rose again later and were crushed. Cápac Yupanqui led an army north through the central highlands, past Jauja and Huánuco, as far as Cajamarca; Pachacuti, by one account fearing his brother’s success, had him executed on his return."
+    facts:
+      - [Chanka war, "about 1438 (traditional date)"]
+      - [Pachacuti’s reign, "about 1438–1471"]
+      - [Conquests, "central Peru and the Titicaca basin"]
+    markers:
+      - kind: capital
+        side: inca
+        name: Cusco
+        date: about 1438
+        text: The Inca capital, rebuilt by Pachacuti as the centre of the empire.
+        lonlat: [-71.968, -13.517]
+      - kind: battle
+        side: inca
+        name: Hatun Colla
+        date: about 1450s
+        text: The capital of the Colla kingdom north-west of Lake Titicaca, taken by the Incas.
+        lonlat: [-70.200, -15.630]
+      - kind: event
+        side: inca
+        name: Chucuito
+        date: about 1450s
+        text: The capital of the Lupaca kingdom, which allied with the Incas against the Colla and was later absorbed.
+        lonlat: [-69.890, -15.890]
+        lp: b
+      - kind: taken
+        side: inca
+        name: Vilcas Huamán
+        date: about 1440s
+        text: Conquered from the Chanka region’s neighbours and made an Inca provincial centre.
+        lonlat: [-73.954, -13.653]
+        lp: l
+      - kind: taken
+        side: inca
+        name: Cajamarca
+        date: about 1460
+        text: The northern limit of Cápac Yupanqui’s campaign.
+        lonlat: [-78.513, -7.164]
+    arrows:
+      - side: inca
+        label: Cápac Yupanqui
+        via: [[-72.300, -13.500], [-74.200, -13.000], [-75.500, -11.700], [-76.400, -9.900], [-78.400, -7.300]]
+      - side: inca
+        label: Pachacuti
+        via: [[-71.800, -13.700], [-71.000, -14.400], [-70.500, -15.100], [-70.250, -15.580]]
+    areas:
+      - style: gained
+        side: inca
+        label: Inca conquests under Pachacuti
+        atoms: [PE-CUS, PE-APU, PE-AYA, PE-HUV, PE-PUN, PE-JUN]
+  - title: Topa Inca, from Quito to the Maule
+    date: about 1463–1493
+    when: "1470"
+    borders: "1493"
+    countries: [pe, ec, bo, ar, cl]
+    body:
+      - "Pachacuti’s son Topa Inca Yupanqui led the armies from about 1463 and ruled alone from 1471. In the north he conquered the Cañari and other peoples of what is now southern Ecuador and the Quito region, then came down to the coast and took the kingdom of Chimor, the largest state the Incas ever conquered, carrying its king Minchançaman and its craftsmen to Cusco. On the way back he took the coastal valleys of central Peru, among them the trading kingdom of Chincha, which submitted without a fight. The Chachapoya of the north-eastern cloud forests were also conquered, after hard fighting."
+      - "In the south Topa Inca put down a great revolt of the Colla, then led his armies across the altiplano of present-day Bolivia, through north-western Argentina and down into Chile, building roads, forts and storehouses. In central Chile the Incas met fierce resistance from the Mapuche (Picunche and others); after a battle near the Maule river, fought by one account for three days, the frontier was set at or near the Maule. Campaigns into the eastern lowlands, the Antisuyu, gained little."
+    facts:
+      - [Topa Inca’s reign, "about 1471–1493"]
+      - [Conquest of Chimor, "about 1470"]
+      - [Southern frontier, "the Maule river in central Chile"]
+    markers:
+      - kind: taken
+        side: inca
+        name: Chan Chan
+        date: about 1470
+        text: The capital of Chimor, taken by Topa Inca; its king and craftsmen were taken to Cusco.
+        lonlat: [-79.075, -8.106]
+      - kind: taken
+        side: inca
+        name: Tumebamba
+        date: about 1460s–1470s
+        text: The Cañari country, where Topa Inca and later Huayna Capac built a northern capital.
+        lonlat: [-79.005, -2.900]
+      - kind: event
+        side: inca
+        name: Chincha
+        date: about 1470s
+        text: The trading kingdom of the south coast submitted to the Incas.
+        lonlat: [-76.130, -13.420]
+        lp: l
+      - kind: battle
+        side: an
+        name: Maule river
+        date: about 1480s
+        text: Inca troops fought the Mapuche here; the river became the southern frontier of the empire.
+        lonlat: [-72.000, -35.600]
+      - kind: event
+        side: inca
+        name: Tucumán
+        date: about 1480s
+        text: The Incas built forts and roads through the valleys of north-western Argentina.
+        lonlat: [-66.050, -26.400]
+    arrows:
+      - side: inca
+        label: Topa Inca
+        via: [[-72.200, -13.400], [-75.500, -11.300], [-78.400, -7.000], [-79.100, -3.000], [-78.500, -0.400]]
+      - side: inca
+        label: Topa Inca
+        via: [[-78.900, -1.500], [-80.200, -4.500], [-79.150, -8.000], [-77.100, -12.000], [-76.150, -13.350]]
+      - side: inca
+        label: Topa Inca
+        via: [[-71.000, -15.000], [-67.500, -19.500], [-66.000, -25.000], [-69.800, -30.500], [-71.500, -35.000]]
+    areas:
+      - style: gained
+        side: inca
+        label: Inca conquests under Topa Inca
+        atoms: [EC-A, EC-F, EC-L, EC-H, EC-B, EC-X, EC-P, EC-Z, EC-O, EC-G, EC-SE, PE-TUM, PE-PIU, PE-LAM, PE-CAJ, PE-LAL, PE-ANC, PE-AMA, PE-LIM, PE-ICA, PE-ARE, PE-MOQ, PE-TAC, BO-L, BO-O, BO-P, BO-C, BO-H, BO-T, AR-Y, AR-A, AR-T, AR-K, AR-F, AR-J, AR-M, CL-AP, CL-TA, CL-AN, CL-AT, CL-CO, CL-VS, CL-RM, CL-LI, CL-ML]
+  - title: Huayna Capac and the frontier wars
+    date: about 1493–1527
+    when: "1500"
+    borders: "1527"
+    countries: [ec, co, pe, bo]
+    body:
+      - "Topa Inca’s death around 1493 was followed by a struggle over the succession, which his young son Huayna Capac won. Huayna Capac toured the empire, put down revolts, among them one of the Chachapoya, and spent much of his reign in the north, where Tumebamba and Quito grew into a second centre of the empire. For years his armies fought the Caranqui, Cayambe and their allies north of Quito, who held out in hilltop forts; the war ended with a massacre of the defeated at the lake of Yahuarcocha (“lake of blood”), and the Incas went on to the land of the Pasto in what is now southern Colombia."
+      - "In the south-east, Guaraní-speaking peoples from the Chaco, the Chiriguano, raided the Inca frontier in the 1520s, some of them in 1524–1526 with the Portuguese castaway Aleixo Garcia; Huayna Capac sent troops and strengthened forts such as Samaipata. Around 1527 Huayna Capac died in an epidemic, probably of a European disease spreading ahead of the Spaniards, as did his chosen heir. His sons Huáscar and Atahualpa then fought a civil war for the throne, just before Francisco Pizarro landed in 1532."
+    facts:
+      - [Huayna Capac’s reign, "about 1493–1527"]
+      - [Battle of Yahuarcocha, "about 1500–1520s (dates differ)"]
+      - [Chiriguano raids, "1520s"]
+      - [Huayna Capac’s death, "about 1527, in an epidemic"]
+    markers:
+      - kind: battle
+        side: inca
+        name: Yahuarcocha
+        date: about 1500–1520s
+        text: The Incas defeated the Caranqui and massacred the prisoners by the lake, named the “lake of blood”.
+        lonlat: [-78.105, 0.375]
+      - kind: capital
+        side: inca
+        name: Quito
+        date: about 1500–1527
+        text: Huayna Capac’s northern seat, where Atahualpa later held power.
+        lonlat: [-78.512, -0.220]
+        lp: l
+      - kind: event
+        side: inca
+        name: Chachapoyas
+        date: about 1500
+        text: Huayna Capac put down a revolt of the Chachapoya.
+        lonlat: [-77.870, -6.230]
+      - kind: battle
+        side: an
+        name: Chiriguano raids
+        date: 1520s
+        text: Guaraní-speaking raiders from the Chaco attacked the Inca frontier forts and valleys.
+        lonlat: [-64.200, -19.700]
+      - kind: held
+        side: inca
+        name: Samaipata
+        date: 1520s
+        text: An Inca fort and shrine on the south-eastern frontier, attacked by Chiriguano raiders.
+        lonlat: [-63.820, -18.178]
+        lp: t
+    arrows:
+      - side: inca
+        label: Huayna Capac
+        via: [[-79.000, -2.800], [-78.600, -1.200], [-78.400, 0.000], [-78.100, 0.350], [-77.600, 1.100]]
+      - side: an
+        label: Chiriguano
+        via: [[-62.500, -20.500], [-63.400, -20.000], [-64.200, -19.600]]
+    areas:
+      - style: gained
+        side: inca
+        label: Inca conquests under Huayna Capac
+        atoms: [EC-I, EC-C, CO-NAR]

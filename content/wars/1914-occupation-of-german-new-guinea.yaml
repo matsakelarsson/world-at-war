@@ -1,0 +1,178 @@
+id: occupation-of-german-new-guinea
+name: Occupation of German New Guinea
+start: "1914-09-11"
+end: "1914-12"
+tier: B
+summary: "The capture of Germany’s colony of New Guinea by the Australian Naval and Military Expeditionary Force (AN&MEF) in the first months of the First World War. German New Guinea, run from Rabaul on New Britain (then Neupommern), took in north-eastern New Guinea (Kaiser-Wilhelmsland), the Bismarck Archipelago, Bougainville and the German islands of Micronesia; its wireless stations served the German East Asia Squadron. At Britain’s request Australia raised a force of about 2,000 men under Colonel William Holmes, which sailed from Sydney on 19 August 1914. On 11 September naval reservists landed at Kabakaul and Herbertshöhe (Kokopo) and fought their way inland to the wireless station at Bita Paka against German reservists and Melanesian police; seven Australians were killed, the first Australian deaths of the war. Rabaul was occupied without a fight. After the Australians brought up a field gun to Toma, where the Germans had withdrawn, Governor Eduard Haber signed terms of surrender on 17 September. The submarine AE1 disappeared with its 35 crew on 14 September. Madang, the rest of the Bismarck Archipelago, Bougainville and Nauru were occupied by the end of 1914, while Japan took the islands north of the equator. Australia governed the territory under military rule until 1921 and then as a League of Nations mandate."
+countries: [pg, au, de, nr]
+sides:
+  - id: au
+    name: Australia (the Australian Naval and Military Expeditionary Force)
+    polities: [australia, territory-of-new-guinea]
+    ink: navy
+    moves: Australian moves
+    success: Australian success
+  - id: de
+    name: Germany (German New Guinea, with Melanesian police)
+    polities: [germany, german-new-guinea]
+    ink: slate
+    moves: German moves
+    success: German success
+notes:
+  - "Casualties at Bita Paka are usually given as 7 Australians killed and 5 wounded (some accounts count six killed), and on the German side one German and about 30 Melanesian police killed and one German and ten Melanesians wounded. The Melanesian police had been recruited, often from distant islands, by the colonial government; their part in the fighting is little recorded."
+  - The wreck of AE1 was found in December 2017 in deep water off the Duke of York Islands; the cause of its loss is still unknown. The marker is approximate.
+  - Under the terms of 17 September German officials who took an oath of neutrality could stay at their posts, and German planters kept their property until it was expropriated after the war.
+sources:
+  - title: Australian Naval and Military Expeditionary Force (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Australian_Naval_and_Military_Expeditionary_Force
+  - title: Battle of Bita Paka (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Bita_Paka
+  - title: Siege of Toma (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Toma
+  - title: HMAS AE1 (Wikipedia)
+    url: https://en.wikipedia.org/wiki/HMAS_AE1
+  - title: Australian Naval and Military Expeditionary Force (Australian War Memorial)
+    url: https://www.awm.gov.au/articles/encyclopedia/anmef
+  - title: German New Guinea (Wikipedia)
+    url: https://en.wikipedia.org/wiki/German_New_Guinea
+steps:
+  - title: Bita Paka, Rabaul and Toma
+    date: September 1914
+    when: "1914-09-11"
+    borders: "1914-09-21"
+    countries: [pg, au, de]
+    view:
+      center: [152.25, -4.28]
+      size: [60, 46]
+    body:
+      - "Germany had claimed north-eastern New Guinea and the Bismarck Archipelago in 1884 and governed them from 1899 directly, from Herbertshöhe and from 1910 Rabaul. A few hundred German officials, missionaries and planters ran copra plantations worked by contract labourers recruited across the islands. When war came in August 1914 the colony had no regular troops, only some 50 German reservists and a few hundred Melanesian police. Britain asked Australia to seize its wireless stations, and the AN&MEF, a battalion of infantry and 500 naval reservists and ex-sailors, sailed from Sydney on 19 August, escorted by HMAS Australia and other ships of the new Royal Australian Navy."
+      - "On 11 September naval reservists landed at Kabakaul and Herbertshöhe. A party under Lieutenant Rowland Bowen advanced about 7 kilometres inland along the road to the wireless station at Bita Paka, through jungle where German reservists and police had dug trenches and laid ambushes. Able Seaman William Williams was mortally wounded, the first Australian casualty of the war, and the medical officer Captain Brian Pockley was killed while treating him; Lieutenant-Commander Charles Elwell was killed leading a charge. By evening the station was taken, its commander, Hauptmann Hans Wuchert, captured, and seven Australians were dead; one German and about 30 Melanesian police were killed."
+      - "Rabaul was occupied without resistance, and the British flag was raised there on 13 September. Governor Eduard Haber had withdrawn with the rest of his men to Toma, inland in the hills. On 14 September an Australian column with a 12-pounder gun approached Toma while HMAS Encounter shelled the ridge nearby, and Haber came to negotiate. He signed terms of surrender at Herbertshöhe on 17 September, and the last 40 German soldiers and 110 Melanesian police surrendered on 21 September. On 14 September the submarine AE1, patrolling off the Duke of York Islands, vanished with all 35 men aboard."
+    facts:
+      - [Landings at Kabakaul and Herbertshöhe, "11 September 1914"]
+      - [Battle of Bita Paka, "11 September 1914"]
+      - [AE1 lost, "14 September 1914, 35 dead"]
+      - [Terms of surrender signed, "17 September 1914"]
+    markers:
+      - kind: battle
+        side: au
+        name: Bita Paka
+        date: 11 September 1914
+        text: Australian naval reservists fought their way inland and took the German wireless station; seven Australians were killed.
+        lonlat: [152.299, -4.407]
+        lp: r
+      - kind: event
+        side: au
+        name: Kabakaul
+        date: 11 September 1914
+        text: Landing place of the naval reservists who advanced on Bita Paka (marker approximate).
+        lonlat: [152.33, -4.34]
+        lp: r
+      - kind: taken
+        side: au
+        name: Herbertshöhe (Kokopo)
+        date: 11 September 1914
+        text: The former capital, occupied the first day; Haber signed the terms of surrender here on 17 September.
+        lonlat: [152.27, -4.35]
+        lp: l
+      - kind: taken
+        side: au
+        name: Rabaul
+        date: 11–13 September 1914
+        text: The capital of German New Guinea, occupied without resistance.
+        lonlat: [152.17, -4.20]
+        lp: l
+      - kind: siege
+        side: au
+        name: Toma
+        date: 14–21 September 1914
+        text: The governor’s last refuge inland; the Germans surrendered after the Australians brought up a field gun (marker approximate).
+        lonlat: [152.15, -4.39]
+        lp: l
+      - kind: event
+        side: de
+        name: AE1 lost
+        date: 14 September 1914
+        text: The Australian submarine disappeared with all 35 men while patrolling off the Duke of York Islands (marker approximate).
+        lonlat: [152.43, -4.13]
+        lp: r
+    arrows:
+      - side: au
+        label: Bowen
+        via: [[152.33, -4.34], [152.32, -4.37], [152.30, -4.40]]
+      - side: au
+        label: To Toma
+        via: [[152.27, -4.35], [152.22, -4.37], [152.16, -4.385]]
+      - side: de
+        label: Haber
+        via: [[152.18, -4.22], [152.17, -4.30], [152.155, -4.38]]
+  - title: The rest of the colony
+    date: September – December 1914
+    when: "1914-09-24"
+    borders: "1914-12-31"
+    countries: [pg, au, de, nr]
+    body:
+      - "The Australians then spread out across the colony. On 24 September troops landed at Friedrich-Wilhelmshafen (Madang), the main German station on the New Guinea mainland. In October they took over Käwieng (Kavieng) on New Ireland, and in November they occupied the Admiralty Islands and Nauru, where HMAS Melbourne had earlier destroyed the wireless station and whose phosphate deposits Britain and Australia later shared. Kieta on Bougainville was occupied in December, and patrols up the Sepik River raised the flag at Angoram. North of the equator, by agreement with Britain, the islands were left to the Japanese navy, which had occupied them in October."
+      - "Not all Germans surrendered. Hauptmann Hermann Detzner, a surveyor working near the border with British Papua, stayed in the interior of the Huon Peninsula with a small party of Melanesian police throughout the war and gave himself up only in January 1919. Australia ran the territory under a military administration that kept German law and the plantation system, including the flogging of labourers, until 1921, when it became the League of Nations Mandated Territory of New Guinea under Australian civil rule; German property was expropriated and German settlers deported."
+    facts:
+      - [Madang occupied, "24 September 1914"]
+      - [Nauru occupied, "November 1914"]
+      - [Kieta (Bougainville) occupied, "December 1914"]
+      - [Detzner surrenders, "January 1919"]
+      - [Mandate of New Guinea begins, "9 May 1921"]
+    markers:
+      - kind: taken
+        side: au
+        name: Friedrich-Wilhelmshafen (Madang)
+        date: 24 September 1914
+        text: The main German station on the mainland, occupied by Australian troops.
+        lonlat: [145.79, -5.22]
+      - kind: taken
+        side: au
+        name: Käwieng (Kavieng)
+        date: October 1914
+        text: The German station on New Ireland.
+        lonlat: [150.80, -2.57]
+      - kind: taken
+        side: au
+        name: Lorengau (Admiralty Islands)
+        date: November 1914
+        text: Australian troops occupied Manus and the Admiralty Islands.
+        lonlat: [147.27, -2.03]
+      - kind: taken
+        side: au
+        name: Kieta
+        date: December 1914
+        text: The German station on Bougainville.
+        lonlat: [155.63, -6.22]
+      - kind: taken
+        side: au
+        name: Nauru
+        date: November 1914
+        text: The phosphate island, then part of the German Marshall Islands Protectorate; its wireless station had been destroyed by HMAS Melbourne.
+        lonlat: [166.93, -0.53]
+      - kind: held
+        side: de
+        name: Detzner’s refuge
+        date: 1914–1919
+        text: Hermann Detzner and his party evaded capture in the interior of the Huon Peninsula until after the war (marker approximate).
+        lonlat: [146.80, -6.40]
+      - kind: capital
+        side: au
+        name: Rabaul
+        date: 1914–1921
+        text: Seat of the Australian military administration.
+        lonlat: [152.17, -4.20]
+        lp: b
+    arrows:
+      - side: au
+        via: [[152.10, -4.15], [150.00, -4.60], [147.50, -5.10], [145.85, -5.20]]
+      - side: au
+        via: [[152.20, -4.10], [151.40, -3.20], [150.85, -2.60]]
+      - side: au
+        via: [[152.30, -4.20], [153.80, -5.00], [155.00, -5.80], [155.60, -6.20]]
+    areas:
+      - style: occupied
+        side: au
+        label: "Occupied by Australia by the end of 1914 (in practice the coastal stations; much of the interior was outside any colonial control)"
+        atoms: [PG-EBR, PG-WBK, PG-NIK, PG-MRL, PG-NSB, PG-MPM, PG-MPL, PG-ESW, PG-SAN, NR-01, NR-02, NR-03, NR-04, NR-05, NR-06, NR-07, NR-08, NR-09, NR-10, NR-11, NR-12, NR-13, NR-14]

@@ -1,0 +1,129 @@
+id: berbice-slave-uprising
+name: Berbice slave uprising
+start: "1763-02-23"
+end: "1764-04-15"
+tier: B
+summary: "A rising of enslaved Africans in the Dutch colony of Berbice, in today’s Guyana, which for most of a year drove the planters from all but the mouth of the Berbice river. In 1762 the colony, run by the Society of Berbice, had about 3,800 enslaved Africans, some 250 enslaved Indigenous people and fewer than 350 Europeans; harsh treatment and the food shortages of the Seven Years’ War had already sparked revolts. On 23 February 1763 the enslaved people of Magdalenenburg on the Canje rose, and on 27 February those of Hollandia on the Berbice, where Coffy (Kofi), an Akan-born cooper, organised them; the rising spread from estate to estate. The governor, Wolfert Simon van Hoogenheim, abandoned Fort Nassau and held out near the coast with a few soldiers and sailors. Coffy proclaimed himself governor of Berbice and offered to divide the colony, but the rebels split, Coffy took his own life, and Dutch reinforcements, troops from Suriname and Sint Eustatius, a Barbadian force and Kalina and Lokono fighters recovered the colony by April 1764. Some 1,800 rebels died, and well over a hundred were executed. Coffy is a national hero of Guyana, and 23 February is its Republic Day."
+countries: [gy, nl]
+sides:
+  - id: br
+    name: Berbice rebels (Coffy, Accara, Atta and others)
+    polities: [berbice-rebels]
+    ink: magenta
+    moves: Rebel moves
+    success: Rebel success
+  - id: nl
+    name: Dutch colony of Berbice (with troops from Suriname and the Netherlands, Barbadian volunteers and Kalina and Lokono allies)
+    polities: [dutch-guiana, dutch-republic]
+    ink: orange
+    moves: Dutch moves
+    success: Dutch success
+notes:
+  - "The rising is known mainly from Governor van Hoogenheim’s journals and letters, the trial records and Coffy’s own letters, written for him in Dutch. Historians differ on some dates, on the numbers of rebels (about 2,500–3,000 at the height of the rising) and on the number executed (from about 75 to over 120)."
+  - Plantation positions on the map are approximate. Berbice is shown as part of Dutch Guiana; it was a separate colony until it was joined to British Guiana in 1831.
+sources:
+  - title: Berbice Rebellion (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Berbice_Rebellion
+  - title: Cuffy (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Cuffy
+  - title: Fort Nassau (Guyana) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Fort_Nassau_(Guyana)
+  - title: "Nassau fort, Berbice (Atlas of Mutual Heritage)"
+    url: https://www.atlasofmutualheritage.nl/page/1922/nassau-fort-berbice
+steps:
+  - title: The rising and Coffy’s Berbice
+    date: February – May 1763
+    when: "1763-02-23"
+    borders: "1763-05-31"
+    countries: [gy, nl]
+    body:
+      - "Berbice was a colony of plantations strung along the Berbice and Canje rivers, owned by the Society of Berbice in Amsterdam and by private planters, with a garrison of a few dozen soldiers at Fort Nassau, far up the river. In 1762 a revolt on the Goed Fortuin estate had been put down with the help of Kalina and Lokono fighters. On 23 February 1763 the enslaved people of Magdalenenburg on the Canje rose and burned the house; Dutch troops and Kalina warriors killed many of them. Four days later those of Hollandia, on the upper Berbice, rose under Coffy, who organised his followers as a military force, and the rising spread down the river from estate to estate as planters fled."
+      - "With only 18 men at Fort Nassau, van Hoogenheim burned it and fell back down the river. Europeans who surrendered at the Peerboom estate on the promise of safe conduct were killed. The governor made his stand at the Dageraad estate near the river mouth, where a ship brought 100 soldiers from Suriname at the end of March, while the rebels held the rest of the colony. Coffy took the title of governor of Berbice, with Accara as his chief commander, and tried to keep the estates working to feed his people. In April he wrote to van Hoogenheim that he had not wanted war and proposed to divide the colony, the Europeans keeping the coast and the Africans the interior. The governor played for time, saying that only Amsterdam could decide. Rebel attacks on Dageraad, one of them led by Accara with 300 to 400 men, did not drive the Dutch out."
+    facts:
+      - [Rising begins, "23 February 1763, Magdalenenburg; 27 February, Hollandia"]
+      - [Population in 1762, "about 3,800 enslaved Africans, 250 enslaved Indigenous people, 350 Europeans"]
+      - [Rebels, "about 2,500–3,000 at the height of the rising"]
+    markers:
+      - kind: event
+        side: br
+        name: Magdalenenburg (Canje)
+        date: 23 February 1763
+        text: The rising began on this Canje estate; it was put down, but four days later the Berbice estates rose.
+        lonlat: [-57.42, 6.02]
+      - kind: event
+        side: br
+        name: Hollandia
+        date: 27 February 1763
+        text: The enslaved people of this upper Berbice estate rose under Coffy (position approximate).
+        lonlat: [-57.70, 5.65]
+        lp: l
+      - kind: taken
+        side: br
+        name: Fort Nassau
+        date: March 1763
+        text: The seat of the colony, burned and abandoned by the governor as the rebels advanced.
+        lonlat: [-57.662, 5.753]
+        lp: l
+      - kind: held
+        side: nl
+        name: Dageraad
+        date: March 1763 – 1764
+        text: The estate near the coast where van Hoogenheim held out with soldiers and sailors (position approximate).
+        lonlat: [-57.56, 6.12]
+        lp: l
+    arrows:
+      - side: br
+        label: Rising spreads
+        phase: 1
+        via: [[-57.70, 5.62], [-57.67, 5.75], [-57.63, 5.90], [-57.58, 6.05]]
+      - side: nl
+        label: Van Hoogenheim
+        phase: 1
+        via: [[-57.64, 5.76], [-57.62, 5.90], [-57.57, 6.10]]
+    areas:
+      - style: occupied
+        side: br
+        label: Held by the rebels (approximate)
+        polygon: [[-57.85, 5.50], [-57.55, 5.50], [-57.30, 5.80], [-57.38, 6.08], [-57.55, 6.08], [-57.70, 5.95], [-57.85, 5.75]]
+  - title: Division and reconquest
+    date: May 1763 – April 1764
+    when: "1763-05"
+    borders: "1764-04-15"
+    countries: [gy, nl]
+    body:
+      - "The rebel leaders fell out. Atta and other captains turned against Coffy; in the fighting that followed Coffy, defeated, took his own life, and Atta took the lead. News of the rising reached the Netherlands in May, and the States General and the Amsterdam merchants sent ships and some 600 soldiers. Help also came from Sint Eustatius and from Barbados, whose merchant Gedney Clarke sent several hundred men, and Kalina and Lokono fighters raided rebel camps and caught fugitives for bounties."
+      - "Around the turn of 1764 the reinforcements took the offensive up the Berbice and Canje. Weakened by division and hunger, the rebel bands were defeated one by one; many died in the forest, and many surrendered. Atta was captured, and Accara changed sides and helped the Dutch take the last leader, Accabre, on 15 April 1764. Trials followed: by different counts between about 75 and 128 people were executed, many by burning or breaking on the wheel. Some 1,800 rebels had died, and by late 1764 the colony had about 3,370 enslaved people and 115 Europeans. Accara was pardoned and later served against the maroons of Suriname. After Guyana became a republic on 23 February 1970, the date of the rising was made Republic Day, and the 1763 Monument to Coffy stands in Georgetown."
+    facts:
+      - [Dutch reinforcements, "about 600 soldiers from the Netherlands, arriving around the turn of 1764"]
+      - [Last rebel leader captured, "Accabre, 15 April 1764"]
+      - [Executed, "about 75–128 (counts differ)"]
+    markers:
+      - kind: held
+        side: nl
+        name: Dageraad
+        date: 1764
+        text: The base for the Dutch counter-offensive up the river.
+        lonlat: [-57.56, 6.12]
+        lp: l
+      - kind: taken
+        side: nl
+        name: Fort Nassau
+        date: early 1764
+        text: The upper river was retaken; the fort was not rebuilt, and the colony’s seat later moved to New Amsterdam near the mouth.
+        lonlat: [-57.662, 5.753]
+        lp: l
+      - kind: event
+        side: nl
+        name: Upper Berbice
+        date: 15 April 1764
+        text: The last rebel leader, Accabre, was captured with the help of Accara (position approximate).
+        lonlat: [-57.78, 5.45]
+        lp: l
+    arrows:
+      - side: nl
+        label: Dutch counter-offensive
+        phase: 1
+        via: [[-57.56, 6.14], [-57.62, 5.95], [-57.67, 5.75], [-57.76, 5.48]]
+      - side: nl
+        phase: 1
+        via: [[-57.50, 6.20], [-57.43, 6.05], [-57.35, 5.85]]

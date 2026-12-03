@@ -1,0 +1,458 @@
+id: dutch-invasions-of-brazil
+name: Dutch invasions of Brazil
+start: "1624-05-08"
+end: "1654-01-26"
+tier: A
+summary: "The thirty-year struggle for the sugar coast of north-eastern Brazil between the Dutch West India Company (WIC) and the Portuguese, the Brazilian front of the worldwide Dutch–Portuguese war. Founded in 1621 to make war and trade in the Atlantic against the Iberian monarchy, which then ruled Portugal, the Company took Salvador, the capital of Brazil, in May 1624 but lost it to a Spanish–Portuguese fleet a year later. In 1630 it conquered Olinda and Recife in Pernambuco, the richest sugar captaincy, and after years of guerrilla war held the coast from the São Francisco River to Ceará. Under Johan Maurits of Nassau-Siegen (1637–1644) Dutch Brazil had its own capital, Mauritsstad, tolerated Catholics and Jews, and imported enslaved Africans from Angola and the Gold Coast. In June 1645 Portuguese-Brazilian planters, with the Potiguara leader Felipe Camarão and the Black commander Henrique Dias, rose against the Company; they confined the Dutch to Recife and the coastal forts and defeated them twice at Guararapes in 1648 and 1649. With the Dutch Republic at war with England, a Portuguese fleet blockaded Recife, which surrendered on 26 January 1654. In the Treaty of The Hague of 1661 the Republic gave up its claim to Brazil for an indemnity of 4 million cruzados."
+countries: [br, nl, pt, es]
+sides:
+  - id: nl
+    name: Dutch Republic (West India Company), with Potiguara and Tarairiu allies
+    polities: [dutch-republic, dutch-brazil, tarairiu]
+    ink: orange
+    moves: Dutch moves
+    success: Dutch success
+  - id: pt
+    name: Portugal and the State of Brazil (with Spain until 1640; Camarão’s Potiguara and Henrique Dias’s Black regiment)
+    polities: [brazil, portugal, spain, grao-para-maranhao]
+    ink: green
+    moves: Portuguese and Brazilian moves
+    success: Portuguese and Brazilian success
+notes:
+  - "From 1580 to 1640 Portugal and its empire were ruled by the kings of Spain (the Iberian Union), and the Dutch Republic, at war with Spain, treated Portuguese Brazil as enemy territory. The fleets of 1625, 1631 and 1639 were Spanish and Portuguese together. After Portugal’s break with Spain in December 1640, Spain took no part in Brazil."
+  - "The armies were small and mixed. The Company’s soldiers were Dutch, German, French, English and Scandinavian mercenaries; the Portuguese side relied on Brazilian-born settlers, Indigenous fighters and free and enslaved Africans. Indigenous peoples fought on both sides: many Potiguara, under Pedro Poti and Antônio Paraupaba, and the Tarairiu of Janduí allied with the Dutch, while Felipe Camarão’s Potiguara fought for Portugal. Numbers for battles come mostly from the victors’ reports and differ between Dutch and Portuguese sources."
+  - "Brazilian historians often call the rising of 1645–1654 the Pernambucan Insurrection (Insurreição Pernambucana) or the War of Divine Freedom. Domingos Fernandes Calabar, who went over to the Dutch in 1632, was long remembered in Brazil as a traitor; some modern writers see him differently. Thirty of the victims of the killings at Cunhaú and Uruaçu in 1645 were canonised by the Catholic Church in 2017 as the Martyrs of Natal."
+  - The base map shows Dutch Brazil from 1630 to 1654. The Company held mainly the coastal sugar lands and forts; the outline in the step on Dutch Brazil at its height is approximate.
+sources:
+  - title: Dutch Brazil (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Dutch_Brazil
+  - title: Dutch–Portuguese War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Dutch%E2%80%93Portuguese_War
+  - title: Capture of Bahia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Capture_of_Bahia
+  - title: Recapture of Bahia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Recapture_of_Bahia
+  - title: Battle of Abrolhos (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Abrolhos
+  - title: John Maurice, Prince of Nassau-Siegen (Wikipedia)
+    url: https://en.wikipedia.org/wiki/John_Maurice,_Prince_of_Nassau-Siegen
+  - title: First Battle of Guararapes (Wikipedia)
+    url: https://en.wikipedia.org/wiki/First_Battle_of_Guararapes
+  - title: Second Battle of Guararapes (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Second_Battle_of_Guararapes
+  - title: Treaty of The Hague (1661) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Treaty_of_The_Hague_(1661)
+  - title: Insurreição Pernambucana (Portuguese Wikipedia)
+    url: https://pt.wikipedia.org/wiki/Insurrei%C3%A7%C3%A3o_Pernambucana
+  - title: Dutch West India Company (Britannica)
+    url: https://www.britannica.com/topic/Dutch-West-India-Company
+steps:
+  - title: The West India Company takes Salvador
+    date: May 1624 – May 1625
+    when: "1624-05-08"
+    borders: "1625-05-01"
+    countries: [br, nl, pt, es]
+    body:
+      - "The Dutch Republic, fighting for its independence from Spain since 1568, chartered the West India Company in 1621, when the Twelve Years’ Truce ran out, to trade and make war in the Atlantic. Its directors chose Brazil, the world’s largest sugar producer and part of the Iberian monarchy since 1580, as their first target. A fleet of some 35 ships and 6,500 men under Jacob Willekens, with Piet Heyn as vice-admiral, appeared off Salvador, the capital of Brazil, on 8 May 1624. The militia fled, and by 10 May the Dutch held the city and had captured Governor Diogo de Mendonça Furtado, whom they sent to the Netherlands."
+      - "The settlers did not submit. Bishop Marcos Teixeira gathered about 1,400 Portuguese and 250 Indigenous fighters in a camp at Rio Vermelho, outside the city, and their ambushes kept the Dutch inside the walls; the Dutch governor, Johan van Dorth, was killed in one in June. Madrid and Lisbon answered with the largest fleet yet sent to the Americas, the Jornada dos Vassalos: some 52 ships and 12,500 Spanish, Portuguese and Neapolitan soldiers under Don Fadrique de Toledo. It reached the Bay of All Saints at the end of March 1625, landed and besieged the city, and on 30 April the Dutch garrison surrendered. A Dutch relief fleet arrived in late May, found the bay full of Iberian ships and sailed away to the Caribbean. The Company did not give up: Piet Heyn raided the shipping in the bay in 1627, and in September 1628 he captured the whole Spanish silver fleet at Matanzas in Cuba, a prize of some 11 million guilders that paid for the next expedition."
+    facts:
+      - [Salvador taken, "8–10 May 1624"]
+      - [Iberian relief fleet, "about 52 ships, 12,500 men"]
+      - [Dutch surrender, "30 April 1625"]
+      - [Silver fleet taken at Matanzas, "September 1628"]
+    markers:
+      - kind: taken
+        side: pt
+        name: Salvador
+        date: 30 April 1625
+        text: The capital of Brazil, taken by the West India Company on 10 May 1624 and retaken by Don Fadrique de Toledo’s Spanish–Portuguese army after a month’s siege.
+        lonlat: [-38.510, -12.971]
+      - kind: event
+        side: nl
+        name: Bay of All Saints
+        date: 8 May 1624
+        text: The Dutch fleet of Willekens and Piet Heyn entered the bay and landed troops north of the city.
+        lonlat: [-38.62, -12.85]
+        lp: l
+    arrows:
+      - side: nl
+        label: Willekens and Heyn, 1624
+        phase: 1
+        via: [[-36.80, -10.60], [-37.70, -12.00], [-38.35, -12.75], [-38.50, -12.95]]
+      - side: pt
+        label: Fadrique de Toledo, 1625
+        phase: 2
+        via: [[-36.60, -11.40], [-37.80, -12.90], [-38.40, -13.05], [-38.55, -12.95]]
+  - title: The fall of Olinda and Recife
+    date: February 1630 – November 1631
+    when: "1630-02-15"
+    borders: "1631-11-24"
+    countries: [br, nl, pt, es]
+    view:
+      center: [-34.90, -7.98]
+      size: [70, 70]
+    body:
+      - "The Company’s second target was Pernambuco, the richest sugar captaincy, with its capital Olinda on a hill and its port, Recife, on a sandbar below. A fleet of 67 ships and about 7,000 men under Hendrick Lonck, with Colonel Diederik van Waerdenburgh commanding the troops, landed at Pau Amarelo, north of Olinda, on 15 February 1630. Olinda fell the next day. The governor, Matias de Albuquerque, had few soldiers; he burned the ships and sugar warehouses in Recife’s harbour so the Dutch could not have them, and the forts of São Jorge and São Francisco held out until early March."
+      - "Albuquerque then withdrew inland and built the Arraial do Bom Jesus, a fortified camp between Recife and Olinda, and from it companies of settlers, Indigenous fighters and Africans, the companhias de emboscada, ambushed every Dutch party that left the towns. The Dutch were hemmed in on the coast for two years and depended on food shipped from Europe. On 12 September 1631 a Spanish–Portuguese fleet under Antonio de Oquendo met the Dutch fleet of Adriaen Pater off the Abrolhos Banks, far to the south; the battle was indecisive, Pater was killed when his flagship burned, and Oquendo landed reinforcements in the north-east. Unable to defend both towns, the Dutch burned Olinda in November 1631 and made Recife their capital."
+    facts:
+      - [Landing at Pau Amarelo, "15 February 1630"]
+      - [Olinda taken, "16 February 1630"]
+      - [Recife’s forts surrender, "early March 1630"]
+      - [Battle of the Abrolhos, "12 September 1631"]
+      - [Olinda burned by the Dutch, "November 1631"]
+    markers:
+      - kind: event
+        side: nl
+        name: Pau Amarelo
+        date: 15 February 1630
+        text: The Dutch army landed on the beach here, north of Olinda.
+        lonlat: [-34.830, -7.913]
+      - kind: taken
+        side: nl
+        name: Olinda
+        date: 16 February 1630
+        text: The capital of Pernambuco, taken the day after the landing and burned by the Dutch in November 1631.
+        lonlat: [-34.855, -8.010]
+      - kind: taken
+        side: nl
+        name: Recife
+        date: March 1630
+        text: The sugar port on its sandbar; its forts of São Jorge and São Francisco surrendered in early March, and it became the capital of Dutch Brazil.
+        lonlat: [-34.871, -8.063]
+        lp: b
+      - kind: held
+        side: pt
+        name: Arraial do Bom Jesus
+        date: 1630–1635
+        text: Matias de Albuquerque’s fortified camp, the centre of the resistance (position approximate).
+        lonlat: [-34.912, -8.036]
+        lp: l
+    arrows:
+      - side: nl
+        label: Waerdenburgh
+        via: [[-34.80, -7.85], [-34.832, -7.915], [-34.85, -7.97], [-34.855, -8.005]]
+      - side: nl
+        via: [[-34.855, -8.015], [-34.862, -8.04], [-34.870, -8.058]]
+      - side: pt
+        label: Albuquerque
+        via: [[-34.875, -8.055], [-34.895, -8.045], [-34.910, -8.037]]
+  - title: The war of the sugar country
+    date: 1632–1636
+    when: "1635-06"
+    borders: "1635-07-22"
+    countries: [br, nl, pt, es]
+    body:
+      - "In April 1632 Domingos Fernandes Calabar, a mixed-race Brazilian who knew the coast and the trails, went over to the Dutch, and with his guidance they began to break out of Recife. They sacked Igarassu, took the island of Itamaracá, where they had built Fort Orange, and moved north: the Fort of the Three Kings at the mouth of the Rio Grande surrendered in December 1633 and was renamed Fort Keulen, and in December 1634 the forts at Cabedelo and the town of Filipéia, capital of Paraíba, fell; the town was renamed Frederikstad. Polish and German officers in Dutch service, among them Krzysztof Arciszewski and Sigismund von Schkoppe, led the land war."
+      - "The Arraial do Bom Jesus surrendered on 8 June 1635 after a three-month siege, and the fort of Nazaré at Cape Santo Agostinho in July. Matias de Albuquerque led several thousand settlers, with the people they held in slavery and their Indigenous allies, south towards Alagoas. On the way he retook Porto Calvo, where Calabar was captured; he was garrotted and quartered on 22 July 1635. Reinforcements from Spain under Luis de Rojas y Borja were beaten by Arciszewski at Mata Redonda on 18 January 1636, and Rojas was killed. From then on the Count of Bagnuolo, the Potiguara leader Felipe Camarão and the Black commander Henrique Dias waged a war of raids from Alagoas and Bahia, burning cane fields and mills in the Dutch-held country."
+    facts:
+      - [Calabar joins the Dutch, "April 1632"]
+      - [Rio Grande taken, "December 1633"]
+      - [Paraíba taken, "December 1634"]
+      - [Arraial do Bom Jesus surrenders, "8 June 1635"]
+      - [Calabar executed at Porto Calvo, "22 July 1635"]
+      - [Battle of Mata Redonda, "18 January 1636"]
+    markers:
+      - kind: taken
+        side: nl
+        name: Fort Keulen (Reis Magos)
+        date: December 1633
+        text: The Portuguese Fort of the Three Kings at the mouth of the Rio Grande (Natal), taken and renamed by the Dutch.
+        lonlat: [-35.196, -5.756]
+      - kind: taken
+        side: nl
+        name: Cabedelo and Frederikstad
+        date: December 1634
+        text: The forts at the mouth of the Paraíba river and the town of Filipéia (today João Pessoa), renamed Frederikstad.
+        lonlat: [-34.840, -6.970]
+      - kind: taken
+        side: nl
+        name: Itamaracá (Fort Orange)
+        date: 1631–1633
+        text: The island north of Recife, where the Dutch built Fort Orange in 1631 and took the Portuguese town in 1633.
+        lonlat: [-34.836, -7.811]
+      - kind: taken
+        side: nl
+        name: Arraial do Bom Jesus
+        date: 8 June 1635
+        text: Albuquerque’s camp surrendered after a three-month siege.
+        lonlat: [-34.912, -8.036]
+        lp: l
+      - kind: taken
+        side: nl
+        name: Nazaré
+        date: July 1635
+        text: The Portuguese fort at Cape Santo Agostinho, the last stronghold near Recife.
+        lonlat: [-34.960, -8.355]
+      - kind: taken
+        side: pt
+        name: Porto Calvo
+        date: July 1635
+        text: Retaken by Albuquerque on his retreat; Calabar, captured here, was executed on 22 July.
+        lonlat: [-35.398, -9.050]
+    arrows:
+      - side: nl
+        label: Dutch conquests in the north
+        via: [[-34.87, -8.05], [-34.80, -7.40], [-34.83, -6.97], [-35.05, -6.20], [-35.19, -5.78]]
+      - side: pt
+        label: Albuquerque’s retreat
+        via: [[-34.95, -8.10], [-35.10, -8.50], [-35.40, -9.05], [-35.85, -9.70]]
+  - title: Johan Maurits and the Count of Torre
+    date: 1637–1640
+    when: "1637-01-23"
+    borders: "1640-01-17"
+    countries: [br, nl, pt, es]
+    body:
+      - "Count Johan Maurits of Nassau-Siegen, a cousin of the stadtholder, arrived in Recife on 23 January 1637 as governor-general with fresh troops. Within weeks he defeated Bagnuolo near Porto Calvo and drove the Spanish–Portuguese forces back across the São Francisco River, where he built Fort Maurits at Penedo; his troops laid waste to Sergipe, and in November 1637 they took the Portuguese fort in Ceará, far to the north-west. The same year he sent a fleet that took São Jorge da Mina on the Gold Coast, to supply the plantations with enslaved Africans. In April 1638 Maurits landed outside Salvador with about 3,600 Dutch soldiers and 1,000 Indigenous allies. Bagnuolo and Governor Pedro da Silva held the city, and after a failed night assault on 18 May the Dutch re-embarked on 26 May, having lost several hundred men."
+      - "Spain and Portugal sent one more great armada, some 80 to 90 ships under the Portuguese Count of Torre, Fernando de Mascarenhas. It reached Bahia in early 1639, lost many men to disease, and sailed against Recife only in November. Between 12 and 17 January 1640, in four engagements off the coast between Itamaracá and the Rio Grande, a smaller Dutch fleet under Willem Loos, who was killed, and then Jacob Huygens prevented any landing near Recife, and the armada scattered to the Caribbean. Luís Barbalho Bezerra, put ashore with more than a thousand soldiers near Cape São Roque, marched back to Salvador through the Dutch-held country, a journey of some 2,000 km that took four months."
+    facts:
+      - [Johan Maurits arrives, "23 January 1637"]
+      - [Ceará taken, "November 1637"]
+      - [Siege of Salvador, "April – May 1638"]
+      - [Naval battles off Itamaracá and Paraíba, "12–17 January 1640"]
+    markers:
+      - kind: capital
+        side: nl
+        name: Recife and Mauritsstad
+        date: 1637–1644
+        text: The capital of Dutch Brazil, where Maurits built a new town on the island of Antônio Vaz.
+        lonlat: [-34.877, -8.063]
+      - kind: taken
+        side: nl
+        name: Porto Calvo
+        date: February – March 1637
+        text: Maurits defeated Bagnuolo’s army near the town and took its fort.
+        lonlat: [-35.398, -9.050]
+      - kind: event
+        side: nl
+        name: Fort Maurits (Penedo)
+        date: 1637
+        text: Built by the Dutch on the São Francisco River, the southern border of Dutch Brazil.
+        lonlat: [-36.586, -10.290]
+      - kind: taken
+        side: nl
+        name: Ceará
+        date: November 1637
+        text: The small Portuguese fort on the north coast, taken with the help of the local Indigenous people.
+        lonlat: [-38.527, -3.718]
+      - kind: held
+        side: pt
+        name: Salvador
+        date: April – May 1638
+        text: Bagnuolo and Pedro da Silva beat off Maurits’s siege and his assault of 18 May.
+        lonlat: [-38.510, -12.971]
+      - kind: naval
+        side: nl
+        name: Off Itamaracá and Paraíba
+        date: 12–17 January 1640
+        text: Four days of fighting in which the Dutch fleet kept the Count of Torre’s armada from landing near Recife.
+        lonlat: [-34.55, -7.40]
+      - kind: event
+        side: pt
+        name: Touros
+        date: January 1640
+        text: Luís Barbalho Bezerra’s troops landed near here and began their march back to Bahia (position approximate).
+        lonlat: [-35.461, -5.199]
+    arrows:
+      - side: nl
+        label: Maurits
+        phase: 1
+        via: [[-34.95, -8.10], [-35.40, -9.05], [-36.10, -9.90], [-36.55, -10.28]]
+      - side: nl
+        label: Maurits, 1638
+        phase: 2
+        via: [[-34.70, -8.20], [-35.20, -10.20], [-37.40, -12.50], [-38.45, -12.92]]
+      - side: pt
+        label: Count of Torre
+        phase: 3
+        via: [[-38.40, -13.00], [-36.80, -11.80], [-34.70, -9.50], [-34.40, -7.80], [-34.80, -5.50]]
+      - side: pt
+        label: Barbalho’s march
+        phase: 4
+        via: [[-35.46, -5.25], [-36.50, -6.50], [-37.80, -8.80], [-38.40, -11.00], [-38.50, -12.90]]
+  - title: Dutch Brazil at its height
+    date: 1640–1644
+    when: "1641-06-12"
+    borders: "1641-11-25"
+    countries: [br, nl, pt]
+    body:
+      - "On 1 December 1640 Portugal broke away from Spain and proclaimed the Duke of Braganza King João IV. The new king needed Dutch help against Spain, and on 12 June 1641 a ten-year truce was signed at The Hague, but it was to take effect overseas only after ratification. Maurits used the delay: his forces took Luanda in Angola in August 1641, the island of São Tomé, and on 25 November 1641 São Luís, capital of the State of Maranhão. The Company now claimed the coast from the São Francisco River to Maranhão, seven of Brazil’s fourteen captaincies, and the slave ports of Angola that supplied them."
+      - "Maurits governed a colony of perhaps 10,000 to 12,000 Europeans among a larger population of Portuguese settlers, Indigenous villages and enslaved Africans. On the island of Antônio Vaz he built a new town, Mauritsstad, with his palace of Vrijburg, gardens and an observatory. He brought painters, Frans Post and Albert Eckhout, and scientists, Georg Marcgrave and Willem Piso, whose work was the first systematic study of Brazil’s nature. Catholics were tolerated, and Jews, many of Portuguese origin, founded in Recife the Kahal Zur Israel, the first synagogue in the Americas. Tens of thousands of enslaved Africans were shipped in to work the sugar mills. Portuguese planters, many in debt to the Company for mills, slaves and loans, grew restless. In Maranhão settlers rose in September 1642 and forced the Dutch out of São Luís in February 1644. The directors, wanting profits rather than costly government, recalled Maurits, who left Recife in May 1644."
+    facts:
+      - [Portugal’s restoration, "1 December 1640"]
+      - [Truce of The Hague, "12 June 1641"]
+      - [São Luís do Maranhão taken, "25 November 1641"]
+      - [Dutch leave São Luís, "February 1644"]
+      - [Maurits leaves Brazil, "May 1644"]
+    link: { href: "#/war/dutch-occupation-of-luanda", text: The Dutch occupation of Luanda }
+    markers:
+      - kind: capital
+        side: nl
+        name: Mauritsstad
+        date: 1639–1654
+        text: Maurits’s new town on the island of Antônio Vaz beside Recife, with his palace of Vrijburg.
+        lonlat: [-34.877, -8.063]
+      - kind: taken
+        side: pt
+        name: São Luís
+        date: February 1644
+        text: The capital of the State of Maranhão, taken by the Dutch on 25 November 1641 and abandoned by them after the settlers’ rising.
+        lonlat: [-44.302, -2.530]
+      - kind: event
+        side: nl
+        name: Ceará
+        date: 1637–1644
+        text: The Dutch post on the north coast, destroyed by an Indigenous rising in 1644.
+        lonlat: [-38.527, -3.718]
+    arrows:
+      - side: nl
+        label: Fleet to Maranhão, 1641
+        via: [[-34.80, -7.90], [-35.00, -5.00], [-38.50, -3.30], [-42.00, -2.40], [-44.20, -2.45]]
+    areas:
+      - style: outline
+        side: nl
+        label: Coast held by the West India Company, 1641 (approximate)
+        polygon: [[-38.60, -3.60], [-37.30, -4.55], [-36.00, -4.95], [-35.15, -5.05], [-35.00, -6.00], [-34.78, -7.10], [-34.84, -8.00], [-35.10, -8.90], [-35.60, -9.60], [-36.40, -10.40], [-36.90, -10.80], [-37.30, -11.30], [-37.75, -11.10], [-37.10, -10.00], [-36.30, -9.20], [-35.75, -8.20], [-35.60, -7.00], [-35.80, -6.00], [-36.60, -5.55], [-38.00, -4.60], [-38.90, -3.85]]
+  - title: The rising of 1645
+    date: June 1645 – 1646
+    when: "1645-06-13"
+    borders: "1645-12-31"
+    countries: [br, nl, pt]
+    body:
+      - "In June 1645 Portuguese-Brazilian planters in Pernambuco rose against the Company, led by João Fernandes Vieira, a Madeira-born planter who owed it large sums, and André Vidal de Negreiros, a Paraíba-born officer sent from Bahia. Felipe Camarão and Henrique Dias came with their men from Bahia. King João IV, who did not want war with the Republic, disowned the rising in public while the governor-general in Salvador helped it in secret. On 3 August the rebels beat a Dutch column at Monte das Tabocas, near today’s Vitória de Santo Antão, and on 17 August they took the Dutch post at the Casa Forte sugar mill outside Recife."
+      - "Both sides killed prisoners and civilians. On 16 July 1645, at the sugar mill of Cunhaú in Rio Grande, and on 3 October at Uruaçu, Potiguara and Tarairiu allies of the Company, with the German agent Jacob Rabe, killed dozens of Portuguese settlers; the rebels in turn killed Dutch-allied Indigenous people and soldiers who surrendered. A Portuguese fleet that had landed troops at Tamandaré was destroyed by the Dutch there on 9 September, but by the end of 1645 the rebels had taken Serinhaém, Porto Calvo and Fort Maurits, and the Company held little more than Recife, Itamaracá, Paraíba and the Rio Grande forts. From a new camp, the Arraial Novo do Bom Jesus, the rebels besieged Recife. By mid-1646 its people were close to starving, until two supply ships, the Elisabeth and the Valk, arrived in June."
+    facts:
+      - [Rising begins, "June 1645"]
+      - [Battle of Monte das Tabocas, "3 August 1645"]
+      - [Casa Forte taken, "17 August 1645"]
+      - [Killings at Cunhaú and Uruaçu, "16 July and 3 October 1645"]
+      - [Naval battle of Tamandaré, "9 September 1645"]
+    markers:
+      - kind: battle
+        side: pt
+        name: Monte das Tabocas
+        date: 3 August 1645
+        text: The rebels under Fernandes Vieira ambushed and beat a Dutch column in the hills.
+        lonlat: [-35.290, -8.120]
+      - kind: held
+        side: nl
+        name: Recife
+        date: 1645–1654
+        text: Besieged by the rebels from 1645; the Dutch post at the Casa Forte mill, just outside, was taken on 17 August 1645.
+        lonlat: [-34.877, -8.063]
+      - kind: event
+        side: nl
+        name: Cunhaú
+        date: 16 July 1645
+        text: Some seventy Portuguese settlers were killed at Mass in the sugar mill’s chapel by Dutch-allied Potiguara and Tarairiu with Jacob Rabe.
+        lonlat: [-35.130, -6.380]
+      - kind: event
+        side: nl
+        name: Uruaçu
+        date: 3 October 1645
+        text: A second killing of Portuguese settlers held by the Dutch, near Natal.
+        lonlat: [-35.330, -5.800]
+      - kind: naval
+        side: nl
+        name: Tamandaré
+        date: 9 September 1645
+        text: A Dutch squadron destroyed the Portuguese fleet that had landed troops here.
+        lonlat: [-35.105, -8.760]
+      - kind: taken
+        side: pt
+        name: Fort Maurits (Penedo)
+        date: September 1645
+        text: The Dutch fort on the São Francisco River surrendered to the rebels.
+        lonlat: [-36.586, -10.290]
+    arrows:
+      - side: pt
+        label: Camarão and Dias from Bahia
+        via: [[-38.40, -12.60], [-37.60, -11.20], [-36.60, -10.10], [-35.70, -9.00], [-35.30, -8.30]]
+      - side: pt
+        label: Fernandes Vieira
+        via: [[-35.29, -8.12], [-35.10, -8.08], [-34.92, -8.05]]
+  - title: Guararapes
+    date: 1647–1649
+    when: "1648-04-19"
+    borders: "1649-02-19"
+    countries: [br, nl, pt]
+    body:
+      - "The Company struck back. In February 1647 Sigismund von Schkoppe occupied the island of Itaparica in the Bay of All Saints, threatening Salvador, and a large relief expedition of 41 ships and about 6,000 men sailed from the Netherlands in December 1647. Portugal answered by sending Francisco Barreto de Menezes, who had escaped from a Dutch prison, as commander of the rebels, and Salvador Correia de Sá sailed from Rio de Janeiro to retake Luanda, which he did in August 1648, cutting Dutch Brazil off from its supply of enslaved Africans."
+      - "With the new troops, von Schkoppe marched south from Recife in April 1648 with some 4,500 to 5,000 men to break the siege and open the road to the southern sugar districts. On 19 April Barreto’s army of about 2,200, with Fernandes Vieira, Vidal de Negreiros, Camarão and Dias commanding its divisions, met him in the narrow passes between the Guararapes hills and the swamps south of Recife, where the Dutch could not deploy their larger numbers. The Luso-Brazilians attacked from the woods and drove the Dutch back with heavy losses; von Schkoppe was wounded, and the Dutch fell back to Recife."
+      - "On 19 February 1649 a second Dutch army of about 3,500 under Colonel Johan van den Brincken marched to the same hills and took up position on the heights. Barreto attacked it in the afternoon heat, and it broke and fled; van den Brincken was killed, and the Dutch lost about a thousand dead and wounded by Portuguese counts, against a few hundred on the other side. The two battles of Guararapes, won by an army of settlers, Indigenous and African fighters, became a founding legend of the Brazilian army, which dates its birth to the first."
+    facts:
+      - [Itaparica occupied, "February – December 1647"]
+      - [First battle of Guararapes, "19 April 1648"]
+      - [Second battle of Guararapes, "19 February 1649"]
+      - [Luanda retaken by Portugal, "August 1648"]
+    markers:
+      - kind: battle
+        side: pt
+        name: Guararapes
+        date: 19 April 1648 and 19 February 1649
+        text: Barreto’s army twice defeated the Dutch between the hills and the swamps; van den Brincken was killed in the second battle.
+        lonlat: [-34.945, -8.155]
+      - kind: held
+        side: nl
+        name: Recife
+        date: 1645–1654
+        text: The besieged Dutch capital.
+        lonlat: [-34.877, -8.063]
+        lp: l
+      - kind: taken
+        side: nl
+        name: Itaparica
+        date: February 1647
+        text: Occupied by von Schkoppe to threaten Salvador, and abandoned in December 1647.
+        lonlat: [-38.680, -12.890]
+    arrows:
+      - side: nl
+        label: Von Schkoppe, 1647
+        phase: 1
+        via: [[-34.80, -8.20], [-35.80, -10.50], [-37.60, -12.60], [-38.62, -12.88]]
+      - side: nl
+        label: Von Schkoppe, 1648
+        phase: 2
+        via: [[-34.88, -8.07], [-34.91, -8.11], [-34.94, -8.15]]
+  - title: The fall of Recife and the peace of The Hague
+    date: 1649–1661
+    when: "1654-01-26"
+    borders: "1654-01-28"
+    countries: [br, nl, pt]
+    body:
+      - "In 1649 Portugal founded the Brazil Company (Companhia Geral do Comércio do Brasil), largely with the money of New Christian merchants, as the Jesuit António Vieira had urged; its armed convoys protected the sugar trade and supplied the rebels. The West India Company was nearly bankrupt, and the States General would not pay for a new war in Brazil, the more so after the First Anglo-Dutch War broke out in 1652 and tied down the Dutch navy in European waters."
+      - "On 20 December 1653 a Portuguese fleet of 77 ships, 13 of them warships, under Pedro Jacques de Magalhães arrived off Recife and blockaded it from the sea, while Barreto attacked the outer forts on land. In January the forts fell one after another. On 26 January 1654, at the Campina do Taborda outside Recife, the Dutch commanders signed a capitulation surrendering Recife, Itamaracá, Paraíba, the Rio Grande and Fernando de Noronha; the soldiers and civilians were allowed to leave with their goods. Barreto entered Recife on 28 January. Most of Recife’s Jews left too; one group of 23 reached New Amsterdam in September 1654."
+      - "The Republic did not accept the loss and in 1657 sent a fleet to blockade Lisbon. By the Treaty of The Hague of 6 August 1661 it gave up Brazil in return for 4 million cruzados (8 million guilders), paid over 16 years, partly in salt from Setúbal, and trading rights in Portugal and its colonies. The war in Asia went on until the treaty was ratified, by which time the Dutch had taken Cochin and the other Portuguese ports of the Malabar Coast. Dutch, Jewish and other refugees from Brazil took the techniques of sugar planting to the Caribbean, where the new plantations of Barbados and the French islands soon competed with Brazilian sugar."
+    facts:
+      - [Brazil Company founded, "1649"]
+      - [Recife blockaded, "from 20 December 1653"]
+      - [Capitulation of Taborda, "26 January 1654"]
+      - [Treaty of The Hague, "6 August 1661"]
+    markers:
+      - kind: treaty
+        side: pt
+        name: Recife (Campina do Taborda)
+        date: 26 January 1654
+        text: The Dutch surrendered Recife and their remaining forts; Barreto entered the town on 28 January.
+        lonlat: [-34.880, -8.070]
+      - kind: taken
+        side: pt
+        name: Paraíba
+        date: January 1654
+        text: Handed over under the capitulation, with Itamaracá and the Rio Grande.
+        lonlat: [-34.882, -7.120]
+      - kind: taken
+        side: pt
+        name: Fort Keulen (Natal)
+        date: January 1654
+        text: The Dutch fort at the mouth of the Rio Grande, handed back under the capitulation.
+        lonlat: [-35.196, -5.756]
+      - kind: taken
+        side: pt
+        name: Fernando de Noronha
+        date: January 1654
+        text: The island, which the Dutch had held, was also surrendered.
+        lonlat: [-32.425, -3.854]
+    arrows:
+      - side: pt
+        label: Magalhães’s fleet
+        via: [[-36.50, -11.50], [-35.30, -9.60], [-34.70, -8.60], [-34.84, -8.08]]

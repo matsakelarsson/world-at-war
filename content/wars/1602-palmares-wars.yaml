@@ -1,0 +1,169 @@
+id: palmares-wars
+name: Palmares wars
+start: "1602"
+end: "1695-11-20"
+tier: B
+summary: "Nearly a century of war between Palmares, the largest community of people who escaped slavery in the Americas, and the Portuguese and Dutch colonial authorities of north-eastern Brazil. From about 1600 enslaved Africans fled the sugar mills of Pernambuco to the forested hills inland of Porto Calvo, in today’s Alagoas, and founded villages (mocambos) that its people called Angola Janga. By the 1670s Palmares had perhaps 11,000 to 20,000 inhabitants, Africans, Brazilian-born Black people, Indigenous people and some poor settlers, in a league of villages around the royal town of Macaco on the Serra da Barriga. Expeditions were sent against it from 1602, by the Dutch in 1644 and 1645 and almost every year by the Portuguese after 1654. In 1678 King Ganga Zumba made peace with the governor of Pernambuco and moved his followers to Cucaú, but his kinsman Zumbi rejected the treaty and fought on. In 1687 the governor hired the paulista bandeirante Domingos Jorge Velho; with Pernambucan troops and Indigenous fighters he besieged Macaco and stormed it in early 1694. Zumbi escaped but was betrayed and killed on 20 November 1695, now Black Consciousness Day in Brazil. Smaller groups held out in the hills into the 1700s."
+countries: [br, nl, pt]
+sides:
+  - id: pa
+    name: Palmares (Ganga Zumba, then Zumbi)
+    polities: [palmares]
+    ink: purple
+    moves: Palmarino moves
+    success: Palmarino success
+  - id: pt
+    name: Portuguese Pernambuco (with paulista bandeirantes and Indigenous allies)
+    polities: [brazil, portugal, paulistas]
+    ink: green
+    moves: Portuguese moves
+    success: Portuguese success
+  - id: nl
+    name: Dutch Brazil (West India Company)
+    polities: [dutch-brazil]
+    ink: orange
+    moves: Dutch moves
+    success: Dutch success
+notes:
+  - "Almost everything known about Palmares comes from its enemies: Dutch journals, Portuguese governors’ reports, and the depositions and letters of the commanders who fought it. Its population, the number and names of its villages, and how it was governed are uncertain; contemporary claims of 20,000 to 30,000 people are probably too high, and modern estimates range from about 11,000 to 20,000."
+  - "The name “Angola Janga” (“little Angola”) and the titles of its leaders point to Central African, Mbundu and Kongo, traditions; many of the enslaved brought to Pernambuco came from Angola. Ganga Zumba and Zumbi were titles or names given in the Portuguese sources; Zumbi’s early life as a child raised by a priest in Porto Calvo is known from a single later account."
+  - The date of the fall of Macaco is given as January or 6 February 1694 in different accounts. The land of Palmares lay in the captaincy of Pernambuco, in the part that became the separate captaincy of Alagoas in 1817.
+sources:
+  - title: Quilombo dos Palmares (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Quilombo_dos_Palmares
+  - title: Zumbi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Zumbi
+  - title: Ganga Zumba (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ganga_Zumba
+  - title: Serra da Barriga (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Serra_da_Barriga
+  - title: Palmares (Britannica)
+    url: https://www.britannica.com/place/Palmares
+  - title: Cerca do Macaco (Portuguese Wikipedia)
+    url: https://pt.wikipedia.org/wiki/Cerca_do_Macaco
+steps:
+  - title: The mocambos of the Serra da Barriga
+    date: c. 1600 – 1677
+    when: "1645"
+    borders: "1677-12-31"
+    countries: [br, nl, pt]
+    body:
+      - "Enslaved Africans escaped from the sugar mills of Pernambuco from the earliest years of the plantations, and by 1602 the governor-general, Diogo Botelho, sent the first recorded expedition against runaways in the palm forests of the hills some 60 to 100 km inland. During the war with the Dutch, when mills were burned and planters fled, thousands more escaped. The villages grew into a league of mocambos spread over the forested ranges between Porto Calvo and the São Francisco River, with the royal town of Macaco, fortified with palisades, on the Serra da Barriga. Its people grew maize, beans, manioc, sugar cane and bananas, forged iron and traded with nearby settlers for guns and salt, and raided plantations for tools and for people, some of whom they held as captives."
+      - "The West India Company, which ruled Pernambuco from 1630, sent expeditions in 1644 under Roelof Baro, who claimed to have killed about a hundred people, and in 1645 under Johan Blaer, who found one large village abandoned, with 220 houses, a church, four smithies and a council house. After the Dutch left in 1654 the Portuguese sent expeditions almost every year. They burned villages and fields and carried off captives, but the people of Palmares moved to new sites and came back. In 1676–1677 Captain Fernão Carrilho’s men attacked several villages, wounded the king, Ganga Zumba, and captured some of his children and grandchildren."
+    facts:
+      - [First recorded expedition, "1602"]
+      - [Dutch expeditions, "1644 (Baro) and 1645 (Blaer)"]
+      - [Population in the 1670s, "about 11,000–20,000 (estimates)"]
+      - [Fernão Carrilho’s campaign, "1676–1677"]
+    markers:
+      - kind: capital
+        side: pa
+        name: Macaco (Serra da Barriga)
+        date: c. 1640s–1694
+        text: The royal town of Palmares, fortified with palisades on the Serra da Barriga, where Ganga Zumba and later Zumbi lived.
+        lonlat: [-36.088, -9.170]
+      - kind: held
+        side: pt
+        name: Porto Calvo
+        date: 1600s
+        text: The nearest Portuguese town, a base for expeditions against Palmares.
+        lonlat: [-35.398, -9.050]
+      - kind: capital
+        side: nl
+        name: Recife
+        date: 1630–1654
+        text: The capital of Dutch Brazil, from which the expeditions of 1644 and 1645 set out.
+        lonlat: [-34.877, -8.063]
+      - kind: held
+        side: pt
+        name: Alagoas
+        date: 1600s
+        text: The Portuguese town on the lagoons south of Palmares (today Marechal Deodoro).
+        lonlat: [-35.895, -9.710]
+    arrows:
+      - side: nl
+        label: Blaer, 1645
+        via: [[-34.95, -8.15], [-35.30, -8.60], [-35.70, -8.95], [-36.05, -9.15]]
+      - side: pt
+        label: Carrilho, 1676–1677
+        via: [[-35.40, -9.05], [-35.70, -9.05], [-36.06, -9.16]]
+    areas:
+      - style: outline
+        side: pa
+        label: The hill country of Palmares (approximate)
+        polygon: [[-35.55, -8.60], [-35.95, -8.65], [-36.50, -9.15], [-36.65, -9.65], [-36.25, -9.85], [-35.85, -9.45], [-35.60, -9.05]]
+  - title: Ganga Zumba’s peace and Zumbi’s war
+    date: 1678–1692
+    when: "1678-11"
+    borders: "1692-12-31"
+    countries: [br, pt]
+    body:
+      - "In 1678 Ganga Zumba sent envoys, among them three of his sons, to Recife to ask for peace. The governor of Pernambuco agreed that the people born in Palmares would be free, that they would settle as vassals of the crown at Cucaú, in the lowlands nearer the coast, and that they would hand back runaways who had not been born there. Ganga Zumba moved to Cucaú with a few thousand followers. Many others, led by Zumbi, his kinsman and a war leader of Palmares, refused the terms, which would have returned their companions to slavery. Around 1680 Ganga Zumba died, poisoned according to the Portuguese reports; the Cucaú settlement broke up, and many of its people were re-enslaved by planters."
+      - "Zumbi, who by a later account had been born in Palmares in 1655, captured as a baby and raised by a priest in Porto Calvo before escaping at fifteen, now led Palmares. The Portuguese expeditions of the 1680s failed. In 1687 Governor João da Cunha Souto Maior signed a contract with Domingos Jorge Velho, a bandeirante from São Paulo who led an army of mamelucos and Indigenous fighters in the sertão of Piauí; he was promised land in Palmares and the captives he took. The crown first sent him to fight the Tarairiu and other peoples of the Açu valley in the War of the Barbarians, and he reached Palmares only in 1692, when his first attack on Macaco was beaten off."
+    facts:
+      - [Peace agreed in Recife, "1678"]
+      - [Ganga Zumba dies, "about 1680"]
+      - [Jorge Velho’s contract, "1687"]
+      - [First attack on Macaco repulsed, "1692"]
+    markers:
+      - kind: treaty
+        name: Recife
+        date: 1678
+        text: Ganga Zumba’s envoys agreed peace terms with the governor of Pernambuco here.
+        lonlat: [-34.877, -8.063]
+      - kind: event
+        side: pt
+        name: Cucaú
+        date: 1678–about 1680
+        text: The lowland settlement where Ganga Zumba and his followers moved under the treaty (position approximate).
+        lonlat: [-35.200, -8.600]
+      - kind: held
+        side: pa
+        name: Macaco (Serra da Barriga)
+        date: 1692
+        text: Zumbi’s town, which beat off Domingos Jorge Velho’s first assault.
+        lonlat: [-36.088, -9.170]
+    arrows:
+      - side: pt
+        label: Domingos Jorge Velho
+        via: [[-36.90, -5.70], [-37.20, -7.00], [-36.90, -8.30], [-36.20, -9.10]]
+  - title: The fall of Macaco and the death of Zumbi
+    date: 1694–1695
+    when: "1694-02-06"
+    borders: "1695-11-20"
+    countries: [br, pt]
+    body:
+      - "At the end of 1693 the colonial forces gathered again before Macaco: Jorge Velho’s paulistas and Indigenous fighters, militia from Pernambuco under Bernardo Vieira de Melo, and troops from Alagoas and Porto Calvo, some 6,000 men or more by the accounts, with cannon brought up from Recife. Zumbi’s people had ringed the town with a palisade several kilometres long, and the siege lasted weeks. In the night of 5 to 6 February 1694, by the usual date, the attackers broke in. Hundreds were killed, some, by the Portuguese accounts, falling or throwing themselves from the cliffs as they fled, and about 500 captives were sold, many to buyers outside Pernambuco."
+      - "Zumbi escaped, wounded, and fought on from the hills. In late 1695 a captured follower, Antônio Soares, led a force under André Furtado de Mendonça to his hiding place, and on 20 November 1695 Zumbi was killed with a few companions. His head was displayed in Recife to disprove the belief that he could not die. Groups led by Camoanga and others held out in the hills into the early 1700s, and Jorge Velho and his men received land grants in the region. Zumbi became a symbol of Black resistance in Brazil. The Serra da Barriga is a protected national monument with a memorial park, and the anniversary of his death, 20 November, is the Day of Zumbi and Black Consciousness, a national holiday since 2024."
+    facts:
+      - [Macaco stormed, "6 February 1694 (some accounts say January)"]
+      - [Besiegers, "about 6,000 or more (contemporary accounts)"]
+      - [Zumbi killed, "20 November 1695"]
+    markers:
+      - kind: taken
+        side: pt
+        name: Macaco (Serra da Barriga)
+        date: February 1694
+        text: Stormed after a siege of several weeks by Jorge Velho, Bernardo Vieira de Melo and the Pernambucan militia.
+        lonlat: [-36.088, -9.170]
+      - kind: event
+        side: pt
+        name: Serra Dois Irmãos
+        date: 20 November 1695
+        text: Zumbi was killed in an ambush in these hills (position approximate).
+        lonlat: [-36.250, -9.370]
+      - kind: event
+        side: pt
+        name: Recife
+        date: November 1695
+        text: Zumbi’s head was put on display here.
+        lonlat: [-34.877, -8.063]
+    arrows:
+      - side: pt
+        label: Jorge Velho
+        phase: 1
+        via: [[-36.40, -8.90], [-36.25, -9.05], [-36.11, -9.16]]
+      - side: pt
+        label: Vieira de Melo
+        phase: 1
+        via: [[-35.40, -9.05], [-35.75, -9.12], [-36.06, -9.17]]

@@ -1,0 +1,191 @@
+id: ecuadorian-war-of-independence
+name: Ecuadorian War of Independence
+start: "1820-10-09"
+end: "1822-05-25"
+tier: B
+summary: "The campaigns of 1820–1822 that freed the Presidency of Quito, today’s Ecuador, from Spain. On 9 October 1820 the port of Guayaquil overthrew its Spanish governor and set up the Free Province of Guayaquil, whose small army marched into the highlands but was beaten at Huachi in November 1820. Simón Bolívar sent Antonio José de Sucre with Colombian troops and arms in 1821; Sucre won at Yaguachi in August but lost at the second battle of Huachi in September. In 1822 he advanced again from the south with a combined army of Colombians, Guayaquileños and a division sent by José de San Martín from Peru under Andrés de Santa Cruz, with Argentine, Chilean and Peruvian soldiers. On 24 May 1822, on the slopes of the Pichincha volcano above Quito, he defeated the royalist army of Melchor Aymerich, who capitulated the next day. Quito joined the Republic of Colombia (Gran Colombia); Guayaquil, where many favoured independence or union with Peru, was annexed by Bolívar in July 1822, shortly before he met San Martín there. Ecuador became a separate state in 1830."
+countries: [ec, co, pe, es]
+sides:
+  - id: pt
+    name: Patriots (the Free Province of Guayaquil and the Republic of Colombia, with San Martín’s Peruvian division)
+    polities: [guayaquil-free-province, gran-colombia, peru]
+    ink: blue
+    moves: Patriot moves
+    success: Patriot success
+  - id: ry
+    name: Royalists (the Presidency of Quito under Aymerich)
+    polities: [spain, new-granada]
+    ink: red
+    moves: Royalist moves
+    success: Royalist success
+notes:
+  - "The Quito juntas of 1809–1812 are told separately (see the Quito Revolution). The Presidency (Real Audiencia) of Quito belonged to the Viceroyalty of New Granada, and the base map shows it as part of the viceroyalty until 1822."
+  - "Numbers at Pichincha differ between sources: most give about 2,900 patriots against about 1,900 royalists, with some 200 patriot and 400 royalist dead and over 1,000 royalists captured."
+sources:
+  - title: Ecuadorian War of Independence (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ecuadorian_War_of_Independence
+  - title: Battle of Pichincha (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Pichincha
+  - title: Battle of Pichincha (Britannica)
+    url: https://www.britannica.com/event/Battle-of-Pichincha
+  - title: Free Province of Guayaquil (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Free_Province_of_Guayaquil
+  - title: Antonio José de Sucre (Britannica)
+    url: https://www.britannica.com/biography/Antonio-Jose-de-Sucre
+  - title: Guayaquil Conference (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Guayaquil_conference
+steps:
+  - title: The revolution of Guayaquil
+    date: October 1820 – January 1821
+    when: "1820-10-09"
+    borders: "1821-01-03"
+    countries: [ec]
+    body:
+      - "On the night of 9 October 1820 creole conspirators and Venezuelan officers of the garrison, León de Febres Cordero and Luis Urdaneta among them, seized the barracks of Guayaquil and arrested the Spanish governor. A junta under the poet José Joaquín de Olmedo proclaimed the Free Province of Guayaquil and asked San Martín, then landing in Peru, and Bolívar for help. Portoviejo, Cuenca, Riobamba, Ambato and other towns declared for independence in October and November."
+      - "The Free Province’s Protector Division marched up into the Andes and won a first fight at Camino Real on 9 November, but on 22 November the royalist colonel Francisco González routed it at Huachi, south of Ambato. Cuenca’s rising was crushed at Verdeloma in December, and on 3 January 1821 the patriot guerrillas of Gabriel García Gómez were destroyed at Tanizagua near Guaranda; García was executed. By the start of 1821 the royalists held the highlands again and threatened Guayaquil."
+    facts:
+      - [Revolution of Guayaquil, "9 October 1820"]
+      - [Battle of Camino Real, "9 November 1820"]
+      - [First battle of Huachi, "22 November 1820"]
+      - [Tanizagua, "3 January 1821"]
+    markers:
+      - kind: capital
+        side: pt
+        name: Guayaquil
+        date: 9 October 1820
+        text: The port rose against Spain and became the Free Province of Guayaquil.
+        lonlat: [-79.89, -2.19]
+      - kind: battle
+        side: pt
+        name: Camino Real
+        date: 9 November 1820
+        text: The Free Province’s troops beat a royalist force on the road up to Guaranda.
+        lonlat: [-79.15, -1.68]
+      - kind: battle
+        side: ry
+        name: Huachi
+        date: 22 November 1820
+        text: González routed the Protector Division south of Ambato.
+        lonlat: [-78.63, -1.28]
+      - kind: battle
+        side: ry
+        name: Verdeloma
+        date: 20 December 1820
+        text: Royalist troops crushed the patriots of Cuenca.
+        lonlat: [-78.93, -2.72]
+      - kind: battle
+        side: ry
+        name: Tanizagua
+        date: 3 January 1821
+        text: The guerrillas of Gabriel García Gómez were destroyed near Guaranda.
+        lonlat: [-78.98, -1.55]
+        lp: t
+    arrows:
+      - side: pt
+        label: Protector Division
+        via: [[-79.89, -2.19], [-79.53, -1.80], [-79.15, -1.68], [-78.90, -1.45], [-78.65, -1.30]]
+  - title: Sucre at Guayaquil, Yaguachi and Huachi
+    date: May – November 1821
+    when: "1821-08-19"
+    borders: "1821-11-19"
+    countries: [ec, co]
+    body:
+      - "Bolívar sent his best general, the young Venezuelan Antonio José de Sucre, to Guayaquil in May 1821 with about 700 Colombian soldiers and arms, and an agreement that put the province under Colombia’s protection. When royalist columns from Quito and Cuenca converged on the port, Sucre met the southern one under González at Yaguachi (Cone) on 19 August 1821 and destroyed it. In Guayaquil itself parties favouring independence, union with Colombia and union with Peru competed, and Sucre had to win over the junta and the townspeople as much as fight the royalists. Royalist agents stirred up a mutiny in the port in July, which was put down."
+      - "He then marched on Quito, but on 12 September the royalist commander Melchor Aymerich beat him at the second battle of Huachi, killing or capturing much of his infantry, about 800 men, and taking General José Mires prisoner. Sucre fell back to Guayaquil and on 19 November agreed a 90-day armistice at Babahoyo, while he waited for reinforcements from Colombia and Peru. Both sides were exhausted, and the royalists were also short of money and men, since the viceroy in Lima, threatened by San Martín, could send no help. Sucre used the truce to rebuild his army and to ask San Martín for troops."
+    facts:
+      - [Sucre reaches Guayaquil, "May 1821"]
+      - [Battle of Yaguachi, "19 August 1821"]
+      - [Second battle of Huachi, "12 September 1821"]
+      - [Armistice of Babahoyo, "19 November 1821"]
+    markers:
+      - kind: battle
+        side: pt
+        name: Yaguachi
+        date: 19 August 1821
+        text: Sucre destroyed González’s royalist column advancing on Guayaquil.
+        lonlat: [-79.70, -2.10]
+        lp: t
+      - kind: battle
+        side: ry
+        name: Huachi
+        date: 12 September 1821
+        text: Aymerich defeated Sucre, who lost most of his infantry.
+        lonlat: [-78.63, -1.28]
+      - kind: treaty
+        side: none
+        name: Babahoyo
+        date: 19 November 1821
+        text: Sucre and the royalists agreed a 90-day armistice.
+        lonlat: [-79.53, -1.80]
+      - kind: held
+        side: pt
+        name: Guayaquil
+        date: 1821
+        text: Sucre’s base, under Colombian protection.
+        lonlat: [-79.89, -2.19]
+    arrows:
+      - side: ry
+        label: González
+        phase: 1
+        via: [[-79.00, -2.90], [-79.30, -2.50], [-79.65, -2.15]]
+      - side: pt
+        label: Sucre
+        phase: 2
+        via: [[-79.89, -2.19], [-79.53, -1.80], [-79.00, -1.59], [-78.65, -1.32]]
+  - title: The Pichincha campaign
+    date: January – July 1822
+    when: "1822-05-24"
+    borders: "1822-05-25"
+    countries: [ec, co, pe]
+    body:
+      - "Sucre moved his army south through Machala and inland to Saraguro, where in February 1822 he was joined by the division San Martín had sent from Peru, some 1,300 Peruvian, Argentine and Chilean soldiers under the Bolivian-born colonel Andrés de Santa Cruz. The combined army entered Cuenca on 21 February and marched north up the inter-Andean valley; at Riobamba on 21 April the Argentine mounted grenadiers under Juan Lavalle routed the royalist cavalry. Bolívar, meanwhile, was held up at Bomboná in the north."
+      - "Aymerich fell back on Quito. Sucre led his army in a night march round the city onto the slopes of Pichincha, and on the morning of 24 May the royalists attacked uphill. After some three hours, as British and Colombian battalions came into action, the royalists broke; among the patriot dead was the young lieutenant Abdón Calderón, remembered as a hero in Ecuador. Aymerich capitulated on 25 May, and Quito joined the Republic of Colombia on 29 May. Bolívar arrived in June, and in July he annexed Guayaquil, despite the wishes of many there for independence or union with Peru, before meeting San Martín in the port on 26–27 July."
+    facts:
+      - [Patriots enter Cuenca, "21 February 1822"]
+      - [Combat of Riobamba, "21 April 1822"]
+      - [Battle of Pichincha, "24 May 1822"]
+      - [Capitulation of Quito, "25 May 1822"]
+      - [Guayaquil Conference, "26–27 July 1822"]
+    markers:
+      - kind: event
+        side: pt
+        name: Saraguro
+        date: February 1822
+        text: Where Santa Cruz’s division from Peru joined Sucre.
+        lonlat: [-79.23, -3.62]
+      - kind: taken
+        side: pt
+        name: Cuenca
+        date: 21 February 1822
+        text: The royalists withdrew and the patriots entered the city.
+        lonlat: [-79.00, -2.90]
+      - kind: battle
+        side: pt
+        name: Riobamba
+        date: 21 April 1822
+        text: Lavalle’s grenadiers routed the royalist cavalry.
+        lonlat: [-78.65, -1.67]
+      - kind: battle
+        side: pt
+        name: Pichincha
+        date: 24 May 1822
+        text: Sucre defeated Aymerich on the slopes of the volcano above Quito; the royalists capitulated the next day.
+        lonlat: [-78.54, -0.19]
+      - kind: event
+        side: pt
+        name: Guayaquil
+        date: July 1822
+        text: Bolívar annexed the province to Colombia and met San Martín here on 26–27 July.
+        lonlat: [-79.89, -2.19]
+    arrows:
+      - side: pt
+        label: Sucre
+        phase: 1
+        via: [[-79.89, -2.19], [-79.96, -3.26], [-79.23, -3.62], [-79.00, -2.90]]
+      - side: pt
+        label: Santa Cruz
+        phase: 1
+        via: [[-80.63, -5.19], [-80.10, -4.40], [-79.60, -4.00], [-79.23, -3.62]]
+      - side: pt
+        phase: 2
+        via: [[-79.00, -2.90], [-78.65, -1.67], [-78.62, -1.10], [-78.58, -0.40], [-78.54, -0.21]]

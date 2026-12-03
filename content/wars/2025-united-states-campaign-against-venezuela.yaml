@@ -1,0 +1,164 @@
+id: united-states-campaign-against-venezuela
+name: United States military campaign against Venezuela
+start: "2025-09-01"
+end: ongoing
+tier: B
+summary: "The US military campaign in the Caribbean that began with strikes on alleged drug-smuggling boats in September 2025 and led to the capture of Venezuela’s president, Nicolás Maduro, in January 2026. The administration of Donald Trump accused Maduro, whose re-election in 2024 was widely regarded as fraudulent, of leading a drug-trafficking “Cartel of the Suns”, designated it a terrorist organisation and from August 2025 built up some 15,000 troops and a carrier strike group in the region. From 1 September US forces destroyed small boats they said carried drugs, in the Caribbean and from October the eastern Pacific, killing everyone aboard in most cases; the United States published no evidence about the cargoes, and UN experts and many legal scholars called the killings unlawful. In December the United States began seizing tankers carrying Venezuelan oil. Early on 3 January 2026, in Operation Absolute Resolve, some 150 aircraft struck air defences and bases around Caracas while special forces seized Maduro and his wife, Cilia Flores, and flew them to New York to face narco-terrorism charges; about 80 people were killed, among them 32 Cuban military and intelligence personnel. Vice-President Delcy Rodríguez became acting president and governed in close cooperation with Washington. The boat strikes continued, with at least 249 people killed by 30 November 2026. (Last updated 3 December 2026.)"
+countries: [us, ve, cu]
+sides:
+  - id: us
+    name: United States
+    polities: [united-states]
+    ink: navy
+    moves: US moves
+    success: US success
+  - id: ve
+    name: Venezuela (government of Nicolás Maduro, with Cuban security personnel)
+    polities: [venezuela, cuba]
+    ink: red
+    moves: Venezuelan moves
+    success: Venezuelan success
+notes:
+  - "This account follows what reliable media, the US government, the Venezuelan and Cuban governments and UN officials reported up to 3 December 2026. Casualty figures for 3 January 2026 vary: Venezuelan military deaths are given as 23 or 47, alongside 32 Cuban personnel and at least two civilians; seven US soldiers were wounded. Counts of the boat strikes come from US announcements compiled by the press; families and the governments of Venezuela, Colombia, Trinidad and Tobago and other countries have disputed that those killed were traffickers."
+  - "The legality of the campaign is disputed: UN officials, many governments in Latin America, Africa and Asia, and US and international legal scholars called the boat strikes and the raid on Caracas violations of international law, while the US government described them as acts of self-defence against designated terrorist organisations. From August 2026 the operations continued under a new Joint Task Force Western Hemisphere, and they now reach well beyond Venezuela."
+  - "The campaign is shown as ongoing because the boat strikes that began it continued in late 2026; there have been no hostilities between the United States and the Venezuelan state since January 2026."
+sources:
+  - title: 2026 United States intervention in Venezuela (Wikipedia)
+    url: https://en.wikipedia.org/wiki/2026_United_States_intervention_in_Venezuela
+  - title: Operation Southern Spear (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Operation_Southern_Spear
+  - title: United States strikes on alleged drug traffickers during Operation Southern Spear (Wikipedia)
+    url: https://en.wikipedia.org/wiki/United_States_strikes_on_alleged_drug_traffickers_during_Operation_Southern_Spear
+  - title: Making sense of the US military operation in Venezuela (Brookings)
+    url: https://www.brookings.edu/articles/making-sense-of-the-us-military-operation-in-venezuela/
+  - title: "A Guide to Trump’s Second-Term Military Strikes and Actions (Council on Foreign Relations)"
+    url: https://www.cfr.org/articles/guide-trumps-second-term-military-strikes-and-actions
+  - title: "Trump says the U.S. has seized an oil tanker off the coast of Venezuela (NPR, 11 December 2025)"
+    url: https://npr.org/2025/12/11/g-s1-101668/seized-oil-tanker-off-the-coast-venezuela
+  - title: "Trump says U.S. military strike killed leader of Tren de Aragua gang (NPR, 12 June 2026)"
+    url: https://www.npr.org/2026/06/12/nx-s1-5856611/u-s-military-kill-leader-tren-de-aragua
+steps:
+  - title: The build-up and the boat strikes
+    date: August – December 2025
+    when: "2025-09-01"
+    borders: "2025-12-31"
+    countries: [us, ve]
+    body:
+      - "Nicolás Maduro, Hugo Chávez’s successor, claimed victory in the presidential election of July 2024, although tallies collected by the opposition showed its candidate Edmundo González had won; the United States and many other countries rejected the result. In 2025 the Trump administration designated the Venezuelan gang Tren de Aragua and the “Cartel of the Suns”, which it said Maduro led, as terrorist organisations, and raised the reward for Maduro’s arrest to US$50 million. From mid-August it sent warships, aircraft, a submarine and some 15,000 troops to the southern Caribbean, using bases in Puerto Rico; the carrier USS Gerald R. Ford arrived in November. On 13 November Defense Secretary Pete Hegseth named the campaign Operation Southern Spear."
+      - "On 1 September 2025 a US strike destroyed a boat off Venezuela, killing 11 people the administration said were Tren de Aragua members; a follow-up strike that killed two survivors of that first attack later became the subject of congressional inquiries. Dozens of strikes followed in the Caribbean and, from 21 October, in the eastern Pacific off Colombia and Ecuador. Most of the victims were Venezuelan, others Colombian, Ecuadorian, Trinidadian and Saint Lucian. On 10 December US forces boarded the sanctioned tanker Skipper off Venezuela from the Ford, the first of a series of tanker seizures, and in mid-December Trump ordered a blockade of sanctioned tankers. In late December a CIA drone struck a dock on the Venezuelan coast, the first known US attack on Venezuelan soil. Maduro mobilised the militia and called the campaign a pretext for seizing Venezuela’s oil."
+    facts:
+      - [First boat strike, "1 September 2025, 11 killed"]
+      - [US forces in the region, "about 15,000 troops, a carrier strike group"]
+      - [Operation Southern Spear named, "13 November 2025"]
+      - [Tanker Skipper seized, "10 December 2025"]
+      - [Killed in boat strikes by 31 December 2025, "more than 100 (press counts)"]
+    markers:
+      - kind: air
+        side: us
+        name: First boat strike
+        date: 1 September 2025
+        text: A US strike destroyed a boat in the southern Caribbean, killing 11 people (marker approximate).
+        lonlat: [-64.50, 12.20]
+      - kind: taken
+        side: us
+        name: Tanker Skipper
+        date: 10 December 2025
+        text: US forces flown from the USS Gerald R. Ford boarded and seized the sanctioned tanker off Venezuela (marker approximate).
+        lonlat: [-62.50, 11.60]
+      - kind: event
+        side: us
+        name: Roosevelt Roads, Puerto Rico
+        date: from September 2025
+        text: The former naval base, refurbished as a hub for US aircraft and troops in the campaign.
+        lonlat: [-65.62, 18.24]
+      - kind: capital
+        side: ve
+        name: Caracas
+        date: 2025
+        text: Maduro’s capital; he mobilised the Bolivarian Militia against a feared invasion.
+        lonlat: [-66.90, 10.49]
+    arrows:
+      - side: us
+        via: [[-65.62, 18.24], [-65.30, 16.00], [-64.80, 13.50], [-64.60, 12.40]]
+  - title: Operation Absolute Resolve
+    date: 3 January 2026
+    when: "2026-01-03"
+    borders: "2026-01-05"
+    countries: [us, ve, cu]
+    view:
+      center: [-66.55, 10.45]
+      size: [120, 70]
+    body:
+      - "Trump gave the order late on 2 January 2026. From about 02:00 local time on 3 January some 150 US Navy, Air Force and Marine aircraft struck air defences, radars, antennas and bases in and around Caracas, at La Carlota airbase and Fuerte Tiuna, at La Guaira, Higuerote, Charallave and elsewhere. Helicopters of the Army’s 160th Special Operations Aviation Regiment carried Delta Force soldiers and FBI agents to seize Maduro; accounts differ on whether he was taken at his home or inside Fuerte Tiuna. By 04:30 the force had left with Maduro and his wife, Cilia Flores, who were flown to Stewart Air National Guard Base in New York and taken to a federal jail in Brooklyn."
+      - "About 80 people were killed, by most counts: Venezuelan soldiers, 32 Cuban military and intelligence personnel of Maduro’s security detail, according to Cuba’s government, and at least two civilians. Seven US soldiers were wounded. On 5 January Maduro and Flores pleaded not guilty in Manhattan to charges of narco-terrorism conspiracy, conspiracy to import cocaine and weapons offences; their trial was set for June 2027. Reactions divided the world: UN officials and most governments of Latin America, Africa and Asia condemned the raid as a breach of international law, while many NATO members supported it. On 9 January Trump said he had called off a second wave of attacks."
+    facts:
+      - [Operation, "3 January 2026, about 02:00–04:30 local time"]
+      - [US aircraft, "about 150"]
+      - [Killed, "about 80, including 32 Cubans (reports vary)"]
+      - [US wounded, "7"]
+      - [Maduro arraigned in New York, "5 January 2026"]
+    markers:
+      - kind: taken
+        side: us
+        name: Fuerte Tiuna
+        date: 3 January 2026
+        text: The main military complex of Caracas, struck by US aircraft; Maduro was seized here or at his home nearby, accounts differ.
+        lonlat: [-66.92, 10.45]
+        lp: b
+      - kind: air
+        side: us
+        name: La Carlota airbase
+        date: 3 January 2026
+        text: The airbase in eastern Caracas was struck in the first wave.
+        lonlat: [-66.88, 10.49]
+        lp: t
+      - kind: air
+        side: us
+        name: La Guaira
+        date: 3 January 2026
+        text: Warehouses, a security post and a research institute were hit near the port.
+        lonlat: [-66.93, 10.60]
+        lp: l
+      - kind: air
+        side: us
+        name: Higuerote
+        date: 3 January 2026
+        text: US aircraft destroyed an air-defence system and an aircraft at the airport.
+        lonlat: [-66.09, 10.46]
+      - kind: air
+        side: us
+        name: Charallave
+        date: 3 January 2026
+        text: Struck in the operation.
+        lonlat: [-66.86, 10.24]
+    arrows:
+      - side: us
+        label: Special forces
+        via: [[-66.95, 11.40], [-66.94, 10.95], [-66.93, 10.62], [-66.92, 10.47]]
+  - title: Rodríguez, oil and the continuing strikes
+    date: January – November 2026
+    when: "2026-06-12"
+    borders: "2026-12-03"
+    countries: [us, ve]
+    body:
+      - "Last updated 3 December 2026. Delcy Rodríguez, Maduro’s vice-president, was sworn in as acting president on 5 January 2026, keeping the chavista government in place but cooperating closely with Washington, which by most reports gained wide control over Venezuela’s finances, oil sales and foreign policy. A law of 29 January opened the oil industry to private companies, the United States lifted oil sanctions and took control of proceeds from Venezuelan oil sales, and in February an amnesty law led to the release of hundreds of political prisoners. In March the United States formally recognised Rodríguez as head of state, in a filing to a New York court, and on 30 March it reopened its embassy in Caracas. Opposition leader María Corina Machado returned from exile in October; no date for elections had been set."
+      - "Military action continued at a lower level. Venezuelan and US agents jointly arrested the businessmen Alex Saab and Raúl Gorrín in February, and Saab was deported to the United States in May. On 12 June Trump announced that a strike on a compound in Venezuela, coordinated with Venezuelan authorities, had killed Héctor “Niño” Guerrero, the leader of Tren de Aragua. From 6 August the campaign continued under a new Joint Task Force Western Hemisphere. The boat strikes went on in the Caribbean and the eastern Pacific: by 30 November 2026 at least 249 people had been killed in at least 81 strikes, according to counts compiled from US announcements, the latest that day in the Caribbean."
+    facts:
+      - [Rodríguez sworn in, "5 January 2026"]
+      - [US embassy in Caracas reopened, "30 March 2026"]
+      - [Niño Guerrero killed, "announced 12 June 2026"]
+      - [Joint Task Force Western Hemisphere, "from 6 August 2026"]
+      - [Killed in boat strikes, "at least 249 by 30 November 2026"]
+    markers:
+      - kind: capital
+        side: ve
+        name: Caracas
+        date: 2026
+        text: Delcy Rodríguez governed as acting president in cooperation with the United States, which reopened its embassy here on 30 March.
+        lonlat: [-66.90, 10.49]
+      - kind: air
+        side: us
+        name: Boat strikes
+        date: September 2025 – November 2026
+        text: At least 81 strikes in the Caribbean and the eastern Pacific killed at least 249 people by 30 November 2026 (marker approximate).
+        lonlat: [-68.50, 13.20]

@@ -1,0 +1,36 @@
+id: bolivian-federal-war
+name: Federal War (Bolivia)
+start: "1898-12-12"
+end: "1899-04-10"
+tier: C
+summary: "The Bolivian civil war of 1898–1899 between the Conservative government in Sucre and the Liberals of La Paz, allied with the Aymara communities of the altiplano under Pablo Zárate Willka. When Congress passed a law in November 1898 fixing the seat of government in Sucre, La Paz rose and on 12 December set up a Federal Junta under Colonel José Manuel Pando, demanding a federal state. Pando won the support of Zárate Willka, whose followers sought the return of the community lands taken by haciendas since the 1870s. President Severo Fernández Alonso marched north; in January 1899 a Conservative brigade was defeated at Cosmini and its men killed at Ayo Ayo. On 10 April 1899 Pando beat Fernández Alonso at Segundo Crucero near Oruro. The government moved to La Paz, Sucre remaining the constitutional capital. The Liberals broke with their Aymara allies: after the killing of a Liberal squadron at Mohoza, Zárate Willka was arrested in 1899 and died in custody."
+countries: [bo]
+sides:
+  - id: lib
+    name: Liberals and Federalists of La Paz (Pando’s Federal Junta)
+    polities: [bolivian-federalists]
+    ink: teal
+    moves: Liberal moves
+    success: Liberal success
+  - id: aym
+    name: Aymara communities under Pablo Zárate Willka
+    polities: [zarate-willka-aymara]
+    ink: olive
+    moves: Aymara moves
+    success: Aymara success
+  - id: con
+    name: Conservative government of Severo Fernández Alonso (Sucre)
+    polities: [bolivia]
+    ink: red
+    moves: Conservative moves
+    success: Conservative success
+notes:
+  - "The war is also called the Federal Revolution or the Bolivian Civil War of 1898–1899. Both sides committed atrocities against civilians, and the killings at Ayo Ayo and Mohoza were used after the war to justify the repression of the Aymara movement; historians today read them in the light of the land conflicts behind the rising."
+  - "Accounts of Zárate Willka’s death differ: he was held during the long Mohoza trial and died in custody, by many accounts killed while being moved, around 1903–1905."
+sources:
+  - title: Bolivian Civil War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Bolivian_Civil_War
+  - title: Pablo Zárate Willka (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Willka
+  - title: Government Junta of Bolivia (1899) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Government_Junta_of_Bolivia_(1899)

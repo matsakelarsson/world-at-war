@@ -1,0 +1,143 @@
+id: inca-civil-war
+name: Inca Civil War
+start: "1529"
+end: "1532"
+tier: B
+summary: "The war of succession between two sons of the Inca ruler Huayna Capac, Huáscar and Atahualpa, which tore the Inca Empire apart on the eve of the Spanish conquest. Huayna Capac died around 1527 in an epidemic, probably of a European disease, together with his chosen heir. Huáscar was accepted as ruler in Cusco, while Atahualpa stayed in the north with the veteran army that had fought the long frontier wars around Quito. After years of mistrust, war broke out around 1529. Huáscar’s forces, supported by the Cañari, at first had the upper hand, but Atahualpa’s generals defeated them near Ambato, devastated the Cañari country, and then marched south along the royal road, winning battle after battle. In 1532 Quizquiz and Chalcuchimac routed Huáscar’s last army at Quipaipan near Cusco and captured him; Quizquiz took the capital and killed many of Huáscar’s family and supporters. Atahualpa was on his way to Cusco, resting with his army at Cajamarca, when Francisco Pizarro’s Spaniards arrived in November 1532 and took him prisoner. From captivity he had Huáscar killed. The war, and the hatreds it left, helped the Spaniards win allies among Huáscar’s party and the peoples Atahualpa had punished."
+countries: [pe, ec]
+sides:
+  - id: hu
+    name: Huáscar (the court of Cusco, with the Cañari)
+    polities: [inca-empire, canari]
+    ink: red
+    moves: Huáscar’s moves
+    success: Huáscar’s success
+  - id: at
+    name: Atahualpa (the northern army of Quito, under the generals Quizquiz, Chalcuchimac and Rumiñahui)
+    polities: [atahualpa-faction]
+    ink: teal
+    moves: Atahualpa’s moves
+    success: Atahualpa’s success
+notes:
+  - "The war is known from accounts written after the conquest by Spanish chroniclers and by people close to one party or the other: Juan de Betanzos wrote from the side of Atahualpa’s kin, through his Inca wife, while Garcilaso de la Vega and other sources tell it from Huáscar’s. Dates, the order of the battles and the numbers of soldiers, given in the hundreds of thousands, are uncertain; some historians date the start of the war to 1531."
+  - "Huáscar and Atahualpa were half-brothers. Whether Huayna Capac meant to divide the empire between them, as some Spanish writers claimed, is doubted by most historians today."
+sources:
+  - title: Inca Civil War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Inca_Civil_War
+  - title: Huáscar (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Hu%C3%A1scar
+  - title: Atahualpa (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Atahualpa
+  - title: Battle of Quipaipan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Quipaipan
+  - title: Atahuallpa (Britannica)
+    url: https://www.britannica.com/biography/Atahuallpa
+steps:
+  - title: Huáscar against Atahualpa
+    date: about 1527–1531
+    when: "1529"
+    borders: "1531"
+    countries: [ec, pe]
+    body:
+      - "When Huayna Capac and his heir Ninan Cuyochi died in the epidemic around 1527, the nobles of Cusco accepted Huáscar as ruler. Atahualpa, who had grown up with his father on the northern campaigns, remained in Quito with the generals and the seasoned army. Huáscar suspected him of planning to seize the throne; according to the chronicles, he rejected Atahualpa’s gifts, had some of his envoys killed and sent others back humiliated. Around 1529 the two sides went to war."
+      - "Huáscar’s army, under the general Atoc, marched north and was joined by the Cañari of Tumebamba. By one story Atahualpa was captured there and escaped. He then gathered his forces and defeated Huáscar’s army on the plains near Ambato; Atoc was captured and killed. Atahualpa took a terrible revenge on the Cañari, who had sided with Huáscar: Tumebamba was destroyed and, by Spanish accounts, many thousands of Cañari were killed. Huáscar’s commanders fell back to the south."
+    facts:
+      - [Huayna Capac dies, "about 1527"]
+      - [War begins, "about 1529"]
+      - [Battle near Ambato, "Atahualpa’s victory; Atoc killed"]
+      - [Tumebamba, "destroyed by Atahualpa"]
+    markers:
+      - kind: capital
+        side: at
+        name: Quito
+        date: 1527–1532
+        text: Atahualpa’s seat, with the veteran northern army.
+        lonlat: [-78.512, -0.220]
+      - kind: battle
+        side: at
+        name: Ambato
+        date: about 1530–1531
+        text: Atahualpa’s generals defeated Huáscar’s army under Atoc, who was captured and killed.
+        lonlat: [-78.620, -1.240]
+        lp: l
+      - kind: taken
+        side: at
+        name: Tumebamba
+        date: about 1531
+        text: The northern Inca capital, where the Cañari had sided with Huáscar; Atahualpa had it destroyed.
+        lonlat: [-79.005, -2.900]
+      - kind: capital
+        side: hu
+        name: Cusco
+        date: 1527–1532
+        text: Huáscar’s capital.
+        lonlat: [-71.968, -13.517]
+    arrows:
+      - side: hu
+        label: Atoc
+        phase: 1
+        via: [[-79.100, -4.200], [-79.000, -3.000], [-78.700, -1.600]]
+      - side: at
+        label: Atahualpa
+        phase: 2
+        via: [[-78.550, -0.300], [-78.600, -1.150], [-78.900, -2.300], [-79.000, -2.850]]
+  - title: The march on Cusco and the battle of Quipaipan
+    date: 1531–1532
+    when: "1532"
+    borders: "1532-11-15"
+    countries: [pe]
+    body:
+      - "Atahualpa’s generals Quizquiz and Chalcuchimac marched south along the royal road with the main army, while Atahualpa followed more slowly and stopped at Huamachuco and then Cajamarca. They defeated Huáscar’s forces again and again in the central highlands: at Bombón near Lake Junín, in the Jauja valley, and at Vilcas, where Huáscar’s men had held a hilltop fortress. Huáscar raised a last army in Cusco and took the field himself."
+      - "In 1532, near Cusco, Huáscar first drove back part of the northern army, but then Chalcuchimac and Quizquiz trapped his forces at Quipaipan. Huáscar’s army was destroyed and he was captured. Quizquiz entered Cusco and had Huáscar’s wives, children and many nobles of his party killed, and the mummy of Topa Inca, whose lineage had backed Huáscar, was burned. Huáscar was held prisoner. When Atahualpa was taken by the Spaniards at Cajamarca in November 1532, he gave orders for Huáscar to be killed, and Huáscar was put to death, by most accounts drowned, at Andamarca while being brought north."
+    facts:
+      - [Battle of Quipaipan, "1532, Atahualpa’s generals victorious"]
+      - [Huáscar captured, "1532"]
+      - [Huáscar killed, "late 1532 or early 1533, on Atahualpa’s orders"]
+    markers:
+      - kind: battle
+        side: at
+        name: Bombón
+        date: about 1531
+        text: Atahualpa’s generals defeated Huáscar’s army near Lake Junín.
+        lonlat: [-76.090, -10.950]
+        lp: l
+      - kind: battle
+        side: at
+        name: Jauja
+        date: about 1531
+        text: Another victory of the northern army in the Mantaro valley.
+        lonlat: [-75.498, -11.775]
+        lp: l
+      - kind: battle
+        side: at
+        name: Vilcas
+        date: about 1532
+        text: Huáscar’s troops held a hill fortress, then retreated towards Cusco.
+        lonlat: [-73.954, -13.653]
+        lp: l
+      - kind: battle
+        side: at
+        name: Quipaipan
+        date: "1532"
+        text: Chalcuchimac and Quizquiz destroyed Huáscar’s army near Cusco and captured him.
+        lonlat: [-72.060, -13.560]
+        lp: l
+      - kind: taken
+        side: at
+        name: Cusco
+        date: "1532"
+        text: Quizquiz took the capital and had Huáscar’s family and supporters killed.
+        lonlat: [-71.968, -13.517]
+      - kind: capital
+        side: at
+        name: Cajamarca
+        date: November 1532
+        text: Atahualpa was resting here on his way south when the Spaniards arrived.
+        lonlat: [-78.513, -7.164]
+    arrows:
+      - side: at
+        label: Quizquiz and Chalcuchimac
+        via: [[-78.400, -7.400], [-77.000, -9.600], [-76.100, -10.900], [-75.500, -11.800], [-74.000, -13.600], [-72.100, -13.550]]
+      - side: at
+        label: Atahualpa
+        via: [[-78.900, -2.900], [-79.500, -4.800], [-78.600, -7.000]]

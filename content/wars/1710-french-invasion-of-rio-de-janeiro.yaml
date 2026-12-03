@@ -1,0 +1,118 @@
+id: french-invasion-of-rio-de-janeiro
+name: French invasion of Rio de Janeiro
+start: "1710-08"
+end: "1711-11-13"
+tier: B
+summary: "Two French attacks on Rio de Janeiro during the War of the Spanish Succession, in which Portugal had joined Britain and the Habsburgs against France and Spain. Rio had grown rich as the port for the gold of Minas Gerais. In August 1710 the corsair captain Jean-François Duclerc, with five or six ships and about 1,000 to 1,200 men, was turned back at the entrance of Guanabara Bay, landed at Guaratiba to the west and marched on the city, but was defeated in its streets on 19 September; some 600 French were taken prisoner, and Duclerc was murdered in captivity in March 1711. In 1711 René Duguay-Trouin, the celebrated corsair of Saint-Malo, led an expedition of 17 ships and some 5,700 men, financed by private investors with royal warships. On 12 September he forced the entrance of the bay in fog under the fire of the forts, took the Ilha das Cobras and bombarded the city. On the night of 21 September Governor Francisco de Castro Morais abandoned Rio, and the French plundered it for weeks. Duguay-Trouin left on 13 November with a ransom of 610,000 cruzados, sugar and cattle; the governor was later sentenced to exile in India."
+countries: [br, fr, pt]
+sides:
+  - id: fr
+    name: France (Duclerc’s and Duguay-Trouin’s expeditions)
+    polities: [france]
+    ink: navy
+    moves: French moves
+    success: French success
+  - id: pt
+    name: Portugal and the State of Brazil (Rio de Janeiro)
+    polities: [brazil, portugal]
+    ink: green
+    moves: Portuguese moves
+    success: Portuguese success
+notes:
+  - "The size of the forces and the losses vary between the French and Portuguese accounts; Duguay-Trouin’s memoirs are the main French source. Who killed Duclerc, in the house where he was held on parole, was never established."
+  - The expedition of 1711 was a private venture under royal licence; its investors, mostly merchants of Saint-Malo, are said to have made a profit of about 92 per cent.
+sources:
+  - title: Battle of Rio de Janeiro (1710) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Rio_de_Janeiro_(1710)
+  - title: Battle of Rio de Janeiro (1711) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Rio_de_Janeiro
+  - title: René Duguay-Trouin (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ren%C3%A9_Duguay-Trouin
+  - title: Jean-François Duclerc (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Duclerc
+steps:
+  - title: Duclerc’s attack
+    date: August 1710 – March 1711
+    when: "1710-09-19"
+    borders: "1710-09-19"
+    countries: [br, fr, pt]
+    body:
+      - "Gold from Minas Gerais, found in the 1690s, passed through Rio de Janeiro on its way to Lisbon, and French corsairs knew it. In August 1710 Jean-François Duclerc arrived with five or six ships and about 1,000 to 1,200 men, sailors and soldiers. The fort of Santa Cruz at the entrance of Guanabara Bay fired on his ships, and he sailed on west along the coast. In September he landed at Guaratiba and marched for about a week through the forest and swamps towards the city, which Governor Francisco de Castro Morais made little effort to stop."
+      - "On 19 September 1710 the French entered the streets of Rio. Townspeople, students, enslaved men and soldiers, among them Bento do Amaral Coutinho, fought them from house to house; Duclerc’s men took refuge in the warehouses by the waterfront and surrendered. Perhaps 300 French were killed and about 600 taken prisoner. Duclerc was held on parole in a house in the city, where on 18 March 1711 masked men broke in and killed him. His death and the treatment of the prisoners gave France a pretext for revenge."
+    facts:
+      - [Duclerc’s force, "5–6 ships, about 1,000–1,200 men"]
+      - [Attack on the city, "19 September 1710"]
+      - [French prisoners, "about 600"]
+      - [Duclerc killed, "18 March 1711"]
+    markers:
+      - kind: battle
+        side: pt
+        name: Rio de Janeiro
+        date: 19 September 1710
+        text: Duclerc’s men were beaten in the streets of the city and surrendered in the waterfront warehouses.
+        lonlat: [-43.174, -22.903]
+      - kind: event
+        side: fr
+        name: Guaratiba
+        date: September 1710
+        text: Duclerc landed here, west of the city, after being turned back at the entrance of the bay.
+        lonlat: [-43.565, -23.067]
+      - kind: held
+        side: pt
+        name: Fort of Santa Cruz
+        date: August 1710
+        text: The fort at the entrance of Guanabara Bay, which turned back Duclerc’s ships.
+        lonlat: [-43.133, -22.935]
+        lp: b
+    arrows:
+      - side: fr
+        label: Duclerc
+        phase: 1
+        via: [[-43.05, -23.05], [-43.30, -23.10], [-43.55, -23.10]]
+      - side: fr
+        phase: 2
+        via: [[-43.565, -23.06], [-43.50, -22.98], [-43.35, -22.93], [-43.18, -22.905]]
+  - title: Duguay-Trouin takes Rio
+    date: September – November 1711
+    when: "1711-09-12"
+    borders: "1711-11-13"
+    countries: [br, fr, pt]
+    view:
+      center: [-43.17, -22.92]
+      size: [40, 36]
+    body:
+      - "René Duguay-Trouin, a corsair of Saint-Malo ennobled for his victories, raised money from merchants for a private expedition, and the king lent him warships. He sailed in June 1711 with 17 ships and some 5,700 men. A warning reached Rio, but the governor stood the fleet down before it arrived. On 12 September the French ships forced the entrance of the bay in fog, under the fire of the forts of Santa Cruz and São João, and anchored inside. They took the Ilha das Cobras, facing the city, landed troops to the north-west, and from 19 September bombarded the town."
+      - "On the night of 21 September, in a storm, Castro Morais abandoned the city with the garrison, and much of the population fled. The French entered on 22 September, freed their compatriots from Duclerc’s force and plundered houses, churches and warehouses. On 10 October Duguay-Trouin agreed to spare the city for a ransom of 610,000 cruzados, 100 crates of sugar and 200 oxen, paid in part from the royal treasury. Antônio de Albuquerque, governor of São Paulo and Minas, arrived with a relief force from the mines too late. The French sailed on 13 November; two of their ships were lost in a storm on the way home. Castro Morais was tried and sentenced to exile for life in India."
+    facts:
+      - [French fleet, "17 ships, some 5,700 men"]
+      - [Entrance of the bay forced, "12 September 1711"]
+      - [City abandoned by the governor, "21 September 1711"]
+      - [Ransom, "610,000 cruzados, 100 crates of sugar, 200 oxen"]
+      - [French sail away, "13 November 1711"]
+    link: { href: "#/war/war-of-the-spanish-succession", text: The War of the Spanish Succession }
+    markers:
+      - kind: taken
+        side: fr
+        name: Rio de Janeiro
+        date: 22 September 1711
+        text: Abandoned by the governor and the garrison and occupied and plundered by the French until November.
+        lonlat: [-43.176, -22.906]
+        lp: l
+      - kind: taken
+        side: fr
+        name: Ilha das Cobras
+        date: 13 September 1711
+        text: The island facing the city, taken by the French and used as a battery to bombard Rio.
+        lonlat: [-43.168, -22.893]
+        lp: r
+      - kind: naval
+        side: fr
+        name: Entrance of Guanabara Bay
+        date: 12 September 1711
+        text: The French fleet ran past the forts of Santa Cruz and São João in fog.
+        lonlat: [-43.145, -22.940]
+        lp: b
+    arrows:
+      - side: fr
+        label: Duguay-Trouin
+        via: [[-43.13, -23.02], [-43.145, -22.955], [-43.155, -22.925], [-43.163, -22.900]]

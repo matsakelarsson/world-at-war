@@ -1,0 +1,136 @@
+id: second-samoan-civil-war
+name: Second Samoan Civil War
+start: "1898-08"
+end: "1899-12-02"
+tier: B
+summary: "The war of 1898–1899 over the Samoan kingship, in which British and American forces fought the party of Mataʻafa Iosefo, and which ended with the partition of Samoa between Germany and the United States. Since the Berlin General Act of 1889 Samoa had been a nominally independent kingdom under the joint supervision of Germany, Britain and the United States. When King Malietoa Laupepa died in August 1898, Mataʻafa, whom the powers had exiled after the first civil war, returned and was chosen by most of the chiefs, with German support. The American Chief Justice William Chambers ruled instead for Laupepa’s son, Malietoa Tanumafili I. Mataʻafa’s warriors drove the Malietoa party out of Apia on 1 January 1899. In March, US and British warships bombarded Mataʻafa’s positions around Apia and landed sailors and marines, who fought beside Malietoa’s warriors; on 1 April a joint force was ambushed and driven back at Vailele. A joint commission of the three powers arrived in May, abolished the kingship and ended the fighting. By the Tripartite Convention of 2 December 1899 Germany took Upolu and Savaiʻi and the United States took Tutuila and Manuʻa (American Samoa), while Britain gave up its claims in return for concessions elsewhere."
+countries: [ws, as, us, gb, de]
+sides:
+  - id: mat
+    name: Mataʻafa Iosefo’s party
+    polities: [mataafa-party]
+    ink: orange
+    moves: Mataʻafa’s moves
+    success: Mataʻafa’s success
+  - id: mal
+    name: Malietoa Tanumafili I’s party, with the United States and Britain
+    polities: [malietoa-party, united-states, united-kingdom]
+    ink: blue
+    moves: Malietoa, US and British moves
+    success: Malietoa, US and British success
+  - id: de
+    name: Germany (supported Mataʻafa diplomatically, but did not fight)
+    polities: [germany, german-samoa]
+    ink: slate
+    moves: German moves
+    success: German gains
+notes:
+  - "Casualty figures are uncertain. British and American losses in the fighting of March–April 1899 were about two dozen killed and wounded; Samoan losses on both sides are not reliably known, and estimates for Mataʻafa’s party alone exceed 100 killed and wounded."
+  - "The partition took effect when the convention was ratified on 16 February 1900; the US Navy took over Tutuila in April 1900 and the chiefs of Manuʻa ceded their islands in 1904. In return for giving up Samoa, Britain received German recognition of its claims in Tonga and the Solomon Islands (except Bougainville and Buka) and a border adjustment in West Africa."
+sources:
+  - title: Second Samoan Civil War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Second_Samoan_Civil_War
+  - title: Second Battle of Vailele (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Second_Battle_of_Vailele
+  - title: Tripartite Convention (1899) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tripartite_Convention_(1899)
+  - title: Mataʻafa Iosefo (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mata%CA%BBafa_Iosefo
+  - title: Malietoa Tanumafili I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Malietoa_Tanumafili_I
+steps:
+  - title: The disputed kingship and the fight for Apia
+    date: August 1898 – March 1899
+    when: "1899-01-01"
+    borders: "1899-03-15"
+    countries: [ws, us, gb, de]
+    view:
+      center: [-171.80, -13.84]
+      size: [48, 34]
+    body:
+      - "Malietoa Laupepa died on 22 August 1898. The powers allowed Mataʻafa Iosefo, exiled to the Marshall Islands since 1893, to return in September on condition that he stay out of politics, but a large majority of the chiefs chose him as king, and the German consul and planters backed him. Supporters of Laupepa’s son, the eighteen-year-old Malietoa Tanumafili, appealed to the Chief Justice, the American William Lea Chambers, who under the Berlin Act decided disputed elections. On 31 December 1898 he ruled that Mataʻafa was barred by the terms of his exile and declared Tanumafili king."
+      - "Mataʻafa’s followers, several thousand strong, rose at once. On 1 January 1899 they fought the Malietoa party in and around Apia and drove them back to Mulinuʻu and onto the British warships in the harbour, where Tanumafili and the chief justice took refuge. The consuls agreed that Mataʻafa and thirteen chiefs should act as a provisional government, but the British and American consuls withdrew their consent. On 6 March the US cruiser Philadelphia arrived under Rear Admiral Albert Kautz, who declared the provisional government illegal. When Mataʻafa’s men refused to disperse, the Philadelphia, HMS Porpoise and HMS Royalist bombarded their positions and villages around Apia from 15 March, and landing parties occupied the town; the shelling damaged the German consulate, and Germany protested. Tanumafili was crowned on 23 March."
+    facts:
+      - [Death of Malietoa Laupepa, "22 August 1898"]
+      - [Chambers’s ruling for Tanumafili, "31 December 1898"]
+      - [Fighting in Apia, "1 January 1899"]
+      - [Bombardment of Mataʻafa’s positions, "from 15 March 1899"]
+    markers:
+      - kind: taken
+        side: mat
+        name: Apia
+        date: 1 January 1899
+        text: Mataʻafa’s warriors drove the Malietoa party out of the town.
+        lonlat: [-171.76, -13.834]
+        lp: b
+      - kind: held
+        side: mal
+        name: Mulinuʻu
+        date: January – March 1899
+        text: The peninsula west of Apia, seat of the Samoan government, held by the Malietoa party under the guns of the British ships.
+        lonlat: [-171.785, -13.817]
+        lp: l
+      - kind: naval
+        side: mal
+        name: Apia harbour
+        date: 15 March 1899
+        text: USS Philadelphia, HMS Porpoise and HMS Royalist shelled Mataʻafa’s positions around the town.
+        lonlat: [-171.765, -13.815]
+        lp: t
+      - kind: held
+        side: mat
+        name: Vailele
+        date: 1899
+        text: Mataʻafa’s men fortified the German plantation east of Apia.
+        lonlat: [-171.705, -13.845]
+        lp: r
+    arrows:
+      - side: mat
+        label: Mataʻafa’s warriors
+        via: [[-171.70, -13.85], [-171.73, -13.84], [-171.755, -13.836]]
+  - title: Vailele and partition
+    date: March – December 1899
+    when: "1899-04-01"
+    borders: "1900-02-16"
+    countries: [ws, as, us, gb, de]
+    body:
+      - "British and American sailors and marines, with Malietoa warriors, made sorties against Mataʻafa’s positions east and west of Apia through March and April. On 1 April 1899 a column of 26 marines, 88 sailors and 136 Samoan warriors under the British Lieutenant Angel Hope Freeman landed near Vailele after HMS Royalist had shelled the forts there; ambushed by some 800 of Mataʻafa’s men in the plantation, it retreated to the beach with the help of the ship’s guns. Freeman, the American Lieutenant Philip Lansdale and Ensign John Monaghan were among the seven killed. Further fighting around Vailele in April did not dislodge the Mataʻafa party."
+      - "The three powers sent a joint commission, which reached Apia in May 1899. It arranged a truce, had both sides hand in their arms, abolished the kingship and the office of chief justice, and recommended an end to joint rule. By the Tripartite Convention signed in Washington on 2 December 1899, Germany received the western islands, Upolu and Savaiʻi, which became German Samoa; the United States received Tutuila and the Manuʻa islands, with the harbour of Pago Pago. Britain withdrew from Samoa in exchange for German concessions in Tonga, the Solomon Islands and West Africa. The German governor Wilhelm Solf recognised Mataʻafa as paramount chief (aliʻi sili) in 1900."
+    facts:
+      - [Second Battle of Vailele, "1 April 1899"]
+      - [Joint commission arrives, "May 1899"]
+      - [Tripartite Convention signed, "2 December 1899"]
+      - [Ratified, "16 February 1900"]
+    markers:
+      - kind: battle
+        side: mat
+        name: Vailele
+        date: 1 April 1899
+        text: Mataʻafa’s men ambushed a British, American and Samoan column; Freeman, Lansdale and Monaghan were killed.
+        lonlat: [-171.705, -13.845]
+        lp: r
+      - kind: treaty
+        name: Apia
+        date: May 1899
+        text: The joint commission of the three powers ended the fighting and abolished the kingship.
+        lonlat: [-171.76, -13.834]
+        lp: l
+      - kind: event
+        side: mal
+        name: Pago Pago
+        date: 1899–1900
+        text: The harbour on Tutuila that the US Navy had used as a coaling station since 1878; Tutuila became American under the convention.
+        lonlat: [-170.70, -14.28]
+    arrows:
+      - side: mal
+        label: Freeman’s column
+        via: [[-171.70, -13.83], [-171.705, -13.84], [-171.71, -13.848]]
+    areas:
+      - style: gained
+        side: de
+        label: To Germany (German Samoa)
+        atoms: [WS-AA, WS-AL, WS-AT, WS-FA, WS-GE, WS-GI, WS-PA, WS-SA, WS-TU, WS-VF, WS-VS]
+      - style: gained
+        side: mal
+        label: To the United States (American Samoa)
+        atoms: [ASM-4998, ASM-4999, ASM-5000, ASM-5002]

@@ -1,0 +1,654 @@
+id: arauco-war
+name: Arauco War
+start: "1536"
+end: "1825"
+tier: A
+summary: "The long conflict between the Mapuche and the Spanish colony of Chile, from the first clash with Diego de Almagro’s expedition in 1536 to independence. Pedro de Valdivia founded Santiago in 1541 and from 1550 pushed south of the Biobío River, founding Concepción, La Imperial, Valdivia and other towns on Mapuche land. The Mapuche, who had no king or state but fought as alliances of lineages under elected war leaders (toqui), rose in 1553 under Lautaro, killed Valdivia at Tucapel and twice burned Concepción. Decades of war followed, in which the Mapuche took up horses and pikes and the Spanish raided for captives. In 1598 Pelantaro’s warriors killed Governor Martín García Óñez de Loyola at Curalaba, and in the general rising that followed every Spanish town south of the Biobío except Castro on Chiloé was destroyed or abandoned. From then on the river was a frontier, guarded by a standing army paid with Peruvian silver. Slave raids and risings alternated with peace parliaments, from Quilín in 1641 to Negrete in 1793, at which the Spanish recognised Mapuche independence south of the Biobío. Many Mapuche fought for the Crown in the wars of independence; the Republic of Chile confirmed the frontier at Tapihue in 1825 and conquered the land only in 1861–1883."
+countries: [cl, ar, pe, es]
+sides:
+  - id: ma
+    name: Mapuche (with Huilliche, Pehuenche and other allied peoples)
+    polities: [mapuche]
+    ink: teal
+    moves: Mapuche moves
+    success: Mapuche success
+  - id: es
+    name: Spain (the Captaincy General of Chile, with the Viceroyalty of Peru and Indigenous auxiliaries)
+    polities: [chile, spain, viceroyalty-of-peru]
+    ink: gold
+    moves: Spanish moves
+    success: Spanish success
+notes:
+  - "The name comes from the province of Arauco south of the Biobío, the heart of the resistance; Spanish writers called the war the “Flanders of the Indies”. Historians date it differently: from 1536, 1541 or 1550, to the 1640s, 1662, the 1720s or independence. Here it runs from the first clash in 1536 to the Parliament of Tapihue of 1825, in which the Republic of Chile accepted the old frontier."
+  - "Most of what is known comes from Spanish chroniclers, soldiers and priests, among them Alonso de Ercilla’s epic poem La Araucana and Francisco Núñez de Pineda y Bascuñán’s account of his captivity. Numbers of warriors and dead in their accounts are often exaggerated or guesses. Mapuche oral history and modern Mapuche historians give a different emphasis, on autonomy kept by war and diplomacy."
+  - "The Mapuche (“people of the land”) of the sixteenth century were many lineages (lof) and districts (rehue, ayllarehue) speaking Mapudungun, from the Itata to Chiloé; the Spanish called them Araucanians. The Huilliche lived in the south, the Pehuenche in the Andes. On the base map their land is shown as land outside any state; their territory is drawn here as areas."
+  - "The Mapuche population at contact is estimated at several hundred thousand to over a million; epidemics of smallpox, typhus and measles from the 1550s killed far more people than the fighting."
+sources:
+  - title: Arauco War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Arauco_War
+  - title: Mapuche (Britannica)
+    url: https://www.britannica.com/topic/Mapuche
+  - title: Guerra de Arauco (Memoria Chilena, Biblioteca Nacional de Chile)
+    url: https://www.memoriachilena.gob.cl/602/w3-article-691.html
+  - title: Pedro de Valdivia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Pedro_de_Valdivia
+  - title: Lautaro (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Lautaro
+  - title: Battle of Tucapel (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Tucapel
+  - title: Battle of Curalaba (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Curalaba
+  - title: Destruction of the Seven Cities (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Destruction_of_the_Seven_Cities
+  - title: Defensive War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Defensive_War
+  - title: Parliament of Quillín (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Parliament_of_Quill%C3%ADn
+  - title: Mapuche uprising of 1655 (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mapuche_uprising_of_1655
+  - title: Mapuche uprising of 1723 (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mapuche_uprising_of_1723
+  - title: Mapuche uprising of 1766 (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mapuche_uprising_of_1766
+  - title: Mapuche slavery (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mapuche_slavery
+  - title: La Araucana (Britannica)
+    url: https://www.britannica.com/topic/La-Araucana
+steps:
+  - title: Almagro, Valdivia and the founding of Santiago
+    date: 1536–1546
+    when: "1541-02-12"
+    borders: "1546-12-31"
+    countries: [cl, pe, es]
+    body:
+      - "The Inca Empire had ruled central Chile as far as the Maipo valley, but its armies had not held the land beyond the Maule. In 1535–1536 Diego de Almagro, Francisco Pizarro’s partner in the conquest of Peru, led some 500 Spaniards and thousands of Andean auxiliaries south in search of gold. A detachment under Gómez de Alvarado pushed beyond the Maule and fought a large Mapuche force at Reynogüelén, near the meeting of the Ñuble and the Itata, in 1536. Finding no riches, Almagro turned back to Peru."
+      - "In January 1540 Pedro de Valdivia left Cusco with a handful of Spaniards, joined on the way by others to about 150, with perhaps a thousand Andean auxiliaries (yanaconas) and his companion Inés de Suárez. After crossing the Atacama desert he founded Santiago del Nuevo Extremo in the Mapocho valley on 12 February 1541. On 11 September 1541 warriors under Michimalonco, a lord of the Aconcagua valley, attacked and burned the town while Valdivia was away. The defenders held the square; Suárez is said to have had seven captive chiefs beheaded and their heads thrown to the attackers."
+      - "The Spanish rebuilt Santiago and, with hunger in the town for two years, fought the peoples of the central valley, who hid their crops in an “empty war”. By 1544 they had defeated Michimalonco, sent ships to explore the coast to the south and founded La Serena in the north. In 1546 Valdivia rode south with about 60 horsemen and crossed the Itata, but at Quilacura, near the Biobío, a Mapuche night attack forced him back. Valdivia then went to Peru, where he helped defeat Gonzalo Pizarro’s rebellion in 1548 and was confirmed as governor of Chile."
+    facts:
+      - [Battle of Reynogüelén, "1536"]
+      - [Santiago founded, "12 February 1541"]
+      - [Michimalonco’s attack on Santiago, "11 September 1541"]
+      - [Valdivia’s first ride to the Biobío, "1546"]
+    markers:
+      - kind: capital
+        side: es
+        name: Santiago
+        date: 12 February 1541
+        text: Founded by Valdivia in the Mapocho valley; burned by Michimalonco’s warriors on 11 September 1541 and rebuilt.
+        lonlat: [-70.650, -33.438]
+      - kind: battle
+        name: Reynogüelén
+        date: "1536"
+        text: Almagro’s men under Gómez de Alvarado fought a large Mapuche force near the Ñuble and Itata rivers, the first battle between Spaniards and Mapuche (marker approximate).
+        lonlat: [-72.43, -36.56]
+      - kind: event
+        side: es
+        name: La Serena
+        date: "1544"
+        text: Founded by Juan Bohón to link Santiago with Peru; destroyed by the Diaguita in 1549 and refounded.
+        lonlat: [-71.252, -29.904]
+      - kind: battle
+        side: ma
+        name: Quilacura
+        date: "1546"
+        text: A Mapuche night attack on Valdivia’s 60 horsemen near the Biobío forced him back to Santiago (marker approximate).
+        lonlat: [-72.85, -36.95]
+        lp: b
+    arrows:
+      - side: es
+        label: Valdivia, 1540–1541
+        phase: 1
+        via: [[-69.70, -20.20], [-68.20, -22.91], [-70.33, -27.37], [-71.00, -30.50], [-70.66, -33.40]]
+      - side: ma
+        label: Michimalonco
+        phase: 2
+        via: [[-70.75, -32.80], [-70.72, -33.10], [-70.66, -33.40]]
+      - side: es
+        label: Valdivia, 1546
+        phase: 3
+        via: [[-70.65, -33.50], [-71.60, -35.30], [-72.40, -36.40], [-72.85, -36.93]]
+  - title: Valdivia’s cities in the south
+    date: 1550–1553
+    when: "1550-03-01"
+    borders: "1553-06-01"
+    countries: [cl, es]
+    body:
+      - "In 1550 Valdivia marched south again with some 200 Spaniards and many auxiliaries, while Juan Bautista Pastene brought supplies by sea. A Mapuche army under Ainavillo attacked his camp at night by the Andalién River and was beaten off. Valdivia then built a fort on the bay of Penco, and on 12 March 1550 the Spanish routed a great Mapuche attack on it with their horses, steel and guns. Hundreds of prisoners had a hand and nose cut off and were sent back as a warning. The town of Concepción was formally founded beside the fort on 5 October 1550."
+      - "In 1551 and 1552 Valdivia crossed the Biobío and founded La Imperial on the Cautín, Villarrica near the lake of that name and Santa María la Blanca de Valdivia on the river of the same name, and in 1553 Los Confines (Angol), with forts at Arauco, Tucapel and Purén to hold the coast and valleys between. He shared out the people of the land in encomiendas among his men, and they were put to work washing gold, from 1553 in the Quilacoya mines near Concepción, under harsh conditions. Valdivia also sent Francisco de Aguirre across the Andes to found Santiago del Estero."
+    facts:
+      - [Battle of Andalién, "February 1550"]
+      - [Battle of Penco, "12 March 1550"]
+      - [Concepción founded, "5 October 1550"]
+      - [La Imperial and Villarrica founded, "1551–1552"]
+      - [Valdivia founded, "February 1552"]
+    markers:
+      - kind: capital
+        side: es
+        name: Concepción (Penco)
+        date: 1550
+        text: Valdivia’s fort and town on the bay of Penco, the first Spanish base south of the Itata; burned by the Mapuche in 1554 and 1555.
+        lonlat: [-72.995, -36.738]
+      - kind: battle
+        side: es
+        name: Andalién
+        date: February 1550
+        text: Ainavillo’s night attack on Valdivia’s camp was beaten off.
+        lonlat: [-73.03, -36.82]
+        lp: b
+      - kind: taken
+        side: es
+        name: La Imperial
+        date: "1551"
+        text: Founded on the Cautín, near today’s Carahue; the seat of the bishopric of the south.
+        lonlat: [-73.165, -38.711]
+      - kind: taken
+        side: es
+        name: Villarrica
+        date: 1552
+        text: Founded by Jerónimo de Alderete near the lake, in hopes of gold and silver.
+        lonlat: [-72.229, -39.285]
+      - kind: taken
+        side: es
+        name: Valdivia
+        date: February 1552
+        text: Santa María la Blanca de Valdivia, founded on the river near its mouth.
+        lonlat: [-73.245, -39.814]
+      - kind: taken
+        side: es
+        name: Los Confines (Angol)
+        date: "1553"
+        text: Founded on the inland route between Concepción and La Imperial.
+        lonlat: [-72.708, -37.795]
+      - kind: event
+        side: es
+        name: Arauco
+        date: 1552–1553
+        text: The Spanish fort on the coast of Arauco, one of a chain with Tucapel and Purén.
+        lonlat: [-73.317, -37.246]
+        lp: l
+    arrows:
+      - side: es
+        label: Valdivia, 1550
+        phase: 1
+        via: [[-70.65, -33.50], [-71.60, -35.40], [-72.40, -36.45], [-72.99, -36.73]]
+      - side: es
+        label: Valdivia, 1551–1552
+        phase: 2
+        via: [[-72.99, -36.76], [-72.80, -37.60], [-73.10, -38.60], [-73.24, -39.78]]
+  - title: Lautaro, Tucapel and the burning of Concepción
+    date: 1553–1557
+    when: "1553-12-25"
+    borders: "1557-04-29"
+    countries: [cl, es]
+    body:
+      - "In 1553 the Mapuche of Arauco and Tucapel rose. Their leaders chose Caupolicán as toqui, and the young Lautaro, who had been taken as a boy and served Valdivia as a groom, learning how the Spanish fought on horseback, led the warriors in the field. They took and burned the fort of Tucapel. On 25 December 1553 Valdivia rode up with some 50 Spaniards and a few thousand auxiliaries; Lautaro sent his men against them in successive squadrons until the horses were exhausted, and the whole Spanish force was destroyed. Valdivia was captured and killed; accounts of his death differ."
+      - "In February 1554 Lautaro routed Francisco de Villagra’s relief force on the steep slope of Marihueñu, south of Concepción, and the settlers fled the town, which the Mapuche burned. They abandoned Angol and Purén as well; La Imperial and Valdivia held out. In 1555 Lautaro destroyed Concepción again after it had been resettled. A great epidemic of typhus and famine then struck the Mapuche lands. After Valdivia’s death his captains Francisco de Villagra and Francisco de Aguirre quarrelled over the governorship, and the colony was left to defend itself until the viceroy acted."
+      - "In 1556 Lautaro led a small army north across the Maule to carry the war to Santiago, calling on the peoples of the central valley to rise. After a first clash at Peteroa he withdrew, then returned. On 29 April 1557 Villagra surprised his camp at dawn by the Mataquito River; Lautaro was killed in the first moments and most of his warriors died fighting. His death ended the threat to Santiago. He became a hero in Chilean memory, even to the creoles who later fought Spain, whose secret society took the name of the Lautaro Lodge."
+    facts:
+      - [Battle of Tucapel, "25 December 1553"]
+      - [Battle of Marihueñu, "February 1554"]
+      - [Concepción burned, "1554 and 1555"]
+      - [Battle of Mataquito, "29 April 1557, Lautaro killed"]
+    markers:
+      - kind: battle
+        side: ma
+        name: Tucapel
+        date: 25 December 1553
+        text: Lautaro’s warriors destroyed Valdivia’s force near the burned fort; Valdivia was captured and killed.
+        lonlat: [-73.375, -37.815]
+      - kind: battle
+        side: ma
+        name: Marihueñu
+        date: February 1554
+        text: Lautaro routed Villagra’s column on the coastal heights south of the Biobío (marker approximate).
+        lonlat: [-73.18, -37.12]
+      - kind: taken
+        side: ma
+        name: Concepción
+        date: 1554 and 1555
+        text: Abandoned by its settlers after Marihueñu and burned; resettled and destroyed again in 1555.
+        lonlat: [-72.995, -36.738]
+        lp: t
+      - kind: held
+        side: es
+        name: La Imperial
+        date: 1554–1557
+        text: Held out through the rising, as did Valdivia.
+        lonlat: [-73.165, -38.711]
+      - kind: held
+        side: es
+        name: Valdivia
+        date: 1554–1557
+        text: Held by its settlers through the rising.
+        lonlat: [-73.245, -39.814]
+      - kind: battle
+        side: es
+        name: Mataquito
+        date: 29 April 1557
+        text: Villagra surprised Lautaro’s camp at dawn; Lautaro was killed (marker approximate).
+        lonlat: [-71.80, -34.98]
+    arrows:
+      - side: ma
+        label: Lautaro
+        phase: 1
+        via: [[-73.30, -37.70], [-73.25, -37.30], [-73.18, -37.12], [-73.00, -36.76]]
+      - side: es
+        label: Villagra
+        phase: 1
+        via: [[-72.99, -36.76], [-73.10, -36.95], [-73.18, -37.10]]
+      - side: ma
+        label: Lautaro, 1556–1557
+        phase: 2
+        via: [[-72.90, -37.30], [-72.40, -36.40], [-71.90, -35.50], [-71.80, -35.00]]
+      - side: es
+        label: Villagra, 1557
+        phase: 2
+        via: [[-70.65, -33.50], [-71.10, -34.20], [-71.60, -34.80], [-71.79, -34.97]]
+  - title: García Hurtado de Mendoza and Caupolicán
+    date: 1557–1561
+    when: "1557-11-30"
+    borders: "1561-02-01"
+    countries: [cl, pe, es]
+    body:
+      - "The viceroy of Peru sent his son, García Hurtado de Mendoza, as governor with some 600 soldiers, guns and horses. He landed on the island of Quiriquina in June 1557, built a fort on the hill of Penco and beat off a Mapuche attack on it. Crossing the Biobío, he won at Lagunillas in November 1557, where the captured warrior Galvarino had his hands cut off, and at Millarapue on 30 November, after which Galvarino and other prisoners were hanged. He founded Cañete beside Tucapel in January 1558."
+      - "Caupolicán was betrayed and captured in 1558 and executed at Cañete by impalement, the punishment the Spanish used for rebels; Ercilla, who served in the campaign, described his death in La Araucana. At Quiapo in December 1558 Mendoza defeated the last great army of the rising. He pushed on to the far south, founding Osorno in 1558, and rebuilt Concepción and Angol. Ercilla’s poem, published in three parts in 1569–1589, praised the courage of Caupolicán, Lautaro and Galvarino and made the Mapuche resistance famous in Europe."
+      - "By 1561, when Mendoza was recalled, Spanish towns again stood from the Biobío to the Reloncaví Sound, and many Mapuche lineages had submitted. But the encomiendas and the gold washing went on, and the Mapuche had learned to fight the Spanish: they were raising horses and breeding them in their own valleys, used long pikes against cavalry, and built forts (pucarás) in the forests and swamps. Mendoza went on to become viceroy of Peru, but in Chile his harsh rule was resented by settlers as well as by the Mapuche."
+    facts:
+      - [Mendoza lands at Quiriquina, "June 1557"]
+      - [Battle of Millarapue, "30 November 1557"]
+      - [Cañete founded, "January 1558"]
+      - [Caupolicán executed, "1558"]
+      - [Battle of Quiapo, "December 1558"]
+    markers:
+      - kind: battle
+        side: es
+        name: Lagunillas
+        date: November 1557
+        text: Mendoza’s army beat the Mapuche after crossing the Biobío; Galvarino’s hands were cut off here (marker approximate).
+        lonlat: [-73.13, -36.95]
+      - kind: battle
+        side: es
+        name: Millarapue
+        date: 30 November 1557
+        text: Caupolicán’s attack on Mendoza’s camp was beaten off; Galvarino and other prisoners were hanged (marker approximate).
+        lonlat: [-73.39, -37.66]
+        lp: l
+      - kind: event
+        side: es
+        name: Cañete
+        date: 1558
+        text: Founded beside the ruins of Tucapel; Caupolicán was executed here.
+        lonlat: [-73.397, -37.801]
+        lp: b
+      - kind: battle
+        side: es
+        name: Quiapo
+        date: December 1558
+        text: Mendoza defeated the army that had gathered after Caupolicán’s death (marker approximate).
+        lonlat: [-73.38, -37.43]
+        lp: l
+      - kind: taken
+        side: es
+        name: Osorno
+        date: March 1558
+        text: Founded by Mendoza in the Huilliche lands of the south.
+        lonlat: [-73.133, -40.574]
+      - kind: event
+        side: es
+        name: Quiriquina and Penco
+        date: June – August 1557
+        text: Mendoza landed on the island and built a fort on the hill of Penco, where his men beat off a Mapuche assault.
+        lonlat: [-73.04, -36.63]
+        lp: t
+    arrows:
+      - side: es
+        label: Mendoza
+        phase: 1
+        via: [[-73.00, -36.75], [-73.13, -36.96], [-73.38, -37.64], [-73.40, -37.80]]
+      - side: es
+        label: Mendoza, 1558
+        phase: 2
+        via: [[-73.40, -37.82], [-73.17, -38.70], [-73.25, -39.82], [-73.13, -40.55]]
+  - title: Forty years of war
+    date: 1561–1598
+    when: "1569-01-07"
+    borders: "1598-06-01"
+    countries: [cl, pe, es]
+    body:
+      - "A new rising began in 1561 in the valley of Purén, while smallpox swept the country. The Mapuche besieged Arauco in 1562 and 1563, killed Pedro de Villagra the younger and some 40 Spaniards in a battle of trap-pits near Angol in January 1563, and with a large army besieged Concepción in 1564. The Spanish abandoned Cañete and Arauco for a time, then won back the coast. In 1567 they conquered the island of Chiloé and founded Castro. At Catirai in January 1569 the Mapuche routed Governor Melchor Bravo de Saravia."
+      - "The war became one of raids and counter-raids. The Spanish burned crops and took captives for service in Santiago and Peru; the Mapuche raided estancias, carried off horses, cattle and Spanish women, and drew mestizo deserters and escaped yanaconas into their ranks. Mapuche horsemen, armed with lances and protected by hide armour, could now meet the Spanish in the open. Settlers and soldiers were few, unpaid and often in debt, and Spanish governors begged the Crown for men. An earthquake and tsunami in 1575 damaged Valdivia and other towns of the south."
+      - "Martín García Óñez de Loyola, a veteran of the Inca wars who had married an Inca princess, became governor in 1592. He founded a new town, Santa Cruz de Coya, near the Biobío in 1595 and tried to subdue the Purén valley with forts, but he had few soldiers and the country beyond the towns was in Mapuche hands. His forts and the settlers’ demands for labour stirred up the lineages of Purén and the coast, where leaders such as Pelantaro and Anganamón were preparing a general rising."
+    facts:
+      - [Rising in Purén, "1561"]
+      - [Siege of Concepción, "1564"]
+      - [Castro founded on Chiloé, "1567"]
+      - [Battle of Catirai, "7 January 1569"]
+    markers:
+      - kind: siege
+        side: es
+        name: Arauco
+        date: 1562 and 1563
+        text: The fort held out against Mapuche sieges, and was abandoned for a time later in 1563.
+        lonlat: [-73.317, -37.246]
+        lp: l
+      - kind: siege
+        side: es
+        name: Concepción
+        date: 1564
+        text: A large Mapuche army besieged the town from February until it withdrew in April.
+        lonlat: [-72.995, -36.738]
+      - kind: battle
+        side: ma
+        name: Catirai
+        date: 7 January 1569
+        text: The Mapuche routed Governor Bravo de Saravia’s army in the hills near the Biobío (marker approximate).
+        lonlat: [-72.95, -37.25]
+      - kind: taken
+        side: es
+        name: Castro
+        date: "1567"
+        text: Founded by Martín Ruiz de Gamboa after the conquest of Chiloé.
+        lonlat: [-73.762, -42.480]
+      - kind: event
+        side: es
+        name: Santa Cruz de Coya
+        date: "1595"
+        text: Óñez de Loyola’s new town near the Biobío (marker approximate).
+        lonlat: [-72.66, -37.47]
+        lp: b
+    arrows:
+      - side: es
+        label: Ruiz de Gamboa, 1567
+        via: [[-73.25, -39.85], [-73.40, -40.80], [-73.65, -41.80], [-73.76, -42.45]]
+  - title: Curalaba and the fall of the seven cities
+    date: 1598–1604
+    when: "1598-12-23"
+    borders: "1604-12-31"
+    countries: [cl, es]
+    body:
+      - "At dawn on 23 December 1598 Mapuche warriors led by Pelantaro, with Anganamón and Guaiquimilla, surprised Óñez de Loyola and his escort of about 50 Spaniards and 300 auxiliaries asleep in their camp at Curalaba, on the Lumaco River. All but two of the Spaniards, the governor among them, were killed. Pelantaro is said to have kept the governor’s head, as Valdivia’s had been kept before. The news set off a general rising across the south, joined by the Huilliche, while the Spanish of Chile were few and scattered."
+      - "Over the next five years every Spanish town south of the Biobío fell. Santa Cruz de Coya and Angol were abandoned in 1599. On 24 November 1599 Pelantaro’s warriors stormed and burned Valdivia, killing many of its people and taking the rest captive. La Imperial was abandoned in 1600 after a long siege; Villarrica, besieged for two years, fell in 1602; Osorno was abandoned in 1603–1604 and its settlers moved to Calbuco and Carelmapu; Arauco was evacuated in 1604. In 1600 the Dutch corsair Baltazar de Cordes, allied with Huilliche, took Castro briefly."
+      - "Hundreds of Spanish women and children were taken captive; some were later ransomed and others stayed and raised families among the Mapuche. For the Mapuche the rising was a lasting victory: south of the Biobío only the island of Chiloé remained Spanish, and the land between the Biobío and the Toltén and beyond was free of Spanish settlement for more than 250 years. The children of these captivities, and of Spanish deserters living among the Mapuche, became part of a mixed frontier society. The disaster convinced the Crown that Chile could not be held without a paid army."
+    facts:
+      - [Battle of Curalaba, "23 December 1598"]
+      - [Spanish dead at Curalaba, "all but 2 of about 50, and most of 300 auxiliaries"]
+      - [Valdivia destroyed, "24 November 1599"]
+      - [Villarrica falls, "1602"]
+      - [Last town abandoned, "Arauco, 1604"]
+    markers:
+      - kind: battle
+        side: ma
+        name: Curalaba
+        date: 23 December 1598
+        text: Pelantaro’s warriors surprised and killed Governor Óñez de Loyola and his escort.
+        lonlat: [-72.883, -37.917]
+      - kind: taken
+        side: ma
+        name: Valdivia
+        date: 24 November 1599
+        text: Stormed and burned; its people were killed or taken captive.
+        lonlat: [-73.245, -39.814]
+      - kind: taken
+        side: ma
+        name: La Imperial
+        date: "1600"
+        text: Abandoned after a long siege.
+        lonlat: [-73.165, -38.711]
+      - kind: taken
+        side: ma
+        name: Villarrica
+        date: "1602"
+        text: Fell after a siege of two years.
+        lonlat: [-72.229, -39.285]
+      - kind: taken
+        side: ma
+        name: Osorno
+        date: 1603–1604
+        text: Abandoned; its settlers moved to the coast at Calbuco and Carelmapu.
+        lonlat: [-73.133, -40.574]
+      - kind: taken
+        side: ma
+        name: Angol
+        date: "1599"
+        text: Abandoned, as was Santa Cruz de Coya nearby.
+        lonlat: [-72.708, -37.795]
+        lp: l
+      - kind: taken
+        side: ma
+        name: Arauco
+        date: "1604"
+        text: The fort on the coast was evacuated.
+        lonlat: [-73.317, -37.246]
+        lp: l
+      - kind: held
+        side: es
+        name: Castro
+        date: 1598–1604
+        text: The only Spanish town left in the south; briefly taken by the Dutch corsair Baltazar de Cordes in 1600.
+        lonlat: [-73.762, -42.480]
+    arrows:
+      - side: ma
+        label: Pelantaro
+        phase: 1
+        via: [[-72.88, -37.92], [-73.00, -38.60], [-73.10, -39.30], [-73.24, -39.80]]
+      - side: es
+        phase: 2
+        via: [[-73.13, -40.57], [-73.35, -41.10], [-73.60, -41.60], [-73.72, -41.74]]
+    areas:
+      - style: gained
+        side: ma
+        label: Free of Spanish settlement after 1604 (approximate)
+        atoms: [CL-BI~arauco, CL-AR, CL-LR]
+        polygon: [[-74.00, -40.20], [-71.70, -40.20], [-71.90, -41.20], [-72.90, -41.40], [-73.90, -41.40]]
+  - title: The Biobío frontier and the Defensive War
+    date: 1601–1640
+    when: "1612-05-29"
+    borders: "1640-12-31"
+    countries: [cl, pe, es]
+    body:
+      - "Alonso de Ribera, a veteran of Flanders, became governor in 1601 and changed the war. He drew the frontier back to the Biobío and built a line of forts along it, among them Nacimiento, Yumbel, Talcamávida and Santa Juana, and turned the settlers’ levies into a standing army of some 1,500 to 2,000 paid soldiers, financed by an annual subsidy, the Real Situado, sent in silver from Peru. It was the only professional army in Spanish America. In 1608 the Crown, at the request of the colonists, legalised the enslavement of Mapuche taken in war, and slave raids (malocas) into Mapuche lands became a business."
+      - "The Jesuit Luis de Valdivia persuaded the Crown to try another way. From 1612 the Defensive War forbade campaigns beyond the Biobío and sent missionaries in to make peace; but in December 1612 three Jesuits were killed at Elicura by warriors of Anganamón, whose wives had fled to the Spanish. Raids went on from both sides, and in 1626 Philip IV restored offensive war. Missionaries and envoys could negotiate with lineages one by one, and some leaders made peace, but there was no single Mapuche authority that could bind the others."
+      - "In May 1629 the toqui Lientur defeated a Spanish force at Las Cangrejeras near Yumbel and captured the young officer Francisco Núñez de Pineda y Bascuñán, who later wrote of his kind treatment among the Mapuche in Cautiverio feliz. At La Albarrada in January 1631 the Spanish beat Lientur and Butapichón. Neither side could win: the Spanish could raid but not hold the land beyond the river, and the Mapuche could raid the estancias but not drive the Spanish out of the north."
+    facts:
+      - [Ribera’s governorship, "1601–1605"]
+      - [Mapuche captives made slaves, "royal decree of 1608"]
+      - [Defensive War, "1612–1626"]
+      - [Battle of Las Cangrejeras, "15 May 1629"]
+      - [Standing army, "about 1,500–2,000 soldiers"]
+    markers:
+      - kind: event
+        side: es
+        name: Nacimiento
+        date: "1603"
+        text: One of Ribera’s forts on the Biobío, at the meeting of the Vergara River.
+        lonlat: [-72.674, -37.502]
+      - kind: event
+        side: es
+        name: Yumbel
+        date: "1585"
+        text: Fort San Felipe de Austria, from the 1600s the headquarters of the frontier army.
+        lonlat: [-72.561, -37.097]
+      - kind: event
+        side: es
+        name: Santa Juana
+        date: "1626"
+        text: A Spanish fort on the Biobío, held from the 1620s.
+        lonlat: [-72.937, -37.173]
+        lp: l
+      - kind: event
+        side: ma
+        name: Elicura
+        date: 14 December 1612
+        text: Three Jesuit missionaries were killed by warriors of Anganamón (marker approximate).
+        lonlat: [-73.23, -38.00]
+      - kind: battle
+        side: ma
+        name: Las Cangrejeras
+        date: 15 May 1629
+        text: Lientur defeated a Spanish force and captured Francisco Núñez de Pineda y Bascuñán (marker approximate).
+        lonlat: [-72.66, -37.04]
+        lp: l
+      - kind: capital
+        side: es
+        name: Concepción
+        date: 1600s
+        text: Seat of the governors for much of the war and base of the frontier.
+        lonlat: [-72.995, -36.738]
+    areas:
+      - style: front
+        side: es
+        label: The Biobío frontier (approximate)
+        line: [[-73.15, -36.82], [-72.94, -37.17], [-72.67, -37.50], [-72.35, -37.62], [-71.60, -37.75]]
+      - style: outline
+        side: ma
+        label: Mapuche land beyond the frontier (approximate)
+        atoms: [CL-BI~arauco, CL-AR, CL-LR]
+  - title: Quilín, Valdivia and the rising of 1655
+    date: 1641–1662
+    when: "1655-02-14"
+    borders: "1656-12-31"
+    countries: [cl, pe, es, nl]
+    body:
+      - "On 6 January 1641 Governor Francisco López de Zúñiga, Marquis of Baides, and Mapuche leaders led by Lincopichón met at Quilín, south of the Biobío, in the first of the great parliaments. The Spanish recognised the river as the frontier and the independence of the Mapuche beyond it, and the Mapuche agreed to let missionaries in, to free captives and not to help Spain’s enemies. The Dutch, who landed at Valdivia in 1643 hoping for a Mapuche alliance, found little support and left; in 1645 an expedition from Peru resettled Valdivia as a fortress, linked to Peru by sea and surrounded by Huilliche land."
+      - "The peace was broken by slave-raiding. Governor Antonio de Acuña y Cabrera let his brothers-in-law Juan and José de Salazar organise raids for captives to sell; one was destroyed at the Río Bueno in January 1654. On 14 February 1655, as a new expedition set out, the Mapuche rose across the whole frontier, led by the toqui Clentaru, and enslaved Mapuche in Spanish households rose with them. Hundreds of estancias between the Biobío and the Maule were destroyed, forts were abandoned and Chillán was evacuated; the garrison of Nacimiento was destroyed on the river. In Concepción the settlers deposed the governor."
+      - "Pedro Porter Casanate, governor from January 1656, relieved the besieged garrison of Boroa and restored the frontier, and fighting went on into the 1660s, when the Spanish re-established their forts along the Biobío. The rising discredited the slave trade: the Crown restricted it in the following decades and in 1683 abolished the enslavement of the Mapuche, though captives went on being bought and sold under other names. The war gave way to a long and uneasy peace."
+    facts:
+      - [Parliament of Quilín, "6 January 1641"]
+      - [Valdivia resettled, "February 1645"]
+      - [Mapuche rising, "14 February 1655"]
+      - [Mapuche slavery abolished, "1683"]
+    link: { href: "#/war/dutch-expedition-to-valdivia", text: The Dutch expedition to Valdivia }
+    markers:
+      - kind: treaty
+        name: Quilín
+        date: 6 January 1641
+        text: The first great parliament; Spain recognised the Biobío as the frontier (marker approximate).
+        lonlat: [-72.40, -38.42]
+      - kind: event
+        side: es
+        name: Valdivia
+        date: "1645"
+        text: Resettled by an expedition from Peru after the Dutch had left, and fortified around Corral Bay.
+        lonlat: [-73.245, -39.814]
+      - kind: battle
+        side: ma
+        name: Río Bueno
+        date: January 1654
+        text: A Spanish slave-raiding expedition was destroyed crossing the river by the Huilliche (marker approximate).
+        lonlat: [-72.96, -40.33]
+      - kind: taken
+        side: ma
+        name: Chillán
+        date: "1655"
+        text: Besieged and evacuated during the rising.
+        lonlat: [-72.103, -36.606]
+      - kind: battle
+        side: ma
+        name: Nacimiento
+        date: February 1655
+        text: The garrison retreating down the Biobío was overtaken and destroyed near Santa Juana.
+        lonlat: [-72.674, -37.502]
+        lp: l
+      - kind: event
+        side: es
+        name: Concepción
+        date: February 1655
+        text: The settlers deposed Governor Acuña y Cabrera.
+        lonlat: [-72.995, -36.738]
+    arrows:
+      - side: ma
+        label: Rising of 1655
+        via: [[-72.60, -37.80], [-72.45, -37.30], [-72.25, -36.90], [-72.10, -36.62]]
+  - title: The frontier of parliaments
+    date: 1662–1810
+    when: "1726-02-13"
+    borders: "1796-12-31"
+    countries: [cl, ar, es]
+    body:
+      - "In the eighteenth century the frontier became a place of trade as much as war. The Mapuche sold cattle, horses, salt and woven ponchos at fairs and to Spanish traders, many of them driving cattle from the pampas east of the Andes, where Mapuche groups settled and spread their language and culture. Spanish officials, the commissioners and “captains of friends”, lived among the lineages, and Franciscan and Jesuit missions worked beyond the river. Parliaments, held every few years with feasting and gifts, renewed the peace."
+      - "Risings still broke out when the Spanish pressed too hard. In March 1723 the Mapuche under Vilumilla rose against the abuses of traders and officers; the Spanish withdrew from some of their forts beyond the Biobío, and the Parliament of Negrete of February 1726 ended the war and regulated trade. On 25 December 1766 the Mapuche led by Curiñancu rose against Governor Antonio de Guill y Gonzaga’s plan to gather them into towns; the Spanish gave up Angol, and the plan was dropped in a peace of 1767."
+      - "Ambrosio O’Higgins, who rose from frontier officer to governor and viceroy of Peru, renewed the treaties at Negrete in 1793. In the south the Huilliche rose in 1792; after the Parliament of Las Canoas of 1793 they gave up land for a road between Valdivia and Chiloé, and in 1796 Osorno was resettled. At the end of colonial rule the Mapuche between the Biobío and the Toltén were still independent, trading with Chile and allied with it by treaty. From the 1780s sons of Mapuche leaders were schooled by Franciscans at a college in Chillán."
+    facts:
+      - [Mapuche rising, "9 March 1723 – February 1726"]
+      - [Parliament of Negrete, "1726, renewed 1793"]
+      - [Mapuche rising, "December 1766 – February 1767"]
+      - [Parliament of Las Canoas, "1793"]
+      - [Osorno resettled, "1796"]
+    markers:
+      - kind: treaty
+        name: Negrete
+        date: 1726 and 1793
+        text: The parliaments that ended the rising of 1723 and renewed the treaties under Ambrosio O’Higgins.
+        lonlat: [-72.530, -37.586]
+      - kind: event
+        side: es
+        name: Los Ángeles
+        date: "1739"
+        text: Founded as a frontier town on the plain between the Biobío and the Laja.
+        lonlat: [-72.353, -37.469]
+        lp: r
+      - kind: taken
+        side: ma
+        name: Angol
+        date: 1766–1767
+        text: The Spanish settlement was besieged and abandoned in the rising of Curiñancu.
+        lonlat: [-72.708, -37.795]
+        lp: l
+      - kind: treaty
+        name: Las Canoas
+        date: 1793
+        text: The Huilliche ceded land for the road between Valdivia and Chiloé (marker approximate).
+        lonlat: [-73.10, -40.60]
+      - kind: event
+        side: es
+        name: Osorno
+        date: "1796"
+        text: Resettled on the site of the town abandoned in 1604.
+        lonlat: [-73.133, -40.574]
+        lp: l
+      - kind: event
+        side: es
+        name: Valdivia
+        date: 1645–1820
+        text: The fortress of Valdivia, held as an outpost of Peru.
+        lonlat: [-73.245, -39.814]
+    areas:
+      - style: outline
+        side: ma
+        label: Independent Mapuche land (approximate)
+        atoms: [CL-BI~arauco, CL-AR]
+  - title: Independence and Tapihue
+    date: 1810–1825
+    when: "1820-02-04"
+    borders: "1825-01-31"
+    countries: [cl, es]
+    body:
+      - "When Chile broke with Spain in 1810, many Mapuche leaders kept to the treaties they had made with the king, who had recognised their land, and distrusted the creole landowners of the central valley. In the wars of independence most of the frontier lineages fought for the royalists, while others, such as Venancio Coñuepán, joined the patriots. After the royalist defeat at Maipú in 1818 royalist officers, among them Vicente Benavides and later the Pincheira brothers, carried on the “war to the death” on the frontier with Mapuche and Pehuenche allies, and the patriot navy under Lord Cochrane took the fortress of Valdivia in February 1820."
+      - "In January 1825, at the Parliament of Tapihue, the Republic of Chile made peace with the Mapuche on terms much like those of the colonial parliaments, recognising the Biobío as the frontier. The Araucanía remained Mapuche until the Chilean army occupied it in 1861–1883, while Argentina conquered the Mapuche and other peoples of the pampas and Patagonia in the same years. Mapuche organisations today cite the colonial parliaments and Tapihue as treaties between nations in their claims to land and self-government."
+    facts:
+      - [Capture of Valdivia, "3–4 February 1820"]
+      - [Parliament of Tapihue, "January 1825"]
+      - [Occupation of Araucanía by Chile, "1861–1883"]
+    link: { href: "#/war/occupation-of-araucania", text: The occupation of Araucanía }
+    markers:
+      - kind: taken
+        name: Valdivia
+        date: 3–4 February 1820
+        text: The patriot navy under Lord Cochrane stormed the forts of Corral Bay and took the royalist fortress.
+        lonlat: [-73.245, -39.814]
+      - kind: treaty
+        name: Tapihue
+        date: January 1825
+        text: Chile and the Mapuche made peace, recognising the Biobío frontier (marker approximate).
+        lonlat: [-72.62, -37.03]
+      - kind: event
+        name: Concepción
+        date: 1819–1825
+        text: Centre of the patriot army in the south during the “war to the death” on the frontier.
+        lonlat: [-73.050, -36.827]
+        lp: t
+    areas:
+      - style: outline
+        side: ma
+        label: Mapuche land recognised at Tapihue (approximate)
+        atoms: [CL-BI~arauco, CL-AR]

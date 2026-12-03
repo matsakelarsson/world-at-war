@@ -1,0 +1,142 @@
+id: portuguese-conquest-of-the-banda-oriental
+name: Portuguese conquest of the Banda Oriental
+start: "1816-08"
+end: "1820-01-22"
+tier: B
+summary: "The war in which the United Kingdom of Portugal, Brazil and the Algarves, ruled by the Portuguese court from Rio de Janeiro, conquered the Banda Oriental, today’s Uruguay, from José Gervasio Artigas. Artigas, leader of the Orientals and protector of the Federal League of the Free Peoples, a league of provinces on the Uruguay and Paraná rivers that defied Buenos Aires, also gave land to poor settlers and Indigenous people and threatened the ranchers of Rio Grande do Sul. In 1816 Portuguese armies invaded by land and along the coast, while Buenos Aires, at odds with Artigas, stood aside. Artigas’s attack on the Missions failed, his forces were beaten at Carumbé, India Muerta and Catalán, and General Carlos Frederico Lecor entered Montevideo in January 1817. For three more years Artigas and his commanders, among them Fructuoso Rivera and the Guaraní leader Andrés Guacurarí (Andresito), fought on in the interior, until their last army was destroyed at Tacuarembó in January 1820. Abandoned by his allies in Entre Ríos and Santa Fe, Artigas went into exile in Paraguay, and in 1821 a congress in Montevideo voted to annex the territory as the Cisplatine Province."
+countries: [uy, br, ar, pt]
+sides:
+  - id: pt
+    name: United Kingdom of Portugal, Brazil and the Algarves
+    polities: [portugal, brazil]
+    ink: green
+    moves: Portuguese moves
+    success: Portuguese success
+  - id: ar
+    name: Artigas’s Orientals and the Federal League (with Guaraní of the Missions)
+    polities: [federal-league, guarani]
+    ink: teal
+    moves: Artiguist moves
+    success: Artiguist success
+notes:
+  - "In Uruguay the war is often called the Luso-Brazilian invasion. Portugal had long claimed the north bank of the Río de la Plata, and its court, in Rio de Janeiro since 1808, had already sent troops into the Banda Oriental in 1811–1812."
+  - "Numbers are uncertain. Lecor brought about 5,000 veterans of the Peninsular War from Portugal, the Royal Volunteers of the Prince, and further Portuguese and Brazilian troops invaded from Rio Grande do Sul; Artigas’s forces, mostly irregular horsemen, may have numbered 6,000 to 8,000 at their height."
+  - "Several battle sites, such as Carumbé, Catalán and Tacuarembó, are known only roughly; their markers are approximate."
+sources:
+  - title: Portuguese conquest of the Banda Oriental (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Portuguese_conquest_of_the_Banda_Oriental
+  - title: José Gervasio Artigas (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jos%C3%A9_Gervasio_Artigas
+  - title: José Gervasio Artigas (Britannica)
+    url: https://www.britannica.com/biography/Jose-Gervasio-Artigas
+  - title: Andrés Guazurary (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Andr%C3%A9s_Guazurary
+steps:
+  - title: The invasion and the fall of Montevideo
+    date: August 1816 – January 1817
+    when: "1816-08"
+    borders: "1817-01-20"
+    countries: [uy, br, ar, pt]
+    body:
+      - "Since 1815 Artigas had governed the Banda Oriental from his camp at Purificación on the Uruguay River and led a Federal League of the provinces of the Littoral against the centralist government of Buenos Aires. His land regulation of 1815 gave confiscated estates to “the most unhappy”, among them freed slaves, gauchos and Indigenous families, and alarmed the large ranchers on both sides of the border. The Portuguese court in Rio de Janeiro, which wanted the Río de la Plata as the southern frontier of Brazil and feared Artigas’s example, prepared an invasion; the government of Buenos Aires, at war with the federalists, did nothing to stop it."
+      - "In mid-1816 General Carlos Frederico Lecor marched south along the Atlantic coast with a division of Portuguese veterans, while other columns gathered on the frontier of Rio Grande do Sul. Artigas tried to strike first: Andrés Guacurarí, his adopted son, led Guaraní forces against the old Jesuit missions east of the Uruguay and besieged São Borja, but was driven off in October, and Artigas himself was beaten at Carumbé on 27 October. Fructuoso Rivera, sent to stop Lecor, was defeated at India Muerta on 19 November, and on 4 January 1817 the Marquis of Alegrete routed the Orientals at Catalán. On 20 January 1817 the cabildo of Montevideo opened the gates to Lecor."
+    facts:
+      - [Siege of São Borja, "September–October 1816"]
+      - [Battles of Carumbé and India Muerta, "27 October and 19 November 1816"]
+      - [Battle of Catalán, "4 January 1817"]
+      - [Lecor enters Montevideo, "20 January 1817"]
+    markers:
+      - kind: capital
+        side: ar
+        name: Purificación
+        date: 1815–1818
+        text: Artigas’s headquarters and seat of government on the Uruguay River, at the Hervidero.
+        lonlat: [-57.97, -31.62]
+      - kind: siege
+        side: pt
+        name: São Borja
+        date: September–October 1816
+        text: Andresito’s Guaraní besieged the mission town; Portuguese reinforcements drove them back across the Uruguay.
+        lonlat: [-56.00, -28.66]
+      - kind: battle
+        side: pt
+        name: Carumbé
+        date: 27 October 1816
+        text: Artigas was defeated by a Portuguese column under Joaquim de Oliveira Álvares.
+        lonlat: [-55.85, -31.15]
+      - kind: battle
+        side: pt
+        name: India Muerta
+        date: 19 November 1816
+        text: Rivera’s force, sent to stop Lecor’s advance down the coast, was beaten by Lecor’s vanguard under Sebastião Pinto de Araújo Correia.
+        lonlat: [-54.30, -34.09]
+      - kind: battle
+        side: pt
+        name: Catalán
+        date: 4 January 1817
+        text: The Marquis of Alegrete routed the Oriental army of the north under Andrés Latorre.
+        lonlat: [-56.40, -30.70]
+      - kind: taken
+        side: pt
+        name: Montevideo
+        date: 20 January 1817
+        text: The cabildo handed the city to Lecor, who governed the province for most of the next decade.
+        lonlat: [-56.19, -34.90]
+    arrows:
+      - side: pt
+        label: Lecor
+        phase: 1
+        via: [[-53.37, -33.70], [-54.05, -34.15], [-54.95, -34.85], [-56.10, -34.85]]
+      - side: pt
+        label: Alegrete and Curado
+        phase: 1
+        via: [[-55.50, -30.00], [-55.95, -30.35], [-56.35, -30.65]]
+      - side: ar
+        label: Andresito
+        phase: 1
+        via: [[-55.60, -27.75], [-55.85, -28.20], [-55.98, -28.60]]
+    areas:
+      - style: occupied
+        side: pt
+        label: Held by the Portuguese, January 1817
+        atoms: [UY-MO, UY-CA, UY-MA, UY-RO]
+  - title: Resistance in the interior and Tacuarembó
+    date: 1817 – 1820
+    when: "1817-02"
+    borders: "1820-02-01"
+    countries: [uy, br, ar, pt]
+    body:
+      - "The Portuguese held Montevideo, Colonia and the coast, but for three years Artigas’s horsemen held much of the countryside, raided the Portuguese lines and blockaded Montevideo by land, and his privateers, sailing under the flag of the Free Peoples, preyed on Portuguese shipping. Portuguese forces burned the missions west of the Uruguay to deny them to Andresito, who was captured in 1819 and imprisoned in Rio de Janeiro; what became of him after his release in 1821 is unknown. Rivera kept up the fight in the south until he made terms with the Portuguese in 1820."
+      - "On 22 January 1820 the Count of Figueira destroyed the last Artiguist army under Andrés Latorre at Tacuarembó. Days later, on 1 February, Artigas’s allies Francisco Ramírez of Entre Ríos and Estanislao López of Santa Fe defeated Buenos Aires at Cepeda, but in the Treaty of Pilar they made peace without him. Artigas turned on Ramírez and was beaten; in September 1820 he crossed into Paraguay, where the dictator Gaspar Rodríguez de Francia gave him asylum, and he lived there until his death in 1850. In July 1821 a congress in Montevideo, assembled under Lecor, voted to annex the Banda Oriental to the Portuguese kingdom as the Cisplatine Province; it passed to the Empire of Brazil after 1822."
+    facts:
+      - [Battle of Tacuarembó, "22 January 1820"]
+      - [Artigas enters Paraguay, "September 1820"]
+      - [Cisplatine Congress votes annexation, "18 July 1821"]
+    markers:
+      - kind: battle
+        side: pt
+        name: Tacuarembó
+        date: 22 January 1820
+        text: The Count of Figueira destroyed Latorre’s army, the last Artiguist force in the field.
+        lonlat: [-55.69, -31.09]
+      - kind: event
+        side: ar
+        name: Artigas crosses into Paraguay
+        date: September 1820
+        text: Defeated by his former ally Ramírez, Artigas crossed the Paraná into Paraguay at Itapúa and went into exile.
+        lonlat: [-55.85, -27.35]
+      - kind: treaty
+        side: pt
+        name: Cisplatine Congress
+        date: 18 July 1821
+        text: The congress in Montevideo voted to join the Banda Oriental to the Portuguese kingdom as the Cisplatine Province.
+        lonlat: [-56.19, -34.90]
+    arrows:
+      - side: ar
+        label: Artigas into exile
+        via: [[-57.90, -31.50], [-57.70, -29.80], [-56.70, -28.30], [-55.90, -27.40]]
+    areas:
+      - style: occupied
+        side: pt
+        label: Cisplatine Province, held by Portugal from 1820
+        atoms: [UY-AR, UY-CA, UY-CL, UY-CO, UY-DU, UY-FD, UY-FS, UY-LA, UY-MA, UY-MO, UY-PA, UY-RN, UY-RO, UY-RV, UY-SA, UY-SJ, UY-SO, UY-TA, UY-TT]

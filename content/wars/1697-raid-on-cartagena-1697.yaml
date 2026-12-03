@@ -1,0 +1,154 @@
+id: raid-on-cartagena-1697
+name: Raid on Cartagena (1697)
+start: "1697-04-13"
+end: "1697-06"
+tier: B
+summary: "A French attack on Cartagena de Indias, the fortified port through which the silver and gold of New Granada and Peru passed to Spain, in the last months of the Nine Years’ War. Bernard Desjean, Baron de Pointis, a naval officer, persuaded Louis XIV to back the raid as a semi-private venture and sailed from Brest in January 1697 with seven ships of the line, frigates and some 1,200 soldiers. At Saint-Domingue the governor, Jean-Baptiste du Casse, reluctantly joined him with about 650 buccaneers (flibustiers) and colonists. Arriving on 13 April, the French took the fort of San Luis at Bocachica, which guarded the harbour’s entrance, on 15 April, then the inner forts and the hill of La Popa, and stormed the walled suburb of Getsemaní. The governor, Diego de los Ríos, capitulated, and on 6 May the French entered the city. They stripped it for almost a month of loot valued at 10 to 20 million livres. When Pointis sailed for France in early June, giving the buccaneers only a small share, they went back and sacked the city a second time. Pointis escaped an English squadron and reached France; several buccaneer ships were taken or wrecked. The Peace of Ryswick ended the war that September."
+countries: [co, fr, ht]
+sides:
+  - id: fr
+    name: France (Pointis’s squadron)
+    polities: [france]
+    ink: blue
+    moves: French moves
+    success: French success
+  - id: bu
+    name: Buccaneers and colonists of Saint-Domingue (under du Casse)
+    polities: [saint-domingue]
+    ink: purple
+    moves: Buccaneer moves
+    success: Buccaneer success
+  - id: es
+    name: Spain (the garrison and militia of Cartagena)
+    polities: [spain, new-granada]
+    ink: gold
+    moves: Spanish moves
+    success: Spanish success
+  - id: en
+    name: English and Dutch squadron (Vice-Admiral John Nevell)
+    polities: [england, dutch-republic]
+    ink: red
+    moves: English and Dutch moves
+    success: English and Dutch success
+notes:
+  - "The main account is Pointis’s own, published in 1698, which plays down his quarrel with the buccaneers; their side is known from du Casse’s complaints and later buccaneer histories. The value of the loot was disputed from the start, and estimates range from about 8 to over 20 million livres. Dates of the individual assaults differ by a day or two between accounts."
+  - The Spanish part of the story, especially the defence of Bocachica by its castellan Sancho Jimeno and the surrender by the governor, is told in Spanish colonial records and Colombian histories.
+sources:
+  - title: Raid on Cartagena de Indias (1697) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Raid_on_Cartagena_de_Indias_(1697)
+  - title: Sancho Jimeno de Orozco (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sancho_Jimeno_de_Orozco
+  - title: Castle of San Luis de Bocachica (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Castle_of_San_Luis_de_Bocachica
+  - title: Jean-Baptiste du Casse (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jean-Baptiste_du_Casse
+steps:
+  - title: Bocachica, Getsemaní and the fall of the city
+    date: 13 April – 6 May 1697
+    when: "1697-04-13"
+    borders: "1697-05-06"
+    countries: [co, fr, ht]
+    view:
+      center: [-75.56, 10.37]
+      size: [46, 40]
+    body:
+      - "Cartagena lies behind a long bay whose only usable entrance in 1697 was the narrow channel of Bocachica, at the southern tip of the island of Tierra Bomba, guarded by the fort of San Luis. Pointis’s fleet, some two dozen sail with the buccaneer ships, was sighted off the coast on 13 April. After a first look at the city’s sea walls, the French landed on Tierra Bomba and bombarded San Luis from land and sea, and on 15 April it fell. Its castellan, Sancho Jimeno, had about 140 men, most of them enslaved Africans; when the attackers reached the drawbridge, the garrison gave up, and Jimeno, who refused to surrender, was taken inside the fort. Pointis, by his own account, admired his courage and returned his sword."
+      - "With the entrance open, the fleet sailed into the bay. The Spanish abandoned the fort of Santa Cruz at Castillo Grande and the smaller forts of the inner harbour, and the French and the buccaneers took the hill of La Popa, which overlooks the city from the east. They then besieged the walled suburb of Getsemaní, the only approach by land, breached its wall with siege guns and stormed it at the beginning of May. The governor, Diego de los Ríos, agreed terms that let the garrison march out and promised to spare churches and private property in return for the city’s public treasure and half of private wealth; on 6 May the French marched in. Pointis lost some sixty men in the assaults; the buccaneers complained that they had been given the most dangerous work."
+    facts:
+      - [French forces, "7 ships of the line, frigates, about 1,200 soldiers and 650 buccaneers (estimates)"]
+      - [Bocachica, "San Luis attacked 13 April, taken 15 April"]
+      - [City entered, "6 May 1697"]
+      - [French dead, "about 60 in the assaults"]
+    markers:
+      - kind: siege
+        side: fr
+        name: San Luis de Bocachica
+        date: 13–15 April 1697
+        text: The fort at the harbour mouth, defended by Sancho Jimeno with about 140 men, fell after a short siege.
+        lonlat: [-75.581, 10.319]
+        lp: l
+      - kind: taken
+        side: fr
+        name: Santa Cruz (Castillo Grande)
+        date: April 1697
+        text: The fort on the inner bay was abandoned by the Spanish as the fleet entered.
+        lonlat: [-75.553, 10.395]
+        lp: l
+      - kind: taken
+        side: fr
+        name: La Popa
+        date: April 1697
+        text: The hill and convent overlooking the city from the east were taken by the French and the buccaneers.
+        lonlat: [-75.525, 10.427]
+      - kind: siege
+        side: fr
+        name: Getsemaní and Cartagena
+        date: late April – 6 May 1697
+        text: The walled suburb was breached and stormed; the governor capitulated and the French entered the city on 6 May.
+        lonlat: [-75.548, 10.422]
+        lp: l
+    arrows:
+      - side: fr
+        label: Pointis
+        phase: 1
+        via: [[-75.62, 10.55], [-75.66, 10.42], [-75.64, 10.33], [-75.598, 10.322]]
+      - side: fr
+        phase: 2
+        via: [[-75.580, 10.330], [-75.565, 10.355], [-75.558, 10.385]]
+      - side: bu
+        label: Buccaneers
+        phase: 2
+        via: [[-75.545, 10.380], [-75.530, 10.400], [-75.527, 10.422]]
+      - side: fr
+        phase: 3
+        via: [[-75.530, 10.426], [-75.538, 10.424], [-75.545, 10.422]]
+    areas:
+      - style: occupied
+        side: fr
+        label: Taken by the French
+        polygon: [[-75.600, 10.300], [-75.570, 10.300], [-75.540, 10.380], [-75.515, 10.430], [-75.545, 10.435], [-75.565, 10.400], [-75.600, 10.340]]
+  - title: The second sack and the voyage home
+    date: May – August 1697
+    when: "1697-05-06"
+    borders: "1697-06-15"
+    countries: [co, fr, ht]
+    body:
+      - "For almost a month the French stripped Cartagena of its gold, silver, jewels and church plate, loaded onto Pointis’s ships. The buccaneers had been promised a share equal to that of the king’s sailors, but Pointis valued their part at a small fraction of what they expected, while the haul as a whole was put at 10 to 20 million livres. Du Casse protested in vain; he later went to Versailles to press the claim, and the king granted him and his men compensation of about 1.4 million livres. With fever spreading among his crews, Pointis sailed for France at the beginning of June."
+      - "The furious buccaneers turned back to the defenceless city. For several days they held its leading citizens to ransom, tortured some to reveal hidden wealth and sacked churches and houses, carrying off what the French had left, perhaps another million livres or more. Meanwhile an English squadron under Vice-Admiral John Nevell, sent to the West Indies with Dutch ships, chased Pointis but took only one of his ships, which carried fever. Nevell then fell on the buccaneers as they left Cartagena, capturing or driving ashore several of their ships with much of their loot; yellow fever later killed Nevell and many of his men. Pointis reached Brest in late August with Louis XIV’s share of about two million livres. The Peace of Ryswick, signed on 20 September 1697, ended the war, and Spain began rebuilding Cartagena’s defences."
+    facts:
+      - [Loot, "valued at 10 to 20 million livres (disputed)"]
+      - [Pointis sailed, "early June 1697"]
+      - [Peace of Ryswick, "20 September 1697"]
+    markers:
+      - kind: taken
+        side: bu
+        name: Cartagena
+        date: June 1697
+        text: The buccaneers returned after Pointis left and sacked the city a second time.
+        lonlat: [-75.55, 10.42]
+        lp: b
+      - kind: capital
+        side: bu
+        name: Petit-Goâve
+        date: March 1697
+        text: Du Casse’s seat in Saint-Domingue, where the buccaneers joined the expedition and to which the survivors returned.
+        lonlat: [-72.86, 18.43]
+      - kind: naval
+        side: en
+        name: Nevell catches the buccaneers
+        date: June 1697
+        text: The English and Dutch squadron took or drove ashore several buccaneer ships returning from Cartagena.
+        lonlat: [-75.20, 12.40]
+    arrows:
+      - side: fr
+        label: Pointis to France
+        phase: 1
+        via: [[-75.65, 10.55], [-75.20, 11.80], [-74.20, 13.80], [-73.30, 15.50]]
+      - side: bu
+        label: Buccaneers
+        phase: 2
+        via: [[-75.40, 10.80], [-75.10, 12.20], [-74.20, 15.00], [-73.10, 18.00]]
+      - side: en
+        label: Nevell
+        phase: 2
+        via: [[-77.60, 13.80], [-76.60, 13.10], [-75.40, 12.50]]

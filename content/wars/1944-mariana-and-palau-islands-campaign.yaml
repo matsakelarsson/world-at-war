@@ -1,0 +1,199 @@
+id: mariana-and-palau-islands-campaign
+name: Mariana and Palau Islands campaign
+start: "1944-06-15"
+end: "1944-11-27"
+tier: B
+summary: "The US conquest of Saipan, Guam and Tinian in the Mariana Islands and of Peleliu and Angaur in Palau, from June to November 1944, which broke Japan’s inner defence perimeter. Saipan and Tinian had been Japanese since the First World War, with large Japanese, Okinawan and Korean settler populations beside the Chamorro and Carolinian islanders; Guam, a US territory, had been occupied by Japan since December 1941. Their airfields would put Tokyo within range of the new B-29 bombers. US Marines and soldiers landed on Saipan on 15 June 1944; the Japanese fleet sent to stop them was defeated in the Battle of the Philippine Sea, and after three weeks the garrison died in a last mass charge while thousands of civilians killed themselves or were killed at the island’s northern cliffs. The loss brought down Prime Minister Tōjō Hideki’s government. Guam was retaken and Tinian taken in July and August. In September the 1st Marine Division landed on Peleliu to protect the flank of the return to the Philippines, and met a new Japanese defence in depth from caves and ridges that cost both sides heavily for over two months. From November B-29s based in the Marianas bombed Japan."
+countries: [mp, gu, pw, us, jp]
+sides:
+  - id: us
+    name: United States
+    polities: [united-states, guam]
+    ink: blue
+    moves: US moves
+    success: US success
+  - id: jp
+    name: Japan
+    polities: [japan, south-seas-mandate]
+    ink: red
+    moves: Japanese moves
+    success: Japanese success
+notes:
+  - "Dates are local. Japanese names are given family name first. The Marianas and Palau, with the Carolines and Marshalls, formed Japan’s South Seas Mandate, governed from Koror in Palau; Guam was a US possession. The air and sea battle of the Philippine Sea, 19–20 June 1944, is told in the Pacific War."
+  - "Figures vary. On Saipan about 3,100 to 3,400 Americans were killed and some 13,000 wounded; about 30,000 Japanese soldiers and sailors died and fewer than 2,000 were taken prisoner. Estimates of civilian deaths range from about 8,000 to more than 20,000. On Guam about 1,760 Americans and some 18,000 Japanese died; on Tinian about 330 Americans and some 8,000 Japanese. On Peleliu about 1,600 Americans and 10,700 Japanese died, and on Angaur about 260 Americans and 1,300 Japanese."
+  - "Many Saipan civilians died at Marpi Point in July 1944, jumping from the cliffs now called Suicide Cliff and Banzai Cliff or killed by grenades, often under pressure from Japanese soldiers and propaganda that the Americans would torture them. On Guam the Chamorro people suffered forced labour, beatings and executions during the occupation; in July 1944 Japanese troops massacred villagers near Merizo and marched most of the population to camps such as Manenggon. Guam marks 21 July as Liberation Day. A Japanese soldier, Yokoi Shōichi, hid in Guam’s jungle until 1972."
+sources:
+  - title: Mariana and Palau Islands campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mariana_and_Palau_Islands_campaign
+  - title: Battle of Saipan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Saipan
+  - title: Battle of Guam (1944) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Guam_(1944)
+  - title: Battle of Tinian (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Tinian
+  - title: Battle of Peleliu (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Peleliu
+  - title: Battle of Angaur (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Angaur
+  - title: War in the Pacific National Historical Park, Guam (US National Park Service)
+    url: https://www.nps.gov/wapa/index.htm
+  - title: Japanese occupation of Guam (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Japanese_occupation_of_Guam
+steps:
+  - title: Saipan
+    date: 15 June – 9 July 1944
+    when: "1944-06-15"
+    borders: "1944-07-09"
+    countries: [mp, us, jp]
+    view: { center: [145.74, 15.19], size: [60, 50] }
+    body:
+      - "On 15 June 1944, after two days of bombardment, the 2nd and 4th Marine Divisions landed on the south-west coast of Saipan near Charan Kanoa, under Lieutenant General Holland Smith; about 8,000 men were ashore within the first hours, but Japanese artillery on the heights caused heavy losses. The garrison, some 30,000 men under Lieutenant General Saitō Yoshitsugu, with Vice Admiral Nagumo Chūichi, the commander at Pearl Harbor, counter-attacked with tanks at night. The Army’s 27th Infantry Division landed in support and took Aslito airfield. Japan sent its fleet to destroy the invasion, and lost three carriers and some 600 aircraft in the Battle of the Philippine Sea on 19–20 June."
+      - "The Americans fought north through the mountains around Mount Tapochau and the valleys they named Death Valley and Purple Heart Ridge; a public row between Holland Smith and the Army over the slow advance led him to relieve the 27th Division’s commander. In the night of 6–7 July Saitō and Nagumo killed themselves, and some 3,000 to 4,000 Japanese, including wounded men, made the largest gyokusai (“shattered jewel”) charge of the war near Tanapag. The island was declared secure on 9 July. In the following days, at Marpi Point, many hundreds of civilians, Japanese and Okinawan settlers and their families, threw themselves from the cliffs or were killed. On 18 July Tōjō Hideki resigned as prime minister."
+    facts:
+      - [Landing on Saipan, "15 June 1944"]
+      - [Gyokusai charge at Tanapag, "7 July 1944"]
+      - [Saipan declared secure, "9 July 1944"]
+      - [Tōjō government resigns, "18 July 1944"]
+    markers:
+      - kind: battle
+        side: us
+        name: Charan Kanoa beaches
+        date: 15 June 1944
+        text: The two Marine divisions landed on a front of some 6 km under artillery and mortar fire.
+        lonlat: [145.69, 15.16]
+        lp: l
+      - kind: taken
+        side: us
+        name: Aslito airfield
+        date: 18 June 1944
+        text: Taken by the 27th Infantry Division; renamed Isely Field, it became a B-29 base.
+        lonlat: [145.73, 15.12]
+        lp: b
+      - kind: battle
+        side: us
+        name: Mount Tapochau
+        date: late June 1944
+        text: The highest point of the island, taken after a week of fighting in the hills around it.
+        lonlat: [145.75, 15.18]
+      - kind: battle
+        side: us
+        name: Tanapag
+        date: 7 July 1944
+        text: The great Japanese gyokusai charge overran two battalions of the 105th Infantry before it was stopped.
+        lonlat: [145.75, 15.24]
+        lp: l
+      - kind: event
+        name: Marpi Point
+        date: July 1944
+        text: Hundreds of civilians and soldiers died at Suicide Cliff and Banzai Cliff rather than surrender.
+        lonlat: [145.81, 15.28]
+    arrows:
+      - side: us
+        label: 2nd and 4th Marine Divisions
+        via: [[145.60, 15.15], [145.66, 15.16], [145.71, 15.17]]
+      - side: us
+        via: [[145.72, 15.16], [145.75, 15.20], [145.79, 15.26]]
+  - title: Guam and Tinian
+    date: 21 July – 10 August 1944
+    when: "1944-07-21"
+    borders: "1944-08-10"
+    countries: [gu, mp, us, jp]
+    view: { center: [145.15, 14.25], size: [200, 230] }
+    body:
+      - "On Guam, Japanese troops had begun, as the invasion neared, to move Chamorros into camps and to kill those suspected of helping the Americans, among them the priest Jesus Baza Dueñas, beheaded on 12 July. On 21 July the 3rd Marine Division landed at Asan and the 1st Provisional Marine Brigade and the Army’s 77th Division at Agat, on either side of the Orote Peninsula. Lieutenant General Takashina Takeshi’s garrison of some 22,000 men counter-attacked in the night of 25–26 July and was cut to pieces; Takashina was killed on 28 July. The Americans cleared Orote and its airfield, then drove north through the jungle, and organised resistance ended on 10 August; the next day Lieutenant General Obata Hideyoshi, commander of the 31st Army, killed himself. Thousands of Japanese hid in the jungle for months."
+      - "Tinian, 5 kilometres south of Saipan, was flat and ideal for airfields. On 24 July the 2nd and 4th Marine Divisions crossed from Saipan and landed on two tiny beaches in the north-west that the Japanese had thought too small for an invasion, while a feint drew the defenders to Tinian Town. The Marines, supported by artillery firing from Saipan and by the first napalm used in the Pacific, took the island by 1 August. Its North Field became the largest airbase in the world; in August 1945 the B-29s that dropped the atomic bombs on Hiroshima and Nagasaki flew from it."
+    facts:
+      - [Landings on Guam, "21 July 1944"]
+      - [Landing on Tinian, "24 July 1944"]
+      - [Tinian secured, "1 August 1944"]
+      - [Organised resistance on Guam ends, "10 August 1944"]
+    markers:
+      - kind: battle
+        side: us
+        name: Asan
+        date: 21 July 1944
+        text: The 3rd Marine Division landed under the ridges north of the Orote Peninsula.
+        lonlat: [144.71, 13.47]
+      - kind: battle
+        side: us
+        name: Agat
+        date: 21 July 1944
+        text: The 1st Provisional Marine Brigade and the 77th Infantry Division landed south of Orote.
+        lonlat: [144.66, 13.39]
+        lp: l
+      - kind: event
+        side: jp
+        name: Merizo
+        date: 15–16 July 1944
+        text: Japanese troops killed some 46 villagers at Tinta and Faha before the landings; Chamorros then rose against the guards.
+        lonlat: [144.67, 13.27]
+        lp: l
+      - kind: event
+        side: jp
+        name: Manenggon
+        date: July 1944
+        text: Thousands of Chamorros were marched to camps in the interior without food or shelter.
+        lonlat: [144.77, 13.41]
+      - kind: taken
+        side: us
+        name: Tinian
+        date: 24 July – 1 August 1944
+        text: The Marines landed on the narrow White Beaches in the north-west and took the island in eight days.
+        lonlat: [145.62, 15.04]
+      - kind: event
+        side: jp
+        name: Yigo
+        date: 10 August 1944
+        text: The last organised Japanese resistance ended in the north of Guam; Obata killed himself at Mataguac the next day.
+        lonlat: [144.88, 13.54]
+    arrows:
+      - side: us
+        label: 3rd Marine Division
+        via: [[144.55, 13.60], [144.65, 13.52], [144.71, 13.48]]
+      - side: us
+        via: [[144.50, 13.35], [144.60, 13.38], [144.66, 13.39]]
+      - side: us
+        via: [[144.73, 13.45], [144.82, 13.50], [144.88, 13.55]]
+      - side: us
+        label: 2nd and 4th Marine Divisions
+        via: [[145.68, 15.13], [145.62, 15.10], [145.60, 15.07]]
+  - title: Peleliu and Angaur
+    date: 15 September – 27 November 1944
+    when: "1944-09-15"
+    borders: "1944-11-27"
+    countries: [pw, us, jp]
+    view: { center: [134.3, 7.15], size: [70, 80] }
+    body:
+      - "To protect the flank of MacArthur’s return to the Philippines, Nimitz ordered the capture of Peleliu and Angaur at the southern end of Palau. Admiral William Halsey had recommended skipping them, and the 1st Marine Division’s commander predicted a short, hard fight. On 15 September the Marines landed on Peleliu’s south-west beaches and took the airfield, but the garrison of some 11,000 men under Colonel Nakagawa Kunio did not throw itself away in beach defence or banzai charges. Following a new doctrine, it fought from hundreds of linked caves and bunkers in the coral ridges of the Umurbrogol, which the Americans called Bloody Nose Ridge."
+      - "The 1st Marines lost more than half their men in a week in temperatures over 40 °C. The Army’s 81st Infantry Division, which took Angaur between 17 September and 22 October, relieved the Marines, and the pocket was reduced cave by cave with flamethrowers and tanks. Nakagawa burned his regiment’s colours and killed himself on 24 November, and the island was declared secure on 27 November. Ulithi atoll, taken unopposed on 23 September, became the main forward anchorage of the US fleet. Peleliu’s cave defence, and its cost, foreshadowed Iwo Jima and Okinawa; the main Japanese garrison on Babeldaob and Koror was bypassed."
+    facts:
+      - [Landing on Peleliu, "15 September 1944"]
+      - [Angaur, "17 September – 22 October 1944"]
+      - [Peleliu secured, "27 November 1944"]
+    markers:
+      - kind: battle
+        side: us
+        name: Peleliu
+        date: 15 September – 27 November 1944
+        text: The 1st Marine Division and the 81st Infantry Division fought Nakagawa’s garrison for ten weeks in the caves of the Umurbrogol ridges.
+        lonlat: [134.25, 7.02]
+      - kind: battle
+        side: us
+        name: Angaur
+        date: 17 September – 22 October 1944
+        text: The 81st Infantry Division took the small island; an airfield for heavy bombers was built there.
+        lonlat: [134.15, 6.91]
+        lp: l
+      - kind: held
+        side: jp
+        name: Koror
+        date: 1944–1945
+        text: Seat of the South Seas Government; the Japanese forces on Koror and Babeldaob were bypassed and surrendered in September 1945.
+        lonlat: [134.48, 7.34]
+    arrows:
+      - side: us
+        label: 1st Marine Division
+        via: [[134.05, 6.97], [134.15, 6.99], [134.23, 7.00]]
+      - side: us
+        label: 81st Division
+        via: [[134.00, 6.85], [134.08, 6.89], [134.14, 6.91]]

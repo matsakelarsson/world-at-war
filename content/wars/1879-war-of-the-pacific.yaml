@@ -1,0 +1,419 @@
+id: war-of-the-pacific
+name: War of the Pacific
+start: "1879-02-14"
+end: "1884-04-04"
+tier: A
+summary: "The war of 1879–1884 in which Chile defeated Peru and Bolivia and took the nitrate-rich coast of the Atacama Desert. Chilean companies and workers had developed the nitrate and silver fields of Bolivia’s Litoral province, and when Bolivia, against a treaty of 1874, raised a tax on the Antofagasta Nitrate and Railway Company and moved to seize its property, Chile occupied Antofagasta on 14 February 1879. Peru, bound to Bolivia by a secret alliance, was drawn in, and Chile declared war on both in April. Control of the sea decided the war: after the Peruvian ironclad Huáscar under Miguel Grau had held off the Chilean navy for five months, she was captured at Angamos in October 1879. Chile then took Tarapacá, won at Tacna and stormed Arica in 1880, and in January 1881 took Lima after the battles of Chorrillos and Miraflores. Peruvian forces under Andrés Avelino Cáceres fought on in the central highlands until 1883. By the Treaty of Ancón of 1883 Peru ceded Tarapacá and left Tacna and Arica under Chilean rule, and by a truce of 1884 Bolivia left its coast to Chile, which it formally ceded in 1904. Bolivia has been landlocked since, and the loss of the sea remains a live issue there."
+countries: [cl, pe, bo]
+sides:
+  - id: cl
+    name: Chile
+    polities: [chile]
+    ink: blue
+    moves: Chilean moves
+    success: Chilean success
+  - id: pe
+    name: Peru
+    polities: [peru]
+    ink: red
+    moves: Peruvian moves
+    success: Peruvian success
+  - id: bo
+    name: Bolivia
+    polities: [bolivia]
+    ink: green
+    moves: Bolivian moves
+    success: Bolivian success
+notes:
+  - "The war is also called the Saltpetre War or the Nitrate War. The causes are still argued over: historians stress, in different measure, the nitrate and guano interests of Chilean and British capital, Bolivia’s breach of the 1874 treaty, the secret Peruvian–Bolivian alliance of 1873, Peru’s nationalisation of the Tarapacá nitrate works in 1875, and the naval balance in the Pacific."
+  - "Casualty figures differ widely. Chilean losses are usually given as about 2,800 killed in action and some 7,000 wounded, with many more dead of disease; Peruvian and Bolivian losses were much higher but were never reliably counted, and the Chilean occupation and the guerrilla war in the Peruvian highlands also cost many civilian lives."
+  - "On the map, Chilean-occupied ground is drawn as areas. Tacna and Arica stayed under Chilean rule after 1883; the plebiscite promised in the Treaty of Ancón was never held, and in the Treaty of Lima of 1929 Tacna returned to Peru and Arica stayed with Chile. The Puna de Atacama, which Bolivia had ceded to Argentina in 1889 although Chile held it, was divided between Argentina and Chile by arbitration in 1899."
+sources:
+  - title: War of the Pacific (Wikipedia)
+    url: https://en.wikipedia.org/wiki/War_of_the_Pacific
+  - title: War of the Pacific (Britannica)
+    url: https://www.britannica.com/event/War-of-the-Pacific
+  - title: Boundary Treaty of 1874 between Chile and Bolivia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Boundary_Treaty_of_1874_between_Chile_and_Bolivia
+  - title: Battle of Iquique (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Iquique
+  - title: Battle of Angamos (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Angamos
+  - title: Battle of Tarapacá (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Tarapac%C3%A1
+  - title: Battle of Tacna (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Tacna
+  - title: Battle of Arica (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Arica
+  - title: Battle of San Juan and Chorrillos (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_San_Juan_and_Chorrillos
+  - title: Breña campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Bre%C3%B1a_campaign
+  - title: Treaty of Ancón (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Treaty_of_Anc%C3%B3n
+  - title: Treaty of Peace and Friendship (1904) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Treaty_of_Peace_and_Friendship_(1904)
+  - title: Treaty of Lima (1929) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Treaty_of_Lima_(1929)
+steps:
+  - title: The ten-centavo tax and the occupation of Antofagasta
+    date: 1874 – April 1879
+    when: "1879-02-14"
+    borders: "1879-03-23"
+    countries: [cl, bo, pe]
+    body:
+      - "The Atacama Desert, between Chile’s north and Peru’s province of Tarapacá, held vast deposits of guano and of nitrate (saltpetre), then in demand as fertiliser and for explosives. Bolivia’s coastal province, the Litoral, with the port of Antofagasta, was largely developed by Chilean and British capital and peopled mainly by Chilean workers. By the boundary treaty of 1874 Chile gave up its claims north of the 24th parallel, and Bolivia promised not to raise taxes on Chilean companies there for 25 years. In 1873 Peru and Bolivia had signed a secret treaty of defensive alliance."
+      - "In February 1878 the Bolivian congress, under President Hilarión Daza, imposed a tax of ten centavos on every hundredweight of nitrate exported by the Antofagasta Nitrate and Railway Company, a Chilean company with British shareholders. The company refused to pay, Chile called the tax a breach of the treaty, and when Bolivia ordered the company’s property seized and auctioned on 14 February 1879, some 200 Chilean soldiers landed at Antofagasta that morning and occupied the town without resistance. Chilean troops then took the rest of the Litoral. On 23 March a small Bolivian force tried to hold the crossing of the Loa at Calama, the Battle of Topáter, where the Bolivian civilian Eduardo Abaroa was killed refusing to surrender."
+      - "Bolivia had declared a state of war on 1 March. Peru sent a mediator to Santiago, but would not renounce the alliance, whose existence the Chileans had learnt of. On 5 April 1879 Chile declared war on Peru and Bolivia. All three countries began with small armies of a few thousand men each, which they expanded quickly with volunteers and conscripts. Chile and Peru each had two ironclads; Bolivia had no navy at all. Since there were no roads across the desert and armies had to carry even their water, whoever held the sea could choose where to fight."
+    facts:
+      - [Boundary treaty, "6 August 1874"]
+      - [Antofagasta occupied, "14 February 1879"]
+      - [Battle of Topáter, "23 March 1879, Chilean victory"]
+      - [Chile declares war, "5 April 1879"]
+    markers:
+      - kind: taken
+        side: cl
+        name: Antofagasta
+        date: 14 February 1879
+        text: Chilean troops landed and occupied the port on the day set for the auction of the nitrate company’s property.
+        lonlat: [-70.398, -23.646]
+      - kind: battle
+        side: cl
+        name: Topáter (Calama)
+        date: 23 March 1879
+        text: The Bolivian defenders of the Loa crossing were overcome; Eduardo Abaroa was killed.
+        lonlat: [-68.905, -22.465]
+      - kind: taken
+        side: cl
+        name: Cobija
+        date: March 1879
+        text: The old Bolivian port, occupied with the rest of the Litoral.
+        lonlat: [-70.266, -22.552]
+    arrows:
+      - side: cl
+        label: Sotomayor
+        phase: 1
+        via: [[-70.80, -24.80], [-70.70, -24.20], [-70.42, -23.66]]
+      - side: cl
+        phase: 2
+        via: [[-70.398, -23.646], [-69.90, -23.30], [-69.40, -22.80], [-68.93, -22.48]]
+    areas:
+      - style: occupied
+        side: cl
+        label: Occupied by Chile
+        atoms: [CL-AN]
+  - title: The war at sea, Iquique to Angamos
+    date: April – October 1879
+    when: "1879-05-21"
+    borders: "1879-10-08"
+    countries: [cl, pe]
+    body:
+      - "With no roads across the desert, the war depended on the sea. Chile blockaded Iquique, the main port of Tarapacá. On 21 May 1879 the Peruvian ironclads Huáscar and Independencia attacked the two old wooden ships left on the blockade. The Huáscar, under Captain Miguel Grau, rammed and sank the corvette Esmeralda, whose commander, Arturo Prat, was killed leading a boarding party onto the ironclad’s deck. But the Independencia, chasing the schooner Covadonga under Carlos Condell into shallow water, ran onto a rock at Punta Gruesa and was lost. Prat became Chile’s greatest naval hero, and Grau, who rescued the Esmeralda’s survivors and wrote to Prat’s widow, Peru’s."
+      - "For five months the Huáscar, now Peru’s only ironclad, raided the Chilean coast, shelled ports, cut telegraph cables and in July captured the transport Rímac with a cavalry regiment aboard, holding up the Chilean invasion. On 8 October 1879 the Chilean navy cornered her off Punta Angamos. After an hour and a half of fire from the ironclads Cochrane and Blanco Encalada, Grau and most of his officers were dead and the ship was taken. With the sea in Chilean hands, the way to Tarapacá was open."
+    facts:
+      - [Battle of Iquique, "21 May 1879"]
+      - [Independencia lost, "21 May 1879, Punta Gruesa"]
+      - [Battle of Angamos, "8 October 1879, Huáscar captured"]
+    markers:
+      - kind: naval
+        side: pe
+        name: Iquique
+        date: 21 May 1879
+        text: The Huáscar sank the Esmeralda; Arturo Prat was killed boarding the ironclad.
+        lonlat: [-70.156, -20.202]
+        lp: l
+      - kind: naval
+        side: cl
+        name: Punta Gruesa
+        date: 21 May 1879
+        text: The Peruvian ironclad Independencia ran aground chasing the Covadonga and was lost.
+        lonlat: [-70.181, -20.363]
+        lp: l
+      - kind: naval
+        side: cl
+        name: Angamos
+        date: 8 October 1879
+        text: The Huáscar was captured by the Chilean ironclads; Miguel Grau was killed.
+        lonlat: [-70.650, -23.030]
+        lp: l
+      - kind: capital
+        side: pe
+        name: Callao
+        date: 1879
+        text: The main base of the Peruvian navy.
+        lonlat: [-77.149, -12.063]
+    arrows:
+      - side: pe
+        label: Huáscar’s raids
+        via: [[-71.40, -17.80], [-70.80, -20.50], [-70.90, -24.00], [-71.00, -27.00]]
+    areas:
+      - style: occupied
+        side: cl
+        label: Occupied by Chile
+        atoms: [CL-AN]
+  - title: Tarapacá
+    date: November – December 1879
+    when: "1879-11-02"
+    borders: "1879-12-31"
+    countries: [cl, pe, bo]
+    body:
+      - "On 2 November 1879 about 9,000 to 10,000 Chilean troops stormed ashore at Pisagua, north of Iquique, against Peruvian and Bolivian defenders. The allied armies in Tarapacá tried to concentrate, but the Bolivian army marching south from Tacna under President Daza turned back at Camarones without fighting. On 19 November the Chileans beat the allied army at the hill of San Francisco (Dolores), and the Bolivian contingent broke up; Iquique was abandoned and occupied on 23 November."
+      - "The retreating Peruvians, under Juan Buendía with Andrés Avelino Cáceres among his officers, turned on the pursuing Chileans at the oasis village of Tarapacá on 27 November and won a hard-fought victory, but having no supplies they continued their march across the desert to Arica, leaving the province to Chile. The defeats brought down both allied governments: Peru’s president, Mariano Ignacio Prado, sailed for Europe on 18 December, saying he would buy warships, and Nicolás de Piérola seized power in Lima; in Bolivia the army deposed Daza, and Narciso Campero became president."
+    facts:
+      - [Landing at Pisagua, "2 November 1879"]
+      - [Battle of San Francisco (Dolores), "19 November 1879, Chilean victory"]
+      - [Battle of Tarapacá, "27 November 1879, Peruvian victory"]
+    markers:
+      - kind: taken
+        side: cl
+        name: Pisagua
+        date: 2 November 1879
+        text: The Chilean army landed under fire and took the port.
+        lonlat: [-70.213, -19.597]
+      - kind: battle
+        side: cl
+        name: San Francisco (Dolores)
+        date: 19 November 1879
+        text: The allied army was defeated and the Bolivian contingent dispersed.
+        lonlat: [-69.925, -19.671]
+      - kind: battle
+        side: pe
+        name: Tarapacá
+        date: 27 November 1879
+        text: The retreating Peruvians beat the Chilean pursuit, then marched on to Arica.
+        lonlat: [-69.511, -19.924]
+      - kind: taken
+        side: cl
+        name: Iquique
+        date: 23 November 1879
+        text: Abandoned by the allies and occupied by Chile.
+        lonlat: [-70.152, -20.214]
+        lp: l
+    arrows:
+      - side: cl
+        phase: 1
+        via: [[-70.60, -19.40], [-70.40, -19.55], [-70.22, -19.60]]
+      - side: cl
+        phase: 2
+        via: [[-70.213, -19.597], [-70.05, -19.63], [-69.93, -19.66]]
+      - side: bo
+        label: Daza (turned back at Camarones)
+        phase: 2
+        via: [[-70.25, -18.01], [-70.22, -18.50], [-70.12, -19.00]]
+      - side: pe
+        label: Buendía’s retreat
+        phase: 3
+        via: [[-69.511, -19.924], [-69.60, -19.40], [-69.90, -18.90], [-70.30, -18.48]]
+    areas:
+      - style: occupied
+        side: cl
+        label: Occupied by Chile
+        atoms: [CL-AN, CL-TA]
+  - title: Tacna and Arica
+    date: February – October 1880
+    when: "1880-05-26"
+    borders: "1880-06-07"
+    countries: [cl, pe, bo]
+    body:
+      - "In February 1880 the Chilean army, now some 14,000 strong under General Manuel Baquedano, landed at Pacocha near Ilo and marched inland, defeating a Peruvian force on the heights of Los Ángeles above Moquegua on 22 March. On 26 May 1880, on the plateau of the Alto de la Alianza just north of Tacna, it attacked the allied army of some 9,000 to 11,000 Peruvians and Bolivians under the Bolivian president, Narciso Campero. After hours of fighting the allied line broke. It was the last battle for the Bolivian army, which withdrew to the altiplano; Bolivia took no further part in the fighting."
+      - "The Peruvian garrison of Arica, about 1,600 men under Colonel Francisco Bolognesi, refused to surrender. Asked to give up, Bolognesi answered that he would fight “to the last cartridge”. On 7 June the Chileans stormed the outworks and the Morro, the headland above the port, in less than an hour; Bolognesi was killed, and Colonel Alfonso Ugarte is said to have ridden off the cliff with the flag rather than let it be taken. Many prisoners were killed in the fury of the assault."
+      - "From September Chilean naval expeditions under Patricio Lynch raided the northern Peruvian coast, levying war contributions from the sugar estates and burning those that refused. Talks under United States mediation aboard the USS Lackawanna off Arica in October failed when Chile demanded Tarapacá and Peru and Bolivia refused any cession. In Chile, the press and the government now called for a march on Lima to force a peace, although some ministers warned of the cost of occupying the largest city on the Pacific coast of South America."
+    facts:
+      - [Battle of Los Ángeles, "22 March 1880"]
+      - [Battle of Tacna (Alto de la Alianza), "26 May 1880, Chilean victory"]
+      - [Assault on Arica, "7 June 1880"]
+      - [Lackawanna conference, "October 1880"]
+    markers:
+      - kind: event
+        side: cl
+        name: Pacocha (Ilo)
+        date: February 1880
+        text: The Chilean army landed here for the campaign of Tacna.
+        lonlat: [-71.337, -17.640]
+      - kind: battle
+        side: cl
+        name: Los Ángeles
+        date: 22 March 1880
+        text: The Chileans drove a Peruvian force from the heights above Moquegua.
+        lonlat: [-70.890, -17.150]
+      - kind: battle
+        side: cl
+        name: Tacna (Alto de la Alianza)
+        date: 26 May 1880
+        text: The allied army under Campero was defeated; the Bolivian army withdrew from the war.
+        lonlat: [-70.262, -17.975]
+      - kind: taken
+        side: cl
+        name: Arica
+        date: 7 June 1880
+        text: The Morro was stormed in less than an hour; Bolognesi was killed.
+        lonlat: [-70.324, -18.480]
+    arrows:
+      - side: cl
+        label: Baquedano
+        via: [[-71.337, -17.640], [-70.95, -17.25], [-70.60, -17.60], [-70.30, -17.95]]
+      - side: cl
+        via: [[-70.262, -17.975], [-70.30, -18.20], [-70.32, -18.45]]
+      - side: bo
+        label: Bolivian withdrawal
+        via: [[-70.20, -17.95], [-69.80, -17.60], [-69.30, -17.20], [-68.80, -16.90]]
+    areas:
+      - style: occupied
+        side: cl
+        label: Occupied by Chile
+        atoms: [CL-AN, CL-TA, CL-AP, PE-TAC]
+  - title: Chorrillos, Miraflores and the fall of Lima
+    date: November 1880 – January 1881
+    when: "1881-01-13"
+    borders: "1881-01-17"
+    countries: [cl, pe]
+    view:
+      center: [-76.92, -12.15]
+      size: [80, 60]
+    body:
+      - "Chile now struck at Lima to force Peru to cede territory. From November 1880 an army of some 26,000 men landed at Pisco and, in December, at Curayaco near Chilca, 50 km south of the capital, and advanced to the valley of Lurín. Piérola had built two lines of defence south of Lima, held by some 25,000 to 30,000 men, many of them hastily drafted reservists, artisans and clerks of the capital, and Indigenous conscripts from the highlands."
+      - "On 13 January 1881 the Chileans attacked the first line, from the village of San Juan to the hills above the seaside resort of Chorrillos, and broke it after a day of fighting; Chorrillos was sacked and burned. After a truce arranged by foreign diplomats broke down, the second battle, at Miraflores, was fought on 15 January, and the Peruvian reserve was routed. Thousands died in the two battles, by most estimates many more Peruvians than Chileans."
+      - "Piérola fled to the highlands. In Lima, rioting and looting broke out before the city council asked the Chileans to enter, which they did on 17 January 1881. The Peruvian navy scuttled its last ships at Callao. Chile occupied Lima for almost three years, and Patricio Lynch governed it from 1881. Libraries and public collections, among them much of the National Library, were carried off to Chile; some of the books were returned in 2007."
+    facts:
+      - [Battle of San Juan and Chorrillos, "13 January 1881, Chilean victory"]
+      - [Battle of Miraflores, "15 January 1881, Chilean victory"]
+      - [Lima occupied, "17 January 1881"]
+    markers:
+      - kind: battle
+        side: cl
+        name: San Juan and Chorrillos
+        date: 13 January 1881
+        text: The first Peruvian line was broken; Chorrillos was sacked and burned.
+        lonlat: [-76.990, -12.180]
+        lp: b
+      - kind: battle
+        side: cl
+        name: Miraflores
+        date: 15 January 1881
+        text: The second Peruvian line was broken after a truce collapsed.
+        lonlat: [-77.026, -12.121]
+        lp: l
+      - kind: taken
+        side: cl
+        name: Lima
+        date: 17 January 1881
+        text: Occupied by Chilean troops; held until October 1883.
+        lonlat: [-77.030, -12.046]
+      - kind: event
+        side: cl
+        name: Lurín
+        date: January 1881
+        text: The Chilean army gathered in the Lurín valley before the attack.
+        lonlat: [-76.870, -12.275]
+    arrows:
+      - side: cl
+        label: Baquedano
+        phase: 1
+        via: [[-76.80, -12.32], [-76.87, -12.27], [-76.95, -12.20], [-76.99, -12.18]]
+      - side: cl
+        phase: 2
+        via: [[-76.99, -12.17], [-77.02, -12.13], [-77.03, -12.06]]
+    areas:
+      - style: occupied
+        side: cl
+        label: Occupied by Chile
+        atoms: [PE-LIM, PER-587, PE-CAL]
+  - title: The Breña campaign and the Treaty of Ancón
+    date: 1881 – October 1883
+    when: "1882-07-09"
+    borders: "1883-10-20"
+    countries: [cl, pe]
+    body:
+      - "Peru refused to cede territory. Francisco García Calderón, made provisional president under the occupation, would not sign away Tarapacá and was deported to Chile in November 1881. In the central highlands General Andrés Avelino Cáceres, wounded at Miraflores, raised a new army and Indigenous guerrilla bands (montoneras) among the Quechua peasants of the Mantaro valley, in what Peruvians call the Breña campaign. Chilean columns burned villages and levied contributions; the montoneras ambushed them in the mountains."
+      - "In July 1882 Cáceres counter-attacked. On 9–10 July his forces and the montoneras struck Chilean posts at Marcavalle, Pucará and Concepción, where the whole garrison of 77 men of the Chacabuco battalion was killed, and the Chilean expedition withdrew to Lima. In the north, General Miguel Iglesias, in the Cry of Montán of 31 August 1882, called for peace even at the price of territory, and was recognised by Chile. Cáceres marched north against Iglesias and the Chileans, and on 10 July 1883 a Chilean force under Alejandro Gorostiaga destroyed his army at Huamachuco."
+      - "On 20 October 1883 Iglesias’s government signed the Treaty of Ancón. Peru ceded Tarapacá to Chile for ever; Tacna and Arica were to stay under Chilean rule for ten years, after which a plebiscite would decide their fate. Chilean troops left Lima, occupied Arequipa, where the last Peruvian government under Lizardo Montero collapsed, and left Peru in 1884. Cáceres accepted the peace in 1884 and then fought a civil war against Iglesias, whom he forced from power in December 1885."
+    facts:
+      - [Concepción, "9–10 July 1882, Chilean garrison destroyed"]
+      - [Cry of Montán, "31 August 1882"]
+      - [Battle of Huamachuco, "10 July 1883, Chilean victory"]
+      - [Treaty of Ancón, "20 October 1883"]
+    markers:
+      - kind: battle
+        side: pe
+        name: Concepción
+        date: 9–10 July 1882
+        text: The Chilean garrison of 77 men was killed by Cáceres’s soldiers and montoneros.
+        lonlat: [-75.314, -11.918]
+      - kind: battle
+        side: pe
+        name: Pucará
+        date: 9 July 1882
+        text: One of the Chilean posts attacked in Cáceres’s July offensive.
+        lonlat: [-75.146, -12.173]
+      - kind: battle
+        side: cl
+        name: Huamachuco
+        date: 10 July 1883
+        text: Gorostiaga destroyed Cáceres’s army, ending organised Peruvian resistance.
+        lonlat: [-78.049, -7.815]
+      - kind: treaty
+        side: cl
+        name: Treaty of Ancón
+        date: 20 October 1883
+        text: Peru ceded Tarapacá and left Tacna and Arica under Chilean rule pending a plebiscite.
+        lonlat: [-77.176, -11.773]
+      - kind: taken
+        side: cl
+        name: Arequipa
+        date: October 1883
+        text: Occupied by Chile; the government of Lizardo Montero collapsed.
+        lonlat: [-71.537, -16.399]
+    arrows:
+      - side: pe
+        label: Cáceres
+        phase: 1
+        via: [[-75.21, -12.07], [-75.40, -11.40], [-76.40, -9.80], [-77.50, -8.50], [-78.00, -7.85]]
+      - side: cl
+        label: Gorostiaga
+        phase: 1
+        via: [[-79.03, -8.11], [-78.60, -7.95], [-78.10, -7.82]]
+    areas:
+      - style: occupied
+        side: cl
+        label: Occupied by Chile
+        atoms: [PE-LIM, PER-587, PE-CAL, CL-AN, CL-TA, CL-AP, PE-TAC]
+  - title: The truce with Bolivia and the long aftermath
+    date: 1884 – 1929
+    when: "1884-04-04"
+    borders: "1884-04-04"
+    countries: [cl, bo, pe]
+    body:
+      - "Bolivia, which had not fought since Tacna, signed the Truce of Valparaíso on 4 April 1884. Chile kept the Litoral under its administration, and Bolivia lost its coast. The definitive Treaty of Peace and Friendship of 20 October 1904 ceded the territory to Chile, which in return paid compensation, built a railway from Arica to La Paz and granted Bolivia free transit through Chilean ports. Bolivia has never accepted the loss of its access to the sea: 23 March, the day of Topáter, is its Day of the Sea, and in 2018 the International Court of Justice rejected Bolivia’s claim that Chile was obliged to negotiate a sovereign outlet."
+      - "Nitrate made Chile rich: the taxes on the exports of Tarapacá and Antofagasta paid for much of the Chilean state until the First World War. The plebiscite on Tacna and Arica promised in 1883 was never held, and the provinces were subjected to a campaign of Chileanisation. Under the Treaty of Lima of 1929, brokered by the United States, Tacna returned to Peru and Arica stayed with Chile. The memory of the war, of Grau and Bolognesi in Peru and of Prat in Chile, still shapes relations between the three countries."
+    facts:
+      - [Truce of Valparaíso, "4 April 1884"]
+      - [Treaty of Peace and Friendship, "20 October 1904"]
+      - [Treaty of Lima, "3 June 1929; Tacna to Peru, Arica to Chile"]
+    markers:
+      - kind: treaty
+        side: cl
+        name: Truce of Valparaíso
+        date: 4 April 1884
+        text: Bolivia left its coastal province under Chilean administration; ceded in 1904.
+        lonlat: [-71.627, -33.047]
+      - kind: capital
+        side: bo
+        name: La Paz
+        date: 1904
+        text: Linked to Arica by the railway that Chile built under the treaty of 1904.
+        lonlat: [-68.133, -16.496]
+      - kind: event
+        side: none
+        name: Tacna
+        date: 1929
+        text: Under Chilean rule from 1880, returned to Peru in 1929.
+        lonlat: [-70.250, -18.013]
+    areas:
+      - style: gained
+        side: cl
+        label: Ceded to Chile (Tarapacá 1883, the Litoral 1904)
+        atoms: [CL-AN, CL-TA]
+      - style: occupied
+        side: cl
+        label: Tacna and Arica, under Chilean rule (Arica kept in 1929)
+        atoms: [CL-AP, PE-TAC]

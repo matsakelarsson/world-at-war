@@ -1,0 +1,221 @@
+id: conquistador-civil-wars-in-peru
+name: Conquistador civil wars in Peru
+start: "1537"
+end: "1554-12-07"
+tier: B
+summary: "The wars among the Spanish conquerors of Peru, and between them and the crown, in 1537–1554. They began as a quarrel between the partners Francisco Pizarro and Diego de Almagro over whether Cusco belonged to Pizarro’s governorship of New Castile or Almagro’s of New Toledo. Almagro seized Cusco in 1537, was defeated by the Pizarros at Las Salinas in 1538 and executed; in 1541 his followers murdered Francisco Pizarro in Lima, and in 1542 the crown’s envoy Cristóbal Vaca de Castro crushed them at Chupas. When the crown’s New Laws of 1542 threatened the encomiendas, the grants of Indigenous labour and tribute on which the conquerors lived, the settlers rose under Gonzalo Pizarro, defeated and killed the first viceroy, Blasco Núñez Vela, at Iñaquito in 1546 and ruled Peru for two years, until Pedro de la Gasca won over his followers and defeated him at Jaquijahuana in 1548. A last encomendero revolt, led by Francisco Hernández Girón, was put down in 1554. The wars were fought with small Spanish armies but large numbers of Andean auxiliaries and porters, many of them conscripted, and they left the crown, through its viceroys and audiencia, firmly in control of Peru."
+countries: [pe, ec, bo]
+sides:
+  - id: gov
+    name: The governor and the crown (Francisco Pizarro and his brothers to 1541; then the royal governor Vaca de Castro, the viceroys, Pedro de la Gasca and the Audiencia of Lima)
+    polities: [viceroyalty-of-peru, spain]
+    ink: gold
+    moves: Moves of the governor’s and royal forces
+    success: Governor’s and royal success
+  - id: alm
+    name: Almagrists (Diego de Almagro, 1537–1538, and his son Diego de Almagro the Younger, 1541–1542)
+    polities: [almagristas]
+    ink: purple
+    moves: Almagrist moves
+    success: Almagrist success
+  - id: reb
+    name: Encomendero rebels (Gonzalo Pizarro, 1544–1548; Francisco Hernández Girón, 1553–1554)
+    polities: [encomendero-rebels]
+    ink: brown
+    moves: Rebel moves
+    success: Rebel success
+notes:
+  - "The sides changed: the Pizarros fought for the governor and so for the crown in 1537–1541, but Gonzalo Pizarro led the settlers against the crown in 1544–1548, and many men fought on several sides in turn. Francisco Hernández Girón, for instance, fought against Gonzalo Pizarro at Iñaquito and Jaquijahuana before leading his own revolt."
+  - "Each army was a few hundred to about 2,000 Spaniards, often with hundreds of enslaved Africans and thousands of Andean auxiliaries and porters, whose numbers and losses the chroniclers rarely counted. Gonzalo Pizarro’s and Hernández Girón’s rebellions also drew in Inca nobles and Andean lords, who backed one side or the other."
+sources:
+  - title: Diego de Almagro (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Diego_de_Almagro
+  - title: Battle of Las Salinas (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Las_Salinas
+  - title: Battle of Chupas (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Chupas
+  - title: Gonzalo Pizarro (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Gonzalo_Pizarro
+  - title: Battle of Iñaquito (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_I%C3%B1aquito
+  - title: Battle of Huarina (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Huarina
+  - title: Battle of Jaquijahuana (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Jaquijahuana
+  - title: Francisco Hernández Girón (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Francisco_Hern%C3%A1ndez_Gir%C3%B3n
+  - title: New Laws (Wikipedia)
+    url: https://en.wikipedia.org/wiki/New_Laws
+steps:
+  - title: Pizarros against Almagros
+    date: 1537–1542
+    when: "1538-04-06"
+    borders: "1542-09-16"
+    countries: [pe]
+    body:
+      - "Almagro came back from his failed expedition to Chile in 1537 claiming that Cusco lay within his governorship. He took the city on 18 April, imprisoning Hernando and Gonzalo Pizarro, and on 12 July beat a relief army under Alonso de Alvarado at Abancay. Talks with Francisco Pizarro at Mala, on the coast, led him to release Hernando, who at once raised an army. On 6 April 1538 Hernando Pizarro defeated the Almagrists at Las Salinas, just outside Cusco, while Andean spectators watched from the hills; Almagro’s general Rodrigo Orgóñez was killed, and Almagro was garrotted in Cusco in July."
+      - "The defeated “men of Chile” were left without encomiendas. On 26 June 1541 a group of them broke into Francisco Pizarro’s palace in Lima and killed him, and proclaimed Almagro’s mestizo son, Diego de Almagro the Younger, governor. The crown had already sent the judge Cristóbal Vaca de Castro to Peru; he gathered the Pizarrist captains, and on 16 September 1542 his army defeated the young Almagro’s at Chupas, near Huamanga, in one of the bloodiest battles among Spaniards in the Americas. Almagro the Younger was beheaded in Cusco."
+    facts:
+      - [Battle of Abancay, "12 July 1537, Almagrist victory"]
+      - [Battle of Las Salinas, "6 April 1538, Pizarrist victory"]
+      - [Francisco Pizarro killed, "26 June 1541, Lima"]
+      - [Battle of Chupas, "16 September 1542, royal victory"]
+    markers:
+      - kind: battle
+        side: alm
+        name: Abancay
+        date: 12 July 1537
+        text: Almagro defeated and captured Alonso de Alvarado, who had marched from Lima to relieve Cusco.
+        lonlat: [-72.880, -13.635]
+        lp: l
+      - kind: battle
+        side: gov
+        name: Las Salinas
+        date: 6 April 1538
+        text: Hernando Pizarro’s army defeated the Almagrists outside Cusco; Almagro was captured and later executed.
+        lonlat: [-71.950, -13.555]
+      - kind: event
+        side: none
+        name: Mala
+        date: November 1537
+        text: Pizarro and Almagro met here to negotiate; the talks failed.
+        lonlat: [-76.630, -12.660]
+        lp: l
+      - kind: event
+        side: alm
+        name: Lima
+        date: 26 June 1541
+        text: Almagrists murdered Francisco Pizarro in his palace.
+        lonlat: [-77.030, -12.046]
+        lp: l
+      - kind: battle
+        side: gov
+        name: Chupas
+        date: 16 September 1542
+        text: Vaca de Castro’s royal army defeated Diego de Almagro the Younger.
+        lonlat: [-74.300, -13.200]
+    arrows:
+      - side: gov
+        label: Hernando Pizarro
+        phase: 1
+        via: [[-76.900, -12.300], [-75.300, -12.900], [-73.500, -13.600], [-72.100, -13.570]]
+      - side: alm
+        label: Almagro the Younger
+        phase: 2
+        via: [[-71.980, -13.500], [-72.900, -13.600], [-74.250, -13.230]]
+      - side: gov
+        label: Vaca de Castro
+        phase: 2
+        via: [[-75.500, -11.800], [-74.800, -12.600], [-74.350, -13.150]]
+  - title: Gonzalo Pizarro’s rebellion
+    date: 1544–1548
+    when: "1546-01-18"
+    borders: "1548-04-09"
+    countries: [pe, ec, bo]
+    body:
+      - "The New Laws, issued by Charles V in 1542, forbade the enslavement of Indigenous people and ordered that encomiendas would pass to the crown on their holders’ death. When the first viceroy, Blasco Núñez Vela, arrived in 1544 to enforce them, the settlers chose Gonzalo Pizarro as their leader. The Audiencia of Lima deposed the quarrelsome viceroy and Gonzalo entered Lima in October 1544. Núñez Vela escaped north and raised troops, but on 18 January 1546 Gonzalo’s army defeated him at Iñaquito outside Quito; the viceroy was killed and his head displayed."
+      - "Gonzalo ruled Peru for two years, with Francisco de Carvajal as his ruthless field commander, and some of his followers urged him to make himself king. The crown sent the cleric Pedro de la Gasca, who suspended the hated laws and offered pardons, and won over Gonzalo’s fleet at Panama. Gonzalo defeated a royalist army under Diego Centeno at Huarina, near Lake Titicaca, on 20 October 1547, but as La Gasca advanced on Cusco, Gonzalo’s men deserted to him on the field of Jaquijahuana on 9 April 1548, almost without a fight. Gonzalo Pizarro and Carvajal were executed the next day."
+    facts:
+      - [New Laws, "20 November 1542"]
+      - [Battle of Iñaquito, "18 January 1546, rebel victory; the viceroy killed"]
+      - [Battle of Huarina, "20 October 1547, rebel victory"]
+      - [Battle of Jaquijahuana, "9 April 1548, royal victory"]
+    markers:
+      - kind: battle
+        side: reb
+        name: Iñaquito
+        date: 18 January 1546
+        text: Gonzalo Pizarro’s army defeated the viceroy Blasco Núñez Vela, who was killed.
+        lonlat: [-78.490, -0.180]
+      - kind: capital
+        side: reb
+        name: Lima
+        date: 1544–1548
+        text: Gonzalo Pizarro ruled Peru from the capital.
+        lonlat: [-77.030, -12.046]
+        lp: l
+      - kind: event
+        side: gov
+        name: Tumbes
+        date: June 1547
+        text: La Gasca landed in Peru with the fleet that had gone over to him at Panama.
+        lonlat: [-80.450, -3.570]
+        lp: l
+      - kind: battle
+        side: reb
+        name: Huarina
+        date: 20 October 1547
+        text: Carvajal’s musketeers routed the royalist army of Diego Centeno.
+        lonlat: [-68.600, -16.190]
+      - kind: battle
+        side: gov
+        name: Jaquijahuana
+        date: 9 April 1548
+        text: Gonzalo Pizarro’s army went over to La Gasca; Gonzalo was captured and beheaded.
+        lonlat: [-72.150, -13.470]
+    arrows:
+      - side: reb
+        label: Gonzalo Pizarro
+        phase: 1
+        via: [[-77.000, -11.900], [-78.500, -8.000], [-79.500, -4.000], [-78.500, -0.300]]
+      - side: gov
+        label: La Gasca
+        phase: 2
+        via: [[-80.400, -3.700], [-79.000, -7.500], [-76.900, -11.000], [-74.500, -12.900], [-72.250, -13.450]]
+      - side: reb
+        label: Gonzalo Pizarro
+        phase: 2
+        via: [[-68.650, -16.150], [-70.100, -15.300], [-71.300, -14.300], [-72.050, -13.500]]
+  - title: Hernández Girón’s rebellion
+    date: November 1553 – December 1554
+    when: "1554-05-21"
+    borders: "1554-12-07"
+    countries: [pe]
+    body:
+      - "In 1552 the Audiencia, ruling Peru after the death of the viceroy Antonio de Mendoza, ordered an end to the unpaid personal service that encomenderos took from Indigenous people. On 13 November 1553 Francisco Hernández Girón, an encomendero of Cusco, rose in revolt there with other discontented settlers. He gathered an army that included a company of enslaved Africans, promised their freedom, and marched on Lima, then turned south again."
+      - "On 21 May 1554 Girón defeated the royal army under Alonso de Alvarado at Chuquinga, in the mountains west of Cusco. But the Audiencia’s forces regrouped under the oidores (judges), and on 8 October 1554 they met Girón at Pucará, north-west of Lake Titicaca; after a failed night attack his men deserted and his army broke up. Girón fled, was captured near Jauja and was executed in Lima on 7 December 1554. It was the last of the conquerors’ revolts; the crown then gradually curtailed the encomiendas."
+    facts:
+      - [Revolt in Cusco, "13 November 1553"]
+      - [Battle of Chuquinga, "21 May 1554, rebel victory"]
+      - [Battle of Pucará, "8 October 1554, royal victory"]
+      - [Girón executed, "7 December 1554, Lima"]
+    markers:
+      - kind: event
+        side: reb
+        name: Cusco
+        date: 13 November 1553
+        text: Hernández Girón proclaimed his revolt during a wedding feast.
+        lonlat: [-71.968, -13.517]
+      - kind: battle
+        side: reb
+        name: Chuquinga
+        date: 21 May 1554
+        text: Girón defeated the royal army of Alonso de Alvarado.
+        lonlat: [-73.180, -14.300]
+        lp: l
+      - kind: battle
+        side: gov
+        name: Pucará
+        date: 8 October 1554
+        text: The royal army defeated Girón, whose men deserted after a failed night attack.
+        lonlat: [-70.370, -15.040]
+      - kind: event
+        side: gov
+        name: Lima
+        date: 7 December 1554
+        text: Girón was executed and his head displayed in the main square.
+        lonlat: [-77.030, -12.046]
+        lp: l
+    arrows:
+      - side: reb
+        label: Hernández Girón
+        phase: 1
+        via: [[-72.050, -13.550], [-74.500, -12.900], [-76.400, -12.600], [-75.700, -14.100], [-73.200, -14.300]]
+      - side: gov
+        label: Royal army
+        phase: 2
+        via: [[-77.000, -12.100], [-75.000, -13.600], [-72.800, -14.700], [-70.450, -15.020]]
+      - side: reb
+        label: Hernández Girón
+        phase: 2
+        via: [[-73.100, -14.350], [-72.200, -14.500], [-71.200, -14.800], [-70.400, -15.000]]

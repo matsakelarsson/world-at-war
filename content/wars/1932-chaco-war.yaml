@@ -1,0 +1,505 @@
+id: chaco-war
+name: Chaco War
+start: "1932-06-15"
+end: "1935-06-14"
+tier: A
+summary: "The war between Bolivia and Paraguay in 1932–1935 over the Chaco Boreal, the dry scrub plain west of the Paraguay River, the deadliest war between two states in 20th-century South America. Both countries had claimed the thinly peopled region, home to the Nivaclé, Enxet, Ayoreo, Guaraní and other Indigenous peoples, since independence; Bolivia, cut off from the Pacific after the War of the Pacific, wanted a port on the Paraguay River, and rumours of oil raised the stakes. From the 1900s both built small forts ever deeper into the Chaco. After a Bolivian detachment seized a Paraguayan post at Lake Pitiantuta in June 1932, fighting spread. Paraguay, with about 880,000 people against Bolivia’s 2 million, mobilised faster and fought close to its river supply lines, while Bolivia’s highland conscripts had to be brought hundreds of kilometres to a hot, waterless front. Under José Félix Estigarribia the Paraguayans took Boquerón, beat back Hans Kundt’s offensives at Nanawa, encircled two Bolivian divisions at Campo Vía and pushed west to the Andean foothills, though they were held at Villamontes. A ceasefire took effect on 14 June 1935. About 90,000 soldiers died, many of thirst and disease. The treaty of 1938 gave Paraguay most of the Chaco Boreal."
+countries: [bo, py, ar]
+sides:
+  - id: py
+    name: Paraguay
+    polities: [paraguay]
+    ink: blue
+    moves: Paraguayan moves
+    success: Paraguayan success
+  - id: bo
+    name: Bolivia
+    polities: [bolivia]
+    ink: red
+    moves: Bolivian moves
+    success: Bolivian success
+notes:
+  - "Casualty figures vary widely. Most estimates put Bolivia’s dead at 50,000–65,000 and Paraguay’s at 30,000–40,000; higher figures, up to 80,000 Bolivians, are also cited. Paraguay took more than 21,000 Bolivian prisoners and Bolivia about 2,500 Paraguayan. Figures for single battles, especially the numbers of prisoners at Campo Vía and El Carmen, also differ between Paraguayan, Bolivian and later accounts."
+  - "The positions of the Chaco forts (fortines) are approximate: many were a few huts and trenches around a water hole, several had both a Bolivian and a Paraguayan name, and most have since been renamed or abandoned. The front lines drawn are rough sketches of the positions at the dates given."
+  - "The role of oil is disputed. Standard Oil held concessions in the Bolivian foothills and Royal Dutch Shell was said to favour Paraguay, and many at the time saw the war as an oil war; most historians now see the companies as a secondary factor, and no oil was known in the disputed plain itself. Bolivia’s wish for an outlet to the Atlantic by the Paraguay River and both countries’ national pride weighed more."
+  - "On the base map the Chaco Boreal is shown with the modern border, which roughly follows the line of the 1938 award; before that the region was disputed and each side held only the land around its forts."
+sources:
+  - title: Chaco War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Chaco_War
+  - title: Chaco War (Britannica)
+    url: https://www.britannica.com/event/Chaco-War
+  - title: Battle of Boquerón (1932) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Boquer%C3%B3n_(1932)
+  - title: First Battle of Nanawa (Wikipedia)
+    url: https://en.wikipedia.org/wiki/First_Battle_of_Nanawa
+  - title: Second Battle of Nanawa (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Second_Battle_of_Nanawa
+  - title: Campo Vía pocket (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Campo_V%C3%ADa_pocket
+  - title: Battle of Cañada Strongest (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Ca%C3%B1ada_Strongest
+  - title: Battle of El Carmen (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_El_Carmen
+  - title: Battle of Yrendagüé (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Yrendag%C3%BC%C3%A9
+  - title: Battle of Villa Montes (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Villa_Montes
+  - title: Hans Kundt (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Hans_Kundt
+  - title: José Félix Estigarribia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jos%C3%A9_F%C3%A9lix_Estigarribia
+  - title: Daniel Salamanca Urey (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Daniel_Salamanca_Urey
+  - title: Carlos Saavedra Lamas (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Carlos_Saavedra_Lamas
+  - title: Mennonites in Paraguay (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mennonites_in_Paraguay
+  - title: Febrerista Revolution (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Febrerista_Revolution
+steps:
+  - title: Forts in the Chaco Boreal
+    date: 1906 – May 1932
+    when: "1928-12-05"
+    borders: "1932-06-01"
+    countries: [bo, py]
+    body:
+      - "The Chaco Boreal, the part of the Gran Chaco north of the Pilcomayo River and west of the Paraguay River, is a flat plain of thorn scrub, palm savanna and swamps, flooded in summer and parched in winter. In the early 20th century it was home to Indigenous peoples, among them the Nivaclé, Enxet, Maká, Ayoreo, Chamacoco and, in the western foothills, the Guaraní, and few others. Bolivia claimed it as heir to the colonial Audiencia of Charcas; Paraguay as land its people had long used and settled along the river, where Argentine and Paraguayan firms such as Carlos Casado’s cut quebracho for tannin. Bolivia’s loss of its coast to Chile in the War of the Pacific made a port on the Paraguay River, and so on the way to the Atlantic, a national goal."
+      - "Treaties drawing compromise lines in 1879, 1887 and 1894 were never ratified. From 1906 Bolivia pushed small army posts, fortines, down the Pilcomayo and east across the plain, and Paraguay answered with its own. In the 1920s Paraguay settled Mennonite colonists from Canada (from 1927) and the Soviet Union (from 1930) in the central Chaco, exempt from military service, while Bolivia bought arms in Europe and had its army trained by German officers, among them General Hans Kundt."
+      - "On 5 December 1928 a Paraguayan force under Major Rafael Franco destroyed the Bolivian Fortín Vanguardia near Bahía Negra; Bolivia replied by attacking and taking the Paraguayan fort of Boquerón. Pan-American mediation in Washington restored the posts in 1929, but both sides went on rearming and building forts. Bolivia’s president Daniel Salamanca, elected in 1931, spoke of a firm policy of advance in the Chaco."
+    facts:
+      - [Population, "Paraguay about 880,000; Bolivia about 2.15 million"]
+      - [Vanguardia incident, "5 December 1928"]
+      - [Mennonite colonies, "Menno 1927, Fernheim 1930"]
+    markers:
+      - kind: battle
+        side: py
+        name: Fortín Vanguardia
+        date: 5 December 1928
+        text: Paraguayan troops under Rafael Franco destroyed the Bolivian fort near the Paraguay River; Bolivia retaliated by taking Boquerón. (Position approximate.)
+        lonlat: [-58.40, -20.05]
+      - kind: capital
+        side: py
+        name: Asunción
+        text: Capital of Paraguay, linked to the Chaco by the Paraguay River and the Casado railway from Puerto Casado.
+        lonlat: [-57.63, -25.28]
+      - kind: event
+        side: py
+        name: Puerto Casado
+        text: The tannin company town on the Paraguay River, from which a narrow-gauge railway ran some 150 km into the Chaco. It became Paraguay’s main base.
+        lonlat: [-57.94, -22.29]
+      - kind: event
+        side: py
+        name: Filadelfia (Fernheim)
+        date: from 1930
+        text: Centre of the Fernheim Mennonite colony, founded by refugees from the Soviet Union; the Menno colony at Loma Plata dates from 1927.
+        lonlat: [-60.04, -22.35]
+        lp: l
+      - kind: capital
+        side: bo
+        name: La Paz
+        text: Seat of Bolivia’s government, more than 1,000 km by road and track from the Chaco front.
+        lonlat: [-68.15, -16.50]
+      - kind: event
+        side: bo
+        name: Villamontes
+        text: Bolivia’s base on the Pilcomayo at the edge of the Andean foothills, starting point of its forts down the river.
+        lonlat: [-63.47, -21.26]
+    areas:
+      - style: contested
+        side: bo
+        label: Chaco Boreal, claimed by both countries (approximate)
+        polygon: [[-57.62, -25.30], [-59.50, -24.20], [-61.20, -23.30], [-62.63, -22.23], [-63.30, -21.00], [-63.30, -19.80], [-62.00, -19.10], [-60.00, -18.80], [-58.15, -19.75], [-57.90, -20.80], [-57.85, -22.10], [-57.60, -23.60], [-57.55, -25.10]]
+  - title: Pitiantuta and Boquerón
+    date: June – September 1932
+    when: "1932-06-15"
+    borders: "1932-09-29"
+    countries: [bo, py]
+    body:
+      - "On 15 June 1932 a Bolivian detachment under Major Óscar Moscoso, exploring for water, took and burned the small Paraguayan Fortín Carlos Antonio López on Lake Pitiantuta, which the Bolivians called Laguna Chuquisaca. Paraguayan troops retook the lake on 15–16 July. Salamanca, against the advice of his generals, ordered reprisals: in late July Bolivian troops took the Paraguayan forts of Corrales, Toledo and Boquerón. The skirmishes turned into a war, although neither side declared one; Paraguay mobilised and within weeks had more than 10,000 men in the Chaco."
+      - "Paraguay’s commander, Lieutenant Colonel José Félix Estigarribia, a French-trained officer, gathered his troops at Isla Poí and on 9 September attacked Boquerón. The Bolivian garrison, about 450 to 600 men under Lieutenant Colonel Manuel Marzana, held its trenches for three weeks against several thousand Paraguayans, while relief columns failed to break through and planes dropped what supplies they could. Short of water, food and ammunition, Marzana surrendered on 29 September."
+      - "The fall of Boquerón caused riots in La Paz. Estigarribia pushed on, taking Fortín Arce in October as the Bolivians fell back to Saavedra and Alihuatá, and Salamanca recalled Kundt from Germany to command the army. Bolivia now faced a war it had not prepared for: every man, shell and barrel of water had to come by rail, truck and mule from the Altiplano, while Paraguay’s troops came up the river by steamer and on the Casado railway."
+    facts:
+      - [Pitiantuta taken by Bolivia, "15 June 1932"]
+      - [Pitiantuta retaken by Paraguay, "15–16 July 1932"]
+      - [Siege of Boquerón, "9–29 September 1932"]
+      - [Bolivian garrison, "about 450–600 (sources differ)"]
+    markers:
+      - kind: taken
+        side: bo
+        name: Lake Pitiantuta
+        date: 15 June 1932
+        text: A Bolivian detachment took and burned the Paraguayan Fortín Carlos Antonio López; Paraguay retook the lake a month later. (Position approximate.)
+        lonlat: [-59.73, -21.32]
+      - kind: siege
+        side: py
+        name: Boquerón
+        date: 9–29 September 1932
+        text: Marzana’s Bolivian garrison held out for three weeks before surrendering to Estigarribia’s army.
+        lonlat: [-59.94, -22.77]
+        lp: b
+      - kind: taken
+        side: bo
+        name: Toledo
+        date: late July 1932
+        text: One of the Paraguayan forts taken by Bolivia in reprisal for Pitiantuta.
+        lonlat: [-60.34, -22.35]
+        lp: l
+      - kind: event
+        side: py
+        name: Isla Poí
+        text: Estigarribia’s headquarters and the end of Paraguay’s supply route from the river.
+        lonlat: [-59.73, -22.52]
+    arrows:
+      - side: py
+        label: Estigarribia
+        phase: 2
+        via: [[-57.94, -22.29], [-58.80, -22.40], [-59.73, -22.52], [-59.90, -22.70]]
+      - side: py
+        phase: 1
+        via: [[-58.60, -21.60], [-59.20, -21.40], [-59.68, -21.32]]
+      - side: bo
+        phase: 2
+        label: Relief columns
+        via: [[-60.80, -22.60], [-60.40, -22.72], [-60.02, -22.77]]
+    areas:
+      - style: front
+        side: py
+        label: Approximate line of the forts, September 1932
+        line: [[-58.50, -20.10], [-59.60, -21.00], [-60.20, -22.00], [-60.10, -22.80], [-59.95, -23.30], [-59.90, -23.95]]
+  - title: Kundt’s offensives and the Verdun of the Chaco
+    date: December 1932 – July 1933
+    when: "1933-07-04"
+    borders: "1933-07-09"
+    countries: [bo, py]
+    body:
+      - "Hans Kundt, a former German general who had trained Bolivia’s army before and after the First World War, took command in December 1932 and went over to the attack with the troops the highlands could send. In January 1933 his divisions assaulted Nanawa, the Paraguayan strongpoint in the south of the front, and were thrown back with heavy losses. From late February to March they besieged Toledo for two weeks and failed again, but took Alihuatá and pushed the Paraguayans back in the centre. On 10 May 1933 Paraguay formally declared war."
+      - "Bolivia’s soldiers, many of them Aymara and Quechua conscripts from the Altiplano, suffered terribly in the heat and dust; water had to be trucked hundreds of kilometres, and dysentery and malaria killed many. Paraguay’s army, largely Guaraní-speaking, was closer to its river bases and better at moving through the scrub, and it used Indigenous guides; the Russian émigré general Juan Belaieff, who had explored the northern Chaco with Chamacoco guides in the 1920s, was one of Estigarribia’s officers."
+      - "On 4 July Kundt launched his greatest effort against Nanawa, with a mine blown under the Paraguayan lines, artillery, aircraft, light tanks and flamethrowers. Bolivian troops briefly broke into the main redoubt, but by 9 July the attack had failed, with some 1,600 to 2,000 Bolivian casualties against about 500 Paraguayan. Called the “Verdun of South America”, the battle exhausted Bolivia’s offensive strength and handed the initiative to Paraguay."
+    facts:
+      - [First Battle of Nanawa, "20–26 January 1933"]
+      - [Siege of Toledo, "26 February – 11 March 1933"]
+      - [Paraguay declares war, "10 May 1933"]
+      - [Second Battle of Nanawa, "4–9 July 1933"]
+    markers:
+      - kind: battle
+        side: py
+        name: Nanawa
+        date: January and 4–9 July 1933
+        text: Paraguayan troops under Luis Irrazábal held the fort against two great Bolivian assaults.
+        lonlat: [-59.77, -23.49]
+        lp: b
+      - kind: battle
+        side: py
+        name: Toledo
+        date: 26 February – 11 March 1933
+        text: The Bolivian Second Corps besieged the fort and withdrew after two weeks.
+        lonlat: [-60.34, -22.35]
+        lp: l
+      - kind: taken
+        side: bo
+        name: Alihuatá
+        date: March 1933
+        text: Bolivian troops took the post in the centre of the front. (Position approximate.)
+        lonlat: [-60.05, -23.05]
+        lp: l
+    arrows:
+      - side: bo
+        label: Kundt
+        phase: 1
+        via: [[-60.60, -23.30], [-60.25, -23.40], [-59.82, -23.48]]
+      - side: bo
+        phase: 1
+        via: [[-60.80, -22.20], [-60.55, -22.30], [-60.38, -22.35]]
+    areas:
+      - style: front
+        side: bo
+        label: Approximate front, July 1933
+        line: [[-58.60, -20.10], [-59.60, -21.20], [-60.30, -22.25], [-59.95, -22.75], [-59.80, -23.40], [-59.75, -24.00]]
+  - title: Campo Vía
+    date: September – December 1933
+    when: "1933-12-10"
+    borders: "1933-12-19"
+    countries: [bo, py]
+    body:
+      - "In September 1933 Estigarribia, now a colonel, went over to the offensive in the centre. At Campo Grande and Pozo Favorito, south-west of Boquerón, his troops surrounded two Bolivian regiments, and on 15 September more than 500 men surrendered. Through October and November the Paraguayans pressed on the fortified Bolivian positions at Gondra and Alihuatá, working round their flanks through the scrub to cut the roads and water supplies."
+      - "In early December the Paraguayans closed a ring round the Bolivian 4th and 9th Divisions around Alihuatá and Campo Vía. Without water, the trapped divisions surrendered on 10–11 December: about 7,500 men gave themselves up, with their guns and trucks, and some 2,000 to 2,600 had been killed. It was the greatest Paraguayan victory of the war. Kundt was dismissed and General Enrique Peñaranda took command of a Bolivian army that had lost much of its trained infantry."
+      - "Paraguay’s president, Eusebio Ayala, offered a truce while the Pan-American Conference met in Montevideo. It ran from 19 December 1933 to 6 January 1934; Bolivia used it to rebuild a defensive line further west. Neither government would give up its claim to the whole region, and the fighting resumed."
+    facts:
+      - [Campo Vía surrender, "10–11 December 1933"]
+      - [Bolivian prisoners, "about 7,500"]
+      - [Truce, "19 December 1933 – 6 January 1934"]
+    markers:
+      - kind: battle
+        side: py
+        name: Campo Vía
+        date: 10–11 December 1933
+        text: Two Bolivian divisions, encircled without water, surrendered to Estigarribia; about 7,500 men were captured.
+        lonlat: [-59.94, -23.26]
+      - kind: battle
+        side: py
+        name: Campo Grande
+        date: 30 August – 15 September 1933
+        text: Paraguayan troops surrounded two Bolivian regiments; more than 500 men surrendered. (Position approximate.)
+        lonlat: [-60.17, -23.03]
+        lp: l
+      - kind: held
+        side: py
+        name: Nanawa
+        text: The Paraguayan strongpoint, from which the southern arm of the encirclement moved north.
+        lonlat: [-59.77, -23.49]
+        lp: b
+    arrows:
+      - side: py
+        label: Estigarribia
+        phase: 1
+        via: [[-59.75, -22.55], [-59.90, -22.80], [-60.10, -23.05], [-60.05, -23.25]]
+      - side: py
+        phase: 1
+        via: [[-59.77, -23.45], [-59.82, -23.30], [-59.90, -23.26]]
+      - side: bo
+        label: Retreat to the west
+        phase: 2
+        via: [[-60.20, -23.25], [-60.70, -23.00], [-61.30, -22.60]]
+    areas:
+      - style: front
+        side: py
+        label: Approximate front, December 1933
+        line: [[-58.90, -20.00], [-60.30, -21.00], [-60.90, -21.90], [-61.20, -22.70], [-61.10, -23.30]]
+  - title: The drive west and Cañada Strongest
+    date: January – August 1934
+    when: "1934-05-25"
+    borders: "1934-05-25"
+    countries: [bo, py]
+    body:
+      - "When the truce ended, the Paraguayans advanced west across the central Chaco, taking abandoned Bolivian forts such as Muñoz and Saavedra and breaking the Bolivian “La China” line in February. Their supply lines now ran hundreds of kilometres from the river by truck over sand tracks, and every advance depended on finding water. Bolivia had raised new divisions and drew back towards its strongpoint at Ballivián on the Pilcomayo."
+      - "In May the Bolivians struck back. At Cañada Strongest, north of Ballivián, three Bolivian divisions under Peñaranda surrounded part of the Paraguayan 2nd Corps between 10 and 25 May 1934 and took about 1,500 prisoners; almost 400 Paraguayans were killed. It was Bolivia’s most important victory, but it did not stop the Paraguayan advance for long."
+      - "Abroad, the war became a cause of embarrassment. The United States banned arms sales to both sides in May 1934 and the League of Nations recommended an embargo; when in early 1935 it lifted the embargo on Bolivia but kept it on Paraguay, which had rejected the League’s proposals, Paraguay left the League. Argentina, which favoured Paraguay and supplied it with intelligence and arms, and Chile, which let Bolivian supplies pass through its ports, were not neutral in practice."
+    facts:
+      - [Battle of Cañada Strongest, "10–25 May 1934"]
+      - [Paraguayan prisoners, "about 1,500"]
+      - [US arms embargo, "May 1934"]
+    markers:
+      - kind: battle
+        side: bo
+        name: Cañada Strongest
+        date: 10–25 May 1934
+        text: Bolivian divisions under Peñaranda encircled part of the Paraguayan 2nd Corps and took about 1,500 prisoners.
+        lonlat: [-61.92, -22.18]
+      - kind: held
+        side: bo
+        name: Ballivián
+        date: 1934
+        text: The fortified Bolivian base on the Pilcomayo, anchor of the Bolivian line. (Position approximate.)
+        lonlat: [-62.25, -22.55]
+        lp: b
+    arrows:
+      - side: py
+        phase: 1
+        via: [[-60.40, -23.00], [-60.90, -22.70], [-61.40, -22.40], [-61.75, -22.20]]
+      - side: py
+        phase: 1
+        via: [[-60.40, -21.60], [-60.90, -21.50], [-61.50, -21.40]]
+      - side: bo
+        label: Peñaranda
+        phase: 2
+        via: [[-62.20, -22.50], [-62.10, -22.30], [-61.95, -22.20]]
+    areas:
+      - style: front
+        side: py
+        label: Approximate front, May 1934
+        line: [[-59.60, -19.80], [-60.80, -20.50], [-61.60, -21.40], [-61.85, -22.10], [-62.05, -22.60]]
+  - title: El Carmen and the fall of Salamanca
+    date: November 1934
+    when: "1934-11-16"
+    borders: "1934-11-27"
+    countries: [bo, py]
+    body:
+      - "In November 1934 Estigarribia struck at the Bolivian line around Ballivián. Two Paraguayan divisions slipped through the scrub behind the Bolivian Reserve Corps at El Carmen, near the fort, and on 16 November closed the ring. The Bolivian corps collapsed: several thousand men were captured, figures range from about 4,000 to 7,000, with their weapons and trucks, and only some 2,000 escaped. Peñaranda ordered the abandonment of Ballivián, the base Bolivia had held since 1905, which the Paraguayans occupied on 17 November, and the Bolivians fell back up the Pilcomayo towards Villamontes."
+      - "The defeat broke the relationship between Bolivia’s president and his generals, who had long blamed each other for the disasters. When Salamanca came to the headquarters at Villamontes to replace Peñaranda, officers led by Peñaranda and Colonel David Toro surrounded his house on 27 November 1934 and forced him to resign. Vice-President José Luis Tejada Sorzano took over; the episode is remembered in Bolivia as the “corralito de Villamontes”."
+    facts:
+      - [Battle of El Carmen, "10–16 November 1934"]
+      - [Bolivian prisoners, "about 4,000–7,000 (sources differ)"]
+      - [Ballivián occupied by Paraguay, "17 November 1934"]
+      - [Salamanca forced to resign, "27 November 1934"]
+    markers:
+      - kind: battle
+        side: py
+        name: El Carmen
+        date: 16 November 1934
+        text: Paraguayan divisions encircled the Bolivian Reserve Corps; thousands were captured. (Position approximate.)
+        lonlat: [-61.95, -22.30]
+        lp: l
+      - kind: taken
+        side: py
+        name: Ballivián
+        date: 17 November 1934
+        text: The Bolivians abandoned their main base on the Pilcomayo. (Position approximate.)
+        lonlat: [-62.25, -22.55]
+        lp: b
+      - kind: event
+        side: bo
+        name: Villamontes
+        date: 27 November 1934
+        text: Bolivian officers forced President Salamanca to resign at the army headquarters.
+        lonlat: [-63.47, -21.26]
+    arrows:
+      - side: py
+        label: Estigarribia
+        phase: 1
+        via: [[-61.60, -22.10], [-61.85, -21.95], [-62.05, -22.10], [-62.02, -22.30]]
+      - side: bo
+        label: Retreat to Villamontes
+        phase: 2
+        via: [[-62.30, -22.50], [-62.70, -22.20], [-63.10, -21.70], [-63.40, -21.32]]
+    areas:
+      - style: front
+        side: py
+        label: Approximate front, late November 1934
+        line: [[-59.80, -19.60], [-61.10, -20.20], [-62.00, -21.10], [-62.55, -21.80], [-62.75, -22.20]]
+  - title: Picuiba and Yrendagüé, the war of thirst
+    date: November – December 1934
+    when: "1934-12-08"
+    borders: "1934-12-31"
+    countries: [bo, py]
+    body:
+      - "At the same time, in the north-west, Bolivia’s Cavalry Corps of some 12,000 men under Colonel David Toro advanced on the Paraguayan flank and in November took the wells at Picuiba and Yrendagüé. The Paraguayan 8th Division under Colonel Eugenio Garay answered with a forced march through waterless scrub and on 8 December 1934 seized the wells at Yrendagüé behind the Bolivians."
+      - "Cut off from water, the Cavalry Corps broke up as it retreated west across the dry plain towards the foothills. Thousands of men died of thirst or were lost in the scrub, and some 3,300 were captured; estimates of the Bolivian dead and missing range from about 3,000 to 10,000. For Paraguayans Yrendagüé became one of the great feats of the war; for Bolivians the retreat was one of its worst memories."
+      - "The Paraguayan advance continued along the Pilcomayo, where at Ybybobó (Ibibobo) at the end of December they cut off a Bolivian force against the river and took some 1,200 prisoners. By January 1935 Paraguayan troops had crossed into the land Bolivia had held before the war and stood before Villamontes."
+    facts:
+      - [Yrendagüé retaken, "8 December 1934"]
+      - [Bolivian Cavalry Corps, "about 12,000"]
+      - [Bolivians captured, "about 3,300"]
+      - [Ybybobó, "28 December 1934 – early January 1935"]
+    markers:
+      - kind: battle
+        side: py
+        name: Yrendagüé
+        date: 8 December 1934
+        text: Garay’s 8th Division took the wells behind the Bolivian Cavalry Corps, which broke up in a waterless retreat. (Position approximate.)
+        lonlat: [-62.14, -20.52]
+      - kind: taken
+        side: bo
+        name: Picuiba
+        date: November 1934
+        text: Toro’s Cavalry Corps took the Paraguayan post and wells. (Position approximate; today Nueva Asunción.)
+        lonlat: [-61.92, -20.71]
+        lp: b
+      - kind: battle
+        side: py
+        name: Ybybobó
+        date: 28 December 1934
+        text: Paraguayan troops trapped a Bolivian force against the Pilcomayo and took some 1,200 prisoners.
+        lonlat: [-62.99, -21.54]
+        lp: l
+    arrows:
+      - side: bo
+        label: Toro
+        phase: 1
+        via: [[-62.90, -20.10], [-62.50, -20.30], [-62.10, -20.55], [-61.95, -20.68]]
+      - side: py
+        label: Garay
+        phase: 2
+        via: [[-61.60, -20.90], [-61.75, -20.55], [-62.00, -20.45], [-62.12, -20.50]]
+      - side: bo
+        label: Retreat
+        phase: 3
+        via: [[-62.10, -20.60], [-62.50, -20.50], [-62.90, -20.30], [-63.30, -20.10]]
+    areas:
+      - style: front
+        side: py
+        label: Approximate front, early January 1935
+        line: [[-60.00, -19.30], [-61.60, -19.90], [-62.50, -20.50], [-62.90, -21.20], [-63.20, -21.60], [-62.80, -22.10]]
+  - title: Villamontes, Charagua and the ceasefire
+    date: January – June 1935
+    when: "1935-06-14"
+    borders: "1935-06-14"
+    countries: [bo, py, ar]
+    body:
+      - "In 1935 the war reached the edge of the Andes. Paraguay’s army, worn down and now itself at the end of very long supply lines, attacked the Bolivian fortifications at Villamontes on 7 February with some 5,000 men and was repulsed. The Bolivians, commanded by Peñaranda with Colonel Bernardino Bilbao Rioja, had at last the advantage of short lines, the foothills and the oil and fuel of the nearby fields at Camiri, and they held the town through months of fighting."
+      - "Further north, Paraguayan columns pushed into the foothills towards Camiri, were stopped in March, and on 15 April took Charagua on the Parapetí River, inside the old Bolivian province of Cordillera. A Bolivian counter-offensive drove them back some 100 km. In the far north, a Bolivian regiment surrendered at Fortín Ingavi on 4 June. Neither side could finish the war: Paraguay could not take the oil fields, and Bolivia could not retake the Chaco."
+      - "Mediators from Argentina, Brazil, Chile, Peru, the United States and Uruguay, led by Argentina’s foreign minister Carlos Saavedra Lamas, brought the two governments to sign a ceasefire protocol in Buenos Aires on 12 June 1935. The guns fell silent at noon on 14 June, with Paraguayan troops about 15 km from the Bolivian oil fields."
+    facts:
+      - [Paraguayan attack on Villamontes, "7 February 1935"]
+      - [Charagua taken, "15 April 1935"]
+      - [Ceasefire protocol, "12 June 1935, Buenos Aires"]
+      - [Ceasefire in force, "noon, 14 June 1935"]
+    markers:
+      - kind: battle
+        side: bo
+        name: Villamontes
+        date: February – June 1935
+        text: The Bolivian fortifications held against repeated Paraguayan attacks.
+        lonlat: [-63.47, -21.26]
+      - kind: taken
+        side: py
+        name: Charagua
+        date: 15 April 1935
+        text: Paraguayan troops reached the Parapetí and took the town before a Bolivian counter-offensive drove them back.
+        lonlat: [-63.20, -19.79]
+      - kind: held
+        side: bo
+        name: Camiri
+        text: The oil field held by Standard Oil’s Bolivian subsidiary, the furthest goal of the Paraguayan advance.
+        lonlat: [-63.52, -20.04]
+        lp: l
+    arrows:
+      - side: py
+        phase: 1
+        via: [[-62.80, -21.40], [-63.10, -21.30], [-63.40, -21.27]]
+      - side: py
+        phase: 2
+        via: [[-62.50, -20.30], [-62.80, -20.10], [-63.05, -19.90], [-63.18, -19.80]]
+      - side: bo
+        label: Counter-offensive
+        phase: 3
+        via: [[-63.45, -19.70], [-63.10, -19.85], [-62.70, -20.05], [-62.30, -20.30]]
+    areas:
+      - style: front
+        side: py
+        label: Ceasefire line, 14 June 1935 (approximate)
+        line: [[-59.90, -19.10], [-61.50, -19.40], [-62.60, -19.90], [-63.10, -20.40], [-63.30, -21.10], [-63.00, -21.60], [-62.65, -22.20]]
+  - title: The 1938 treaty and the war’s legacy
+    date: 1935 – 1938
+    when: "1938-07-21"
+    borders: "1938-10-10"
+    countries: [bo, py, ar]
+    body:
+      - "The peace conference in Buenos Aires took three more years. After the ceasefire the prisoners were exchanged, more than 21,000 Bolivians against about 2,500 Paraguayans. The Treaty of Peace, Friendship and Boundaries was signed on 21 July 1938 and approved by a referendum in Paraguay; the boundary was then fixed by an arbitral award of the presidents of the six mediating states on 10 October 1938. Paraguay kept about three quarters of the Chaco Boreal, roughly the land its army held; Bolivia kept the western foothills with their oil and the shore of the Paraguay River near Puerto Busch, with navigation rights down the rivers to the Atlantic. Saavedra Lamas received the Nobel Peace Prize in 1936. The border was finally demarcated only in 2009."
+      - "The war shook both countries. In Paraguay, veterans led by Rafael Franco overthrew President Ayala in the Febrerista revolution of February 1936. In Bolivia a generation of young officers and veterans turned against the old order: Colonels David Toro and Germán Busch ruled as “military socialists”, and in March 1937 Toro’s government confiscated Standard Oil’s holdings, accusing the company of tax fraud and of having secretly sent oil to Argentina. Highland Indigenous soldiers came home with new demands, and the “Chaco generation” helped to make the National Revolution of 1952."
+      - "For the Indigenous peoples of the Chaco the war brought forts, roads, disease and armies into their land; many Nivaclé, Ayoreo and others fled or were drawn into the war as guides and labourers, and the settlement that followed took much of their land. The Mennonite colonies, which had sold food to the Paraguayan army, stayed and grew, and Paraguay’s hold on the Chaco was now secure."
+    facts:
+      - [Peace treaty, "21 July 1938, Buenos Aires"]
+      - [Arbitral award, "10 October 1938"]
+      - [Paraguay’s share of the disputed area, "about three quarters"]
+      - [Dead, "about 90,000 in all (estimates vary)"]
+      - [Final demarcation, "April 2009"]
+    link: { href: "#/war/bolivian-national-revolution", text: The Bolivian National Revolution of 1952 }
+    markers:
+      - kind: treaty
+        name: Buenos Aires
+        date: 21 July 1938
+        text: The Treaty of Peace, Friendship and Boundaries between Bolivia and Paraguay was signed here, after three years of talks.
+        lonlat: [-58.38, -34.60]
+      - kind: event
+        side: bo
+        name: Puerto Busch
+        text: Bolivia’s outlet on the Paraguay River, on the strip of shore left to it by the award.
+        lonlat: [-58.04, -20.07]
+      - kind: capital
+        side: py
+        name: Asunción
+        date: February 1936
+        text: Veterans led by Rafael Franco overthrew President Ayala in the Febrerista revolution.
+        lonlat: [-57.63, -25.28]
+        lp: l
+      - kind: capital
+        side: bo
+        name: La Paz
+        date: 1936–1939
+        text: The “military socialist” governments of Toro and Busch ruled from here and confiscated Standard Oil’s holdings in 1937.
+        lonlat: [-68.15, -16.50]
+    areas:
+      - style: gained
+        side: py
+        label: Awarded to Paraguay in 1938 (approximate)
+        polygon: [[-57.62, -25.30], [-59.50, -24.20], [-61.20, -23.30], [-62.63, -22.23], [-62.27, -21.05], [-61.75, -20.55], [-61.73, -19.63], [-59.10, -19.29], [-58.15, -19.75], [-57.90, -20.80], [-57.85, -22.10], [-57.60, -23.60], [-57.55, -25.10]]

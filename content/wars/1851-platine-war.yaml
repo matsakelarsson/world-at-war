@@ -1,0 +1,117 @@
+id: platine-war
+name: Platine War
+start: "1851-08-18"
+end: "1852-02-03"
+tier: B
+summary: "The war of 1851–1852 in which the Empire of Brazil, Uruguay’s Colorado government in Montevideo and the Argentine provinces of Entre Ríos and Corrientes under Justo José de Urquiza overthrew Juan Manuel de Rosas, governor of Buenos Aires and master of the Argentine Confederation, and his Uruguayan ally Manuel Oribe. Rosas, who wanted to restore the old viceroyalty’s sway over Uruguay and Paraguay and controlled navigation on the rivers, had backed Oribe’s nine-year siege of Montevideo; Brazil feared for its southern province and its trade. After Urquiza broke with Rosas and allied himself with Brazil and Montevideo in May 1851, Rosas declared war on Brazil in August. The allies first forced Oribe to capitulate in October, ending the Guerra Grande in Uruguay. Then the allied Grand Army of some 24,000 to 28,000 men, with a Brazilian division, crossed the Paraná at Diamante while a Brazilian squadron forced the river at Tonelero, and on 3 February 1852 it routed Rosas’s army at Caseros, outside Buenos Aires. Rosas fled to Britain. The war made Brazil the leading power of the Río de la Plata and opened the way to Argentina’s constitution of 1853."
+countries: [ar, br, uy]
+sides:
+  - id: al
+    name: Brazil, Montevideo’s Colorado government, and Entre Ríos and Corrientes under Urquiza
+    polities: [brazil, uruguay, uruguay-colorados, entre-rios]
+    ink: green
+    moves: Allied moves
+    success: Allied success
+  - id: ro
+    name: Argentine Confederation under Rosas and Oribe’s Blancos
+    polities: [argentina, argentine-federalists, uruguay-blancos]
+    ink: red
+    moves: Rosas’s and Oribe’s moves
+    success: Rosas’s and Oribe’s success
+notes:
+  - "In Brazil the war is called the War against Oribe and Rosas (Guerra contra Oribe e Rosas). The first phase, the campaign in Uruguay of July–October 1851, is told in more detail under the Guerra Grande."
+  - "Troop numbers at Caseros are uncertain: the allied army is usually given as 24,000 to 28,000, Rosas’s as 22,000 to 25,000, and losses were small for so large a battle; estimates of the dead range from a few hundred to about 1,500."
+sources:
+  - title: Platine War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Platine_War
+  - title: Battle of Caseros (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Caseros
+  - title: Juan Manuel de Rosas (Britannica)
+    url: https://www.britannica.com/biography/Juan-Manuel-de-Rosas
+  - title: Justo José de Urquiza (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Justo_Jos%C3%A9_de_Urquiza
+steps:
+  - title: The alliance and Oribe’s capitulation
+    date: May – November 1851
+    when: "1851-05-29"
+    borders: "1851-10-08"
+    countries: [uy, ar, br]
+    body:
+      - "Brazil had watched with alarm as Rosas’s ally Oribe besieged Montevideo and his forces raided the ranches of Brazilian subjects in northern Uruguay, while Rosas refused to recognise Paraguay’s independence and kept the Paraná closed to foreign ships. When Urquiza, governor of Entre Ríos, broke with Rosas on 1 May 1851, Brazil’s foreign minister Paulino José Soares de Sousa seized the chance, and on 29 May Brazil, Montevideo and Entre Ríos allied against Oribe. Rosas declared war on Brazil on 18 August."
+      - "Urquiza crossed the Uruguay River in July; a Brazilian army under the Count of Caxias followed in September, and a Brazilian squadron under John Pascoe Grenfell, a British-born admiral, took control of the Río de la Plata. Oribe’s army melted away, and on 8 October he capitulated. On 21 November Brazil, Uruguay, Entre Ríos and Corrientes signed a new treaty to carry the war into Argentina against Rosas himself. Brazil undertook to provide money, a fleet and a division of troops, while Urquiza was to command the allied army on land."
+    facts:
+      - [Alliance against Oribe, "29 May 1851"]
+      - [Rosas declares war on Brazil, "18 August 1851"]
+      - [Oribe capitulates, "8 October 1851"]
+      - [Alliance against Rosas, "21 November 1851"]
+    markers:
+      - kind: treaty
+        side: al
+        name: Montevideo
+        date: 29 May and 21 November 1851
+        text: The allies’ treaties against Oribe and then against Rosas were signed here; Oribe capitulated outside the city on 8 October.
+        lonlat: [-56.19, -34.90]
+      - kind: event
+        side: al
+        name: Concepción del Uruguay
+        date: 1 May 1851
+        text: Urquiza’s seat in Entre Ríos, where he issued his pronouncement against Rosas.
+        lonlat: [-58.23, -32.48]
+    arrows:
+      - side: al
+        label: Urquiza
+        phase: 1
+        via: [[-58.23, -32.48], [-57.80, -32.70], [-57.00, -33.60], [-56.30, -34.75]]
+      - side: al
+        label: Caxias
+        phase: 2
+        via: [[-55.53, -30.89], [-55.85, -32.20], [-56.15, -33.60], [-56.25, -34.60]]
+  - title: Tonelero and Caseros
+    date: December 1851 – February 1852
+    when: "1851-12-17"
+    borders: "1852-02-03"
+    countries: [ar, br, uy]
+    body:
+      - "The allied Grand Army, made up of the forces of Entre Ríos and Corrientes, a Uruguayan division and a Brazilian division of about 4,000 men under Manuel Marques de Sousa, gathered at Diamante on the Paraná. On 17 December 1851 Grenfell’s ships ran past the batteries Lucio Mansilla had placed on the cliffs of Tonelero, carrying Brazilian troops upriver, and from 23 December the army crossed the Paraná at Punta Gorda, by Diamante. It marched south through Santa Fe, where Rosas’s forces fell back or changed sides, towards Buenos Aires."
+      - "On 3 February 1852 Urquiza’s army attacked Rosas’s army in its positions at Caseros, near Rosas’s camp at Santos Lugares west of the city. The Brazilian and Uruguayan infantry stormed the centre while Urquiza’s cavalry broke the flanks, and Rosas’s army collapsed within a few hours. Rosas wrote his resignation and took refuge on a British warship; he lived out his life on a farm near Southampton, dying in 1877. Urquiza took over the government of the Confederation, which adopted a federal constitution in 1853, but Buenos Aires rejected his leadership and broke away as a separate state in September 1852. Brazil made treaties with Uruguay, the Confederation and Paraguay that opened the rivers and secured its influence in the region."
+    facts:
+      - [Passage of Tonelero, "17 December 1851"]
+      - [Crossing of the Paraná at Diamante, "from 23 December 1851"]
+      - [Battle of Caseros, "3 February 1852"]
+      - [At Caseros, "about 24,000–28,000 allies against 22,000–25,000 (estimates)"]
+    markers:
+      - kind: naval
+        side: al
+        name: Tonelero
+        date: 17 December 1851
+        text: The Brazilian squadron ran past Mansilla’s batteries on the cliffs of the Paraná.
+        lonlat: [-60.05, -33.45]
+      - kind: event
+        side: al
+        name: Diamante (Punta Gorda)
+        date: December 1851
+        text: The allied Grand Army crossed the Paraná here from Entre Ríos into Santa Fe.
+        lonlat: [-60.64, -32.07]
+      - kind: battle
+        side: al
+        name: Caseros
+        date: 3 February 1852
+        text: Urquiza’s Grand Army routed Rosas’s army, ending his twenty years of rule.
+        lonlat: [-58.61, -34.60]
+        lp: l
+      - kind: capital
+        side: ro
+        name: Buenos Aires
+        date: 1852
+        text: Rosas resigned and fled aboard a British warship; Urquiza entered the city soon after.
+        lonlat: [-58.38, -34.60]
+        lp: b
+    arrows:
+      - side: al
+        label: Grenfell
+        phase: 1
+        via: [[-57.84, -34.47], [-58.50, -34.15], [-59.40, -33.85], [-60.05, -33.45], [-60.60, -32.20]]
+      - side: al
+        label: Grand Army
+        phase: 2
+        via: [[-60.64, -32.07], [-60.75, -32.90], [-60.10, -33.70], [-59.20, -34.25], [-58.60, -34.58]]

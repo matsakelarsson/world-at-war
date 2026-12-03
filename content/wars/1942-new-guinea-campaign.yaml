@@ -1,0 +1,756 @@
+id: new-guinea-campaign
+name: New Guinea campaign
+start: "1942-01-23"
+end: "1945-09-13"
+tier: A
+summary: "The longest campaign of the Pacific War, fought for three and a half years across the island of New Guinea and the Bismarck Archipelago. Japan took Rabaul on New Britain in January 1942 and made it its great base in the South Pacific, landed at Lae and Salamaua in March and tried to take Port Moresby, the capital of Australian Papua, first by sea, which the Battle of the Coral Sea stopped, and then overland across the Owen Stanley Range on the Kokoda Track. Australian troops, many of them young militiamen, with Papuan soldiers and carriers, held them at Ioribaiwa in September 1942, as Australians and Americans had turned back a Japanese landing at Milne Bay. The Allies then fought their way back to the north coast at Buna, Gona and Sanananda, held Wau, destroyed a convoy in the Bismarck Sea and took Salamaua, Lae, the Huon Peninsula and Madang. In 1944 General Douglas MacArthur’s forces leapt along the coast to Hollandia, Aitape, Biak and Sansapor, bypassing whole Japanese armies, which Australian troops fought on at Aitape and Wewak until the surrender. About 200,000 Japanese died in the region, most of them of disease and hunger, with some 7,000 Australians, about 4,700 Americans and uncounted thousands of Papuans and New Guineans."
+countries: [pg, id, au, us, jp]
+sides:
+  - id: al
+    name: Allies (Australia and the United States, with Papuan and New Guinean soldiers and carriers, and the Netherlands)
+    polities: [australia, papua, territory-of-new-guinea, united-states, netherlands, dutch-east-indies]
+    ink: blue
+    moves: Allied moves
+    success: Allied success
+  - id: jp
+    name: Japan
+    polities: [japan]
+    ink: red
+    moves: Japanese moves
+    success: Japanese success
+notes:
+  - "Dates are local. Japanese names are given family name first (Horii Tomitarō, Adachi Hatazō). The eastern half of New Guinea was then two Australian territories, Papua in the south-east, an Australian colony since 1906, and the mandated Territory of New Guinea in the north-east, with New Britain, New Ireland, Manus and Bougainville, taken from Germany in 1914. The western half was part of the Netherlands East Indies; its campaigns from 1944 are told here. The fighting on New Britain and Bougainville has its own entries (New Britain campaign, Solomon Islands campaign)."
+  - "Figures for the campaign vary. The usual estimates are about 7,000 Australians and about 4,700 Americans killed, and some 200,000 Japanese dead in New Guinea, New Britain, New Ireland, the Admiralties and Bougainville together, of whom only a small part died in battle; most died of disease and starvation after Allied air and sea power cut their supply lines. Allied soldiers also suffered far more from malaria, dysentery and scrub typhus than from wounds."
+  - "Papuans and New Guineans fought in the Papuan Infantry Battalion and later the New Guinea Infantry Battalions, served as police, guides and scouts, and above all carried supplies and wounded men on the mountain tracks. Many were conscripted as labourers by the Australian New Guinea Administrative Unit (ANGAU) or the Japanese. Australian soldiers called the carriers “Fuzzy Wuzzy Angels”, a name taken from a wartime poem. The number of civilians who died in the bombing, the fighting, forced labour, hunger and disease was never counted; it ran to many thousands. Some villagers helped the Japanese, willingly or not, and Australian courts hanged more than 20 Papuans for treason and murder at Higaturu in 1943."
+sources:
+  - title: New Guinea campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/New_Guinea_campaign
+  - title: "Pacific War: The New Guinea campaign (Britannica)"
+    url: https://www.britannica.com/topic/Pacific-War
+  - title: Battle of Rabaul (1942) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Rabaul_(1942)
+  - title: Kokoda Track campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kokoda_Track_campaign
+  - title: Kokoda Track (Australian War Memorial)
+    url: https://www.awm.gov.au/articles/encyclopedia/kokoda
+  - title: Battle of Milne Bay (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Milne_Bay
+  - title: Battle of Buna–Gona (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Buna%E2%80%93Gona
+  - title: Battle of Wau (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Wau
+  - title: Battle of the Bismarck Sea (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Bismarck_Sea
+  - title: Salamaua–Lae campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Salamaua%E2%80%93Lae_campaign
+  - title: Huon Peninsula campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Huon_Peninsula_campaign
+  - title: Finisterre Range campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Finisterre_Range_campaign
+  - title: Admiralty Islands campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Admiralty_Islands_campaign
+  - title: Western New Guinea campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Western_New_Guinea_campaign
+  - title: Battle of Hollandia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Hollandia
+  - title: Battle of Driniumor River (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Driniumor_River
+  - title: Battle of Biak (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Biak
+  - title: Aitape–Wewak campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Aitape%E2%80%93Wewak_campaign
+  - title: SS Montevideo Maru (Wikipedia)
+    url: https://en.wikipedia.org/wiki/SS_Montevideo_Maru
+  - title: Papuan Infantry Battalion (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Papuan_Infantry_Battalion
+  - title: Fuzzy Wuzzy Angels (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Fuzzy_Wuzzy_Angels
+steps:
+  - title: The fall of Rabaul and the landings at Lae and Salamaua
+    date: January – March 1942
+    when: "1942-01-23"
+    borders: "1942-03-10"
+    countries: [pg, au, jp, us]
+    body:
+      - "Rabaul, on the Gazelle Peninsula of New Britain, was the capital of the Australian mandated Territory of New Guinea, with a fine harbour ringed by volcanoes. In January 1942 it was held by Lark Force, about 1,400 Australians built around the 2/22nd Battalion, with a few coastal guns and a handful of obsolete aircraft. Japan wanted the harbour to guard its great naval base at Truk in the Carolines. After days of air raids, about 5,000 men of Major General Horii Tomitarō’s South Seas Force landed in the night of 22–23 January 1942 and took the town and its airfields within a day. Kavieng on New Ireland fell the same day."
+      - "Lark Force had no plan for retreat. Its men scattered into the jungle; some 400 to 450 soldiers and civilians were rescued by small boats from the south coast in the following weeks, but most were captured. At Tol plantation on Wide Bay, Japanese troops killed about 160 prisoners in early February. On 1 July 1942 the Japanese ship Montevideo Maru, carrying more than 1,000 Australian prisoners and civilians from Rabaul to Hainan, was torpedoed off Luzon by the US submarine Sturgeon, whose crew did not know who was on board; none of the prisoners survived. It remains Australia’s worst maritime disaster."
+      - "From Rabaul the Japanese bombed Port Moresby, the capital of Papua, from 3 February. On 8 March they landed at Lae and Salamaua on the Huon Gulf, on the north coast of the mainland, whose small garrisons of the New Guinea Volunteer Rifles withdrew inland towards the goldfields of Wau and Bulolo. Two days later aircraft from the US carriers Lexington and Yorktown flew over the Owen Stanley Range and struck the invasion shipping, sinking three transports. In March and April the Japanese also occupied Buka and Bougainville, Manus in the Admiralties and points on the coast of Dutch New Guinea."
+    facts:
+      - [Fall of Rabaul, "23 January 1942"]
+      - [Landings at Lae and Salamaua, "8 March 1942"]
+      - [Montevideo Maru sunk, "1 July 1942; more than 1,000 prisoners and civilians died"]
+    markers:
+      - kind: taken
+        side: jp
+        name: Rabaul
+        date: 23 January 1942
+        text: The South Seas Force landed in Blanche Bay at night and overran Lark Force. Rabaul became Japan’s main base in the South Pacific, with up to about 100,000 men.
+        lonlat: [152.18, -4.20]
+      - kind: taken
+        side: jp
+        name: Kavieng
+        date: 23 January 1942
+        text: Japanese naval troops occupied the town on New Ireland; the small Australian garrison withdrew.
+        lonlat: [150.80, -2.58]
+      - kind: event
+        side: jp
+        name: Tol plantation
+        date: 3–4 February 1942
+        text: Japanese troops killed about 160 Australian soldiers who had surrendered or been captured after the fall of Rabaul.
+        lonlat: [152.00, -4.97]
+        lp: l
+      - kind: air
+        side: jp
+        name: Port Moresby
+        date: from 3 February 1942
+        text: The capital of Papua was bombed about a hundred times in 1942–1943.
+        lonlat: [147.18, -9.44]
+      - kind: taken
+        side: jp
+        name: Lae
+        date: 8 March 1942
+        text: Japanese troops landed unopposed; Lae became their main base on the mainland.
+        lonlat: [147.00, -6.73]
+        lp: l
+      - kind: taken
+        side: jp
+        name: Salamaua
+        date: 8 March 1942
+        text: Landed by a naval force the same morning; the small garrison fired the airfield and withdrew towards Wau.
+        lonlat: [147.05, -7.05]
+      - kind: air
+        side: al
+        name: Carrier raid on Lae and Salamaua
+        date: 10 March 1942
+        text: About 100 aircraft from the Lexington and Yorktown crossed the Owen Stanley Range from the Gulf of Papua and sank three transports.
+        lonlat: [147.40, -6.95]
+    arrows:
+      - side: jp
+        label: South Seas Force
+        via: [[151.6, -1.6], [152.0, -3.2], [152.17, -4.15]]
+      - side: jp
+        via: [[152.2, -4.4], [150.0, -5.8], [147.6, -6.7], [147.07, -7.0]]
+      - side: al
+        label: US carrier aircraft
+        via: [[146.4, -9.9], [146.9, -8.4], [147.35, -7.0]]
+    areas:
+      - style: occupied
+        side: jp
+        label: Taken by Japan, January–March 1942 (approximate)
+        atoms: [PG-EBR, PG-NIK]
+      - style: occupied
+        side: jp
+        polygon: [[146.85, -6.62], [147.15, -6.62], [147.15, -7.12], [146.95, -7.12]]
+  - title: The Coral Sea and the Kokoda Track
+    date: May – August 1942
+    when: "1942-05-04"
+    borders: "1942-08-31"
+    countries: [pg, au, jp, us]
+    body:
+      - "Japan’s plan to take Port Moresby by sea, Operation MO, was turned back in the Battle of the Coral Sea on 4–8 May 1942, the first battle fought between aircraft carriers, and after Midway in June the navy could no longer spare carriers for a second attempt. The army decided instead to cross the Owen Stanley Range overland. On 21 and 22 July an advance party under Colonel Yokoyama Yosuke landed near Gona and Buna on the north coast of Papua and pushed inland along the track that led over the mountains through Kokoda to Port Moresby, more than 150 kilometres away."
+      - "Against them stood Maroubra Force: one company of the 39th Battalion, a militia unit of young conscripts, and the Papuan Infantry Battalion. They fought a series of rearguard actions; the battalion’s commander, Lieutenant Colonel William Owen, was killed defending Kokoda on 29 July. The Australians retook the village and airstrip briefly on 8 August, but lost it again two days later. Horii arrived in mid-August with the main body of the South Seas Force, some 6,000 men in all, while the Australian 21st Brigade of the Second AIF began to come up the track to reinforce the exhausted militia."
+      - "At Isurava, on 26–31 August, about 2,000 men of the 39th Battalion and the 2/14th and 2/16th Battalions held off repeated attacks by a Japanese force more than twice their number before withdrawing. Private Bruce Kingsbury of the 2/14th was awarded the Victoria Cross for a charge that broke one Japanese assault; he was killed moments afterwards. The track was a footpath through rainforest, gorges and mountains rising above 2,000 metres, and every load on it, for both armies, was carried by men: on the Australian side mostly by Papuan carriers recruited, often by force, by ANGAU."
+    facts:
+      - [Battle of the Coral Sea, "4–8 May 1942"]
+      - [Japanese landing near Gona and Buna, "21–22 July 1942"]
+      - [Battle of Isurava, "26–31 August 1942"]
+    markers:
+      - kind: naval
+        side: al
+        name: Battle of the Coral Sea
+        date: 4–8 May 1942
+        text: US carriers turned back the Japanese invasion convoy bound for Port Moresby. Each side lost a carrier; the Japanese invasion was called off. See the Pacific War.
+        lonlat: [154.5, -13.5]
+      - kind: taken
+        side: jp
+        name: Gona and Buna
+        date: 21–22 July 1942
+        text: The Yokoyama Advance Party landed at Basabua near Gona, and naval troops built an airfield at Buna.
+        lonlat: [148.30, -8.63]
+      - kind: taken
+        side: jp
+        name: Kokoda
+        date: 29 July and 10 August 1942
+        text: The village and its airstrip, the only one between the coast and the mountains, changed hands three times in two weeks.
+        lonlat: [147.74, -8.88]
+        lp: l
+      - kind: battle
+        side: jp
+        name: Isurava
+        date: 26–31 August 1942
+        text: Australian militia and AIF battalions held the Japanese advance for four days before falling back towards Eora Creek.
+        lonlat: [147.73, -8.96]
+      - kind: capital
+        side: al
+        name: Port Moresby
+        date: 1942
+        text: The capital of Papua and the main Allied base in New Guinea, the objective of both Japanese offensives.
+        lonlat: [147.18, -9.44]
+    arrows:
+      - side: jp
+        label: Operation MO (turned back)
+        via: [[152.2, -4.4], [153.2, -8.0], [153.8, -11.0]]
+      - side: jp
+        label: South Seas Force
+        via: [[148.28, -8.63], [148.05, -8.80], [147.74, -8.88], [147.73, -8.98]]
+      - side: al
+        label: 21st Brigade
+        via: [[147.30, -9.38], [147.50, -9.20], [147.68, -9.08], [147.73, -9.00]]
+  - title: Milne Bay
+    date: 25 August – 7 September 1942
+    when: "1942-08-25"
+    borders: "1942-09-07"
+    countries: [pg, au, jp, us]
+    view: { center: [150.48, -10.32], size: [120, 80] }
+    body:
+      - "At the eastern tip of New Guinea, Allied engineers were building airfields at the head of Milne Bay to cover the sea route to Port Moresby and the coast of Papua. The Japanese navy planned to seize them at the same time as the army pushed over the Kokoda Track. In the night of 25–26 August 1942 about 1,200 men of the Kure and Sasebo special naval landing forces, with two light tanks, came ashore near Waga Waga on the north shore of the bay, believing it was held by two or three companies."
+      - "In fact Milne Force under Major General Cyril Clowes had some 9,000 Australian and American troops, among them the veteran 18th Brigade and the militia 7th Brigade, and two squadrons of RAAF Kittyhawks flying from the strips. In ten days of fighting in rain, mud and darkness the Japanese pushed west past K.B. Mission to No. 3 Strip, where their attacks failed on 31 August. Reinforcements raised their strength to about 2,000, but the Australians counter-attacked along the shore, and on the nights of 4–5 and 5–6 September Japanese ships took off the surviving 1,300 or so men."
+      - "Milne Bay was the first battle of the war in which Japanese land forces were defeated outright and had to abandon an operation. About 170 Australians and 14 Americans were killed; Japanese losses are given as about 600 killed. Both sides killed prisoners and wounded men, and Japanese troops killed dozens of Papuan civilians in the villages they held. Corporal John French of the 2/9th Battalion received a posthumous Victoria Cross. News of the victory, coming while the Australians were still falling back on the Kokoda Track, raised Allied morale far beyond New Guinea; Field Marshal William Slim later wrote that it showed his soldiers in Burma that the Japanese could be beaten."
+    facts:
+      - [Japanese landing, "25–26 August 1942"]
+      - [Attack on No. 3 Strip, "31 August 1942"]
+      - [Japanese evacuation, "4–6 September 1942"]
+    markers:
+      - kind: taken
+        side: jp
+        name: Waga Waga landing
+        date: 25–26 August 1942
+        text: The Japanese naval landing force came ashore by night several kilometres east of where it had planned to land.
+        lonlat: [150.63, -10.34]
+        lp: b
+      - kind: battle
+        side: al
+        name: K.B. Mission
+        date: 27–29 August 1942
+        text: Australian militia and AIF companies fought Japanese night attacks led by light tanks along the coast track.
+        lonlat: [150.53, -10.32]
+        lp: t
+      - kind: battle
+        side: al
+        name: No. 3 Strip
+        date: 31 August 1942
+        text: The Japanese assault on the unfinished airstrip broke down under Australian and American fire.
+        lonlat: [150.41, -10.29]
+        lp: t
+      - kind: held
+        side: al
+        name: Gili Gili
+        date: August – September 1942
+        text: The wharf and base at the head of the bay, with No. 1 Strip nearby, where the RAAF’s 75 and 76 Squadrons flew Kittyhawks.
+        lonlat: [150.37, -10.33]
+        lp: b
+    arrows:
+      - side: jp
+        label: Japanese naval landing force
+        via: [[150.85, -10.15], [150.70, -10.28], [150.63, -10.33]]
+      - side: jp
+        via: [[150.62, -10.33], [150.52, -10.31], [150.43, -10.29]]
+      - side: al
+        label: Australian counter-attack
+        via: [[150.40, -10.27], [150.50, -10.29], [150.62, -10.31]]
+  - title: Ioribaiwa and the road back to Kokoda
+    date: September – November 1942
+    when: "1942-09-06"
+    borders: "1942-11-13"
+    countries: [pg, au, jp]
+    body:
+      - "After Isurava the Australians fell back fighting along the track, through Eora Creek and Templeton’s Crossing to Efogi. At Brigade Hill (Mission Ridge) on 6–9 September the Japanese outflanked Brigadier Arnold Potts’ 21st Brigade and cut its headquarters off; the brigade lost heavily and withdrew through Menari. By 16 September the South Seas Force had taken Ioribaiwa Ridge, about 40 kilometres from Port Moresby, whose searchlights its men could see. The Australians dug in on Imita Ridge behind them with fresh brigades, and the generals, under pressure from MacArthur and the Australian commander, General Sir Thomas Blamey, replaced commanders one after another."
+      - "Horii did not attack Imita. His men were starving at the end of a supply line carried on their own backs, and on Guadalcanal the Americans were holding out. Imperial General Headquarters ordered him to withdraw to the north coast and hold the beachheads until Guadalcanal was settled. The Japanese left Ioribaiwa on 24–26 September. The Australian 25th and 16th Brigades followed them up the track and met stubborn rearguards at Templeton’s Crossing and Eora Creek in October; on 2 November they reoccupied Kokoda, where its airstrip let supplies be flown in."
+      - "At Oivi and Gorari, on 4–11 November, Major General George Vasey’s 7th Division outflanked the last Japanese stand east of Kokoda and killed some 600 men. The rest fled across the flooded Kumusi River; Horii drowned when his raft or canoe capsized near its mouth in late November. The Kokoda campaign cost about 625 Australians killed and over 1,000 wounded, and many more fell ill; Japanese battle deaths are estimated at about 2,000, and many more men died of hunger and disease. Papuan carriers bore the Australian wounded back over the mountains on stretchers."
+    facts:
+      - [Brigade Hill, "6–9 September 1942"]
+      - [Japanese halt at Ioribaiwa, "16 September 1942"]
+      - [Kokoda retaken, "2 November 1942"]
+    markers:
+      - kind: battle
+        side: jp
+        name: Brigade Hill
+        date: 6–9 September 1942
+        text: The Japanese outflanked the 21st Brigade and cut off its headquarters on Mission Ridge near Efogi.
+        lonlat: [147.63, -9.14]
+      - kind: battle
+        side: jp
+        name: Ioribaiwa
+        date: 14–16 September 1942
+        text: The furthest point of the Japanese advance, within sight of Port Moresby’s lights at night.
+        lonlat: [147.42, -9.26]
+        lp: l
+      - kind: held
+        side: al
+        name: Imita Ridge
+        date: September 1942
+        text: The last Australian defence line before Port Moresby; the Japanese never attacked it.
+        lonlat: [147.38, -9.31]
+        lp: b
+      - kind: battle
+        side: al
+        name: Eora Creek
+        date: 22–28 October 1942
+        text: A week of costly attacks by the 16th Brigade against Japanese rearguards dug in above the creek.
+        lonlat: [147.75, -9.02]
+      - kind: taken
+        side: al
+        name: Kokoda
+        date: 2 November 1942
+        text: Reoccupied without a fight; the airstrip was reopened for supply aircraft.
+        lonlat: [147.74, -8.88]
+        lp: l
+      - kind: battle
+        side: al
+        name: Oivi–Gorari
+        date: 4–11 November 1942
+        text: The 7th Division encircled the Japanese positions; the survivors fled to the Kumusi River.
+        lonlat: [147.97, -8.87]
+    arrows:
+      - side: jp
+        via: [[147.73, -9.00], [147.64, -9.14], [147.43, -9.25]]
+      - side: jp
+        label: Japanese withdrawal
+        via: [[147.45, -9.22], [147.66, -9.10], [147.76, -8.92], [148.10, -8.80]]
+      - side: al
+        label: 7th Division
+        via: [[147.38, -9.30], [147.62, -9.15], [147.75, -9.00], [147.98, -8.86]]
+    areas:
+      - style: front
+        side: al
+        label: Australian line at Imita Ridge, mid-September 1942 (approximate)
+        line: [[147.30, -9.34], [147.38, -9.31], [147.46, -9.30]]
+  - title: Buna, Gona and Sanananda
+    date: 16 November 1942 – 22 January 1943
+    when: "1942-11-16"
+    borders: "1943-01-22"
+    countries: [pg, au, us, jp]
+    view: { center: [148.33, -8.68], size: [80, 60] }
+    body:
+      - "On the north coast the Japanese had fortified three beachheads, at Gona, at Sanananda and around Buna, with log and earth bunkers hidden in swamp, kunai grass and coconut groves. MacArthur’s staff expected an easy victory. The Australian 7th Division attacked Gona and Sanananda from 19 November, and the US 32nd Division, a National Guard formation with little jungle training, attacked Buna. The attacks failed against the bunkers, and both armies were soon wasting away from malaria, dysentery and hunger."
+      - "MacArthur sent Lieutenant General Robert Eichelberger to Buna with orders to take it or not come back alive. After weeks of slogging the Australian 21st Brigade and 39th Battalion took Gona on 9 December. At Buna, Australian Stuart tanks and the veteran 18th Brigade broke through at Cape Endaiadere and Duropa Plantation in late December, and Americans and Australians took Buna Government Station on 2 January 1943. Sanananda, in the middle, held out until 22 January, when the last Japanese positions near Giruwa were overrun and survivors escaped along the coast."
+      - "The beachheads cost the Allies about 2,000 dead and some 12,000 wounded or sick, more than the Kokoda Track; men in hospital with malaria outnumbered battle casualties by about five to one. About 7,000 Japanese died, perhaps 4,000 of them in battle and the rest from hunger and disease; some 1,200 wounded were evacuated by sea and only a few hundred were taken prisoner. Japanese diaries recorded men eating grass and, in the last weeks, the flesh of the dead."
+    facts:
+      - [Gona taken, "9 December 1942"]
+      - [Buna Government Station taken, "2 January 1943"]
+      - [Sanananda cleared, "22 January 1943"]
+    markers:
+      - kind: taken
+        side: al
+        name: Gona
+        date: 9 December 1942
+        text: Taken by the Australian 21st Brigade and the 39th Battalion after three weeks of costly frontal attacks.
+        lonlat: [148.26, -8.62]
+        lp: l
+      - kind: taken
+        side: al
+        name: Sanananda
+        date: 22 January 1943
+        text: The last of the beachheads, astride the track from Kokoda to the sea; it fell to the Australian 18th Brigade and US troops.
+        lonlat: [148.33, -8.63]
+        lp: t
+      - kind: taken
+        side: al
+        name: Buna Government Station
+        date: 2 January 1943
+        text: Taken by Americans of the 32nd Division and Australians, after Buna Village had fallen on 14 December.
+        lonlat: [148.40, -8.66]
+      - kind: battle
+        side: al
+        name: Cape Endaiadere
+        date: 18 December 1942
+        text: The 2/9th Battalion and Stuart tanks broke the Japanese bunker line along the coast.
+        lonlat: [148.45, -8.70]
+        lp: b
+      - kind: held
+        side: al
+        name: Dobodura
+        date: November 1942
+        text: Allied airfields built behind the front to fly in men and supplies.
+        lonlat: [148.37, -8.77]
+        lp: b
+    arrows:
+      - side: al
+        label: 7th Division
+        via: [[148.10, -8.80], [148.20, -8.70], [148.26, -8.64]]
+      - side: al
+        via: [[148.18, -8.78], [148.28, -8.70], [148.33, -8.65]]
+      - side: al
+        label: US 32nd Division
+        via: [[148.37, -8.80], [148.40, -8.72], [148.41, -8.67]]
+  - title: Wau and the Bismarck Sea
+    date: January – March 1943
+    when: "1943-01-28"
+    borders: "1943-03-04"
+    countries: [pg, au, us, jp]
+    body:
+      - "With Papua lost, the Japanese strengthened their hold on the Huon Gulf. The Okabe Detachment, some 3,000 to 4,000 men, marched from Salamaua over the mountains by little-known tracks to seize Wau, the gold-mining town in the hills whose airstrip the Australian Kanga Force used to raid Salamaua. On 28–30 January 1943 it reached the edge of the airfield. Transport aircraft flew in the 17th Brigade under fire, some men leaping from the planes into battle, and by 4 February the Japanese were in retreat back to Mubo with heavy losses."
+      - "To reinforce Lae, the Japanese sent a convoy of eight transports with about 6,900 men of the 51st Division from Rabaul, escorted by eight destroyers. On 2–4 March 1943 it was attacked in the Bismarck Sea and the Huon Gulf by US and Australian aircraft of Lieutenant General George Kenney’s Fifth Air Force, using new low-level skip-bombing and strafing tactics. All eight transports and four destroyers were sunk. Some 3,000 Japanese died, many of them shot in the water by aircraft and patrol boats in the days that followed, and only about 1,200 reached Lae. Japan never again tried to send a large convoy to Lae."
+    facts:
+      - [Battle of Wau, "28 January – 4 February 1943"]
+      - [Battle of the Bismarck Sea, "2–4 March 1943"]
+      - [Japanese ships sunk, "8 transports and 4 destroyers"]
+    markers:
+      - kind: battle
+        side: al
+        name: Wau
+        date: 28 January – 4 February 1943
+        text: The 17th Brigade, flown in under fire, drove the Okabe Detachment away from the airfield.
+        lonlat: [146.72, -7.34]
+        lp: l
+      - kind: naval
+        side: al
+        name: Battle of the Bismarck Sea
+        date: 2–4 March 1943
+        text: Allied aircraft destroyed the convoy carrying the 51st Division to Lae.
+        lonlat: [148.25, -7.25]
+      - kind: held
+        side: jp
+        name: Lae
+        date: 1943
+        text: The main Japanese base on the Huon Gulf.
+        lonlat: [147.00, -6.73]
+        lp: l
+      - kind: held
+        side: jp
+        name: Salamaua
+        date: 1943
+        text: Starting point of the Okabe Detachment’s march on Wau.
+        lonlat: [147.05, -7.05]
+    arrows:
+      - side: jp
+        label: Okabe Detachment
+        via: [[147.03, -7.07], [146.95, -7.20], [146.80, -7.28], [146.74, -7.33]]
+      - side: jp
+        label: Lae convoy
+        via: [[152.0, -4.5], [150.0, -5.4], [148.6, -6.9], [148.3, -7.22]]
+  - title: Salamaua and Lae
+    date: April – September 1943
+    when: "1943-04-22"
+    borders: "1943-09-20"
+    countries: [pg, au, us, jp]
+    body:
+      - "In 1943 MacArthur’s South West Pacific Area and Admiral William Halsey’s South Pacific Area began Operation Cartwheel, a two-pronged advance through New Guinea and the Solomons to isolate Rabaul. In New Guinea, the Australian 3rd Division pressed on Salamaua from Wau through the Mubo valley and the ridges at Bobdubi and Komiatum, and on 30 June the US 162nd Infantry landed at Nassau Bay to join them. The fighting around Salamaua drew Japanese troops away from Lae, which was the real objective."
+      - "On 4 September 1943 the Australian 9th Division landed on beaches east of Lae, the first large amphibious landing by Australian troops since Gallipoli. The next day the US 503rd Parachute Infantry Regiment dropped on the old airfield at Nadzab in the Markham Valley, and the Australian 7th Division was flown in behind it and advanced on Lae from the west. Salamaua fell on 11 September, and Lae on 16 September; most of the Japanese garrison, several thousand men, escaped north over the Saruwaged Range, a march in which many died."
+      - "The 2/6th Independent Company, flown into the upper Markham Valley, took Kaiapit on 19–20 September after a sharp fight, opening the Ramu Valley to the 7th Division and new airfields. With Lae and Nadzab in Allied hands, the Fifth Air Force could reach the whole north coast of New Guinea and New Britain. Engineers turned Nadzab into a great air base, the 7th Division pushed on up the valley towards the Finisterre Range, and the 9th Division turned east along the coast towards Finschhafen."
+    facts:
+      - [Landing at Nassau Bay, "30 June 1943"]
+      - [Landing east of Lae and Nadzab drop, "4–5 September 1943"]
+      - [Salamaua and Lae taken, "11 and 16 September 1943"]
+    markers:
+      - kind: taken
+        side: al
+        name: Nassau Bay
+        date: 30 June 1943
+        text: The US 162nd Infantry landed to support the Australian advance on Salamaua.
+        lonlat: [147.16, -7.31]
+      - kind: taken
+        side: al
+        name: Salamaua
+        date: 11 September 1943
+        text: Taken by the Australian 5th Division after months of fighting on the ridges inland.
+        lonlat: [147.05, -7.05]
+      - kind: taken
+        side: al
+        name: Red Beach
+        date: 4 September 1943
+        text: The 9th Division landed on the coast east of Lae; Japanese aircraft attacked the landing craft.
+        lonlat: [147.24, -6.68]
+      - kind: event
+        side: al
+        name: Nadzab
+        date: 5 September 1943
+        text: US paratroopers seized the airfield, and the Australian 7th Division was flown in.
+        lonlat: [146.73, -6.57]
+        lp: l
+      - kind: taken
+        side: al
+        name: Lae
+        date: 16 September 1943
+        text: Entered by the 7th and 9th Divisions; most of the Japanese garrison had escaped over the mountains.
+        lonlat: [147.00, -6.73]
+        lp: b
+      - kind: battle
+        side: al
+        name: Kaiapit
+        date: 19–20 September 1943
+        text: The 2/6th Independent Company took the village and its airfield in the Markham Valley.
+        lonlat: [146.26, -6.27]
+        lp: l
+    arrows:
+      - side: al
+        label: 3rd and 5th Divisions
+        via: [[146.72, -7.34], [146.95, -7.20], [147.04, -7.08]]
+      - side: al
+        label: 9th Division
+        via: [[147.7, -7.4], [147.5, -6.9], [147.25, -6.69]]
+      - side: al
+        via: [[147.23, -6.68], [147.12, -6.71], [147.02, -6.73]]
+      - side: al
+        label: 7th Division
+        via: [[146.73, -6.58], [146.88, -6.66], [146.99, -6.72]]
+      - side: jp
+        label: Japanese retreat over the Saruwaged Range
+        via: [[147.00, -6.70], [147.00, -6.40], [147.15, -6.10], [147.35, -5.95]]
+  - title: The Huon Peninsula and the Ramu Valley
+    date: September 1943 – April 1944
+    when: "1943-09-22"
+    borders: "1944-04-24"
+    countries: [pg, au, us, jp]
+    body:
+      - "On 22 September 1943 the 20th Brigade of the 9th Division landed at Scarlet Beach, north of Finschhafen, and took the port on 2 October. The Japanese 20th Division counter-attacked in mid-October from the mountain mission of Sattelberg, nearly reaching the beach, and was beaten back. The Australians took Sattelberg on 25 November, after Sergeant Tom Derrick led his section up the last cliffs, and then pushed along the coast of the Huon Peninsula, reaching Sio in January 1944."
+      - "To cut off the retreating Japanese, the US 32nd Division landed at Saidor on 2 January 1944. Most of the Japanese 20th and 51st Divisions slipped past it inland through the mountains towards Madang, losing thousands to hunger, exhaustion and disease in the mountains. Meanwhile the 7th Division advanced up the Ramu Valley and fought for the jagged Shaggy Ridge in the Finisterre Range from December 1943 until its last Japanese positions fell in late January 1944."
+      - "Australian troops entered Madang on 24 April 1944, ending the campaign on the Huon Peninsula. In the same months the Allies isolated Rabaul: the US landings on New Britain at Arawe and Cape Gloucester in December 1943 are told in the New Britain campaign, and those on Bougainville in the Solomon Islands campaign. In seven months the Australians, with American support, had cleared the Huon Peninsula and the Markham and Ramu valleys; the Japanese 18th Army, weakened by losses, hunger and disease, fell back to Hansa Bay and Wewak, where it expected the next Allied blow."
+    facts:
+      - [Finschhafen taken, "2 October 1943"]
+      - [Sattelberg taken, "25 November 1943"]
+      - [Saidor landing, "2 January 1944"]
+      - [Madang entered, "24 April 1944"]
+    markers:
+      - kind: taken
+        side: al
+        name: Finschhafen
+        date: 2 October 1943
+        text: Taken by the 20th Brigade ten days after the landing at Scarlet Beach.
+        lonlat: [147.86, -6.60]
+      - kind: battle
+        side: al
+        name: Sattelberg
+        date: 17 November – 25 November 1943
+        text: The mission station on its hill above the coast was the centre of the Japanese defence; the 26th Brigade took it with tanks.
+        lonlat: [147.78, -6.49]
+        lp: l
+      - kind: taken
+        side: al
+        name: Saidor
+        date: 2 January 1944
+        text: The US 32nd Division landed behind the retreating Japanese and built an airfield.
+        lonlat: [146.47, -5.62]
+      - kind: battle
+        side: al
+        name: Shaggy Ridge
+        date: December 1943 – January 1944
+        text: Australian infantry fought along a razor-backed ridge in the Finisterre Range to break into the coastal plain.
+        lonlat: [145.97, -5.90]
+        lp: l
+      - kind: taken
+        side: al
+        name: Madang
+        date: 24 April 1944
+        text: Entered by Australian troops after the Japanese had withdrawn west towards Wewak.
+        lonlat: [145.79, -5.22]
+    arrows:
+      - side: al
+        label: 9th Division
+        via: [[147.24, -6.68], [147.70, -6.75], [147.86, -6.56]]
+      - side: al
+        via: [[147.86, -6.50], [147.70, -6.20], [147.36, -5.96]]
+      - side: al
+        label: 7th Division
+        via: [[146.26, -6.27], [145.95, -6.00], [145.85, -5.55], [145.80, -5.25]]
+      - side: jp
+        label: Japanese retreat
+        via: [[147.30, -5.95], [146.70, -5.80], [146.10, -5.50], [145.80, -5.20]]
+  - title: The leap to Hollandia and Aitape
+    date: February – April 1944
+    when: "1944-02-29"
+    borders: "1944-04-26"
+    countries: [pg, id, us, au, jp]
+    body:
+      - "On 29 February 1944 MacArthur sent a reconnaissance in force of the 1st Cavalry Division ashore on Los Negros in the Admiralty Islands. The Japanese garrison was larger than expected, but the Americans held the Momote airfield and by May had taken Manus. The great harbour of Seeadler became a fleet base, and with it Rabaul and Kavieng were encircled. The fighting on Los Negros and Manus cost about 330 American lives and those of more than 3,000 Japanese."
+      - "Lieutenant General Adachi Hatazō’s 18th Army, some 55,000 men, expected the next Allied landing at Wewak or Hansa Bay. Instead, guided by codebreakers who had read Japanese army signals, MacArthur struck 600 kilometres further west. On 22 April 1944 two divisions of Lieutenant General Robert Eichelberger’s I Corps landed at Humboldt Bay and Tanahmerah Bay around Hollandia in Dutch New Guinea, where the Japanese had built a cluster of airfields by Lake Sentani, and the 163rd Regimental Combat Team took Aitape and its Tadji airfields. Carrier aircraft of the US Fifth Fleet covered the landings."
+      - "Hollandia was held mostly by rear-area and air units, who fled into the interior; about 3,300 Japanese were killed and a few hundred captured, and thousands more died trying to walk west to Sarmi. Fewer than 200 Americans were killed. Hollandia became MacArthur’s headquarters and a huge base for the advance to the Philippines, and the 18th Army was left cut off between Aitape and Madang. Engineers turned the area into a vast base with docks, roads, hospitals and airfields, and Dutch officials returned with the Allied troops."
+    facts:
+      - [Landing on Los Negros, "29 February 1944"]
+      - [Landings at Hollandia and Aitape, "22 April 1944"]
+      - [Japanese cut off east of Aitape, "about 55,000 men of the 18th Army"]
+    markers:
+      - kind: taken
+        side: al
+        name: Los Negros
+        date: 29 February 1944
+        text: The 1st Cavalry Division landed near Momote airfield and held it against Japanese counter-attacks.
+        lonlat: [147.42, -2.06]
+      - kind: taken
+        side: al
+        name: Hollandia
+        date: 22–26 April 1944
+        text: Two divisions landed on either side of the Cyclops Mountains and took the Sentani airfields within four days.
+        lonlat: [140.70, -2.55]
+      - kind: taken
+        side: al
+        name: Tanahmerah Bay
+        date: 22 April 1944
+        text: The US 24th Division landed here, west of Hollandia.
+        lonlat: [140.30, -2.45]
+        lp: l
+      - kind: taken
+        side: al
+        name: Aitape
+        date: 22 April 1944
+        text: The 163rd Regimental Combat Team took the Tadji airfields.
+        lonlat: [142.35, -3.14]
+      - kind: held
+        side: jp
+        name: Wewak
+        date: 1944
+        text: Headquarters of the Japanese 18th Army, now bypassed.
+        lonlat: [143.63, -3.55]
+    arrows:
+      - side: al
+        label: I Corps
+        via: [[145.5, -4.0], [143.5, -2.3], [141.5, -2.0], [140.75, -2.50]]
+      - side: al
+        via: [[141.5, -2.0], [140.8, -2.2], [140.32, -2.42]]
+      - side: al
+        via: [[145.0, -4.2], [143.5, -3.0], [142.38, -3.10]]
+      - side: al
+        label: 1st Cavalry Division
+        via: [[148.0, -5.0], [147.9, -3.5], [147.45, -2.10]]
+    areas:
+      - style: occupied
+        side: jp
+        label: Still held by Japan, end of April 1944 (approximate)
+        atoms: [PG-ESW, PG-EBR, PG-NIK]
+  - title: Wakde, Biak, Noemfoor and Sansapor
+    date: May – August 1944
+    when: "1944-05-17"
+    borders: "1944-08-20"
+    countries: [id, us, au, jp, nl]
+    body:
+      - "MacArthur pushed on along the north coast of Dutch New Guinea to win airfields for the bombers that would cover the return to the Philippines. On 17–18 May 1944 American troops took the island of Wakde and landed on the mainland opposite, where the Japanese at Sarmi fought back hard at Lone Tree Hill. On 27 May the US 41st Division landed on Biak, an island of coral ridges in Geelvink Bay with three airfields."
+      - "On Biak, Colonel Kuzume Naoyuki’s garrison of some 11,000 men let the Americans advance and then struck from caves and ridges above the Mokmer airfield. The Japanese navy prepared Operation Kon to reinforce the island, but its attempts were turned back and the last was cancelled when the Americans invaded the Marianas. Eichelberger took over the battle in mid-June; the airfields were taken by 22 June, but fighting in the caves went on until August. About 4,700 Japanese were killed and some 200 captured; 438 Americans were killed and more than 7,000 fell sick, mostly with scrub typhus."
+      - "On 2 July US troops landed on Noemfoor, and on 30 July at Cape Sansapor on the Vogelkop (Bird’s Head) Peninsula, the western end of New Guinea, ending the advance along the island. Australian aircraft and Dutch personnel took part; Dutch civil administration returned to the coast as the Japanese were driven out. The Japanese 2nd Army in the west was left behind, cut off at Manokwari and Sorong. In September MacArthur’s next leap took him to Morotai, on the way to the Philippines."
+    facts:
+      - [Wakde landing, "17–18 May 1944"]
+      - [Battle of Biak, "27 May – 17 August 1944"]
+      - [Sansapor landing, "30 July 1944"]
+    markers:
+      - kind: taken
+        side: al
+        name: Wakde
+        date: 18 May 1944
+        text: The small island’s airfield was taken in two days; about 760 Japanese and 43 Americans died.
+        lonlat: [139.02, -1.93]
+      - kind: battle
+        side: al
+        name: Lone Tree Hill
+        date: 20 June – 1 July 1944
+        text: The US 6th Division drove the Japanese from the coastal hills near Sarmi.
+        lonlat: [138.86, -1.89]
+        lp: l
+      - kind: battle
+        side: al
+        name: Biak
+        date: 27 May – 17 August 1944
+        text: The 41st Division fought Kuzume’s garrison in the caves above Mokmer airfield. Kuzume is reported to have died by suicide in early July.
+        lonlat: [136.12, -1.19]
+      - kind: taken
+        side: al
+        name: Noemfoor
+        date: 2 July 1944
+        text: US troops landed at Kamiri airfield, and paratroops reinforced them the next days.
+        lonlat: [134.83, -1.03]
+        lp: l
+      - kind: taken
+        side: al
+        name: Sansapor
+        date: 30 July 1944
+        text: Landed unopposed on the Vogelkop Peninsula; the westernmost Allied landing in New Guinea.
+        lonlat: [132.08, -0.49]
+    arrows:
+      - side: al
+        via: [[140.6, -2.4], [139.8, -1.9], [139.05, -1.92]]
+      - side: al
+        label: US 41st Division
+        via: [[139.0, -1.8], [137.6, -1.2], [136.25, -1.15]]
+      - side: al
+        via: [[136.1, -1.1], [135.4, -0.9], [134.86, -1.00]]
+      - side: al
+        via: [[134.8, -0.9], [133.4, -0.5], [132.12, -0.45]]
+  - title: The Driniumor River
+    date: 10 July – 25 August 1944
+    when: "1944-07-10"
+    borders: "1944-08-25"
+    countries: [pg, us, jp]
+    view: { center: [142.6, -3.3], size: [220, 160] }
+    body:
+      - "Cut off east of Aitape, Adachi decided to attack rather than wait, aiming to retake Aitape and its airfields. His 18th Army marched west along the coast with some 20,000 men, carrying what food and ammunition it could. The Americans, warned by intercepted signals, had set up a covering line along the Driniumor River, about 30 kilometres east of Aitape. In the night of 10–11 July the Japanese crossed the river and broke through the line held by the 128th Infantry of the US 32nd Division."
+      - "Over the next six weeks the battle swayed back and forth through the jungle along the river and inland at Afua. The Americans were reinforced and closed the gap, and the starving Japanese, short of ammunition, were ground down; on 4 August Adachi ordered a withdrawal. The battle was declared over on 25 August. About 440 Americans were killed and 2,550 wounded; Japanese losses are estimated at 8,000 to 10,000 dead, from fighting, hunger and disease."
+    facts:
+      - [Japanese attack across the river, "night of 10–11 July 1944"]
+      - [Japanese withdrawal ordered, "4 August 1944"]
+      - [Losses, "about 440 US killed; 8,000–10,000 Japanese dead"]
+    markers:
+      - kind: battle
+        side: al
+        name: Driniumor River
+        date: 10 July – 25 August 1944
+        text: The Japanese 18th Army broke through the US covering line but was worn down in six weeks of fighting.
+        lonlat: [142.56, -3.17]
+      - kind: battle
+        side: al
+        name: Afua
+        date: July – August 1944
+        text: The 112th Cavalry held the inland end of the line in heavy fighting.
+        lonlat: [142.63, -3.30]
+      - kind: held
+        side: al
+        name: Aitape
+        date: 1944
+        text: The US base and Tadji airfields that the Japanese offensive aimed to retake.
+        lonlat: [142.35, -3.14]
+        lp: l
+    arrows:
+      - side: jp
+        label: 18th Army
+        via: [[143.30, -3.40], [142.95, -3.28], [142.62, -3.18]]
+      - side: al
+        via: [[142.38, -3.16], [142.48, -3.18], [142.55, -3.20]]
+    areas:
+      - style: front
+        side: al
+        label: US covering line on the Driniumor, July 1944 (approximate)
+        line: [[142.58, -3.14], [142.59, -3.20], [142.62, -3.27], [142.65, -3.33]]
+  - title: Aitape, Wewak and the surrender
+    date: November 1944 – September 1945
+    when: "1944-11-01"
+    borders: "1945-09-13"
+    countries: [pg, au, jp]
+    body:
+      - "From October 1944 Australian troops took over from the Americans in New Guinea, New Britain and Bougainville, as the US forces moved on to the Philippines. The Australian 6th Division under Major General Jack Stevens relieved the garrison at Aitape and, rather than simply hold the perimeter, advanced east against the remains of the 18th Army along the coast and through the Torricelli and Prince Alexander Mountains inland. The Australian government wanted the territories cleared, though critics, then and later, called these campaigns unnecessary."
+      - "The advance, supplied largely by air and by barge and helped by Papuan and New Guinean troops and carriers, was slow and costly. The Australians took Maprik in April 1945, landed at Dove Bay east of Wewak on 11 May and took the town and its airfield that week. The Japanese fell back into the mountains. The campaign cost 442 Australians killed and more than 1,100 wounded; some 7,000 to 9,000 Japanese were killed and about as many more died of starvation and disease."
+      - "Offensive operations stopped on 11 August 1945 as news came of Japan’s offer to surrender. On 13 September Adachi signed the surrender of the 18th Army at Cape Wom near Wewak before Major General Horace Robertson. Only about 13,000 of the more than 100,000 men who had served in the army survived. Adachi was later convicted of war crimes by an Australian court at Rabaul and took his own life in prison in 1947. At Rabaul, General Imamura Hitoshi had surrendered the 8th Area Army on 6 September aboard HMS Glory."
+    facts:
+      - [Australians take over at Aitape, "October – November 1944"]
+      - [Wewak taken, "10–11 May 1945"]
+      - [18th Army surrenders at Cape Wom, "13 September 1945"]
+    markers:
+      - kind: taken
+        side: al
+        name: Maprik
+        date: April 1945
+        text: Taken by the 17th Brigade after its advance through the mountains inland.
+        lonlat: [143.05, -3.63]
+        lp: l
+      - kind: taken
+        side: al
+        name: Wewak
+        date: 10–11 May 1945
+        text: The 19th Brigade took the town and airfield, while Farida Force landed at Dove Bay to the east.
+        lonlat: [143.64, -3.55]
+      - kind: treaty
+        side: al
+        name: Cape Wom
+        date: 13 September 1945
+        text: Adachi Hatazō handed his sword to Major General Horace Robertson and surrendered the 18th Army.
+        lonlat: [143.57, -3.52]
+        lp: t
+      - kind: treaty
+        side: al
+        name: Rabaul
+        date: 6 September 1945
+        text: Imamura Hitoshi surrendered the Japanese forces in New Guinea, New Britain and the Solomons aboard HMS Glory.
+        lonlat: [152.18, -4.20]
+    arrows:
+      - side: al
+        label: 6th Division
+        via: [[142.35, -3.14], [142.80, -3.30], [143.20, -3.50], [143.60, -3.56]]
+      - side: al
+        via: [[142.60, -3.28], [142.85, -3.50], [143.05, -3.62]]
+    view: { center: [146.8, -4.1], size: [1300, 700] }

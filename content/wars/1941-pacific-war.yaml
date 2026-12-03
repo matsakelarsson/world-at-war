@@ -1,0 +1,1111 @@
+id: pacific-war
+name: Pacific War
+start: "1941-12-07"
+end: "1945-09-02"
+tier: A
+summary: "The war between Japan and the Allies in Asia and the Pacific from December 1941 to September 1945, the eastern half of the Second World War. Japan, at war with China since 1937 and cut off from American oil in 1941, struck the United States Pacific Fleet at Pearl Harbor on 7 December 1941 (8 December in Asia) and in the same hours attacked Malaya, Thailand, the Philippines, Hong Kong, Guam and Wake. In six months it took Southeast Asia, the Dutch East Indies and much of the western Pacific. The tide turned at sea, at the Coral Sea and Midway in 1942, and on land on Guadalcanal and in New Guinea in 1942–1943. From late 1943 American forces advanced across the central Pacific through the Gilberts, the Marshalls and the Marianas, while American and Australian forces moved along New Guinea; the Japanese fleet was destroyed in the Philippine Sea and at Leyte Gulf in 1944. In 1945 the battles of Iwo Jima and Okinawa, the fire raids on Japanese cities and a blockade that starved Japan of food and fuel were followed by the atomic bombings of Hiroshima and Nagasaki and the Soviet attack on Manchuria. Japan announced its surrender on 15 August and signed it on 2 September 1945."
+countries: [us, jp, gb, au, nz, nl, cn, ph, my, sg, id, mm, th, hk, in, lk, gu, mp, pw, fm, mh, ki, pg, sb, ru, kr]
+sides:
+  - id: us
+    name: United States (with the Philippine Commonwealth)
+    polities: [united-states, philippines, guam]
+    ink: blue
+    moves: American moves
+    success: American success
+  - id: bc
+    name: British Commonwealth (United Kingdom, Australia, New Zealand, India, Fiji and others)
+    polities: [united-kingdom, australia, new-zealand, british-india, british-burma, straits-settlements, federated-malay-states, papua, territory-of-new-guinea, gilbert-and-ellice-islands, fiji]
+    ink: green
+    moves: Commonwealth moves
+    success: Commonwealth success
+  - id: nl
+    name: Netherlands
+    polities: [netherlands, dutch-east-indies]
+    ink: orange
+    moves: Dutch moves
+    success: Dutch success
+  - id: cn
+    name: China
+    polities: [roc]
+    ink: gold
+    moves: Chinese moves
+    success: Chinese success
+  - id: su
+    name: Soviet Union (from 8 August 1945)
+    polities: [ussr]
+    ink: red
+    moves: Soviet moves
+    success: Soviet success
+  - id: jp
+    name: Japan (with Manchukuo)
+    polities: [japan, manchukuo, south-seas-mandate]
+    ink: purple
+    moves: Japanese moves
+    success: Japanese success
+  - id: th
+    name: Thailand (allied with Japan from 21 December 1941)
+    polities: [thailand]
+    ink: teal
+    moves: Thai moves
+    success: Thai success
+notes:
+  - "Dates and times are local. The attack on Pearl Harbor began at 07:48 on 7 December 1941 in Hawaii, when it was already 8 December in Japan and Southeast Asia, and the landing at Kota Bharu in Malaya began about an hour before it. Battles near the date line, such as Midway (4 June 1942 in American accounts, 5 June in Japanese ones) and the Aleutians, are dated as the American sources give them."
+  - "This file follows the war in the Pacific and gives an overview. The campaigns on the Asian mainland and in the islands of Southeast Asia have their own files, linked from the steps: the Malayan campaign, the Philippines campaigns of 1941–1942 and 1944–1945, the Dutch East Indies campaign, the Burma campaign, the Borneo campaign, the Aleutian Islands campaign, the Second Sino-Japanese War and the Soviet invasion of Manchuria, and the campaigns in New Guinea, Guadalcanal and the Solomons."
+  - "Japanese names are given family name first (Yamamoto Isoroku). The Japanese government called the war the Greater East Asia War (Dai Tōa Sensō); “Pacific War” is the usual name in English and, since 1945, in Japan."
+  - "The base map shows sovereignty, not occupation. Korea, Taiwan and the islands of the South Seas Mandate were Japanese before the war, and many Koreans and Taiwanese served in Japan’s forces or were brought to the islands as labourers. The conquests of 1941–1942 are shown as an area in the second step."
+  - "Casualty figures differ between sources and are given as ranges where they do. For the whole war against Japan from 1937, estimates put Japanese military deaths at about 2.1–2.3 million and civilian deaths at 0.5–0.8 million, and Chinese deaths at 15–20 million or more; millions more died in occupied Southeast Asia, many of them in famines and as forced labourers. About 110,000 Americans died in the war against Japan."
+sources:
+  - title: Pacific War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Pacific_War
+  - title: "Pacific War: From Pearl Harbor to Midway (Britannica)"
+    url: https://www.britannica.com/topic/Pacific-War/From-Pearl-Harbor-to-Midway
+  - title: Attack on Pearl Harbor (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor
+  - title: Pearl Harbor attack (Britannica)
+    url: https://www.britannica.com/event/Pearl-Harbor-attack
+  - title: Pearl Harbor National Memorial (US National Park Service)
+    url: https://www.nps.gov/valr/index.htm
+  - title: Hull note (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Hull_note
+  - title: Kasatka Bay (Hitokappu Bay) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kasatka_Bay
+  - title: Battle of Wake Island (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Wake_Island
+  - title: Battle of Guam (1941) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Guam_(1941)
+  - title: Battle of Hong Kong (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Hong_Kong
+  - title: Japanese occupation of the Gilbert Islands (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Gilbert_Islands
+  - title: Battle of Rabaul (1942) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Rabaul_(1942)
+  - title: Bombing of Darwin (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Bombing_of_Darwin
+  - title: Indian Ocean raid (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Indian_Ocean_raid
+  - title: Doolittle Raid (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Doolittle_Raid
+  - title: Zhejiang–Jiangxi campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Zhejiang-Jiangxi_campaign
+  - title: Battle of the Coral Sea (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Coral_Sea
+  - title: Battle of Midway (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Midway
+  - title: Aleutian Islands World War II National Historic Area (US National Park Service)
+    url: https://www.nps.gov/aleu/index.htm
+  - title: Guadalcanal campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Guadalcanal_campaign
+  - title: Battle of Savo Island (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Savo_Island
+  - title: Naval Battle of Guadalcanal (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Naval_Battle_of_Guadalcanal
+  - title: New Guinea campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/New_Guinea_campaign
+  - title: Kokoda Track campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kokoda_Track_campaign
+  - title: Kokoda (Australian War Memorial)
+    url: https://www.awm.gov.au/articles/encyclopedia/kokoda
+  - title: Battle of Milne Bay (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Milne_Bay
+  - title: Battle of the Bismarck Sea (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Bismarck_Sea
+  - title: Operation Vengeance (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Operation_Vengeance
+  - title: Operation Cartwheel (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Operation_Cartwheel
+  - title: Gilbert and Marshall Islands campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Gilbert_and_Marshall_Islands_campaign
+  - title: Battle of Tarawa (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Tarawa
+  - title: Battle of Kwajalein (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Kwajalein
+  - title: Operation Hailstone (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Operation_Hailstone
+  - title: Mariana and Palau Islands campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mariana_and_Palau_Islands_campaign
+  - title: Battle of Saipan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Saipan
+  - title: Battle of the Philippine Sea (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Philippine_Sea
+  - title: War in the Pacific National Historical Park, Guam (US National Park Service)
+    url: https://www.nps.gov/wapa/index.htm
+  - title: Battle of Peleliu (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Peleliu
+  - title: Battle of Leyte Gulf (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Leyte_Gulf
+  - title: Battle of Iwo Jima (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Iwo_Jima
+  - title: Battle of Okinawa (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Okinawa
+  - title: Air raids on Japan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Air_raids_on_Japan
+  - title: Operation Meetinghouse (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Operation_Meetinghouse
+  - title: Allied submarines in the Pacific War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Allied_submarines_in_the_Pacific_War
+  - title: Operation Starvation (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Operation_Starvation
+  - title: Potsdam Declaration (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Potsdam_Declaration
+  - title: Atomic bombings of Hiroshima and Nagasaki (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki
+  - title: Atomic bombings of Hiroshima and Nagasaki (Britannica)
+    url: https://www.britannica.com/event/atomic-bombings-of-Hiroshima-and-Nagasaki
+  - title: Soviet–Japanese War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Soviet%E2%80%93Japanese_War
+  - title: Surrender of Japan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Surrender_of_Japan
+  - title: Japanese Instrument of Surrender (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Japanese_Instrument_of_Surrender
+steps:
+  - title: Pearl Harbor
+    date: 7 December 1941
+    when: "1941-12-07"
+    borders: "1941-12-07"
+    countries: [us, jp]
+    view: { center: [-157.97, 21.55], size: [100, 90] }
+    body:
+      - "Japan had been at war with China since 1937 and was bogged down there. In September 1940 it signed the Tripartite Pact with Germany and Italy and moved troops into northern French Indochina; when it occupied the south of Indochina in July 1941, the United States, Britain and the Netherlands froze Japanese assets, and the Americans cut off the oil on which Japan’s navy and industry depended. Talks in Washington failed. The Hull note of 26 November asked Japan to leave China and Indochina, and on 1 December an imperial conference in Tokyo decided on war. The plan was to seize the oil of the Dutch East Indies and the rubber and tin of Malaya and hold them behind a defensive ring of islands; Admiral Yamamoto Isoroku, commander of the Combined Fleet, insisted that the American fleet at Pearl Harbor be struck first."
+      - "Vice Admiral Nagumo Chūichi’s carrier striking force, the Kidō Butai, with six carriers, sailed from Hitokappu Bay in the Kuril Islands on 26 November and crossed the North Pacific unseen. From about 370 km north of Oʻahu it launched two waves, in all some 350 aircraft. The radar station at Opana tracked the first wave from about 07:02, but the report was taken for a flight of American B-17s expected from California. At 07:48 the bombers struck the airfields and the battleships moored along Ford Island; the second wave followed at about 08:54. The USS Arizona blew up, killing 1,177 of her crew, and the Oklahoma capsized. Five midget submarines also took part; all were lost."
+      - "In under two hours 2,403 Americans were killed, 68 of them civilians, and 1,178 wounded. Four battleships were sunk and four damaged, along with eleven other ships, and 188 aircraft were destroyed. Japan lost 29 aircraft, the five midget submarines and 129 men; one submariner, Sakamaki Kazuo, became the first Japanese prisoner of the war. But the American carriers were at sea, and the fuel tanks, dockyards and submarine base were not hit; all but three of the damaged ships returned to service. Japan’s note breaking off the talks was handed over in Washington only after the attack had begun. On 8 December the United States and Britain declared war on Japan, and on 11 December Germany and Italy declared war on the United States. In February 1942 an executive order led to the forced removal of some 120,000 Japanese Americans from the West Coast to camps."
+    facts:
+      - [Attack, "7 December 1941, 07:48 to about 09:45 Hawaii time"]
+      - [Americans killed, "2,403, 68 of them civilians"]
+      - [Japanese losses, "29 aircraft, 5 midget submarines, 129 men"]
+      - [Declarations of war, "United States and Britain on Japan 8 December; Germany and Italy on the United States 11 December"]
+    link: { href: "#/war/malayan-campaign", text: "The same night in Asia: the Malayan campaign" }
+    markers:
+      - kind: naval
+        side: jp
+        name: Pearl Harbor
+        date: 7 December 1941
+        text: Battleship Row along Ford Island. Arizona, Oklahoma, California and West Virginia were sunk and Nevada was beached; the old target ship Utah capsized.
+        lonlat: [-157.950, 21.365]
+      - kind: air
+        side: jp
+        name: Hickam Field
+        date: 7 December 1941
+        text: The Army bomber base next to the harbour, where the aircraft had been parked wingtip to wingtip as a guard against sabotage.
+        lonlat: [-157.945, 21.330]
+        lp: b
+      - kind: air
+        side: jp
+        name: Wheeler Field
+        date: 7 December 1941
+        text: The Army fighter base in the centre of the island was strafed and bombed in the first minutes, so few American fighters got into the air.
+        lonlat: [-158.040, 21.480]
+        lp: l
+      - kind: air
+        side: jp
+        name: Kāneʻohe Naval Air Station
+        date: 7 December 1941
+        text: The Navy’s flying-boat base on the windward coast was hit just before the main attack on the harbour; nearly all its PBY Catalinas were destroyed.
+        lonlat: [-157.770, 21.450]
+      - kind: event
+        name: Opana Radar Site
+        date: 7 December 1941, about 07:02
+        text: Two privates on a mobile radar set saw a large formation coming in from the north; the duty officer told them not to worry about it.
+        lonlat: [-158.000, 21.700]
+      - kind: event
+        name: Honolulu
+        date: 7 December 1941
+        text: Most of the civilian dead were killed in and around the city, many of them by American anti-aircraft shells falling back to earth.
+        lonlat: [-157.860, 21.310]
+    arrows:
+      - side: jp
+        label: First wave, 07:48
+        via: [[-158.120, 21.920], [-158.100, 21.700], [-158.020, 21.500], [-157.955, 21.375]]
+      - side: jp
+        via: [[-157.960, 21.920], [-157.860, 21.700], [-157.775, 21.460]]
+      - side: jp
+        label: Second wave, 08:54
+        via: [[-157.700, 21.920], [-157.690, 21.650], [-157.850, 21.420], [-157.940, 21.370]]
+  - title: The southern advance
+    date: December 1941 – May 1942
+    when: "1941-12-08"
+    borders: "1942-05-06"
+    countries: [jp, us, gb, au, nl, ph, my, sg, id, mm, th, hk, gu, ki, pg, in, lk, tl]
+    body:
+      - "Within hours of Pearl Harbor, on 8 December in Asia, Japanese troops landed at Kota Bharu in Malaya and in southern Thailand, bombers from Formosa destroyed the American air force in the Philippines on the ground at Clark Field, and the attack on Hong Kong began. Guam, defended by a few hundred American sailors and Chamorro guardsmen, surrendered on 10 December, and Makin in the British Gilbert Islands was occupied. On Wake Island the American Marines and civilian workers threw back the first landing on 11 December, sinking two destroyers, but a second landing took the atoll on 23 December. Hong Kong’s British, Canadian, Indian and local defenders surrendered on Christmas Day. On 10 December Japanese aircraft sank the British battleships Prince of Wales and Repulse off Malaya, and on 21 December Thailand, which had let Japanese troops through after a few hours of fighting, signed an alliance with Japan."
+      - "Malaya and Singapore fell on 15 February 1942, when some 80,000 British, Indian and Australian troops surrendered. The Dutch East Indies, the oil that had been the object of the war, were taken in three months: Borneo, Celebes and Ambon in January, Palembang in Sumatra in February, and Java after the Allied ABDA fleet was destroyed in the Battle of the Java Sea on 27 February; the Dutch surrendered on 8–9 March. Rangoon fell on 8 March and the British, Indian and Chinese armies retreated out of Burma by May. In the Philippines the American and Filipino forces held Bataan until 9 April and Corregidor until 6 May. These campaigns are told in their own files, the Malayan campaign, the Philippines campaign (1941–1942), the Dutch East Indies campaign and the Burma campaign."
+      - "In the south Japanese troops took Rabaul in Australian New Guinea on 23 January 1942 and made it their main base in the South Pacific. On 19 February carrier and land-based aircraft bombed Darwin, killing some 235–250 people, the first of nearly a hundred raids on northern Australia. In April Nagumo’s carriers raided Ceylon, sinking the British carrier Hermes and two cruisers, and drove the British Eastern Fleet to East Africa. Japan had taken its whole planned empire in less than six months. Under occupation, prisoners of war and Asian labourers, the rōmusha, were put to forced work, women and girls from Korea and the occupied lands were forced into military brothels, and massacres such as the Sook Ching in Singapore killed tens of thousands; Japan’s promised Greater East Asia Co-Prosperity Sphere was in practice ruled for Japan’s war."
+    facts:
+      - [Guam surrenders, "10 December 1941"]
+      - [Wake and Hong Kong fall, "23 and 25 December 1941"]
+      - [Singapore surrenders, "15 February 1942"]
+      - [Darwin bombed, "19 February 1942"]
+    link: { href: "#/war/dutch-east-indies-campaign", text: Dutch East Indies campaign }
+    markers:
+      - kind: taken
+        side: jp
+        name: Hong Kong
+        date: 8–25 December 1941
+        text: The 38th Division broke the Gin Drinkers’ Line in two days and crossed to Hong Kong Island on 18 December. The governor, Sir Mark Young, surrendered on 25 December, “Black Christmas”.
+        lonlat: [114.170, 22.280]
+        lp: l
+      - kind: treaty
+        side: jp
+        name: Bangkok
+        date: 21 December 1941
+        text: Thailand’s government under Plaek Phibunsongkhram signed an alliance with Japan, and in January 1942 declared war on Britain and the United States.
+        lonlat: [100.500, 13.750]
+        lp: l
+      - kind: taken
+        side: jp
+        name: Guam
+        date: 10 December 1941
+        text: About 5,500 Japanese troops landed against some 550 American sailors, Marines and Chamorro men of the Insular Force Guard. The island was renamed Ōmiya-jima.
+        lonlat: [144.750, 13.470]
+      - kind: taken
+        side: jp
+        name: Wake Island
+        date: 11–23 December 1941
+        text: The 450 Marines, with naval personnel and civilian construction workers, repulsed the first landing on 11 December. The second landing on 23 December forced the surrender.
+        lonlat: [166.630, 19.290]
+      - kind: taken
+        side: jp
+        name: Makin (Butaritari)
+        date: 10 December 1941
+        text: Japanese forces occupied Makin and visited Tarawa, cutting the British Gilbert Islands off and setting up a seaplane base.
+        lonlat: [172.790, 3.070]
+      - kind: taken
+        side: jp
+        name: Singapore
+        date: 15 February 1942
+        text: Lieutenant General Arthur Percival surrendered the fortress and some 80,000 men to Yamashita Tomoyuki, the largest surrender in British history.
+        lonlat: [103.850, 1.290]
+        lp: l
+      - kind: siege
+        side: jp
+        name: Bataan and Corregidor
+        date: January – 6 May 1942
+        text: The last American and Filipino forces on Luzon surrendered on Bataan on 9 April and on the island fortress of Corregidor on 6 May.
+        lonlat: [120.570, 14.380]
+        lp: l
+      - kind: naval
+        side: jp
+        name: Battle of the Java Sea
+        date: 27 February 1942
+        text: Rear Admiral Karel Doorman’s Dutch, British, American and Australian squadron was destroyed trying to stop the invasion of Java; Doorman went down with his flagship De Ruyter.
+        lonlat: [112.500, -6.100]
+      - kind: taken
+        side: jp
+        name: Rangoon
+        date: 8 March 1942
+        text: The capital of British Burma, and the port through which supplies reached China, was abandoned to the Japanese 15th Army.
+        lonlat: [96.160, 16.800]
+        lp: l
+      - kind: taken
+        side: jp
+        name: Rabaul
+        date: 23 January 1942
+        text: The small Australian garrison, Lark Force, was overwhelmed. More than a thousand of its men and civilians from Rabaul died when the prison ship Montevideo Maru was sunk by an American submarine on 1 July 1942.
+        lonlat: [152.180, -4.200]
+      - kind: air
+        side: jp
+        name: Darwin
+        date: 19 February 1942
+        text: Some 240 aircraft from Nagumo’s carriers and from bases in the Indies sank eight ships in the harbour and wrecked the town and airfield.
+        lonlat: [130.840, -12.460]
+      - kind: air
+        side: jp
+        name: Colombo
+        date: 5 April 1942
+        text: The Easter Sunday raid on Ceylon. Trincomalee followed on 9 April, and the carrier Hermes and the cruisers Cornwall and Dorsetshire were sunk at sea.
+        lonlat: [79.860, 6.930]
+    arrows:
+      - side: jp
+        label: 14th Army
+        via: [[120.500, 22.500], [120.400, 18.500], [120.300, 16.300]]
+      - side: jp
+        label: 25th Army
+        via: [[106.700, 10.500], [103.500, 8.000], [102.300, 6.200]]
+      - side: jp
+        label: 16th Army
+        via: [[125.600, 7.100], [119.500, 1.000], [117.000, -3.500], [112.700, -6.800]]
+      - side: jp
+        label: South Seas Detachment
+        via: [[151.850, 7.400], [152.400, 1.500], [152.200, -4.100]]
+      - side: jp
+        label: 15th Army
+        via: [[99.120, 16.880], [97.630, 16.490], [96.250, 16.850]]
+      - side: jp
+        label: Indian Ocean raid
+        via: [[122.500, -4.500], [105.000, -8.500], [88.000, 0.000], [80.300, 6.600]]
+    areas:
+      - style: occupied
+        side: jp
+        label: Conquered by Japan, December 1941 – May 1942 (approximate)
+        atoms: [PH-ABR, PH-AGN, PH-AGS, PH-AKL, PH-ALB, PH-ANT, PH-APA, PH-AUR, PH-BAN, PH-BAS, PH-BCD, PH-BEN, PH-BIL, PH-BOH, PH-BTG, PH-BTN, PH-BUK, PH-BUL, PH-CAG, PH-CAM, PH-CAN, PH-CAP, PH-CAS, PH-CAT, PH-CAV, PH-CEB, PH-COM, PH-DAO, PH-DAS, PH-DAV, PH-EAS, PH-GUI, PH-IFU, PH-ILI, PH-ILN, PH-ILS, PH-ISA, PH-KAL, PH-LAG, PH-LAN, PH-LAP, PH-LAS, PH-LEY, PH-LUN, PH-MAD, PH-MAG, PH-MAS, PH-MDC, PH-MDE, PH-MDR, PH-MNL, PH-MOU, PH-MSC, PH-MSR, PH-NCO, PH-NEC, PH-NER, PH-NSA, PH-NUE, PH-NUV, PH-PAM, PH-PAN, PH-PLW, PH-QUE, PH-QUI, PH-RIZ, PH-ROM, PH-SAR, PH-SCO, PH-SIG, PH-SLE, PH-SLU, PH-SOR, PH-SUK, PH-SUN, PH-SUR, PH-TAR, PH-TAW, PH-WSA, PH-ZAN, PH-ZAS, PH-ZMB, PH-ZSI, PHL-2514, PHL-2560, PHL-2573, PHL-2579, PHL-2599, PHL-4932, PHL-5526, PHL-5528, PHL-5531, PHL-5532, PHL-5533, PHL-5534, PHL-5535, PHL-5536, PHL-5537, PHL-5538, PHL-5539, PHL-5541, PHL-5542, PHL-5543, PHL-5544, PHL-5545, PHL-5546, PHL-5547, PHL-5549, PHL-5550, PHL-5551, PHL-5552, PHL-5553, PHL-5554, PHL-5555, PHL-5557, PHL-5558, PHL-5559, PHL-5560, ID-AC, ID-BA, ID-BB, ID-BE, ID-BT, ID-GO, ID-JA, ID-JB, ID-JI, ID-JK, ID-JT, ID-KB, ID-KI, ID-KR, ID-KS, ID-KT, ID-LA, ID-MA, ID-MU, ID-NB, ID-NT, ID-PA, ID-PB, ID-RI, ID-SA, ID-SB, ID-SG, ID-SN, ID-SR, ID-SS, ID-ST, ID-SU, ID-YO, MY-01, MY-02, MY-03, MY-04, MY-05, MY-06, MY-07, MY-08, MY-09, MY-10, MY-11, MY-12, MY-13, MY-14, MY-15, MY-16, SG-01, SG-02, SG-03, SG-04, SG-05, BN-BE, BN-BM, BN-TE, BN-TU, MM-01, MM-02, MM-03, MM-04, MM-05, MM-06, MM-07, MM-11, MM-12, MM-13, MM-14, MM-15, MM-16, MM-17, HKG-5153, HKG-5154, HKG-5155, HKG-5156, HKG-5157, HKG-5158, HKG-5159, HKG-5160, HKG-5161, HKG-5162, HKG-5163, HKG-5164, HKG-5165, HKG-5166, HKG-5167, HKG-5168, HKG-5169, HKG-5170, TL-AL, TL-AN, TL-BA, TL-BO, TL-CO, TL-DI, TL-ER, TL-LA, TL-LI, TL-MF, TL-MT, TL-OE, TL-VI, IN-AN, GUM+00?, UM-79, PG-EBR, PG-NIK, PG-MRL, PG-NSB]
+  - title: The Doolittle raid and the Coral Sea
+    date: 18 April – 8 May 1942
+    when: "1942-04-18"
+    borders: "1942-05-08"
+    countries: [us, jp, cn, au, pg, sb]
+    body:
+      - "On 18 April 1942 sixteen B-25 bombers of the US Army Air Forces under Lieutenant Colonel James Doolittle took off from the carrier Hornet, some 1,200 km east of Japan, and bombed Tokyo, Yokohama, Yokosuka, Nagoya, Kobe and Osaka. The damage was slight and about fifty Japanese were killed, but the raid shook Japan’s leaders. Short of fuel, the crews flew on to China, where most bailed out or crash-landed; one aircraft landed near Vladivostok and its crew was interned. Of the eight men captured by the Japanese, three were executed. In reprisal the Japanese army launched the Zhejiang–Jiangxi campaign against the areas where the airmen had been helped, killing perhaps a quarter of a million Chinese civilians by some estimates. The raid also persuaded the Japanese navy to approve Yamamoto’s plan to attack Midway."
+      - "In the south, Japan set out to take Port Moresby on the south coast of Papua, from which its aircraft could reach northern Australia. In Operation MO an invasion convoy sailed from Rabaul, a force occupied Tulagi in the Solomons on 3 May, and the carriers Shōkaku and Zuikaku came round the Solomons into the Coral Sea. American codebreakers had read the plan, and Rear Admiral Frank Jack Fletcher waited with the carriers Lexington and Yorktown and an Allied cruiser force under the Australian-born Royal Navy admiral John Crace."
+      - "On 7 May American aircraft sank the light carrier Shōhō, while Japanese aircraft sank a destroyer and an oiler they had taken for a carrier. On 8 May the two carrier forces struck each other: Shōkaku was badly damaged, and Lexington was hit, burned and had to be scuttled, and Yorktown was damaged. It was the first naval battle in which the fleets never saw each other. Japan had sunk more tonnage, but the invasion convoy turned back, and with Shōkaku under repair and Zuikaku’s air group depleted, neither would be at Midway a month later. Japan’s attempt on Port Moresby was now to come overland."
+    facts:
+      - [Doolittle raid, "18 April 1942, 16 B-25 bombers"]
+      - [Tulagi occupied, "3 May 1942"]
+      - [Carrier battle, "7–8 May 1942"]
+      - [Losses, "Lexington, a destroyer and an oiler; Shōhō and a destroyer"]
+    markers:
+      - kind: event
+        side: us
+        name: Launch of the B-25s
+        date: 18 April 1942
+        text: Spotted by a Japanese picket boat, the task force launched the bombers early, about 1,200 km from Japan, so that none had fuel enough to reach the planned airfields in China.
+        lonlat: [154.000, 35.600]
+      - kind: air
+        side: us
+        name: Tokyo
+        date: 18 April 1942
+        text: Thirteen of the bombers attacked the Tokyo and Yokohama area around noon; the others struck Nagoya, Kobe and Osaka.
+        lonlat: [139.690, 35.690]
+        lp: l
+      - kind: event
+        name: Quzhou
+        date: April – September 1942
+        text: The crews were to land at airfields around Quzhou in Zhejiang. Chinese villagers and soldiers helped most of them to safety, and the Japanese army then laid waste to the region.
+        lonlat: [118.870, 28.960]
+        lp: l
+      - kind: taken
+        side: jp
+        name: Tulagi
+        date: 3 May 1942
+        text: The capital of the British Solomon Islands Protectorate was occupied for a seaplane base; American carrier aircraft struck it the next day.
+        lonlat: [160.150, -9.100]
+      - kind: naval
+        side: us
+        name: Shōhō sunk
+        date: 7 May 1942
+        text: Aircraft from Lexington and Yorktown sank the light carrier covering the invasion convoy. “Scratch one flattop,” radioed Lieutenant Commander Robert Dixon.
+        lonlat: [152.900, -10.500]
+        lp: l
+      - kind: naval
+        name: Battle of the Coral Sea
+        date: 8 May 1942
+        text: The carrier battle of 8 May. Lexington was lost and Yorktown damaged; Shōkaku was put out of action for two months.
+        lonlat: [155.500, -15.200]
+      - kind: held
+        side: bc
+        name: Port Moresby
+        date: May 1942
+        text: The capital of the Australian Territory of Papua and the main Allied base in New Guinea, the object of Operation MO.
+        lonlat: [147.180, -9.440]
+        lp: l
+    arrows:
+      - side: us
+        label: Doolittle raiders
+        via: [[154.000, 35.600], [146.000, 35.900], [139.800, 35.700]]
+      - side: us
+        via: [[139.800, 35.600], [131.000, 31.000], [123.000, 29.500], [118.950, 29.000]]
+      - side: jp
+        label: Port Moresby invasion force
+        via: [[152.200, -4.200], [151.600, -8.000], [151.900, -10.700]]
+      - side: jp
+        label: Shōkaku and Zuikaku
+        via: [[151.850, 7.400], [161.500, -6.000], [158.500, -13.000], [156.000, -14.800]]
+      - side: us
+        label: Fletcher’s carriers
+        via: [[161.500, -18.000], [158.000, -15.800], [155.700, -15.000]]
+  - title: Midway and the Aleutians
+    date: 3–7 June 1942
+    when: "1942-06-03"
+    borders: "1942-06-07"
+    countries: [us, jp]
+    view: { center: [-176.0, 41.0], size: [3200, 3100] }
+    body:
+      - "Yamamoto planned to take Midway Atoll, 2,100 km north-west of Hawaii, and so draw out and destroy the American carriers that had escaped at Pearl Harbor. At the same time a northern force was to strike Dutch Harbor and occupy islands in the western Aleutians. But American codebreakers at Pearl Harbor, under Commander Joseph Rochefort, had broken enough of the Japanese naval code to know the target and the date, and Admiral Chester Nimitz placed the carriers Enterprise and Hornet, under Rear Admiral Raymond Spruance, and Yorktown, patched up in three days after the Coral Sea, under Fletcher, north-east of Midway before the Japanese arrived."
+      - "On the morning of 4 June Nagumo’s four carriers, Akagi, Kaga, Sōryū and Hiryū, struck Midway. Attacks by aircraft from Midway and the carriers hit nothing, and nearly all the American torpedo bombers were shot down, but they kept the Japanese fighters low and the carriers manoeuvring. At about 10:20 dive bombers from Enterprise and Yorktown found Akagi, Kaga and Sōryū with their decks full of refuelling aircraft and set all three ablaze within minutes. Hiryū’s aircraft crippled Yorktown, and in the afternoon Hiryū too was hit. Yamamoto called off the operation; a Japanese submarine torpedoed Yorktown and sank the destroyer Hammann on 6 June, and Yorktown went down the next morning. Japan lost four carriers, a heavy cruiser, about 250 aircraft and some 3,000 men, among them many of its best aircrew and mechanics; the Americans lost about 300 men. Japan never again took the offensive at sea on that scale."
+      - "In the north, aircraft from two light carriers bombed Dutch Harbor on 3 and 4 June, and Japanese troops landed unopposed on Kiska on 6 June and on Attu on 7 June, the only American territory in North America occupied by an enemy in the war. The Japanese took the 42 Unangax̂ (Aleut) people of Attu to Japan, where nearly half of them died; the American authorities moved some 880 Aleuts from their villages to camps in south-east Alaska, where many also died. American and Canadian forces retook Attu in May 1943 after hard fighting, and the Japanese slipped away from Kiska in July. The campaign is told in its own file, the Aleutian Islands campaign."
+    facts:
+      - [Carriers sunk, "Akagi, Kaga, Sōryū, Hiryū; Yorktown"]
+      - [Dive bomber attack, "4 June 1942, about 10:20"]
+      - [Kiska and Attu occupied, "6 and 7 June 1942"]
+    link: { href: "#/war/aleutian-islands-campaign", text: Aleutian Islands campaign }
+    markers:
+      - kind: held
+        side: us
+        name: Midway Atoll
+        date: 4 June 1942
+        text: Japanese aircraft bombed the atoll’s two islands in the morning of 4 June, but its airfield stayed in use and the invasion never came.
+        lonlat: [-177.370, 28.210]
+      - kind: naval
+        side: us
+        name: Battle of Midway
+        date: 4 June 1942
+        text: Where the Japanese carriers were sunk, some 300–400 km north-west of Midway. Kaga and Sōryū went down in the evening; Akagi and Hiryū were scuttled the next morning.
+        lonlat: [-178.900, 30.400]
+        lp: l
+      - kind: air
+        side: jp
+        name: Dutch Harbor
+        date: 3–4 June 1942
+        text: Aircraft from Ryūjō and Jun’yō bombed the naval base and army post on Unalaska, killing dozens of Americans.
+        lonlat: [-166.540, 53.890]
+      - kind: taken
+        side: jp
+        name: Kiska
+        date: 6 June 1942
+        text: Landed unopposed; the ten men of a US Navy weather station were captured.
+        lonlat: [177.460, 51.960]
+      - kind: taken
+        side: jp
+        name: Attu
+        date: 7 June 1942
+        text: The Unangax̂ village of Chichagof Harbor was occupied; its people were taken to Otaru in Hokkaido. The radio operator Charles Foster Jones was killed and his wife Etta, the teacher, was interned in Japan.
+        lonlat: [173.200, 52.900]
+        lp: l
+    arrows:
+      - side: jp
+        label: Kidō Butai
+        via: [[165.000, 34.000], [172.000, 32.500], [178.500, 31.000], [-179.200, 30.600]]
+      - side: jp
+        label: Midway invasion force
+        via: [[170.000, 24.000], [176.000, 26.500], [-178.000, 28.000]]
+      - side: us
+        label: Task Forces 16 and 17
+        via: [[-165.000, 27.000], [-171.000, 30.200], [-175.500, 31.800]]
+      - side: jp
+        label: Northern Area Force
+        via: [[160.000, 47.000], [168.000, 50.500], [177.300, 51.850]]
+      - side: jp
+        via: [[-176.000, 48.000], [-170.500, 51.500], [-166.700, 53.700]]
+  - title: Guadalcanal
+    date: 7 August 1942 – 9 February 1943
+    when: "1942-08-07"
+    borders: "1943-02-09"
+    countries: [us, jp, sb, au, nz]
+    view: { center: [160.0, -9.3], size: [130, 110] }
+    body:
+      - "In July 1942 the Allies learned that the Japanese were building an airfield on Guadalcanal in the British Solomon Islands, from which they could cut the sea route from the United States to Australia. On 7 August the 1st Marine Division under Major General Alexander Vandegrift landed on Guadalcanal and on Tulagi and the small islands opposite, the first Allied offensive of the war. The airfield, almost finished, was taken at once and named Henderson Field. But in the night of 8–9 August a Japanese cruiser force from Rabaul surprised the Allied screen off Savo Island and sank four heavy cruisers, the American Quincy, Vincennes and Astoria and the Australian Canberra; the transports withdrew, leaving the Marines short of supplies."
+      - "For six months both sides fed troops into the island. American aircraft from Henderson Field, the “Cactus Air Force”, ruled the sea by day; by night Japanese destroyers, the “Tokyo Express”, ran troops down the Slot from the north-west and shelled the airfield. Japanese attacks on the Marine perimeter failed at the Ilu River in August, at Edson’s Ridge in September and around Henderson Field in late October. At sea the two navies fought seven major battles, among them the Eastern Solomons in August, Cape Esperance in October, Santa Cruz in October, where the carrier Hornet was sunk, and the Naval Battle of Guadalcanal of 12–15 November, which cost Japan two battleships and most of a troop convoy and killed two American admirals. So many ships sank between Guadalcanal, Savo and Florida Island that the strait became known as Ironbottom Sound."
+      - "Cut off and starving, the Japanese called the island Gatō, “island of starvation”. At the end of December the Imperial General Headquarters decided to give it up, and between 1 and 7 February 1943 destroyers took off some 10,600 men from Cape Esperance; the Americans declared the island secure on 9 February. Japan lost some 19,000–25,000 men, most of them to hunger and disease, 38 ships and nearly 700 aircraft; the Allies lost about 7,100 men, 29 ships and some 600 aircraft. Solomon Islanders served as scouts, coastwatchers and labourers; Sergeant Major Jacob Vouza of the Protectorate police survived torture by Japanese soldiers to warn the Marines of the August attack. The campaign is told more fully in its own file, the Guadalcanal campaign."
+    facts:
+      - [Landing, "7 August 1942"]
+      - [Battle of Savo Island, "9 August 1942"]
+      - [Naval Battle of Guadalcanal, "12–15 November 1942"]
+      - [Japanese evacuation, "1–7 February 1943, about 10,600 men"]
+    link: { href: "#/war/guadalcanal-campaign", text: Guadalcanal campaign }
+    markers:
+      - kind: taken
+        side: us
+        name: Tulagi and Gavutu
+        date: 7–8 August 1942
+        text: The Marine Raiders and paratroopers took Tulagi and the islets of Gavutu and Tanambogo after hard fighting with the Japanese naval troops there.
+        lonlat: [160.150, -9.100]
+      - kind: held
+        side: us
+        name: Henderson Field
+        date: August 1942 – February 1943
+        text: The airfield the Japanese had built, the prize of the campaign. Today it is Honiara’s international airport.
+        lonlat: [160.055, -9.428]
+      - kind: battle
+        side: us
+        name: Edson’s Ridge
+        date: 12–14 September 1942
+        text: Lieutenant Colonel Merritt Edson’s Raiders and paratroopers held the ridge south of the airfield against Major General Kawaguchi Kiyotake’s brigade.
+        lonlat: [160.040, -9.465]
+        lp: b
+      - kind: naval
+        side: jp
+        name: Battle of Savo Island
+        date: 9 August 1942
+        text: Vice Admiral Mikawa Gunichi’s cruisers sank four Allied heavy cruisers in some forty minutes; about 1,000 Allied sailors were killed.
+        lonlat: [159.810, -9.130]
+        lp: t
+      - kind: naval
+        side: us
+        name: Naval Battle of Guadalcanal
+        date: 12–15 November 1942
+        text: Two night battles in Ironbottom Sound. Rear Admirals Daniel Callaghan and Norman Scott were killed; the Japanese battleships Hiei and Kirishima were sunk and the reinforcement convoy destroyed.
+        lonlat: [159.950, -9.240]
+      - kind: event
+        side: jp
+        name: Cape Esperance
+        date: 1–7 February 1943
+        text: Operation Ke. In three runs Japanese destroyers took off the survivors of the 17th Army, unnoticed until it was over.
+        lonlat: [159.700, -9.250]
+        lp: l
+    arrows:
+      - side: us
+        label: 1st Marine Division, 7 August
+        via: [[159.550, -9.450], [159.800, -9.230], [160.020, -9.390]]
+      - side: us
+        via: [[159.560, -9.380], [159.850, -9.060], [160.130, -9.080]]
+      - side: jp
+        label: Tokyo Express
+        via: [[159.400, -8.600], [159.700, -8.950], [159.950, -9.350]]
+      - side: jp
+        via: [[159.690, -9.230], [159.500, -9.000], [159.300, -8.700]]
+  - title: New Guinea and the Solomons
+    date: 1942–1944
+    when: "1942-07-21"
+    borders: "1944-04-22"
+    countries: [pg, sb, au, us, jp, id, nz]
+    body:
+      - "After the Coral Sea the Japanese tried to reach Port Moresby overland. They landed at Buna and Gona on the north coast of Papua on 21 July 1942 and pushed up the Kokoda Track over the Owen Stanley Range, driving back the Australian militia and then the AIF until, in mid-September, they could see the lights of Port Moresby from Ioribaiwa. Ordered back because of Guadalcanal, they retreated to the coast with the Australians on their heels. At Milne Bay, from 25 August to 7 September, Australian troops threw back a Japanese landing, the first defeat of a Japanese invasion on land. Thousands of Papuan carriers bore the wounded and supplies on the track, and the Papuan Infantry Battalion fought with the Australians. The beachheads at Buna, Gona and Sanananda fell to Australian and American troops only between December 1942 and January 1943, at great cost to both sides."
+      - "In 1943 the Allies set out to isolate Rabaul in Operation Cartwheel, with General Douglas MacArthur’s forces advancing along New Guinea and Admiral William Halsey’s up the Solomons. In the Battle of the Bismarck Sea, 2–4 March, American and Australian aircraft destroyed a convoy taking troops to Lae. On 18 April American fighters, guided by decoded messages, shot down Yamamoto’s aircraft over Bougainville. American troops took New Georgia between June and August, Australian and American forces took Salamaua and Lae in September, and Halsey landed on Bougainville on 1 November. By early 1944 Rabaul, with some 100,000 Japanese troops, had been bombed into impotence and was left behind."
+      - "In 1944 MacArthur leapt west along the coast, to the Admiralty Islands in February and on 22 April to Hollandia and Aitape, cutting off the Japanese 18th Army at Wewak; by July his forces were at Biak and the western end of New Guinea, ready for the Philippines. Australian troops took over the fighting on Bougainville, New Britain and around Aitape and Wewak, and fought there until the surrender. Japanese deaths in New Guinea are estimated at about 200,000, most of them from disease and starvation; for the people of New Guinea and the Solomons the war brought forced labour, bombing and hunger. The campaigns are told in their own files, the New Guinea campaign, the Solomon Islands campaign and the New Britain campaign."
+    facts:
+      - [Japanese landing at Buna and Gona, "21 July 1942"]
+      - [Battle of Milne Bay, "25 August – 7 September 1942"]
+      - [Yamamoto killed, "18 April 1943"]
+      - [Landings at Hollandia and Aitape, "22 April 1944"]
+    link: { href: "#/war/new-guinea-campaign", text: New Guinea campaign }
+    markers:
+      - kind: battle
+        side: bc
+        name: Kokoda Track
+        date: July – November 1942
+        text: The Australian 39th Battalion and then the 21st and 25th Brigades fought the South Seas Detachment over the 96 km mountain track; Kokoda was retaken on 2 November.
+        lonlat: [147.730, -8.880]
+        lp: l
+      - kind: battle
+        side: bc
+        name: Milne Bay
+        date: 25 August – 7 September 1942
+        text: Australian troops, with RAAF Kittyhawks from the new airstrips, defeated a landing by Japanese naval troops at the eastern tip of New Guinea.
+        lonlat: [150.450, -10.320]
+      - kind: battle
+        side: bc
+        name: Buna–Gona
+        date: November 1942 – January 1943
+        text: The Japanese beachheads, dug in among swamp and coconut groves, fell to Australian and American troops after two months; disease cost both sides more than the fighting.
+        lonlat: [148.380, -8.650]
+      - kind: naval
+        side: us
+        name: Battle of the Bismarck Sea
+        date: 2–4 March 1943
+        text: American and Australian aircraft, using low-level skip bombing, sank all eight transports and four of the eight destroyers of a convoy to Lae; some 3,000 Japanese were killed.
+        lonlat: [148.250, -7.250]
+      - kind: air
+        side: us
+        name: Death of Yamamoto
+        date: 18 April 1943
+        text: P-38 fighters from Guadalcanal ambushed the admiral’s bomber as it approached Ballale and Buin; it crashed in the jungle of southern Bougainville.
+        lonlat: [155.470, -6.790]
+      - kind: taken
+        side: us
+        name: New Georgia (Munda)
+        date: June – August 1943
+        text: American troops took the Japanese airfield at Munda after six weeks of jungle fighting, and then bypassed Kolombangara.
+        lonlat: [157.260, -8.330]
+      - kind: taken
+        side: bc
+        name: Lae
+        date: 16 September 1943
+        text: Taken by the Australian 7th and 9th Divisions after an American airborne landing at Nadzab and a landing from the sea east of the town.
+        lonlat: [147.000, -6.730]
+        lp: l
+      - kind: battle
+        side: us
+        name: Bougainville (Empress Augusta Bay)
+        date: 1 November 1943
+        text: American Marines landed at Cape Torokina and built airfields within range of Rabaul; the Japanese counter-offensive of March 1944 was beaten off.
+        lonlat: [155.050, -6.230]
+      - kind: air
+        side: us
+        name: Rabaul
+        date: November 1943 – 1944
+        text: Struck by carrier aircraft on 5 and 11 November 1943 and then bombed almost daily, the great base was bypassed with its garrison, which surrendered only in September 1945.
+        lonlat: [152.180, -4.200]
+      - kind: taken
+        side: us
+        name: Admiralty Islands
+        date: February – May 1944
+        text: The landing on Los Negros on 29 February closed the ring around Rabaul; Seeadler Harbour became a great Allied fleet base.
+        lonlat: [147.420, -2.060]
+      - kind: taken
+        side: us
+        name: Hollandia
+        date: 22 April 1944
+        text: American troops landed at Hollandia and Aitape, far behind the Japanese 18th Army at Wewak, the longest leap of the New Guinea campaign.
+        lonlat: [140.700, -2.530]
+    arrows:
+      - side: jp
+        label: South Seas Detachment
+        via: [[148.270, -8.620], [147.900, -8.800], [147.650, -9.050], [147.450, -9.250]]
+      - side: us
+        label: Halsey
+        via: [[160.000, -9.400], [157.300, -8.300], [155.100, -6.300]]
+      - side: us
+        label: MacArthur, April 1944
+        via: [[147.000, -6.700], [145.800, -5.200], [143.000, -3.400], [140.750, -2.550]]
+  - title: The Gilberts and the Marshalls
+    date: November 1943 – February 1944
+    when: "1943-11-20"
+    borders: "1944-02-23"
+    countries: [us, jp, ki, mh, fm, kr]
+    body:
+      - "From late 1943 the United States opened a second line of advance, straight across the central Pacific. Admiral Nimitz now had the new fast carriers of the Essex class, with fleet trains to keep them at sea for weeks, and Vice Admiral Spruance’s Fifth Fleet began with the Gilbert Islands, taken by the Japanese in December 1941. On 20 November 1943 the 2nd Marine Division landed on Betio, the island of Tarawa atoll with the airfield. Many landing craft stuck on the reef at low water and the Marines waded hundreds of metres under fire. In 76 hours about 1,000 Marines were killed and over 2,000 wounded; of some 4,800 troops and labourers under Rear Admiral Shibazaki Keiji, among them about 1,200 Korean labourers, only 17 Japanese and 129 Koreans were taken alive. The army’s 27th Division took Makin, where the escort carrier Liscome Bay was torpedoed with the loss of 644 men."
+      - "The lessons of Tarawa, in bombardment, amphibious tractors and frogmen, were used in the Marshall Islands, a Japanese mandate since 1920. On 31 January 1944 American forces took Majuro unopposed and landed on Kwajalein Island and Roi-Namur, at the two ends of Kwajalein, one of the largest atolls in the world; both were taken within a few days, at a far lower cost than Tarawa, and nearly all of the 8,000 or so defenders were killed. Eniwetok followed on 17–23 February. On 17–18 February the carriers struck Truk in the Carolines, Japan’s great fleet base in the central Pacific, sinking some 40 warships and merchant ships and destroying about 250 aircraft; the Japanese fleet had already withdrawn west, and Truk, like Rabaul, was left to wither."
+      - "Japanese garrisons on the bypassed atolls of the Marshalls, Wotje, Maloelap, Mili and Jaluit, were bombed and blockaded until 1945; many soldiers starved, and Marshallese islanders suffered hunger, forced labour and, on Mili and elsewhere, killings by Japanese troops. On Tarawa, Gilbertese people had been forced to work on the defences, and in 1942 Japanese troops executed the New Zealand coastwatchers and other Europeans held there. The campaign is told in its own file, the Gilbert and Marshall Islands campaign."
+    facts:
+      - [Battle of Tarawa, "20–23 November 1943"]
+      - [Kwajalein and Roi-Namur, "31 January – 4 February 1944"]
+      - [Eniwetok, "17–23 February 1944"]
+      - [Raid on Truk, "17–18 February 1944"]
+    link: { href: "#/war/gilbert-and-marshall-islands-campaign", text: Gilbert and Marshall Islands campaign }
+    markers:
+      - kind: battle
+        side: us
+        name: Tarawa (Betio)
+        date: 20–23 November 1943
+        text: A coral islet of about 1.2 square km, fortified with bunkers and coastal guns. Shibazaki was killed on the first day.
+        lonlat: [172.930, 1.350]
+      - kind: battle
+        side: us
+        name: Makin (Butaritari)
+        date: 20–23 November 1943
+        text: The 27th Infantry Division overcame the small garrison in four days; the loss of Liscome Bay offshore cost more lives than the fighting ashore.
+        lonlat: [172.790, 3.070]
+      - kind: taken
+        side: us
+        name: Majuro
+        date: 31 January 1944
+        text: Taken without a fight, its lagoon became the forward anchorage of the American fleet.
+        lonlat: [171.380, 7.090]
+      - kind: battle
+        side: us
+        name: Kwajalein
+        date: 31 January – 4 February 1944
+        text: The 7th Infantry Division took Kwajalein Island at the southern end of the atoll after a heavy naval and air bombardment.
+        lonlat: [167.730, 8.720]
+      - kind: battle
+        side: us
+        name: Roi-Namur
+        date: 1–2 February 1944
+        text: The 4th Marine Division took the twin islands with the airfield at the northern end of Kwajalein atoll in two days.
+        lonlat: [167.470, 9.400]
+        lp: l
+      - kind: battle
+        side: us
+        name: Eniwetok
+        date: 17–23 February 1944
+        text: Marines and army troops took the atoll’s islands one after another; it became a base for the attack on the Marianas.
+        lonlat: [162.340, 11.450]
+      - kind: air
+        side: us
+        name: Truk
+        date: 17–18 February 1944
+        text: Operation Hailstone. Carrier aircraft wrecked the anchorage and airfields of the lagoon, where dozens of sunken ships still lie.
+        lonlat: [151.850, 7.380]
+    arrows:
+      - side: us
+        label: 2nd Marine Division
+        via: [[176.500, -5.500], [174.500, -1.500], [173.000, 1.250]]
+      - side: us
+        label: 27th Division
+        via: [[-176.000, 8.000], [178.000, 5.500], [172.900, 3.100]]
+      - side: us
+        via: [[175.000, 11.000], [170.000, 10.000], [167.800, 8.800]]
+      - side: us
+        via: [[167.600, 9.300], [165.000, 10.500], [162.450, 11.400]]
+      - side: us
+        label: Task Force 58
+        via: [[163.000, 9.000], [156.000, 8.000], [152.000, 7.400]]
+  - title: The Marianas and the Philippine Sea
+    date: June – November 1944
+    when: "1944-06-15"
+    borders: "1944-08-10"
+    countries: [us, jp, mp, gu, pw, kr]
+    body:
+      - "The Marianas lay within B-29 range of Tokyo, and Japan held them as part of its inner defence line. On 15 June 1944, nine days after the Normandy landings in Europe, the 2nd and 4th Marine Divisions landed on Saipan, followed by the army’s 27th Division. The Japanese garrison of some 30,000 men under Lieutenant General Saitō Yoshitsugu fought from the caves and ridges until 7 July, when at least 3,000 men died in a last mass charge; Saitō and Vice Admiral Nagumo, the commander at Pearl Harbor, killed themselves. Some 25,000 Japanese soldiers were killed and fewer than 2,000 captured; the Americans lost about 3,100–3,200 killed and 13,000 wounded. Of the island’s civilians, Japanese, Okinawan, Korean, Chamorro and Carolinian, between 8,000 and 10,000 died, about 1,000 of them by suicide at the cliffs of Marpi Point. In Tokyo the fall of Saipan brought down the government of Tōjō Hideki on 18 July."
+      - "The Japanese fleet came out to fight for the Marianas. In the Battle of the Philippine Sea on 19–20 June, Vice Admiral Ozawa Jisaburō’s nine carriers launched wave after wave of aircraft against Vice Admiral Marc Mitscher’s fifteen; American fighters, guided by radar, shot down most of them in what the pilots called the “Great Marianas Turkey Shoot”. American submarines sank the carriers Taihō and Shōkaku, and on the evening of 20 June an American strike at long range sank the carrier Hiyō. Japan lost some 550–650 aircraft and with them its last trained carrier air groups."
+      - "American troops landed on Guam on 21 July and on Tinian on 24 July. Guam, an American territory, had been under Japanese rule since 1941; its Chamorro people had been forced to work and many were killed, among them the massacres at Tinta and Faha in July 1944. The islands were secured by 10 August, and the airfields of Saipan, Tinian and Guam became the bases for the bombing of Japan. To cover the coming landings in the Philippines, the 1st Marine Division landed on Peleliu in the Palau Islands on 15 September; Colonel Nakagawa Kunio’s defenders fought from fortified caves until 27 November. Nearly all of some 10,700 Japanese died, and the Americans lost about 1,600–2,100 killed. The campaign is told in its own file, the Mariana and Palau Islands campaign."
+    facts:
+      - [Battle of Saipan, "15 June – 9 July 1944"]
+      - [Battle of the Philippine Sea, "19–20 June 1944"]
+      - [Guam and Tinian, "21 July – 10 August 1944"]
+      - [Battle of Peleliu, "15 September – 27 November 1944"]
+    link: { href: "#/war/mariana-and-palau-islands-campaign", text: Mariana and Palau Islands campaign }
+    markers:
+      - kind: battle
+        side: us
+        name: Saipan
+        date: 15 June – 9 July 1944
+        text: The landing beaches lay south of Garapan, the island’s town. At Marpi Point in the north hundreds of civilians jumped from the cliffs or were killed rather than be captured.
+        lonlat: [145.720, 15.210]
+      - kind: battle
+        side: us
+        name: Tinian
+        date: 24 July – 1 August 1944
+        text: The Marines landed on narrow beaches in the north-west that the Japanese had left lightly defended. North Field, built after the battle, was the base of the atomic bombers.
+        lonlat: [145.630, 14.990]
+        lp: l
+      - kind: battle
+        side: us
+        name: Guam
+        date: 21 July – 10 August 1944
+        text: Marines and army troops landed on both sides of the Orote peninsula. Japanese stragglers held out in the jungle for years, the last of them, Yokoi Shōichi, until 1972.
+        lonlat: [144.710, 13.470]
+      - kind: naval
+        side: us
+        name: Battle of the Philippine Sea
+        date: 19–20 June 1944
+        text: The largest carrier battle of the war, fought west of the Marianas; the Japanese carrier air arm was destroyed.
+        lonlat: [140.500, 14.300]
+      - kind: battle
+        side: us
+        name: Peleliu
+        date: 15 September – 27 November 1944
+        text: A battle meant to last a few days. The defenders held the coral ridges of the Umurbrogol for more than two months; Nakagawa killed himself at the end.
+        lonlat: [134.250, 7.000]
+    arrows:
+      - side: us
+        label: Fifth Fleet from Eniwetok
+        via: [[162.300, 11.400], [154.000, 13.500], [146.200, 15.100]]
+      - side: jp
+        label: Ozawa’s Mobile Fleet
+        via: [[122.600, 10.600], [127.500, 12.800], [134.000, 13.600], [138.500, 13.900]]
+      - side: us
+        label: 1st Marine Division
+        via: [[140.000, 9.200], [137.000, 7.700], [134.350, 7.050]]
+    areas:
+      - style: gained
+        side: us
+        label: Taken by the United States, June – August 1944
+        atoms: [MNP-4939, MNP-4938, GUM+00?]
+  - title: Leyte Gulf
+    date: 20–26 October 1944
+    when: "1944-10-20"
+    borders: "1944-10-26"
+    countries: [us, jp, ph, au]
+    body:
+      - "On 20 October 1944 General MacArthur’s Sixth Army landed on Leyte in the central Philippines; wading ashore, MacArthur announced “I have returned”. Japan threw nearly all its remaining fleet against the landings in Operation Shō-Gō. Ozawa’s carriers, with few aircraft left, were to lure Admiral Halsey’s Third Fleet away to the north while two forces of battleships and cruisers broke into Leyte Gulf from both sides: Vice Admiral Kurita Takeo’s, with the giant battleships Yamato and Musashi, through the San Bernardino Strait, and Vice Admiral Nishimura Shōji’s through the Surigao Strait."
+      - "The result, on 23–26 October, was the largest naval battle in history. American submarines struck Kurita in the Palawan Passage and Halsey’s aircraft sank Musashi in the Sibuyan Sea. In the night of 24–25 October Nishimura’s force was destroyed in the Surigao Strait, in the last battle between battleships. Halsey took the bait and went north, sinking all four of Ozawa’s carriers off Cape Engaño, but Kurita came through the San Bernardino Strait and on the morning of 25 October fell on a group of escort carriers off Samar. Their desperate defence, and Kurita’s uncertainty, made him turn back. The same day the first planned kamikaze attacks sank the escort carrier St. Lo. Japan lost four carriers, three battleships, ten cruisers and some 12,000 men; its navy never fought as a fleet again."
+      - "The fighting on Leyte lasted until the end of 1944, and the Americans landed on Luzon in January 1945; Manila was retaken in February at the cost of some 100,000 Filipino civilian lives, and Japanese forces in northern Luzon held out until the end of the war. With the Philippines in American hands, the sea route that brought oil from the Indies to Japan was all but cut, and Filipino guerrillas, who had fought the occupation since 1942, joined the American forces across the islands. These battles are told in their own file, the Philippines campaign (1944–1945)."
+    facts:
+      - [Landing on Leyte, "20 October 1944"]
+      - [Battle of Leyte Gulf, "23–26 October 1944"]
+      - [First kamikaze attacks, "25 October 1944"]
+      - [Japanese losses, "4 carriers, 3 battleships, 10 cruisers"]
+    link: { href: "#/war/philippines-campaign-1944", text: Philippines campaign (1944–1945) }
+    markers:
+      - kind: taken
+        side: us
+        name: Leyte landings
+        date: 20 October 1944
+        text: Four divisions landed on the east coast between Palo and Dulag; MacArthur came ashore at Red Beach near Palo.
+        lonlat: [125.030, 11.170]
+      - kind: naval
+        side: us
+        name: Palawan Passage
+        date: 23 October 1944
+        text: The submarines Darter and Dace sank two of Kurita’s heavy cruisers, including his flagship Atago, and crippled a third.
+        lonlat: [117.300, 9.400]
+      - kind: naval
+        side: us
+        name: Sibuyan Sea
+        date: 24 October 1944
+        text: Aircraft from Halsey’s carriers sank the battleship Musashi; Kurita turned back for a while, which Halsey took for a retreat.
+        lonlat: [122.530, 12.830]
+      - kind: naval
+        side: us
+        name: Surigao Strait
+        date: 25 October 1944
+        text: Rear Admiral Jesse Oldendorf’s battleships, several of them raised from the mud of Pearl Harbor, sank Fusō and Yamashiro; Nishimura went down with his flagship.
+        lonlat: [125.400, 10.200]
+      - kind: naval
+        name: Off Samar
+        date: 25 October 1944
+        text: Six escort carriers and their destroyers, Taffy 3, held off Kurita’s battleships for two hours; the Americans lost two escort carriers, two destroyers and a destroyer escort.
+        lonlat: [126.100, 11.700]
+      - kind: naval
+        side: us
+        name: Cape Engaño
+        date: 25 October 1944
+        text: Halsey’s aircraft sank Ozawa’s four carriers, among them Zuikaku, the last survivor of the Pearl Harbor attack.
+        lonlat: [125.500, 19.300]
+    arrows:
+      - side: jp
+        label: Kurita
+        via: [[114.900, 5.000], [117.000, 9.000], [122.500, 12.800], [124.300, 12.600], [126.000, 11.800]]
+      - side: jp
+        label: Nishimura
+        via: [[115.200, 5.200], [118.500, 8.500], [123.000, 9.200], [125.400, 10.050]]
+      - side: jp
+        label: Ozawa
+        via: [[129.500, 26.000], [127.000, 21.500], [125.600, 19.400]]
+      - side: us
+        label: Halsey
+        via: [[125.800, 12.800], [126.300, 16.000], [125.800, 19.000]]
+  - title: Iwo Jima
+    date: 19 February – 26 March 1945
+    when: "1945-02-19"
+    borders: "1945-03-26"
+    countries: [us, jp]
+    view: { center: [141.310, 24.776], size: [40, 32] }
+    body:
+      - "Iwo Jima, a volcanic island of about 20 square km in the Volcano Islands, lies halfway between the Marianas and Tokyo. Its radar warned Japan of the B-29 raids and its fighters attacked them; in American hands its airfields could take damaged bombers and base fighter escorts. Lieutenant General Kuribayashi Tadamichi had some 21,000 men, and rather than meet the Americans on the beaches he dug them into a network of tunnels, bunkers and caves, forbidding the usual suicidal charges. After a naval and air bombardment that did little harm to the defences, the 4th and 5th Marine Divisions landed on the south-east shore on 19 February 1945, and the 3rd Division followed."
+      - "The Marines struggled through soft volcanic ash under fire from Mount Suribachi and the plateau to the north. On 23 February a patrol raised the flag on the summit of Suribachi; Joe Rosenthal’s photograph of the second flag-raising became one of the best-known images of the war. The fighting on the plateau, around the airfields and in the rocky gorges of the north, went on for another month, and the island was declared secure on 26 March after a last Japanese attack near the airfields. Kuribayashi died in the final days."
+      - "Some 18,000 Japanese were killed and only 216 captured during the battle. The Marines and the navy lost 6,821 dead and some 19,000 wounded; it was the only major battle of the Pacific war in which American casualties outnumbered the Japanese. The first B-29 landed on the island in early March, and by the end of the war bombers had made some 2,000 emergency landings there, though how many crews this saved is debated. The cost of Iwo Jima, and of Okinawa soon after, weighed heavily on American plans for the invasion of Japan itself."
+    facts:
+      - [Landing, "19 February 1945"]
+      - [Flag raised on Suribachi, "23 February 1945"]
+      - [Declared secure, "26 March 1945"]
+      - [Losses, "about 18,000 Japanese dead, 216 captured; 6,821 Americans dead"]
+    link: { href: "#/war/battle-of-iwo-jima", text: Battle of Iwo Jima }
+    markers:
+      - kind: taken
+        side: us
+        name: Mount Suribachi
+        date: 23 February 1945
+        text: The 28th Marines took the 169 m volcano at the southern tip after four days and raised the flag on its summit.
+        lonlat: [141.289, 24.751]
+        lp: l
+      - kind: event
+        side: us
+        name: Landing beaches
+        date: 19 February 1945
+        text: Seven beaches on the south-east shore, where the Marines came ashore into steep terraces of volcanic ash.
+        lonlat: [141.312, 24.764]
+      - kind: taken
+        side: us
+        name: Airfield No. 2
+        date: late February 1945
+        text: The central airfield on the Motoyama plateau, taken in some of the heaviest fighting of the battle; it is the island’s airfield today.
+        lonlat: [141.323, 24.784]
+      - kind: battle
+        side: us
+        name: Kitano Point
+        date: March 1945
+        text: The last Japanese resistance was crushed in the gorges near the northern tip, where Kuribayashi had his final command post.
+        lonlat: [141.296, 24.802]
+        lp: l
+    arrows:
+      - side: us
+        label: 4th and 5th Marine Divisions
+        via: [[141.360, 24.725], [141.335, 24.748], [141.312, 24.762]]
+      - side: us
+        via: [[141.310, 24.766], [141.316, 24.780], [141.320, 24.795]]
+  - title: Okinawa
+    date: 26 March – 22 June 1945
+    when: "1945-04-01"
+    borders: "1945-06-22"
+    countries: [us, jp, gb, au, nz]
+    view: { center: [127.62, 26.42], size: [200, 190] }
+    body:
+      - "Okinawa, the main island of the Ryukyus, was to be the base for the invasion of Japan. After landings on the Kerama Islands on 26 March 1945, the US Tenth Army under Lieutenant General Simon Bolivar Buckner Jr. landed on the Hagushi beaches on 1 April with four divisions, unopposed. Lieutenant General Ushijima Mitsuru had pulled his Thirty-Second Army, some 100,000 men including Okinawan conscripts and militia, back to the fortified lines around Shuri in the south. While the Marines cleared the north, the army ran into the Shuri line, and for seven weeks the battle was fought ridge by ridge, at Kakazu Ridge, Sugar Loaf Hill and Conical Hill, in heavy rain and mud."
+      - "At sea Japan sent wave after wave of kamikaze aircraft from Kyushu and Taiwan against the fleet, some 1,500 in massed attacks and hundreds more singly, together with the battleship Yamato, which sailed on a one-way mission and was sunk by carrier aircraft on 7 April. The kamikazes sank or wrecked dozens of ships; the US Navy lost some 4,900 men, more than in any other campaign. A British Pacific Fleet with Australian and New Zealand ships struck the airfields of the Sakishima Islands. Shuri Castle fell on 29 May, and the Japanese retreated to the southern tip of the island. Buckner was killed on 18 June, Ushijima killed himself on 22 June, and organised resistance ended."
+      - "About 12,500 Americans were killed and some 94,000 Japanese soldiers died. Okinawan civilians suffered most. Caught between the armies, sheltering in caves, used as labourers and conscripts and sometimes killed by Japanese soldiers as suspected spies, between 40,000 and 150,000 died; the Okinawan authorities count about 149,000 Okinawans killed or missing in the battle. On Tokashiki, Zamami and elsewhere hundreds of families were driven to mass suicide by the Japanese military. Among the dead were more than a hundred schoolgirls and teachers of the Himeyuri student nurse corps. Okinawa stayed under American rule until 1972, and American bases still cover a large part of the island."
+    facts:
+      - [Landing on Okinawa, "1 April 1945"]
+      - [Yamato sunk, "7 April 1945"]
+      - [Shuri Castle taken, "29 May 1945"]
+      - [Okinawan dead, "estimates 40,000–150,000"]
+    link: { href: "#/war/battle-of-okinawa", text: Battle of Okinawa }
+    markers:
+      - kind: taken
+        side: us
+        name: Kerama Islands
+        date: 26–29 March 1945
+        text: Taken as an anchorage before the main landing. Hundreds of islanders on Tokashiki and Zamami died in mass suicides ordered or forced by the Japanese military.
+        lonlat: [127.310, 26.230]
+      - kind: taken
+        side: us
+        name: Hagushi beaches
+        date: 1 April 1945
+        text: Some 60,000 troops came ashore unopposed on the first day and took the Yomitan and Kadena airfields.
+        lonlat: [127.740, 26.370]
+      - kind: taken
+        side: us
+        name: Ie Shima
+        date: 16–21 April 1945
+        text: The island with its airfield was taken by the 77th Division; the war correspondent Ernie Pyle was killed there.
+        lonlat: [127.810, 26.710]
+      - kind: battle
+        side: us
+        name: Shuri Castle
+        date: April – 29 May 1945
+        text: The centre of the Japanese defences, under the old castle of the Ryukyu kings, which was destroyed in the fighting.
+        lonlat: [127.719, 26.217]
+      - kind: battle
+        side: us
+        name: Mabuni
+        date: June 1945
+        text: The last Japanese headquarters, in a cave near the southern cliffs, where Ushijima died. The Cornerstone of Peace memorial stands here.
+        lonlat: [127.726, 26.096]
+    arrows:
+      - side: us
+        label: Tenth Army, 1 April
+        via: [[127.550, 26.390], [127.650, 26.380], [127.730, 26.370]]
+      - side: us
+        label: III Amphibious Corps
+        via: [[127.770, 26.400], [127.830, 26.520], [127.890, 26.650]]
+      - side: us
+        label: XXIV Corps
+        via: [[127.760, 26.355], [127.750, 26.290], [127.730, 26.230]]
+      - side: us
+        via: [[127.725, 26.205], [127.722, 26.150], [127.724, 26.105]]
+  - title: The bombing and blockade of Japan
+    date: June 1944 – August 1945
+    when: "1944-06-15"
+    borders: "1945-08-01"
+    countries: [us, jp, cn, mp, gu]
+    body:
+      - "The B-29 Superfortress, built to bomb Japan from afar, flew its first raid on Japan on 15–16 June 1944, against the steelworks at Yawata from airfields around Chengdu in China. From November it flew from the Marianas, and on 24 November 1944 more than a hundred bombers struck Tokyo. High-altitude daylight raids on aircraft factories did little damage in the jet stream and cloud, and in January 1945 Major General Curtis LeMay took command and turned to low-level night attacks with incendiaries against the wooden cities."
+      - "In the night of 9–10 March 1945, in Operation Meetinghouse, some 280 B-29s burned about 41 square km of eastern Tokyo; around 100,000 people died and a million lost their homes, the deadliest single air raid in history. Nagoya, Osaka, Kobe and Yokohama followed, and from June the bombers turned to dozens of smaller cities, dropping leaflets that named the next targets. By August more than 60 cities had been burned. Estimates of all deaths from the air raids on Japan, the atomic bombings included, range from about 240,000 to 900,000."
+      - "At sea the blockade was as deadly. American submarines sank more than 1,100 Japanese merchant ships, more than half of Japan’s losses, and with them the oil, iron, rice and troops that held the empire together; from March 1945 B-29s laid mines in Japan’s ports and the Shimonoseki Strait in Operation Starvation, and carrier aircraft and the British Pacific Fleet struck the home islands in July. By summer Japan’s cities were in ruins, its people short of food and its industry starved of raw materials."
+    facts:
+      - [First raid from China, "15–16 June 1944, Yawata"]
+      - [First raid from the Marianas, "24 November 1944, Tokyo"]
+      - [Tokyo fire raid, "9–10 March 1945, about 100,000 killed"]
+    link: { href: "#/war/air-raids-on-japan", text: Air raids on Japan }
+    markers:
+      - kind: event
+        side: us
+        name: Chengdu airfields
+        date: June 1944 – January 1945
+        text: Operation Matterhorn. B-29s flew from fields built by hundreds of thousands of Chinese labourers, but every gallon of fuel had to be flown in over the Himalayas.
+        lonlat: [104.070, 30.670]
+      - kind: air
+        side: us
+        name: Yawata
+        date: 15–16 June 1944
+        text: The first B-29 raid on Japan, against the Imperial Iron and Steel Works; it did little damage.
+        lonlat: [130.800, 33.870]
+        lp: l
+      - kind: event
+        side: us
+        name: Marianas bases
+        date: from October 1944
+        text: Five great airfields on Saipan, Tinian and Guam held up to a thousand B-29s.
+        lonlat: [145.720, 15.210]
+      - kind: air
+        side: us
+        name: Tokyo
+        date: 9–10 March 1945
+        text: The firestorm in the crowded districts east of the Sumida River, Asakusa, Fukagawa and Honjo, killed around 100,000 people in a single night.
+        lonlat: [139.800, 35.690]
+      - kind: air
+        side: us
+        name: Nagoya
+        date: December 1944 – July 1945
+        text: Centre of the aircraft industry, attacked repeatedly by day and then burned by night raids from 11 March 1945.
+        lonlat: [136.910, 35.180]
+        lp: l
+      - kind: air
+        side: us
+        name: Osaka
+        date: March – August 1945
+        text: The first fire raid on 13–14 March burned some 21 square km of Japan’s second city; more raids followed until the last days of the war.
+        lonlat: [135.500, 34.690]
+        lp: b
+    arrows:
+      - side: us
+        label: XX Bomber Command
+        via: [[104.100, 30.700], [116.000, 32.800], [130.700, 33.850]]
+      - side: us
+        label: XXI Bomber Command
+        via: [[145.700, 15.300], [142.500, 25.000], [139.800, 35.600]]
+  - title: Hiroshima and Nagasaki
+    date: 6–9 August 1945
+    when: "1945-08-06"
+    borders: "1945-08-09"
+    countries: [us, jp, kr]
+    body:
+      - "On 26 July 1945 the United States, Britain and China issued the Potsdam Declaration, calling on Japan to surrender unconditionally or face “prompt and utter destruction”. Japan’s government, hoping for Soviet mediation and divided over terms, did not accept. On 6 August at 08:15 the B-29 Enola Gay, flying from Tinian, dropped a uranium bomb, “Little Boy”, on Hiroshima, a port and army headquarters city. The blast and fire destroyed most of the city; some 70,000–80,000 people were killed at once, and by the end of 1945 the deaths from burns, injuries and radiation had reached an estimated 90,000–146,000."
+      - "On 9 August the B-29 Bockscar set out with a plutonium bomb, “Fat Man”, for Kokura, found it covered by smoke and haze, and turned to its second target, Nagasaki. The bomb exploded at 11:02 over the Urakami valley, a district of factories and of Japan’s oldest Catholic community; hills shielded part of the city, but an estimated 60,000–80,000 people had died by the end of the year. Among the victims in both cities were tens of thousands of Koreans, many of them brought to Japan as forced labourers, as well as Allied prisoners of war."
+      - "Survivors, the hibakusha, suffered for decades from radiation sickness, cancers and discrimination. Whether the bombs were needed to end the war without an invasion, which American planners expected to cost hundreds of thousands of Allied and millions of Japanese lives, or whether the Soviet entry and the blockade would have forced a surrender anyway, has been debated by historians ever since. In Hiroshima the Peace Memorial Park and in Nagasaki the Peace Park keep the memory of the victims, and both cities have campaigned against nuclear weapons since the war."
+    facts:
+      - [Potsdam Declaration, "26 July 1945"]
+      - [Hiroshima, "6 August 1945, 08:15; 90,000–146,000 dead by end of 1945"]
+      - [Nagasaki, "9 August 1945, 11:02; 60,000–80,000 dead by end of 1945"]
+    markers:
+      - kind: event
+        side: us
+        name: Tinian (North Field)
+        date: 6 and 9 August 1945
+        text: The base of the 509th Composite Group, which flew both atomic missions.
+        lonlat: [145.620, 15.070]
+      - kind: air
+        side: us
+        name: Hiroshima
+        date: 6 August 1945
+        text: The bomb exploded about 600 m above the city centre, near the Aioi Bridge; the domed Industrial Promotion Hall nearby survived as a ruin, today the Atomic Bomb Dome.
+        lonlat: [132.454, 34.395]
+      - kind: event
+        name: Kokura
+        date: 9 August 1945
+        text: The primary target of the second mission, spared because the bombardier could not see the aiming point.
+        lonlat: [130.880, 33.880]
+      - kind: air
+        side: us
+        name: Nagasaki
+        date: 9 August 1945
+        text: The bomb exploded over the Urakami district, about 3 km north of the city centre; the Urakami Cathedral was destroyed.
+        lonlat: [129.863, 32.774]
+        lp: l
+    arrows:
+      - side: us
+        label: Enola Gay
+        via: [[145.620, 15.070], [141.300, 24.800], [134.500, 32.500], [132.460, 34.380]]
+      - side: us
+        label: Bockscar
+        via: [[145.620, 15.070], [130.550, 30.350], [130.870, 33.860], [129.880, 32.780]]
+  - title: The Soviet entry and the surrender
+    date: 8 August – 2 September 1945
+    when: "1945-08-08"
+    borders: "1945-09-02"
+    countries: [jp, ru, cn, kr, mn, us, gb, au, nz, nl]
+    view: { center: [134.0, 41.0], size: [3600, 2800] }
+    body:
+      - "At the Yalta conference in February 1945 Stalin had promised to enter the war against Japan within three months of Germany’s defeat. The Soviet Union declared war on 8 August, and in the first hours of 9 August more than 1.5 million Soviet and Mongolian troops attacked Manchuria from three sides, overrunning the Kwantung Army; Soviet forces then invaded southern Sakhalin, the Kuril Islands and northern Korea. These campaigns are told in their own files, among them the Soviet invasion of Manchuria. The news, coming with the bomb on Nagasaki the same day, ended Japan’s hope of a negotiated peace through Moscow."
+      - "In the night of 9–10 August, with the cabinet split, Emperor Hirohito broke the deadlock in favour of accepting the Potsdam terms, asking only that the imperial institution be kept. After the Allied reply, he decided again on 14 August. A group of army officers tried to seize the palace that night to stop the surrender, but failed, and at noon on 15 August the emperor’s recorded broadcast told the Japanese people that Japan would “endure the unendurable”. Fighting went on in Manchuria, Sakhalin and the Kurils for days, and Soviet troops went on to occupy the southern Kurils and the Habomai islands off Hokkaido in early September."
+      - "On 2 September 1945, aboard the battleship Missouri in Tokyo Bay, Foreign Minister Shigemitsu Mamoru and General Umezu Yoshijirō signed the instrument of surrender before General MacArthur and representatives of the United States, China, Britain, the Soviet Union, Australia, Canada, France, the Netherlands and New Zealand. Local surrenders followed across Asia and the Pacific, at Nanjing on 9 September, Singapore on 12 September and Rabaul, Hong Kong and many islands, and Taiwan was handed to China on 25 October. Japan was occupied by the Allies until 1952; Korea was divided at the 38th parallel, and the colonies of Southeast Asia moved towards wars of independence."
+    facts:
+      - [Soviet declaration of war, "8 August 1945"]
+      - [Emperor’s broadcast, "15 August 1945, noon"]
+      - [Instrument of surrender signed, "2 September 1945, Tokyo Bay"]
+    link: { href: "#/war/soviet-invasion-of-manchuria", text: Soviet invasion of Manchuria }
+    markers:
+      - kind: taken
+        side: su
+        name: Harbin
+        date: 18–20 August 1945
+        text: Soviet airborne troops landed in the city, the meeting point of the 1st and 2nd Far Eastern Fronts.
+        lonlat: [126.630, 45.750]
+      - kind: taken
+        side: su
+        name: Hsinking (Changchun)
+        date: 19 August 1945
+        text: The capital of Manchukuo. The puppet emperor Puyi was captured by the Soviets at Mukden as he tried to fly to Japan.
+        lonlat: [125.320, 43.880]
+        lp: l
+      - kind: battle
+        side: su
+        name: Shumshu
+        date: 18–23 August 1945
+        text: The hardest fight of the Kuril landings, three days after the emperor’s broadcast.
+        lonlat: [156.350, 50.750]
+        lp: l
+      - kind: treaty
+        name: Tokyo Bay
+        date: 2 September 1945
+        text: The surrender was signed on the deck of USS Missouri, anchored off Yokosuka, a little after 09:00.
+        lonlat: [139.760, 35.350]
+      - kind: treaty
+        side: cn
+        name: Nanjing
+        date: 9 September 1945
+        text: General Okamura Yasuji surrendered the China Expeditionary Army, more than a million men, to General He Yingqin.
+        lonlat: [118.780, 32.060]
+    arrows:
+      - side: su
+        label: Transbaikal Front
+        via: [[116.500, 49.500], [119.500, 46.500], [123.400, 41.900]]
+      - side: su
+        label: 1st Far Eastern Front
+        via: [[131.500, 44.000], [129.600, 44.600], [126.700, 45.700]]
+      - side: su
+        label: 2nd Far Eastern Front
+        via: [[134.000, 48.400], [130.300, 47.000], [126.750, 45.850]]
+      - side: su
+        via: [[142.400, 50.600], [142.500, 48.500], [142.700, 47.000]]
+      - side: su
+        via: [[158.600, 53.000], [157.000, 51.700], [156.400, 50.800]]

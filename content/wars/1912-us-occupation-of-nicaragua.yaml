@@ -1,0 +1,383 @@
+id: us-occupation-of-nicaragua
+name: US occupation of Nicaragua and the Sandino rebellion
+start: "1912-08-04"
+end: "1933-01-02"
+tier: A
+summary: "The two US military interventions in Nicaragua of 1912–1925 and 1926–1933, and the guerrilla war that Augusto César Sandino fought against the second. After the United States helped bring down the liberal dictator José Santos Zelaya in 1909, Nicaragua was ruled by Conservative presidents dependent on Washington, which controlled its customs and finances. In 1912 US Marines crushed a rebellion led by the war minister Luis Mena and the Liberal Benjamín Zeledón, and a legation guard stayed in Managua until 1925; the Bryan–Chamorro Treaty of 1914 gave the United States the rights to a Nicaraguan canal. Weeks after the Marines left, a Conservative coup set off the Constitutionalist War of 1926–1927; the Marines returned, and the US envoy Henry Stimson persuaded the Liberal general José María Moncada to lay down his arms in May 1927. One of Moncada’s generals, Sandino, refused, and from the mountains of the north-west waged a six-year guerrilla war against the Marines and the new US-trained National Guard, in which American aircraft were used for close support and dive-bombing. The Marines left on 2 January 1933; Sandino made peace and was murdered on the orders of the Guard’s commander, Anastasio Somoza García, in February 1934. Somoza seized power in 1936."
+countries: [ni, us]
+sides:
+  - id: us
+    name: United States (Marines and Navy)
+    polities: [united-states]
+    ink: navy
+    moves: US moves
+    success: US success
+  - id: gov
+    name: Nicaraguan government (Conservative governments, from 1929 Liberal; the National Guard)
+    polities: [nicaragua, nicaraguan-conservatives]
+    ink: green
+    moves: Nicaraguan government moves
+    success: Nicaraguan government success
+  - id: lib
+    name: Nicaraguan Liberals (Zelaya, Zeledón and Mena in 1912, the Constitutionalists of 1926–1927)
+    polities: [nicaraguan-liberals]
+    ink: purple
+    moves: Liberal moves
+    success: Liberal success
+  - id: sd
+    name: Sandino’s Army in Defence of the National Sovereignty of Nicaragua
+    polities: [edsn]
+    ink: red
+    moves: Sandinista moves
+    success: Sandinista success
+notes:
+  - "The US governments of the time described the interventions as protection of American lives and property and of stable government; Sandino and his supporters across Latin America described them as an occupation, and Sandino called his men an army in defence of national sovereignty. Many US officials and Nicaraguan governments called them bandits. This story uses the names each side used and tries to give both."
+  - "Casualty figures are uncertain. US Marine Corps records give 136 Marine deaths in Nicaragua in 1926–1933, 47 of them killed in action or dead of wounds; the National Guard lost about 75 killed; the Marines and Guard reported more than 1,100 Sandinistas killed. Nicaraguan civilian deaths, including those from air attacks and from reprisals by all sides, were not counted and were probably much higher."
+  - "Sandino’s army was not the same as the Sandinista National Liberation Front (FSLN), founded in 1961, which took his name; its war is told in the Nicaraguan Revolution."
+sources:
+  - title: United States occupation of Nicaragua (Wikipedia)
+    url: https://en.wikipedia.org/wiki/United_States_occupation_of_Nicaragua
+  - title: Augusto César Sandino (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Augusto_C%C3%A9sar_Sandino
+  - title: Augusto César Sandino (Britannica)
+    url: https://www.britannica.com/biography/Augusto-Cesar-Sandino
+  - title: Sandino Rebellion, 1927–1934 (Michael J. Schroeder, The Sandino Rebellion in Nicaragua)
+    url: http://www.sandinorebellion.com/
+  - title: Battle of Ocotal (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Ocotal
+  - title: Bryan–Chamorro Treaty (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Bryan%E2%80%93Chamorro_Treaty
+  - title: Nicaraguan Civil War (1926–1927) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Nicaraguan_Civil_War_(1926%E2%80%931927)
+  - title: Benjamín Zeledón (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Benjam%C3%ADn_Zeled%C3%B3n
+  - title: Banana Wars (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Banana_Wars
+steps:
+  - title: The fall of Zelaya and dollar diplomacy
+    date: October 1909 – 1911
+    when: "1909-10-11"
+    borders: "1910-08-28"
+    countries: [ni, us]
+    body:
+      - "José Santos Zelaya, Nicaragua’s Liberal president since 1893, had modernised the country, taken over the Mosquito Reserve and fought his neighbours, and he had angered Washington by courting European and Japanese interest in a Nicaraguan canal and by pressing American concessionaires. In October 1909 Juan José Estrada, the Liberal governor of the Caribbean coast, rebelled at Bluefields with Conservative leaders, with the help of American businessmen of the coast. When Zelaya’s forces captured and executed two American mercenaries serving the rebels, Leonard Groce and Lee Roy Cannon, in November, the US Secretary of State Philander Knox broke off relations and called Zelaya’s regime a blot on Central American history. Zelaya resigned in December and went into exile in Mexico."
+      - "His Liberal successor, José Madriz, nearly crushed the rebellion, but in May 1910 US Marines landed at Bluefields, under Major Smedley Butler, and declared the town a neutral zone, which kept Madriz’s troops from taking it. The rebels recovered, and Estrada entered Managua in August 1910. In the Dawson Pacts, the new rulers promised the United States an election, settlement of American claims and a loan secured on the customs. Adolfo Díaz, a Conservative and a former employee of an American mining company, became president in 1911, and American bankers took control of the national bank, the railway and the customs, although the US Senate never ratified the Knox–Castrillo loan convention of 1911."
+    facts:
+      - [Estrada’s revolt at Bluefields, "October 1909"]
+      - [Groce and Cannon executed, "November 1909"]
+      - [Zelaya resigns, "December 1909"]
+      - [Marines land at Bluefields, "May 1910"]
+    markers:
+      - kind: event
+        side: gov
+        name: Bluefields
+        date: October 1909 – August 1910
+        text: Estrada and the Conservatives rebelled here; in May 1910 US Marines declared the town a neutral zone, saving the rebellion.
+        lonlat: [-83.765, 12.013]
+      - kind: capital
+        side: lib
+        name: Managua
+        date: 1909–1910
+        text: Seat of the Zelaya and Madriz governments; Estrada’s forces entered in August 1910.
+        lonlat: [-86.273, 12.136]
+      - kind: event
+        name: El Castillo
+        date: November 1909
+        text: Groce and Cannon, American mercenaries captured on the San Juan River while trying to mine it for the rebels, were shot near here.
+        lonlat: [-84.400, 11.016]
+    arrows:
+      - side: gov
+        label: Estrada
+        via: [[-83.78, 12.02], [-84.40, 12.10], [-85.30, 12.20], [-86.25, 12.14]]
+  - title: Mena’s rebellion and the battle of Coyotepe
+    date: July – October 1912
+    when: "1912-10-04"
+    borders: "1912-10-06"
+    countries: [ni, us]
+    view: { center: [-86.35, 12.15], size: [180, 140] }
+    body:
+      - "In July 1912 the minister of war, General Luis Mena, a Conservative whom the National Assembly had chosen as Díaz’s successor against Washington’s wishes, rose against Díaz with part of the army. Liberals led by Benjamín Zeledón, a lawyer and former minister of Zelaya, joined him and held Masaya and León, while Mena held Granada and the rebels seized the railway and the lake steamers. On 4 August 100 bluejackets from USS Annapolis landed to guard the US legation in Managua, and Marines from the Canal Zone under Smedley Butler followed; by the end of September some 2,300 Marines and sailors under Colonel Joseph Pendleton were in the country. The United States declared it would keep open the railway and protect foreign lives and property."
+      - "Butler’s men forced their way through Masaya by train under fire on 19 September and entered Granada, where Mena, ill, surrendered and was deported to Panama. Zeledón held the old fortress on Coyotepe hill and the neighbouring hill of La Barranca, commanding the railway at Masaya. After a bombardment by government artillery, Marines and sailors stormed Coyotepe at dawn on 4 October 1912; government troops then took Masaya. Zeledón fled and was killed the same day, near Catarina, by government troops; his body was paraded through the villages on an oxcart, where a 17-year-old from Niquinohomo, Augusto César Sandino, saw it. On 6 October US forces occupied León, the last rebel stronghold. Five Marines and two sailors were killed."
+    facts:
+      - [Mena’s revolt, "29 July 1912"]
+      - [US forces in Nicaragua, "about 2,300 Marines and sailors at the peak"]
+      - [Coyotepe stormed, "4 October 1912"]
+      - [Zeledón killed, "4 October 1912"]
+    markers:
+      - kind: battle
+        side: us
+        name: Coyotepe
+        date: 3–4 October 1912
+        text: Marines and sailors stormed Zeledón’s positions on Coyotepe hill above Masaya.
+        lonlat: [-86.098, 11.989]
+        lp: l
+      - kind: event
+        side: gov
+        name: Catarina
+        date: 4 October 1912
+        text: Zeledón was killed by Nicaraguan government troops near here after fleeing Coyotepe.
+        lonlat: [-86.075, 11.911]
+        lp: b
+      - kind: taken
+        side: us
+        name: Granada
+        date: 22–24 September 1912
+        text: Butler’s Marines entered the city, and Mena surrendered.
+        lonlat: [-85.956, 11.930]
+      - kind: taken
+        side: us
+        name: León
+        date: 6 October 1912
+        text: US forces occupied the last rebel stronghold.
+        lonlat: [-86.878, 12.435]
+      - kind: capital
+        side: gov
+        name: Managua
+        date: from 4 August 1912
+        text: A US legation guard landed on 4 August and stayed until 1925.
+        lonlat: [-86.273, 12.136]
+        lp: t
+    arrows:
+      - side: us
+        label: Butler
+        phase: 1
+        via: [[-86.27, 12.13], [-86.15, 12.02], [-86.09, 11.97], [-85.96, 11.93]]
+      - side: us
+        label: Pendleton
+        phase: 2
+        via: [[-86.25, 12.10], [-86.15, 12.04], [-86.10, 11.99]]
+      - side: us
+        phase: 3
+        via: [[-87.17, 12.48], [-87.05, 12.46], [-86.88, 12.44]]
+    areas:
+      - style: occupied
+        side: lib
+        label: Held by Mena and Zeledón, August 1912 (approximate)
+        atoms: [NI-MS, NI-GR, NI-LE]
+  - title: The legation guard and the Bryan–Chamorro Treaty
+    date: 1912 – August 1925
+    when: "1914-08-05"
+    borders: "1916-06-01"
+    countries: [ni, us, cr, sv, hn]
+    body:
+      - "Most of the US forces left in November 1912, but a legation guard of about 100 Marines stayed in Managua for 13 years, a sign that Washington would not let the Conservative governments fall. The 1912 election, held under its protection and boycotted by the Liberals, returned Díaz. On 5 August 1914 the Nicaraguan minister in Washington, Emiliano Chamorro, signed with Secretary of State William Jennings Bryan a treaty giving the United States, for $3 million, perpetual and exclusive rights to build a canal through Nicaragua, a 99-year lease of the Great and Little Corn Islands in the Caribbean and the right to a naval base on the Gulf of Fonseca. The US Senate ratified it in 1916, the year Chamorro was elected president."
+      - "Costa Rica, which shared the San Juan River, and El Salvador and Honduras, which shared the Gulf of Fonseca, took the treaty to the Central American Court of Justice, set up in 1907 under US sponsorship. The court ruled in 1916 and 1917 that Nicaragua had violated their rights, but Nicaragua and the United States ignored the rulings, and the court was dissolved in 1918. Elections in 1920 and 1924 were again disputed; in 1924 a coalition of moderate Conservatives and Liberals, Carlos Solórzano and Juan Bautista Sacasa, won, and the Marines finally left on 4 August 1925, leaving behind a new constabulary."
+    facts:
+      - [Bryan–Chamorro Treaty signed, "5 August 1914"]
+      - [Ratified by the US Senate, "18 February 1916"]
+      - [Legation guard, "about 100 Marines, 1912–1925"]
+      - [Marines leave, "4 August 1925"]
+    markers:
+      - kind: capital
+        side: us
+        name: Managua
+        date: 1912–1925
+        text: The US legation guard of about 100 Marines was quartered at the Campo de Marte here.
+        lonlat: [-86.273, 12.136]
+      - kind: treaty
+        side: us
+        name: Corn Islands
+        date: 1914–1970
+        text: Leased to the United States for 99 years by the Bryan–Chamorro Treaty; returned in 1970.
+        lonlat: [-83.050, 12.170]
+      - kind: treaty
+        side: us
+        name: Gulf of Fonseca
+        date: "1914"
+        text: The treaty gave the United States the right to a naval base on the gulf, which El Salvador and Honduras contested.
+        lonlat: [-87.650, 13.250]
+      - kind: event
+        name: San José
+        date: 1916–1917
+        text: Seat of the Central American Court of Justice, which ruled against the treaty.
+        lonlat: [-84.083, 9.933]
+      - kind: event
+        name: San Juan River
+        date: "1914"
+        text: The planned canal route along the river that Costa Rica shared with Nicaragua.
+        lonlat: [-84.10, 10.85]
+        lp: b
+  - title: The Constitutionalist War
+    date: October 1925 – May 1927
+    when: "1927-02-06"
+    borders: "1927-05-04"
+    countries: [ni, us, mx]
+    body:
+      - "Weeks after the Marines left, Emiliano Chamorro seized power in a coup, the lomazo of October 1925, forcing out President Solórzano; the Liberal vice-president, Juan Bautista Sacasa, fled. The United States refused to recognise Chamorro. In May 1926 Liberals rose on the Caribbean coast, and the Constitutionalist War began. Chamorro stepped aside, and in November the Congress chose Adolfo Díaz again, whom Washington recognised at once; Sacasa, back from exile, proclaimed his own government at Puerto Cabezas on 1 December 1926 and received arms from Mexico. The US government, alarmed at what it called Mexican Bolshevism, sent Marines back, declared neutral zones on the Caribbean coast that hampered the Liberals, and by early 1927 had some 2,000 Marines and a naval squadron in the country."
+      - "The Liberal army of General José María Moncada marched from the Caribbean coast across the interior towards Managua, while Liberal forces in the west attacked Chinandega in February 1927; in the fighting, which left much of the town in ruins, US pilots flying for the government bombed rebel positions. With the Liberals approaching the capital, President Calvin Coolidge sent Henry L. Stimson to mediate. On 4 May 1927, under a thorn tree (espino negro) at Tipitapa, Moncada accepted Stimson’s terms: Díaz would finish his term, both armies would hand in their weapons to the Marines for $10 a rifle, a National Guard would be trained and led by US officers, and the Marines would supervise elections in 1928, which Moncada expected to win. All but one of Moncada’s generals signed."
+    facts:
+      - [Chamorro’s coup, "25 October 1925"]
+      - [Sacasa’s government at Puerto Cabezas, "1 December 1926"]
+      - [Battle of Chinandega, "6–9 February 1927"]
+      - [Espino Negro accord, "4 May 1927"]
+    markers:
+      - kind: capital
+        side: lib
+        name: Puerto Cabezas
+        date: December 1926
+        text: Sacasa proclaimed his Constitutionalist government here; US forces soon declared the port a neutral zone.
+        lonlat: [-83.387, 14.035]
+      - kind: battle
+        side: gov
+        name: Chinandega
+        date: 6–9 February 1927
+        text: Government forces drove the Liberals out of the town, much of which burned; aircraft flown by American pilots bombed it.
+        lonlat: [-87.131, 12.629]
+      - kind: treaty
+        side: us
+        name: Tipitapa (Espino Negro)
+        date: 4 May 1927
+        text: Moncada accepted Stimson’s terms to disarm in return for supervised elections.
+        lonlat: [-86.096, 12.197]
+      - kind: event
+        side: us
+        name: Bluefields
+        date: 1926–1927
+        text: US forces landed and declared a neutral zone here.
+        lonlat: [-83.765, 12.013]
+    arrows:
+      - side: lib
+        label: Moncada
+        via: [[-83.40, 14.00], [-84.20, 13.40], [-85.00, 12.90], [-85.60, 12.60], [-86.05, 12.25]]
+  - title: Sandino’s war begins at Ocotal and El Chipote
+    date: May 1927 – January 1928
+    when: "1927-07-16"
+    borders: "1928-01-15"
+    countries: [ni, us]
+    body:
+      - "Augusto César Sandino, a 32-year-old mechanic from Niquinohomo who had worked in Honduras, Guatemala and the oilfields of Tampico, had joined the Liberal war in 1926 with miners from the San Albino gold mine in Nueva Segovia and become one of Moncada’s generals. He refused the Espino Negro accord and withdrew with some 200 men into the mountains of Nueva Segovia, declaring that he would fight until the Marines left Nicaragua. On 16 July 1927 his men attacked the town of Ocotal, held by about 40 Marines and 50 National Guardsmen under Captain Gilbert Hatfield. The siege was broken by five Marine DH-4 biplanes, which dive-bombed and machine-gunned the attackers in one of the first organised dive-bombing attacks in support of ground troops. Sandino’s losses were heavy, perhaps 50 to 300 killed, and civilians in the town were among the dead."
+      - "Sandino changed his tactics to ambushes and raids. In September 1927 he named his force the Army in Defence of the National Sovereignty of Nicaragua (EDSN), with its base on El Chipote, a forested mountain north-east of Quilalí. Two Marine and Guard columns sent against it in December 1927 were ambushed and besieged at Quilalí, where Lieutenant Christian Schilt landed a Vought Corsair biplane ten times on the town’s rough main street to bring in supplies and fly out the wounded. In January 1928 aircraft bombed El Chipote, and when Marines reached the top late that month they found it held by straw dummies; Sandino had slipped away."
+    facts:
+      - [Sandino rejects Espino Negro, "May 1927"]
+      - [Battle of Ocotal, "16 July 1927"]
+      - [EDSN founded, "2 September 1927"]
+      - [Siege of Quilalí, "December 1927 – January 1928"]
+    markers:
+      - kind: battle
+        side: us
+        name: Ocotal
+        date: 16 July 1927
+        text: Marines and National Guardsmen, supported by dive-bombing aircraft, beat off Sandino’s attack.
+        lonlat: [-86.475, 13.632]
+      - kind: siege
+        side: sd
+        name: Quilalí
+        date: December 1927 – January 1928
+        text: Marine and Guard columns were ambushed and besieged here; Lieutenant Schilt flew out the wounded from the main street.
+        lonlat: [-86.030, 13.570]
+        lp: b
+      - kind: held
+        side: sd
+        name: El Chipote
+        date: September 1927 – January 1928
+        text: Sandino’s mountain stronghold, bombed in January 1928 and found abandoned (marker approximate).
+        lonlat: [-85.93, 13.68]
+      - kind: event
+        side: sd
+        name: San Albino mine
+        date: 1926–1927
+        text: The American-owned gold mine where Sandino worked and recruited his first followers; he seized it in June 1927 (marker approximate).
+        lonlat: [-86.18, 13.76]
+        lp: t
+    arrows:
+      - side: sd
+        label: Sandino
+        phase: 1
+        via: [[-86.18, 13.76], [-86.32, 13.72], [-86.45, 13.65]]
+      - side: us
+        phase: 2
+        via: [[-86.47, 13.60], [-86.30, 13.55], [-86.10, 13.56], [-86.04, 13.57]]
+      - side: sd
+        label: Sandino
+        phase: 3
+        via: [[-85.93, 13.68], [-85.80, 13.80], [-85.70, 13.95]]
+  - title: Elections, the National Guard and the war in the Segovias
+    date: 1928 – 1931
+    when: "1928-11-04"
+    borders: "1931-04-11"
+    countries: [ni, us, mx, hn]
+    body:
+      - "In 1928 the Marines in Nicaragua reached some 5,000 men, with aircraft, and patrolled the northern departments of Nueva Segovia, Jinotega, Estelí and Matagalpa in columns and boats along the Coco River. On 4 November 1928 they supervised a presidential election, which Moncada won. The National Guard, commanded by US Marine officers, gradually took over the fighting. Sandino’s guerrillas, a few hundred at the core and several thousand at times, relied on peasant support in the mountains and on supplies from across the Honduran border; both sides killed suspected collaborators, and the Marines and Guard burned villages and moved peasants into concentration zones."
+      - "Sandino became a hero of anti-imperialist movements across Latin America and beyond. From mid-1929 to May 1930 he was in Mexico, seeking aid he did not get, and on his return he carried the war beyond the Segovias. After the earthquake that destroyed Managua on 31 March 1931, Sandinista columns raided the Caribbean coast, where in April they attacked American company towns, killing several Americans. Stimson, now Secretary of State, said that the United States could no longer protect its citizens throughout Nicaragua and announced that the Marines would leave after the 1932 election."
+    facts:
+      - [US Marines in Nicaragua, "about 5,000 at the peak in 1928"]
+      - [Election won by Moncada, "4 November 1928"]
+      - [Sandino in Mexico, "1929–1930"]
+      - [Managua earthquake, "31 March 1931"]
+    markers:
+      - kind: capital
+        side: gov
+        name: Managua
+        date: 1928–1931
+        text: Seat of the Moncada government and of the Marine and Guard command; destroyed by the earthquake of 31 March 1931.
+        lonlat: [-86.273, 12.136]
+      - kind: held
+        side: sd
+        name: Segovias
+        date: 1927–1932
+        text: The mountains of Nueva Segovia and Jinotega, the heart of Sandino’s war (marker approximate).
+        lonlat: [-86.00, 13.75]
+      - kind: event
+        side: sd
+        name: Cabo Gracias a Dios
+        date: April 1931
+        text: Sandinista columns reached the Caribbean coast on the lower Coco River and raided company towns (marker approximate).
+        lonlat: [-83.30, 14.90]
+      - kind: event
+        side: sd
+        name: San Rafael del Norte
+        date: "1927–1933"
+        text: A town in Jinotega where Sandino had supporters and married Blanca Aráuz in 1927.
+        lonlat: [-86.110, 13.210]
+        lp: l
+    arrows:
+      - side: sd
+        label: Sandinista columns
+        via: [[-85.95, 13.75], [-85.30, 14.20], [-84.40, 14.60], [-83.40, 14.90]]
+    areas:
+      - style: contested
+        side: sd
+        label: Main area of Sandinista operations (approximate)
+        atoms: [NI-NS, NI-JI, NI-MD]
+  - title: The Marines leave and Sandino is murdered
+    date: 1932 – February 1934
+    when: "1933-01-02"
+    borders: "1933-01-02"
+    countries: [ni, us]
+    body:
+      - "The Guard and the last Marines fought on through 1932, when the guerrillas operated as far south as León and Chontales; the last large fight with Marines took place at El Sauce on 26 December 1932, as Sandinistas attacked a train. On 6 November 1932 the Liberal Juan Bautista Sacasa was elected president under Marine supervision. He named Anastasio Somoza García, a Liberal politician who spoke fluent English and was close to the US minister, as director of the National Guard. Sacasa was inaugurated on 1 January 1933, and the last Marines sailed from Corinto on 2 January."
+      - "With the Marines gone, Sandino flew to Managua and on 2 February 1933 signed a peace agreement with Sacasa: most of his men handed in their arms, and he kept a guard and land for a cooperative at Wiwilí on the Coco River. Tensions with the National Guard grew. On the night of 21 February 1934, after a dinner with Sacasa at the presidential palace, Sandino, his brother Sócrates and two of his generals were seized by Guardsmen, taken to the Managua airfield and shot on Somoza’s orders; the Guard then attacked Wiwilí and killed many of the settlers. Somoza forced Sacasa out in 1936 and founded a family dictatorship that lasted until 1979, overthrown by a movement that took Sandino’s name."
+    facts:
+      - [Battle of El Sauce, "26 December 1932"]
+      - [Last Marines leave, "2 January 1933"]
+      - [Peace agreement, "2 February 1933"]
+      - [Sandino murdered, "21 February 1934"]
+    markers:
+      - kind: battle
+        side: us
+        name: El Sauce
+        date: 26 December 1932
+        text: Marines and Guardsmen beat off a Sandinista attack on a train, the last large fight of the Marines in Nicaragua.
+        lonlat: [-86.539, 12.887]
+      - kind: event
+        side: us
+        name: Corinto
+        date: 2 January 1933
+        text: The last US Marines sailed from this port.
+        lonlat: [-87.173, 12.482]
+        lp: l
+      - kind: event
+        side: gov
+        name: Managua
+        date: 21 February 1934
+        text: Sandino and three companions were seized by the National Guard after dinner with the president and shot.
+        lonlat: [-86.273, 12.136]
+      - kind: event
+        side: sd
+        name: Wiwilí
+        date: 1933–1934
+        text: Sandino’s cooperative settlement on the Coco River, attacked by the National Guard after his murder.
+        lonlat: [-85.820, 13.620]
+    arrows:
+      - side: us
+        via: [[-86.27, 12.13], [-86.55, 12.30], [-86.90, 12.43], [-87.17, 12.48]]

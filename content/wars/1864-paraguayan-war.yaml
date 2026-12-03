@@ -1,0 +1,648 @@
+id: paraguayan-war
+name: Paraguayan War
+start: "1864-11-12"
+end: "1870-03-01"
+tier: A
+summary: "The war of 1864–1870 between Paraguay and the Triple Alliance of Brazil, Argentina and Uruguay, the deadliest interstate war in the history of Latin America. Paraguay’s president Francisco Solano López, who had built a large army and saw Brazil’s intervention in Uruguay as a threat to the balance of the Río de la Plata, seized a Brazilian steamer in November 1864, invaded the Brazilian province of Mato Grosso, and in 1865 marched across Argentine Corrientes towards Rio Grande do Sul and Uruguay. Brazil, Argentina and Uruguay’s new Colorado government allied against him. The Paraguayan fleet was destroyed at Riachuelo and the southern army surrendered at Uruguaiana, and from 1866 the war was fought in Paraguay itself, around the river fortress of Humaitá: the allies won the great battle of Tuyutí but were bloodily repulsed at Curupayty, and needed two more years and a huge Brazilian effort to take Humaitá and Asunción. López fought on in the hills and forests of the interior with ever younger and older recruits until Brazilian soldiers killed him at Cerro Corá on 1 March 1870. Paraguay lost the lands it disputed with Brazil and Argentina and a large part of its population, by estimates that range from under a fifth to more than half; Brazil lost about 50,000 dead."
+countries: [py, br, ar, uy]
+sides:
+  - id: py
+    name: Paraguay
+    polities: [paraguay]
+    ink: red
+    moves: Paraguayan moves
+    success: Paraguayan success
+  - id: al
+    name: Triple Alliance (Brazil, Argentina and Uruguay)
+    polities: [brazil, argentina, uruguay, uruguay-colorados]
+    ink: green
+    moves: Allied moves
+    success: Allied success
+notes:
+  - "Names: in Paraguay the war is called the Guerra Guasu (Great War) or the War against the Triple Alliance; in Brazil the Guerra do Paraguai; in Argentina and Uruguay the Guerra de la Triple Alianza or Guerra del Paraguay."
+  - "The human cost is the most disputed question of the war. Estimates of Paraguay’s pre-war population range from about 285,000 to 450,000 or more, and estimates of its losses from about 8–18 percent (Vera Blinn Reber) to 60–69 percent (Thomas Whigham and Barbara Potthast); most victims died of disease, hunger and exhaustion rather than in battle. Brazil, which sent some 140,000–150,000 men, lost about 50,000; Argentina about 18,000 or more; Uruguay several thousand of the roughly 5,500 it sent."
+  - "Historians have long argued about the war’s causes. An older view blamed López’s ambition; a ‘revisionist’ view of the 1960s–70s blamed British interests and the allied governments; most recent historians stress the rivalries of the Platine states over Uruguay, the rivers and disputed borders, and decisions made on all sides."
+  - "Paraguay’s pre-war northern border with Brazil (the land between the Apa and Branco rivers) and its claims to Misiones and the Chaco were disputed; the map shows them only roughly."
+sources:
+  - title: Paraguayan War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Paraguayan_War
+  - title: War of the Triple Alliance (Britannica)
+    url: https://www.britannica.com/event/War-of-the-Triple-Alliance
+  - title: Treaty of the Triple Alliance (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Treaty_of_the_Triple_Alliance
+  - title: Paraguayan War casualties (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Paraguayan_War_casualties
+  - title: Francisco Solano López (Britannica)
+    url: https://www.britannica.com/biography/Francisco-Solano-Lopez
+  - title: Mato Grosso campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mato_Grosso_campaign
+  - title: Battle of Riachuelo (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Riachuelo
+  - title: Siege of Uruguaiana (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Uruguaiana
+  - title: Battle of Tuyutí (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Tuyut%C3%AD
+  - title: Battle of Curupayty (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Curupayty
+  - title: Siege of Humaitá (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Humait%C3%A1
+  - title: Battle of Acosta Ñu (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Acosta_%C3%91u
+  - title: Battle of Cerro Corá (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Cerro_Cor%C3%A1
+steps:
+  - title: The road to war
+    date: 1862 – December 1864
+    when: "1864-11-12"
+    borders: "1864-12-01"
+    countries: [py, br, uy, ar]
+    body:
+      - "Paraguay had been closed and inward-looking under the dictator José Gaspar Rodríguez de Francia, but Carlos Antonio López, who ruled from 1844, and his son Francisco Solano López, president from 1862, opened it to trade, hired European engineers, built a railway, an arsenal and shipyards, and raised the largest army in the region. Paraguay had unsettled borders with both Brazil, in the north, and Argentina, in Misiones and the Chaco, and depended on the rivers through Argentina for its trade. Solano López sought a voice in the affairs of the Río de la Plata and courted Uruguay’s Blanco government as an ally against its larger neighbours."
+      - "In 1864 Brazil, backing the Colorado rebel Venancio Flores, sent an ultimatum to Uruguay’s Blanco government. López warned Rio de Janeiro on 30 August that he would regard a Brazilian occupation of Uruguay as an attack on the balance of power. When Brazilian troops crossed into Uruguay in October, he struck: on 12 November 1864 the Paraguayan gunboat Tacuarí overtook the Brazilian river steamer Marquês de Olinda, on its way upriver to Mato Grosso with the province’s new president aboard, and brought it back to Asunción. Paraguay broke off relations with Brazil, while Brazilian forces went on to besiege Paysandú in Uruguay."
+    facts:
+      - [López’s warning to Brazil, "30 August 1864"]
+      - [Brazilian invasion of Uruguay, "October 1864"]
+      - [Seizure of the Marquês de Olinda, "12 November 1864"]
+    markers:
+      - kind: capital
+        side: py
+        name: Asunción
+        date: 12 November 1864
+        text: The Marquês de Olinda was brought here after its seizure; its passengers, including the president of Mato Grosso, were held prisoner.
+        lonlat: [-57.635, -25.282]
+      - kind: siege
+        side: al
+        name: Paysandú
+        date: December 1864 – 2 January 1865
+        text: Brazilian forces and Flores’s Colorados besieged and stormed the Blanco stronghold during the Uruguayan War.
+        lonlat: [-58.08, -32.32]
+      - kind: capital
+        side: al
+        name: Montevideo
+        date: 1864–1865
+        text: Seat of the Blanco government, which fell to Flores and Brazil in February 1865.
+        lonlat: [-56.19, -34.90]
+    arrows:
+      - side: al
+        label: Brazilian army in Uruguay
+        via: [[-57.10, -30.00], [-57.60, -31.00], [-58.00, -32.20]]
+  - title: The invasion of Mato Grosso
+    date: December 1864 – 1868
+    when: "1864-12-14"
+    borders: "1865-01-15"
+    countries: [py, br]
+    body:
+      - "On 14 December 1864 López sent two forces against the thinly held Brazilian province of Mato Grosso. Colonel Vicente Barrios sailed up the Paraguay River with some 3,200 men; on 27–28 December he attacked Fort Coimbra, whose small garrison held out for two days and then slipped away by night, and on 3 January 1865 his troops took the river town of Corumbá, where they took a large haul of arms and supplies. Colonel Francisco Isidoro Resquín marched overland with some 3,000–4,000 men, mostly cavalry. At the military colony of Dourados Lieutenant Antônio João Ribeiro and his handful of soldiers were killed resisting on 29 December, and the Paraguayans went on to take Nioaque and Miranda."
+      - "The invaders carried off cattle, arms and people, and the Paraguayans held the south of the province for three years, but López did not push on to the capital, Cuiabá, and sent most of his strength south. A Brazilian relief column, which marched more than 2,000 km from São Paulo and Minas Gerais and lost many men to disease, invaded northern Paraguay in 1867 but was forced into the costly Retreat of Laguna; in June 1867 Brazilian troops briefly retook Corumbá. The Paraguayans withdrew from Mato Grosso in 1868, as their army was drawn back to defend Paraguay itself."
+    facts:
+      - [Invasion begins, "14 December 1864"]
+      - [Fort Coimbra, "27–28 December 1864"]
+      - [Corumbá taken, "3 January 1865"]
+      - [Paraguayan forces, "about 7,000–8,000 (estimates)"]
+    markers:
+      - kind: taken
+        side: py
+        name: Fort Coimbra
+        date: 27–28 December 1864
+        text: The Brazilian fort on the Paraguay River held out for two days, then its garrison escaped by night.
+        lonlat: [-57.79, -19.92]
+      - kind: taken
+        side: py
+        name: Corumbá
+        date: 3 January 1865
+        text: The river town was taken without resistance, with its stores of arms.
+        lonlat: [-57.65, -19.01]
+      - kind: battle
+        side: py
+        name: Dourados
+        date: 29 December 1864
+        text: Lieutenant Antônio João Ribeiro and his small garrison of the military colony were killed resisting the invaders.
+        lonlat: [-55.95, -22.19]
+      - kind: taken
+        side: py
+        name: Nioaque
+        date: January 1865
+        text: Taken by Resquín’s column.
+        lonlat: [-55.83, -21.14]
+      - kind: taken
+        side: py
+        name: Miranda
+        date: January 1865
+        text: Taken by Resquín’s column.
+        lonlat: [-56.38, -20.24]
+      - kind: capital
+        side: py
+        name: Concepción
+        date: December 1864
+        text: The northern river port from which both Paraguayan columns set out.
+        lonlat: [-57.43, -23.40]
+    arrows:
+      - side: py
+        label: Barrios
+        phase: 1
+        via: [[-57.43, -23.40], [-57.85, -22.00], [-57.87, -21.04], [-57.80, -19.95], [-57.66, -19.05]]
+      - side: py
+        label: Resquín
+        phase: 1
+        via: [[-57.40, -23.30], [-56.60, -22.60], [-55.95, -22.19], [-55.83, -21.14], [-56.35, -20.26]]
+    areas:
+      - style: occupied
+        side: py
+        label: Southern Mato Grosso, occupied by Paraguay 1865–1868
+        polygon: [[-58.10, -18.80], [-57.20, -18.80], [-56.10, -19.80], [-55.30, -21.00], [-55.40, -22.30], [-56.30, -22.20], [-57.95, -22.08], [-57.95, -20.50]]
+  - title: Corrientes and the Triple Alliance
+    date: March – May 1865
+    when: "1865-04-13"
+    borders: "1865-05-01"
+    countries: [py, ar, br, uy]
+    body:
+      - "To reach Brazil’s southern province of Rio Grande do Sul and Uruguay, where the Blancos had just fallen, López asked Argentina’s president Bartolomé Mitre for leave to march across the Argentine province of Corrientes. Mitre refused, and on 18 March 1865 the Paraguayan congress declared war on Argentina. On 13 April Paraguayan ships attacked the port of Corrientes and seized two Argentine steamers, and the next day troops landed and occupied the city, where they set up a junta of local sympathisers. A column of about 25,000 men under General Wenceslao Robles advanced south along the Paraná towards Goya, while a second force gathered at Encarnación for the march down the Uruguay."
+      - "The attack brought Argentina into the war on Brazil’s side, though many Argentines, especially in the interior and in Entre Ríos, sympathised more with Paraguay than with Brazil. On 1 May 1865 Brazil, Argentina and Uruguay, now ruled by Flores, signed the Treaty of the Triple Alliance in Buenos Aires. They pledged not to make peace until López was removed, and in secret clauses divided the lands Paraguay disputed with them: Argentina was to have the Chaco up to Bahía Negra and Misiones, Brazil the land up to the Apa. When Britain published the treaty in 1866, it caused outrage across Latin America. Mitre was named commander of the allied armies."
+    facts:
+      - [Paraguay declares war on Argentina, "18 March 1865"]
+      - [Corrientes occupied, "14 April 1865"]
+      - [Treaty of the Triple Alliance, "1 May 1865"]
+    markers:
+      - kind: taken
+        side: py
+        name: Corrientes
+        date: 13–14 April 1865
+        text: Paraguayan ships seized two Argentine steamers in the port, and troops occupied the city the next day.
+        lonlat: [-58.83, -27.47]
+      - kind: taken
+        side: py
+        name: Bella Vista
+        date: May 1865
+        text: Robles’s column advanced along the Paraná through Empedrado and Bella Vista.
+        lonlat: [-59.05, -28.51]
+      - kind: event
+        side: py
+        name: Goya
+        date: June 1865
+        text: The southernmost point of Robles’s advance down the Paraná.
+        lonlat: [-59.26, -29.14]
+      - kind: event
+        side: py
+        name: Encarnación
+        date: April–May 1865
+        text: The second Paraguayan army, under Antonio de la Cruz Estigarribia, gathered here for the march down the Uruguay.
+        lonlat: [-55.87, -27.33]
+    arrows:
+      - side: py
+        label: Robles
+        phase: 1
+        via: [[-58.62, -27.28], [-58.83, -27.50], [-58.82, -27.95], [-59.05, -28.51], [-59.20, -29.05]]
+    areas:
+      - style: occupied
+        side: py
+        label: Western Corrientes, occupied by Paraguay in 1865
+        polygon: [[-58.95, -27.25], [-57.80, -27.35], [-58.10, -28.30], [-58.90, -29.20], [-59.60, -29.20], [-59.10, -28.00]]
+  - title: Riachuelo
+    date: 11 June 1865
+    when: "1865-06-11"
+    borders: "1865-06-11"
+    countries: [py, br, ar]
+    view:
+      center: [-58.80, -27.52]
+      size: [60, 50]
+    body:
+      - "A Brazilian squadron of nine steamships under Admiral Francisco Manuel Barroso da Silva lay in the Paraná below Corrientes, cutting the Paraguayan army’s river link with home. López ordered his fleet to destroy it. Before dawn on 11 June 1865 Captain Pedro Ignacio Meza came down the river with eight steamers towing six flat gun barges (chatas), while artillery waited on the bluffs at the mouth of the Riachuelo stream. The Paraguayans lost the advantage of surprise through delays, swept past the Brazilian ships and turned back to attack them in the narrow channel."
+      - "In a battle of several hours Barroso, aboard the Amazonas, rammed and sank Paraguayan steamers one after another. Four Paraguayan ships and most of the chatas were sunk or captured, and Meza was mortally wounded; the Brazilians lost the Jequitinhonha, which ran aground under the shore batteries. The Paraguayan navy never recovered, and from then on the allies controlled the rivers, which decided the course of the war: the Paraguayan armies in Argentina and Brazil could no longer be supplied by water."
+    facts:
+      - [Battle of Riachuelo, "11 June 1865, Brazilian victory"]
+      - [Brazilian squadron, "9 steamships under Barroso"]
+      - [Paraguayan squadron, "8 steamers and 6 chatas under Meza"]
+    markers:
+      - kind: naval
+        side: al
+        name: Riachuelo
+        date: 11 June 1865
+        text: Barroso’s squadron destroyed the Paraguayan fleet near the mouth of the Riachuelo.
+        lonlat: [-58.84, -27.56]
+      - kind: held
+        side: py
+        name: Corrientes
+        date: April–October 1865
+        text: Occupied by the Paraguayan army.
+        lonlat: [-58.83, -27.47]
+        lp: l
+    arrows:
+      - side: py
+        label: Meza’s squadron
+        via: [[-58.70, -27.33], [-58.78, -27.42], [-58.82, -27.49], [-58.84, -27.55]]
+  - title: Uruguaiana and the retreat from Corrientes
+    date: May – November 1865
+    when: "1865-06-10"
+    borders: "1865-09-18"
+    countries: [py, br, ar, uy]
+    body:
+      - "In May 1865 Lieutenant Colonel Antonio de la Cruz Estigarribia led some 12,000 men from Encarnación down the Uruguay River. He crossed into Rio Grande do Sul and took São Borja on 10 June and Itaqui in July, and on 5 August occupied the town of Uruguaiana, while a detachment of about 3,000 under Major Pedro Duarte marched down the Argentine bank. Allied forces converged on them. On 17 August Venancio Flores, with Uruguayan, Argentine and Brazilian troops, destroyed Duarte’s detachment at Yatay, across the river from Uruguaiana; most of the Paraguayans were killed or captured."
+      - "Estigarribia, cut off and short of food, was besieged in Uruguaiana by an allied army of some 17,000 men. Emperor Pedro II came to the camp, as did Mitre and Flores, and on 18 September 1865 Estigarribia surrendered with about 5,500 men; many of the prisoners were drafted into the allied armies. With the southern army lost and the river closed, López ordered Robles’s army out of Corrientes. In October and November 1865 it withdrew north, driving off great herds of cattle, and crossed back into Paraguay at Paso de la Patria. Robles, accused of failure and disloyalty, was later shot."
+    facts:
+      - [São Borja taken, "10 June 1865"]
+      - [Battle of Yatay, "17 August 1865"]
+      - [Surrender of Uruguaiana, "18 September 1865"]
+      - [Paraguayans leave Corrientes, "October–November 1865"]
+    markers:
+      - kind: taken
+        side: py
+        name: São Borja
+        date: 10 June 1865
+        text: The first Brazilian town taken by Estigarribia’s army.
+        lonlat: [-56.00, -28.66]
+      - kind: taken
+        side: py
+        name: Itaqui
+        date: July 1865
+        text: Taken by Estigarribia as he advanced down the Uruguay.
+        lonlat: [-56.55, -29.12]
+      - kind: battle
+        side: al
+        name: Yatay
+        date: 17 August 1865
+        text: Flores destroyed Duarte’s detachment on the Argentine bank of the Uruguay.
+        lonlat: [-57.15, -29.66]
+        lp: l
+      - kind: siege
+        side: al
+        name: Uruguaiana
+        date: 5 August – 18 September 1865
+        text: Estigarribia surrendered with about 5,500 men in the presence of Pedro II, Mitre and Flores.
+        lonlat: [-57.09, -29.76]
+      - kind: event
+        side: py
+        name: Paso de la Patria
+        date: October–November 1865
+        text: Robles’s army crossed back into Paraguay here.
+        lonlat: [-58.57, -27.32]
+    arrows:
+      - side: py
+        label: Estigarribia
+        phase: 1
+        via: [[-55.87, -27.33], [-55.95, -28.00], [-56.00, -28.66], [-56.55, -29.12], [-57.05, -29.72]]
+      - side: py
+        label: Duarte
+        phase: 1
+        via: [[-56.05, -28.55], [-56.55, -29.00], [-57.12, -29.64]]
+      - side: al
+        label: Flores
+        phase: 2
+        via: [[-58.03, -31.40], [-57.70, -30.60], [-57.20, -29.70]]
+      - side: py
+        label: Retreat from Corrientes
+        phase: 3
+        via: [[-59.10, -28.80], [-58.85, -28.00], [-58.75, -27.55], [-58.58, -27.30]]
+  - title: The invasion of Paraguay and Tuyutí
+    date: April – May 1866
+    when: "1866-04-16"
+    borders: "1866-05-24"
+    countries: [py, br, ar, uy]
+    view:
+      center: [-58.55, -27.24]
+      size: [60, 50]
+    body:
+      - "The allies spent the winter of 1865–1866 assembling an army of some 50,000 men around Corrientes, most of them Brazilian, while López fortified the south-western corner of Paraguay, where the Paraguay River joins the Paraná, a land of marshes, lagoons and thick scrub guarded by the fortress of Humaitá. On 16 April 1866 the allies crossed the Paraná near the confluence, with the Brazilian general Manuel Luís Osório among the first ashore, and the Paraguayans abandoned the fort of Itapirú. On 2 May Colonel José Eduvigis Díaz fell on Flores’s vanguard at Estero Bellaco, overran its camp and took its guns before being driven back with heavy losses."
+      - "On 24 May 1866 López threw some 24,000–26,000 men against the allied army of some 32,000–35,000 in its camp at Tuyutí, in the largest battle ever fought in South America. The Paraguayans, attacking in columns through the marshes, were cut down by the allied artillery and infantry in about five hours of fighting. Paraguay lost some 6,000 killed and about as many wounded, the allies about 4,000 killed and wounded. López’s army never recovered its strength, but the allies, weakened by losses and disease, did not follow up, and the war settled into trench warfare before Humaitá."
+    facts:
+      - [Allied crossing of the Paraná, "16 April 1866"]
+      - [Battle of Estero Bellaco, "2 May 1866"]
+      - [First Battle of Tuyutí, "24 May 1866"]
+      - [Losses at Tuyutí, "about 12,000–13,000 Paraguayan and 4,000 allied killed and wounded (estimates)"]
+    markers:
+      - kind: event
+        side: al
+        name: Paso de la Patria
+        date: April 1866
+        text: The allied army gathered here and crossed the Paraná into Paraguay.
+        lonlat: [-58.57, -27.32]
+      - kind: taken
+        side: al
+        name: Itapirú
+        date: April 1866
+        text: The small Paraguayan fort guarding the river crossing, abandoned after the allied landing.
+        lonlat: [-58.61, -27.29]
+        lp: l
+      - kind: battle
+        side: al
+        name: Estero Bellaco
+        date: 2 May 1866
+        text: Díaz surprised Flores’s vanguard, but was driven back with heavy losses.
+        lonlat: [-58.53, -27.25]
+      - kind: battle
+        side: al
+        name: Tuyutí
+        date: 24 May 1866
+        text: The Paraguayan attack on the allied camp failed with enormous losses, in the largest battle in South American history.
+        lonlat: [-58.55, -27.20]
+        lp: l
+      - kind: held
+        side: py
+        name: Paso Pucú
+        date: 1866–1867
+        text: López’s headquarters behind the lines of Humaitá.
+        lonlat: [-58.51, -27.15]
+    arrows:
+      - side: al
+        label: Allied crossing
+        phase: 1
+        via: [[-58.57, -27.33], [-58.61, -27.31], [-58.62, -27.28], [-58.58, -27.26]]
+      - side: al
+        label: Allied advance
+        phase: 2
+        via: [[-58.58, -27.26], [-58.55, -27.24], [-58.55, -27.21]]
+      - side: py
+        label: López’s attack
+        phase: 3
+        via: [[-58.51, -27.15], [-58.52, -27.18], [-58.54, -27.20]]
+  - title: Curuzú and Curupayty
+    date: July – September 1866
+    when: "1866-09-03"
+    borders: "1866-09-22"
+    countries: [py, br, ar, uy]
+    view:
+      center: [-58.55, -27.14]
+      size: [50, 44]
+    body:
+      - "After bloody but indecisive fighting at Boquerón and Sauce in July, the allies tried to turn the Paraguayan lines from the river. The Brazilian II Corps under the Baron of Porto Alegre, carried up the Paraguay by the fleet, stormed the battery of Curuzú on 3 September 1866, after the ironclad Rio de Janeiro had been sunk by Paraguayan mines. On 12 September López met Mitre between the lines at Yataytí Corá and offered peace; Mitre, bound by the alliance treaty, insisted that López must go, and the talks failed."
+      - "The Paraguayans used the pause to dig a new line of trenches at Curupayty, the next battery upriver, laid out by the British engineer George Thompson and held by about 5,000 men under Díaz. On 22 September some 20,000 Argentine and Brazilian troops attacked across open, marshy ground after a naval bombardment that did little harm. They were mown down before the ditches and abatis: the allies lost about 4,000 killed and wounded, some estimates say far more, the Paraguayans fewer than 100 killed. Curupayty was Paraguay’s greatest victory; it stopped the allied offensive for a year and led to bitter recriminations among the allies."
+    facts:
+      - [Curuzú taken, "3 September 1866"]
+      - [Meeting at Yataytí Corá, "12 September 1866"]
+      - [Battle of Curupayty, "22 September 1866, Paraguayan victory"]
+      - [Allied losses at Curupayty, "about 4,000 killed and wounded (estimates vary)"]
+    markers:
+      - kind: taken
+        side: al
+        name: Curuzú
+        date: 3 September 1866
+        text: The riverside battery was stormed by the Brazilian II Corps under Porto Alegre.
+        lonlat: [-58.60, -27.16]
+        lp: l
+      - kind: battle
+        side: py
+        name: Curupayty
+        date: 22 September 1866
+        text: The allied assault on the Paraguayan trenches was repulsed with very heavy losses.
+        lonlat: [-58.57, -27.11]
+        lp: l
+      - kind: event
+        side: none
+        name: Yataytí Corá
+        date: 12 September 1866
+        text: López and Mitre met between the lines; López’s peace offer failed when Mitre demanded his departure.
+        lonlat: [-58.50, -27.18]
+      - kind: held
+        side: py
+        name: Humaitá
+        date: 1866
+        text: The river fortress at the heart of the Paraguayan defences.
+        lonlat: [-58.50, -27.07]
+    arrows:
+      - side: al
+        label: Porto Alegre
+        phase: 1
+        via: [[-58.62, -27.27], [-58.62, -27.21], [-58.60, -27.17]]
+      - side: al
+        label: Assault on Curupayty
+        phase: 2
+        via: [[-58.60, -27.16], [-58.59, -27.14], [-58.575, -27.12]]
+  - title: The fall of Humaitá
+    date: 1867 – August 1868
+    when: "1867-07-22"
+    borders: "1868-08-05"
+    countries: [py, br, ar, uy]
+    view:
+      center: [-58.46, -27.08]
+      size: [60, 50]
+    body:
+      - "After Curupayty the Brazilian marshal the Marquis (later Duke) of Caxias took command of the Brazilian forces, and from 1868 of all the allied armies, as Mitre returned to Argentina to face provincial risings against the war. Caxias rebuilt an army ravaged by cholera, and from July 1867 marched around the eastern flank of the Paraguayan lines to Tuyú-Cué. In November his troops took Tayí on the river above Humaitá, cutting its road link with Asunción; a Paraguayan raid on the allied base at Tuyutí on 3 November was beaten off after plundering the camp."
+      - "Before dawn on 19 February 1868 six Brazilian ironclads ran past the batteries of Humaitá, and three of them steamed on to shell Asunción, which López ordered evacuated; the government moved to Luque. López slipped out of Humaitá through the Chaco and made a new line on the Tebicuary River. The garrison held out for months on dwindling rations, then crossed the river by night on 24–25 July, and the last of it, some 1,300 starving men under Colonel Francisco Martínez, surrendered on 5 August 1868. At his camp at San Fernando López, convinced of a conspiracy against him, had hundreds of people tortured and executed in 1868, among them his brother Benigno, his foreign minister José Berges and Bishop Manuel Antonio Palacios."
+    facts:
+      - [Caxias’s flank march to Tuyú-Cué, "from 22 July 1867"]
+      - [Second Battle of Tuyutí, "3 November 1867"]
+      - [Passage of Humaitá, "19 February 1868"]
+      - [Humaitá’s garrison surrenders, "5 August 1868"]
+    markers:
+      - kind: taken
+        side: al
+        name: Humaitá
+        date: 19 February – 5 August 1868
+        text: Six Brazilian ironclads ran past the fortress in February; the garrison abandoned it in July and surrendered in August.
+        lonlat: [-58.50, -27.07]
+        lp: l
+      - kind: taken
+        side: al
+        name: Tayí
+        date: 2 November 1867
+        text: Caxias’s troops reached the river above Humaitá, cutting it off by land from Asunción.
+        lonlat: [-58.43, -26.98]
+      - kind: event
+        side: al
+        name: Tuyú-Cué
+        date: from July 1867
+        text: Caxias’s new headquarters after the march around the Paraguayan flank.
+        lonlat: [-58.38, -27.10]
+      - kind: battle
+        side: al
+        name: Tuyutí
+        date: 3 November 1867
+        text: A Paraguayan raid overran and plundered part of the allied base before it was driven out.
+        lonlat: [-58.55, -27.20]
+        lp: l
+    arrows:
+      - side: al
+        label: Caxias
+        phase: 1
+        via: [[-58.53, -27.22], [-58.45, -27.20], [-58.39, -27.14], [-58.38, -27.10]]
+      - side: al
+        phase: 2
+        via: [[-58.38, -27.10], [-58.40, -27.03], [-58.43, -26.99]]
+      - side: al
+        label: Ironclads
+        phase: 3
+        via: [[-58.57, -27.11], [-58.51, -27.08], [-58.49, -27.04], [-58.45, -26.99]]
+  - title: The Dezembrada
+    date: December 1868
+    when: "1868-12-05"
+    borders: "1868-12-30"
+    countries: [py, br, ar, uy]
+    view:
+      center: [-57.56, -25.50]
+      size: [56, 50]
+    body:
+      - "López fell back to a line along the Pikysyry stream south of Asunción, anchored on the batteries of Angostura on the river. Rather than attack it, Caxias had his engineers build a road of logs some 11 km long through the swamps of the Chaco on the far bank, and in early December 1868 the fleet ferried his army back across the river at San Antonio, behind the Paraguayan line. On 6 December the Brazilians forced the bridge over the Itororó against General Bernardino Caballero, and on 11 December they destroyed Caballero’s force at Avay, where few Paraguayans escaped death or capture."
+      - "From 21 to 27 December the allies attacked López’s last army in its positions at Lomas Valentinas (Itá Ybaté), in a week of fighting that left the Paraguayan force destroyed; López escaped with a small escort to Cerro León in the hills. On 30 December the garrison of Angostura, well over a thousand men with George Thompson among their officers, surrendered. Paraguay’s regular army had ceased to exist, and the road to Asunción lay open. The month of battles is known in Brazil as the Dezembrada; it cost both sides thousands of dead."
+    facts:
+      - [Battle of Itororó, "6 December 1868"]
+      - [Battle of Avay, "11 December 1868"]
+      - [Battle of Lomas Valentinas, "21–27 December 1868"]
+      - [Angostura surrenders, "30 December 1868"]
+    markers:
+      - kind: event
+        side: al
+        name: San Antonio
+        date: 5 December 1868
+        text: Caxias’s army landed here behind the Paraguayan lines after marching through the Chaco.
+        lonlat: [-57.56, -25.40]
+        lp: l
+      - kind: battle
+        side: al
+        name: Itororó
+        date: 6 December 1868
+        text: The Brazilians forced the bridge over the Itororó stream after a bloody fight.
+        lonlat: [-57.50, -25.44]
+      - kind: battle
+        side: al
+        name: Avay
+        date: 11 December 1868
+        text: Caballero’s force was destroyed in a rainstorm.
+        lonlat: [-57.52, -25.49]
+      - kind: battle
+        side: al
+        name: Lomas Valentinas
+        date: 21–27 December 1868
+        text: López’s last army was destroyed; he escaped to Cerro León.
+        lonlat: [-57.52, -25.59]
+      - kind: taken
+        side: al
+        name: Angostura
+        date: 30 December 1868
+        text: The river batteries at the end of the Pikysyry line surrendered with their garrison.
+        lonlat: [-57.59, -25.55]
+        lp: l
+    arrows:
+      - side: al
+        label: Chaco road
+        phase: 1
+        via: [[-57.70, -25.72], [-57.68, -25.60], [-57.63, -25.47], [-57.58, -25.41]]
+      - side: al
+        label: Caxias
+        phase: 2
+        via: [[-57.56, -25.40], [-57.50, -25.44], [-57.52, -25.49], [-57.52, -25.57]]
+  - title: Asunción and the campaign of the Cordillera
+    date: January – August 1869
+    when: "1869-01-01"
+    borders: "1869-08-16"
+    countries: [py, br, ar, uy]
+    body:
+      - "Allied troops entered the deserted capital, Asunción, on 1 January 1869, and in the following days it was looted. Caxias declared the war over and went home, but López, from the hills of the Cordillera east of Asunción, raised a new army of some 12,000–13,000 men, many of them boys and old men, with a new capital at Piribebuy and an arsenal at Caacupé. In August 1869 the allies, under Emperor Pedro II’s son-in-law, Gaston d’Orléans, Count of Eu, set up a provisional government of Paraguayans opposed to López in Asunción and attacked the Cordillera."
+      - "On 12 August Brazilian troops stormed Piribebuy, defended by about 1,600 men under Pedro Pablo Caballero; after the Brazilian general João Manuel Mena Barreto was killed, many of the defenders and the wounded were killed, and the town’s hospital was burned, events that Paraguayan and Brazilian accounts describe very differently. On 16 August, at Acosta Ñu (Campo Grande), a Paraguayan rearguard of some 3,500 to 6,000 (estimates vary), many of them children, some with false beards to look older, fought the allied army for most of a day and was destroyed. Paraguay remembers the battle each 16 August as Children’s Day."
+    facts:
+      - [Allies enter Asunción, "1 January 1869"]
+      - [Provisional government formed, "15 August 1869"]
+      - [Piribebuy stormed, "12 August 1869"]
+      - [Battle of Acosta Ñu, "16 August 1869"]
+    markers:
+      - kind: taken
+        side: al
+        name: Asunción
+        date: 1 January 1869
+        text: Entered by the allies and looted; from August the seat of a provisional government under allied occupation.
+        lonlat: [-57.635, -25.282]
+      - kind: taken
+        side: al
+        name: Piribebuy
+        date: 12 August 1869
+        text: López’s last capital, stormed by the Brazilians under the Count of Eu.
+        lonlat: [-57.05, -25.48]
+        lp: b
+      - kind: battle
+        side: al
+        name: Acosta Ñu
+        date: 16 August 1869
+        text: A Paraguayan rearguard made up largely of children and old men was destroyed.
+        lonlat: [-56.96, -25.40]
+      - kind: event
+        side: py
+        name: Caacupé
+        date: 1869
+        text: Site of López’s arsenal in the Cordillera.
+        lonlat: [-57.14, -25.39]
+        lp: l
+    arrows:
+      - side: al
+        label: Count of Eu
+        phase: 1
+        via: [[-57.48, -25.27], [-57.30, -25.45], [-57.15, -25.55], [-57.05, -25.49]]
+      - side: py
+        label: López
+        phase: 2
+        via: [[-57.14, -25.39], [-57.00, -25.33], [-56.95, -25.25], [-56.70, -25.00]]
+  - title: Cerro Corá
+    date: August 1869 – 1 March 1870
+    when: "1870-03-01"
+    borders: "1870-03-01"
+    countries: [py, br]
+    body:
+      - "López retreated north and east through Caraguatay, San Estanislao and Curuguaty into the forests of the north-east, followed by a dwindling train of soldiers, women and children, many of whom died of hunger and exhaustion on the march. Brazilian columns pursued him. In February 1870 he reached Cerro Corá, a valley in the hills of Amambay by the Aquidabán-niguí stream, with a few hundred followers, among them his partner Elisa Lynch and their children; the remnant of his army numbered perhaps 400 to 500 men, many of them sick or starving."
+      - "On 1 March 1870 a Brazilian force under General José Antônio Correia da Câmara surprised the camp. López, wounded by a lance and a sword, was shot dead by the stream after refusing to surrender; his last words are reported as “I die with my country” (Muero con mi patria). His fifteen-year-old son Juan Francisco and Vice President Domingo Francisco Sánchez were also killed. Elisa Lynch buried them with her own hands and was deported to Europe. The war was over."
+    facts:
+      - [Death of López, "1 March 1870"]
+      - [Brazilian commander, "José Antônio Correia da Câmara"]
+    markers:
+      - kind: battle
+        side: al
+        name: Cerro Corá
+        date: 1 March 1870
+        text: Brazilian troops overran López’s last camp; López was killed by the Aquidabán-niguí.
+        lonlat: [-56.03, -22.65]
+      - kind: event
+        side: py
+        name: Curuguaty
+        date: December 1869
+        text: López made a halt here on his way to the north-east.
+        lonlat: [-55.71, -24.48]
+      - kind: event
+        side: py
+        name: San Estanislao
+        date: late 1869
+        text: On López’s route north.
+        lonlat: [-56.43, -24.65]
+    arrows:
+      - side: py
+        label: López
+        phase: 1
+        via: [[-56.95, -25.25], [-56.43, -24.65], [-55.71, -24.48], [-55.90, -23.50], [-56.03, -22.70]]
+      - side: al
+        label: Câmara
+        phase: 2
+        via: [[-57.43, -23.40], [-56.90, -23.10], [-56.40, -22.80], [-56.06, -22.66]]
+  - title: The peace and the cost
+    date: 1870 – 1878
+    when: "1870-06-20"
+    borders: "1876-02-03"
+    countries: [py, br, ar, uy]
+    body:
+      - "A preliminary peace was signed on 20 June 1870, and Paraguay, under a new constitution and allied tutelage, made separate treaties with the victors. By the Loizaga–Cotegipe Treaty of 9 January 1872 Brazil got the land between the Apa and the Branco rivers that it had claimed before the war. Argentina, at odds with Brazil over the spoils, received Misiones and the Chaco between the Bermejo and the Pilcomayo by the Machaín–Irigoyen Treaty of 3 February 1876; the Chaco between the Pilcomayo and the Verde was referred to the arbitration of US President Rutherford B. Hayes, who awarded it to Paraguay in 1878. Brazilian troops stayed in Paraguay until 1876. Paraguay was saddled with war debts that were never paid and later cancelled."
+      - "The cost to Paraguay was catastrophic. Estimates of its losses range from under a fifth to well over half of its people, with men of military age most heavily hit, so that the post-war population was overwhelmingly female; most died of disease, hunger and exhaustion rather than in battle. The economy was ruined, and much public land was sold off to pay debts. For Brazil the war brought prestige but also debt, and it strengthened the army, which overthrew the monarchy in 1889; in Argentina it helped consolidate the national state under Buenos Aires. In Paraguay, López was long condemned and later, from the 1930s, rehabilitated as a national hero."
+    facts:
+      - [Preliminary peace, "20 June 1870"]
+      - [Loizaga–Cotegipe Treaty with Brazil, "9 January 1872"]
+      - [Machaín–Irigoyen Treaty with Argentina, "3 February 1876"]
+      - [Hayes award of the northern Chaco to Paraguay, "12 November 1878"]
+    markers:
+      - kind: treaty
+        side: none
+        name: Asunción
+        date: 1870–1876
+        text: Seat of Paraguay’s post-war governments, under Brazilian and Argentine occupation until 1876.
+        lonlat: [-57.635, -25.282]
+      - kind: treaty
+        side: none
+        name: Villa Occidental (Villa Hayes)
+        date: 1878
+        text: Held by Argentina until the Hayes award gave the northern Chaco to Paraguay; the town was renamed in Hayes’s honour.
+        lonlat: [-57.53, -25.09]
+    areas:
+      - style: gained
+        side: al
+        label: Gained by Brazil (between the Apa and the Branco), 1872
+        polygon: [[-57.95, -22.08], [-56.90, -22.25], [-55.85, -22.20], [-55.60, -21.40], [-56.40, -21.10], [-57.85, -21.15]]
+      - style: gained
+        side: al
+        label: Gained by Argentina (Misiones and the central Chaco), 1876
+        atoms: [AR-N, AR-P]
+      - style: contested
+        side: py
+        label: Chaco between the Pilcomayo and the Verde, awarded to Paraguay in 1878
+        atoms: [PY-15]

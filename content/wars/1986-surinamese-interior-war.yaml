@@ -1,0 +1,155 @@
+id: surinamese-interior-war
+name: Surinamese Interior War
+start: "1986-07-22"
+end: "1992-08-08"
+tier: B
+summary: "The guerrilla war in the forests of eastern Suriname between the military regime of Dési Bouterse and the Jungle Commando, a rebel group of Maroons led by Ronnie Brunswijk, a former bodyguard of Bouterse. Maroons, the descendants of Africans who had escaped slavery and won autonomy in the interior in the 18th century, resented the military government that had ruled since the coup of 1980. The war began on 22 July 1986, when Brunswijk’s men captured an army checkpoint at Stolkertsijver and attacked the barracks at Albina. The army answered with attacks on Maroon villages: on 29 November 1986 soldiers killed at least 39 people, most of them women and children, at Moiwana, and some 7,000 to 10,000 people fled across the Marowijne River to French Guiana. The rebels cut the roads, raided the bauxite town of Moengo and in 1989 briefly seized the Afobaka dam. After elections restored a civilian government, the Kourou Accord of July 1989 promised peace, but the army opposed it, and an Indigenous militia, Tucayana Amazonas, took up arms against it. Bouterse ousted the civilian government in December 1990; after new elections, the government of Ronald Venetiaan signed a final peace agreement with the Jungle Commando and Tucayana Amazonas on 8 August 1992. Several hundred people were killed."
+countries: [sr, fr]
+sides:
+  - id: sr
+    name: Suriname (the National Army of Dési Bouterse and the governments of 1986–1992)
+    polities: [suriname]
+    ink: blue
+    moves: Army moves
+    success: Army success
+  - id: jc
+    name: Jungle Commando (Surinamese Liberation Army)
+    polities: [jungle-commando]
+    ink: green
+    moves: Jungle Commando moves
+    success: Jungle Commando success
+  - id: tuc
+    name: Tucayana Amazonas (from 1989)
+    polities: [tucayana-amazonas]
+    ink: teal
+    moves: Tucayana Amazonas moves
+    success: Tucayana Amazonas success
+notes:
+  - "Casualty figures are uncertain: at least 300 civilians and some dozens of Jungle Commando fighters are estimated to have been killed. The Inter-American Court of Human Rights, in Moiwana Community v. Suriname (2005), found that at least 39 villagers were killed at Moiwana and ordered Suriname to make reparations; other accounts give 35 to over 40 dead."
+  - "The Jungle Commando began with a few dozen fighters and remained a small force; its support came mainly from the Ndyuka and other Maroon peoples of eastern Suriname. Brunswijk later entered politics and became vice-president of Suriname in 2020."
+sources:
+  - title: Surinamese Interior War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Surinamese_Interior_War
+  - title: Moiwana massacre (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Moiwana_massacre
+  - title: Ronnie Brunswijk (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ronnie_Brunswijk
+  - title: "Moiwana Community v. Suriname, judgment of 15 June 2005 (Inter-American Court of Human Rights)"
+    url: https://www.corteidh.or.cr/docs/casos/articulos/seriec_124_ing.pdf
+steps:
+  - title: Brunswijk’s rising and the Moiwana massacre
+    date: July 1986 – 1988
+    when: "1986-11-29"
+    borders: "1987-12-31"
+    countries: [sr, fr]
+    view:
+      center: [-54.60, 5.30]
+      size: [240, 200]
+    body:
+      - "Dési Bouterse had ruled Suriname since the sergeants’ coup of February 1980, and in December 1982 his soldiers murdered 15 leading critics of the regime in Paramaribo. Ronnie Brunswijk, a Ndyuka Maroon from Moengotapoe who had served in Bouterse’s bodyguard, fell out with him, and in 1986 began robbing banks and handing money out in Maroon villages. On 22 July 1986 his followers seized twelve soldiers at the checkpoint of Stolkertsijver and attacked the army barracks at Albina, on the border with French Guiana, in a three-hour gunfight. The Jungle Commando, as it became known, cut the East–West road and the power lines of the bauxite mines at Moengo."
+      - "The army, unable to catch the guerrillas in the forest, attacked the villages that supported them. On 29 November 1986 soldiers entered Moiwana, a Ndyuka village near Albina where Brunswijk had a house, and killed at least 39 villagers, most of them women and children, and burned the houses. Thousands of Maroons fled across the Marowijne River into French Guiana, where by the late 1980s some 7,000 to 10,000 lived in camps. Atrocities continued on both sides: soldiers detained seven Maroon men at Atjoni on 31 December 1987 and killed them, and the Jungle Commando attacked army posts and civilians it regarded as collaborators."
+      - "Under Dutch and US pressure Bouterse allowed a new constitution, approved by referendum in September 1987, and elections on 25 November 1987, which the old parties won overwhelmingly. Ramsewak Shankar became president in January 1988, but the army kept its power."
+    facts:
+      - [Attacks at Stolkertsijver and Albina, "22 July 1986"]
+      - [Moiwana massacre, "29 November 1986, at least 39 killed"]
+      - [Refugees in French Guiana, "about 7,000–10,000 (estimates)"]
+      - [Elections, "25 November 1987"]
+    markers:
+      - kind: taken
+        side: jc
+        name: Stolkertsijver
+        date: 22 July 1986
+        text: The Jungle Commando’s first action, the capture of an army checkpoint and twelve soldiers (marker approximate).
+        lonlat: [-54.68, 5.55]
+        lp: t
+      - kind: battle
+        side: jc
+        name: Albina
+        date: 22 July 1986
+        text: The Jungle Commando attacked the army barracks in the border town. Across the river, at Saint-Laurent-du-Maroni, thousands of Maroon refugees later lived in camps.
+        lonlat: [-54.05, 5.50]
+      - kind: event
+        side: sr
+        name: Moiwana
+        date: 29 November 1986
+        text: Soldiers killed at least 39 villagers, most of them women and children, and burned the village.
+        lonlat: [-54.14, 5.43]
+        lp: b
+      - kind: event
+        side: jc
+        name: Moengo
+        date: 1986–1989
+        text: The bauxite mining town, whose power lines and roads the Jungle Commando repeatedly cut.
+        lonlat: [-54.40, 5.62]
+        lp: t
+      - kind: event
+        side: sr
+        name: Atjoni
+        date: 31 December 1987
+        text: Soldiers detained seven Maroon men at the river landing and killed them a few kilometres away.
+        lonlat: [-55.08, 4.53]
+      - kind: capital
+        side: sr
+        name: Paramaribo
+        date: 1986–1988
+        text: The capital and seat of the military regime.
+        lonlat: [-55.20, 5.85]
+    arrows:
+      - side: sr
+        via: [[-55.20, 5.85], [-54.90, 5.65], [-54.40, 5.60], [-54.14, 5.45]]
+    areas:
+      - style: contested
+        side: jc
+        label: Main area of the Jungle Commando (approximate)
+        atoms: [SR-MA]
+  - title: Kourou, Tucayana Amazonas and the peace of 1992
+    date: 1989 – August 1992
+    when: "1989-07-21"
+    borders: "1992-08-08"
+    countries: [sr, fr]
+    body:
+      - "After talks with the civilian government, the Jungle Commando signed the Kourou Accord in French Guiana on 21 July 1989, approved by the National Assembly in August. It promised an amnesty and that Maroons would form a police force in the interior. Bouterse and the army rejected it. On 1 June 1989 the rebels had briefly seized the Afobaka hydroelectric dam, which supplies Paramaribo, and threatened to flood the capital before withdrawing 36 hours later."
+      - "In August 1989 an Indigenous militia, Tucayana Amazonas, led by Thomas and Hugo “Piko” Sabajo, took up arms against the accord, which it saw as favouring the Maroons at the expense of Indigenous communities. It seized the ferry at Jenny and occupied Apoera, Washabo and Bigi Poika. Opponents accused the army of arming the militia. Other armed groups formed among the Saramaka and other Maroons, some of them fighting the Jungle Commando."
+      - "On 24 December 1990 Bouterse overthrew the Shankar government in the “telephone coup”. Under international pressure elections were held again in May 1991, and Ronald Venetiaan became president. Talks resumed at Moengo and Drietabbetje in March 1991, and on 8 August 1992 the government, the army, the Jungle Commando and Tucayana Amazonas signed a peace agreement, with an amnesty and a programme to disarm the groups and develop the interior. Most refugees returned from French Guiana in the following years."
+    facts:
+      - [Afobaka dam seized, "1 June 1989"]
+      - [Kourou Accord, "21 July 1989"]
+      - [Tucayana Amazonas rising, "31 August 1989"]
+      - [Telephone coup, "24 December 1990"]
+      - [Peace agreement, "8 August 1992"]
+    markers:
+      - kind: treaty
+        name: Kourou
+        date: 21 July 1989
+        text: The Jungle Commando and the government signed the accord in French Guiana; the army rejected it.
+        lonlat: [-52.65, 5.16]
+      - kind: taken
+        side: jc
+        name: Afobaka dam
+        date: 1 June 1989
+        text: The Jungle Commando seized the dam and threatened to flood Paramaribo, then withdrew after 36 hours.
+        lonlat: [-54.99, 5.00]
+      - kind: taken
+        side: tuc
+        name: Apoera
+        date: August 1989
+        text: Tucayana Amazonas occupied the village and nearby Washabo in western Suriname.
+        lonlat: [-57.18, 5.20]
+      - kind: taken
+        side: tuc
+        name: Bigi Poika
+        date: August 1989
+        text: An Indigenous village in Para district occupied by Tucayana Amazonas (marker approximate).
+        lonlat: [-55.47, 5.33]
+        lp: l
+      - kind: treaty
+        name: Drietabbetje
+        date: March 1991
+        text: The Ndyuka village on the Tapanahony where peace talks were held; the final agreement followed on 8 August 1992.
+        lonlat: [-54.67, 4.11]
+      - kind: capital
+        side: sr
+        name: Paramaribo
+        date: 24 December 1990
+        text: Bouterse overthrew the civilian government by a telephone call, the “telephone coup”.
+        lonlat: [-55.20, 5.85]

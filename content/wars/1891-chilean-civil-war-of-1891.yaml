@@ -1,0 +1,152 @@
+id: chilean-civil-war-of-1891
+name: Chilean Civil War of 1891
+start: "1891-01-07"
+end: "1891-08-28"
+tier: B
+summary: "The war between President José Manuel Balmaceda and the Chilean Congress, which ended the strong presidency of the 1833 constitution. Balmaceda, a reforming liberal who spent the nitrate revenue won in the War of the Pacific on railways, schools and public works, quarrelled with a Congress dominated by landowners, bankers and parties that demanded ministers answerable to it. When Congress refused to pass the budget for 1891 and he decreed the old one in force, its leaders declared him deposed, and on 7 January 1891 the navy under Captain Jorge Montt sailed north with them. The army stayed loyal to the president. The Congressionalists took the nitrate provinces of Tarapacá, with their customs revenue and miners, in battles from January to March, set up a junta at Iquique and built an army trained by the German officer Emil Körner, while government torpedo boats sank the ironclad Blanco Encalada in April. On 20 August about 9,000 Congressionalist troops landed at Quintero, north of Valparaíso; they won at Concón on 21 August and destroyed the government army at Placilla on 28 August. Balmaceda took refuge in the Argentine legation and shot himself on 19 September. Between 5,000 and 10,000 people died. The victory opened Chile’s “Parliamentary Republic” (1891–1925)."
+countries: [cl]
+sides:
+  - id: cong
+    name: Congressionalists (the Junta of Iquique, the navy and the Congressional army)
+    polities: [chilean-congressionalists]
+    ink: navy
+    moves: Congressionalist moves
+    success: Congressionalist success
+  - id: bal
+    name: Balmacedists (President Balmaceda’s government and the army)
+    polities: [chile]
+    ink: red
+    moves: Balmacedist moves
+    success: Balmacedist success
+notes:
+  - "Estimates of the dead range from about 5,000 to more than 10,000; Placilla was the bloodiest battle in Chile’s history. Accounts of the Lo Cañas massacre differ on the number of victims."
+  - "The war drew in foreign powers: the Congressionalist steamer Itata loaded arms in California and was chased by the US Navy and later handed over, and the killing of two US sailors in Valparaíso in October 1891 (the Baltimore crisis) brought Chile and the United States close to war."
+sources:
+  - title: Chilean Civil War of 1891 (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Chilean_Civil_War_of_1891
+  - title: Guerra civil chilena de 1891 (Spanish Wikipedia)
+    url: https://es.wikipedia.org/wiki/Guerra_civil_chilena_de_1891
+  - title: José Manuel Balmaceda (Britannica)
+    url: https://www.britannica.com/biography/Jose-Manuel-Balmaceda
+  - title: La Guerra Civil de 1891 (Memoria Chilena, Biblioteca Nacional de Chile)
+    url: https://www.memoriachilena.gob.cl/602/w3-article-706.html
+steps:
+  - title: The fleet goes north
+    date: January–April 1891
+    when: "1891-03-07"
+    borders: "1891-04-30"
+    countries: [cl]
+    body:
+      - "On 1 January 1891, with no budget voted, Balmaceda declared the previous year’s budget in force. A majority of Congress signed an act declaring him deposed, and on 7 January the vice-president of the Senate, Waldo Silva, and the president of the Chamber, Ramón Barros Luco, went aboard the fleet at Valparaíso, which sailed north under Captain Jorge Montt. Balmaceda ruled by decree, closed opposition newspapers and enlarged the army. The Congressionalists made for Tarapacá, whose nitrate customs paid for much of the state and whose miners, angry at their conditions, were ready recruits."
+      - "Troops landed from the fleet under Colonel Estanislao del Canto took Pisagua and fought the government garrisons along the nitrate railway: at Zapiga in January, at San Francisco (Dolores) in February, and at Huara on 17 February, where Colonel Eulogio Robles defeated them. Iquique was taken by the fleet on 16 February. On 7 March the Congressionalists beat Robles at Pozo Almonte, where he was killed, and the whole north was theirs. A Junta of Government under Montt, with Silva and Barros Luco, was set up in Iquique on 12 April. On 23 April the government’s new torpedo gunboats Almirante Lynch and Almirante Condell sank the ironclad Blanco Encalada in Caldera Bay, killing about 180 men, one of the first sinkings of a large warship by a self-propelled torpedo."
+    facts:
+      - [Fleet sails north, "7 January 1891"]
+      - [Battle of Huara, "17 February 1891, Balmacedist victory"]
+      - [Battle of Pozo Almonte, "7 March 1891, Congressionalist victory"]
+      - [Blanco Encalada sunk, "23 April 1891"]
+    markers:
+      - kind: event
+        side: cong
+        name: Valparaíso
+        date: 7 January 1891
+        text: The fleet sailed from here with the leaders of Congress aboard.
+        lonlat: [-71.62, -33.05]
+      - kind: taken
+        side: cong
+        name: Pisagua
+        date: January 1891
+        text: The port where del Canto’s troops landed and began the northern campaign.
+        lonlat: [-70.21, -19.60]
+        lp: l
+      - kind: battle
+        side: bal
+        name: Huara
+        date: 17 February 1891
+        text: Robles defeated the Congressionalists after four hours of fighting.
+        lonlat: [-69.77, -19.99]
+      - kind: capital
+        side: cong
+        name: Iquique
+        date: from 12 April 1891
+        text: Seat of the Congressionalist Junta of Government.
+        lonlat: [-70.15, -20.21]
+        lp: l
+      - kind: battle
+        side: cong
+        name: Pozo Almonte
+        date: 7 March 1891
+        text: The decisive battle of the north; Robles was killed.
+        lonlat: [-69.79, -20.26]
+        lp: b
+      - kind: naval
+        side: bal
+        name: Caldera Bay
+        date: 23 April 1891
+        text: Government torpedo gunboats sank the Congressionalist ironclad Blanco Encalada.
+        lonlat: [-70.83, -27.07]
+    arrows:
+      - side: cong
+        label: Congressionalist fleet
+        phase: 1
+        via: [[-71.70, -33.00], [-71.80, -29.00], [-71.20, -24.00], [-70.40, -19.70]]
+      - side: cong
+        label: del Canto
+        phase: 2
+        via: [[-70.15, -19.62], [-69.95, -19.80], [-69.80, -20.22]]
+  - title: Concón and Placilla
+    date: August 1891
+    when: "1891-08-28"
+    borders: "1891-08-31"
+    countries: [cl]
+    view:
+      center: [-71.10, -33.15]
+      size: [150, 110]
+    body:
+      - "Over the winter Körner, a Prussian officer in Chilean service, trained the Congressionalist army in Iquique, armed with modern rifles bought in Europe. On 20 August the fleet landed about 9,000 men at Quintero Bay, north of Valparaíso, while the government, which had more men but spread across the country, gathered some 7,000 under Generals Orozimbo Barbosa and José Miguel Alcérreca on the Aconcagua River. On 19–20 August government troops surprised a group of young opposition volunteers who had gathered at the Lo Cañas estate outside Santiago to sabotage bridges, and killed most of them; survivors were shot after courts-martial."
+      - "The Congressionalists crossed the Aconcagua and won at Concón on 21 August, and on 28 August they routed the government army on the heights of La Placilla, south of Valparaíso. Barbosa and Alcérreca were both killed. Houses of Balmaceda’s supporters were looted in Valparaíso and Santiago, which Congressionalist troops entered on 30 August. Balmaceda handed power to General Manuel Baquedano and took refuge in the Argentine legation, where he wrote his political testament and shot himself on 19 September, the day after his term would have ended. Montt was elected president, and for the next 34 years cabinets answered to Congress."
+    facts:
+      - [Landing at Quintero, "20 August 1891, about 9,000 men"]
+      - [Battle of Concón, "21 August 1891, Congressionalist victory"]
+      - [Battle of Placilla, "28 August 1891, Congressionalist victory"]
+      - [Balmaceda’s suicide, "19 September 1891"]
+    markers:
+      - kind: event
+        side: cong
+        name: Quintero
+        date: 20 August 1891
+        text: The Congressionalist army landed from the fleet.
+        lonlat: [-71.53, -32.78]
+      - kind: battle
+        side: cong
+        name: Concón
+        date: 21 August 1891
+        text: The Congressionalists forced the line of the Aconcagua.
+        lonlat: [-71.50, -32.93]
+      - kind: battle
+        side: cong
+        name: Placilla
+        date: 28 August 1891
+        text: The government army was destroyed and its two generals killed.
+        lonlat: [-71.57, -33.12]
+        lp: b
+      - kind: event
+        side: bal
+        name: Lo Cañas
+        date: 19–20 August 1891
+        text: Young opposition volunteers were massacred by government troops.
+        lonlat: [-70.53, -33.53]
+      - kind: taken
+        side: cong
+        name: Santiago
+        date: 30 August 1891
+        text: Entered by the Congressionalist army; Balmaceda had taken refuge in the Argentine legation.
+        lonlat: [-70.65, -33.45]
+        lp: l
+    arrows:
+      - side: cong
+        label: Landing army
+        phase: 1
+        via: [[-71.53, -32.78], [-71.50, -32.92], [-71.48, -33.02], [-71.56, -33.11]]
+      - side: cong
+        phase: 2
+        via: [[-71.55, -33.13], [-71.20, -33.30], [-70.90, -33.42], [-70.66, -33.45]]

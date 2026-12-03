@@ -1,0 +1,123 @@
+id: cenepa-war
+name: Cenepa War
+start: "1995-01-26"
+end: "1995-02-28"
+tier: B
+summary: "The last war between Ecuador and Peru, fought in January and February 1995 over the headwaters of the Cenepa River in the Cordillera del Cóndor, the one stretch of their border left unmarked since the Rio Protocol of 1942. Ecuador, which held the protocol to be unworkable there, had set up outposts on the eastern slopes of the range, at Tiwintza, Base Sur and Cueva de los Tayos, in the valley Peru considered its own. When Peruvian patrols moved against them in January 1995, fighting broke out on 26 January, and both countries mobilised. In five weeks of combat, Ecuadorian special forces, artillery and portable anti-aircraft missiles held most of their positions against Peruvian infantry, helicopters and aircraft; Peru lost several helicopters and aircraft, including at least one shot down by an Ecuadorian fighter on 10 February. Both sides claimed to hold Tiwintza when the fighting stopped. The guarantor countries of the Rio Protocol brokered the Itamaraty Declaration of 17 February, and the war formally ended on 28 February. An observer mission separated the armies, and in the Brasília Presidential Act of 26 October 1998 Ecuador accepted the border along the crest of the Cordillera del Cóndor, receiving one square kilometre at Tiwintza as private property for a memorial."
+countries: [ec, pe]
+sides:
+  - id: ec
+    name: Ecuador
+    polities: [ecuador]
+    ink: gold
+    moves: Ecuadorian moves
+    success: Ecuadorian success
+  - id: pe
+    name: Peru
+    polities: [peru]
+    ink: red
+    moves: Peruvian moves
+    success: Peruvian success
+notes:
+  - "Casualty figures differ widely. Peru officially reported 60 dead; Ecuador gave figures of 34 killed, and other official Ecuadorian figures of 104 killed and wounded; independent estimates range up to about 500 dead in all. Claims about aircraft losses are also disputed: Ecuador says its Mirage F1s shot down two Peruvian Su-22s on 10 February, while Peru says they were lost to ground fire and an engine fire."
+  - "The positions of the outposts are approximate. Both sides claimed victory: Ecuador because it held its positions, Peru because the final border followed its claim."
+sources:
+  - title: Cenepa War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Cenepa_War
+  - title: Ecuadorian–Peruvian territorial dispute (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ecuadorian%E2%80%93Peruvian_territorial_dispute
+  - title: Tiwintza detachment (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tiwintza_detachment
+  - title: Government of Ecuador – Government of Peru (Uppsala Conflict Data Program)
+    url: https://ucdp.uu.se/statebased/854
+steps:
+  - title: Fighting in the upper Cenepa
+    date: January – February 1995
+    when: "1995-01-26"
+    borders: "1995-02-28"
+    countries: [ec, pe]
+    view:
+      center: [-78.25, -3.45]
+      size: [70, 60]
+    body:
+      - "After the Paquisha War of 1981, Ecuador quietly built a line of outposts in the upper Cenepa valley, on the eastern side of the Cordillera del Cóndor, among them Tiwintza, Base Sur and Cueva de los Tayos, supplied from its base at Coangos on the crest. Peru, whose main forward base in the area was PV-1, regarded the valley as Peruvian under the Rio Protocol. After patrols clashed in December 1994 and January 1995, both sides reinforced to about 5,000 men each, and on 26 January 1995 Ecuadorian troops attacked a Peruvian position that Ecuador called Base Norte. On 27 January both countries ordered general mobilisation."
+      - "For the next month the war was fought for a few hilltops and clearings in dense cloud forest. Peru sent infantry supported by Mi-8 and Mi-25 helicopters, artillery and aircraft against the Ecuadorian posts; Ecuador’s defenders, commanded by General Paco Moncayo, used special forces, BM-21 rocket launchers and portable SA-16 and Blowpipe missiles, and had laid minefields. A Peruvian patrol suffered heavy losses in a minefield near Cueva de los Tayos on 1 February, and on 7 February a Peruvian Mi-25 was shot down by missiles. On 10 February an Ecuadorian Kfir shot down a Peruvian A-37B, and Ecuador claimed two Su-22s downed by its Mirage F1s."
+      - "On 13 February President Fujimori announced that Peru had taken Tiwintza and the Ecuadorian posts in the valley; Ecuador denied it and said its troops still held their positions. Fighting went on after the ceasefire of 17 February, and on 22 February a Peruvian attack killed fourteen Ecuadorian soldiers, by Ecuadorian accounts. Peru lost three helicopters and four aircraft in all, Ecuador two aircraft, one of them in an accident."
+    facts:
+      - [Fighting begins, "26 January 1995"]
+      - [Troops in the area, "about 5,000 on each side"]
+      - [Air combat, "10 February 1995"]
+      - [Peruvian losses, "3 helicopters, 4 aircraft"]
+      - [Ecuadorian commander, General Paco Moncayo]
+      - [Peruvian army commander, General Nicolás Hermoza Ríos]
+    markers:
+      - kind: held
+        side: ec
+        name: Tiwintza
+        date: January – February 1995
+        text: The Ecuadorian outpost that became the focus of the war; both sides claimed to hold it when the fighting stopped.
+        lonlat: [-78.25, -3.47]
+      - kind: battle
+        side: ec
+        name: Cueva de los Tayos
+        date: 1 February 1995
+        text: An Ecuadorian outpost; a Peruvian patrol suffered heavy losses in a minefield nearby (marker approximate).
+        lonlat: [-78.21, -3.41]
+        lp: t
+      - kind: held
+        side: ec
+        name: Coangos
+        date: 1995
+        text: Ecuador’s base on the crest of the Cordillera del Cóndor, from which the outposts were supplied (marker approximate).
+        lonlat: [-78.22, -3.30]
+      - kind: held
+        side: pe
+        name: PV-1
+        date: 1995
+        text: The main Peruvian forward base in the upper Cenepa (marker approximate).
+        lonlat: [-78.32, -3.57]
+        lp: l
+      - kind: battle
+        side: ec
+        name: Base Sur
+        date: February 1995
+        text: An Ecuadorian outpost attacked by Peruvian troops (marker approximate).
+        lonlat: [-78.26, -3.52]
+        lp: b
+    arrows:
+      - side: pe
+        via: [[-78.32, -3.57], [-78.29, -3.53], [-78.27, -3.50]]
+      - side: pe
+        via: [[-78.30, -3.56], [-78.25, -3.50], [-78.23, -3.44]]
+  - title: Itamaraty and the Brasília Act
+    date: February 1995 – October 1998
+    when: "1995-02-17"
+    borders: "1998-10-26"
+    countries: [ec, pe]
+    body:
+      - "The four guarantors of the Rio Protocol, Argentina, Brazil, Chile and the United States, met the two sides in Brazil, and on 17 February 1995 Ecuador and Peru signed the Itamaraty Declaration of Peace, providing for a ceasefire, separation of forces and an observer mission. Fighting went on for some days, and the Montevideo Declaration of 28 February formally ended the war. The Military Observer Mission Ecuador–Peru (MOMEP), with officers from the guarantor countries, oversaw the withdrawal of the armies, completed by May, and a demilitarised zone from August 1995."
+      - "In 1996 the two governments began negotiations. In 1998, after new incidents and a military build-up, they asked the guarantors for a binding decision on the border. On 26 October 1998 Presidents Jamil Mahuad of Ecuador and Alberto Fujimori of Peru signed the Brasília Presidential Act. Ecuador accepted the Rio Protocol and a border along the crest of the Cordillera del Cóndor, leaving Tiwintza in Peru, but received a square kilometre there as private property, without sovereignty, for a memorial to its dead; Ecuador also gained rights of navigation and trade on the Amazon. The border was marked by May 1999, ending a dispute that had lasted since independence. Clearing the mines along the border was completed in 2024."
+    facts:
+      - [Itamaraty Declaration, "17 February 1995"]
+      - [Montevideo Declaration, "28 February 1995"]
+      - [Brasília Presidential Act, "26 October 1998"]
+      - [Border marked, "13 May 1999"]
+    link: { href: "#/war/ecuadorian-peruvian-war", text: The war of 1941 and the Rio Protocol }
+    markers:
+      - kind: treaty
+        name: Tiwintza
+        date: 26 October 1998
+        text: Under the Brasília Act the post lies in Peru, but a square kilometre around it is Ecuadorian private property for a memorial.
+        lonlat: [-78.25, -3.47]
+      - kind: capital
+        side: ec
+        name: Quito
+        date: 1995–1998
+        text: The capital of Ecuador.
+        lonlat: [-78.51, -0.22]
+      - kind: capital
+        side: pe
+        name: Lima
+        date: 1995–1998
+        text: The capital of Peru.
+        lonlat: [-77.03, -12.05]

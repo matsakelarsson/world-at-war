@@ -1,0 +1,158 @@
+id: first-taranaki-war
+name: First Taranaki War
+start: "1860-03-17"
+end: "1861-03-18"
+tier: B
+summary: "A war in northern Taranaki in 1860–1861 between the Colony of New Zealand, with British regular troops, and Te Āti Awa under Wiremu Kīngi Te Rangitāke, joined by warriors of Ngāti Ruanui, Taranaki iwi and the Kīngitanga. It began over the Pekapeka block at Waitara, which a minor chief, Te Teira Mānuka, offered to sell to the government; Wiremu Kīngi, the leading rangatira of the area, forbade the sale, but Governor Thomas Gore Browne accepted it, declared martial law and sent troops to survey the land. On 17 March 1860 the British attacked Kīngi’s pā at Te Kohia. Māori forces fought from cleverly built pā, ambushed patrols and raided the settlers’ farms around New Plymouth, whose people crowded into the town. The British suffered a heavy defeat at Puketakauere in June, won at Māhoetahi in November and then advanced by a slow sap against the pā at Te Arei. A truce brokered by Wiremu Tamihana of the Kīngitanga ended the fighting on 18 March 1861, with nothing settled. The Waitara purchase was abandoned in 1863, but the war hardened positions on both sides and led to the invasion of the Waikato. The Waitangi Tribunal found in 1996 that the government had been the aggressor."
+countries: [nz, gb]
+sides:
+  - id: ta
+    name: Te Āti Awa under Wiremu Kīngi Te Rangitāke, with Ngāti Ruanui, Taranaki iwi and Kīngitanga warriors from the Waikato and Ngāti Maniapoto
+    polities: [te-ati-awa, kingitanga]
+    ink: brown
+    moves: Māori moves
+    success: Māori success
+  - id: cr
+    name: British Empire and the Colony of New Zealand (British regiments, Royal Navy, Taranaki militia and volunteers)
+    polities: [united-kingdom, new-zealand]
+    ink: red
+    moves: British and colonial moves
+    success: British and colonial success
+notes:
+  - "The war is also called the North Taranaki War. Casualty estimates are rough: about 238 British and colonial killed and wounded and about 200 Māori, though historians such as James Belich think Māori losses were proportionally heavier and the figures uncertain."
+  - "The colonial government is shown with the base-map polity of New Zealand; pā sites around Waitara are close together and approximate."
+sources:
+  - title: First Taranaki War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/First_Taranaki_War
+  - title: Wiremu Kīngi Te Rangitāke (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Wiremu_K%C4%ABngi_Te_Rangit%C4%81ke
+  - title: The New Zealand Wars (NZHistory, Ministry for Culture and Heritage)
+    url: https://nzhistory.govt.nz/war/the-new-zealand-wars
+steps:
+  - title: The Waitara purchase and Te Kohia
+    date: 1859 – March 1860
+    when: "1860-03-17"
+    borders: "1860-03-31"
+    countries: [nz, gb]
+    view:
+      center: [174.14, -39.05]
+      size: [55, 40]
+    body:
+      - "New Plymouth’s settlers, hemmed in on a narrow strip of coast, wanted the fertile land along the Waitara River, where Te Āti Awa had returned in the 1840s after the Musket Wars. In March 1859 Te Teira Mānuka offered Governor Gore Browne the Pekapeka block of about 600 acres. Wiremu Kīngi Te Rangitāke, the senior chief, who had sat in the land and opposed all sales, said it could not be sold without the consent of the people. Browne, who wanted to break what he saw as a “land league” and to assert the Crown’s sovereignty, accepted the sale. When Kīngi’s people pulled out the surveyors’ pegs, he declared martial law on 22 February 1860."
+      - "Kīngi built a small pā, Te Kohia, on the disputed block, shaped like an L. On 17 March 1860 Colonel Charles Gold’s troops attacked it with artillery; the defenders slipped away during the night. Ngāti Ruanui and Taranaki warriors then rose in the south, killing settlers. At Waireka on 28 March volunteers and militia were nearly cut off; the regular troops under Colonel George Murray withdrew at dusk, but a naval party under Captain Peter Cracroft of HMS Niger stormed the pā of Kaipopo nearby. Settler families abandoned their farms and crowded into New Plymouth, which became a garrison town; many were sent to Nelson."
+    facts:
+      - [Martial law in Taranaki, "22 February 1860"]
+      - [Te Kohia (L-pā), "17 March 1860"]
+      - [Battle of Waireka, "28 March 1860"]
+    markers:
+      - kind: taken
+        side: cr
+        name: Te Kohia (L-pā)
+        date: 17 March 1860
+        text: British troops bombarded Wiremu Kīngi’s pā on the disputed block; the defenders left it in the night.
+        lonlat: [174.220, -39.015]
+      - kind: battle
+        side: cr
+        name: Waireka
+        date: 28 March 1860
+        text: Volunteers and militia were pinned down; a naval party stormed the nearby pā of Kaipopo.
+        lonlat: [174.020, -39.105]
+        lp: l
+      - kind: held
+        side: cr
+        name: New Plymouth
+        date: 1860–1861
+        text: The settlers’ town, fortified and crowded with refugees from the farms.
+        lonlat: [174.075, -39.057]
+        lp: t
+    arrows:
+      - side: cr
+        label: Gold
+        via: [[174.080, -39.050], [174.150, -39.030], [174.215, -39.017]]
+      - side: ta
+        via: [[174.150, -39.220], [174.080, -39.170], [174.030, -39.110]]
+  - title: Puketakauere and Māhoetahi
+    date: June – November 1860
+    when: "1860-06-27"
+    borders: "1860-11-06"
+    countries: [nz, gb]
+    view:
+      center: [174.18, -39.04]
+      size: [45, 35]
+    body:
+      - "In June 1860 Te Āti Awa and Ngāti Maniapoto warriors built two pā, Puketakauere and Onukukaitara, on the hills just south of Waitara, close to the British camp. On 27 June Major Thomas Nelson attacked with about 350 men. The fighting chief Hāpurona had dug concealed trenches and rifle pits in the gullies, and the attackers walked into a crossfire; they lost 32 killed and 34 wounded and fell back. It was the worst British defeat of the war, and Gold was replaced by Major-General Thomas Pratt from Australia."
+      - "More warriors came from the Waikato and Ngāti Maniapoto. Pratt took his troops out to destroy pā and villages, and the war became a series of raids and skirmishes around New Plymouth. On 6 November 1860 a Waikato war party, which had just arrived and dug in at Māhoetahi, between New Plymouth and Waitara, was attacked by about 1,000 of Pratt’s troops and the Taranaki volunteers and routed. The Ngāti Hauā chief Wetini Taiporutu was among the many killed; British losses were light."
+    facts:
+      - [Battle of Puketakauere, "27 June 1860"]
+      - [British losses at Puketakauere, "32 killed, 34 wounded"]
+      - [Battle of Māhoetahi, "6 November 1860"]
+    markers:
+      - kind: battle
+        side: ta
+        name: Puketakauere
+        date: 27 June 1860
+        text: Hāpurona’s hidden trenches broke Nelson’s attack; the British lost 32 killed.
+        lonlat: [174.248, -39.032]
+      - kind: battle
+        side: cr
+        name: Māhoetahi
+        date: 6 November 1860
+        text: Pratt’s troops and the volunteers routed a Waikato war party that had just dug in.
+        lonlat: [174.170, -39.040]
+        lp: b
+      - kind: held
+        side: cr
+        name: Waitara camp
+        date: 1860–1861
+        text: The British base at the mouth of the Waitara River.
+        lonlat: [174.238, -38.998]
+        lp: t
+    arrows:
+      - side: cr
+        label: Nelson
+        phase: 1
+        via: [[174.238, -39.003], [174.243, -39.015], [174.247, -39.028]]
+      - side: cr
+        label: Pratt
+        phase: 2
+        via: [[174.080, -39.055], [174.120, -39.045], [174.165, -39.041]]
+  - title: Pratt’s sap and the truce
+    date: December 1860 – March 1861
+    when: "1861-03-18"
+    borders: "1861-03-18"
+    countries: [nz, gb]
+    view:
+      center: [174.22, -39.05]
+      size: [40, 32]
+    link: { href: "#/war/invasion-of-the-waikato", text: The invasion of the Waikato }
+    body:
+      - "From the end of December 1860 Pratt advanced inland along the Waitara River towards the Kīngitanga and Te Āti Awa positions at Huirangi and Te Arei, near the old pā of Pukerangiora, building a chain of redoubts and digging a long sap so that his men could approach under cover. It was slow and was mocked by settlers, but it saved lives. On 23 January 1861 about 140 warriors of Ngāti Hauā, Ngāti Maniapoto, Waikato and Te Āti Awa, led by Rewi Maniapoto, Epiha Tokohihi and Hāpurona, stormed Redoubt No. 3 at Huirangi before dawn and were driven back after hard fighting, with some 50 killed; the British lost 5 killed and 11 wounded. By March the sap had reached the defences of Te Arei."
+      - "Wiremu Tamihana, the Ngāti Hauā leader of the Kīngitanga, came to Taranaki to make peace, and a truce took effect on 18 March 1861. Kīngi and his people withdrew to the Ngāti Maniapoto country; the government held Waitara but did not get its way on the sale. Governor George Grey, who replaced Browne later in 1861, admitted in 1863 that the purchase had been flawed and gave it up, but by then troops had been sent to reoccupy the Tātaraimaka block, and fighting resumed in May 1863."
+    facts:
+      - [Attack on Redoubt No. 3, "23 January 1861"]
+      - [Truce, "18 March 1861"]
+      - [Waitara purchase abandoned, "May 1863"]
+    markers:
+      - kind: battle
+        side: cr
+        name: Huirangi (No. 3 Redoubt)
+        date: 23 January 1861
+        text: A dawn attack on Pratt’s redoubt was beaten back.
+        lonlat: [174.232, -39.058]
+        lp: l
+      - kind: held
+        side: ta
+        name: Te Arei
+        date: March 1861
+        text: The Māori defences near Pukerangiora, which Pratt’s sap had reached when the truce began.
+        lonlat: [174.248, -39.085]
+      - kind: treaty
+        name: Truce
+        date: 18 March 1861
+        text: Wiremu Tamihana brokered an end to the fighting; nothing was settled.
+        lonlat: [174.238, -38.998]
+        lp: t
+    arrows:
+      - side: cr
+        label: Pratt’s sap
+        via: [[174.240, -39.010], [174.236, -39.035], [174.234, -39.060], [174.245, -39.080]]

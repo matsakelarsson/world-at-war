@@ -1,0 +1,470 @@
+id: colombian-war-of-independence
+name: Colombian War of Independence
+start: "1810-07-20"
+end: "1822-06-08"
+tier: A
+summary: "The war in which New Granada, today’s Colombia and Panama, won its independence from Spain. In 1810 juntas took power in Cartagena, Bogotá and other cities, and the viceroy was deposed on 20 July. The patriots then fought each other in the years later called the Patria Boba (“Foolish Fatherland”): Antonio Nariño’s centralist State of Cundinamarca against the federalist United Provinces of New Granada, while royalist Santa Marta, Pasto and Popayán held out and Nariño’s march on Pasto ended in his capture in 1814. In 1815–1816 Pablo Morillo’s Spanish expeditionary army took Cartagena after a long siege and reconquered the country, executing hundreds of patriot leaders. Guerrillas held out in the plains of Casanare under Francisco de Paula Santander, and in 1819 Simón Bolívar crossed the Andes from Venezuela and destroyed the royalist army at Boyacá on 7 August; Bogotá fell three days later. The Congress of Cúcuta made New Granada part of the Republic of Colombia (Gran Colombia) in 1821. Santa Marta, Cartagena and Panama were won by the end of 1821, and the royalist south ended its resistance after Bomboná and the surrender of Pasto in June 1822, though Pasto’s guerrillas fought on until 1824."
+countries: [co, pa, es, ve, ec]
+sides:
+  - id: pt
+    name: Patriots (the United Provinces of New Granada, from 1819 the Republic of Colombia, with Venezuelan and British volunteers)
+    polities: [colombia, gran-colombia]
+    ink: blue
+    moves: Patriot moves
+    success: Patriot success
+  - id: cu
+    name: State of Cundinamarca (Nariño’s centralists, 1811–1814)
+    polities: [cundinamarca]
+    ink: purple
+    moves: Cundinamarcan moves
+    success: Cundinamarcan success
+  - id: ry
+    name: Royalists (the viceroyalty and Spain, with the royalists of Santa Marta, Popayán and Pasto)
+    polities: [spain, new-granada, pasto-royalists]
+    ink: red
+    moves: Royalist moves
+    success: Royalist success
+notes:
+  - "“Patria Boba” is a name that later historians, following the patriot leaders themselves, gave to 1810–1816; it reflects their view that the infighting doomed the first republic, and historians today treat the period more kindly as the first experiment in self-government."
+  - "Royalism was strong among many ordinary people, not only Spaniards: the Indigenous communities and townspeople of Pasto, the people of Santa Marta and many enslaved and free people of colour in the Pacific lowlands fought for the king, and their resistance was among the most stubborn in Spanish America."
+  - "Numbers of troops at Boyacá and elsewhere differ between sources; the figures here follow the most common modern estimates. The base map shows the viceroyalty until 1819 and the Republic of Colombia (Gran Colombia) from 1819."
+sources:
+  - title: Colombian War of Independence (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Colombian_War_of_Independence
+  - title: Latin America – The north and the culmination of independence (Britannica)
+    url: https://www.britannica.com/place/Latin-America/The-north-and-the-culmination-of-independence
+  - title: Patria Boba (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Patria_Boba
+  - title: United Provinces of New Granada (Wikipedia)
+    url: https://en.wikipedia.org/wiki/United_Provinces_of_New_Granada
+  - title: Antonio Nariño (Britannica)
+    url: https://www.britannica.com/biography/Antonio-Narino
+  - title: Siege of Cartagena (1815) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Cartagena_(1815)
+  - title: Spanish reconquest of New Granada (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Spanish_reconquest_of_New_Granada
+  - title: Battle of Boyacá (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Boyac%C3%A1
+  - title: Battle of Boyacá (Britannica)
+    url: https://www.britannica.com/event/Battle-of-Boyaca
+  - title: Congress of Cúcuta (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Congress_of_C%C3%BAcuta
+  - title: Battle of Bomboná (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Bombon%C3%A1
+  - title: Agustín Agualongo (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Agust%C3%ADn_Agualongo
+steps:
+  - title: The juntas of 1810
+    date: May – December 1810
+    when: "1810-07-20"
+    borders: "1810-12-31"
+    countries: [co, pa]
+    body:
+      - "As in the rest of Spanish America, the French occupation of Spain in 1808–1810 left the colonies without a legitimate king. In New Granada, creole lawyers and merchants who resented Spanish-born officials formed juntas in the name of Ferdinand VII: in Cartagena on 22 May 1810, then in Cali, Pamplona and Socorro. In Bogotá, a quarrel on 20 July 1810 over a flower vase borrowed from the Spanish merchant José González Llorente, staged by the creoles, brought crowds into the main square, and that night a junta took power; within days the viceroy, Antonio Amar y Borbón, was arrested and sent away."
+      - "The juntas did not agree on who should rule. Each province claimed sovereignty, and many towns broke away from their provincial capitals: Mompox from Cartagena, Sogamoso from Tunja. Santa Marta and Riohacha on the Caribbean, Panama, and Popayán and Pasto in the south stayed loyal to the Regency in Spain, as did Quito’s governors after its own junta was crushed. A congress of provinces called by Bogotá in December 1810 broke up within weeks, and the quarrel between those who wanted a single government in Bogotá and those who wanted a federation of sovereign provinces shaped the next five years."
+    facts:
+      - [Junta of Cartagena, "22 May 1810"]
+      - [Junta of Socorro, "10 July 1810"]
+      - [Junta of Bogotá, "20 July 1810"]
+      - [Mompox declares independence, "6 August 1810"]
+    markers:
+      - kind: event
+        side: pt
+        name: Bogotá
+        date: 20 July 1810
+        text: The quarrel over Llorente’s flower vase led to a cabildo abierto and the junta that deposed the viceroy.
+        lonlat: [-74.07, 4.60]
+      - kind: event
+        side: pt
+        name: Cartagena
+        date: 22 May 1810
+        text: The first junta in New Granada; Cartagena declared full independence on 11 November 1811.
+        lonlat: [-75.55, 10.42]
+      - kind: event
+        side: pt
+        name: Socorro
+        date: 10 July 1810
+        text: The townspeople rose against the corregidor and formed a junta.
+        lonlat: [-73.26, 6.47]
+      - kind: held
+        side: ry
+        name: Santa Marta
+        date: 1810–1813, 1815–1820
+        text: The royalist stronghold on the Caribbean, rival of Cartagena.
+        lonlat: [-74.20, 11.24]
+      - kind: held
+        side: ry
+        name: Pasto
+        date: 1810–1822
+        text: The most stubbornly royalist town of New Granada, defended by its townspeople and Indigenous communities.
+        lonlat: [-77.28, 1.21]
+      - kind: held
+        side: ry
+        name: Panama
+        date: 1810–1821
+        text: The isthmus stayed loyal; in 1812–1813 it was the seat of the viceroy Benito Pérez.
+        lonlat: [-79.52, 8.97]
+  - title: The Patria Boba – centralists against federalists
+    date: 1811 – January 1813
+    when: "1812-12-02"
+    borders: "1813-01-09"
+    countries: [co, ve]
+    body:
+      - "Bogotá’s province became the State of Cundinamarca, whose president from September 1811, the veteran radical Antonio Nariño, wanted a strong central government. Most other provinces formed the United Provinces of New Granada in November 1811, a loose federation led by Camilo Torres and seated at Tunja. The two went to war in 1812: the federalists under Antonio Baraya, who had deserted Nariño, beat Cundinamarca’s army at Ventaquemada on 2 December 1812 and besieged Bogotá, but Nariño routed them in the streets of San Victorino on 9 January 1813."
+      - "In Cartagena, which had declared full independence in November 1811, the Venezuelan exile Simón Bolívar was given a small command on the lower Magdalena. In December 1812 and January 1813 he cleared the river of royalists, taking Tenerife, Mompox and Ocaña, and on 28 February 1813 he beat the royalists at Cúcuta, opening the road for his campaign into Venezuela. The Magdalena campaign made Bolívar’s name: with a few hundred men and river boats he took town after town from the royalists of Santa Marta, and the Congress of the United Provinces agreed to his plan to march on Venezuela."
+    facts:
+      - [United Provinces formed, "27 November 1811"]
+      - [Battle of Ventaquemada, "2 December 1812"]
+      - [Battle of San Victorino, "9 January 1813"]
+      - [Bolívar takes Cúcuta, "28 February 1813"]
+    markers:
+      - kind: battle
+        side: pt
+        name: Ventaquemada
+        date: 2 December 1812
+        text: The federalist army defeated Nariño’s forces on the road from Tunja to Bogotá.
+        lonlat: [-73.52, 5.37]
+      - kind: battle
+        side: cu
+        name: Bogotá (San Victorino)
+        date: 9 January 1813
+        text: Nariño beat the federalist besiegers in the streets of the capital.
+        lonlat: [-74.07, 4.60]
+      - kind: capital
+        side: pt
+        name: Tunja
+        date: 1811–1814
+        text: Seat of the Congress of the United Provinces.
+        lonlat: [-73.37, 5.53]
+      - kind: taken
+        side: pt
+        name: Tenerife
+        date: 23 December 1812
+        text: Bolívar’s first victory, which opened the lower Magdalena.
+        lonlat: [-74.86, 9.90]
+      - kind: taken
+        side: pt
+        name: Mompox
+        date: December 1812
+        text: Bolívar’s base for his advance up the Magdalena.
+        lonlat: [-74.43, 9.24]
+      - kind: battle
+        side: pt
+        name: Cúcuta
+        date: 28 February 1813
+        text: Bolívar defeated the royalist force of Ramón Correa.
+        lonlat: [-72.50, 7.89]
+    arrows:
+      - side: pt
+        label: Baraya
+        phase: 1
+        via: [[-73.37, 5.53], [-73.52, 5.37], [-73.80, 5.00], [-74.05, 4.65]]
+      - side: pt
+        label: Bolívar
+        phase: 1
+        via: [[-75.55, 10.42], [-74.86, 9.90], [-74.43, 9.24], [-73.36, 8.24], [-72.50, 7.89]]
+    areas:
+      - style: outline
+        side: cu
+        label: State of Cundinamarca
+        atoms: [CO-CUN]
+  - title: Nariño’s march on Pasto
+    date: September 1813 – December 1814
+    when: "1814-05-10"
+    borders: "1814-12-12"
+    countries: [co, ec]
+    body:
+      - "Royalist troops from Quito had taken Popayán, and in September 1813 Nariño led an army of some 1,500 men south for the United Provinces. He beat the royalists at Alto Palacé on 30 December 1813 and Calibío on 15 January 1814 and took Popayán, then fought his way across the gorge of the Juanambú and won at Tacines on 9 May. But on 10 May his vanguard was beaten outside Pasto by the townspeople and royalist troops, and his army broke up. Nariño gave himself up and was sent to prison in Cádiz, where he stayed until 1820."
+      - "In the north, Bolívar, back from Venezuela after the fall of the Second Republic, was sent by the Congress against Cundinamarca, which refused to join the federation. His troops took Bogotá on 12 December 1814 after some days of street fighting, and the Congress moved there. Bolívar then quarrelled with Cartagena over troops and supplies, besieged the city in vain, and left for Jamaica in May 1815. While the patriots fought among themselves, Spain was free of Napoleon and preparing to send an army, and the provinces made little use of the time to raise forces or agree on a common government."
+    facts:
+      - [Battle of Alto Palacé, "30 December 1813"]
+      - [Battle of Calibío, "15 January 1814"]
+      - [Battle of Tacines, "9 May 1814"]
+      - [Defeat at Pasto, "10 May 1814"]
+      - [Bogotá taken by Bolívar, "12 December 1814"]
+    markers:
+      - kind: battle
+        side: pt
+        name: Alto Palacé and Calibío
+        date: 30 December 1813 and 15 January 1814
+        text: Nariño beat the royalists north of Popayán and took the city.
+        lonlat: [-76.58, 2.55]
+      - kind: battle
+        side: pt
+        name: Juanambú
+        date: April 1814
+        text: Nariño’s army forced the crossing of the deep river gorge after weeks of fighting.
+        lonlat: [-77.25, 1.47]
+      - kind: battle
+        side: pt
+        name: Tacines
+        date: 9 May 1814
+        text: Nariño’s last victory, on the heights before Pasto.
+        lonlat: [-77.30, 1.32]
+        lp: l
+      - kind: battle
+        side: ry
+        name: Pasto
+        date: 10 May 1814
+        text: The townspeople and royalist troops beat Nariño’s vanguard; Nariño surrendered days later.
+        lonlat: [-77.28, 1.21]
+      - kind: taken
+        side: pt
+        name: Bogotá
+        date: 12 December 1814
+        text: Bolívar took the city for the United Provinces, ending Cundinamarca’s independence.
+        lonlat: [-74.07, 4.60]
+    arrows:
+      - side: pt
+        label: Nariño
+        via: [[-74.07, 4.60], [-75.30, 3.40], [-76.58, 2.55], [-77.25, 1.47], [-77.30, 1.30]]
+      - side: pt
+        label: Bolívar
+        via: [[-73.37, 5.53], [-73.80, 5.05], [-74.07, 4.64]]
+  - title: Morillo’s reconquest
+    date: August 1815 – 1817
+    when: "1815-12-06"
+    borders: "1816-06-29"
+    countries: [co, es]
+    body:
+      - "Pablo Morillo’s Expeditionary Army, fresh from Venezuela, laid siege to Cartagena by land and sea from August 1815. After more than 100 days of blockade, in which thousands of townspeople died of hunger and disease, the patriots evacuated the city by sea on the night of 5–6 December, and Morillo entered it. Royalist columns marched inland from Cartagena, Santa Marta, Venezuela and Quito; the patriot army was beaten at Cachirí on 22 February 1816, Bogotá was occupied in May, and the last federal forces were destroyed at the Cuchilla del Tambo near Popayán on 29 June."
+      - "Morillo set up councils of war and purification. Several hundred patriots were shot or hanged, among them Camilo Torres, the scientist Francisco José de Caldas and, in November 1817, the seamstress and spy Policarpa Salavarrieta; others were sent to labour camps or had their property seized. The harshness of the “regime of terror” under Morillo and the viceroy Juan Sámano turned many neutral people against Spain. In the countryside royalist officers requisitioned cattle and food, forced men into the army and imposed heavy war taxes, while many patriot families lost their land and houses to confiscation."
+    facts:
+      - [Siege of Cartagena, "August – 6 December 1815"]
+      - [Battle of Cachirí, "22 February 1816"]
+      - [Royalists enter Bogotá, "6 May 1816"]
+      - [Cuchilla del Tambo, "29 June 1816"]
+      - [Policarpa Salavarrieta executed, "14 November 1817"]
+    markers:
+      - kind: siege
+        side: ry
+        name: Cartagena
+        date: August – December 1815
+        text: Morillo starved the city into abandonment; thousands died during the siege.
+        lonlat: [-75.55, 10.42]
+      - kind: battle
+        side: ry
+        name: Cachirí
+        date: 22 February 1816
+        text: The royalists under Sebastián de la Calzada defeated the army of the United Provinces.
+        lonlat: [-73.05, 7.48]
+      - kind: taken
+        side: ry
+        name: Bogotá
+        date: May 1816
+        text: Miguel de la Torre occupied the capital; Morillo entered on 26 May and began the executions.
+        lonlat: [-74.07, 4.60]
+      - kind: battle
+        side: ry
+        name: Cuchilla del Tambo
+        date: 29 June 1816
+        text: The last patriot army was destroyed south-west of Popayán.
+        lonlat: [-76.81, 2.45]
+    arrows:
+      - side: ry
+        label: Morillo
+        phase: 1
+        via: [[-75.55, 10.42], [-74.80, 9.40], [-73.80, 8.00], [-73.30, 6.50], [-74.07, 4.60]]
+      - side: ry
+        label: Calzada
+        phase: 1
+        via: [[-72.50, 7.89], [-73.05, 7.48], [-73.26, 6.47]]
+      - side: ry
+        label: From Quito
+        phase: 2
+        via: [[-77.28, 1.21], [-77.00, 1.90], [-76.81, 2.45]]
+  - title: Resistance in Casanare
+    date: 1816 – May 1819
+    when: "1818-08-27"
+    borders: "1819-05-26"
+    countries: [co, ve]
+    body:
+      - "Survivors of the patriot armies fled east into the plains of Casanare, where llanero guerrillas under leaders such as Juan Nepomuceno Moreno and Ramón Nonato Pérez kept up the fight, and which connected with Páez’s patriot llanos of Apure across the Venezuelan border. Royalist garrisons held the towns of the Andes, but uprisings and guerrilla bands spread in the valleys of the east and south. The plains, with their vast herds of cattle and horses and their skilled horsemen, were hard for the royalist infantry of the highlands to reach, and in the rainy season the rivers flooded the land for hundreds of kilometres."
+      - "In August 1818 Bolívar sent Francisco de Paula Santander, a young officer from Cúcuta who had served in the federal army, to Casanare to unite the guerrillas. By early 1819 he had organised a small army there, which beat off the royalist commander José María Barreiro’s attempts to invade the plains, and Bolívar, held in check in Venezuela, decided to march to join him. Royalist commanders knew that the plains were becoming a threat, but Barreiro’s troops were spread thinly across the highland towns to keep down unrest."
+    facts:
+      - [Santander sent to Casanare, "August 1818"]
+      - [Patriot base, "Casanare and Apure plains"]
+      - [Royalist commander in New Granada, "José María Barreiro"]
+    markers:
+      - kind: held
+        side: pt
+        name: Pore
+        date: 1818–1819
+        text: Santander’s headquarters in the plains of Casanare.
+        lonlat: [-71.99, 5.73]
+      - kind: held
+        side: pt
+        name: Tame
+        date: 1819
+        text: Where Bolívar’s army from Venezuela joined Santander’s troops in June 1819.
+        lonlat: [-71.73, 6.46]
+      - kind: held
+        side: ry
+        name: Tunja
+        date: 1816–1819
+        text: Barreiro’s royalist army held the highlands above the plains.
+        lonlat: [-73.37, 5.53]
+    areas:
+      - style: occupied
+        side: pt
+        label: Patriot plains, 1818–1819
+        atoms: [CO-CAS, CO-ARA, VE-C]
+  - title: The liberation campaign and Boyacá
+    date: May – August 1819
+    when: "1819-08-07"
+    borders: "1819-08-10"
+    countries: [co, ve]
+    view:
+      center: [-72.9, 5.6]
+      size: [260, 200]
+    body:
+      - "In late May 1819 Bolívar set out from Mantecal in Apure with some 2,000 men, crossed the flooded plains in the rainy season and joined Santander at Tame. In early July the army climbed through the freezing Páramo de Pisba, at nearly 4,000 metres, losing many men, horses and arms, and came down into the Sogamoso valley, where the royalists had not expected an attack from that side. After an action at Gámeza on 11 July, Bolívar’s army was nearly beaten at the Pantano de Vargas on 25 July, until a charge of llanero lancers under Juan José Rondón turned the battle. British volunteers of the British Legion under James Rooke fought there; Rooke lost an arm and died."
+      - "Bolívar then slipped past Barreiro and took Tunja on 5 August, putting himself between the royalist army and Bogotá. On 7 August Barreiro’s army, about 2,700 men, tried to cross the Boyacá bridge and was caught in two parts: Santander held the bridge against the vanguard while Bolívar’s main body surrounded the rest. In about two hours the royalists lost some 100 dead and about 1,600 prisoners, Barreiro among them; the patriots lost few. Viceroy Sámano fled Bogotá, which Bolívar entered on 10 August. Barreiro and 38 other prisoners were shot on Santander’s orders on 11 October."
+    facts:
+      - [Crossing of the Páramo de Pisba, "early July 1819"]
+      - [Battle of the Pantano de Vargas, "25 July 1819"]
+      - [Battle of Boyacá, "7 August 1819"]
+      - [Bolívar enters Bogotá, "10 August 1819"]
+      - [At Boyacá, "about 2,800 patriots against about 2,700 royalists (estimates)"]
+    markers:
+      - kind: event
+        side: pt
+        name: Páramo de Pisba
+        date: early July 1819
+        text: The army crossed the high páramo in the rains, losing many men to cold.
+        lonlat: [-72.50, 5.75]
+      - kind: battle
+        side: pt
+        name: Gámeza
+        date: 11 July 1819
+        text: An indecisive action that pushed the royalists back from the river.
+        lonlat: [-72.81, 5.80]
+      - kind: battle
+        side: pt
+        name: Pantano de Vargas
+        date: 25 July 1819
+        text: Rondón’s lancers and the British Legion saved the patriot army from defeat.
+        lonlat: [-73.09, 5.74]
+      - kind: taken
+        side: pt
+        name: Tunja
+        date: 5 August 1819
+        text: Bolívar took the city, cutting Barreiro off from Bogotá.
+        lonlat: [-73.37, 5.53]
+        lp: l
+      - kind: battle
+        side: pt
+        name: Boyacá
+        date: 7 August 1819
+        text: Bolívar and Santander destroyed Barreiro’s army at the bridge over the Teatinos.
+        lonlat: [-73.36, 5.45]
+        lp: b
+    arrows:
+      - side: pt
+        label: Bolívar
+        phase: 1
+        via: [[-71.73, 6.46], [-71.99, 5.73], [-72.42, 5.62], [-72.69, 5.99], [-72.81, 5.80]]
+      - side: pt
+        phase: 2
+        via: [[-72.81, 5.80], [-73.09, 5.74], [-73.30, 5.62], [-73.37, 5.53]]
+      - side: ry
+        label: Barreiro
+        phase: 2
+        via: [[-73.12, 5.80], [-73.20, 5.65], [-73.33, 5.48]]
+      - side: pt
+        phase: 3
+        via: [[-73.36, 5.45], [-73.70, 5.10], [-74.07, 4.62]]
+  - title: Cúcuta, the coast and the isthmus
+    date: 1820 – November 1821
+    when: "1821-10-10"
+    borders: "1821-11-28"
+    countries: [co, pa]
+    body:
+      - "From Bogotá the patriots spread north and south. On the Caribbean coast, Mariano Montilla’s army and Admiral José Prudencio Padilla’s flotilla, with Irish and British volunteers, took Riohacha and beat the royalists of Santa Marta at the Ciénaga on 10 November 1820; Santa Marta fell the next day. Cartagena, besieged from mid-1820, was cut off from the sea after Padilla’s boats captured the royalist ships in the bay on the night of 24 June 1821, and its governor surrendered on 10 October."
+      - "Meanwhile a congress of Venezuelan and New Granadan deputies met at Villa del Rosario de Cúcuta from May 1821 and adopted the Constitution of Cúcuta, a centralist charter for the Republic of Colombia with Bolívar as president and Santander as vice-president, who governed in Bogotá. On 28 November 1821 a cabildo abierto in Panama City declared the isthmus independent of Spain and joined it to Colombia, after the Spanish governor had left with most of the garrison."
+    facts:
+      - [Battle of Ciénaga, "10 November 1820"]
+      - [Congress of Cúcuta, "May – October 1821"]
+      - [Cartagena surrenders, "10 October 1821"]
+      - [Panama independent, "28 November 1821"]
+    markers:
+      - kind: battle
+        side: pt
+        name: Ciénaga
+        date: 10 November 1820
+        text: The patriots defeated the royalists of Santa Marta, which surrendered the next day.
+        lonlat: [-74.25, 11.01]
+        lp: b
+      - kind: taken
+        side: pt
+        name: Santa Marta
+        date: 11 November 1820
+        text: The old royalist stronghold fell to Montilla and Padilla.
+        lonlat: [-74.20, 11.24]
+      - kind: siege
+        side: pt
+        name: Cartagena
+        date: 1820 – 10 October 1821
+        text: The royalist garrison surrendered after a long siege by land and sea.
+        lonlat: [-75.55, 10.42]
+      - kind: treaty
+        side: pt
+        name: Villa del Rosario de Cúcuta
+        date: May – October 1821
+        text: The congress that adopted the constitution of the Republic of Colombia.
+        lonlat: [-72.47, 7.83]
+      - kind: event
+        side: pt
+        name: Panama
+        date: 28 November 1821
+        text: The isthmus declared its independence and joined Colombia.
+        lonlat: [-79.52, 8.97]
+  - title: Bomboná and the royalists of Pasto
+    date: April 1822 – July 1824
+    when: "1822-04-07"
+    borders: "1822-06-08"
+    countries: [co, ec]
+    body:
+      - "The royalist south still blocked the road to Quito. Bolívar marched from Popayán in early 1822 and on 7 April attacked the royalist army of Basilio García in a strong position at Bomboná, near the Guáitara gorge west of Pasto. The patriots took the heights at heavy cost, losing several hundred men, and could not advance. Only after Sucre’s victory at Pichincha (24 May) left Pasto isolated did García capitulate; Bolívar entered Pasto on 8 June 1822."
+      - "The people of Pasto did not accept the surrender. In October 1822 they rose under Benito Boves, a nephew of the Venezuelan royalist, and Sucre retook the town on 24 December after a battle at the Cuchilla de Taindala; his troops sacked it for days, killing hundreds of townspeople, in what Pastusos remember as the “Navidad Negra” (Black Christmas). In 1823 Agustín Agualongo, a Pasto mestizo of humble origins, took Pasto again and marched on Ibarra, where Bolívar beat him on 17 July. Agualongo fought on as a guerrilla until he was captured in 1824 and shot at Popayán on 13 July 1824, still loyal to the king."
+    facts:
+      - [Battle of Bomboná, "7 April 1822"]
+      - [Bolívar enters Pasto, "8 June 1822"]
+      - [Sack of Pasto, "24 December 1822"]
+      - [Battle of Ibarra, "17 July 1823"]
+      - [Agualongo executed, "13 July 1824"]
+    markers:
+      - kind: battle
+        side: pt
+        name: Bomboná
+        date: 7 April 1822
+        text: Bolívar took the royalist position at heavy cost but could not reach Pasto.
+        lonlat: [-77.46, 1.19]
+        lp: l
+      - kind: taken
+        side: pt
+        name: Pasto
+        date: 8 June 1822 and 24 December 1822
+        text: Surrendered by García after Pichincha; retaken and sacked by Sucre’s troops after the rising of Boves.
+        lonlat: [-77.28, 1.21]
+      - kind: battle
+        side: pt
+        name: Ibarra
+        date: 17 July 1823
+        text: Bolívar defeated Agualongo’s army of Pastusos.
+        lonlat: [-78.12, 0.35]
+      - kind: event
+        side: pt
+        name: Popayán
+        date: 13 July 1824
+        text: Agualongo was shot here after his capture.
+        lonlat: [-76.61, 2.44]
+    arrows:
+      - side: pt
+        label: Bolívar
+        phase: 1
+        via: [[-76.61, 2.44], [-77.00, 1.90], [-77.30, 1.40], [-77.44, 1.20]]
+      - side: ry
+        label: Agualongo
+        phase: 2
+        via: [[-77.28, 1.21], [-77.60, 0.90], [-77.90, 0.60], [-78.10, 0.37]]

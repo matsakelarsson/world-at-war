@@ -1,0 +1,161 @@
+id: spanish-conquest-of-the-muisca
+name: Spanish conquest of the Muisca
+start: "1537-03"
+end: "1540"
+tier: B
+summary: "The conquest of the Muisca of the eastern Andes of Colombia, the largest and richest society of the region, by a Spanish expedition from Santa Marta. Gonzalo Jiménez de Quesada left the coast in April 1536 with some 800 men to follow the Magdalena river towards Peru; fewer than 200 survived the year-long march through the forests of the middle Magdalena and climbed into the Muisca highlands in March 1537. The Muisca were divided between the zipa of Bacatá in the south and the zaque of Hunza (Tunja) in the north, with independent lords at Sugamuxi, Tundama and elsewhere. The Spaniards, with horses, steel and Muisca allies, defeated the zipa Tisquesusa, seized the zaque Quemuenchatocha and his gold at Hunza in August 1537 and burned the Sun Temple of Sugamuxi. Tisquesusa was killed, his successor Sagipa died under torture in Spanish custody in 1539, and the last zaque, Aquiminzaque, was beheaded in 1540. Quesada founded Santa Fe de Bogotá in 1538, where the rival expeditions of Nikolaus Federmann from Venezuela and Sebastián de Belalcázar from Quito joined him in 1539. The Muisca lands became the New Kingdom of Granada."
+countries: [co]
+sides:
+  - id: es
+    name: Spanish conquistadors (with Muisca and other Indigenous allies)
+    polities: [spain, new-granada]
+    ink: gold
+    moves: Spanish moves
+    success: Spanish success
+  - id: mu
+    name: Muisca (the zipa of Bacatá, the zaque of Hunza and other lords)
+    polities: [muisca]
+    ink: green
+    moves: Muisca moves
+    success: Muisca success
+notes:
+  - "Numbers come from the conquistadors’ own accounts and the chroniclers who followed them, above all Quesada’s lost report as used by Gonzalo Fernández de Oviedo and Juan de Castellanos, and later Lucas Fernández de Piedrahita. They disagree on how many set out (from about 600 to over 900) and how many reached the highlands (about 160–180)."
+  - "Muisca names are given in the Spanish forms of the sources (zipa, zaque, Bacatá, Hunza, Sugamuxi); Muysccubun forms such as Zipa and Hoa differ in modern writing."
+sources:
+  - title: Spanish conquest of the Muisca (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Muisca
+  - title: Muisca Confederation (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Muisca_Confederation
+  - title: Gonzalo Jiménez de Quesada (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Gonzalo_Jim%C3%A9nez_de_Quesada
+  - title: Gonzalo Jiménez de Quesada (Britannica)
+    url: https://www.britannica.com/biography/Gonzalo-Jimenez-de-Quesada
+steps:
+  - title: Up the Magdalena to the Muisca highlands
+    date: April 1536 – September 1537
+    when: "1537-03"
+    borders: "1537-09"
+    countries: [co]
+    body:
+      - "In April 1536 the governor of Santa Marta, Pedro Fernández de Lugo, sent his lieutenant Gonzalo Jiménez de Quesada up the Magdalena river to find a route to Peru, with some 800 men marching by land and others in brigantines on the river. For months they hacked through the forests and swamps of the middle Magdalena, where fever, hunger, caimans and the arrows of the river peoples killed most of them. At La Tora (near today’s Barrancabermeja) they found cakes of salt and fine cotton cloth traded down from the mountains, and turned east up the Opón river into the Cordillera Oriental. In March 1537 about 170 survivors, with some 60 horses, came out on the cold, densely farmed plateau of the Muisca."
+      - "The Muisca, by modern estimates between half a million and two million people, lived in villages and towns ruled by hereditary lords. The two greatest, the zipa Tisquesusa of Bacatá and the zaque Quemuenchatocha of Hunza, were rivals. The Spaniards marched south through Chipatá, Guachetá and Nemocón, beat off Muisca attacks, and in April reached Bacatá, but Tisquesusa withdrew with his treasure. Turning north, Quesada surprised Hunza on 20 August 1537 and seized the aged zaque and the gold in his enclosure. In early September a party plundered the great Sun Temple at Sugamuxi (Sogamoso), which burned, by their account by accident. The Spaniards shared out gold and emeralds worth a fortune, but the Muisca lords were not yet beaten."
+    facts:
+      - [Left Santa Marta, "April 1536, about 800 men"]
+      - [Reached the highlands, "March 1537, about 170 men"]
+      - [Hunza taken, "20 August 1537"]
+      - [Sun Temple of Sugamuxi burned, "September 1537"]
+    markers:
+      - kind: event
+        side: es
+        name: Santa Marta
+        date: April 1536
+        text: The expedition left the Spanish port on the Caribbean coast.
+        lonlat: [-74.20, 11.24]
+      - kind: event
+        side: es
+        name: La Tora
+        date: late 1536
+        text: The river town where the Spaniards found salt and cloth from the highlands and turned east.
+        lonlat: [-73.86, 7.07]
+      - kind: event
+        side: es
+        name: Chipatá
+        date: 8 March 1537
+        text: The first Muisca town the Spaniards entered.
+        lonlat: [-73.64, 6.06]
+      - kind: taken
+        side: es
+        name: Hunza (Tunja)
+        date: 20 August 1537
+        text: The zaque Quemuenchatocha was seized in his enclosure and its gold plundered.
+        lonlat: [-73.36, 5.53]
+      - kind: taken
+        side: es
+        name: Sugamuxi (Sogamoso)
+        date: September 1537
+        text: The Sun Temple, the holiest Muisca shrine, was plundered and burned.
+        lonlat: [-72.93, 5.71]
+      - kind: held
+        side: mu
+        name: Bacatá
+        date: April 1537
+        text: The zipa Tisquesusa left his seat (near today’s Funza) before the Spaniards arrived and kept up the fight.
+        lonlat: [-74.21, 4.72]
+        lp: l
+    arrows:
+      - side: es
+        label: Quesada
+        phase: 1
+        via: [[-74.20, 11.10], [-74.30, 9.30], [-73.95, 7.90], [-73.86, 7.10]]
+      - side: es
+        phase: 2
+        via: [[-73.86, 7.05], [-73.80, 6.55], [-73.64, 6.06], [-73.75, 5.25], [-74.15, 4.75]]
+      - side: es
+        phase: 3
+        via: [[-74.10, 4.85], [-73.80, 5.25], [-73.38, 5.50], [-72.95, 5.70]]
+    areas:
+      - style: contested
+        side: mu
+        label: Muisca lands (approximate)
+        atoms: [CO-CUN, CO-BOY]
+  - title: Bogotá, the three captains and the fall of the zipa and zaque
+    date: 1537–1540
+    when: "1537-10"
+    borders: "1540"
+    countries: [co]
+    body:
+      - "The zipa Tisquesusa was killed in 1537 near Facatativá by a Spanish soldier who, the chroniclers say, did not know who he was. His successor Sagipa first fought the Spaniards and then allied with them against the Panche, the Muisca’s enemies in the hot country to the west, and Spaniards and Muisca together defeated the Panche at Tocarema in August 1538. Quesada then imprisoned Sagipa to make him reveal Tisquesusa’s treasure; he was tortured and died in custody early in 1539. On 6 August 1538 Quesada founded Santa Fe de Bogotá near the zipa’s summer seat."
+      - "Early in 1539 two other expeditions reached the plateau, Nikolaus Federmann’s from Welser Venezuela across the llanos and Sebastián de Belalcázar’s from Quito, both ragged after long marches. Rather than fight, the three captains agreed to take their claims to Spain and sailed down the Magdalena together in May 1539. Quesada’s brother Hernán Pérez de Quesada, left in command, pressed the remaining lords. Gonzalo Suárez Rendón founded Tunja on the site of Hunza in August 1539, and at the end of the year Baltasar Maldonado defeated the lord of Tundama at Bonza. Early in 1540 Hernán Pérez had the last zaque, Aquiminzaque, and other lords beheaded at Tunja, accused of a plot. The Muisca lands were divided into encomiendas and became the core of the New Kingdom of Granada, whose Audiencia was set up at Bogotá in 1550."
+    facts:
+      - [Bogotá founded, "6 August 1538"]
+      - [Battle of Tocarema, "August 1538, Spaniards and Muisca against the Panche"]
+      - [Federmann and Belalcázar, "reached Bogotá early 1539"]
+      - [Aquiminzaque beheaded, "early 1540"]
+    markers:
+      - kind: capital
+        side: es
+        name: Santa Fe de Bogotá
+        date: 6 August 1538
+        text: Founded by Quesada; from 1550 the seat of the Audiencia of the New Kingdom of Granada.
+        lonlat: [-74.07, 4.60]
+        lp: b
+      - kind: event
+        side: none
+        name: Facatativá
+        date: 1537
+        text: Near here the zipa Tisquesusa was killed.
+        lonlat: [-74.35, 4.81]
+        lp: l
+      - kind: battle
+        side: es
+        name: Tocarema
+        date: August 1538
+        text: Spaniards and Sagipa’s Muisca defeated the Panche.
+        lonlat: [-74.45, 4.70]
+        lp: l
+      - kind: taken
+        side: es
+        name: Tunja
+        date: 1539–1540
+        text: Founded on the site of Hunza in August 1539; here the last zaque, Aquiminzaque, was beheaded early in 1540.
+        lonlat: [-73.36, 5.53]
+      - kind: battle
+        side: es
+        name: Bonza
+        date: late 1539
+        text: Baltasar Maldonado defeated the lord of Tundama.
+        lonlat: [-73.08, 5.82]
+    arrows:
+      - side: es
+        label: Federmann
+        phase: 1
+        via: [[-71.50, 6.30], [-72.60, 5.00], [-73.50, 4.20], [-74.00, 4.55]]
+      - side: es
+        label: Belalcázar
+        phase: 1
+        via: [[-76.60, 2.45], [-75.60, 3.10], [-74.90, 3.90], [-74.15, 4.55]]
+    areas:
+      - style: gained
+        side: es
+        label: Under Spanish rule by 1540 (approximate)
+        atoms: [CO-CUN, CO-BOY]

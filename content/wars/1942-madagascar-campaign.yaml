@@ -1,0 +1,157 @@
+id: madagascar-campaign
+name: Madagascar campaign
+start: "1942-05-05"
+end: "1942-11-06"
+tier: B
+summary: "The British conquest of Vichy French Madagascar between May and November 1942, during the Second World War, to keep the island’s harbours out of Japanese hands after Japan’s advance into the Indian Ocean. In Operation Ironclad British troops landed near Diego Suarez, the great natural harbour at the island’s northern tip, on 5 May 1942 and took it in three days, Britain’s first major amphibious assault since Gallipoli. Japanese midget submarines struck back in the harbour at the end of May, damaging the battleship Ramillies. When talks with the Vichy governor-general, Armand Annet, led nowhere, British, South African and East African troops landed at Majunga and Tamatave in September, entered the capital, Tananarive, on 23 September and pursued the Vichy forces south through the highlands until an armistice was signed at Ambalavao on 6 November. Madagascar was handed to Free France and remained French through the uprising of 1947 until independence in 1960. Many of the soldiers on both sides were Africans and Malagasy."
+countries: [mg, km, gb, za, ke, mw, tz, ug, zm, fr, jp]
+sides:
+  - id: br
+    name: British Empire (Britain, South Africa and the East African colonies)
+    polities: [united-kingdom, south-africa, kenya, tanzania, uganda, malawi, zambia]
+    ink: red
+    moves: British and Commonwealth moves
+    success: British and Commonwealth success
+  - id: vf
+    name: Vichy France
+    polities: [vichy-france, madagascar, comoros]
+    ink: purple
+    moves: Vichy French moves
+    success: Vichy French success
+  - id: jp
+    name: Japan
+    polities: [empire-of-japan]
+    ink: slate
+    moves: Japanese moves
+    success: Japanese success
+notes:
+  - The British force included the 29th Independent Brigade, No. 5 Commando, brigades of the 5th Division and the Royal Marines in May, and in September the 22nd East African Brigade of the King’s African Rifles, with battalions from Kenya, Uganda, Tanganyika and Nyasaland, the 7th South African Brigade and the 27th Northern Rhodesian Brigade. The Vichy garrison of about 8,000 men was largely Malagasy and Senegalese.
+  - Losses, by the usual figures, were about 107 British and Commonwealth soldiers killed in action and 108 dead of disease, and about 150 Vichy French and colonial soldiers killed. Annet himself surrendered two days after the armistice.
+sources:
+  - title: Battle of Madagascar (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Madagascar
+  - title: HMS Ramillies (07) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/HMS_Ramillies_(07)
+  - title: Armand Annet (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Armand_Annet
+  - title: Madagascar (Britannica)
+    url: https://www.britannica.com/place/Madagascar
+steps:
+  - title: Operation Ironclad and Diego Suarez
+    date: May – July 1942
+    when: "1942-05-05"
+    borders: "1942-07-02"
+    countries: [mg, km, fr, gb, jp]
+    body:
+      - After Japan’s carrier raid on Ceylon in April 1942, the British feared that the Vichy authorities in Madagascar would let Japanese submarines and ships use Diego Suarez, as they had let Japan into Indochina, and cut the route round the Cape to Egypt and India. Before dawn on 5 May a British force under Major-General Robert Sturges, covered by two aircraft carriers and a battleship, landed in Courrier and Ambararata bays on the west coast of the northern tip and marched on the naval base from behind.
+      - The defenders held the line south of Antsirane through 5 and 6 May, until a destroyer landed fifty Royal Marines in the harbour itself in the evening, behind the French positions. Antsirane surrendered that night and the Orangea peninsula the next morning. In the night of 30–31 May two Japanese midget submarines launched from larger submarines off the coast entered the harbour; one torpedoed the battleship Ramillies, which was badly damaged, and sank the tanker British Loyalty. One crew got ashore and was killed in a firefight a few days later; the other submarine was lost at sea. The British took the small island of Mayotte, in the Comoros, without loss on 2 July.
+    facts:
+      - [Landings, "5 May 1942"]
+      - [Antsirane surrenders, "6–7 May 1942"]
+      - [Japanese midget submarine attack, "30–31 May 1942"]
+      - [Mayotte taken, "2 July 1942"]
+    markers:
+      - kind: event
+        side: br
+        name: Courrier and Ambararata bays
+        date: 5 May 1942
+        text: The British landing beaches on the west coast, out of reach of the harbour defences.
+        lonlat: [49.100, -12.240]
+        lp: l
+      - kind: taken
+        side: br
+        name: Diego Suarez (Antsirane)
+        date: 6–7 May 1942
+        text: The naval base fell after a Royal Marine landing in the harbour behind the French lines.
+        lonlat: [49.295, -12.280]
+      - kind: naval
+        side: jp
+        name: Diego Suarez harbour
+        date: 30–31 May 1942
+        text: A Japanese midget submarine torpedoed HMS Ramillies and sank the tanker British Loyalty.
+        lonlat: [49.310, -12.240]
+        lp: t
+      - kind: taken
+        side: br
+        name: Mayotte
+        date: 2 July 1942
+        text: The island’s small garrison was surprised and its radio station seized without loss of life.
+        lonlat: [45.281, -12.787]
+    arrows:
+      - side: br
+        label: 29th Brigade
+        via: [[49.1, -12.24], [49.18, -12.27], [49.28, -12.29]]
+    areas:
+      - style: occupied
+        side: br
+        label: Held by Britain, July 1942 (approximate)
+        atoms: [MG-D, FR-YT]
+  - title: Majunga, Tananarive and the armistice
+    date: September – November 1942
+    when: "1942-09-10"
+    borders: "1942-11-06"
+    countries: [mg, gb, za, ke, mw, tz, ug, zm]
+    body:
+      - On 10 September 1942 British troops landed at Majunga on the north-west coast in Operation Stream Line Jane, and King’s African Rifles and South African troops drove inland towards Tananarive along the only main road, rebuilding the bridges the defenders blew up behind them. A second landing at Tamatave, the main port on the east coast, met only brief fire on 18 September, and Tananarive was entered on 23 September. The forces from Majunga and Tamatave met on 25 September, and South African troops landed at Tuléar in the south-west on 29 September.
+      - Annet retreated south with his remaining troops through the highlands, fighting rearguard actions. At Andramanalina on 18 October some 800 Vichy soldiers surrendered, and the King’s African Rifles entered Fianarantsoa on 25 October. An armistice was signed at Ambalavao on 6 November 1942. In December General Paul Legentilhomme became Free French High Commissioner, and the British handed over the island in 1943. Over the whole campaign some 1,000 Vichy soldiers were taken prisoner.
+    facts:
+      - [Landing at Majunga, "10 September 1942"]
+      - [Tananarive entered, "23 September 1942"]
+      - [Fianarantsoa entered, "25 October 1942"]
+      - [Armistice at Ambalavao, "6 November 1942"]
+    markers:
+      - kind: taken
+        side: br
+        name: Majunga
+        date: 10 September 1942
+        text: The landing on the north-west coast that began the conquest of the rest of the island.
+        lonlat: [46.316, -15.717]
+      - kind: taken
+        side: br
+        name: Tamatave
+        date: 18 September 1942
+        text: The French batteries surrendered within minutes after HMS Birmingham opened fire.
+        lonlat: [49.402, -18.149]
+      - kind: taken
+        side: br
+        name: Tananarive
+        date: 23 September 1942
+        text: The capital was entered by the column from Majunga.
+        lonlat: [47.521, -18.879]
+      - kind: taken
+        side: br
+        name: Tuléar
+        date: 29 September 1942
+        text: South African troops landed at the port in the south-west.
+        lonlat: [43.667, -23.355]
+      - kind: taken
+        side: br
+        name: Fianarantsoa
+        date: 25 October 1942
+        text: The King’s African Rifles entered the highland town in pursuit of Annet’s forces.
+        lonlat: [47.086, -21.453]
+        lp: l
+      - kind: treaty
+        name: Ambalavao
+        date: 6 November 1942
+        text: The armistice that ended the fighting was signed here.
+        lonlat: [46.936, -21.832]
+        lp: b
+    arrows:
+      - side: br
+        label: Majunga column
+        phase: 1
+        via: [[46.32, -15.75], [46.6, -16.6], [47.0, -17.8], [47.5, -18.85]]
+      - side: br
+        label: King’s African Rifles
+        phase: 2
+        via: [[47.52, -18.95], [47.05, -19.9], [47.0, -20.8], [47.08, -21.42]]
+      - side: vf
+        label: Annet
+        phase: 2
+        via: [[47.4, -19.2], [47.0, -20.3], [46.95, -21.8]]
+    areas:
+      - style: occupied
+        side: br
+        label: Held by the Allies, end of September 1942 (approximate)
+        atoms: [MG-D, FR-YT, MG-M, MDG-5869, MG-T, MDG-5871, MDG-5875, MG-A, MDG-5860, MDG-5868]

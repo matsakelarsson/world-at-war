@@ -1,0 +1,379 @@
+id: mesopotamian-campaign
+name: Mesopotamian campaign
+start: "1914-11-06"
+end: "1918-11-14"
+tier: A
+summary: The First World War in what is now Iraq, fought from November 1914 to the armistice of Mudros in October 1918 between the British Empire, whose army there was mostly Indian, and the Ottoman Empire. An Anglo-Indian force landed at Fao to protect the oil of southern Persia and took Basra, then pushed up the Tigris and Euphrates. In 1915 Charles Townshend’s division came within reach of Baghdad, but it was checked at Ctesiphon, fell back to Kut and surrendered there on 29 April 1916 after a siege of almost five months, one of the worst British defeats of the war. A rebuilt army under Stanley Maude retook Kut and entered Baghdad on 11 March 1917, and in 1917 and 1918 the British advanced up both rivers to Samarra, Ramadi, Tikrit and Sharqat. They occupied Mosul two weeks after the armistice, which laid the ground for the British mandate of Iraq. The campaign cost the British Empire about 85,000 battle casualties and tens of thousands more dead or invalided by disease; Ottoman losses were at least as great, and the people of the river valleys suffered requisitions, hunger and epidemics.
+countries: [iq, ir, kw, gb, in, tr]
+sides:
+  - id: br
+    name: British Empire (Britain and India)
+    polities: [united-kingdom, british-india]
+    ink: red
+    moves: British and Indian moves
+    success: British and Indian success
+  - id: ot
+    name: Ottoman Empire (with German advisers)
+    polities: [ottoman, germany]
+    ink: teal
+    moves: Ottoman moves
+    success: Ottoman success
+notes:
+  - The British force in Mesopotamia, at first called Indian Expeditionary Force D, was raised and run by the Government of India until 1916; most of its soldiers, and nearly all of its labourers and boatmen, were Indian. Arab tribes of the river valleys fought for both sides at times, and many waited to see who would win; Arab and Kurdish soldiers also served in the Ottoman army.
+  - Losses are estimates. The British official figures give about 85,000 battle casualties (and about 33,000 killed, died of wounds or died of disease, by the usual count) and over 150,000 men evacuated sick. Ottoman losses are less well documented; the figures in modern accounts range widely, and tens of thousands also deserted.
+  - The base map shows Iraq as Ottoman until the peace treaties; the land held by the British is drawn as an approximate area following the modern provinces.
+sources:
+  - title: Mesopotamian campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mesopotamian_campaign
+  - title: Siege of Kut (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Kut
+  - title: Battle of Ctesiphon (1915) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Ctesiphon_(1915)
+  - title: Fall of Baghdad (1917) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Fall_of_Baghdad_(1917)
+  - title: Battle of Sharqat (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Sharqat
+  - title: Mesopotamian Front (International Encyclopedia of the First World War)
+    url: https://encyclopedia.1914-1918-online.net/article/mesopotamian-front/
+  - title: Mesopotamia campaign (National Army Museum)
+    url: https://www.nam.ac.uk/explore/mesopotamia-campaign
+steps:
+  - title: Fao, Basra and Qurna
+    date: November – December 1914
+    when: "1914-11-06"
+    borders: "1914-12-09"
+    countries: [iq, ir, kw, gb, in]
+    body:
+      - Britain’s navy had begun to burn oil instead of coal, and the Anglo-Persian Oil Company’s refinery at Abadan, on the Persian bank of the Shatt al-Arab, was its main source in the region. When war with the Ottoman Empire became likely, the Government of India sent a brigade to the head of the Persian Gulf. It landed at Fao, at the mouth of the Shatt al-Arab, on 6 November 1914, the day after Britain declared war on the Ottoman Empire, and took the old fort there.
+      - Reinforced to a division under General Arthur Barrett, the force beat the Ottoman troops at Sahil on 17 November and entered Basra, the port of southern Mesopotamia, on 22 November, after its garrison had withdrawn up the river. A column then went on to Qurna, where the Tigris and the Euphrates meet, and its Ottoman garrison surrendered on 9 December. The British now held the whole of the Shatt al-Arab and the oil was safe, but the success encouraged plans to go further up the rivers.
+    facts:
+      - [Landing at Fao, "6 November 1914"]
+      - [Basra entered, "22 November 1914"]
+      - [Qurna surrenders, "9 December 1914"]
+    markers:
+      - kind: taken
+        side: br
+        name: Fao
+        date: 6 November 1914
+        text: The first Indian brigade landed at the mouth of the Shatt al-Arab and took the old Ottoman fort.
+        lonlat: [48.472, 29.976]
+      - kind: event
+        side: br
+        name: Abadan
+        date: 1914
+        text: The Anglo-Persian Oil Company’s refinery, on Persian soil, was the reason for the landing.
+        lonlat: [48.304, 30.347]
+        lp: l
+      - kind: taken
+        side: br
+        name: Basra
+        date: 22 November 1914
+        text: After the British victory at Sahil the Ottoman garrison withdrew up the river, and British and Indian troops entered the port on 22 November.
+        lonlat: [47.810, 30.515]
+      - kind: taken
+        side: br
+        name: Qurna
+        date: 9 December 1914
+        text: The Ottoman commander and about 1,000 men surrendered at the meeting of the Tigris and the Euphrates.
+        lonlat: [47.431, 31.011]
+    arrows:
+      - side: br
+        label: Indian Expeditionary Force D
+        phase: 1
+        via: [[48.47, 29.98], [48.2, 30.25], [47.83, 30.5]]
+      - side: br
+        phase: 2
+        via: [[47.82, 30.55], [47.62, 30.8], [47.44, 30.99]]
+    areas:
+      - style: occupied
+        side: br
+        label: Held by Britain, December 1914 (approximate)
+        atoms: [IQ-BA]
+  - title: Shaiba, Amara and Nasiriyah
+    date: April – September 1915
+    when: "1915-04-12"
+    borders: "1915-09-28"
+    countries: [iq, gb, in]
+    body:
+      - In April 1915 an Ottoman army of regulars and Arab tribal fighters under Süleyman Askeri Bey came down the Euphrates to retake Basra. It attacked the British camp at Shaiba, west of the city, on 12 April. After three days of fighting the Ottoman regulars were driven back, many of the tribesmen left the field, and Süleyman Askeri, wounded and blaming his Arab allies for the defeat, shot himself in Baghdad.
+      - The new British commander, General John Nixon, was ordered to secure the province of Basra and chose to read his orders broadly. General Charles Townshend’s 6th (Poona) Division went up the Tigris in a flotilla of river boats and took Amara on 3 June with little fighting, a chase that the soldiers called “Townshend’s Regatta”. General George Gorringe’s column took Nasiriyah on the Euphrates on 24 July after hard fighting in the marshes and the summer heat.
+      - Townshend then pushed on up the Tigris and attacked the Ottoman lines at Es Sinn, below Kut, on 28 September. The Ottoman force under Nureddin Bey withdrew, and Kut was occupied. Baghdad lay about 160 km away, and in London and Simla the easy victories made its capture look possible, although the division was tired, short of boats and far from its base. Nixon and the Government of India pressed for an advance, and in October the British cabinet, hoping for a success to set against the failure at Gallipoli, agreed to let Townshend go on.
+    facts:
+      - [Battle of Shaiba, "12–14 April 1915, British victory"]
+      - [Amara taken, "3 June 1915"]
+      - [Nasiriyah taken, "24 July 1915"]
+      - [First Battle of Kut, "28 September 1915"]
+    markers:
+      - kind: battle
+        side: br
+        name: Battle of Shaiba
+        date: 12–14 April 1915
+        text: The Ottoman attempt to retake Basra was beaten off; its commander Süleyman Askeri took his own life soon after.
+        lonlat: [47.660, 30.410]
+        lp: b
+      - kind: taken
+        side: br
+        name: Amara
+        date: 3 June 1915
+        text: Townshend’s boats chased the retreating Ottoman troops upriver, and the town surrendered to a small party on a gunboat.
+        lonlat: [47.150, 31.836]
+      - kind: taken
+        side: br
+        name: Nasiriyah
+        date: 24 July 1915
+        text: Gorringe’s column took the town on the Euphrates after weeks of fighting through the marshes in great heat.
+        lonlat: [46.260, 31.044]
+        lp: l
+      - kind: battle
+        side: br
+        name: Es Sinn (First Battle of Kut)
+        date: 28 September 1915
+        text: Townshend outflanked the Ottoman lines below Kut, and Nureddin’s army withdrew towards Ctesiphon.
+        lonlat: [45.960, 32.450]
+    arrows:
+      - side: ot
+        label: Süleyman Askeri
+        phase: 1
+        via: [[46.9, 30.95], [47.3, 30.65], [47.62, 30.43]]
+      - side: br
+        label: Townshend
+        phase: 2
+        via: [[47.43, 31.04], [47.32, 31.45], [47.16, 31.82]]
+      - side: br
+        label: Gorringe
+        phase: 2
+        via: [[47.4, 31.0], [46.85, 30.93], [46.29, 31.03]]
+      - side: br
+        phase: 3
+        via: [[47.14, 31.87], [46.6, 32.2], [45.99, 32.45]]
+    areas:
+      - style: occupied
+        side: br
+        label: Held by Britain, October 1915 (approximate)
+        atoms: [IQ-BA, IQ-MA, IQ-DQ, IQ-WA]
+  - title: Ctesiphon and the siege of Kut
+    date: November 1915 – April 1916
+    when: "1915-11-22"
+    borders: "1916-04-29"
+    countries: [iq, gb, in]
+    body:
+      - With some 11,000 fighting men, Townshend attacked Nureddin’s lines at Ctesiphon, some 40 km south of Baghdad, on 22 November 1915. The Ottoman troops, reinforced and now advised by the German field marshal Colmar von der Goltz, held their second line, and after four days Townshend had lost about a third of his force. He retreated down the Tigris to Kut, where he decided to stand, and on 7 December the Ottoman army closed round the town in the loop of the river.
+      - Relief forces under Fenton Aylmer and then Gorringe attacked up the Tigris from January to April 1916, at Sheikh Sa’ad, the Wadi, Hanna, the Dujaila redoubt and Sannaiyat, in floods and mud, and lost some 23,000 men without breaking through. Food in Kut ran out; many Indian soldiers at first refused horse meat on religious grounds, and the garrison and the townspeople went hungry. An attempt to run a steamer full of supplies upriver failed on 24 April. Von der Goltz died of typhus in Baghdad on 19 April.
+      - On 29 April 1916, after 147 days, Townshend surrendered to Halil (Khalil) Pasha with about 13,000 men, among them some 3,000 Indian non-combatants. Townshend spent the rest of the war in comfortable captivity near Constantinople. His soldiers were marched north through Mesopotamia and Anatolia in great heat, and thousands, by most counts over 4,000, died of hunger, disease and ill-treatment on the march and in the labour camps. Kut was the largest surrender of a British army until Singapore in 1942, and a commission of inquiry in 1917 condemned the planning, transport and medical care of the campaign.
+    facts:
+      - [Battle of Ctesiphon, "22–25 November 1915, Ottoman success"]
+      - [Siege of Kut, "7 December 1915 – 29 April 1916"]
+      - [Relief attempts, "about 23,000 British and Indian casualties"]
+      - [Surrendered at Kut, "about 13,000 men"]
+    markers:
+      - kind: battle
+        side: ot
+        name: Battle of Ctesiphon
+        date: 22–25 November 1915
+        text: Fought beside the great arch of the Sasanian palace; the Ottoman defence stopped the advance on Baghdad.
+        lonlat: [44.580, 33.094]
+      - kind: siege
+        side: ot
+        name: Siege of Kut
+        date: 7 December 1915 – 29 April 1916
+        text: Townshend’s starving garrison surrendered after 147 days. Some two-thirds of its soldiers were Indian.
+        lonlat: [45.819, 32.505]
+        lp: l
+      - kind: battle
+        side: ot
+        name: Sheikh Sa’ad
+        date: 6–8 January 1916
+        text: The first relief attack drove the Ottoman covering force back at a heavy cost.
+        lonlat: [46.270, 32.565]
+      - kind: battle
+        side: ot
+        name: Dujaila redoubt
+        date: 8 March 1916
+        text: A night march brought the relief force close to Kut south of the river, but a delayed attack failed against the reinforced redoubt.
+        lonlat: [45.930, 32.385]
+        lp: b
+    arrows:
+      - side: br
+        label: Townshend
+        phase: 1
+        via: [[45.85, 32.55], [45.2, 32.86], [44.63, 33.08]]
+      - side: br
+        label: Retreat to Kut
+        phase: 2
+        via: [[44.62, 33.04], [45.3, 32.78], [45.79, 32.52]]
+      - side: br
+        label: Relief force
+        phase: 3
+        via: [[46.6, 32.32], [46.27, 32.55], [46.0, 32.48]]
+    areas:
+      - style: occupied
+        side: br
+        label: Held by Britain, April 1916 (approximate)
+        atoms: [IQ-BA, IQ-MA, IQ-DQ]
+  - title: Maude takes Baghdad
+    date: December 1916 – March 1917
+    when: "1916-12-13"
+    borders: "1917-03-11"
+    countries: [iq, gb, in]
+    body:
+      - After Kut, the War Office in London took over the campaign from India. General Stanley Maude rebuilt the army with more men, river steamers, a light railway from Basra, hospitals and better supplies, and by the end of 1916 he had about 150,000 men in Mesopotamia against an Ottoman army weakened by detachments to Persia. On 13 December he advanced methodically on both banks of the Tigris below Kut, clearing the Ottoman trenches one by one through January and February.
+      - On 23 February 1917 British and Indian troops crossed the Tigris at the Shumran bend above Kut, under fire, and the Ottoman Sixth Army under Halil Pasha gave up Kut and retreated upriver. Maude pursued it, forced the crossing of the Diyala river, and on 11 March 1917 his troops entered Baghdad, which Halil had abandoned the night before. About 9,000 Ottoman soldiers were taken prisoner in the advance. On 19 March Maude issued the Proclamation of Baghdad, which told the people that the British came “not as conquerors or enemies, but as liberators”. Britain had in fact already agreed with France, in the Sykes–Picot agreement of 1916, to keep Baghdad and Basra under British control after the war.
+    facts:
+      - [Shumran crossing, "23 February 1917"]
+      - [Kut retaken, "24 February 1917"]
+      - [Baghdad entered, "11 March 1917"]
+      - [Proclamation of Baghdad, "19 March 1917"]
+    markers:
+      - kind: taken
+        side: br
+        name: Kut
+        date: 24 February 1917
+        text: The crossing at the Shumran bend upstream forced the Ottoman army to give up the town and its lines at Sannaiyat.
+        lonlat: [45.819, 32.505]
+      - kind: battle
+        side: br
+        name: Diyala crossing
+        date: 7–10 March 1917
+        text: The Ottoman rearguard held the river crossing south-east of Baghdad for three days before withdrawing.
+        lonlat: [44.520, 33.240]
+        lp: r
+      - kind: taken
+        side: br
+        name: Baghdad
+        date: 11 March 1917
+        text: Maude’s troops entered the city after the Ottoman Sixth Army had withdrawn north the night before.
+        lonlat: [44.366, 33.315]
+        lp: l
+    arrows:
+      - side: br
+        label: Maude
+        via: [[46.1, 32.45], [45.8, 32.55], [45.0, 33.0], [44.42, 33.3]]
+      - side: ot
+        label: Halil Pasha
+        via: [[44.33, 33.38], [44.1, 33.8], [43.92, 34.12]]
+    areas:
+      - style: occupied
+        side: br
+        label: Held by Britain, March 1917 (approximate)
+        atoms: [IQ-BA, IQ-MA, IQ-DQ, IQ-WA, IQ-BG]
+  - title: Samarra, Ramadi and Tikrit
+    date: March – November 1917
+    when: "1917-03-13"
+    borders: "1917-11-18"
+    countries: [iq, ir, gb, in]
+    body:
+      - To protect Baghdad from the floods the Ottomans could release on the Euphrates and from the armies to the north, Maude struck out along the rivers. His troops pushed up the Tigris and fought at Istabulat, and took Samarra, the end of the German-built railway from Baghdad, on 23 April 1917. To the north-east they met Russian cavalry from Persia at Qizil Ribat early in April, but the Russian army was by now falling apart after the revolution, and the two never cooperated in earnest.
+      - In the summer heat both sides rested. In the autumn the British attacked again. On the Euphrates, General Harry Brooking’s division surrounded the Ottoman garrison of Ramadi on 28–29 September and took some 3,500 prisoners. On the Tigris, Tikrit fell on 5 November. Maude died of cholera in Baghdad on 18 November 1917, and General William Marshall took his place. Germany’s plan for an Ottoman counter-offensive to retake Baghdad, the Yildirim army group, was sent to Palestine instead.
+    facts:
+      - [Samarra taken, "23 April 1917"]
+      - [Battle of Ramadi, "28–29 September 1917, about 3,500 prisoners"]
+      - [Tikrit taken, "5 November 1917"]
+      - [Maude dies, "18 November 1917"]
+    markers:
+      - kind: taken
+        side: br
+        name: Samarra
+        date: 23 April 1917
+        text: The railhead of the Baghdad Railway was taken after hard fighting at Istabulat.
+        lonlat: [43.875, 34.198]
+      - kind: battle
+        side: br
+        name: Ramadi
+        date: 28–29 September 1917
+        text: Brooking’s division and cavalry cut off the garrison’s retreat up the Euphrates and forced it to surrender.
+        lonlat: [43.300, 33.420]
+      - kind: taken
+        side: br
+        name: Tikrit
+        date: 5 November 1917
+        text: The town on the Tigris fell after a sharp fight with the Ottoman rearguard.
+        lonlat: [43.680, 34.610]
+      - kind: event
+        name: Qizil Ribat
+        date: 2 April 1917
+        text: British and Russian troops met near the Persian border, but the Russian revolution soon ended any joint campaign.
+        lonlat: [45.020, 34.230]
+    arrows:
+      - side: br
+        label: Tigris column
+        phase: 1
+        via: [[44.36, 33.38], [44.1, 33.8], [43.9, 34.16]]
+      - side: br
+        label: Brooking
+        phase: 2
+        via: [[44.3, 33.3], [43.8, 33.36], [43.34, 33.42]]
+      - side: br
+        phase: 2
+        via: [[43.88, 34.24], [43.76, 34.45], [43.69, 34.59]]
+    areas:
+      - style: occupied
+        side: br
+        label: Held by Britain, end of 1917 (approximate)
+        atoms: [IQ-BA, IQ-MA, IQ-DQ, IQ-WA, IQ-BG, IQ-BB, IQ-QA, IQ-KA, IQ-NA, IQ-DI, IQ-SD]
+  - title: Sharqat, Mudros and Mosul
+    date: March – November 1918
+    when: "1918-03-26"
+    borders: "1918-11-14"
+    countries: [iq, gb, in, tr]
+    body:
+      - In 1918 many British and Indian troops were sent to Palestine and France, and others went to Persia, where the British tried to fill the gap left by the Russian collapse. On the Euphrates the cavalry cut off the Ottoman garrison of Khan al-Baghdadi on 26 March and took about 5,000 prisoners. A column took Kirkuk on 7 May, but it was too far from its base to hold and was given up within weeks. In the shrine city of Najaf a rising against British rule in March was put down by a blockade, and its leaders were hanged.
+      - When it became clear that the Ottoman Empire would seek an armistice, London ordered Marshall to take as much ground on the Tigris as he could. General Alexander Cobbe’s corps advanced from Tikrit on 23 October and, in the battle of Sharqat, surrounded the Ottoman Sixth Army; its commander, Ismail Hakki Bey, surrendered with about 11,000 men on 30 October. The armistice of Mudros was signed that day and came into force on 31 October. British troops nevertheless went on towards Mosul, whose Ottoman commander, Ali Ihsan Pasha, was made to withdraw, and they marched into the city on 14 November. Whether the province of Mosul had been taken legally after the armistice became the “Mosul question”, settled in Iraq’s favour by the League of Nations in 1925 and a treaty with Turkey in 1926. The British mandate for Iraq followed in 1920, and so did a great Iraqi revolt against it.
+    facts:
+      - [Khan al-Baghdadi, "26 March 1918, about 5,000 prisoners"]
+      - [Battle of Sharqat, "23–30 October 1918, British victory"]
+      - [Armistice of Mudros, "signed 30 October 1918"]
+      - [Mosul occupied, "14 November 1918"]
+    markers:
+      - kind: battle
+        side: br
+        name: Khan al-Baghdadi
+        date: 26 March 1918
+        text: Armoured cars and cavalry got behind the Ottoman garrison on the Euphrates and forced it to surrender.
+        lonlat: [42.550, 33.860]
+      - kind: taken
+        side: br
+        name: Kirkuk
+        date: 7 May 1918
+        text: Taken by a British column and abandoned again later in the month, too far out to supply.
+        lonlat: [44.392, 35.468]
+      - kind: battle
+        side: br
+        name: Battle of Sharqat
+        date: 23–30 October 1918
+        text: The Ottoman Sixth Army was surrounded on the Tigris and surrendered on the day the armistice was signed.
+        lonlat: [43.230, 35.510]
+      - kind: taken
+        side: br
+        name: Mosul
+        date: 14 November 1918
+        text: Occupied two weeks after the armistice, which began the long dispute over the province of Mosul.
+        lonlat: [43.130, 36.340]
+      - kind: event
+        side: ot
+        name: Najaf
+        date: March – May 1918
+        text: Townsmen rose and killed a British officer; the city was blockaded until it gave up the leaders, eleven of whom were hanged.
+        lonlat: [44.336, 32.000]
+    arrows:
+      - side: br
+        phase: 1
+        via: [[43.3, 33.45], [42.9, 33.66], [42.58, 33.85]]
+      - side: br
+        phase: 1
+        via: [[44.95, 34.65], [44.7, 35.05], [44.42, 35.43]]
+      - side: br
+        label: Cobbe
+        phase: 2
+        via: [[43.69, 34.63], [43.45, 35.0], [43.25, 35.47]]
+      - side: br
+        phase: 3
+        via: [[43.23, 35.55], [43.2, 35.9], [43.14, 36.31]]
+    areas:
+      - style: occupied
+        side: br
+        label: Held by Britain at the armistice (approximate)
+        atoms: [IQ-BA, IQ-MA, IQ-DQ, IQ-WA, IQ-BG, IQ-BB, IQ-QA, IQ-KA, IQ-NA, IQ-DI, IQ-SD, IQ-AN, IQ-MU]
+      - style: occupied
+        side: br
+        label: Occupied after the armistice, November 1918 (approximate)
+        atoms: [IQ-NI, IQ-TS, IQ-AR, IQ-DA, IQ-SU]

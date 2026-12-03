@@ -1,0 +1,136 @@
+id: football-war
+name: Football War
+start: "1969-07-14"
+end: "1969-08-02"
+tier: B
+summary: "The short war between El Salvador and Honduras in July 1969, also called the Soccer War or the Hundred Hours War. Its roots were land and migration: some 300,000 Salvadorans, driven by land hunger in their small, crowded country, had settled in Honduras, many of them as squatters, and in 1969 the Honduran government began to apply a land reform that took land from Salvadoran settlers and expelled thousands of them. Tensions boiled over during three World Cup qualifying matches between the two countries in June 1969, with riots and attacks on migrants, and El Salvador broke off relations on 26 June. On 14 July the Salvadoran army invaded Honduras on two fronts and its air force bombed Honduran airfields; the Honduran air force struck back at Salvadoran airfields and oil depots. The Organization of American States arranged a ceasefire on the night of 18 July, and El Salvador withdrew its troops on 2 August. Official figures counted about 200 soldiers killed, but estimates of all the dead run to 2,000 or more, most of them Honduran civilians, and 60,000 to 130,000 Salvadorans were forced to return home. Trade and travel between the two countries stopped for a decade; a peace treaty was signed in 1980, and the International Court of Justice settled most of the disputed border in 1992."
+countries: [sv, hn]
+sides:
+  - id: sv
+    name: El Salvador
+    polities: [el-salvador]
+    ink: blue
+    moves: Salvadoran moves
+    success: Salvadoran success
+  - id: hn
+    name: Honduras
+    polities: [honduras]
+    ink: orange
+    moves: Honduran moves
+    success: Honduran success
+notes:
+  - "The name comes from the World Cup qualifying matches of June 1969, but historians agree that the matches were the occasion, not the cause; the Polish journalist Ryszard Kapuściński, who reported from Honduras, made the name widely known in his book The Soccer War."
+  - "Casualty figures are uncertain. Official records gave 107 Salvadoran and 99 Honduran dead, but these figures are disputed: the parish priest of Nueva Ocotepeque reportedly counted 400 dead in his town alone, internal CIA reports spoke of up to 1,500 Honduran dead, and many histories give about 2,000 in all, most of them civilians. Estimates of the Salvadorans who fled or were expelled from Honduras in 1969 range from about 60,000 to 130,000."
+sources:
+  - title: Football War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Football_War
+  - title: Football War (Britannica)
+    url: https://www.britannica.com/event/Football-War
+  - title: Land, Island and Maritime Frontier Dispute (El Salvador/Honduras; Nicaragua intervening), International Court of Justice
+    url: https://www.icj-cij.org/case/75
+  - title: Guerra del Fútbol (Wikipedia, in Spanish)
+    url: https://es.wikipedia.org/wiki/Guerra_del_F%C3%BAtbol
+steps:
+  - title: Land, migrants and three football matches
+    date: 1962 – June 1969
+    when: "1969-06-08"
+    borders: "1969-06-30"
+    countries: [sv, hn]
+    body:
+      - "El Salvador, the smallest and most densely populated country on the Central American mainland, had much of its best land in a few hands, and from the early 20th century hundreds of thousands of landless Salvadorans moved across the border into thinly settled Honduras. By the late 1960s some 300,000 lived there, working on the banana plantations of the north coast or farming land they often did not hold title to. In Honduras, where peasant unions were demanding land of their own, the government of General Oswaldo López Arellano began in 1969 to apply the agrarian reform law of 1962, which reserved land for native-born Hondurans; Salvadoran settlers were evicted from public land, and thousands were driven out of the country. Large landowners and the Honduran press encouraged anger against the migrants, while the Salvadoran press reported the expulsions as persecution."
+      - "In June 1969 the two national teams met in the qualifying rounds for the 1970 World Cup. Honduras won 1–0 in Tegucigalpa on 8 June and El Salvador 3–0 in San Salvador on 15 June; both games were marred by harassment of the visiting team and its fans, and after the second, attacks on Salvadorans in Honduras increased and more fled home. On 26 June El Salvador broke off diplomatic relations, accusing Honduras of genocide against its people, and the next day El Salvador won the play-off in Mexico City 3–2 after extra time. Border incidents followed through early July, as El Salvador prepared for war."
+    facts:
+      - [Salvadorans in Honduras, "about 300,000 (estimate)"]
+      - [Qualifying matches, "8 and 15 June 1969; play-off in Mexico City 27 June"]
+      - [Diplomatic relations broken, "26 June 1969"]
+    markers:
+      - kind: capital
+        side: hn
+        name: Tegucigalpa
+        date: 8 June 1969
+        text: Honduras won the first match 1–0.
+        lonlat: [-87.205, 14.106]
+      - kind: capital
+        side: sv
+        name: San Salvador
+        date: 15 June 1969
+        text: El Salvador won the second match 3–0.
+        lonlat: [-89.191, 13.699]
+    arrows:
+      - side: sv
+        label: Salvadorans expelled from Honduras
+        via: [[-87.60, 14.60], [-88.30, 14.20], [-88.80, 13.85]]
+  - title: The Hundred Hours War
+    date: 14 July – 2 August 1969
+    when: "1969-07-14"
+    borders: "1969-07-20"
+    countries: [sv, hn]
+    body:
+      - "On the evening of 14 July 1969 Salvadoran aircraft, among them civilian planes fitted to drop bombs, attacked Toncontín airport at Tegucigalpa and other targets, and the Salvadoran army, larger and better equipped than Honduras’s, crossed the border on two fronts. In the north it made for the rich Sula Valley, and on 16 July, in the one major battle of the war, it surrounded and took Nueva Ocotepeque after an artillery barrage; in the south it advanced from El Amatillo along the Pan-American Highway towards Nacaome and Tegucigalpa. The Honduran air force, the stronger of the two, struck back on 15 July at the airfield of Ilopango near San Salvador and at the oil installations of Acajutla and Cutuco (La Unión), and in the air battles that followed, the last fought between piston-engined fighters, Captain Fernando Soto of Honduras shot down three Salvadoran aircraft."
+      - "The Salvadoran advance slowed as fuel and ammunition ran short, and Honduran troops and armed civilians resisted in the occupied towns. The Organization of American States called for a ceasefire, which was agreed on the night of 18 July and required Salvadoran troops to leave within 96 hours. El Salvador demanded guarantees for its citizens in Honduras first, and withdrew on 2 August only after the OAS threatened sanctions. Official figures counted about 200 soldiers killed, but the civilian dead, most of them Honduran, were many more, by many estimates some 2,000 in all; 60,000 to 130,000 Salvadorans had fled or been expelled from Honduras."
+      - "The war broke the Central American Common Market, as Honduras closed its border to Salvadoran trade, and the returning migrants added to the land hunger and unrest in El Salvador that fed its civil war in the 1980s. The two countries signed a general peace treaty in Lima on 30 October 1980 and took the remaining border dispute to the International Court of Justice, which in 1992 awarded most of the disputed pockets of land (the bolsones) to Honduras and held that the waters of the Gulf of Fonseca were shared by the three coastal states; the Court rejected El Salvador’s request to revise the judgment in 2003."
+    facts:
+      - [War begins, "14 July 1969"]
+      - [Ceasefire, "night of 18 July 1969; Salvadoran withdrawal 2 August"]
+      - [Dead, "about 200 soldiers officially; some 2,000 in all by many estimates"]
+      - [Peace treaty, "30 October 1980, Lima"]
+    markers:
+      - kind: air
+        side: sv
+        name: Toncontín
+        date: 14 July 1969
+        text: Salvadoran aircraft bombed Tegucigalpa’s airport on the first evening of the war.
+        lonlat: [-87.217, 14.062]
+      - kind: taken
+        side: sv
+        name: Nueva Ocotepeque
+        date: 16 July 1969
+        text: The one major battle of the war; the Salvadoran army surrounded and took the town and occupied the department of Ocotepeque.
+        lonlat: [-89.183, 14.433]
+      - kind: taken
+        side: sv
+        name: El Amatillo
+        date: 14–15 July 1969
+        text: The border crossing on the Goascorán River, where the Salvadoran southern front advanced along the Pan-American Highway.
+        lonlat: [-87.763, 13.597]
+        lp: b
+      - kind: held
+        side: hn
+        name: Nacaome
+        date: July 1969
+        text: The Salvadoran advance on the Pan-American Highway was halted before the town.
+        lonlat: [-87.483, 13.517]
+      - kind: air
+        side: hn
+        name: Ilopango
+        date: 15 July 1969
+        text: The Honduran air force bombed El Salvador’s main airfield.
+        lonlat: [-89.126, 13.692]
+        lp: b
+      - kind: air
+        side: hn
+        name: Acajutla
+        date: 15 July 1969
+        text: Honduran aircraft hit the oil installations of El Salvador’s Pacific port.
+        lonlat: [-89.834, 13.590]
+      - kind: air
+        side: hn
+        name: Cutuco (La Unión)
+        date: 15 July 1969
+        text: Honduran aircraft hit the oil storage at the port on the Gulf of Fonseca.
+        lonlat: [-87.844, 13.337]
+        lp: b
+    arrows:
+      - side: sv
+        label: Northern front
+        via: [[-89.25, 14.30], [-89.20, 14.38], [-89.18, 14.43], [-88.95, 14.65]]
+      - side: sv
+        label: Southern front
+        via: [[-88.18, 13.48], [-87.90, 13.60], [-87.76, 13.60], [-87.55, 13.53]]
+      - side: hn
+        via: [[-87.22, 14.06], [-88.30, 13.90], [-89.10, 13.70]]
+    areas:
+      - style: occupied
+        side: sv
+        label: Occupied by El Salvador
+        atoms: [HN-OC]

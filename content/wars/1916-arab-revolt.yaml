@@ -1,0 +1,200 @@
+id: arab-revolt
+name: Arab Revolt
+start: "1916-06-10"
+end: "1918-10-25"
+tier: B
+summary: "The rising of Sharif Hussein ibn Ali of Mecca against the Ottoman Empire during the First World War, from June 1916 to October 1918, with British money, arms and advisers and a small French mission. Promised British support for Arab independence in his correspondence with Henry McMahon, the British High Commissioner in Egypt, Hussein proclaimed the revolt on 10 June 1916, and his forces took Mecca, Jeddah and Taif in 1916, though Medina held out under Fakhri Pasha until January 1919. His son Faisal, with T. E. Lawrence among his British advisers, carried the war north: the Arabs took Wejh and then Aqaba in July 1917, raided the Hejaz railway, and as the Arab Northern Army fought east of the Jordan alongside Allenby’s advance, reaching Damascus on 1 October 1918. The revolt helped tie down Ottoman troops and opened the way for the Hashemite kingdoms in Iraq and Jordan, but the Anglo-French Sykes–Picot agreement and the Balfour Declaration, at odds with what Hussein understood he had been promised, left a lasting sense of betrayal."
+countries: [sa, jo, sy, tr, gb, fr]
+sides:
+  - id: ar
+    name: Sharifian Arab forces (with Britain and France)
+    polities: [hejaz, united-kingdom, france]
+    ink: green
+    moves: Arab moves
+    success: Arab success
+  - id: ot
+    name: Ottoman Empire
+    polities: [ottoman]
+    ink: teal
+    moves: Ottoman moves
+    success: Ottoman success
+notes:
+  - The revolt’s regular troops, many of them Arab officers and soldiers who had left or been captured from the Ottoman army, fought beside Bedouin tribal forces such as the Howeitat of Auda abu Tayi, the Juhayna, the Harb and the Bani Atiyya, whose numbers rose and fell with the campaigns and the British subsidies. Strengths and losses are uncertain; the regular Arab army had some thousands of men by 1918.
+  - T. E. Lawrence’s own account, Seven Pillars of Wisdom, made him famous, but historians stress the roles of Faisal and the other sharifian leaders, the Arab officers, and British and French officers such as Stewart Newcombe, Pierce Joyce and Édouard Brémond.
+  - The Kingdom of Hejaz appears on the base map from the start of the revolt and grows with the ground the Arab forces took; areas show the land they held beyond it, approximately.
+sources:
+  - title: Arab Revolt (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Arab_Revolt
+  - title: McMahon–Hussein correspondence (Wikipedia)
+    url: https://en.wikipedia.org/wiki/McMahon%E2%80%93Hussein_correspondence
+  - title: Battle of Aqaba (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Aqaba
+  - title: Siege of Medina (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Medina
+  - title: "Revolutions and Rebellions: Arab Revolt (Ottoman Empire/Middle East) (International Encyclopedia of the First World War)"
+    url: https://encyclopedia.1914-1918-online.net/article/revolutions-and-rebellions-arab-revolt-ottoman-empiremiddle-east/
+  - title: Arab Revolt (Britannica)
+    url: https://www.britannica.com/event/Arab-Revolt
+steps:
+  - title: Mecca, Jeddah and Taif
+    date: June 1916 – January 1917
+    when: "1916-06-05"
+    borders: "1917-01-24"
+    countries: [sa, tr, gb]
+    body:
+      - Hussein ibn Ali, Sharif and Emir of Mecca, had been appointed by the Ottoman government, but he feared that the Young Turks meant to depose him and to rule the Hejaz directly through the new railway from Damascus to Medina. In letters exchanged in 1915–1916 the British High Commissioner in Egypt, Sir Henry McMahon, promised to recognise Arab independence in return for a revolt, with reservations about areas whose meaning was disputed ever after. Djemal Pasha’s hangings of Arab nationalists in Damascus and Beirut in 1915–1916 made the break easier.
+      - His sons Ali and Faisal attacked Medina on 5 June 1916 but were driven off. On 10 June Hussein proclaimed the revolt in Mecca. Tribal fighters, with Royal Navy ships and seaplanes, took the port of Jeddah on 16 June; the Ottoman garrison of Mecca surrendered on 9 July, and Taif, besieged by Abdullah with Egyptian artillery, on 22 September. Hussein declared himself “King of the Arab Lands”; the Allies recognised him only as King of the Hejaz. Medina, the end of the railway, was held by Fakhri Pasha with a strong garrison. An Ottoman counter-attack in December nearly reached Yanbu and Rabigh, but it was held off with British naval help. Faisal then moved north along the coast, and Arab forces with a British naval landing took Wejh on 23–24 January 1917, moving the war away from Mecca.
+    facts:
+      - [Revolt proclaimed, "10 June 1916"]
+      - [Mecca taken, "9 July 1916"]
+      - [Taif surrenders, "22 September 1916"]
+      - [Wejh taken, "23–24 January 1917"]
+    markers:
+      - kind: event
+        side: ar
+        name: Mecca
+        date: 10 June – 9 July 1916
+        text: Hussein proclaimed the revolt here; the Ottoman garrison of the fortress held out until 9 July.
+        lonlat: [39.826, 21.423]
+      - kind: taken
+        side: ar
+        name: Jeddah
+        date: 16 June 1916
+        text: The Red Sea port surrendered after tribal attacks and bombardment by British warships and seaplanes.
+        lonlat: [39.172, 21.485]
+        lp: l
+      - kind: siege
+        side: ar
+        name: Taif
+        date: June – 22 September 1916
+        text: Abdullah’s forces besieged the hill town with Egyptian guns until its garrison gave in.
+        lonlat: [40.415, 21.270]
+      - kind: held
+        side: ot
+        name: Medina
+        date: June 1916 – January 1919
+        text: Fakhri Pasha’s garrison held the city and the railhead throughout the war, surrendering only on 9–10 January 1919.
+        lonlat: [39.611, 24.468]
+      - kind: held
+        side: ar
+        name: Yanbu
+        date: December 1916
+        text: An Ottoman advance on the port was held off with the help of British warships.
+        lonlat: [38.063, 24.089]
+        lp: l
+      - kind: taken
+        side: ar
+        name: Wejh
+        date: 23–24 January 1917
+        text: Faisal’s army and a British naval landing took the port, moving the revolt north.
+        lonlat: [36.453, 26.229]
+        lp: l
+    arrows:
+      - side: ar
+        label: Faisal
+        via: [[38.1, 24.1], [37.5, 24.9], [36.9, 25.6], [36.5, 26.2]]
+    areas:
+      - style: occupied
+        side: ar
+        label: Held by the Arab forces, early 1917 (approximate)
+        atoms: [SA-02, SA-11]
+  - title: Aqaba and the Hejaz railway
+    date: May 1917 – April 1918
+    when: "1917-05-09"
+    borders: "1918-04-30"
+    countries: [jo, sa, tr, gb]
+    body:
+      - From Wejh, the Arab forces raided the Hejaz railway, blowing up track, bridges and trains, which kept thousands of Ottoman soldiers guarding the line and Medina. In May 1917 a small party with Auda abu Tayi of the Howeitat, Sharif Nasir and Lawrence rode on a long desert loop into the Syrian interior, gathered tribal fighters, and came down on Aqaba from the landward side. After defeating an Ottoman battalion at Abu al-Lisan on 2 July, they took the port on 6 July 1917.
+      - Aqaba became the base of Faisal’s army, which was now attached to Allenby’s command as the Arab Northern Army and supplied by sea. The Arab regulars, led by former Ottoman officers such as Ja’far al-Askari and Nuri al-Said, and the tribal fighters attacked the railway and the Ottoman posts on the plateau east of the Dead Sea. Sharif Zeid’s forces beat an Ottoman counter-attack at Tafilah in January 1918, but a frontal assault on the fortified station of Ma’an in April failed.
+    facts:
+      - [Aqaba taken, "6 July 1917"]
+      - [Battle of Tafilah, "25 January 1918, Arab victory"]
+      - [Attack on Ma’an, "April 1918, repulsed"]
+    markers:
+      - kind: battle
+        side: ar
+        name: Abu al-Lisan
+        date: 2 July 1917
+        text: Tribal fighters overran an Ottoman battalion on the road from Ma’an, opening the way to Aqaba.
+        lonlat: [35.550, 30.100]
+      - kind: taken
+        side: ar
+        name: Aqaba
+        date: 6 July 1917
+        text: The garrison surrendered to Auda abu Tayi’s men and Lawrence after the long ride through the desert.
+        lonlat: [35.007, 29.532]
+        lp: l
+      - kind: battle
+        side: ar
+        name: Tafilah
+        date: 25 January 1918
+        text: Arab forces under Sharif Zeid, with Lawrence, beat an Ottoman force sent to retake the town.
+        lonlat: [35.604, 30.837]
+      - kind: battle
+        side: ot
+        name: Ma’an
+        date: April 1918
+        text: The Arab regulars failed to storm the fortified railway station, which held out until September.
+        lonlat: [35.734, 30.194]
+      - kind: event
+        side: ar
+        name: Hejaz railway
+        date: 1917–1918
+        text: Raids on the line between Ma’an and Medina wrecked trains and bridges and kept Ottoman troops tied down.
+        lonlat: [37.200, 27.600]
+    arrows:
+      - side: ar
+        label: Auda and Lawrence
+        via: [[36.45, 26.25], [37.6, 28.6], [37.4, 30.6], [35.9, 30.3], [35.05, 29.56]]
+    areas:
+      - style: occupied
+        side: ar
+        label: Held by the Arab forces, 1918 (approximate)
+        atoms: [SA-02, SA-11, SA-07, JO-AQ]
+  - title: Deraa and Damascus
+    date: September 1918 – January 1919
+    when: "1918-09-16"
+    borders: "1918-10-25"
+    countries: [jo, sy, sa, tr, gb, fr]
+    body:
+      - For Allenby’s offensive in September 1918 the Arab Northern Army moved round the Ottoman Fourth Army by the oasis of Azraq. From 16 September its fighters, with British armoured cars, Egyptian camel troops and French and Algerian gunners, cut the railways north, west and south of the junction of Deraa. When the Ottoman front in Palestine collapsed, the Arabs took Deraa on 27 September; near Tafas they attacked a retreating Ottoman column that had killed villagers, and few prisoners were spared.
+      - As the Ottoman troops left Damascus on 30 September, Arab nationalists there raised the sharifian flag. The Australian Light Horse rode through early on 1 October and the Arab forces, with Lawrence, entered later that morning, though which came first was long disputed. Faisal arrived on 3 October and set up an Arab government, and Arab troops went on with the British to Aleppo, entered on 25–26 October. In the south Medina held out until 9–10 January 1919, when Fakhri Pasha’s own officers handed him over. Faisal’s kingdom of Syria was crushed by France in 1920, and Britain made Faisal king of Iraq and his brother Abdullah emir of Transjordan in 1921. Hussein lost the Hejaz to Ibn Saud in 1924–1925.
+    facts:
+      - [Deraa taken, "27 September 1918"]
+      - [Damascus entered, "1 October 1918"]
+      - [Medina surrenders, "January 1919"]
+    markers:
+      - kind: event
+        side: ar
+        name: Azraq
+        date: September 1918
+        text: The desert oasis where the Arab Northern Army gathered for its raid on the railways around Deraa.
+        lonlat: [36.817, 31.833]
+      - kind: taken
+        side: ar
+        name: Deraa
+        date: 27 September 1918
+        text: The railway junction fell to the Arab forces as the Ottoman Fourth Army retreated north.
+        lonlat: [36.100, 32.620]
+      - kind: battle
+        side: ar
+        name: Tafas
+        date: 27 September 1918
+        text: A retreating Ottoman column that had killed villagers was cut to pieces; few prisoners survived.
+        lonlat: [36.000, 32.740]
+        lp: l
+      - kind: taken
+        side: ar
+        name: Damascus
+        date: 1 October 1918
+        text: The flag of the Hejaz was raised as the Ottoman troops left; Arab forces entered on 1 October, soon after the Australians, and Faisal arrived on 3 October.
+        lonlat: [36.292, 33.513]
+    arrows:
+      - side: ar
+        label: Arab Northern Army
+        via: [[35.05, 29.6], [35.73, 30.2], [36.8, 31.82], [36.15, 32.55], [36.3, 33.45]]
+    areas:
+      - style: occupied
+        side: ar
+        label: Held by the Arab forces, October 1918 (approximate)
+        atoms: [SA-02, SA-11, SA-07, JO-AQ, JO-MN, JO-AT, JO-KA]

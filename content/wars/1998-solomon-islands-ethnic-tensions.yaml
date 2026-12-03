@@ -1,0 +1,154 @@
+id: solomon-islands-ethnic-tensions
+name: Solomon Islands ethnic tensions (“the Tensions”)
+start: "1998"
+end: "2003-08-13"
+tier: B
+summary: "The armed conflict on Guadalcanal in Solomon Islands between 1998 and 2003, known there as “the Tensions”, and the regional intervention that ended it. Since the Second World War thousands of people from crowded Malaita had settled in Honiara, the capital built on Guadalcanal, and on the land around it; many Guadalcanal people felt their land had been taken and the benefits of development kept from them. From late 1998 armed young men of the Guadalcanal Revolutionary Army, later the Isatabu Freedom Movement (IFM), drove some 20,000 Malaitans or more from rural Guadalcanal. In 2000 Malaitans formed the Malaita Eagle Force (MEF), which seized police armouries and on 5 June 2000 forced Prime Minister Bartholomew Ulufa’alu to resign. The Townsville Peace Agreement of October 2000 ended most fighting, but Harold Keke’s faction held out on the Weathercoast, militants and criminalised police preyed on the capital, and the state nearly collapsed. At the government’s request the Regional Assistance Mission to Solomon Islands (RAMSI), led by Australia with New Zealand and Pacific Islands Forum states, landed on 24 July 2003; Keke surrendered on 13 August, and thousands of guns were handed in. About 200 people were killed. RAMSI stayed until 2017."
+countries: [sb, au, nz, fj, pg, to]
+sides:
+  - id: ifm
+    name: Isatabu Freedom Movement (with Harold Keke’s Guadalcanal Liberation Front)
+    polities: [isatabu-freedom-movement]
+    ink: green
+    moves: IFM moves
+    success: IFM success
+  - id: mef
+    name: Malaita Eagle Force (with members of the police)
+    polities: [malaita-eagle-force]
+    ink: red
+    moves: MEF moves
+    success: MEF success
+  - id: gov
+    name: Solomon Islands government and RAMSI (Australia, New Zealand, Fiji, Papua New Guinea, Tonga and other Pacific states)
+    polities: [solomon-islands, australia, new-zealand, fiji, papua-new-guinea, tonga]
+    ink: blue
+    moves: Government and RAMSI moves
+    success: Government and RAMSI success
+notes:
+  - "Numbers are uncertain. About 200 people are usually said to have been killed, and the Truth and Reconciliation Commission, which reported in 2012, documented many more cases of abduction, torture, sexual violence and displacement. Estimates of the Malaitans displaced from Guadalcanal range from about 20,000 to 35,000; Guadalcanal people were displaced too."
+  - "The government side was itself divided: after June 2000 much of the police force sided with the MEF, and many former militants were paid as ‘special constables’. RAMSI was a police-led mission with a military component, deployed under the Pacific Islands Forum’s Biketawa Declaration."
+sources:
+  - title: Isatabu Freedom Movement (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Isatabu_Freedom_Movement
+  - title: Malaita Eagle Force (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Malaita_Eagle_Force
+  - title: 2000 Solomon Islands coup d’état (Wikipedia)
+    url: https://en.wikipedia.org/wiki/2000_Solomon_Islands_coup_d%27%C3%A9tat
+  - title: Townsville Peace Agreement (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Townsville_Peace_Agreement
+  - title: Harold Keke (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Harold_Keke
+  - title: Regional Assistance Mission to Solomon Islands (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Regional_Assistance_Mission_to_Solomon_Islands
+  - title: Solomon Islands Truth and Reconciliation Commission, Final Report, volume 1
+    url: https://truthcommissions.humanities.mcmaster.ca/wp-content/uploads/2021/02/Solomon-Islands-Truth-and-Reconciliation-Commission_TRC_Final-Report_Vol1.pdf
+steps:
+  - title: The Guadalcanal uprising
+    date: 1998 – early 2000
+    when: "1998-11"
+    borders: "1999-06-28"
+    countries: [sb]
+    body:
+      - "Honiara grew up after 1945 on the site of the American wartime base on Guadalcanal, and by the 1990s Malaitans, from the most populous island, made up a large part of its people and had settled and bought or occupied land along the north Guadalcanal plains. Guadalcanal leaders complained of land taken without proper customary consent, of killings of Guadalcanal people by settlers that went uncompensated, and of the wealth of the Gold Ridge mine and the oil-palm plantations going to others. In December 1998 the provincial premier, Ezekiel Alebua, demanded compensation and statehood for the island."
+      - "From late 1998 bands of young men calling themselves the Guadalcanal Revolutionary Army, and from 1999 the Isatabu Freedom Movement, raided a police armoury and began burning Malaitan settlers’ homes and setting up roadblocks around Honiara. By mid-1999 some 20,000 or more Malaitans had fled into the capital or back to Malaita. The government declared a state of emergency on 17 June 1999, and on 28 June the Commonwealth envoy, Sitiveni Rabuka of Fiji, brokered the Honiara Peace Accord, but the attacks went on. Gold Ridge and the plantations closed."
+    facts:
+      - [Attacks on Malaitan settlers begin, "late 1998"]
+      - [State of emergency, "17 June 1999"]
+      - [Honiara Peace Accord, "28 June 1999"]
+      - [Malaitans displaced, "about 20,000–35,000"]
+    markers:
+      - kind: capital
+        side: gov
+        name: Honiara
+        date: 1998–1999
+        text: The capital, where Malaitans driven from rural Guadalcanal sought refuge.
+        lonlat: [159.955, -9.433]
+      - kind: event
+        side: ifm
+        name: Gold Ridge mine
+        date: 1998–2000
+        text: The gold mine opened in 1998 in the hills behind Honiara; it closed in 2000 because of the fighting (position approximate).
+        lonlat: [160.13, -9.58]
+      - kind: event
+        side: mef
+        name: Auki
+        date: 1999
+        text: The main town of Malaita, where many of the displaced settlers went.
+        lonlat: [160.70, -8.77]
+    areas:
+      - style: occupied
+        side: ifm
+        label: Rural Guadalcanal, from which the IFM drove out Malaitan settlers
+        atoms: [SB-GU]
+  - title: The Malaita Eagle Force and the coup of June 2000
+    date: January – October 2000
+    when: "2000-06-05"
+    borders: "2000-10-15"
+    countries: [sb, au, nz]
+    body:
+      - "In early 2000 Malaitans, many of them displaced settlers and young men from Honiara, formed the Malaita Eagle Force to defend Malaitan interests and seek compensation. Its leaders included the lawyer Andrew Nori, its spokesman, and Jimmy “Rasta” Lusibaea. In January it took weapons from the police armoury at Auki, and many Malaitan police officers, who made up much of the force, sided with it. On 5 June 2000 the MEF and members of the Police Field Force seized the police armoury at Rove in Honiara, took control of the capital and held Prime Minister Bartholomew Ulufa’alu, himself a Malaitan, under house arrest. He resigned on 14 June, and on 30 June Parliament elected Manasseh Sogavare prime minister."
+      - "Fighting between the MEF and the IFM on the edges of Honiara killed dozens over the following months. Under Australian and New Zealand pressure, the two militias and the government signed the Townsville Peace Agreement in the Australian city on 15 October 2000. It promised an amnesty, the handing in of weapons and compensation, and an unarmed International Peace Monitoring Team from Australia and New Zealand watched over it. The Marau Peace Agreement of February 2001 brought in the militia of eastern Guadalcanal. Few weapons were surrendered."
+    facts:
+      - [MEF takes the Rove armoury, "5 June 2000"]
+      - [Ulufa’alu resigns, "14 June 2000"]
+      - [Townsville Peace Agreement, "15 October 2000"]
+      - [Marau Peace Agreement, "February 2001"]
+    markers:
+      - kind: taken
+        side: mef
+        name: Rove police headquarters
+        date: 5 June 2000
+        text: The MEF and police allies seized the armoury and took control of Honiara.
+        lonlat: [159.942, -9.430]
+        lp: l
+      - kind: taken
+        side: mef
+        name: Auki
+        date: January 2000
+        text: The MEF took weapons from the police armoury on Malaita.
+        lonlat: [160.70, -8.77]
+      - kind: treaty
+        name: Marau
+        date: February 2001
+        text: The peace agreement with the militia of eastern Guadalcanal was signed here.
+        lonlat: [160.83, -9.86]
+    arrows:
+      - side: mef
+        label: MEF
+        via: [[160.70, -8.77], [160.50, -9.05], [160.20, -9.30], [159.97, -9.42]]
+    areas:
+      - style: occupied
+        side: mef
+        label: Honiara, controlled by the MEF from June 2000
+        atoms: [SB-CT]
+  - title: Keke, the Weathercoast and RAMSI
+    date: 2001 – August 2003
+    when: "2003-07-24"
+    borders: "2003-08-13"
+    countries: [sb, au, nz, fj, pg, to]
+    body:
+      - "After Townsville, armed ex-militants and police officers extorted money from the government and businesses in Honiara, ministers were threatened, and the state could barely pay its servants. Harold Keke, a former policeman who led the Guadalcanal Liberation Front, refused the agreement and held the Weathercoast, the remote south coast of Guadalcanal, where his men killed villagers they suspected of opposing him and fought the police and Malaitan ‘joint operations’ sent against them. In August 2002 they murdered the minister and Catholic priest Augustine Geve, and in 2003 Keke’s men killed seven members of the Anglican Melanesian Brotherhood who had gone to the Weathercoast to seek peace."
+      - "Prime Minister Allan Kemakeza asked Australia for help, and the Pacific Islands Forum endorsed an intervention. On 24 July 2003 the Regional Assistance Mission to Solomon Islands, known as Operation Helpem Fren, began landing at Honiara: about 2,200 police and soldiers from Australia, New Zealand, Fiji, Papua New Guinea and Tonga, later joined by other Pacific states. It met no resistance. Keke surrendered on the Weathercoast on 13 August 2003, and in a weapons amnesty thousands of guns were handed in and destroyed. Keke and other militia leaders were tried and jailed for murder. RAMSI then rebuilt the police and the public finances; an Australian police officer, Adam Dunning, was shot dead in December 2004, and riots after the election of April 2006 burned much of Honiara’s Chinatown. The military component left in 2013 and the mission ended on 30 June 2017."
+    facts:
+      - [Augustine Geve killed, "20 August 2002"]
+      - [RAMSI lands, "24 July 2003"]
+      - [Keke surrenders, "13 August 2003"]
+      - [RAMSI ends, "30 June 2017"]
+    link: { href: "#/war/solomon-islands-unrest-2021", text: The 2021 Solomon Islands unrest }
+    markers:
+      - kind: event
+        side: gov
+        name: Honiara
+        date: 24 July 2003
+        text: RAMSI police and troops landed here without opposition.
+        lonlat: [159.955, -9.433]
+      - kind: taken
+        side: gov
+        name: Weathercoast
+        date: 13 August 2003
+        text: Harold Keke, who had held the south coast of Guadalcanal since 2000, surrendered to RAMSI (position approximate).
+        lonlat: [160.15, -9.82]
+    arrows:
+      - side: gov
+        label: RAMSI
+        via: [[158.60, -10.00], [159.00, -9.40], [159.55, -9.17], [159.93, -9.40]]

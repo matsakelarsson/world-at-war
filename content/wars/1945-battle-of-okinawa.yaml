@@ -1,0 +1,198 @@
+id: battle-of-okinawa
+name: Battle of Okinawa
+start: "1945-03-26"
+end: "1945-06-22"
+tier: B
+summary: "The largest and bloodiest battle of the Pacific War, fought from March to June 1945 for Okinawa, the main island of the Ryukyus, a Japanese prefecture with some 450,000 inhabitants whose kingdom Japan had annexed in 1879. The United States wanted it as the base for the invasion of the Japanese home islands, 550 kilometres to the north. In Operation Iceberg, after taking the Kerama Islands, the US Tenth Army landed unopposed on the west coast on 1 April 1945. Lieutenant General Ushijima Mitsuru’s 32nd Army had chosen to fight from fortified lines around Shuri Castle in the south, where the Americans fought for two months through ridges, caves and mud, while waves of kamikaze aircraft attacked the fleet offshore and the battleship Yamato was sunk on a one-way mission. In late May the Japanese withdrew to the southern tip of the island, where hundreds of thousands of civilians had fled; organised resistance ended on 22 June. About 12,500 Americans and some 94,000 Japanese soldiers died, and between 40,000 and 150,000 Okinawan civilians, perhaps a quarter of the population, were killed in the fighting, died of hunger and disease, or were killed or driven to suicide by Japanese troops."
+countries: [jp, us, gb]
+sides:
+  - id: us
+    name: United States (with the British Pacific Fleet)
+    polities: [united-states, united-kingdom]
+    ink: blue
+    moves: US moves
+    success: US success
+  - id: jp
+    name: Japan
+    polities: [japan]
+    ink: red
+    moves: Japanese moves
+    success: Japanese success
+notes:
+  - "Dates are local. Japanese names are given family name first. The date of Ushijima’s death is given variously as 21, 22 or 23 June; Okinawa Prefecture marks 23 June as Okinawa Memorial Day (Irei no Hi)."
+  - "Losses vary by source. About 12,500 Americans were killed, nearly 5,000 of them sailors, and some 36,000 wounded; 36 ships were sunk and more than 360 damaged, most by kamikaze attacks. Some 94,000 Japanese soldiers and sailors died, including many of the roughly 40,000 Okinawans conscripted into the army, the Boeitai home guard and student corps; about 7,400 were captured by the end of June, many more later. Estimates of civilian deaths range from 40,000 to 150,000; the Cornerstone of Peace at Mabuni lists more than 149,000 Okinawans who died in the battle and in the war."
+  - "Many Okinawan civilians died at the hands of the Japanese army: driven out of the caves (gama) in which they sheltered, killed as suspected spies for speaking the Okinawan language, or pressed into “compulsory group suicide” (shūdan jiketsu), as on Tokashiki and Zamami in the Kerama Islands and in caves on the main island. Japanese school textbook treatment of these deaths has been disputed in Okinawa. After the battle the Ryukyus stayed under US administration until 1972, and large US bases remain on Okinawa."
+sources:
+  - title: Battle of Okinawa (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Okinawa
+  - title: Battle of Okinawa (Britannica)
+    url: https://www.britannica.com/event/Battle-of-Okinawa
+  - title: Operation Ten-Go (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Operation_Ten-Go
+  - title: Kamikaze (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kamikaze
+  - title: Himeyuri students (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Himeyuri_students
+  - title: Okinawa Prefectural Peace Memorial Museum
+    url: https://peace-museum.okinawa.jp/
+steps:
+  - title: The Kerama Islands and the landing
+    date: 26 March – April 1945
+    when: "1945-03-26"
+    borders: "1945-04-21"
+    countries: [jp, us]
+    body:
+      - "On 26 March 1945 the US 77th Infantry Division landed in the Kerama Islands west of Okinawa to seize an anchorage and destroy the suicide boats hidden there. On Tokashiki, Zamami and Geruma, hundreds of islanders, told by Japanese soldiers that they would be raped and killed by the Americans and in some cases handed grenades, killed themselves and their families; on Tokashiki alone 394 died on 28 March. On 1 April, Easter Sunday, after a massive bombardment, four divisions of Lieutenant General Simon Bolivar Buckner Jr.’s Tenth Army, two Army and two Marine, landed on the Hagushi beaches on the west coast. They met almost no resistance and took the Kadena and Yomitan airfields on the first day."
+      - "Ushijima had pulled his army back to the south, leaving the beaches undefended. The Marines turned north and took the Motobu Peninsula in mid-April after hard fighting on Mount Yae-dake, and the 77th Division took Ie Shima, where the war correspondent Ernie Pyle was killed on 18 April. At sea, on 6–7 April, the first mass kamikaze attack struck the fleet, and the battleship Yamato, sent from Japan with fuel for a one-way voyage to beach itself on Okinawa, was sunk by US carrier aircraft south-west of Kyushu with about 3,000 of her crew."
+    facts:
+      - [Kerama Islands landing, "26 March 1945"]
+      - [Main landing on the Hagushi beaches, "1 April 1945"]
+      - [Yamato sunk, "7 April 1945"]
+    markers:
+      - kind: event
+        side: jp
+        name: Kerama Islands
+        date: 26–28 March 1945
+        text: The 77th Division landed; hundreds of islanders on Tokashiki and Zamami died in compulsory group suicides.
+        lonlat: [127.33, 26.21]
+        lp: l
+      - kind: taken
+        side: us
+        name: Hagushi beaches
+        date: 1 April 1945
+        text: About 60,000 troops landed on the first day almost unopposed and took the Kadena and Yomitan airfields.
+        lonlat: [127.74, 26.37]
+        lp: l
+      - kind: battle
+        side: us
+        name: Motobu Peninsula
+        date: 14–18 April 1945
+        text: The 6th Marine Division took the Japanese stronghold on Mount Yae-dake.
+        lonlat: [127.92, 26.65]
+      - kind: taken
+        side: us
+        name: Ie Shima
+        date: 16–21 April 1945
+        text: The 77th Division took the island and its airfield; Ernie Pyle was killed here.
+        lonlat: [127.80, 26.71]
+        lp: l
+      - kind: naval
+        side: us
+        name: Yamato sunk
+        date: 7 April 1945
+        text: US carrier aircraft sank the world’s largest battleship, a cruiser and four destroyers of Operation Ten-Go.
+        lonlat: [128.07, 30.43]
+    arrows:
+      - side: us
+        label: Tenth Army
+        via: [[127.40, 26.40], [127.60, 26.38], [127.74, 26.37]]
+      - side: us
+        label: 6th Marine Division
+        via: [[127.77, 26.40], [127.85, 26.52], [127.92, 26.63]]
+      - side: jp
+        label: Yamato
+        via: [[131.6, 33.9], [131.0, 31.2], [128.2, 30.45]]
+  - title: The Shuri Line and the kamikazes
+    date: April – May 1945
+    when: "1945-04-05"
+    borders: "1945-05-31"
+    countries: [jp, us, gb]
+    view: { center: [127.73, 26.25], size: [60, 60] }
+    body:
+      - "On 5 April the Army’s XXIV Corps struck the first Japanese defence line in the south, and at Kakazu Ridge from 9 April it suffered heavy losses against positions dug into the reverse slopes. The 32nd Army’s defences ran across the island in belts of caves, tunnels and pillboxes centred on Shuri Castle, the old seat of the Ryukyu kings. Against the advice of his operations officer, Colonel Yahara Hiromichi, Ushijima launched a counter-offensive on 4–5 May that cost him some 5,000 men. In May the Marines fought for Sugar Loaf Hill outside Naha, which changed hands many times between 12 and 18 May, while heavy rains turned the battlefield into mud."
+      - "Offshore, the fleet suffered the heaviest losses in the history of the US Navy. From 6 April to 22 June Japan launched ten mass kamikaze attacks, the kikusui (“floating chrysanthemum”) raids, with about 1,465 aircraft, and hundreds more individual suicide sorties from Kyushu and Taiwan; destroyers on radar picket duty north of Okinawa bore the brunt. The British Pacific Fleet struck the airfields of the Sakishima Islands. Under constant pressure the Japanese abandoned Shuri at the end of May and withdrew to the south, and the US 1st Marine Division occupied the ruined castle on 29 May."
+    facts:
+      - [Kakazu Ridge, "9–24 April 1945"]
+      - [Japanese counter-offensive, "4–5 May 1945"]
+      - [Sugar Loaf Hill, "12–18 May 1945"]
+      - [Shuri Castle occupied, "29 May 1945"]
+    markers:
+      - kind: battle
+        side: jp
+        name: Kakazu Ridge
+        date: 9–24 April 1945
+        text: The 96th and 27th Infantry Divisions were thrown back here in their first attacks on the Shuri defences.
+        lonlat: [127.75, 26.27]
+      - kind: battle
+        side: us
+        name: Sugar Loaf Hill
+        date: 12–18 May 1945
+        text: The 6th Marine Division took the hill at the western end of the Shuri Line after a week of attacks.
+        lonlat: [127.69, 26.22]
+        lp: l
+      - kind: taken
+        side: us
+        name: Shuri Castle
+        date: 29 May 1945
+        text: The headquarters of the 32nd Army, under the castle of the Ryukyu kings, which was destroyed by the shelling.
+        lonlat: [127.72, 26.22]
+        lp: b
+      - kind: air
+        side: jp
+        name: Kamikaze attacks
+        date: 6 April – 22 June 1945
+        text: Suicide aircraft from Kyushu and Taiwan sank 36 Allied ships and damaged hundreds more off Okinawa.
+        lonlat: [127.95, 26.45]
+    arrows:
+      - side: us
+        label: XXIV Corps
+        via: [[127.78, 26.34], [127.76, 26.29], [127.74, 26.24]]
+      - side: us
+        label: III Amphibious Corps
+        via: [[127.73, 26.30], [127.70, 26.26], [127.69, 26.23]]
+      - side: jp
+        label: Japanese counter-offensive
+        via: [[127.74, 26.21], [127.77, 26.25], [127.79, 26.28]]
+    areas:
+      - style: front
+        side: jp
+        label: Shuri Line, May 1945 (approximate)
+        line: [[127.67, 26.23], [127.70, 26.225], [127.73, 26.225], [127.76, 26.22], [127.79, 26.21]]
+  - title: The south and the end of the battle
+    date: June 1945
+    when: "1945-06-01"
+    borders: "1945-06-22"
+    countries: [jp, us]
+    view: { center: [127.71, 26.15], size: [50, 40] }
+    body:
+      - "The 32nd Army fell back to a last line on the Kiyan Peninsula at the southern end of the island, where tens of thousands of civilians had fled from the fighting around Shuri and hid in caves among the soldiers. On the Oroku Peninsula Rear Admiral Ōta Minoru’s naval troops fought to the end; before killing himself on 13 June, Ōta sent a telegram to Tokyo describing the suffering of the Okinawan people and asking that they be given special consideration in the future. In the south, students mobilised as nurses, among them the girls of the Himeyuri corps, died in the caves with the soldiers they tended."
+      - "On 18 June Buckner was killed by Japanese artillery while watching the attack, the most senior American officer killed by enemy fire in the war. Organised resistance ended on 22 June, when Ushijima and his chief of staff, Lieutenant General Chō Isamu, killed themselves in their headquarters cave at Mabuni; the last pockets were cleared by the end of the month. In the last weeks thousands of Japanese soldiers, and civilians, surrendered for the first time. Okinawa became the main base for the planned invasion of Japan, Operation Downfall, which the surrender in August made unnecessary."
+    facts:
+      - [Ōta Minoru’s last telegram, "6 June 1945"]
+      - [Death of General Buckner, "18 June 1945"]
+      - [Organised resistance ends, "22 June 1945"]
+    markers:
+      - kind: battle
+        side: us
+        name: Oroku Peninsula
+        date: 4–13 June 1945
+        text: The 6th Marine Division destroyed Ōta’s naval troops in their tunnels south of Naha.
+        lonlat: [127.66, 26.19]
+        lp: l
+      - kind: event
+        name: Himeyuri cave
+        date: 19 June 1945
+        text: Students and teachers of the Himeyuri corps died in the Ihara cave when it was attacked; more than 100 of the Himeyuri died in the battle.
+        lonlat: [127.69, 26.10]
+        lp: l
+      - kind: event
+        side: jp
+        name: Buckner killed
+        date: 18 June 1945
+        text: The commander of the Tenth Army was killed by a shell at a forward observation post at Maesato.
+        lonlat: [127.70, 26.12]
+        lp: t
+      - kind: taken
+        side: us
+        name: Mabuni
+        date: 22 June 1945
+        text: Ushijima and Chō killed themselves at their last headquarters on the cliffs; today the Peace Memorial Park.
+        lonlat: [127.73, 26.10]
+    arrows:
+      - side: jp
+        label: 32nd Army withdrawal
+        via: [[127.72, 26.21], [127.71, 26.17], [127.72, 26.12]]
+      - side: us
+        via: [[127.74, 26.19], [127.73, 26.15], [127.73, 26.11]]
+      - side: us
+        via: [[127.68, 26.17], [127.69, 26.14], [127.70, 26.11]]

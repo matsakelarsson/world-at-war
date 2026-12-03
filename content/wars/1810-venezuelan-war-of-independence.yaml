@@ -1,0 +1,552 @@
+id: venezuelan-war-of-independence
+name: Venezuelan War of Independence
+start: "1810-04-19"
+end: "1823-11-10"
+tier: A
+summary: "The war in which Venezuela broke away from Spain, one of the longest and most destructive of the Spanish American wars of independence. On 19 April 1810 the town council of Caracas deposed the Spanish captain general, and on 5 July 1811 a congress declared independence. The First Republic fell in 1812 to a royalist counter-offensive from Coro, helped by an earthquake that ruined the patriot cities. Simón Bolívar retook Caracas in his “Admirable Campaign” of 1813, but in 1814 royalist armies of llaneros (plainsmen) under José Tomás Boves, many of them enslaved and free people of colour, destroyed the Second Republic in a war of reprisals on both sides. A Spanish expeditionary army under Pablo Morillo landed in 1815. From 1817 the patriots built a new base on the Orinoco at Angostura and in the plains of Apure, where José Antonio Páez’s llaneros now fought for independence; in 1819 Bolívar crossed into New Granada and founded the Republic of Colombia (Gran Colombia), to which Venezuela belonged. After an armistice in 1820, the patriot victory at Carabobo on 24 June 1821 decided the war; the last royalists surrendered at Maracaibo and Puerto Cabello in 1823. Venezuela lost a large part of its people, by some estimates a quarter or more, to fighting, executions, disease and flight."
+countries: [ve, es, co]
+sides:
+  - id: pt
+    name: Venezuelan patriots (the republics of 1811–1814, from 1819 the Republic of Colombia)
+    polities: [venezuela, gran-colombia]
+    ink: blue
+    moves: Patriot moves
+    success: Patriot success
+  - id: ry
+    name: Royalists (Spain, the Captaincy General and the viceroyalty, with the llanero armies of Boves and the Expeditionary Army of Morillo)
+    polities: [spain, new-granada]
+    ink: red
+    moves: Royalist moves
+    success: Royalist success
+notes:
+  - "Most soldiers on both sides were Venezuelans. The royalist armies of 1812–1814 were raised in Coro, Maracaibo, Guayana and above all the llanos, and many patriot leaders of 1817–1821, Páez among them, had once served or lived among royalists; the Spanish regulars of Morillo’s expedition made up only part of the royalist forces after 1815."
+  - "Numbers of troops and dead are uncertain and often exaggerated in contemporary bulletins. Venezuela had perhaps 800,000 to 900,000 people in 1810; estimates of the loss by the mid-1820s differ widely, and some historians put it at a quarter or more of the population, counting war, disease, emigration and flight."
+  - "The exact site of the battle of Las Queseras del Medio, on the Arauca in the plains of Apure, is not marked today; its map position is approximate."
+  - "The base map shows Venezuela under its name of the time (the Captaincy General, then the republics); from 1819 to 1830 the patriots’ state was the Republic of Colombia, which historians call Gran Colombia."
+sources:
+  - title: Venezuelan War of Independence (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Venezuelan_War_of_Independence
+  - title: Venezuela – The independence movement (Britannica)
+    url: https://www.britannica.com/place/Venezuela/The-independence-movement
+  - title: Simón Bolívar (Britannica)
+    url: https://www.britannica.com/biography/Simon-Bolivar
+  - title: First Republic of Venezuela (Wikipedia)
+    url: https://en.wikipedia.org/wiki/First_Republic_of_Venezuela
+  - title: Admirable Campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Admirable_Campaign
+  - title: Second Republic of Venezuela (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Second_Republic_of_Venezuela
+  - title: José Tomás Boves (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jos%C3%A9_Tom%C3%A1s_Boves
+  - title: Third Republic of Venezuela (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Third_Republic_of_Venezuela
+  - title: Congress of Angostura (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Congress_of_Angostura
+  - title: Battle of Carabobo (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Carabobo
+  - title: Battle of Lake Maracaibo (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Lake_Maracaibo
+  - title: José Antonio Páez (Britannica)
+    url: https://www.britannica.com/biography/Jose-Antonio-Paez
+steps:
+  - title: The juntas of 1810 and the First Republic
+    date: April 1810 – March 1812
+    when: "1810-04-19"
+    borders: "1811-07-05"
+    countries: [ve, es]
+    body:
+      - "When news reached Caracas that the French had overrun Andalusia and the Spanish Supreme Central Junta had dissolved, the town council, joined by creole notables, on 19 April 1810 deposed the captain general, Vicente Emparan, and formed a Supreme Junta to govern in the name of the captive King Ferdinand VII. Barcelona, Cumaná, Margarita, Barinas, Mérida and Trujillo followed, but Coro, Maracaibo and Guayana stayed loyal to the Regency in Spain, which declared the rebels in blockade. The junta sent Bolívar to London, where he persuaded the old revolutionary Francisco de Miranda to come home."
+      - "A congress met in Caracas in March 1811 and, pushed by the radicals of the Patriotic Society, declared independence on 5 July 1811; a federal constitution followed in December. The republic was led by the creole landowners, who kept slavery and limited the vote to men of property, and it found little support among the pardos (people of mixed descent), the enslaved and the llaneros. Valencia rose for the king in July and was retaken by Miranda in August after weeks of fighting. An expedition against Coro in late 1810 had already failed."
+    facts:
+      - [Junta of Caracas, "19 April 1810"]
+      - [Declaration of independence, "5 July 1811"]
+      - [Valencia retaken by Miranda, "13 August 1811"]
+      - [Federal constitution, "21 December 1811"]
+    markers:
+      - kind: capital
+        side: pt
+        name: Caracas
+        date: 1810–1812
+        text: Seat of the Supreme Junta and of the congress that declared independence on 5 July 1811.
+        lonlat: [-66.92, 10.50]
+      - kind: held
+        side: ry
+        name: Coro
+        date: 1810–1812
+        text: The western port that refused to follow Caracas and became the base of the royalist counter-offensive.
+        lonlat: [-69.67, 11.40]
+      - kind: held
+        side: ry
+        name: Maracaibo
+        date: 1810–1821
+        text: Seat of a loyal governor, and with Coro and Guayana one of the three royalist provinces.
+        lonlat: [-71.64, 10.65]
+      - kind: held
+        side: ry
+        name: Angostura (Guayana)
+        date: 1810–1817
+        text: The royalist capital of Guayana on the Orinoco.
+        lonlat: [-63.55, 8.12]
+      - kind: battle
+        side: pt
+        name: Valencia
+        date: July – August 1811
+        text: The city rose for the king and was retaken by Miranda’s army after a costly siege.
+        lonlat: [-68.00, 10.16]
+    areas:
+      - style: occupied
+        side: ry
+        label: Provinces loyal to the Regency
+        atoms: [VE-I, VE-V, VE-F, VE-Y]
+  - title: Monteverde, the earthquake and the fall of the First Republic
+    date: March – July 1812
+    when: "1812-03-26"
+    borders: "1812-07-25"
+    countries: [ve, es]
+    body:
+      - "In March 1812 the Canarian naval captain Domingo de Monteverde marched from Coro with a small force and a royalist flag, and the towns of the west opened their gates. On Holy Thursday, 26 March, an earthquake destroyed much of Caracas, Barquisimeto, San Felipe and Mérida, killing many thousands; patriot cities suffered worst, and priests preached that it was God’s punishment for rebellion. Monteverde took Carora, Barquisimeto and San Carlos, and in the east the enslaved people of the Barlovento cacao plantations rose against their masters."
+      - "Congress made Miranda dictator and generalissimo. He held a line at La Victoria, but in late June the castle of San Felipe at Puerto Cabello, the republic’s chief arsenal, held by Colonel Simón Bolívar, was lost when royalist prisoners rose and seized it. Miranda signed a capitulation with Monteverde at San Mateo on 25 July 1812. As he prepared to sail from La Guaira, Bolívar and other officers, who thought him a traitor, arrested him on 31 July and left him to the Spaniards; he died in prison in Cádiz in 1816. Monteverde ignored the terms and filled the jails."
+    facts:
+      - [Earthquake, "26 March 1812"]
+      - [Puerto Cabello lost, "30 June – 6 July 1812"]
+      - [Capitulation of San Mateo, "25 July 1812"]
+      - [Miranda arrested at La Guaira, "31 July 1812"]
+    markers:
+      - kind: taken
+        side: ry
+        name: Barquisimeto
+        date: April 1812
+        text: Ruined by the earthquake, the city fell to Monteverde’s advance from Coro.
+        lonlat: [-69.32, 10.07]
+      - kind: taken
+        side: ry
+        name: San Carlos
+        date: April 1812
+        text: Taken by Monteverde on his way to the central valleys.
+        lonlat: [-68.60, 9.66]
+      - kind: taken
+        side: ry
+        name: Puerto Cabello
+        date: 30 June – 6 July 1812
+        text: Royalist prisoners seized the castle of San Felipe with its guns and powder; Bolívar, its commander, escaped by sea.
+        lonlat: [-68.01, 10.48]
+      - kind: treaty
+        side: ry
+        name: San Mateo
+        date: 25 July 1812
+        text: Miranda capitulated to Monteverde, ending the First Republic.
+        lonlat: [-67.42, 10.21]
+        lp: b
+      - kind: event
+        side: ry
+        name: La Guaira
+        date: 31 July 1812
+        text: Miranda was arrested by his own officers before he could sail, and handed over to the royalists.
+        lonlat: [-66.93, 10.60]
+      - kind: event
+        side: none
+        name: Caracas
+        date: 26 March 1812
+        text: The earthquake of Holy Thursday destroyed much of the city.
+        lonlat: [-66.92, 10.50]
+        lp: b
+    arrows:
+      - side: ry
+        label: Monteverde
+        via: [[-69.67, 11.40], [-69.95, 10.75], [-69.32, 10.07], [-68.60, 9.66], [-67.70, 10.10]]
+  - title: The Admirable Campaign and the Second Republic
+    date: January – December 1813
+    when: "1813-05-14"
+    borders: "1813-08-07"
+    countries: [ve, co]
+    body:
+      - "Bolívar went to Cartagena, where his Cartagena Manifesto of December 1812 blamed the republic’s fall on federalism and weakness. After clearing the royalists from the Magdalena, he obtained troops from the Congress of the United Provinces of New Granada and in May 1813 marched from Cúcuta into the Venezuelan Andes with some 650 men. Mérida greeted him as the Libertador. At Trujillo on 15 June he issued the Decree of War to the Death: Spaniards and Canarians who did not join the patriots would be killed, Americans spared. Winning at Niquitao and Los Horcones, and defeating Monteverde’s commander at Taguanes on 31 July, he entered Caracas on 6–7 August 1813, while Monteverde shut himself in Puerto Cabello."
+      - "In the east, Santiago Mariño had landed from the island of Chacachacare off Trinidad in January with 45 men, and by August he held Cumaná and Barcelona and called himself chief of the east, so that the restored Second Republic had two dictators. Royalist resistance revived in the llanos and the west; Bolívar beat a royalist army at Araure on 5 December 1813, but Boves was already raising the plains against the republic."
+    facts:
+      - [March from Cúcuta, "May 1813"]
+      - [Decree of War to the Death, "15 June 1813, Trujillo"]
+      - [Battle of Taguanes, "31 July 1813"]
+      - [Bolívar enters Caracas, "6–7 August 1813"]
+      - [Battle of Araure, "5 December 1813"]
+    markers:
+      - kind: event
+        side: pt
+        name: Cúcuta
+        date: February – May 1813
+        text: Bolívar took the town from the royalists on 28 February and set out from here for Venezuela.
+        lonlat: [-72.50, 7.89]
+      - kind: taken
+        side: pt
+        name: Mérida
+        date: 23 May 1813
+        text: The town welcomed Bolívar and gave him the title of Libertador.
+        lonlat: [-71.14, 8.59]
+      - kind: event
+        side: pt
+        name: Trujillo
+        date: 15 June 1813
+        text: Bolívar proclaimed the Decree of War to the Death.
+        lonlat: [-70.44, 9.37]
+      - kind: battle
+        side: pt
+        name: Taguanes
+        date: 31 July 1813
+        text: Bolívar routed the royalist army of Julián Izquierdo, opening the road to Valencia and Caracas.
+        lonlat: [-68.40, 9.90]
+        lp: b
+      - kind: taken
+        side: pt
+        name: Caracas
+        date: 6–7 August 1813
+        text: Bolívar entered the capital in triumph; the Second Republic began.
+        lonlat: [-66.92, 10.50]
+      - kind: battle
+        side: pt
+        name: Araure
+        date: 5 December 1813
+        text: Bolívar defeated José Ceballos’s royalist army in the western llanos.
+        lonlat: [-69.22, 9.58]
+      - kind: held
+        side: ry
+        name: Puerto Cabello
+        date: 1813–1814
+        text: Monteverde held the fortress through a long patriot siege.
+        lonlat: [-68.01, 10.48]
+        lp: t
+      - kind: taken
+        side: pt
+        name: Cumaná
+        date: August 1813
+        text: Taken by Mariño, who made himself chief of the eastern provinces.
+        lonlat: [-64.17, 10.46]
+    arrows:
+      - side: pt
+        label: Bolívar
+        phase: 1
+        via: [[-72.50, 7.89], [-71.14, 8.59], [-70.44, 9.37], [-69.32, 10.07], [-68.40, 9.90], [-68.00, 10.16], [-66.92, 10.50]]
+      - side: pt
+        label: Mariño
+        phase: 1
+        via: [[-61.75, 10.68], [-62.30, 10.58], [-63.18, 9.75], [-64.17, 10.46]]
+  - title: Boves and the fall of the Second Republic
+    date: February – December 1814
+    when: "1814-06-15"
+    borders: "1814-07-16"
+    countries: [ve]
+    body:
+      - "José Tomás Boves, an Asturian trader turned cavalry commander, led armies of llaneros, among them many pardos and runaway enslaved people, who fought for plunder, for revenge on the creole landowners and for the king. His war was as merciless as Bolívar’s: towns were sacked and prisoners and civilians killed on both sides, and in February 1814 Bolívar had more than 800 Spanish and Canarian prisoners executed at Caracas and La Guaira. José Félix Ribas, with students and seminarians from Caracas, beat Boves at La Victoria on 12 February, and Bolívar held his estate at San Mateo through a month-long siege, where Captain Antonio Ricaurte is said to have blown himself up with the powder store."
+      - "Bolívar and Mariño won at the first battle of Carabobo on 28 May, but on 15 June Boves crushed them at La Puerta. Valencia surrendered and was sacked; on 7 July some 20,000 people fled Caracas eastward with Bolívar, many of whom died on the way. Defeated again at Aragua de Barcelona in August, Bolívar and Mariño sailed away and were disowned by their own officers. Boves was killed by a lance in his victory at Urica on 5 December 1814; his deputy Francisco Tomás Morales took Maturín on 11 December, and Ribas was caught and executed. The Second Republic was gone."
+    facts:
+      - [Battle of La Victoria, "12 February 1814"]
+      - [Siege of San Mateo, "28 February – 25 March 1814"]
+      - [Second battle of La Puerta, "15 June 1814"]
+      - [Exodus from Caracas, "7 July 1814"]
+      - [Battle of Urica, "5 December 1814 (Boves killed)"]
+    markers:
+      - kind: battle
+        side: pt
+        name: La Victoria
+        date: 12 February 1814
+        text: Ribas, with young volunteers from Caracas, held the town against Boves until relief arrived.
+        lonlat: [-67.33, 10.23]
+        lp: t
+      - kind: siege
+        side: pt
+        name: San Mateo
+        date: 28 February – 25 March 1814
+        text: Bolívar held his family’s estate against Boves’s repeated attacks.
+        lonlat: [-67.42, 10.21]
+        lp: b
+      - kind: battle
+        side: pt
+        name: Carabobo
+        date: 28 May 1814
+        text: Bolívar and Mariño defeated the royalist army of Juan Manuel Cajigal.
+        lonlat: [-68.12, 9.98]
+        lp: l
+      - kind: battle
+        side: ry
+        name: La Puerta
+        date: 15 June 1814
+        text: Boves destroyed the united armies of Bolívar and Mariño.
+        lonlat: [-67.37, 9.95]
+        lp: b
+      - kind: taken
+        side: ry
+        name: Valencia
+        date: 10 July 1814
+        text: The city surrendered to Boves after a siege and was sacked.
+        lonlat: [-68.00, 10.16]
+        lp: t
+      - kind: battle
+        side: ry
+        name: Urica
+        date: 5 December 1814
+        text: The royalists won, but Boves was killed in the battle.
+        lonlat: [-64.00, 9.70]
+      - kind: taken
+        side: ry
+        name: Maturín
+        date: 11 December 1814
+        text: Morales took the last patriot stronghold of the east.
+        lonlat: [-63.18, 9.75]
+    arrows:
+      - side: ry
+        label: Boves
+        phase: 1
+        via: [[-67.43, 8.92], [-67.40, 9.50], [-67.37, 9.95], [-67.70, 10.15], [-68.00, 10.16]]
+      - side: pt
+        label: Flight from Caracas
+        phase: 2
+        via: [[-66.92, 10.50], [-65.80, 10.20], [-64.69, 10.13], [-64.17, 10.46]]
+      - side: ry
+        phase: 3
+        via: [[-66.00, 9.60], [-64.82, 9.46], [-64.00, 9.70], [-63.18, 9.75]]
+  - title: Morillo’s expedition and the expedition of Los Cayos
+    date: April 1815 – January 1817
+    when: "1815-04-07"
+    borders: "1816-07-06"
+    countries: [ve, es, co]
+    body:
+      - "With Napoleon defeated, Ferdinand VII sent the largest army Spain ever shipped to America: about 10,500 men under General Pablo Morillo, who landed at Carúpano and Margarita in April 1815. He occupied Caracas, then sailed to New Granada and took Cartagena after a siege of more than three months. In Venezuela his officers confiscated patriot property and rewarded few of Boves’s llaneros, many of whom drifted away or later changed sides."
+      - "Bolívar, in exile in Jamaica, wrote his “Letter from Jamaica” of September 1815, setting out his hopes for Spanish America. He found real help in Haiti, whose president Alexandre Pétion gave him ships, arms and money in return for a promise to free the enslaved. The expedition sailed from Les Cayes in March 1816, landed on Margarita, where Juan Bautista Arismendi had risen again, and proclaimed the abolition of slavery at Carúpano in June; a landing at Ocumare in July failed, and Bolívar had to return to Haiti. Patriot bands fought on in the llanos and the east under leaders such as Páez, Manuel Piar, Mariño and José Tadeo Monagas, and Bolívar came back from Haiti at the end of 1816."
+    facts:
+      - [Morillo lands, "April 1815, about 10,500 men"]
+      - [Letter from Jamaica, "6 September 1815"]
+      - [Expedition leaves Les Cayes, "31 March 1816"]
+      - [Landing at Ocumare, "6 July 1816"]
+    markers:
+      - kind: event
+        side: ry
+        name: Carúpano
+        date: April 1815
+        text: Morillo’s Expeditionary Army landed in eastern Venezuela; in June 1816 Bolívar proclaimed the end of slavery here.
+        lonlat: [-63.24, 10.67]
+      - kind: held
+        side: pt
+        name: Margarita
+        date: 1815–1817
+        text: Arismendi’s rising on the island gave the patriots a base off the coast.
+        lonlat: [-63.86, 11.03]
+        lp: t
+      - kind: event
+        side: pt
+        name: Les Cayes
+        date: March 1816
+        text: Bolívar’s expedition sailed from the Haitian port with Pétion’s help.
+        lonlat: [-73.75, 18.19]
+      - kind: event
+        side: pt
+        name: Kingston
+        date: May – December 1815
+        text: Bolívar wrote his Letter from Jamaica here.
+        lonlat: [-76.79, 17.97]
+      - kind: battle
+        side: ry
+        name: Ocumare
+        date: July 1816
+        text: Bolívar’s landing on the central coast failed and he withdrew to Haiti.
+        lonlat: [-67.77, 10.46]
+      - kind: siege
+        side: ry
+        name: Cartagena
+        date: August – December 1815
+        text: Morillo took the city after a siege of over 100 days.
+        lonlat: [-75.55, 10.42]
+    arrows:
+      - side: ry
+        label: Morillo
+        phase: 1
+        via: [[-60.00, 11.80], [-62.40, 11.20], [-63.24, 10.67]]
+      - side: ry
+        phase: 2
+        via: [[-66.93, 10.75], [-70.00, 12.10], [-73.50, 11.70], [-75.55, 10.42]]
+      - side: pt
+        label: Bolívar
+        phase: 3
+        via: [[-73.75, 18.19], [-70.50, 15.50], [-66.00, 12.50], [-63.86, 11.03]]
+  - title: Angostura and the plains
+    date: 1817 – February 1819
+    when: "1817-07-17"
+    borders: "1819-02-15"
+    countries: [ve]
+    body:
+      - "The patriots turned to the Orinoco. Manuel Piar, a pardo general from Curaçao, beat the royalists at San Félix on 11 April 1817, and Angostura fell in July, giving the patriots a capital, a river route to the Atlantic and the cattle of the Guayana missions. Piar fell out with Bolívar, was court-martialled for rebellion and shot on 16 October 1817. In the plains of Apure, José Antonio Páez, a llanero himself, had won the plainsmen over to independence by promising them land, and beat a royalist army under Miguel de La Torre at Mucuritas in January 1817."
+      - "Bolívar’s campaign towards Caracas in 1818 failed: after taking Calabozo he was defeated at La Puerta on 16 March 1818, and Morillo was badly wounded there. But British and Irish volunteers, veterans of the Napoleonic wars, began to arrive with arms bought in London, and on 15 February 1819 Bolívar opened a congress at Angostura, which elected him president of Venezuela. In his address to the congress he argued for a strong central government and a hereditary senate, and asked the deputies to confirm the freedom of the enslaved. Several thousand foreign volunteers served in the British Legions by 1820, and they fought in every major battle of the following years."
+    facts:
+      - [Battle of San Félix, "11 April 1817"]
+      - [Angostura taken, "17 July 1817"]
+      - [Piar executed, "16 October 1817"]
+      - [Third battle of La Puerta, "16 March 1818"]
+      - [Congress of Angostura opens, "15 February 1819"]
+    markers:
+      - kind: battle
+        side: pt
+        name: San Félix
+        date: 11 April 1817
+        text: Piar defeated the royalists of Guayana near the mouth of the Caroní.
+        lonlat: [-62.65, 8.33]
+      - kind: capital
+        side: pt
+        name: Angostura
+        date: 1817–1821
+        text: Taken in July 1817; the patriot capital, where the congress met in 1819.
+        lonlat: [-63.55, 8.12]
+      - kind: taken
+        side: pt
+        name: Calabozo
+        date: February 1818
+        text: Bolívar and Páez surprised Morillo here, but could not destroy his army.
+        lonlat: [-67.43, 8.92]
+      - kind: battle
+        side: ry
+        name: La Puerta
+        date: 16 March 1818
+        text: Morillo defeated Bolívar, ending his advance on Caracas; Morillo himself was wounded.
+        lonlat: [-67.37, 9.95]
+      - kind: held
+        side: pt
+        name: San Fernando de Apure
+        date: 1818–1819
+        text: The main town of Apure, the plains held by Páez’s llaneros.
+        lonlat: [-67.47, 7.89]
+    arrows:
+      - side: pt
+        label: Bolívar
+        via: [[-63.55, 8.12], [-65.50, 7.70], [-67.47, 7.89], [-67.43, 8.92], [-67.37, 9.80]]
+    areas:
+      - style: occupied
+        side: pt
+        label: Held by the patriots, early 1819
+        atoms: [VE-F, VE-Y, VE-C, VE-O]
+  - title: Las Queseras del Medio and the birth of Colombia
+    date: April – December 1819
+    when: "1819-04-02"
+    borders: "1819-12-17"
+    countries: [ve, co]
+    body:
+      - "Morillo invaded Apure in early 1819 with his largest army, but Páez’s llaneros retreated before him across the flooded plains. On 2 April, at Las Queseras del Medio on the Arauca River, Páez lured some 1,000 royalist horsemen into pursuit with about 150 lancers, then turned on them with the cry “¡Vuelvan caras!” (“Turn around!”) and routed them. The rains forced Morillo back. By patriot accounts the royalists lost several hundred men and the patriots only a handful, and Bolívar gave each of the lancers the Order of the Liberators. Páez’s war of movement, living off the herds of the plains and striking where the royalists were weak, wore down Morillo’s regulars."
+      - "Bolívar used the stalemate to strike where the royalists were weakest: in May he left Venezuela with some 2,000 men, crossed the llanos and the Andes, and in August won New Granada at Boyacá (see the Colombian War of Independence). Back in Angostura, on 17 December 1819 the congress proclaimed the Republic of Colombia, uniting Venezuela, New Granada and Quito, with Bolívar as president. The new republic was divided into three departments, Venezuela, Cundinamarca and Quito, though Quito was still in royalist hands, and a general congress was called to meet at Cúcuta in 1821 to give it a constitution."
+    facts:
+      - [Las Queseras del Medio, "2 April 1819"]
+      - [Bolívar leaves for New Granada, "late May 1819"]
+      - [Battle of Boyacá, "7 August 1819"]
+      - [Fundamental Law of Colombia, "17 December 1819"]
+    markers:
+      - kind: battle
+        side: pt
+        name: Las Queseras del Medio
+        date: 2 April 1819
+        text: Páez’s 150 lancers turned on their pursuers and routed a much larger royalist cavalry force.
+        lonlat: [-68.30, 7.32]
+      - kind: treaty
+        side: pt
+        name: Angostura
+        date: 17 December 1819
+        text: The congress proclaimed the Republic of Colombia.
+        lonlat: [-63.55, 8.12]
+      - kind: battle
+        side: pt
+        name: Boyacá
+        date: 7 August 1819
+        text: Bolívar’s victory in New Granada, which gave the patriots Bogotá.
+        lonlat: [-73.36, 5.45]
+    arrows:
+      - side: pt
+        label: Bolívar to New Granada
+        via: [[-69.15, 7.56], [-70.76, 7.08], [-71.99, 5.73], [-72.69, 5.99], [-73.36, 5.45]]
+  - title: The armistice and Carabobo
+    date: November 1820 – June 1821
+    when: "1821-06-24"
+    borders: "1821-06-29"
+    countries: [ve, es]
+    view:
+      center: [-67.9, 9.9]
+      size: [400, 300]
+    body:
+      - "In January 1820 the Spanish army waiting at Cádiz to sail for America rose for the liberal constitution, and the new government told Morillo to negotiate. At Trujillo on 25–26 November 1820 he and Bolívar signed a six-month armistice and a treaty to “regularise” the war, ending the killing of prisoners, and the two men embraced at Santa Ana. Morillo returned to Spain, leaving Miguel de La Torre in command. When Maracaibo declared for the republic in January 1821, the truce broke down, and fighting resumed in April."
+      - "Bolívar converged on the royalist army with three divisions under Páez, Manuel Cedeño and Ambrosio Plaza, about 6,500 men against La Torre’s 4,000 to 5,000. On 24 June 1821 at Carabobo, south-west of Valencia, Páez’s division, with the British Legion, outflanked the royalist position by a path through the hills; the British held their ground under heavy fire, and Páez’s horsemen broke the royalists. Only the Valencey battalion withdrew in order, to Puerto Cabello. Cedeño and Plaza were killed. Bolívar entered Caracas on 29 June."
+    facts:
+      - [Armistice of Trujillo, "25–26 November 1820"]
+      - [Maracaibo joins the republic, "28 January 1821"]
+      - [Battle of Carabobo, "24 June 1821"]
+      - [At Carabobo, "about 6,500 patriots against 4,000–5,000 royalists (estimates)"]
+    markers:
+      - kind: battle
+        side: pt
+        name: Carabobo
+        date: 24 June 1821
+        text: Bolívar’s victory over La Torre, which decided the war in Venezuela.
+        lonlat: [-68.12, 9.98]
+      - kind: taken
+        side: pt
+        name: Caracas
+        date: 29 June 1821
+        text: Bolívar entered the capital; the royalists fell back on Puerto Cabello.
+        lonlat: [-66.92, 10.50]
+      - kind: held
+        side: ry
+        name: Puerto Cabello
+        date: 1821–1823
+        text: La Torre withdrew to the fortress with the remains of his army.
+        lonlat: [-68.01, 10.48]
+      - kind: event
+        side: pt
+        name: San Carlos
+        date: June 1821
+        text: Where Bolívar gathered his divisions before the battle.
+        lonlat: [-68.60, 9.66]
+    arrows:
+      - side: pt
+        label: Páez
+        phase: 1
+        via: [[-68.60, 9.66], [-68.35, 9.80], [-68.18, 9.94]]
+      - side: ry
+        label: La Torre
+        phase: 2
+        via: [[-68.07, 10.02], [-68.00, 10.16], [-68.01, 10.42]]
+      - side: pt
+        phase: 2
+        via: [[-68.00, 10.18], [-67.50, 10.25], [-66.92, 10.50]]
+  - title: Maracaibo and Puerto Cabello
+    date: September 1822 – November 1823
+    when: "1823-07-24"
+    borders: "1823-11-10"
+    countries: [ve, co, es]
+    body:
+      - "The royalists still held Puerto Cabello, and Francisco Tomás Morales, who succeeded La Torre, struck west from there in 1822: he took Maracaibo on 7 September and raided as far as the Guajira and Coro, hoping to reopen the war. The Colombian navy under the pardo admiral José Prudencio Padilla forced the bar into Lake Maracaibo, and on 24 July 1823 defeated the royalist flotilla of Ángel Laborde in the battle of Lake Maracaibo. Cut off, Morales capitulated on 3 August and sailed for Cuba."
+      - "Páez closed the war by besieging Puerto Cabello; on the night of 7–8 November 1823 his troops waded through the shallows into the town, and the castle of San Felipe surrendered on 10 November. The independence of Venezuela, now part of Colombia, was complete. The country was ruined: its herds were gone, its cacao and indigo estates abandoned, and a generation of men dead or under arms. Spain did not recognise Venezuela’s independence until 1845. Within Colombia, many Venezuelans soon resented government from distant Bogotá, and in 1830 Venezuela became a separate state under Páez."
+    facts:
+      - [Maracaibo taken by Morales, "7 September 1822"]
+      - [Battle of Lake Maracaibo, "24 July 1823"]
+      - [Morales capitulates, "3 August 1823"]
+      - [Puerto Cabello taken, "8–10 November 1823"]
+    markers:
+      - kind: taken
+        side: ry
+        name: Maracaibo
+        date: 7 September 1822
+        text: Morales retook the city from the republicans and held it for almost a year.
+        lonlat: [-71.64, 10.65]
+        lp: l
+      - kind: naval
+        side: pt
+        name: Lake Maracaibo
+        date: 24 July 1823
+        text: Padilla’s squadron destroyed the royalist flotilla, forcing Morales to capitulate.
+        lonlat: [-71.58, 10.80]
+      - kind: taken
+        side: pt
+        name: Puerto Cabello
+        date: 8–10 November 1823
+        text: Páez took the last royalist fortress in Venezuela.
+        lonlat: [-68.01, 10.48]
+    arrows:
+      - side: ry
+        label: Morales
+        phase: 1
+        via: [[-68.01, 10.48], [-69.67, 11.40], [-70.80, 11.10], [-71.64, 10.65]]
+      - side: pt
+        label: Padilla
+        phase: 2
+        via: [[-71.50, 11.40], [-71.60, 11.05], [-71.58, 10.85]]

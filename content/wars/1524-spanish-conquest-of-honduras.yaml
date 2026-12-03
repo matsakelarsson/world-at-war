@@ -1,0 +1,163 @@
+id: spanish-conquest-of-honduras
+name: Spanish conquest of Honduras
+start: "1524"
+end: "1539"
+tier: B
+summary: "The conquest of the Lenca, Maya, Pech, Tolupan and other peoples of Honduras, fought at the same time among rival Spanish captains. In 1524 Gil González Dávila, coming from Hispaniola, and Cristóbal de Olid, sent by Hernán Cortés from Mexico, landed on the north coast; Olid renounced Cortés’s authority, and early in 1525 he was killed at Naco by González Dávila and Francisco de las Casas, whom he held prisoner. Cortés himself marched overland to Honduras in 1524–1525 and stayed at Trujillo until 1526. For the next decade quarrelling governors, slave raids and Indigenous resistance kept the colony near collapse, until in 1536 Pedro de Alvarado came from Guatemala, defeated the Maya leader Çiçumba in the Ulúa valley and founded San Pedro and Gracias a Dios. In 1537, under the new governor Francisco de Montejo, the Lenca ruler Lempira raised the largest rising of the conquest in Central America, said to number some 30,000 warriors from 200 villages, and held the Peñol de Cerquín for about six months before he was killed, by treachery in a parley according to the chronicler Herrera, in combat according to a Spanish soldier who claimed the deed. By 1539 most of Honduras was under Spanish control. Lempira is a national hero of Honduras, whose currency bears his name."
+countries: [hn, sv, gt]
+sides:
+  - id: esp
+    name: Spain (rival captains from Mexico, Hispaniola, Panama and Guatemala, with Mexican and Guatemalan allies)
+    polities: [spain, new-spain, captaincy-general-of-guatemala]
+    ink: gold
+    moves: Spanish moves
+    success: Spanish success
+  - id: len
+    name: Lenca, Maya and other peoples of Honduras (Lempira, Çiçumba)
+    polities: [lenca]
+    ink: brown
+    moves: Indigenous moves
+    success: Indigenous success
+notes:
+  - "Two versions of Lempira’s death survive. Antonio de Herrera’s history (1601–1615) says the Spaniards lured him to a parley and a hidden arquebusier shot him, which is the version taught in Honduras; a document of 1558 in which the soldier Rodrigo Ruiz asked for a pension says Ruiz killed him in combat and cut off his head, which agrees with Lenca oral tradition. The year is given as 1537 or 1538."
+  - "Estimates of the population of Honduras at contact run to about 800,000, most of it in the west and centre; by the 1540s it had fallen drastically through epidemics, war and the slave trade, which shipped thousands of captives to the Caribbean islands and Panama."
+sources:
+  - title: Spanish conquest of Honduras (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Spanish_conquest_of_Honduras
+  - title: Lempira (Lenca ruler) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Lempira_(Lenca_ruler)
+  - title: Cristóbal de Olid (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Crist%C3%B3bal_de_Olid
+  - title: Peñol de Cerquín (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Pe%C3%B1ol_de_Cerqu%C3%ADn
+steps:
+  - title: Olid, González Dávila and Cortés
+    date: 1524–1526
+    when: "1525-01"
+    borders: "1525-06"
+    countries: [hn, gt, mx]
+    body:
+      - "Honduras was claimed by several Spanish governments at once. Early in 1524 Gil González Dávila, who had explored Nicaragua from Panama, landed on the north coast from Hispaniola, named Puerto de Caballos and marched inland, where at Toreba he defeated men sent from Nicaragua under Hernando de Soto. In May 1524 Cristóbal de Olid, sent by Cortés with ships and men from Mexico, landed near Puerto de Caballos and founded Triunfo de la Cruz; encouraged by Diego Velázquez in Cuba, he renounced Cortés’s authority. Cortés sent his kinsman Francisco de las Casas after him, but Las Casas’s fleet was wrecked and he was taken prisoner, as was González Dávila."
+      - "At Naco, Olid’s headquarters in the Naco valley, Las Casas and González Dávila stabbed Olid at dinner in early 1525; he escaped but was caught, tried and executed, his throat cut in the square of Naco. Cortés, not knowing this, had set out overland from Mexico in October 1524 with Spaniards, thousands of Mexican allies and the captive Mexica ruler Cuauhtémoc, whom he hanged on the way. After crossing the Petén he reached Nito on the Golfo Dulce in a starving state and then Trujillo, founded in May 1525, where he stayed until April 1526 sending expeditions inland."
+    facts:
+      - [Olid lands, "May 1524"]
+      - [Olid killed at Naco, "early 1525"]
+      - [Trujillo founded, "May 1525"]
+      - [Cortés in Honduras, "1525 – April 1526"]
+    markers:
+      - kind: event
+        side: esp
+        name: Triunfo de la Cruz
+        date: May 1524
+        text: Olid’s settlement on the north coast, where he renounced Cortés’s authority.
+        lonlat: [-87.53, 15.78]
+      - kind: event
+        side: esp
+        name: Naco
+        date: early 1525
+        text: Olid was stabbed by Las Casas and González Dávila, his prisoners, and then executed.
+        lonlat: [-88.18, 15.38]
+      - kind: capital
+        side: esp
+        name: Trujillo
+        date: from May 1525
+        text: The Spanish town on the north coast where Cortés stayed until April 1526.
+        lonlat: [-85.95, 15.917]
+      - kind: event
+        side: esp
+        name: Nito
+        date: "1525"
+        text: The small Spanish settlement on the Golfo Dulce reached by Cortés after his march across the Petén (marker approximate).
+        lonlat: [-88.79, 15.81]
+        lp: l
+    arrows:
+      - side: esp
+        label: Olid
+        via: [[-86.50, 18.50], [-87.00, 17.20], [-87.40, 16.20], [-87.53, 15.80]]
+      - side: esp
+        label: Cortés
+        via: [[-90.40, 18.00], [-89.90, 16.95], [-89.30, 16.20], [-88.80, 15.83]]
+  - title: Quarrelling governors and Alvarado’s campaign
+    date: 1526–1536
+    when: "1536-06"
+    borders: "1536-12"
+    countries: [hn, gt]
+    body:
+      - "After Cortés left, Honduras was fought over by governors appointed from Spain, Mexico and Panama. Diego López de Salcedo, governor from 1526, led a slaving campaign towards Nicaragua and was imprisoned there by Pedrarias Dávila; his successors, among them Andrés de Cerezeda, were installed and removed by the settlers. The Spaniards raided the coast and interior for slaves to sell to the Caribbean islands, and the peoples of the interior answered with attacks; in the early 1530s the Ch’orti’ around Copán and the people of the Naco and Ulúa valleys resisted, and the colony nearly collapsed."
+      - "In 1536 Cerezeda asked Pedro de Alvarado in Guatemala for help. Alvarado came with Spaniards and Guatemalan allies, stormed the stronghold of the Maya leader Çiçumba near the Ulúa river, and founded San Pedro (today’s San Pedro Sula) on 27 June 1536. His men founded Gracias a Dios in the west the same year, and he gave out the towns of the region in encomienda before leaving for Spain."
+    facts:
+      - [Çiçumba defeated, "1536"]
+      - [San Pedro founded, "27 June 1536"]
+      - [Gracias a Dios founded, "1536"]
+    markers:
+      - kind: battle
+        side: esp
+        name: Çiçumba’s stronghold
+        date: "1536"
+        text: Alvarado stormed the fortified position of the Maya leader in the lower Ulúa valley (marker approximate).
+        lonlat: [-87.90, 15.55]
+      - kind: capital
+        side: esp
+        name: San Pedro
+        date: 27 June 1536
+        text: Founded by Alvarado; today’s San Pedro Sula.
+        lonlat: [-88.025, 15.505]
+        lp: l
+      - kind: event
+        side: esp
+        name: Gracias a Dios
+        date: "1536"
+        text: The Spanish town in the Lenca highlands of the west, founded by Alvarado’s men.
+        lonlat: [-88.582, 14.588]
+    arrows:
+      - side: esp
+        label: Alvarado
+        via: [[-90.50, 14.60], [-89.60, 14.80], [-88.90, 15.10], [-88.30, 15.40], [-87.95, 15.53]]
+  - title: Lempira’s war
+    date: 1537–1539
+    when: "1537"
+    borders: "1538-06"
+    countries: [hn, sv]
+    body:
+      - "In 1537 Francisco de Montejo, governor of Yucatán, took office as governor of Honduras and cancelled Alvarado’s grants. That year the Lenca ruler Lempira, whose name is often translated “lord of the mountain”, allied rival chiefdoms, among them the Cares, and gathered what Herrera describes as some 30,000 warriors from about 200 villages. The rising spread to the valleys of Comayagua and Olancho and to San Miguel in El Salvador. Lempira fortified the Peñol de Cerquín, a rock mountain south of today’s Erandique, and held it against Spanish attacks for some six months."
+      - "Montejo’s lieutenant Alonso de Cáceres besieged the rock. According to Herrera, the Spaniards called Lempira to a parley, and a soldier hidden behind a horseman shot him with an arquebus; according to Rodrigo Ruiz, a soldier who asked for a pension in 1558, he killed Lempira in combat. With their leader dead, the defenders gave up. Cáceres founded Comayagua in December 1537, and in 1538–1539 the Spaniards crushed the last centres of the rising. Gracias a Dios became in 1544 the seat of the Audiencia de los Confines, the court that governed Central America, and Lempira, remembered in Lenca tradition, later became the national hero of Honduras."
+    facts:
+      - [Lempira’s army, "some 30,000 from 200 villages (Herrera)"]
+      - [Siege of the Peñol de Cerquín, "about six months, 1537–1538"]
+      - [Comayagua founded, "December 1537"]
+      - [Conquest considered complete, "1539"]
+    link: { href: "#/war/spanish-conquest-of-el-salvador", text: The Lenca rising in El Salvador }
+    markers:
+      - kind: siege
+        side: esp
+        name: Peñol de Cerquín
+        date: 1537–1538
+        text: Lempira’s fortified rock, held for about six months; the defenders gave up after his death (marker approximate).
+        lonlat: [-88.47, 14.17]
+      - kind: event
+        side: esp
+        name: Comayagua
+        date: December 1537
+        text: Founded by Alonso de Cáceres during the war; the valley had joined the rising.
+        lonlat: [-87.638, 14.460]
+      - kind: held
+        side: esp
+        name: Gracias a Dios
+        date: 1537–1538
+        text: The Spanish base for the siege; from 1544 the seat of the Audiencia de los Confines.
+        lonlat: [-88.582, 14.588]
+      - kind: siege
+        side: esp
+        name: San Miguel
+        date: March 1537
+        text: The Lenca of El Salvador besieged the Spanish town for three days.
+        lonlat: [-88.177, 13.483]
+    arrows:
+      - side: esp
+        label: Cáceres
+        via: [[-88.58, 14.58], [-88.55, 14.40], [-88.50, 14.25], [-88.47, 14.19]]
+    areas:
+      - style: contested
+        side: len
+        label: Lempira’s rising (approximate)
+        atoms: [HN-LE, HN-IN, HN-LP, HN-CM, HN-OC]

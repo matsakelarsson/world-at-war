@@ -1,0 +1,157 @@
+id: united-states-invasion-of-panama
+name: United States invasion of Panama
+start: "1989-12-20"
+end: "1990-01-31"
+tier: B
+summary: "The invasion of Panama by the United States in December 1989 (Operation Just Cause) that overthrew General Manuel Noriega. Noriega, commander of the Panama Defense Forces and the country’s real ruler from 1983, had long worked with US intelligence, but relations broke down after 1987 as Panamanians protested against his rule and US courts indicted him for drug trafficking. In May 1989 his government annulled an election won by the opposition candidate, Guillermo Endara. After Panama’s assembly declared a state of war with the United States on 15 December and a US Marine officer was shot dead at a roadblock, President George H. W. Bush ordered the invasion. Early on 20 December some 27,000 US troops, about half of them already based in Panama, attacked the defence forces’ headquarters in the El Chorrillo district of Panama City, the airfields of Río Hato and Tocumen and posts across the country, and Endara was sworn in at a US base. Organised resistance ended within days. Noriega took refuge in the Vatican’s embassy and surrendered on 3 January 1990. The Pentagon counted 23 US soldiers and 516 Panamanians killed, 202 of them civilians; other estimates of the civilian dead are much higher. The UN General Assembly and the Organization of American States condemned the invasion."
+countries: [pa, us]
+sides:
+  - id: us
+    name: United States (with the Panamanian government of Guillermo Endara)
+    polities: [united-states]
+    ink: blue
+    moves: US moves
+    success: US success
+  - id: pa
+    name: Panama Defense Forces and Dignity Battalions (Manuel Noriega)
+    polities: [panama]
+    ink: red
+    moves: Panama Defense Forces moves
+    success: Panama Defense Forces success
+notes:
+  - "The number of Panamanians killed is disputed. The Pentagon’s figure is 314 soldiers and 202 civilians; human rights groups and Panamanian organisations have given estimates from about 500 to several thousand civilian dead. In 2016 Panama set up a commission to establish the names and number of the victims, and since 2019 Panama has observed 20 December as a national day of mourning."
+  - "The Panama Canal Zone had been abolished in 1979 under the Torrijos–Carter Treaties, but US forces kept bases along the canal until 1999; the map shows the former zone as part of Panama."
+sources:
+  - title: United States invasion of Panama (Wikipedia)
+    url: https://en.wikipedia.org/wiki/United_States_invasion_of_Panama
+  - title: "Operation Just Cause: The Planning and Execution of Joint Operations in Panama (Ronald H. Cole, Joint History Office, 1995)"
+    url: https://www.jcs.mil/Portals/36/Documents/History/Monographs/Just_Cause.pdf
+  - title: "Operation Just Cause: the invasion of Panama, December 1989 (US Army)"
+    url: https://www.army.mil/article/14302/operation_just_cause_the_invasion_of_panama_december_1989
+  - title: Operation Just Cause (Britannica)
+    url: https://www.britannica.com/topic/United-States-invasion-of-Panama
+  - title: Manuel Noriega (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Manuel_Noriega
+steps:
+  - title: Noriega’s break with Washington
+    date: 1983 – December 1989
+    when: "1988-02-05"
+    borders: "1989-12-19"
+    countries: [pa, us]
+    body:
+      - "Manuel Antonio Noriega, the head of military intelligence under Omar Torrijos, became commander of the National Guard, which he renamed the Panama Defense Forces, in 1983, and from then on made and unmade Panama’s civilian presidents. For years he was paid by the CIA and helped the United States in Central America, while he also worked with Colombian drug cartels and sold information to Cuba. In June 1987 a dismissed officer, Roberto Díaz Herrera, accused him of electoral fraud and murder, and the Civic Crusade led mass protests that the police broke up. In February 1988 federal grand juries in Miami and Tampa indicted Noriega for drug trafficking; the United States imposed economic sanctions, and a coup attempt that March failed."
+      - "In the election of 7 May 1989 the opposition candidate, Guillermo Endara, won clearly by the counts of independent observers, among them the former US president Jimmy Carter, but the government annulled the vote, and the pro-Noriega Dignity Battalions beat Endara and his running mates in the street. President George H. W. Bush sent extra troops to the US bases along the canal. In October Noriega put down a coup by officers led by Major Moisés Giroldi, who was killed. On 15 December the National Assembly named Noriega ‘maximum leader’ and declared that Panama was in a state of war with the United States. The next night Lieutenant Robert Paz, a US Marine, was shot dead at a roadblock outside the defence forces’ headquarters, and a navy officer and his wife who had seen it were detained and abused. On 17 December Bush ordered the invasion."
+    facts:
+      - [Noriega indicted in Florida, "February 1988"]
+      - [Election annulled, "10 May 1989"]
+      - [Giroldi coup attempt, "3 October 1989"]
+      - [“State of war” declared, "15 December 1989"]
+    markers:
+      - kind: capital
+        side: pa
+        name: Panama City
+        date: 1983–1989
+        text: Noriega ruled from the Comandancia, the defence forces’ headquarters in the El Chorrillo district.
+        lonlat: [-79.535, 8.971]
+      - kind: event
+        side: us
+        name: Fort Clayton
+        date: "1989"
+        text: Headquarters of US Army South, one of the bases the United States kept along the canal.
+        lonlat: [-79.583, 9.000]
+        lp: l
+  - title: Operation Just Cause
+    date: 20–24 December 1989
+    when: "1989-12-20"
+    borders: "1989-12-24"
+    countries: [pa, us]
+    view:
+      center: [-79.78, 8.87]
+      size: [170, 140]
+    body:
+      - "The attack began shortly before 1 a.m. on 20 December. Some 27,000 US troops took part, about 13,000 of them already stationed in Panama and the rest flown in overnight, against the 16,000 members of the Panama Defense Forces, of whom only a few thousand were combat troops, and the irregular Dignity Battalions. Endara was sworn in as president at Fort Clayton just before the assault. Rangers parachuted onto the airfields of Río Hato, where F-117 stealth aircraft were used in combat for the first time, and Torrijos–Tocumen, and paratroopers of the 82nd Airborne Division followed them into Tocumen and attacked other garrisons by helicopter. Navy SEALs disabled Noriega’s jet at Punta Paitilla airport, losing four men, and a Delta Force team freed an American prisoner, Kurt Muse, from the Modelo prison."
+      - "In Panama City a task force with armoured vehicles, AC-130 gunships and helicopters attacked the Comandancia. Fires destroyed much of El Chorrillo, a crowded district of wooden tenements around it, leaving thousands homeless. Across the canal at Colón, US troops fought defence forces units and seized the port and the prison of Renacer at Gamboa. Most units of the defence forces surrendered or dissolved within a day or two, although snipers and Dignity Battalions fought on in places, and widespread looting broke out in Panama City and Colón. Noriega himself escaped, and the United States offered a reward of $1 million for his capture."
+    facts:
+      - [Invasion begins, "about 1 a.m., 20 December 1989"]
+      - [US troops, "about 27,000"]
+      - [Panama Defense Forces, "about 16,000"]
+    markers:
+      - kind: taken
+        side: us
+        name: Comandancia (El Chorrillo)
+        date: 20 December 1989
+        text: The defence forces’ headquarters, taken after a night of fighting; the fires that followed destroyed much of the El Chorrillo district.
+        lonlat: [-79.546, 8.949]
+        lp: b
+      - kind: taken
+        side: us
+        name: Punta Paitilla airport
+        date: 20 December 1989
+        text: Navy SEALs disabled Noriega’s jet; four SEALs were killed.
+        lonlat: [-79.513, 8.977]
+      - kind: taken
+        side: us
+        name: Torrijos–Tocumen airport
+        date: 20 December 1989
+        text: Rangers seized the international airport, and the 82nd Airborne Division dropped there.
+        lonlat: [-79.384, 9.071]
+      - kind: taken
+        side: us
+        name: Río Hato
+        date: 20 December 1989
+        text: Rangers parachuted onto the airfield and defeated the defence forces’ battalions based there, after F-117 aircraft dropped bombs nearby.
+        lonlat: [-80.128, 8.376]
+      - kind: taken
+        side: us
+        name: Colón
+        date: 20–22 December 1989
+        text: US troops took the city and port at the Atlantic end of the canal after fighting.
+        lonlat: [-79.899, 9.357]
+      - kind: event
+        side: us
+        name: Fort Clayton
+        date: 20 December 1989
+        text: Guillermo Endara was sworn in as president here just before the attack began.
+        lonlat: [-79.583, 9.000]
+        lp: l
+    arrows:
+      - side: us
+        label: Rangers and 82nd Airborne
+        phase: 1
+        via: [[-79.10, 9.40], [-79.25, 9.25], [-79.38, 9.08]]
+      - side: us
+        label: Rangers
+        phase: 1
+        via: [[-79.85, 8.75], [-80.00, 8.55], [-80.12, 8.39]]
+      - side: us
+        phase: 1
+        via: [[-79.583, 9.000], [-79.570, 8.975], [-79.550, 8.952]]
+      - side: us
+        phase: 2
+        via: [[-79.38, 9.07], [-79.46, 9.03], [-79.52, 8.99]]
+  - title: The nunciature and Noriega’s surrender
+    date: 24 December 1989 – January 1990
+    when: "1989-12-24"
+    borders: "1990-01-03"
+    countries: [pa, us]
+    body:
+      - "On 24 December Noriega took refuge in the Apostolic Nunciature, the Vatican’s embassy in Panama City. US troops surrounded it and blared loud rock music at it day and night, while the papal nuncio, Monsignor José Sebastián Laboa, persuaded him to give himself up. Noriega surrendered on the evening of 3 January 1990 and was flown to Florida, where he was convicted of drug trafficking, racketeering and money laundering in 1992 and sentenced to 40 years in prison; he was later imprisoned in France and Panama and died in 2017. US combat operations ended on 31 January 1990."
+      - "The Pentagon counted 23 US soldiers killed and 325 wounded, and 314 Panamanian soldiers and 202 civilians killed; other estimates of the civilian dead range from about 500 to several thousand, and some 20,000 people lost their homes. The UN General Assembly, by 75 votes to 20, called the invasion a flagrant violation of international law, and the Organization of American States also deplored it. Endara’s government dissolved the Panama Defense Forces and replaced them with a civilian police, the Public Force, and in 1994 Panama amended its constitution to abolish its army. The United States handed over the canal to Panama, as agreed in the treaties of 1977, on 31 December 1999."
+    facts:
+      - [Noriega in the nunciature, "24 December 1989 – 3 January 1990"]
+      - [Killed (Pentagon figures), "23 US soldiers; 314 Panamanian soldiers and 202 civilians"]
+      - [UN General Assembly resolution 44/240, "29 December 1989"]
+    markers:
+      - kind: event
+        side: us
+        name: Apostolic Nunciature
+        date: 24 December 1989 – 3 January 1990
+        text: Noriega sheltered in the Vatican’s embassy until he surrendered on 3 January 1990.
+        lonlat: [-79.525, 8.985]
+      - kind: event
+        side: none
+        name: El Chorrillo
+        date: December 1989
+        text: The district around the Comandancia, largely destroyed by fire; thousands of its people lost their homes.
+        lonlat: [-79.546, 8.949]
+        lp: b

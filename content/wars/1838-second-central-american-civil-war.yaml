@@ -1,0 +1,148 @@
+id: second-central-american-civil-war
+name: Second Central American Civil War
+start: "1838-01"
+end: "1840-04"
+tier: B
+summary: "The war of 1838–1840 that ended the Federal Republic of Central America. In 1837 a cholera epidemic, new taxes and the liberal reforms of Guatemala’s head of state, Mariano Gálvez, set off a rising in the eastern mountains of Guatemala led by Rafael Carrera, a young mestizo pig-drover backed by peasants, many of them Indigenous, and by the clergy. Carrera’s army entered Guatemala City in early 1838 and Gálvez fell; the western highlands broke away as the State of Los Altos. As the federal congress let the states go their own way, Nicaragua, Honduras and Costa Rica left the federation in 1838. Francisco Morazán, the liberal federal president and then head of state of El Salvador, fought on two fronts: he beat Honduran and Nicaraguan armies at El Espíritu Santo and San Pedro Perulapán in 1839, but could not hold Guatemala, where Carrera retook the capital in April 1839 and crushed Los Altos in January 1840. On 18–19 March 1840 Morazán stormed Guatemala City and was routed by Carrera; he went into exile, and the federation was gone. He returned to seize Costa Rica in 1842 and was shot in San José on 15 September 1842."
+countries: [gt, sv, hn, ni, cr]
+sides:
+  - id: fed
+    name: Morazán’s federalists (the federal government and El Salvador, with Guatemalan liberals and Los Altos)
+    polities: [central-america, el-salvador, central-american-liberals, los-altos]
+    ink: navy
+    moves: Federalist moves
+    success: Federalist success
+  - id: car
+    name: Carrera’s rebels and the conservative governments of Guatemala, Honduras and Nicaragua
+    polities: [carrera-rebels, guatemala, honduras, nicaragua]
+    ink: brown
+    moves: Carrera’s and conservative moves
+    success: Carrera’s and conservative success
+notes:
+  - "The sides changed during the war: Guatemala was ruled by liberals until April 1839 and by conservatives allied to Carrera afterwards, and Carrera fought the liberal state government and Los Altos as well as Morazán. The federal republic is shown as one state on the base map until its states became independent."
+  - "Many dates in the war, including the exact days of Carrera’s first entry into Guatemala City and of the secessions, are given differently in different histories; the dates here follow the most common ones. Numbers of troops and dead are poorly recorded."
+sources:
+  - title: Second Central American Civil War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Second_Central_American_Civil_War
+  - title: Rafael Carrera (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Rafael_Carrera
+  - title: Francisco Morazán (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Francisco_Moraz%C3%A1n
+  - title: Los Altos (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Los_Altos_(Central_America)
+  - title: Rafael Carrera (Britannica)
+    url: https://www.britannica.com/biography/Rafael-Carrera
+steps:
+  - title: The rising of La Montaña and the end of the federation
+    date: June 1837 – December 1838
+    when: "1838-02-01"
+    borders: "1838-11-14"
+    countries: [gt, sv, hn, ni, cr]
+    body:
+      - "In 1837 cholera reached Guatemala. The liberal government of Mariano Gálvez had brought in a head tax, trial by jury under the Livingston Codes, civil marriage and land grants to foreign colonisation companies, and it sent health cordons and lime into villages where priests told their flocks that the government was poisoning the wells. In June 1837 the eastern mountain districts of Santa Rosa and Mita, “La Montaña”, rose under Rafael Carrera, a young mestizo pig-drover, with peasants and Indigenous villagers armed largely with machetes and old muskets. Government troops burned villages, and the rising spread."
+      - "Liberal rivals of Gálvez turned against him, and at the start of February 1838 Carrera’s army, thousands strong, entered Guatemala City; Gálvez resigned. On 2 February liberals in Quetzaltenango proclaimed the western highlands a sixth state of the federation, Los Altos. Morazán came from El Salvador with federal troops in March, pushed Carrera back into the mountains, but the rebels returned as soon as his columns left. In May the federal congress allowed the states to organise as they wished: Nicaragua declared itself independent on 30 April, Honduras in October and Costa Rica on 14 November 1838."
+    facts:
+      - [Carrera’s rising, "June 1837"]
+      - [Carrera enters Guatemala City, "early February 1838"]
+      - [Los Altos proclaimed, "2 February 1838"]
+      - [Nicaragua leaves the federation, "30 April 1838"]
+      - [Costa Rica leaves, "14 November 1838"]
+    markers:
+      - kind: event
+        side: car
+        name: Mataquescuintla
+        date: June 1837
+        text: Carrera’s home district in the mountains of La Montaña, where the rising began.
+        lonlat: [-90.184, 14.530]
+      - kind: taken
+        side: car
+        name: Guatemala City
+        date: February 1838
+        text: Carrera’s army entered the capital; the liberal head of state, Mariano Gálvez, resigned.
+        lonlat: [-90.513, 14.642]
+        lp: l
+      - kind: capital
+        side: fed
+        name: Quetzaltenango
+        date: 1838–1840
+        text: Capital of the State of Los Altos, proclaimed by liberals of the western highlands.
+        lonlat: [-91.518, 14.834]
+      - kind: capital
+        side: fed
+        name: San Salvador
+        date: 1834–1840
+        text: Seat of the federal government from 1834 and Morazán’s base.
+        lonlat: [-89.191, 13.699]
+    arrows:
+      - side: car
+        label: Carrera
+        phase: 1
+        via: [[-90.18, 14.53], [-90.30, 14.58], [-90.42, 14.62], [-90.50, 14.64]]
+      - side: fed
+        label: Morazán
+        phase: 2
+        via: [[-89.19, 13.70], [-89.56, 13.99], [-90.05, 14.30], [-90.48, 14.62]]
+    areas:
+      - style: outline
+        side: fed
+        label: State of Los Altos (approximate)
+        atoms: [GT-QZ, GT-TO, GT-SM, GT-SO, GT-HU, GT-QC, GT-RE, GT-SU]
+  - title: Carrera against Morazán
+    date: April 1839 – September 1842
+    when: "1840-03-19"
+    borders: "1840-03-19"
+    countries: [gt, sv, hn, ni, cr]
+    body:
+      - "Morazán’s term as federal president ended in February 1839 and he became head of state of El Salvador, the last state loyal to the union. Honduras and Nicaragua sent armies against him under the Honduran general Francisco Ferrera; Morazán beat them at El Espíritu Santo on 5 April 1839 and again at San Pedro Perulapán on 25 September. In Guatemala, Carrera retook the capital on 13 April 1839, put the conservative Mariano Rivera Paz in charge and restored the Church’s position. In January 1840 he marched west, defeated the army of Los Altos and entered Quetzaltenango, where a number of its leaders were shot; the state was reabsorbed into Guatemala."
+      - "Morazán made a last attempt. With about 1,500 men he took Guatemala City on 18 March 1840, but Carrera, who had drawn his forces back to the surrounding hills, attacked the next day with several thousand men and drove the federalists out with heavy losses. Morazán retreated to El Salvador, gave up power there and sailed into exile in April 1840, first to David in Colombian Panama and then to Peru. The federation had ceased to exist. In 1842 he landed in Costa Rica, overthrew its ruler Braulio Carrillo and tried to rebuild the union from San José, but a rising there captured him, and he was shot on 15 September 1842. Carrera dominated Guatemala until his death in 1865."
+    facts:
+      - [Battle of El Espíritu Santo, "5 April 1839, federalist victory"]
+      - [Carrera retakes Guatemala City, "13 April 1839"]
+      - [Los Altos crushed, "January 1840"]
+      - [Battle of Guatemala City, "18–19 March 1840, Carrera’s victory"]
+      - [Morazán executed, "15 September 1842, San José"]
+    link: { href: "#/war/first-central-american-civil-war", text: The First Central American Civil War }
+    markers:
+      - kind: battle
+        side: fed
+        name: San Pedro Perulapán
+        date: 25 September 1839
+        text: Morazán defeated Ferrera’s Honduran and Nicaraguan army east of San Salvador.
+        lonlat: [-89.038, 13.765]
+      - kind: battle
+        side: fed
+        name: El Espíritu Santo
+        date: 5 April 1839
+        text: Morazán defeated about 1,500 Hondurans and Nicaraguans under Ferrera in eastern El Salvador (marker approximate).
+        lonlat: [-88.40, 13.55]
+      - kind: taken
+        side: car
+        name: Quetzaltenango
+        date: January 1840
+        text: Carrera defeated the army of Los Altos and occupied its capital; the state was reabsorbed into Guatemala.
+        lonlat: [-91.518, 14.834]
+      - kind: battle
+        side: car
+        name: Guatemala City
+        date: 18–19 March 1840
+        text: Morazán took the city, but Carrera counter-attacked the next day and routed his army.
+        lonlat: [-90.513, 14.642]
+        lp: l
+      - kind: event
+        side: fed
+        name: San José
+        date: 15 September 1842
+        text: Morazán, who had seized Costa Rica earlier that year, was shot here after a rising.
+        lonlat: [-84.083, 9.933]
+    arrows:
+      - side: car
+        label: Carrera
+        phase: 1
+        via: [[-90.51, 14.64], [-90.90, 14.68], [-91.25, 14.77], [-91.50, 14.83]]
+      - side: fed
+        label: Morazán
+        phase: 2
+        via: [[-89.19, 13.70], [-89.56, 13.99], [-90.10, 14.30], [-90.49, 14.63]]
+      - side: fed
+        phase: 3
+        via: [[-90.49, 14.62], [-90.10, 14.25], [-89.60, 13.95], [-89.22, 13.71]]

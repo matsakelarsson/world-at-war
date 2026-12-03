@@ -1,0 +1,139 @@
+id: war-of-the-confederation
+name: War of the Confederation
+start: "1836-08-21"
+end: "1839-08-25"
+tier: B
+summary: "The war of 1836–1839 in which Chile, with Peruvian exiles, and separately the Argentine Confederation fought the Peru–Bolivian Confederation and broke it up. Andrés de Santa Cruz, president of Bolivia, intervened in Peru’s civil war in 1835–1836 and joined Bolivia with two new Peruvian states, North Peru and South Peru, in a confederation under himself as Supreme Protector. To Chile’s leading minister, Diego Portales, a united Peru and Bolivia threatened Chile’s trade and its independence, and after a Chilean raid on the Confederation fleet at Callao and failed talks Chile declared war in December 1836; Juan Manuel de Rosas’s Argentina followed in May 1837. A first Chilean expedition was surrounded at Arequipa and signed the Treaty of Paucarpata in November 1837, which Chile repudiated, and Confederation troops under Otto Philipp Braun beat the Argentines on the Tarija front in 1838. A second expedition under Manuel Bulnes, the United Restoration Army of Chileans and Peruvian exiles, took Lima in 1838 and destroyed Santa Cruz’s army at Yungay on 20 January 1839. Santa Cruz went into exile, and the Confederation was dissolved."
+countries: [pe, bo, cl, ar]
+sides:
+  - id: con
+    name: Peru–Bolivian Confederation (Santa Cruz)
+    polities: [peru-bolivian-confederation, bolivia]
+    ink: purple
+    moves: Confederation moves
+    success: Confederation success
+  - id: cl
+    name: Chile and the Peruvian Restorers (the United Restoration Army)
+    polities: [chile, peruvian-restorers]
+    ink: blue
+    moves: Chilean and Restorer moves
+    success: Chilean and Restorer success
+  - id: ar
+    name: Argentine Confederation
+    polities: [argentina]
+    ink: teal
+    moves: Argentine moves
+    success: Argentine success
+notes:
+  - "Chile and Argentina fought the same enemy but never as allies: Portales and Rosas distrusted each other, and the war on the Argentine side, sometimes called the Tarija War, was left mainly to the northern provinces."
+  - "Peruvians fought on both sides. The Restoration Army was made up of Peruvian exiles, among them Agustín Gamarra and Ramón Castilla, and in 1838 Luis José de Orbegoso, president of North Peru, broke with Santa Cruz without joining the Chileans."
+  - "The figures for Yungay are those usually given: about 2,400 Confederation dead and wounded and some 1,600 prisoners, against about 1,300 Chilean and Restorer losses; some sources give lower Chilean figures."
+sources:
+  - title: War of the Confederation (Wikipedia)
+    url: https://en.wikipedia.org/wiki/War_of_the_Confederation
+  - title: Peru–Bolivian Confederation (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Peru%E2%80%93Bolivian_Confederation
+  - title: Battle of Yungay (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Yungay
+  - title: Battle of Montenegro (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Montenegro
+  - title: Andrés de Santa Cruz (Britannica)
+    url: https://www.britannica.com/biography/Andres-de-Santa-Cruz
+steps:
+  - title: The Confederation, Callao and Paucarpata
+    date: August 1836 – June 1838
+    when: "1836-08-21"
+    borders: "1837-11-17"
+    countries: [pe, bo, cl, ar]
+    body:
+      - "Santa Cruz had defeated the Peruvian generals Agustín Gamarra and Felipe Santiago Salaverry in 1835–1836 and set up the Peru–Bolivian Confederation, which Britain, France and the United States soon recognised. Chile and Peru were already locked in a tariff war over Chilean wheat and Peruvian sugar, and the ports of Callao and Valparaíso competed for Pacific trade. When the exiled Chilean general Ramón Freire sailed from Peru in 1836 with ships bought with Confederation help to overthrow the Chilean government, Portales struck back: on the night of 21 August 1836 a Chilean brig on a goodwill visit to Callao seized three Confederation warships in the harbour. Talks failed when Santa Cruz refused to dissolve the Confederation, and Chile declared war on 28 December 1836. Argentina declared war in May 1837, angered by Santa Cruz’s support for Rosas’s Unitarian enemies and claiming Tarija."
+      - "The war was unpopular in Chile. On 4 June 1837 mutinous officers seized Portales at Quillota and shot him two days later, and the government blamed Santa Cruz, which rallied opinion to the war. In October 1837 some 2,800 Chilean troops under Admiral Manuel Blanco Encalada landed at Islay and occupied Arequipa, but found little local support, lost many men to disease and were surrounded by Santa Cruz. On 17 November Blanco Encalada signed the Treaty of Paucarpata, promising peace and withdrawal, and re-embarked. Chile repudiated the treaty and tried him for treason; he was acquitted. On the Argentine front Confederation forces under Otto Philipp Braun, a German veteran of Bolívar’s armies, defeated the Argentine invasion at Iruya and Montenegro in June 1838, and the Argentines made no further attacks."
+    facts:
+      - [Raid on Callao, "21 August 1836"]
+      - [Chile declares war, "28 December 1836"]
+      - [Treaty of Paucarpata, "17 November 1837"]
+      - [Battle of Montenegro, "24 June 1838, Confederation victory"]
+    markers:
+      - kind: naval
+        side: cl
+        name: Raid on Callao
+        date: 21 August 1836
+        text: A Chilean brig seized three Confederation warships in the harbour by night.
+        lonlat: [-77.149, -12.063]
+      - kind: event
+        side: none
+        name: Quillota
+        date: 4–6 June 1837
+        text: Diego Portales was seized by mutineers here and shot two days later.
+        lonlat: [-71.247, -32.880]
+      - kind: treaty
+        side: con
+        name: Paucarpata
+        date: 17 November 1837
+        text: Surrounded near Arequipa, Blanco Encalada signed a treaty of peace that Chile repudiated.
+        lonlat: [-71.475, -16.421]
+      - kind: battle
+        side: con
+        name: Iruya and Montenegro
+        date: June 1838
+        text: Braun’s Confederation troops defeated the Argentine invasion on the Tarija front.
+        lonlat: [-65.217, -22.792]
+    arrows:
+      - side: cl
+        label: Blanco Encalada
+        via: [[-71.60, -32.90], [-72.80, -26.00], [-72.50, -18.50], [-72.02, -17.02], [-71.53, -16.40]]
+      - side: ar
+        via: [[-65.30, -24.20], [-65.25, -23.40], [-65.22, -22.85]]
+  - title: Bulnes, Yungay and the end of the Confederation
+    date: July 1838 – August 1839
+    when: "1839-01-20"
+    borders: "1839-08-25"
+    countries: [pe, bo, cl]
+    body:
+      - "In July 1838 Chile sent a second expedition of some 5,400 men under General Manuel Bulnes, with Gamarra, Ramón Castilla and other Peruvian exiles. Orbegoso, president of North Peru, had just broken with Santa Cruz but refused to join the invaders; on 21 August Bulnes defeated his troops at the Portada de Guías outside Lima and entered the city, where an assembly named Gamarra provisional president. When Santa Cruz approached with a larger army, Bulnes left Lima in November and withdrew north into the Callejón de Huaylas, the valley of the Santa river. Santa Cruz followed; at Buin on 6 January 1839 his vanguard clashed with the Chilean rearguard in a storm without result, and on 12 January the Chilean squadron under Robert Simpson beat the Confederation’s privateer squadron at Casma, leaving Chile in command of the sea."
+      - "On 20 January 1839 Bulnes turned and attacked Santa Cruz’s army, dug in on the hills of Pan de Azúcar and Punyán near Yungay. After fighting from early morning to evening the Confederation army was routed, losing by the usual figures some 2,400 killed and wounded and 1,600 prisoners. In Bolivia General José Miguel de Velasco had already overthrown Santa Cruz, who fled to Ecuador. The Chileans reoccupied Lima in April. On 25 August 1839 Gamarra, now president of Peru, declared the Confederation dissolved and North and South Peru reunited; the Chilean army left Peru in October. Gamarra later invaded Bolivia, which led to the Peruvian–Bolivian War of 1841–1842."
+    facts:
+      - [Battle of Portada de Guías, "21 August 1838, Chilean victory"]
+      - [Naval battle of Casma, "12 January 1839, Chilean victory"]
+      - [Battle of Yungay, "20 January 1839, Chilean and Restorer victory"]
+      - [Confederation dissolved, "25 August 1839"]
+    markers:
+      - kind: battle
+        side: cl
+        name: Portada de Guías (Lima)
+        date: 21 August 1838
+        text: Bulnes defeated Orbegoso’s troops and entered Lima.
+        lonlat: [-77.037, -12.060]
+      - kind: naval
+        side: cl
+        name: Casma
+        date: 12 January 1839
+        text: Simpson’s Chilean squadron beat the Confederation’s privateers.
+        lonlat: [-78.306, -9.474]
+        lp: l
+      - kind: battle
+        side: none
+        name: Buin
+        date: 6 January 1839
+        text: The Confederation vanguard and the Chilean rearguard clashed in a storm by the Santa river.
+        lonlat: [-77.810, -9.050]
+        lp: l
+      - kind: battle
+        side: cl
+        name: Yungay
+        date: 20 January 1839
+        text: Bulnes routed Santa Cruz’s army, ending the Confederation.
+        lonlat: [-77.745, -9.140]
+    arrows:
+      - side: cl
+        label: Bulnes
+        phase: 1
+        via: [[-77.11, -11.70], [-77.08, -11.95], [-77.04, -12.05]]
+      - side: cl
+        label: Bulnes withdraws north
+        phase: 2
+        via: [[-77.04, -12.05], [-77.60, -11.10], [-78.10, -10.00], [-77.85, -9.30], [-77.75, -9.15]]
+      - side: con
+        label: Santa Cruz
+        phase: 2
+        via: [[-77.00, -11.95], [-77.40, -10.80], [-77.55, -9.80], [-77.75, -9.20]]

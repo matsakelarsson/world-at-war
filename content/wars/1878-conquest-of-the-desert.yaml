@@ -1,0 +1,178 @@
+id: conquest-of-the-desert
+name: Conquest of the Desert
+start: "1878"
+end: "1885-01-01"
+tier: B
+summary: "The Argentine army’s campaigns of 1878–1885 that conquered the Pampas and northern Patagonia from the Indigenous peoples who held them, the Mapuche of the Salinas Grandes confederation, the Ranqueles, the Pehuenche, the Tehuelche and others. For decades the frontier south of Buenos Aires, Córdoba and Mendoza had been a zone of trade, treaties and raids (malones), in which warriors drove off cattle and captives and the army struck back. After Adolfo Alsina’s defensive line and ditch of 1876–1877, his successor as war minister, Julio Argentino Roca, went over to the offensive. Raids in late 1878 broke the Ranqueles and the Salinas Grandes confederation, and in April 1879 about 6,000 soldiers in five columns marched to the Río Negro, which Roca reached at Choele Choel on 24–25 May. Campaigns of 1881–1884 took Neuquén and the Andean valleys, and the Manzanero lonko Valentín Sayhueque, the last to resist, surrendered on 1 January 1885. Army reports count over 1,300 Indigenous people killed and more than 11,000 captured in 1878–1879 alone; prisoners were held on Martín García island and women and children handed out as servants. The land went largely to large estates. Many historians and Indigenous organisations today call the campaign a genocide."
+countries: [ar, cl]
+sides:
+  - id: ar
+    name: Argentina (with allied Indigenous auxiliaries)
+    polities: [argentina]
+    ink: blue
+    moves: Argentine moves
+    success: Argentine success
+  - id: in
+    name: Indigenous peoples of the Pampas and Patagonia (the Salinas Grandes Mapuche under Namuncurá, the Ranqueles, Pehuenche, Manzaneros under Sayhueque and Tehuelche)
+    polities: [mapuche, ranqueles, tehuelche]
+    ink: teal
+    moves: Indigenous moves
+    success: Indigenous success
+notes:
+  - "The name reflects the view of the time that the Pampas and Patagonia were an empty “desert”; they were the homeland of tens of thousands of people. Whether the campaign was a genocide is debated in Argentina: historians such as Osvaldo Bayer and Diana Lenton hold that it was, citing statements of intent, forced marches, camps and the separation of families; others reject the term."
+  - "Casualty figures come mostly from army reports. The war ministry’s report for 1879 counts 1,313 killed, 1,271 warriors and 10,513 others taken prisoner; estimates of the total dead, including those who died in captivity and of disease, range from over 1,000 to about 20,000."
+  - "The peoples of the region were linked by kinship and trade across the Andes, and many fled to Chile, which was completing its own occupation of Araucanía at the same time. The map shows the lands beyond the frontier as not part of Argentina until the campaign."
+sources:
+  - title: Conquest of the Desert (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Conquest_of_the_Desert
+  - title: Conquista del Desierto (Spanish Wikipedia)
+    url: https://es.wikipedia.org/wiki/Conquista_del_Desierto
+  - title: Conquest of the Desert (Britannica)
+    url: https://www.britannica.com/topic/Conquest-of-the-Desert
+  - title: Julio Argentino Roca (Britannica)
+    url: https://www.britannica.com/biography/Julio-Argentino-Roca
+  - title: Zanja de Alsina (Spanish Wikipedia)
+    url: https://es.wikipedia.org/wiki/Zanja_de_Alsina
+  - title: Valentín Sayhueque (Spanish Wikipedia)
+    url: https://es.wikipedia.org/wiki/Valent%C3%ADn_Sayhueque
+steps:
+  - title: From Alsina’s ditch to the Río Negro
+    date: 1875–1879
+    when: "1879-05-25"
+    borders: "1879-06-30"
+    countries: [ar]
+    body:
+      - "In the 1870s the frontier ran across southern Buenos Aires province, Córdoba, San Luis and Mendoza. Beyond it the Mapuche confederation of Salinas Grandes, led by Calfucurá until his death in 1873 and then by his son Manuel Namuncurá, and the Ranqueles of Leuvucó traded, made treaties with the government and raided ranches for cattle and captives. In 1875 Namuncurá and Juan José Catriel led thousands of warriors in a great raid on Azul, Tandil and Tres Arroyos. The war minister Adolfo Alsina answered by moving the forts forward to Carhué and Puán in 1876 and digging a ditch, the Zanja de Alsina, some 374 km long, to stop the herds being driven off."
+      - "Alsina died in December 1877, and his successor Julio Argentino Roca argued for an offensive to the Río Negro, financed by a law of October 1878 that sold the land to be conquered in advance. From late 1878 mobile columns struck the Indigenous camps; Pincén and Catriel were captured, the Ranquel lonko Epumer was taken at Leuvucó, and at Lihué Calel in December some 50 people were killed and 270 captured. In April 1879 about 6,000 soldiers, among them some 800 Indigenous allies, set out in five divisions with Remington rifles and the telegraph. Roca’s own division left Carhué on 29 April and reached the Río Negro at Choele Choel on 24–25 May, while Napoleón Uriburu’s division from Mendoza reached the confluence of the Neuquén and Limay. The war ministry reported 1,313 Indigenous people killed and more than 11,000 captured in the campaigns of 1878–1879."
+    facts:
+      - [Great raid, "1875, on Azul, Tandil and Tres Arroyos"]
+      - [Zanja de Alsina, "about 374 km, dug 1876–1877"]
+      - [Roca’s army, "about 6,000 soldiers in five divisions (1879)"]
+      - [Choele Choel reached, "24–25 May 1879"]
+    markers:
+      - kind: taken
+        side: in
+        name: Azul
+        date: 1875
+        text: One of the frontier towns raided by Namuncurá and Catriel in the great raid of 1875.
+        lonlat: [-59.86, -36.78]
+      - kind: taken
+        side: in
+        name: Tres Arroyos
+        date: 1875
+        text: Raided in 1875.
+        lonlat: [-60.28, -38.38]
+      - kind: event
+        side: ar
+        name: Carhué
+        date: 1876; 29 April 1879
+        text: Fort founded by Alsina’s advance; Roca’s division set out from here.
+        lonlat: [-62.76, -37.18]
+        lp: l
+      - kind: taken
+        side: ar
+        name: Salinas Grandes
+        date: 1878–1879
+        text: The centre of Calfucurá’s and Namuncurá’s confederation, overrun by the army.
+        lonlat: [-63.70, -37.30]
+      - kind: taken
+        side: ar
+        name: Leuvucó
+        date: December 1878
+        text: The main camp of the Ranqueles; Epumer was captured and sent to Martín García.
+        lonlat: [-65.34, -35.95]
+      - kind: battle
+        side: ar
+        name: Lihué Calel
+        date: 6 December 1878
+        text: About 50 people killed and 270 captured by the Puán division.
+        lonlat: [-65.60, -38.00]
+      - kind: taken
+        side: ar
+        name: Choele Choel
+        date: 24–25 May 1879
+        text: Roca reached the Río Negro here and held a parade on the national day, 25 May.
+        lonlat: [-65.66, -39.29]
+      - kind: taken
+        side: ar
+        name: Neuquén confluence
+        date: June 1879
+        text: Uriburu’s division from Mendoza reached the confluence of the Neuquén and Limay rivers.
+        lonlat: [-68.06, -38.98]
+    arrows:
+      - side: ar
+        label: Roca
+        phase: 1
+        via: [[-62.76, -37.18], [-63.60, -38.00], [-64.70, -38.80], [-65.62, -39.25]]
+      - side: ar
+        label: Racedo
+        phase: 1
+        via: [[-65.46, -33.68], [-65.40, -34.80], [-65.34, -35.90]]
+      - side: ar
+        label: Uriburu
+        phase: 1
+        via: [[-68.85, -32.89], [-69.20, -35.00], [-69.00, -37.20], [-68.10, -38.90]]
+    areas:
+      - style: front
+        side: ar
+        label: The Alsina line, 1877
+        line: [[-63.40, -34.90], [-62.95, -36.30], [-62.76, -37.18], [-62.77, -37.55], [-62.30, -38.70]]
+      - style: front
+        side: ar
+        label: The new frontier on the Neuquén and Negro rivers, 1879
+        line: [[-70.40, -36.80], [-69.40, -38.20], [-68.06, -38.98], [-65.66, -39.29], [-63.10, -41.03]]
+      - style: gained
+        side: ar
+        label: Claimed by Argentina up to the new frontier, 1878–1879
+        atoms: [AR-L, AR-R, AR-Q]
+  - title: Neuquén, the Andes and the last surrenders
+    date: 1881–1885
+    when: "1884"
+    borders: "1885-01-01"
+    countries: [ar, cl]
+    body:
+      - "South and west of the rivers the Mapuche and Pehuenche of the Andean valleys and the Manzaneros of Valentín Sayhueque, whose “Country of the Apples” lay between the Limay and Lake Nahuel Huapi, still held out. In 1881, the year Roca became president, Colonel Conrado Villegas led columns up the Neuquén and Limay rivers to Nahuel Huapi, and the Andes campaigns of 1882–1883 swept the high valleys, with clashes in which Chilean troops, completing the occupation of Araucanía on the other side, were sometimes involved. Many families fled across the passes to Chile."
+      - "Hunger and the loss of their herds forced the surrenders. Namuncurá gave himself up with about 300 warriors in March 1884, and Inacayal and Foyel surrendered at Junín de los Andes in October. On 1 January 1885 Sayhueque came in at Junín with a little over 3,000 people, ending the campaign. Prisoners were marched to Buenos Aires and held at Martín García island and military camps; women and children were given out to families as servants, and men sent to the sugar plantations of Tucumán or to the army. Inacayal and his family were held at the La Plata Museum, where he died in 1888; his remains were returned to his people in 1994. The conquered land, tens of millions of hectares, was sold or granted mostly in large estates."
+    facts:
+      - [Villegas at Nahuel Huapi, "1881"]
+      - [Namuncurá surrendered, "March 1884"]
+      - [Sayhueque surrendered, "1 January 1885, at Junín de los Andes"]
+    markers:
+      - kind: taken
+        side: ar
+        name: Nahuel Huapi
+        date: 1881
+        text: Villegas’s columns reached the lake, in the heart of Sayhueque’s country.
+        lonlat: [-71.31, -41.13]
+      - kind: event
+        side: ar
+        name: Chos Malal
+        date: 1879–1881
+        text: Army headquarters in northern Neuquén, a fort founded by Uriburu’s division.
+        lonlat: [-70.27, -37.38]
+      - kind: treaty
+        side: ar
+        name: Junín de los Andes
+        date: October 1884; 1 January 1885
+        text: Inacayal and Foyel, then Sayhueque with about 3,000 people, surrendered at the fort.
+        lonlat: [-71.07, -39.95]
+      - kind: event
+        side: ar
+        name: Martín García
+        date: 1879–1885
+        text: The island in the Río de la Plata where thousands of Indigenous prisoners were held.
+        lonlat: [-58.25, -34.18]
+    arrows:
+      - side: ar
+        label: Villegas
+        phase: 1
+        via: [[-68.06, -38.98], [-69.40, -39.60], [-70.60, -40.40], [-71.25, -41.05]]
+      - side: in
+        label: Flight to Chile
+        phase: 1
+        via: [[-71.00, -39.30], [-71.30, -39.10], [-71.70, -38.95]]
+    areas:
+      - style: gained
+        side: ar
+        label: Indigenous lands conquered by Argentina, 1879–1885 (approximate)
+        atoms: [AR-Q, AR-R, AR-U]

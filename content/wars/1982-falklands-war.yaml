@@ -2,23 +2,520 @@ id: falklands-war
 name: Falklands War
 start: "1982-04-02"
 end: "1982-06-14"
-tier: C
-summary: A ten-week war between Argentina and the United Kingdom over the Falkland Islands and South Georgia in the South Atlantic, British territories that Argentina claims as the Malvinas. Argentina’s military government invaded the Falklands on 2 April 1982 and South Georgia the next day. Britain sent a naval task force, retook South Georgia on 25 April and declared an exclusion zone around the Falklands. On 2 May a British submarine sank the Argentine cruiser General Belgrano, with the loss of 323 lives, and Argentine aircraft went on to sink several British ships, among them the destroyer HMS Sheffield. British troops landed at San Carlos on 21 May, won at Goose Green and in the hills around Stanley, and the Argentine garrison surrendered on 14 June. In all 649 Argentine and 255 British servicemen and three islanders were killed. The defeat brought down the Argentine junta, and democracy returned to Argentina in 1983; Argentina still claims the islands.
-countries: [gb, ar]
+tier: A
+summary: "A ten-week war between Argentina and the United Kingdom over the Falkland Islands and South Georgia in the South Atlantic, British territories that Argentina claims as the Malvinas. Argentina’s military government, led by General Leopoldo Galtieri and facing economic crisis and protests at home, invaded the Falklands on 2 April 1982 and South Georgia the next day. Britain sent a naval task force 13,000 km south, retook South Georgia on 25 April and declared an exclusion zone around the Falklands. On 2 May a British submarine sank the Argentine cruiser General Belgrano, with the loss of 323 lives, and Argentine aircraft went on to sink several British ships, among them the destroyer HMS Sheffield. British troops landed at San Carlos on 21 May, won at Goose Green and in the hills around Stanley, and the Argentine garrison surrendered on 14 June. In all 649 Argentine and 255 British servicemen and three islanders were killed. The defeat brought down the Argentine junta, and democracy returned to Argentina in 1983; Argentina still claims the islands."
+countries: [gb, ar, fk]
 sides:
   - id: uk
     name: United Kingdom
     polities: [united-kingdom]
     ink: red
+    moves: British moves
+    success: British success
   - id: ar
     name: Argentina
+    polities: [argentina]
     ink: teal
+    moves: Argentine moves
+    success: Argentine success
 notes:
-  - Known in Argentina as the Malvinas War (Guerra de las Malvinas). Neither country formally declared war. The islands lie far outside the map.
+  - "Known in Argentina as the Malvinas War (Guerra de las Malvinas), when Stanley was renamed Puerto Argentino. Neither country formally declared war; Britain called its operation Operation Corporate, Argentina its invasion Operation Rosario."
+  - "Times and dates are local. The figures for losses are those generally accepted: 649 Argentine dead (323 of them in the General Belgrano), 255 British dead and three Falkland Islanders, killed by British shellfire in Stanley; some 1,650 Argentine and 775 British wounded. Unit casualty figures vary slightly between sources."
+  - "Whether the sinking of the General Belgrano, outside the British exclusion zone and sailing away from the islands, was justified remains disputed; Britain had warned on 23 April that any Argentine warship posing a threat could be attacked anywhere, and Argentine officers later said the cruiser was manoeuvring, not withdrawing."
+  - "Since 1833 the islands have been British; Argentina inherited Spain’s claim and had a short-lived settlement there in 1829–1833. The islanders, about 1,800 people in 1982, are mostly of British descent."
 sources:
   - title: Falklands War (Wikipedia)
     url: https://en.wikipedia.org/wiki/Falklands_War
+  - title: Falkland Islands War (Britannica)
+    url: https://www.britannica.com/event/Falkland-Islands-War
+  - title: 1982 invasion of the Falkland Islands (Wikipedia)
+    url: https://en.wikipedia.org/wiki/1982_invasion_of_the_Falkland_Islands
+  - title: Invasion of South Georgia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Invasion_of_South_Georgia
+  - title: Operation Paraquet (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Operation_Paraquet
+  - title: Operation Black Buck (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Operation_Black_Buck
   - title: ARA General Belgrano (Wikipedia)
     url: https://en.wikipedia.org/wiki/ARA_General_Belgrano
+  - title: HMS Sheffield (D80) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/HMS_Sheffield_(D80)
+  - title: Raid on Pebble Island (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Raid_on_Pebble_Island
+  - title: Battle of San Carlos (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_San_Carlos_(1982)
   - title: Battle of Goose Green (Wikipedia)
     url: https://en.wikipedia.org/wiki/Battle_of_Goose_Green
+  - title: Bluff Cove air attacks (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Bluff_Cove_air_attacks
+  - title: Battle of Mount Longdon (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Mount_Longdon
+  - title: Battle of Two Sisters (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Two_Sisters
+  - title: Battle of Mount Harriet (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Mount_Harriet
+  - title: Battle of Wireless Ridge (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Wireless_Ridge
+  - title: Battle of Mount Tumbledown (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Mount_Tumbledown
+  - title: 2013 Falkland Islands sovereignty referendum (Wikipedia)
+    url: https://en.wikipedia.org/wiki/2013_Falkland_Islands_sovereignty_referendum
+steps:
+  - title: The dispute and the scrap merchants of South Georgia
+    date: 1833 – March 1982
+    when: "1982-03-19"
+    borders: "1982-03-31"
+    countries: [gb, ar, fk]
+    body:
+      - "Britain took control of the Falkland Islands in 1833, expelling the garrison of the United Provinces of the Río de la Plata, which had claimed them as heir to Spain. Argentina never gave up its claim to the Malvinas, and in 1965 the United Nations called on the two countries to negotiate. Talks over the following years, including proposals for a lease-back, came to nothing, not least because the islanders, about 1,800 people living from sheep farming, wanted to stay British. In 1976 Argentina set up a small base on Southern Thule in the South Sandwich Islands, which Britain protested but tolerated, and in 1981 Britain announced the withdrawal of its only patrol ship in the area, HMS Endurance."
+      - "In December 1981 General Leopoldo Galtieri became president and head of the junta, with Admiral Jorge Anaya and Brigadier Basilio Lami Dozo. Facing inflation, recession and growing protest against the dictatorship, the junta began planning to take the islands, expecting that Britain would not fight. On 19 March 1982 workers of the Argentine scrap merchant Constantino Davidoff, who had a contract to dismantle the old whaling stations of South Georgia, landed at Leith Harbour from a navy transport and raised the Argentine flag. Britain sent Endurance with Royal Marines, and Argentina landed marines of its own. As the crisis grew, the junta brought forward its invasion."
+    facts:
+      - [British rule, "since January 1833"]
+      - [Islanders in 1982, "about 1,800"]
+      - [Davidoff’s men at Leith, "19 March 1982"]
+    markers:
+      - kind: event
+        side: ar
+        name: Leith Harbour
+        date: 19 March 1982
+        text: Davidoff’s scrap workers landed here and raised the Argentine flag.
+        lonlat: [-36.38, -54.14]
+      - kind: capital
+        side: uk
+        name: Stanley
+        date: 1982
+        text: The capital of the Falkland Islands, seat of the British governor.
+        lonlat: [-57.86, -51.69]
+      - kind: capital
+        side: ar
+        name: Buenos Aires
+        date: 1982
+        text: Seat of the junta; a large protest against the dictatorship was dispersed in the Plaza de Mayo on 30 March.
+        lonlat: [-58.37, -34.61]
+      - kind: event
+        side: ar
+        name: Southern Thule
+        date: 1976–1982
+        text: Argentina’s small station Corbeta Uruguay in the South Sandwich Islands.
+        lonlat: [-27.30, -59.45]
+  - title: Operation Rosario, the invasion
+    date: 2–3 April 1982
+    when: "1982-04-02"
+    borders: "1982-04-03"
+    countries: [gb, ar, fk]
+    body:
+      - "In the early hours of 2 April Argentine special forces landed near Stanley and attacked the empty Royal Marines barracks at Moody Brook and Government House, while marines in amphibious vehicles came ashore at Yorke Bay and took the airfield. The governor, Sir Rex Hunt, had 57 Royal Marines of Naval Party 8901 and 11 sailors, with a few members of the Falkland Islands Defence Force. After a firefight at Government House in which one Argentine officer, Lieutenant Commander Pedro Giachino, was killed, Hunt ordered the marines to surrender that morning. He and the marines were flown out to Montevideo that afternoon. Argentine troops avoided casualties among the islanders, and General Mario Benjamín Menéndez became military governor."
+      - "On 3 April the corvette Guerrico and the transport Bahía Paraíso arrived at Grytviken in South Georgia, where 22 Royal Marines under Lieutenant Keith Mills held King Edward Point. The marines shot down a Puma helicopter, damaged the corvette and killed three or four Argentines before they surrendered. The same day the UN Security Council passed Resolution 502, demanding the withdrawal of Argentine forces. In Argentina the invasion was hugely popular; crowds filled the Plaza de Mayo to cheer Galtieri. Argentina flew in reinforcements, and by the end of April it had some 10,000 to 13,000 troops on the islands, many of them young conscripts from the warm north of the country."
+    facts:
+      - [Landing near Stanley, "2 April 1982"]
+      - [British defenders, "57 Royal Marines and 11 sailors"]
+      - [Grytviken taken, "3 April 1982"]
+      - [UN Security Council Resolution 502, "3 April 1982"]
+    markers:
+      - kind: taken
+        side: ar
+        name: Stanley
+        date: 2 April 1982
+        text: The Argentine marines took the airfield and the town; Governor Hunt surrendered at Government House.
+        lonlat: [-57.86, -51.69]
+      - kind: taken
+        side: ar
+        name: Grytviken
+        date: 3 April 1982
+        text: The 22 Royal Marines at King Edward Point surrendered after damaging the corvette Guerrico.
+        lonlat: [-36.50, -54.28]
+    arrows:
+      - side: ar
+        label: Argentine landing force
+        via: [[-62.10, -38.95], [-60.50, -44.00], [-58.80, -49.00], [-57.80, -51.62]]
+      - side: ar
+        label: Guerrico and Bahía Paraíso
+        via: [[-45.00, -57.00], [-40.00, -55.80], [-36.60, -54.30]]
+    areas:
+      - style: occupied
+        side: ar
+        label: Occupied by Argentina
+        atoms: [FLK-5152, "SGS+00?"]
+  - title: The task force sails, and South Georgia is retaken
+    date: 5–26 April 1982
+    when: "1982-04-25"
+    borders: "1982-04-26"
+    countries: [gb, ar, fk]
+    body:
+      - "Margaret Thatcher’s government broke off relations and decided to retake the islands. The carriers HMS Hermes and HMS Invincible left Portsmouth on 5 April, and over the following weeks the task force grew to 127 ships, among them 62 requisitioned merchant ships such as the liners Canberra and Queen Elizabeth 2. Ascension Island, a British island near the equator with an American-run airfield, became the staging post. The United States, after Secretary of State Alexander Haig’s shuttle diplomacy between London and Buenos Aires failed, sided openly with Britain at the end of April and supplied fuel, intelligence and Sidewinder missiles; the European Community imposed sanctions on Argentina, while most of Latin America backed the Argentine claim. Peru, under Fernando Belaúnde, offered a peace plan of its own. Britain declared a 200-mile maritime exclusion zone around the Falklands from 12 April."
+      - "A detached group under Captain Brian Young was sent to recover South Georgia. Special forces were landed on the Fortuna Glacier on 21–22 April, where two helicopters crashed in a whiteout without loss of life. On 25 April British helicopters caught the Argentine submarine Santa Fe on the surface near Grytviken and disabled it, and a scratch force of marines, SAS and SBS landed under naval gunfire. The garrison at Grytviken surrendered that afternoon without further fighting, and Lieutenant Commander Alfredo Astiz surrendered Leith the next day. About 150 Argentine servicemen and the civilian scrap workers were taken prisoner."
+    facts:
+      - [Task force sails, "5 April 1982"]
+      - [Task force, "127 ships (43 warships, 22 auxiliaries, 62 merchant ships)"]
+      - [South Georgia retaken, "25–26 April 1982"]
+    markers:
+      - kind: event
+        side: uk
+        name: Portsmouth
+        date: 5 April 1982
+        text: The carriers Hermes and Invincible sailed from here.
+        lonlat: [-1.10, 50.80]
+      - kind: event
+        side: uk
+        name: Ascension Island
+        date: April–June 1982
+        text: The British staging post, with the Wideawake airfield.
+        lonlat: [-14.39, -7.97]
+      - kind: taken
+        side: uk
+        name: Grytviken
+        date: 25 April 1982
+        text: Retaken after the submarine Santa Fe was disabled; Leith surrendered the next day.
+        lonlat: [-36.50, -54.28]
+    arrows:
+      - side: uk
+        label: Task force
+        phase: 1
+        via: [[-1.10, 50.50], [-12.00, 38.00], [-18.00, 15.00], [-14.60, -7.80]]
+      - side: uk
+        label: Task force
+        phase: 2
+        via: [[-14.60, -8.20], [-30.00, -28.00], [-48.00, -45.00], [-57.00, -50.50]]
+      - side: uk
+        label: South Georgia group
+        phase: 2
+        via: [[-14.60, -8.20], [-25.00, -30.00], [-33.00, -48.00], [-36.40, -54.20]]
+    areas:
+      - style: occupied
+        side: ar
+        label: Occupied by Argentina
+        atoms: [FLK-5152]
+  - title: Black Buck, the Belgrano and the Sheffield
+    date: 1–10 May 1982
+    when: "1982-05-02"
+    borders: "1982-05-10"
+    countries: [gb, ar, fk]
+    body:
+      - "Britain’s total exclusion zone, 200 nautical miles around the islands and closed to all ships and aircraft supporting the occupation, took effect on 30 April. Early on 1 May a single Vulcan bomber, refuelled in the air many times on a round trip of nearly 13,000 km from Ascension, dropped 21 bombs on the runway at Stanley in the first Black Buck raid; one hit it. Sea Harriers from the carriers attacked the airfields at Stanley and Goose Green, and the first air battles were fought. The Argentine air force decided not to base its fast jets on the islands’ short runway, and flew from the mainland at the limit of their range."
+      - "The Argentine fleet approached in two groups, the carrier Veinticinco de Mayo to the north and the old cruiser General Belgrano with two destroyers to the south. On the afternoon of 2 May the nuclear submarine HMS Conqueror, with permission from the War Cabinet, hit the Belgrano with two torpedoes outside the exclusion zone; she sank within an hour, and 323 men died, nearly half of all Argentine deaths in the war. After this the Argentine navy kept its surface ships in port or near the coast for the rest of the war."
+      - "On 4 May two Super Étendard jets of the Argentine navy, flying from Río Grande in Tierra del Fuego, fired French-made Exocet missiles at the British picket ships south-east of the islands. One hit the destroyer HMS Sheffield, starting fires that killed 20 of her crew; she sank under tow on 10 May. A Sea Harrier was shot down over Goose Green the same day. The losses ended hopes on both sides of a short war, while UN Secretary-General Javier Pérez de Cuéllar tried in vain to broker a settlement."
+    facts:
+      - [Total exclusion zone, "from 30 April 1982"]
+      - [Black Buck 1, "1 May 1982"]
+      - [General Belgrano sunk, "2 May 1982, 323 killed"]
+      - [HMS Sheffield hit, "4 May 1982, 20 killed"]
+    markers:
+      - kind: air
+        side: uk
+        name: Stanley airfield
+        date: 1 May 1982
+        text: Bombed by a Vulcan in the first Black Buck raid and by Sea Harriers; it stayed in use for Argentine transport flights.
+        lonlat: [-57.78, -51.69]
+      - kind: naval
+        side: uk
+        name: General Belgrano
+        date: 2 May 1982
+        text: Torpedoed by HMS Conqueror outside the exclusion zone; 323 men died.
+        lonlat: [-61.53, -55.40]
+      - kind: naval
+        side: ar
+        name: HMS Sheffield
+        date: 4–10 May 1982
+        text: Hit by an Exocet on 4 May with 20 dead; she sank under tow near here on 10 May.
+        lonlat: [-56.93, -53.07]
+      - kind: event
+        side: ar
+        name: Río Grande
+        date: May–June 1982
+        text: The naval air base of the Super Étendards and their Exocets.
+        lonlat: [-67.75, -53.78]
+    arrows:
+      - side: ar
+        label: Super Étendards
+        via: [[-67.75, -53.78], [-63.00, -53.80], [-57.20, -53.10]]
+      - side: ar
+        label: Belgrano group
+        via: [[-64.80, -54.95], [-63.20, -55.10], [-61.60, -55.38]]
+    areas:
+      - style: occupied
+        side: ar
+        label: Occupied by Argentina
+        atoms: [FLK-5152]
+      - style: outline
+        side: uk
+        label: British total exclusion zone, from 30 April
+        polygon: [[-59.00, -48.42], [-57.28, -48.61], [-55.73, -49.15], [-54.51, -50.00], [-53.78, -51.05], [-53.64, -52.21], [-54.17, -53.32], [-55.33, -54.25], [-57.02, -54.86], [-59.00, -55.08], [-60.98, -54.86], [-62.67, -54.25], [-63.83, -53.32], [-64.36, -52.21], [-64.22, -51.05], [-63.49, -50.00], [-62.27, -49.15], [-60.72, -48.61]]
+  - title: San Carlos and “Bomb Alley”
+    date: 14–25 May 1982
+    when: "1982-05-21"
+    borders: "1982-05-25"
+    countries: [gb, ar, fk]
+    view:
+      center: [-59.30, -51.38]
+      size: [130, 110]
+    body:
+      - "On the night of 14–15 May SAS troopers raided the airstrip on Pebble Island and destroyed eleven Argentine aircraft on the ground. On 19 May a Sea King helicopter cross-decking between ships crashed into the sea, killing 22 men, most of them SAS. With the last peace proposals rejected, the British landed on 21 May at San Carlos Water, a sheltered inlet on the west coast of East Falkland, far from the main Argentine forces around Stanley. About 4,000 men of 3 Commando Brigade under Brigadier Julian Thompson, with the Royal Marines and two parachute battalions, went ashore at dawn almost unopposed and dug in on the surrounding hills."
+      - "For five days Argentine Skyhawks, Daggers and Mirages flew in low over the islands to attack the ships in Falkland Sound and San Carlos Water, which British sailors called “Bomb Alley”. The frigate HMS Ardent was hit on 21 May and sank the next morning with 22 dead, and HMS Antelope blew up on 23 May when a bomb that had failed to explode went off as it was being defused; she broke in two the next day. Many bombs, dropped too low for their fuses to arm, failed to explode."
+      - "On 25 May, Argentina’s national day, Skyhawks sank the destroyer HMS Coventry north of Pebble Island, with 19 dead, and an Exocet hit the container ship Atlantic Conveyor north-east of the islands, killing 12 and destroying the heavy-lift Chinook helicopters meant to carry the troops forward. The Argentine air force and naval aviation lost some 20 aircraft over San Carlos and many pilots to Sea Harriers with Sidewinder missiles and to the ships’ and troops’ missiles and guns, but the beachhead and the transports survived, and by the end of the month stores, artillery and Rapier missile batteries were ashore."
+    facts:
+      - [Pebble Island raid, "14–15 May 1982, 11 aircraft destroyed"]
+      - [Landing at San Carlos, "21 May 1982, about 4,000 men"]
+      - [Ships lost, "Ardent (21 May), Antelope (23–24 May), Coventry and Atlantic Conveyor (25 May)"]
+    markers:
+      - kind: air
+        side: uk
+        name: Pebble Island
+        date: 14–15 May 1982
+        text: SAS raid on the Argentine airstrip; eleven aircraft were destroyed.
+        lonlat: [-59.55, -51.31]
+      - kind: taken
+        side: uk
+        name: San Carlos
+        date: 21 May 1982
+        text: 3 Commando Brigade landed almost unopposed and set up the beachhead.
+        lonlat: [-59.03, -51.50]
+      - kind: naval
+        side: ar
+        name: HMS Antelope
+        date: 23–24 May 1982
+        text: Hit by bombs; one exploded while being defused and the frigate sank.
+        lonlat: [-59.06, -51.55]
+        lp: l
+      - kind: naval
+        side: ar
+        name: HMS Ardent
+        date: 21–22 May 1982
+        text: The frigate was hit by many bombs in Grantham Sound and sank the next morning.
+        lonlat: [-59.14, -51.66]
+        lp: l
+      - kind: naval
+        side: ar
+        name: HMS Coventry
+        date: 25 May 1982
+        text: The destroyer was sunk by Skyhawks north of Pebble Island; 19 men died.
+        lonlat: [-59.70, -51.06]
+    arrows:
+      - side: uk
+        label: Amphibious group
+        via: [[-59.60, -51.20], [-59.30, -51.35], [-59.12, -51.45], [-59.04, -51.50]]
+      - side: ar
+        label: Argentine air attacks
+        via: [[-60.20, -51.80], [-59.60, -51.62], [-59.15, -51.56]]
+    areas:
+      - style: occupied
+        side: ar
+        label: Occupied by Argentina
+        atoms: [FLK-5152]
+      - style: gained
+        side: uk
+        label: British beachhead
+        polygon: [[-59.12, -51.42], [-58.95, -51.40], [-58.88, -51.48], [-58.92, -51.58], [-59.05, -51.60], [-59.13, -51.52]]
+  - title: Goose Green
+    date: 26–29 May 1982
+    when: "1982-05-28"
+    borders: "1982-05-29"
+    countries: [gb, ar, fk]
+    view:
+      center: [-58.90, -51.68]
+      size: [70, 60]
+    body:
+      - "Under pressure from London for a quick victory, Thompson sent the 2nd Battalion, the Parachute Regiment (2 Para), about 500 strong with supporting troops, south from the Sussex Mountains against the settlements of Darwin and Goose Green on the narrow isthmus of East Falkland, held by about 1,000 Argentine soldiers and airmen under Lieutenant Colonel Ítalo Piaggi. The garrison included many young conscripts as well as an air force contingent with anti-aircraft guns. The BBC World Service reported that an attack was coming before it began, which angered the battalion."
+      - "The battle began before dawn on 28 May and lasted through the day, on open ground with little cover against well-placed trenches. The battalion commander, Lieutenant Colonel H. Jones, was killed charging an Argentine position at Darwin Hill and was awarded the Victoria Cross; Major Chris Keeble took over. By nightfall the Paras had surrounded Goose Green, where the settlement’s 114 civilians had been locked in the community hall for weeks. On 29 May Piaggi and the air force commander, Wilson Pedrozo, surrendered. Eighteen British and some 45 to 55 Argentine soldiers were killed, and about 960 Argentines were taken prisoner."
+    facts:
+      - [Battle of Goose Green, "28–29 May 1982"]
+      - [Forces, "about 500–690 British (2 Para and support) against about 1,000 Argentine"]
+      - [Killed, "18 British, about 45–55 Argentine"]
+      - [Prisoners, "about 960 Argentines"]
+    markers:
+      - kind: battle
+        side: uk
+        name: Darwin and Goose Green
+        date: 28–29 May 1982
+        text: 2 Para defeated the Argentine garrison after a day-long battle; H. Jones was killed at Darwin Hill.
+        lonlat: [-58.97, -51.83]
+      - kind: event
+        side: uk
+        name: Sussex Mountains
+        date: 26 May 1982
+        text: 2 Para set off from its positions above the San Carlos beachhead.
+        lonlat: [-58.97, -51.56]
+    arrows:
+      - side: uk
+        label: 2 Para
+        via: [[-58.97, -51.57], [-58.95, -51.66], [-58.93, -51.74], [-58.96, -51.81]]
+    areas:
+      - style: occupied
+        side: ar
+        label: Occupied by Argentina
+        atoms: [FLK-5152]
+  - title: The march east and Fitzroy
+    date: 27 May – 8 June 1982
+    when: "1982-06-08"
+    borders: "1982-06-08"
+    countries: [gb, ar, fk]
+    body:
+      - "With most of the heavy-lift helicopters lost in the Atlantic Conveyor, 45 Commando and 3 Para set out on foot from San Carlos on 27 May, carrying loads of up to 50 kg across peat bog and rock runs, the “yomp” and “tab”, by way of Douglas and Teal Inlet towards the mountains west of Stanley. On the night of 30–31 May SAS and 42 Commando were flown by helicopter onto Mount Kent, which the Argentines had stripped of troops to reinforce Goose Green. Major General Jeremy Moore took command of the land forces, and the 5th Infantry Brigade, with Scots and Welsh Guards and Gurkhas, landed at San Carlos on 1 June."
+      - "To bring 5 Brigade forward along the southern flank, its units were moved by sea and by the one surviving Chinook to Fitzroy and Bluff Cove, which 2 Para had occupied. On 8 June Argentine Skyhawks caught the landing ships Sir Galahad and Sir Tristram unloading in daylight at Port Pleasant near Fitzroy. Sir Galahad was set on fire with Welsh Guards still aboard; 48 men died in her, 32 of them Welsh Guards, and two in Sir Tristram, and a landing craft was sunk later that day with six more dead. It was the heaviest British loss of the war, and it delayed the final attack by a few days."
+    facts:
+      - [42 Commando on Mount Kent, "30–31 May 1982"]
+      - [5th Infantry Brigade lands, "1 June 1982"]
+      - [Sir Galahad and Sir Tristram bombed, "8 June 1982, 50 killed"]
+    markers:
+      - kind: event
+        side: uk
+        name: Douglas
+        date: 28–29 May 1982
+        text: The settlement reached by 45 Commando on its march.
+        lonlat: [-58.63, -51.46]
+      - kind: event
+        side: uk
+        name: Teal Inlet
+        date: 29 May 1982
+        text: Reached by 3 Para; later a forward base for 3 Commando Brigade.
+        lonlat: [-58.42, -51.57]
+      - kind: taken
+        side: uk
+        name: Mount Kent
+        date: 30 May – 1 June 1982
+        text: SAS and 42 Commando were flown in and held the mountain overlooking Stanley.
+        lonlat: [-58.12, -51.67]
+      - kind: air
+        side: ar
+        name: Port Pleasant (Fitzroy)
+        date: 8 June 1982
+        text: Skyhawks bombed Sir Galahad and Sir Tristram; 50 men died in the two ships.
+        lonlat: [-58.22, -51.80]
+        lp: b
+    arrows:
+      - side: uk
+        label: 45 Commando and 3 Para
+        phase: 1
+        via: [[-59.00, -51.43], [-58.63, -51.46], [-58.42, -51.57], [-58.15, -51.64]]
+      - side: uk
+        label: 5th Brigade
+        phase: 2
+        via: [[-58.97, -51.82], [-58.65, -51.84], [-58.40, -51.82], [-58.23, -51.79]]
+    areas:
+      - style: occupied
+        side: ar
+        label: Occupied by Argentina
+        atoms: [FLK-5152]
+  - title: The battles for Stanley
+    date: 11–14 June 1982
+    when: "1982-06-14"
+    borders: "1982-06-14"
+    countries: [gb, ar, fk]
+    view:
+      center: [-57.95, -51.69]
+      size: [44, 32]
+    body:
+      - "Around Stanley Menéndez had some 8,000 to 9,000 troops dug in on a ring of rocky heights. On the night of 11–12 June 3 Commando Brigade attacked the outer ring: 3 Para took Mount Longdon after a night of close fighting in which 23 Paras and 31 Argentines died and Sergeant Ian McKay won a posthumous Victoria Cross; 45 Commando took Two Sisters and 42 Commando Mount Harriet. The destroyer HMS Glamorgan, supporting the attacks, was hit by an Exocet fired from a launcher on land, and 14 of her crew died. Shells fired at Argentine positions on the night of 11–12 June killed three women in Stanley, the only islanders to die in the war."
+      - "On the night of 13–14 June 5 Brigade and 2 Para attacked the inner ring. The 2nd Battalion Scots Guards took Mount Tumbledown from the 5th Marine Infantry Battalion, one of the best Argentine units, after hours of fighting; 2 Para, in its second battle of the war, took Wireless Ridge with tanks and artillery in support, and the Gurkhas advanced on Mount William. Argentine resistance collapsed in the morning, and soldiers streamed back into the town as British troops reached its outskirts, with Sapper Hill the last position taken."
+      - "A ceasefire came into effect on 14 June. That evening Menéndez signed the surrender of all Argentine forces on the islands to Moore, and some 9,800 men laid down their arms in and around Stanley; Britain took over 11,000 prisoners in all during the war and repatriated them within weeks. Talks over the terms went on through the afternoon, conducted on the British side by the SAS commander Lieutenant Colonel Michael Rose and a Spanish-speaking Royal Marines officer, Captain Rod Bell. On 20 June the small Argentine garrison on Southern Thule surrendered, and Britain declared the hostilities over."
+    facts:
+      - ["Mount Longdon, Two Sisters, Mount Harriet", "11–12 June 1982"]
+      - [Mount Tumbledown and Wireless Ridge, "13–14 June 1982"]
+      - [Surrender, "14 June 1982"]
+      - [Argentine prisoners, "over 11,000 during the war"]
+    markers:
+      - kind: battle
+        side: uk
+        name: Mount Longdon
+        date: 11–12 June 1982
+        text: Taken by 3 Para after the bloodiest British battle of the war.
+        lonlat: [-57.98, -51.67]
+        lp: t
+      - kind: battle
+        side: uk
+        name: Two Sisters
+        date: 11–12 June 1982
+        text: Taken by 45 Commando.
+        lonlat: [-58.04, -51.69]
+        lp: l
+      - kind: battle
+        side: uk
+        name: Mount Harriet
+        date: 11–12 June 1982
+        text: Taken by 42 Commando.
+        lonlat: [-58.01, -51.72]
+        lp: b
+      - kind: battle
+        side: uk
+        name: Wireless Ridge
+        date: 13–14 June 1982
+        text: Taken by 2 Para, their second battle of the war.
+        lonlat: [-57.92, -51.67]
+        lp: t
+      - kind: battle
+        side: uk
+        name: Mount Tumbledown
+        date: 13–14 June 1982
+        text: Taken by the Scots Guards from the Argentine 5th Marine Infantry Battalion.
+        lonlat: [-57.95, -51.70]
+        lp: b
+      - kind: treaty
+        side: uk
+        name: Stanley
+        date: 14 June 1982
+        text: Menéndez surrendered the Argentine forces on the islands to Moore.
+        lonlat: [-57.86, -51.69]
+    arrows:
+      - side: uk
+        label: 3 Para
+        phase: 1
+        via: [[-58.10, -51.64], [-58.04, -51.655], [-57.99, -51.668]]
+      - side: uk
+        label: 45 Commando
+        phase: 1
+        via: [[-58.12, -51.68], [-58.08, -51.69], [-58.045, -51.69]]
+      - side: uk
+        label: 42 Commando
+        phase: 1
+        via: [[-58.10, -51.73], [-58.05, -51.73], [-58.015, -51.722]]
+      - side: uk
+        label: 2 Para
+        phase: 2
+        via: [[-57.99, -51.66], [-57.95, -51.66], [-57.925, -51.668]]
+      - side: uk
+        label: Scots Guards
+        phase: 2
+        via: [[-58.03, -51.71], [-57.99, -51.705], [-57.955, -51.70]]
+    areas:
+      - style: occupied
+        side: ar
+        label: Occupied by Argentina until 14 June
+        atoms: [FLK-5152]
+  - title: Aftermath
+    date: June 1982 onwards
+    when: "1982-06-17"
+    borders: "1982-06-30"
+    countries: [gb, ar, fk]
+    body:
+      - "In Buenos Aires crowds turned on the junta when the defeat was announced, and Galtieri resigned on 17 June. His successor, General Reynaldo Bignone, called elections, and Raúl Alfonsín took office as a civilian president on 10 December 1983; the commanders of the war were later tried by a military court for their conduct of it. In Britain victory revived Thatcher’s popularity, and she won the general election of June 1983 by a landslide. Britain built a large airfield at Mount Pleasant and kept a garrison on the islands, and the islanders received full British citizenship in 1983."
+      - "The war killed 649 Argentines, 255 Britons and three islanders. The Argentine dead were buried in a cemetery at Darwin, and from 2017 the International Committee of the Red Cross identified most of the 122 buried there as unknown soldiers. Veterans on both sides have struggled with the after-effects, and many have taken their own lives, though the numbers are disputed. Argentina and Britain restored diplomatic relations in 1990, but Argentina’s constitution of 1994 affirms its claim to the islands, and in a referendum in 2013 99.8 per cent of the islanders who voted chose to remain a British overseas territory. Clearing the minefields laid in 1982 was completed in 2020."
+    facts:
+      - [Galtieri resigned, "17 June 1982"]
+      - [Dead, "649 Argentine, 255 British, 3 islanders"]
+      - [Diplomatic relations restored, "1990"]
+      - [Referendum, "March 2013, 99.8 per cent to remain British"]
+    markers:
+      - kind: capital
+        side: uk
+        name: Stanley
+        date: from 14 June 1982
+        text: The capital of the Falkland Islands, under British rule again.
+        lonlat: [-57.86, -51.69]
+      - kind: event
+        side: none
+        name: Darwin cemetery
+        date: from 1983
+        text: The Argentine military cemetery, where 237 soldiers are buried.
+        lonlat: [-58.97, -51.79]
+        lp: l
+      - kind: event
+        side: ar
+        name: Buenos Aires
+        date: 17 June 1982
+        text: Galtieri resigned after protests against the defeat.
+        lonlat: [-58.37, -34.61]
+      - kind: taken
+        side: uk
+        name: Southern Thule
+        date: 20 June 1982
+        text: The Argentine station surrendered to a British naval force.
+        lonlat: [-27.30, -59.45]

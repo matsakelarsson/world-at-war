@@ -1,0 +1,171 @@
+id: british-invasions-of-the-river-plate
+name: British invasions of the Río de la Plata
+start: "1806-06-25"
+end: "1807-09"
+tier: B
+summary: "Two British attempts in 1806–1807, during the Napoleonic Wars, to take the Spanish colonies of the Río de la Plata. Commodore Sir Home Popham, acting without orders after the capture of the Cape of Good Hope, landed some 1,600 men under William Carr Beresford, who took Buenos Aires on 27 June 1806 while the viceroy, the Marquis of Sobremonte, fled inland. Santiago de Liniers, a French-born officer in Spanish service, gathered troops in Montevideo and volunteers in the city and forced Beresford to surrender on 12 August. The British government sent reinforcements: Sir Samuel Auchmuty stormed Montevideo on 3 February 1807, and in July General John Whitelocke attacked Buenos Aires with about 8,000 men. His columns, sent down the city’s streets, were shot down from the flat roofs and barricades by the militia and townspeople, and after losing some 2,500 killed, wounded and captured he capitulated on 7 July and withdrew from the region. The victories, won by local militias after the viceroy had fled, gave the people of Buenos Aires a sense of their own strength; the townsmen deposed Sobremonte and made Liniers viceroy, and the militia regiments raised in 1806 were the armed force of the revolution of 1810."
+countries: [ar, uy, gb, es]
+sides:
+  - id: gb
+    name: United Kingdom
+    polities: [united-kingdom]
+    ink: red
+    moves: British moves
+    success: British success
+  - id: es
+    name: Spain (the Viceroyalty of the Río de la Plata, with the militias of Buenos Aires and Montevideo)
+    polities: [rio-de-la-plata, spain]
+    ink: gold
+    moves: Spanish and local moves
+    success: Spanish and local success
+notes:
+  - "In Argentina and Uruguay the British invasions (invasiones inglesas) and the Reconquista and Defensa of Buenos Aires are remembered as the first victories of the people of the Río de la Plata. Casualty figures differ between British and Spanish accounts."
+  - "Spain was allied with France from 1796 to 1808; the British government had not ordered the first invasion, but approved and reinforced it once Buenos Aires had fallen."
+sources:
+  - title: British invasions of the River Plate (Wikipedia)
+    url: https://en.wikipedia.org/wiki/British_invasions_of_the_River_Plate
+  - title: Santiago de Liniers (Britannica)
+    url: https://www.britannica.com/biography/Santiago-Antonio-Maria-de-Liniers-y-Bremond-conde-de-Buenos-Aires
+  - title: Battle of Montevideo (1807) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Montevideo_(1807)
+  - title: Segunda invasión inglesa al Río de la Plata (Spanish Wikipedia)
+    url: https://es.wikipedia.org/wiki/Segunda_invasi%C3%B3n_inglesa_al_R%C3%ADo_de_la_Plata
+steps:
+  - title: Beresford’s capture and the Reconquista of Buenos Aires
+    date: June – August 1806
+    when: "1806-06-27"
+    borders: "1806-08-12"
+    countries: [ar, uy, gb, es]
+    body:
+      - "After taking the Cape of Good Hope from the Dutch in January 1806, Commodore Sir Home Popham, who had long urged an attack on Spanish America, sailed for the Río de la Plata on his own initiative with about 1,600 soldiers under Colonel William Carr Beresford. They landed at Quilmes on 25 June, brushed aside the militia and entered Buenos Aires on 27 June. The viceroy, Sobremonte, fled to Córdoba with the treasury, which the British captured on the way and sent to London, where it was paraded through the streets. Beresford proclaimed British rule, promising free trade and respect for property and religion."
+      - "Santiago de Liniers, a French-born naval officer in Spanish service, crossed to Montevideo, where Governor Pascual Ruiz Huidobro gave him troops, and returned across the river to Las Conchas on 4 August. Joined by volunteers raised secretly in the city, among them Martín de Álzaga’s men, he advanced on Buenos Aires, and on 12 August his force fought its way into the main square. Beresford surrendered with some 1,200 men; the British had about 150 killed and wounded. On 14 August an open town meeting took military command from the absent viceroy and gave it to Liniers, who began raising militia regiments of creoles, Spaniards, Black and mixed-race volunteers."
+    facts:
+      - [British landing at Quilmes, "25 June 1806"]
+      - [Buenos Aires taken, "27 June 1806"]
+      - [Reconquista, "12 August 1806"]
+      - [British prisoners, "about 1,200–1,300"]
+    markers:
+      - kind: taken
+        side: es
+        name: Buenos Aires
+        date: 27 June – 12 August 1806
+        text: Taken by Beresford and held for 46 days; Liniers’s force retook it and Beresford surrendered.
+        lonlat: [-58.372, -34.608]
+      - kind: event
+        side: gb
+        name: Quilmes
+        date: 25 June 1806
+        text: The British landing place, south-east of the city.
+        lonlat: [-58.254, -34.721]
+        lp: b
+      - kind: event
+        side: es
+        name: Las Conchas
+        date: 4 August 1806
+        text: Liniers landed here with the troops from Montevideo (today Tigre).
+        lonlat: [-58.580, -34.425]
+        lp: l
+      - kind: event
+        side: es
+        name: Montevideo
+        date: July 1806
+        text: Governor Ruiz Huidobro gave Liniers the troops for the reconquest.
+        lonlat: [-56.205, -34.906]
+    arrows:
+      - side: gb
+        label: Beresford
+        phase: 1
+        via: [[-58.10, -34.75], [-58.25, -34.72], [-58.33, -34.66], [-58.37, -34.61]]
+      - side: es
+        label: Liniers
+        phase: 2
+        via: [[-57.84, -34.47], [-58.30, -34.38], [-58.58, -34.43], [-58.45, -34.55], [-58.38, -34.60]]
+  - title: The storming of Montevideo
+    date: October 1806 – February 1807
+    when: "1807-02-03"
+    borders: "1807-02-03"
+    countries: [uy, gb, es]
+    body:
+      - "Reinforcements sent from Britain and the Cape arrived too late to save Beresford. They took Maldonado, at the mouth of the river, at the end of October 1806, and in January 1807 Brigadier-General Sir Samuel Auchmuty arrived with more troops and took command of some 5,000 to 6,000 men. They landed east of Montevideo, beat the defenders in the open at Cardal on 20 January and laid siege to the walled city."
+      - "When the British guns had made a narrow breach in the southern wall, Auchmuty’s infantry stormed it before dawn on 3 February 1807 and took the city after hard street fighting. Each side lost some hundreds killed and wounded, the defenders more; about 2,000 were taken prisoner. Sobremonte, who had failed to relieve Montevideo, was deposed by the Audiencia and the town council of Buenos Aires on 10 February, the first time a viceroy had been removed by his subjects. British merchants poured into Montevideo, and a British-run newspaper, The Southern Star, was published there."
+    facts:
+      - [Maldonado taken, "October 1806"]
+      - [Battle of Cardal, "20 January 1807"]
+      - [Montevideo stormed, "3 February 1807"]
+      - [Sobremonte deposed, "10 February 1807"]
+    markers:
+      - kind: taken
+        side: gb
+        name: Montevideo
+        date: 3 February 1807
+        text: Auchmuty’s troops stormed the breach and took the city.
+        lonlat: [-56.205, -34.906]
+        lp: b
+      - kind: taken
+        side: gb
+        name: Maldonado
+        date: October 1806
+        text: Taken by the first British reinforcements.
+        lonlat: [-54.955, -34.903]
+      - kind: battle
+        side: gb
+        name: Cardal
+        date: 20 January 1807
+        text: The British beat a sortie from the city east of the walls (marker approximate).
+        lonlat: [-56.13, -34.87]
+        lp: t
+    arrows:
+      - side: gb
+        label: Auchmuty
+        via: [[-55.60, -35.00], [-55.95, -34.92], [-56.10, -34.89], [-56.19, -34.90]]
+  - title: Whitelocke’s defeat in the streets of Buenos Aires
+    date: June – September 1807
+    when: "1807-07-05"
+    borders: "1807-07-07"
+    countries: [ar, uy, gb, es]
+    body:
+      - "Lieutenant-General John Whitelocke arrived in May 1807 to command the British forces, now some 10,000 men. Leaving garrisons in Montevideo and Colonia, he landed about 8,000 at Ensenada de Barragán at the end of June and marched on Buenos Aires through flooded marshland. Liniers waited for him with most of the militia at the bridge over the Riachuelo, but the British crossed the river further upstream. On 2 July his advance guard scattered Liniers’s army at Miserere, west of the city, but Whitelocke delayed, and Martín de Álzaga, the city’s alcalde, had trenches dug and the streets barricaded."
+      - "On 5 July Whitelocke sent his troops into the city in a dozen columns down parallel streets, with orders to take the strong points by the river without firing until they got there. From the flat rooftops and windows of the houses, militiamen, slaves and townspeople poured musket fire, grenades and stones on them. Auchmuty took the bullring at Retiro, but other columns were cut off; Robert Craufurd’s men, who had taken refuge in the convent of Santo Domingo, surrendered. The British lost about 300 killed, 680 wounded and 1,600 to 1,800 captured."
+      - "On 7 July Whitelocke signed an agreement with Liniers: the prisoners were exchanged and the British left the Río de la Plata, handing back Montevideo in September. Whitelocke was court-martialled and cashiered in 1808. Liniers was confirmed as viceroy, and the militia regiments, above all the creole Patricians, became a political force in Buenos Aires."
+    facts:
+      - [British landing at Ensenada, "end of June 1807"]
+      - [Assault on Buenos Aires, "5 July 1807"]
+      - [Capitulation, "7 July 1807"]
+      - [British losses, "about 300 killed, 680 wounded, 1,600–1,800 captured"]
+    link: { href: "#/war/argentine-war-of-independence", text: The Argentine War of Independence }
+    markers:
+      - kind: held
+        side: es
+        name: Buenos Aires
+        date: 5–7 July 1807
+        text: Militia and townspeople fought the British columns from the rooftops; Craufurd surrendered in the convent of Santo Domingo and Whitelocke capitulated two days later.
+        lonlat: [-58.372, -34.608]
+      - kind: battle
+        side: gb
+        name: Miserere
+        date: 2 July 1807
+        text: The British advance guard scattered Liniers’s army outside the city.
+        lonlat: [-58.406, -34.609]
+        lp: l
+      - kind: event
+        side: gb
+        name: Ensenada de Barragán
+        date: end of June 1807
+        text: Whitelocke’s army landed here and marched through the marshes towards the city.
+        lonlat: [-57.920, -34.860]
+      - kind: taken
+        side: gb
+        name: Colonia
+        date: March – September 1807
+        text: Held by a British garrison; Denis Pack beat a Spanish force at San Pedro nearby on 7 June.
+        lonlat: [-57.844, -34.471]
+      - kind: event
+        side: gb
+        name: Montevideo
+        date: September 1807
+        text: Handed back to Spain as the British left the river.
+        lonlat: [-56.205, -34.906]
+    arrows:
+      - side: gb
+        label: Whitelocke
+        via: [[-57.92, -34.86], [-58.15, -34.80], [-58.35, -34.72], [-58.42, -34.63]]

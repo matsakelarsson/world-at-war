@@ -1,0 +1,165 @@
+id: inca-conquest-of-quito
+name: Inca conquest of Quito and the Caranqui war
+start: "1460"
+end: "1525"
+tier: B
+summary: "The Inca conquest of the highlands of what is now Ecuador, the northern end of Tawantinsuyu. From about the 1460s Topa Inca Yupanqui, first as his father Pachacuti’s general and then as Sapa Inca, led armies north from Cajamarca against the Palta and the Cañari chiefdoms of the southern basins, who resisted hard before submitting, and on to Quito. The Inca built Tomebamba, near today’s Cuenca, as a royal city and moved many Cañari as mitmaq colonists to other provinces. The chiefdoms of the northern highlands, led by Caranqui and Cayambe, held out longer. Huayna Capac, Topa Inca’s son, fought them for many years around the turn of the 16th century from a chain of hilltop forts at Pambamarca; the war ended, by the chroniclers’ account, with the slaughter of thousands of Caranqui men at the lake that has since been called Yahuarcocha, the “lake of blood”. Huayna Capac pushed the frontier to the edge of today’s Colombia and ruled the empire from Tomebamba and Quito until he died of an epidemic, probably smallpox, around 1525. The north became the base of his son Atahualpa in the civil war that followed, and the Cañari later sided with the Spanish against the Inca."
+countries: [ec, pe, co]
+sides:
+  - id: in
+    name: Inca Empire
+    polities: [inca-empire]
+    ink: red
+    moves: Inca moves
+    success: Inca success
+  - id: ca
+    name: Cañari (with the Palta and other southern chiefdoms)
+    polities: [canari]
+    ink: teal
+    moves: Cañari moves
+    success: Cañari success
+  - id: cq
+    name: Caranqui, Cayambe and the northern chiefdoms
+    polities: [caranqui-cayambe]
+    ink: green
+    moves: Caranqui and Cayambe moves
+    success: Caranqui and Cayambe success
+notes:
+  - "The war is known almost only from Spanish chroniclers writing two to four generations later from Inca and local informants, among them Pedro Cieza de León, Juan de Betanzos, Pedro Sarmiento de Gamboa and Miguel Cabello Valboa. They differ on the order of the campaigns, on how long the northern war lasted (from a few years to well over a decade) and on numbers; the dates here follow the conventional chronology, which is uncertain by a decade or more."
+  - "The Inca Empire is shown as one polity. The Cañari and the Caranqui–Cayambe chiefdoms were confederations of local lords rather than states, and are drawn only as areas in the steps."
+sources:
+  - title: Inca Empire (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Inca_Empire
+  - title: Topa Inca Yupanqui (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Topa_Inca_Yupanqui
+  - title: Huayna Capac (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Huayna_Capac
+  - title: Pambamarca Fortress Complex (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Pambamarca_Fortress_Complex
+  - title: Inca-Caranqui (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Inca-Caranqui
+  - title: Cañari (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ca%C3%B1ari
+steps:
+  - title: Topa Inca and the Cañari
+    date: about 1460s–1490s
+    when: "1460"
+    borders: "1490"
+    countries: [ec, pe]
+    body:
+      - "In the generation after Pachacuti made Cusco the centre of an empire, his son Topa Inca Yupanqui led its armies far to the north. From Cajamarca, conquered in the first northern campaigns, the Inca advanced along the Andes into the lands of the Palta around Loja and then into the basins of the Cañari, a people of many chiefdoms in what are now the provinces of Azuay and Cañar. The chroniclers say the Cañari fought hard and that the Inca needed several campaigns and many alliances with local lords before they submitted; Topa Inca’s son Huayna Capac is said to have been born at Tomebamba during the war."
+      - "The Inca built Tomebamba, beside today’s Cuenca, as a royal city with palaces and temples meant to rival Cusco, and Ingapirca as a temple and administrative centre in Cañari country. As they did elsewhere, they moved thousands of Cañari as mitmaq colonists to distant provinces, some of them as far as Cusco, and settled loyal people from the south in their place. From the Cañari basins Topa Inca’s armies went on north through the Puruhá lands to Quito, which became a provincial centre, and west towards the coast. The highland chiefdoms north and east of Quito were not yet conquered."
+    facts:
+      - [Inca leader, "Topa Inca Yupanqui, general and then Sapa Inca"]
+      - [Royal centre, Tomebamba (Cuenca)]
+      - [Dates, "about 1460s–1490s; uncertain"]
+    markers:
+      - kind: taken
+        side: in
+        name: Tomebamba
+        date: about 1470s
+        text: The Cañari centre became an Inca royal city, the base for the later northern wars.
+        lonlat: [-79.00, -2.90]
+        lp: l
+      - kind: event
+        side: in
+        name: Ingapirca
+        date: about 1470s–1520s
+        text: An Inca temple and administrative centre in the Cañari lands, built on a Cañari site.
+        lonlat: [-78.875, -2.545]
+      - kind: taken
+        side: in
+        name: Quito
+        date: about 1480s
+        text: Taken by the armies of Topa Inca; later Huayna Capac’s northern capital.
+        lonlat: [-78.51, -0.22]
+      - kind: taken
+        side: in
+        name: Cajamarca
+        date: about 1460s
+        text: The base from which the northern campaigns began.
+        lonlat: [-78.51, -7.16]
+    arrows:
+      - side: in
+        label: Topa Inca
+        phase: 1
+        via: [[-78.51, -7.16], [-79.40, -5.10], [-79.20, -4.00], [-79.00, -2.95]]
+      - side: in
+        phase: 2
+        via: [[-78.95, -2.80], [-78.70, -1.70], [-78.60, -0.90], [-78.52, -0.27]]
+    areas:
+      - style: gained
+        side: in
+        label: Conquered by the Inca (Palta and Cañari lands, approximate)
+        atoms: [EC-L, EC-Z, EC-A, EC-F, EC-O]
+      - style: contested
+        side: in
+        label: Taken in the later campaigns, to Quito (approximate)
+        atoms: [EC-H, EC-B, EC-T, EC-X, EC-P]
+  - title: Huayna Capac and the Caranqui war
+    date: about 1495–1525
+    when: "1495"
+    borders: "1525"
+    countries: [ec, co]
+    body:
+      - "Huayna Capac, who became Sapa Inca in the 1490s, spent much of his reign in the north. From Tomebamba and Quito he marched against the chiefdoms beyond, led by Caranqui and Cayambe, whose lords, among them Nazacota Puento of Cayambe as the chroniclers name him, had allied to resist. The Inca built a chain of hilltop forts (pucaras) on the Pambamarca ridge facing Cayambe, where archaeologists have mapped more than a dozen, and the war there lasted several years; the chroniclers tell of Inca defeats, of Huayna Capac himself being thrown from his litter, and of reinforcements brought from all over the empire. Inca victory at Pambamarca came perhaps around 1505, though the dates are uncertain."
+      - "The Inca then besieged Caranqui and the remaining chiefdoms. According to Cabello Valboa and other chroniclers, after the last stand Huayna Capac had the captured men killed at a lake near Caranqui, which has been called Yahuarcocha, “lake of blood”, ever since; their accounts speak of many thousands of dead, figures that cannot be checked. Inca rule was carried as far as the Pasto country on today’s Colombian border, where the chroniclers placed the frontier on the Ancasmayo river. Huayna Capac built Inca Caranqui as a royal centre and ruled the empire from the north until he died, probably of smallpox that had spread ahead of the Spanish, around 1525. His son Atahualpa, based at Quito with the veteran northern army, fought and won the Inca civil war against his brother Huáscar just as Francisco Pizarro arrived."
+    facts:
+      - [Inca leader, Huayna Capac]
+      - [Pambamarca forts, "a chain of hilltop forts facing Cayambe"]
+      - [Yahuarcocha, "massacre of the Caranqui men, by the chroniclers’ account"]
+      - [Death of Huayna Capac, "about 1525 (sources say 1524–1528)"]
+    markers:
+      - kind: battle
+        side: in
+        name: Pambamarca
+        date: about 1500–1505
+        text: The Inca hilltop forts facing Cayambe, held for years in a war of sieges and sorties.
+        lonlat: [-78.21, 0.05]
+        lp: l
+      - kind: battle
+        side: in
+        name: Yahuarcocha
+        date: about 1505–1520s
+        text: The “lake of blood”, where, the chroniclers say, Huayna Capac had the Caranqui men killed after the last battle.
+        lonlat: [-78.10, 0.37]
+      - kind: taken
+        side: in
+        name: Caranqui
+        date: about 1505–1520s
+        text: The chief town of the northern alliance, where Huayna Capac then built a royal centre.
+        lonlat: [-78.125, 0.33]
+        lp: l
+      - kind: capital
+        side: in
+        name: Quito
+        date: about 1500–1525
+        text: Huayna Capac’s northern capital, later Atahualpa’s base.
+        lonlat: [-78.51, -0.22]
+        lp: l
+      - kind: event
+        side: in
+        name: Rumichaca
+        date: about 1520
+        text: Inca remains reach the Carchi river on today’s border; the chroniclers place the frontier on the Ancasmayo, further north in the Pasto country.
+        lonlat: [-77.66, 0.81]
+    arrows:
+      - side: in
+        label: Huayna Capac
+        phase: 1
+        via: [[-78.51, -0.20], [-78.40, -0.08], [-78.25, 0.03]]
+      - side: in
+        phase: 2
+        via: [[-78.20, 0.08], [-78.18, 0.20], [-78.13, 0.32]]
+      - side: in
+        phase: 3
+        via: [[-78.10, 0.38], [-77.90, 0.58], [-77.68, 0.80]]
+    areas:
+      - style: contested
+        side: cq
+        label: Caranqui and Cayambe lands (approximate)
+        atoms: [EC-I, EC-C]
+      - style: front
+        side: in
+        label: Inca line at Pambamarca
+        line: [[-78.30, 0.00], [-78.22, 0.04], [-78.15, 0.09]]

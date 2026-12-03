@@ -1,0 +1,124 @@
+id: costa-rican-civil-war
+name: Costa Rican Civil War
+start: "1948-03-12"
+end: "1948-04-24"
+tier: B
+summary: "The six-week civil war of March and April 1948 that followed the annulment of Costa Rica’s presidential election and led to the abolition of the country’s army. In February 1948 the opposition candidate Otilio Ulate won the election against the former president Rafael Ángel Calderón Guardia, whose National Republican Party governed with the support of the communist Popular Vanguard Party and its trade unions. On 1 March the Congress, which Calderón’s supporters controlled, annulled the result. José Figueres Ferrer, a coffee farmer and businessman who had been exiled under Calderón, rose on 12 March from his farm La Lucha in the mountains south of San José with a few hundred volunteers, armed by air from Guatemala under the Caribbean Pact. His National Liberation Army held off the government’s attacks in the south, flew men to Puerto Limón and took Cartago on 12 April and won the battle of El Tejar the next day. Mediated by diplomats, the Pact of the Mexican Embassy ended the fighting on 19 April. About 2,000 people were killed, by the usual estimate. A junta under Figueres governed for 18 months, abolished the army on 1 December 1948 and handed power to Ulate in 1949."
+countries: [cr, ni, gt]
+sides:
+  - id: nla
+    name: National Liberation Army (José Figueres; with volunteers of the Caribbean Legion)
+    polities: [figueres-liberation-army]
+    ink: green
+    moves: Liberation Army moves
+    success: Liberation Army success
+  - id: gov
+    name: Government of Teodoro Picado (army, Calderonista volunteers and Popular Vanguard militias)
+    polities: [costa-rica]
+    ink: red
+    moves: Government moves
+    success: Government success
+notes:
+  - "The number of dead is uncertain. About 2,000 is the figure most often given; some historians think it was lower, a few that it was higher. Many of the dead were militiamen and civilians."
+  - "The Caribbean Legion was a loose group of exiles and volunteers from the Dominican Republic, Nicaragua, Honduras and elsewhere who planned to overthrow the dictatorships of the region; by the Caribbean Pact of December 1947 Figueres and Guatemala’s President Juan José Arévalo agreed to help them in return for help against Costa Rica’s government. Its arms and some of its men took part in the war."
+  - "Anastasio Somoza García, the ruler of Nicaragua, sent National Guard troops a short way across the northern border in April 1948 in support of the government; they withdrew under pressure from the United States. A Calderonista invasion from Nicaragua in December 1948 was defeated with the help of the Organization of American States."
+sources:
+  - title: Costa Rican Civil War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Costa_Rican_Civil_War
+  - title: José Figueres Ferrer (Britannica)
+    url: https://www.britannica.com/biography/Jose-Figueres-Ferrer
+  - title: Guerra civil de Costa Rica de 1948 (Wikipedia, in Spanish)
+    url: https://es.wikipedia.org/wiki/Guerra_civil_de_Costa_Rica_de_1948
+  - title: José Figueres Ferrer (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jos%C3%A9_Figueres_Ferrer
+  - title: Caribbean Legion (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Caribbean_Legion
+  - title: Military of Costa Rica (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Military_of_Costa_Rica
+steps:
+  - title: The annulled election and the rising at La Lucha
+    date: February – March 1948
+    when: "1948-03-12"
+    borders: "1948-03-31"
+    countries: [cr, gt]
+    body:
+      - "Rafael Ángel Calderón Guardia, president from 1940 to 1944, had given Costa Rica a labour code, social security and a university, in an alliance with the Catholic Church and with Manuel Mora’s communist party, the Popular Vanguard. His opponents, among them coffee growers, merchants and the young social democrats of the Centre for the Study of National Problems, accused his governments and that of his successor Teodoro Picado of corruption and electoral fraud. In the election of 8 February 1948 the opposition candidate, the newspaper owner Otilio Ulate, was declared the winner by the electoral tribunal. On 1 March the Congress, where Calderón’s National Republicans and their communist allies held a majority, annulled the presidential result, and Carlos Luis Valverde, a doctor and opposition leader, was shot dead when police came to arrest Ulate at his house."
+      - "José Figueres Ferrer, who had been expelled to Mexico in 1942 after attacking Calderón on the radio, had been preparing an armed rising for years. On 12 March 1948 he declared it at his farm, La Lucha Sin Fin, in the mountains south of San José, with a few hundred men. By the Caribbean Pact he had signed with exiles of the Caribbean Legion and Guatemala’s President Juan José Arévalo, rifles and machine guns came from Guatemala on aircraft his men seized from the TACA airline, landing at San Isidro de El General. Government troops and Popular Vanguard militias attacked the rebels’ mountain positions at San Isidro and El Empalme on the Inter-American Highway in March; the rebels, whose headquarters were at Santa María de Dota from 15 March, held most of their ground."
+    facts:
+      - [Presidential election, "8 February 1948"]
+      - [Result annulled by Congress, "1 March 1948"]
+      - [Rising declared, "12 March 1948"]
+    markers:
+      - kind: event
+        side: nla
+        name: La Lucha Sin Fin
+        date: 12 March 1948
+        text: Figueres’s farm in the mountains south of San José, where he declared the rising and set up his headquarters.
+        lonlat: [-84.000, 9.700]
+      - kind: held
+        side: nla
+        name: San Isidro de El General
+        date: March 1948
+        text: The rebels held the town and its airstrip, where the arms flown from Guatemala landed.
+        lonlat: [-83.703, 9.376]
+      - kind: held
+        side: nla
+        name: Santa María de Dota
+        date: March 1948
+        text: Taken on 15 March; the rebels’ headquarters for the rest of the war.
+        lonlat: [-83.966, 9.650]
+        lp: l
+      - kind: capital
+        side: gov
+        name: San José
+        date: "1948"
+        text: The capital, held by the government and the Popular Vanguard militias until the end of the war.
+        lonlat: [-84.080, 9.932]
+    arrows:
+      - side: nla
+        label: Arms from Guatemala
+        via: [[-87.0, 12.5], [-85.4, 10.9], [-84.2, 9.8], [-83.72, 9.39]]
+      - side: gov
+        via: [[-84.05, 9.90], [-84.02, 9.80], [-83.98, 9.68]]
+  - title: Limón, El Tejar and the Pact of the Mexican Embassy
+    date: April 1948
+    when: "1948-04-12"
+    borders: "1948-04-24"
+    countries: [cr, ni]
+    body:
+      - "In April Figueres went over to the offensive. On 11 April fighters of the Caribbean Legion, carried in the seized airliners, landed at Puerto Limón, the Caribbean port and railhead, and took it. On 12 April the main rebel column came down from the mountains and took Paraíso and Cartago, the old capital 20 km east of San José; on 13 April the fight at El Tejar, just south of Cartago, was the bloodiest of the war, and the government garrison of Cartago surrendered on the 15th. The government still held San José, defended by the army and several thousand militiamen of the Popular Vanguard. On 17 April, at Picado’s request, Nicaragua’s National Guard crossed the northern border at Los Chiles, La Cruz and Quesada, but it soon withdrew under pressure from the United States."
+      - "With the capital threatened, the diplomatic corps, led by the Mexican ambassador, mediated, and the archbishop of San José, Víctor Sanabria, helped with the talks. In the Pact of the Mexican Embassy, signed on 19 April, Picado handed power to an interim president, Santos León Herrera, in return for guarantees for the government’s supporters; Calderón and Picado went into exile in Nicaragua. Figueres’s army entered San José on 24 April. By a pact of 1 May Ulate agreed that a Founding Junta of the Second Republic, led by Figueres, would govern for 18 months before he took office."
+      - "The junta banned the Popular Vanguard, purged the civil service, nationalised the banks and set a 10 per cent tax on wealth, while keeping Calderón’s social laws. On 1 December 1948 Figueres announced the abolition of the army at the Bellavista barracks in San José, which became the National Museum; the constitution of 1949 made the ban permanent. Days later a force of Calderonista exiles invaded from Nicaragua; the Organization of American States investigated and both governments signed a pact of friendship in February 1949. Ulate became president on 8 November 1949, and Figueres was elected president in 1953."
+    facts:
+      - [Puerto Limón taken, "11 April 1948"]
+      - [Cartago taken; battle of El Tejar, "12–13 April 1948"]
+      - [Pact of the Mexican Embassy, "19 April 1948"]
+      - [Army abolished, "1 December 1948"]
+    markers:
+      - kind: taken
+        side: nla
+        name: Puerto Limón
+        date: 11 April 1948
+        text: Taken by rebels landed from the air, cutting the government off from the Caribbean port.
+        lonlat: [-83.033, 9.990]
+      - kind: battle
+        side: nla
+        name: El Tejar and Cartago
+        date: 12–15 April 1948
+        text: The rebels took the old capital, Cartago; the fight at El Tejar on 13 April was the bloodiest of the war.
+        lonlat: [-83.930, 9.855]
+        lp: b
+      - kind: treaty
+        side: none
+        name: San José
+        date: 19 April 1948
+        text: The Pact of the Mexican Embassy ended the war; Figueres’s army entered the capital on 24 April.
+        lonlat: [-84.080, 9.932]
+        lp: l
+    arrows:
+      - side: nla
+        label: Airlift to Limón
+        via: [[-83.72, 9.40], [-83.40, 9.62], [-83.15, 9.88], [-83.05, 9.98]]
+      - side: nla
+        label: Figueres
+        via: [[-84.00, 9.70], [-83.96, 9.78], [-83.93, 9.85]]

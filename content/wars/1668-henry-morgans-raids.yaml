@@ -1,0 +1,155 @@
+id: henry-morgans-raids
+name: Henry Morgan’s raids on Portobelo, Maracaibo and Panama
+start: "1668"
+end: "1671-03"
+tier: B
+summary: "The raids of the Welsh privateer Henry Morgan and the buccaneers of Port Royal, Jamaica, on the Spanish towns of the Caribbean mainland. Sailing under commissions from Jamaica’s governor, Sir Thomas Modyford, though England and Spain were formally at peace, Morgan took Portobelo, the fortified port of the Panama treasure route, in July 1668 and held it for ransom; in 1669 he sacked Maracaibo and Gibraltar in Venezuela and broke out of Lake Maracaibo past a Spanish squadron with a fireship. In December 1670, with some 1,800 men in about 36 ships, he took Providencia and Fort San Lorenzo at the mouth of the Chagres River, marched across the isthmus, and on 28 January 1671 routed the defenders of Panama on the plain outside the city, which then burned. The raid came months after England and Spain had signed the Treaty of Madrid (1670); Morgan and Modyford were recalled to London, but Morgan was knighted in 1674 and returned to Jamaica as lieutenant governor. Panama was rebuilt in 1673 on a new site."
+countries: [pa, ve, jm, cu, co, gb, es]
+sides:
+  - id: eng
+    name: Henry Morgan’s buccaneers (commissioned by the governor of Jamaica)
+    polities: [buccaneers, england, british-west-indies]
+    ink: red
+    moves: Buccaneer moves
+    success: Buccaneer success
+  - id: esp
+    name: Spain (Panama, Portobelo, Maracaibo and the Armada de Barlovento)
+    polities: [spain, viceroyalty-of-peru, new-granada]
+    ink: gold
+    moves: Spanish moves
+    success: Spanish success
+notes:
+  - "Much of the colourful detail, including the use of nuns and friars as human shields at Portobelo and the torture of prisoners, comes from Alexandre Exquemelin’s The Buccaneers of America (1678), written by a former buccaneer; Morgan sued its English publishers for libel. Spanish and English reports disagree on numbers and loot."
+  - "England used the Julian calendar (Old Style), ten days behind the Gregorian calendar of Spain, and accounts mix the two: the battle of Panama was on 18 January 1671 by English reckoning and 28 January by Spanish, and the fight at the bar of Maracaibo is dated 30 April or 1 May 1669."
+sources:
+  - title: Henry Morgan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Henry_Morgan
+  - title: Henry Morgan (Britannica)
+    url: https://www.britannica.com/biography/Henry-Morgan-Welsh-buccaneer
+  - title: Henry Morgan’s raid on Porto Bello (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Henry_Morgan%27s_raid_on_Porto_Bello
+  - title: Henry Morgan’s raid on Lake Maracaibo (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Henry_Morgan%27s_raid_on_Lake_Maracaibo
+  - title: Henry Morgan’s Panama expedition (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Henry_Morgan%27s_Panama_expedition
+steps:
+  - title: Portobelo
+    date: 1668
+    when: "1668-07-11"
+    borders: "1668-08"
+    countries: [pa, cu, jm]
+    body:
+      - "Jamaica, taken from Spain in 1655, lived by privateering. Its governor, Sir Thomas Modyford, gave commissions against Spanish shipping to the buccaneers of Port Royal, claiming a threat of Spanish invasion. Early in 1668 Henry Morgan led some 700 men against Puerto Príncipe in Cuba, which yielded little. In July he sailed with about 500 men for Portobelo, the fortified port on the Caribbean side of the isthmus where the treasure fleets loaded Peruvian silver. Landing at night and approaching by canoe, the buccaneers surprised the town on 10–11 July and took its three forts one by one; Exquemelin wrote that they forced nuns and friars to carry the scaling ladders under fire."
+      - "Morgan held Portobelo until 2 August. The president of Panama, Agustín de Bracamonte, marched to relieve it with some 800 soldiers, militia and Indigenous auxiliaries but failed to dislodge the buccaneers and agreed to pay a ransom of 100,000 pesos to save the town from burning. Morgan returned to Port Royal with loot reckoned at some 250,000 pesos, and Modyford reported the raid to London as a pre-emptive strike."
+    facts:
+      - [Portobelo taken, "10–11 July 1668"]
+      - [Buccaneers, "about 500"]
+      - [Ransom, "100,000 pesos"]
+    markers:
+      - kind: taken
+        side: eng
+        name: Portobelo
+        date: 10 July – 2 August 1668
+        text: Morgan’s buccaneers took the town and its forts and held it for ransom for three weeks.
+        lonlat: [-79.655, 9.553]
+      - kind: capital
+        side: eng
+        name: Port Royal
+        date: 1660s
+        text: The buccaneer base on Jamaica.
+        lonlat: [-76.84, 17.94]
+      - kind: taken
+        side: eng
+        name: Puerto Príncipe
+        date: March 1668
+        text: Morgan’s first raid of the year, on the inland Cuban town (today’s Camagüey).
+        lonlat: [-77.92, 21.38]
+    arrows:
+      - side: eng
+        label: Morgan
+        via: [[-76.84, 17.90], [-77.60, 15.00], [-78.80, 11.50], [-79.65, 9.60]]
+  - title: Maracaibo and Gibraltar
+    date: March – May 1669
+    when: "1669-05-01"
+    borders: "1669-05"
+    countries: [ve]
+    body:
+      - "In March 1669 Morgan, with about 500 men in eight ships, entered Lake Maracaibo in Venezuela, took the fort guarding its narrow entrance and sacked the towns of Maracaibo and Gibraltar, torturing inhabitants to reveal hidden valuables. Meanwhile a squadron of the Armada de Barlovento under Admiral Alonso del Campo y Espinosa, three warships, arrived and blocked the exit, and the Spaniards reoccupied the fort."
+      - "Refusing terms, Morgan disguised a captured ship as a warship, manned it with dummies and filled it with powder. Early on 1 May 1669 it grappled the Spanish flagship, Magdalena, and set it ablaze; a second Spanish ship was burned by its own crew and the third captured. Morgan then feigned a landing to make the fort’s garrison shift its guns inland, and slipped his ships out past it by night on the tide."
+    facts:
+      - [Maracaibo and Gibraltar sacked, "March – April 1669"]
+      - [Battle at the bar of Maracaibo, "1 May 1669 (30 April in some accounts)"]
+      - [Spanish ships lost, "three"]
+    markers:
+      - kind: taken
+        side: eng
+        name: Maracaibo
+        date: March 1669
+        text: The buccaneers sacked the town.
+        lonlat: [-71.64, 10.65]
+        lp: l
+      - kind: taken
+        side: eng
+        name: Gibraltar
+        date: April 1669
+        text: The buccaneers sacked the town on the south-eastern shore of the lake (marker approximate).
+        lonlat: [-71.52, 9.13]
+      - kind: naval
+        side: eng
+        name: Bar of Maracaibo
+        date: 1 May 1669
+        text: Morgan’s fireship destroyed the Spanish flagship; the buccaneers then escaped past the fort.
+        lonlat: [-71.60, 10.98]
+    arrows:
+      - side: eng
+        label: Morgan
+        phase: 1
+        via: [[-71.60, 11.10], [-71.62, 10.80], [-71.64, 10.67], [-71.55, 9.80], [-71.52, 9.16]]
+      - side: eng
+        phase: 2
+        via: [[-71.62, 10.70], [-71.60, 10.98], [-71.58, 11.30]]
+  - title: The sack of Panama
+    date: December 1670 – March 1671
+    when: "1671-01-28"
+    borders: "1671-02"
+    countries: [pa, co, jm]
+    view: { center: [-79.70, 9.20], size: [140, 110] }
+    body:
+      - "In 1670 Spanish privateers raided Jamaica, and Modyford commissioned Morgan to strike back. With some 36 ships and about 1,800 men, English and French buccaneers, he took the island of Providencia in December 1670, and an advance force under Joseph Bradley stormed Fort San Lorenzo at the mouth of the Chagres River after heavy losses. In January 1671 Morgan led some 1,400 men up the Chagres by boat and then on foot through the forest, nearly starving, since the Spaniards had stripped the route of food."
+      - "On 28 January, on the plain outside Panama, the governor, Juan Pérez de Guzmán, met them with about 1,200 militia infantry and 400 horsemen and tried to drive herds of cattle into their lines. The buccaneers’ musketry broke the cavalry charge and the Spaniards fled; several hundred were killed. That day Panama, a city of wooden houses, went up in flames, set alight by order of the governor or by accident, according to different accounts. Morgan stayed four weeks, torturing inhabitants for hidden wealth, and left on 24 February with 175 mules of loot and several hundred captives, but the share per man was small. The raid had broken the Treaty of Madrid of July 1670; Modyford and Morgan were sent to London, where Morgan was knighted in 1674. Panama was rebuilt in 1673 on a peninsula some 8 km to the west."
+    facts:
+      - [Fort San Lorenzo taken, "January 1671"]
+      - [Battle of Panama, "28 January 1671 (18 January Old Style)"]
+      - [Buccaneers, "about 1,400 on the march"]
+      - [Spanish defenders, "about 1,200 foot and 400 horse"]
+    markers:
+      - kind: taken
+        side: eng
+        name: Fort San Lorenzo
+        date: January 1671
+        text: Joseph Bradley’s buccaneers stormed the fort at the mouth of the Chagres.
+        lonlat: [-79.995, 9.323]
+      - kind: event
+        side: eng
+        name: Venta de Cruces
+        date: January 1671
+        text: The river landing where the buccaneers left the Chagres and marched overland (marker approximate).
+        lonlat: [-79.66, 9.13]
+        lp: l
+      - kind: battle
+        side: eng
+        name: Battle of Panama
+        date: 28 January 1671
+        text: The buccaneers routed the Spanish defenders on the plain outside the city, which burned.
+        lonlat: [-79.50, 9.02]
+        lp: b
+      - kind: event
+        side: esp
+        name: Portobelo
+        date: 1671
+        text: The treasure port, not attacked this time.
+        lonlat: [-79.655, 9.553]
+    arrows:
+      - side: eng
+        label: Morgan
+        via: [[-79.99, 9.31], [-79.85, 9.20], [-79.66, 9.13], [-79.58, 9.06], [-79.50, 9.03]]
