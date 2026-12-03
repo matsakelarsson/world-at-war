@@ -279,3 +279,183 @@
   rivers:
     - {name: Purús, lat: [-10.9, -8.6]}
     - {name: Juruá, lat: [-10.0, -7.6], km: 12}
+
+# ---- Argentina
+
+# Buenos Aires: the city and its pagos along the Paraná and the Río de la
+# Plata, from San Nicolás to Magdalena, and Luján (1580–1770s).
+- name: bapagos
+  km: 40
+  points:
+    - [-59.1, -34.57, 35]
+  lines:
+    - path: [[-60.22, -33.33], [-59.65, -33.67], [-59.2, -34.1], [-58.75, -34.45], [-58.38, -34.6], [-57.95, -34.92], [-57.52, -35.08]]
+# Carmen de Patagones and the lower Río Negro (1779).
+- name: patagones
+  km: 20
+  points:
+    - [-62.98, -40.8, 25]
+  rivers:
+    - {name: Negro, lon: [-63.6, -62.8], lat: [-41.2, -40.5]}
+# The south-east of Buenos Aires beyond the Salado, held from the 1820s: Dolores
+# (1817), Tandil (1823), Azul (1832) and the coast; and the fort of Bahía Blanca
+# (1828) with the road to it.
+- name: basoutheast
+  rings:
+    - [[-58.0, -35.5], [-59.4, -35.9], [-60.1, -36.5], [-59.9, -37.1], [-59.3, -37.6], [-58.4, -38.2], [-57.6, -38.0], [-57.0, -37.2], [-56.7, -36.4], [-57.3, -35.8]]
+- name: bahiablanca
+  km: 20
+  points:
+    - [-62.27, -38.72, 35]
+  lines:
+    - path: [[-59.3, -37.6], [-60.4, -38.0], [-61.4, -38.3], [-62.27, -38.72]]
+# Alsina's line of 1876: Junín, Bragado, 25 de Mayo and the new forts of
+# Trenque Lauquen, Guaminí, Carhué and Puán.
+- name: bawest
+  rings:
+    - [[-60.9, -34.4], [-61.5, -35.0], [-62.75, -35.95], [-62.7, -37.0], [-62.75, -37.5], [-62.0, -38.3], [-61.4, -38.3], [-60.4, -38.0], [-59.3, -37.6], [-59.9, -37.1], [-60.1, -36.5], [-59.4, -35.9], [-60.0, -35.0]]
+# Córdoba: the city, the sierras and the north (1573), and the frontier of the
+# Río Cuarto (1786).
+- name: cordoba
+  rings:
+    - [[-65.6, -29.5], [-63.6, -29.5], [-62.7, -30.4], [-62.5, -31.4], [-62.9, -32.1], [-63.8, -32.35], [-64.8, -32.3], [-65.2, -31.6], [-65.5, -30.6]]
+- name: riocuarto
+  rings:
+    - [[-65.2, -32.1], [-63.8, -32.35], [-62.9, -32.1], [-62.2, -32.5], [-62.2, -33.1], [-63.4, -33.5], [-64.7, -33.5], [-65.25, -33.0]]
+# San Luis: the town and the sierras (1594), and the frontier of the Río
+# Quinto, Villa Mercedes (1856).
+- name: sanluis
+  rings:
+    - [[-67.3, -31.9], [-65.7, -31.9], [-65.1, -32.5], [-65.4, -33.4], [-66.5, -33.5], [-67.1, -33.0]]
+- name: rioquinto
+  rings:
+    - [[-66.5, -33.4], [-65.4, -33.4], [-65.0, -33.4], [-64.95, -34.1], [-65.6, -34.15], [-66.6, -33.9]]
+# Mendoza: the oases of Mendoza and the Uco valley (1561), and San Rafael on the
+# Diamante (1805).
+- name: mendoza
+  rings:
+    - [[-69.4, -32.0], [-67.7, -32.0], [-67.3, -32.9], [-68.2, -33.9], [-69.2, -34.0], [-69.6, -33.2]]
+- name: sanrafael
+  km: 25
+  points:
+    - [-68.33, -34.62, 40]
+  lines:
+    - path: [[-68.6, -33.6], [-68.4, -34.1], [-68.33, -34.62]]
+# Santa Fe: the towns along the Paraná, Santa Fe, Coronda and Rosario (1573–
+# 1730s); the farming colonies of the centre (1856–1870s) and Reconquista (1872).
+- name: santafe
+  km: 30
+  points:
+    - [-60.7, -31.63, 35]
+  lines:
+    - path: [[-60.55, -31.0], [-60.7, -31.63], [-60.9, -32.0], [-60.75, -32.5], [-60.65, -32.95], [-60.3, -33.25]]
+- name: santafe1870
+  km: 30
+  rings:
+    - [[-61.8, -30.8], [-60.6, -30.7], [-60.5, -31.6], [-60.6, -32.95], [-60.4, -33.4], [-61.2, -33.6], [-62.0, -33.1], [-62.1, -32.0]]
+  lines:
+    - path: [[-60.55, -31.0], [-59.9, -30.0], [-59.65, -29.15], [-59.4, -28.5]]
+# The south of Santa Fe, Pampas taken in 1879.
+- name: santafesouth
+  rings:
+    - [[-63.5, -32.2], [-60.3, -32.2], [-59.8, -33.5], [-60.9, -34.6], [-63.5, -34.6]]
+# Santiago del Estero: the valleys of the Dulce and the Salado (1553).
+- name: santiago
+  km: 25
+  points:
+    - [-64.26, -27.78, 35]
+  rivers:
+    - {name: Dulce, lat: [-29.6, -27.3]}
+    - {name: Salado, lat: [-29.3, -26.3], lon: [-64.5, -61.5]}
+# Salta: the Lerma valley (1582), the Calchaquí valleys after the Calchaquí
+# Wars (1660s), the road south through Metán and Rosario de la Frontera, and
+# Orán (1794).
+- name: salta
+  km: 20
+  points:
+    - [-65.41, -24.79, 45]
+  lines:
+    - path: [[-65.41, -24.79], [-65.1, -25.15], [-64.97, -25.48], [-64.97, -25.8], [-65.1, -26.1]]
+- name: calchaqui
+  km: 18
+  lines:
+    - path: [[-65.97, -26.07], [-66.05, -25.6], [-66.16, -25.12], [-66.2, -24.85]]
+- name: oran
+  km: 25
+  points:
+    - [-64.33, -23.13, 35]
+  lines:
+    - path: [[-65.1, -24.4], [-64.8, -23.9], [-64.5, -23.5], [-64.33, -23.13]]
+# The Chaco shore: Resistencia (1878) and the colonies along the Paraná and the
+# Paraguay; Formosa (1879).
+- name: resistencia
+  km: 25
+  points:
+    - [-58.98, -27.45, 35]
+  lines:
+    - path: [[-59.4, -28.5], [-59.1, -27.95], [-58.98, -27.45], [-58.7, -27.1]]
+- name: formosa
+  km: 20
+  points:
+    - [-58.18, -26.18, 30]
+  lines:
+    - path: [[-58.7, -27.1], [-58.4, -26.6], [-58.18, -26.18], [-57.9, -25.6]]
+# Entre Ríos: Paraná and the shore of the Paraná (1730).
+- name: entrerios
+  km: 30
+  points:
+    - [-60.52, -31.73, 35]
+  lines:
+    - path: [[-60.0, -31.0], [-60.52, -31.73], [-60.64, -32.06], [-60.15, -32.62]]
+# Chubut: the Welsh colony in the lower Chubut valley and Puerto Madryn (1865).
+- name: chubut
+  km: 15
+  points:
+    - [-65.04, -42.77, 15]
+  rivers:
+    - {name: Chubut, lon: [-65.9, -65.0]}
+
+# ---- Chile
+
+# Valdivia and the forts of its estuary, Corral, Niebla and Mancera (1645); the
+# royal road to Osorno and the plain of Osorno (1790s); the German colonies of
+# Llanquihue and Puerto Montt (1850s).
+- name: valdivia
+  km: 20
+  points:
+    - [-73.24, -39.81, 25]
+  lines:
+    - path: [[-73.43, -39.88], [-73.24, -39.81]]
+- name: osorno
+  km: 25
+  points:
+    - [-73.13, -40.57, 40]
+  lines:
+    - path: [[-73.24, -39.81], [-73.1, -40.2], [-73.13, -40.57]]
+- name: llanquihue
+  km: 20
+  points:
+    - [-72.94, -41.47, 25]
+    - [-72.98, -41.32, 15]
+  lines:
+    - path: [[-73.13, -40.57], [-73.0, -41.0], [-72.95, -41.3], [-72.94, -41.47]]
+# The Malleco frontier (1862–1868): Angol, Collipulli and the forts between the
+# Biobío and the Malleco.
+- name: malleco
+  rings:
+    - [[-73.15, -37.6], [-72.3, -37.55], [-71.8, -37.7], [-71.9, -38.0], [-72.6, -38.05], [-73.2, -37.95]]
+# Magallanes: Fort Bulnes (1843) and Punta Arenas (1848) on the Strait.
+- name: magallanes
+  km: 25
+  points:
+    - [-70.91, -53.16, 35]
+  lines:
+    - path: [[-70.93, -53.63], [-70.95, -53.4], [-70.91, -53.16], [-70.85, -52.95]]
+
+# ---- Uruguay
+
+# The towns and ranches along the Uruguay: Paysandú (1772), Salto, Belén (1801).
+- name: uruguayriver
+  km: 30
+  rivers:
+    - {name: Uruguay, lat: [-33.3, -30.2]}

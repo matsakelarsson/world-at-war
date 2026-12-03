@@ -100,7 +100,7 @@
 - date: "1485"
   note: "In the 1480s Topa Inca’s armies conquer north-west Argentina as far as Mendoza and central Chile as far as the Maule, where the Mapuche halt them. Huayna Capac, his son, later adds fortresses on the eastern frontier against the Chiriguanos."
   owners:
-    inca-empire: [BO-T, CL-AN, CL-AT, CL-CO, CL-VS!, CL-RM, CL-LI, CL-ML, AR-Y, AR-A, AR-T, AR-K, AR-F, AR-J, AR-M]
+    inca-empire: [BO-T, CL-AN, CL-AT, CL-CO, CL-VS!, CL-RM, CL-LI, CL-ML, AR-Y, AR-A~lerma, AR-A~calchaqui, AR-A~puna, AR-T, AR-K, AR-F, AR-J, AR-M~oases]
 
 - date: "1532"
   note: "In the middle of the Inca civil war between Huáscar and Atahualpa, Francisco Pizarro lands at Tumbes and founds San Miguel de Piura, the first Spanish town in Peru."
@@ -166,7 +166,7 @@
 - date: "1553-07-25"
   note: "Francisco de Aguirre founds Santiago del Estero, the oldest lasting Spanish town in Argentina, in the governorate of Tucumán."
   owners:
-    viceroyalty-of-peru: [AR-G]
+    viceroyalty-of-peru: [AR-G~rivers]
 
 - date: "1554-01-25"
   note: "Jesuits under Manuel da Nóbrega and José de Anchieta found the college of São Paulo on the plateau of Piratininga, above the coast of São Vicente."
@@ -201,7 +201,7 @@
 - date: "1561-03-02"
   note: "Pedro del Castillo founds Mendoza in Cuyo, which belongs to the Captaincy General of Chile."
   owners:
-    chile: [AR-M]
+    chile: [AR-M~oases]
 
 - date: "1562-06-13"
   note: "Juan Jufré founds San Juan de la Frontera in Cuyo."
@@ -221,12 +221,12 @@
 - date: "1573-07-06"
   note: "Jerónimo Luis de Cabrera founds Córdoba."
   owners:
-    viceroyalty-of-peru: [AR-X]
+    viceroyalty-of-peru: [AR-X~north]
 
 - date: "1573-11-15"
   note: "Juan de Garay founds Santa Fe on the Paraná."
   owners:
-    viceroyalty-of-peru: [AR-S]
+    viceroyalty-of-peru: [AR-S~parana]
 
 - date: "1574-07-04"
   note: "Luis de Fuentes founds Tarija on the frontier with the Chiriguanos."
@@ -241,12 +241,12 @@
 - date: "1580-06-11"
   note: "Juan de Garay founds Buenos Aires for the second time; Pedro de Mendoza’s first town of 1536 had been abandoned in 1541."
   owners:
-    viceroyalty-of-peru: [AR-B!, AR-C]
+    viceroyalty-of-peru: [AR-B~pagos, AR-C]
 
 - date: "1582-04-16"
   note: "Hernando de Lerma founds Salta."
   owners:
-    viceroyalty-of-peru: [AR-A!]
+    viceroyalty-of-peru: [AR-A~lerma]
 
 - date: "1585-08-05"
   note: "After years of war with the Potiguara, the Portuguese and their Spanish allies take Paraíba and found Filipéia (João Pessoa)."
@@ -276,12 +276,12 @@
 - date: "1594-08-25"
   note: "San Luis de Loyola is founded in Cuyo from Chile."
   owners:
-    chile: [AR-D]
+    chile: [AR-D~north]
 
 - date: "1598-12-23"
   note: "The Mapuche destroy a Spanish army at Curalaba and kill the governor, Martín García Óñez de Loyola. In the great rising that follows, the seven Spanish cities south of the Biobío are destroyed or abandoned by 1604. Only Chiloé stays Spanish, and the Biobío becomes the frontier."
   owners:
-    none: [CL-AR, CL-LR, CL-BI~arauco, CL-LL!]
+    none: [CL-AR, CL-LR, CL-BI~arauco, CL-LL!, CL-LL~osorno]
 
 - date: "1599-12-25"
   note: "The Portuguese found Natal beside the fort of the Reis Magos, completing the conquest of Rio Grande do Norte."
@@ -383,7 +383,7 @@
 - date: "1645"
   note: "After the failed Dutch expedition of 1643 to Valdivia, the viceroy of Peru sends a fleet that resettles and fortifies the city. The plaza of Valdivia answers directly to the viceroy."
   owners:
-    viceroyalty-of-peru: [CL-LR]
+    viceroyalty-of-peru: [CL-LR~valdivia]
 
 - date: "1645-09"
   note: "The Portuguese planters of Pernambuco rise against the Dutch and win at Tabocas in August; the Dutch forts south of Recife, from Porto Calvo to the São Francisco, surrender in September."
@@ -420,6 +420,11 @@
   note: "About 1658 settlers from São Paulo found São Francisco do Sul, the first Portuguese town in Santa Catarina; Desterro (Florianópolis) and Laguna follow in the 1670s."
   owners:
     brazil: [BR-SC~coast]
+
+- date: "1666"
+  note: "The Calchaquí Wars end with the defeat of the Quilmes, who are deported to the coast near Buenos Aires; Spanish haciendas take over the Calchaquí valleys."
+  owners:
+    viceroyalty-of-peru: [AR-A~calchaqui]
 
 - date: "1669"
   note: "The Portuguese build the fort of São José da Barra do Rio Negro, the beginning of Manaus, to hold the middle Amazon."
@@ -514,7 +519,7 @@
 - date: "1730"
   note: "Settlers from Santa Fe found the parish of the Bajada del Paraná (Paraná), the first lasting town in Entre Ríos."
   owners:
-    viceroyalty-of-peru: [AR-E]
+    viceroyalty-of-peru: [AR-E~parana]
 
 - date: "1730"
   note: "By about 1730 ranches along the São Francisco and the mining camps of Jacobina and Rio de Contas cover the interior of Bahia, and the gold road (Caminho Novo) and the Paraíba valley are settled in Rio de Janeiro."
@@ -544,7 +549,7 @@
 - date: "1740-09-17"
   note: "A royal decree places the plaza of Valdivia under the Captaincy General of Chile."
   owners:
-    chile: [CL-LR]
+    chile: [CL-LR~valdivia]
 
 - date: "1744"
   note: "Gold is found at Paracatu in the north-west of Minas, and settlers spread over the Campanha in the south."
@@ -561,9 +566,9 @@
   owners:
 
 - date: "1751"
-  note: "José Joaquín de Viana takes office as the first governor of Montevideo, whose jurisdiction covers the cattle country of the Banda Oriental; Maldonado is founded in 1755. The State of Maranhão is renamed the State of Grão-Pará and Maranhão and governed from Belém."
+  note: "José Joaquín de Viana takes office as the first governor of Montevideo, whose jurisdiction covers the cattle country of the Banda Oriental, though Spanish ranches reach little beyond Montevideo, San José and the country around Colonia. The State of Maranhão is renamed the State of Grão-Pará and Maranhão and governed from Belém."
   owners:
-    viceroyalty-of-peru: [UY-SJ, UY-FD, UY-FS, UY-DU, UY-LA, UY-MA, UY-RO, UY-TT, UY-CL, UY-RN, UY-PA, UY-SA, UY-TA, UY-RV, UY-AR, UY-CO!]
+    viceroyalty-of-peru: [UY-SJ, UY-CO!]
 
 - date: "1752"
   note: "Settlers from the Azores found Porto dos Casais, later Porto Alegre, and settle the Jacuí valley."
@@ -574,6 +579,11 @@
   note: "Vila Bela da Santíssima Trindade is founded on the Guaporé as the capital of Mato Grosso, guarding the river route to the Amazon; forts follow downriver, ending with Príncipe da Beira (1776)."
   owners:
     brazil: [BR-MT~guapore, BR-RO~guapore]
+
+- date: "1755"
+  note: "Governor Viana founds Maldonado on the coast east of Montevideo."
+  owners:
+    viceroyalty-of-peru: [UY-MA]
 
 - date: "1755-06-03"
   note: "The captaincy of São José do Rio Negro is created, with its capital at Barcelos; Portuguese forts and mission towns line the Rio Negro, the Solimões (Tefé, Tabatinga in 1766) and the lower Madeira (Borba, 1756)."
@@ -589,6 +599,11 @@
   note: "The Treaty of El Pardo annuls the Treaty of Madrid: the Seven Missions stay Spanish and Colonia Portuguese."
   owners:
     viceroyalty-of-peru: [BR-RS~missoes]
+
+- date: "1763-04-19"
+  note: "In the Seven Years’ War Pedro de Cevallos takes the Portuguese forts of Santa Teresa and San Miguel on the coast of Rocha, which Spain keeps."
+  owners:
+    viceroyalty-of-peru: [UY-RO]
 
 - date: "1764-04-05"
   note: "Louis-Antoine de Bougainville founds Port Saint-Louis on East Falkland, the first settlement on the islands. The British settle Port Egmont on West Falkland in 1766."
@@ -628,7 +643,7 @@
 - date: "1776-08-01"
   note: "Spain creates the Viceroyalty of the Río de la Plata, with its capital at Buenos Aires: the governorates of Buenos Aires, Paraguay and Tucumán, Cuyo (taken from Chile), Upper Peru with the mines of Potosí, and the Falklands."
   owners:
-    rio-de-la-plata: [AR-G, AR-M, AR-J, AR-D, AR-T, AR-X, AR-S, AR-B!, AR-C, AR-A, AR-W, AR-F, AR-Y, AR-K, AR-E, AR-N, BO-L, BO-O, BO-P, BO-H, BO-C, BO-T, BO-S, BO-B, PE-PUN, CL-AN, PY-ASU, PY-11, PY-3, PY-9, PY-4, PY-6, PY-8, PY-7, PY-14, PY-5, PY-10, PY-1, UY-SO, UY-MO, UY-CA, UY-SJ, UY-FD, UY-FS, UY-DU, UY-LA, UY-MA, UY-RO, UY-TT, UY-CL, UY-RN, UY-PA, UY-SA, UY-TA, UY-RV, UY-AR, UY-CO!, BR-RS~missoes, FLK-5152]
+    rio-de-la-plata: [AR-G~rivers, AR-M~oases, AR-J, AR-D~north, AR-T, AR-X~north, AR-S~parana, AR-B~pagos, AR-C, AR-A~calchaqui, AR-A~lerma, AR-A~puna, AR-W, AR-F, AR-Y, AR-K, AR-E~parana, AR-N, BO-L, BO-O, BO-P, BO-H, BO-C, BO-T, BO-S, BO-B, PE-PUN, CL-AN, PY-ASU, PY-11, PY-3, PY-9, PY-4, PY-6, PY-8, PY-7, PY-14, PY-5, PY-10, PY-1, UY-SO, UY-MO, UY-CA, UY-SJ, UY-MA, UY-RO, UY-CO!, BR-RS~missoes, FLK-5152]
 
 - date: "1777-06-04"
   note: "Pedro de Cevallos, the first viceroy of the Río de la Plata, takes Colonia do Sacramento; in the Treaty of San Ildefonso (1 October) Portugal gives up Colonia and the Seven Missions, and keeps Rio Grande and Santa Catarina."
@@ -640,25 +655,55 @@
   owners:
     brazil: [BR-MS~paraguay, BR-MT~paraguay]
 
+- date: "1779-04-22"
+  note: "Francisco de Viedma founds Nuestra Señora del Carmen, later Carmen de Patagones, at the mouth of the Río Negro, one of the posts Spain plants on the coast of Patagonia."
+  owners:
+    rio-de-la-plata: [AR-B~south~patagones, AR-R~patagones]
+
 - date: "1779-10-12"
   note: "Pedro Melo de Portugal founds Pilar on the lower Paraguay."
   owners:
     rio-de-la-plata: [PY-12]
+
+- date: "1780"
+  note: "Viceroy Vértiz builds a line of forts along the Salado frontier, from Chascomús and Ranchos to Luján, Salto and Rojas; behind it ranches fill the land north of the Salado."
+  owners:
+    rio-de-la-plata: [AR-B!]
+
+- date: "1783"
+  note: "Tomás de Rocamora founds Gualeguay, Gualeguaychú and Concepción del Uruguay and brings the ranches of Entre Ríos under the viceroyalty."
+  owners:
+    rio-de-la-plata: [AR-E]
 
 - date: "1786"
   note: "San Pedro de Ycuamandiyú is founded north of Asunción, in the yerba mate forests that reach to the Amambay hills."
   owners:
     rio-de-la-plata: [PY-2, PY-13]
 
+- date: "1786"
+  note: "The Marquis of Sobremonte, governor of Córdoba, founds Concepción del Río Cuarto and a line of forts on the southern frontier of Córdoba."
+  owners:
+    rio-de-la-plata: [AR-X~riocuarto]
+
 - date: "1792"
   note: "The governor of Paraguay, Joaquín Alós, builds Fort Borbón (Fuerte Olimpo) on the west bank of the upper Paraguay to hold back the Portuguese."
   owners:
     rio-de-la-plata: [PY-16]
 
+- date: "1794-08-31"
+  note: "San Ramón de la Nueva Orán is founded on the edge of the Chaco, north-east of Salta."
+  owners:
+    rio-de-la-plata: [AR-A~oran]
+
+- date: "1795-06-27"
+  note: "Melo is founded near the Portuguese border; Spanish ranches now cover the Banda Oriental south of the Río Negro, with Minas (1784) and Florida."
+  owners:
+    rio-de-la-plata: [UY-LA, UY-FD, UY-FS, UY-DU, UY-CL, UY-TT, UY-RN]
+
 - date: "1796"
   note: "Governor Ambrosio O’Higgins has Osorno refounded, and Spanish settlement returns to the mainland south of Valdivia."
   owners:
-    chile: [CL-LL!]
+    chile: [CL-LL~osorno, CL-LR~osorno]
 
 - date: "1796-02-01"
   note: "The intendancy of Puno returns from the Río de la Plata to the Viceroyalty of Peru."
@@ -670,6 +715,11 @@
   owners:
     brazil: [BR-GO~south, BR-TO~south, BR-DF]
 
+- date: "1801-03"
+  note: "Félix de Azara founds Belén on the Uruguay, north of Paysandú and Salto, to settle the northern frontier of the Banda Oriental against Portuguese advances and the Charrúa."
+  owners:
+    rio-de-la-plata: [UY-PA~uruguay, UY-SA~uruguay, UY-AR~uruguay]
+
 - date: "1801-08"
   note: "In the War of the Oranges, Portuguese irregulars under José Borges do Canto take the Seven Missions, and Portuguese forces push the Spanish back to the Jaguarão and the Quaraí. The Treaty of Badajoz, signed in June, says nothing of them, and Portugal keeps them, holding most of Rio Grande do Sul."
   owners:
@@ -680,6 +730,11 @@
   owners:
     viceroyalty-of-peru: [PE-LOR]
 
+- date: "1805-04-02"
+  note: "Fort San Rafael del Diamante is built in the south of Mendoza, after a peace with the Pehuenche."
+  owners:
+    rio-de-la-plata: [AR-M~sanrafael]
+
 - date: "1810"
   note: "Guarapuava is founded in the west of Paraná after the campaigns against the Kaingang; Palmas follows in 1839."
   owners:
@@ -688,7 +743,7 @@
 - date: "1810-05-25"
   note: "The May Revolution in Buenos Aires deposes the viceroy and sets up the Primera Junta, which most of the interior, including Tarija, accepts. Montevideo, Paraguay and Upper Peru stay loyal to the Regency in Spain."
   owners:
-    argentina: [AR-G, AR-M, AR-J, AR-D, AR-T, AR-X, AR-S, AR-B!, AR-C, AR-A!, AR-W, AR-F, AR-Y!, AR-K!, AR-E, AR-N, BO-T]
+    argentina: [AR-G~rivers, AR-M~oases, AR-M~sanrafael, AR-J, AR-D~north, AR-T, AR-X~north, AR-X~riocuarto, AR-S~parana, AR-B!, AR-B~pagos, AR-B~south~patagones, AR-R~patagones, AR-C, AR-A~lerma, AR-A~calchaqui, AR-A~oran, AR-W, AR-F, AR-Y!, AR-K!, AR-E, AR-N, BO-T]
 
 - date: "1810-07-13"
   note: "Viceroy Abascal of Peru annexes Upper Peru to his viceroyalty for as long as Buenos Aires is in revolt. Patriot armies from Buenos Aires invade it three times between 1810 and 1815 but cannot hold it."
@@ -708,12 +763,12 @@
 - date: "1814-06-23"
   note: "Montevideo, the last royalist stronghold of the Río de la Plata, surrenders to Carlos María de Alvear after a siege of almost two years."
   owners:
-    argentina: [UY-SO, UY-MO, UY-CA, UY-SJ, UY-FD, UY-FS, UY-DU, UY-LA, UY-MA, UY-RO, UY-TT, UY-CL, UY-RN, UY-PA, UY-SA, UY-TA, UY-RV, UY-AR, UY-CO]
+    argentina: [UY-SO, UY-MO, UY-CA, UY-SJ, UY-FD, UY-FS, UY-DU, UY-LA, UY-MA, UY-RO, UY-TT, UY-CL, UY-RN, UY-PA~uruguay, UY-SA~uruguay, UY-AR~uruguay, UY-CO]
 
 - date: "1815-02-27"
   note: "Buenos Aires gives up Montevideo, and José Artigas’s Orientals take over the Banda Oriental as the Provincia Oriental, the core of his Federal League."
   owners:
-    uruguay: [UY-SO, UY-MO, UY-CA, UY-SJ, UY-FD, UY-FS, UY-DU, UY-LA, UY-MA, UY-RO, UY-TT, UY-CL, UY-RN, UY-PA, UY-SA, UY-TA, UY-RV, UY-AR, UY-CO]
+    uruguay: [UY-SO, UY-MO, UY-CA, UY-SJ, UY-FD, UY-FS, UY-DU, UY-LA, UY-MA, UY-RO, UY-TT, UY-CL, UY-RN, UY-PA~uruguay, UY-SA~uruguay, UY-AR~uruguay, UY-CO]
 
 - date: "1816-04-04"
   note: "The Triângulo between the Grande and the Paranaíba passes from Goiás to Minas Gerais; settlers have spread over it and over the forests of the Mata in the south-east of the province."
@@ -723,12 +778,17 @@
 - date: "1817-01-20"
   note: "A Portuguese army from Brazil under Carlos Frederico Lecor enters Montevideo. Artigas fights on until his defeat at Tacuarembó in 1820, and in 1821 the Banda Oriental is annexed as the Cisplatine Province."
   owners:
-    brazil: [UY-SO, UY-MO, UY-CA, UY-SJ, UY-FD, UY-FS, UY-DU, UY-LA, UY-MA, UY-RO, UY-TT, UY-CL, UY-RN, UY-PA, UY-SA, UY-TA, UY-RV, UY-AR, UY-CO]
+    brazil: [UY-SO, UY-MO, UY-CA, UY-SJ, UY-FD, UY-FS, UY-DU, UY-LA, UY-MA, UY-RO, UY-TT, UY-CL, UY-RN, UY-PA~uruguay, UY-SA~uruguay, UY-AR~uruguay, UY-CO]
 
 - date: "1821-07-28"
   note: "José de San Martín proclaims the independence of Peru in Lima, which the viceroy has abandoned. The north, which declared for independence in 1820–1821, and Maynas join the new state; the viceroy holds the southern highlands from Cusco."
   owners:
     peru: [PE-LIM, PER-587, PE-CAL, PE-LAL, PE-LAM, PE-PIU, PE-TUM, PE-CAJ, PE-AMA, PE-SAM, PE-LOR, PE-ANC]
+
+- date: "1823-04-04"
+  note: "Governor Martín Rodríguez founds Fuerte Independencia, later Tandil, beyond the Salado; ranches spread over the south-east of Buenos Aires, where Dolores was founded in 1817."
+  owners:
+    argentina: [AR-B~south~southeast]
 
 - date: "1824-08-06"
   note: "Simón Bolívar’s cavalry defeats the royalists at Junín, and the patriots take the central highlands."
@@ -755,10 +815,15 @@
   owners:
     chile: [CL-LL~chiloe]
 
+- date: "1828-04-11"
+  note: "The Fortaleza Protectora Argentina is founded at Bahía Blanca."
+  owners:
+    argentina: [AR-B~south~bahiablanca]
+
 - date: "1828-08-27"
   note: "After three years of war between Brazil and the United Provinces, which the Thirty-Three Orientals began in 1825, the preliminary peace of Rio de Janeiro, brokered by Britain, makes the Banda Oriental independent: Uruguay."
   owners:
-    uruguay: [UY-SO, UY-MO, UY-CA, UY-SJ, UY-FD, UY-FS, UY-DU, UY-LA, UY-MA, UY-RO, UY-TT, UY-CL, UY-RN, UY-PA, UY-SA, UY-TA, UY-RV, UY-AR, UY-CO]
+    uruguay: [UY-SO, UY-MO, UY-CA, UY-SJ, UY-FD, UY-FS, UY-DU, UY-LA, UY-MA, UY-RO, UY-TT, UY-CL, UY-RN, UY-PA~uruguay, UY-SA~uruguay, UY-AR~uruguay, UY-CO]
 
 - date: "1829-06-10"
   note: "Buenos Aires appoints Luis Vernet, who settled Puerto Soledad in 1826–1828, political and military commander of the Falklands."
@@ -766,9 +831,8 @@
     argentina: [FLK-5152]
 
 - date: "1833"
-  note: "Juan Manuel de Rosas’s campaign against the Indigenous peoples of the Pampas secures the land south of the Salado, where Tandil, Bahía Blanca and Azul had been founded in 1823–1832."
-  owners:
-    argentina: [AR-B~south]
+  note: "Juan Manuel de Rosas’s campaign against the Indigenous peoples of the Pampas reaches the Río Negro and secures the south-east of Buenos Aires, where Tandil, Bahía Blanca and Azul had been founded in 1823–1832. West of Azul the Pampas stay in Indigenous hands."
+  owners: {}
 
 - date: "1833-01-03"
   note: "A British warship arrives at Puerto Soledad and the Argentine garrison leaves without fighting: the Falklands become British."
@@ -794,7 +858,7 @@
 - date: "1843-09-21"
   note: "A Chilean expedition takes possession of the Strait of Magellan and builds Fort Bulnes; Punta Arenas is founded in 1848."
   owners:
-    chile: [CL-MA]
+    chile: [CL-MA~strait]
 
 - date: "1847"
   note: "Coffee planters spread west of Campinas to Limeira, Rio Claro and Botucatu, and the first colonies of German settlers are founded in the valleys of Espírito Santo."
@@ -807,33 +871,44 @@
     brazil: [BR-SC~colonies]
 
 - date: "1851-10-12"
-  note: "Brazil and Uruguay sign their treaty of limits, along the Chuí, Lagoa Mirim, the Jaguarão and the Quaraí."
-  owners: {}
+  note: "Brazil and Uruguay sign their treaty of limits, along the Chuí, Lagoa Mirim, the Jaguarão and the Quaraí. With its border agreed, Uruguay is shown whole from now on."
+  owners:
+    uruguay: [UY-PA, UY-SA, UY-AR, UY-TA, UY-RV]
 
 - date: "1852-09-11"
   note: "Buenos Aires rises against Justo José de Urquiza, who defeated Rosas at Caseros in February, and refuses to join the Argentine Confederation: the State of Buenos Aires."
   owners:
-    buenos-aires-state: [AR-B, AR-C]
+    buenos-aires-state: [AR-B!, AR-B~pagos, AR-B~south~bahiablanca, AR-B~south~patagones, AR-B~south~southeast, AR-C]
+
+- date: "1853-02-12"
+  note: "Vicente Pérez Rosales founds Puerto Montt, and German colonists settle the shores of Lake Llanquihue."
+  owners:
+    chile: [CL-LL~llanquihue]
 
 - date: "1855"
   note: "French colonists brought by Carlos Antonio López found Nueva Burdeos (later Villa Occidental, now Villa Hayes) on the Chaco bank of the Paraguay opposite Asunción."
   owners:
     paraguay: [PY-15~occidental]
 
+- date: "1856-12-01"
+  note: "Fort Constitucional, later Villa Mercedes, is founded on the Río Quinto, moving the frontier of San Luis south."
+  owners:
+    argentina: [AR-D~rioquinto]
+
 - date: "1861-12-12"
   note: "After Bartolomé Mitre’s Buenos Aires army wins at Pavón in September, the government of the Argentine Confederation dissolves itself, and Buenos Aires leads the reunited Argentine Republic."
   owners:
-    argentina: [AR-B, AR-C]
+    argentina: [AR-B!, AR-B~pagos, AR-B~south~bahiablanca, AR-B~south~patagones, AR-B~south~southeast, AR-C]
 
 - date: "1862"
   note: "Chile begins the occupation of Araucanía: Cornelio Saavedra pushes the frontier south of the Biobío to the Malleco, refounds Angol and founds Lebu on the coast of Arauco."
   owners:
-    chile: [CL-BI~arauco]
+    chile: [CL-BI~arauco, CL-AR~malleco]
 
 - date: "1865-07-28"
   note: "Welsh settlers land at Puerto Madryn and found a colony in the Chubut valley under Argentine sovereignty."
   owners:
-    argentina: [AR-U]
+    argentina: [AR-U~welsh]
 
 - date: "1865-10-03"
   note: "In the Paraguayan War an Argentine force takes the Paraguayan post at the Trinchera de San José (Posadas), and Corrientes takes over the Misiones."
@@ -853,10 +928,20 @@
   note: "In the Loizaga–Cotegipe Treaty Paraguay recognises Brazil’s border on the Apa, giving up its claim to the land between the Apa and the Branco in southern Mato Grosso, which neither state had settled before the war."
   owners: {}
 
+- date: "1872-04-27"
+  note: "Manuel Obligado founds Reconquista on the Chaco frontier of Santa Fe; behind it the farming colonies founded since Esperanza (1856) cover the centre of the province."
+  owners:
+    argentina: [AR-S~colonies]
+
 - date: "1876-02-03"
   note: "In the Machaín–Irigoyen Treaty Paraguay recognises Argentine sovereignty over Misiones and the Chaco between the Bermejo and the Pilcomayo, and Argentina gives up its claims north of the Verde; the land between the Pilcomayo and the Verde, with Villa Occidental, goes to arbitration."
   owners:
     argentina: [AR-N]
+
+- date: "1876-04-12"
+  note: "Adolfo Alsina moves the frontier of Buenos Aires west, founding Trenque Lauquen, Guaminí, Carhué and Puán and digging a trench against raids."
+  owners:
+    argentina: [AR-B~south~west]
 
 - date: "1877"
   note: "Migrants fleeing the great drought in Ceará go up the Purus, the Juruá and the Madeira to tap rubber."
@@ -866,7 +951,7 @@
 - date: "1878-01-27"
   note: "Italian colonists found Resistencia, the beginning of Argentine settlement in the Chaco."
   owners:
-    argentina: [AR-H]
+    argentina: [AR-H~shore]
 
 - date: "1878-11-12"
   note: "The arbitration of United States President Rutherford B. Hayes awards the Chaco between the Pilcomayo and the Verde to Paraguay, and Argentina hands over Villa Occidental, which is renamed Villa Hayes, in May 1879. Paraguay extends its rule over the lower Chaco."
@@ -881,12 +966,12 @@
 - date: "1879-04-08"
   note: "Luis Jorge Fontana founds Formosa on the Paraguay."
   owners:
-    argentina: [AR-P]
+    argentina: [AR-P~shore]
 
 - date: "1879-05-25"
-  note: "In the Conquest of the Desert, Julio Argentino Roca’s army reaches the Río Negro at Choele Choel, and columns advance to the confluence of the Limay and Neuquén. The Pampas and northern Patagonia pass to Argentina; Mapuche and Tehuelche resistance in the Andes ends with Valentín Sayhueque’s surrender in 1885."
+  note: "In the Conquest of the Desert, Julio Argentino Roca’s army reaches the Río Negro at Choele Choel, and columns advance to the confluence of the Limay and Neuquén. Argentina takes the Pampas, and Buenos Aires, Córdoba, San Luis and La Pampa are shown whole from now on; Mapuche and Tehuelche resistance in the Andes ends with Valentín Sayhueque’s surrender in 1885."
   owners:
-    argentina: [AR-L, AR-R, AR-Q]
+    argentina: [AR-L, AR-B, AR-X, AR-D, AR-S~south]
 
 - date: "1880"
   note: "Coffee spreads over the west of São Paulo, to Ribeirão Preto, São Carlos and Jaú."
@@ -904,9 +989,10 @@
     chile: [CL-AR]
 
 - date: "1881-07-23"
-  note: "The Boundary Treaty between Argentina and Chile gives Patagonia east of the Andes to Argentina and the Strait of Magellan to Chile, and divides Tierra del Fuego."
+  note: "The Boundary Treaty between Argentina and Chile gives Patagonia east of the Andes to Argentina and the Strait of Magellan to Chile, and divides Tierra del Fuego. With the border agreed, Mendoza and Patagonia east of the Andes, and Chile’s south from Valdivia to the Strait, are shown whole from now on, though the Mapuche, Tehuelche and Selk’nam still hold much of the land."
   owners:
-    argentina: [AR-Z]
+    argentina: [AR-Z, AR-M, AR-Q, AR-R, AR-U, AR-V]
+    chile: [CL-LR, CL-LL, CL-MA]
 
 - date: "1883-10-20"
   note: "In the Treaty of Ancón, which ends the War of the Pacific for Peru, Peru cedes Tarapacá to Chile. Tacna and Arica stay under Chilean rule for ten years, after which a plebiscite is to decide their fate; it is never held."
@@ -920,13 +1006,17 @@
 
 - date: "1884-10-12"
   note: "Augusto Lasserre founds an Argentine subprefecture at Ushuaia, beside the Anglican mission founded in 1869."
-  owners:
-    argentina: [AR-V]
+  owners: {}
 
 - date: "1888-10-13"
   note: "Settlers led by Eduardo del Águila Tello found Pucallpa on the Ucayali, on the site of a Franciscan mission among the Shipibo, as the rubber boom draws Peruvians into the Amazon."
   owners:
     peru: [PE-UCA]
+
+- date: "1889-05-10"
+  note: "Argentina and Bolivia sign the Quirno Costa–Vaca Guzmán Treaty: Bolivia gives up its claim to the Puna de Atacama, Argentina its claim to Tarija, and the border in the east is to run along the 22nd parallel. With the borders of the Chaco agreed, Salta, Santiago del Estero, Santa Fe, the Chaco and Formosa are shown whole from now on, though the Toba, Wichí, Pilagá and Mocoví still hold much of the Chaco."
+  owners:
+    argentina: [AR-A!, AR-A~lerma, AR-A~calchaqui, AR-A~oran, AR-G, AR-S, AR-H, AR-P]
 
 - date: "1895-02-05"
   note: "President Grover Cleveland, arbitrating between Argentina and Brazil, gives the disputed land of Palmas east of the Pepiri-Guaçu to Brazil. With their border agreed, Paraná and Santa Catarina are shown whole from now on, though their west is still Kaingang and Guarani land."
