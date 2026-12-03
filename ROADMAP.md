@@ -324,8 +324,14 @@ cost per war (about 50 KB of site each, in three languages).
 
 ## Later
 
-- Step bodies of the new waves in French and Swedish (they fall back to English
-  until then).
+- [x] Step bodies of the new waves in French and Swedish. *Done 2026-12-03:
+  every war's texts (bodies, facts, markers, legend labels) are now in
+  French and Swedish, translated by agents in 32 batches per language with
+  a checker for missing keys and placeholders. Fixed on the way: about 700
+  French legend labels, Swedish labels that named the wrong side, and
+  French protectorates called “protecteur”.*
+- Review the French texts of waves 1–6 (marked as machine-translated):
+  some names and words are wrong (“Ostension”, “Une Corogne”).
 - A custom domain, if wanted.
 
 ## Open decisions
