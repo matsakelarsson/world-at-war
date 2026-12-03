@@ -459,3 +459,104 @@
   km: 30
   rivers:
     - {name: Uruguay, lat: [-33.3, -30.2]}
+
+# ---- Bolivia
+
+# Not held land but the land not held: the Chaco east of the Andean foothills,
+# from the Parapetí and the Otuquis to the Pilcomayo, which Bolivia and
+# Paraguay disputed until 1938; the lowlands of northern La Paz; the Chapare.
+- name: bochaco
+  rings:
+    - [[-64.0, -22.0], [-63.8, -21.0], [-63.5, -20.0], [-63.3, -19.3], [-62.5, -18.95], [-61.0, -18.75], [-59.6, -18.6], [-58.5, -18.5], [-57.3, -18.4], [-57.3, -20.6], [-62.0, -22.7], [-64.1, -22.7]]
+- name: lapaznorth
+  rings:
+    - [[-69.6, -10.9], [-65.9, -10.9], [-66.5, -13.5], [-67.2, -14.6], [-67.6, -15.2], [-68.3, -15.0], [-68.7, -14.5], [-69.3, -14.3], [-69.6, -13.0]]
+- name: chapare
+  rings:
+    - [[-66.6, -16.6], [-65.7, -16.9], [-64.8, -17.2], [-64.3, -16.6], [-64.6, -15.8], [-65.8, -15.9], [-66.8, -16.0]]
+# Santa Cruz de la Sierra and its plain, with Vallegrande and Samaipata in the
+# foothills (1561–1612).
+- name: santacruz
+  km: 25
+  points:
+    - [-63.18, -17.78, 60]
+    - [-64.1, -18.49, 35]
+    - [-63.88, -18.18, 25]
+  lines:
+    - path: [[-63.18, -17.78], [-63.6, -18.0], [-63.88, -18.18], [-64.1, -18.49]]
+# The Jesuit missions of Chiquitos, from San Javier (1691) to Santo Corazón (1760).
+- name: chiquitos
+  km: 40
+  points:
+    - [-62.5, -16.27, 45]
+    - [-61.97, -16.13, 45]
+    - [-60.99, -16.37, 45]
+    - [-60.97, -16.7, 40]
+    - [-60.24, -17.85, 45]
+    - [-59.6, -18.33, 35]
+    - [-58.8, -17.98, 35]
+  lines:
+    - path: [[-63.18, -17.78], [-62.5, -16.27], [-61.97, -16.13], [-60.99, -16.37], [-60.67, -16.79], [-60.24, -17.85], [-59.6, -18.33], [-58.8, -17.98]]
+# The Jesuit missions of Moxos on the plains of the Mamoré, from Loreto (1682)
+# and Trinidad (1686) to Baures and Exaltación.
+- name: moxos
+  rings:
+    - [[-66.4, -12.9], [-65.2, -12.7], [-64.2, -12.8], [-63.3, -13.3], [-63.4, -14.0], [-64.4, -15.3], [-65.3, -15.6], [-66.0, -15.2], [-66.5, -14.2]]
+# The Franciscan missions of Apolobamba: Apolo, San José de Uchupiamonas,
+# Tumupasa, Ixiamas and San Buenaventura (1690s–1720s).
+- name: apolobamba
+  km: 20
+  points:
+    - [-68.41, -14.72, 30]
+    - [-67.88, -14.15, 25]
+    - [-68.13, -13.76, 25]
+    - [-67.59, -14.44, 20]
+  lines:
+    - path: [[-68.41, -14.72], [-67.88, -14.15], [-68.13, -13.76]]
+# Puerto Suárez (1875), Bolivia's port near the Paraguay.
+- name: puertosuarez
+  points:
+    - [-57.8, -18.96, 30]
+# The Cordillera and the Chaco foothills, taken from the Chiriguano after
+# Kuruyuki (1892): Lagunillas, Charagua, Camiri, Villa Montes, Caiza, Yacuiba.
+- name: cordillera
+  rings:
+    - [[-64.1, -19.3], [-63.2, -19.25], [-62.85, -20.0], [-63.05, -21.0], [-63.2, -21.6], [-63.4, -22.15], [-64.1, -22.15]]
+# Cobija (Puerto Bahía), 1906.
+- name: cobija
+  points:
+    - [-68.77, -11.03, 35]
+
+# ---- Paraguay
+
+# Curuguaty in the yerba mate forests (1715).
+- name: curuguaty
+  points:
+    - [-55.45, -24.47, 45]
+# Concepción and the shore of the Paraguay north of the Jejuí (1773).
+- name: concepcion
+  km: 30
+  points:
+    - [-57.43, -23.41, 40]
+  lines:
+    - path: [[-57.4, -23.9], [-57.43, -23.41], [-57.6, -22.6]]
+# Fuerte Olimpo (1792).
+- name: olimpo
+  points:
+    - [-57.88, -21.04, 25]
+# The lower Chaco between the Pilcomayo and the Verde, awarded in 1878.
+- name: lowerchaco
+  rings:
+    - [[-57.65, -25.4], [-57.55, -24.6], [-57.35, -24.0], [-57.6, -23.2], [-58.3, -23.3], [-58.45, -24.2], [-58.3, -25.0], [-57.9, -25.35]]
+# The tannin ports on the upper Paraguay, from Puerto Casado (1889) to Bahía Negra.
+- name: chacoports
+  km: 30
+  points:
+    - [-58.17, -20.23, 20]
+  lines:
+    - path: [[-57.6, -23.2], [-57.85, -22.65], [-57.94, -22.29], [-57.9, -21.6], [-57.88, -21.04], [-57.95, -20.5], [-58.17, -20.23]]
+# The Mennonite colonies of the central Chaco: Menno (1927) and Fernheim (1930).
+- name: menno
+  points:
+    - [-59.84, -22.38, 35]
+    - [-60.03, -22.35, 30]
