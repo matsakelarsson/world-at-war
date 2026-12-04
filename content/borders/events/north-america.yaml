@@ -658,12 +658,12 @@
   owners:
     nova-scotia: [CA-NB]
     france: [SPM-4866, SPM-4867]
-    british-america: [US-FL]
+    british-america: [US-FL~staug, US-FL~pensacola]
 
 - date: "1763-02-10"
-  note: "The rest of New France east of the Mississippi passes to Britain. With the Mississippi agreed as the border, all the land east of it is shown as British from now on, though beyond the Appalachians it is still held by the Cherokee, Creek, Shawnee, Haudenosaunee and the nations of the Great Lakes."
+  note: "The rest of New France east of the Mississippi passes to Britain: the St Lawrence valley, the posts of the Great Lakes and the Wabash, the Illinois Country, Natchez, Baton Rouge and Mobile. The Mississippi becomes the line between British and Spanish claims, drawn dashed, since neither held the land between the Appalachians and the river: it is still held by the Cherokee, Creek, Choctaw, Chickasaw, Shawnee, Haudenosaunee and the nations of the Great Lakes. The back country of the colonies, settled in these years, is shown with them."
   owners:
-    british-america: [US-KY, US-TN, US-OH, US-IN, US-IL, US-MI, US-WI, US-MN~east, US-AL, US-MS!, US-MS~natchez, US-VA~west, US-WV, US-NC~west, US-SC~upcountry, US-GA, US-MD~west, US-PA~west, US-NY, US-NH~north, US-ME, US-VT, US-AL~gulf, US-MS~gulf, US-LA~florida, CA-QC~south!, CA-QC~south~valley, CA-ON~south, CA-NS~capebreton, CA-PE]
+    british-america: [US-MI~posts, US-WI~posts, US-IN~posts, US-IL~bottom, US-MS~natchez, US-AL~toulouse, US-AL~gulf~mobile, US-MS~gulf~coast, US-LA~florida~lower, US-VA~west, US-WV, US-NC~west, US-SC~upcountry, US-MD~west, US-PA~west, US-NY, US-NH~north, US-ME, US-VT, CA-QC~south!, CA-QC~south~valley, CA-ON~south~posts, CA-NS~capebreton, CA-PE]
 
 - date: "1763-02-10"
   note: "Treaty of Paris. France cedes Grenada, and the neutral islands of Dominica, St Vincent and Tobago go to Britain; St Lucia stays French."
@@ -688,9 +688,14 @@
     new-spain: [US-CA~missions, MX-BCN!]
 
 - date: "1774-06-22"
-  note: "The Quebec Act extends the Province of Quebec to the Great Lakes and the Ohio country, north to the lands of the Hudson’s Bay Company, and to the coast of Labrador."
+  note: "The Quebec Act extends the Province of Quebec to the Great Lakes and the Ohio country, north to the lands of the Hudson’s Bay Company, and to the coast of Labrador. On the map Quebec takes over the posts of the Great Lakes, the Wabash and the Illinois Country; the land around them is still held by the Native nations."
   owners:
-    province-of-quebec: [CA-ON~south, US-MI, US-WI, US-MN~east, US-OH, US-IN, US-IL, CA-QC~laurentian, CA-NL~labrador~coast]
+    province-of-quebec: [CA-ON~south~posts, US-MI~posts, US-WI~posts, US-IN~posts, US-IL~bottom, CA-QC~laurentian, CA-NL~labrador~coast]
+
+- date: "1774-09"
+  note: "Samuel Hearne builds Cumberland House on the Saskatchewan, the Hudson’s Bay Company’s first post inland; by 1795, with Fort Edmonton, the posts of the Company and of its rival from Montreal, the North West Company, line the river."
+  owners:
+    ruperts-land: [CA-MB~saskatchewan, CA-SK~saskatchewan, CA-AB~saskatchewan]
 
 - date: "1776-06-27"
   note: "Colonists led from Sonora by Juan Bautista de Anza reach San Francisco Bay, where the presidio and the mission of San Francisco are founded; Santa Clara and San José follow, and San Rafael (1817) and Sonoma (1823) north of the bay."
@@ -703,14 +708,15 @@
     united-states: [US-NH, US-MA, US-ME, US-RI, US-CT, US-NY, US-NJ, US-PA, US-DE, US-MD, US-DC, US-VA, US-WV, US-NC, US-SC, US-GA~coast, US-VT]
 
 - date: "1776-12-31"
-  note: "Virginia’s Kentucky County comes into being, and North Carolina has taken in the Watauga settlements as its Washington District. Their settlers hold only a few stations among the Shawnee and Cherokee, and no border is agreed until 1783, so the map leaves the land west of the mountains with Britain until the peace."
+  note: "Virginia’s Kentucky County comes into being, and North Carolina has taken in the Watauga settlements as its Washington District. Their settlers hold only a few stations among the Shawnee and Cherokee, and no border is agreed until 1783, so the map leaves the land west of the mountains to its peoples until the peace."
   owners: {}
 
 - date: "1783-09-03"
-  note: "Peace of Paris. Britain recognises the independence of the United States, with a border along the Great Lakes and the Mississippi, and cedes East and West Florida to Spain."
+  note: "Peace of Paris. Britain recognises the independence of the United States, with a border along the Great Lakes and the Mississippi, and cedes East and West Florida to Spain. With its border to the south agreed, the Province of Quebec is shown north of the lakes to the new line; Spain takes over the towns and forts of the Floridas."
   owners:
     united-states: [US-KY, US-TN, US-GA!, US-AL!, US-AL~toulouse, US-MS!, US-MS~natchez, US-OH, US-IN, US-IL, US-MI, US-WI, US-MN~east]
-    new-spain: [US-FL, US-LA~florida, US-MS~gulf, US-AL~gulf]
+    new-spain: [US-FL~staug, US-FL~pensacola, US-LA~florida~lower, US-MS~gulf~coast, US-AL~gulf~mobile]
+    province-of-quebec: [CA-ON~south]
 
 - date: "1783-09-03"
   note: "Peace of Versailles. Britain cedes Tobago to France."
@@ -752,6 +758,11 @@
   note: "By the Peace of Basel Spain cedes Santo Domingo, the eastern part of Hispaniola, to France; Toussaint Louverture takes it over in the name of France in January 1801."
   owners:
     saint-domingue: [HT-CE, DO-01, DO-02, DO-03, DO-04, DO-05, DO-06, DO-07, DO-08, DO-09, DO-10, DO-11, DO-12, DO-13, DO-14, DO-15, DO-16, DO-17, DO-18, DO-19, DO-20, DO-21, DO-22, DO-23, DO-24, DO-25, DO-26, DO-27, DO-28, DO-29, DO-30, DO-31, DO-32]
+
+- date: "1795-10-27"
+  note: "In the Treaty of San Lorenzo (Pinckney’s Treaty) Spain recognises the 31st parallel and the Mississippi as its borders with the United States. With their limits agreed, East and West Florida are shown whole from now on, though the Seminole, Creek and Choctaw still hold most of the land."
+  owners:
+    new-spain: [US-FL, US-LA~florida, US-MS~gulf, US-AL~gulf]
 
 - date: "1800-10-01"
   note: "By the secret Treaty of San Ildefonso Spain returns Louisiana to France; Spanish officials go on governing it until 1803."
@@ -797,6 +808,11 @@
   note: "Louisiana becomes the eighteenth state of the Union, with the Sabine as its western border, which Spain accepts in 1819."
   owners:
     united-states: [US-LA!]
+
+- date: "1812-08"
+  note: "Settlers sent by Lord Selkirk, on land the Hudson’s Bay Company granted him, found the Red River Colony at the forks of the Red and the Assiniboine."
+  owners:
+    ruperts-land: [CA-MB~redriver]
 
 - date: "1813-04-15"
   note: "American troops under James Wilkinson take Mobile from Spain; Congress had annexed the coast between the Pearl and the Perdido the year before."
@@ -845,8 +861,9 @@
     dominican-republic: [DO-01, DO-02, DO-03, DO-04, DO-05, DO-06, DO-07, DO-08, DO-09, DO-10, DO-11, DO-12, DO-13, DO-14, DO-15, DO-16, DO-17, DO-18, DO-19, DO-20, DO-21, DO-22, DO-23, DO-24, DO-25, DO-26, DO-27, DO-28, DO-29, DO-30, DO-31, DO-32]
 
 - date: "1821-12-06"
-  note: "After the Hudson’s Bay Company absorbs its rival, the North West Company, the Crown grants it the sole right to trade in the lands north and west of Rupert’s Land. No border with Russian America is agreed until 1825, so the map shows the territory from then on, together with Rupert’s Land."
-  owners: {}
+  note: "After the Hudson’s Bay Company absorbs its rival, the North West Company, the Crown grants it the sole right to trade in the lands north and west of Rupert’s Land, and the North West Company’s posts on Lake Athabasca and the Mackenzie and in New Caledonia pass to it. The Company’s lands are shown by their posts until their borders are agreed with the United States in 1867."
+  owners:
+    ruperts-land: [CA-AB~athabasca, CA-NT~athabasca, CA-NT~mackenzie, CA-BC~newcaledonia]
 
 - date: "1822-02-09"
   note: "Boyer’s army enters Santo Domingo, and Haiti rules the whole island for 22 years."
@@ -854,10 +871,8 @@
     haiti: [DO-01, DO-02, DO-03, DO-04, DO-05, DO-06, DO-07, DO-08, DO-09, DO-10, DO-11, DO-12, DO-13, DO-14, DO-15, DO-16, DO-17, DO-18, DO-19, DO-20, DO-21, DO-22, DO-23, DO-24, DO-25, DO-26, DO-27, DO-28, DO-29, DO-30, DO-31, DO-32]
 
 - date: "1825-02-28"
-  note: "The Anglo-Russian Convention fixes the border between Russian America and the British lands along the 141st meridian and the crest of the coastal mountains, a year after Russia and the United States agreed on 54°40′ N. With its limits agreed, Russian America is shown whole, though most of it is still Yup’ik, Iñupiat, Dene and Tlingit land. The lands of the Hudson’s Bay Company, Rupert’s Land and the territories north and west of it, are shown whole from now on as the Company’s territories."
-  owners:
-    russian-america: [US-AK]
-    ruperts-land: [CA-QC!, CA-ON!, CA-MB, CA-SK, CA-AB, CA-NT!, CA-YT, CA-NU~mainland, CA-BC~north]
+  note: "The Anglo-Russian Convention fixes the line between Russian America and the British lands along the 141st meridian and the crest of the coastal mountains, a year after Russia and the United States agreed on 54°40′ N. It is a line between two colonial powers over land neither held, Yup’ik, Iñupiat, Dene and Tlingit land, so it is drawn dashed, and Russian America and the lands of the Hudson’s Bay Company are shown by their posts until the sale of Alaska makes it a border with the United States in 1867."
+  owners: {}
 
 - date: "1836-04-21"
   note: "Sam Houston defeats and captures Santa Anna at San Jacinto, securing the independence of the Republic of Texas, declared on 2 March. Mexico does not recognise it, and no border is agreed: the map shows the Republic in the settled east and centre of Texas, while its claim to the Rio Grande and the Comanche plains of the west stays disputed."
@@ -885,10 +900,9 @@
     united-states: [US-TX~east]
 
 - date: "1846-06-15"
-  note: "The Oregon Treaty divides the Oregon Country along the 49th parallel; the land south of it passes to the United States, and New Caledonia, the Company’s fur country north of it, is shown with the Hudson’s Bay Company’s territories."
+  note: "The Oregon Treaty divides the Oregon Country along the 49th parallel; the land south of it passes to the United States, and north of it the Hudson’s Bay Company keeps its posts in New Caledonia."
   owners:
     united-states: [US-WA, US-OR, US-ID, US-MT~west, US-WY~west]
-    ruperts-land: [CA-BC]
 
 - date: "1848-02-02"
   note: "Treaty of Guadalupe Hidalgo. Mexico recognises the Rio Grande as the border of Texas and cedes California and New Mexico to the United States: with Texas, it loses about half of its territory."
@@ -918,7 +932,7 @@
 - date: "1858-08-02"
   note: "During the Fraser River gold rush the mainland becomes the British colony of British Columbia."
   owners:
-    british-columbia: [CA-BC!]
+    british-columbia: [CA-BC~newcaledonia]
 
 - date: "1861-03-18"
   note: "President Pedro Santana returns the Dominican Republic to Spanish rule; a war of restoration forces Spain to leave in 1865."
@@ -926,9 +940,8 @@
     dominican-republic: [DO-01, DO-02, DO-03, DO-04, DO-05, DO-06, DO-07, DO-08, DO-09, DO-10, DO-11, DO-12, DO-13, DO-14, DO-15, DO-16, DO-17, DO-18, DO-19, DO-20, DO-21, DO-22, DO-23, DO-24, DO-25, DO-26, DO-27, DO-28, DO-29, DO-30, DO-31, DO-32]
 
 - date: "1863-07-28"
-  note: "The Stikine Territory, set up the year before during a gold rush on the Stikine River, is added to British Columbia, whose border now runs along the 60th parallel and the 120th meridian."
-  owners:
-    british-columbia: [CA-BC~north]
+  note: "The Stikine Territory, set up the year before during a gold rush on the Stikine River, is added to British Columbia, whose border now runs along the 60th parallel and the 120th meridian. The colony is shown whole once its border with Alaska becomes one with the United States in 1867."
+  owners: {}
 
 - date: "1866-11-19"
   note: "Vancouver Island is united with British Columbia."
@@ -936,9 +949,11 @@
     british-columbia: [CA-BC~island]
 
 - date: "1867-03-30"
-  note: "Russia sells Alaska to the United States for 7.2 million dollars."
+  note: "Russia sells Alaska to the United States for 7.2 million dollars. With the line of 1825 now a border with the United States, all the borders around Alaska, British Columbia and the lands of the Hudson’s Bay Company are agreed, and they are shown whole from now on, though most of the land is still held by the Yup’ik, Iñupiat, Tlingit, Dene, Cree, Inuit and other peoples."
   owners:
     united-states: [US-AK]
+    ruperts-land: [CA-QC!, CA-ON!, CA-MB, CA-SK, CA-AB, CA-NT!, CA-YT, CA-NU~mainland]
+    british-columbia: [CA-BC!, CA-BC~north]
 
 - date: "1867-07-01"
   note: "Confederation. The Province of Canada, split into Ontario and Quebec, Nova Scotia and New Brunswick unite as the Dominion of Canada."

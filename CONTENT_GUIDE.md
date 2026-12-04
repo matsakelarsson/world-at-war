@@ -293,10 +293,11 @@ The rules that follow from this:
   Examples: Fontainebleau in 1762 and San Ildefonso in 1800 for Louisiana.
 - **One-sided claims** do not move borders. Mention them in the event notes.
 - **Colonial treaties and treaties between independent states** are told
-  apart in Latin America. A line that the independent states agreed (a
-  treaty or an arbitration) moves the fill as above. A line that two colonial
-  powers agreed over land neither held (Tordesillas, Madrid 1750, San
-  Ildefonso 1777) does not fill anything: it is drawn as a dashed line in
+  apart. A line that an independent state agreed (a treaty or an
+  arbitration) moves the fill as above. A line that two colonial powers
+  agreed over land neither held (Tordesillas, Madrid 1750, San Ildefonso
+  1777, Paris 1763 on the Mississippi, the Anglo-Russian Convention of 1825)
+  does not fill anything: it is drawn as a dashed line in
   the inks of the two sides (see
   [Colonial treaty lines](#colonial-treaty-lines-contenttreaty-linesyaml)).
 
@@ -805,8 +806,7 @@ they ever border, keeping curated colours.
   `MX-BCN~east` stay `none`. From 1821 the treaty limits fill whole. The
   Republic of Texas and the annexed state hold only `US-TX~east` (the
   settled east and centre) until Guadalupe Hidalgo (1848). In the east the
-  same rule holds until the Peace of Paris (1763-02-10), which agreed the
-  Mississippi as the border: New France is the St Lawrence valley
+  same rule holds throughout the colonial era: New France is the St Lawrence valley
   (`CA-QC~south~valley`) and its posts (`~posts`, `US-NY~niagara`,
   `US-IL~bottom`, `US-MO~east`), Louisiana the lower Mississippi
   (`US-LA~lower`, `US-LA~florida~lower`, `US-MS~natchez`) and the Gulf posts
@@ -814,24 +814,33 @@ they ever border, keeping curated colours.
   is St Augustine, Pensacola and the mission road (1633–1704); the English
   colonies hold their settled land, and the backcountry atoms (`US-VA~west`,
   `US-NC~west`, `US-SC~upcountry`, `US-MD~west`, `US-PA~west`,
-  `US-NH~north`, and the rest of New York, Maine, Georgia, West Virginia and
-  Vermont) fill in 1763. Saint-Lusson (1671) and La Salle (1682) are notes
-  only. Kentucky County and the Washington District (1776) are claims
-  without an agreed line, so the land west of the mountains stays British
-  until 1783. Fontainebleau (1762), San Ildefonso (1800) and the Louisiana
+  `US-NH~north`, and the rest of New York, Maine, West Virginia and Vermont)
+  fill in 1763. The Peace of Paris (1763) agreed the Mississippi only
+  between Britain and Spain, so it is a dashed colonial line (1763–1783):
+  Britain takes over the French posts and Florida's towns, and the land
+  between the Appalachians and the Mississippi is `none` until the Peace of
+  Paris of 1783 gives the United States its borders. Spain gets back only
+  the Floridas' towns in 1783; the Floridas fill whole with Pinckney's Treaty
+  (1795). Saint-Lusson (1671) and La Salle (1682) are notes only. Kentucky
+  County and the Washington District (1776) are claims without an agreed
+  line, so the land west of the mountains stays `none` until 1783. Fontainebleau (1762), San Ildefonso (1800) and the Louisiana
   Purchase (1803) pass only the lower Mississippi and the posts around
   St. Louis; the state of Louisiana fills in 1812, and the rest of the
   Purchase once Adams–Onís closes its limits. In the north the Hudson's
   Bay Company holds only its posts on the bay (`CA-QC~jamesbay`,
-  `CA-ON~bay`, `CA-MB~bay`) and Russia its coastal posts (`US-AK~coast`)
-  until the Anglo-Russian Convention (1825-02-28) closes the last open
-  limit. From then on Russian America is whole, and Rupert's Land, the
-  North-Western Territory, mainland Nunavut (`CA-NU~mainland`) and New
-  Caledonia north of 54°40′ (`CA-BC~north`) are one fill, `ruperts-land`,
-  named "Hudson's Bay Company Territories" from 1825; this avoids the 60th
-  parallel and the Nunavut lines, which date from 1863–1999. The rest of
-  British Columbia joins it at the Oregon Treaty (1846); `CA-BC~north`
-  joins the colony in 1863. The Arctic islands (`CA-NU!`, `CA-NT~islands`)
+  `CA-ON~bay`, `CA-MB~bay`) and its posts inland (`~saskatchewan` 1774,
+  `CA-MB~redriver` 1812, and from the merger with the North West Company in
+  1821 `~athabasca`, `CA-NT~mackenzie` and `CA-BC~newcaledonia`), and Russia
+  its coastal posts (`US-AK~coast`). The Anglo-Russian Convention (1825) is a
+  dashed colonial line; the sale of Alaska (1867-03-30) makes it a border
+  with the United States, and from then on Alaska, British Columbia
+  (`CA-BC!`, `CA-BC~north`) and the Company's lands are whole: Rupert's
+  Land, the North-Western Territory and mainland Nunavut (`CA-NU~mainland`)
+  are one fill, `ruperts-land`, named "Hudson's Bay Company Territories"
+  from 1821; this avoids the 60th parallel and the Nunavut lines, which date
+  from 1863–1999. The Province of Quebec holds Upper Canada
+  (`CA-ON~south`) from 1783, when its border with the United States is
+  agreed. The Arctic islands (`CA-NU!`, `CA-NT~islands`)
   are `none` until 1880. Quebec reaches the Hudson Bay watershed
   (`CA-QC~laurentian`) from the Quebec Act (1774). In Labrador only the
   coast (`CA-NL~labrador~coast`) is Newfoundland's until the Privy Council

@@ -340,3 +340,54 @@
     - [-135.33, 57.05, 40]
   rings:
     - [[-154.8, 56.5], [-152.0, 57.0], [-151.8, 58.0], [-153.0, 58.7], [-154.8, 58.0]]
+
+# ---- The fur trade posts of the Hudson's Bay Company and the North West
+# Company inland, shown until the borders around their lands are agreed with
+# the United States (1867).
+# The Saskatchewan, from Cumberland House (1774) to Fort Edmonton (1795).
+- name: saskatchewan
+  km: 22
+  wobble: 8
+  rivers:
+    - {name: Saskatchewan}
+    - {name: North Saskatchewan, lon: [-113.7, -104.5]}
+  points:
+    - [-102.27, 53.97, 25]
+# The Red River Colony at the forks of the Red and the Assiniboine (1812).
+- name: redriver
+  km: 25
+  wobble: 8
+  rivers:
+    - {name: Red, lat: [49.0, 50.45]}
+    - {name: Assiniboine, lon: [-98.7, -97.1]}
+# Fort Chipewyan (1788) on Lake Athabasca, Fort Vermilion on the Peace and
+# Fort Resolution on Great Slave Lake, with the Slave River between them.
+- name: athabasca
+  km: 15
+  wobble: 8
+  rivers:
+    - {name: Slave}
+  points:
+    - [-111.31, 58.71, 45]
+    - [-116.0, 58.39, 25]
+    - [-113.68, 61.17, 30]
+# The forts of the Mackenzie, from Fort Simpson (1804) to Fort Good Hope.
+- name: mackenzie
+  km: 25
+  wobble: 8
+  rivers:
+    - {name: Mackenzie, lat: [61.0, 67.5]}
+# New Caledonia: Fort St James (1806), Fort George, Fort Alexandria,
+# Kamloops (1812) and Fort Langley (1827), with the Fraser between them.
+- name: newcaledonia
+  km: 15
+  wobble: 8
+  rivers:
+    - {name: Fraser, lat: [49.0, 54.0]}
+  points:
+    - [-124.25, 54.43, 35]
+    - [-124.85, 54.06, 20]
+    - [-122.75, 53.92, 25]
+    - [-122.45, 52.63, 20]
+    - [-120.33, 50.67, 25]
+    - [-122.6, 49.17, 25]
