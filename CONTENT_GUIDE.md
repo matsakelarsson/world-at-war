@@ -725,6 +725,28 @@ they ever border, keeping curated colours.
   `MA-14~tarfaya` and `MA-15~tarfaya` (the Tarfaya Strip, Draa to 27°40′ N),
   `MA-14~semara`, `ET-AM~shewa` (North Shewa), `ET-OR~shewa`,
   `ET-OR~hararghe`, `ET-OR~borena`, `ET-SN~kaffa` and `ET-AF~south` (Aussa).
+  In the Sahara the states before the colonial conquest hold only their
+  valleys and oases (`held-land/africa.yaml`): Egypt the Nile, Matrouh's
+  coast and Siwa (`EG-MT~coast`) and the Western Desert oases with their roads
+  (`EG-WAD~oases`), the Red Sea coast to Quseir (`EG-BA~coast`); the Sudanese
+  Nile (`SD-NO~nile`, `SD-NR~nile`), Suakin (`SD-RS~suakin`), Darfur
+  (`SD-DN~darfur`) and Kordofan (`SD-KN~kordofan`); the Fezzan
+  (`LY-MQ~fezzan`), the coast of Ajdabiya and Butnan (`LY-AJ~coast`,
+  `LY-BU~coast`); the Tunisian ksour (`TN-83~ksour`), Ouargla
+  (`DZ-30~oases`), the Tuat (`DZ-01~tuat`) and the Saoura
+  (`DZ-08~saoura`); the Niger bend and Gao (`ML-6~niger`, `ML-7~niger`),
+  the Hodh (`MR-01~hodh`), the Adrar (`MR-07~adrar`), Trarza
+  (`MR-06~trarza`), the Aïr (`NE-1~air`), Bornu's and Damagaram's south
+  (`NE-2~south`, `NE-7~south`), Kanem (`TD-KA~kanem`) and Fitri
+  (`TD-BA~fitri`). The open desert is `none`, with heat marks for the
+  Tuareg, Reguibat, Tubu, Beja, Zaghawa and Kababish, until a colony
+  occupies the main post of the region or a treaty with a state fixes its
+  border (Egypt–Sudan 1899, Tunisia–Tripolitania 1910, Egypt–Libya 1925).
+  Italian Libya is the coast from 1912, falls back to Tripoli, Homs, Zuwara
+  and the Cyrenaican coast in 1915 (the Senussi hold Ajdabiya), and grows
+  again from 1922 to Kufra in 1931. Spain holds only Villa Cisneros and the
+  Río de Oro coast until Cape Juby (1916) and the interior (1934); the
+  Franco-Spanish lines of 1900–1912 are dashed until then.
   Natural Earth's Eritrean codes are mixed up: `ER-DU` is Northern Red Sea
   (Massawa), `ER-AN` Maekel (Asmara), `ER-MA` Debub, `ER-SK` Anseba (Keren);
   the names in atoms.json are right.

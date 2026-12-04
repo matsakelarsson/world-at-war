@@ -1,0 +1,151 @@
+# Held land in Africa (CONTENT_GUIDE.md, "What counts as a border"): the
+# valleys, oases, towns, posts and districts a state or a colony governed,
+# before its rule reached the line it shared with its neighbours. Cut into
+# atoms with tools/split-from-hb.mjs (99d-north-africa-horn, 99e-africa-south).
+
+# ---- Egypt and the Nile
+
+# The oases of the Western Desert (Kharga, Baris, Dakhla, Farafra) and the
+# desert roads between them and the Nile.
+- name: egoases
+  rings:
+    - [[27.3, 28.0], [31.6, 28.0], [31.6, 23.7], [30.9, 23.9], [30.0, 24.15], [29.0, 24.6], [28.1, 25.0], [27.5, 25.6], [27.2, 26.6]]
+# Matrouh: the coast from Alexandria to Sollum, and Siwa with the road to it.
+- name: egmatrouh
+  km: 50
+  points:
+    - [25.52, 29.2, 45]
+  lines:
+    - path: [[29.6, 30.85], [28.4, 30.95], [27.24, 31.35], [26.2, 31.5], [25.15, 31.6]]
+    - {km: 15, path: [[27.24, 31.35], [26.5, 30.3], [25.52, 29.2]]}
+# The Red Sea coast from Suez to Quseir, and the road from Quseir to the Nile.
+- name: egredsea
+  km: 30
+  lines:
+    - path: [[32.55, 29.95], [32.7, 29.3], [33.2, 28.6], [33.65, 27.6], [33.85, 27.2], [34.28, 26.1]]
+    - {km: 15, path: [[34.28, 26.1], [33.6, 26.05], [32.75, 26.15]]}
+# The Nile from the second cataract to Merowe (Lower Nubia, Dongola).
+- name: sdnilenorth
+  km: 25
+  rivers:
+    - {name: Nile, lat: [17.9, 22.05]}
+# The Nile from Merowe to the sixth cataract, with Berber, Shendi and the lower Atbara.
+- name: sdnileriver
+  km: 30
+  rivers:
+    - {name: Nile, lat: [16.0, 19.6]}
+    - {name: Atbara, lat: [16.9, 17.8]}
+# Suakin and Tokar.
+- name: suakin
+  points:
+    - [37.33, 19.1, 35]
+    - [37.73, 18.43, 25]
+# Darfur: the sultanate around Jebel Marra, El Fasher, Kutum and Mellit.
+- name: darfur
+  rings:
+    - [[22.4, 11.9], [28.6, 11.9], [28.6, 14.8], [27.3, 15.25], [26.0, 15.55], [24.6, 15.65], [23.4, 15.35], [22.4, 15.0]]
+# Kordofan: El Obeid, Bara and Umm Ruwaba.
+- name: kordofan
+  rings:
+    - [[26.9, 11.4], [33.0, 11.4], [33.0, 14.3], [31.5, 14.6], [30.2, 14.95], [29.0, 14.85], [27.5, 14.4], [26.9, 14.0]]
+
+# ---- Libya and Tunisia
+
+# The Fezzan: the oases of the wadi from Murzuq to Zuwila, and Qatrun.
+- name: fezzan
+  points:
+    - [14.13, 24.94, 25]
+  rings:
+    - [[12.8, 25.45], [14.2, 25.55], [15.6, 25.75], [15.6, 26.5], [14.2, 26.4], [12.8, 26.3]]
+# The coast of the Gulf of Sirte south of Benghazi: Ajdabiya and Brega.
+- name: ajdabiya
+  km: 35
+  lines:
+    - path: [[20.25, 31.5], [20.22, 30.75], [19.6, 30.4], [19.15, 30.3]]
+# Butnan: Tobruk, Bardia and the coastal plateau of eastern Cyrenaica.
+- name: lybutnan
+  km: 45
+  lines:
+    - path: [[22.9, 32.6], [23.96, 32.08], [25.08, 31.76], [25.15, 31.6]]
+# The ksour of the Tunisian south: Tataouine, Ghomrassen, Chenini and Remada.
+- name: tataouine
+  rings:
+    - [[9.9, 32.05], [10.9, 32.05], [11.4, 32.6], [11.2, 33.15], [10.1, 33.15], [9.85, 32.6]]
+# The oases of the Oued Righ and Ouargla.
+- name: ouargla
+  km: 30
+  points:
+    - [5.33, 31.95, 40]
+  lines:
+    - path: [[5.33, 31.95], [5.6, 32.6], [6.07, 33.1]]
+
+# ---- The western and central Sahara
+
+# The Tuat and the Gourara: from Timimoun by Adrar to Reggane and Aoulef.
+- name: tuat
+  km: 30
+  points:
+    - [1.08, 26.97, 25]
+  lines:
+    - path: [[0.23, 29.26], [-0.2, 28.6], [-0.29, 27.87], [0.0, 27.2], [0.17, 26.72]]
+# The Saoura: Béchar and Kenadsa, Igli, Béni Abbès and Kerzaz.
+- name: saoura
+  km: 25
+  lines:
+    - path: [[-2.43, 31.56], [-2.22, 31.62], [-2.3, 30.45], [-2.17, 30.13], [-1.42, 29.46], [-0.85, 29.13]]
+# The Niger bend: Timbuktu, the lakes of Goundam and Faguibine, and the river to Bourem.
+- name: nigerbend
+  km: 35
+  rivers:
+    - {name: Niger, lon: [-4.6, -0.55]}
+  points:
+    - [-3.0, 16.77, 30]
+  rings:
+    - [[-4.6, 15.9], [-3.5, 16.2], [-3.3, 16.55], [-3.6, 16.95], [-4.4, 16.85], [-4.9, 16.4]]
+# The Niger from Bourem by Gao to Ansongo and the border of Niger.
+- name: gao
+  km: 35
+  rivers:
+    - {name: Niger, lon: [-0.55, 1.4]}
+# The southern Hodh: Koumbi Saleh, Néma, Timbédra and Oualata.
+- name: hodh
+  rings:
+    - [[-8.6, 15.35], [-5.3, 15.35], [-5.3, 16.3], [-6.0, 17.0], [-6.8, 17.6], [-7.6, 17.55], [-8.6, 17.0]]
+# The Adrar plateau: Atar, Chinguetti, Ouadane and Aoujeft.
+- name: adrar
+  rings:
+    - [[-13.75, 19.8], [-11.2, 19.9], [-11.0, 21.2], [-12.5, 21.45], [-13.65, 21.05]]
+# Trarza: the emirate north of the lower Senegal.
+- name: trarza
+  rings:
+    - [[-16.6, 16.3], [-14.0, 16.3], [-14.0, 17.6], [-15.0, 18.3], [-16.2, 18.4], [-16.6, 17.5]]
+# The Aïr and Agadez.
+- name: air
+  points:
+    - [7.99, 16.97, 30]
+  rings:
+    - [[7.4, 16.7], [8.6, 16.65], [9.6, 17.4], [9.9, 18.6], [9.6, 19.8], [8.7, 20.5], [7.9, 20.2], [7.6, 19.0], [7.2, 17.8]]
+# Bornu's west: the Komadugu Yobe, Diffa, Mainé-Soroa and N'Guigmi.
+- name: diffa
+  rings:
+    - [[11.4, 13.0], [13.6, 13.0], [14.1, 13.3], [13.8, 14.4], [12.6, 14.35], [11.4, 13.9]]
+# Damagaram: Zinder, Mirriah, Magaria, Gouré and Tanout.
+- name: zinder
+  rings:
+    - [[7.8, 12.8], [11.3, 12.8], [11.3, 14.3], [9.6, 15.15], [8.4, 15.15], [7.8, 14.4]]
+# Lake Fitri and the western Batha: the Bulala.
+- name: fitri
+  rings:
+    - [[16.6, 12.2], [18.7, 12.2], [18.9, 13.5], [18.6, 15.0], [17.6, 15.9], [16.6, 15.5]]
+# Kanem: Mao, Njimi and the land north-east of Lake Chad.
+- name: kanem
+  rings:
+    - [[13.6, 13.3], [16.0, 13.3], [16.3, 14.5], [15.8, 15.5], [14.8, 15.6], [13.8, 14.6]]
+# The Sahel north of Nara, in the region of Koulikoro.
+- name: naranorth
+  rings:
+    - [[-9.5, 14.65], [-8.2, 14.5], [-7.4, 14.7], [-6.6, 14.55], [-5.9, 14.7], [-5.9, 16.0], [-9.5, 16.0]]
+# The north of Tillabéri, beyond the Niger valley.
+- name: tillaberinorth
+  rings:
+    - [[0.0, 14.75], [0.9, 14.6], [1.8, 14.8], [2.6, 14.6], [3.6, 14.75], [3.6, 16.0], [0.0, 16.0]]
