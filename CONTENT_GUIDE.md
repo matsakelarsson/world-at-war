@@ -300,10 +300,9 @@ The rules that follow from this:
   the inks of the two sides (see
   [Colonial treaty lines](#colonial-treaty-lines-contenttreaty-linesyaml)).
 
-So far the North America pilot applies these rules in full. The Latin America
-paragraph already follows the "held land" half of the rule. Other regions are
-brought in line in later rounds; `node tools/audit-anachronisms.mjs` lists
-the candidates.
+So far North America and Latin America apply these rules in full. Other
+regions are brought in line in later rounds; `node tools/audit-anachronisms.mjs`
+lists the candidates.
 
 ### Owners and dates
 
@@ -878,12 +877,28 @@ they ever border, keeping curated colours.
   territory are shown: `wari` and `tiwanaku` (to about 1000), `sican`,
   `chimu`, `chincha`, `chachapoyas`, `aymara-kingdoms`, `inca-empire` (the
   Kingdom of Cusco before 1438, then its stages of expansion), `muisca`,
-  `kiche`, `kaqchikel`, `tzutujil`, `itza` (to 1697) and `cuzcatlan`; peoples
-  without a state (Tupi, Guarani, Mapuche, Amazonian, Chaco and Patagonian
-  peoples) are `none` until a state took their land. Spanish and Portuguese
-  rule starts with the conquest or the first lasting town of a province;
-  interiors without a town, mission or post stay `none` even where a treaty
-  assigned them, until a state set one up or an arbitration fixed the border.
+  `kiche`, `kaqchikel`, `tzutujil`, `itza` (to 1697), `cuzcatlan` and, in the
+  Caste War, `chan-santa-cruz` (1850–1901); peoples without a state are
+  `none` and have heat marks (`content/peoples/latin-america.yaml`). Spanish
+  and Portuguese rule starts with the conquest or the first lasting town of a
+  province, and covers only the land held: where that is much smaller than
+  the atom, the atom is split along the towns, missions, forts, ranches and
+  river posts (`content/borders/held-land/latin-america.yaml`, drawn with
+  `--wobble 8`), and the stages grow as the land held grows. An atom is shown
+  whole once a treaty between independent states, or an arbitration, has
+  fixed every border around it: Brazil's interior in 1906 (Pará, Mato Grosso
+  and the rest after the Suriname treaty), Acre and Ucayali in 1909, Patagonia
+  and southern Chile in 1881, the Chaco in 1889 (Argentina) and 1938
+  (Paraguay and Bolivia), Uruguay in 1851, the llanos and the Guajira in
+  1891, the Essequibo in 1899, French Guiana in 1900, the Petén in 1882,
+  southern Campeche and Quintana Roo in 1893, Putumayo in 1922 and Peru's
+  and Ecuador's Amazon lands in 1942. Neighbouring atoms are filled together
+  when their borders close, so no modern internal line shows on its own.
+  Lines agreed only between colonial powers (Tordesillas, Madrid 1750, San
+  Ildefonso 1777) fill nothing and are dashed treaty lines. Some Natural Earth
+  codes are swapped: `EC-T` is Napo and `EC-N` Tungurahua; `GY-PM` is
+  Cuyuni-Mazaruni, `GY-MA` East Berbice-Corentyne, `GY-CU` Pomeroon and
+  `GY-ES` Mahaica-Berbice; its "Guainía" river is the Guaviare.
   Colonial polities: `castilla-del-oro`, `viceroyalty-of-peru` (New Castile
   before 1542), `new-granada`, `captaincy-general-of-guatemala`,
   `rio-de-la-plata` (from 1776), `venezuela` and `nueva-andalucia` (until the
