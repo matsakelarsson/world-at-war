@@ -62,10 +62,11 @@ The same rules apply to every border and every war:
   another state. A one-sided claim is not enough. Peoples without a state,
   such as the Native nations of North America or the Mapuche, are drawn as
   soft heat marks in their own colours, not as states with hard borders. Lines
-  that only colonial powers agreed, over land neither held, are drawn dashed.
-  See [What counts as a border](CONTENT_GUIDE.md#what-counts-as-a-border). So
-  far North and Latin America follow this rule in full; other regions follow
-  in later rounds.
+  that only colonial powers agreed, over land neither held, are drawn dashed;
+  in Africa a colony's fill grows from its coast and posts as it took the
+  land. See [What counts as a border](CONTENT_GUIDE.md#what-counts-as-a-border).
+  So far North America, Latin America and Africa follow this rule in full;
+  other regions follow in later rounds.
 - **Neutral wording.** Wars are described plainly, giving every side its due,
   without national framing. The stories migrated from Sweden at War are told
   from Sweden's side and say so.
