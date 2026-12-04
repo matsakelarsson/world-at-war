@@ -1,0 +1,30 @@
+# Held land in Central and South Asia (CONTENT_GUIDE.md, "What counts as a
+# border"): the oases and river valleys the states held, apart from the
+# deserts their nomads roamed. Cut into atoms with tools/split-from-hb.mjs
+# (99j-central-asia).
+
+# The Ustyurt plateau west of the Chink escarpment, grazing land of the
+# nomads of Mangyshlak rather than of the Khwarazm oasis.
+- name: ustyurt
+  rings:
+    - [[55.9, 41.0], [57.6, 41.2], [58.3, 41.8], [58.6, 42.8], [58.2, 43.8], [58.4, 45.0], [55.9, 45.1]]
+# The Amu Darya from Kerki by Charjou to the Khwarazm border.
+- name: amudarya
+  km: 35
+  rivers:
+    - {name: "Amu  Darya", lon: [61.0, 66.7]}
+# The Merv oasis on the Murghab, with Tejen, Yolotan and Panjdeh.
+- name: merv
+  rings:
+    - [[60.4, 37.9], [62.6, 38.0], [62.9, 37.2], [62.9, 35.9], [62.2, 35.9], [61.6, 36.9], [60.4, 36.8]]
+# Sistan: the Helmand delta, Zaranj, Chakhansur and the lower Helmand.
+- name: sistan
+  km: 35
+  rivers:
+    - {name: Helmand, lon: [61.6, 64.5]}
+  rings:
+    - [[60.8, 31.6], [62.4, 31.6], [62.6, 30.8], [61.9, 30.4], [60.8, 30.6]]
+# The Chagai desert north-west of Kharan, outside the lands of Kalat.
+- name: chagai
+  rings:
+    - [[60.8, 29.95], [62.5, 29.5], [64.0, 29.5], [65.2, 29.2], [65.4, 28.6], [64.0, 28.3], [62.2, 28.3], [60.8, 28.9]]

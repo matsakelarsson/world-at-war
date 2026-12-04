@@ -544,7 +544,15 @@ they ever border, keeping curated colours.
   Nader Shah, the Durrani Empire (`afghanistan`, 1747), Kokand, the Qajars
   (1779/1794) and the Russian conquest (1862–1895). Tribal lands with no state
   (Ghor before the Ghurids, the Turkmen steppe 1599–1881, Kyrgyz lands after
-  1570 and 1758) use `none`.
+  1570 and 1758) use `none`. The oasis states hold their oases
+  (`held-land/central-asia.yaml`): Merv (`TM-M~merv`) and the Amu Darya
+  (`TM-L~amu`) until Russia takes the Karakum (1884), with a heat mark for
+  the Turkmen; Sistan (`AF-NIM~sistan`) until the Afghan–Baluch border
+  (1896), when Afghanistan takes the desert south of it and Britain the
+  Chagai desert (`PK-BA~chagai`). The Ustyurt plateau (`UZ-QR~ustyurt`)
+  goes with the nomads of Mangyshlak, not with Khwarazm, until 1873. Two
+  straight lines are left between nomad realms: 45.9° N in the Betpak-Dala
+  and the old Aral shore east of Karakalpakstan.
 - **Arabia.** Abbasid governors in the Hejaz, Yemen and Bahrayn in 800; Najd,
   Asir, Dhofar and Hadramawt are `none` until a state takes them. The
   Qarmatians (899) and their successors in eastern Arabia (`hasa`), the Yemeni
