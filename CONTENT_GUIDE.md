@@ -1048,9 +1048,16 @@ they ever border, keeping curated colours.
   `tonga` (from about 950), the Saudeleur of Pohnpei (about 1100–1628), the
   Hawaiian island kingdoms (from about 1600, then `kingdom-of-hawaii`), the
   `kingdom-of-tahiti` (from 1815) and the `leeward-islands-kingdoms` (from
-  1847). Colonies take the land their formal claim covered from the first
-  lasting settlement (New South Wales the eastern half of Australia from
-  1788); each Australian colony is its own polity until `australia` (1901). In
+  1847). The Australian colonies hold only their settled districts, which grow
+  stage by stage with the frontier (`AU-…~cumberland`, `~counties`,
+  `~squatting` and so on in `held-land/oceania.yaml`, 1788–1893), and each
+  colony is its own polity until `australia` (1901), which fills the whole
+  continent. Fourteen Aboriginal nations or groups of nations have heat
+  marks (`peoples/oceania.yaml`), each until the frontier reached it; the
+  Western Desert peoples until 1984. Lines between two colonies are drawn
+  where both held the land up to them. New Zealand is filled from the
+  Treaty of Waitangi (1840), with a heat mark for the Māori that shrinks
+  with the sales and confiscations until 1885. In
   New Guinea the colonies hold only their stations on the coasts
   (`PG-…~coast`, `held-land/oceania.yaml`, `99l-oceania.geojson`), growing
   from 1884 to 1913; the central highlands follow in 1933 and 1950, and the

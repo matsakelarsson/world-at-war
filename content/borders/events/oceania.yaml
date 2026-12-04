@@ -123,7 +123,7 @@
 - date: "1788-01-26"
   note: "The First Fleet under Arthur Phillip founds a British penal colony at Sydney Cove. New South Wales, as Phillip’s commission defined it, takes in the eastern half of the continent to 135° E with the adjacent Pacific islands; a second settlement follows on Norfolk Island in March."
   owners:
-    new-south-wales: [AU-NSW, AU-QLD, AU-VIC, AU-TAS, AU-ACT, AU-SA, AUS-1932, AUS-2659, "NFK+00?"]
+    new-south-wales: [AU-NSW~cumberland, AUS-1932, AUS-2659, "NFK+00?"]
 
 - date: "1795-02"
   note: "Kamehameha, who has united Hawaiʻi Island by 1791, invades Maui and Molokaʻi early in 1795, after Kahekili’s death."
@@ -134,6 +134,11 @@
   note: "Kamehameha defeats Kalanikūpule at the battle of Nuʻuanu and takes Oʻahu: the founding of the Kingdom of Hawaii."
   owners:
     kingdom-of-hawaii: [US-HI~oahu]
+
+- date: "1804-02-20"
+  note: "David Collins founds Hobart Town on the Derwent; Port Dalrymple on the Tamar follows in November. Van Diemen's Land is settled from Sydney."
+  owners:
+    new-south-wales: [AU-TAS~settled]
 
 - date: "1810-07-11"
   note: "The sealer Frederick Hasselborough discovers Macquarie Island and claims it for Britain; it is attached to New South Wales."
@@ -153,32 +158,72 @@
 - date: "1824-09"
   note: "Gordon Bremer takes possession of the north coast of Australia between 129° and 135° E for New South Wales and founds Fort Dundas on Melville Island, abandoned in 1829."
   owners:
-    new-south-wales: [AU-NT]
+    new-south-wales: [AU-NT~cobourg]
+
+- date: "1825"
+  note: "The Moreton Bay penal settlement, founded at Redcliffe in 1824, is moved to the site of Brisbane."
+  owners:
+    new-south-wales: [AU-QLD~moreton]
 
 - date: "1825-12-03"
   note: "Van Diemen’s Land, settled from Sydney since 1803, becomes a colony separate from New South Wales."
   owners:
-    tasmania: [AU-TAS]
+    tasmania: [AU-TAS~settled]
 
 - date: "1826-12-25"
   note: "Edmund Lockyer founds a settlement for New South Wales at King George Sound (Albany) and claims the western third of Australia for Britain in January 1827."
   owners:
-    new-south-wales: [AU-WA]
+    new-south-wales: [AU-WA~albany]
+
+- date: "1829"
+  note: "Fort Dundas on Melville Island (1824) and Fort Wellington at Raffles Bay (1827) are abandoned."
+  owners:
+    none: [AU-NT~cobourg]
 
 - date: "1829-06-18"
   note: "James Stirling proclaims the Swan River Colony, centred on Perth and Fremantle; King George Sound passes to it in 1831. The colony is renamed Western Australia in 1832."
   owners:
-    western-australia: [AU-WA]
+    western-australia: [AU-WA~albany, AU-WA~swan]
+
+- date: "1829-10-05"
+  note: "The Governor of New South Wales proclaims the limits of location: settlers may take land only within the Nineteen Counties, from the Manning River in the north to the Moruya in the south and west beyond Bathurst. Along the way the Wiradjuri had fought the settlers of the Bathurst plains (1824)."
+  owners:
+    new-south-wales: [AU-NSW~counties, AU-ACT]
+
+- date: "1832"
+  note: "The Black War in Van Diemen's Land is over: George Augustus Robinson has brought in the last free Aboriginal Tasmanians, who are sent to Flinders Island (1830–1835). The whole island is now held by the colony."
+  owners:
+    tasmania: [AU-TAS!]
+
+- date: "1835"
+  note: "About 1835. Western Australia's settlers spread from the Swan River over the Avon valley (York, 1831), to Bunbury and the Vasse; the Noongar resist, and many are killed at Pinjarra (1834)."
+  owners:
+    western-australia: [AU-WA~southwest]
+
+- date: "1835-08"
+  note: "John Batman's and John Pascoe Fawkner's parties settle on the Yarra, where Melbourne grows; the Hentys had settled at Portland Bay in 1834."
+  owners:
+    new-south-wales: [AU-VIC~portphillip]
 
 - date: "1836-12-28"
   note: "The Province of South Australia is proclaimed at Glenelg, a colony of free settlers on the plan of Edward Gibbon Wakefield, with Adelaide as its capital."
   owners:
-    south-australia: [AU-SA]
+    south-australia: [AU-SA~adelaide]
+
+- date: "1838-10"
+  note: "The Victoria settlement is founded at Port Essington on the Cobourg Peninsula."
+  owners:
+    new-south-wales: [AU-NT~cobourg]
 
 - date: "1838-11-30"
   note: "The British naval captain Russell Elliott gives the Pitcairn Islanders, descendants of the Bounty mutineers and their Tahitian companions, a written constitution; Pitcairn dates its status as a British colony from this day."
   owners:
     united-kingdom: ["PCN+00?"]
+
+- date: "1840"
+  note: "About 1840. Squatters from New South Wales and Van Diemen's Land have overrun most of the Port Phillip District, from the Glenelg to Gippsland."
+  owners:
+    new-south-wales: [AU-VIC~settled]
 
 - date: "1840-05-21"
   note: "After the Treaty of Waitangi (6 February), signed by William Hobson and over 500 Māori chiefs, Hobson proclaims British sovereignty over the North Island by cession and the South Island by discovery. New Zealand is a dependency of New South Wales; the treaty’s meaning, in its English and Māori texts, is contested to this day."
@@ -189,6 +234,11 @@
   note: "New Zealand becomes a Crown colony separate from New South Wales, with Hobson as governor and Auckland as capital."
   owners:
     new-zealand: [NZ-AUK, NZ-BOP, NZ-CAN, NZ-GIS, NZ-HKB, NZ-MBH, NZ-MWT, NZ-NSN, NZ-NTL, NZ-OTA, NZ-STL, NZ-TAS, NZ-TKI, NZ-WGN, NZ-WKO, NZ-WTC]
+
+- date: "1842-02-10"
+  note: "Moreton Bay is opened to free settlement; squatters have taken up the Darling Downs since 1840 and move on to the Wide Bay and Burnett."
+  owners:
+    new-south-wales: [AU-QLD~downs]
 
 - date: "1842-04"
   note: "New letters patent widen the colony of New Zealand’s boundaries to take in the Chatham Islands, where Māori from Taranaki had subjugated the Moriori since 1835, the Three Kings and the subantarctic islands."
@@ -210,15 +260,30 @@
   owners:
     tasmania: ["NFK+00?"]
 
+- date: "1846"
+  note: "About 1846. South Australia's settled districts spread from Adelaide to the Mid North, where copper is mined at Burra (1845), to the Murray, the South East and Port Lincoln."
+  owners:
+    south-australia: [AU-SA~settled]
+
 - date: "1847-06-19"
   note: "By the Jarnac Convention Britain and France recognise the independence of the Leeward Islands of the Society group, the kingdoms of Raiatea–Tahaa, Huahine and Bora Bora, and agree that neither will annex them."
   owners:
     leeward-islands-kingdoms: [PYF-4964]
 
+- date: "1848"
+  note: "About 1848. Squatters, licensed from 1836 to graze beyond the limits of location, have taken up the Liverpool Plains, New England, the Monaro and the Riverina; Aboriginal peoples there are killed or driven onto the fringes of the runs."
+  owners:
+    new-south-wales: [AU-NSW~squatting]
+
+- date: "1849-12"
+  note: "Port Essington is abandoned."
+  owners:
+    none: [AU-NT~cobourg]
+
 - date: "1851-07-01"
   note: "The Port Phillip District separates from New South Wales as the colony of Victoria; gold is found there weeks later."
   owners:
-    victoria: [AU-VIC]
+    victoria: [AU-VIC~portphillip, AU-VIC~settled]
 
 - date: "1853-09-24"
   note: "Admiral Auguste Febvrier-Despointes takes possession of New Caledonia for France at Balade. Nouméa (Port-de-France) is founded in 1854, and the colony becomes a penal settlement from 1864."
@@ -248,7 +313,22 @@
 - date: "1859-12-10"
   note: "Queensland, the old Moreton Bay district, separates from New South Wales; George Bowen proclaims the colony at Brisbane."
   owners:
-    queensland: [AU-QLD]
+    queensland: [AU-QLD~moreton, AU-QLD~downs]
+
+- date: "1860"
+  note: "About 1860. Squatters' runs reach the Darling and the plains beyond it: the far west of New South Wales, the country of the Barkindji, is taken up in the 1850s and 1860s."
+  owners:
+    new-south-wales: [AU-NSW!]
+
+- date: "1861"
+  note: "About 1861. Queensland's squatters have taken up the Fitzroy basin, the Leichhardt and Maranoa districts and the Burdekin, with ports at Rockhampton (1858) and Bowen (1861); the Native Police clears the way for them."
+  owners:
+    queensland: [AU-QLD~central]
+
+- date: "1862"
+  note: "About 1862. Pastoral leases cover the Flinders Ranges and Eyre Peninsula; John McDouall Stuart crosses the continent from Adelaide to the north coast (1862)."
+  owners:
+    south-australia: [AU-SA~north]
 
 - date: "1862-04-15"
   note: "Palmyra Atoll is annexed to the Kingdom of Hawaii."
@@ -257,8 +337,7 @@
 
 - date: "1863-07-06"
   note: "The Northern Territory, the part of New South Wales north of South Australia, is annexed to South Australia, which founds Palmerston (Darwin) in 1869."
-  owners:
-    south-australia: [AU-NT]
+  owners: {}
 
 - date: "1864"
   note: "France takes possession of the Loyalty Islands and attaches them to New Caledonia."
@@ -270,15 +349,41 @@
   owners:
     united-kingdom: ["KIR+99?"]
 
+- date: "1866"
+  note: "About 1866. Settlement in Western Australia reaches Champion Bay (Geraldton) and the Pilbara, where Roebourne is founded in 1866."
+  owners:
+    western-australia: [AU-WA~northwest]
+
 - date: "1867-08-28"
   note: "Captain William Reynolds of the USS Lackawanna takes formal possession of Midway Atoll for the United States."
   owners:
     united-states: [UM-71]
 
+- date: "1868"
+  note: "About 1868. Runs and ports spread to the Gulf of Carpentaria (Burketown 1865, Normanton 1868), the north-east coast and the Channel Country; Cape York stays outside them."
+  owners:
+    queensland: [AU-QLD~north]
+
+- date: "1869-02-05"
+  note: "George Goyder's survey party founds Palmerston (Darwin) on Port Darwin for South Australia."
+  owners:
+    south-australia: [AU-NT~darwin]
+
+- date: "1870"
+  note: "About 1870. The Mallee of north-western Victoria and the Murray Mallee across the border in South Australia, the last of the south-east left to its Aboriginal peoples, are taken up by selectors and squatters."
+  owners:
+    victoria: [AU-VIC!]
+    south-australia: [AU-SA~mallee]
+
 - date: "1871-06-05"
   note: "Seru Epenisa Cakobau, the Vunivalu of Bau, is proclaimed king of a united Kingdom of Fiji, with a cabinet led by European settlers; Maʻafu, the Tongan chief who dominates the Lau Islands, joins it."
   owners:
     fiji: [FJ-C, FJ-E, FJ-N, FJ-W]
+
+- date: "1872-08-22"
+  note: "The Overland Telegraph from Adelaide to Port Darwin is completed, with repeater stations across the centre of the continent; pastoral leases follow along it."
+  owners:
+    south-australia: [AU-NT~telegraph]
 
 - date: "1874-10-10"
   note: "Cakobau and the leading chiefs cede Fiji to Britain by the Deed of Cession at Levuka: the Kingdom of Fiji becomes the Colony of Fiji."
@@ -307,6 +412,11 @@
   note: "Commodore James Erskine proclaims a British protectorate over the south-eastern coast of New Guinea at Port Moresby, a year after Britain disallowed Queensland’s attempt to annex it."
   owners:
     papua: [PG-NCD, PG-CPM~coast]
+
+- date: "1885"
+  note: "About 1885. Pastoral runs in the Kimberley and the Halls Creek gold rush (1885) bring settlers to the north of Western Australia, where the Bunuba resist them until 1897."
+  owners:
+    western-australia: [AU-WA~kimberley]
 
 - date: "1885-10-15"
   note: "Germany proclaims a protectorate over the Marshall Islands at Jaluit, where German trading firms are established; the Jaluit Company administers it from 1888."
@@ -387,6 +497,11 @@
   note: "Captain Herbert Gibson of HMS Curacoa declares a British protectorate over the Ellice Islands (Tuvalu), following Captain Davis’s proclamation over the Gilbert Islands in May. The two groups are governed together."
   owners:
     gilbert-and-ellice-islands: ["TUV+00?"]
+
+- date: "1893"
+  note: "Gold at Coolgardie (1892) and Kalgoorlie (1893) brings the eastern goldfields under Western Australian rule, after the Murchison rush of 1891."
+  owners:
+    western-australia: [AU-WA~goldfields]
 
 - date: "1893-01-17"
   note: "American and European businessmen, backed by marines from the USS Boston, overthrow Queen Liliʻuokalani and set up a Provisional Government of Hawaii."
