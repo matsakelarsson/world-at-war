@@ -15,6 +15,7 @@
   note: "About 900 Chichen Itza becomes the leading power of northern Yucatán. In the southern lowlands most of the great Classic cities, among them Palenque and Calakmul, have been abandoned or are in decline."
   owners:
     chichen-itza: [MX-YUC, "MEX+99?"]
+    none: [MX-CAM~selva, MX-ROO~selva]
 
 - date: "0950"
   note: "About 950 Tula, the capital of the Toltecs in Hidalgo, rises to dominate the north of central Mexico."
@@ -70,7 +71,7 @@
 - date: "1441"
   note: "Mayapan is destroyed in a revolt, and northern Yucatán breaks up into about sixteen rival Maya provinces."
   owners:
-    maya-provinces: [MX-YUC, "MEX+99?", MX-CAM, MX-ROO]
+    maya-provinces: [MX-YUC, "MEX+99?", MX-CAM!, MX-ROO!, MX-ROO~cruzob, MX-ROO~bacalar]
 
 - date: "1458"
   note: "About 1458 Moctezuma I conquers Coixtlahuaca and brings much of the Mixteca under Aztec rule; the coastal Mixtec kingdom of Tututepec stays independent."
@@ -150,7 +151,7 @@
 - date: "1540"
   note: "Francisco de Montejo the Younger founds San Francisco de Campeche."
   owners:
-    new-spain: [MX-CAM]
+    new-spain: [MX-CAM!]
 
 - date: "1542"
   note: "Montejo the Younger founds Mérida on the ruins of the Maya city of T’ho, and the Maya provinces of the north-west submit; a great Maya revolt in the east is crushed in 1546–1547. On the northern frontier San Miguel is founded in the lands of the Chichimecs."
@@ -160,7 +161,7 @@
 - date: "1543"
   note: "The campaign of the Pachecos takes Bacalar in the south-east of Yucatán, where Gaspar Pacheco founds the Spanish town of Salamanca de Bacalar in 1545; the forests of the interior stay largely outside Spanish control."
   owners:
-    new-spain: [MX-ROO]
+    new-spain: [MX-ROO!, MX-ROO~cruzob, MX-ROO~bacalar]
 
 - date: "1546-09-08"
   note: "Silver is found at Zacatecas. The mining towns spread north into the lands of the Chichimecs, who fight the Spaniards from 1550 to about 1590."
@@ -836,7 +837,7 @@
 - date: "1821-09-28"
   note: "Mexico declares its independence as the Mexican Empire under Agustín de Iturbide, a month after the last Spanish viceroy accepted it in the Treaty of Córdoba."
   owners:
-    mexico: [MX-DIF, MX-MEX, MX-HID, MX-MOR, MX-PUE, MX-TLA, MX-VER, MX-GRO, MX-OAX~mixteca, MX-OAX!, MX-MIC, MX-COL, MX-JAL, MX-NAY, MX-SIN, MX-QUE, MX-GUA, MX-ZAC, MX-AGU, MX-SLP, MX-DUR, MX-CHH, MX-COA, MX-NLE, MX-SON, MX-TAM, MX-BCS, MX-BCN, MX-TAB, MX-CAM, MX-YUC, "MEX+99?", MX-ROO, US-KS~southwest, US-OK~panhandle, US-CO~south, US-NV, US-UT, US-CO~west, US-WY~southwest, US-CA, US-NM, US-AZ, US-TX!, US-TX~east, US-TX~elpaso, US-TX~nueces]
+    mexico: [MX-DIF, MX-MEX, MX-HID, MX-MOR, MX-PUE, MX-TLA, MX-VER, MX-GRO, MX-OAX~mixteca, MX-OAX!, MX-MIC, MX-COL, MX-JAL, MX-NAY, MX-SIN, MX-QUE, MX-GUA, MX-ZAC, MX-AGU, MX-SLP, MX-DUR, MX-CHH, MX-COA, MX-NLE, MX-SON, MX-TAM, MX-BCS, MX-BCN, MX-TAB, MX-CAM!, MX-YUC, "MEX+99?", MX-ROO!, MX-ROO~bacalar, MX-ROO~cruzob, US-KS~southwest, US-OK~panhandle, US-CO~south, US-NV, US-UT, US-CO~west, US-WY~southwest, US-CA, US-NM, US-AZ, US-TX!, US-TX~east, US-TX~elpaso, US-TX~nueces]
 
 - date: "1821-12-01"
   note: "José Núñez de Cáceres declares the independence of Spanish Haiti, the east of the island."
@@ -899,10 +900,20 @@
   owners:
     vancouver-island: [CA-BC~island]
 
+- date: "1850-10"
+  note: "In the Caste War the Maya rebels, driven back from western Yucatán, gather at Chan Santa Cruz in the eastern forest around a cross said to speak. From there the Cruzob rule the east of the peninsula as a state of their own, led by the patron of the cross and its generals and buying arms in British Honduras."
+  owners:
+    chan-santa-cruz: [MX-ROO~cruzob, MX-ROO~selva~cruzob]
+
 - date: "1853-12-30"
   note: "In the Gadsden Purchase the United States buys the land south of the Gila River from Mexico, for a southern railway route."
   owners:
     united-states: [US-NM~gadsden, US-AZ~gadsden]
+
+- date: "1858-02"
+  note: "The Cruzob take Bacalar, the last Yucatecan town in the south-east."
+  owners:
+    chan-santa-cruz: [MX-ROO~bacalar]
 
 - date: "1858-08-02"
   note: "During the Fraser River gold rush the mainland becomes the British colony of British Columbia."
@@ -959,6 +970,11 @@
   owners:
     canada: [CA-NU, CA-NT~islands]
 
+- date: "1893-07-08"
+  note: "Mexico and Britain sign the Spencer–Mariscal Treaty, fixing the border of British Honduras along the Hondo; Britain undertakes to stop the sale of arms to the Cruzob. With its borders agreed, the forest of southern Campeche and Quintana Roo is shown whole from now on, though Chan Santa Cruz still holds the east."
+  owners:
+    mexico: [MX-CAM~selva, MX-ROO~selva!]
+
 - date: "1898-12-10"
   note: "Treaty of Paris. After its defeat in the Spanish–American War, Spain cedes Puerto Rico to the United States and gives up Cuba."
   owners:
@@ -968,6 +984,11 @@
   note: "Spain hands Cuba over to an American military government."
   owners:
     united-states: [CU-01, CU-03, CU-04, CU-05, CU-06, CU-07, CU-08, CU-09, CU-10, CU-11, CU-12, CU-13, CU-14, CU-15, CU-16, CU-99, "USG+00?"]
+
+- date: "1901-05-04"
+  note: "General Ignacio Bravo’s army takes Chan Santa Cruz, and the Cruzob state falls; Mexico makes Quintana Roo a federal territory the next year. Maya villages in the forest stay out of Mexican control into the 1930s."
+  owners:
+    mexico: [MX-ROO]
 
 - date: "1902-05-20"
   note: "The American military government ends, and Cuba becomes an independent republic, under the Platt Amendment."
