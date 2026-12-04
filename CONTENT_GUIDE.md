@@ -307,9 +307,9 @@ The rules that follow from this:
   the inks of the two sides (see
   [Colonial treaty lines](#colonial-treaty-lines-contenttreaty-linesyaml)).
 
-So far North America and Latin America apply these rules in full. Other
-regions are brought in line in later rounds; `node tools/audit-anachronisms.mjs`
-lists the candidates.
+All regions apply these rules. `node tools/audit-anachronisms.mjs` lists
+lines that still look suspicious (long straight lines, large atoms, peoples
+drawn as states) for checking.
 
 ### Owners and dates
 
@@ -346,7 +346,7 @@ they ever border, keeping curated colours.
 
   | Range | Atoms | Events in |
   | --- | --- | --- |
-  | 1240–1815 | Sweden at War's map (Nordic, Baltic, Polish and Russian lands; in Germany only Swedish Pomerania, Bremen-Verden and Schleswig-Holstein) | `sweden-at-war.yaml` |
+  | 1240–1815 | Sweden at War's map (Nordic, Baltic, Polish and Russian lands; in Germany only Swedish Pomerania, Bremen-Verden and Schleswig-Holstein) | `sweden-at-war.yaml`, `sapmi.yaml` |
   | 1240–today | Germany, Austria, the Czech lands, Switzerland, Liechtenstein, South Tyrol and Trentino (from 1815 also Swedish Pomerania and Bremen-Verden) | `german-lands.yaml` |
   | 1815–today | Sweden, Norway, Denmark | `denmark.yaml` |
   | 800–today | Iceland, the Faroes, Greenland, Svalbard, Jan Mayen | `denmark.yaml` |
@@ -502,14 +502,33 @@ they ever border, keeping curated colours.
   Ottoman from 1516–1517; Muhammad Ali's Egypt from 1805 (with Syria
   1833–1840); the mandates of 1920; the territories Israel occupied in 1967
   are war-step areas, and Palestine is shown from the 1988 declaration.
-- **Rus' and the steppe.** Before the Rus' the forest peoples are shown as
-  tribal groupings (`slavic-tribes`, `chuds`, `karelians`, `veps`, `volga-finns`,
-  `mordvinians`, `permians`, `bashkirs`, `sami`), and the steppe passes from the
-  Khazars to the Magyars (Etelköz, 830–895), the Pechenegs (895/969), the Oghuz
-  east of the Volga and the Cumans (1061). Kievan Rus' grows from Novgorod (862)
+- **Rus' and the steppe.** The forest peoples before the Rus' and the
+  nomads of the steppe have no state and are `none`, with heat marks
+  (`peoples/europe.yaml`): the East Slavic tribes (to 981), the Veps, the
+  Merya and Muroma, the Mari and Mordvins (to 1552), the Komi (to 1472) and
+  the Bashkirs (to 1557); on the steppe the Pechenegs (from the Urals to the
+  Danube, 895–1061) and the Cumans and Kipchaks (1050–1239). The Khazars,
+  the Magyars of Etelköz (830–895), the Oghuz east of the Volga and Volga
+  Bulgaria are states. Kievan Rus' grows from Novgorod (862)
   and Kiev (882) to the Vyatichi (965), Rostov and Murom (988) and Volhynia
   (993); Polotsk has its own princes from 1001, and the principalities of the
-  break-up start in 1132.
+  break-up start in 1132. Three cuts in Siberia (`RU-IRK~north`,
+  `RU-KYA~minusinsk`, `RU-KHA~amur`) follow no survey line and are drawn
+  irregular.
+- **The Baltic, the Slavs of the west and Sápmi.** The Polabian Slavs (to
+  1167), the West Slavic tribes (to 1121), the Old Prussians and Yotvingians
+  (to 1283), the Lithuanians before Mindaugas (to 1236), the Curonians,
+  Semigallians, Latgalians and Livonians, the Estonians (to 1227), the Votes
+  and Izhorians, the Finns and Tavastians (to 1249) and the Karelians (to 1278)
+  are `none` with heat marks until a state took their land. The Sámi have a
+  heat mark until the Treaty of Strömstad (1751), and in the east until
+  Sør-Varanger was divided (1826). The Swedish and Norwegian coasts follow the
+  Sweden at War border states, but the inland Lapp marks (`SE-BD~lappmark`,
+  `SE-AC~lappmark`, `FI-10~lappmark`) and inner Finnmark (`NO-20~vidda`) stay
+  `none` until Karl IX's churches and markets (1606); inner Finnmark is
+  Swedish until 1751, and Sør-Varanger (`NO-20~varanger`), shared by Norway
+  and Russia, is `none` until 1826 (`events/sapmi.yaml`,
+  `held-land/europe.yaml`, `99m-europe.geojson`).
 - **The Caucasus.** Abbasid Arminiya in 800, then the emirates of Tbilisi
   (833), Shirvan (861) and Derbent (869), Bagratid Armenia (885) with Tashir
   (979), Syunik (987) and Khachen, the Sajids, Sallarids, Shaddadids
@@ -522,8 +541,13 @@ they ever border, keeping curated colours.
   khanates (Karabakh, Ganja, Sheki, Shirvan, Baku, Quba, Derbent, Talysh,
   Javad, Erivan, Nakhchivan) are shown from Nader Shah's death (1747);
   Erivan and Nakhchivan are Persian again from 1795. North of the mountains:
-  Alania, Circassia, Sarir and the Dagestani principalities (`dagestan`),
-  Kabarda and the Chechen and Ingush communities (`vainakh`) after 1395.
+  Alania, Sarir and the Dagestani principalities (`dagestan`) and Kabarda
+  (from 1395). The Circassians and the Chechens and Ingush had no ruler over
+  them all and have heat marks (`peoples/europe.yaml`) until Russia conquered
+  them (1864, 1859); their land is `none`. Krasnodar beyond the Kuban
+  (`RU-KDA~transkuban`) is `none` until the Treaty of Adrianople (1829), when
+  Russia's claim to it is agreed with the Ottomans; the Crimean Khanate and
+  then Russia (1783) hold only the right bank.
 - **The British Isles.** The Anglo-Saxon kingdoms and the Danelaw until England
   (927/954; Mercian client kingdoms are shown as Mercia); Wales until 1283, with
   the Marcher lordships under the English crown from 1070/1093; Pictland, Dál

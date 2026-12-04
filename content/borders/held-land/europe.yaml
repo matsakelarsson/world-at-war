@@ -1,0 +1,24 @@
+# Held land in Europe (CONTENT_GUIDE.md, "What counts as a border"): the
+# land a state governed, apart from the land its peoples kept. Cut into atoms
+# with tools/split-from-hb.mjs (99m-europe).
+
+# ---- Sápmi. The Lapp marks inland of the Bothnian coast parishes, along the
+# old lappmark border (lappmarksgränsen); clipped to each atom.
+- name: lappmark
+  rings:
+    - [[12.0, 64.6], [14.6, 63.95], [15.8, 63.95], [16.7, 64.15], [17.6, 64.45], [18.5, 64.85], [19.3, 65.25], [20.1, 65.75], [21.0, 66.2], [22.2, 66.55], [23.4, 66.95], [24.4, 67.15], [25.2, 66.75], [26.5, 66.7], [27.6, 66.55], [28.8, 66.3], [30.5, 66.4], [31.0, 70.5], [20.0, 70.0], [14.0, 68.5]]
+# Inner Finnmark: Kautokeino and Karasjok, Swedish Torne lappmark until 1751.
+- name: vidda
+  rings:
+    - [[20.8, 68.9], [22.4, 69.45], [23.4, 69.6], [24.4, 69.55], [25.3, 69.8], [26.1, 69.75], [26.6, 69.55], [27.9, 69.2], [27.0, 68.3], [22.0, 68.3]]
+# Sør-Varanger, the common district taxed by Norway and Russia until 1826.
+- name: varanger
+  rings:
+    - [[29.1, 69.98], [29.6, 70.15], [31.5, 70.2], [31.5, 68.9], [29.0, 68.9], [28.6, 69.4], [29.25, 69.7]]
+
+# ---- The northern Caucasus. Krasnodar beyond the Kuban: the land of the
+# Circassians (and the Ottoman forts on its coast), not Crimean or Russian
+# until the Treaty of Adrianople (1829).
+- name: transkuban
+  rings:
+    - [[36.6, 45.22], [37.3, 45.28], [38.0, 45.22], [38.6, 45.06], [39.0, 45.02], [39.4, 45.12], [39.75, 45.22], [40.2, 45.32], [40.6, 45.38], [41.1, 45.02], [41.6, 44.76], [41.97, 44.55], [42.2, 43.3], [40.0, 43.3], [37.0, 44.4], [36.5, 45.0]]
