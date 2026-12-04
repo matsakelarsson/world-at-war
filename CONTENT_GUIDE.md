@@ -783,7 +783,15 @@ they ever border, keeping curated colours.
   eastern Caprivi (`NA-CA~east`), the Tswana kings their own lands
   (`BW-NW~ngami`, `BW-CE~ngwato`, `BW-KW~kwena`); the Kalahari stays `none`
   until the crown lands of 1899, and the land north of the Orange
-  (`ZA-NC~kalahari`) until British Bechuanaland (1885). West Africa: `takrur`, `jolof` (1350; `cayor`,
+  (`ZA-NC~kalahari`) until British Bechuanaland (1885). West Africa: the
+  Ivory Coast holds its coast from 1893, the Baoulé centre from 1911 and the
+  western forest from 1915; French Guinea its forest region from 1912;
+  Portuguese Guinea only its posts until Gabú and Bafatá (1903) and the
+  mainland (1915); the Lobi lands from 1901; in Nigeria the Oil Rivers
+  hold the coast from 1885, the Igbo lands follow the Aro Expedition (1902)
+  and the Tiv and the Jos plateau 1906, while the Royal Niger Company holds
+  only what it conquered (Bida and Ilorin, 1897). Liberia, an independent
+  state, fills the limits of its treaties (1885, 1892), with heat marks. West Africa: `takrur`, `jolof` (1350; `cayor`,
   `baol`, `waalo`, `sine` and `saloum` from 1549), `futa-toro` (the
   Denianke kingdom from about 1512, the imamate from 1776), `bundu`,
   `kaabu`, `fuladu`, `futa-jallon` (1725), `wassoulou-empire` (Samori,
