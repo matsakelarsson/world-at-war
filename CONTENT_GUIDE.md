@@ -238,11 +238,17 @@ the two sides, and a click on it opens its note.
     - path: [[-53.85, -34.25], …]    # drawn as it is, [lon, lat]
     - {river: Guaporé, lon: [-65.5, -59.9]}   # a Natural Earth river, the part
     - {river: Madeira, lat: [-10.4, -6.87]}   #   between these longitudes or latitudes
+    - between: [[LY-], [EG-, SD-NO]]  # the border shared by two groups of atoms: ids
+                                      #   (with their pieces; "X!" without them) or
+                                      #   country prefixes "XX-"
 ```
 
 - `node tools/treaty-lines.mjs` (also run by `npm run geo`) resolves `lines`
   into `site-data/treaty-lines.json`; the build stops if that file is out of
   date. YAML anchors (`&name`, `*name`) let several entries share a part.
+- `between` follows the atom outlines, so use it when the modern border is
+  the treaty line (most of the partition of Africa); draw a `path` where the
+  treaty line differs from today's border.
 - End a line when a treaty between the independent states replaces it.
   Split a line into entries where its parts were replaced on different
   dates (San Ildefonso: Peru 1851, Bolivia 1867, Paraguay 1872, …).

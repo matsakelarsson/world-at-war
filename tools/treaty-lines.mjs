@@ -9,12 +9,17 @@
 //   - {river: Guaporé, lat: [-16, -11.9]}           # a Natural Earth river centreline,
 //   - {river: Paraguay, lon: [-58.2, -57.5]}        #   the part between these
 //                                                    #   latitudes or longitudes
+//   - between: [[LY-], [EG-, SD-NO]]                # the shared border of two groups
+//                                                    #   of atoms (an id, or a prefix
+//                                                    #   ending in "-" for a country,
+//                                                    #   "X!" for X without its pieces)
 // The output keeps a hash of each entry's `lines`, so the build can tell when
 // the file is out of date.
 import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import YAML from 'yaml';
 import { CONTENT, ROOT, listFiles, linesHash } from './lib.mjs';
+import { mesh } from 'topojson-client';
 
 const r3 = (v) => Math.round(v * 1000) / 1000;
 const parts = (g) => (g.type === 'LineString' ? [g.coordinates] : g.type === 'MultiLineString' ? g.coordinates : []);
@@ -39,6 +44,10 @@ function joinPieces(pieces) {
 
 async function main() {
   const rivers = JSON.parse(await readFile(join(ROOT, '.cache/ne/rivers.geojson'), 'utf8')).features;
+  const topo = JSON.parse(await readFile(join(ROOT, 'site-data/atoms.topo.json'), 'utf8'));
+  const geoms = Object.values(topo.objects)[0].geometries;
+  const idOf = (g) => g.properties?.id ?? g.id;
+  const matches = (pats) => (g) => pats.some((p) => (p.endsWith('-') ? idOf(g).startsWith(p) : p.endsWith('!') ? idOf(g) === p.slice(0, -1) : idOf(g) === p || idOf(g).startsWith(p + '~')));
   const out = {};
   for (const f of await listFiles(join(CONTENT, 'treaty-lines'), '.yaml')) {
     for (const e of YAML.parse(await readFile(join(CONTENT, 'treaty-lines', f), 'utf8')) || []) {
@@ -46,6 +55,15 @@ async function main() {
       const lines = [];
       for (const l of e.lines || []) {
         if (l.path) { lines.push(l.path.map(([lon, lat]) => [r3(lon), r3(lat)])); continue; }
+        if (l.between) {
+          const [inA, inB] = l.between.map(matches);
+          const set = geoms.filter((g) => inA(g) || inB(g));
+          const m = mesh(topo, { type: 'GeometryCollection', geometries: set }, (a, b) => a !== b && ((inA(a) && inB(b)) || (inB(a) && inA(b))));
+          if (!m.coordinates.length) throw new Error(`${where}: the two groups share no border`);
+          const len = (run) => run.slice(1).reduce((s, c, i) => s + Math.hypot(c[0] - run[i][0], c[1] - run[i][1]), 0);
+          for (const run of joinPieces(m.coordinates)) if (len(run) > 0.02) lines.push(run.map(([lon, lat]) => [r3(lon), r3(lat)]));
+          continue;
+        }
         if (!l.river) throw new Error(`${where}: a line needs a path or a river`);
         const all = rivers.filter((r) => r.properties.name === l.river).flatMap((r) => parts(r.geometry));
         if (!all.length) throw new Error(`${where}: no river named ${l.river}`);
