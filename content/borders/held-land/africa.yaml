@@ -170,3 +170,43 @@
 - name: easternsouth
   rings:
     - [[36.8, -3.5], [39.5, -3.5], [39.5, -0.5], [38.6, 0.2], [38.0, 0.45], [37.3, 0.5], [36.8, 0.3]]
+
+# ---- Southern Africa
+
+# Lüderitz Bay, bought by Adolf Lüderitz in 1883, and the road inland by Aus
+# to Bethanie, whose Nama chief sold it.
+- name: luderitz
+  km: 35
+  points:
+    - [17.16, -26.5, 40]
+  lines:
+    - path: [[15.16, -26.65], [16.27, -26.66], [17.16, -26.5]]
+# Eastern Caprivi east of the Kwando: Linyanti, Sesheke and Katima Mulilo,
+# the southern lands of the Lozi (and of the Kololo, 1840–1864).
+- name: caprivieast
+  rings:
+    - [[23.35, -17.1], [25.6, -17.1], [25.6, -18.9], [23.35, -18.9]]
+# Bulozi: the Zambezi floodplain from Lukulu to Sesheke, with Lealui, Mongu,
+# Kalabo and Senanga, the heart of the Lozi kingdom.
+- name: bulozi
+  km: 70
+  rivers:
+    - {name: Zambezi, lat: [-17.7, -13.9]}
+# Ngamiland: the Okavango delta, Lake Ngami and Maun, the kingdom of the Tawana.
+- name: ngami
+  rings:
+    - [[21.6, -17.9], [23.0, -17.9], [24.3, -18.5], [24.1, -19.6], [23.6, -20.4], [22.6, -20.95], [21.7, -20.5], [21.6, -19.2]]
+# The Ngwato kingdom: Shoshong, Serowe and Palapye, east of the Boteti and
+# south of the Makgadikgadi pans.
+- name: ngwato
+  rings:
+    - [[24.9, -18.9], [29.6, -18.9], [29.6, -24.2], [26.4, -24.2], [26.0, -23.4], [25.5, -22.5], [24.9, -21.3], [24.6, -20.3]]
+# The Kwena kingdom: Molepolole and Letlhakeng.
+- name: kwena
+  rings:
+    - [[24.6, -22.9], [26.2, -22.9], [26.2, -25.0], [24.4, -25.0], [24.3, -24.0]]
+# North of the Orange: Gordonia, Kuruman and the southern Kalahari, outside
+# the Cape Colony before British Bechuanaland (1885).
+- name: transorange
+  rings:
+    - [[19.9, -24.6], [24.2, -24.6], [24.2, -27.75], [22.75, -28.25], [22.6, -29.5], [22.0, -28.95], [21.25, -28.45], [20.35, -28.62], [19.9, -28.35]]

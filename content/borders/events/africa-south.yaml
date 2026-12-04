@@ -454,7 +454,7 @@
 - date: "1650"
   note: "The Lozi (Luyi) kingdom of Barotseland on the upper Zambezi floodplain (by the seventeenth century)."
   owners:
-    barotse: [ZM-01, NA-CA]
+    barotse: [ZM-01~bulozi, NA-CA~east]
 
 - date: "1650"
   note: "The Pedi kingdom of the Maroteng (by tradition from the mid-seventeenth century); under Thulare (about 1780–1820) it dominates the north-eastern highveld."
@@ -564,7 +564,7 @@
 - date: "1700"
   note: "The Tswana kingdoms (the Kwena, Ngwaketse and Ngwato, and further south the Rolong and Tlhaping) rule the eastern edge of the Kalahari (by the eighteenth century)."
   owners:
-    tswana: [BW-CE, BW-FR, BW-GA, BW-JW, BW-KL, BW-KW, BW-LO, BW-NE, BW-SE, BW-SO, BW-SP, BW-ST, BW-NW, ZA-NW~bechuanaland]
+    tswana: [BW-CE~ngwato, BW-FR, BW-GA, BW-JW, BW-KL, BW-KW~kwena, BW-LO, BW-NE, BW-SE, BW-SO, BW-SP, BW-ST, BW-NW~ngami, ZA-NW~bechuanaland]
 
 - date: "1701"
   note: "Osei Tutu’s Asante, united under the Golden Stool, defeat Denkyira at Feyiase (1701); Asante takes Denkyira’s place as the strongest power of the forest."
@@ -958,7 +958,7 @@
 - date: "1840"
   note: "Sebetwane’s Kololo, Sotho migrants from the south, conquer Barotseland (about 1840)."
   owners:
-    kololo: [ZM-01, NA-CA]
+    kololo: [ZM-01~bulozi, NA-CA~east]
 
 - date: "1842"
   note: "Mississippi in Africa (Greenville, Sinoe) joins the Commonwealth of Liberia."
@@ -1053,7 +1053,7 @@
 - date: "1864"
   note: "The Lozi rise against the Kololo and restore their kingdom under Sipopa."
   owners:
-    barotse: [ZM-01, NA-CA]
+    barotse: [ZM-01~bulozi, NA-CA~east]
 
 - date: "1865"
   note: "After defeating the damel Lat Dior at Loro (12 January 1864), France restores its candidate Madiodio as damel and annexes Cayor (1865)."
@@ -1168,7 +1168,7 @@
 - date: "1884-08-07"
   note: "Germany raises its flag at Lüderitz Bay (Angra Pequena), bought by the Bremen merchant Adolf Lüderitz in 1883; the coast becomes German South West Africa."
   owners:
-    german-south-west-africa: [NA-KA]
+    german-south-west-africa: [NA-KA~luderitz]
 
 - date: "1884-08-16"
   note: "Boer volunteers who had helped Dinuzulu win the Zulu civil war take a large part of western Zululand as their reward and proclaim the New Republic (Nieuwe Republiek) at Vryheid; Britain recognises a reduced version of it in 1886."
@@ -1199,7 +1199,7 @@
 - date: "1885-03-31"
   note: "Britain proclaims the Bechuanaland Protectorate between the Molopo and 22° S, where the Tswana kings keep much of their power; to the south Warren’s expedition has ended the Boer republics of Stellaland and Goshen."
   owners:
-    botswana: [BW-CE, BW-GA, BW-JW, BW-KL, BW-KW, BW-LO, BW-SE, BW-SO, BW-SP, BW-GH, BW-KG]
+    botswana: [BW-CE~ngwato, BW-GA, BW-JW, BW-KL, BW-KW~kwena, BW-LO, BW-SE, BW-SO, BW-SP]
 
 - date: "1885-06-05"
   note: "Britain proclaims the Oil Rivers Protectorate over the Niger delta and the Cross River (Bonny, Kalabari, Brass, Opobo, Old Calabar) and the lands behind them."
@@ -1209,7 +1209,7 @@
 - date: "1885-09-30"
   note: "The land south of the Molopo becomes the crown colony of British Bechuanaland."
   owners:
-    british-bechuanaland: [ZA-NW~bechuanaland]
+    british-bechuanaland: [ZA-NW~bechuanaland, ZA-NC~kalahari]
 
 - date: "1885-12-17"
   note: "The treaty ending the Franco-Hova War gives France the bay of Diego-Suarez and control of Madagascar’s foreign affairs."
@@ -1249,17 +1249,15 @@
 - date: "1886-12-30"
   note: "A Portuguese–German treaty fixes the southern border of Angola; Portugal claims the lands behind its coast, which it conquers between the 1880s and 1917."
   owners:
-    angola: [AO-HUI, AO-CUS, AO-CCU]
+    angola: [AO-HUI, AO-CUS]
 
 - date: "1886-12-30"
   note: "The Portuguese–German treaty makes the Rovuma the border between Mozambique and German East Africa."
-  owners:
-    mozambique: [MZ-P!]
+  owners: {}
 
 - date: "1886-12-30"
   note: "The Portuguese–German treaty fixes the northern border of German South West Africa; Germany makes protection treaties with Herero and Nama leaders and claims the interior."
-  owners:
-    german-south-west-africa: [NA-OK, NA-KU, NA-ER!, NA-KH, NA-OD, NA-OH, NA-HA]
+  owners: {}
 
 - date: "1887-03-28"
   note: "Britain hands Victoria, the Baptist settlement on Ambas Bay, to Germany."
@@ -1313,7 +1311,7 @@
 - date: "1890-06-30"
   note: "Britain extends the Bechuanaland Protectorate north of 22° S, over Ngamiland and the lands to the Chobe."
   owners:
-    botswana: [BW-NW, BW-NE, BW-FR, BW-ST]
+    botswana: [BW-NW~ngami, BW-NE, BW-FR, BW-ST]
 
 - date: "1890-07-01"
   note: "The Anglo-German agreement of 1890 fixes Togoland’s western border; Germany claims the Ewe uplands west and north of Lomé."
@@ -1329,6 +1327,11 @@
   note: "After the first Franco-Dahomean war Dahomey recognises French rule of Cotonou and the French protectorate over Porto-Novo."
   owners:
     french-dahomey: [BJ-LI]
+
+- date: "1890-10-18"
+  note: "Curt von François, commander of the German protectorate force, founds Windhoek on the site of Jonker Afrikaner’s old capital; with Otjimbingwe, the seat of the German commissioner since 1885, it holds the road inland from the coast."
+  owners:
+    german-south-west-africa: [NA-ER!, NA-KH]
 
 - date: "1890-10-28"
   note: "Germany buys the sultan’s coastal strip south of the Umba, after the Abushiri revolt (1888–1890) against the German East Africa Company, which had leased it in 1888; German rule begins on 1 January 1891."
@@ -1382,19 +1385,16 @@
 - date: "1891-05-25"
   note: "A treaty between Portugal and the Congo Free State divides the old Lunda lands."
   owners:
-    angola: [AO-LNO, AO-LSU]
     belgian-congo: [CD-KW!, CD-KA~lunda]
 
 - date: "1891-06-11"
   note: "The Anglo-Portuguese treaty fixes the eastern border of Angola (the Barotse border is settled by arbitration in 1905)."
-  owners:
-    angola: [AO-MOX]
+  owners: {}
 
 - date: "1891-06-11"
   note: "The Anglo-Portuguese treaty fixes the borders of Mozambique and the British lands north of the Zambezi, which the British South Africa Company governs. Portugal receives the Gaza lands north of the Save, which Ngungunhane had left when he moved his capital south in 1889, and conquers its interior by about 1920; the company conquers Mpezeni’s Ngoni in 1898 and brings the Bemba under its rule by 1899."
   owners:
-    mozambique: [MZ-N!, MZ-A, MZ-L!, MZ-B, MZ-S!]
-    rhodesia-bsac: [ZM-02, ZM-06, ZM-07, ZM-08, ZM-09, ZM-03]
+    mozambique: [MZ-B, MZ-S!]
 
 - date: "1891-12-20"
   note: "A Free State expedition under William Stairs kills Msiri at Bunkeya; the Yeke kingdom falls to the Congo Free State."
@@ -1490,6 +1490,11 @@
   owners:
     french-dahomey: [BJ-OU]
 
+- date: "1894-09-15"
+  note: "Hendrik Witbooi submits to Governor Theodor Leutwein after the fighting in the Naukluft; German stations hold Gibeon, Keetmanshoop and the Nama lands of the south."
+  owners:
+    german-south-west-africa: [NA-HA, NA-KA!]
+
 - date: "1895"
   note: "Samori’s forces occupy the Gyaman kingdom (Bondoukou)."
   owners:
@@ -1513,7 +1518,7 @@
 - date: "1895-11-16"
   note: "British Bechuanaland is joined to the Cape Colony."
   owners:
-    cape-colony: [ZA-NW~bechuanaland]
+    cape-colony: [ZA-NW~bechuanaland, ZA-NC~kalahari]
 
 - date: "1895-12"
   note: "Harry Johnston’s forces defeat the Swahili trader Mlozi at Karonga and, from 1891 to 1895, the Yao chiefs of the south end of the lake."
@@ -1523,12 +1528,17 @@
 - date: "1895-12-28"
   note: "Mouzinho de Albuquerque captures Ngungunhane at Chaimite; the Gaza Empire falls."
   owners:
-    mozambique: [MZ-G!, MZ-G~coast, MZ-I!]
+    mozambique: [MZ-G!, MZ-G~coast, MZ-I!, MZ-L!]
 
 - date: "1896"
   note: "German stations at Ujiji and Bismarckburg hold the eastern shore of Lake Tanganyika."
   owners:
     german-east-africa: [TZ-08, TZ-20, TZ-28]
+
+- date: "1896"
+  note: "After a war against the Mbanderu and the Khauas Khoikhoi of the east, German stations hold Okahandja and Gobabis in Herero country."
+  owners:
+    german-south-west-africa: [NA-OD, NA-OH]
 
 - date: "1896-01-20"
   note: "A British expedition occupies Kumasi without a fight (17 January 1896) and deposes and exiles the Asantehene Prempeh I; Britain rules Asante as a protectorate under a resident."
@@ -1564,6 +1574,11 @@
   note: "Mwami Yuhi V Musinga accepts German protection; Germany rules Rwanda through its king."
   owners:
     german-east-africa: [RW-01, RW-02, RW-03, RW-04, RW-05]
+
+- date: "1897"
+  note: "During the cattle plague Germany draws a cordon of posts across the north, with a station at Outjo; the Ovambo and Kavango kingdoms beyond it stay outside German rule."
+  owners:
+    german-south-west-africa: [NA-KU]
 
 - date: "1897-01-27"
   note: "The Royal Niger Company’s troops take Bida, capital of the Nupe emirate."
@@ -1605,6 +1620,11 @@
   owners:
     malawi: [MW-NU, MW-DE, MW-LI, MW-DO, MW-KS, MW-MC, MW-NI, MW-SA]
 
+- date: "1898-01"
+  note: "Company forces defeat Mpezeni’s Ngoni; Fort Jameson becomes the seat of North-Eastern Rhodesia."
+  owners:
+    rhodesia-bsac: [ZM-03]
+
 - date: "1898-06-14"
   note: "The Anglo-French convention of 1898 divides Borgu: France takes Nikki, Kandi and the north of Dahomey, Britain the lands around Bussa."
   owners:
@@ -1639,6 +1659,11 @@
   note: "German forces drive the Yao chief Machemba across the Rovuma and take over the south-east, among the Yao and the Makonde."
   owners:
     german-east-africa: [TZ-12!, TZ-17!]
+
+- date: "1899"
+  note: "Britain fixes the borders of the reserves of the Tswana kings in the Bechuanaland Protectorate and takes the rest, most of the Kalahari, as crown land; settlers from the Cape have taken up farms at Ghanzi since 1898."
+  owners:
+    botswana: [BW-CE!, BW-KW!, BW-NW!, BW-GH, BW-KG]
 
 - date: "1899-10-17"
   note: "Dahomey becomes part of French West Africa."
@@ -1690,6 +1715,11 @@
   note: "Germany founds the station of Bamenda in the Grassfields."
   owners:
     kamerun: [CM-NW]
+
+- date: "1901"
+  note: "Kalomo becomes the seat of the company’s administration of North-Western Rhodesia, among the Tonga and the Ila."
+  owners:
+    rhodesia-bsac: [ZM-07]
 
 - date: "1901-09-02"
   note: "British troops take Yola, capital of the Adamawa emirate; Germany occupies its southern lamidates (Ngaoundéré, Garoua) in 1901."
@@ -1758,6 +1788,11 @@
   owners:
     malawi: [MW-MZ, MW-RU, MW-NB]
 
+- date: "1906"
+  note: "The railway from the Victoria Falls reaches Broken Hill; company bomas and the mines hold the central plateau and the land of the Lamba."
+  owners:
+    rhodesia-bsac: [ZM-02, ZM-08, ZM-09]
+
 - date: "1906-05-01"
   note: "The Colony and Protectorate of Lagos is merged with Southern Nigeria."
   owners:
@@ -1767,6 +1802,11 @@
   note: "Britain sets up the Northern Frontier District, with posts at Moyale, Marsabit and on the Somali border."
   owners:
     kenya: [KE-400!, KE-500]
+
+- date: "1909"
+  note: "By about 1909 company bomas, the first at Kasempa (1901), bring the Kaonde and the Lunda of the north-west under company rule."
+  owners:
+    rhodesia-bsac: [ZM-06]
 
 - date: "1909-02-07"
   note: "Captain Kurt Streitwolf founds Schuckmannsburg and takes over the Caprivi Strip for German South West Africa, which had received it in the Anglo-German agreement of 1890 as a corridor to the Zambezi; until then the Lozi kingdom had ruled it."
@@ -1786,7 +1826,7 @@
 - date: "1910-05-31"
   note: "The Cape, Natal, the Transvaal and the Orange River Colony unite as the Union of South Africa, a self-governing dominion ruled by its white minority."
   owners:
-    south-africa: [ZA-WC, ZA-EC!, ZA-EC~ciskei, ZA-EC~transkei, ZA-NC!, ZA-NC~griqualand, ZA-FS!, ZA-FS~conquered, ZA-NL!, ZA-NL~zululand!, ZA-NL~zululand~vryheid, ZA-NW!, ZA-NW~bechuanaland, ZA-GT, ZA-LP, ZA-MP, NA-ER~walvis]
+    south-africa: [ZA-WC, ZA-EC!, ZA-EC~ciskei, ZA-EC~transkei, ZA-NC!, ZA-NC~griqualand, ZA-NC~kalahari, ZA-FS!, ZA-FS~conquered, ZA-NL!, ZA-NL~zululand!, ZA-NL~zululand~vryheid, ZA-NW!, ZA-NW~bechuanaland, ZA-GT, ZA-LP, ZA-MP, NA-ER~walvis]
 
 - date: "1910-06-10"
   note: "After Leopold II’s death the Lado Enclave passes to the Anglo-Egyptian Sudan."
@@ -1808,10 +1848,20 @@
   owners:
     kamerun: [CF-SE, CF-HS, CG-13, GA-9]
 
+- date: "1912"
+  note: "Niassa Company troops take the town of the Yao chief Mataka and occupy the interior of Niassa."
+  owners:
+    mozambique: [MZ-A]
+
 - date: "1912-07-25"
   note: "France annexes the Comoro sultanates of Grande Comore, Anjouan and Mohéli, its protectorates since 1886, as a colony under the governor-general of Madagascar; from 1914 the islands are a province of Madagascar. Mayotte, French since 1841, is not shown."
   owners:
     comoros: [KM-A, KM-G, KM-M]
+
+- date: "1913"
+  note: "Portuguese columns complete the conquest of the Makua chiefdoms behind Mozambique Island and Angoche, begun by Mouzinho de Albuquerque in 1896."
+  owners:
+    mozambique: [MZ-N!]
 
 - date: "1914"
   note: "After the Kongo revolt of 1913–1914 Portugal abolishes the Kingdom of Kongo, its vassal since 1857."
@@ -1834,14 +1884,24 @@
     nigeria: [NG-OG!]
 
 - date: "1915-08-20"
-  note: "Portuguese troops defeat the Kwanyama under King Mandume at Mongua and occupy the Ovambo lands of southern Angola."
+  note: "Portuguese troops defeat the Kwanyama under King Mandume at Mongua and occupy the Ovambo lands of southern Angola; posts on the Cubango hold the south-east."
   owners:
-    angola: [AO-CNN]
+    angola: [AO-CNN, AO-CCU]
+
+- date: "1917"
+  note: "By 1917 Portuguese posts cover Moxico, in the east, among the Lwena, the Chokwe and the Mbunda."
+  owners:
+    angola: [AO-MOX]
 
 - date: "1917-02-06"
   note: "King Mandume of the Kwanyama is killed fighting South African troops, and South Africa takes over the Ovambo kingdoms."
   owners:
     namibia: [NA-OW, NA-ON, NA-OT, NA-OS]
+
+- date: "1920"
+  note: "The Niassa Company completes the occupation of the Makonde plateau and the interior of Cabo Delgado."
+  owners:
+    mozambique: [MZ-P!]
 
 - date: "1920-01-10"
   note: "With the Treaty of Versailles, Togoland, conquered by British and French troops in August 1914, is divided into British and French League of Nations mandates."
@@ -1880,6 +1940,11 @@
   note: "Karamoja, patrolled by British troops since 1911, comes under civil administration."
   owners:
     uganda: [UG-306, UG-308, UG-311, UG-315, UG-317, UG-324, UG-328]
+
+- date: "1921"
+  note: "By the early 1920s Portugal has occupied the Lunda district in the north-east, where the Diamang company has mined diamonds since 1917, and the Chokwe and Lunda chiefs have submitted."
+  owners:
+    angola: [AO-LNO, AO-LSU]
 
 - date: "1922-10-01"
   note: "Walvis Bay, which stays South African territory in law, is governed as part of the South West Africa mandate (1922–1977)."

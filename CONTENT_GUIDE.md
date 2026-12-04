@@ -772,7 +772,18 @@ they ever border, keeping curated colours.
   (`KE-700~south`, Ugandan before), the Northern Frontier District from 1909
   and Turkana from 1920; Uganda grows by district (Bunyoro, Ankole and
   Busoga 1896, Bukedi 1902, Lango and Acholi 1911, Karamoja 1921), and
-  Nyasaland from the Shire Highlands (1891) to the north (1904). West Africa: `takrur`, `jolof` (1350; `cayor`,
+  Nyasaland from the Shire Highlands (1891) to the north (1904). Southern
+  Africa: German South West Africa grows from Lüderitz (`NA-KA~luderitz`,
+  1884) by Windhoek (1890), the Nama south (1894), Herero country (1896)
+  and Outjo (1897); Angola reaches the Cubango (1915), Moxico (1917) and
+  Lunda (about 1921); Mozambique holds Manica and Sofala from 1891, the
+  Gaza lands from 1895, Niassa from 1912, the Makua hinterland from 1913 and
+  the Makonde plateau from 1920; Northern Rhodesia grows from Fort Jameson
+  (1898) to the north-west (1909). The Lozi hold Bulozi (`ZM-01~bulozi`) and
+  eastern Caprivi (`NA-CA~east`), the Tswana kings their own lands
+  (`BW-NW~ngami`, `BW-CE~ngwato`, `BW-KW~kwena`); the Kalahari stays `none`
+  until the crown lands of 1899, and the land north of the Orange
+  (`ZA-NC~kalahari`) until British Bechuanaland (1885). West Africa: `takrur`, `jolof` (1350; `cayor`,
   `baol`, `waalo`, `sine` and `saloum` from 1549), `futa-toro` (the
   Denianke kingdom from about 1512, the imamate from 1776), `bundu`,
   `kaabu`, `fuladu`, `futa-jallon` (1725), `wassoulou-empire` (Samori,

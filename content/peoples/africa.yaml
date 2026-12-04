@@ -207,3 +207,104 @@
   until: "1911"
   countries: [ug]
   color: "#e8d6a7"
+
+# ---- Southern Africa
+
+- id: ovaherero
+  name: Herero
+  note: The Herero, cattle herders of central Namibia, lived in clans under chiefs, of whom Maharero of Okahandja became the most powerful in the 1870s. German settlers took their land and cattle after the cattle plague of 1897, and in the war of 1904–1908 German troops killed most of the Herero people.
+  sources:
+    - {title: "Jan-Bart Gewald, Herero Heroes: A Socio-Political History of the Herero of Namibia 1890–1923 (1999)"}
+  ranges:
+    - from: "1800"
+      shape: [[14.4, -19.0], [16.4, -19.3], [18.4, -20.0], [19.6, -21.3], [19.3, -22.8], [17.6, -23.2], [16.2, -22.6], [15.0, -21.5], [13.8, -19.8]]
+  until: "1904-08-11"
+  countries: [na]
+  color: "#aae1f8"
+
+- id: khoekhoe-nama
+  name: Nama
+  note: The Nama, Khoekhoe herders of southern Namibia, and the Oorlam groups who came from the Cape in the early 1800s lived in clans under kapteins, among them the Witbooi of Gibeon and the Bondelswarts of Warmbad. They rose against German rule in 1904 and fought on until 1907.
+  sources:
+    - {title: "Brigitte Lau, Namibia in Jonker Afrikaner’s Time (1987)"}
+    - {title: "Jan-Bart Gewald, Herero Heroes (1999)"}
+  ranges:
+    - from: "1800"
+      shape: [[16.0, -24.0], [17.6, -23.6], [19.4, -24.2], [19.8, -26.4], [19.4, -28.2], [17.6, -28.6], [16.3, -27.8], [15.8, -26.0]]
+  until: "1907-03-31"
+  countries: [na]
+  color: "#c5e2b7"
+
+- id: san
+  name: San
+  note: The San, hunters and gatherers of the Kalahari, lived in small bands without chiefs. Herders and the Tswana kingdoms pressed on the edges of their land, and colonial rule reached the central Kalahari only in name.
+  sources:
+    - {title: "Alan Barnard, Hunters and Herders of Southern Africa (1992)"}
+  ranges:
+    - from: "1600"
+      shape: [[19.6, -19.6], [21.6, -19.4], [23.6, -20.6], [25.0, -22.0], [24.6, -24.0], [22.6, -25.6], [20.6, -25.4], [19.6, -23.6], [19.2, -21.4]]
+  until: "1899"
+  countries: [bw, na]
+  color: "#fdcbb5"
+
+- id: chokwe
+  name: Chokwe
+  note: The Chokwe, hunters, traders and smiths of the upper Kasai and Kwango, lived under many small chiefs. In the 1800s they spread north and east with the ivory and wax trade, sacked the Lunda capital in 1887 and resisted the Portuguese until the 1920s.
+  sources:
+    - {title: "Joseph C. Miller, Cokwe Expansion 1850–1900 (1969)"}
+  ranges:
+    - from: "1800"
+      shape: [[18.4, -11.0], [20.0, -10.8], [21.0, -11.6], [20.8, -12.8], [19.2, -13.0], [18.2, -12.2]]
+    - from: "1870"
+      shape: [[18.2, -7.6], [20.4, -7.4], [21.8, -8.6], [22.4, -10.6], [21.6, -12.6], [19.4, -13.2], [18.0, -12.0], [17.8, -9.6]]
+  until: "1921"
+  countries: [ao, cd]
+  color: "#fdcbb5"
+
+- id: yao
+  name: Yao
+  note: The Yao of the land between the Rovuma and Lake Malawi, traders in ivory and slaves to the coast, lived under chiefs such as Mataka and Makanjira, who grew powerful in the 1800s without forming one state. The British, the Germans and the Portuguese conquered them between 1891 and 1912.
+  sources:
+    - {title: "Edward A. Alpers, Ivory and Slaves in East Central Africa (1975)"}
+  ranges:
+    - from: "1800"
+      shape: [[35.2, -11.6], [36.8, -11.2], [37.8, -12.0], [37.6, -13.6], [36.4, -14.6], [35.2, -14.4], [34.8, -13.0]]
+  until: "1912"
+  countries: [mz, mw, tz]
+  color: "#fdcbb5"
+
+- id: makua
+  name: Makua
+  note: The Makua, farmers of the lands behind Mozambique Island, lived under many chiefs, without a state. They resisted Portuguese rule until the campaigns of 1896–1913.
+  sources:
+    - {title: "Malyn Newitt, A History of Mozambique (1995)"}
+  ranges:
+    - from: "1700"
+      shape: [[37.4, -13.4], [39.6, -13.2], [40.4, -14.4], [39.8, -16.0], [38.4, -16.6], [37.2, -15.8], [36.8, -14.4]]
+  until: "1913"
+  countries: [mz]
+  color: "#aae1f8"
+
+- id: makonde
+  name: Makonde
+  note: The Makonde, farmers of the plateaus on both sides of the Rovuma, lived in villages under lineage heads, without chiefs over them. The Niassa Company occupied their plateau in Mozambique only in 1917–1920.
+  sources:
+    - {title: "Malyn Newitt, A History of Mozambique (1995)"}
+  ranges:
+    - from: "1700"
+      shape: [[38.6, -10.6], [40.0, -10.4], [40.2, -11.6], [39.6, -12.2], [38.6, -11.9]]
+  until: "1920"
+  countries: [mz, tz]
+  color: "#c5e2b7"
+
+- id: plateau-tonga
+  name: Tonga
+  note: The Tonga and the Ila of the plateau north of the middle Zambezi, farmers and cattle keepers, lived in small chiefdoms and villages without a state, raided by the Lozi and the Ndebele. Company rule reached them from Kalomo after 1900.
+  sources:
+    - {title: "Andrew Roberts, A History of Zambia (1976)"}
+  ranges:
+    - from: "1700"
+      shape: [[25.6, -17.0], [27.2, -16.4], [28.6, -15.6], [28.4, -15.0], [26.8, -14.8], [25.6, -15.4], [25.2, -16.2]]
+  until: "1901"
+  countries: [zm]
+  color: "#aae1f8"
