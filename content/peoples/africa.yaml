@@ -132,3 +132,78 @@
   until: "1931"
   countries: [cf, cm]
   color: "#fdcbb5"
+
+# ---- East Africa
+
+- id: maasai
+  name: Maasai
+  note: The Maasai, cattle herders organised in sections and age sets under ritual leaders (laibon), held the grasslands of the Rift Valley from Laikipia to the Maasai steppe. Cattle plague and smallpox in the 1890s weakened them, and the British moved the Kenyan Maasai into reserves by the agreements of 1904 and 1911.
+  sources:
+    - {title: "Richard Waller, The Maasai and the British 1895–1905 (1976)"}
+    - {title: "Lotte Hughes, Moving the Maasai: A Colonial Misadventure (2006)"}
+  ranges:
+    - from: "1700"
+      shape: [[35.4, 0.3], [36.9, 0.6], [37.4, -1.0], [37.9, -3.0], [37.6, -5.0], [36.5, -6.0], [35.6, -5.0], [35.0, -3.2], [35.2, -1.5]]
+  until: "1911"
+  countries: [ke, tz]
+  color: "#fdcbb5"
+
+- id: nandi
+  name: Nandi
+  note: The Nandi, cattle herders and farmers of the highlands west of the Rift, lived under age sets and their orkoiyot, a ritual leader, without a state. They resisted the Uganda Railway and British posts for a decade, until the British killed the orkoiyot Koitalel arap Samoei at a parley in October 1905.
+  sources:
+    - {title: "A. T. Matson, Nandi Resistance to British Rule 1890–1906 (1972)"}
+  ranges:
+    - from: "1800"
+      shape: [[34.8, 0.0], [35.4, 0.0], [35.5, 0.5], [35.3, 0.8], [34.9, 0.7]]
+  until: "1905-10"
+  countries: [ke]
+  color: "#aae1f8"
+
+- id: kikuyu
+  name: Kikuyu
+  note: The Kikuyu, farmers of the forested ridges south of Mount Kenya, lived under councils of elders and age sets, without a state. British punitive expeditions conquered the southern and central Kikuyu between 1895 and 1904.
+  sources:
+    - {title: "Godfrey Muriuki, A History of the Kikuyu 1500–1900 (1974)"}
+  ranges:
+    - from: "1600"
+      shape: [[36.6, -1.3], [37.2, -1.3], [37.4, -0.6], [37.2, 0.1], [36.8, 0.0], [36.6, -0.6]]
+  until: "1904"
+  countries: [ke]
+  color: "#c5e2b7"
+
+- id: turkana
+  name: Turkana
+  note: The Turkana, cattle and camel herders of the dry plains west of Lake Turkana, expanded their grazing in the 1800s at the expense of their neighbours. They fought British and Ethiopian patrols until the 1910s, and their land was brought under civil administration only in the 1920s.
+  sources:
+    - {title: "John Lamphear, The Scattering Time: Turkana Responses to Colonial Rule (1992)"}
+  ranges:
+    - from: "1800"
+      shape: [[34.2, 2.0], [35.8, 1.8], [36.3, 3.0], [36.0, 4.6], [35.0, 4.8], [34.2, 3.8]]
+  until: "1920-07-23"
+  countries: [ke]
+  color: "#e8cbf6"
+
+- id: karamojong
+  name: Karamojong
+  note: The Karamojong and their neighbours, cattle herders of the dry plains of north-eastern Uganda, lived under age sets and elders, without a state. British patrols reached them from 1911, and civil administration followed in 1921.
+  sources:
+    - {title: "John Lamphear, The Scattering Time: Turkana Responses to Colonial Rule (1992)"}
+  ranges:
+    - from: "1800"
+      shape: [[33.7, 1.7], [34.9, 1.6], [34.6, 3.0], [34.2, 3.9], [33.6, 3.6], [33.4, 2.6]]
+  until: "1921"
+  countries: [ug]
+  color: "#fdc6d6"
+
+- id: lango
+  name: Lango
+  note: The Lango, farmers and herders north of Lake Kyoga, lived in clans under war leaders, without a state. British administration reached them, often through Ganda agents, between 1909 and 1911.
+  sources:
+    - {title: "John Tosh, Clan Leaders and Colonial Chiefs in Lango (1978)"}
+  ranges:
+    - from: "1700"
+      shape: [[32.4, 1.8], [33.6, 1.7], [33.7, 2.5], [33.1, 2.9], [32.4, 2.6]]
+  until: "1911"
+  countries: [ug]
+  color: "#e8d6a7"

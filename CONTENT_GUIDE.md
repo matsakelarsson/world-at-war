@@ -764,7 +764,15 @@ they ever border, keeping curated colours.
   the east from 1893–1894; the French Congo grows from Brazza's posts (1885)
   and Bangui (1889) to the concessions of 1899; Kamerun from the coast by
   Victoria (1887), Yaoundé (1889), the south-east (1898) and Bamenda (1901);
-  Spain holds only the coast of Río Muni until 1927. West Africa: `takrur`, `jolof` (1350; `cayor`,
+  Spain holds only the coast of Río Muni until 1927. East Africa: German
+  East Africa holds the coast from 1890 and grows by its stations (the
+  caravan road 1891, Tabora, Moshi and Mwanza 1893, Lake Tanganyika 1896,
+  the south 1897–1899, the north by 1900); the East Africa Protectorate
+  holds the coast and Ukambani from 1895, the south of the Rift from 1902
+  (`KE-700~south`, Ugandan before), the Northern Frontier District from 1909
+  and Turkana from 1920; Uganda grows by district (Bunyoro, Ankole and
+  Busoga 1896, Bukedi 1902, Lango and Acholi 1911, Karamoja 1921), and
+  Nyasaland from the Shire Highlands (1891) to the north (1904). West Africa: `takrur`, `jolof` (1350; `cayor`,
   `baol`, `waalo`, `sine` and `saloum` from 1549), `futa-toro` (the
   Denianke kingdom from about 1512, the imamate from 1776), `bundu`,
   `kaabu`, `fuladu`, `futa-jallon` (1725), `wassoulou-empire` (Samori,
