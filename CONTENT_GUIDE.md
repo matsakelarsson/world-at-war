@@ -587,7 +587,10 @@ they ever border, keeping curated colours.
   inside the British atoms. Groupings without one capital are `hill-states`
   (Nepal), `punjab-hill-states` (western Himalaya), `kathiawar`, `gonds` and
   `sikh-misls`. Hill and forest peoples of the north-east, the Kirat hills, the
-  Thar and Kutch are `none` until a state takes them. Sri Lanka: Anuradhapura
+  Thar and Kutch are `none` until a state takes them; the Nagas, the Mizo,
+  the Khasi and Garo, the peoples north of the Brahmaputra and the
+  Andamanese have heat marks (`peoples/south-asia.yaml`). The groupings of
+  hill rajas and Gond kingdoms stay polities: each raja ruled his valley. Sri Lanka: Anuradhapura
   and its successors (`sinhala`, from 1412 Kotte), Jaffna, Kandy (1469), the
   Portuguese, the Dutch (1656/58) and the British (1795/1815). Remainders of
   split provinces are written with `!` (`IN-MP!` is Gondwana, `IN-UP!` Awadh,
