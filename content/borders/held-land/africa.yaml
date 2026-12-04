@@ -210,3 +210,23 @@
 - name: transorange
   rings:
     - [[19.9, -24.6], [24.2, -24.6], [24.2, -27.75], [22.75, -28.25], [22.6, -29.5], [22.0, -28.95], [21.25, -28.45], [20.35, -28.62], [19.9, -28.35]]
+
+# ---- The Horn
+
+# The Somali coast of the Gulf of Aden: Zeila, Bulhar and Berbera.
+- name: somcoast
+  km: 35
+  lines:
+    - path: [[43.3, 11.45], [43.9, 10.75], [44.6, 10.45], [45.03, 10.44], [45.5, 10.6]]
+# The Isaaq lands: the plateau of Hargeisa, Sheikh, Burao and Oodweyne, and
+# the coast behind Berbera.
+- name: isaaq
+  rings:
+    - [[43.6, 9.3], [44.6, 9.0], [45.8, 9.1], [46.6, 9.4], [47.0, 9.9], [46.6, 10.6], [45.6, 10.75], [44.6, 10.4], [43.8, 10.1]]
+# Kismayu and the lower Juba to Jamaame and Jilib.
+- name: kismayu
+  km: 25
+  points:
+    - [42.54, -0.36, 40]
+  rivers:
+    - {name: Jubba, lat: [-0.25, 0.5]}

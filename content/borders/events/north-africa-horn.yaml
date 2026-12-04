@@ -345,7 +345,7 @@
 - date: "1285"
   note: "Umar Walasma founds the sultanate of Ifat east of Shewa and absorbs the old Muslim sultanate of Shewa; its rule reaches the Harar plateau, and Zeila is its port."
   owners:
-    ifat: [ET-AF~south, "SOL+00?", ET-HA, ET-DD, ET-OR~hararghe]
+    ifat: [ET-AF~south, "SOL+00?~coast", ET-HA, ET-DD, ET-OR~hararghe]
 
 - date: "1300"
   note: "The Ajuran Sultanate rules the Shabelle and Juba valleys and the Benadir coast (from the thirteenth century; dates are uncertain)."
@@ -428,7 +428,7 @@
 - date: "1415"
   note: "An Ethiopian army kills Sa’ad ad-Din of Ifat at Zeila (in 1403 under Dawit I or about 1415 under Yeshaq; the sources differ). His sons return from Yemen and found the Adal Sultanate further east, with its capital at Dakkar and from 1520 at Harar."
   owners:
-    adal: [ET-AF~south, "SOL+00?", ET-HA, ET-DD, ET-OR~hararghe, DJ-OB, DJ-TA, DJ-DJ, DJ-AR, DJ-AS, DJ-DI]
+    adal: [ET-AF~south, "SOL+00?~coast", "SOL+00?~isaaq", ET-HA, ET-DD, ET-OR~hararghe, DJ-OB, DJ-TA, DJ-DJ, DJ-AR, DJ-AS, DJ-DI]
 
 - date: "1430"
   note: "Gao breaks away from Mali under the Sonni dynasty (about 1430)."
@@ -754,8 +754,8 @@
 - date: "1750"
   note: "The Isaaq Sultanate takes shape in the north (about 1750); the Majeerteen Sultanate rules the north-east tip of Somalia (from the mid-eighteenth century)."
   owners:
-    isaaq: ["SOL+00?"]
-    majeerteen: [SO-BR, SO-NU]
+    isaaq: ["SOL+00?~isaaq", "SOL+00?~coast"]
+    majeerteen: [SO-BR]
 
 - date: "1753"
   note: "The Massassi Bamana kings, rivals of Ségou since the seventeenth century, move west and rule Kaarta around Nioro (about 1753)."
@@ -978,7 +978,7 @@
 - date: "1875-10-11"
   note: "Egyptian troops occupy Harar; Zeila and Berbera are Egyptian too (1874–1884)."
   owners:
-    egypt: [ET-HA, ET-DD, "SOL+00?"]
+    egypt: [ET-HA, ET-DD, "SOL+00?~coast"]
 
 - date: "1878"
   note: "Yusuf Ali Kenadid founds the Sultanate of Hobyo."
@@ -1016,7 +1016,7 @@
 - date: "1884"
   note: "Britain makes treaties with the Somali clans of the north coast as Egypt withdraws (1884–1886): British Somaliland."
   owners:
-    british-somaliland: ["SOL+00?"]
+    british-somaliland: ["SOL+00?~coast", "SOL+00?~isaaq"]
 
 - date: "1884-06"
   note: "France occupies Obock, bought in 1862, and makes treaties with the sultan of Tadjoura."
@@ -1131,7 +1131,7 @@
 - date: "1895-07-01"
   note: "Britain makes the land up to the Juba the East Africa Protectorate."
   owners:
-    kenya: [SO-JH, SO-JD]
+    kenya: [SO-JH~kismayu]
 
 - date: "1896-01"
   note: "Ras Welde Giyorgis defeats the sultan of Aussa at Arraddó (January 1896); Aussa becomes a tributary of Ethiopia and keeps its sultan. Ethiopia’s rule reaches the northern Afar lowlands."
@@ -1336,6 +1336,11 @@
   note: "Francisco Bens occupies Cape Juby (Villa Bens) for Spain, in the Tarfaya Strip."
   owners:
     spanish-sahara: [MA-14~tarfaya, MA-15~tarfaya]
+
+- date: "1920-02"
+  note: "British aircraft and the Somaliland Camel Corps destroy the Dervish forts at Taleh; Mohammed Abdullah Hassan flees and dies in December, and British rule reaches the east of Somaliland and the Haud."
+  owners:
+    british-somaliland: ["SOL+00?!"]
 
 - date: "1922"
   note: "Dar Masalit is joined to the Anglo-Egyptian Sudan (the sources give 1919 or 1922)."

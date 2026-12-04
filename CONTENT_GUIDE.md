@@ -791,7 +791,15 @@ they ever border, keeping curated colours.
   hold the coast from 1885, the Igbo lands follow the Aro Expedition (1902)
   and the Tiv and the Jos plateau 1906, while the Royal Niger Company holds
   only what it conquered (Bida and Ilorin, 1897). Liberia, an independent
-  state, fills the limits of its treaties (1885, 1892), with heat marks. West Africa: `takrur`, `jolof` (1350; `cayor`,
+  state, fills the limits of its treaties (1885, 1892), with heat marks.
+  The Horn: Ifat holds only the Somali coast (`SOL+00?~coast`), Adal and the
+  Isaaq the coast and the Isaaq plateau (`SOL+00?~isaaq`); British
+  Somaliland holds those until the fall of the Dervish state (1920), when it
+  takes the Haud and the east; Kenya holds only Kismayu (`SO-JH~kismayu`)
+  in Jubaland until 1909; the Majeerteen hold Bari but not the Nugal.
+  Ethiopia, an independent state, fills the Ogaden from its treaties of
+  1897, with heat marks for the Somali clans and, from the 1500s to 1900,
+  the Oromo. West Africa: `takrur`, `jolof` (1350; `cayor`,
   `baol`, `waalo`, `sine` and `saloum` from 1549), `futa-toro` (the
   Denianke kingdom from about 1512, the imamate from 1776), `bundu`,
   `kaabu`, `fuladu`, `futa-jallon` (1725), `wassoulou-empire` (Samori,
