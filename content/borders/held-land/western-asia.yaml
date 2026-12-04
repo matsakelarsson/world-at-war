@@ -1,0 +1,81 @@
+# Held land in Western Asia (CONTENT_GUIDE.md, "What counts as a border"):
+# the oases, coasts and river valleys the states of Arabia, Syria and Iraq
+# governed, apart from the deserts their Bedouin roamed. Cut into atoms with
+# tools/split-from-hb.mjs (99i-western-asia).
+
+# ---- Arabia
+
+# Al-Hasa: the oasis of Hofuf, Qatif and the coast from Kuwait to Salwa.
+- name: hasa
+  rings:
+    - [[47.9, 28.7], [49.0, 28.3], [49.9, 27.3], [50.3, 26.4], [50.3, 25.4], [51.0, 24.6], [50.6, 24.1], [49.4, 24.4], [48.9, 25.3], [48.9, 26.3], [48.4, 27.2], [47.9, 27.9]]
+# The Summan and the Dahna north of the Empty Quarter, with Hafar al-Batin,
+# grazing land of the tribes that followed the rulers of Najd.
+- name: summan
+  rings:
+    - [[44.8, 29.2], [48.0, 29.2], [48.0, 27.9], [48.5, 27.1], [48.9, 26.2], [48.8, 25.2], [49.3, 24.3], [47.3, 23.6], [45.0, 24.5]]
+# Najd: Arid, Kharj, Aflaj, Sudair, Washm and Wadi Dawasir.
+- name: najd
+  rings:
+    - [[41.9, 27.7], [48.4, 27.7], [48.4, 23.4], [47.7, 22.4], [46.8, 20.6], [45.3, 20.1], [44.2, 20.6], [43.2, 21.4], [41.9, 22.2]]
+# The oasis and valley of Najran.
+- name: najran
+  rings:
+    - [[43.5, 16.8], [45.3, 16.8], [45.5, 17.8], [45.0, 18.7], [43.5, 18.9]]
+# Socotra, held with Qishn by the Mahra sultans.
+- name: socotra
+  rings:
+    - [[53.2, 12.0], [54.7, 12.0], [54.7, 12.8], [53.2, 12.8]]
+# Wadi Hadramawt (Shibam, Seiyun, Tarim), Wadi Doan and the coast of Mukalla
+# and Shihr.
+- name: hadramawt
+  rings:
+    - [[47.6, 14.0], [50.0, 14.6], [51.3, 15.2], [51.0, 16.0], [49.6, 16.45], [48.3, 16.3], [47.8, 15.9], [47.5, 15.0]]
+# The coast and mountains of Mahra: Qishn, al-Ghaydah and Hawf.
+- name: mahra
+  rings:
+    - [[50.1, 15.0], [53.2, 15.0], [53.2, 16.8], [52.6, 17.1], [51.6, 16.9], [50.6, 16.6], [50.1, 16.0]]
+# Dhofar: the coastal plain of Salalah and the Qara mountains.
+- name: dhofar
+  rings:
+    - [[52.6, 16.5], [55.6, 17.2], [55.6, 17.9], [54.4, 18.1], [53.4, 17.9], [52.7, 17.5]]
+# The coast of al-Wusta, from Ras Madrakah to the shore opposite Masirah.
+- name: wusta
+  km: 40
+  lines:
+    - path: [[56.8, 18.9], [57.8, 19.1], [57.7, 19.7], [58.2, 20.4], [58.6, 20.9]]
+# The sands south and west of Liwa, outside the Abu Dhabi oases.
+- name: azdesert
+  rings:
+    - [[51.4, 24.4], [52.0, 23.7], [52.6, 23.0], [53.4, 22.85], [54.6, 22.85], [55.3, 22.7], [55.3, 22.4], [51.4, 22.4]]
+
+# ---- Syria and Iraq
+
+# The Euphrates from al-Qa'im by Anah, Haditha and Hit to Fallujah.
+- name: euphrates
+  km: 30
+  rivers:
+    - {name: Euphrates, lon: [40.9, 43.9]}
+# Homs, the steppe east of it and Palmyra, without the desert towards Iraq.
+- name: palmyra
+  rings:
+    - [[36.0, 35.5], [39.2, 35.5], [39.2, 34.6], [38.6, 34.3], [37.6, 34.0], [36.6, 33.6], [36.0, 33.6]]
+
+# ---- Deserts cut off from settled provinces
+
+# The gravel plains south of Adam, outside the oases of inner Oman.
+- name: dakhiliyadesert
+  rings:
+    - [[56.2, 22.45], [57.2, 22.25], [58.0, 22.0], [58.7, 21.6], [58.7, 20.9], [56.2, 20.9]]
+# The Ramlat al-Sab‘atayn north of Shabwa and Nisab.
+- name: shabwadesert
+  rings:
+    - [[46.0, 15.3], [46.8, 15.2], [47.6, 15.35], [48.0, 15.5], [48.0, 16.2], [46.0, 16.2]]
+
+# ---- Iran
+
+# The Dasht-e Kavir, the salt desert between Semnan and Kashan, outside the
+# provinces of the rival dynasties before the Safavids united Iran.
+- name: kavir
+  rings:
+    - [[52.6, 35.0], [54.0, 35.2], [55.6, 35.2], [56.4, 34.6], [55.8, 33.8], [54.0, 33.9], [52.6, 34.2]]

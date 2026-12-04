@@ -552,8 +552,18 @@ they ever border, keeping curated colours.
   Tahirids), the Sharifate of Mecca (`hejaz`, 967), Oman and Hormuz (the
   Omani coast 1320–1622), the Portuguese, the Ottomans (1517–1918), the Saudi
   states (`saudi-arabia`, 1744/1824/1902), the Rashidis, the Trucial States
-  (1820) and Aden (1839). The eastern-Arabian dynasties hold the Eastern
-  Province atom, which also covers the Empty Quarter: read it as the coast.
+  (1820) and Aden (1839). States hold their oases, coasts and valleys
+  (`held-land/western-asia.yaml`): al-Hasa (`SA-04~hasa`), Najd
+  (`SA-01~najd`, with the Summan, `SA-04~north`), Najran, Wadi Hadramawt,
+  the Mahra coast and Socotra, Dhofar and the Wusta coast, the oases of
+  Abu Dhabi (`AE-AZ!`), the Euphrates (`IQ-AN~euphrates`) and Homs and
+  Palmyra (`SY-HI~homs`). The deserts between them are `none`, with heat
+  marks for the Al Murrah, the Anizah and the Harasis, until the agreements
+  that divided them: Uqair for the Iraqi desert (1922), the French camel
+  companies for the Syrian steppe (1922), the end of the Imamate for the
+  Omani interior and Dhofar (1955), South Yemen's independence (1967) and
+  the Treaty of Jeddah for the Empty Quarter (1974). The Dasht-e Kavir
+  (`IR-12~kavir`, `IR-04~kavir`) is `none` until the Safavids (1503).
 - **South Asia.** In 800 the Pratiharas, Palas and Rashtrakutas contend for
   the north, the Pallavas, Pandyas and Chera Perumals share the south, the
   Abbasids hold Sind and the Hindu Shahis (`kabul-shahis`) Gandhara. Then the
