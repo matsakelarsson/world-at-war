@@ -754,8 +754,17 @@ they ever border, keeping curated colours.
   their polity until they are conquered, annexed or absorbed into a colony's
   administration (not when they sign a protectorate treaty); Zanzibar,
   Lesotho and Eswatini stay apart. Land that no state ruled passes to a
-  colony at the treaty or proclamation that claimed it, and stateless
-  peoples are `none`. West Africa: `takrur`, `jolof` (1350; `cayor`,
+  colony only as the colony governs it: its fill grows from the coast and
+  the stations, district by district, and the lines the colonial powers
+  agreed between themselves are dashed (`treaty-lines/africa.yaml`) until
+  both sides held up to them. Stateless peoples are `none`, with heat marks.
+  Central Africa: the Congo Free State holds the stations along the Congo
+  (`CD-*~river`) from 1885, Lusambo from 1890, the Équateur and the Kwango
+  from 1893, Maniema (the Swahili-Arab `congo-arabs`, about 1870–1893) and
+  the east from 1893–1894; the French Congo grows from Brazza's posts (1885)
+  and Bangui (1889) to the concessions of 1899; Kamerun from the coast by
+  Victoria (1887), Yaoundé (1889), the south-east (1898) and Bamenda (1901);
+  Spain holds only the coast of Río Muni until 1927. West Africa: `takrur`, `jolof` (1350; `cayor`,
   `baol`, `waalo`, `sine` and `saloum` from 1549), `futa-toro` (the
   Denianke kingdom from about 1512, the imamate from 1776), `bundu`,
   `kaabu`, `fuladu`, `futa-jallon` (1725), `wassoulou-empire` (Samori,

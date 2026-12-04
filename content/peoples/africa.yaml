@@ -78,3 +78,57 @@
   until: "1899-01-19"
   countries: [sd]
   color: "#aae1f8"
+
+# ---- Central Africa
+
+- id: fang
+  name: Fang
+  note: The Fang, farmers and hunters of the equatorial forest organised in villages and clans, moved west and south in the 1800s and reached the Gabon estuary and the lower Ogooué by mid-century. The French, German and Spanish colonies occupied their lands between the 1890s and about 1910; Spain reached the interior of Río Muni only in 1926–1927.
+  sources:
+    - {title: "James W. Fernandez, Bwiti: An Ethnography of the Religious Imagination in Africa (1982)"}
+    - {title: "Christopher Chamberlin, The Migration of the Fang into Central Gabon during the Nineteenth Century (1978)"}
+  ranges:
+    - from: "1800"
+      shape: [[10.2, 3.2], [12.8, 3.3], [13.4, 2.2], [13.4, 1.0], [12.6, 0.6], [11.8, 1.2], [10.8, 1.6], [10.0, 2.2]]
+    - from: "1850"
+      shape: [[9.6, 3.2], [12.5, 3.3], [13.3, 2.0], [13.5, 0.0], [12.0, -0.8], [10.5, -0.5], [9.5, 0.6], [9.4, 1.8]]
+  until: "1910"
+  countries: [ga, cm, gq]
+  color: "#aae1f8"
+
+- id: mongo
+  name: Mongo
+  note: The Mongo peoples, farmers, fishers and hunters of the central Congo basin, lived in villages under lineage heads, without a state. From 1892 the Free State and the rubber companies ABIR and the Anversoise forced them to gather wild rubber, with hostage-taking and killings that made the Congo a byword for colonial atrocity.
+  sources:
+    - {title: "Jan Vansina, Paths in the Rainforests (1990)"}
+    - {title: "Robert Harms, The End of Red Rubber: A Reassessment (1975)"}
+  ranges:
+    - from: "1500"
+      shape: [[18.5, 0.5], [21.5, 1.0], [24.0, -0.5], [24.5, -2.5], [22.5, -3.6], [19.5, -3.0], [18.2, -1.5]]
+  until: "1893"
+  countries: [cd]
+  color: "#aae1f8"
+
+- id: banda
+  name: Banda
+  note: The Banda, farming peoples of the savanna of the central Ubangi–Shari, lived in clans and villages without a common ruler. Slave raids from Dar al-Kuti, Wadai and the Zande sultanates struck them hard in the 1800s, and French posts spread over their land from the 1890s.
+  sources:
+    - {title: "Dennis D. Cordell, Dar al-Kuti and the Last Years of the Trans-Saharan Slave Trade (1985)"}
+  ranges:
+    - from: "1800"
+      shape: [[19.0, 5.0], [22.5, 5.2], [23.5, 6.5], [22.5, 8.5], [20.5, 8.6], [19.0, 7.2]]
+  until: "1899"
+  countries: [cf]
+  color: "#aae1f8"
+
+- id: gbaya
+  name: Gbaya
+  note: The Gbaya, farmers of the savanna between the upper Sangha and the Ouham, lived in villages under war leaders, without a state. Forced labour for the concession companies and the Congo–Ocean railway set off the Kongo-Wara rising led by Karnou in 1928, which the French crushed by 1931.
+  sources:
+    - {title: "Thomas O’Toole, The Central African Republic: The Continent’s Hidden Heart (1986)"}
+  ranges:
+    - from: "1800"
+      shape: [[13.6, 3.8], [16.2, 4.0], [16.8, 5.5], [16.3, 7.0], [14.5, 7.3], [13.6, 6.0]]
+  until: "1931"
+  countries: [cf, cm]
+  color: "#fdcbb5"
