@@ -1,0 +1,190 @@
+# Peoples without a state in East Asia and Siberia, drawn as heat marks
+# (CONTENT_GUIDE.md, "What counts as a border"). Their land is `none` in
+# events/east-asia.yaml and events/korea-japan.yaml until a state took it.
+
+- id: formosan-peoples
+  note: The Austronesian peoples of Taiwan lived in villages under their own headmen, with no state over the island. Dutch, Zheng and Qing rule spread over the western plains from 1624; the mountains and the east coast stayed in the hands of the Atayal, Bunun, Paiwan, Amis and other peoples until the Qing opened the east (1875) and Japan's campaigns in the mountains (1910–1915).
+  sources:
+    - {title: "John Robert Shepherd, Statecraft and Political Economy on the Taiwan Frontier, 1600–1800 (1993)"}
+    - {title: "Emma Jinhua Teng, Taiwan's Imagined Geography: Chinese Colonial Travel Writing and Pictures, 1683–1895 (2004)"}
+  ranges:
+    - from: "800"
+      shape: [[120.1, 23.0], [120.6, 22.0], [120.9, 21.9], [121.5, 22.7], [121.9, 24.6], [121.9, 25.1], [121.5, 25.3], [121.0, 25.0], [120.2, 23.6]]
+    - from: "1683-10-05"
+      shape: [[120.65, 22.2], [120.95, 21.95], [121.5, 22.7], [121.85, 24.5], [121.8, 25.0], [121.4, 24.9], [121.1, 24.6], [120.85, 24.0], [120.75, 23.3]]
+    - from: "1875"
+      shape: [[120.7, 22.4], [120.95, 22.2], [121.2, 22.9], [121.4, 23.6], [121.6, 24.4], [121.4, 24.8], [121.1, 24.6], [120.9, 24.0], [120.8, 23.3]]
+  until: "1915"
+  countries: [tw]
+  color: "#fdcbb5"
+
+- id: emishi
+  note: The Emishi of northern Honshu farmed, hunted and fished outside the rule of the Japanese court, in communities under their own chiefs. The court's campaigns and forts pushed north through Mutsu and Dewa; Isawa Castle (802) and the campaign of 811 brought the Kitakami basin under the court, and the north of Mutsu followed by about 1100.
+  sources:
+    - {title: "Karl Friday, Pushing beyond the Pale: The Yamato Conquest of the Emishi and Northern Japan, Journal of Japanese Studies 23 (1997)"}
+  ranges:
+    - from: "800"
+      shape: [[139.9, 40.6], [140.6, 40.2], [140.8, 39.2], [141.7, 38.9], [142.1, 39.6], [141.8, 40.4], [141.5, 41.4], [140.9, 41.5], [140.3, 41.2]]
+    - from: "0802"
+      shape: [[139.9, 40.6], [140.7, 40.0], [141.6, 39.8], [141.9, 40.3], [141.5, 41.4], [140.9, 41.5], [140.3, 41.2]]
+  until: "1100"
+  countries: [jp]
+  color: "#bae4c1"
+
+- id: ainu
+  note: The Ainu and, before about 1200, the Satsumon and Okhotsk cultures before them lived by fishing, hunting and trade in Hokkaido, southern Sakhalin and the Kurils, under the chiefs of their river valleys. The Matsumae clan held the southern tip of Hokkaido from 1604 and crushed Shakushain's war (1669); the shogunate took Ezo under its own rule in 1799 and 1807.
+  sources:
+    - {title: "Brett L. Walker, The Conquest of Ainu Lands: Ecology and Culture in Japanese Expansion, 1590–1800 (2001)"}
+    - {title: "David L. Howell, Geographies of Identity in Nineteenth-Century Japan (2005)"}
+  ranges:
+    - from: "800"
+      shape:
+        - [[140.0, 41.4], [141.2, 41.7], [143.3, 41.9], [145.6, 43.3], [145.3, 44.3], [142.0, 45.5], [141.6, 45.3], [141.3, 43.3], [139.9, 42.6]]
+        - [[141.8, 46.0], [143.6, 46.1], [143.4, 47.5], [143.0, 49.0], [142.1, 49.0], [142.0, 47.5]]
+        - [[145.5, 43.6], [147.5, 44.4], [150.5, 45.8], [153.0, 47.5], [156.5, 50.5], [156.0, 51.0], [152.5, 48.2], [149.5, 46.5], [146.5, 44.8]]
+    - from: "1604"
+      shape:
+        - [[140.4, 42.2], [141.2, 42.3], [143.3, 41.9], [145.6, 43.3], [145.3, 44.3], [142.0, 45.5], [141.6, 45.3], [141.3, 43.3], [140.2, 42.8]]
+        - [[141.8, 46.0], [143.6, 46.1], [143.4, 47.5], [143.0, 49.0], [142.1, 49.0], [142.0, 47.5]]
+        - [[145.5, 43.6], [147.5, 44.4], [150.0, 45.5], [150.6, 46.3], [149.2, 46.4], [146.5, 44.8]]
+    - from: "1799"
+      shape: [[141.8, 46.0], [143.6, 46.1], [143.4, 47.5], [143.0, 49.0], [142.1, 49.0], [142.0, 47.5]]
+  until: "1875-05-07"
+  countries: [jp, ru]
+  color: "#fdcbb5"
+
+- id: jurchens
+  note: The Jurchens, and the Mohe before them, lived by farming, herding, hunting and fishing in the forests of Manchuria, under the chiefs of their clans. The Wanyan clan united them and founded the Jin dynasty (1115); after the fall of the Yuan they lived again in clans, which the Ming enrolled as guards, until Nurhaci united them in the Later Jin (1616).
+  sources:
+    - {title: "Pamela Kyle Crossley, The Manchus (1997)"}
+    - {title: "Herbert Franke, The Chin dynasty, in The Cambridge History of China, vol. 6 (1994)"}
+  ranges:
+    - from: "800"
+      shape: [[127.5, 47.5], [131.0, 47.2], [134.5, 47.8], [137.5, 50.5], [140.5, 53.0], [139.0, 53.6], [135.5, 52.0], [132.0, 49.5], [128.5, 49.3]]
+    - from: "0926-02-20"
+      shape: [[126.0, 41.5], [127.5, 40.0], [129.5, 40.5], [130.6, 42.4], [133.0, 42.8], [135.5, 43.8], [138.5, 47.0], [140.5, 53.0], [139.0, 53.6], [135.5, 52.0], [131.0, 49.5], [128.0, 48.5], [127.0, 45.5], [127.0, 43.0]]
+    - from: "1115"
+      shape: "-"
+    - from: "1387"
+      shape: [[124.0, 41.5], [126.5, 41.0], [127.5, 40.2], [129.6, 40.8], [130.6, 42.4], [133.0, 42.8], [135.5, 43.8], [138.5, 47.0], [140.5, 53.0], [136.0, 53.0], [130.0, 50.5], [126.0, 50.0], [123.5, 48.0], [123.5, 45.0], [124.5, 43.5]]
+    - from: "1434"
+      shape: [[124.0, 41.5], [126.5, 41.0], [128.5, 41.6], [129.5, 42.0], [130.6, 42.4], [133.0, 42.8], [135.5, 43.8], [138.5, 47.0], [140.5, 53.0], [136.0, 53.0], [130.0, 50.5], [126.0, 50.0], [123.5, 48.0], [123.5, 45.0], [124.5, 43.5]]
+    - from: "1619"
+      shape: [[123.5, 45.0], [126.5, 44.5], [131.0, 44.5], [135.5, 43.8], [138.5, 47.0], [140.5, 53.0], [136.0, 53.0], [130.0, 50.5], [126.0, 50.0], [123.5, 48.0]]
+    - from: "1635"
+      shape: [[131.0, 44.5], [133.0, 42.8], [135.5, 43.8], [138.5, 47.0], [140.5, 53.0], [136.0, 53.0], [134.0, 48.5], [131.5, 47.5]]
+  until: "1643"
+  countries: [cn, ru, kp]
+  color: "#bbdaff"
+
+- id: khanty-mansi
+  name: Khanty and Mansi
+  note: The Ugrian Khanty and Mansi fished and hunted along the Ob, the Irtysh and the eastern slopes of the Urals, under princes of their own such as those of Koda and Pelym. Novgorod and then Moscow took fur tribute from Yugra when their raids reached it; Russian rule came with the forts of Pelym, Berezov and Surgut (1592–1594).
+  sources:
+    - {title: "James Forsyth, A History of the Peoples of Siberia: Russia's North Asian Colony 1581–1990 (1992)"}
+  ranges:
+    - from: "800"
+      shape: [[59.5, 58.0], [64.0, 57.5], [70.0, 57.5], [76.0, 58.5], [80.0, 61.0], [78.0, 63.0], [72.0, 64.0], [67.0, 66.0], [64.0, 65.5], [60.5, 63.0]]
+  until: "1595"
+  countries: [ru]
+  color: "#dddba9"
+
+- id: nenets
+  name: Nenets
+  note: The Nenets (Samoyeds) herded reindeer and hunted across the tundra from the White Sea to the Yenisei, in clans with no common ruler. Russia took fur tribute from them after it founded Pustozersk (1499), Obdorsk (1595) and Mangazeya (1601), though they resisted it into the nineteenth century.
+  sources:
+    - {title: "James Forsyth, A History of the Peoples of Siberia: Russia's North Asian Colony 1581–1990 (1992)"}
+  ranges:
+    - from: "800"
+      shape: [[44.0, 66.5], [50.0, 67.5], [55.0, 68.0], [60.0, 69.0], [66.0, 68.5], [72.0, 67.0], [78.0, 67.0], [86.0, 69.5], [87.0, 72.5], [80.0, 73.0], [73.0, 71.5], [68.0, 70.5], [60.0, 70.0], [54.0, 68.8], [46.0, 68.3]]
+  until: "1601"
+  countries: [ru]
+  color: "#ffc7ca"
+
+- id: evenks
+  name: Evenks and Evens
+  note: The Tungusic Evenks and Evens hunted and herded reindeer across the taiga from the Yenisei to the Sea of Okhotsk, in clans with no common ruler. Russian Cossacks reached them from Yeniseysk (1619) and took fur tribute by force and with hostages; Okhotsk was founded in 1647.
+  sources:
+    - {title: "James Forsyth, A History of the Peoples of Siberia: Russia's North Asian Colony 1581–1990 (1992)"}
+  ranges:
+    - from: "800"
+      shape: [[92.0, 56.0], [100.0, 55.0], [108.0, 57.0], [115.0, 55.5], [122.0, 54.0], [128.0, 55.0], [135.0, 55.5], [141.0, 59.0], [150.0, 59.5], [155.0, 62.5], [150.0, 64.0], [140.0, 62.0], [130.0, 59.5], [118.0, 61.0], [112.0, 64.0], [104.0, 66.0], [95.0, 65.0], [90.0, 62.0]]
+  until: "1650"
+  countries: [ru]
+  color: "#dddba9"
+
+- id: sakha
+  name: Sakha
+  note: The Turkic-speaking Sakha (Yakuts) came north to the middle Lena between the thirteenth and fifteenth centuries and bred horses and cattle there, under the toyons of their clans. Russia founded the Lena fort (Yakutsk) in 1632 and put down their resistance by 1642.
+  sources:
+    - {title: "James Forsyth, A History of the Peoples of Siberia: Russia's North Asian Colony 1581–1990 (1992)"}
+  ranges:
+    - from: "1300"
+      shape: [[114.0, 60.5], [120.0, 59.8], [128.0, 60.0], [134.0, 61.5], [133.0, 64.5], [126.0, 65.5], [118.0, 64.5], [113.0, 63.0]]
+  until: "1642"
+  countries: [ru]
+  color: "#a5e6e5"
+
+- id: yukaghirs
+  name: Yukaghirs
+  note: The Yukaghirs hunted reindeer and fished on the Yana, the Indigirka and the Kolyma. Cossacks reached their rivers in the 1630s and 1640s and took fur tribute from them; war and smallpox cut their numbers.
+  sources:
+    - {title: "James Forsyth, A History of the Peoples of Siberia: Russia's North Asian Colony 1581–1990 (1992)"}
+  ranges:
+    - from: "800"
+      shape: [[135.0, 65.0], [142.0, 64.0], [152.0, 64.5], [160.0, 66.0], [161.5, 69.5], [152.0, 71.0], [140.0, 71.5], [134.0, 70.0]]
+  until: "1650"
+  countries: [ru]
+  color: "#ffc7ca"
+
+- id: chukchi
+  name: Chukchi
+  note: The Chukchi herded reindeer and hunted sea mammals on the Chukchi Peninsula, in camps with no common ruler. They fought off Russian expeditions for a century, until Russia gave up its campaigns and they agreed to pay tribute (1778).
+  sources:
+    - {title: "James Forsyth, A History of the Peoples of Siberia: Russia's North Asian Colony 1581–1990 (1992)"}
+  ranges:
+    - from: "800"
+      shape:
+        - [[160.5, 66.0], [166.0, 64.5], [172.0, 64.0], [177.0, 64.5], [179.9, 65.0], [179.9, 69.0], [172.0, 70.0], [166.0, 69.8], [161.0, 68.8]]
+        - [[-180.0, 64.8], [-176.0, 64.5], [-172.5, 64.3], [-169.8, 65.8], [-172.0, 66.5], [-180.0, 68.8]]
+  until: "1778"
+  countries: [ru]
+  color: "#d2d2ff"
+
+- id: koryaks
+  name: Koryaks
+  note: The Koryaks herded reindeer and hunted sea mammals north of Kamchatka and around the Gulf of Penzhina. Russia took tribute from them after Atlasov's campaign (1697), though some fought on into the 1750s.
+  sources:
+    - {title: "James Forsyth, A History of the Peoples of Siberia: Russia's North Asian Colony 1581–1990 (1992)"}
+  ranges:
+    - from: "800"
+      shape: [[157.5, 58.5], [161.0, 57.5], [163.5, 59.0], [170.0, 60.0], [176.0, 62.0], [172.0, 64.0], [164.0, 63.5], [158.0, 62.0], [155.0, 60.5]]
+  until: "1697"
+  countries: [ru]
+  color: "#a5e6e5"
+
+- id: itelmens
+  name: Itelmens
+  note: The Itelmens (Kamchadals) fished the rivers of southern Kamchatka, in villages with no common ruler. Atlasov conquered them for Russia in 1697; their revolt of 1731 was put down.
+  sources:
+    - {title: "James Forsyth, A History of the Peoples of Siberia: Russia's North Asian Colony 1581–1990 (1992)"}
+  ranges:
+    - from: "800"
+      shape: [[155.7, 51.2], [157.5, 51.5], [160.0, 53.0], [162.5, 55.5], [162.5, 57.2], [160.0, 57.8], [157.0, 57.0], [156.0, 54.5]]
+  until: "1697"
+  countries: [ru]
+  color: "#decefd"
+
+- id: nivkh
+  name: Nivkh
+  note: The Nivkh fished the lower Amur and northern Sakhalin and traded with the Qing and Japan, in clans with no common ruler. Russia set up posts on the Amur mouth and Sakhalin from 1850 to 1853 and took the left bank of the Amur by the Treaty of Aigun (1858).
+  sources:
+    - {title: "James Forsyth, A History of the Peoples of Siberia: Russia's North Asian Colony 1581–1990 (1992)"}
+  ranges:
+    - from: "800"
+      shape:
+        - [[136.5, 51.5], [139.0, 51.0], [141.0, 52.5], [141.3, 53.4], [139.5, 53.6], [137.5, 53.0]]
+        - [[141.8, 51.0], [143.5, 51.0], [143.3, 53.5], [142.8, 54.4], [142.0, 54.0], [141.7, 52.5]]
+  until: "1858-05-28"
+  countries: [ru]
+  color: "#a9e6d9"

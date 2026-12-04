@@ -19,6 +19,9 @@ const all = process.argv.includes('--all'), dry = process.argv.includes('--dry')
 const HUES = Array.from({ length: 24 }, (_, i) => i * 15);
 const NEAR_DEG = 3; // bounding boxes closer than this (degrees) count as neighbours
 
+// Dates as sortable strings: "800" must come before "1595".
+const yearKey = (d) => String(d).replace(/^\d+/, (y) => y.padStart(4, '0'));
+
 const files = [];
 for (const f of await listFiles(join(CONTENT, 'peoples'), '.yaml')) {
   const path = join(CONTENT, 'peoples', f);
@@ -34,7 +37,7 @@ for (const file of files) {
       const rings = Array.isArray(r.shape[0][0]) ? r.shape : [r.shape];
       const pts = rings.flat();
       const next = p.ranges[i + 1]?.from ?? p.until ?? '9999';
-      boxes.push({ from: String(r.from), to: String(next), box: [Math.min(...pts.map((c) => c[0])), Math.min(...pts.map((c) => c[1])), Math.max(...pts.map((c) => c[0])), Math.max(...pts.map((c) => c[1]))] });
+      boxes.push({ from: yearKey(r.from), to: yearKey(next), box: [Math.min(...pts.map((c) => c[0])), Math.min(...pts.map((c) => c[1])), Math.max(...pts.map((c) => c[0])), Math.max(...pts.map((c) => c[1]))] });
     });
     people.push({ node, id: p.id, color: p.color, boxes });
   }

@@ -602,15 +602,19 @@ they ever border, keeping curated colours.
   until 1636), the Republic (`roc`, which keeps Taiwan after 1949) and the
   People’s Republic (`china`). Tibet is one id throughout (`tibet`, labelled as
   under the Yuan and as a Qing protectorate); Amdo and Kham fall to
-  `tibetan-chiefdoms` between empires. The Tarim has Qocho, Khotan, the
+  `tibetan-chiefdoms` between empires (kept as a state: its lords ruled
+  their valleys). The Tarim has Qocho, Khotan, the
   Karakhanids, Qara Khitai, the Chagatayids, Moghulistan, Yarkent, Turfan,
-  Yettishar (1865–1877) and Russia in Ili (1871–1882). Taiwan: `formosan-peoples`,
-  Dutch Formosa, the Spanish north, Tungning, the Qing (west 1683, Yilan 1812,
+  Yettishar (1865–1877) and Russia in Ili (1871–1882). Taiwan: unruled (`none`, with a
+  heat mark for its peoples until 1915), Dutch Formosa, the Spanish north, Tungning, the Qing (west 1683, Yilan 1812,
   mountains and east 1875), Japan and the ROC. Leased territories (Hong Kong in
   three steps, Macau, Kwantung, Kiautschou, Weihaiwei, Guangzhouwan) have their
-  own splits. Siberia goes to Russia fort by fort (1586–1778) from
-  `finno-ugric-taiga-hunter-gatherers` and `siberian-peoples`; the Amur and
-  Primorye in 1858 and 1860. Puppet states on the base map: Manchukuo,
+  own splits. Siberia is `none` with heat marks for its peoples
+  (`peoples/east-asia.yaml`: the Khanty and Mansi, Nenets, Evenks and Evens,
+  Sakha, Yukaghirs, Chukchi, Koryaks, Itelmens and Nivkh) and goes to Russia
+  fort by fort (1586–1778); the Amur and Primorye in 1858 and 1860. The
+  Jurchens are a heat mark too, between Balhae and the Jin (926–1115) and
+  between the Yuan and the Later Jin (1387–1643). Puppet states on the base map: Manchukuo,
   Mengjiang, the Far Eastern Republic, Tuva. Remainders: `CN-HE!` is southern
   Hebei, `CN-SX!` central Shanxi, `CN-SN!` Guanzhong, `CN-GS!` Lanzhou and
   Gannan, `CN-NM!` central Inner Mongolia, `CN-LN!` Liaodong, `CN-JS!` and
@@ -627,10 +631,11 @@ they ever border, keeping curated colours.
   then `south-korea` and `north-korea`; the front lines of the Korean War are
   areas, and the base map changes at the armistice (`KR-41~n38`, `KR-42~n38`,
   `KP-05~s38`, `KP-06~s38`). Japan is one polity throughout (`japan`; rival
-  courts, daimyo and rebels are areas), with `emishi` in the north of Tōhoku
-  until 802 and about 1100, `ainu` in Hokkaido (Matsumae from 1604, the rest
-  from 1799), southern Sakhalin and the Kurils, `sanzan` and `ryukyu` in the
-  Ryukyu Islands until 1879, and `uscar` there in 1946–1972. Russia takes the
+  courts, daimyo and rebels are areas). The Emishi in the north of Tōhoku
+  (until 802 and about 1100) and the Ainu in Hokkaido (Matsumae from 1604,
+  the rest from 1799), southern Sakhalin and the Kurils are heat marks over
+  unruled land. `sanzan` and `ryukyu` hold the Ryukyu Islands until 1879,
+  and `uscar` holds them in 1946–1972. Russia takes the
   northern Kurils in 1711 and northern Sakhalin in 1853; then the treaties of
   1855, 1875 and 1905 and the Soviet annexation of 1946 (`RU-SAK~karafuto`, `RU-SAK~skurils`, `RU-SAK~nkurils`; `RU-SAK!` is
   northern Sakhalin). Remainders: `JP-01!` is Hokkaido without the Matsumae
