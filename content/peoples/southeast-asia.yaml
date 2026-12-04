@@ -2,17 +2,20 @@
 # (CONTENT_GUIDE.md, "What counts as a border"). Their land is `none` in
 # events/southeast-asia.yaml until a state took it.
 
-- id: papuan-peoples-west
+- id: papuan-peoples
   name: Papuan peoples
-  note: The Papuan peoples of western New Guinea, among them the Asmat, the Dani of the Baliem valley, the Marind and the peoples of the Bird's Head, lived in villages and clans with no ruler over them, and many had no contact with outsiders until the 1930s. Tidore took tribute on the Raja Ampat islands and the coast of the Bird's Head; Dutch posts on the coasts date from 1898.
+  note: The Papuan peoples of New Guinea, among them the Asmat, the Dani of the Baliem valley, the Marind, the Enga and the peoples of the Sepik and the highlands, lived in villages and clans with no ruler over them, and many had no contact with outsiders until the 1930s. Tidore took tribute on the Raja Ampat islands and the coast of the Bird's Head; the colonial stations on the coasts date from 1884.
   sources:
     - {title: "Pieter Drooglever, An Act of Free Choice: Decolonisation and the Right to Self-Determination in West Papua (2009)"}
     - {title: "Leonard Y. Andaya, The World of Maluku: Eastern Indonesia in the Early Modern Period (1993)"}
+    - {title: "Stewart Firth, New Guinea under the Germans (1983)"}
   ranges:
     - from: "800"
-      shape: [[131.0, -1.0], [132.0, -0.3], [134.0, -0.6], [135.0, -1.5], [136.5, -2.0], [138.0, -1.6], [141.0, -2.6], [141.0, -9.1], [139.5, -8.2], [138.0, -8.4], [137.5, -6.5], [135.5, -4.5], [134.0, -3.9], [132.8, -4.0], [132.0, -2.8], [131.2, -1.5]]
-  until: "1963-05-01"
-  countries: [id]
+      shape: [[131.0, -1.0], [132.0, -0.3], [134.0, -0.6], [135.0, -1.5], [136.5, -2.0], [138.0, -1.6], [141.0, -2.6], [143.5, -3.4], [145.5, -4.5], [146.5, -5.8], [148.0, -6.5], [148.3, -8.0], [149.5, -9.0], [150.5, -10.3], [149.0, -10.4], [147.0, -9.3], [145.0, -7.8], [143.5, -8.5], [142.5, -9.2], [141.0, -9.1], [139.5, -8.2], [138.0, -8.4], [137.5, -6.5], [135.5, -4.5], [134.0, -3.9], [132.8, -4.0], [132.0, -2.8], [131.2, -1.5]]
+    - from: "1963-05-01"
+      shape: [[141.0, -2.6], [143.5, -3.4], [145.5, -4.5], [146.5, -5.8], [148.0, -6.5], [148.3, -8.0], [149.5, -9.0], [150.5, -10.3], [149.0, -10.4], [147.0, -9.3], [145.0, -7.8], [143.5, -8.5], [142.5, -9.2], [141.0, -9.1]]
+  until: "1975-09-16"
+  countries: [id, pg]
   color: "#fdcbb5"
 
 - id: dayak
