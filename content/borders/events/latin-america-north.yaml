@@ -72,7 +72,7 @@
 - date: "1463"
   note: "About 1463 (in Rowe’s chronology) Topa Inca Yupanqui, commanding for his father Pachacuti, conquers the Palta and Cañari lands of southern Ecuador, builds Tomebamba and pushes north along the Andes to Quito."
   owners:
-    inca-empire: [EC-L, EC-A, EC-F, EC-H, EC-B, EC-T, EC-X, EC-P]
+    inca-empire: [EC-L, EC-A, EC-F, EC-H, EC-B, EC-N, EC-X, EC-P]
 
 - date: "1470"
   note: "About 1470 the Kaqchikel break away from the K’iche’ and found their own capital at Iximche. After K’iq’ab’s death the K’iche’ kingdom loses ground; at the Spanish conquest it still holds Quiché, Totonicapán and the Mam lands of Quetzaltenango and the coast."
@@ -192,7 +192,7 @@
 - date: "1534"
   note: "After the fall of the Inca Empire Sebastián de Benalcázar, Pizarro’s lieutenant, defeats Rumiñahui and takes Quito; San Francisco de Quito is founded on 6 December 1534. The northern Inca lands, with Pasto, pass to Pizarro’s governorate of New Castile."
   owners:
-    viceroyalty-of-peru: [EC-L, EC-A, EC-F, EC-H, EC-B, EC-T, EC-X, EC-P, EC-I, EC-C, EC-SD, CO-NAR]
+    viceroyalty-of-peru: [EC-L, EC-A, EC-F, EC-H, EC-B, EC-N, EC-X, EC-P, EC-I, EC-C, EC-SD, CO-NAR]
 
 - date: "1535"
   note: "Cristóbal de la Cueva founds Jerez de la Choluteca on the Gulf of Fonseca."
@@ -287,7 +287,7 @@
 - date: "1545"
   note: "Pearl fishers from Cabo de la Vela found Riohacha on the coast of La Guajira; the Wayuu of the peninsula stay independent."
   owners:
-    new-granada: [CO-LAG]
+    new-granada: [CO-LAG!]
 
 - date: "1549-11-01"
   note: "Pedro de Ursúa and Ortún Velázquez found Pamplona in the eastern Andes."
@@ -332,7 +332,7 @@
 - date: "1560"
   note: "East of the Andes of Quito the Spaniards found Baeza (1559), Archidona and other towns in the lands of the Quijos and Macas; Zamora had been founded in 1549."
   owners:
-    viceroyalty-of-peru: [EC-N, EC-S, EC-Z]
+    viceroyalty-of-peru: [EC-T~quijos, EC-S~macas, EC-Z~zamora]
 
 - date: "1561-03-31"
   note: "Juan Maldonado founds San Cristóbal in Táchira for the New Kingdom of Granada."
@@ -347,7 +347,7 @@
 - date: "1563-08-29"
   note: "Philip II creates the Audiencia of Quito under the Viceroyalty of Peru; it receives the governorate of Popayán, with Cali, Pasto and the upper Cauca valley, as well as the Putumayo, where Mocoa is founded in the 1560s."
   owners:
-    viceroyalty-of-peru: [CO-VAC, "COL+99?", CO-CAU, CO-NAR, CO-RIS, CO-QUI, CO-PUT]
+    viceroyalty-of-peru: [CO-VAC, "COL+99?", CO-CAU, CO-NAR, CO-RIS, CO-QUI, CO-PUT~mocoa]
 
 - date: "1567-07-25"
   note: "Diego de Losada founds Santiago de León de Caracas after defeating Guaicaipuro and the peoples of the valley; Caracas becomes the capital of the Province of Venezuela in 1578."
@@ -357,7 +357,7 @@
 - date: "1574"
   note: "Pedro Maldonado refounds Maracaibo on the strait of its lake, after Ambrosius Ehinger’s first settlement of 1529 had been abandoned."
   owners:
-    venezuela: [VE-V]
+    venezuela: [VE-V!]
 
 - date: "1577"
   note: "Barinas is founded on the edge of the llanos by settlers from Mérida."
@@ -372,7 +372,7 @@
 - date: "1588"
   note: "Santiago de las Atalayas is founded on the llanos of Casanare, after San Juan de los Llanos (1555) on the plains of Meta; Jesuit missions later spread across the plains to Arauca."
   owners:
-    new-granada: [CO-MET, CO-CAS, CO-ARA]
+    new-granada: [CO-MET~llanos, CO-CAS~llanos, CO-ARA~llanos]
 
 - date: "1591"
   note: "Alanje is founded on the plains of Chiriquí, the westernmost Spanish town of Panama; David follows in 1602."
@@ -392,7 +392,7 @@
 - date: "1595-12-21"
   note: "Antonio de Berrío founds Santo Tomé de Guayana near the mouth of the Caroní, the Spanish post on the lower Orinoco. The province of Guayana is governed with Trinidad at first and with New Andalusia from 1731 to 1762."
   owners:
-    nueva-andalucia: [VE-F, VE-Y]
+    nueva-andalucia: [VE-F~guayana]
 
 - date: "1599"
   note: "The maroon leaders of Esmeraldas, descendants of Africans shipwrecked in the 1550s, visit Quito and submit to the Audiencia, bringing the coast of Esmeraldas under nominal Spanish rule."
@@ -402,12 +402,12 @@
 - date: "1616"
   note: "Dutch traders from Zeeland build the fort of Kyk-over-al where the Cuyuni and Mazaruni join the Essequibo: the colony of Essequibo, run by the Dutch West India Company from 1621."
   owners:
-    dutch-guiana: [GY-PM, GY-CU, GY-DE]
+    dutch-guiana: [GY-PM~essequibo, GY-CU, GY-DE]
 
 - date: "1627"
   note: "Abraham van Peere of Vlissingen founds the colony of Berbice on the Berbice river."
   owners:
-    dutch-guiana: [GY-MA, GY-ES]
+    dutch-guiana: [GY-MA~berbice, GY-ES]
 
 - date: "1631"
   note: "English Puritans of the Providence Island Company settle Providencia and San Andrés."
@@ -422,7 +422,7 @@
 - date: "1638"
   note: "Jesuits from Quito begin the missions of Mainas along the Napo, the Pastaza and the Marañón, the main Spanish presence in the Amazon lowlands."
   owners:
-    viceroyalty-of-peru: [EC-Y, EC-D, EC-U]
+    viceroyalty-of-peru: [EC-Y~napo, EC-D~napo, EC-U~napo]
 
 - date: "1641-05"
   note: "A Spanish fleet from Cartagena under Francisco Díaz Pimienta takes Providence Island and deports its English colonists. The islands are later left to buccaneers and, in the 1700s, to settlers from Jamaica."
@@ -447,7 +447,7 @@
 - date: "1664-05"
   note: "Antoine Lefèbvre de La Barre retakes Cayenne from its Dutch settlers for the French West India Company: the lasting French colony of Guiana, after failed French attempts in 1643 and 1652."
   owners:
-    french-guiana: [FR-GF]
+    french-guiana: [FR-GF~coast]
 
 - date: "1665"
   note: "In the second half of the 1600s Spanish miners open the gold mines of Cana in the Darién, worked with enslaved Africans under the Audiencia of Panama."
@@ -467,7 +467,7 @@
 - date: "1676"
   note: "The Crown joins Maracaibo to the province of Mérida, governed from the New Kingdom of Granada."
   owners:
-    new-granada: [VE-V]
+    new-granada: [VE-V!]
 
 - date: "1678"
   note: "Capuchin missionaries found San Carlos in Cojedes."
@@ -492,22 +492,27 @@
 - date: "1717-05-27"
   note: "Philip V creates the Viceroyalty of New Granada, taking the New Kingdom of Granada, Venezuela, Quito and Panama from the Viceroyalty of Peru."
   owners:
-    new-granada: [EC-A, EC-B, EC-C, EC-D, EC-E, EC-F, EC-G, EC-H, EC-I, EC-L, EC-M, EC-N, EC-O, EC-P, EC-R, EC-S, EC-SD, EC-SE, EC-T, EC-U, EC-X, EC-Y, EC-Z, CO-VAC, "COL+99?", CO-CAU, CO-NAR, CO-RIS, CO-QUI, CO-PUT, PA-2, PA-3, PA-4, PA-5, PA-6, PA-7, PA-8, PA-9, PA-EM, PA-NB]
+    new-granada: [EC-A, EC-B, EC-C, EC-D~napo, EC-E, EC-F, EC-G, EC-H, EC-I, EC-L, EC-M, EC-N, EC-O, EC-P, EC-R, EC-S~macas, EC-SD, EC-SE, EC-T~quijos, EC-U~napo, EC-X, EC-Y~napo, EC-Z~zamora, CO-VAC, "COL+99?", CO-CAU, CO-NAR, CO-RIS, CO-QUI, CO-PUT~mocoa, PA-2, PA-3, PA-4, PA-5, PA-6, PA-7, PA-8, PA-9, PA-EM, PA-NB]
 
 - date: "1723-11-05"
   note: "The Viceroyalty of New Granada is suppressed for its cost; Quito, Popayán and Panama return to the Viceroyalty of Peru."
   owners:
-    viceroyalty-of-peru: [EC-A, EC-B, EC-C, EC-D, EC-E, EC-F, EC-G, EC-H, EC-I, EC-L, EC-M, EC-N, EC-O, EC-P, EC-R, EC-S, EC-SD, EC-SE, EC-T, EC-U, EC-X, EC-Y, EC-Z, CO-VAC, "COL+99?", CO-CAU, CO-NAR, CO-RIS, CO-QUI, CO-PUT, PA-2, PA-3, PA-4, PA-5, PA-6, PA-7, PA-8, PA-9, PA-EM, PA-NB]
+    viceroyalty-of-peru: [EC-A, EC-B, EC-C, EC-D~napo, EC-E, EC-F, EC-G, EC-H, EC-I, EC-L, EC-M, EC-N, EC-O, EC-P, EC-R, EC-S~macas, EC-SD, EC-SE, EC-T~quijos, EC-U~napo, EC-X, EC-Y~napo, EC-Z~zamora, CO-VAC, "COL+99?", CO-CAU, CO-NAR, CO-RIS, CO-QUI, CO-PUT~mocoa, PA-2, PA-3, PA-4, PA-5, PA-6, PA-7, PA-8, PA-9, PA-EM, PA-NB]
 
 - date: "1724"
   note: "Calabozo is founded in the central llanos of Guárico."
   owners:
     venezuela: [VE-J]
 
+- date: "1724"
+  note: "Catalan Capuchins found their first missions in the valley of the Caroní; by the 1790s some thirty mission towns, with Upata and Guasipati, cover the land between the Orinoco and the Cuyuni."
+  owners:
+    nueva-andalucia: [VE-F~caroni]
+
 - date: "1739-08-20"
   note: "The Viceroyalty of New Granada is restored for good, with its capital at Bogotá; Quito, with Popayán, and Panama pass to it from Peru."
   owners:
-    new-granada: [EC-A, EC-B, EC-C, EC-D, EC-E, EC-F, EC-G, EC-H, EC-I, EC-L, EC-M, EC-N, EC-O, EC-P, EC-R, EC-S, EC-SD, EC-SE, EC-T, EC-U, EC-X, EC-Y, EC-Z, CO-VAC, "COL+99?", CO-CAU, CO-NAR, CO-RIS, CO-QUI, CO-PUT, PA-2, PA-3, PA-4, PA-5, PA-6, PA-7, PA-8, PA-9, PA-EM, PA-NB]
+    new-granada: [EC-A, EC-B, EC-C, EC-D~napo, EC-E, EC-F, EC-G, EC-H, EC-I, EC-L, EC-M, EC-N, EC-O, EC-P, EC-R, EC-S~macas, EC-SD, EC-SE, EC-T~quijos, EC-U~napo, EC-X, EC-Y~napo, EC-Z~zamora, CO-VAC, "COL+99?", CO-CAU, CO-NAR, CO-RIS, CO-QUI, CO-PUT~mocoa, PA-2, PA-3, PA-4, PA-5, PA-6, PA-7, PA-8, PA-9, PA-EM, PA-NB]
 
 - date: "1742"
   note: "During the War of Jenkins’ Ear British troops from Jamaica fortify Port Royal on Roatán, in the Bay Islands."
@@ -517,7 +522,7 @@
 - date: "1746"
   note: "The Dutch open the Demerara river to planters, many of them British from the islands; Demerara, made a separate colony in 1745, gets its own commander in 1750."
   owners:
-    dutch-guiana: [GY-EB, GY-UT]
+    dutch-guiana: [GY-EB, GY-UT~demerara]
 
 - date: "1749"
   note: "Under the Peace of Aix-la-Chapelle the British garrison leaves Roatán, and the Bay Islands are left almost empty."
@@ -527,12 +532,17 @@
 - date: "1759"
   note: "The Spanish boundary expedition under José Solano founds San Fernando de Atabapo and San Carlos de Río Negro on the upper Orinoco and the Río Negro, to hold the frontier against Portuguese Brazil."
   owners:
-    nueva-andalucia: [VE-Z]
+    nueva-andalucia: [VE-Z~rivers]
+
+- date: "1764-05-22"
+  note: "Santo Tomé de Guayana is moved upriver to the narrows of the Orinoco as Angostura, later Ciudad Bolívar; the Orinoco is held up to Caicara."
+  owners:
+    nueva-andalucia: [VE-F~angostura]
 
 - date: "1777-09-08"
   note: "Charles III creates the Captaincy General of Venezuela, joining the provinces of Cumaná, Guayana, Maracaibo (with Mérida, Barinas and Táchira), Margarita and Trinidad to the Province of Venezuela under the governor in Caracas."
   owners:
-    venezuela: [VE-R, VE-B, VE-N, VE-F, VE-Y, VE-Z, VE-O, VE-V, VE-L, VE-S, VE-E]
+    venezuela: [VE-R, VE-B, VE-N, VE-F~angostura, VE-F~caroni, VE-F~guayana, VE-Z~rivers, VE-O, VE-V!, VE-L, VE-S, VE-E]
 
 - date: "1779-09-15"
   note: "When Spain joins the American War of Independence, Spanish forces from Bacalar take St George’s Caye and carry the Baymen off to Havana; the Belize settlement stays abandoned until the peace."
@@ -572,12 +582,12 @@
 - date: "1811-11-27"
   note: "Cartagena, Antioquia, Tunja, Pamplona, Neiva and other provinces form the United Provinces of New Granada by an act of federation. Cundinamarca refuses to join, and Santa Marta, Popayán, Pasto and Panama stay loyal to Spain."
   owners:
-    united-provinces-of-new-granada: [CO-BOL, CO-ATL, CO-SUC, CO-COR, CO-ANT, CO-CAL, CO-RIS, CO-QUI, CO-BOY, CO-SAN, CO-NSA, CO-HUI, CO-CAS, CO-MET, CO-ARA, CO-CHO, CO-VAC, "COL+99?"]
+    united-provinces-of-new-granada: [CO-BOL, CO-ATL, CO-SUC, CO-COR, CO-ANT, CO-CAL, CO-RIS, CO-QUI, CO-BOY, CO-SAN, CO-NSA, CO-HUI, CO-CAS~llanos, CO-MET~llanos, CO-ARA~llanos, CO-CHO, CO-VAC, "COL+99?"]
 
 - date: "1814-08-13"
   note: "In the Anglo-Dutch Convention of London the Netherlands cedes Demerara, Essequibo and Berbice, held by Britain since 1803, to Britain; the colonies are joined as British Guiana in 1831. Suriname is returned to the Dutch in 1816."
   owners:
-    british-guiana: [GY-PM, GY-CU, GY-DE, GY-MA, GY-ES, GY-EB, GY-UT]
+    british-guiana: [GY-PM~essequibo, GY-CU, GY-DE, GY-MA~berbice, GY-ES, GY-EB, GY-UT~demerara]
 
 - date: "1814-12-12"
   note: "Simón Bolívar, in the service of the United Provinces, takes Bogotá, and Cundinamarca joins the federation."
@@ -592,12 +602,12 @@
 - date: "1816-05-06"
   note: "Morillo’s troops enter Bogotá, and the United Provinces collapse; patriot guerrillas hold out only on the llanos of Casanare."
   owners:
-    new-granada: [CO-CUN, COL-1398, CO-TOL, CO-ANT, CO-CAL, CO-RIS, CO-QUI, CO-BOY, CO-SAN, CO-NSA, CO-HUI, CO-CAS, CO-MET, CO-ARA, CO-CHO, CO-VAC, "COL+99?"]
+    new-granada: [CO-CUN, COL-1398, CO-TOL, CO-ANT, CO-CAL, CO-RIS, CO-QUI, CO-BOY, CO-SAN, CO-NSA, CO-HUI, CO-CAS~llanos, CO-MET~llanos, CO-ARA~llanos, CO-CHO, CO-VAC, "COL+99?"]
 
 - date: "1819-12-17"
   note: "Four months after the patriot victory at Boyacá (7 August), the Congress of Angostura proclaims the Republic of Colombia, uniting New Granada and Venezuela: Gran Colombia. It holds central New Granada and, in Venezuela, Guayana, the Apure llanos and Margarita."
   owners:
-    gran-colombia: [CO-CUN, COL-1398, CO-BOY, CO-SAN, CO-NSA, CO-TOL, CO-HUI, CO-ANT, CO-CAL, CO-RIS, CO-QUI, CO-VAC, "COL+99?", CO-CHO, CO-MET, CO-CAS, CO-ARA, VE-F, VE-Y, VE-Z, VE-C, VE-O]
+    gran-colombia: [CO-CUN, COL-1398, CO-BOY, CO-SAN, CO-NSA, CO-TOL, CO-HUI, CO-ANT, CO-CAL, CO-RIS, CO-QUI, CO-VAC, "COL+99?", CO-CHO, CO-MET~llanos, CO-CAS~llanos, CO-ARA~llanos, VE-F~angostura, VE-F~caroni, VE-F~guayana, VE-Z~rivers, VE-C, VE-O]
 
 - date: "1820-10-09"
   note: "Guayaquil rises against Spain and forms the Free Province of Guayaquil under José Joaquín de Olmedo."
@@ -607,7 +617,7 @@
 - date: "1821-06-24"
   note: "Bolívar’s victory at Carabobo frees most of Venezuela; Caracas is taken five days later, though royalists hold Puerto Cabello until 1823 and retake Maracaibo in 1822–1823."
   owners:
-    gran-colombia: [VE-A, VE-B, VE-D, VE-E, VE-G, VE-H, VE-I, VE-J, VE-K, VE-L, VE-M, VE-N, VE-P, VE-R, VE-S, VE-T, VE-U, VE-V, VE-W, VE-X]
+    gran-colombia: [VE-A, VE-B, VE-D, VE-E, VE-G, VE-H, VE-I, VE-J, VE-K, VE-L, VE-M, VE-N, VE-P, VE-R, VE-S, VE-T, VE-U, VE-V!, VE-W, VE-X]
 
 - date: "1821-09-15"
   note: "In Guatemala City the leaders of the Captaincy General sign the Act of Independence from Spain and set up a provisional junta. Comayagua in Honduras and León in Nicaragua declare instead for union with Mexico."
@@ -622,7 +632,7 @@
 - date: "1821-10-10"
   note: "The royalist garrison of Cartagena surrenders to Mariano Montilla; with Santa Marta and Riohacha, taken in 1820, the Caribbean coast of New Granada joins Gran Colombia."
   owners:
-    gran-colombia: [CO-BOL, CO-ATL, CO-SUC, CO-COR, CO-MAG, CO-CES, CO-LAG]
+    gran-colombia: [CO-BOL, CO-ATL, CO-SUC, CO-COR, CO-MAG, CO-CES, CO-LAG!]
 
 - date: "1821-10-29"
   note: "Costa Rica declares its independence from Spain at Cartago; its town councils agree on a provisional government in the Pacto de Concordia (1 December). It nominally accepts union with Mexico in 1822 but governs itself."
@@ -643,12 +653,12 @@
 - date: "1822-05-24"
   note: "Antonio José de Sucre defeats the royalists on the slopes of Pichincha, and Quito, with the highlands and the Amazon lands of the Audiencia, joins Gran Colombia."
   owners:
-    gran-colombia: [EC-A, EC-B, EC-C, EC-D, EC-E, EC-F, EC-H, EC-I, EC-L, EC-N, EC-P, EC-S, EC-SD, EC-T, EC-U, EC-X, EC-Y, EC-Z]
+    gran-colombia: [EC-A, EC-B, EC-C, EC-D~napo, EC-E, EC-F, EC-H, EC-I, EC-L, EC-N, EC-P, EC-S~macas, EC-SD, EC-T~quijos, EC-U~napo, EC-X, EC-Y~napo, EC-Z~zamora]
 
 - date: "1822-06-08"
   note: "After the battles of Bomboná and Pichincha the royalist commander of Pasto capitulates, and Popayán, Pasto and the Putumayo pass to Gran Colombia; Pasto’s royalist guerrillas fight on until 1824."
   owners:
-    gran-colombia: [CO-NAR, CO-CAU, CO-PUT]
+    gran-colombia: [CO-NAR, CO-CAU, CO-PUT~mocoa]
 
 - date: "1822-06-23"
   note: "San Andrés and Providencia adhere to the Constitution of Cúcuta and join Gran Colombia."
@@ -684,17 +694,17 @@
 - date: "1830-01-13"
   note: "José Antonio Páez sets up a provisional government in Venezuela, which had broken away from Gran Colombia in November 1829; the Congress of Valencia, meeting from May, confirms the separation."
   owners:
-    venezuela: [VE-A, VE-B, VE-C, VE-D, VE-E, VE-F, VE-G, VE-H, VE-I, VE-J, VE-K, VE-L, VE-M, VE-N, VE-O, VE-P, VE-R, VE-S, VE-T, VE-U, VE-V, VE-W, VE-X, VE-Y, VE-Z]
+    venezuela: [VE-A, VE-B, VE-C, VE-D, VE-E, VE-F~angostura, VE-F~caroni, VE-F~guayana, VE-G, VE-H, VE-I, VE-J, VE-K, VE-L, VE-M, VE-N, VE-O, VE-P, VE-R, VE-S, VE-T, VE-U, VE-V!, VE-W, VE-X, VE-Z~rivers]
 
 - date: "1830-05-13"
   note: "An assembly in Quito separates the southern departments of Gran Colombia, which become the State of Ecuador under Juan José Flores. Its attempt to take Popayán and Pasto fails, and the Treaty of Pasto (8 December 1832) fixes the border on the Carchi."
   owners:
-    ecuador: [EC-A, EC-B, EC-C, EC-D, EC-E, EC-F, EC-G, EC-H, EC-I, EC-L, EC-M, EC-N, EC-O, EC-P, EC-R, EC-S, EC-SD, EC-SE, EC-T, EC-U, EC-X, EC-Y, EC-Z]
+    ecuador: [EC-A, EC-B, EC-C, EC-D~napo, EC-E, EC-F, EC-G, EC-H, EC-I, EC-L, EC-M, EC-N, EC-O, EC-P, EC-R, EC-S~macas, EC-SD, EC-SE, EC-T~quijos, EC-U~napo, EC-X, EC-Y~napo, EC-Z~zamora]
 
 - date: "1831-11-17"
   note: "After Gran Colombia breaks up, a convention in Bogotá constitutes the central departments, with Panama, as the State of New Granada (the Republic of New Granada from 1832)."
   owners:
-    colombia: [CO-ANT, CO-ARA, CO-ATL, CO-BOL, CO-BOY, CO-CAL, CO-CAS, CO-CAU, CO-CES, CO-CHO, CO-COR, CO-CUN, COL-1398, CO-HUI, CO-LAG, CO-MAG, CO-MET, CO-NAR, CO-NSA, CO-PUT, CO-QUI, CO-RIS, CO-SAN, CO-SAP, CO-SUC, CO-TOL, CO-VAC, "COL+99?", PA-1, PA-2, PA-3, PA-4, PA-5, PA-6, PA-7, PA-8, PA-9, PA-EM, PA-NB]
+    colombia: [CO-ANT, CO-ARA~llanos, CO-ATL, CO-BOL, CO-BOY, CO-CAL, CO-CAS~llanos, CO-CAU, CO-CES, CO-CHO, CO-COR, CO-CUN, COL-1398, CO-HUI, CO-LAG!, CO-MAG, CO-MET~llanos, CO-NAR, CO-NSA, CO-PUT~mocoa, CO-QUI, CO-RIS, CO-SAN, CO-SAP, CO-SUC, CO-TOL, CO-VAC, "COL+99?", PA-1, PA-2, PA-3, PA-4, PA-5, PA-6, PA-7, PA-8, PA-9, PA-EM, PA-NB]
 
 - date: "1832-02-12"
   note: "Ecuador takes possession of the Galápagos Islands."
@@ -751,6 +761,11 @@
   owners:
     mexico: [MX-CHP~soconusco]
 
+- date: "1848"
+  note: "Tucupita is founded on a channel of the Orinoco delta."
+  owners:
+    venezuela: [VE-Y~tucupita]
+
 - date: "1852"
   note: "Britain proclaims the Colony of the Bay Islands, where settlers from the Cayman Islands had lived since the 1830s, under the governor of Jamaica."
   owners:
@@ -788,14 +803,14 @@
     peru: [CO-AMA~leticia]
 
 - date: "1891-03-16"
-  note: "The Queen Regent of Spain’s award fixes the border between Colombia and Venezuela, leaving the lands west of the Orinoco and the Atabapo, Vichada and Guainía, to Colombia."
+  note: "The Queen Regent of Spain’s award fixes the border between Colombia and Venezuela, leaving the lands west of the Orinoco and the Atabapo, Vichada and Guainía, to Colombia. With the border agreed, La Guajira and the llanos of Arauca, Casanare and Meta in Colombia, and Zulia and Amazonas in Venezuela, are shown whole from now on, though the Wayuu still hold the Guajira peninsula and the Sikuani, Piaroa and Yanomami much of the llanos and the forests."
   owners:
-    colombia: [CO-VID, CO-GUA]
+    colombia: [CO-VID, CO-GUA, CO-ARA, CO-CAS, CO-MET, CO-LAG]
+    venezuela: [VE-V, VE-Z]
 
 - date: "1891-05-25"
   note: "Tsar Alexander III, arbitrating between the Netherlands and France, makes the Lawa the border of Suriname and French Guiana, fixing the Dutch claim to the interior, home to Maroon and Indigenous peoples."
-  owners:
-    dutch-guiana: [SR-SI]
+  owners: {}
 
 - date: "1894-11-20"
   note: "After Nicaraguan troops occupied Bluefields in February, a Miskito convention accepts the reincorporation of the Mosquito Reserve into Nicaragua as the department of Zelaya."
@@ -803,9 +818,15 @@
     nicaragua: [NI-AN, NI-AS]
 
 - date: "1899-10-03"
-  note: "The arbitral tribunal in Paris settles the boundary between Venezuela and British Guiana, giving Britain most of the disputed land west of the Essequibo, including the Barima and Waini coast, while Venezuela keeps the mouth of the Orinoco. Venezuela has disputed the award since 1962; the Essequibo stays under Guyana."
+  note: "The arbitral tribunal in Paris settles the boundary between Venezuela and British Guiana, giving Britain most of the disputed land west of the Essequibo, including the Barima and Waini coast, while Venezuela keeps the mouth of the Orinoco. Venezuela has disputed the award since 1962; the Essequibo stays under Guyana. With the border agreed, Venezuelan Guayana and the delta, and the Essequibo country of British Guiana, are shown whole from now on."
   owners:
-    british-guiana: [GY-BA]
+    british-guiana: [GY-BA, GY-PM]
+    venezuela: [VE-F, VE-Y]
+
+- date: "1900-12-01"
+  note: "The Swiss Federal Council, arbitrating between France and Brazil, makes the Oyapock the border of French Guiana and gives the disputed land between the Oyapock and the Araguari to Brazil. With its borders agreed, French Guiana is shown whole from now on, though its interior is still Wayana, Teko, Wayampi and Maroon land."
+  owners:
+    french-guiana: [FR-GF]
 
 - date: "1903-11-03"
   note: "Panama declares its independence from Colombia with the backing of the United States, whose warships prevent Colombian troops from landing. Panama also administers the Coto region on the Pacific side of its disputed border with Costa Rica, settled from Chiriquí, although the Loubet award of 1900 had placed it in Costa Rica."
@@ -818,9 +839,9 @@
     panama-canal-zone: [PA-3~canalzone, PA-8~canalzone]
 
 - date: "1904-06-06"
-  note: "King Victor Emmanuel III of Italy, arbitrating the Pirara dispute, divides the disputed land between British Guiana and Brazil, and the British colony’s southern interior, the Rupununi, is settled."
+  note: "King Victor Emmanuel III of Italy, arbitrating the Pirara dispute, divides the disputed land between British Guiana and Brazil, and the British colony’s southern interior, the Rupununi, is settled. With its border with Brazil agreed, the interior of British Guiana is shown whole from now on."
   owners:
-    british-guiana: [GY-PT, GY-UD]
+    british-guiana: [GY-PT, GY-UD, GY-MA, GY-UT]
     brazil: [BR-RR]
 
 - date: "1907-04-24"
@@ -839,10 +860,21 @@
   owners:
     costa-rica: [CR-P~coto]
 
+- date: "1922-03-24"
+  note: "Colombia and Peru sign the Salomón–Lozano Treaty, making the Putumayo their border and giving Colombia the Leticia trapezium on the Amazon; Peru ratifies it in 1927 and hands over Leticia in 1930. With its borders with Ecuador (1916) and Peru agreed, Putumayo is shown whole from now on."
+  owners:
+    colombia: [CO-PUT]
+
 - date: "1930-08-17"
   note: "Peru hands over Leticia and the lands between the Putumayo and the Caquetá to Colombia under the Salomón–Lozano Treaty of 1922. Peruvian irregulars seize Leticia in 1932, but it is returned in 1934 after the Colombia–Peru war."
   owners:
     colombia: [CO-AMA]
+
+- date: "1942-01-29"
+  note: "The Rio Protocol ends the war of 1941 between Ecuador and Peru: Ecuador gives up its claim to the Amazon lowlands south of the Putumayo and the Napo, and the border is drawn from the Pacific to the Putumayo. With the border agreed, the Amazon lands of both countries are shown whole from now on, though the Shuar, Achuar, Waorani, Kichwa, Awajún and many other peoples still hold much of them."
+  owners:
+    ecuador: [EC-T, EC-S, EC-Z, EC-Y, EC-D, EC-U]
+    peru: [PE-LOR, PE-AMA, PE-SAM]
 
 - date: "1946-03-19"
   note: "French Guiana becomes an overseas department of France."

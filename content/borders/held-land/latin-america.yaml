@@ -560,3 +560,165 @@
   points:
     - [-59.84, -22.38, 35]
     - [-60.03, -22.35, 30]
+
+# ---- Peru
+
+# Maynas: San Francisco de Borja on the Marañón (1619); the Jesuit missions
+# along the Marañón, the lower Huallaga and the upper Amazon (1638–1760s).
+- name: borja
+  points:
+    - [-77.55, -4.47, 30]
+- name: maynas
+  km: 20
+  points:
+    - [-75.67, -5.23, 25]
+    - [-76.28, -5.29, 25]
+    - [-71.85, -3.32, 20]
+  rivers:
+    - {name: Marañón, lon: [-77.6, -73.4]}
+    - {name: Huallaga, lat: [-6.0, -5.0]}
+    - {name: Amazonas, lon: [-73.5, -71.5]}
+# Iquitos, Peru's river base (1864), and the Amazon to the Brazilian border.
+- name: iquitos
+  km: 20
+  points:
+    - [-73.25, -3.75, 30]
+  rivers:
+    - {name: Amazonas, lon: [-71.5, -69.95]}
+# The rubber rivers of Loreto and Ucayali: the Ucayali with Pucallpa (1888)
+# and the old Franciscan missions, and the lower Napo.
+- name: ucayali
+  km: 20
+  points:
+    - [-74.55, -8.38, 30]
+    - [-75.13, -6.73, 20]
+  rivers:
+    - {name: Ucayali, lat: [-9.0, -4.5]}
+    - {name: Napo, lon: [-75.0, -73.1], km: 15}
+# Puerto Maldonado (1902) on the Madre de Dios.
+- name: maldonado
+  km: 20
+  points:
+    - [-69.19, -12.6, 35]
+  rivers:
+    - {name: Madre de Dios, lon: [-70.6, -68.66]}
+# The Chachapoya highlands, conquered by the Inca about 1475.
+- name: chachapoyas
+  rings:
+    - [[-78.3, -5.6], [-77.6, -5.7], [-77.3, -6.3], [-77.6, -7.0], [-78.2, -6.9], [-78.5, -6.2]]
+# Moyobamba and Lamas (1540s), and the Huallaga valley from Tarapoto (1782).
+- name: moyobamba
+  km: 25
+  points:
+    - [-76.97, -6.03, 35]
+    - [-76.52, -6.42, 25]
+- name: huallaga
+  km: 20
+  points:
+    - [-76.36, -6.49, 25]
+  rivers:
+    - {name: Huallaga, lat: [-8.3, -6.0]}
+
+# ---- Ecuador
+
+# The Spanish towns east of the Andes: Baeza, Archidona and Tena in Quijos,
+# Macas, and Zamora and Valladolid in the south (1549–1575).
+- name: quijos
+  km: 25
+  lines:
+    - path: [[-77.88, -0.46], [-77.8, -0.91], [-77.81, -0.99]]
+- name: macas
+  points:
+    - [-78.12, -2.31, 30]
+- name: zamora
+  km: 20
+  points:
+    - [-78.95, -4.07, 30]
+    - [-79.13, -4.55, 25]
+    - [-79.13, -4.87, 20]
+# The Jesuit missions of Mainas on the Napo, and Canelos on the Bobonaza.
+- name: napo
+  km: 20
+  points:
+    - [-77.53, -1.58, 25]
+  rivers:
+    - {name: Napo, lon: [-77.2, -75.4]}
+
+# ---- Colombia and Venezuela
+
+# The Guajira peninsula, held by the Wayuu: land not held by either state
+# until their border was agreed (1891).
+- name: guajira
+  rings:
+    - [[-72.6, 11.25], [-72.2, 11.0], [-71.75, 10.8], [-71.55, 11.0], [-71.3, 11.85], [-71.6, 12.6], [-72.3, 12.5], [-72.9, 11.8]]
+# The towns of the llanos along the foot of the Andes, from Tame and Pore to
+# San Martín and San Juan de los Llanos (1555–1660s).
+- name: llanos
+  km: 40
+  lines:
+    - path: [[-71.73, 6.46], [-71.99, 5.72], [-72.4, 5.1], [-73.35, 4.5], [-73.63, 4.14], [-73.7, 3.7], [-73.88, 3.37]]
+# Mocoa and the valley of Sibundoy (1563).
+- name: mocoa
+  km: 20
+  points:
+    - [-76.65, 1.15, 25]
+    - [-76.92, 1.2, 20]
+# Guayana: Santo Tomé near the mouth of the Caroní (1595) and the shore of the
+# lower Orinoco; the Capuchin missions of the Caroní (1724); Angostura (1764)
+# and the Orinoco up to Caicara.
+- name: guayana
+  km: 20
+  points:
+    - [-62.65, 8.3, 30]
+  rivers:
+    - {name: Orinoco, lon: [-63.6, -62.2]}
+- name: caroni
+  rings:
+    - [[-63.2, 8.2], [-62.0, 8.4], [-61.3, 8.0], [-61.4, 7.2], [-62.2, 6.9], [-63.0, 7.3]]
+- name: angostura
+  km: 25
+  points:
+    - [-63.55, 8.12, 30]
+  rivers:
+    - {name: Orinoco, lon: [-66.4, -63.6]}
+# Tucupita in the delta (1848).
+- name: tucupita
+  points:
+    - [-62.05, 9.06, 25]
+# The posts of the boundary expedition on the upper Orinoco, the Casiquiare and
+# the Río Negro: San Fernando de Atabapo, Esmeralda, San Carlos (1759–1760s).
+- name: alto orinoco
+  km: 20
+  rivers:
+    - {name: Orinoco, lon: [-68.0, -65.3], lat: [2.5, 6.4]}
+    - {name: Casiquiare}
+    - {name: Negro, lat: [0.9, 2.9], lon: [-68.1, -66.4]}
+
+# ---- The Guianas
+
+# Essequibo: the fort of Kyk-over-al where the Cuyuni and the Mazaruni join the
+# Essequibo (1616).
+- name: kykoveral
+  km: 20
+  points:
+    - [-58.67, 6.38, 30]
+  rivers:
+    - {name: Essequibo, lat: [6.0, 6.9]}
+# Berbice: the river and its plantations, Fort Nassau and New Amsterdam (1627).
+- name: berbice
+  km: 20
+  lines:
+    - path: [[-57.52, 6.25], [-57.6, 5.9], [-57.75, 5.5], [-57.95, 5.15]]
+    - path: [[-57.52, 6.25], [-57.2, 6.0], [-57.1, 5.85]]
+# The plantations up the Demerara (1746).
+- name: demerara
+  km: 15
+  lines:
+    - path: [[-58.17, 6.8], [-58.2, 6.4], [-58.3, 6.0], [-58.3, 5.8]]
+# French Guiana: Cayenne and the coast from Mana to the Oyapock (1664).
+- name: cayenne
+  km: 25
+  points:
+    - [-52.33, 4.92, 30]
+  lines:
+    - path: [[-53.78, 5.73], [-53.2, 5.5], [-52.65, 5.16], [-52.33, 4.92], [-51.9, 4.5], [-51.65, 4.2]]

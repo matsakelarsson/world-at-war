@@ -41,7 +41,7 @@
   owners:
     wari: [PE-AYA, PE-HUV, PE-APU, PE-CUS, PE-JUN, PE-LIM, PER-587, PE-CAL, PE-ICA, PE-ARE]
     tiwanaku: [PE-PUN, PE-MOQ, BO-L, BO-O, BO-C]
-    chachapoyas: [PE-AMA]
+    chachapoyas: [PE-AMA~chachapoyas]
     none: [PE-ANC, PE-CAJ, PE-HUC, PE-LAL, PE-LAM, PE-LOR, PE-MDD, PE-PAS, PE-PIU, PE-SAM, PE-TAC, PE-TUM, PE-UCA, BO-B, BO-H, BO-N, BO-P, BO-S, BO-T, CL-AP, CL-TA, CL-AN, CL-AT, CL-CO, CL-VS!, CL-RM, CL-LI, CL-ML, CL-NB, CL-BI, CL-AR, CL-LR, CL-LL, CL-AI, CL-MA, AR-A, AR-B, AR-C, AR-D, AR-E, AR-F, AR-G, AR-H, AR-J, AR-K, AR-L, AR-M, AR-N, AR-P, AR-Q, AR-R, AR-S, AR-T, AR-U, AR-V, AR-W, AR-X, AR-Y, AR-Z, PY-ASU, PY-1, PY-2, PY-3, PY-4, PY-5, PY-6, PY-7, PY-8, PY-9, PY-10, PY-11, PY-12, PY-13, PY-14, PY-15, PY-16, PY-19, UY-AR, UY-CA, UY-CL, UY-CO, UY-DU, UY-FD, UY-FS, UY-LA, UY-MA, UY-MO, UY-PA, UY-RN, UY-RO, UY-RV, UY-SA, UY-SJ, UY-SO, UY-TA, UY-TT, BR-AC, BR-AL, BR-AM, BR-AP, BR-BA, BR-CE, BR-DF, BR-ES, BR-GO, BR-MA, BR-MG, BR-MS, BR-MT, BR-PA, BR-PB, BR-PE, BR-PI, BR-PR, BR-RJ, BR-RN, BR-RO, BR-RR, BR-RS, BR-SC, BR-SE, BR-SP, BR-TO, FLK-5152, "SGS+00?"]
 
 - date: "0900"
@@ -95,7 +95,7 @@
 - date: "1475"
   note: "About 1475 Topa Inca conquers the Chachapoya, and the kingdom of Chincha accepts Inca rule; its lord keeps a place of honour at the Inca court."
   owners:
-    inca-empire: [PE-AMA, PE-ICA]
+    inca-empire: [PE-AMA~chachapoyas, PE-ICA]
 
 - date: "1485"
   note: "In the 1480s Topa Inca’s armies conquer north-west Argentina as far as Mendoza and central Chile as far as the Maule, where the Mapuche halt them. Huayna Capac, his son, later adds fortresses on the eastern frontier against the Chiriguanos."
@@ -120,7 +120,7 @@
 - date: "1533-11-15"
   note: "Pizarro enters Cusco and installs Manco Inca as a puppet ruler, and the provinces of the Inca Empire in Peru and on the altiplano pass to Spain; Lima is founded in 1535 and La Plata (Sucre) in 1538. Inca rule over Chile, north-west Argentina and Tarija collapses, and their peoples are left without a state."
   owners:
-    viceroyalty-of-peru: [PE-CUS, PE-APU, PE-AYA, PE-HUV, PE-JUN, PE-PAS, PE-HUC, PE-ANC, PE-LIM, PER-587, PE-CAL, PE-ICA, PE-AMA, PE-ARE, PE-MOQ, PE-TAC, PE-PUN, CL-AP, CL-TA, BO-L!, BO-O, BO-P, BO-H!, BO-C!]
+    viceroyalty-of-peru: [PE-CUS, PE-APU, PE-AYA, PE-HUV, PE-JUN, PE-PAS, PE-HUC, PE-ANC, PE-LIM, PER-587, PE-CAL, PE-ICA, PE-AMA~chachapoyas, PE-ARE, PE-MOQ, PE-TAC, PE-PUN, CL-AP, CL-TA, BO-L!, BO-O, BO-P, BO-H!, BO-C!]
     none: [BO-T, CL-AN, CL-AT, CL-CO, CL-VS!, CL-RM, CL-LI, CL-ML, AR-Y, AR-A, AR-T, AR-K, AR-F, AR-J, AR-M]
 
 - date: "1535"
@@ -136,7 +136,7 @@
 - date: "1540"
   note: "Spaniards found Moyobamba on the edge of the Amazon forest, and Arequipa in the south."
   owners:
-    viceroyalty-of-peru: [PE-SAM]
+    viceroyalty-of-peru: [PE-SAM~moyobamba]
 
 - date: "1541-02-12"
   note: "Pedro de Valdivia founds Santiago, the capital of the Spanish governorate of Chile, whose lands stretch south to the Maule."
@@ -326,7 +326,7 @@
 - date: "1619"
   note: "Diego Vaca de Vega founds San Francisco de Borja on the Marañón, the beginning of the government of Maynas under the Audiencia of Quito; Jesuit missions spread along the rivers from 1638."
   owners:
-    viceroyalty-of-peru: [PE-LOR]
+    viceroyalty-of-peru: [PE-LOR~borja]
 
 - date: "1621-06-13"
   note: "Portugal separates the north coast from the State of Brazil as the State of Maranhão, governed from São Luís and answering directly to Lisbon."
@@ -404,6 +404,11 @@
   note: "Cattle ranches, led by the Garcia d’Ávila family of the Casa da Torre, spread from the Recôncavo up the São Francisco into the backlands of Bahia."
   owners:
     brazil: [BR-BA~sertao]
+
+- date: "1650"
+  note: "By about 1650 the Jesuit missions of Maynas, begun from Borja in 1638, line the Marañón and the lower Huallaga; under Samuel Fritz they reach the Omagua on the Amazon in the 1690s."
+  owners:
+    viceroyalty-of-peru: [PE-LOR~maynas]
 
 - date: "1654-01-26"
   note: "Besieged in Recife, the Dutch capitulate at Taborda and leave Brazil; the Dutch Republic recognises the loss in the Treaty of The Hague in 1661. Ceará returns to the State of Maranhão."
@@ -554,7 +559,7 @@
 - date: "1739-08-20"
   note: "The Viceroyalty of New Granada is created, and the Audiencia of Quito with its government of Maynas passes to it from Peru."
   owners:
-    new-granada: [PE-LOR]
+    new-granada: [PE-LOR~borja, PE-LOR~maynas]
 
 - date: "1740-09-17"
   note: "A royal decree places the plaza of Valdivia under the Captaincy General of Chile."
@@ -680,6 +685,11 @@
   owners:
     rio-de-la-plata: [AR-B!]
 
+- date: "1782-08-20"
+  note: "Tarapoto is founded in the Huallaga valley, which is settled from Lamas and Moyobamba."
+  owners:
+    viceroyalty-of-peru: [PE-SAM~huallaga]
+
 - date: "1783"
   note: "Tomás de Rocamora founds Gualeguay, Gualeguaychú and Concepción del Uruguay and brings the ranches of Entre Ríos under the viceroyalty."
   owners:
@@ -738,7 +748,7 @@
 - date: "1802-07-15"
   note: "A royal decree returns the government of Maynas, on the upper Amazon, from New Granada to the Viceroyalty of Peru."
   owners:
-    viceroyalty-of-peru: [PE-LOR]
+    viceroyalty-of-peru: [PE-LOR~borja, PE-LOR~maynas]
 
 - date: "1805-04-02"
   note: "Fort San Rafael del Diamante is built in the south of Mendoza, after a peace with the Pehuenche."
@@ -793,7 +803,7 @@
 - date: "1821-07-28"
   note: "José de San Martín proclaims the independence of Peru in Lima, which the viceroy has abandoned. The north, which declared for independence in 1820–1821, and Maynas join the new state; the viceroy holds the southern highlands from Cusco."
   owners:
-    peru: [PE-LIM, PER-587, PE-CAL, PE-LAL, PE-LAM, PE-PIU, PE-TUM, PE-CAJ, PE-AMA, PE-SAM, PE-LOR, PE-ANC]
+    peru: [PE-LIM, PER-587, PE-CAL, PE-LAL, PE-LAM, PE-PIU, PE-TUM, PE-CAJ, PE-AMA~chachapoyas, PE-SAM~huallaga, PE-SAM~moyobamba, PE-LOR~borja, PE-LOR~maynas, PE-ANC]
 
 - date: "1823-04-04"
   note: "Governor Martín Rodríguez founds Fuerte Independencia, later Tandil, beyond the Salado; ranches spread over the south-east of Buenos Aires, where Dolores was founded in 1817."
@@ -857,12 +867,12 @@
 - date: "1836-10-28"
   note: "Andrés de Santa Cruz, president of Bolivia, unites Bolivia with the North and South Peruvian states he created after intervening in Peru’s civil war: the Peru–Bolivian Confederation, with himself as Supreme Protector."
   owners:
-    peru-bolivian-confederation: [PE-LIM, PER-587, PE-CAL, PE-LAL, PE-LAM, PE-PIU, PE-TUM, PE-CAJ, PE-AMA, PE-SAM, PE-LOR, PE-ANC, PE-JUN, PE-PAS, PE-HUC, PE-CUS, PE-APU, PE-AYA, PE-HUV, PE-ICA, PE-ARE, PE-MOQ, PE-TAC, PE-PUN, CL-AP, CL-TA, BO-L!, BO-L~north~apolobamba, BO-O, BO-P, BO-H!, BO-C!, BO-S~chiquitos, BO-S~santacruz, BO-B~moxos, BO-T!, CL-AN, AR-A~puna, AR-Y~puna, AR-K~puna]
+    peru-bolivian-confederation: [PE-LIM, PER-587, PE-CAL, PE-LAL, PE-LAM, PE-PIU, PE-TUM, PE-CAJ, PE-AMA~chachapoyas, PE-SAM~huallaga, PE-SAM~moyobamba, PE-LOR~borja, PE-LOR~maynas, PE-ANC, PE-JUN, PE-PAS, PE-HUC, PE-CUS, PE-APU, PE-AYA, PE-HUV, PE-ICA, PE-ARE, PE-MOQ, PE-TAC, PE-PUN, CL-AP, CL-TA, BO-L!, BO-L~north~apolobamba, BO-O, BO-P, BO-H!, BO-C!, BO-S~chiquitos, BO-S~santacruz, BO-B~moxos, BO-T!, CL-AN, AR-A~puna, AR-Y~puna, AR-K~puna]
 
 - date: "1839-08-25"
   note: "After a Chilean and Peruvian army defeats Santa Cruz at Yungay in January, the Confederation is dissolved, and Peru and Bolivia become separate republics again."
   owners:
-    peru: [PE-LIM, PER-587, PE-CAL, PE-LAL, PE-LAM, PE-PIU, PE-TUM, PE-CAJ, PE-AMA, PE-SAM, PE-LOR, PE-ANC, PE-JUN, PE-PAS, PE-HUC, PE-CUS, PE-APU, PE-AYA, PE-HUV, PE-ICA, PE-ARE, PE-MOQ, PE-TAC, PE-PUN, CL-AP, CL-TA]
+    peru: [PE-LIM, PER-587, PE-CAL, PE-LAL, PE-LAM, PE-PIU, PE-TUM, PE-CAJ, PE-AMA~chachapoyas, PE-SAM~huallaga, PE-SAM~moyobamba, PE-LOR~borja, PE-LOR~maynas, PE-ANC, PE-JUN, PE-PAS, PE-HUC, PE-CUS, PE-APU, PE-AYA, PE-HUV, PE-ICA, PE-ARE, PE-MOQ, PE-TAC, PE-PUN, CL-AP, CL-TA]
     bolivia: [BO-L!, BO-L~north~apolobamba, BO-O, BO-P, BO-H!, BO-C!, BO-S~chiquitos, BO-S~santacruz, BO-B~moxos, BO-T!, CL-AN, AR-A~puna, AR-Y~puna, AR-K~puna]
 
 - date: "1843-09-21"
@@ -914,6 +924,11 @@
   note: "Chile begins the occupation of Araucanía: Cornelio Saavedra pushes the frontier south of the Biobío to the Malleco, refounds Angol and founds Lebu on the coast of Arauco."
   owners:
     chile: [CL-BI~arauco, CL-AR~malleco]
+
+- date: "1864-01-05"
+  note: "Peru makes Iquitos, a mission village on the Amazon, its river base, with a naval yard and steamers; Peruvian posts line the Amazon to the Brazilian border."
+  owners:
+    peru: [PE-LOR~iquitos]
 
 - date: "1865-07-28"
   note: "Welsh settlers land at Puerto Madryn and found a colony in the Chubut valley under Argentine sovereignty."
@@ -1029,7 +1044,7 @@
 - date: "1888-10-13"
   note: "Settlers led by Eduardo del Águila Tello found Pucallpa on the Ucayali, on the site of a Franciscan mission among the Shipibo, as the rubber boom draws Peruvians into the Amazon."
   owners:
-    peru: [PE-UCA]
+    peru: [PE-UCA~rivers, PE-LOR~rivers]
 
 - date: "1889"
   note: "Carlos Casado’s tannin company founds Puerto Casado on the upper Paraguay; quebracho works and ports line the Chaco shore up to Bahía Negra."
@@ -1064,7 +1079,7 @@
 - date: "1902-07-10"
   note: "Puerto Maldonado is founded at the meeting of the Madre de Dios and the Tambopata, in the rubber country of south-eastern Peru."
   owners:
-    peru: [PE-MDD]
+    peru: [PE-MDD~maldonado]
 
 - date: "1902-11-20"
   note: "The arbitration of King Edward VII divides the disputed lands of Patagonia between Argentina and Chile. Chile’s share includes most of Aysén, where it grants land for ranching from 1903."
@@ -1087,9 +1102,10 @@
     bolivia: [BO-N~cobija]
 
 - date: "1906-05-05"
-  note: "Brazil and the Netherlands fix the border of Suriname along the watershed of the Tumuc-Humac mountains, the last of Brazil’s northern borders after the awards on Amapá (1900) and Pirara (1904). With all the limits around them agreed, Pará, Amapá, Mato Grosso and the interior from Maranhão to São Paulo are shown whole from now on, though the Kayapó, Xavante, Bororo, Nambikwara, Kaingang and many other peoples still hold much of the land."
+  note: "Brazil and the Netherlands fix the border of Suriname along the watershed of the Tumuc-Humac mountains, the last of Brazil’s northern borders after the awards on Amapá (1900) and Pirara (1904). With all the limits around them agreed, Pará, Amapá, Mato Grosso and the interior from Maranhão to São Paulo, and the interior of Suriname, are shown whole from now on, though the Kayapó, Xavante, Bororo, Nambikwara, Kaingang, the Maroons of Suriname and many other peoples still hold much of the land."
   owners:
     brazil: [BR-PA, BR-AP, BR-MT, BR-MS, BR-RO, BR-MA, BR-TO, BR-GO, BR-MG, BR-SP, BR-ES]
+    dutch-guiana: [SR-SI]
 
 - date: "1908-07-21"
   note: "British letters patent make South Georgia part of the Falkland Islands Dependencies; the island has been a whaling base since Grytviken was founded in 1904, and a magistrate arrives in 1909."
@@ -1097,14 +1113,16 @@
     united-kingdom: ["SGS+00?"]
 
 - date: "1909-09-08"
-  note: "Peru and Brazil fix their border in the Acre and Purus country. With its limits agreed, Acre is shown whole from now on."
+  note: "Peru and Brazil fix their border in the Acre and Purus country. With their limits agreed, Acre and Ucayali are shown whole from now on."
   owners:
     brazil: [BR-AC]
+    peru: [PE-UCA]
 
 - date: "1909-09-17"
-  note: "After an Argentine arbitration, Bolivia and Peru sign the Polo–Bustamante Treaty, dividing the rubber lands of the Madre de Dios and fixing their border north of Lake Titicaca. With the border agreed, Pando and the north of La Paz are shown whole from now on."
+  note: "After an Argentine arbitration, Bolivia and Peru sign the Polo–Bustamante Treaty, dividing the rubber lands of the Madre de Dios and fixing their border north of Lake Titicaca. With the border agreed, Pando, the north of La Paz and Madre de Dios are shown whole from now on."
   owners:
     bolivia: [BO-N, BO-L]
+    peru: [PE-MDD]
 
 - date: "1925-09-01"
   note: "After the Coolidge arbitration on Tacna and Arica, Chile hands the province of Tarata back to Peru."
