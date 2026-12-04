@@ -1,0 +1,353 @@
+# Peoples of Mexico, Central America, the Caribbean and South America
+# without a state (CONTENT_GUIDE.md, "Peoples"). Shapes are rough on
+# purpose: where a people lived, hunted and held the land at each date. A heat
+# mark ends when the people lost control of its land: conquest, the end of
+# armed resistance, or confinement to reserves. Peoples of northern Mexico who
+# also lived in the United States (Apache, Comanche, Yaqui, O'odham) are in
+# north-america.yaml.
+
+# ---- Mexico and Central America
+
+- id: chichimecs
+  note: The Spaniards called the hunting and gathering peoples north of Mesoamerica Chichimecas; among them were the Guachichil, Zacateco, Pame and Guamare. After silver was found at Zacatecas in 1546 they fought the Chichimeca War against the convoys and the mining towns, until the viceroys bought peace with food, cloth and land from about 1585 to 1590.
+  sources:
+    - {title: "Philip Wayne Powell, Soldiers, Indians and Silver (1952)"}
+    - {title: "Peter Gerhard, The North Frontier of New Spain (1982)"}
+  ranges:
+    - from: "1300"
+      shape: [[-104.0, 24.5], [-101.0, 25.0], [-99.0, 23.5], [-99.3, 21.3], [-100.8, 20.8], [-102.7, 21.2], [-104.0, 22.5]]
+  until: "1590"
+  countries: [mx]
+  color: "#bae4c1"
+
+- id: raramuri
+  name: Rarámuri
+  note: The Rarámuri (Tarahumara) farmed the valleys and canyons of the Sierra Madre in Chihuahua. Jesuit missions reached them in 1607, and they rose against the missions and the mining towns several times; the last great rising, in 1696–1697, was put down, and many Rarámuri withdrew into the canyons, where many still live.
+  sources:
+    - {title: "Edward H. Spicer, Cycles of Conquest (1962)"}
+    - {title: "Peter Gerhard, The North Frontier of New Spain (1982)"}
+  ranges:
+    - from: "1500"
+      shape: [[-108.6, 29.0], [-106.8, 29.2], [-106.0, 28.2], [-106.0, 26.8], [-106.8, 26.0], [-107.9, 26.2], [-108.6, 27.3]]
+  until: "1697"
+  countries: [mx]
+  color: "#f1c9ec"
+
+- id: cora
+  name: Cora (Náayeri)
+  note: The Cora of the Sierra del Nayar, in the mountains of Nayarit, held out against Spain for two centuries after the conquest of the lands around them. A Spanish force took the Mesa del Nayar, their sacred centre, in January 1722, and Jesuit missions followed.
+  sources:
+    - {title: "Peter Gerhard, The North Frontier of New Spain (1982)"}
+  ranges:
+    - from: "1500"
+      shape: [[-105.0, 22.6], [-104.2, 22.6], [-104.0, 21.8], [-104.5, 21.4], [-105.1, 21.8]]
+  until: "1722-01"
+  countries: [mx]
+  color: "#f1c9ec"
+
+- id: lacandon
+  name: Lacandon Ch’ol
+  note: Ch’ol-speaking Maya, whom the Spaniards called Lacandones, lived in the rainforest of eastern Chiapas and the Usumacinta, with their island town of Lakam Tun. They resisted conversion and raided the highland towns until Spanish expeditions from Chiapas and Guatemala took their town of Sakbalam in 1695 and moved most of them to the highlands.
+  sources:
+    - {title: "Jan de Vos, La paz de Dios y del Rey: la conquista de la Selva Lacandona (1980)"}
+  ranges:
+    - from: "1500"
+      shape: [[-91.9, 17.3], [-90.6, 17.2], [-90.4, 16.3], [-91.0, 15.9], [-91.9, 16.2], [-92.2, 16.8]]
+  until: "1695"
+  countries: [mx, gt]
+  color: "#fdcbb5"
+
+- id: guna
+  name: Guna
+  note: The Guna (Kuna) lived in the forests of the Darién and, from the 1700s, on the islands of the San Blas coast. They traded with British, French and Scottish ships and kept Spain and then Colombia out of most of their land. After their revolt of 1925 against the Panamanian police, Panama set the San Blas coast apart in 1938 as their comarca, Guna Yala, which they govern themselves.
+  sources:
+    - {title: "James Howe, A People Who Would Not Kneel (1998)"}
+    - {title: "Handbook of South American Indians, vol. 4: The Circum-Caribbean Tribes (1948)"}
+  ranges:
+    - from: "1500"
+      shape: [[-79.2, 9.6], [-77.4, 8.9], [-77.2, 7.9], [-77.9, 7.2], [-78.4, 7.9], [-79.0, 8.6]]
+  until: "1938"
+  countries: [pa, co]
+  color: "#fdcbb5"
+
+# ---- The Caribbean
+
+- id: taino
+  note: The Taíno lived in villages ruled by caciques in Hispaniola, Puerto Rico, eastern Cuba, Jamaica and, as the Lucayans, the Bahamas. Within thirty years of Columbus they had been conquered, enslaved and decimated by war and disease; Enriquillo’s rising in the Bahoruco mountains of Hispaniola (1519–1533) ended with a treaty that gave his people a town of their own.
+  sources:
+    - {title: "Irving Rouse, The Tainos (1992)"}
+  ranges:
+    - from: "1000"
+      shape:
+        - [[-74.5, 20.2], [-72.8, 19.9], [-71.6, 19.9], [-69.9, 19.7], [-68.3, 18.6], [-68.6, 18.2], [-70.0, 18.1], [-71.5, 17.6], [-72.8, 18.2], [-74.5, 18.4]]
+        - [[-67.3, 18.6], [-65.6, 18.5], [-65.6, 17.9], [-67.2, 17.9]]
+        - [[-78.4, 18.5], [-76.2, 18.4], [-76.2, 17.7], [-78.4, 18.1]]
+        - [[-80.0, 22.2], [-77.0, 21.6], [-74.1, 20.3], [-75.0, 19.8], [-77.7, 19.8], [-80.0, 21.3]]
+        - [[-79.0, 27.0], [-76.5, 26.8], [-73.0, 22.5], [-74.5, 21.6], [-77.8, 23.5], [-79.3, 25.0]]
+    - from: "1504"
+      shape:
+        - [[-67.3, 18.6], [-65.6, 18.5], [-65.6, 17.9], [-67.2, 17.9]]
+        - [[-80.0, 22.2], [-77.0, 21.6], [-74.1, 20.3], [-75.0, 19.8], [-77.7, 19.8], [-80.0, 21.3]]
+        - [[-79.0, 27.0], [-76.5, 26.8], [-73.0, 22.5], [-74.5, 21.6], [-77.8, 23.5], [-79.3, 25.0]]
+    - from: "1514"
+      shape: "-"
+    - from: "1519"
+      shape: [[-71.9, 18.5], [-71.1, 18.5], [-71.0, 18.0], [-71.8, 17.9]]
+  until: "1533-08"
+  countries: [do, ht, pr, cu, jm, bs]
+  color: "#e8d6a7"
+
+- id: kalinago
+  note: The Kalinago (Island Caribs) held the Lesser Antilles from Grenada to Guadeloupe, travelling and raiding between the islands in large canoes. After the French and English settled the other islands, a treaty of 1660 left Dominica and St Vincent to them; on St Vincent the Garifuna, of Kalinago and African descent, fought two wars with Britain and were deported to the Bay of Honduras in 1797.
+  sources:
+    - {title: "Philip P. Boucher, Cannibal Encounters: Europeans and Island Caribs, 1492–1763 (1992)"}
+  ranges:
+    - from: "1300"
+      shape: [[-61.9, 11.9], [-61.4, 12.2], [-61.0, 13.3], [-60.8, 14.1], [-61.0, 15.0], [-61.3, 16.4], [-61.7, 16.3], [-61.5, 15.0], [-61.4, 14.0], [-61.4, 13.0]]
+    - from: "1660"
+      shape:
+        - [[-61.6, 15.15], [-61.2, 15.15], [-61.2, 15.7], [-61.5, 15.7]]
+        - [[-61.35, 13.1], [-61.05, 13.1], [-61.05, 13.4], [-61.3, 13.4]]
+    - from: "1763"
+      shape: [[-61.35, 13.1], [-61.05, 13.1], [-61.05, 13.4], [-61.3, 13.4]]
+  until: "1797-03"
+  countries: [gd, vc, lc, mq, dm, gp]
+  color: "#fdcbb5"
+
+# ---- Northern South America
+
+- id: wayuu
+  name: Wayuu
+  note: The Wayuu (Guajiro) of the Guajira peninsula took up cattle, horses and goats from the Spaniards and were never conquered; they traded with Dutch and British smugglers from Curaçao and Jamaica. Colombia and Venezuela divided the peninsula in 1891, but the Wayuu, organised in matrilineal clans, still hold most of it.
+  sources:
+    - {title: "Handbook of South American Indians, vol. 4: The Circum-Caribbean Tribes (1948)"}
+  ranges:
+    - from: "1500"
+      shape: [[-73.0, 11.4], [-72.2, 12.3], [-71.6, 12.5], [-71.1, 12.0], [-71.4, 11.3], [-72.3, 11.0]]
+  countries: [co, ve]
+  color: "#fdcbb5"
+
+- id: suriname-maroons
+  name: Maroons of Suriname
+  note: Africans who escaped from the plantations of Suriname founded villages in the forest upriver from the late 1600s. After long wars the colony made peace with the Ndyuka in 1760 and the Saramaka in 1762, recognising their freedom and their land; the Aluku (Boni) moved to the Marowijne in the 1790s. Their land rights are still disputed with the state of Suriname.
+  sources:
+    - {title: "Richard Price, First-Time: The Historical Vision of an Afro-American People (1983)"}
+  ranges:
+    - from: "1700"
+      shape: [[-56.5, 5.0], [-54.0, 5.0], [-54.0, 3.5], [-55.5, 3.0], [-56.6, 3.8]]
+  countries: [sr, gf]
+  color: "#fdcbb5"
+
+- id: yanomami
+  name: Yanomami
+  note: The Yanomami live in villages in the forests and hills between the upper Orinoco and the Rio Branco. Outsiders hardly reached them before the twentieth century; missions, roads and gold miners brought epidemics from the 1960s. Brazil recognised the Yanomami Indigenous Land in 1992, and Venezuela made their land a biosphere reserve in 1993.
+  sources:
+    - {title: "John Hemming, Die If You Must: Brazilian Indians in the Twentieth Century (2003)"}
+  ranges:
+    - from: "1500"
+      shape: [[-66.0, 4.5], [-63.5, 4.3], [-62.0, 3.5], [-62.5, 1.5], [-64.5, 0.6], [-66.0, 1.5], [-66.6, 3.0]]
+  countries: [ve, br]
+  color: "#fdcbb5"
+
+- id: shuar
+  name: Shuar
+  note: The Shuar and the related Achuar, Awajún and Wampis live in the forests on the eastern slopes of the Andes between the Pastaza and the Marañón. They drove back the Inca, and in 1599 destroyed the Spanish gold towns of Logroño and Sevilla de Oro; for three centuries they kept their land. Missions and settlers came in the twentieth century, and in 1964 the Shuar founded a federation to defend it.
+  sources:
+    - {title: "Michael J. Harner, The Jívaro: People of the Sacred Waterfalls (1972)"}
+  ranges:
+    - from: "1500"
+      shape: [[-78.9, -1.8], [-77.3, -1.8], [-77.0, -3.5], [-77.8, -4.6], [-78.7, -4.3], [-79.0, -3.0]]
+  countries: [ec, pe]
+  color: "#fdcbb5"
+
+- id: ashaninka
+  name: Asháninka
+  note: The Asháninka (Campa) and their neighbours lived in the forests of the selva central, east of the Andes of Junín. In 1742 they joined the rising of Juan Santos Atahualpa, which drove the Franciscan missions out of the region for a century. Peru came back with the fort of San Ramón in 1847, and in 1891 gave the Perené valley to the Peruvian Corporation for coffee.
+  sources:
+    - {title: "Stefano Varese, Salt of the Mountain: Campa Asháninka History and Resistance in the Peruvian Jungle (2002)"}
+  ranges:
+    - from: "1500"
+      shape: [[-75.6, -10.0], [-73.8, -10.0], [-73.2, -11.5], [-73.6, -12.8], [-74.8, -12.6], [-75.5, -11.2]]
+  until: "1891"
+  countries: [pe]
+  color: "#fdcbb5"
+
+# ---- Brazil
+
+- id: tupinamba
+  name: Tupinambá
+  note: Tupi-speaking peoples, the Tupinambá, Tupiniquim, Potiguar, Caeté and Tamoio among them, held the Brazilian coast from the Amazon to São Paulo when the Portuguese arrived. Their villages were conquered, enslaved or wiped out by disease in the 1500s; the last, the Tupinambá of Maranhão and Pará, rose against the Portuguese in 1617–1619 and were crushed.
+  sources:
+    - {title: "John Hemming, Red Gold: The Conquest of the Brazilian Indians (1978)"}
+    - {title: "Handbook of South American Indians, vol. 3: The Tropical Forest Tribes (1948)"}
+  ranges:
+    - from: "1000"
+      shape: [[-48.5, -1.0], [-44.0, -2.3], [-39.0, -3.0], [-35.0, -5.0], [-34.8, -8.0], [-37.0, -11.0], [-38.8, -13.5], [-39.0, -17.5], [-40.5, -21.5], [-42.0, -23.0], [-45.0, -24.0], [-47.8, -25.1], [-48.5, -24.3], [-45.5, -22.6], [-42.0, -21.0], [-40.6, -18.0], [-40.0, -14.0], [-39.2, -11.5], [-37.0, -8.0], [-37.5, -5.5], [-40.5, -4.0], [-44.5, -3.5], [-48.0, -2.4], [-49.0, -1.6]]
+    - from: "1600"
+      shape: [[-49.0, -0.8], [-44.0, -2.0], [-42.5, -2.9], [-44.5, -3.6], [-48.5, -2.3]]
+  until: "1619"
+  countries: [br]
+  color: "#c5e2b7"
+
+- id: kaingang
+  name: Kaingang
+  note: The Kaingang, a Jê-speaking people, held the forests and grasslands of the plateau from western São Paulo to Rio Grande do Sul. They fought the cattle ranchers of Guarapuava and Palmas and the coffee frontier of São Paulo through the 1800s; the last bands in São Paulo made peace with Brazil’s Indian Protection Service in 1912 and were moved to reserves.
+  sources:
+    - {title: "John Hemming, Amazon Frontier: The Defeat of the Brazilian Indians (1987)"}
+  ranges:
+    - from: "1500"
+      shape: [[-53.5, -21.0], [-49.0, -21.5], [-49.0, -24.5], [-50.0, -28.0], [-52.0, -29.0], [-54.0, -27.5], [-53.5, -25.0], [-52.5, -22.5]]
+    - from: "1850"
+      shape: [[-53.0, -20.5], [-49.5, -21.5], [-50.0, -23.0], [-51.5, -25.0], [-51.5, -27.0], [-53.8, -27.0], [-53.8, -24.5], [-52.5, -22.5]]
+  until: "1912"
+  countries: [br]
+  color: "#aae1f8"
+
+- id: xavante
+  name: Xavante
+  note: The Xavante, a Jê-speaking people, lived in northern Goiás until the gold rush of the 1700s, then moved west across the Araguaia to the Rio das Mortes in Mato Grosso, where they kept outsiders away for a century. An expedition of the Indian Protection Service under Francisco Meireles made peace with them in 1946.
+  sources:
+    - {title: "David Maybury-Lewis, Akwẽ-Shavante Society (1967)"}
+    - {title: "John Hemming, Die If You Must: Brazilian Indians in the Twentieth Century (2003)"}
+  ranges:
+    - from: "1700"
+      shape: [[-50.0, -9.0], [-47.5, -9.0], [-47.5, -13.0], [-49.5, -13.5], [-50.5, -11.5]]
+    - from: "1850"
+      shape: [[-53.0, -12.0], [-51.0, -12.0], [-50.6, -14.0], [-51.5, -15.6], [-53.0, -15.4], [-53.6, -13.6]]
+  until: "1946"
+  countries: [br]
+  color: "#fdcbb5"
+
+- id: kayapo
+  name: Kayapó
+  note: The Kayapó (Mẽbêngôkre), a Jê-speaking people, held the land between the Xingu and the Araguaia in southern Pará. They raided the rubber tappers and the cattle frontier, and their groups were contacted one by one from the 1930s to the 1950s. Today they hold much of their land in Indigenous territories recognised by Brazil.
+  sources:
+    - {title: "John Hemming, Die If You Must: Brazilian Indians in the Twentieth Century (2003)"}
+  ranges:
+    - from: "1700"
+      shape: [[-54.0, -6.0], [-50.0, -6.0], [-49.5, -8.5], [-51.0, -10.5], [-53.5, -10.5], [-54.5, -8.0]]
+  countries: [br]
+  color: "#aae1f8"
+
+# ---- Paraguay, the Chaco and the Río de la Plata
+
+- id: guarani
+  note: The Guaraní farmed the forests of the Paraguay, Paraná and Uruguay basins and the coast of southern Brazil. Many allied with the Spaniards of Asunción or lived in the Jesuit missions; slave raiders from São Paulo destroyed the missions of the Guairá in the 1620s. Guaraní who stayed outside the missions, the Kaiowá and Mbyá, kept the forests of eastern Paraguay and Mato Grosso until settlers and the mate companies took them; from 1915 Brazil’s Indian Protection Service moved the Kaiowá to small reserves.
+  sources:
+    - {title: "Barbara Ganson, The Guaraní under Spanish Rule in the Río de la Plata (2003)"}
+    - {title: "Handbook of South American Indians, vol. 3: The Tropical Forest Tribes (1948)"}
+  ranges:
+    - from: "1000"
+      shape: [[-58.0, -22.0], [-54.0, -21.0], [-50.0, -23.0], [-48.5, -26.0], [-49.5, -29.5], [-52.5, -32.0], [-56.0, -30.5], [-58.5, -27.5], [-58.0, -24.5]]
+    - from: "1640"
+      shape: [[-56.5, -22.5], [-54.0, -22.5], [-52.5, -24.5], [-53.0, -26.5], [-54.5, -27.0], [-55.8, -25.5]]
+  until: "1915"
+  countries: [py, br, ar]
+  color: "#fdcbb5"
+
+- id: chiriguano
+  note: The Chiriguano, Guaraní-speaking farmers of the Andean foothills of south-eastern Bolivia, held back the Inca and then Spain, whose forts and missions on the Cordillera frontier advanced only slowly. Bolivian ranchers and Franciscan missions took more of their land in the 1800s; their last great rising, under Apiaguaiki Tumpa, was crushed at Kuruyuki in January 1892.
+  sources:
+    - {title: "Erick D. Langer, Expecting Pears from an Elm Tree: Franciscan Missions on the Chiriguano Frontier (2009)"}
+  ranges:
+    - from: "1500"
+      shape: [[-64.2, -18.5], [-62.6, -18.5], [-62.6, -21.8], [-63.6, -22.2], [-64.4, -20.5]]
+  until: "1892-01-28"
+  countries: [bo]
+  color: "#fdc6d6"
+
+- id: qom
+  name: Qom
+  note: The Qom (Toba), with the Mocoví, Pilagá and Abipón, took up the horse and held the southern and central Chaco between the Salado and the Pilcomayo against Spain and then Argentina. Argentine campaigns from 1884 drove them north of the Bermejo and onto sugar plantations and reductions; the army’s Chaco campaigns ran until 1917, and police killed hundreds of Qom and Mocoví at Napalpí in 1924.
+  sources:
+    - {title: "Handbook of South American Indians, vol. 1: The Marginal Tribes (1946)"}
+    - {title: "The Cambridge History of the Native Peoples of the Americas, vol. III: South America (1999)"}
+  ranges:
+    - from: "1500"
+      shape: [[-62.5, -23.0], [-59.5, -23.0], [-58.2, -25.5], [-59.3, -29.0], [-61.5, -29.5], [-62.6, -26.0]]
+    - from: "1884"
+      shape: [[-62.0, -23.0], [-59.5, -23.0], [-58.3, -25.2], [-59.5, -26.0], [-61.0, -25.0]]
+  until: "1917"
+  countries: [ar, py]
+  color: "#aae1f8"
+
+- id: wichi
+  name: Wichí
+  note: The Wichí (Mataco) fished and gathered along the Bermejo and the Pilcomayo in the western Chaco. Spanish forts and missions on the Salta frontier reached only its edge; Argentine settlers and sugar mills, which hired Wichí as seasonal labourers, took their land after the campaigns of the 1880s to 1917.
+  sources:
+    - {title: "Handbook of South American Indians, vol. 1: The Marginal Tribes (1946)"}
+  ranges:
+    - from: "1500"
+      shape: [[-64.2, -22.0], [-61.5, -21.8], [-60.6, -23.5], [-62.0, -24.8], [-64.0, -24.3]]
+  until: "1917"
+  countries: [ar, bo, py]
+  color: "#c5e2b7"
+
+- id: charrua
+  name: Charrúa
+  note: The Charrúa, and the related Minuán, hunted on the grasslands of the Banda Oriental and Entre Ríos and took up horses and cattle from the Spaniards. They fought the ranchers of Montevideo, and some joined Artigas in the wars of independence. In April 1831 the army of the new Uruguayan state ambushed and killed most of the remaining Charrúa at Salsipuedes.
+  sources:
+    - {title: "Handbook of South American Indians, vol. 1: The Marginal Tribes (1946)"}
+  ranges:
+    - from: "1500"
+      shape: [[-58.6, -30.2], [-56.0, -30.1], [-53.4, -31.5], [-53.3, -33.8], [-54.5, -34.6], [-56.5, -34.6], [-58.3, -33.9], [-59.3, -32.5], [-59.6, -31.0]]
+    - from: "1750"
+      shape: [[-58.0, -30.3], [-55.5, -30.3], [-54.0, -31.6], [-55.0, -32.8], [-57.5, -32.8], [-58.2, -31.8]]
+  until: "1831-04-11"
+  countries: [uy, ar, br]
+  color: "#c5e2b7"
+
+# ---- Chile and Patagonia
+
+- id: mapuche
+  note: The Mapuche lived in independent lineages and regional alliances from the Maule to Chiloé. They stopped the Inca at the Maule, and after their victory at Curalaba in 1598 held the land south of the Biobío against Spain for nearly three centuries. In the 1700s they spread east of the Andes onto the pampas. Chile occupied the Araucanía from 1861 to 1883, and Argentina took the pampas and the Andean valleys in 1879–1885, ending with Valentín Sayhueque’s surrender.
+  sources:
+    - {title: "José Bengoa, Historia del pueblo mapuche (1985)"}
+    - {title: "The Cambridge History of the Native Peoples of the Americas, vol. III: South America (1999)"}
+  ranges:
+    - from: "1500"
+      shape: [[-72.6, -35.3], [-71.0, -35.5], [-71.2, -38.0], [-71.6, -40.0], [-72.0, -41.6], [-73.8, -41.8], [-73.6, -39.5], [-73.6, -37.5], [-72.8, -36.0]]
+    - from: "1600"
+      shape: [[-73.4, -37.2], [-71.8, -37.3], [-71.2, -38.5], [-71.6, -40.5], [-72.5, -41.2], [-73.6, -40.8], [-73.4, -39.0], [-73.6, -37.8]]
+    - from: "1750"
+      shape:
+        - [[-73.4, -37.2], [-71.8, -37.3], [-71.2, -38.5], [-71.6, -40.5], [-72.5, -41.2], [-73.6, -40.8], [-73.4, -39.0], [-73.6, -37.8]]
+        - [[-70.8, -36.0], [-67.0, -35.0], [-63.5, -35.5], [-62.0, -37.5], [-63.0, -39.0], [-66.0, -39.5], [-69.0, -40.5], [-71.0, -40.5], [-71.0, -38.0]]
+    - from: "1862"
+      shape:
+        - [[-73.0, -37.9], [-71.6, -37.9], [-71.2, -39.0], [-71.7, -40.2], [-72.8, -40.0], [-73.3, -38.8]]
+        - [[-70.8, -36.0], [-67.0, -35.0], [-63.5, -35.5], [-62.0, -37.5], [-63.0, -39.0], [-66.0, -39.5], [-69.0, -40.5], [-71.0, -40.5], [-71.0, -38.0]]
+    - from: "1879"
+      shape:
+        - [[-73.0, -37.9], [-71.6, -37.9], [-71.2, -39.0], [-71.7, -40.2], [-72.8, -40.0], [-73.3, -38.8]]
+        - [[-71.2, -37.0], [-69.5, -37.0], [-69.0, -39.5], [-70.0, -41.0], [-71.6, -41.0], [-71.4, -39.0]]
+    - from: "1883-01-01"
+      shape: [[-71.2, -37.0], [-69.5, -37.0], [-69.0, -39.5], [-70.0, -41.0], [-71.6, -41.0], [-71.4, -39.0]]
+  until: "1885-01-01"
+  countries: [cl, ar]
+  color: "#aae1f8"
+
+- id: tehuelche
+  note: The Tehuelche (Aónikenk and their northern kin) hunted guanaco and rhea across Patagonia from the Río Negro to the Strait of Magellan, on horseback from the 1700s. Argentina’s campaigns of 1879–1885 ended their independence in the north; in the south, sheep ranches had taken most of their land by about 1900.
+  sources:
+    - {title: "Handbook of South American Indians, vol. 1: The Marginal Tribes (1946)"}
+  ranges:
+    - from: "1500"
+      shape: [[-71.5, -41.0], [-65.0, -40.8], [-63.0, -41.0], [-65.0, -45.0], [-67.5, -47.5], [-68.5, -51.5], [-70.0, -52.5], [-72.3, -51.5], [-72.0, -47.0], [-71.5, -44.0]]
+    - from: "1885-01-01"
+      shape: [[-72.0, -47.0], [-67.5, -47.5], [-68.5, -51.5], [-70.0, -52.5], [-72.3, -51.5]]
+  until: "1900"
+  countries: [ar, cl]
+  color: "#fdcbb5"
+
+- id: selknam
+  name: Selk’nam
+  note: The Selk’nam (Ona) hunted guanaco on the main island of Tierra del Fuego. Gold prospectors and sheep ranches arrived in the 1880s; ranch hands and bounty hunters killed many of them, and most survivors died of disease in the Salesian missions. By about 1900 the ranches held their land.
+  sources:
+    - {title: "Anne Chapman, Drama and Power in a Hunting Society: The Selk’nam of Tierra del Fuego (1982)"}
+  ranges:
+    - from: "1000"
+      shape: [[-70.0, -52.6], [-68.4, -52.5], [-67.3, -53.6], [-66.5, -54.5], [-68.0, -54.7], [-70.0, -54.3], [-70.4, -53.5]]
+  until: "1900"
+  countries: [ar, cl]
+  color: "#aae1f8"
