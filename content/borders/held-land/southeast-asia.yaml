@@ -1,0 +1,56 @@
+# Held land in Southeast Asia (CONTENT_GUIDE.md, "What counts as a
+# border"): the coasts and rivers the sultanates and the Dutch held, apart
+# from the interiors their peoples kept. Cut into atoms with
+# tools/split-from-hb.mjs (99k-southeast-asia).
+
+# Kutai on the Mahakam, with Pasir, Berau and Bulungan on the east coast.
+- name: kicoast
+  km: 25
+  rivers:
+    - {name: Mahakam, lon: [115.5, 117.3]}
+  rings:
+    - [[115.9, -2.0], [116.4, -1.3], [116.8, -0.6], [117.1, 0.2], [117.4, 1.0], [117.1, 2.0], [116.9, 2.9], [117.0, 3.6], [117.2, 4.3], [117.8, 4.4], [118.4, 3.0], [119.2, 1.0], [118.2, -0.2], [117.4, -1.3], [116.7, -2.4], [116.0, -2.5]]
+# Banjar's southern coast with Kotawaringin, Sampit and Kuala Kapuas, and
+# the lower Barito.
+- name: ktcoast
+  km: 25
+  rivers:
+    - {name: Barito, lat: [-2.4, -0.8]}
+  rings:
+    - [[110.8, -2.6], [111.6, -2.3], [112.5, -2.2], [113.4, -2.3], [114.2, -2.4], [114.6, -2.3], [114.9, -3.6], [110.8, -3.6]]
+# The west coast from Sambas to Ketapang, and the Kapuas up to Sintang.
+- name: kbcoast
+  km: 25
+  rivers:
+    - {name: Kapuas, lon: [109.3, 111.6]}
+  rings:
+    - [[108.8, 2.1], [109.8, 2.0], [109.9, 1.0], [109.8, 0.0], [110.3, -1.2], [110.5, -2.3], [110.3, -3.1], [108.8, -3.1]]
+# The east coast of North Borneo, from Kudat by Sandakan to Tawau.
+- name: sabahcoast
+  rings:
+    - [[116.75, 6.5], [117.3, 6.0], [117.8, 5.5], [117.9, 5.0], [118.0, 4.7], [117.5, 4.4], [117.4, 4.2], [117.4, 4.0], [119.0, 4.2], [119.5, 5.2], [118.8, 6.3], [117.5, 7.4], [116.6, 7.2]]
+# The Batak highlands: Karo, Simalungun, Pakpak, Toba and Silindung.
+- name: batak
+  rings:
+    - [[97.9, 3.3], [98.5, 3.35], [99.1, 3.0], [99.4, 2.5], [99.3, 1.9], [99.1, 1.5], [98.9, 1.3], [98.4, 1.6], [98.2, 2.0], [97.9, 2.6]]
+# Dutch posts in New Guinea: Manokwari and Fakfak (1898).
+- name: pbcoast
+  km: 40
+  points:
+    - [134.08, -0.86]
+    - [132.3, -2.92]
+# Merauke (1902), Hollandia (1910) and Biak.
+- name: pacoast
+  km: 45
+  points:
+    - [140.4, -8.5]
+    - [140.7, -2.53]
+    - [136.05, -1.0]
+# The Shan valleys of Mogaung, Myitkyina and Bhamo, apart from the Kachin
+# hills around them.
+- name: mogaung
+  km: 25
+  rivers:
+    - {name: Ayeyarwady, lat: [24.0, 25.6]}
+  rings:
+    - [[96.0, 24.9], [96.6, 24.0], [97.4, 23.9], [97.8, 24.4], [97.7, 25.6], [97.2, 25.9], [96.4, 25.8]]

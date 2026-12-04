@@ -65,8 +65,8 @@ The same rules apply to every border and every war:
   that only colonial powers agreed, over land neither held, are drawn dashed;
   in Africa a colony's fill grows from its coast and posts as it took the
   land. See [What counts as a border](CONTENT_GUIDE.md#what-counts-as-a-border).
-  So far North America, Latin America, Africa and Asia apart from Southeast
-  Asia follow this rule in full; other regions follow in later rounds.
+  So far North America, Latin America, Africa and Asia follow this rule in
+  full; other regions follow in later rounds.
 - **Neutral wording.** Wars are described plainly, giving every side its due,
   without national framing. The stories migrated from Sweden at War are told
   from Sweden's side and say so.

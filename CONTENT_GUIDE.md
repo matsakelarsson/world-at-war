@@ -648,7 +648,9 @@ they ever border, keeping curated colours.
   (the Mon), `pagan` (849, Lower Burma 1057), and after 1287 `pinya`
   (Myinsaing until 1313), `sagaing`, `ava` (1364), `hanthawaddy` (the Mon
   kingdom of Lower Burma, again 1740–1757), `prome` (1482–1542), `toungoo`
-  (1510–1752), `konbaung` (1752), `shan-states` and `karenni`; `arakan`
+  (1510–1752), `konbaung` (1752), `shan-states` (in Kachin State only the
+  valleys of Mogaung and Bhamo, `MM-11~valley`, with heat marks for the
+  Kachin and the Chin in the hills) and `karenni`; `arakan`
   until 1785. British Burma comes in three steps (1826, 1852, 1886) as
   `british-india`, then `british-burma` (1937) and `myanmar` (1948).
   Thailand: `dvaravati`, `haripunchai`, `lavo`, `sukhothai`, `lan-na`
@@ -663,7 +665,8 @@ they ever border, keeping curated colours.
   1677), `nguyen` (the Nguyễn lords from about 1600, the empire from 1802),
   `tay-son` (1773–1802) and `champa`, which loses land in 1069, 1306, 1402,
   1471, 1611, 1653 and 1832; the Mekong delta passes from Cambodia in
-  1698–1757; the Central Highlands are `none` until the French claim of 1893.
+  1698–1757; the Central Highlands are `none` until the French claim of 1893, with a
+  heat mark for their peoples until 1935.
   `french-indochina` is Cochinchina (1862, 1867), the Lao left bank (1893),
   Tonkin (1897) and the Highlands, and Annam as well once the Nguyễn monarchy
   ends in 1945 (the Viet Minh zones are areas). `south-vietnam` (the State of
@@ -683,13 +686,24 @@ they ever border, keeping curated colours.
   `surabaya`, `mataram-sultanate`, `yogyakarta` and `surakarta` from 1755,
   `banten`, `cirebon`, `blambangan`), `bali`, `bima`, `tanjungpura`,
   `pontianak`, `banjar`, `kutai`, `gowa`, `bone`, `luwu`, `buton`,
-  `ternate`, `tidore`, `riau-lingga`, `timorese-kingdoms` and
-  `papuan-peoples`. The VOC and the Dutch East Indies (`dutch-east-indies`)
+  `ternate`, `tidore`, `riau-lingga` and `timorese-kingdoms`. The
+  sultanates of Borneo hold their coasts and lower rivers (`ID-KI~coast`,
+  `ID-KT~coast`, `ID-KB~coast`, `MY-12~coast`;
+  `held-land/southeast-asia.yaml`), and so do the Dutch until they reach
+  the interior in about 1906; the Batak highlands (`ID-SU~batak`) are
+  `none` until 1907. Western New Guinea is `none` but for the Dutch posts
+  (`ID-PB~coast` 1898, `ID-PA~coast` 1902) until UNTEA and Indonesia take
+  the whole of it (1962–1963); 141° E is a dashed colonial line
+  (`treaty-lines/southeast-asia.yaml`). The Dayak, Batak, Toraja, Papuans,
+  Kadazan-Dusun and Murut have heat marks (`peoples/southeast-asia.yaml`).
+  The VOC and the Dutch East Indies (`dutch-east-indies`)
   take the islands piece by piece from 1605 to 1911, with British Java in
   1811–1816; `indonesia` from 1949-12-27, `netherlands-new-guinea` and
   `untea` (1962–1963). Timor: `portuguese-timor` (1702), Indonesia
   (1976–1999), `untaet`, `timor-leste` (2002). Philippines:
-  `barangay-polities`, `sulu` (until 1904), `maguindanao` (until 1861),
+  `barangay-polities` (the lowland chiefdoms; the Cordillera and the
+  Bukidnon uplands are `none`, with heat marks for the Igorot and the
+  Lumad), `sulu` (until 1904), `maguindanao` (until 1861),
   `lanao` (until 1895), `spanish-east-indies` (1565–1899), the United States
   and `philippines` (1946). Remainders: `MM-02!` is Pegu and Tharrawaddy,
   `MM-03!` Magway north of Thayet, `MM-05!` Mergui and Tenasserim, `MM-13!`
