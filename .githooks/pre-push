@@ -2,8 +2,33 @@
 # Before a push: build (the content checks, and a fresh dist/ for the tests
 # that read it), then run the tests. Pushes to main deploy, so a broken change
 # should stop here. Skip once with: git push --no-verify
+#
+# The build and tests run on the working tree, so the hook first makes sure
+# the working tree is what is being pushed: HEAD, with nothing uncommitted
+# that the build reads.
 set -e
 cd "$(git rev-parse --show-toplevel)"
+# The pushed commit's own content, not a copy a shell may point at.
+unset WAW_CONTENT
+head=$(git rev-parse HEAD)
+zero=0000000000000000000000000000000000000000
+pushes=0
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ "$local_sha" = "$zero" ] && continue # deleting a remote branch: nothing to build
+  pushes=$((pushes + 1))
+  # A tag names its commit through ^{commit}.
+  if [ "$(git rev-parse "$local_sha^{commit}")" != "$head" ]; then
+    echo "pre-push: pushing $local_ref, which is not the checked-out commit; check it out first, so the build tests what is pushed"
+    exit 1
+  fi
+done
+[ "$pushes" -eq 0 ] && exit 0
+dirty=$(git status --porcelain -- content site site-data tools tests package.json package-lock.json)
+if [ -n "$dirty" ]; then
+  echo "$dirty" | head -10
+  echo "pre-push: uncommitted changes the build would test instead of the pushed commits; commit or stash them first"
+  exit 1
+fi
 log=$(mktemp)
 if ! npm run build --silent >"$log" 2>&1; then
   grep -E "ERROR|error" "$log" | head -20

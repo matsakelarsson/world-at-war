@@ -25,9 +25,10 @@ Wars are YAML files in `content/wars/`, and border changes are in
 `content/borders/`. [CONTENT_GUIDE.md](CONTENT_GUIDE.md) describes the formats,
 the tone and the sourcing rules, and has a checklist for each war.
 
-1. Install Node 20 or newer, then run `npm install`. It also sets up a git
+1. Install Node 22 or newer, then run `npm install`. It also sets up a git
    hook (`.githooks/pre-push`) that builds and runs the tests before each
-   push.
+   push. It tests the files you have checked out, so it asks you to commit
+   or stash changes first, and to push the branch you have checked out.
 2. Make your change, then run `npm run build`. It must finish without errors,
    and should not add new warnings. `npm run dev` shows the result at
    http://127.0.0.1:8080/.

@@ -1,7 +1,7 @@
 // No build needed: node --test tests/unit/content-store.mjs
-import test from 'node:test';
+import test, { after } from 'node:test';
 import assert from 'node:assert/strict';
-import { cpSync, mkdtempSync, readFileSync } from 'node:fs';
+import { cpSync, mkdtempSync, rmSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { execFileSync, spawnSync } from 'node:child_process';
@@ -11,7 +11,10 @@ import { openContent, formatKeyframe, keyframeFile } from '../../tools/content-s
 const FIXTURE = fileURLToPath(new URL('../fixtures/content', import.meta.url));
 const TOOLS = fileURLToPath(new URL('../../tools/', import.meta.url));
 /** A fresh copy of the fixture content, for tests that write. */
-const copy = () => { const dir = mkdtempSync(join(tmpdir(), 'waw-content-')); cpSync(FIXTURE, dir, { recursive: true }); return dir; };
+// Copies of the fixture to change, removed when the tests are done.
+const copies = [];
+after(() => { for (const dir of copies) rmSync(dir, { recursive: true, force: true }); });
+const copy = () => { const dir = mkdtempSync(join(tmpdir(), 'waw-content-')); copies.push(dir); cpSync(FIXTURE, dir, { recursive: true }); return dir; };
 const tool = (dir, name, ...args) => spawnSync(process.execPath, [join(TOOLS, name), ...args], { env: { ...process.env, WAW_CONTENT: dir }, encoding: 'utf8' });
 const keyframeOn = (dir, file) => JSON.parse(readFileSync(join(dir, 'borders/keyframes', file), 'utf8'));
 

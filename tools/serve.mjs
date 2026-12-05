@@ -28,7 +28,7 @@ export function serve(dist, { port = 0, site = null } = {}) {
   return new Promise((resolve) => server.listen(port, '127.0.0.1', () => resolve(server)));
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const server = await serve(join(ROOT, 'dist'), { port: +(process.env.PORT || 8080), site: process.argv.includes('--dev') ? join(ROOT, 'site') : null });
   console.log(`Serving dist/ at http://127.0.0.1:${server.address().port}/`);
 }

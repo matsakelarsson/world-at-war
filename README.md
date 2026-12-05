@@ -102,14 +102,14 @@ with a source. To change the content yourself, see
 
 ## Working on it
 
-Needs Node 20 or newer.
+Needs Node 22 or newer.
 
 ```sh
 npm install
 npm run dev        # reuse validated data and preview site/ at http://127.0.0.1:8080/
 npm run build      # validate content and build dist/ (what CI runs)
 npm test           # unit tests (tests/unit/, no build needed), then checks of dist/
-node tools/compare.mjs [ref]   # what a change changed: dist/ files and rendered pages against a git ref
+node tools/compare.mjs [ref] [routes…]   # what a change changed: dist/ files, and pages (DOM and map) against a git ref
 ```
 
 The build checks every reference (atoms, polities, sides), dates and

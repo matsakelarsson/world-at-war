@@ -1,7 +1,7 @@
 // No build needed: node --test tests/unit/border-resolution.mjs
-import test from 'node:test';
+import test, { after } from 'node:test';
 import assert from 'node:assert/strict';
-import { appendFileSync, cpSync, mkdtempSync, writeFileSync } from 'node:fs';
+import { appendFileSync, cpSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -11,7 +11,10 @@ import { BorderTimeline } from '../../site/border-timeline.js';
 import { dateKey } from '../../site/dates.js';
 
 const FIXTURE = fileURLToPath(new URL('../fixtures/content', import.meta.url));
-const copy = () => { const dir = mkdtempSync(join(tmpdir(), 'waw-content-')); cpSync(FIXTURE, dir, { recursive: true }); return dir; };
+// Copies of the fixture to change, removed when the tests are done.
+const copies = [];
+after(() => { for (const dir of copies) rmSync(dir, { recursive: true, force: true }); });
+const copy = () => { const dir = mkdtempSync(join(tmpdir(), 'waw-content-')); copies.push(dir); cpSync(FIXTURE, dir, { recursive: true }); return dir; };
 /** Resolve a content folder, atoms in atoms.json order: AA-1, AA-1~north, AA-1~north~cape, AA-2, BB-1. */
 async function resolve(dir = FIXTURE) {
   const store = await openContent(dir);
