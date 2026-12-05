@@ -1,5 +1,5 @@
 // Find borders that may be anachronistic (CONTENT_GUIDE.md, "What counts as a
-// border"), from the last build (dist/data/) and the full geometry
+// border"), straight from the content (no build needed) and the full geometry
 // (site-data/atoms.topo.json). Read-only; prints Markdown.
 //
 //   node tools/audit-anachronisms.mjs [--atoms <regex>] [--before <year>] [--min-km <km>]
@@ -23,7 +23,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import * as topojson from 'topojson-client';
 import { geoArea } from 'd3-geo';
-import { loadBuiltBorders } from './built-borders.mjs';
+import { contentTimeline } from './border-resolution.mjs';
 import { ROOT } from './lib.mjs';
 
 const args = process.argv.slice(2);
@@ -37,28 +37,16 @@ const ONLY = opt('only', null);
 const R = 6371;
 const RAD = Math.PI / 180;
 
-const B = loadBuiltBorders();
+const { timeline } = await contentTimeline();
+const B = { atoms: timeline.atoms };
 const topo = JSON.parse(readFileSync(join(ROOT, 'site-data/atoms.topo.json'), 'utf8'));
 const geoms = topo.objects.atoms.geometries;
 const index = new Map(B.atoms.map((id, i) => [id, i]));
-const pid = (o) => (o < 0 ? '—' : B.polities[o].id);
+const pid = (o) => (o < 0 ? '—' : timeline.polity(o).id);
 const year = (k) => k.slice(0, 4).replace(/^0/, '');
 
-// Owners through time, as intervals per atom: [{from, to, o, s}].
-const intervals = B.atoms.map(() => []);
-{
-  const own = new Int32Array(B.atoms.length).fill(-1);
-  const since = new Array(B.atoms.length).fill(null);
-  for (const t of B.timeline) {
-    for (let j = 0; j < t.c.length; j += 2) {
-      const a = t.c[j], o = t.c[j + 1];
-      if (own[a] === o && since[a]) continue;
-      if (since[a]) intervals[a].push({ ...since[a], to: t.k });
-      own[a] = o; since[a] = { from: t.k, o, s: t.s, d: t.d };
-    }
-  }
-  since.forEach((s, a) => s && intervals[a].push({ ...s, to: '9999-99-99' }));
-}
+// Owners through time, as periods per atom: [{from, to, owner, s, d}].
+const periods = timeline.periods();
 
 // ------------------------------------------------------------ A. straight lines
 const { scale: [kx, ky], translate: [tx, ty] } = topo.transform;
@@ -119,14 +107,14 @@ function sectionStraight() {
   for (const { a, b, runs } of pairs.values()) {
     const km = runs.reduce((t, r) => t + r.km, 0);
     // Intervals in which the two atoms have different owners (and not both none).
-    const cuts = [...new Set([...intervals[a], ...intervals[b]].flatMap((v) => [v.from, v.to]))].sort();
+    const cuts = [...new Set([...periods[a], ...periods[b]].flatMap((v) => [v.from, v.to]))].sort();
     const at = (list, k) => list.find((v) => v.from <= k && k < v.to);
     const drawn = [];
     for (let i = 0; i < cuts.length - 1; i++) {
       const k = cuts[i];
       if (k >= BEFORE) break;
-      const va = at(intervals[a], k), vb = at(intervals[b], k);
-      const oa = va ? va.o : -1, ob = vb ? vb.o : -1;
+      const va = at(periods[a], k), vb = at(periods[b], k);
+      const oa = va ? va.owner : -1, ob = vb ? vb.owner : -1;
       if (oa === ob) continue;
       const last = drawn[drawn.length - 1];
       if (last && last.oa === oa && last.ob === ob && last.to === k) { last.to = cuts[i + 1]; continue; }
@@ -160,25 +148,24 @@ function sectionLarge() {
     if (!g || !g.type) return;
     const km2 = geoArea(topojson.feature(topo, g)) * R * R;
     if (km2 < MIN_AREA) return;
-    for (const v of intervals[a]) {
-      if (v.o < 0 || v.from >= BEFORE) continue;
+    for (const v of periods[a]) {
+      if (v.owner < 0 || v.from >= BEFORE) continue;
       rows.push({ id, km2, ...v, years: Math.min(+v.to.slice(0, 4), +BEFORE) - +v.from.slice(0, 4) });
     }
   });
   rows.sort((p, q) => q.km2 * q.years - p.km2 * p.years);
   console.log(`## B. Atoms over ${MIN_AREA.toLocaleString('en')} km² owned by a state before ${+BEFORE}\n`);
   console.log('Check each against the land the state held, or the treaty that fixed its limits.\n');
-  for (const r of rows.slice(0, TOP)) console.log(`- **${r.id}** (${Math.round(r.km2 / 1000)}k km²) ${pid(r.o)} ${year(r.from)}–${r.to.startsWith('9999') ? '' : year(r.to)}  _${String(r.s).slice(0, 100)}_`);
+  for (const r of rows.slice(0, TOP)) console.log(`- **${r.id}** (${Math.round(r.km2 / 1000)}k km²) ${pid(r.owner)} ${year(r.from)}–${r.to.startsWith('9999') ? '' : year(r.to)}  _${String(r.s).slice(0, 100)}_`);
   if (rows.length > TOP) console.log(`\n…and ${rows.length - TOP} more (--top).`);
   console.log();
 }
 
 // ------------------------------------------------------------ C. stateless polities
 function sectionStateless() {
-  const onMap = new Set();
-  for (const t of B.timeline) for (let j = 1; j < t.c.length; j += 2) if (t.c[j] >= 0) onMap.add(t.c[j]);
+  const onMap = timeline.holders();
   const re = /tribe|tribal|chiefdom|peoples|hunter|gatherer|nomad|clans|bands|confedera|hill-states|forest/i;
-  const hits = [...onMap].map((o) => B.polities[o]).filter((p) => re.test(p.id) || re.test(p.name));
+  const hits = [...onMap].map((o) => timeline.polity(o)).filter((p) => re.test(p.id) || re.test(p.name));
   console.log('## C. Polities on the map that look like peoples, not states\n');
   console.log('Candidates for heat marks in later rounds (the state test). Check each one; some are real states.\n');
   for (const p of hits.sort((x, y) => x.id.localeCompare(y.id))) console.log(`- \`${p.id}\` ${p.name}${p.auto ? ' (auto)' : ''}`);

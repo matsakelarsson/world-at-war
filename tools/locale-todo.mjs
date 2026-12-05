@@ -10,7 +10,7 @@ import { join } from 'node:path';
 import YAML from 'yaml';
 import { ROOT, CONTENT } from './lib.mjs';
 import { localizeWar, localizeMap } from '../site/localized-content.js';
-import { loadBuiltBorders } from './built-borders.mjs';
+import { BorderTimeline } from '../site/border-timeline.js';
 
 const args = process.argv.slice(2);
 const code = args.find((a) => !a.startsWith('--'));
@@ -24,7 +24,12 @@ const folder = join(CONTENT, 'locales', code);
 const out = { map: {}, wars: {} };
 
 if (wantMap) {
-  const borders = loadBuiltBorders();
+  // The border notes come from the bucket files, read as the site reads them.
+  const read = (file) => JSON.parse(readFileSync(join(ROOT, 'dist/data', file), 'utf8'));
+  const borders = read('borders.json');
+  const timeline = BorderTimeline.fromBuckets({ polities: borders.polities, atoms: 0, keys: borders.keys, buckets: borders.buckets.borders, load: async (bucket) => read(`borders/${bucket}.json`) });
+  await timeline.ready();
+  borders.timeline = timeline.entries();
   const peoplesFile = join(ROOT, 'dist/data/peoples.json');
   if (existsSync(peoplesFile)) Object.assign(borders, (({ peoples, lines }) => ({ peoples, lines }))(JSON.parse(readFileSync(peoplesFile, 'utf8'))));
   const labels = JSON.parse(readFileSync(join(ROOT, 'dist/data/labels.json'), 'utf8'));

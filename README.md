@@ -130,14 +130,18 @@ npm run draft        # fill keyframe gaps for new atoms (never overwrites existi
 
 ### Tools
 
+The tools read the content straight from `content/`, so they need no build
+first (`tools/locale-todo.mjs` is the exception: it reads `dist/`).
+
 | Command | What it does |
 | --- | --- |
 | `node tools/set-owner.mjs 1530,1600 russia RU-PSK` | Hand-correct atoms in drafted keyframes |
-| `node tools/palette.mjs south-asia.yaml --region '^(IN\|PK)-'` | Recolour polities so that neighbours stand apart (after a build); `--region` also keeps apart polities shown together in a region |
+| `node tools/palette.mjs south-asia.yaml --region '^(IN\|PK)-'` | Recolour polities so that neighbours stand apart; `--region` also keeps apart polities shown together in a region |
 | `node tools/rename-polity.mjs muscovy russia` | Rename or merge a polity id across all content |
 | `node tools/split-from-hb.mjs 30-poland 1880 Germany memel "Memel land" LT-KL` | Cut atoms along a historical-basemaps border |
-| `node tools/owners-at.mjs 1772-08-06 poland prussia` | Who owns which atoms on a date (after a build) |
+| `node tools/owners-at.mjs 1772-08-06 poland prussia` | Who owns which atoms on a date |
 | `node tools/owner-history.mjs '^PL-PM'` | Every owner change of matching atoms, with its source |
+| `node tools/audit-anachronisms.mjs --atoms '^(DE\|PL)-'` | Borders that may be anachronistic, for checking |
 | `node tools/box.mjs 21 52 1500` | A `?box=` value for opening the map on an area |
 | `node tools/migrate/sweden.mjs` | One-off import from Sweden at War (already run; refuses to overwrite without `--force`) |
 | `tools/migrate/*.mjs` (others) | One-off corrections, already applied; kept as a record |

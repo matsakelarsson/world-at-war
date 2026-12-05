@@ -85,6 +85,8 @@ export async function openContent(dir = CONTENT) {
    * ones (polities.auto.yaml), merged. Curated wins on id and alias clashes; an
    * automatic polity whose names all belong to curated polities redirects to
    * the curated one. `fileOf(id)` is the file a polity is defined in.
+   * `list` numbers the polities in id order, and `index` maps an id (or a
+   * redirected automatic id) to its number.
    */
   function polities() {
     return once('polities', async () => {
@@ -116,7 +118,10 @@ export async function openContent(dir = CONTENT) {
         fileOf.set(p.id, 'polities.auto.yaml');
         for (const a of aliases) alias.set(a, p.id);
       }
-      return { byId: all, alias, curated, auto, redirect, fileOf: (id) => fileOf.get(id) ?? null };
+      const list = [...all.values()].sort((a, b) => a.id.localeCompare(b.id));
+      const index = new Map(list.map((p, i) => [p.id, i]));
+      for (const [from, to] of redirect) if (index.has(to)) index.set(from, index.get(to));
+      return { byId: all, alias, curated, auto, redirect, list, index, fileOf: (id) => fileOf.get(id) ?? null };
     });
   }
 

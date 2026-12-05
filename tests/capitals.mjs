@@ -2,10 +2,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { loadBuiltBorders } from '../tools/built-borders.mjs';
+import { BorderTimeline } from '../site/border-timeline.js';
 const load = name => JSON.parse(readFileSync(new URL('../dist/data/' + name, import.meta.url)));
 const {capitals, capitalTimeline} = load('labels.json');
-const {polities, timeline} = loadBuiltBorders();
+// The border timeline as the site reads it, from the bucket files.
+const {polities, keys, buckets} = load('borders.json');
+const borders = BorderTimeline.fromBuckets({polities, atoms: 0, keys, buckets: buckets.borders, load: async bucket => load(`borders/${bucket}.json`)});
+await borders.ready();
 
 function seats(date, owner) {
   const ids = new Set();
@@ -39,9 +42,7 @@ test('point-only city-state and concurrent seats', () => {
 
 test('coverage audit accounts for every territorial owner and reports gaps', () => {
   const audit = load('capital-coverage.json');
-  for (const t of timeline) for (let j=1; j<t.c.length; j+=2) {
-    if (t.c[j] >= 0) assert.ok(audit[polities[t.c[j]].id]?.length);
-  }
+  for (const owner of borders.holders()) assert.ok(audit[borders.polity(owner).id]?.length);
   assert.ok(audit.khazars.some(span => span.status === 'Atil (location unresolved)'));
   assert.equal(seats('0900-12-31','khazars').length, 0);
   assert.ok(Object.values(audit).some(spans => spans.some(s => s.status === 'unresolved')));
@@ -56,7 +57,7 @@ test('invalid coordinates, dates, source and owner fail validation', async () =>
     {lonlat:[181,45]}, {from:'1900-02-29'}, {until:'1799-12-31'}, {source:''}, {polity:'missing'}
   ]) {
     const errors = [];
-    const output = compileCapitals([{...row, ...change}], registry, {timeline:[]}, d => d, message => errors.push(message));
+    const output = compileCapitals([{...row, ...change}], registry, BorderTimeline.fromEntries({polities: [polity], atoms: [], entries: []}), message => errors.push(message));
     assert.equal(errors.length, 1);
     assert.equal(output.capitals.length, 0);
   }

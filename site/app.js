@@ -9,6 +9,7 @@ import { applyLocale, count, esc, formatDate, locale, number, rich, t } from './
 import { defaultLocale } from './locales/index.js';
 import { localizeMap, localizeWar, translateText } from './localized-content.js';
 import { bucketOf } from './buckets.js';
+import { BorderTimeline } from './border-timeline.js';
 import { joinTopology } from './topology.js';
 import { peopleCSS, peopleColors, polityCSS } from './colors.js';
 import { Globe, R, capOf, capVisible, fitBox, laeaInvert, linesPath, lonLat, projector, ringsPath, screenLines, screenRings, unit, vecRings } from './globe.js';
@@ -48,11 +49,6 @@ function el(tag, attrs, parent) {
   if (attrs) for (const k in attrs) e.setAttribute(k, attrs[k]);
   if (parent) parent.appendChild(e);
   return e;
-}
-function dateKey(d) {
-  if (d === null || d === undefined) return null;
-  const m = String(d).trim().match(/^(-?\d{1,4})(?:-(\d{2}))?(?:-(\d{2}))?$/);
-  return m ? `${m[1].padStart(4, '0')}-${m[2] || '00'}-${m[3] || '00'}` : null;
 }
 const yearOf = (k) => (k ? parseInt(k.slice(0, 4), 10) : null);
 function fmtYears(w) {
@@ -220,50 +216,13 @@ const REF_W = LBL.refWidth || 2000;
 // ---------- Border timeline ----------
 // borders.json has the date of every border change (B.keys). The changes
 // (atom, owner pairs) and their notes come in bucket files by date (B.buckets,
-// data/borders/; translated copies in data/locales/), each with a full snapshot
-// of the owners before its first change. bordersReady(key) loads what a date needs.
-const T = B.keys.map((k) => ({ k }));
-const borderBuckets = new Map();
-const bucketBase = new Map(); // a loaded bucket's first entry -> owners before it
-function loadBorders(bucket) {
-  if (!borderBuckets.has(bucket)) {
-    borderBuckets.set(bucket, bucketFile(`borders/${bucket}.json`).then((chunk) => {
-      chunk.entries.forEach((entry, j) => Object.assign(T[chunk.start + j], { c: entry.c, s: entry.s }));
-      bucketBase.set(chunk.start, Int16Array.from(chunk.base));
-    }).catch((error) => {
-      borderBuckets.delete(bucket);
-      throw error;
-    }));
-  }
-  return borderBuckets.get(bucket);
-}
-const bordersLoaded = (key) => { const si = stateIndex(key); return si < 0 || !!T[si].c; };
-function bordersReady(key) {
-  return bordersLoaded(key) ? Promise.resolve() : loadBorders(bucketOf(B.buckets.borders, T[stateIndex(key)].k));
-}
-const snaps = new Map();
-function stateIndex(key) {
-  let lo = 0, hi = T.length - 1, ans = -1;
-  while (lo <= hi) { const m = (lo + hi) >> 1; if (T[m].k <= key) { ans = m; lo = m + 1; } else hi = m - 1; }
-  return ans;
-}
-/** The owner of every atom after entry si (whose bucket must be loaded). */
-function ownersAt(si) {
-  if (snaps.has(si)) return snaps.get(si);
-  // Start from the latest known state that is not before si's bucket:
-  // the bucket's snapshot, or a state worked out since.
-  let k = -1, base = null;
-  for (const [start, owners] of bucketBase) if (start <= si && start - 1 > k) { k = start - 1; base = owners; }
-  for (const [index, owners] of snaps) if (index <= si && index > k) { k = index; base = owners; }
-  const owners = base ? base.slice() : new Int16Array(NA).fill(-1);
-  for (let i = k + 1; i <= si; i++) {
-    const changes = T[i].c;
-    for (let j = 0; j < changes.length; j += 2) owners[changes[j]] = changes[j + 1];
-  }
-  if (snaps.size >= 40) snaps.delete(snaps.keys().next().value);
-  snaps.set(si, owners);
-  return owners;
-}
+// data/borders/; translated copies in data/locales/), each with the owners
+// before its first change (site/border-timeline.js). borders.ready(key) loads
+// what a date needs.
+const borders = BorderTimeline.fromBuckets({
+  polities: POL, atoms: NA, keys: B.keys, buckets: B.buckets.borders,
+  load: (bucket) => bucketFile(`borders/${bucket}.json`),
+});
 
 // ---------- Build the map ----------
 const globe = new Globe(topo, $('mapbase'), $('maplines'), POL.length);
@@ -837,8 +796,8 @@ function placeLabels() {
 }
 /** Show the border state at `key`; polity names follow `nameKey` (a step's own date). */
 function setBorders(key, focus, nameKey = key, deferLabels = false) {
-  const si = stateIndex(key);
-  const own = ownersAt(si);
+  const si = borders.index(key);
+  const own = borders.owners(si);
   const fk = focus ? [...focus].sort((a, b) => a - b).join(',') : '';
   capitalFocus = focus;
   let labelDatesChanged = updateCapitalDate(nameKey);
@@ -1062,7 +1021,7 @@ const timelineEl = yearEl.parentElement;
 const timelineStart = +yearEl.min, timelineEnd = +yearEl.max, timelineSpan = timelineEnd - timelineStart;
 const yearPrev = $('yprev'), yearNext = $('ynext');
 // The timeline can extend beyond the first and last recorded border states.
-const borderYears = [...new Set(T.map((entry) => yearOf(entry.k)))];
+const borderYears = [...new Set(borders.keys.map(yearOf))];
 const timelinePosition = (year) => ((year - timelineStart) / timelineSpan) * 100 + '%';
 for (const tick of timelineEl.querySelectorAll('.tl-ticks span')) {
   tick.style.insetInlineStart = timelinePosition(+tick.dataset.year);
@@ -1190,8 +1149,8 @@ function setYear(y, opts = {}) {
       svg.classList.add('scrubbing');
       scheduleLabels();
     }
-    const si = stateIndex(key);
-    $('bsrc').textContent = si >= 0 ? t('borderSource', { source: T[si].s }) : '';
+    const si = borders.index(key);
+    $('bsrc').textContent = si >= 0 ? t('borderSource', { source: borders.entry(si).s }) : '';
     const listKey = JSON.stringify([si, cw, ch, datedPolities.map(p => polName(p))]);
     if (listKey !== exploreListKey) {
       exploreListKey = listKey;
@@ -1199,8 +1158,8 @@ function setYear(y, opts = {}) {
       $('exOthers').hidden = !$('exOtherList').innerHTML;
     }
   };
-  if (bordersLoaded(key)) showBorders();
-  else bordersReady(key).then(() => { if (token === goToken) showBorders(); }, () => {
+  if (borders.isReady(key)) showBorders();
+  else borders.ready(key).then(() => { if (token === goToken) showBorders(); }, () => {
     if (token !== goToken) return;
     $('loading')?.remove();
     showLoadError('mapError', () => setYear(year, opts));
@@ -1383,7 +1342,7 @@ async function go(i, instant = false, destination = story, push = false) {
   let war;
   try {
     war = await loadWar(it.w);
-    await Promise.all([bordersReady(war.steps[it.s].borders), loadFarGeometry()]);
+    await Promise.all([borders.ready(war.steps[it.s].borders), loadFarGeometry()]);
   } catch {
     if (token !== goToken) return;
     if (!mode) explore(year);

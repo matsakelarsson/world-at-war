@@ -22,9 +22,13 @@
 // Exit code 1 on validation errors; warnings are printed but do not fail.
 import { mkdir, writeFile, cp, rm, readFile, stat, rename } from 'node:fs/promises';
 import { join } from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { gzipSync } from 'node:zlib';
 import { ROOT, CONTENT, readJSON, readYAML, listFiles, exists, linesHash } from './lib.mjs';
 import { openContent } from './content-store.mjs';
+import { resolveBorders } from './border-resolution.mjs';
+import { dateKey } from '../site/dates.js';
+import { BorderTimeline } from '../site/border-timeline.js';
 import { loadLocales, prepareLocaleOutput, compileWarTranslations, compileLocaleMaps, emitLocales } from './locales.mjs';
 import { bucketOf, bucketStarts } from '../site/buckets.js';
 import { splitTopology } from '../site/topology.js';
@@ -44,20 +48,10 @@ const INKS = ['blue', 'red', 'purple', 'orange', 'green', 'teal', 'brown', 'mage
 const KINDS = ['battle', 'naval', 'siege', 'held', 'taken', 'event', 'treaty', 'toll', 'air', 'capital'];
 const AREA_STYLES = ['occupied', 'gained', 'pledged', 'lost', 'outline', 'contested', 'front'];
 
-/** Sortable date key: "1658" -> "1658-00-00", "1658-02" -> "1658-02-00". */
-export function dateKey(d) {
-  if (d === undefined || d === null) return null;
-  const m = String(d).trim().match(/^(-?\d{1,4})(?:-(\d{2}))?(?:-(\d{2}))?$/);
-  if (!m) return null;
-  return `${m[1].padStart(4, '0')}-${m[2] || '00'}-${m[3] || '00'}`;
-}
 
 // ---------------------------------------------------------------- polities
 async function buildPolities(store) {
-  const { byId, redirect } = await store.polities();
-  const list = [...byId.values()].sort((a, b) => a.id.localeCompare(b.id));
-  const index = new Map(list.map((p, i) => [p.id, i]));
-  for (const [from, to] of redirect) if (index.has(to)) index.set(from, index.get(to));
+  const { list, index } = await store.polities();
   for (const p of list) {
     if (!/^#[0-9a-f]{6}$/i.test(p.color || '')) err(`polity ${p.id}: bad color ${p.color}`);
     if (p.ink && !INKS.includes(p.ink)) err(`polity ${p.id}: unknown ink ${p.ink}`);
@@ -170,84 +164,9 @@ async function buildBorders(pol, topo, store) {
     if (!r) { err(`${where}: unknown atom ${String(id).replace(/!$/, '')}`); return []; }
     return r.ids.map((x) => aidx.get(x));
   };
-  const polIdx = (id, where) => {
-    if (!pol.index.has(id)) { err(`${where}: unknown polity ${id}`); return -1; }
-    return pol.index.get(id);
-  };
-
-  // Curated ranges: keyframe assignments for these atoms inside [from, until) are ignored.
-  const curated = [];
-  for (const c of await store.curatedRanges()) {
-    const set = new Set((c.atoms || []).flatMap((id) => expand(id, `curated ${c.name}`)));
-    curated.push({ from: dateKey(c.from), until: dateKey(c.until), set });
-  }
-  const isCurated = (i, key) => curated.some((c) => key >= c.from && key < c.until && c.set.has(i));
-
-  const entries = [];
-  for (const kf of await store.keyframes()) {
-    const f = kf.file;
-    // "none" means no owner. "-" (fall back to the drafts) only makes sense in an event.
-    if ('-' in kf.owners) err(`keyframe ${f}: "-" is for border events; write "none" for no owner`);
-    const pis = new Map(Object.keys(kf.owners).map((p) => [p, p === 'none' || p === '-' ? -1 : polIdx(p, `keyframe ${f}`)]));
-    // The most specific reference wins (tools/content-store.mjs): a split
-    // inherits its parent's owner unless it is listed itself.
-    const { byAtom, unknown } = store.assignments(kf.owners);
-    for (const u of unknown) warn(`keyframe ${f}: atom ${u.ref} no longer exists`);
-    const set = new Map([...byAtom].map(([id, p]) => [aidx.get(id), pis.get(p)]));
-    const key = dateKey(kf.date);
-    const raw = new Map(set);
-    for (const i of [...set.keys()]) if (isCurated(i, key)) set.delete(i);
-    entries.push({ key, date: String(kf.date), src: kf.source || f, kind: 'keyframe', set, raw });
-  }
-  for (const { file: f, events: evs } of await store.events()) {
-    for (const [k, ev] of evs.entries()) {
-      const where = `events ${f} #${k + 1}`;
-      if (!dateKey(ev.date)) { err(`${where}: bad date ${ev.date}`); continue; }
-      // "-" in an event means: no curated owner, use the latest keyframe;
-      // "none" means: no state (plain land), as for tribal lands.
-      const pis = new Map(Object.keys(ev.owners || {}).map((p) => [p, p === '-' ? 'kf' : p === 'none' ? -1 : polIdx(p, where)]));
-      const { byAtom, unknown } = store.assignments(ev.owners);
-      for (const u of unknown) err(`${where}: unknown atom ${u.ref.replace(/!$/, '')}`);
-      const set = new Map([...byAtom].map(([id, p]) => [aidx.get(id), pis.get(p)]));
-      entries.push({ key: dateKey(ev.date), date: String(ev.date), src: ev.note || f, kind: 'event', war: ev.war, set });
-    }
-  }
-  entries.sort((a, b) => (a.key < b.key ? -1 : a.key > b.key ? 1 : a.kind === 'keyframe' ? -1 : 1));
-
-  // Resolve full states to compute deltas and lint.
-  const N = order.length;
-  let state = new Int16Array(N).fill(-1);
-  const lastKf = new Int16Array(N).fill(-1); // owner per the latest keyframe, ignoring curated ranges
-  const timeline = [];
-  const history = Array.from({ length: N }, () => []);
-  for (const e of entries) {
-    const next = state.slice();
-    if (e.kind === 'keyframe') for (const [i, p] of e.raw || e.set) lastKf[i] = p;
-    for (const [i, p] of e.set) next[i] = p === 'kf' ? lastKf[i] : p;
-    const changes = [];
-    for (let i = 0; i < N; i++) if (next[i] !== state[i]) { changes.push(i, next[i]); history[i].push({ key: e.key, p: next[i], kind: e.kind }); }
-    timeline.push({ d: e.date, k: e.key, s: e.src, c: changes });
-    state = next;
-  }
-  // Flip-flop lint: A -> B -> A within 60 years where a draft keyframe is involved.
-  const reviewed = new Set();
-  for (const r of await store.reviewed()) {
-    const k = dateKey(r.at);
-    if (!k) err(`borders/reviewed.yaml: bad date ${r.at}`);
-    for (const a of r.atoms || []) reviewed.add(`${a}@${k}`);
-  }
-  const flips = [];
-  const pname = (pi) => (pi < 0 ? '-' : pol.list[pi].id);
-  for (let i = 0; i < N; i++) {
-    const h = history[i];
-    for (let k = 2; k < h.length; k++) {
-      if (h[k].p === h[k - 2].p && h[k].p !== h[k - 1].p && (h[k].kind === 'keyframe' || h[k - 1].kind === 'keyframe')) {
-        const y0 = +h[k - 1].key.slice(0, 4), y1 = +h[k].key.slice(0, 4);
-        if (y1 - y0 <= 60 && (h[k].kind === 'event' || h[k - 1].kind === 'event') && !reviewed.has(`${order[i]}@${h[k - 1].key}`)) flips.push(`${order[i]}: ${pname(h[k - 2].p)} → ${pname(h[k - 1].p)} (${h[k - 1].key.slice(0, 4)}, ${h[k - 1].kind}) → ${pname(h[k].p)} (${h[k].key.slice(0, 4)}, ${h[k].kind})`);
-      }
-    }
-  }
-  if (flips.length) warn(`borders: ${flips.length} flip-flop(s) between curated events and draft keyframes, check them:\n    ` + flips.slice(0, process.env.ALL_FLIPS ? Infinity : 12).join('\n    ') + (flips.length > 12 ? `\n    … and ${flips.length - 12} more` : ''));
+  const { timeline: entries, problems } = await resolveBorders(store, { polities: pol, order, allFlips: !!process.env.ALL_FLIPS });
+  for (const p of problems) (p.level === 'error' ? err : warn)(p.message);
+  const timeline = BorderTimeline.fromEntries({ polities: pol.list, atoms: order, entries });
   return { order, aidx, expand, timeline, meta };
 }
 
@@ -273,7 +192,7 @@ async function buildLabels(pol, borders, topo) {
     return { t: l.text, ll, cls: l.class || 'lbl-reg', minZoom: l.min_zoom || 0, from: dateKey(l.from), until: dateKey(l.until), anchor: l.anchor || 'middle' };
   });
   const rows = await readYAML(join(CONTENT, 'capitals.yaml'));
-  const {audit, ...seats} = compileCapitals(rows, pol, borders, dateKey, err);
+  const {audit, ...seats} = compileCapitals(rows, pol, borders.timeline, err);
   await emit('data/capital-coverage.json', JSON.stringify(audit, null, 2));
   return {labels, ...seats};
 }
@@ -617,8 +536,7 @@ async function main() {
   // those (legends list a side's polities only where they are on the map), so
   // they stay out of borders.json and the language indexes, which keeps the
   // first load from growing with every wave's war actors (ROADMAP.md).
-  const onMap = new Set();
-  for (const t of borders.timeline) for (let j = 1; j < t.c.length; j += 2) if (t.c[j] >= 0) onMap.add(t.c[j]);
+  const onMap = borders.timeline.holders();
   for (const c of labels.capitals) if (c.owner >= 0) onMap.add(c.owner);
   for (const p of peoples) if (pol.index.has(p.id) && onMap.has(pol.index.get(p.id))) err(`people ${p.id}: shares its id with a polity that holds land on the map`);
   const shipped = pol.list.map((_, i) => i).filter((i) => onMap.has(i));
@@ -655,7 +573,8 @@ async function main() {
   // date, and data/borders/<century>.json the changes themselves (atom index,
   // polity index pairs) and their notes, after a full snapshot of the owners
   // before the century's first change. The site loads the century it shows.
-  const timeline = borders.timeline.map((t) => ({ d: t.d, k: t.k, s: t.s, c: t.c.map((v, j) => (j % 2 ? shipIndex(v) : v)) }));
+  const shippedTimeline = borders.timeline.renumbered(renumber, shipped.map((i) => pol.list[i]));
+  const timeline = shippedTimeline.entries();
   const bordersOut = {
     home: boxView([FRAME.x0, FRAME.y0, FRAME.x1 - FRAME.x0, FRAME.y1 - FRAME.y0]),
     // site/relief.webp: a longitude/latitude raster of the world,
@@ -668,7 +587,7 @@ async function main() {
       // The site builds its colour variables from `color` (site/colors.js).
       return { id: p.id, name: p.name, color: p.color.toLowerCase(), ink: p.ink || null, countries: p.countries || [], auto: !!p.auto, ...(hints.length ? { hints: hints.map((h) => h.map(r4)) } : {}), ...(names.length ? { names } : {}) };
     }),
-    keys: timeline.map((t) => t.k),
+    keys: shippedTimeline.keys,
     // Country code -> [region, lon, lat, w, h] (only the region when the
     // country has no atoms of its own), for the country filter.
     countries: await buildCountries(topo, new Set(wars.flatMap((w) => w.countries)), store),
@@ -693,16 +612,7 @@ async function main() {
   })), CATALOGUE_FILE_LIMIT);
   bordersOut.buckets = { borders: borderStarts, catalogue: catalogueStarts };
 
-  const borderChunks = new Map();
-  {
-    const owners = new Array(borders.order.length).fill(-1);
-    timeline.forEach((t, i) => {
-      const bucket = bucketOf(borderStarts, t.k);
-      if (!borderChunks.has(bucket)) borderChunks.set(bucket, { start: i, base: owners.slice(), entries: [] });
-      borderChunks.get(bucket).entries.push({ d: t.d, s: t.s, c: t.c });
-      for (let j = 0; j < t.c.length; j += 2) owners[t.c[j]] = t.c[j + 1];
-    });
-  }
+  const borderChunks = shippedTimeline.buckets(borderStarts);
   const catalogueFiles = new Map();
   for (const { id, sk, detail } of catalogue) {
     const bucket = bucketOf(catalogueStarts, sk);
@@ -727,7 +637,7 @@ async function main() {
   await emit('data/peoples.json', JSON.stringify({ peoples, lines: treatyLines }));
 
   // Size report: what a first visit downloads.
-  const first = ['index.html', 'app.js', 'globe.js', 'colors.js', 'i18n.js', 'localized-content.js', 'buckets.js', 'topology.js', ...(await listFiles(join(ROOT, 'site/locales'), '.js')).map(file => `locales/${file}`), 'style.css', 'relief.webp', 'vendor/topojson-client.min.js', 'data/atoms.topo.json', 'data/borders.json', 'data/wars.json', 'data/labels.json'];
+  const first = ['index.html', 'app.js', 'globe.js', 'colors.js', 'i18n.js', 'localized-content.js', 'buckets.js', 'border-timeline.js', 'topology.js', ...(await listFiles(join(ROOT, 'site/locales'), '.js')).map(file => `locales/${file}`), 'style.css', 'relief.webp', 'vendor/topojson-client.min.js', 'data/atoms.topo.json', 'data/borders.json', 'data/wars.json', 'data/labels.json'];
   // A French or Swedish visitor also loads that language's index.
   const size = async (files) => {
     let raw = 0, gz = 0;
@@ -768,7 +678,8 @@ async function main() {
   }
 }
 
-main().catch(async (e) => {
+// Build only when run, so that tests and tools can import from this file.
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) main().catch(async (e) => {
   console.error(e);
   if (!CHECK) await rm(OUT, { recursive: true, force: true }).catch(() => {});
   process.exit(1);

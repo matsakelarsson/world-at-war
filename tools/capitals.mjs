@@ -1,6 +1,8 @@
 // Resolve capital tenures once at build time and audit each mapped owner-period.
+import { dateKey } from '../site/dates.js';
 
-export function compileCapitals(rows, pol, borders, dateKey, err) {
+/** `borders` is the border timeline (site/border-timeline.js), owners numbered as in `pol`. */
+export function compileCapitals(rows, pol, borders, err) {
   const pointOwners = new Set();
   const records = [], starts = new Map(), ends = new Map(), byOwner = new Map();
   const add = (map, key, value) => {
@@ -41,7 +43,7 @@ export function compileCapitals(rows, pol, borders, dateKey, err) {
     if (until) add(ends, dateKey(until), id);
   }
   const changes = new Map();
-  for (const t of borders.timeline) add(changes, t.k, t.c);
+  for (const t of borders.entries()) add(changes, t.k, t.c);
   const keys = [...new Set([...changes.keys(), ...starts.keys(), ...ends.keys()])].sort();
   const atoms = new Map(), counts = new Map(), eligible = new Set(), rendered = new Set();
   for (const owner of pointOwners) counts.set(owner, 0);

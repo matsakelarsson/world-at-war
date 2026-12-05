@@ -18,7 +18,7 @@ import mapshaper from 'mapshaper';
 import YAML from 'yaml';
 import { ROOT, CONTENT, slug, hashColor } from './lib.mjs';
 import { openContent } from './content-store.mjs';
-import { loadBuiltBorders } from './built-borders.mjs';
+import { contentTimeline } from './border-resolution.mjs';
 
 const [name, boxArg, ...yearArgs] = process.argv.slice(2);
 if (!name || !boxArg) { console.error('usage: node tools/draft-peoples.mjs <out-name> <lon0,lat0,lon1,lat1> [years…]'); process.exit(1); }
@@ -26,12 +26,12 @@ const [x0, y0, x1, y1] = boxArg.split(',').map(Number);
 const years = yearArgs.length ? yearArgs.map(Number) : [800, 1200, 1500, 1700];
 const MAX_POINTS = 48;
 
-// A state is a curated polity that holds land on the map (from the last
-// build); a polity that never does (a war side) is taken as the people's id.
-const { byId, alias } = await (await openContent()).polities();
-const B = loadBuiltBorders();
-const onMap = new Set();
-for (const t of B.timeline) for (let j = 1; j < t.c.length; j += 2) if (t.c[j] >= 0) onMap.add(B.polities[t.c[j]].id);
+// A state is a curated polity that holds land on the map at some time; a
+// polity that never does (a war side) is taken as the people's id.
+const store = await openContent();
+const { byId, alias } = await store.polities();
+const { timeline } = await contentTimeline({ store });
+const onMap = new Set([...timeline.holders()].map((o) => timeline.polity(o).id));
 const polityOf = (n) => alias.get(n) || (byId.has(slug(n)) ? slug(n) : null);
 const isState = (n) => { const id = polityOf(n); return id && !byId.get(id).auto && onMap.has(id); };
 

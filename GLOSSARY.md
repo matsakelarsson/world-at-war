@@ -41,6 +41,10 @@ _Avoid_: change, delta (as names for it)
 **Curated range**:
 A **Period** in which only **Border events** may change the listed **Atoms**; keyframes are ignored for them there.
 
+**Border timeline**:
+Every **Atom**'s **Owner** on every date, worked out from the **Keyframes**, **Border events** and **Curated ranges**. It has an entry for each date on which some owner changes, and nothing in between.
+_Avoid_: history, state (as names for it)
+
 **People**:
 A group without a state in the sense of the **State test**, drawn as a heat mark over the land it controlled.
 _Avoid_: tribe (as the general term)

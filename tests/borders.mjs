@@ -1,7 +1,8 @@
 // Run after npm run build: node --test tests/borders.mjs
 // The border timeline is split into bucket files by date (site/buckets.js).
-// Each file starts from a snapshot that must equal the state the earlier
-// files lead to.
+// That each file's owners before its first change are right is a unit test
+// of the border timeline (tests/unit/border-timeline.mjs); here, that the
+// files the build wrote fit together.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
@@ -17,21 +18,16 @@ test('bucket files cover every change, in order, each in the file of its date', 
   let next = 0;
   for (const c of chunks) {
     assert.equal(c.start, next, c.file);
+    assert.equal(c.base.length, atoms, c.file);
     c.entries.forEach((_, j) => assert.equal(bucketOf(buckets.borders, keys[c.start + j]) + '.json', c.file));
     next += c.entries.length;
   }
   assert.equal(next, keys.length);
 });
 
-test('each snapshot is the state the changes before it lead to', () => {
-  const owners = new Array(atoms).fill(-1);
-  for (const c of chunks) {
-    assert.equal(c.base.length, atoms, c.file);
-    assert.deepEqual(c.base, owners, c.file);
-    for (const e of c.entries) for (let j = 0; j < e.c.length; j += 2) {
-      assert.ok(e.c[j] >= 0 && e.c[j] < atoms && e.c[j + 1] >= -1 && e.c[j + 1] < polities.length, c.file);
-      owners[e.c[j]] = e.c[j + 1];
-    }
+test('every change names an atom on the map and a shipped polity', () => {
+  for (const c of chunks) for (const e of c.entries) for (let j = 0; j < e.c.length; j += 2) {
+    assert.ok(e.c[j] >= 0 && e.c[j] < atoms && e.c[j + 1] >= -1 && e.c[j + 1] < polities.length, c.file);
   }
 });
 

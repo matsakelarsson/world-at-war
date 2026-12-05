@@ -1,5 +1,5 @@
 // Recolour polities so that each stands apart from every polity it ever
-// borders, keeping all other colours fixed. Run after a build (reads dist/).
+// borders, keeping all other colours fixed. Reads the content (no build needed).
 //
 //   node tools/palette.mjs <polity id | file.yaml | --auto> …  [--region <atom regex>] [--dry]
 //
@@ -19,7 +19,7 @@ import { join } from 'node:path';
 import YAML from 'yaml';
 import { CONTENT, listFiles } from './lib.mjs';
 import { openContent } from './content-store.mjs';
-import { loadBuiltBorders } from './built-borders.mjs';
+import { contentTimeline } from './border-resolution.mjs';
 import { oklchToHex } from '../site/colors.js';
 
 const args = process.argv.slice(2);
@@ -77,7 +77,9 @@ for (const a of args.filter((a) => a !== '--dry')) {
 if (!targets.size) { console.error('usage: node tools/palette.mjs <polity id | file.yaml | --auto> … [--dry]'); process.exit(1); }
 
 // ---- Neighbours, from the built border timeline
-const B = loadBuiltBorders();
+const { timeline } = await contentTimeline();
+// Only polities that hold land at some time are recoloured: the others are never drawn.
+const onMap = timeline.holders();
 const topo = JSON.parse(readFileSync(new URL('../site-data/atoms.topo.json', import.meta.url)));
 const arcAtoms = new Map();
 topo.objects.atoms.geometries.forEach((g, i) => {
@@ -86,12 +88,12 @@ topo.objects.atoms.geometries.forEach((g, i) => {
 });
 const pairs = [];
 for (const list of arcAtoms.values()) if (list.length === 2) pairs.push(list);
-const P = B.polities, idx = new Map(P.map((p, i) => [p.id, i]));
+const P = timeline.polities, idx = new Map(P.map((p, i) => [p.id, i]));
 const weight = new Map(); // "i,j" -> number of states in which they touch
-const own = new Int16Array(B.atoms.length).fill(-1);
+const own = new Int16Array(timeline.atomCount).fill(-1);
 const co = new Map(); // "i,j" -> number of states in which both are in the region without touching
-const inRegion = region ? B.atoms.map((a) => region.test(typeof a === 'string' ? a : a.id)) : null;
-for (const t of B.timeline) {
+const inRegion = region ? timeline.atoms.map((a) => region.test(a)) : null;
+for (const t of timeline.entries()) {
   for (let j = 0; j < t.c.length; j += 2) own[t.c[j]] = t.c[j + 1];
   const seen = new Set();
   for (const [a, b] of pairs) {
@@ -127,7 +129,7 @@ for (let L = 0.86; L <= 0.935; L += 0.0125) for (const C of [0.035, 0.045, 0.055
 }
 const color = P.map((p) => p.color), labs = color.map(lab);
 const fixed = (i) => !targets.has(P[i].id);
-const order = [...targets].map((id) => idx.get(id)).filter((i) => i !== undefined)
+const order = [...targets].map((id) => idx.get(id)).filter((i) => i !== undefined && onMap.has(i))
   .sort((a, b) => nb[b].reduce((s, [, w]) => s + w, 0) - nb[a].reduce((s, [, w]) => s + w, 0));
 // Score: the worst neighbour distance counts most, then the weighted average.
 const score = (i, l, placed) => {

@@ -346,7 +346,7 @@ owners are historical-basemaps drafts, with automatic polities
 modern countries in `content/polities/world.yaml`. Events outside the curated
 regions go in `events/world.yaml` until a region gets its own file. After
 adding or renaming polities, `node tools/palette.mjs <polities file> --auto`
-(after a build) gives the new ones colours that stand apart from everything
+gives the new ones colours that stand apart from everything
 they ever border, keeping curated colours.
 
 ```yaml
@@ -1122,10 +1122,11 @@ they ever border, keeping curated colours.
   American territories are `united-states`. Splits
   (`99h-oceania.geojson`): `US-HI~kauai`, `US-HI~oahu`, `US-HI~maui`
   (`US-HI!` is the island of Hawaiʻi) and `CL-VS~rapanui`.
-- **Checking borders.** After a build, `node tools/owners-at.mjs <date>
+- **Checking borders.** `node tools/owners-at.mjs <date>
   [polities…] [--atoms <regex>]` lists who owns what on a date, and
   `node tools/owner-history.mjs <regex> [from] [to]` lists every change to the
-  matching atoms with its source. To look at an area, open
+  matching atoms with its source. Both read the content as it is, so there
+  is no need to build first. To look at an area, open
   `/?box=<x,y,w,h>#/year/<year>` (km in the authoring projection, `tools/projection.mjs`; `node tools/box.mjs <lon> <lat> <width-km>`
   prints the box).
 - **Polities in the drafts.** historical-basemaps lumps some unions together
@@ -1204,7 +1205,7 @@ historical-basemaps. A region gets its own history in this order:
    with `aliases` for the historical-basemaps names they replace (the build
    then redirects the automatic polities to them; check with
    `node tools/owner-history.mjs '^<ISO>-'`). Then
-   `node tools/palette.mjs <region>.yaml` (after a build) gives them colours
+   `node tools/palette.mjs <region>.yaml` gives them colours
    that stand apart from their neighbours.
 2. **Borders.** Correct the drafts with `tools/set-owner.mjs`, put dated
    changes in `content/borders/events/<region>.yaml`, and, once the region's
