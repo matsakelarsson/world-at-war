@@ -12,6 +12,7 @@ import { localizeMap, localizeWar, translateText } from './localized-content.js'
 import { bucketOf } from './buckets.js';
 import { BorderTimeline } from './border-timeline.js';
 import { mapAt, mapChanges, polityName } from './map-at-date.js';
+import { AREA_STYLES, FIRST_DATA, labelPlacement, markerShape } from './lists.js';
 import { joinTopology } from './topology.js';
 import { peopleCSS, peopleColors, polityCSS } from './colors.js';
 import { Globe, R, capOf, capVisible, fitBox, laeaInvert, linesPath, lonLat, projector, ringsPath, screenLines, screenRings, unit, vecRings } from './globe.js';
@@ -59,27 +60,6 @@ function fmtYears(w) {
   return start === end ? start : t('yearRange', { start, end });
 }
 
-function shape(kind) {
-  switch (kind) {
-    case 'battle': return '<circle r="7" class="mfill"/><path d="M-3.1,-3.1L3.1,3.1M3.1,-3.1L-3.1,3.1" class="mglyph"/>';
-    case 'naval': return '<circle r="7" class="mfill"/><path d="M-4.3,0.9H4.3L2.6,3.7H-2.6Z M-0.5,0.2V-4.6L3.5,0.2Z" class="mglyph-f"/>';
-    case 'siege': return '<rect x="-6.5" y="-6.5" width="13" height="13" rx="2" class="mfill"/><path d="M-3.6,3.6V-1.4H-2.3V-3.3H-0.8V-1.4H0.8V-3.3H2.3V-1.4H3.6V3.6Z" class="mglyph-f"/>';
-    case 'held': return '<rect x="-6.3" y="-6.3" width="12.6" height="12.6" rx="2" class="mhollow"/><path d="M-3.4,3.4V-1.3H-2.2V-3.1H-0.8V-1.3H0.8V-3.1H2.2V-1.3H3.4V3.4Z" class="mglyph-s"/>';
-    case 'taken': return '<circle r="5" class="mfill"/>';
-    case 'event': return '<circle r="6.2" class="mhollow"/><circle r="2.4" class="mfill" style="stroke:none"/>';
-    case 'treaty': return '<rect x="-5.6" y="-5.6" width="11.2" height="11.2" transform="rotate(45)" class="mgold"/>';
-    case 'toll': return '<circle r="7" class="mgold"/><path d="M-3.6,-1.3q1.8,-1.6 3.6,0t3.6,0M-3.6,1.9q1.8,-1.6 3.6,0t3.6,0" class="mglyph-g"/>';
-    case 'air': return '<circle r="7" class="mfill"/><path d="M0,-4.4L1,-0.8L4.4,0.6V1.6L1,0.9L0.7,3L1.8,3.9V4.6L0,4.1L-1.8,4.6V3.9L-0.7,3L-1,0.9L-4.4,1.6V0.6L-1,-0.8Z" class="mglyph-f"/>';
-    case 'capital': return '<circle r="3.2" class="mcap"/>';
-    default: return '<circle r="5" class="mfill"/>';
-  }
-}
-function labelAttrs(lp) {
-  if (lp === 'l') return { x: -11, y: 4, a: 'end' };
-  if (lp === 't') return { x: 0, y: -12, a: 'middle' };
-  if (lp === 'b') return { x: 0, y: 20, a: 'middle' };
-  return { x: 11, y: 4, a: 'start' };
-}
 
 // ---------- Geometry helpers (screen pixels) ----------
 function ringArea(r) { let a = 0; for (let i = 0, j = r.length - 1; i < r.length; j = i++) a += (r[j][0] + r[i][0]) * (r[j][1] - r[i][1]); return Math.abs(a / 2); }
@@ -132,9 +112,10 @@ const bucketFile = (file) => (translations
   : fetchJSON(`data/${file}`));
 let topo, B, WARS, LBL, translations;
 try {
-  const files = ['data/atoms.topo.json', 'data/borders.json', 'data/wars.json', 'data/labels.json'];
+  // What a first visit fetches at once (site/lists.js; index.html preloads it).
+  const { topo: topoFile, borders: bordersFile, wars: warsFile, labels: labelsFile } = FIRST_DATA;
   [topo, B, WARS, LBL, translations] = await Promise.all([
-    ...files.map(fetchJSON),
+    ...[topoFile, bordersFile, warsFile, labelsFile].map(fetchJSON),
     locale === defaultLocale ? null : optionalTranslation('index.json'),
   ]);
 } catch (e) {
@@ -489,7 +470,7 @@ function cullLabels() {
     let placement;
     for (const dir of new Set([it.anchor,'r','l','t','b'])) {
       if (named >= nameBudget) break;
-      const a = labelAttrs(dir), x = px(it) + a.x, y = py(it) + a.y;
+      const a = labelPlacement(dir), x = px(it) + a.x, y = py(it) + a.y;
       const left = x - (a.a === 'middle' ? width/2 : a.a === 'end' ? width : 0);
       const r = {left:left-2, right:left+width+2, top:y-11, bottom:y+3};
       if (r.left < frame.left || r.top < frame.top || r.right > frame.right || r.bottom > frame.bottom || visit(r,true)) continue;
@@ -775,7 +756,7 @@ function lineSw(ink) {
   return `<svg width="22" height="12" aria-hidden="true" class="side-${ink}"><path d="M1,6H15" style="stroke:var(--mc);stroke-width:3;stroke-linecap:round;fill:none"/><path d="M21,6L14,2.5L15.6,6L14,9.5Z" style="fill:var(--mc)"/></svg>`;
 }
 function markSw(kind, ink) {
-  return `<svg width="18" height="18" viewBox="-9 -9 18 18" aria-hidden="true" class="side-${ink}">${shape(kind)}</svg>`;
+  return `<svg width="18" height="18" viewBox="-9 -9 18 18" aria-hidden="true" class="side-${ink}">${markerShape(kind)}</svg>`;
 }
 function otherListHTML(v, exclude) {
   const minA = (cw * ch) / 2500;
@@ -885,15 +866,16 @@ function buildStepLayers(war, step) {
     if (ar.style === 'front' || (!ar.atoms.length && !ar.rings)) continue;
     const rings = ar.atoms.length ? topojson.merge(topo, ar.atoms.map((i) => geoms[i])).coordinates.flat() : [];
     if (ar.rings) rings.push(...ar.rings);
+    // A style with a look of its own (.ov-<style>), or a hatch in the side's ink (site/lists.js).
     let cls = 'ov', fill = null;
-    if (ar.style === 'gained') cls += ' ov-gained';
-    else if (ar.style === 'pledged') { cls += ' ov-pledged'; fill = hatch('gold', 45, 'hatch-gold', 2.6, 7); }
-    else if (ar.style === 'lost') { cls += ' ov-lost'; fill = hatch('lost', 45, 'hatch-lost', 1.6, 8); }
-    else if (ar.style === 'outline') cls += ' ov-outline';
-    else { const ink = inkOf(ar.side); const rot = HATCH_ROT[sideIdx(ar.side) % 4]; cls += ` ov-hatch side-${ink}`; fill = hatch(`${ink}-${rot}`, rot, 'hatch', 1.8, 7); }
+    if (AREA_STYLES[ar.style] === 'own') {
+      cls += ` ov-${ar.style}`;
+      if (ar.style === 'pledged') fill = hatch('gold', 45, 'hatch-gold', 2.6, 7);
+      else if (ar.style === 'lost') fill = hatch('lost', 45, 'hatch-lost', 1.6, 8);
+    } else { const ink = inkOf(ar.side); const rot = HATCH_ROT[sideIdx(ar.side) % 4]; cls += ` ov-hatch side-${ink}`; fill = hatch(`${ink}-${rot}`, rot, 'hatch', 1.8, 7); }
     const p = el('path', { class: cls }, gOv);
     if (fill) p.style.fill = fill;
-    if (ar.style !== 'gained' && ar.style !== 'outline' && ar.style !== 'pledged' && ar.style !== 'lost') p.classList.add(`side-${inkOf(ar.side)}`);
+    if (AREA_STYLES[ar.style] !== 'own') p.classList.add(`side-${inkOf(ar.side)}`);
     stepAreas.push({ el: p, rings: vecRings(rings) });
   }
   for (const a of step.arrows) {
@@ -915,8 +897,8 @@ function buildStepLayers(war, step) {
   step.markers.forEach((m, mi) => {
     const ink = inkOf(m.side);
     const g = el('g', { class: `marker side-${ink}`, tabindex: '0', role: 'button', 'aria-label': t('markerDescription', { name: m.name, date: formatDate(m.date) }) }, gMarkers);
-    const la = labelAttrs(m.lp);
-    g.innerHTML = '<circle r="16" class="hit"/><circle r="11.5" class="ring"/>' + shape(m.kind) +
+    const la = labelPlacement(m.lp);
+    g.innerHTML = '<circle r="16" class="hit"/><circle r="11.5" class="ring"/>' + markerShape(m.kind) +
       `<text class="mlabel" x="${la.x}" y="${la.y}" text-anchor="${la.a}">${esc(m.name)}</text>`;
     const s = { g, v: unit(m.ll[0], m.ll[1]) };
     stepScalables.push(s);

@@ -55,6 +55,35 @@ The polities on the sides of the war being shown; the map fades every other **Ow
 A group without a state in the sense of the **State test**, drawn as a heat mark over the land it controlled.
 _Avoid_: tribe (as the general term)
 
+## Wars
+
+**Side**:
+One party to a war: one or more **Polities** that fought together, drawn in one **Ink**.
+_Avoid_: faction, team
+
+**Ink**:
+The strong colour a **Side** is drawn in: its markers, moves and hatching. One of a fixed list, so every ink looks right in both themes.
+_Avoid_: colour (for a side), palette colour (that is a polity's fill)
+
+**Step**:
+One moment of a war, shown as one map with its text: a **Border date**, a **Name date**, markers, moves and areas.
+_Avoid_: slide, page, frame
+
+**Marker**:
+A point on a **Step**'s map, of one fixed kind (a battle, a siege, a treaty …), with a name placed beside it.
+_Avoid_: pin, icon
+
+**Area**:
+Land a **Step** shades, in one fixed style: occupied, gained, pledged, lost, a union outline, contested, or a front line.
+_Avoid_: zone, overlay, region
+
+**View**:
+The part of the world a **Step** opens on. Written as a centre and size or two corners, or fitted to everything the step shows, marker names included.
+_Avoid_: box, viewport (in the content)
+
+**First visit**:
+What a reader loads before the map can be drawn the first time: the page, its scripts and style, and the data it fetches at once. Everything else is loaded when needed.
+
 ## Translations
 
 **Stale translation**:

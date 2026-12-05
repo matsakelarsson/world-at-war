@@ -40,7 +40,10 @@ whose 67 steps are included here as the Sweden view (`#/country/se`).
   reader got there.
 - **Wars.** One YAML file per war in `content/wars/`, with steps, markers,
   arrows and shaded areas, all in longitude and latitude. The country filter
-  groups countries by world region (UN M49).
+  groups countries by world region (UN M49). The inks, marker kinds and area
+  styles a war can use are listed once, in `site/lists.js`: the build accepts
+  only those, and a test checks that the style sheet and every language have
+  each of them. A step without a `view` is fitted by `tools/step-view.mjs`.
 - **Loaded when needed.** A first visit loads the map, the polities, the dates
   of all border changes and a short catalogue of wars (names, dates,
   countries). Everything else comes in pieces as the reader needs it: a war's
@@ -49,7 +52,9 @@ whose 67 steps are included here as the Sweden view (`#/country/se`).
   These come in files by date: one per century, and a busy century is cut
   into smaller files (`site/buckets.js`). French and Swedish visitors load
   translated copies of the same files. The build fails if a first visit would
-  load more than 1.2 MB gzip; see [ROADMAP.md](ROADMAP.md).
+  load more than 1.2 MB gzip (see [ROADMAP.md](ROADMAP.md)), or if
+  `index.html` does not preload exactly the data a first visit fetches at
+  once (`site/lists.js`).
 
 See [CONTENT_GUIDE.md](CONTENT_GUIDE.md) for the data formats and how to write
 a war.

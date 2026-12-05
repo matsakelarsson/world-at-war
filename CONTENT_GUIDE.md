@@ -74,7 +74,7 @@ steps:
                              # names and capitals; default: first year in `date`
     borders: "1676-12-04"    # border state to show; default: `date`
     countries: [se, dk]      # optional, for country views
-    view:                    # optional; default fits markers, arrows and areas
+    view:                    # optional; default fits markers, arrows, areas and marker names
       center: [13.4, 55.8]   # lon, lat
       size: [420, 360]       # width, height in km
     body:

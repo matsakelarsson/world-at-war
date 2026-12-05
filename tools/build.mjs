@@ -34,11 +34,28 @@ import { BorderTimeline } from '../site/border-timeline.js';
 import { loadLocales, prepareLocaleOutput, warStrings, mapStrings, compileTranslations, localeFiles } from './locales.mjs';
 import { bucketOf, bucketStarts } from '../site/buckets.js';
 import { splitTopology } from '../site/topology.js';
+import { INKS, MARKER_KINDS, AREA_STYLES, FIRST_DATA } from '../site/lists.js';
+import { stepView } from './step-view.mjs';
+import { buildModules } from './dev-build.mjs';
 import { compileCapitals } from './capitals.mjs';
 import { feature } from 'topojson-client';
 import { geoArea } from 'd3-geo';
 import { project, DATA_CLIP, FRAME, CENTER, boxView, localProjection, sphericalCenter } from './projection.mjs';
 // A YAML string containing ": " without quotes parses as a mapping and would show as "[object Object]".
+/**
+ * index.html must preload exactly the data a first visit fetches at once
+ * (site/lists.js, FIRST_DATA): a missing preload slows the first visit, and
+ * an extra one downloads a file for nothing. Returns the problems.
+ */
+export function checkPreloads(html) {
+  const preloaded = [...html.matchAll(/<link\b[^>]*\brel="preload"[^>]*>/g)].map(([tag]) => tag.match(/\bhref="([^"]+)"/)?.[1]).filter(Boolean);
+  const wanted = Object.values(FIRST_DATA);
+  return [
+    ...wanted.filter((f) => !preloaded.includes(f)).map((f) => `index.html: a first visit fetches ${f}, so preload it`),
+    ...preloaded.filter((f) => !wanted.includes(f)).map((f) => `index.html: preloads ${f}, which a first visit does not fetch at once (site/lists.js)`),
+  ];
+}
+
 const NOT_TEXT = 'is not plain text (it contains ": "; put it in quotes)';
 const isObj = (v) => v !== null && typeof v === 'object';
 
@@ -46,9 +63,6 @@ const DIST = join(ROOT, 'dist');
 const errors = [], warnings = [];
 const err = (m) => errors.push(m), warn = (m) => warnings.push(m);
 
-const INKS = ['blue', 'red', 'purple', 'orange', 'green', 'teal', 'brown', 'magenta', 'gold', 'slate', 'navy', 'olive', 'none'];
-const KINDS = ['battle', 'naval', 'siege', 'held', 'taken', 'event', 'treaty', 'toll', 'air', 'capital'];
-const AREA_STYLES = ['occupied', 'gained', 'pledged', 'lost', 'outline', 'contested', 'front'];
 
 
 // ---------------------------------------------------------------- polities
@@ -387,7 +401,7 @@ function buildWar(w, file, ctx) {
     const pts = [];
     const markers = (s.markers || []).map((m, mi) => {
       const mw = `${sw} marker ${m.name || mi + 1}`;
-      if (!KINDS.includes(m.kind)) err(`${mw}: unknown kind ${m.kind}`);
+      if (!MARKER_KINDS.includes(m.kind)) err(`${mw}: unknown kind ${m.kind}`);
       if (!sideIds.has(m.side || 'none')) err(`${mw}: unknown side ${m.side}`);
       validLonLat(m.lonlat, mw);
       pts.push(project(m.lonlat || [0, 0]));
@@ -428,7 +442,7 @@ function buildWar(w, file, ctx) {
     if ([...arrowPhases].some((phase) => phase > arrowPhases.size)) err(`${sw}: arrow phases must be consecutive starting at 1`);
     const areas = (s.areas || []).map((ar, ai) => {
       const aw = `${sw} area ${ai + 1}`;
-      if (!AREA_STYLES.includes(ar.style)) err(`${aw}: unknown style ${ar.style}`);
+      if (!Object.hasOwn(AREA_STYLES, ar.style)) err(`${aw}: unknown style ${ar.style}`);
       if (ar.side && !sideIds.has(ar.side)) err(`${aw}: unknown side ${ar.side}`);
       const atoms = [...new Set((ar.atoms || []).flatMap((id) => ctx.borders.expand(id, aw)))];
       for (const i of atoms) { const m = ctx.borders.meta.get(ctx.borders.order[i]); if (m) pts.push(project(m.ll)); }
@@ -448,29 +462,8 @@ function buildWar(w, file, ctx) {
       if (ar.style === 'front' && !lines.length) err(`${aw}: a front needs line or lines`);
       return { style: ar.style, side: ar.side || null, label: ar.label || null, atoms, ...(rings.length ? { rings } : {}), ...(lines.length ? { lines } : {}) };
     });
-    // View box
-    let view;
-    if (s.view?.center) { const c = project(s.view.center); const [vw, vh] = s.view.size; view = [c[0] - vw / 2, c[1] - vh / 2, vw, vh]; }
-    else if (Array.isArray(s.view) && s.view.length === 2) { const a = project(s.view[0]), b = project(s.view[1]); view = [Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.abs(b[0] - a[0]), Math.abs(b[1] - a[1])]; }
-    else if (pts.length) {
-      let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
-      for (const [x, y] of pts) { x0 = Math.min(x0, x); y0 = Math.min(y0, y); x1 = Math.max(x1, x); y1 = Math.max(y1, y); }
-      const w0 = Math.max(x1 - x0, 260), h0 = Math.max(y1 - y0, 260), cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
-      view = [cx - w0 * 0.62, cy - h0 * 0.62, w0 * 1.24, h0 * 1.24];
-      // Make room for marker names, which reach out from their markers:
-      // measured at the scale the box gets on a typical map (645 × 540 px).
-      for (let pass = 0; pass < 2; pass++) {
-        const kmPx = Math.max(view[2] / 645, view[3] / 540);
-        let [bx0, by0] = view, bx1 = view[0] + view[2], by1 = view[1] + view[3];
-        for (const m of markers) {
-          const [mx, my] = project(m.ll), w = (m.name || '').length * 6.6 + 8; // 11.5px semibold, plus margin
-          const [l, r0, t, b] = m.lp === 'l' ? [-11 - w, 14, -14, 14] : m.lp === 't' ? [-w / 2, w / 2, -26, 14] : m.lp === 'b' ? [-w / 2, w / 2, -14, 28] : [-14, 11 + w, -14, 14];
-          const r = r0 + ((my - view[1]) / view[3] < 0.3 ? 48 : 0); // the zoom buttons, top right
-          bx0 = Math.min(bx0, mx + l * kmPx); bx1 = Math.max(bx1, mx + r * kmPx); by0 = Math.min(by0, my + t * kmPx); by1 = Math.max(by1, my + b * kmPx);
-        }
-        view = [bx0, by0, bx1 - bx0, by1 - by0];
-      }
-    } else view = null;
+    // View box (tools/step-view.mjs)
+    let view = stepView(s.view, pts, markers, project);
     if (view) view = view.map(r1);
     for (const a of arrows) if (a.auto && view) { const off = Math.max(view[2], view[3]) * 0.025; a.lxy = [r1(a.lxy[0] + a.auto[0] * off), r1(a.lxy[1] + a.auto[1] * off)]; }
     for (const a of arrows) { if (a.lxy) a.lab = toLL(a.lxy); delete a.lxy; delete a.auto; }
@@ -652,8 +645,11 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
   // Heat marks load after the first render, like the far atoms.
   await emit('data/peoples.json', JSON.stringify({ peoples, lines: treatyLines }));
 
+  for (const p of checkPreloads(await readFile(join(ROOT, 'site/index.html'), 'utf8'))) err(p);
   // Size report: what a first visit downloads.
-  const first = ['index.html', 'app.js', 'globe.js', 'colors.js', 'i18n.js', 'localized-content.js', 'buckets.js', 'border-timeline.js', 'map-at-date.js', 'dates.js', 'topology.js', ...(await listFiles(join(ROOT, 'site/locales'), '.js')).map(file => `locales/${file}`), 'style.css', 'relief.webp', 'vendor/topojson-client.min.js', 'data/atoms.topo.json', 'data/borders.json', 'data/wars.json', 'data/labels.json'];
+  // The page, app.js and every module it imports, and the data it fetches at once (site/lists.js).
+  const scripts = (await buildModules('site/app.js')).map((f) => f.replace(/^site\//, ''));
+  const first = ['index.html', ...scripts, 'style.css', 'relief.webp', 'vendor/topojson-client.min.js', ...Object.values(FIRST_DATA)];
   // A French or Swedish visitor also loads that language's index.
   const size = async (files) => {
     let raw = 0, gz = 0;
