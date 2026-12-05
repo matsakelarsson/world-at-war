@@ -18,6 +18,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import YAML from 'yaml';
 import { CONTENT, listFiles } from './lib.mjs';
+import { openContent } from './content-store.mjs';
 import { loadBuiltBorders } from './built-borders.mjs';
 import { oklchToHex } from '../site/colors.js';
 
@@ -61,10 +62,10 @@ function de2000([L1, a1, b1], [L2, a2, b2]) {
 const files = {};
 for (const f of await listFiles(join(CONTENT, 'polities'), '.yaml')) files[f] = join(CONTENT, 'polities', f);
 files.auto = join(CONTENT, 'polities.auto.yaml');
-// Where each polity is defined: curated files win over the automatic one,
-// as in the build (an automatic polity with a curated id is ignored).
-const where = new Map(); // id -> file path
-for (const path of [join(CONTENT, 'polities.yaml'), ...Object.values(files)]) for (const p of YAML.parse(readFileSync(path, 'utf8')) || []) if (!where.has(p.id)) where.set(p.id, path);
+// Where each polity is defined: curated files win over the automatic one
+// (tools/content-store.mjs).
+const { fileOf } = await (await openContent()).polities();
+const where = { get: (id) => (fileOf(id) ? join(CONTENT, fileOf(id)) : undefined) };
 const targets = new Set();
 for (const a of args.filter((a) => a !== '--dry')) {
   const file = a === '--auto' ? files.auto : a.endsWith('.yaml') ? (files[a.split('/').pop()] || a) : null;

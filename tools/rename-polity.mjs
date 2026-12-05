@@ -7,6 +7,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import YAML from 'yaml';
 import { CONTENT, listFiles } from './lib.mjs';
+import { openContent } from './content-store.mjs';
 
 const args = process.argv.slice(2);
 if (!args.length || args.length % 2) { console.error('usage: node tools/rename-polity.mjs <from> <to> [<from> <to> ...]'); process.exit(1); }
@@ -27,17 +28,12 @@ function renameOwners(owners) {
 }
 
 let total = 0;
-const kdir = join(CONTENT, 'borders', 'keyframes');
-for (const f of await listFiles(kdir, '.json')) {
-  const p = join(kdir, f);
-  const kf = JSON.parse(await readFile(p, 'utf8'));
+const store = await openContent();
+for (const kf of await store.keyframes()) {
   const [owners, n] = renameOwners(kf.owners);
   if (!n) continue;
-  kf.owners = owners;
-  // Same layout as draft-keyframes.mjs: one polity per line.
-  const body = Object.entries(owners).map(([k, v]) => `    ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n');
-  await writeFile(p, `{\n  "date": ${JSON.stringify(kf.date)},\n  "source": ${JSON.stringify(kf.source)},\n  "owners": {\n${body}\n  }\n}\n`);
-  console.log(`${f}: ${n} renamed`); total += n;
+  await store.writeKeyframe({ ...kf, owners });
+  console.log(`${kf.file}: ${n} renamed`); total += n;
 }
 
 // YAML files are edited as documents so comments and layout survive.

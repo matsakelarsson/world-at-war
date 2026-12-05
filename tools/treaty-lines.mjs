@@ -10,15 +10,15 @@
 //   - {river: Paraguay, lon: [-58.2, -57.5]}        #   the part between these
 //                                                    #   latitudes or longitudes
 //   - between: [[LY-], [EG-, SD-NO]]                # the shared border of two groups
-//                                                    #   of atoms (an id, or a prefix
-//                                                    #   ending in "-" for a country,
-//                                                    #   "X!" for X without its pieces)
+//                                                    #   of atoms (atom references, as in
+//                                                    #   tools/content-store.mjs)
 // The output keeps a hash of each entry's `lines`, so the build can tell when
 // the file is out of date.
 import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import YAML from 'yaml';
 import { CONTENT, ROOT, listFiles, linesHash } from './lib.mjs';
+import { openContent } from './content-store.mjs';
 import { mesh } from 'topojson-client';
 
 const r3 = (v) => Math.round(v * 1000) / 1000;
@@ -47,7 +47,16 @@ async function main() {
   const topo = JSON.parse(await readFile(join(ROOT, 'site-data/atoms.topo.json'), 'utf8'));
   const geoms = Object.values(topo.objects)[0].geometries;
   const idOf = (g) => g.properties?.id ?? g.id;
-  const matches = (pats) => (g) => pats.some((p) => (p.endsWith('-') ? idOf(g).startsWith(p) : p.endsWith('!') ? idOf(g) === p.slice(0, -1) : idOf(g) === p || idOf(g).startsWith(p + '~')));
+  const store = await openContent();
+  const matches = (refs, where) => {
+    const ids = new Set();
+    for (const r of refs) {
+      const found = store.ref(r);
+      if (!found) throw new Error(`${where}: unknown atom ${r}`);
+      for (const id of found.ids) ids.add(id);
+    }
+    return (g) => ids.has(idOf(g));
+  };
   const out = {};
   for (const f of await listFiles(join(CONTENT, 'treaty-lines'), '.yaml')) {
     for (const e of YAML.parse(await readFile(join(CONTENT, 'treaty-lines', f), 'utf8')) || []) {
@@ -56,7 +65,7 @@ async function main() {
       for (const l of e.lines || []) {
         if (l.path) { lines.push(l.path.map(([lon, lat]) => [r3(lon), r3(lat)])); continue; }
         if (l.between) {
-          const [inA, inB] = l.between.map(matches);
+          const [inA, inB] = l.between.map((refs) => matches(refs, where));
           const set = geoms.filter((g) => inA(g) || inB(g));
           const m = mesh(topo, { type: 'GeometryCollection', geometries: set }, (a, b) => a !== b && ((inA(a) && inB(b)) || (inB(a) && inA(b))));
           if (!m.coordinates.length) throw new Error(`${where}: the two groups share no border`);

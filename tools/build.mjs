@@ -23,7 +23,8 @@
 import { mkdir, writeFile, cp, rm, readFile, stat, rename } from 'node:fs/promises';
 import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
-import { ROOT, CONTENT, readJSON, readYAML, listFiles, exists, loadPolities, linesHash } from './lib.mjs';
+import { ROOT, CONTENT, readJSON, readYAML, listFiles, exists, linesHash } from './lib.mjs';
+import { openContent } from './content-store.mjs';
 import { loadLocales, prepareLocaleOutput, compileWarTranslations, compileLocaleMaps, emitLocales } from './locales.mjs';
 import { bucketOf, bucketStarts } from '../site/buckets.js';
 import { splitTopology } from '../site/topology.js';
@@ -52,8 +53,8 @@ export function dateKey(d) {
 }
 
 // ---------------------------------------------------------------- polities
-async function buildPolities() {
-  const { byId, redirect } = await loadPolities();
+async function buildPolities(store) {
+  const { byId, redirect } = await store.polities();
   const list = [...byId.values()].sort((a, b) => a.id.localeCompare(b.id));
   const index = new Map(list.map((p, i) => [p.id, i]));
   for (const [from, to] of redirect) if (index.has(to)) index.set(from, index.get(to));
@@ -159,22 +160,23 @@ async function buildTreatyLines(pol) {
 }
 
 // ---------------------------------------------------------------- borders
-async function buildBorders(pol, topo) {
-  const atomsMeta = await readJSON(join(CONTENT, 'borders/atoms.json'));
-  const meta = new Map(atomsMeta.map((a) => [a.id, a]));
+async function buildBorders(pol, topo, store) {
+  const meta = new Map(store.atoms.map((a) => [a.id, a]));
   const order = topo.objects.atoms.geometries.map((g) => g.properties.id);
   const aidx = new Map(order.map((id, i) => [id, i]));
-  const children = new Map();
-  for (const a of atomsMeta) if (a.parent) (children.get(a.parent) || children.set(a.parent, []).get(a.parent)).push(a.id);
-  /** An atom id means the original region, including any split-off children. */
+  /** The atoms an atom reference covers, as indexes into the topology (tools/content-store.mjs). */
   const expand = (id, where) => {
-    // "X!" means only what is left of X itself, without its split-off children.
-    if (id.endsWith('!')) { const x = id.slice(0, -1); if (aidx.has(x)) return [aidx.get(x)]; err(`${where}: unknown atom ${x}`); return []; }
-    const out = [];
-    const walk = (x) => { if (aidx.has(x)) out.push(aidx.get(x)); for (const c of children.get(x) || []) walk(c); };
-    walk(id);
-    if (!out.length) err(`${where}: unknown atom ${id}`);
-    return out;
+    const r = store.ref(id);
+    if (!r) { err(`${where}: unknown atom ${String(id).replace(/!$/, '')}`); return []; }
+    return r.ids.map((x) => aidx.get(x));
+  };
+  /** Assign the atoms of an owners map: an atom named itself beats one reached through its parent. */
+  const assign = (set, ids, value, where) => {
+    for (const id of ids) {
+      const r = store.ref(id);
+      if (!r) { err(`${where}: unknown atom ${String(id).replace(/!$/, '')}`); continue; }
+      for (const x of r.ids) { const i = aidx.get(x); if (!set.has(i) || x === r.named) set.set(i, value); }
+    }
   };
   const polIdx = (id, where) => {
     if (id === '-' || id === null) return -1;
@@ -184,33 +186,28 @@ async function buildBorders(pol, topo) {
 
   // Curated ranges: keyframe assignments for these atoms inside [from, until) are ignored.
   const curated = [];
-  if (await exists(join(CONTENT, 'borders/curated.yaml'))) {
-    for (const c of (await readYAML(join(CONTENT, 'borders/curated.yaml'))) || []) {
-      const set = new Set((c.atoms || []).flatMap((id) => expand(id, `curated ${c.name}`)));
-      curated.push({ from: dateKey(c.from), until: dateKey(c.until), set });
-    }
+  for (const c of await store.curatedRanges()) {
+    const set = new Set((c.atoms || []).flatMap((id) => expand(id, `curated ${c.name}`)));
+    curated.push({ from: dateKey(c.from), until: dateKey(c.until), set });
   }
   const isCurated = (i, key) => curated.some((c) => key >= c.from && key < c.until && c.set.has(i));
 
   const entries = [];
-  for (const f of await listFiles(join(CONTENT, 'borders/keyframes'), '.json')) {
-    const kf = await readJSON(join(CONTENT, 'borders/keyframes', f));
+  for (const kf of await store.keyframes()) {
+    const f = kf.file;
     const set = new Map();
     for (const [p, ids] of Object.entries(kf.owners)) {
       const pi = polIdx(p, `keyframe ${f}`);
-      for (const id of ids) {
-        if (!aidx.has(id) && !children.has(id)) { warn(`keyframe ${f}: atom ${id} no longer exists`); continue; }
-        // Children inherit from the parent unless they are listed themselves.
-        for (const i of expand(id, `keyframe ${f}`)) if (!set.has(i) || order[i] === id) set.set(i, pi);
-      }
+      const known = ids.filter((id) => store.ref(id) || void warn(`keyframe ${f}: atom ${id} no longer exists`));
+      // Children inherit from the parent unless they are listed themselves.
+      assign(set, known, pi, `keyframe ${f}`);
     }
     const key = dateKey(kf.date);
     const raw = new Map(set);
     for (const i of [...set.keys()]) if (isCurated(i, key)) set.delete(i);
     entries.push({ key, date: String(kf.date), src: kf.source || f, kind: 'keyframe', set, raw });
   }
-  for (const f of await listFiles(join(CONTENT, 'borders/events'), '.yaml')) {
-    const evs = (await readYAML(join(CONTENT, 'borders/events', f))) || [];
+  for (const { file: f, events: evs } of await store.events()) {
     for (const [k, ev] of evs.entries()) {
       const where = `events ${f} #${k + 1}`;
       if (!dateKey(ev.date)) { err(`${where}: bad date ${ev.date}`); continue; }
@@ -219,8 +216,7 @@ async function buildBorders(pol, topo) {
         // "-" in an event means: no curated owner, use the latest keyframe;
         // "none" means: no state (plain land), as for tribal lands.
         const pi = p === '-' ? 'kf' : p === 'none' ? -1 : polIdx(p, where);
-        // As in keyframes: an atom listed itself beats one reached through its parent.
-        for (const id of ids) for (const i of expand(id, where)) if (!set.has(i) || order[i] === id || `${order[i]}!` === id) set.set(i, pi);
+        assign(set, ids, pi, where);
       }
       entries.push({ key: dateKey(ev.date), date: String(ev.date), src: ev.note || f, kind: 'event', war: ev.war, set });
     }
@@ -244,7 +240,7 @@ async function buildBorders(pol, topo) {
   }
   // Flip-flop lint: A -> B -> A within 60 years where a draft keyframe is involved.
   const reviewed = new Set();
-  for (const r of (await exists(join(CONTENT, 'borders', 'reviewed.yaml'))) ? (await readYAML(join(CONTENT, 'borders', 'reviewed.yaml'))) || [] : []) {
+  for (const r of await store.reviewed()) {
     const k = dateKey(r.at);
     if (!k) err(`borders/reviewed.yaml: bad date ${r.at}`);
     for (const a of r.atoms || []) reviewed.add(`${a}@${k}`);
@@ -298,9 +294,9 @@ async function buildLabels(pol, borders, topo) {
  * islands and territories stay out of the view: starting from the largest
  * atom, atoms are gathered while they lie near what has been gathered.
  */
-async function buildCountries(topo, codes) {
+async function buildCountries(topo, codes, store) {
   const table = await readJSON(join(CONTENT, 'borders/countries.json'));
-  const atomList = await readJSON(join(CONTENT, 'borders/atoms.json'));
+  const atomList = store.atoms;
   const isoOf = new Map(atomList.map((a) => [a.id, table[a.country]?.[0] || null]));
   // A code's region is that of its territory with the most atoms (France's
   // is Europe's, not Clipperton's).
@@ -461,7 +457,7 @@ function buildWar(w, file, ctx) {
       ...(s.markers || []).map((m) => m.lonlat),
       ...(s.arrows || []).flatMap((a) => [...(a.via || []), ...(a.bezier || []), a.label_at]),
       ...(s.areas || []).flatMap((ar) => [...(ar.polygon || []), ...(ar.polygons || []).flat(), ...(ar.line || []), ...(ar.lines || []).flat(),
-        ...(ar.atoms || []).map((id) => ctx.borders.meta.get(String(id).replace(/!$/, ''))?.ll)]),
+        ...(ar.atoms || []).flatMap((id) => { const r = ctx.store.ref(id); return !r ? [] : (r.named ? [r.named] : r.ids).map((x) => ctx.store.atom(x).ll); })]),
       ...(Array.isArray(s.view) ? s.view : []),
     ].filter(isLL);
     const { project, unproject, boxView } = localProjection(isLL(s.view?.center) ? s.view.center : sphericalCenter(stepPoints) || CENTER);
@@ -618,10 +614,11 @@ async function main() {
 
   const topoText = await readFile(join(ROOT, 'site-data/atoms.topo.json'), 'utf8');
   const topo = JSON.parse(topoText);
-  const pol = await buildPolities();
+  const store = await openContent();
+  const pol = await buildPolities(store);
   const peoples = await buildPeoples(pol);
   const treatyLines = await buildTreatyLines(pol);
-  const borders = await buildBorders(pol, topo);
+  const borders = await buildBorders(pol, topo, store);
   const labels = await buildLabels(pol, borders, topo);
   // The site needs only the polities it can draw: owners in the border
   // timeline and the states of capitals. War sides also name armies, rebels
@@ -651,7 +648,7 @@ async function main() {
       const f = batch[i];
       if (seen.has(w.id)) err(`war ${f}: duplicate id ${w.id}`);
       seen.add(w.id);
-      const { war, core, detail } = buildWar(w, f, { pol, borders, renumber });
+      const { war, core, detail } = buildWar(w, f, { pol, borders, renumber, store });
       wars.push(core);
       catalogue.push({ id: core.id, sk: core.sk || '0000', detail });
       return { war, entry: { name: core.name, detail } };
@@ -683,7 +680,7 @@ async function main() {
     keys: timeline.map((t) => t.k),
     // Country code -> [region, lon, lat, w, h] (only the region when the
     // country has no atoms of its own), for the country filter.
-    countries: await buildCountries(topo, new Set(wars.flatMap((w) => w.countries))),
+    countries: await buildCountries(topo, new Set(wars.flatMap((w) => w.countries)), store),
   };
   // Translated map strings and border notes, needed to size the buckets.
   // Translations are checked against every polity (a key for a war actor is
@@ -726,9 +723,8 @@ async function main() {
   // The first visit loads the core atoms; the rest of the world comes right
   // after the first render (site/topology.js). An atom is in the core when
   // its interior point is inside DATA_CLIP, where build-geo keeps full detail.
-  const atomIndex = new Map((await readJSON(join(CONTENT, 'borders/atoms.json'))).map((a) => [a.id, a]));
   const inCore = ({ xy: [x, y] }) => x >= DATA_CLIP.x0 && x <= DATA_CLIP.x1 && y >= DATA_CLIP.y0 && y <= DATA_CLIP.y1;
-  const { first: topoFirst, far: topoFar } = splitTopology(topo, (id) => !inCore(atomIndex.get(id)));
+  const { first: topoFirst, far: topoFar } = splitTopology(topo, (id) => !inCore(store.atom(id)));
   await emit('data/atoms.topo.json', JSON.stringify(topoFirst));
   await emit('data/atoms-far.json', JSON.stringify(topoFar));
   await emit('data/borders.json', JSON.stringify(bordersOut));

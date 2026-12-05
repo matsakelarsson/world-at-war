@@ -10,10 +10,11 @@
 // are filled in, so hand corrections survive. Use --force to redraft a year.
 //
 //   node tools/draft-keyframes.mjs [--force] [years...]
-import { writeFile, mkdir } from 'node:fs/promises';
+import { writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import YAML from 'yaml';
-import { ROOT, CONTENT, readJSON, exists, loadPolities, slug, hashColor } from './lib.mjs';
+import { ROOT, CONTENT, readJSON, slug, hashColor } from './lib.mjs';
+import { openContent, keyframeFile } from './content-store.mjs';
 import { HB_YEARS } from './fetch-data.mjs';
 
 const args = process.argv.slice(2);
@@ -73,22 +74,14 @@ function groupOwners(assign) {
   for (const k of Object.keys(owners).sort()) sorted[k] = owners[k].sort();
   return sorted;
 }
-function formatKeyframe(kf) {
-  // One polity per line keeps diffs readable.
-  const lines = Object.entries(kf.owners).map(([p, a]) => `    ${JSON.stringify(p)}: ${JSON.stringify(a)}`);
-  return `{\n  "date": ${JSON.stringify(kf.date)},\n  "source": ${JSON.stringify(kf.source)},\n  "owners": {\n${lines.join(',\n')}\n  }\n}\n`;
-}
-
 async function main() {
-  const atoms = await readJSON(join(CONTENT, 'borders/atoms.json'));
+  const store = await openContent();
+  const atoms = store.atoms;
   const byAtom = new Map(atoms.map((a) => [a.id, a]));
-  const { alias, byId } = await loadPolities();
+  const { alias, byId, auto: autoList } = await store.polities();
   const autoPath = join(CONTENT, 'polities.auto.yaml');
-  const autoList = (await exists(autoPath)) ? (YAML.parse(await (await import('node:fs/promises')).readFile(autoPath, 'utf8')) || []) : [];
   const autoById = new Map(autoList.map((p) => [p.id, p]));
   const unmapped = new Map();
-  const kfDir = join(CONTENT, 'borders/keyframes');
-  await mkdir(kfDir, { recursive: true });
 
   const resolve = (name, year) => {
     if (UNCLAIMED.has(name) || !String(name).trim()) return null;
@@ -105,9 +98,8 @@ async function main() {
   const jobs = [...YEARS.map((y) => ({ year: y })), { year: TODAY.year, today: true }]
     .filter((j) => !onlyYears.length || onlyYears.includes(j.year));
   for (const job of jobs) {
-    const file = join(kfDir, `${String(job.year).padStart(4, '0')}.json`);
-    let existing = null;
-    if (!force && (await exists(file))) existing = await readJSON(file);
+    const file = keyframeFile(job.year);
+    const existing = force ? null : await store.keyframe(job.year);
     const have = new Set(existing ? Object.values(existing.owners).flat() : []);
     const assign = {};
     if (existing) for (const [p, list] of Object.entries(existing.owners)) for (const a of list) assign[a] = p;
@@ -136,7 +128,7 @@ async function main() {
       source: existing?.source || (job.today ? TODAY.note : `historical-basemaps world_${job.year} (automatic draft, needs checking)`),
       owners: groupOwners(assign),
     };
-    await writeFile(file, formatKeyframe(kf));
+    await store.writeKeyframe({ file, ...kf });
     console.log(`${job.year}: ${added} atoms drafted${existing ? ` (${have.size} kept)` : ''}`);
   }
 

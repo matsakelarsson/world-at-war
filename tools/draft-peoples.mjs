@@ -16,7 +16,8 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import mapshaper from 'mapshaper';
 import YAML from 'yaml';
-import { ROOT, CONTENT, loadPolities, slug, hashColor } from './lib.mjs';
+import { ROOT, CONTENT, slug, hashColor } from './lib.mjs';
+import { openContent } from './content-store.mjs';
 import { loadBuiltBorders } from './built-borders.mjs';
 
 const [name, boxArg, ...yearArgs] = process.argv.slice(2);
@@ -27,7 +28,7 @@ const MAX_POINTS = 48;
 
 // A state is a curated polity that holds land on the map (from the last
 // build); a polity that never does (a war side) is taken as the people's id.
-const { byId, alias } = await loadPolities();
+const { byId, alias } = await (await openContent()).polities();
 const B = loadBuiltBorders();
 const onMap = new Set();
 for (const t of B.timeline) for (let j = 1; j < t.c.length; j += 2) if (t.c[j] >= 0) onMap.add(B.polities[t.c[j]].id);

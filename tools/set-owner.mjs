@@ -4,31 +4,34 @@
 //   node tools/set-owner.mjs <year>[,<year>...] <polity> <atom> [<atom> ...]
 //   node tools/set-owner.mjs 1530,1600 russia RU-PSK
 //
+// Atoms are atom references, as everywhere in the content: "X" is X with its
+// splits (a split listed in the keyframe itself keeps its own owner), "X!"
+// is X alone, and "XX-" lists every atom of that country one by one.
 // Marks the keyframe's source as hand-checked for those atoms.
-import { readFile, writeFile } from 'node:fs/promises';
-import { join } from 'node:path';
-import { CONTENT, loadPolities } from './lib.mjs';
+import { openContent } from './content-store.mjs';
 
-const [years, polity, ...atoms] = process.argv.slice(2);
-if (!years || !polity || !atoms.length) { console.error('usage: node tools/set-owner.mjs <year>[,<year>...] <polity> <atom> [<atom> ...]'); process.exit(1); }
-const { byId } = await loadPolities();
+const [years, polity, ...refs] = process.argv.slice(2);
+if (!years || !polity || !refs.length) { console.error('usage: node tools/set-owner.mjs <year>[,<year>...] <polity> <atom> [<atom> ...]'); process.exit(1); }
+const store = await openContent();
+const { byId } = await store.polities();
 if (polity !== '-' && !byId.has(polity)) { console.error(`unknown polity ${polity}`); process.exit(1); }
-const known = new Set(JSON.parse(await readFile(join(CONTENT, 'borders', 'atoms.json'), 'utf8')).map((a) => a.id));
-for (const a of atoms) if (!known.has(a)) { console.error(`unknown atom ${a}`); process.exit(1); }
+for (const r of refs) if (!store.ref(r)) { console.error(`unknown atom ${r}`); process.exit(1); }
+// A country prefix is written out atom by atom; "X" and "X!" are written as given.
+const listed = [...new Set(refs.flatMap((r) => (r.endsWith('-') ? store.ref(r).ids : [r])))];
+// Giving X replaces any listing of X or X!; giving X! replaces only X!.
+const replaced = new Set(listed.flatMap((r) => (r.endsWith('!') ? [r] : [r, `${r}!`])));
 
 for (const y of years.split(',')) {
-  const p = join(CONTENT, 'borders', 'keyframes', `${y}.json`);
-  const kf = JSON.parse(await readFile(p, 'utf8'));
-  const set = new Set(atoms);
+  const kf = await store.keyframe(y);
+  if (!kf) { console.error(`no keyframe for ${y}`); process.exit(1); }
   const owners = {};
   for (const [q, list] of Object.entries(kf.owners)) {
-    const keep = list.filter((a) => !set.has(a));
+    const keep = list.filter((a) => !replaced.has(a));
     if (keep.length) owners[q] = keep;
   }
-  owners[polity] = [...(owners[polity] || []), ...atoms].sort();
-  kf.owners = owners;
-  if (!/hand-corrected/.test(kf.source)) kf.source = kf.source.replace(/\(automatic draft, needs checking\)/, '(automatic draft, partly hand-corrected)');
-  const lines = Object.entries(owners).map(([q, a]) => `    ${JSON.stringify(q)}: ${JSON.stringify(a)}`);
-  await writeFile(p, `{\n  "date": ${JSON.stringify(kf.date)},\n  "source": ${JSON.stringify(kf.source)},\n  "owners": {\n${lines.join(',\n')}\n  }\n}\n`);
-  console.log(`${y}: ${atoms.join(' ')} → ${polity}`);
+  owners[polity] = [...(owners[polity] || []), ...listed].sort();
+  let source = kf.source;
+  if (!/hand-corrected/.test(source)) source = source.replace(/\(automatic draft, needs checking\)/, '(automatic draft, partly hand-corrected)');
+  await store.writeKeyframe({ file: kf.file, date: kf.date, source, owners });
+  console.log(`${y}: ${refs.join(' ')} → ${polity}`);
 }

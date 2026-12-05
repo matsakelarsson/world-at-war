@@ -101,7 +101,7 @@ steps:
       - style: occupied      # occupied gained pledged lost outline contested front
         side: dk             # colour and hatch come from the side's ink
         label: Occupied by Denmark–Norway                   # legend text
-        atoms: [SE-M]        # atom ids (an id includes all its splits; "DK-83!" means without them)
+        atoms: [SE-M]        # atom references (see "Atom references" under Borders)
       - style: occupied      # a zone that does not follow atoms
         side: de
         polygon: [[14.1, 52.1], [15.0, 52.4], [14.6, 51.6]]   # [lon, lat] ring; or polygons: [ring, …]
@@ -238,9 +238,8 @@ the two sides, and a click on it opens its note.
     - path: [[-53.85, -34.25], …]    # drawn as it is, [lon, lat]
     - {river: Guaporé, lon: [-65.5, -59.9]}   # a Natural Earth river, the part
     - {river: Madeira, lat: [-10.4, -6.87]}   #   between these longitudes or latitudes
-    - between: [[LY-], [EG-, SD-NO]]  # the border shared by two groups of atoms: ids
-                                      #   (with their pieces; "X!" without them) or
-                                      #   country prefixes "XX-"
+    - between: [[LY-], [EG-, SD-NO]]  # the border shared by two groups of atoms
+                                      #   (atom references, see Borders)
 ```
 
 - `node tools/treaty-lines.mjs` (also run by `npm run geo`) resolves `lines`
@@ -311,6 +310,22 @@ All regions apply these rules. `node tools/audit-anachronisms.mjs` lists
 lines that still look suspicious (long straight lines, large atoms, peoples
 drawn as states) for checking.
 
+### Atom references
+
+Wherever the content names atoms (keyframes, border events, curated ranges,
+war step areas, colonial treaty lines, and `tools/set-owner.mjs`), a
+reference means the same thing:
+
+- `DK-84` is the atom and every split cut out of it, and their splits.
+- `DK-84!` is the atom alone, without its splits.
+- `DK-` is every atom whose id starts with `DK-`: a country's atoms.
+
+When an owners list reaches an atom twice, the reference that names the atom
+itself (`DK-84~bornholm` or `DK-84!`) beats one that reaches it through its
+parent or a country prefix. A reference that matches no atom stops the build,
+except in keyframes, where it is a warning: a drafted keyframe can outlive an
+atom that a later geometry build removed.
+
 ### Owners and dates
 
 The owner of an atom on a date is the most recent assignment on or before that
@@ -318,7 +333,8 @@ date, from two sources merged by date:
 
 1. **Keyframes**, `content/borders/keyframes/<year>.json`, drafted from
    historical-basemaps snapshots (and Natural Earth for today). They are drafts:
-   correct them with `node tools/set-owner.mjs <years> <polity> <atoms…>`.
+   correct them with `node tools/set-owner.mjs <years> <polity> <atoms…>`
+   (atom references; a country prefix is written out atom by atom).
 2. **Events**, `content/borders/events/*.yaml`: dated changes, usually treaties.
 
 Every admin-1 region in the world is an atom. Outside the curated ranges below,
