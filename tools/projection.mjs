@@ -2,8 +2,8 @@
 // 10°E 52°N (the spherical twin of EPSG:3035). Output units are kilometres,
 // x to the east and y to the SOUTH. The site itself draws an orthographic
 // globe from longitude and latitude (site/globe.js); these kilometres are used
-// at build time (step views, arrow curves, the relief raster, atom interior
-// points) and by `?box=` links. site/globe.js repeats the centre and radius.
+// at build time (step views, arrow curves, atom interior points) and by
+// `?box=` links. site/globe.js repeats the centre and radius.
 import { geoAzimuthalEqualArea } from 'd3-geo';
 
 export const CENTER = [10, 52];
@@ -37,9 +37,8 @@ export function mapCoords(geom, fn) {
 // The home view in projected km: Iceland and Portugal to the Urals and
 // Caspian, North Africa and the Levant to the North Cape.
 export const FRAME = { x0: -1950, y0: -2400, x1: 3650, y1: 2350 };
-// The region whose admin-1 regions are atoms (and which the relief raster
-// covers). Atoms that reach beyond it are kept whole; the rest of the world is
-// plain land.
+// The region whose admin-1 regions are atoms. Atoms that reach beyond it are
+// kept whole; the rest of the world is plain land.
 export const DATA_CLIP = { x0: FRAME.x0 - 1100, y0: FRAME.y0 - 650, x1: FRAME.x1 + 1100, y1: FRAME.y1 + 900 };
 
 /** A km box [x, y, w, h] as a globe view: [lon, lat, w, h], centre and size. */

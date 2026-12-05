@@ -433,19 +433,32 @@ export class Globe {
   setPeoples(list) { this.peoples = list; this.drawnView = null; this.invalidate(); }
   /** Colonial treaty lines: [{lines (flat unit vectors), cap, light: [ink, ink], dark: [ink, ink]}]. */
   setTreatyLines(list) { this.treatyLines = list; this.drawnView = null; this.invalidate(); }
+  /**
+   * The shaded relief: a longitude/latitude raster, bounds [west, north, east,
+   * south] in degrees. Each pixel is kept as one signed byte, shadow below
+   * zero and light above, plus halved copies, so that a zoomed-out globe
+   * samples a raster about as coarse as its pixels.
+   */
   setRelief(img, bounds) {
-    // Halved copies, so that a zoomed-out globe samples a raster about as
-    // coarse as its pixels instead of picking scattered source pixels.
-    const levels = [];
-    let src = img, w = img.naturalWidth, h = img.naturalHeight;
-    for (let i = 0; i < 5 && w >= 32; i++) {
-      const c = document.createElement('canvas');
-      c.width = w; c.height = h;
-      const g = c.getContext('2d', { willReadFrequently: true });
-      g.imageSmoothingQuality = 'high';
-      g.drawImage(src, 0, 0, w, h);
-      levels.push({ data: g.getImageData(0, 0, w, h).data, w, h });
-      src = c; w = Math.round(w / 2); h = Math.round(h / 2);
+    let w = img.naturalWidth, h = img.naturalHeight;
+    const c = document.createElement('canvas');
+    c.width = w; c.height = h;
+    const g = c.getContext('2d', { willReadFrequently: true });
+    g.drawImage(img, 0, 0);
+    const rgba = g.getImageData(0, 0, w, h).data;
+    c.width = c.height = 0;
+    let data = new Int8Array(w * h);
+    for (let i = 0, o = 3; i < data.length; i++, o += 4) if (rgba[o]) data[i] = rgba[o - 3] < 128 ? -rgba[o] : rgba[o];
+    const levels = [{ data, w, h }];
+    while (levels.length < 6 && w >= 64) {
+      const pw = w, src = data;
+      w >>= 1; h >>= 1;
+      data = new Int8Array(w * h);
+      for (let j = 0; j < h; j++) {
+        const a = 2 * j * pw, b = a + pw;
+        for (let i = 0; i < w; i++) data[j * w + i] = Math.round((src[a + 2 * i] + src[a + 2 * i + 1] + src[b + 2 * i] + src[b + 2 * i + 1]) / 4);
+      }
+      levels.push({ data, w, h });
     }
     this.relief = { levels, bounds, canvas: document.createElement('canvas') };
     this.drawnView = null;
@@ -676,14 +689,13 @@ export class Globe {
   }
 
   /**
-   * The shaded relief is a raster in the authoring projection. Sample it for
-   * each pixel of a small canvas, about as fine as the raster itself at this
-   * zoom, and let drawImage smooth it up to size.
+   * Sample the shaded relief for each pixel of a small canvas, about as fine
+   * as the raster itself at this zoom, and let drawImage smooth it up to size.
    */
   drawRelief(ctx) {
     const pj = this.pj, rel = this.relief, { k, cx, cy, w, h } = pj;
-    const [bx, by, bw, bh] = rel.bounds;
-    const kmPerSource = bw / rel.levels[0].w, kmPerPx = R / k;
+    const [west, north, east, south] = rel.bounds;
+    const kmPerSource = (north - south) * RAD * R / rel.levels[0].h, kmPerPx = R / k;
     const q = Math.min(this.settled ? 1 : 0.5, kmPerPx / kmPerSource);
     const level = rel.levels[Math.max(0, Math.min(rel.levels.length - 1, Math.floor(Math.log2(kmPerPx / kmPerSource))))];
     const src = level.data, lw = level.w, lh = level.h;
@@ -693,23 +705,24 @@ export class Globe {
     const out = rel.img.data;
     out.fill(0);
     const [fx, fy, fz] = pj.f, [ex, ey] = pj.e, [nx, ny, nz] = pj.n;
-    const [Fx, Fy, Fz] = LAEA.f, [Ex, Ey] = LAEA.e, [Nx, Ny, Nz] = LAEA.n;
-    const minCos = Math.cos(70 * RAD);
-    const sxk = w / ow / k, sw = lw / bw, sh = lh / bh;
+    const sxk = w / ow / k, su = lw / ((east - west) * RAD), sv = lh / ((north - south) * RAD);
+    const w0 = west * RAD, n0 = north * RAD;
     for (let j = 0; j < oh; j++) {
       const Y = -((j + 0.5) * h / oh - cy) / k;
       for (let i = 0; i < ow; i++) {
         const X = (i + 0.5) * sxk - cx / k, r2 = X * X + Y * Y;
         if (r2 >= 1) continue;
         const Z = Math.sqrt(1 - r2);
-        const x = X * ex + Y * nx + Z * fx, y = X * ey + Y * ny + Z * fy, z = Y * nz + Z * fz;
-        const c = x * Fx + y * Fy + z * Fz;
-        if (c < minCos) continue;
-        const kk = R * Math.sqrt(2 / (1 + c));
-        const u = ((kk * (x * Ex + y * Ey)) - bx) * sw, v = ((-kk * (x * Nx + y * Ny + z * Nz)) - by) * sh;
-        if (u < 0 || v < 0 || u >= lw || v >= lh) continue;
-        const s = 4 * ((v | 0) * lw + (u | 0)), o = 4 * (j * ow + i);
-        out[o] = src[s]; out[o + 1] = src[s + 1]; out[o + 2] = src[s + 2]; out[o + 3] = src[s + 3];
+        const z = Y * nz + Z * fz;
+        const v = (n0 - Math.asin(z > 1 ? 1 : z)) * sv;
+        if (v < 0 || v >= lh) continue;
+        let u = (Math.atan2(X * ey + Y * ny + Z * fy, X * ex + Y * nx + Z * fx) - w0) * su;
+        if (u >= lw) u -= lw; else if (u < 0) u += lw;
+        const s = src[(v | 0) * lw + (u | 0)];
+        if (!s) continue;
+        const o = 4 * (j * ow + i);
+        if (s < 0) { out[o] = 24; out[o + 1] = 34; out[o + 2] = 47; out[o + 3] = -s; }
+        else { out[o] = 252; out[o + 1] = 248; out[o + 2] = 232; out[o + 3] = s; }
       }
     }
     rel.ctx.putImageData(rel.img, 0, 0);

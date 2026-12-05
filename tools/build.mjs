@@ -670,8 +670,9 @@ async function main() {
   const timeline = borders.timeline.map((t) => ({ d: t.d, k: t.k, s: t.s, c: t.c.map((v, j) => (j % 2 ? shipIndex(v) : v)) }));
   const bordersOut = {
     home: boxView([FRAME.x0, FRAME.y0, FRAME.x1 - FRAME.x0, FRAME.y1 - FRAME.y0]),
-    // site/relief.webp: a raster over DATA_CLIP in the authoring projection.
-    relief: { bounds: [DATA_CLIP.x0, DATA_CLIP.y0, DATA_CLIP.x1 - DATA_CLIP.x0, DATA_CLIP.y1 - DATA_CLIP.y0], center: CENTER },
+    // site/relief.webp: a longitude/latitude raster of the world,
+    // [west, north, east, south] in degrees (tools/build-relief.py).
+    relief: { bounds: [-180, 84, 180, -56] },
     polities: shipped.map((i) => pol.list[i]).map((p) => {
       const hints = p.label ? (Array.isArray(p.label[0]) ? p.label : [p.label]) : [];
       const names = (p.names || []).map(([until, n]) => [dateKey(until), n]);
