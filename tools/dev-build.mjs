@@ -1,7 +1,7 @@
 // Reuse validated data when restarting the local preview.
 import { createHash } from 'node:crypto';
 import { readdir, readFile, mkdir, writeFile, rename } from 'node:fs/promises';
-import { join } from 'node:path';
+import { join, dirname, relative, resolve } from 'node:path';
 import { ROOT } from './lib.mjs';
 
 async function fingerprint(paths) {
@@ -25,10 +25,24 @@ async function fingerprint(paths) {
   return hash.digest('hex');
 }
 
+/** The build script and every local module it imports, found by following its import statements. */
+export async function buildModules(entry = 'tools/build.mjs') {
+  const found = new Set();
+  async function visit(file) {
+    if (found.has(file)) return;
+    found.add(file);
+    const source = await readFile(join(ROOT, file), 'utf8');
+    for (const [, spec] of source.matchAll(/(?:\bfrom\s*|\bimport\s*\(?\s*)['"](\.{1,2}\/[^'"]+)['"]/g)) {
+      await visit(relative(ROOT, resolve(ROOT, dirname(file), spec)));
+    }
+  }
+  await visit(entry);
+  return [...found].sort();
+}
+
 const cache = join(ROOT, '.cache/dev-build.json');
 export async function previewCache() {
-  const inputs = await fingerprint(['content/', 'site-data/', 'tools/build.mjs', 'tools/lib.mjs',
-    'tools/locales.mjs', 'site/localized-content.js', 'site/locales/', 'tools/projection.mjs', 'tools/capitals.mjs', 'package.json', 'package-lock.json']);
+  const inputs = await fingerprint(['content/', 'site-data/', ...await buildModules(), 'package.json', 'package-lock.json']);
   let previous;
   try { previous = JSON.parse(await readFile(cache, 'utf8')); } catch { /* First preview. */ }
   let reuseData = false;
