@@ -1275,11 +1275,12 @@ side names and legend text, step titles, display dates, prose, facts, link
 labels, markers, arrows and areas. The build uses the same translations in both
 the catalogue and the story. Keep YAML keys identical to the parsed source text
 and quote strings that YAML would otherwise interpret. An edited English key
-must be updated or removed in its translations. After rewriting map text,
-`node tools/build.mjs --check 2>&1 | node tools/locale-prune.mjs` removes the
-translations the build reports as unknown, and `node tools/locale-todo.mjs
-<tag>` lists what needs a new translation (`tools/locale-merge.mjs` adds
-them).
+must be updated or removed in its translations. After rewriting English
+text, `node tools/locale-prune.mjs` removes the stale translations (those
+whose English text is gone) from `map.yaml` and the war files, keeping the
+rest of each file as written, and `node tools/locale-todo.mjs <tag>` lists
+what needs a new translation (`tools/locale-merge.mjs` adds them). Both run
+the build's checks on the content, so they need no build first.
 
 For example, in `content/locales/sv/wars/first-bremen-war.yaml`:
 

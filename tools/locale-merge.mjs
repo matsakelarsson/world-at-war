@@ -8,13 +8,13 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import YAML from 'yaml';
 import { CONTENT } from './lib.mjs';
+import { placeholders } from './locales.mjs';
 
 const [code, todoFile, ...doneFiles] = process.argv.slice(2);
 if (!code || !todoFile || !doneFiles.length) { console.error('usage: node tools/locale-merge.mjs <locale> <todo.json> <done.json…>'); process.exit(1); }
 const todo = JSON.parse(readFileSync(todoFile, 'utf8'));
 const done = {};
 for (const f of doneFiles) Object.assign(done, JSON.parse(readFileSync(f, 'utf8')));
-const placeholders = (s) => (s.match(/\{\w+\}/g) || []).sort().join(' ');
 const used = new Set();
 let missing = 0, written = 0, rejected = 0;
 const pick = (s) => {

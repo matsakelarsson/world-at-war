@@ -141,7 +141,7 @@ npm run draft        # fill keyframe gaps for new atoms (never overwrites existi
 ### Tools
 
 The tools read the content straight from `content/`, so they need no build
-first (`tools/locale-todo.mjs` is the exception: it reads `dist/`).
+first.
 
 | Command | What it does |
 | --- | --- |

@@ -20,6 +20,8 @@
 // as [lon, lat, width km, height km].
 //
 // Exit code 1 on validation errors; warnings are printed but do not fail.
+// Tools run the same checks with build({ check: true, quiet: true }), which
+// returns the errors, the warnings and the compiled translations.
 import { mkdir, writeFile, cp, rm, readFile, stat, rename } from 'node:fs/promises';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -29,7 +31,7 @@ import { openContent } from './content-store.mjs';
 import { resolveBorders } from './border-resolution.mjs';
 import { dateKey } from '../site/dates.js';
 import { BorderTimeline } from '../site/border-timeline.js';
-import { loadLocales, prepareLocaleOutput, compileWarTranslations, compileLocaleMaps, emitLocales } from './locales.mjs';
+import { loadLocales, prepareLocaleOutput, warStrings, mapStrings, compileTranslations, localeFiles } from './locales.mjs';
 import { bucketOf, bucketStarts } from '../site/buckets.js';
 import { splitTopology } from '../site/topology.js';
 import { compileCapitals } from './capitals.mjs';
@@ -502,17 +504,26 @@ const textSize = (value) => JSON.stringify(value).length;
 // `--check`: validate only, write nothing (safe to run alongside a dev build).
 // A full build writes to a temporary folder and replaces dist/ only when it
 // succeeds, so a failed build leaves the served site as it was.
-const CHECK = process.argv.includes('--check');
+let CHECK = false;
 const FIRST_LOAD_BUDGET = 1.2e6;
 const OUT = join(ROOT, '.dist-tmp');
 const emit = (f, data) => (CHECK ? null : writeFile(join(OUT, f), data));
 
-async function main() {
-  const preview = process.argv.includes('--dev') && !CHECK
+/**
+ * Validate the content and, unless `check`, build dist/ (only when there are
+ * no errors). `dev` reuses the last data when nothing it depends on changed
+ * (tools/dev-build.mjs); `quiet` prints nothing. Returns { errors, warnings,
+ * translations: the compiled locales (tools/locales.mjs), or null when reused }.
+ */
+export async function build({ check = false, dev = false, quiet = false } = {}) {
+  CHECK = check;
+  errors.length = 0; warnings.length = 0;
+  const log = quiet ? () => {} : (...a) => console.log(...a);
+  const preview = dev && !CHECK
     ? await (await import('./dev-build.mjs')).previewCache() : null;
   if (preview?.reuseData) {
-    console.log('Reusing validated map data for local preview.');
-    return;
+    log('Reusing validated map data for local preview.');
+    return { errors: [], warnings: [], translations: null };
   }
   if (!CHECK) {
     await rm(OUT, { recursive: true, force: true });
@@ -548,6 +559,7 @@ async function main() {
   if (!CHECK) await prepareLocaleOutput(locales, OUT);
   const wars = [];
   const catalogue = [];
+  const warSources = new Map(); // what each war has to translate (tools/locales.mjs)
   const seen = new Set();
   const files = await listFiles(join(CONTENT, 'wars'), '.yaml');
   for (let start = 0; start < files.length; start += 16) {
@@ -560,12 +572,10 @@ async function main() {
       const { war, core, detail } = buildWar(w, f, { pol, borders, renumber, store });
       wars.push(core);
       catalogue.push({ id: core.id, sk: core.sk || '0000', detail });
-      return { war, entry: { name: core.name, detail } };
+      if (!warSources.has(war.id)) warSources.set(war.id, { ...warStrings(war), entry: { name: core.name, detail } });
+      return war;
     });
-    await Promise.all(outputs.map(async ({ war, entry }) => {
-      await compileWarTranslations(locales, war, entry, emit, err);
-      await emit(`data/wars/${war.id}.json`, JSON.stringify(war));
-    }));
+    await Promise.all(outputs.map((war) => emit(`data/wars/${war.id}.json`, JSON.stringify(war))));
   }
   wars.sort((a, b) => (a.sk < b.sk ? -1 : a.sk > b.sk ? 1 : a.name.localeCompare(b.name)));
 
@@ -592,23 +602,29 @@ async function main() {
     // country has no atoms of its own), for the country filter.
     countries: await buildCountries(topo, new Set(wars.flatMap((w) => w.countries)), store),
   };
-  // Translated map strings and border notes, needed to size the buckets.
-  // Translations are checked against every polity (a key for a war actor is
-  // not an error), then the indexes keep only the names of shipped ones.
+  // Translations, checked against what the site shows. Translated border
+  // notes and catalogue details are needed to size the buckets. A key for a
+  // polity that is never on the map (a war actor) is not stale, but the
+  // indexes keep only the names of polities on the map.
   const politiesOut = (list) => list.map((p) => ({ name: p.name, names: (p.names || []).map(([until, n]) => [dateKey(until), n]) }));
-  compileLocaleMaps(locales, { polities: politiesOut(pol.list), timeline, peoples: structuredClone(peoples), lines: structuredClone(treatyLines) }, labels, err);
+  const { polities: known } = mapStrings({ polities: politiesOut(pol.list) }, { labels: [] });
+  const translated = compileTranslations(locales, {
+    map: mapStrings({ polities: politiesOut(shipped.map((i) => pol.list[i])), timeline, peoples, lines: treatyLines }, labels),
+    known: { polities: known }, wars: warSources,
+  });
+  for (const p of translated.problems) err(p);
+  const translations = translated.locales;
   const shippedNames = new Set(bordersOut.polities.flatMap((p) => [p.name, ...(p.names || []).map(([, n]) => n)]));
-  for (const { translatedMap } of locales) if (translatedMap.polities) translatedMap.polities = Object.fromEntries(Object.entries(translatedMap.polities).filter(([k]) => shippedNames.has(k)));
   // Buckets are sized by their largest language, so each language's copy of a
   // file stays under the limit.
-  const largestNote = (s) => Math.max(textSize(s ?? null), ...locales.map(({ notes }) => textSize(notes.get(s) ?? s ?? null)));
+  const largestNote = (s) => Math.max(textSize(s ?? null), ...translations.map(({ notes }) => textSize(notes.get(s) ?? s ?? null)));
   const borderStarts = bucketStarts(
     timeline.map((t) => ({ year: t.k.slice(0, 4), size: textSize({ d: t.d, c: t.c }) + largestNote(t.s) })),
     BORDERS_FILE_LIMIT, textSize(new Array(borders.order.length).fill(pol.list.length)));
   catalogue.sort((a, b) => (a.sk < b.sk ? -1 : a.sk > b.sk ? 1 : a.id.localeCompare(b.id)));
   const catalogueStarts = bucketStarts(catalogue.map(({ id, sk, detail }) => ({
     year: sk.slice(0, 4),
-    size: id.length + Math.max(textSize(detail), ...locales.map(({ details }) => (details.has(id) ? textSize(details.get(id)) : 0))),
+    size: id.length + Math.max(textSize(detail), ...translations.map(({ details }) => (details.has(id) ? textSize(details.get(id)) : 0))),
   })), CATALOGUE_FILE_LIMIT);
   bordersOut.buckets = { borders: borderStarts, catalogue: catalogueStarts };
 
@@ -620,7 +636,7 @@ async function main() {
     catalogueFiles.get(bucket).push([id, detail]);
   }
   for (const entries of catalogueFiles.values()) entries.sort(([a], [b]) => a.localeCompare(b));
-  await emitLocales(locales, borderChunks, catalogueFiles, emit, peoples, treatyLines);
+  for (const [file, text] of localeFiles(translations, { borderChunks, catalogueFiles, peoples, lines: treatyLines, shippedNames })) await emit(file, text);
   // The first visit loads the core atoms; the rest of the world comes right
   // after the first render (site/topology.js). An atom is in the core when
   // its interior point is inside DATA_CLIP, where build-geo keeps full detail.
@@ -644,8 +660,8 @@ async function main() {
     for (const f of files) { try { const b = await readFile(join(OUT, f)); raw += b.length; gz += gzipSync(b).length; } catch {} }
     return { raw, gz };
   };
-  console.log(`peoples ${peoples.length} (${peoples.reduce((n, p) => n + p.ranges.length, 0)} ranges), colonial treaty lines ${treatyLines.length}`);
-  console.log(`polities ${pol.list.length} (${shipped.length} on the map), atoms ${borders.order.length}, timeline entries ${borders.timeline.length}, wars ${wars.length}`);
+  log(`peoples ${peoples.length} (${peoples.reduce((n, p) => n + p.ranges.length, 0)} ranges), colonial treaty lines ${treatyLines.length}`);
+  log(`polities ${pol.list.length} (${shipped.length} on the map), atoms ${borders.order.length}, timeline entries ${borders.timeline.length}, wars ${wars.length}`);
   if (!CHECK) {
     // Showing a year also takes one bucket of borders and one of the
     // catalogue: count the largest of each. Other languages load translated
@@ -659,22 +675,29 @@ async function main() {
     const base = await size([...first, ...await largestBuckets('data/')]);
     const perLocale = await Promise.all(locales.map(async ({ code }) => [code, await size([...first, `data/locales/${code}/index.json`, ...await largestBuckets(`data/locales/${code}/`)])]));
     const mb = (b) => (b / 1e6).toFixed(2);
-    console.log(`first load: ${mb(base.raw)} MB raw, ${mb(base.gz)} MB gzip` + perLocale.map(([code, s]) => `; ${code} ${mb(s.gz)}`).join('') +
+    log(`first load: ${mb(base.raw)} MB raw, ${mb(base.gz)} MB gzip` + perLocale.map(([code, s]) => `; ${code} ${mb(s.gz)}`).join('') +
       `; then the rest of the world ${mb((await size(['data/atoms-far.json'])).gz)}, peoples ${mb((await size(['data/peoples.json'])).gz)}`);
     // The budget that keeps the site fast and inside GitHub Pages' free bandwidth (ROADMAP.md).
     for (const [code, s] of [['en', base], ...perLocale]) if (s.gz > FIRST_LOAD_BUDGET) err(`first load (${code}) is over budget: ${mb(s.gz)} MB gzip > ${mb(FIRST_LOAD_BUDGET)} MB`);
   }
-  for (const w of warnings) console.warn('warning:', w);
-  for (const e of errors) console.error('ERROR:', e);
   if (errors.length) {
     if (!CHECK) await rm(OUT, { recursive: true, force: true });
-    console.error(`${errors.length} error(s)${CHECK ? '' : '; dist/ left unchanged'}`);
-    process.exit(1);
-  }
-  if (!CHECK) {
+  } else if (!CHECK) {
     await rm(DIST, { recursive: true, force: true });
     await rename(OUT, DIST);
     if (preview) await preview.save();
+  }
+  return { errors: [...errors], warnings: [...warnings], translations };
+}
+
+async function main() {
+  const check = process.argv.includes('--check');
+  const { errors: errs, warnings: warns } = await build({ check, dev: process.argv.includes('--dev') });
+  for (const w of warns) console.warn('warning:', w);
+  for (const e of errs) console.error('ERROR:', e);
+  if (errs.length) {
+    console.error(`${errs.length} error(s)${check ? '' : '; dist/ left unchanged'}`);
+    process.exit(1);
   }
 }
 

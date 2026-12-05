@@ -55,6 +55,14 @@ The polities on the sides of the war being shown; the map fades every other **Ow
 A group without a state in the sense of the **State test**, drawn as a heat mark over the land it controlled.
 _Avoid_: tribe (as the general term)
 
+## Translations
+
+**Stale translation**:
+A translation whose English source text no longer exists, because the English was rewritten or removed. The build refuses it.
+
+**Missing translation**:
+English text the reader sees that has no translation in their language yet; the site shows the English.
+
 ## Time
 
 **Border date**:

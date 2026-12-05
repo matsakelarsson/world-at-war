@@ -1,10 +1,25 @@
+// The locale compiler: the translations in content/locales/<code>/ checked
+// against the English text the site shows.
+//
+//   const locales = await loadLocales(err);                 read the files
+//   const sources = { map: mapStrings(…), known, wars };    what there is to translate
+//   const { locales: compiled, problems } = compileTranslations(locales, sources);
+//   const files = localeFiles(compiled, { borderChunks, … }); [[path, text], …]
+//
+// compileTranslations writes and prints nothing. Each compiled locale lists
+// its stale translations (whose English text is gone) and the strings still
+// missing a translation, so the build, locale-todo and locale-prune all get
+// them from the same place.
 import { mkdir, readdir, stat } from 'node:fs/promises';
 import { join } from 'node:path';
 import { CONTENT, exists, listFiles, readYAML } from './lib.mjs';
 import { defaultLocale, locales, matchLocale } from '../site/locales/index.js';
 import { localizeCatalogue, localizeMap, localizeWar, translateText } from '../site/localized-content.js';
 
-const placeholders = (text) => [...new Set(text.match(/\{\w+\}/g))].sort().join(' ');
+/** The placeholders in a text ("{count}"), each once, sorted: a translation must have the same. */
+export const placeholders = (text) => [...new Set(String(text).match(/\{\w+\}/g))].sort().join(' ');
+/** Whether a source string needs translating at all: years and numbers do not. */
+const needsTranslation = (text) => /\p{L}/u.test(text);
 const isDirectory = (path) => stat(path).then(info => info.isDirectory()).catch(error => {
   if (error.code !== 'ENOENT') throw error;
   return false;
@@ -31,14 +46,19 @@ function validateMessages(err) {
   }
 }
 
-function dictionary(value, source, where, err) {
+/**
+ * A translation file's mapping, checked: the entries whose key is a source
+ * text and whose translation is not empty. `stale(key)` is told of keys that
+ * are no source text.
+ */
+function dictionary(value, isSource, where, err, stale) {
   if (!isMapping(value)) {
     err(`${where}: expected a mapping from source text to translation`);
     return {};
   }
   const entries = [];
   for (const [key, text] of Object.entries(value)) {
-    if (!source?.has(key)) err(`${where}: unknown source text ${JSON.stringify(key)}`);
+    if (!isSource(key)) { err(`${where}: unknown source text ${JSON.stringify(key)}`); stale(key); }
     else if (typeof text !== 'string' || !text.trim()) err(`${where}: missing translation for ${JSON.stringify(key)}`);
     else entries.push([key, text]);
   }
@@ -64,85 +84,128 @@ export async function loadLocales(err) {
     if (await isDirectory(warsFolder)) for (const name of await listFiles(warsFolder, '.yaml')) {
       wars.set(name.slice(0, -5), await readYAML(join(warsFolder, name)));
     }
-    // details: war id -> its translated catalogue details; notes: English
-    // border note -> translation (both filled in during the build).
-    return { code, map, wars, names: {}, details: new Map(), notes: new Map(), stories: [] };
+    return { code, map, wars };
   }));
 }
 
 /**
- * A war's translation file, plus its catalogue details: the name goes into the
- * language's index (loaded at once), and the translated details (summary,
- * step titles and dates, sources) into `details`, for the language's copy of
- * the catalogue bucket the war is in.
+ * What there is to translate in a war: every string the reader sees, and
+ * those of them in the catalogue (name, summary, sides, sources, step titles
+ * and dates), for `locale-todo --catalogue`.
  */
-export async function compileWarTranslations(locales, war, entry, emit, err) {
-  const targets = locales.filter(({ wars }) => wars.has(war.id));
-  if (!targets.length) return;
-  const strings = new Set();
-  const collect = value => { if (value !== '') strings.add(String(value)); return value; };
-  localizeWar(war, collect);
-  for (const locale of targets) {
-    const { code, wars, stories } = locale;
-    const text = dictionary(wars.get(war.id), strings, `Locale ${code}, war ${war.id}`, err);
-    wars.delete(war.id);
-    if (Object.hasOwn(text, entry.name)) locale.names[war.id] = text[entry.name];
-    const { name, ...details } = localizeCatalogue({ name: entry.name, ...structuredClone(entry.detail) }, value => translateText(text, value));
-    locale.details.set(war.id, details);
-    stories.push(war.id);
-    await emit(`data/locales/${code}/wars/${war.id}.json`, JSON.stringify(text));
-  }
+export function warStrings(war) {
+  const strings = new Set(), catalogue = new Set();
+  localizeWar(structuredClone(war), (value) => { if (value !== '') strings.add(String(value)); return value; });
+  const add = (value) => { if (value != null && value !== '') catalogue.add(String(value)); };
+  add(war.name); add(war.summary);
+  for (const side of war.sides) add(side.name);
+  for (const source of war.sources || []) add(source.title);
+  for (const step of war.steps) { add(step.title); add(step.date); }
+  return { strings, catalogue };
 }
 
-/**
- * Each language's map strings, checked against what the map shows. `borders`
- * has the polities and the full timeline (with notes). Border notes go to
- * `notes`, the rest to the language's index.
- */
-export function compileLocaleMaps(locales, borders, labels, err) {
+/** The map's strings by category (site/localized-content.js): { category: Set }. */
+export function mapStrings(borders, labels) {
   const strings = {};
-  localizeMap(borders, labels, (category, value) => {
+  localizeMap(structuredClone(borders), structuredClone(labels), (category, value) => {
     (strings[category] ??= new Set()).add(value);
     return value;
   });
-  for (const locale of locales) {
-    const { code, map, wars } = locale;
-    for (const id of wars.keys()) err(`Locale ${code}: unknown war ${id}`);
-    locale.translatedMap = {};
-    if (!isMapping(map)) { err(`Locale ${code}: expected a mapping in map.yaml`); continue; }
-    for (const [category, value] of Object.entries(map)) {
-      if (!Object.hasOwn(strings, category)) err(`Locale ${code}: unknown map category ${category}`);
-      else locale.translatedMap[category] = dictionary(value, strings[category], `Locale ${code}, map ${category}`, err);
-    }
-    locale.notes = new Map(Object.entries(locale.translatedMap.borderSources || {}));
-    delete locale.translatedMap.borderSources;
-    // People names and notes, and colonial treaty lines, go to the language's copy of data/peoples.json.
-    locale.peopleText = { polities: { ...locale.translatedMap.polities }, peopleNotes: locale.translatedMap.peopleNotes || {},
-      treatyLines: locale.translatedMap.treatyLines || {}, treatyNotes: locale.translatedMap.treatyNotes || {} };
-    delete locale.translatedMap.peopleNotes; delete locale.translatedMap.treatyLines; delete locale.translatedMap.treatyNotes;
-  }
+  return strings;
 }
 
 /**
- * Each language's index (map strings, war names, translated stories) and its
- * copies of the bucket files: the border changes with translated notes, and
- * the catalogue details, translated where there is a translation.
+ * Check every locale's translations against the sources:
+ *   map:   { category: Set }  the map's strings (mapStrings)
+ *   known: { category: Set }  more keys that are not stale: the names of
+ *                             polities that are never on the map
+ *   wars:  Map(id -> { strings, catalogue (warStrings), entry: { name, detail } })
+ * Returns { locales, problems }: problems are the build's error messages, and
+ * each locale is
+ *   { code, map: { category: dictionary }, wars: Map(id -> dictionary),
+ *     names, details, notes, stories,       what the language's files are made of
+ *     stale: [{ file, category?, key? }],   translations whose source is gone
+ *                                           (no key: the whole war or category)
+ *     missing: { map, wars, catalogue } }   source strings with no translation yet
  */
-export async function emitLocales(locales, borderChunks, catalogueFiles, emit, peoples = [], lines = []) {
+export function compileTranslations(locales, { map: mapSources, known = {}, wars: warSources }) {
+  const problems = [];
+  const err = (message) => problems.push(message);
+  const out = locales.map(({ code }) => ({
+    code, map: {}, wars: new Map(), names: {}, details: new Map(), notes: new Map(), stories: [],
+    stale: [], missing: { map: {}, wars: {}, catalogue: {} },
+  }));
+  // Wars first, war by war, as the build meets them.
+  for (const [id, { strings, entry }] of warSources) {
+    locales.forEach((locale, i) => {
+      if (!locale.wars.has(id)) return;
+      const c = out[i];
+      const text = dictionary(locale.wars.get(id), (key) => strings.has(key), `Locale ${c.code}, war ${id}`, err,
+        (key) => c.stale.push({ file: `wars/${id}.yaml`, key }));
+      c.wars.set(id, text);
+      if (Object.hasOwn(text, entry.name)) c.names[id] = text[entry.name];
+      const { name, ...details } = localizeCatalogue({ name: entry.name, ...structuredClone(entry.detail) }, (value) => translateText(text, value));
+      c.details.set(id, details);
+      c.stories.push(id);
+    });
+  }
+  locales.forEach((locale, i) => {
+    const c = out[i];
+    for (const id of locale.wars.keys()) if (!warSources.has(id)) { err(`Locale ${c.code}: unknown war ${id}`); c.stale.push({ file: `wars/${id}.yaml` }); }
+    if (!isMapping(locale.map)) err(`Locale ${c.code}: expected a mapping in map.yaml`);
+    else {
+      for (const [category, value] of Object.entries(locale.map)) {
+        if (!Object.hasOwn(mapSources, category)) { err(`Locale ${c.code}: unknown map category ${category}`); c.stale.push({ file: 'map.yaml', category }); continue; }
+        const isSource = (key) => mapSources[category].has(key) || !!known[category]?.has(key);
+        c.map[category] = dictionary(value, isSource, `Locale ${c.code}, map ${category}`, err, (key) => c.stale.push({ file: 'map.yaml', category, key }));
+      }
+    }
+    c.notes = new Map(Object.entries(c.map.borderSources || {}));
+    // Missing: what the reader would see in English.
+    for (const [category, strings] of Object.entries(mapSources)) {
+      const list = [...strings].filter((s) => needsTranslation(String(s)) && !Object.hasOwn(c.map[category] || {}, s));
+      if (list.length) c.missing.map[category] = list;
+    }
+    for (const [id, { strings, catalogue }] of warSources) {
+      const text = c.wars.get(id) || {};
+      const todo = (set) => [...set].filter((s) => needsTranslation(s) && !Object.hasOwn(text, s));
+      const all = todo(strings), cat = todo(catalogue);
+      if (all.length) c.missing.wars[id] = all;
+      if (cat.length) c.missing.catalogue[id] = cat;
+    }
+  });
+  return { locales: out, problems };
+}
+
+/**
+ * The files of each language: its war translations, its index (map strings,
+ * war names, translated stories), its copy of data/peoples.json, and its
+ * copies of the bucket files, with translated border notes and catalogue
+ * details. The index keeps only the names of polities on the map
+ * (`shippedNames`). Returns [[path under dist/, text], …].
+ */
+export function localeFiles(compiled, { borderChunks, catalogueFiles, peoples = [], lines = [], shippedNames }) {
+  const files = [];
   const sorted = (object) => Object.fromEntries(Object.entries(object).sort(([a], [b]) => a.localeCompare(b)));
-  for (const { code, translatedMap, names, details, notes, stories, peopleText } of locales) {
+  for (const { code, map, wars, names, details, notes, stories } of compiled) {
+    for (const [id, text] of wars) files.push([`data/locales/${code}/wars/${id}.json`, JSON.stringify(text)]);
+    const { borderSources, peopleNotes = {}, treatyLines = {}, treatyNotes = {}, ...index } = map;
+    // People names and notes, and colonial treaty lines, go to the language's copy of data/peoples.json.
+    const peopleText = { polities: { ...map.polities }, peopleNotes, treatyLines, treatyNotes };
+    if (index.polities) index.polities = Object.fromEntries(Object.entries(index.polities).filter(([k]) => shippedNames.has(k)));
     const translated = { polities: [], peoples: structuredClone(peoples), lines: structuredClone(lines) };
-    localizeMap(translated, { labels: [] }, (category, value) => translateText(peopleText?.[category], value));
-    await emit(`data/locales/${code}/peoples.json`, JSON.stringify({ peoples: translated.peoples, lines: translated.lines }));
-    await emit(`data/locales/${code}/index.json`, JSON.stringify({ map: translatedMap, names: sorted(names), stories: stories.sort() }));
+    localizeMap(translated, { labels: [] }, (category, value) => translateText(peopleText[category], value));
+    files.push([`data/locales/${code}/peoples.json`, JSON.stringify({ peoples: translated.peoples, lines: translated.lines })]);
+    files.push([`data/locales/${code}/index.json`, JSON.stringify({ map: index, names: sorted(names), stories: [...stories].sort() })]);
     for (const [bucket, chunk] of borderChunks) {
       const entries = chunk.entries.map((entry) => (notes.has(entry.s) ? { ...entry, s: notes.get(entry.s) } : entry));
-      await emit(`data/locales/${code}/borders/${bucket}.json`, JSON.stringify({ ...chunk, entries }));
+      files.push([`data/locales/${code}/borders/${bucket}.json`, JSON.stringify({ ...chunk, entries })]);
     }
     for (const [bucket, entries] of catalogueFiles) {
-      await emit(`data/locales/${code}/catalogue/${bucket}.json`, JSON.stringify(Object.fromEntries(entries.map(([id, detail]) => [id, details.get(id) || detail]))));
+      files.push([`data/locales/${code}/catalogue/${bucket}.json`, JSON.stringify(Object.fromEntries(entries.map(([id, detail]) => [id, details.get(id) || detail])))]);
     }
   }
+  return files;
 }
 
 export async function prepareLocaleOutput(locales, out) {

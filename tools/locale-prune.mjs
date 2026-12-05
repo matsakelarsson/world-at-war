@@ -1,28 +1,37 @@
 // Remove translations whose English source text no longer exists (after a
-// note or name was rewritten), as reported by the build.
-//   node tools/build.mjs --check 2>&1 | node tools/locale-prune.mjs
-// Reads lines like: Locale fr, map borderSources: unknown source text "…"
-// and deletes those keys from content/locales/<code>/map.yaml. Run
+// note, name or war text was rewritten), straight from the content: it runs
+// the build's checks (tools/build.mjs) and deletes the stale keys from
+// content/locales/<code>/map.yaml and wars/<id>.yaml.
+//   node tools/locale-prune.mjs
+// A whole stale war file or map category is listed, not deleted. Run
 // locale-todo.mjs afterwards to list what needs a new translation.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import YAML from 'yaml';
 import { CONTENT } from './lib.mjs';
+import { build } from './build.mjs';
 
-const input = readFileSync(0, 'utf8');
-const stale = new Map();
-for (const m of input.matchAll(/Locale (\w+), map (\w+): unknown source text (".*")$/gm)) {
-  const [, code, category, text] = m;
-  const key = JSON.parse(text);
-  if (!stale.has(code)) stale.set(code, []);
-  stale.get(code).push([category, key]);
+const { translations } = await build({ check: true, quiet: true });
+let any = false;
+for (const { code, stale } of translations) {
+  const byFile = new Map();
+  for (const s of stale) {
+    if (s.key === undefined) { console.log(`${code}: ${s.file}${s.category ? ` (${s.category})` : ''} has no source any more; remove it by hand`); any = true; continue; }
+    if (!byFile.has(s.file)) byFile.set(s.file, []);
+    byFile.get(s.file).push(s);
+  }
+  for (const [file, list] of byFile) {
+    // Edit the YAML document, so that comments and the other entries stay as written.
+    const path = join(CONTENT, 'locales', code, file);
+    const doc = YAML.parseDocument(readFileSync(path, 'utf8'));
+    let n = 0;
+    for (const { category, key } of list) {
+      const at = category ? [category, key] : [key];
+      if (doc.hasIn(at)) { doc.deleteIn(at); n++; }
+    }
+    writeFileSync(path, doc.toString({ lineWidth: 0 }));
+    console.log(`${code}: removed ${n} stale translation(s) from ${file}`);
+    any = true;
+  }
 }
-for (const [code, list] of stale) {
-  const file = join(CONTENT, 'locales', code, 'map.yaml');
-  const map = YAML.parse(readFileSync(file, 'utf8'));
-  let n = 0;
-  for (const [category, key] of list) if (map[category] && Object.hasOwn(map[category], key)) { delete map[category][key]; n++; }
-  writeFileSync(file, YAML.stringify(map, { lineWidth: 0 }));
-  console.log(`${code}: removed ${n} stale translation(s)`);
-}
-if (!stale.size) console.log('nothing to remove');
+if (!any) console.log('nothing to remove');

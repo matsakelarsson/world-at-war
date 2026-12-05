@@ -1,16 +1,12 @@
-// List the source strings a locale has not translated yet, from the last build (dist/).
+// List the source strings a locale has not translated yet, straight from the
+// content: it runs the build's checks (tools/build.mjs, nothing is written).
 //   node tools/locale-todo.mjs sv                  everything missing
 //   node tools/locale-todo.mjs sv --catalogue      war names, summaries, sides, sources, step titles and dates
 //   node tools/locale-todo.mjs sv --map            map strings only
 //   node tools/locale-todo.mjs sv --wars           war strings only
 // Prints JSON: { map: { <category>: [source…] }, wars: { <war id>: [source…] } }.
 // Strings without letters (years, numbers) are left out: they need no translation.
-import { readFileSync, readdirSync, existsSync } from 'node:fs';
-import { join } from 'node:path';
-import YAML from 'yaml';
-import { ROOT, CONTENT } from './lib.mjs';
-import { localizeWar, localizeMap } from '../site/localized-content.js';
-import { BorderTimeline } from '../site/border-timeline.js';
+import { build } from './build.mjs';
 
 const args = process.argv.slice(2);
 const code = args.find((a) => !a.startsWith('--'));
@@ -18,49 +14,13 @@ if (!code) { console.error('usage: node tools/locale-todo.mjs <locale> [--catalo
 const only = (flag) => args.includes(flag);
 const wantMap = !only('--wars') && !only('--catalogue') || only('--map') || only('--catalogue');
 const wantWars = !only('--map');
-const needs = (s) => /\p{L}/u.test(s);
-const readYAML = (file) => (existsSync(file) ? YAML.parse(readFileSync(file, 'utf8')) || {} : {});
-const folder = join(CONTENT, 'locales', code);
-const out = { map: {}, wars: {} };
 
-if (wantMap) {
-  // The border notes come from the bucket files, read as the site reads them.
-  const read = (file) => JSON.parse(readFileSync(join(ROOT, 'dist/data', file), 'utf8'));
-  const borders = read('borders.json');
-  const timeline = BorderTimeline.fromBuckets({ polities: borders.polities, atoms: 0, keys: borders.keys, buckets: borders.buckets.borders, load: async (bucket) => read(`borders/${bucket}.json`) });
-  await timeline.ready();
-  borders.timeline = timeline.entries();
-  const peoplesFile = join(ROOT, 'dist/data/peoples.json');
-  if (existsSync(peoplesFile)) Object.assign(borders, (({ peoples, lines }) => ({ peoples, lines }))(JSON.parse(readFileSync(peoplesFile, 'utf8'))));
-  const labels = JSON.parse(readFileSync(join(ROOT, 'dist/data/labels.json'), 'utf8'));
-  const have = readYAML(join(folder, 'map.yaml'));
-  const seen = {};
-  localizeMap(borders, labels, (category, value) => {
-    const s = String(value);
-    if (needs(s) && !have[category]?.[s] && !(seen[category] ??= new Set()).has(s)) {
-      seen[category].add(s);
-      (out.map[category] ??= []).push(s);
-    }
-    return value;
-  });
-}
-
-if (wantWars) {
-  const dir = join(ROOT, 'dist/data/wars');
-  for (const f of readdirSync(dir).sort()) {
-    const war = JSON.parse(readFileSync(join(dir, f), 'utf8'));
-    const have = readYAML(join(folder, 'wars', f.replace(/\.json$/, '.yaml')));
-    const list = [];
-    const add = (v) => { const s = String(v ?? ''); if (s && needs(s) && !have[s] && !list.includes(s)) list.push(s); };
-    if (only('--catalogue')) {
-      add(war.name); add(war.summary);
-      for (const side of war.sides) add(side.name);
-      for (const source of war.sources || []) add(source.title);
-      for (const step of war.steps) { add(step.title); add(step.date); }
-    } else {
-      localizeWar(structuredClone(war), (v) => { add(v); return v; });
-    }
-    if (list.length) out.wars[war.id] = list;
-  }
-}
+const { translations } = await build({ check: true, quiet: true });
+const locale = translations.find((l) => l.code === code);
+if (!locale) { console.error(`unknown locale ${code} (known: ${translations.map((l) => l.code).join(', ')})`); process.exit(1); }
+const sortedById = (o) => Object.fromEntries(Object.entries(o).sort(([a], [b]) => a.localeCompare(b)));
+const out = {
+  map: wantMap ? locale.missing.map : {},
+  wars: wantWars ? sortedById(only('--catalogue') ? locale.missing.catalogue : locale.missing.wars) : {},
+};
 console.log(JSON.stringify(out, null, 1));
