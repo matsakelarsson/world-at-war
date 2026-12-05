@@ -120,7 +120,7 @@ export async function openContent(dir = CONTENT) {
     });
   }
 
-  /** Every keyframe, in date order: { file, date, source, owners: { polity: [atom references] } }. */
+  /** Every keyframe, in date order: { file, date, source, owners: { polity or "none": [atom references] } }. */
   function keyframes() {
     return once('keyframes', async () => {
       const out = [];

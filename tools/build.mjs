@@ -171,7 +171,6 @@ async function buildBorders(pol, topo, store) {
     return r.ids.map((x) => aidx.get(x));
   };
   const polIdx = (id, where) => {
-    if (id === '-' || id === null) return -1;
     if (!pol.index.has(id)) { err(`${where}: unknown polity ${id}`); return -1; }
     return pol.index.get(id);
   };
@@ -187,7 +186,9 @@ async function buildBorders(pol, topo, store) {
   const entries = [];
   for (const kf of await store.keyframes()) {
     const f = kf.file;
-    const pis = new Map(Object.keys(kf.owners).map((p) => [p, polIdx(p, `keyframe ${f}`)]));
+    // "none" means no owner. "-" (fall back to the drafts) only makes sense in an event.
+    if ('-' in kf.owners) err(`keyframe ${f}: "-" is for border events; write "none" for no owner`);
+    const pis = new Map(Object.keys(kf.owners).map((p) => [p, p === 'none' || p === '-' ? -1 : polIdx(p, `keyframe ${f}`)]));
     // The most specific reference wins (tools/content-store.mjs): a split
     // inherits its parent's owner unless it is listed itself.
     const { byAtom, unknown } = store.assignments(kf.owners);

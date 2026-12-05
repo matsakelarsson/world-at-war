@@ -358,6 +358,12 @@ they ever border, keeping curated colours.
     none: [XX-2]         # no state: plain land (tribal lands, deserts)
 ```
 
+- For borders, `none` always means no owner, in keyframes and events alike
+  (`node tools/set-owner.mjs <years> none <atoms…>`), and `"-"` always means
+  "nothing curated here": it falls back to the drafted keyframes, so it only
+  belongs in events. (Peoples use `"-"` as a shape for a different thing:
+  hiding the heat mark.)
+
 - `content/borders/curated.yaml` lists date ranges in which keyframes are
   ignored for some atoms, so that hand-made borders are not overridden by
   drafts. Inside a curated range **every** change must be an event; nothing

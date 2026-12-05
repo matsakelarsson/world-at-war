@@ -61,10 +61,10 @@ test('keyframes, events, curated ranges and the reviewed list are read as writte
 test('a keyframe is written in the standard layout and reads back the same', async () => {
   const dir = copy();
   const store = await openContent(dir);
-  const kf = { file: keyframeFile(1066), date: '1066', source: 'a test', owners: { alpha: ['AA-1'], '-': ['BB-1'] } };
+  const kf = { file: keyframeFile(1066), date: '1066', source: 'a test', owners: { alpha: ['AA-1'], none: ['BB-1'] } };
   await store.writeKeyframe(kf);
   const text = readFileSync(join(dir, 'borders/keyframes/1066.json'), 'utf8');
-  assert.equal(text, '{\n  "date": "1066",\n  "source": "a test",\n  "owners": {\n    "alpha": ["AA-1"],\n    "-": ["BB-1"]\n  }\n}\n');
+  assert.equal(text, '{\n  "date": "1066",\n  "source": "a test",\n  "owners": {\n    "alpha": ["AA-1"],\n    "none": ["BB-1"]\n  }\n}\n');
   assert.deepEqual(await store.keyframe(1066), kf);
   // The fixture keyframes are already in the standard layout.
   assert.equal(formatKeyframe(keyframeOn(FIXTURE, '1500.json')), readFileSync(join(FIXTURE, 'borders/keyframes/1500.json'), 'utf8'));
@@ -74,7 +74,7 @@ test('set-owner moves atoms between polities in the keyframes given', () => {
   const dir = copy();
   const r = tool(dir, 'set-owner.mjs', '800,1500', 'beta', 'AA-2');
   assert.equal(r.status, 0, r.stderr);
-  assert.deepEqual(keyframeOn(dir, '0800.json').owners, { '-': ['BB-1'], alpha: ['AA-1'], beta: ['AA-2'] });
+  assert.deepEqual(keyframeOn(dir, '0800.json').owners, { alpha: ['AA-1'], none: ['BB-1'], beta: ['AA-2'] });
   const kf = keyframeOn(dir, '1500.json');
   assert.deepEqual(kf.owners, { alpha: ['AA-1'], beta: ['AA-1~north', 'AA-2', 'BB-1'] });
   assert.match(kf.source, /partly hand-corrected/);
@@ -93,7 +93,14 @@ test('set-owner refuses unknown atoms, polities and keyframes', () => {
   assert.match(tool(dir, 'set-owner.mjs', '1500', 'alpha', 'ZZ-9').stderr, /unknown atom ZZ-9/);
   assert.match(tool(dir, 'set-owner.mjs', '1500', 'nobody', 'AA-1').stderr, /unknown polity nobody/);
   assert.match(tool(dir, 'set-owner.mjs', '1066', 'alpha', 'AA-1').stderr, /no keyframe for 1066/);
+  assert.match(tool(dir, 'set-owner.mjs', '1500', '-', 'AA-1').stderr, /write "none" for no owner/);
   assert.equal(readFileSync(join(dir, 'borders/keyframes/1500.json'), 'utf8'), readFileSync(join(FIXTURE, 'borders/keyframes/1500.json'), 'utf8'));
+});
+
+test('set-owner gives atoms no owner with "none"', () => {
+  const dir = copy();
+  assert.equal(tool(dir, 'set-owner.mjs', '1500', 'none', 'BB-1').status, 0);
+  assert.deepEqual(keyframeOn(dir, '1500.json').owners, { alpha: ['AA-1', 'AA-2'], beta: ['AA-1~north'], none: ['BB-1'] });
 });
 
 test('rename-polity merges a polity into another in keyframes and border events', () => {

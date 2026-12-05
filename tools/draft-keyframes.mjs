@@ -117,7 +117,7 @@ async function main() {
       // In an existing keyframe, a split-off atom whose parent is assigned
       // inherits that (perhaps hand-set) owner: leave it alone.
       if (existing && a.parent && ownerOf(a.parent) !== undefined && have.has(ownerAtom(a.parent))) continue;
-      const pol = (job.today ? resolve(a.country, job.year) : resolve(lookup(polys, a.ll), job.year)) || '-';
+      const pol = (job.today ? resolve(a.country, job.year) : resolve(lookup(polys, a.ll), job.year)) || 'none';
       // A split atom inherits from its parent; list it only where its own draft differs.
       if (a.parent && ownerOf(a.parent) === pol) continue;
       assign[a.id] = pol;
