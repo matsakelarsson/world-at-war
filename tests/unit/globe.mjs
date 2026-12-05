@@ -3,7 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { topology } from 'topojson-server';
-import { merge } from 'topojson-client';
+import { merge, mergeArcs } from 'topojson-client';
 import { Globe, projector } from '../../site/globe.js';
 import { darkFill, mutedFill } from '../../site/colors.js';
 
@@ -34,15 +34,15 @@ function canvas() {
   });
   return { fills, style: {}, getContext: () => ctx };
 }
-function makeGlobe({ dark = false } = {}) {
+function makeGlobe({ dark = false, merged = false } = {}) {
   const base = canvas(), lines = canvas();
   const globe = new Globe(makeTopo(), {
-    base, lines, colors, merge, requestFrame: () => 1, createCanvas: canvas,
+    base, lines, colors, merge, mergeArcs: merged ? mergeArcs : null, requestFrame: () => 1, createCanvas: canvas,
     theme: () => ({ dark, colors: { space: '#000000', sea: '#0000ff', seaCenter: '#0000ff', seaEdge: '#0000ff', seaInk: '#000000', land: LAND, river: '#0000ff', riverMajor: '#0000ff', bline: '#333333', coast: '#444444', line: '#555555' } }),
   });
   globe.setProjector(projector({ lon: 1.5, lat: 0.5, k: 4000 }, 400, 300));
   /** The fill colours of one drawing, without the sea and the land. */
-  const drawn = () => { base.fills.length = 0; globe.draw(true); return new Set(base.fills.filter((c) => c !== LAND && c !== '#0000ff')); };
+  const drawn = (settled = true) => { base.fills.length = 0; globe.draw(settled); return new Set(base.fills.filter((c) => c !== LAND && c !== '#0000ff')); };
   return { globe, drawn };
 }
 
@@ -103,4 +103,35 @@ test('each owner\'s shape is its atoms merged', () => {
   for (const ring of shapes[0].polys[0].rings) for (let i = 0; i < ring.length; i += 3) lons.add(Math.round(Math.atan2(ring[i + 1], ring[i]) * 180 / Math.PI * 1000) / 1000);
   assert.deepEqual([...lons].sort(), [0, 1, 2]);
   assert.equal(globe.ownerShapes(), shapes, 'kept for the same owners');
+});
+
+test('while the globe moves, each colour is filled as its atoms merged, until the fills change', () => {
+  const { globe, drawn } = makeGlobe({ merged: true });
+  globe.setOwners(Int16Array.from([0, 0, 1]), null, false);
+  const settled = drawn();
+  globe.mergeFills();
+  const { groups } = globe.merged;
+  // A and B (owner 0) are one shape whose ring leaves out their shared edge; C (owner 1) is another.
+  assert.deepEqual([...groups.values()].map((list) => list.length), [1, 1]);
+  const ring = [...groups.values()][0][0].polys[0][0];
+  const ab = [...globe.topo.objects.atoms.geometries[0].arcs[0], ...globe.topo.objects.atoms.geometries[1].arcs[0]].map((a) => (a < 0 ? ~a : a));
+  const shared = ab.find((a, i) => ab.indexOf(a) !== i);
+  assert.ok(!ring.some((a) => (a < 0 ? ~a : a) === shared), 'the edge between A and B is not traced');
+  assert.deepEqual(drawn(false), settled, 'the same colours as atom by atom');
+  globe.setOwners(Int16Array.from([0, 1, 1]), null, false);
+  assert.notEqual(globe.merged.code, globe.code, 'out of date once the fills change, so atoms are drawn one by one');
+  assert.deepEqual(drawn(false), new Set([rgb(colors[0]), rgb(colors[1])]));
+  // A moving drawing waits to draw the settled one; requestFrame here never runs, so stop that.
+  clearTimeout(globe.settleT); clearTimeout(globe.mergeT);
+});
+
+test('new geometry drops the merged fills and any merge under way', () => {
+  const { globe } = makeGlobe({ merged: true });
+  globe.setOwners(Int16Array.from([0, 0, 1]), null, false);
+  globe.mergeFills();
+  globe.mergeJob = { code: globe.code, steps: globe.mergeSteps() };
+  // The site joins the rest of the world into the same topology object.
+  globe.setTopo(globe.topo);
+  assert.equal(globe.merged, null);
+  assert.equal(globe.mergeJob, null);
 });

@@ -340,9 +340,13 @@ cost per war (about 50 KB of site each, in three languages).
   and the heat marks are blurred once each way instead of three times:
   zoomed out, a frame took 50 ms on a desktop, now 38. The relief loads
   after the rest of the world and the heat marks, so it is no longer part
-  of the first load: en 1.04 → 0.68 MB gzip, fr and sv 1.12 → 0.76. What is
-  left on the phone is filling the 5,210 atoms every frame (about 35 ms of
-  50 at the home view).*
+  of the first load: en 1.04 → 0.68 MB gzip, fr and sv 1.12 → 0.76. Then,
+  for turning the globe on the phone: while it moves, the atoms of each
+  colour are filled as one shape per 30° tile (merged in slices of idle
+  time once the map settles), arcs are projected only when they are drawn,
+  and the test for which arcs are on screen no longer takes an arc cosine.
+  Work per move on the phone 57 → 36 ms at the home view and 93 → 42 ms
+  zoomed out; on a desktop 19 → 13 and 37 → 18.*
 - Review the French texts of waves 1–6 (marked as machine-translated):
   some names and words are wrong (“Ostension”, “Une Corogne”).
 - A custom domain, if wanted.

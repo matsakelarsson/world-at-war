@@ -223,7 +223,7 @@ function readTheme() {
 }
 const globe = new Globe(topo, {
   base: $('mapbase'), lines: $('maplines'), colors: POL.map((p) => p.color), theme: readTheme,
-  createCanvas: () => document.createElement('canvas'), merge: topojson.merge,
+  createCanvas: () => document.createElement('canvas'), merge: topojson.merge, mergeArcs: topojson.mergeArcs,
 });
 new MutationObserver(() => { globe.readTheme(); globe.draw(true); }).observe(themeRoot, { attributes: true, attributeFilter: ['data-theme'] });
 // The first file has the atoms of the curated core; the rest of the world

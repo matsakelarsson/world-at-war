@@ -17,6 +17,8 @@
 //     theme,            () => { dark, colors: { space, sea, … } }: read again by readTheme()
 //     createCanvas,     () => a canvas for off-screen drawing
 //     merge,            topojson-client's merge(topology, geometries)
+//     mergeArcs,        topojson-client's mergeArcs(topology, geometries), optional:
+//                       with it, atoms of one colour are filled as one shape while the globe moves
 //     requestFrame,     requestAnimationFrame by default
 //   })
 import { darkFill, mutedFill } from './colors.js';
@@ -270,11 +272,11 @@ export class Globe {
    * base: canvas under the step areas (sea, land, relief, rivers, lakes);
    * lines: canvas above them (borders and coasts).
    */
-  constructor(topo, { base, lines, colors, theme, createCanvas, merge, requestFrame = globalThis.requestAnimationFrame?.bind(globalThis) }) {
+  constructor(topo, { base, lines, colors, theme, createCanvas, merge, mergeArcs = null, requestFrame = globalThis.requestAnimationFrame?.bind(globalThis) }) {
     this.base = base; this.lines = lines;
     this.bctx = base.getContext('2d'); this.lctx = lines.getContext('2d');
     this.polityColors = colors;
-    this.theme = theme; this.createCanvas = createCanvas; this.merge = merge; this.requestFrame = requestFrame;
+    this.theme = theme; this.createCanvas = createCanvas; this.merge = merge; this.mergeArcs = mergeArcs; this.requestFrame = requestFrame;
     this.owners = null; this.focus = null;
     this.setTopo(topo);
     // A ten-degree graticule, as lines of unit vectors.
@@ -335,14 +337,18 @@ export class Globe {
     this.W = visvalingam(P, start, A);
     this.thr = 0;
     this.SX = new Float32Array(n); this.SY = new Float32Array(n); this.SZ = new Float32Array(n);
+    this.projected = new Int32Array(A); this.frame = 0; // the drawing each arc was last projected for
 
-    // Arc caps, for culling lines.
-    const arcCap = new Float64Array(A * 4);
+    // Arc caps, for culling lines, and for each the cosine of the angle from
+    // the view's centre beyond which it is wholly hidden (as capVisible).
+    const arcCap = new Float64Array(A * 4), arcHide = new Float64Array(A);
     for (let i = 0; i < A; i++) {
       const c = capOf([P.subarray(3 * start[i], 3 * start[i + 1])]);
       arcCap.set(c, 4 * i);
+      const hide = c[3] + Math.PI / 2 + 0.002;
+      arcHide[i] = hide < Math.PI ? Math.cos(hide) : -Infinity;
     }
-    this.arcCap = arcCap;
+    this.arcCap = arcCap; this.arcHide = arcHide;
 
     const polys = (g) => (g.type === 'Polygon' ? [g.arcs] : g.type === 'MultiPolygon' ? g.arcs : []);
     const geomCap = (ps) => {
@@ -355,6 +361,10 @@ export class Globe {
     this.world = shapes(topo.objects.world);
     this.lakes = shapes(topo.objects.lakes);
     this.NA = this.atoms.length;
+    this.geomCap = geomCap;
+    // The merged fills and any merge under way are for the old geometry
+    // (the site joins the rest of the world into the same topology object).
+    this.merged = null; this.mergeJob = null;
 
     // Who uses each arc: atom index, or -2 for the world land.
     const use0 = new Int32Array(A).fill(-1), use1 = new Int32Array(A).fill(-1), uses = new Uint8Array(A);
@@ -557,10 +567,15 @@ export class Globe {
     }, 150);
   }
 
+  /** Start a drawing: arcs are projected when first used (projectArc). */
   project() {
-    const { P, SX, SY, SZ, N } = this, pj = this.pj;
+    this.frame = (this.frame + 1) | 0;
+  }
+  projectArc(a) {
+    this.projected[a] = this.frame;
+    const { P, SX, SY, SZ } = this, pj = this.pj;
     const { k, cx, cy } = pj, [fx, fy, fz] = pj.f, [ex, ey] = pj.e, [nx, ny, nz] = pj.n;
-    for (let i = 0, q = 0; i < N; i++, q += 3) {
+    for (let i = this.start[a], q = 3 * i, end = this.start[a + 1]; i < end; i++, q += 3) {
       const x = P[q], y = P[q + 1], z = P[q + 2];
       let sx = cx + k * (x * ex + y * ey), sy = cy - k * (x * nx + y * ny + z * nz);
       const sz = x * fx + y * fy + z * fz;
@@ -576,6 +591,7 @@ export class Globe {
       let first = true;
       for (let ai = 0; ai < r.length; ai++) {
         const a = r[ai], i = a < 0 ? ~a : a, s0 = start[i], s1 = start[i + 1] - 1;
+        if (this.projected[i] !== this.frame) this.projectArc(i);
         const step = a < 0 ? -1 : 1;
         let q = a < 0 ? s1 : s0;
         const end = a < 0 ? s0 : s1;
@@ -594,6 +610,7 @@ export class Globe {
     const { start, SX, SY, SZ, W, thr } = this;
     for (const i of arcs) {
       if (!vis[i]) continue;
+      if (this.projected[i] !== this.frame) this.projectArc(i);
       let pen = false, prev = -1;
       const s0 = start[i], s1 = start[i + 1];
       for (let q = s0; q < s1; q++) {
@@ -606,10 +623,19 @@ export class Globe {
       }
     }
   }
+  /** 1 for each arc that may be on screen: capVisible(pj, its cap, 2), unrolled for speed. */
   arcVisibility() {
-    const vis = new Uint8Array(this.A), pj = this.pj, c = this.arcCap;
-    const cap = [0, 0, 0, 0];
-    for (let i = 0; i < this.A; i++) { cap[0] = c[4 * i]; cap[1] = c[4 * i + 1]; cap[2] = c[4 * i + 2]; cap[3] = c[4 * i + 3]; vis[i] = capVisible(pj, cap, 2) ? 1 : 0; }
+    const vis = new Uint8Array(this.A), c = this.arcCap, hide = this.arcHide, pj = this.pj;
+    const { k, cx, cy, w, h } = pj, [fx, fy, fz] = pj.f, [ex, ey] = pj.e, [nx, ny, nz] = pj.n;
+    for (let i = 0, o = 0; i < this.A; i++, o += 4) {
+      const x = c[o], y = c[o + 1], z = c[o + 2], d = x * fx + y * fy + z * fz;
+      if (d < hide[i]) continue;
+      if (d > 0) {
+        const sx = cx + k * (x * ex + y * ey), sy = cy - k * (x * nx + y * ny + z * nz), rr = k * c[o + 3] + 2;
+        if (sx + rr < 0 || sx - rr > w || sy + rr < 0 || sy - rr > h) continue;
+      }
+      vis[i] = 1;
+    }
     return vis;
   }
 
@@ -652,20 +678,28 @@ export class Globe {
       ctx.strokeStyle = color; ctx.lineWidth = 0.6; ctx.stroke();
     };
     fillGroup(this.world.filter(shown), C.land);
-    const groups = new Map();
     const color = this.displayRGB(now);
     const f = this.fading;
     if (f && now - f.t0 >= 600) this.fading = null;
     const fadingSet = this.fading ? new Set(this.fading.atoms) : null;
-    for (let i = 0; i < this.NA; i++) {
-      const s = this.atoms[i];
-      if (!shown(s)) continue;
-      const key = fadingSet?.has(i) ? rgbText(color(i)) : this.code[i];
-      let g = groups.get(key);
-      if (!g) groups.set(key, (g = []));
-      g.push(s);
+    if (!settled && !fadingSet && this.merged?.code === this.code) {
+      // While the globe moves: each colour's atoms merged (mergeFills).
+      for (const [code, list] of this.merged.groups) {
+        const vis = list.filter(shown);
+        if (vis.length) fillGroup(vis, rgbText(this.rgb(code)));
+      }
+    } else {
+      const groups = new Map();
+      for (let i = 0; i < this.NA; i++) {
+        const s = this.atoms[i];
+        if (!shown(s)) continue;
+        const key = fadingSet?.has(i) ? rgbText(color(i)) : this.code[i];
+        let g = groups.get(key);
+        if (!g) groups.set(key, (g = []));
+        g.push(s);
+      }
+      for (const [key, list] of groups) fillGroup(list, typeof key === 'string' ? key : rgbText(this.rgb(key)));
     }
-    for (const [key, list] of groups) fillGroup(list, typeof key === 'string' ? key : rgbText(this.rgb(key)));
 
     if (this.peoples.length) this.drawPeoples(ctx);
     if (this.relief && this.reliefAlpha > 0) this.drawRelief(ctx);
@@ -693,6 +727,64 @@ export class Globe {
     lc.beginPath(); this.strokeArcs(lc, this.coastArcs, vis);
     lc.strokeStyle = C.coast; lc.lineWidth = 0.95; lc.stroke();
     if (this.treatyLines.length) this.drawTreatyLines(lc);
+    if (settled) this.mergeLater();
+  }
+
+  /**
+   * The atoms merged by fill colour, for drawing while the globe moves: the
+   * arcs between atoms of one colour are then not traced at all. A colour is
+   * merged within 30° tiles, so that no shape comes near a hemisphere (see
+   * the top of this file). Sets this.merged to {code, groups: Map(colour code
+   * -> [shape])}, colours in the order they first appear by atom.
+   */
+  mergeFills() {
+    const steps = this.mergeSteps();
+    let r;
+    do r = steps.next(); while (!r.done);
+    this.merged = r.value;
+  }
+  /** mergeFills as a generator that yields after each tile of a colour, so it can run in slices. */
+  *mergeSteps() {
+    const code = this.code, topo = this.topo, geoms = topo.objects.atoms.geometries;
+    const tiles = new Map();
+    for (let i = 0; i < this.NA; i++) {
+      const s = this.atoms[i];
+      if (s.cap[3] < 0) continue;
+      const [lon, lat] = lonLat(s.cap[0], s.cap[1], s.cap[2]);
+      const key = `${code[i]} ${Math.floor((lon + 180) / 30)} ${Math.floor((lat + 90) / 30)}`;
+      let t = tiles.get(key);
+      if (!t) tiles.set(key, (t = { code: code[i], geoms: [] }));
+      t.geoms.push(geoms[i]);
+    }
+    const groups = new Map();
+    for (const t of tiles.values()) {
+      yield;
+      let list = groups.get(t.code);
+      if (!list) groups.set(t.code, (list = []));
+      for (const p of this.mergeArcs(topo, t.geoms).arcs) list.push({ polys: [p], cap: this.geomCap([p]) });
+    }
+    return { code, groups };
+  }
+  /**
+   * Merge the fills in slices while the browser is idle, after a settled
+   * drawing. It pauses while the globe moves and starts again when the fills
+   * change (or the geometry: setTopo), so the year slider moving costs nothing.
+   */
+  mergeLater() {
+    if (!this.mergeArcs || this.mergeT || this.merged?.code === this.code) return;
+    const idle = globalThis.requestIdleCallback ?? ((f) => setTimeout(() => f({ timeRemaining: () => 8 }), 100));
+    const slice = (deadline) => {
+      this.mergeT = 0;
+      if (!this.settled || this.merged?.code === this.code) return;
+      let job = this.mergeJob;
+      if (!job || job.code !== this.code) job = this.mergeJob = { code: this.code, steps: this.mergeSteps() };
+      // At most about 8 ms at a time, so that a touch is not kept waiting.
+      const until = performance.now() + 8;
+      let r;
+      do r = job.steps.next(); while (!r.done && deadline.timeRemaining() > 2 && performance.now() < until);
+      if (r.done) { this.merged = r.value; this.mergeJob = null; } else this.mergeT = idle(slice);
+    };
+    this.mergeT = idle(slice);
   }
 
   /**
