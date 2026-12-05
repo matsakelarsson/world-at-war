@@ -1,0 +1,52 @@
+# World at War
+
+An interactive map of the world's wars from about 800 to today: who held which land on any date, and what each war changed.
+
+## Land and ownership
+
+**Atom**:
+The smallest piece of land the map can colour on its own; every border is drawn along atom edges.
+_Avoid_: region, cell, geom
+
+**Split**:
+An **Atom** cut out of another atom so that a border can follow a line the original atom did not have. A reference to an atom includes its splits unless it says otherwise.
+_Avoid_: child, piece
+
+**Polity**:
+Anything that can own land: a kingdom, empire, republic, colony or other governed territory, possibly with earlier names over time.
+_Avoid_: state, country, owner (as a synonym)
+
+**Owner**:
+The **Polity** holding an **Atom** on a given date.
+_Avoid_: state, holder
+
+**No owner**:
+Land held by no **Polity** that passes the **State test**, such as tribal lands or open steppe; it may carry a **People**'s heat mark.
+_Avoid_: unowned, empty
+
+**State test**:
+The rule that decides whether a group counts as a **Polity**: a central ruler or council governing a territory beyond a single community. "State" means nothing else here.
+
+**Keyframe**:
+A drafted record of every **Atom**'s **Owner** for one year, taken from historical base maps and corrected by hand.
+_Avoid_: snapshot, base map
+
+**Draft owner**:
+The **Owner** a **Keyframe** gives an **Atom**; it holds until a later keyframe or a **Border event** says otherwise.
+
+**Border event**:
+A dated, curated change of **Owners** for some **Atoms**, usually a treaty or conquest.
+_Avoid_: change, delta (as names for it)
+
+**Curated range**:
+A **Period** in which only **Border events** may change the listed **Atoms**; keyframes are ignored for them there.
+
+**People**:
+A group without a state in the sense of the **State test**, drawn as a heat mark over the land it controlled.
+_Avoid_: tribe (as the general term)
+
+## Time
+
+**Period**:
+A dated range that includes its start date and excludes its end date, so a change on the end date already belongs to what comes next. Every dated range in the content is a period.
+_Avoid_: span, interval
