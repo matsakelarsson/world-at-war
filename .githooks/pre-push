@@ -1,0 +1,19 @@
+#!/bin/sh
+# Before a push: build (the content checks, and a fresh dist/ for the tests
+# that read it), then run the tests. Pushes to main deploy, so a broken change
+# should stop here. Skip once with: git push --no-verify
+set -e
+cd "$(git rev-parse --show-toplevel)"
+log=$(mktemp)
+if ! npm run build --silent >"$log" 2>&1; then
+  grep -E "ERROR|error" "$log" | head -20
+  echo "pre-push: the build failed (full log: $log)"
+  exit 1
+fi
+if ! npm test --silent >"$log" 2>&1; then
+  grep -E "^✖|not ok|AssertionError" "$log" | head -20
+  echo "pre-push: tests failed (full log: $log)"
+  exit 1
+fi
+rm -f "$log"
+echo "pre-push: build and tests pass"
