@@ -170,14 +170,6 @@ async function buildBorders(pol, topo, store) {
     if (!r) { err(`${where}: unknown atom ${String(id).replace(/!$/, '')}`); return []; }
     return r.ids.map((x) => aidx.get(x));
   };
-  /** Assign the atoms of an owners map: an atom named itself beats one reached through its parent. */
-  const assign = (set, ids, value, where) => {
-    for (const id of ids) {
-      const r = store.ref(id);
-      if (!r) { err(`${where}: unknown atom ${String(id).replace(/!$/, '')}`); continue; }
-      for (const x of r.ids) { const i = aidx.get(x); if (!set.has(i) || x === r.named) set.set(i, value); }
-    }
-  };
   const polIdx = (id, where) => {
     if (id === '-' || id === null) return -1;
     if (!pol.index.has(id)) { err(`${where}: unknown polity ${id}`); return -1; }
@@ -195,13 +187,12 @@ async function buildBorders(pol, topo, store) {
   const entries = [];
   for (const kf of await store.keyframes()) {
     const f = kf.file;
-    const set = new Map();
-    for (const [p, ids] of Object.entries(kf.owners)) {
-      const pi = polIdx(p, `keyframe ${f}`);
-      const known = ids.filter((id) => store.ref(id) || void warn(`keyframe ${f}: atom ${id} no longer exists`));
-      // Children inherit from the parent unless they are listed themselves.
-      assign(set, known, pi, `keyframe ${f}`);
-    }
+    const pis = new Map(Object.keys(kf.owners).map((p) => [p, polIdx(p, `keyframe ${f}`)]));
+    // The most specific reference wins (tools/content-store.mjs): a split
+    // inherits its parent's owner unless it is listed itself.
+    const { byAtom, unknown } = store.assignments(kf.owners);
+    for (const u of unknown) warn(`keyframe ${f}: atom ${u.ref} no longer exists`);
+    const set = new Map([...byAtom].map(([id, p]) => [aidx.get(id), pis.get(p)]));
     const key = dateKey(kf.date);
     const raw = new Map(set);
     for (const i of [...set.keys()]) if (isCurated(i, key)) set.delete(i);
@@ -211,13 +202,12 @@ async function buildBorders(pol, topo, store) {
     for (const [k, ev] of evs.entries()) {
       const where = `events ${f} #${k + 1}`;
       if (!dateKey(ev.date)) { err(`${where}: bad date ${ev.date}`); continue; }
-      const set = new Map();
-      for (const [p, ids] of Object.entries(ev.owners || {})) {
-        // "-" in an event means: no curated owner, use the latest keyframe;
-        // "none" means: no state (plain land), as for tribal lands.
-        const pi = p === '-' ? 'kf' : p === 'none' ? -1 : polIdx(p, where);
-        assign(set, ids, pi, where);
-      }
+      // "-" in an event means: no curated owner, use the latest keyframe;
+      // "none" means: no state (plain land), as for tribal lands.
+      const pis = new Map(Object.keys(ev.owners || {}).map((p) => [p, p === '-' ? 'kf' : p === 'none' ? -1 : polIdx(p, where)]));
+      const { byAtom, unknown } = store.assignments(ev.owners);
+      for (const u of unknown) err(`${where}: unknown atom ${u.ref.replace(/!$/, '')}`);
+      const set = new Map([...byAtom].map(([id, p]) => [aidx.get(id), pis.get(p)]));
       entries.push({ key: dateKey(ev.date), date: String(ev.date), src: ev.note || f, kind: 'event', war: ev.war, set });
     }
   }

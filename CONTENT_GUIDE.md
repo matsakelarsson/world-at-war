@@ -320,11 +320,14 @@ reference means the same thing:
 - `DK-84!` is the atom alone, without its splits.
 - `DK-` is every atom whose id starts with `DK-`: a country's atoms.
 
-When an owners list reaches an atom twice, the reference that names the atom
-itself (`DK-84~bornholm` or `DK-84!`) beats one that reaches it through its
-parent or a country prefix. A reference that matches no atom stops the build,
-except in keyframes, where it is a warning: a drafted keyframe can outlive an
-atom that a later geometry build removed.
+When the owners of a keyframe or event reach an atom more than once, the most
+specific reference wins, whatever order the owners are listed in: one that
+names the atom itself (`DK-84~bornholm` or `DK-84!`), then its nearest named
+parent, then a country prefix. So in a keyframe that gives `DK-83` to one
+polity and `DK-83~jut` to another, `DK-83~jut~nschleswig` follows Jutland.
+A reference that matches no atom stops the build, except in keyframes, where
+it is a warning: a drafted keyframe can outlive an atom that a later geometry
+build removed.
 
 ### Owners and dates
 

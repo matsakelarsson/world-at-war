@@ -53,6 +53,29 @@ export async function openContent(dir = CONTENT) {
     return { ids, named: r };
   }
 
+  /**
+   * Which owner an owners map ({ owner: [atom references] }) gives each atom.
+   * The most specific reference wins, whatever order the owners are listed
+   * in: an atom named itself, then its nearest named parent, then a country
+   * prefix. (If two owners name the same atom itself, the later one wins.)
+   * `unknown` lists the references that match no atom, in order.
+   */
+  function assignments(owners) {
+    const byAtom = new Map(), rank = new Map(), unknown = [];
+    for (const [owner, refs] of Object.entries(owners || {})) {
+      for (const reference of refs) {
+        const r = ref(reference);
+        if (!r) { unknown.push({ owner, ref: String(reference) }); continue; }
+        const near = r.named ? r.named.split('~').length : 0;
+        for (const id of r.ids) {
+          const k = id === r.named ? Infinity : near;
+          if (k === Infinity || !byAtom.has(id) || k > rank.get(id)) { byAtom.set(id, owner); rank.set(id, k); }
+        }
+      }
+    }
+    return { byAtom, unknown };
+  }
+
   const cache = new Map();
   const once = (key, load) => (cache.has(key) ? cache.get(key) : cache.set(key, load()).get(key));
   const yaml = async (file) => ((await exists(join(dir, file))) ? (await readYAML(join(dir, file))) || [] : []);
@@ -130,5 +153,5 @@ export async function openContent(dir = CONTENT) {
   const curatedRanges = () => once('curated', () => yaml('borders/curated.yaml'));
   const reviewed = () => once('reviewed', () => yaml('borders/reviewed.yaml'));
 
-  return { dir, atoms, atom: (id) => byId.get(id), ref, polities, keyframes, keyframe, writeKeyframe, events, curatedRanges, reviewed };
+  return { dir, atoms, atom: (id) => byId.get(id), ref, assignments, polities, keyframes, keyframe, writeKeyframe, events, curatedRanges, reviewed };
 }

@@ -104,3 +104,22 @@ test('rename-polity merges a polity into another in keyframes and border events'
   assert.match(events, /^# A border event file for the unit tests\./);
   assert.match(events, /alpha: \[ AA-1~north! \]|alpha: \[AA-1~north!\]/);
 });
+
+test('the most specific reference wins, whatever order the owners are listed in', async () => {
+  const store = await openContent(FIXTURE);
+  const owners = { alpha: ['AA-1'], beta: ['AA-1~north'] };
+  const flipped = { beta: ['AA-1~north'], alpha: ['AA-1'] };
+  for (const o of [owners, flipped]) {
+    const { byAtom } = store.assignments(o);
+    assert.equal(byAtom.get('AA-1'), 'alpha');
+    // The cape is a split of the north, so the north (its nearest named parent) wins over AA-1.
+    assert.equal(byAtom.get('AA-1~north~cape'), 'beta');
+  }
+  const { byAtom } = store.assignments({ gamma: ['AA-'], alpha: ['AA-2'], beta: ['AA-1!'] });
+  assert.deepEqual(Object.fromEntries(byAtom), { 'AA-1': 'beta', 'AA-1~north': 'gamma', 'AA-1~north~cape': 'gamma', 'AA-2': 'alpha' });
+});
+
+test('assignments list the references that match no atom', async () => {
+  const store = await openContent(FIXTURE);
+  assert.deepEqual(store.assignments({ alpha: ['AA-1', 'ZZ-9'], beta: ['QQ-'] }).unknown, [{ owner: 'alpha', ref: 'ZZ-9' }, { owner: 'beta', ref: 'QQ-' }]);
+});
