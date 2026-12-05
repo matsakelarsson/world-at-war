@@ -14,6 +14,9 @@ whose 67 steps are included here as the Sweden view (`#/country/se`).
 - **Static site.** Vanilla JavaScript, canvas and SVG, no framework. The only
   runtime dependency is `topojson-client`, vendored in `site/vendor/`.
 - **A globe.** The map is a globe you can turn and zoom (`site/globe.js`).
+  The site tells it who owns each atom and which polities are in focus; the
+  globe works out the fills, the borders between owners and each owner's
+  shape itself. It can run under Node, so its tests need no browser.
   Borders cover the whole world: hand-curated for Europe, the Near East, Iran,
   Arabia, Central Asia, South Asia, China, Mongolia, the Kazakh steppe,
   Siberia, Korea, Japan, Southeast Asia, Africa, North America and the
@@ -100,6 +103,7 @@ Needs Node 20 or newer.
 npm install
 npm run dev        # reuse validated data and preview site/ at http://127.0.0.1:8080/
 npm run build      # validate content and build dist/ (what CI runs)
+npm test           # unit tests (tests/unit/, no build needed), then checks of dist/
 ```
 
 The build checks every reference (atoms, polities, sides), dates and

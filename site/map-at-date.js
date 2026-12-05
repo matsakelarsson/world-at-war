@@ -38,9 +38,6 @@ function capitalPeriod(timeline, key) {
 export function mapAt(data, { key, nameKey = key, focus = null }) {
   const entry = data.borders.index(key);
   const owners = data.borders.owners(entry);
-  // Fill codes: 2 × owner, plus 1 when out of focus; -1 for no owner.
-  const fills = new Int32Array(owners.length);
-  for (let i = 0; i < owners.length; i++) { const o = owners[i]; fills[i] = o < 0 ? -1 : focus && !focus.has(o) ? 2 * o + 1 : 2 * o; }
   const period = capitalPeriod(data.capitalTimeline, nameKey);
   // The seats in force, in the order the timeline brings them in.
   const seats = new Set();
@@ -59,7 +56,7 @@ export function mapAt(data, { key, nameKey = key, focus = null }) {
   return {
     key, nameKey, focus,
     focusKey: focus ? [...focus].sort((a, b) => a - b).join(',') : '',
-    entry, owners, fills,
+    entry, owners,
     capitalPeriod: period, seats: [...seats],
     labels: data.labels.map((l) => inPeriod(key, l.from, l.until)),
     peoples,
@@ -71,7 +68,8 @@ const sameList = (a, b, same = (x, y) => x === y) => a.length === b.length && a.
 
 /**
  * What differs between the map shown (`before`, null when nothing is shown
- * yet) and the next one: { borders, fills, seats, labels, names, peoples, lines }.
+ * yet) and the next one: { borders, fills, seats, labels, names, peoples,
+ * lines }. `borders`: the owners changed; `fills`: the owners or the focus.
  */
 export function mapChanges(before, after, polities) {
   if (!before) {

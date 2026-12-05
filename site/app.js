@@ -1,7 +1,8 @@
 // World at War — browser runtime. Plain ES module, no framework, no build step.
 // Data comes from dist/data/*, produced by tools/build.mjs.
 //
-// The map is a globe (site/globe.js): two canvases for the base map, with the
+// The map is a globe (site/globe.js), told who owns each atom on the date
+// shown (site/map-at-date.js): two canvases for the base map, with the
 // step areas in an SVG between them (#mapareas), and an SVG on top (#map) for
 // labels, capitals, arrows and markers. Everything on the SVGs is placed in
 // screen pixels from longitude and latitude, again on every view change.
@@ -196,7 +197,7 @@ function loadWar(id) {
   return warCache.get(id);
 }
 const POL = B.polities;
-// Polity fills as CSS variables (--p<i>, --q<i>), read by the globe and the legends.
+// Polity fills as CSS variables (--p<i>, --q<i>) for the legends; the globe makes its own from the same colours.
 const polityStyle = document.createElement('style');
 polityStyle.textContent = polityCSS(POL.map((p) => p.color));
 document.head.appendChild(polityStyle);
@@ -228,13 +229,27 @@ const mapData = { borders, polities: POL, capitalTimeline: LBL.capitalTimeline, 
 let shown = null;
 
 // ---------- Build the map ----------
-const globe = new Globe(topo, $('mapbase'), $('maplines'), POL.length);
+// The theme the globe draws in: light or dark, and the map colours from style.css.
+function readTheme() {
+  const cs = getComputedStyle(themeRoot), v = (name) => cs.getPropertyValue(name).trim();
+  return {
+    dark: themeRoot.dataset.theme === 'dark',
+    colors: {
+      space: v('--space'), sea: v('--sea'), seaCenter: v('--sea-center'), seaEdge: v('--sea-edge'), seaInk: v('--sea-ink'),
+      land: v('--land'), river: v('--river'), riverMajor: v('--river-major'), bline: v('--bline'), coast: v('--coast'), line: v('--line'),
+    },
+  };
+}
+const globe = new Globe(topo, {
+  base: $('mapbase'), lines: $('maplines'), colors: POL.map((p) => p.color), theme: readTheme,
+  createCanvas: () => document.createElement('canvas'), merge: topojson.merge,
+});
 if (B.relief) {
   const img = new Image();
   img.addEventListener('load', () => globe.setRelief(img, B.relief.bounds));
   img.src = 'relief.webp';
 }
-new MutationObserver(() => { globe.readColors(); globe.draw(true); }).observe(themeRoot, { attributes: true, attributeFilter: ['data-theme'] });
+new MutationObserver(() => { globe.readTheme(); globe.draw(true); }).observe(themeRoot, { attributes: true, attributeFilter: ['data-theme'] });
 // The first file has the atoms of the curated core; the rest of the world
 // comes right after the first render (site/topology.js). Until then those
 // atoms have no shape. A story waits for them, so its areas, legend and list
@@ -244,8 +259,6 @@ function loadFarGeometry() {
   farGeometry ||= fetchJSON('data/atoms-far.json').then((far) => {
     joinTopology(topo, far);
     globe.setTopo(topo);
-    polyCache.clear(); borderArcs.clear();
-    if (shown) { const arcs = globe.bordersFor(shown.owners); borderArcs.set(shown.entry, arcs); globe.setBorderArcs(arcs); }
     globe.invalidate();
     if (mode === 'explore') {
       exploreListKey = null;
@@ -619,22 +632,6 @@ $('zout').addEventListener('click', () => zoomAt([cw / 2, ch / 2], 1 / 0.6));
 $('zfit').addEventListener('click', () => animateTo(fit(targetBox), 600));
 
 // ---------- Borders, polity labels ----------
-const borderArcs = new Map();
-const polyCache = new Map();
-/** Merged polygons per polity for a border state: [{o, polys: [{rings (unit vectors), cap}]}] */
-function polityPolys(si, own) {
-  if (polyCache.has(si)) return polyCache.get(si);
-  const groups = new Map();
-  for (let i = 0; i < NA; i++) { const o = own[i]; if (o < 0) continue; (groups.get(o) || groups.set(o, []).get(o)).push(geoms[i]); }
-  const out = [];
-  for (const [o, gs] of groups) {
-    const polys = topojson.merge(topo, gs).coordinates.map((rings) => { const v = vecRings(rings); return { rings: v, cap: capOf(v) }; });
-    out.push({ o, polys });
-  }
-  if (polyCache.size > 40) polyCache.delete(polyCache.keys().next().value);
-  polyCache.set(si, out);
-  return out;
-}
 // Sutherland–Hodgman clip of a ring to a rectangle.
 function clipRing(ring, [bx0, by0, bx1, by1]) {
   let pts = ring;
@@ -668,7 +665,7 @@ function visiblePolities(v) {
   if (!shown) return [];
   const p = projector(v, cw, ch), box = [0, 0, cw, ch];
   const out = [];
-  for (const P of polityPolys(shown.entry, shown.owners)) {
+  for (const P of globe.ownerShapes()) {
     let best = null, sum = 0;
     for (const pg of P.polys) {
       const vis = capVisible(p, pg.cap);
@@ -767,14 +764,7 @@ function showMap(next, deferLabels = false) {
     globe.setTreatyLines(next.lines.map((l) => ({ lines: l.vec, cap: l.cap, light: l.light, dark: l.dark })));
     wrap.querySelector('.treaty-key').hidden = !next.lines.length;
   }
-  if (c.fills) globe.setFills(next.fills, !first && !reduceMotion);
-  if (c.borders) {
-    if (!borderArcs.has(next.entry)) {
-      if (borderArcs.size >= 40) borderArcs.delete(borderArcs.keys().next().value);
-      borderArcs.set(next.entry, globe.bordersFor(next.owners));
-    }
-    globe.setBorderArcs(borderArcs.get(next.entry));
-  }
+  if (c.fills) globe.setOwners(next.owners, next.focus, !first && !reduceMotion);
   if (!deferLabels && (c.fills || c.names || c.seats || c.labels || c.peoples)) placeLabels();
   return c;
 }

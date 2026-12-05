@@ -25,12 +25,13 @@ const data = {
   lines: [{ id: 'line', periods: [['1600-00-00', '1680-00-00']] }],
 };
 
-test('owners and fills on the border date, faded outside the focus', () => {
+test('owners on the border date, and the focus', () => {
   const map = mapAt(data, { key: '1750-00-00' });
   assert.deepEqual([...map.owners], [0, 1]);
-  assert.deepEqual([...map.fills], [0, 2]);
-  assert.deepEqual([...mapAt(data, { key: '1750-00-00', focus: new Set([1]) }).fills], [1, 2]);
-  assert.deepEqual([...mapAt(data, { key: '1400-00-00' }).fills], [-1, -1]);
+  assert.deepEqual([...mapAt(data, { key: '1400-00-00' }).owners], [-1, -1]);
+  const focused = mapAt(data, { key: '1750-00-00', focus: new Set([1, 0]) });
+  assert.equal(focused.focusKey, '0,1');
+  assert.equal(focused.owners, map.owners, 'the same owners array for the same border state');
 });
 
 test('names and capitals follow the name date, borders the border date', () => {

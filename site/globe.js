@@ -7,6 +7,19 @@
 // horizon closed and filled correctly, provided no polygon is larger than a
 // hemisphere: the atoms are regions, and tools/build-geo.mjs cuts the world
 // land into 30° tiles.
+//
+// The site tells the globe who owns each atom (setOwners); the globe works
+// out the fills, the borders between owners and each owner's merged shape.
+// What depends on the browser is passed in, so tests can run it in Node:
+//   new Globe(topo, {
+//     base, lines,      the two canvases (see the constructor)
+//     colors,           each polity's pastel fill, by owner number
+//     theme,            () => { dark, colors: { space, sea, … } }: read again by readTheme()
+//     createCanvas,     () => a canvas for off-screen drawing
+//     merge,            topojson-client's merge(topology, geometries)
+//     requestFrame,     requestAnimationFrame by default
+//   })
+import { darkFill, mutedFill } from './colors.js';
 
 export const R = 6371.0088; // km, as in tools/projection.mjs
 const LAEA_CENTER = [10, 52]; // the authoring projection (tools/projection.mjs)
@@ -250,10 +263,12 @@ export class Globe {
    * base: canvas under the step areas (sea, land, relief, rivers, lakes);
    * lines: canvas above them (borders and coasts).
    */
-  constructor(topo, base, lines, polityCount) {
+  constructor(topo, { base, lines, colors, theme, createCanvas, merge, requestFrame = globalThis.requestAnimationFrame?.bind(globalThis) }) {
     this.base = base; this.lines = lines;
     this.bctx = base.getContext('2d'); this.lctx = lines.getContext('2d');
-    this.polityCount = polityCount;
+    this.polityColors = colors;
+    this.theme = theme; this.createCanvas = createCanvas; this.merge = merge; this.requestFrame = requestFrame;
+    this.owners = null; this.focus = null;
     this.setTopo(topo);
     // A ten-degree graticule, as lines of unit vectors.
     const grat = [];
@@ -274,7 +289,7 @@ export class Globe {
     this.showGraticule = false;
     this.pj = null; this.dpr = 1;
     this.drawnView = null; this.raf = 0; this.lastDraw = 0;
-    this.readColors();
+    this.readTheme();
   }
 
   /**
@@ -283,6 +298,7 @@ export class Globe {
    * atom indices stay the same, so the fill state is kept.
    */
   setTopo(topo) {
+    this.topo = topo;
     const { scale: [kx, ky], translate: [tx, ty] } = topo.transform;
     let n = 0;
     for (const a of topo.arcs) n += a.length;
@@ -363,17 +379,24 @@ export class Globe {
     this.riverMajor = Int32Array.from(rivers.filter((r) => lengths.get(r.name) >= 500).flatMap((r) => r.arcs.map((a) => (a < 0 ? ~a : a))));
     this.riverMinor = Int32Array.from(rivers.filter((r) => !(lengths.get(r.name) >= 500)).flatMap((r) => r.arcs.map((a) => (a < 0 ? ~a : a))));
 
+    // Borders and shapes per set of owners, worked out again for new geometry.
+    this.arcCache = new WeakMap();
+    this.shapeCache = new WeakMap();
+    if (this.owners) { this.borderArcs = this.bordersFor(this.owners); this.arcCache.set(this.owners, this.borderArcs); }
     this.drawnView = null;
   }
 
-  readColors() {
-    const cs = getComputedStyle(document.documentElement), v = (name) => cs.getPropertyValue(name).trim();
-    this.colors = {
-      space: v('--space'), sea: v('--sea'), seaCenter: v('--sea-center'), seaEdge: v('--sea-edge'), seaInk: v('--sea-ink'),
-      land: v('--land'), river: v('--river'), riverMajor: v('--river-major'), bline: v('--bline'), coast: v('--coast'), line: v('--line'),
-    };
-    const pal = new Array(this.polityCount * 2);
-    for (let o = 0; o < this.polityCount; o++) { pal[2 * o] = hexRgb(v(`--p${o}`)); pal[2 * o + 1] = hexRgb(v(`--q${o}`)); }
+  /** Read the theme again (light or dark, and the map colours), after it changes. */
+  readTheme() {
+    const { dark, colors } = this.theme();
+    this.dark = dark;
+    this.colors = colors;
+    // Each polity's fill and muted fill (out of focus), as site/colors.js makes them.
+    const pal = new Array(this.polityColors.length * 2);
+    this.polityColors.forEach((c, o) => {
+      pal[2 * o] = hexRgb(dark ? darkFill(c) : c);
+      pal[2 * o + 1] = hexRgb(mutedFill(c, dark));
+    });
     this.palette = pal;
     this.landRGB = hexRgb(this.colors.land);
     this.drawnView = null;
@@ -387,6 +410,42 @@ export class Globe {
       c.style.width = w + 'px'; c.style.height = h + 'px';
     }
     this.drawnView = null;
+  }
+
+  /**
+   * Who owns each atom (owner number, -1 for no owner) and the owners in
+   * focus (a Set, or null: all). Atoms whose fill changes fade over 600 ms
+   * when `animate`. Pass the same owners array again for the same owners.
+   */
+  setOwners(owners, focus, animate) {
+    const codes = new Int32Array(this.NA);
+    for (let i = 0; i < this.NA; i++) { const o = owners[i]; codes[i] = o < 0 ? -1 : focus && !focus.has(o) ? 2 * o + 1 : 2 * o; }
+    this.setFills(codes, animate);
+    this.focus = focus;
+    if (owners === this.owners) return;
+    this.owners = owners;
+    if (!this.arcCache.has(owners)) this.arcCache.set(owners, this.bordersFor(owners));
+    this.setBorderArcs(this.arcCache.get(owners));
+  }
+
+  /**
+   * Each owner's land, merged across its atoms: [{o, polys: [{rings (flat
+   * unit vectors), cap}]}], in the order owners first appear by atom.
+   */
+  ownerShapes() {
+    const owners = this.owners;
+    if (!owners) return [];
+    if (this.shapeCache.has(owners)) return this.shapeCache.get(owners);
+    const geoms = this.topo.objects.atoms.geometries;
+    const groups = new Map();
+    for (let i = 0; i < this.NA; i++) { const o = owners[i]; if (o < 0) continue; (groups.get(o) || groups.set(o, []).get(o)).push(geoms[i]); }
+    const out = [];
+    for (const [o, gs] of groups) {
+      const polys = this.merge(this.topo, gs).coordinates.map((rings) => { const v = vecRings(rings); return { rings: v, cap: capOf(v) }; });
+      out.push({ o, polys });
+    }
+    this.shapeCache.set(owners, out);
+    return out;
   }
 
   /** New colour codes per atom; changed atoms fade over 600 ms when `animate`. */
@@ -418,6 +477,8 @@ export class Globe {
       return [0, 1, 2].map((c) => this.fromRGB[3 * i + c] + (to[c] - this.fromRGB[3 * i + c]) * t);
     };
   }
+  /** The arcs drawn as borders: between atoms with different owners. */
+  get borders() { return this.borderArcs; }
   /** Border arcs for owners `own` (atom -> polity index, -1 none). */
   bordersFor(own) {
     const out = [];
@@ -441,7 +502,7 @@ export class Globe {
    */
   setRelief(img, bounds) {
     let w = img.naturalWidth, h = img.naturalHeight;
-    const c = document.createElement('canvas');
+    const c = this.createCanvas();
     c.width = w; c.height = h;
     const g = c.getContext('2d', { willReadFrequently: true });
     g.drawImage(img, 0, 0);
@@ -460,7 +521,7 @@ export class Globe {
       }
       levels.push({ data, w, h });
     }
-    this.relief = { levels, bounds, canvas: document.createElement('canvas') };
+    this.relief = { levels, bounds, canvas: this.createCanvas() };
     this.drawnView = null;
     this.invalidate();
   }
@@ -474,7 +535,7 @@ export class Globe {
   }
   invalidate() {
     if (this.raf) return;
-    this.raf = requestAnimationFrame(() => {
+    this.raf = this.requestFrame(() => {
       this.raf = 0;
       if (performance.now() - this.lastDraw > 8 || !this.drawnView) this.draw();
       if (this.fading) this.invalidate();
@@ -632,7 +693,7 @@ export class Globe {
    * sides, so they read as something other than a border.
    */
   drawTreatyLines(lc) {
-    const pj = this.pj, dark = document.documentElement.dataset.theme === 'dark', D = 6, G = 3;
+    const pj = this.pj, dark = this.dark, D = 6, G = 3;
     lc.save();
     lc.lineWidth = 1.7; lc.lineCap = 'butt';
     for (const l of this.treatyLines) {
@@ -664,13 +725,13 @@ export class Globe {
     if (!visible.length) return;
     const ow = Math.ceil((w + 2 * pad) / s), oh = Math.ceil((h + 2 * pad) / s);
     let pc = this.peopleCanvas;
-    if (!pc) pc = this.peopleCanvas = { canvas: document.createElement('canvas') };
+    if (!pc) pc = this.peopleCanvas = { canvas: this.createCanvas() };
     if (pc.canvas.width !== ow || pc.canvas.height !== oh) { pc.canvas.width = ow; pc.canvas.height = oh; pc.ctx = pc.canvas.getContext('2d', { willReadFrequently: true }); }
     const g = pc.ctx;
     g.setTransform(1, 0, 0, 1, 0, 0);
     g.clearRect(0, 0, ow, oh);
     g.setTransform(1 / s, 0, 0, 1 / s, pad / s, pad / s);
-    const dark = document.documentElement.dataset.theme === 'dark';
+    const dark = this.dark;
     for (const p of visible) {
       g.beginPath();
       for (const r of screenRings(pj, p.rings, s / 2)) { g.moveTo(r[0][0], r[0][1]); for (let i = 1; i < r.length; i++) g.lineTo(r[i][0], r[i][1]); g.closePath(); }
