@@ -176,6 +176,8 @@ h1 a.home:hover { color: var(--accent); }
 .pop { max-height: calc(100% - 16px - var(--map-footer-height, 0px)); overflow-y: auto; position: absolute; z-index: 5; width: min(280px, calc(100% - 16px)); background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 9px; box-shadow: 0 8px 28px rgba(0, 0, 0, 0.2); padding: 10px 12px 12px; font-size: 0.875rem; line-height: 1.45; }
 .pop .pk { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0 26px 2px 0; }
 .pop h3 { font: 600 1.02rem/1.25 var(--display); margin: 0 26px 2px 0; }
+/* A second entry in one popover (several peoples at a point). */
+.pop p:not(.pk) + h3 { margin-top: 10px; }
 .pop .pd { color: var(--muted); font-size: 0.8rem; margin: 0 0 6px; font-variant-numeric: tabular-nums; }
 .pop p { margin: 0; }
 .pop .x { position: absolute; top: 4px; right: 4px; width: 32px; height: 32px; border: 0; background: transparent; border-radius: 6px; cursor: pointer; font-size: 1.2rem; line-height: 1; color: var(--muted); }
@@ -293,9 +295,6 @@ footer li { margin: 0 0 2px; }
 .caplabel { pointer-events: none; }
 .capital-key { position: absolute; inset-block-end: 10px; inset-inline-start: 10px; display: flex; align-items: center; gap: 6px; padding: 3px 8px; color: var(--muted); font-size: 0.75rem; pointer-events: none; }
 .capital-key i { width: 7px; height: 7px; border: 1.4px solid var(--ink); border-radius: 50%; }
-.people-key { display: flex; align-items: center; gap: 6px; margin-inline-start: 8px; font-weight: inherit; }
-.people-key[hidden] { display: none; }
-.capital-key .people-key i { width: 14px; height: 9px; border: 0; border-radius: 50%; background: radial-gradient(closest-side, var(--people-key) 35%, transparent); }
 .treaty-key { display: flex; align-items: center; gap: 6px; margin-inline-start: 8px; font-weight: inherit; }
 .treaty-key[hidden] { display: none; }
 .capital-key .treaty-key i { width: 16px; height: 0; border: 0; border-radius: 0; border-top: 2px dashed var(--treaty-key, #7a6a8a); background: none; }

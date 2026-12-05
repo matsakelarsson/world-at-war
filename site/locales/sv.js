@@ -18,8 +18,6 @@ export default {
   capital: 'Huvudstad',
   capitals: 'Huvudstäder',
   capitalDescription: '{place} · {role} i {state}',
-  people: 'Folk utan stat',
-  peoplesKey: 'Folk (ungefärligt)',
   peopleSources: 'Källor',
   treatyLine: 'Kolonial fördragslinje',
   treatyKey: 'Kolonial fördragslinje',

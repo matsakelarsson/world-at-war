@@ -18,8 +18,6 @@ export default {
   capital: 'Capital',
   capitals: 'Capitals',
   capitalDescription: '{place} · {role} of {state}',
-  people: 'People without a state',
-  peoplesKey: 'Peoples (approximate)',
   peopleSources: 'Sources',
   treatyLine: 'Colonial treaty line',
   treatyKey: 'Colonial treaty line',

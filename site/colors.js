@@ -55,6 +55,6 @@ export function peopleColors(hex) {
 }
 /** CSS custom properties for people i's label ink: --pp<i>, light and dark. */
 export function peopleCSS(colors) {
-  return `:root{--people-key:#c9a27e;${colors.map((c, i) => `--pp${i}:${c.inkLight};`).join('')}}\n` +
-    `:root[data-theme="dark"]{--people-key:#8a6a4e;${colors.map((c, i) => `--pp${i}:${c.inkDark};`).join('')}}\n`;
+  return `:root{${colors.map((c, i) => `--pp${i}:${c.inkLight};`).join('')}}\n` +
+    `:root[data-theme="dark"]{${colors.map((c, i) => `--pp${i}:${c.inkDark};`).join('')}}\n`;
 }

@@ -338,7 +338,6 @@ function updatePeoples(key) {
   curPeoples = next;
   if (changed) {
     globe.setPeoples(next.map(({ p, r }) => ({ rings: r.rings, cap: r.cap, light: p.light, dark: p.dark })));
-    wrap.querySelector('.people-key').hidden = !next.length;
   }
   const lines = TREATY_LINES.filter((l) => l.periods.some(([k, e]) => k <= key && (!e || key < e)));
   if (lines.length !== curLines.length || lines.some((l, i) => l !== curLines[i])) {
@@ -947,7 +946,7 @@ function openPeople(hit, x, y, lines = []) {
   const years = (l) => l.periods.map(([k, e]) => number(+k.slice(0, 4)) + '–' + (e ? number(+e.slice(0, 4)) : '')).join(', ');
   const html = lines.map((l) => `<p class="pk">${esc(t('treatyLine'))} · ${esc(years(l))}</p><h3>${esc(l.name)}</h3>` +
     (l.note ? `<p>${esc(l.note)}</p>` : '') + sources(l.sources)).join('') +
-    hit.map(({ p }) => `<p class="pk">${esc(t('people'))}</p><h3>${esc(p.name)}</h3>` +
+    hit.map(({ p }) => `<h3>${esc(p.name)}</h3>` +
     (p.note ? `<p>${esc(p.note)}</p>` : '') + sources(p.sources)).join('');
   showPopover(peopleAnchor, html);
 }
