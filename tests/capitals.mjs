@@ -3,6 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { BorderTimeline } from '../site/border-timeline.js';
+import { mapAt } from '../site/map-at-date.js';
 const load = name => JSON.parse(readFileSync(new URL('../dist/data/' + name, import.meta.url)));
 const {capitals, capitalTimeline} = load('labels.json');
 // The border timeline as the site reads it, from the bucket files.
@@ -10,15 +11,19 @@ const {polities, keys, buckets} = load('borders.json');
 const borders = BorderTimeline.fromBuckets({polities, atoms: 0, keys, buckets: buckets.borders, load: async bucket => load(`borders/${bucket}.json`)});
 await borders.ready();
 
+// The seats the map shows on a date (site/map-at-date.js).
+const mapData = {borders, polities, capitalTimeline, labels: [], peoples: [], lines: []};
 function seats(date, owner) {
+  return mapAt(mapData, {key: date}).seats.map(i => capitals[i]).filter(c => polities[c.owner].id === owner);
+}
+
+test('the capital timeline removes only seats in force and adds only seats not in force', () => {
   const ids = new Set();
   for (const change of capitalTimeline) {
-    if (change.key > date) break;
-    for (const i of change.removed) assert.ok(ids.delete(i));
-    for (const i of change.added) { assert.ok(!ids.has(i)); ids.add(i); }
+    for (const i of change.removed) assert.ok(ids.delete(i), `${change.key}: seat ${i} removed but not in force`);
+    for (const i of change.added) { assert.ok(!ids.has(i), `${change.key}: seat ${i} added twice`); ids.add(i); }
   }
-  return [...ids].map(i => capitals[i]).filter(c => polities[c.owner].id === owner);
-}
+});
 
 test('dates switch the seat and period spelling on the boundary', () => {
   for (const [owner, before, after, oldName, newName] of [

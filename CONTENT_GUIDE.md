@@ -70,7 +70,8 @@ sources:
 steps:
   - title: Lund, the bloodiest battle
     date: 1676–1677          # shown as written
-    when: "1676"             # sort date for country views; default: first year in `date`
+    when: "1676"             # sort date for country views, and the date for polity
+                             # names and capitals; default: first year in `date`
     borders: "1676-12-04"    # border state to show; default: `date`
     countries: [se, dk]      # optional, for country views
     view:                    # optional; default fits markers, arrows and areas

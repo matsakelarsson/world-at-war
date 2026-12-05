@@ -637,7 +637,7 @@ async function main() {
   await emit('data/peoples.json', JSON.stringify({ peoples, lines: treatyLines }));
 
   // Size report: what a first visit downloads.
-  const first = ['index.html', 'app.js', 'globe.js', 'colors.js', 'i18n.js', 'localized-content.js', 'buckets.js', 'border-timeline.js', 'topology.js', ...(await listFiles(join(ROOT, 'site/locales'), '.js')).map(file => `locales/${file}`), 'style.css', 'relief.webp', 'vendor/topojson-client.min.js', 'data/atoms.topo.json', 'data/borders.json', 'data/wars.json', 'data/labels.json'];
+  const first = ['index.html', 'app.js', 'globe.js', 'colors.js', 'i18n.js', 'localized-content.js', 'buckets.js', 'border-timeline.js', 'map-at-date.js', 'dates.js', 'topology.js', ...(await listFiles(join(ROOT, 'site/locales'), '.js')).map(file => `locales/${file}`), 'style.css', 'relief.webp', 'vendor/topojson-client.min.js', 'data/atoms.topo.json', 'data/borders.json', 'data/wars.json', 'data/labels.json'];
   // A French or Swedish visitor also loads that language's index.
   const size = async (files) => {
     let raw = 0, gz = 0;

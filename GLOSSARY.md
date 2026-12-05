@@ -45,11 +45,23 @@ A **Period** in which only **Border events** may change the listed **Atoms**; ke
 Every **Atom**'s **Owner** on every date, worked out from the **Keyframes**, **Border events** and **Curated ranges**. It has an entry for each date on which some owner changes, and nothing in between.
 _Avoid_: history, state (as names for it)
 
+**Map at a date**:
+Everything the map shows for a **Border date**, a **Name date** and a **Focus**: each **Atom**'s **Owner**, the capitals, the polity names, the **People** heat marks, the treaty lines and the dated labels. The same dates always give the same map.
+
+**Focus**:
+The polities on the sides of the war being shown; the map fades every other **Owner**.
+
 **People**:
 A group without a state in the sense of the **State test**, drawn as a heat mark over the land it controlled.
 _Avoid_: tribe (as the general term)
 
 ## Time
+
+**Border date**:
+The date whose **Owners** the map shows. For a war step it is the step's `borders` date.
+
+**Name date**:
+The date whose polity names and capitals the map shows. For a war step it is the step's `when`, which may differ from its **Border date**; in the year view the two are the same.
 
 **Period**:
 A dated range that includes its start date and excludes its end date, so a change on the end date already belongs to what comes next. Every dated range in the content is a period.

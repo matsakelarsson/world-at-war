@@ -10,6 +10,7 @@ import { defaultLocale } from './locales/index.js';
 import { localizeMap, localizeWar, translateText } from './localized-content.js';
 import { bucketOf } from './buckets.js';
 import { BorderTimeline } from './border-timeline.js';
+import { mapAt, mapChanges, polityName } from './map-at-date.js';
 import { joinTopology } from './topology.js';
 import { peopleCSS, peopleColors, polityCSS } from './colors.js';
 import { Globe, R, capOf, capVisible, fitBox, laeaInvert, linesPath, lonLat, projector, ringsPath, screenLines, screenRings, unit, vecRings } from './globe.js';
@@ -201,11 +202,8 @@ polityStyle.textContent = polityCSS(POL.map((p) => p.color));
 document.head.appendChild(polityStyle);
 const datedPolities = POL.filter(p => p.names?.length);
 let curKey = '1648-12-31';
-/** A polity's name at a date: `names` holds [until, name] pairs, oldest first. */
-function polName(p, key = curKey) {
-  for (const [until, n] of p.names || []) if (key < until) return n;
-  return p.name;
-}
+/** A polity's name at a date (site/map-at-date.js), by default the map's name date. */
+const polName = (p, key = curKey) => polityName(p, key);
 const geoms = topo.objects.atoms.geometries;
 geoms.forEach((g, i) => { g.i = i; });
 const NA = geoms.length;
@@ -223,6 +221,11 @@ const borders = BorderTimeline.fromBuckets({
   polities: POL, atoms: NA, keys: B.keys, buckets: B.buckets.borders,
   load: (bucket) => bucketFile(`borders/${bucket}.json`),
 });
+// What the map shows comes from mapAt (site/map-at-date.js); `shown` is the
+// map on screen, and showMap draws what differs from it. Peoples and treaty
+// lines join mapData when they are loaded.
+const mapData = { borders, polities: POL, capitalTimeline: LBL.capitalTimeline, labels: LBL.labels, peoples: [], lines: [] };
+let shown = null;
 
 // ---------- Build the map ----------
 const globe = new Globe(topo, $('mapbase'), $('maplines'), POL.length);
@@ -242,7 +245,7 @@ function loadFarGeometry() {
     joinTopology(topo, far);
     globe.setTopo(topo);
     polyCache.clear(); borderArcs.clear();
-    if (curOwners) { const arcs = globe.bordersFor(curOwners); borderArcs.set(curSi, arcs); globe.setBorderArcs(arcs); }
+    if (shown) { const arcs = globe.bordersFor(shown.owners); borderArcs.set(shown.entry, arcs); globe.setBorderArcs(arcs); }
     globe.invalidate();
     if (mode === 'explore') {
       exploreListKey = null;
@@ -258,54 +261,28 @@ function loadFarGeometry() {
 // Peoples without a state, drawn as soft heat marks under the borders
 // (data/peoples.json, loaded after the first render; a translated copy for
 // other languages). Each range's shape holds from k until e.
-let PEOPLES = [], curPeoples = [], peoplesKey = null, peoplesLoad = null, borderKey = null;
+let peoplesLoad = null;
 // Colonial treaty lines come in the same file: lines a treaty named over land
 // neither side held, drawn dashed in the inks of the two sides.
-let TREATY_LINES = [], curLines = [];
 const peopleStyle = document.createElement('style');
 document.head.appendChild(peopleStyle);
 function loadPeoples() {
   peoplesLoad ||= bucketFile('peoples.json').then(({ peoples, lines = [] }) => {
     const colors = peoples.map((p) => peopleColors(p.color));
     peopleStyle.textContent = peopleCSS(colors);
-    PEOPLES = peoples.map((p, i) => ({
+    mapData.peoples = peoples.map((p, i) => ({
       ...p, i, ...colors[i], light: rgbOf(colors[i].light), dark: rgbOf(colors[i].dark),
       ranges: p.ranges.map((r) => { const rings = vecRings(r.rings); return { ...r, rings, ll: r.rings, cap: capOf(rings) }; }),
     }));
-    TREATY_LINES = lines.map((l) => {
+    mapData.lines = lines.map((l) => {
       const vec = vecRings(l.lines), inks = l.colors.map((c) => peopleColors(c));
       return { ...l, vec, cap: capOf(vec), light: inks.map((c) => c.inkLight), dark: inks.map((c) => c.inkDark) };
     });
-    peoplesKey = null;
-    if (borderKey && updatePeoples(borderKey)) scheduleLabels();
+    if (shown && showMap(mapAt(mapData, shown), true).peoples) scheduleLabels();
   }).catch((error) => { peoplesLoad = null; throw error; });
   return peoplesLoad;
 }
 const rgbOf = (hex) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
-/** Show the peoples of date `key`; true when the set changed. */
-function updatePeoples(key) {
-  if (key === peoplesKey) return false;
-  peoplesKey = key;
-  const next = [];
-  for (const p of PEOPLES) {
-    const r = p.ranges.find((x) => x.k <= key && (!x.e || key < x.e));
-    if (r) next.push({ p, r });
-  }
-  // Large areas first, so that a small people inside a larger one stays on top.
-  next.sort((a, b) => b.r.cap[3] - a.r.cap[3]);
-  const changed = next.length !== curPeoples.length || next.some((x, i) => x.r !== curPeoples[i].r);
-  curPeoples = next;
-  if (changed) {
-    globe.setPeoples(next.map(({ p, r }) => ({ rings: r.rings, cap: r.cap, light: p.light, dark: p.dark })));
-  }
-  const lines = TREATY_LINES.filter((l) => l.periods.some(([k, e]) => k <= key && (!e || key < e)));
-  if (lines.length !== curLines.length || lines.some((l, i) => l !== curLines[i])) {
-    curLines = lines;
-    globe.setTreatyLines(lines.map((l) => ({ lines: l.vec, cap: l.cap, light: l.light, dark: l.dark })));
-    wrap.querySelector('.treaty-key').hidden = !lines.length;
-  }
-  return changed;
-}
 /** Colonial treaty lines within a few pixels of screen point (x, y). */
 function treatyLinesAt(x, y) {
   if (!pj) return [];
@@ -314,11 +291,11 @@ function treatyLinesAt(x, y) {
     const t = l2 ? Math.max(0, Math.min(1, ((x - a[0]) * dx + (y - a[1]) * dy) / l2)) : 0;
     return Math.hypot(a[0] + t * dx - x, a[1] + t * dy - y) <= 6;
   };
-  return curLines.filter((l) => capVisible(pj, l.cap, 6) && screenLines(pj, l.vec).some((piece) => piece.some((p, i) => i && near(piece[i - 1], p))));
+  return (shown?.lines || []).filter((l) => capVisible(pj, l.cap, 6) && screenLines(pj, l.vec).some((piece) => piece.some((p, i) => i && near(piece[i - 1], p))));
 }
 function peopleAt(lon, lat) {
   const hit = [];
-  for (const x of curPeoples) if (inRings(x.r.ll, lon, lat)) hit.push(x);
+  for (const x of shown?.peoples || []) if (inRings(x.r.ll, lon, lat)) hit.push(x);
   return hit;
 }
 
@@ -352,7 +329,7 @@ for (const l of LBL.labels) {
   const g = el('g', null, gLbl);
   const t = el('text', { class: l.cls, 'text-anchor': l.anchor, y: 4 }, g);
   t.textContent = l.t;
-  staticLabels.push({ g, v: unit(l.ll[0], l.ll[1]), minZoom: l.minZoom, from: l.from, until: l.until, dateOk: true });
+  staticLabels.push({ g, v: unit(l.ll[0], l.ll[1]), minZoom: l.minZoom, dateOk: true });
 }
 function show(g, on) {
   if (g.on === on) return;
@@ -360,30 +337,9 @@ function show(g, on) {
   g.style.display = on ? '' : 'none';
 }
 // Only active seats on the visible part of the globe get SVG nodes.
-const activeSeats = new Set(), capitalNodes = new Map(), capitalWidths = new Map();
+const capitalNodes = new Map(), capitalWidths = new Map();
 const measureCapital = document.createElement('canvas').getContext('2d');
-let capitalPeriod = -1, capitalFocus = null;
-function updateCapitalDate(key) {
-  const timeline = LBL.capitalTimeline;
-  let lo = 0, hi = timeline.length;
-  while (lo < hi) {
-    const mid = (lo + hi) >>> 1;
-    if (timeline[mid].key <= key) lo = mid + 1; else hi = mid;
-  }
-  const next = lo - 1;
-  if (next === capitalPeriod) return false;
-  while (capitalPeriod < next) {
-    const t = timeline[++capitalPeriod];
-    for (const i of t.removed) activeSeats.delete(i);
-    for (const i of t.added) activeSeats.add(i);
-  }
-  while (capitalPeriod > next) {
-    const t = timeline[capitalPeriod--];
-    for (const i of t.added) activeSeats.delete(i);
-    for (const i of t.removed) activeSeats.add(i);
-  }
-  return true;
-}
+let capitalFocus = null;
 function describeSeat(c) {
   return t('capitalDescription', { place: c.name, role: c.role || t('capital'), state: polName(POL[c.owner]) });
 }
@@ -391,7 +347,7 @@ function syncCapitals() {
   if (!pj) return;
   const pad = 64;
   const sites = new Map();
-  for (const id of activeSeats) {
+  for (const id of shown?.seats || []) {
     const c = LBL.capitals[id];
     c.v ||= unit(c.ll[0], c.ll[1]);
     const [x, y, z] = pj.vec(c.v[0], c.v[1], c.v[2]);
@@ -663,7 +619,6 @@ $('zout').addEventListener('click', () => zoomAt([cw / 2, ch / 2], 1 / 0.6));
 $('zfit').addEventListener('click', () => animateTo(fit(targetBox), 600));
 
 // ---------- Borders, polity labels ----------
-let curSi = null, curFocusKey = null, curOwners = null;
 const borderArcs = new Map();
 const polyCache = new Map();
 /** Merged polygons per polity for a border state: [{o, polys: [{rings (unit vectors), cap}]}] */
@@ -710,10 +665,10 @@ function inRings(rings, x, y) {
 }
 /** Polities with visible area in view v, largest first: [{o, a (px²), rings, poly}], in screen pixels. */
 function visiblePolities(v) {
-  if (curSi === null) return [];
+  if (!shown) return [];
   const p = projector(v, cw, ch), box = [0, 0, cw, ch];
   const out = [];
-  for (const P of polityPolys(curSi, curOwners)) {
+  for (const P of polityPolys(shown.entry, shown.owners)) {
     let best = null, sum = 0;
     for (const pg of P.polys) {
       const vis = capVisible(p, pg.cap);
@@ -772,7 +727,7 @@ function placeLabels() {
     polScalables.push({ g, v: unit(ll[0], ll[1]), wr: Math.min(bw, 4.4 * r) / view.k, hr: 2.6 * r / view.k, tw: chars * (fs * 0.62 + ls), th: lines.length * fs * 1.15 });
   }
   // People names come after the states', so they give way where both fit.
-  for (const { p, r } of curPeoples) {
+  for (const { p, r } of shown?.peoples || []) {
     if (!capVisible(pj, r.cap)) continue;
     const full = screenRings(pj, r.rings, 1);
     const box = [0, 0, cw, ch];
@@ -794,41 +749,34 @@ function placeLabels() {
   apply(view);
   cullLabels();
 }
-/** Show the border state at `key`; polity names follow `nameKey` (a step's own date). */
+/** Show the map at border date `key`; polity names and capitals follow `nameKey` (a step's own date). */
 function setBorders(key, focus, nameKey = key, deferLabels = false) {
-  const si = borders.index(key);
-  const own = borders.owners(si);
-  const fk = focus ? [...focus].sort((a, b) => a - b).join(',') : '';
-  capitalFocus = focus;
-  let labelDatesChanged = updateCapitalDate(nameKey);
-  for (const l of staticLabels) {
-    const visible = (!l.from || key >= l.from) && (!l.until || key < l.until);
-    if (visible !== l.dateOk) labelDatesChanged = true;
-    l.dateOk = visible;
+  showMap(mapAt(mapData, { key, nameKey, focus }), deferLabels);
+}
+/** Draw what differs between the map on screen and `next`; returns the changes (mapChanges). */
+function showMap(next, deferLabels = false) {
+  const c = mapChanges(shown, next, POL);
+  const first = !shown;
+  shown = next;
+  curKey = next.nameKey;
+  capitalFocus = next.focus;
+  staticLabels.forEach((l, i) => { l.dateOk = next.labels[i]; });
+  if (c.names || c.seats || c.labels) syncCapitals();
+  if (c.peoples) globe.setPeoples(next.peoples.map(({ p, r }) => ({ rings: r.rings, cap: r.cap, light: p.light, dark: p.dark })));
+  if (c.lines) {
+    globe.setTreatyLines(next.lines.map((l) => ({ lines: l.vec, cap: l.cap, light: l.light, dark: l.dark })));
+    wrap.querySelector('.treaty-key').hidden = !next.lines.length;
   }
-  const namesChanged = curKey !== nameKey && datedPolities.some(p => polName(p, curKey) !== polName(p, nameKey));
-  curKey = nameKey;
-  if (namesChanged || labelDatesChanged) syncCapitals();
-  borderKey = key;
-  const peoplesChanged = updatePeoples(key);
-  if (si === curSi && fk === curFocusKey) {
-    if (!deferLabels && (namesChanged || labelDatesChanged || peoplesChanged)) placeLabels();
-    return own;
-  }
-  const codes = new Int32Array(NA);
-  for (let i = 0; i < NA; i++) { const o = own[i]; codes[i] = o < 0 ? -1 : focus && !focus.has(o) ? 2 * o + 1 : 2 * o; }
-  globe.setFills(codes, curSi !== null && !reduceMotion);
-  const changed = si !== curSi;
-  curSi = si; curFocusKey = fk; curOwners = own;
-  if (changed) {
-    if (!borderArcs.has(si)) {
+  if (c.fills) globe.setFills(next.fills, !first && !reduceMotion);
+  if (c.borders) {
+    if (!borderArcs.has(next.entry)) {
       if (borderArcs.size >= 40) borderArcs.delete(borderArcs.keys().next().value);
-      borderArcs.set(si, globe.bordersFor(own));
+      borderArcs.set(next.entry, globe.bordersFor(next.owners));
     }
-    globe.setBorderArcs(borderArcs.get(si));
+    globe.setBorderArcs(borderArcs.get(next.entry));
   }
-  if (!deferLabels) placeLabels();
-  return own;
+  if (!deferLabels && (c.fills || c.names || c.seats || c.labels || c.peoples)) placeLabels();
+  return c;
 }
 function swatch(fill, stroke) {
   return `<svg width="18" height="12" aria-hidden="true"><rect x="0.5" y="0.5" width="17" height="11" rx="2" style="fill:${fill};stroke:${stroke || 'var(--line)'}"/></svg>`;

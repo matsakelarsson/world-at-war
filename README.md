@@ -29,6 +29,12 @@ whose 67 steps are included here as the Sweden view (`#/country/se`).
   [historical-basemaps](https://github.com/aourednik/historical-basemaps), then
   corrected by hand, plus dated events (treaties, annexations) in
   `content/borders/events/`.
+- **The map at a date.** Who owns each atom on a date comes from the border
+  timeline (`site/border-timeline.js`), which the build, the tools and the
+  site share. Everything else the map shows for that date (capitals, polity
+  names, heat marks, treaty lines, dated labels) is worked out from it in one
+  place (`site/map-at-date.js`), so a date always looks the same however the
+  reader got there.
 - **Wars.** One YAML file per war in `content/wars/`, with steps, markers,
   arrows and shaded areas, all in longitude and latitude. The country filter
   groups countries by world region (UN M49).
