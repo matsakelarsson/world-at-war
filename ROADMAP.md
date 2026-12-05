@@ -330,6 +330,19 @@ cost per war (about 50 KB of site each, in three languages).
   a checker for missing keys and placeholders. Fixed on the way: about 700
   French legend labels, Swedish labels that named the wrong side, and
   French protectorates called “protecteur”.*
+- [x] Keep the map quick as it grows. *Done 2026-12-05, measured in headless
+  Brave with 1,740 wars (a phone: 390 px wide, CPU four times slower). The
+  cost of moving the map comes from its geometry, not from the number of
+  wars. The list of states on the map now waits until the year slider
+  stops, like the labels: a year while scrubbing took 43 ms on a desktop
+  and 155 ms on the phone, now 33 and 79. While the globe moves, the relief
+  and the heat marks are worked out on canvases of at most 60,000 pixels
+  and the heat marks are blurred once each way instead of three times:
+  zoomed out, a frame took 50 ms on a desktop, now 38. The relief loads
+  after the rest of the world and the heat marks, so it is no longer part
+  of the first load: en 1.04 → 0.68 MB gzip, fr and sv 1.12 → 0.76. What is
+  left on the phone is filling the 5,210 atoms every frame (about 35 ms of
+  50 at the home view).*
 - Review the French texts of waves 1–6 (marked as machine-translated):
   some names and words are wrong (“Ostension”, “Une Corogne”).
 - A custom domain, if wanted.

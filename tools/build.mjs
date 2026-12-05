@@ -649,7 +649,7 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
   // Size report: what a first visit downloads.
   // The page, app.js and every module it imports, and the data it fetches at once (site/lists.js).
   const scripts = (await buildModules('site/app.js')).map((f) => f.replace(/^site\//, ''));
-  const first = ['index.html', ...scripts, 'style.css', 'relief.webp', 'vendor/topojson-client.min.js', ...Object.values(FIRST_DATA)];
+  const first = ['index.html', ...scripts, 'style.css', 'vendor/topojson-client.min.js', ...Object.values(FIRST_DATA)];
   // A French or Swedish visitor also loads that language's index.
   const size = async (files) => {
     let raw = 0, gz = 0;
@@ -672,7 +672,7 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
     const perLocale = await Promise.all(locales.map(async ({ code }) => [code, await size([...first, `data/locales/${code}/index.json`, ...await largestBuckets(`data/locales/${code}/`)])]));
     const mb = (b) => (b / 1e6).toFixed(2);
     log(`first load: ${mb(base.raw)} MB raw, ${mb(base.gz)} MB gzip` + perLocale.map(([code, s]) => `; ${code} ${mb(s.gz)}`).join('') +
-      `; then the rest of the world ${mb((await size(['data/atoms-far.json'])).gz)}, peoples ${mb((await size(['data/peoples.json'])).gz)}`);
+      `; then the rest of the world ${mb((await size(['data/atoms-far.json'])).gz)}, peoples ${mb((await size(['data/peoples.json'])).gz)}, relief ${mb((await size(['relief.webp'])).gz)}`);
     // The budget that keeps the site fast and inside GitHub Pages' free bandwidth (ROADMAP.md).
     for (const [code, s] of [['en', base], ...perLocale]) if (s.gz > FIRST_LOAD_BUDGET) err(`first load (${code}) is over budget: ${mb(s.gz)} MB gzip > ${mb(FIRST_LOAD_BUDGET)} MB`);
   }

@@ -30,6 +30,10 @@ const AREA_MOVING = 0.6, AREA_SETTLED = 0.12;
 // Heat marks (peoples without a state): the width of their soft edge on the
 // ground, and how strongly they tint the land below.
 const PEOPLE_EDGE_KM = 60, PEOPLE_ALPHA = { light: 0.5, dark: 0.6 };
+// While the globe moves, the relief and the heat marks are worked out on
+// canvases of at most about this many pixels, then smoothed up to size; once
+// it settles they are drawn at their settled detail.
+const MOVING_PIXELS = 60000;
 
 export function unit(lon, lat) {
   const l = lon * RAD, p = lat * RAD, c = Math.cos(p);
@@ -230,8 +234,11 @@ const hexRgb = (s) => {
 };
 const rgbText = (c) => `rgb(${c[0] | 0},${c[1] | 0},${c[2] | 0})`;
 
-/** Blur RGBA pixels in place: premultiply, three box passes each way, unpremultiply. */
-function boxBlur(px, w, h, r) {
+/**
+ * Blur RGBA pixels in place: premultiply, box passes each way (three are
+ * close to a Gaussian), unpremultiply.
+ */
+function boxBlur(px, w, h, r, passes = 3) {
   const n = w * h, f = new Float32Array(n * 4), t = new Float32Array(n * 4);
   for (let i = 0; i < n; i++) {
     const a = px[4 * i + 3] / 255;
@@ -251,7 +258,7 @@ function boxBlur(px, w, h, r) {
       }
     }
   };
-  for (let k = 0; k < 3; k++) { pass(f, t, w, h, 4, 4 * w); pass(t, f, h, w, 4 * w, 4); }
+  for (let k = 0; k < passes; k++) { pass(f, t, w, h, 4, 4 * w); pass(t, f, h, w, 4 * w, 4); }
   for (let i = 0; i < n; i++) {
     const a = f[4 * i + 3], m = a > 0 ? 255 / a : 0;
     px[4 * i] = f[4 * i] * m; px[4 * i + 1] = f[4 * i + 1] * m; px[4 * i + 2] = f[4 * i + 2] * m; px[4 * i + 3] = a;
@@ -713,14 +720,17 @@ export class Globe {
    * Heat marks: each people's shape filled in its colour on a small canvas,
    * blurred so that it has no edge, and laid over the land half transparent.
    * The blur is a box blur on premultiplied pixels (three passes each way,
-   * close to a Gaussian); the canvas is a fraction of the screen's size, so it
-   * stays cheap while the globe moves, and is smoothed when drawn back.
+   * close to a Gaussian, once the globe settles); the canvas is a fraction of
+   * the screen's size, smaller still while the globe moves, and is smoothed
+   * when drawn back.
    */
   drawPeoples(ctx) {
     const pj = this.pj, { k, w, h } = pj;
     const blur = Math.max(2, PEOPLE_EDGE_KM * k / R); // edge width in CSS pixels
-    const s = Math.max(2, Math.min(10, blur / (this.settled ? 3 : 2)));
     const pad = Math.ceil(blur);
+    // The settled canvas scale and blur radius; moving frames match their spread.
+    const s3 = Math.max(2, Math.min(10, blur / 3)), r3 = Math.max(1, Math.round(blur / s3 / 2));
+    const s = this.settled ? s3 : Math.max(2, Math.min(10, blur / 2), Math.sqrt((w + 2 * pad) * (h + 2 * pad) / MOVING_PIXELS));
     const visible = this.peoples.filter((p) => capVisible(pj, p.cap, pad));
     if (!visible.length) return;
     const ow = Math.ceil((w + 2 * pad) / s), oh = Math.ceil((h + 2 * pad) / s);
@@ -739,7 +749,15 @@ export class Globe {
       g.fill('evenodd');
     }
     const img = g.getImageData(0, 0, ow, oh);
-    boxBlur(img.data, ow, oh, Math.max(1, Math.round(blur / s / 2)));
+    if (this.settled) boxBlur(img.data, ow, oh, r3, 3);
+    else {
+      // One pass each way does half the work. Its radius r gives a spread
+      // (variance) of s²·r(r+1)/3 square pixels; three passes of radius r3 on
+      // the settled canvas give s3²·r3(r3+1). Match them, so that the edge is
+      // about as wide while the globe moves as once it settles.
+      const rr = 3 * (s3 / s) ** 2 * r3 * (r3 + 1);
+      boxBlur(img.data, ow, oh, Math.max(1, Math.round((Math.sqrt(1 + 4 * rr) - 1) / 2)), 1);
+    }
     g.putImageData(img, 0, 0);
     ctx.save();
     ctx.imageSmoothingEnabled = true;
@@ -757,7 +775,7 @@ export class Globe {
     const pj = this.pj, rel = this.relief, { k, cx, cy, w, h } = pj;
     const [west, north, east, south] = rel.bounds;
     const kmPerSource = (north - south) * RAD * R / rel.levels[0].h, kmPerPx = R / k;
-    const q = Math.min(this.settled ? 1 : 0.5, kmPerPx / kmPerSource);
+    const q = Math.min(this.settled ? 1 : Math.min(0.5, Math.sqrt(MOVING_PIXELS / (w * h))), kmPerPx / kmPerSource);
     const level = rel.levels[Math.max(0, Math.min(rel.levels.length - 1, Math.floor(Math.log2(kmPerPx / kmPerSource))))];
     const src = level.data, lw = level.w, lh = level.h;
     const ow = Math.max(2, Math.ceil(w * q)), oh = Math.max(2, Math.ceil(h * q));

@@ -225,11 +225,6 @@ const globe = new Globe(topo, {
   base: $('mapbase'), lines: $('maplines'), colors: POL.map((p) => p.color), theme: readTheme,
   createCanvas: () => document.createElement('canvas'), merge: topojson.merge,
 });
-if (B.relief) {
-  const img = new Image();
-  img.addEventListener('load', () => globe.setRelief(img, B.relief.bounds));
-  img.src = 'relief.webp';
-}
 new MutationObserver(() => { globe.readTheme(); globe.draw(true); }).observe(themeRoot, { attributes: true, attributeFilter: ['data-theme'] });
 // The first file has the atoms of the curated core; the rest of the world
 // comes right after the first render (site/topology.js). Until then those
@@ -665,7 +660,7 @@ function visiblePolities(v) {
   return out;
 }
 const polityLabelOrder = new Map();
-let labelT = 0;
+let labelT = 0, statesT = 0;
 function scheduleLabels() { clearTimeout(labelT); labelT = setTimeout(placeLabels, 140); }
 function placeLabels() {
   svg.classList.remove('scrubbing');
@@ -1073,9 +1068,17 @@ function setYear(y, opts = {}) {
     $('bsrc').textContent = si >= 0 ? t('borderSource', { source: borders.entry(si).s }) : '';
     const listKey = JSON.stringify([si, cw, ch, datedPolities.map(p => polName(p))]);
     if (listKey !== exploreListKey) {
-      exploreListKey = listKey;
-      $('exOtherList').innerHTML = otherListHTML(fit(HOME), null);
-      $('exOthers').hidden = !$('exOtherList').innerHTML;
+      const listStates = () => {
+        exploreListKey = listKey;
+        $('exOtherList').innerHTML = otherListHTML(fit(HOME), null);
+        $('exOthers').hidden = !$('exOtherList').innerHTML;
+      };
+      // Listing the owners on the map works out each one's whole shape, so
+      // while the slider moves the list waits until it stops, like the labels.
+      clearTimeout(statesT);
+      const listed = year;
+      if (opts.scrub) statesT = setTimeout(() => { if (mode === 'explore' && year === listed) listStates(); }, 140);
+      else listStates();
     }
   };
   if (borders.isReady(key)) showBorders();
@@ -1442,5 +1445,14 @@ resize();
 route();
 loadFarGeometry().catch(() => setTimeout(() => loadFarGeometry().catch(() => {}), 5000));
 loadPeoples().catch(() => setTimeout(() => loadPeoples().catch(() => {}), 5000));
+// The shaded relief only shades the map, so it waits for the rest of the
+// world and the heat marks, and leaves the first visit's bandwidth to them.
+if (B.relief) {
+  Promise.allSettled([farGeometry, peoplesLoad]).then(() => {
+    const img = new Image();
+    img.addEventListener('load', () => globe.setRelief(img, B.relief.bounds));
+    img.src = 'relief.webp';
+  });
+}
 
 document.fonts?.ready.then(() => { capitalWidths.clear(); scheduleLabels(); });
