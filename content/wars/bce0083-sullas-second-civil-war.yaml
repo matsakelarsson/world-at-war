@@ -1,0 +1,117 @@
+id: sullas-second-civil-war
+name: Sulla’s second civil war
+start: "-83"
+end: "-81"
+tier: B
+summary: The civil war in which Lucius Cornelius Sulla, returning from the war against Mithridates, overthrew the government of the followers of Marius and Cinna and made himself dictator. Sulla landed at Brundisium in the spring of 83 BCE with five veteran legions and was joined by Marcus Licinius Crassus and the young Gnaeus Pompeius, who raised legions of their own. He won over the army of one consul and defeated the other; in 82 BCE he beat the younger Marius at Sacriportus and shut him up in Praeneste, while his lieutenants fought the consul Carbo in Etruria and Cisalpine Gaul. On 1 November 82 BCE a Samnite and Lucanian army trying to relieve Praeneste nearly took Rome, but was destroyed at the Colline Gate. Pompey then hunted down the Marians in Sicily and Africa. Sulla, named dictator, published lists of the proscribed, whose killing was rewarded and whose property was sold, reformed the constitution in favour of the Senate, and settled his veterans on confiscated land in Italy.
+countries: [it, tn]
+sides:
+  - id: sul
+    name: Sulla and his allies
+    polities: [roman-empire]
+    ink: red
+    moves: Sullan moves
+    success: Sullan success
+  - id: mar
+    name: Marians (the government of Carbo and the younger Marius), with the Samnites
+    polities: [roman-empire]
+    ink: blue
+    moves: Marian moves
+    success: Marian success
+notes:
+  - Both sides claimed to be the lawful government of the Roman Republic; the base map shows Rome as one state. Ancient figures for the proscriptions vary between about 500 and several thousand names.
+sources:
+  - title: Sulla’s second civil war (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sulla%27s_second_civil_war
+  - title: Battle of the Colline Gate (82 BC) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Colline_Gate_(82_BC)
+  - title: Lucius Cornelius Sulla (Britannica)
+    url: https://www.britannica.com/biography/Lucius-Cornelius-Sulla
+  - title: "Arthur Keaveney, Sulla: The Last Republican (2nd ed., Routledge, 2005)"
+steps:
+  - title: From Brundisium to the Colline Gate
+    date: 83–82 BCE
+    when: "-83"
+    borders: "-82-11-01"
+    countries: [it]
+    body:
+      - "Sulla landed at Brundisium in 83 BCE and marched up through Apulia and Campania. Near Mount Tifata he beat the consul Gaius Norbanus, and at Teanum the army of the other consul, Lucius Cornelius Scipio Asiaticus, went over to him without a fight. Pompey, aged 23, raised three legions in Picenum from his father’s clients and joined him. In 82 BCE the younger Marius, consul while still in his twenties, was beaten at Sacriportus and besieged in Praeneste, and Sulla entered Rome. In the north Quintus Caecilius Metellus Pius and Pompey defeated the forces of the consul Gnaeus Papirius Carbo, who fled to Africa."
+      - "The Samnites and Lucanians, under Pontius Telesinus, made a last attempt to relieve Praeneste and then turned on Rome itself. Sulla arrived just in time, and on 1 November 82 BCE fought them outside the Colline Gate into the night. His own wing was beaten back to the walls, but Crassus on the right won, and the Samnite army was destroyed; the prisoners were massacred in the Campus Martius. Praeneste surrendered, and the younger Marius killed himself."
+    facts:
+      - [Battle of Sacriportus, "82 BCE, Sullan victory"]
+      - [Battle of the Colline Gate, "1 November 82 BCE, Sullan victory"]
+    markers:
+      - kind: event
+        side: sul
+        name: Brundisium
+        date: spring 83 BCE
+        text: Sulla landed here with his veterans from the East.
+        lonlat: [17.94, 40.64]
+      - kind: battle
+        side: sul
+        name: Battle of Mount Tifata
+        date: 83 BCE
+        text: Sulla defeated the consul Norbanus near Capua.
+        lonlat: [14.3, 41.1]
+        lp: b
+      - kind: battle
+        side: sul
+        name: Battle of Sacriportus
+        date: 82 BCE
+        text: The younger Marius was beaten and fled into Praeneste.
+        lonlat: [12.95, 41.73]
+        lp: b
+      - kind: siege
+        side: sul
+        name: Praeneste
+        date: 82 BCE
+        text: The younger Marius held the hill town until the Colline Gate; he then killed himself.
+        lonlat: [12.89, 41.84]
+      - kind: battle
+        side: sul
+        name: Battle of the Colline Gate
+        date: 1 November 82 BCE
+        text: Sulla and Crassus destroyed the Samnite and Lucanian army outside Rome.
+        lonlat: [12.5, 41.91]
+        lp: l
+    arrows:
+      - side: sul
+        label: Sulla
+        via: [[17.94, 40.64], [16.0, 41.0], [14.8, 41.1], [14.3, 41.15], [13.3, 41.6], [12.6, 41.85]]
+  - title: Africa, Sicily and the proscriptions
+    date: 82–81 BCE
+    when: "-82"
+    borders: "-81"
+    countries: [it, tn]
+    body:
+      - "The Senate made Sulla dictator for the making of laws and the restoring of the state, an office without a time limit. He posted lists of men declared outlaws: anyone could kill them for a reward, their property was auctioned, and their sons were barred from office. Thousands died, among them many wealthy men of the equestrian order and Italian notables whose towns had backed the Marians, and veterans were settled on confiscated land in Etruria, Campania and elsewhere."
+      - "Pompey, sent with an army to Sicily, caught and executed Carbo in 82 BCE, crossed to Africa and in forty days defeated the Marian Gnaeus Domitius Ahenobarbus and his Numidian ally Hiarbas near Utica in 81 BCE. Sulla grudgingly allowed him a triumph and the name Magnus, “the Great”. Only in Hispania did the Marian cause continue, under Quintus Sertorius."
+    facts:
+      - [Sulla’s office, "Dictator, 82–79 BCE"]
+      - [Pompey’s African campaign, "81 BCE"]
+    markers:
+      - kind: event
+        side: sul
+        name: Rome
+        date: 82–81 BCE
+        text: Sulla’s proscription lists were posted in the Forum.
+        lonlat: [12.48, 41.89]
+      - kind: taken
+        side: sul
+        name: Sicily
+        date: 82 BCE
+        text: Pompey took the island and executed Carbo at Lilybaeum.
+        lonlat: [12.44, 37.8]
+      - kind: battle
+        side: sul
+        name: Utica
+        date: 81 BCE
+        text: Pompey defeated Domitius Ahenobarbus and King Hiarbas.
+        lonlat: [10.06, 37.06]
+    arrows:
+      - side: sul
+        label: Pompey
+        via: [[12.4, 41.7], [12.0, 39.5], [12.44, 37.9]]
+      - side: sul
+        label: Pompey
+        via: [[12.44, 37.75], [11.3, 37.4], [10.1, 37.1]]

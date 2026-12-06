@@ -1,0 +1,62 @@
+id: liberators-civil-war
+name: Liberators’ civil war
+start: "-43"
+end: "-42"
+tier: B
+summary: The war between the Second Triumvirate of Mark Antony, Octavian and Lepidus and the leaders of Caesar’s murderers, Marcus Junius Brutus and Gaius Cassius Longinus, who called themselves the Liberators. After forming their alliance in November 43 BCE, the triumvirs proscribed their enemies in Rome, among them Cicero, to raise money and settle scores. Brutus and Cassius had meanwhile gathered the provinces and armies of the East and plundered cities such as Rhodes and Xanthos that refused them money. In the autumn of 42 BCE Antony and Octavian met them at Philippi in Macedonia. In the first battle, on 3 October, Antony took Cassius’s camp, and Cassius, thinking all lost, killed himself, while Brutus beat Octavian’s wing. In the second battle, on 23 October, Brutus was defeated and also took his own life. The triumvirs divided the Roman world between them.
+countries: [gr, tr, it]
+sides:
+  - id: tri
+    name: The triumvirs (Antony, Octavian and Lepidus)
+    polities: [roman-empire]
+    ink: red
+    moves: Moves of the triumvirs
+    success: Success of the triumvirs
+  - id: lib
+    name: The Liberators (Brutus and Cassius)
+    polities: [roman-empire]
+    ink: blue
+    moves: Moves of the Liberators
+    success: Success of the Liberators
+notes:
+  - Both sides claimed to defend the Roman Republic; the base map shows Rome as one state. The dates of the two battles are given in the Roman calendar.
+sources:
+  - title: Liberators’ civil war (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Liberators%27_civil_war
+  - title: Battle of Philippi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Philippi
+  - title: Battle of Philippi (Britannica)
+    url: https://www.britannica.com/topic/Battle-of-Philippi-Roman-history-42-BC
+  - title: "Ronald Syme, The Roman Revolution (Oxford University Press, 1939)"
+steps:
+  - title: Philippi
+    date: 43–42 BCE
+    when: "-43"
+    borders: "-42-10-23"
+    countries: [gr, tr]
+    body:
+      - "Brutus took over Macedonia and Cassius Syria in 43 BCE, and between them they gathered seventeen legions, paid with money exacted from the cities of Asia. Cassius stormed Rhodes, and Brutus besieged Xanthos in Lycia, whose people burned their city rather than surrender. In the summer of 42 BCE they crossed the Hellespont and took a strong position astride the Via Egnatia west of Philippi, with the sea and their fleet behind them."
+      - "Antony and Octavian, crossing from Brundisium past the Liberators’ fleet, faced them with a larger army that was short of supplies. On 3 October Antony stormed Cassius’s camp through the marshes, while Brutus’s men took Octavian’s; Cassius, believing Brutus also beaten, had his freedman kill him. Three weeks later Brutus was forced to fight again and was defeated, and he killed himself. Antony took charge of the East and Gaul, Octavian of the West and the settling of the veterans in Italy, and Lepidus, suspected of dealing with Sextus Pompey, was left with Africa."
+    facts:
+      - [First battle of Philippi, "3 October 42 BCE, Cassius killed himself"]
+      - [Second battle of Philippi, "23 October 42 BCE, victory of the triumvirs"]
+    markers:
+      - kind: battle
+        side: tri
+        name: Battle of Philippi
+        date: October 42 BCE
+        text: Two battles west of the town ended with the deaths of Cassius and Brutus.
+        lonlat: [24.29, 41.01]
+      - kind: taken
+        side: lib
+        name: Rhodes
+        date: 42 BCE
+        text: Cassius took the island republic and stripped it of its wealth.
+        lonlat: [28.22, 36.43]
+    arrows:
+      - side: tri
+        label: Antony and Octavian
+        via: [[19.45, 41.32], [20.8, 41.1], [22.9, 40.65], [24.2, 40.95]]
+      - side: lib
+        label: Brutus and Cassius
+        via: [[26.4, 40.3], [26.0, 40.8], [25.0, 40.95], [24.4, 41.0]]

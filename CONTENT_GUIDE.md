@@ -448,6 +448,10 @@ they ever border, keeping curated colours.
   | 800–today | Hungary, Slovakia, Romania, the former Yugoslavia, Albania, Greece, Bulgaria, Cyprus, Turkey (without Kars, Ardahan, Artvin and Iğdır before 1801) and Carpathian Ruthenia | `balkans.yaml`, `anatolia.yaml` (Anatolia, and Turkey from 1922), `ww2.yaml` (1941–1945) |
   | 800–1801 | Kars, Ardahan, Artvin and Iğdır | `anatolia.yaml` |
   | 3000 BCE–800 | Egypt, Syria, Lebanon, Israel, Palestine, Jordan, Turkey, Cyprus, Iraq and Arabia | `near-east-bronze-age.yaml` (to 1200 BCE), `near-east-iron-age.yaml` (to 330 BCE), `near-east-classical.yaml` (to 800) |
+  | 3000 BCE–800 | Greece, Albania, North Macedonia, Bulgaria, Ukraine and Moldova | `greece-before-800.yaml` |
+  | 3000 BCE–800 | Romania, the former Yugoslavia, Hungary, the Alps, the German lands, Czechia, Slovakia, Poland, Belarus, Scandinavia, Finland, the Baltic, Iceland and the Faroes | `danube-north-before-800.yaml` |
+  | 3000 BCE–800 | Italy, Malta, Corsica and the Maghreb, with the Algerian and Libyan Sahara and Western Sahara | `italy-maghreb-before-800.yaml` |
+  | 3000 BCE–800 | Iberia with the Canaries, Madeira and the Azores, France (not overseas), the Low Countries and the British Isles | `west-before-800.yaml` |
   | 800–today | Syria, Lebanon, Israel, Palestine, Jordan, Egypt | `levant.yaml` |
   | 800–today | Iran (without Azerbaijan before 1801), Iraq, Afghanistan, Uzbekistan, Turkmenistan, Tajikistan, Kyrgyzstan | `iran-central-asia.yaml` (`russia.yaml` for 1991) |
   | 1801–today | Iranian Azerbaijan (East and West Azerbaijan, Ardabil) | `iran-central-asia.yaml` |

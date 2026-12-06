@@ -1,0 +1,85 @@
+id: third-macedonian-war
+name: Third Macedonian War
+start: "-171"
+end: "-168"
+tier: B
+summary: "The war in which Rome ended the kingdom of Macedon. Perseus, son of Philip V, won support among the Greeks after 179 BCE, and Eumenes II of Pergamon accused him at Rome of preparing war. Rome declared war in 171 BCE. Perseus beat the Romans in a cavalry battle at Callinicus in Thessaly that year, and for three years the Roman commanders achieved little. In 168 BCE Lucius Aemilius Paullus took command and on 22 June defeated the Macedonian phalanx at Pydna; the same year the Illyrian king Gentius, Perseus’s ally, was captured at Scodra. Perseus surrendered and died a prisoner in Italy. Rome abolished the monarchy and divided Macedon into four republics; in 167 BCE it sacked seventy towns in Epirus and enslaved 150,000 people, and deported a thousand leading Achaeans, among them the historian Polybius."
+countries: [gr, mk, al]
+sides:
+  - id: rom
+    name: Roman Republic and Pergamon
+    polities: [roman-empire, pergamon]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: mac
+    name: Macedon and the Illyrian kingdom of Gentius
+    polities: [macedon, illyria]
+    ink: blue
+    moves: Macedonian moves
+    success: Macedonian success
+notes:
+  - The main sources are Livy (books 42–45) and the fragments of Polybius; Plutarch’s Life of Aemilius Paullus describes Pydna. A lunar eclipse on the night before the battle, recorded by Livy, dates it to 22 June 168 BCE.
+sources:
+  - title: Third Macedonian War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Third_Macedonian_War
+  - title: Battle of Pydna (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Pydna
+  - title: Perseus, king of Macedonia (Britannica)
+    url: https://www.britannica.com/biography/Perseus-king-of-Macedonia
+  - title: "Livy, History of Rome, books 42–45"
+  - title: "Erich S. Gruen, The Hellenistic World and the Coming of Rome (University of California Press, 1984)"
+steps:
+  - title: Callinicus
+    date: 171–169 BCE
+    when: "-171"
+    borders: "-171"
+    countries: [gr]
+    body:
+      - "Perseus, king from 179 BCE, renewed ties with the Greek states and married a Seleucid princess. In 172 BCE Eumenes II of Pergamon came to Rome to denounce him, and on his way home he was nearly killed by a rock slide at Delphi that he blamed on Perseus. Rome declared war in 171 BCE and landed an army in Illyria, which marched into Thessaly."
+      - "Near Larissa, at the hill of Callinicus, Perseus’s cavalry and light troops routed the Roman cavalry and its allies, but he did not follow up the victory and offered peace, which Rome refused. In 169 BCE the consul Quintus Marcius Philippus crossed the mountains into Macedon south of Mount Olympus, but could not advance far."
+    facts:
+      - [Battle of Callinicus, "171 BCE, Macedonian victory"]
+      - [Macedonian army, "about 39,000 foot and 4,000 horse"]
+    markers:
+      - kind: battle
+        side: mac
+        name: Battle of Callinicus
+        date: 171 BCE
+        text: Perseus’s cavalry beat the Roman horse near Larissa.
+        lonlat: [22.45, 39.66]
+  - title: Pydna
+    date: 168 BCE
+    when: "-168"
+    borders: "-168-06-22"
+    countries: [gr, al]
+    body:
+      - "In 168 BCE Lucius Aemilius Paullus, a veteran aged about sixty, took over the Roman army in Macedon and outflanked Perseus’s strong position on the river Elpeus by sending a force over the passes of Olympus. Perseus fell back to Pydna. On 22 June, the day after a lunar eclipse that Paullus’s officers had predicted to the troops, a skirmish over water began the battle. The phalanx at first drove the Romans back, but on rising ground its line opened, and the legionaries pushed into the gaps; some 20,000 Macedonians were killed."
+      - "Perseus fled to Samothrace and surrendered; he was led in Paullus’s triumph and died in captivity at Alba Fucens. In thirty days of the same year the praetor Lucius Anicius defeated Gentius of Illyria and took him at Scodra. Rome divided Macedon into four republics forbidden to trade or marry with each other and took the royal mines. In 167 BCE, on the Senate’s orders, Paullus plundered the towns of Epirus that had supported Perseus."
+    facts:
+      - [Battle of Pydna, "22 June 168 BCE, Roman victory"]
+      - [Macedonian losses, "about 20,000 killed"]
+      - [Surrender of Gentius, "168 BCE, Scodra"]
+    markers:
+      - kind: battle
+        side: rom
+        name: Battle of Pydna
+        date: 22 June 168 BCE
+        text: The legions broke into gaps in the phalanx, ending the kingdom of Macedon.
+        lonlat: [22.58, 40.33]
+      - kind: taken
+        side: rom
+        name: Scodra
+        date: 168 BCE
+        text: Lucius Anicius captured the Illyrian king Gentius in his capital.
+        lonlat: [19.51, 42.07]
+      - kind: event
+        side: mac
+        name: Samothrace
+        date: 168 BCE
+        text: Perseus took refuge in the sanctuary and then surrendered to the Romans.
+        lonlat: [25.53, 40.48]
+    arrows:
+      - side: rom
+        label: Aemilius Paullus
+        via: [[22.35, 39.95], [22.45, 40.15], [22.55, 40.3]]

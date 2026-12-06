@@ -1,0 +1,100 @@
+id: cantabrian-wars
+name: Cantabrian Wars
+start: "-29"
+end: "-19"
+tier: B
+summary: The last stage of the Roman conquest of Hispania, against the Cantabri and Astures of the mountains of the north-west. After campaigns by his generals from 29 BCE, Augustus came to Hispania himself in 26 BCE with an army of perhaps seven or eight legions and made his base at Segisama. Columns advanced into the mountains from the south and fleets landed on the Cantabrian coast; the strongholds of Aracillum and Mons Vindius were besieged, and in 25 BCE the Astures were defeated and their town of Lancia taken. Augustus, who had fallen ill, closed the doors of the temple of Janus as a sign of peace, but the mountain peoples rose again several times. Agrippa finally subdued them in 19 BCE, killing many of the men of fighting age and moving others down into the plains. Hispania was organised into three provinces, and the gold mines of the north-west were opened.
+countries: [es]
+sides:
+  - id: rom
+    name: Roman Empire
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: can
+    name: Cantabri and Astures
+    polities: [cantabri-and-astures]
+    ink: brown
+    moves: Cantabrian and Asturian moves
+    success: Cantabrian and Asturian success
+notes:
+  - The accounts of Florus, Orosius and Cassius Dio are short and late, and the sites of most of the battles are disputed; archaeology has found Roman camps of the campaigns in the mountains of Cantabria and León.
+sources:
+  - title: Cantabrian Wars (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Cantabrian_Wars
+  - title: Cantabri (Britannica)
+    url: https://www.britannica.com/topic/Cantabri
+  - title: "Leonard A. Curchin, Roman Spain: Conquest and Assimilation (Routledge, 1991)"
+  - title: "David Magie, “Augustus’ War in Spain (26–25 B.C.)”, Classical Philology 15 (1920)"
+steps:
+  - title: Augustus in the north
+    date: 26–25 BCE
+    when: "-26"
+    borders: "-25"
+    countries: [es]
+    body:
+      - "Augustus arrived in 26 BCE, perhaps to win a military glory of his own after his civil-war victories. From Segisama, on the edge of the plain, three columns marched north into the mountains, while a fleet from Aquitania landed troops on the coast behind the Cantabri. The Cantabri fought a war of ambushes, but were defeated near Vellica and shut up in the stronghold of Aracillum and on Mons Medullius, where many of the besieged killed themselves rather than surrender."
+      - "Augustus fell ill and withdrew to Tarraco, leaving the war to his legates. In 25 BCE Publius Carisius, warned of an attack by the Astures, defeated them and took their town of Lancia, near León. Augustus closed the gates of the temple of Janus, and veterans were settled in a new colony, Emerita Augusta (Mérida), but the peace did not last."
+    facts:
+      - [Roman base, "Segisama (Sasamón)"]
+      - [Fall of Lancia, "25 BCE"]
+    markers:
+      - kind: event
+        side: rom
+        name: Segisama
+        date: 26 BCE
+        text: Augustus’s base camp for the invasion of Cantabria.
+        lonlat: [-4.04, 42.42]
+        lp: b
+      - kind: siege
+        side: rom
+        name: Aracillum
+        date: 26–25 BCE
+        text: A Cantabrian stronghold taken after a siege; often placed near Reinosa.
+        lonlat: [-4.15, 43.0]
+      - kind: siege
+        side: rom
+        name: Mons Medullius
+        date: 25 BCE
+        text: The besieged mountain where the defenders took their own lives; the site is not known for certain.
+        lonlat: [-7.0, 42.45]
+        lp: l
+      - kind: taken
+        side: rom
+        name: Lancia
+        date: 25 BCE
+        text: Carisius took the town of the Astures after defeating their army.
+        lonlat: [-5.43, 42.53]
+    arrows:
+      - side: rom
+        label: Augustus
+        via: [[-4.04, 42.42], [-4.1, 42.75], [-4.15, 43.0]]
+      - side: rom
+        label: Carisius
+        via: [[-6.3, 41.8], [-5.9, 42.2], [-5.5, 42.5]]
+  - title: The last risings and Agrippa
+    date: 24–19 BCE
+    when: "-24"
+    borders: "-19"
+    countries: [es]
+    body:
+      - "The Cantabri and Astures rose again as soon as Augustus left, in 24 BCE and again in 22 BCE, when the harsh rule of Carisius drove the Astures to revolt. Each time the legions were sent back into the mountains. Cantabrians sold as slaves are said to have killed their masters and returned home to fight again."
+      - "In 19 BCE Marcus Agrippa came with an army so tired of the war that it was reluctant to fight; he punished one legion by depriving it of the title Augusta. After hard fighting the mountain peoples were broken: most of the men of fighting age were killed, and the others were made to give up their weapons and settle in the lowlands. Legions stayed in the north-west to keep watch over the region, and the gold fields of Las Médulas were opened with slave and convict labour."
+    facts:
+      - [Final campaign, "19 BCE, under Agrippa"]
+      - [Outcome, "All of Hispania under Roman rule"]
+    markers:
+      - kind: battle
+        side: rom
+        name: Agrippa’s campaign
+        date: 19 BCE
+        text: Agrippa broke the last Cantabrian resistance in the mountains.
+        lonlat: [-4.3, 43.15]
+      - kind: event
+        side: rom
+        name: Asturica Augusta
+        date: from c. 15 BCE
+        text: The Roman town founded in the land of the Astures to govern the north-west and its gold mines.
+        lonlat: [-6.05, 42.46]
+        lp: b

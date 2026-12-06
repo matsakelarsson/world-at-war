@@ -1,0 +1,239 @@
+id: roman-conquest-of-britain
+name: Roman conquest of Britain
+start: "43"
+end: "84"
+tier: A
+summary: The conquest of Britain by the Roman Empire, begun under Claudius in 43 CE and carried to the far north of Scotland by 84 CE. An army of four legions landed in Kent, crossed the Medway and the Thames and took Camulodunum (Colchester), the seat of the Catuvellauni. Vespasian subdued the south-west, and the British leader Caratacus, who fought on among the Silures and Ordovices of Wales, was defeated in 51 CE and handed over by Queen Cartimandua of the Brigantes. In 60 or 61 CE, while the governor Suetonius Paulinus was attacking Anglesey, Boudica, widow of the client king of the Iceni, led a revolt that destroyed Camulodunum, Londinium and Verulamium before she was defeated. Under the Flavian emperors the Brigantes and Wales were conquered, and the governor Gnaeus Julius Agricola marched into Caledonia and won the battle of Mons Graupius in 83 or 84 CE. The far north was soon given up, and Hadrian’s Wall later marked the frontier.
+countries: [gb]
+sides:
+  - id: rom
+    name: Roman Empire and client kings
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: bri
+    name: British peoples
+    polities: [british-peoples]
+    ink: blue
+    moves: British moves
+    success: British success
+notes:
+  - The war is known mainly from Tacitus (his Annals and his life of his father-in-law Agricola) and Cassius Dio. The sites of the battles against Caratacus, against Boudica and at Mons Graupius are not known; the markers show places often suggested. The figures Tacitus gives for the dead of the Boudican revolt (70,000 Romans and Britons on the Roman side, 80,000 Britons in the last battle) are not reliable.
+sources:
+  - title: Roman conquest of Britain (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Roman_conquest_of_Britain
+  - title: Boudica (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Boudica
+  - title: Battle of Mons Graupius (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Mons_Graupius
+  - title: Roman Britain (Britannica)
+    url: https://www.britannica.com/place/Roman-Britain
+  - title: "David Mattingly, An Imperial Possession: Britain in the Roman Empire (Penguin, 2006)"
+  - title: "Sheppard Frere, Britannia: A History of Roman Britain (3rd ed., Routledge, 1987)"
+  - title: Tacitus, Agricola and Annals
+steps:
+  - title: The invasion of 43
+    date: 43 CE
+    when: "43"
+    borders: "43"
+    countries: [gb]
+    body:
+      - "Claudius, who needed military glory, took as his reason the appeal of Verica, a king of the Atrebates driven out by the sons of Cunobelinus of the Catuvellauni. Aulus Plautius landed with four legions and auxiliaries, about 40,000 men, probably at Richborough in Kent. The Britons under Togodumnus and Caratacus were defeated in a two-day battle at a river crossing, probably the Medway, and again on the Thames, where Togodumnus died."
+      - "Plautius waited for the emperor, who came with reinforcements and elephants and led the army into Camulodunum. Claudius stayed sixteen days in Britain and received the submission of eleven kings. A legionary fortress and then a colony of veterans were built at Camulodunum, and client kings, among them Togidubnus in the south and Prasutagus of the Iceni, kept their thrones as allies of Rome."
+    facts:
+      - [Roman commander, "Aulus Plautius, with four legions"]
+      - [Battle of the Medway, "43 CE, Roman victory"]
+      - [Fall of Camulodunum, "43 CE"]
+    markers:
+      - kind: event
+        side: rom
+        name: Rutupiae
+        date: 43 CE
+        text: The probable landing place of the invasion army (Richborough).
+        lonlat: [1.33, 51.29]
+      - kind: battle
+        side: rom
+        name: Battle of the Medway
+        date: 43 CE
+        text: A two-day battle at a river crossing, probably the Medway, opened the way to the Thames.
+        lonlat: [0.48, 51.35]
+        lp: b
+      - kind: taken
+        side: rom
+        name: Camulodunum
+        date: 43 CE
+        text: Claudius entered the capital of the Catuvellauni.
+        lonlat: [0.9, 51.89]
+    arrows:
+      - side: rom
+        label: Aulus Plautius
+        via: [[1.33, 51.29], [0.9, 51.3], [0.48, 51.35], [0.0, 51.5], [0.5, 51.75], [0.88, 51.87]]
+  - title: Vespasian and Caratacus
+    date: 43–51 CE
+    when: "43"
+    borders: "51"
+    countries: [gb]
+    body:
+      - "The future emperor Vespasian, commanding the Second Legion, fought thirty battles in the south-west, took the Isle of Wight and more than twenty hill forts, among them, it is thought, Maiden Castle in Dorset. By 47 CE the frontier ran roughly along the line of the Fosse Way from Exeter to Lincoln. The governor Publius Ostorius Scapula disarmed the peoples within it, provoking a rising of the Iceni."
+      - "Caratacus had gone west to the Silures and Ordovices of Wales and fought on. In 51 CE Ostorius brought him to battle at a fortified hill above a river; the Romans stormed it, and Caratacus’s wife and daughter were captured. He fled to Cartimandua, queen of the Brigantes, who handed him over in chains. In Rome Claudius spared him after a speech before the emperor that Tacitus records. The Silures continued to fight for years."
+    facts:
+      - [Campaigns of Vespasian, "43–47 CE, the south-west"]
+      - [Defeat of Caratacus, "51 CE"]
+    markers:
+      - kind: siege
+        side: rom
+        name: Maiden Castle
+        date: c. 44 CE
+        text: The great hill fort of the Durotriges, probably among those Vespasian took.
+        lonlat: [-2.47, 50.69]
+      - kind: battle
+        side: rom
+        name: Last battle of Caratacus
+        date: 51 CE
+        text: Ostorius Scapula stormed Caratacus’s position, somewhere in the Welsh Marches.
+        lonlat: [-3.1, 52.5]
+      - kind: event
+        side: rom
+        name: Brigantes
+        date: 51 CE
+        text: Queen Cartimandua, a client of Rome, handed Caratacus over.
+        lonlat: [-1.9, 54.1]
+    arrows:
+      - side: rom
+        label: Vespasian
+        via: [[0.0, 51.0], [-1.3, 50.75], [-2.4, 50.7], [-3.5, 50.72]]
+  - title: Boudica
+    date: 60 or 61 CE
+    when: "60"
+    borders: "60"
+    countries: [gb]
+    body:
+      - "When Prasutagus, king of the Iceni, died, leaving his kingdom to the emperor Nero jointly with his two daughters, Roman officials seized it all; his widow Boudica was flogged and her daughters raped. The Iceni rose, and the Trinovantes, whose land had been taken for the veterans of Camulodunum, joined them. While the governor Gaius Suetonius Paulinus was attacking the druids’ stronghold on Mona (Anglesey), the rebels burned Camulodunum, where the last defenders died in the temple of Claudius, and routed part of the Ninth Legion."
+      - "Paulinus rode to Londinium but judged it could not be held; the town was burned, and then Verulamium. In a narrow valley somewhere in the Midlands, with about 10,000 men, he faced a far larger British army and destroyed it. Boudica died soon after, by poison or illness. The lands of the rebels were laid waste, and Nero considered giving up Britain; a new procurator, Julius Classicianus, argued for a milder policy, and Paulinus was replaced."
+    facts:
+      - [Leader of the revolt, "Boudica, queen of the Iceni"]
+      - [Towns destroyed, "Camulodunum, Londinium, Verulamium"]
+      - [Battle of Watling Street, "60 or 61 CE, Roman victory"]
+    markers:
+      - kind: battle
+        side: rom
+        name: Mona
+        date: 60 CE
+        text: Paulinus crossed the Menai Strait and destroyed the druids’ sacred groves.
+        lonlat: [-4.35, 53.25]
+      - kind: taken
+        side: bri
+        name: Camulodunum
+        date: 60 CE
+        text: The Roman colony was burned and its last defenders killed in the temple of Claudius.
+        lonlat: [0.9, 51.89]
+      - kind: taken
+        side: bri
+        name: Londinium
+        date: 60 CE
+        text: Abandoned by Paulinus, the trading town was burned with those who stayed.
+        lonlat: [-0.09, 51.51]
+        lp: b
+      - kind: taken
+        side: bri
+        name: Verulamium
+        date: 60 CE
+        text: The town of the Catuvellauni, allies of Rome, was destroyed.
+        lonlat: [-0.36, 51.75]
+        lp: l
+      - kind: battle
+        side: rom
+        name: Battle of Watling Street
+        date: 60 or 61 CE
+        text: Paulinus’s outnumbered army destroyed Boudica’s host; the site is unknown, Mancetter is one suggestion.
+        lonlat: [-1.53, 52.57]
+    arrows:
+      - side: bri
+        label: Boudica
+        via: [[1.0, 52.6], [0.95, 52.1], [0.9, 51.9], [0.3, 51.6], [-0.09, 51.52], [-0.35, 51.74]]
+      - side: rom
+        label: Suetonius Paulinus
+        via: [[-4.3, 53.2], [-3.0, 53.1], [-1.6, 52.6], [-0.4, 51.6]]
+    areas:
+      - style: contested
+        side: bri
+        label: Iceni and Trinovantes in revolt
+        atoms: [GB-NFK, GB-SFK, GB-ESS]
+  - title: The Brigantes and Wales
+    date: 69–78 CE
+    when: "69"
+    borders: "74"
+    countries: [gb]
+    body:
+      - "In 69 CE Cartimandua’s former husband Venutius drove her out, and the Brigantes, the largest people of northern Britain, turned against Rome. Under Vespasian, now emperor, the governor Quintus Petillius Cerialis campaigned against them from 71 CE and founded the fortress of Eboracum (York); the great earthwork at Stanwick may have been Venutius’s stronghold."
+      - "Sextus Julius Frontinus, governor from 74 CE, finally conquered the Silures of south Wales and built the fortress of Isca (Caerleon). His successor Agricola arrived in 77 or 78 CE, destroyed most of the Ordovices of north Wales, and took Mona, which Paulinus had been forced to give up during Boudica’s revolt."
+    facts:
+      - [Fortress of Eboracum, "founded c. 71 CE"]
+      - [Conquest of the Silures, "c. 74–77 CE, under Frontinus"]
+    markers:
+      - kind: event
+        side: rom
+        name: Eboracum
+        date: c. 71 CE
+        text: Cerialis’s legionary fortress in the land of the Brigantes.
+        lonlat: [-1.08, 53.96]
+      - kind: held
+        side: bri
+        name: Stanwick
+        date: c. 70 CE
+        text: A huge earthwork of the Brigantes, perhaps a stronghold of Venutius.
+        lonlat: [-1.71, 54.5]
+      - kind: event
+        side: rom
+        name: Isca
+        date: c. 75 CE
+        text: The legionary fortress built by Frontinus to hold the Silures (Caerleon).
+        lonlat: [-2.96, 51.61]
+      - kind: taken
+        side: rom
+        name: Mona
+        date: 77 or 78 CE
+        text: Agricola’s auxiliaries swam the Menai Strait and took the island.
+        lonlat: [-4.35, 53.25]
+    arrows:
+      - side: rom
+        label: Cerialis
+        via: [[-0.6, 53.2], [-1.0, 53.7], [-1.5, 54.4]]
+  - title: Agricola and Mons Graupius
+    date: 78–84 CE
+    when: "78"
+    borders: "84"
+    countries: [gb]
+    body:
+      - "Agricola pushed north year by year, building forts and roads: to the Tay in 79 or 80 CE, then a chain of forts across the narrow neck between the Forth and the Clyde. From the south-west he looked across to Ireland and reckoned that one legion could conquer it. In 82 and 83 CE he advanced up the east coast with a fleet in support, and the Caledonian peoples attacked the camp of the Ninth Legion at night."
+      - "In 83 or 84 CE more than 30,000 Caledonians gathered under Calgacus, to whom Tacitus gives a famous speech against Rome: “they make a desert and call it peace”. At Mons Graupius Agricola won with his auxiliaries alone, keeping the legions in reserve; Tacitus reports 10,000 Caledonians and 360 Romans dead. The fleet sailed round the north of Britain and took the submission of Orkney. Agricola was recalled, and within a few years the legions were withdrawn from the far north and the fortress of Inchtuthil abandoned unfinished."
+    facts:
+      - [Battle of Mons Graupius, "83 or 84 CE, Roman victory"]
+      - [Roman commander, "Gnaeus Julius Agricola, governor 77/78–84 CE"]
+      - [Caledonian leader, "Calgacus"]
+    markers:
+      - kind: event
+        side: rom
+        name: Forth–Clyde forts
+        date: c. 80–81 CE
+        text: A line of forts across the narrowest part of Scotland.
+        lonlat: [-4.0, 55.98]
+        lp: l
+      - kind: battle
+        side: rom
+        name: Battle of Mons Graupius
+        date: 83 or 84 CE
+        text: Agricola’s auxiliaries defeated the Caledonians under Calgacus; the site is unknown, Bennachie is one suggestion.
+        lonlat: [-2.52, 57.29]
+      - kind: event
+        side: rom
+        name: Inchtuthil
+        date: c. 83–87 CE
+        text: A legionary fortress on the Tay, dismantled before it was finished.
+        lonlat: [-3.43, 56.54]
+        lp: l
+    arrows:
+      - side: rom
+        label: Agricola
+        via: [[-1.08, 53.96], [-2.0, 55.0], [-3.2, 55.9], [-3.4, 56.5], [-2.6, 57.0], [-2.5, 57.25]]

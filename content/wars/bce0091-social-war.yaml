@@ -1,0 +1,111 @@
+id: social-war
+name: Social War
+start: "-91"
+end: "-87"
+tier: B
+summary: "The war between the Roman Republic and its Italian allies (socii), who had fought in Rome’s wars for two centuries without Roman citizenship. When the tribune Marcus Livius Drusus, who had proposed giving them the citizenship, was murdered in 91 BCE, the Marsi, the Samnites and other peoples of the central and southern Apennines rose. They founded a state of their own, Italia, with a senate, consuls and coinage, and made Corfinium its capital. The fighting in 90 and 89 BCE was hard, and Rome won it partly in the field, under commanders such as Gaius Marius, Lucius Cornelius Sulla and Gnaeus Pompeius Strabo, and partly by granting citizenship: first to the allies who had stayed loyal or laid down their arms (the lex Julia of 90 BCE), then to all who applied (the lex Plautia Papiria of 89 BCE). By 88 BCE the revolt was over except among the Samnites and Lucanians, who held out into the civil war of 87 BCE. All free Italians south of the Po became Roman citizens."
+countries: [it]
+sides:
+  - id: rom
+    name: Roman Republic and loyal allies
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: ita
+    name: Italia (the rebel allies)
+    polities: [italian-rebels]
+    ink: green
+    moves: Rebel moves
+    success: Rebel success
+notes:
+  - The war is known mostly from the short accounts of Appian, Velleius Paterculus and the summaries of Livy; the order of many engagements is uncertain. Some historians end it in 88 BCE, when the last fighting merged into the civil war between Marius and Sulla.
+sources:
+  - title: Social War (91–87 BC) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Social_War_(91%E2%80%9387_BC)
+  - title: Social War (Britannica)
+    url: https://www.britannica.com/event/Social-War-Roman-history
+  - title: "Emilio Gabba, “Rome and Italy: The Social War”, in The Cambridge Ancient History, vol. 9 (2nd ed., 1994)"
+  - title: Appian, The Civil Wars, book 1
+steps:
+  - title: The revolt of the allies
+    date: 91–90 BCE
+    when: "-91"
+    borders: "-90"
+    countries: [it]
+    body:
+      - "The allies had long asked for the citizenship, which would have given them a vote in Rome, protection from Roman magistrates and an equal share of the land and booty of Rome’s wars. Proposals to grant it had failed in 125 and 122 BCE. In 91 BCE the tribune Marcus Livius Drusus took up the cause and was stabbed to death in his house. At Asculum in Picenum the people killed a Roman praetor and every Roman in the town, and the revolt spread through the Apennines."
+      - "The rebels fell into two groups: the Marsic peoples of the centre (Marsi, Paeligni, Vestini, Marrucini, Picentes) under Quintus Poppaedius Silo, and the Samnites, Hirpini and Lucanians of the south under Gaius Papius Mutilus. They made Corfinium their capital, renamed it Italia, and struck coins showing the Italian bull goring the Roman wolf. In 90 BCE they defeated and killed the consul Publius Rutilius Lupus on the river Tolenus and took several towns in Campania. Rome answered with the lex Julia, which gave citizenship to the allies who had not taken up arms."
+    facts:
+      - [Rebel capital, "Corfinium, renamed Italia"]
+      - [Rebel leaders, "Quintus Poppaedius Silo and Gaius Papius Mutilus"]
+      - [Lex Julia, "90 BCE, citizenship for the loyal allies"]
+    markers:
+      - kind: event
+        side: ita
+        name: Asculum
+        date: 91 BCE
+        text: The revolt began with the killing of the praetor Servilius and the Romans in the town.
+        lonlat: [13.58, 42.85]
+      - kind: capital
+        side: ita
+        name: Corfinium (Italia)
+        date: 91–89 BCE
+        text: The Paelignian town chosen as the capital of the rebel state.
+        lonlat: [13.84, 42.12]
+      - kind: battle
+        side: ita
+        name: Battle of the Tolenus
+        date: 11 June 90 BCE
+        text: The Marsi ambushed and killed the consul Rutilius Lupus.
+        lonlat: [13.1, 42.2]
+        lp: l
+    areas:
+      - style: contested
+        side: ita
+        label: Main rebel lands, 90 BCE (approximate)
+        atoms: [IT-AP, IT-FM, IT-TE, IT-PE, IT-CH, IT-AQ, IT-IS, IT-CB, IT-BN, IT-AV, IT-PZ, IT-MT]
+  - title: The citizenship and the end of the revolt
+    date: 89–87 BCE
+    when: "-89"
+    borders: "-89"
+    countries: [it]
+    body:
+      - "In 89 BCE the lex Plautia Papiria offered citizenship to every Italian who registered with a praetor in Rome within sixty days, and the revolt began to fall apart. The consul Gnaeus Pompeius Strabo took Asculum after a long siege and punished it harshly; his son, the young Pompey, served with him. In Campania and Samnium Lucius Cornelius Sulla took Pompeii, Aeclanum and Bovianum. The rebels moved their capital to Aesernia, and Poppaedius Silo was killed in 88 BCE."
+      - "The Samnites and Lucanians fought on, and in 87 BCE they sided with Marius and Cinna in the civil war against Sulla’s party. The war had cost tens of thousands of lives; its outcome was that free Italy south of the Po was united in the Roman citizenship, while the question of how the new citizens would be enrolled in the voting tribes helped bring on the civil wars that followed."
+    facts:
+      - [Lex Plautia Papiria, "89 BCE, citizenship for all who applied"]
+      - [Fall of Asculum, "November 89 BCE, to Pompeius Strabo"]
+      - [Outcome, "Roman citizenship for Italy south of the Po"]
+    markers:
+      - kind: taken
+        side: rom
+        name: Asculum
+        date: November 89 BCE
+        text: Pompeius Strabo took the town where the revolt had begun.
+        lonlat: [13.58, 42.85]
+      - kind: taken
+        side: rom
+        name: Pompeii
+        date: 89 BCE
+        text: Sulla took the Campanian town after a siege.
+        lonlat: [14.49, 40.75]
+        lp: l
+      - kind: taken
+        side: rom
+        name: Bovianum
+        date: 89 BCE
+        text: Sulla stormed the Samnite town, a meeting-place of the rebels.
+        lonlat: [14.47, 41.49]
+      - kind: capital
+        side: ita
+        name: Aesernia
+        date: 89–88 BCE
+        text: The later seat of the rebel government in Samnium.
+        lonlat: [14.23, 41.59]
+        lp: l
+    areas:
+      - style: contested
+        side: ita
+        label: Still in revolt, 88 BCE (approximate)
+        atoms: [IT-IS, IT-CB, IT-BN, IT-AV, IT-PZ]

@@ -1,0 +1,116 @@
+id: corinthian-war
+name: Corinthian War
+start: "-395"
+end: "-387"
+tier: B
+summary: "The war of Thebes, Athens, Corinth and Argos, backed by Persian money, against Sparta, which had become the leading power in Greece after defeating Athens. It began in 395 BCE with a quarrel in central Greece; the Spartan general Lysander was killed at Haliartus, and King Agesilaus was recalled from his campaign in Asia. In 394 BCE the Spartans won on land at Nemea and Coronea, but a Persian fleet under the Athenian Conon destroyed the Spartan fleet off Cnidus, and Persian gold rebuilt the Long Walls of Athens. Much of the war was then fought around Corinth, where the Athenian Iphicrates destroyed a Spartan regiment with light troops at Lechaeum in 390 BCE. In the end Sparta won Persia back to its side, and the King’s Peace of 387/386 BCE, dictated by Artaxerxes II, gave the Greek cities of Asia and Cyprus to Persia and broke up the Boeotian League and the union of Corinth and Argos, leaving Sparta as the enforcer of the peace in Greece."
+countries: [gr, tr]
+sides:
+  - id: spa
+    name: Sparta and its allies
+    polities: [sparta]
+    ink: red
+    moves: Spartan moves
+    success: Spartan success
+  - id: all
+    name: Thebes, Athens, Corinth and Argos
+    polities: [thebes, athens, corinth]
+    ink: blue
+    moves: Allied moves
+    success: Allied success
+  - id: per
+    name: Achaemenid Empire
+    polities: [achaemenid-empire]
+    ink: teal
+    moves: Persian moves
+    success: Persian success
+notes:
+  - The main sources are Xenophon’s Hellenica (books 3–5), written from a pro-Spartan point of view, the Hellenica Oxyrhynchia, a papyrus history of these years, and Diodorus (book 14). Persia supported the allies until about 388 BCE and then Sparta.
+sources:
+  - title: Corinthian War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Corinthian_War
+  - title: Peace of Antalcidas (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Peace_of_Antalcidas
+  - title: Corinthian War (Britannica)
+    url: https://www.britannica.com/event/Corinthian-War
+  - title: "Xenophon, Hellenica, books 3–5 (Perseus Digital Library)"
+    url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0206
+  - title: "Charles D. Hamilton, Sparta’s Bitter Victories: Politics and Diplomacy in the Corinthian War (Cornell University Press, 1979)"
+steps:
+  - title: Haliartus, Nemea, Cnidus and Coronea
+    date: 395–394 BCE
+    when: "-395"
+    borders: "-394-08"
+    countries: [gr, tr]
+    body:
+      - "Sparta’s harsh rule after 404 BCE and its war in Asia Minor against the Persian satraps turned its old allies against it. In 395 BCE a border quarrel between the Phocians and the Locrians, encouraged by Thebes, brought a Spartan attack on Boeotia. Lysander, coming from the north, was killed attacking Haliartus before King Pausanias arrived, and Pausanias withdrew and was exiled. Thebes, Athens, Corinth and Argos made an alliance, helped by gold that the satrap Tithraustes had sent to Greece, and Sparta recalled Agesilaus from Asia."
+      - "In 394 BCE the Spartans beat the allied army at the Nemea river near Corinth. In August, off Cnidus, the Persian fleet under Pharnabazus and the Athenian exile Conon destroyed the Spartan fleet, and its admiral Peisander was killed; the Spartan hold on the Aegean ended. A few days later Agesilaus, who had marched back from the Hellespont through Thrace and Thessaly, won a bloody battle against the allies at Coronea in Boeotia, but then left for the Peloponnese by sea."
+    facts:
+      - [Battle of Haliartus, "395 BCE, Lysander killed"]
+      - [Battle of Nemea, "394 BCE, Spartan victory"]
+      - [Battle of Cnidus, "August 394 BCE, Persian victory"]
+      - [Battle of Coronea, "August 394 BCE, Spartan victory"]
+    markers:
+      - kind: battle
+        side: all
+        name: Battle of Haliartus
+        date: 395 BCE
+        text: The Thebans defeated the Spartans under the walls of the town and killed Lysander.
+        lonlat: [23.09, 38.37]
+        lp: b
+      - kind: battle
+        side: spa
+        name: Battle of Nemea
+        date: 394 BCE
+        text: The largest hoplite battle of the war; the Spartans beat the allies on the dry bed of the Nemea river.
+        lonlat: [22.75, 37.9]
+        lp: l
+      - kind: battle
+        side: spa
+        name: Battle of Coronea
+        date: August 394 BCE
+        text: Agesilaus held the field after a hard fight against the Thebans, who broke through and rejoined their allies.
+        lonlat: [22.97, 38.4]
+        lp: l
+      - kind: naval
+        side: per
+        name: Battle of Cnidus
+        date: August 394 BCE
+        text: Conon and Pharnabazus destroyed the Spartan fleet, ending Spartan power at sea.
+        lonlat: [27.37, 36.69]
+    arrows:
+      - side: spa
+        label: Agesilaus
+        via: [[26.4, 40.2], [25.0, 40.9], [23.6, 40.8], [22.6, 40.3], [22.4, 39.6], [22.55, 38.85], [22.95, 38.45]]
+  - title: Lechaeum and the King’s Peace
+    date: 393–387 BCE
+    when: "-393"
+    borders: "-387"
+    countries: [gr, tr]
+    body:
+      - "With Persian money Conon rebuilt the Long Walls of Athens in 393 BCE. Around Corinth the war became a struggle for the passes of the Isthmus; in 392 BCE Corinth and Argos merged into one state. In 390 BCE the Athenian general Iphicrates, with his light-armed peltasts, attacked a Spartan regiment of about 600 hoplites marching near Lechaeum, the port of Corinth, and killed about 250 of them, a shock to Spartan prestige."
+      - "Athens, under Thrasybulus, began to rebuild its empire in the Aegean, which alarmed Persia. The Spartan Antalcidas won the support of Artaxerxes II, and in 387 BCE a Spartan fleet with Persian and Syracusan help closed the Hellespont, cutting off the Athenian grain supply. The Greeks accepted the peace proclaimed at Sardis in the king’s name: the cities of Asia and Cyprus belonged to Persia, all other Greek cities were to be autonomous, except that Athens kept Lemnos, Imbros and Scyros. Sparta used the autonomy clause to dissolve the Boeotian League and the union of Corinth and Argos."
+    facts:
+      - [Battle of Lechaeum, "390 BCE, Athenian victory"]
+      - [Spartan blockade of the Hellespont, "387 BCE"]
+      - [King’s Peace, "387/386 BCE"]
+    markers:
+      - kind: battle
+        side: all
+        name: Battle of Lechaeum
+        date: 390 BCE
+        text: Iphicrates’ peltasts destroyed a Spartan regiment, showing what light troops could do against hoplites.
+        lonlat: [22.88, 37.93]
+        lp: t
+      - kind: event
+        side: spa
+        name: Hellespont
+        date: 387 BCE
+        text: Antalcidas’s fleet closed the straits to Athenian grain ships, forcing Athens to accept the peace.
+        lonlat: [26.4, 40.2]
+      - kind: treaty
+        side: per
+        name: King’s Peace
+        date: 387/386 BCE
+        text: The satrap Tiribazus read out the king’s terms to the Greek envoys at Sardis.
+        lonlat: [28.04, 38.49]

@@ -1,0 +1,157 @@
+id: pyrrhic-war
+name: Pyrrhic War
+start: "-280"
+end: "-275"
+tier: B
+summary: "The war of King Pyrrhus of Epirus, at the call of Tarentum and the peoples of southern Italy, against Rome, and then against Carthage in Sicily. Tarentum, in conflict with Rome after Roman ships entered its gulf in 282 BCE, asked Pyrrhus for help, and he landed in 280 BCE with about 25,000 men and twenty elephants. He beat the Romans at Heraclea in 280 BCE and at Asculum in 279 BCE, but with such losses that a “Pyrrhic victory” came to mean a win that costs too much. Rome refused to make peace and allied with Carthage. From 278 to 276 BCE Pyrrhus fought the Carthaginians in Sicily, taking all their cities but Lilybaeum, then lost the support of the Sicilian Greeks and returned to Italy. After an indecisive battle at Beneventum in 275 BCE he went back to Greece. Tarentum surrendered to Rome in 272 BCE, and Rome soon controlled all of Italy south of the Po valley."
+countries: [it]
+sides:
+  - id: epi
+    name: Pyrrhus, Tarentum and the Italian peoples
+    polities: [epirus-ancient]
+    ink: blue
+    moves: Moves of Pyrrhus
+    success: Success of Pyrrhus
+  - id: rom
+    name: Roman Republic
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: car
+    name: Carthage
+    polities: [carthage]
+    ink: purple
+    moves: Carthaginian moves
+    success: Carthaginian success
+notes:
+  - The main sources are Plutarch’s Life of Pyrrhus, written four centuries later, fragments of Dionysius of Halicarnassus and Appian, and Livy’s summaries. Pyrrhus’s allies in Italy were Tarentum, the Samnites, the Lucanians, the Bruttians and some Greek cities. Beneventum was called Maleventum until the Romans renamed it after the battle.
+sources:
+  - title: Pyrrhic War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Pyrrhic_War
+  - title: Battle of Heraclea (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Heraclea
+  - title: Battle of Asculum (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Asculum
+  - title: Pyrrhus (Britannica)
+    url: https://www.britannica.com/biography/Pyrrhus
+  - title: "Plutarch, Life of Pyrrhus (LacusCurtius)"
+    url: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Pyrrhus*.html
+  - title: "P. R. Franke, “Pyrrhus”, in Cambridge Ancient History, 2nd ed., vol. 7.2 (1989)"
+steps:
+  - title: Heraclea
+    date: 280 BCE
+    when: "-280"
+    borders: "-280-07"
+    countries: [it]
+    body:
+      - "In 282 BCE Rome sent a garrison to Thurii, which was threatened by the Lucanians, and Roman ships sailed into the Gulf of Tarentum against an old treaty; the Tarentines sank them and drove the garrison out of Thurii. Facing a Roman army, Tarentum turned to Pyrrhus of Epirus, a second cousin of Alexander the Great and one of the best generals of his time. He crossed in the spring of 280 BCE, losing ships in a storm, with phalanx infantry, Thessalian cavalry and twenty elephants."
+      - "At Heraclea, on the river Siris, he met the consul Publius Valerius Laevinus in the summer. The legions fought the phalanx through seven charges until Pyrrhus sent in his elephants, which the Romans had never seen, and their cavalry fled. Pyrrhus lost several thousand men. He marched on Rome, coming within about 60 kilometres of the city, and sent his advisor Cineas to offer peace; the blind old senator Appius Claudius Caecus persuaded the Senate to refuse."
+    facts:
+      - [Pyrrhus’s army, "about 25,000 men and 20 elephants"]
+      - [Battle of Heraclea, "summer 280 BCE, victory of Pyrrhus"]
+    markers:
+      - kind: event
+        side: epi
+        name: Tarentum
+        date: 280 BCE
+        text: The richest Greek city in Italy invited Pyrrhus and paid for his war.
+        lonlat: [17.24, 40.47]
+      - kind: battle
+        side: epi
+        name: Battle of Heraclea
+        date: summer 280 BCE
+        text: Pyrrhus’s elephants broke the Roman cavalry after a long fight between legion and phalanx.
+        lonlat: [16.65, 40.22]
+        lp: b
+      - kind: event
+        side: rom
+        name: Thurii
+        date: 282 BCE
+        text: The Roman garrison here and Roman ships in the gulf started the quarrel with Tarentum.
+        lonlat: [16.52, 39.72]
+        lp: l
+    arrows:
+      - side: epi
+        label: Pyrrhus
+        phase: 1
+        via: [[20.98, 39.16], [19.6, 39.6], [18.4, 40.1], [17.3, 40.42]]
+      - side: epi
+        phase: 2
+        via: [[17.2, 40.45], [16.9, 40.35], [16.7, 40.25]]
+      - side: epi
+        phase: 3
+        via: [[16.6, 40.3], [15.8, 40.9], [14.6, 41.3], [13.4, 41.7]]
+  - title: Asculum
+    date: 279 BCE
+    when: "-279"
+    borders: "-279"
+    countries: [it]
+    body:
+      - "In 279 BCE Pyrrhus marched into Apulia, and near Asculum both consuls met him with four legions and their allies. The battle lasted two days in broken country by a river. On the second day Pyrrhus forced the fight onto open ground, where his phalanx and elephants could act, and drove the Romans back to their camp."
+      - "Both sides lost heavily. Plutarch reports that when Pyrrhus was congratulated he said that one more such victory would ruin him, since he had lost most of the friends and officers he had brought, and could not replace them as Rome could. Rome, instead of negotiating, renewed its treaty with Carthage, promising help against Pyrrhus."
+    facts:
+      - [Battle of Asculum, "279 BCE, victory of Pyrrhus at great cost"]
+      - [Treaty of Rome and Carthage, "279/278 BCE"]
+    markers:
+      - kind: battle
+        side: epi
+        name: Battle of Asculum
+        date: 279 BCE
+        text: Pyrrhus won after two days of fighting, at a cost that gave the world the phrase “Pyrrhic victory”.
+        lonlat: [15.56, 41.2]
+    arrows:
+      - side: epi
+        label: Pyrrhus
+        via: [[17.2, 40.5], [16.6, 40.85], [15.9, 41.1], [15.6, 41.18]]
+  - title: Sicily and Beneventum
+    date: 278–275 BCE
+    when: "-278"
+    borders: "-276"
+    countries: [it]
+    body:
+      - "In 278 BCE Syracuse, besieged by the Carthaginians, offered Pyrrhus the leadership of Sicily, and he crossed to the island. The Carthaginians withdrew, and in 277 BCE he stormed Eryx and took all of Carthaginian Sicily except the fortress of Lilybaeum, which, supplied from the sea, resisted a two-month siege. His demands for men and money and his high-handed rule turned the Sicilian Greeks against him, and in 276 BCE he returned to Italy, losing much of his fleet to the Carthaginians on the way."
+      - "In 275 BCE he attacked the camp of the consul Manius Curius Dentatus at Maleventum in Samnium by night; the march went wrong, and the Romans drove his troops back, panicking his elephants. Pyrrhus sailed for Greece with what was left of his army, leaving a garrison in Tarentum. He was killed in a street fight at Argos in 272 BCE, and the same year his garrison surrendered Tarentum to Rome."
+    facts:
+      - [Eryx stormed, "277 BCE"]
+      - [Siege of Lilybaeum, "276 BCE, failed"]
+      - [Battle of Beneventum, "275 BCE, Roman success"]
+      - [Surrender of Tarentum, "272 BCE"]
+    markers:
+      - kind: event
+        side: epi
+        name: Syracuse
+        date: 278 BCE
+        text: The city made Pyrrhus its leader against Carthage.
+        lonlat: [15.29, 37.07]
+      - kind: taken
+        side: epi
+        name: Eryx
+        date: 277 BCE
+        text: Pyrrhus led the storming of the mountain fortress himself.
+        lonlat: [12.59, 38.04]
+        lp: t
+      - kind: siege
+        side: car
+        name: Siege of Lilybaeum
+        date: 276 BCE
+        text: The Carthaginian stronghold, supplied by sea, held out against Pyrrhus.
+        lonlat: [12.44, 37.8]
+        lp: l
+      - kind: battle
+        side: rom
+        name: Battle of Beneventum
+        date: 275 BCE
+        text: Curius Dentatus repulsed Pyrrhus’s night attack, and Pyrrhus left Italy.
+        lonlat: [14.78, 41.13]
+    arrows:
+      - side: epi
+        label: Pyrrhus
+        phase: 1
+        via: [[16.6, 38.0], [15.6, 37.5], [15.3, 37.1]]
+      - side: epi
+        phase: 2
+        via: [[15.2, 37.1], [14.2, 37.4], [13.3, 37.75], [12.62, 38.02]]
+      - side: epi
+        phase: 3
+        via: [[16.2, 39.3], [15.6, 40.3], [15.0, 40.9], [14.8, 41.1]]

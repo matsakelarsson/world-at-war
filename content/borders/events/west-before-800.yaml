@@ -1,0 +1,769 @@
+# Iberia, France, the Low Countries and the British Isles from 3000 BCE to 800
+# (curated range "Europe and the Maghreb before 800" in curated.yaml): the atoms
+# of ES-, PT-, AD-, FR- (without Corsica, which is in italy-maghreb-before-800.yaml),
+# MCO-, BE-, NL-, LU-, GB-, IE-, IRL-, IMN-, JEY- and GGY-. From 800 the regional
+# files take over (iberia.yaml, british-isles.yaml, italy.yaml for Monaco, and the
+# 800 keyframe for France and the Low Countries).
+#
+# How the map is drawn:
+# - Inside the range keyframes are ignored: every owner comes from these events,
+#   and an atom no event gives an owner is plain land. Before the Phoenicians, the
+#   Greeks and Rome no state in this part of Europe passes the state test, so the
+#   land is plain until the first event: the Bronze and Iron Age chiefdoms, the
+#   princely seats of the Hallstatt world, Tartessos (known from Greek writers but
+#   not as a state with a territory), the Talayotic Balearics, and the Celtic,
+#   Iberian, Lusitanian, Ligurian, Aquitanian, Belgic and British peoples. The
+#   oppidum peoples of late Iron Age Gaul (the Aedui, Arverni and others with their
+#   magistrates) and the coin-striking kings of south-eastern Britain (the
+#   Catuvellauni of Cunobelinus) come closest; they are left as peoples, with heat
+#   marks in peoples/europe-ancient.yaml, as are the Picts before their kingdom,
+#   the Frisians before their kings and the Basques.
+# - Atoms are provinces, départements, counties and unitary authorities; a land
+#   changes hands with its main town, so lines are approximate. No atom is split.
+# - Colonies: Gadir (Cádiz) and Massalia (Marseille) are drawn as city-states with
+#   the province around them. The smaller colonies (Malaka, Sexi and Abdera on the
+#   south coast, Ebusus on Ibiza, which shares an atom with Mallorca, and the
+#   Greek Emporion, Rhode, Agathe, Olbia, Antipolis and Nikaia) are too small for
+#   an atom and are not drawn. Carthage holds only the land it conquered from 237
+#   BCE; the Ebro treaty of 226 BCE assigned no land and is not a border.
+# - Rome takes a province when its army holds it, not when a war begins: Hispania
+#   in stages from 218 BCE to the end of the Cantabrian Wars (19 BCE), Gallia
+#   Narbonensis from 121 BCE, Caesar's Gaul in 58–51 BCE, the Alps in 14 BCE,
+#   Britain from 43 to 78 with the advances into Scotland (about 80–87, 142–about
+#   162). Client kings inside a province (Togidubnus, the Iceni, Cottius) take
+#   Rome's fill; the Brigantes are plain land until their conquest in 71. The
+#   outpost forts north of Hadrian's Wall keep Northumberland Roman. Sertorius's
+#   rival government in Hispania (80–72 BCE), the usurpers Magnentius and
+#   Constantine III, and short campaigns (Severus in Caledonia) are war areas.
+# - The Gallic Empire (260–274) and the Carausian revolt (about 286–296) held
+#   their lands for years and are drawn (gallic-empire, britannic-empire). The
+#   Roman Empire is divided on 17 January 395: the west goes to
+#   western-roman-empire.
+# - After Rome: the Kingdom of the Alans (411–418), the Vandals in Hispania
+#   (411–429) and on the Balearics (about 455–534), the Suebi (411–585), the
+#   Visigoths (Toulouse from 418, Hispania from about 469, Toledo; the last king
+#   about 721 and the last Gothic counts in Septimania until 725), the Burgundians
+#   (443–534), the Domain of Soissons (461–486), the Ostrogoths in Provence
+#   (508–537), the Franks from Clovis (481), Byzantine Spania (552–about 625) and
+#   the Byzantine Balearics. The Frankish sub-kingdoms (Neustria, Austrasia,
+#   Burgundy, Aquitaine under the Merovingians) are not drawn; the Duchy of
+#   Aquitaine is drawn from about 700 to Pepin's conquest (761–769), when its
+#   dukes ruled it as their own. Short occupations are left out: the Visigoths
+#   under Athaulf in Narbonne and Toulouse (413–415), the Ostrogothic regency
+#   over the Visigoths (511–526), independent Córdoba (550–572), the Umayyads in
+#   Avignon and Provence (734–739) and Charlemagne's march on Zaragoza and
+#   Pamplona (778).
+# - Brittany: Armorica has no ruler after 461; Clovis's Franks hold the east of it
+#   from about 500. The Breton kingdoms of the west (Domnonée, Cornouaille, and
+#   from 579 Bro Waroch around Vannes) are drawn together as breton-kingdoms. The
+#   Frankish count Guy's campaign of 799 is not drawn: the Bretons soon rose again.
+# - The Frisian kingdom (about 678–734) holds the coast north of the Rhine. Its
+#   land east of the Lauwers has no ruler from 734 until the Franks take it with
+#   the Saxon lands of Drenthe and Overijssel in 785. Flevoland, then the lake
+#   Almere and its peat shores, stays plain land.
+# - The British Isles after Rome are drawn coarsely, because the sources are late
+#   and thin: plain land from about 410, then the kingdoms as they are first
+#   named. Strathclyde (Alt Clut) from about 450, the Welsh kingdoms (drawn
+#   together as wales), Dumnonia and the other British kingdoms from about 500
+#   (Rheged, Elmet, the Gododdin and the kingdoms of the lower Severn drawn
+#   together as british-kingdoms), Dál Riata (scotland) from about 500, Bernicia
+#   from 547, the Picts from Bridei son of Maelchon (about 555), Deira from about
+#   560, and Kent, Sussex, Wessex (england), Essex and East Anglia from about 575;
+#   Mercia from about 600. The founding dates the Anglo-Saxon Chronicle gives
+#   (Kent 449, Sussex 477, Wessex 495 and 519) are traditional and are not used.
+#   Small kingdoms and sub-kingdoms (Lindsey, the Hwicce, the Middle Angles, the
+#   Magonsæte, Surrey, the Jutes of Wight before 686) go with the kingdom that
+#   ruled them, or are plain land before one did; overlordships (bretwaldas,
+#   Northumbria over the Picts 650s–685 and over Mercia 655–658) are not drawn.
+#   Northumbria's conquest of Kyle (750) and the siege of Dumbarton (756) are left
+#   out. Dumnonia, reduced to Cornwall in 710, becomes cornwall at 800.
+# - Ireland: kingdoms are many and small (the túatha), but the provincial
+#   over-kings who took tribute and hostages from them pass the state test. Ireland
+#   is drawn from about 560, when the annals become contemporary records, as
+#   irish-lordships ("Irish kingdoms"), the grouping british-isles.yaml uses from
+#   800. The Isle of Man has no state the sources name before the Norse and stays
+#   plain land.
+# - Iberia after 711: the conquest in the steps the chronicles give (711–725);
+#   Theodemir's tributary principality around Murcia takes the caliphate's fill.
+#   From 750 al-Andalus, ruled from Córdoba without a caliph and from 756 by the
+#   Umayyad emir Abd al-Rahman I, is cordoba. Asturias is leon (named Kingdom of
+#   Asturias until 910). The Duero valley stays with Córdoba, as in iberia.yaml
+#   in 800. The Franks take Septimania (752, 759), Girona (785), Urgell and
+#   Cerdanya (about 789) and Upper Aragon (about 798); Barcelona follows in 801
+#   (iberia.yaml).
+# - Ceuta and Melilla: Mauretania, Rome from 40, the Vandals at Ceuta (429) and
+#   Byzantium (534), the Umayyads (about 710), and plain land after the Berber
+#   revolt (about 740). The Canary Islands, the Azores and Madeira have no events.
+# - The owners in the 790s match the 800 events of iberia.yaml and
+#   british-isles.yaml and the 800 keyframe, except that the Franks become
+#   carolingian at the imperial coronation of 800, Dumnonia becomes cornwall, and
+#   those files give Ceuta and Melilla to the Idrisids, the Canaries to the
+#   Guanches and Man to the Kingdom of the Isles in 800.
+
+
+# ---- Phoenician and Greek colonies, before 237 BCE
+- date: "c. -800"
+  note: "About 800 BCE. Phoenicians from Tyre found Gadir (Cádiz) on an island off the Atlantic coast, the oldest city of the far west; tradition puts its founding in 1104 BCE, but the earliest remains date from the 9th–8th centuries BCE. It is drawn as a city-state with the province around it."
+  owners:
+    gadir: [ES-CA]
+- date: "c. -600"
+  note: "About 600 BCE. Greeks from Phocaea found Massalia (Marseille). Its later colonies on the coast (Agathe, Olbia, Antipolis, Nikaia, Emporion and Rhode in Catalonia) are too small for an atom of their own and are not drawn."
+  owners:
+    massalia: [FR-13]
+
+# ---- Carthage and Rome, 237 BCE–259
+- date: "-237"
+  note: "Hamilcar Barca lands at Gadir with a Carthaginian army and begins the conquest of the Guadalquivir valley; Gadir becomes the base of Carthaginian Iberia."
+  owners:
+    carthage: [ES-CA, ES-SE, ES-H]
+- date: "c. -231"
+  note: "About 231 BCE. Hamilcar has conquered the upper Guadalquivir, the mining country of Castulo and the south coast, and founds Akra Leuke on the east coast."
+  owners:
+    carthage: [ES-CO, ES-J, ES-MA, ES-GR, ES-AL, ES-A]
+- date: "c. -227"
+  note: "About 227 BCE. Hasdrubal, Hamilcar’s son-in-law, founds Carthago Nova (Cartagena) as the capital of Carthaginian Iberia. In 226 BCE he agrees with Rome not to cross the Ebro in arms; the treaty assigns no land and is not drawn as a border."
+  owners:
+    carthage: [ES-MU]
+- date: "-221"
+  note: "Hannibal takes command and subdues the Olcades (221 BCE); the Oretani of the upper Guadiana, against whom Hamilcar fell in about 228 BCE, are under Carthage by then."
+  owners:
+    carthage: [ES-AB, ES-CU, ES-CR]
+- date: "c. -220"
+  note: "About 220 BCE. The Mauri of the far north-west of Africa have a kingdom, Mauretania, whose king Baga Livy names in 206 BCE; Rusaddir (Melilla) and Abyla (Ceuta) lie on its coast."
+  owners:
+    mauretania: [ES-CE, ES-ML]
+- date: "-219"
+  note: "Hannibal takes Saguntum after an eight-month siege, the cause of the Second Punic War. His raid on the Vaccaei of the Duero (220 BCE) and his victory over the Carpetani on the Tagus win no lasting hold there."
+  owners:
+    carthage: [ES-V]
+- date: "-218"
+  note: "Gnaeus Scipio lands at Emporion and wins the coast north of the Ebro for Rome; Tarraco becomes the Roman base."
+  owners:
+    roman-empire: [ES-GI, ES-B, ES-T]
+- date: "-209"
+  note: "Publius Cornelius Scipio takes Carthago Nova by storm; the coast from the Ebro to Cartagena passes to Rome."
+  owners:
+    roman-empire: [ES-CS, ES-V, ES-MU]
+- date: "-206"
+  note: "Scipio defeats the Carthaginians at Ilipa; Mago leaves Gadir, which makes a treaty with Rome. Carthage loses all its lands in Iberia."
+  owners:
+    roman-empire: [ES-SE, ES-CA, ES-H, ES-CO, ES-J, ES-MA, ES-GR, ES-AL, ES-A, ES-AB, ES-CU, ES-CR]
+- date: "-195"
+  note: "The consul Cato puts down the revolt in Hispania Citerior and subdues the Ilergetes and the peoples of the lower Ebro and the Pyrenean foothills. Rome divided its Iberian lands into two provinces, Citerior and Ulterior, in 197 BCE."
+  owners:
+    roman-empire: [ES-L!, ES-HU!]
+- date: "-192"
+  note: "Marcus Fulvius Nobilior defeats the Carpetani and their allies and takes Toletum (Toledo)."
+  owners:
+    roman-empire: [ES-TO, ES-M]
+- date: "-179"
+  note: "Tiberius Sempronius Gracchus ends the First Celtiberian War with treaties that make the Celtiberians of the Ebro valley tributary to Rome, and founds Gracchurris."
+  owners:
+    roman-empire: [ES-Z, ES-LO, ES-NA~tudela, ES-TE]
+- date: "-138"
+  note: "After the death of Viriathus (139 BCE) the Lusitanian War ends. Decimus Junius Brutus fortifies Olisipo (Lisbon) and holds the land south of the Tagus and the lower Tagus valley."
+  owners:
+    roman-empire: [PT-08, PT-02, PT-07, PT-12, PT-15, PT-11, PT-14, ES-BA]
+- date: "-133"
+  note: "Scipio Aemilianus takes and destroys Numantia after a long siege, ending the Celtiberian wars; the Arevaci of the upper Duero submit."
+  owners:
+    roman-empire: [ES-SO, ES-GU, ES-SG]
+- date: "-123"
+  note: "Quintus Caecilius Metellus conquers the Balearic Islands and founds Palma and Pollentia on Mallorca."
+  owners:
+    roman-empire: [ES-PM]
+- date: "-121"
+  note: "Rome defeats the Allobroges and the Arverni under Bituitus (121 BCE) and makes the land between the Alps, the Rhône and the Pyrenees its province of Transalpine Gaul, later Gallia Narbonensis; Narbo Martius (Narbonne) is founded in 118 BCE. Massalia stays a free city allied to Rome."
+  owners:
+    roman-empire: [FR-83, FR-84, FR-04, FR-26, FR-38, FR-73, FR-74, FR-07, FR-11, FR-66, FR-34, FR-30]
+- date: "-106"
+  note: "Quintus Servilius Caepio takes Tolosa (Toulouse), whose Volcae Tectosages had joined the Cimbri, and adds it to the province."
+  owners:
+    roman-empire: [FR-31, FR-81]
+- date: "-72"
+  note: "Pompey ends the Sertorian War. By then Rome holds the Meseta north to the Duero (the Vaccaei) and the western Pyrenees, where Pompey founded Pompaelo (Pamplona) in 75–74 BCE; his trophy on the pass of the Pyrenees claims the submission of 876 towns."
+  owners:
+    roman-empire: [ES-VA, ES-P, ES-BU, ES-ZA, ES-NA!, ES-HU~jaca, ES-L~pallars, AD-02, AD-03, AD-04, AD-05, AD-06, AD-07, AD-08]
+- date: "-61"
+  note: "As governor of Hispania Ulterior, Julius Caesar subdues the Lusitanians and Vettones between the Tagus and the Douro (61–60 BCE). His voyage to Brigantium in Gallaecia wins no lasting hold."
+  owners:
+    roman-empire: [PT-01, PT-18, PT-09, PT-06, PT-05, PT-10, ES-SA, ES-AV, ES-CC]
+- date: "-58"
+  note: "Julius Caesar defeats the Helvetii at Bibracte and Ariovistus’s Germans in Alsace (58 BCE). His legions winter among the Sequani; the Aedui, Sequani, Lingones, Leuci and Mediomatrici of eastern Gaul are under Roman control."
+  owners:
+    roman-empire: [FR-71, FR-21, FR-58, FR-25, FR-39, FR-70, FR-90, FR-67, FR-68, FR-52, FR-01, FR-69, FR-42, FR-57, FR-54, FR-88, FR-55]
+- date: "-57"
+  note: "Caesar conquers the Belgae of the north, among them the Nervii at the Sabis; the peoples of the Seine and the Loire and, through Publius Crassus, the Armorican peoples of the west submit."
+  owners:
+    roman-empire: [FR-02, FR-60, FR-80, FR-51, FR-08, FR-59, FR-62, FR-76, FR-27, FR-95, FR-75, FR-92, FR-93, FR-94, FR-77, FR-78, FR-91, FR-10, FR-89, FR-45, FR-28, FR-41, FR-37, FR-72, FR-61, FR-14, FR-49, FR-35, FR-44, FR-56, FR-22, FR-29, FR-50, FR-53, JEY+00?, GGY+00?, BE-WHT, BE-WNA]
+- date: "-56"
+  note: "Caesar destroys the fleet of the Veneti; Publius Crassus conquers Aquitania, between the Garonne and the Pyrenees, and the Pictones and Santones of the west coast are under Roman control."
+  owners:
+    roman-empire: [FR-32, FR-40, FR-64, FR-65, FR-09, FR-33, FR-47, FR-85, FR-79, FR-86, FR-17, FR-16]
+- date: "-53"
+  note: "Caesar’s campaigns of 55–53 BCE against the Morini, the Menapii, the Eburones of Ambiorix and the Treveri bring the land between the Scheldt, the Meuse and the lower Rhine under Rome."
+  owners:
+    roman-empire: [BE-VWV, BE-VOV, BE-VBR, BE-BRU, BE-WBR, BE-VAN, BE-VLI, BE-WLG, BE-WLX, LU-D, LU-G, LU-L, NL-ZE, NL-NB, NL-LI]
+- date: "-51"
+  note: "After the defeat of Vercingetorix at Alesia (52 BCE) and the last revolts, ended at Uxellodunum (51 BCE), the Arverni and the peoples of central Gaul are conquered; all of Gaul is Roman."
+  owners:
+    roman-empire: [FR-63, FR-15, FR-43, FR-48, FR-12, FR-46, FR-19, FR-87, FR-23, FR-03, FR-18, FR-36, FR-24, FR-82]
+- date: "-49"
+  note: "Massalia sides with Pompey in the civil war; Caesar takes it after a siege and it loses its independence and most of its lands."
+  owners:
+    roman-empire: [FR-13]
+- date: "-19"
+  note: "Agrippa ends the Cantabrian Wars (29–19 BCE): the Cantabri, the Astures and the Callaeci of the north-west are conquered, and the Basque peoples, long allies of Rome, are inside the provinces. All of the peninsula is Roman."
+  owners:
+    roman-empire: [ES-O, ES-S, ES-LE, ES-C, ES-LU, ES-PO, ES-OR, PT-16, PT-03, PT-13, PT-17, PT-04, ES-BI, ES-SS, ES-VI]
+- date: "-14"
+  note: "Augustus completes the conquest of the western Alps: the Alpes Maritimae become a province, and Cottius’s kingdom in the Cottian Alps a client of Rome."
+  owners:
+    roman-empire: [FR-05, FR-06, MCO+00?]
+- date: "-12"
+  note: "Drusus builds his bases on the lower Rhine for the war in Germania; the Batavi of the Rhine delta become allies of Rome. The Frisians north of the Rhine pay tribute until 28 but are not drawn as a province."
+  owners:
+    roman-empire: [NL-ZH, NL-UT, NL-GE]
+- date: "40"
+  note: "Caligula has Ptolemy, the last king of Mauretania, killed; the kingdom is annexed and made into the provinces of Mauretania Tingitana and Caesariensis (42–44)."
+  owners:
+    roman-empire: [ES-CE, ES-ML]
+- date: "43"
+  note: "Claudius invades Britain (43). Aulus Plautius’s army, joined by the emperor, takes Camulodunum, and the south-east submits; the kingdom of Togidubnus among the Regni and the Iceni are client kingdoms, drawn with the province."
+  owners:
+    roman-empire: [GB-KEN, GB-MDW, GB-BEX, GB-BRY, GB-GRE, GB-LEW, GB-ESX, GB-WSX, GB-BNH, GB-SRY, GB-CRY, GB-STN, GB-KTT, GB-MRT, GB-LBH, GB-SWK, GB-WND, GB-RIC, GB-CMD, GB-ISL, GB-HCK, GB-TWH, GB-WSM, GB-BEN, GB-EAL, GB-HRW, GB-HIL, GB-HNS, GB-HMF, GB-BNE, GB-ENF, GB-HRY, GB-ESS, GB-SOS, GB-THR, GB-HAV, GB-BDG, GB-RDB, GB-NWM, GB-WFT, GB-HRT, GB-BDF, GB-CBF, GB-LUT, GB-MIK, GB-BKM, GB-NFK, GB-SFK, GB-CAM, GB-PTE, GB-OXF, GB-WBK, GB-RDG, GB-WOK, GB-BRC, GB-WNM, GB-SLG]
+- date: "44"
+  note: "Vespasian’s legion conquers the south-west, the Isle of Wight and the hill forts of the Durotriges (43–47)."
+  owners:
+    roman-empire: [GB-HAM, GB-STH, GB-POR, GB-IOW, GB-WIL, GB-SWD, GB-DOR, GB-BMH, GB-POL, GB-SOM, GB-NSM, GB-BAS, GB-GLS, GB-SGC, GB-BST]
+- date: "47"
+  note: "Ostorius Scapula holds the province up to the line of the Fosse Way, from the Severn to the Humber."
+  owners:
+    roman-empire: [GB-NTT, GB-NGM, GB-LEC, GB-LCE, GB-RUT, GB-NTH, GB-LIN, GB-NEL, GB-NLN, GB-WAR, GB-COV]
+- date: "c. 57"
+  note: "About 57. The legions have moved forward to Viroconium (Wroxeter) and Isca (Exeter): the West Midlands, the Welsh border and the south-west peninsula are inside the province. Caratacus was captured in 51."
+  owners:
+    roman-empire: [GB-STS, GB-STE, GB-WLV, GB-WLL, GB-DUD, GB-SAW, GB-BIR, GB-SOL, GB-DBY, GB-DER, GB-SHR, GB-TFW, GB-HEF, GB-WOR, GB-DEV, GB-PLY, GB-TOB, GB-CON]
+- date: "71"
+  note: "Petillius Cerialis conquers the Brigantes, whose client queen Cartimandua had been driven out in 69; the north of England to the Tyne and the Solway is Roman by 74."
+  owners:
+    roman-empire: [GB-ERY, GB-KHL, GB-YOR, GB-NYK, GB-MDB, GB-RCC, GB-STT, GB-DAL, GB-LDS, GB-BRD, GB-WKF, GB-KIR, GB-CLD, GB-SHF, GB-ROT, GB-BNS, GB-DNC, GB-WGN, GB-BOL, GB-BUR, GB-RCH, GB-OLD, GB-MAN, GB-SLF, GB-TAM, GB-TRF, GB-SFT, GB-LIV, GB-KWL, GB-SHN, GB-WRT, GB-LAN, GB-BPL, GB-BBD, GB-CHE, GB-CHW, GB-HAL, GB-WRL, GB-SKP, GB-CMA, GB-NET, GB-NTY, GB-GAT, GB-STY, GB-SND, GB-DUR, GB-HPL]
+- date: "c. 75"
+  note: "About 75. Julius Frontinus conquers the Silures of south Wales."
+  owners:
+    roman-empire: [GB-CGN, GB-CMN, GB-PEM, GB-SWA, GB-NTL, GB-BGE, GB-VGL, GB-CRF, GB-RCT, GB-MTY, GB-CAY, GB-BGW, GB-TOF, GB-NWP, GB-MON]
+- date: "78"
+  note: "Agricola conquers the Ordovices and Anglesey; all of Wales is Roman."
+  owners:
+    roman-empire: [GB-GWN, GB-AGY, GB-CWY, GB-DEN, GB-FLN, GB-WRX, GB-POW]
+- date: "c. 80"
+  note: "About 80. Agricola advances into what is now Scotland and builds forts as far as the isthmus between the Forth and the Clyde."
+  owners:
+    roman-empire: [GB-NBL, GB-DGY, GB-EDH, GB-ELN, GB-MLN, GB-WLN, GB-SCB, GB-GLG, GB-RFW, GB-ERW, GB-IVC, GB-WDU, GB-EDU, GB-NLK, GB-SLK, GB-SAY, GB-EAY, GB-NAY, GB-FAL, GB-STG]
+- date: "c. 83"
+  note: "About 83. Agricola campaigns beyond the Forth and defeats the Caledonians at Mons Graupius; forts and the legionary fortress of Inchtuthil are built along the edge of the Highlands."
+  owners:
+    roman-empire: [GB-FIF, GB-PKN, GB-ANS, GB-DND, GB-CLK]
+- date: "c. 87"
+  note: "About 87. Troops are withdrawn from Britain for the Danube wars; Inchtuthil and the forts north of the Forth are given up."
+  owners:
+    "none": [GB-FIF, GB-PKN, GB-ANS, GB-DND, GB-CLK, GB-STG]
+- date: "c. 105"
+  note: "About 105. Rome falls back to the line of the Tyne and the Solway (the Stanegate), where Hadrian’s Wall is built from 122. The outpost forts north of the Wall, in what is now Northumberland, stay garrisoned into the 4th century."
+  owners:
+    "none": [GB-DGY, GB-EDH, GB-ELN, GB-MLN, GB-WLN, GB-SCB, GB-GLG, GB-RFW, GB-ERW, GB-IVC, GB-WDU, GB-EDU, GB-NLK, GB-SLK, GB-SAY, GB-EAY, GB-NAY, GB-FAL]
+- date: "142"
+  note: "Lollius Urbicus reconquers southern Scotland for Antoninus Pius, and the Antonine Wall is built between the Forth and the Clyde."
+  owners:
+    roman-empire: [GB-DGY, GB-EDH, GB-ELN, GB-MLN, GB-WLN, GB-SCB, GB-GLG, GB-RFW, GB-ERW, GB-IVC, GB-WDU, GB-EDU, GB-NLK, GB-SLK, GB-SAY, GB-EAY, GB-NAY, GB-FAL]
+- date: "c. 162"
+  note: "About 162. The Antonine Wall is given up and the frontier returns to Hadrian’s Wall. Septimius Severus’s campaigns in Caledonia (208–211) win no lasting hold."
+  owners:
+    "none": [GB-DGY, GB-EDH, GB-ELN, GB-MLN, GB-WLN, GB-SCB, GB-GLG, GB-RFW, GB-ERW, GB-IVC, GB-WDU, GB-EDU, GB-NLK, GB-SLK, GB-SAY, GB-EAY, GB-NAY, GB-FAL]
+
+# ---- The Gallic Empire and the Carausian revolt, 260–296
+- date: "260"
+  note: "Postumus, commander on the Rhine, is proclaimed emperor after the capture of Valerian: Gaul, Britain and Hispania form a separate Gallic Empire under its own emperors at Cologne and Trier."
+  owners:
+    gallic-empire: [ES-CA, FR-13, ES-SE, ES-H, ES-CO, ES-J, ES-MA, ES-GR, ES-AL, ES-A, ES-MU, ES-AB, ES-CU, ES-CR, ES-V, ES-GI, ES-B, ES-T, ES-CS, ES-L!, ES-HU!, ES-TO, ES-M, ES-Z, ES-LO, ES-NA~tudela, ES-TE, PT-08, PT-02, PT-07, PT-12, PT-15, PT-11, PT-14, ES-BA!, ES-BA~olivenza, ES-SO, ES-GU, ES-SG, ES-PM!, ES-PM~menorca, ES-VA, ES-P, ES-BU, ES-ZA, ES-NA!, ES-HU~jaca, ES-L~pallars, AD-02, AD-03, AD-04, AD-05, AD-06, AD-07, AD-08, PT-01, PT-18, PT-09, PT-06, PT-05, PT-10, ES-SA, ES-AV, ES-CC, ES-O, ES-S, ES-LE, ES-C, ES-LU, ES-PO, ES-OR, PT-16, PT-03, PT-13, PT-17, PT-04, ES-BI, ES-SS, ES-VI, FR-83, FR-84, FR-04, FR-26, FR-38, FR-73, FR-74, FR-07, FR-11, FR-66, FR-34, FR-30, FR-31, FR-81, FR-71, FR-21, FR-58, FR-25, FR-39, FR-70, FR-90, FR-67, FR-68, FR-52, FR-01, FR-69, FR-42, FR-57!, FR-57~metz, FR-54, FR-88, FR-55, FR-02, FR-60, FR-80, FR-51, FR-08, FR-59!, FR-59~flandre, FR-62!, FR-62~calais, FR-76, FR-27, FR-95, FR-75, FR-92, FR-93, FR-94, FR-77, FR-78, FR-91, FR-10, FR-89, FR-45, FR-28, FR-41, FR-37, FR-72, FR-61, FR-14, FR-49, FR-35, FR-44, FR-56, FR-22, FR-29, FR-50, FR-53, JEY+00?, GGY+00?, BE-WHT, BE-WNA, FR-32, FR-40, FR-64!, FR-64~bearn, FR-65, FR-09, FR-33, FR-47, FR-85, FR-79, FR-86, FR-17, FR-16, BE-VWV, BE-VOV, BE-VBR, BE-BRU, BE-WBR, BE-VAN, BE-VLI, BE-WLG!, BE-WLG~eupen, BE-WLX, LU-D, LU-G, LU-L, NL-ZE!, NL-ZE~vlaanderen, NL-NB, NL-LI, FR-63, FR-15, FR-43, FR-48, FR-12, FR-46, FR-19, FR-87, FR-23, FR-03, FR-18, FR-36, FR-24, FR-82, FR-05, FR-06, MCO+00?, NL-ZH, NL-UT, NL-GE, GB-KEN, GB-MDW, GB-BEX, GB-BRY, GB-GRE, GB-LEW, GB-ESX, GB-WSX, GB-BNH, GB-SRY, GB-CRY, GB-STN, GB-KTT, GB-MRT, GB-LBH, GB-SWK, GB-WND, GB-RIC, GB-CMD, GB-ISL, GB-HCK, GB-TWH, GB-WSM, GB-BEN, GB-EAL, GB-HRW, GB-HIL, GB-HNS, GB-HMF, GB-BNE, GB-ENF, GB-HRY, GB-ESS, GB-SOS, GB-THR, GB-HAV, GB-BDG, GB-RDB, GB-NWM, GB-WFT, GB-HRT, GB-BDF, GB-CBF, GB-LUT, GB-MIK, GB-BKM, GB-NFK, GB-SFK, GB-CAM, GB-PTE, GB-OXF, GB-WBK, GB-RDG, GB-WOK, GB-BRC, GB-WNM, GB-SLG, GB-HAM, GB-STH, GB-POR, GB-IOW, GB-WIL, GB-SWD, GB-DOR, GB-BMH, GB-POL, GB-SOM, GB-NSM, GB-BAS, GB-GLS, GB-SGC, GB-BST, GB-NTT, GB-NGM, GB-LEC, GB-LCE, GB-RUT, GB-NTH, GB-LIN, GB-NEL, GB-NLN, GB-WAR, GB-COV, GB-STS, GB-STE, GB-WLV, GB-WLL, GB-DUD, GB-SAW, GB-BIR, GB-SOL, GB-DBY, GB-DER, GB-SHR, GB-TFW, GB-HEF, GB-WOR, GB-DEV, GB-PLY, GB-TOB, GB-CON, GB-ERY, GB-KHL, GB-YOR, GB-NYK, GB-MDB, GB-RCC, GB-STT, GB-DAL, GB-LDS, GB-BRD, GB-WKF, GB-KIR, GB-CLD, GB-SHF, GB-ROT, GB-BNS, GB-DNC, GB-WGN, GB-BOL, GB-BUR, GB-RCH, GB-OLD, GB-MAN, GB-SLF, GB-TAM, GB-TRF, GB-SFT, GB-LIV, GB-KWL, GB-SHN, GB-WRT, GB-LAN, GB-BPL, GB-BBD, GB-CHE, GB-CHW, GB-HAL, GB-WRL, GB-SKP, GB-CMA, GB-NET, GB-NTY, GB-GAT, GB-STY, GB-SND, GB-DUR, GB-HPL, GB-CGN, GB-CMN, GB-PEM, GB-SWA, GB-NTL, GB-BGE, GB-VGL, GB-CRF, GB-RCT, GB-MTY, GB-CAY, GB-BGW, GB-TOF, GB-NWP, GB-MON, GB-GWN, GB-AGY, GB-CWY, GB-DEN, GB-FLN, GB-WRX, GB-POW, GB-NBL]
+- date: "269"
+  note: "After the death of Postumus, Hispania returns to the central emperor Claudius II, whose general Placidianus also takes Gallia Narbonensis east of the Rhône."
+  owners:
+    roman-empire: [ES-C, ES-LU, ES-PO, ES-OR, PT-16, PT-03, PT-13, ES-LE, ES-ZA, PT-17, PT-04, PT-01, PT-18, PT-09, PT-06, PT-05, PT-10, PT-14, PT-11, PT-12, PT-15, PT-07, PT-02, PT-08, ES-BA, ES-CC, ES-SA, ES-AV, ES-MU, ES-A, ES-AL, ES-AB, ES-CU, ES-CR, ES-TO, ES-M, ES-GU, ES-V, ES-SG, ES-VA, ES-P, ES-SE, ES-CA, ES-H, ES-CO, ES-J, ES-MA, ES-GR, ES-T, ES-B, ES-GI, ES-L!, ES-L~pallars, ES-HU!, ES-HU~jaca, ES-Z, ES-TE, ES-CS, ES-NA!, ES-NA~tudela, ES-LO, ES-BU, ES-SO, AD-02, AD-03, AD-04, AD-05, AD-06, AD-07, AD-08, ES-O, ES-S, ES-BI, ES-SS, ES-VI, ES-PM, FR-13, FR-83, FR-04, FR-06, MCO+00?, FR-05, FR-84, FR-26, FR-38, FR-73, FR-74]
+- date: "274"
+  note: "Aurelian defeats the last Gallic emperor, Tetricus, at Châlons; Gaul and Britain return to the empire."
+  owners:
+    roman-empire: [FR-07, FR-11, FR-66, FR-34, FR-30, FR-31, FR-81, FR-71, FR-21, FR-58, FR-25, FR-39, FR-70, FR-90, FR-67, FR-68, FR-52, FR-01, FR-69, FR-42, FR-57!, FR-57~metz, FR-54, FR-88, FR-55, FR-02, FR-60, FR-80, FR-51, FR-08, FR-59!, FR-59~flandre, FR-62!, FR-62~calais, FR-76, FR-27, FR-95, FR-75, FR-92, FR-93, FR-94, FR-77, FR-78, FR-91, FR-10, FR-89, FR-45, FR-28, FR-41, FR-37, FR-72, FR-61, FR-14, FR-49, FR-35, FR-44, FR-56, FR-22, FR-29, FR-50, FR-53, JEY+00?, GGY+00?, BE-WHT, BE-WNA, FR-32, FR-40, FR-64!, FR-64~bearn, FR-65, FR-09, FR-33, FR-47, FR-85, FR-79, FR-86, FR-17, FR-16, BE-VWV, BE-VOV, BE-VBR, BE-BRU, BE-WBR, BE-VAN, BE-VLI, BE-WLG!, BE-WLG~eupen, BE-WLX, LU-D, LU-G, LU-L, NL-ZE!, NL-ZE~vlaanderen, NL-NB, NL-LI, FR-63, FR-15, FR-43, FR-48, FR-12, FR-46, FR-19, FR-87, FR-23, FR-03, FR-18, FR-36, FR-24, FR-82, NL-ZH, NL-UT, NL-GE, GB-KEN, GB-MDW, GB-BEX, GB-BRY, GB-GRE, GB-LEW, GB-ESX, GB-WSX, GB-BNH, GB-SRY, GB-CRY, GB-STN, GB-KTT, GB-MRT, GB-LBH, GB-SWK, GB-WND, GB-RIC, GB-CMD, GB-ISL, GB-HCK, GB-TWH, GB-WSM, GB-BEN, GB-EAL, GB-HRW, GB-HIL, GB-HNS, GB-HMF, GB-BNE, GB-ENF, GB-HRY, GB-ESS, GB-SOS, GB-THR, GB-HAV, GB-BDG, GB-RDB, GB-NWM, GB-WFT, GB-HRT, GB-BDF, GB-CBF, GB-LUT, GB-MIK, GB-BKM, GB-NFK, GB-SFK, GB-CAM, GB-PTE, GB-OXF, GB-WBK, GB-RDG, GB-WOK, GB-BRC, GB-WNM, GB-SLG, GB-HAM, GB-STH, GB-POR, GB-IOW, GB-WIL, GB-SWD, GB-DOR, GB-BMH, GB-POL, GB-SOM, GB-NSM, GB-BAS, GB-GLS, GB-SGC, GB-BST, GB-NTT, GB-NGM, GB-LEC, GB-LCE, GB-RUT, GB-NTH, GB-LIN, GB-NEL, GB-NLN, GB-WAR, GB-COV, GB-STS, GB-STE, GB-WLV, GB-WLL, GB-DUD, GB-SAW, GB-BIR, GB-SOL, GB-DBY, GB-DER, GB-SHR, GB-TFW, GB-HEF, GB-WOR, GB-DEV, GB-PLY, GB-TOB, GB-CON, GB-ERY, GB-KHL, GB-YOR, GB-NYK, GB-MDB, GB-RCC, GB-STT, GB-DAL, GB-LDS, GB-BRD, GB-WKF, GB-KIR, GB-CLD, GB-SHF, GB-ROT, GB-BNS, GB-DNC, GB-WGN, GB-BOL, GB-BUR, GB-RCH, GB-OLD, GB-MAN, GB-SLF, GB-TAM, GB-TRF, GB-SFT, GB-LIV, GB-KWL, GB-SHN, GB-WRT, GB-LAN, GB-BPL, GB-BBD, GB-CHE, GB-CHW, GB-HAL, GB-WRL, GB-SKP, GB-CMA, GB-NET, GB-NTY, GB-GAT, GB-STY, GB-SND, GB-DUR, GB-HPL, GB-CGN, GB-CMN, GB-PEM, GB-SWA, GB-NTL, GB-BGE, GB-VGL, GB-CRF, GB-RCT, GB-MTY, GB-CAY, GB-BGW, GB-TOF, GB-NWP, GB-MON, GB-GWN, GB-AGY, GB-CWY, GB-DEN, GB-FLN, GB-WRX, GB-POW, GB-NBL]
+- date: "c. 286"
+  note: "About 286. Carausius, commander of the Channel fleet, makes himself emperor in Britain and holds Gesoriacum (Boulogne) on the coast of Gaul."
+  owners:
+    britannic-empire: [GB-KEN, GB-MDW, GB-BEX, GB-BRY, GB-GRE, GB-LEW, GB-ESX, GB-WSX, GB-BNH, GB-SRY, GB-CRY, GB-STN, GB-KTT, GB-MRT, GB-LBH, GB-SWK, GB-WND, GB-RIC, GB-CMD, GB-ISL, GB-HCK, GB-TWH, GB-WSM, GB-BEN, GB-EAL, GB-HRW, GB-HIL, GB-HNS, GB-HMF, GB-BNE, GB-ENF, GB-HRY, GB-ESS, GB-SOS, GB-THR, GB-HAV, GB-BDG, GB-RDB, GB-NWM, GB-WFT, GB-HRT, GB-BDF, GB-CBF, GB-LUT, GB-MIK, GB-BKM, GB-NFK, GB-SFK, GB-CAM, GB-PTE, GB-OXF, GB-WBK, GB-RDG, GB-WOK, GB-BRC, GB-WNM, GB-SLG, GB-HAM, GB-STH, GB-POR, GB-IOW, GB-WIL, GB-SWD, GB-DOR, GB-BMH, GB-POL, GB-SOM, GB-NSM, GB-BAS, GB-GLS, GB-SGC, GB-BST, GB-NTT, GB-NGM, GB-LEC, GB-LCE, GB-RUT, GB-NTH, GB-LIN, GB-NEL, GB-NLN, GB-WAR, GB-COV, GB-STS, GB-STE, GB-WLV, GB-WLL, GB-DUD, GB-SAW, GB-BIR, GB-SOL, GB-DBY, GB-DER, GB-SHR, GB-TFW, GB-HEF, GB-WOR, GB-DEV, GB-PLY, GB-TOB, GB-CON, GB-ERY, GB-KHL, GB-YOR, GB-NYK, GB-MDB, GB-RCC, GB-STT, GB-DAL, GB-LDS, GB-BRD, GB-WKF, GB-KIR, GB-CLD, GB-SHF, GB-ROT, GB-BNS, GB-DNC, GB-WGN, GB-BOL, GB-BUR, GB-RCH, GB-OLD, GB-MAN, GB-SLF, GB-TAM, GB-TRF, GB-SFT, GB-LIV, GB-KWL, GB-SHN, GB-WRT, GB-LAN, GB-BPL, GB-BBD, GB-CHE, GB-CHW, GB-HAL, GB-WRL, GB-SKP, GB-CMA, GB-NET, GB-NTY, GB-GAT, GB-STY, GB-SND, GB-DUR, GB-HPL, GB-CGN, GB-CMN, GB-PEM, GB-SWA, GB-NTL, GB-BGE, GB-VGL, GB-CRF, GB-RCT, GB-MTY, GB-CAY, GB-BGW, GB-TOF, GB-NWP, GB-MON, GB-GWN, GB-AGY, GB-CWY, GB-DEN, GB-FLN, GB-WRX, GB-POW, GB-NBL, FR-62]
+- date: "293"
+  note: "Constantius Chlorus takes Boulogne; Carausius is murdered by his finance minister Allectus, who rules Britain."
+  owners:
+    roman-empire: [FR-62]
+- date: "296"
+  note: "Constantius’s praetorian prefect Asclepiodotus defeats and kills Allectus; Britain returns to the empire."
+  owners:
+    roman-empire: [GB-KEN, GB-MDW, GB-BEX, GB-BRY, GB-GRE, GB-LEW, GB-ESX, GB-WSX, GB-BNH, GB-SRY, GB-CRY, GB-STN, GB-KTT, GB-MRT, GB-LBH, GB-SWK, GB-WND, GB-RIC, GB-CMD, GB-ISL, GB-HCK, GB-TWH, GB-WSM, GB-BEN, GB-EAL, GB-HRW, GB-HIL, GB-HNS, GB-HMF, GB-BNE, GB-ENF, GB-HRY, GB-ESS, GB-SOS, GB-THR, GB-HAV, GB-BDG, GB-RDB, GB-NWM, GB-WFT, GB-HRT, GB-BDF, GB-CBF, GB-LUT, GB-MIK, GB-BKM, GB-NFK, GB-SFK, GB-CAM, GB-PTE, GB-OXF, GB-WBK, GB-RDG, GB-WOK, GB-BRC, GB-WNM, GB-SLG, GB-HAM, GB-STH, GB-POR, GB-IOW, GB-WIL, GB-SWD, GB-DOR, GB-BMH, GB-POL, GB-SOM, GB-NSM, GB-BAS, GB-GLS, GB-SGC, GB-BST, GB-NTT, GB-NGM, GB-LEC, GB-LCE, GB-RUT, GB-NTH, GB-LIN, GB-NEL, GB-NLN, GB-WAR, GB-COV, GB-STS, GB-STE, GB-WLV, GB-WLL, GB-DUD, GB-SAW, GB-BIR, GB-SOL, GB-DBY, GB-DER, GB-SHR, GB-TFW, GB-HEF, GB-WOR, GB-DEV, GB-PLY, GB-TOB, GB-CON, GB-ERY, GB-KHL, GB-YOR, GB-NYK, GB-MDB, GB-RCC, GB-STT, GB-DAL, GB-LDS, GB-BRD, GB-WKF, GB-KIR, GB-CLD, GB-SHF, GB-ROT, GB-BNS, GB-DNC, GB-WGN, GB-BOL, GB-BUR, GB-RCH, GB-OLD, GB-MAN, GB-SLF, GB-TAM, GB-TRF, GB-SFT, GB-LIV, GB-KWL, GB-SHN, GB-WRT, GB-LAN, GB-BPL, GB-BBD, GB-CHE, GB-CHW, GB-HAL, GB-WRL, GB-SKP, GB-CMA, GB-NET, GB-NTY, GB-GAT, GB-STY, GB-SND, GB-DUR, GB-HPL, GB-CGN, GB-CMN, GB-PEM, GB-SWA, GB-NTL, GB-BGE, GB-VGL, GB-CRF, GB-RCT, GB-MTY, GB-CAY, GB-BGW, GB-TOF, GB-NWP, GB-MON, GB-GWN, GB-AGY, GB-CWY, GB-DEN, GB-FLN, GB-WRX, GB-POW, GB-NBL]
+
+# ---- The end of Roman rule in the west, 395–480
+- date: "395-01-17"
+  note: "Theodosius I dies and the empire is divided between his sons; Honorius rules the West, with Britain, Gaul and Hispania, from Milan and later Ravenna."
+  owners:
+    western-roman-empire: [ES-CA, FR-13, ES-SE, ES-H, ES-CO, ES-J, ES-MA, ES-GR, ES-AL, ES-A, ES-MU, ES-AB, ES-CU, ES-CR, ES-V, ES-GI, ES-B, ES-T, ES-CS, ES-L!, ES-HU!, ES-TO, ES-M, ES-Z, ES-LO, ES-NA~tudela, ES-TE, PT-08, PT-02, PT-07, PT-12, PT-15, PT-11, PT-14, ES-BA!, ES-BA~olivenza, ES-SO, ES-GU, ES-SG, ES-PM!, ES-PM~menorca, ES-VA, ES-P, ES-BU, ES-ZA, ES-NA!, ES-HU~jaca, ES-L~pallars, AD-02, AD-03, AD-04, AD-05, AD-06, AD-07, AD-08, PT-01, PT-18, PT-09, PT-06, PT-05, PT-10, ES-SA, ES-AV, ES-CC, ES-O, ES-S, ES-LE, ES-C, ES-LU, ES-PO, ES-OR, PT-16, PT-03, PT-13, PT-17, PT-04, ES-BI, ES-SS, ES-VI, FR-83, FR-84, FR-04, FR-26, FR-38, FR-73, FR-74, FR-07, FR-11, FR-66, FR-34, FR-30, FR-31, FR-81, FR-71, FR-21, FR-58, FR-25, FR-39, FR-70, FR-90, FR-67, FR-68, FR-52, FR-01, FR-69, FR-42, FR-57!, FR-57~metz, FR-54, FR-88, FR-55, FR-02, FR-60, FR-80, FR-51, FR-08, FR-59!, FR-59~flandre, FR-62!, FR-62~calais, FR-76, FR-27, FR-95, FR-75, FR-92, FR-93, FR-94, FR-77, FR-78, FR-91, FR-10, FR-89, FR-45, FR-28, FR-41, FR-37, FR-72, FR-61, FR-14, FR-49, FR-35, FR-44, FR-56, FR-22, FR-29, FR-50, FR-53, JEY+00?, GGY+00?, BE-WHT, BE-WNA, FR-32, FR-40, FR-64!, FR-64~bearn, FR-65, FR-09, FR-33, FR-47, FR-85, FR-79, FR-86, FR-17, FR-16, BE-VWV, BE-VOV, BE-VBR, BE-BRU, BE-WBR, BE-VAN, BE-VLI, BE-WLG!, BE-WLG~eupen, BE-WLX, LU-D, LU-G, LU-L, NL-ZE!, NL-ZE~vlaanderen, NL-NB, NL-LI, FR-63, FR-15, FR-43, FR-48, FR-12, FR-46, FR-19, FR-87, FR-23, FR-03, FR-18, FR-36, FR-24, FR-82, FR-05, FR-06, MCO+00?, NL-ZH, NL-UT, NL-GE, ES-CE, ES-ML, GB-KEN, GB-MDW, GB-BEX, GB-BRY, GB-GRE, GB-LEW, GB-ESX, GB-WSX, GB-BNH, GB-SRY, GB-CRY, GB-STN, GB-KTT, GB-MRT, GB-LBH, GB-SWK, GB-WND, GB-RIC, GB-CMD, GB-ISL, GB-HCK, GB-TWH, GB-WSM, GB-BEN, GB-EAL, GB-HRW, GB-HIL, GB-HNS, GB-HMF, GB-BNE, GB-ENF, GB-HRY, GB-ESS, GB-SOS, GB-THR, GB-HAV, GB-BDG, GB-RDB, GB-NWM, GB-WFT, GB-HRT, GB-BDF, GB-CBF, GB-LUT, GB-MIK, GB-BKM, GB-NFK, GB-SFK, GB-CAM, GB-PTE, GB-OXF, GB-WBK, GB-RDG, GB-WOK, GB-BRC, GB-WNM, GB-SLG, GB-HAM, GB-STH, GB-POR, GB-IOW, GB-WIL, GB-SWD, GB-DOR, GB-BMH, GB-POL, GB-SOM, GB-NSM, GB-BAS, GB-GLS, GB-SGC, GB-BST, GB-NTT, GB-NGM, GB-LEC, GB-LCE, GB-RUT, GB-NTH, GB-LIN, GB-NEL, GB-NLN, GB-WAR, GB-COV, GB-STS, GB-STE, GB-WLV, GB-WLL, GB-DUD, GB-SAW, GB-BIR, GB-SOL, GB-DBY, GB-DER, GB-SHR, GB-TFW, GB-HEF, GB-WOR, GB-DEV, GB-PLY, GB-TOB, GB-CON, GB-ERY, GB-KHL, GB-YOR, GB-NYK, GB-MDB, GB-RCC, GB-STT, GB-DAL, GB-LDS, GB-BRD, GB-WKF, GB-KIR, GB-CLD, GB-SHF, GB-ROT, GB-BNS, GB-DNC, GB-WGN, GB-BOL, GB-BUR, GB-RCH, GB-OLD, GB-MAN, GB-SLF, GB-TAM, GB-TRF, GB-SFT, GB-LIV, GB-KWL, GB-SHN, GB-WRT, GB-LAN, GB-BPL, GB-BBD, GB-CHE, GB-CHW, GB-HAL, GB-WRL, GB-SKP, GB-CMA, GB-NET, GB-NTY, GB-GAT, GB-STY, GB-SND, GB-DUR, GB-HPL, GB-CGN, GB-CMN, GB-PEM, GB-SWA, GB-NTL, GB-BGE, GB-VGL, GB-CRF, GB-RCT, GB-MTY, GB-CAY, GB-BGW, GB-TOF, GB-NWP, GB-MON, GB-GWN, GB-AGY, GB-CWY, GB-DEN, GB-FLN, GB-WRX, GB-POW, GB-NBL]
+- date: "c. 407"
+  note: "About 407. After the Vandals, Alans and Suebi cross the Rhine (31 December 406) and the usurper Constantine III takes the troops of Britain into Gaul, Roman rule on the lower Rhine and in the north of the Low Countries ends. The Salian Franks, settled in Toxandria since 358, and other Frankish groups move in."
+  owners:
+    "none": [NL-ZH, NL-UT, NL-GE, NL-ZE, NL-NB, BE-VAN]
+- date: "c. 410"
+  note: "About 410. Roman rule in Britain ends: the Britons expel Constantine III’s officials (409), and Honorius tells the cities of Britain to see to their own defence. The many local rulers who follow are not drawn until kingdoms are known."
+  owners:
+    "none": [GB-KEN, GB-MDW, GB-BEX, GB-BRY, GB-GRE, GB-LEW, GB-ESX, GB-WSX, GB-BNH, GB-SRY, GB-CRY, GB-STN, GB-KTT, GB-MRT, GB-LBH, GB-SWK, GB-WND, GB-RIC, GB-CMD, GB-ISL, GB-HCK, GB-TWH, GB-WSM, GB-BEN, GB-EAL, GB-HRW, GB-HIL, GB-HNS, GB-HMF, GB-BNE, GB-ENF, GB-HRY, GB-ESS, GB-SOS, GB-THR, GB-HAV, GB-BDG, GB-RDB, GB-NWM, GB-WFT, GB-HRT, GB-BDF, GB-CBF, GB-LUT, GB-MIK, GB-BKM, GB-NFK, GB-SFK, GB-CAM, GB-PTE, GB-OXF, GB-WBK, GB-RDG, GB-WOK, GB-BRC, GB-WNM, GB-SLG, GB-HAM, GB-STH, GB-POR, GB-IOW, GB-WIL, GB-SWD, GB-DOR, GB-BMH, GB-POL, GB-SOM, GB-NSM, GB-BAS, GB-GLS, GB-SGC, GB-BST, GB-NTT, GB-NGM, GB-LEC, GB-LCE, GB-RUT, GB-NTH, GB-LIN, GB-NEL, GB-NLN, GB-WAR, GB-COV, GB-STS, GB-STE, GB-WLV, GB-WLL, GB-DUD, GB-SAW, GB-BIR, GB-SOL, GB-DBY, GB-DER, GB-SHR, GB-TFW, GB-HEF, GB-WOR, GB-DEV, GB-PLY, GB-TOB, GB-CON, GB-ERY, GB-KHL, GB-YOR, GB-NYK, GB-MDB, GB-RCC, GB-STT, GB-DAL, GB-LDS, GB-BRD, GB-WKF, GB-KIR, GB-CLD, GB-SHF, GB-ROT, GB-BNS, GB-DNC, GB-WGN, GB-BOL, GB-BUR, GB-RCH, GB-OLD, GB-MAN, GB-SLF, GB-TAM, GB-TRF, GB-SFT, GB-LIV, GB-KWL, GB-SHN, GB-WRT, GB-LAN, GB-BPL, GB-BBD, GB-CHE, GB-CHW, GB-HAL, GB-WRL, GB-SKP, GB-CMA, GB-NET, GB-NTY, GB-GAT, GB-STY, GB-SND, GB-DUR, GB-HPL, GB-CGN, GB-CMN, GB-PEM, GB-SWA, GB-NTL, GB-BGE, GB-VGL, GB-CRF, GB-RCT, GB-MTY, GB-CAY, GB-BGW, GB-TOF, GB-NWP, GB-MON, GB-GWN, GB-AGY, GB-CWY, GB-DEN, GB-FLN, GB-WRX, GB-POW, GB-NBL]
+- date: "411"
+  note: "The Vandals, Alans and Suebi, in Hispania since 409, share out its provinces by lot: the Suebi and the Hasding Vandals take Gallaecia, the Alans Lusitania and Carthaginiensis, and the Siling Vandals Baetica. Tarraconensis and the Balearics stay Roman. The Basques, the Cantabri and the Astures of the north coast are left to themselves."
+  owners:
+    suebi: [ES-C, ES-LU, ES-PO, ES-OR, PT-16, PT-03, PT-13]
+    vandals: [ES-LE, ES-ZA, PT-17, PT-04, ES-SE, ES-CA, ES-H, ES-CO, ES-J, ES-MA, ES-GR]
+    alan-kingdom: [PT-01, PT-18, PT-09, PT-06, PT-05, PT-10, PT-14, PT-11, PT-12, PT-15, PT-07, PT-02, PT-08, ES-BA, ES-CC, ES-SA, ES-AV, ES-MU, ES-A, ES-AL, ES-AB, ES-CU, ES-CR, ES-TO, ES-M, ES-GU, ES-V, ES-SG, ES-VA, ES-P]
+    "none": [ES-O, ES-S, ES-BI, ES-SS, ES-VI]
+- date: "418"
+  note: "Fighting for Rome, the Visigoths under Wallia destroy the Siling Vandals and break the Alans (416–418). Constantius settles them as federates in Aquitaine, with Toulouse: the Visigothic kingdom of Toulouse begins. Lusitania, Carthaginiensis and Baetica return to the empire."
+  owners:
+    visigothic-kingdom: [FR-31, FR-33, FR-17, FR-16, FR-86, FR-47, FR-24, FR-79, FR-85, FR-82]
+    western-roman-empire: [PT-01, PT-18, PT-09, PT-06, PT-05, PT-10, PT-14, PT-11, PT-12, PT-15, PT-07, PT-02, PT-08, ES-BA, ES-CC, ES-SA, ES-AV, ES-MU, ES-A, ES-AL, ES-AB, ES-CU, ES-CR, ES-TO, ES-M, ES-GU, ES-V, ES-SG, ES-VA, ES-P, ES-SE, ES-CA, ES-H, ES-CO, ES-J, ES-MA, ES-GR]
+- date: "420"
+  note: "The Hasding Vandals, who had absorbed the remnant of the Silings and Alans, leave Gallaecia to the Suebi and move to Baetica."
+  owners:
+    suebi: [ES-LE, ES-ZA, PT-17, PT-04]
+    vandals: [ES-SE, ES-CA, ES-H, ES-CO, ES-J, ES-MA, ES-GR]
+- date: "429-05"
+  note: "May 429. Gaiseric leads the Vandals and Alans from Iulia Traducta across the strait to Africa. Baetica returns to Roman rule; on the African shore Rome loses Septem (Ceuta), held by the Vandals, and Rusaddir (Melilla)."
+  owners:
+    western-roman-empire: [ES-SE, ES-CA, ES-H, ES-CO, ES-J, ES-MA, ES-GR]
+    vandals: [ES-CE]
+    "none": [ES-ML]
+- date: "439"
+  note: "Rechila, king of the Suebi, takes Emerita Augusta (Mérida), the capital of Lusitania."
+  owners:
+    suebi: [PT-01, PT-18, PT-09, PT-06, PT-05, PT-10, PT-14, PT-11, PT-12, PT-15, PT-07, PT-02, PT-08, ES-BA, ES-CC, ES-SA, ES-AV]
+- date: "441"
+  note: "Rechila takes Hispalis (Seville); the Suebi hold Baetica and Carthaginiensis as well."
+  owners:
+    suebi: [ES-SE, ES-CA, ES-H, ES-CO, ES-J, ES-MA, ES-GR, ES-MU, ES-A, ES-AL, ES-AB, ES-CU, ES-CR, ES-TO, ES-M, ES-GU, ES-V, ES-SG, ES-VA, ES-P]
+- date: "443"
+  note: "Aetius settles the Burgundians, whose kingdom on the Rhine the Huns destroyed in 436, in Sapaudia (Savoy and the land around Lake Geneva)."
+  owners:
+    burgundians: [FR-73, FR-74]
+- date: "c. 450"
+  note: "About 450. The Salian Franks under Chlodio have taken Tournai and Cambrai and reached the Somme; Roman rule ends in Flanders and Brabant. The Franks are not yet drawn as a kingdom."
+  owners:
+    "none": [BE-VWV, BE-VOV, BE-WHT, BE-VBR, BE-BRU, BE-WBR, BE-VLI, NL-LI, FR-59, FR-62]
+- date: "c. 450"
+  note: "About 450. Ceretic, probably the Coroticus to whom St Patrick wrote a letter, is king of the Britons of Alt Clut (Dumbarton Rock) on the Clyde: the kingdom later called Strathclyde."
+  owners:
+    strathclyde: [GB-GLG, GB-RFW, GB-ERW, GB-IVC, GB-WDU, GB-EDU, GB-NLK, GB-SLK, GB-SAY, GB-EAY, GB-NAY]
+- date: "c. 455"
+  note: "About 455. The Vandals of Africa take the Balearic Islands."
+  owners:
+    vandals: [ES-PM]
+- date: "456-10-05"
+  note: "Theodoric II of the Visigoths, sent by the emperor Avitus, defeats the Suebi at the river Órbigo; their king Rechiar is caught and killed. The Suebi, split between rival kings, keep only Gallaecia; the rest of Hispania returns to the empire."
+  owners:
+    western-roman-empire: [PT-01, PT-18, PT-09, PT-06, PT-05, PT-10, PT-14, PT-11, PT-12, PT-15, PT-07, PT-02, PT-08, ES-BA, ES-CC, ES-SA, ES-AV, ES-SE, ES-CA, ES-H, ES-CO, ES-J, ES-MA, ES-GR, ES-MU, ES-A, ES-AL, ES-AB, ES-CU, ES-CR, ES-TO, ES-M, ES-GU, ES-V, ES-SG, ES-VA, ES-P]
+- date: "c. 459"
+  note: "About 459. The Rhineland Franks take Cologne, and the Alemanni settle in Alsace; Roman rule on the middle Meuse, the Moselle and the upper Rhine ends."
+  owners:
+    "none": [BE-WNA, BE-WLG, BE-WLX, LU-D, LU-G, LU-L, FR-67, FR-68]
+- date: "461"
+  note: "After the murder of the emperor Majorian, Aegidius, commander in northern Gaul, refuses to recognise his successor: the land between the Somme and the Loire becomes a separate Roman realm, the Domain of Soissons, ruled after him by his son Syagrius. Armorica goes its own way. The Burgundians take Lyon and the middle Rhône as the empire’s federates."
+  owners:
+    domain-of-soissons: [FR-02, FR-60, FR-80, FR-95, FR-75, FR-92, FR-93, FR-94, FR-77, FR-78, FR-91, FR-51, FR-08, FR-55, FR-10, FR-89, FR-45, FR-28, FR-27, FR-76, FR-41, FR-72, FR-49, FR-14, FR-61]
+    "none": [FR-35, FR-44, FR-56, FR-22, FR-29, FR-50, FR-53, JEY+00?, GGY+00?]
+    burgundians: [FR-69, FR-01, FR-38, FR-26, FR-07, FR-42]
+- date: "462"
+  note: "Count Agrippinus hands Narbonne to the Visigoths, who take Septimania."
+  owners:
+    visigothic-kingdom: [FR-11, FR-66, FR-34, FR-30]
+- date: "c. 466"
+  note: "About 466. Euric, king from 466, breaks with Rome and takes Novempopulania, between the Garonne and the Pyrenees."
+  owners:
+    visigothic-kingdom: [FR-32, FR-40, FR-64, FR-65, FR-09]
+- date: "c. 469"
+  note: "About 469. The Suebi take Conimbriga (Coimbra) and Olisipo (Lisbon) and hold Lusitania north of the Tagus; the Visigoths hold Mérida and the south of Lusitania."
+  owners:
+    suebi: [PT-01, PT-18, PT-09, PT-06, PT-05]
+    visigothic-kingdom: [PT-10, PT-14, PT-11, PT-12, PT-15, PT-07, PT-02, PT-08, ES-BA, ES-CC, ES-SA, ES-AV]
+- date: "c. 470"
+  note: "About 470. The Burgundians under Gundioc and Chilperic I take the land of the Aedui, the Sequani and the Lingones, from Autun and Besançon to Langres."
+  owners:
+    burgundians: [FR-71, FR-21, FR-39, FR-25, FR-70, FR-90, FR-52, FR-58]
+- date: "c. 471"
+  note: "About 471. Euric defeats the Britons of Riothamus near Déols (469–470) and takes Berry, Limousin, Quercy, Rouergue and Tours."
+  owners:
+    visigothic-kingdom: [FR-18, FR-36, FR-87, FR-23, FR-19, FR-46, FR-12, FR-81, FR-48, FR-37]
+- date: "c. 473"
+  note: "About 473. Euric’s armies take Pamplona and Zaragoza (472) and the cities of the Mediterranean coast (473); the Visigoths hold Tarraconensis, Carthaginiensis and Baetica."
+  owners:
+    visigothic-kingdom: [ES-T, ES-B, ES-GI, ES-L!, ES-L~pallars, ES-HU!, ES-HU~jaca, ES-Z, ES-TE, ES-CS, ES-NA!, ES-NA~tudela, ES-LO, ES-BU, ES-SO, AD-02, AD-03, AD-04, AD-05, AD-06, AD-07, AD-08, ES-MU, ES-A, ES-AL, ES-AB, ES-CU, ES-CR, ES-TO, ES-M, ES-GU, ES-V, ES-SG, ES-VA, ES-P, ES-SE, ES-CA, ES-H, ES-CO, ES-J, ES-MA, ES-GR]
+- date: "475"
+  note: "The emperor Julius Nepos cedes the Auvergne to Euric for the return of Provence; Clermont, defended for years by Ecdicius and the bishop Sidonius Apollinaris, passes to the Visigoths."
+  owners:
+    visigothic-kingdom: [FR-63, FR-15, FR-43, FR-03]
+- date: "c. 476"
+  note: "About 476, as the empire ends in Italy, Euric takes Arles and Marseille: Provence south of the Durance is Visigothic, confirmed by Odoacer in 477. The Burgundians hold the land north of the Durance. Lorraine, between the Frankish, Alemannic and Burgundian lands, has no ruler the sources name."
+  owners:
+    visigothic-kingdom: [FR-13, FR-83, FR-04, FR-06, MCO+00?]
+    burgundians: [FR-84, FR-05]
+    "none": [FR-57!, FR-57~metz, FR-54, FR-88]
+
+# ---- Clovis and the successor kingdoms, 481–710
+- date: "481"
+  note: "Clovis succeeds his father Childeric as king of the Salian Franks of Tournai, the start of the Frankish kingdom drawn here. Other Frankish kings rule at Cambrai and Cologne."
+  owners:
+    frankish-kingdom: [BE-VWV, BE-VOV, BE-WHT]
+- date: "486"
+  note: "Clovis defeats Syagrius at Soissons and takes the Domain of Soissons; Syagrius flees to the Visigoths, who hand him over."
+  owners:
+    frankish-kingdom: [FR-02, FR-60, FR-80, FR-95, FR-75, FR-92, FR-93, FR-94, FR-77, FR-78, FR-91, FR-51, FR-08, FR-55, FR-10, FR-89, FR-45, FR-28, FR-27, FR-76, FR-41, FR-72, FR-49, FR-14, FR-61]
+- date: "c. 496"
+  note: "About 496 (or 506). Clovis defeats the Alemanni at Tolbiac and takes Alsace."
+  owners:
+    frankish-kingdom: [FR-67, FR-68]
+- date: "c. 500"
+  note: "About 500. The peoples of Armorica come to terms with Clovis: Rennes, Nantes, Vannes and the Cotentin are under the Franks. British settlers hold the far west of the peninsula, not yet in kingdoms the sources name."
+  owners:
+    frankish-kingdom: [FR-35, FR-44, FR-56, FR-50, FR-53, JEY+00?, GGY+00?]
+- date: "c. 500"
+  note: "By about 500 the Britons of the west have kings of their own, though the sources are late and thin: Gildas, writing in about 540, names the kings of Dumnonia, Dyfed and Gwynedd. Drawn here are the Welsh kingdoms (with Powys reaching into the Severn valley and the Cheshire plain), Dumnonia in the south-west, and a group of British kingdoms in the north and the west Midlands: Rheged around the Solway, Elmet in the Pennines, the Gododdin of Lothian and the kingdoms of the lower Severn (Gloucester, Cirencester and Bath). Their borders are guesses. The Anglo-Saxon settlers of the east and south have chiefs but no kingdoms that the sources date reliably before about 550."
+  owners:
+    wales: [GB-GWN, GB-AGY, GB-CWY, GB-DEN, GB-FLN, GB-WRX, GB-POW, GB-CGN, GB-CMN, GB-PEM, GB-SWA, GB-NTL, GB-BGE, GB-VGL, GB-CRF, GB-RCT, GB-MTY, GB-CAY, GB-BGW, GB-TOF, GB-NWP, GB-MON, GB-SHR, GB-TFW, GB-HEF, GB-CHE, GB-CHW, GB-HAL, GB-WRL, GB-SKP]
+    dumnonia: [GB-CON, GB-DEV, GB-PLY, GB-TOB, GB-SOM, GB-NSM, GB-DOR, GB-BMH, GB-POL]
+    british-kingdoms: [GB-CMA, GB-DGY, GB-LAN, GB-BPL, GB-BBD, GB-LDS, GB-BRD, GB-WKF, GB-KIR, GB-CLD, GB-SHF, GB-ROT, GB-BNS, GB-DNC, GB-EDH, GB-ELN, GB-MLN, GB-WLN, GB-SCB, GB-FAL, GB-STG, GB-CLK, GB-GLS, GB-SGC, GB-BST, GB-BAS]
+- date: "c. 500"
+  note: "About 500. Gaelic kings of Dál Riata, from Antrim in Ireland, rule Argyll; the date and the story of Fergus Mór, its first king, are traditional."
+  owners:
+    scotland: [GB-AGB]
+- date: "507"
+  note: "Clovis defeats and kills Alaric II at Vouillé near Poitiers; in 507–508 the Franks take Aquitaine and Toulouse. The Visigoths keep Septimania, and the kingdom’s centre moves to Hispania."
+  owners:
+    frankish-kingdom: [FR-86, FR-79, FR-85, FR-17, FR-16, FR-87, FR-23, FR-19, FR-24, FR-33, FR-47, FR-46, FR-12, FR-81, FR-31, FR-82, FR-15, FR-63, FR-43, FR-48, FR-03, FR-18, FR-36, FR-32, FR-40, FR-64, FR-65, FR-09, FR-37]
+- date: "508"
+  note: "Theodoric’s Ostrogoths, coming to the aid of the Visigoths, take Provence; Arles holds out against the Franks and Burgundians."
+  owners:
+    ostrogoths: [FR-13, FR-83, FR-04, FR-06, MCO+00?]
+- date: "c. 509"
+  note: "About 509. Clovis has the Frankish kings of Cologne and Cambrai killed and takes their lands; the Franks hold the Low Countries south of the Rhine delta and Lorraine."
+  owners:
+    frankish-kingdom: [FR-59, FR-62, BE-VBR, BE-BRU, BE-WBR, BE-VAN, BE-VLI, BE-WNA, BE-WLG, BE-WLX, LU-D, LU-G, LU-L, NL-NB, NL-LI, FR-57, FR-54, FR-88]
+- date: "523"
+  note: "After the Franks capture the Burgundian king Sigismund, the Ostrogoths take the Burgundian lands between the Durance and the Isère."
+  owners:
+    ostrogoths: [FR-84, FR-26, FR-05]
+- date: "534"
+  note: "The sons of Clovis conquer the kingdom of the Burgundians (532–534)."
+  owners:
+    frankish-kingdom: [FR-38, FR-73, FR-74, FR-07, FR-71, FR-21, FR-58, FR-25, FR-39, FR-70, FR-90, FR-52, FR-01, FR-69, FR-42]
+- date: "534"
+  note: "Belisarius destroys the Vandal kingdom; the Balearic Islands and Septem (Ceuta) pass to the East Roman (Byzantine) Empire."
+  owners:
+    byzantium: [ES-PM, ES-CE]
+- date: "537"
+  note: "The Ostrogothic king Witiges, at war with Justinian, cedes Provence to the Franks (536–537)."
+  owners:
+    frankish-kingdom: [FR-13, FR-83, FR-04, FR-06, MCO+00?, FR-84, FR-26, FR-05]
+- date: "547"
+  note: "Ida founds the Anglian kingdom of Bernicia at Bamburgh (the traditional date in the Anglo-Saxon Chronicle)."
+  owners:
+    bernicia: [GB-NBL, GB-NET, GB-NTY, GB-GAT, GB-STY, GB-SND, GB-DUR, GB-HPL]
+- date: "552"
+  note: "Justinian’s forces, called in by the rebel Athanagild against King Agila, take the south-east coast of Hispania: Byzantine Spania, from Cartagena to Cádiz."
+  owners:
+    byzantium: [ES-MU, ES-A, ES-AL, ES-MA, ES-CA]
+- date: "c. 555"
+  note: "About 555. Bridei son of Maelchon, whom St Columba visited near Inverness, is king of the Picts; the king of Orkney is his client. Pictland is drawn from his reign."
+  owners:
+    picts: [GB-HLD, GB-MRY, GB-ABD, GB-ABE, GB-FIF, GB-PKN, GB-ANS, GB-DND, GB-ORK, GB-ZET, GB-ELS]
+- date: "c. 555"
+  note: "About 555. Breton kingdoms are known in western Armorica: Domnonée in the north and Cornouaille in the south-west, ruled by kings such as Conomor (died about 560)."
+  owners:
+    breton-kingdoms: [FR-22, FR-29]
+- date: "c. 560"
+  note: "About 560. Ireland is divided among many small kingdoms (túatha) under provincial over-kings: the Uí Néill, the Connachta, the Eóganachta of Munster, the Laigin and the Ulaid. They are drawn together as the Irish kingdoms, as from 800, from the time the annals become contemporary records."
+  owners:
+    irish-lordships: [IE-CE, IE-CN, IE-CO, IE-CW, IE-D, IE-DL, IE-G, IE-KE, IE-KK, IE-KY, IE-LD, IE-LH, IE-LK, IE-LM, IE-LS, IE-MH, IE-MN, IE-MO, IE-OY, IE-RN, IE-SO, IE-TA, IE-WD, IE-WH, IE-WW, IE-WX, IRL-5568, IRL-5569, IRL-5570, IRL-5571, IRL-5572, IRL-5573, IRL-5574, IRL-5576, GB-ANT, GB-ARD, GB-ARM, GB-BFS, GB-BLA, GB-BLY, GB-BNB, GB-CGV, GB-CKF, GB-CKT, GB-CLR, GB-CSR, GB-DGN, GB-DOW, GB-DRY, GB-FER, GB-LMV, GB-LRN, GB-LSB, GB-MFT, GB-MYL, GB-NDN, GB-NTA, GB-NYM, GB-OMH, GB-STB]
+- date: "c. 560"
+  note: "About 560. Ælle is king of Deira, between the Humber and the Tees."
+  owners:
+    deira: [GB-ERY, GB-KHL, GB-YOR, GB-NYK, GB-MDB, GB-RCC, GB-STT, GB-DAL]
+- date: "571"
+  note: "Leovigild takes Asidona (Medina Sidonia) from the Byzantines; he takes Córdoba, independent since 550, in 572."
+  owners:
+    visigothic-kingdom: [ES-CA]
+- date: "574"
+  note: "Leovigild conquers Cantabria and takes Amaya."
+  owners:
+    visigothic-kingdom: [ES-S]
+- date: "c. 575"
+  note: "By about 575 the first Anglo-Saxon kingdoms are known from Bede and the Anglo-Saxon Chronicle: Kent under Eormenric and his son Æthelberht, the South Saxons, the West Saxons (Gewisse) of the upper Thames under Ceawlin, the East Saxons, who soon hold London, and the East Angles. The Chronicle’s dates for their founding (Kent 449–455, Sussex 477, Wessex 495–519) are traditional. Kent is drawn with Surrey, over which its kings had influence."
+  owners:
+    kent: [GB-KEN, GB-MDW, GB-BEX, GB-BRY, GB-GRE, GB-LEW, GB-SRY, GB-CRY, GB-STN, GB-KTT, GB-MRT, GB-LBH, GB-SWK, GB-WND, GB-RIC]
+    sussex: [GB-ESX, GB-WSX, GB-BNH]
+    england: [GB-OXF, GB-WBK, GB-RDG, GB-WOK, GB-BRC, GB-WNM, GB-SLG, GB-HAM, GB-STH, GB-POR, GB-WIL, GB-SWD, GB-BDF, GB-CBF, GB-LUT, GB-MIK, GB-BKM]
+    essex: [GB-ESS, GB-SOS, GB-THR, GB-HAV, GB-BDG, GB-RDB, GB-NWM, GB-WFT, GB-CMD, GB-ISL, GB-HCK, GB-TWH, GB-WSM, GB-BEN, GB-EAL, GB-HRW, GB-HIL, GB-HNS, GB-HMF, GB-BNE, GB-ENF, GB-HRY, GB-HRT]
+    east-anglia: [GB-NFK, GB-SFK, GB-CAM, GB-PTE]
+- date: "577"
+  note: "The West Saxons Cuthwine and Ceawlin win the battle of Dyrham and take Gloucester, Cirencester and Bath, killing their three British kings."
+  owners:
+    england: [GB-GLS, GB-SGC, GB-BST, GB-BAS]
+- date: "579"
+  note: "Waroch, a Breton king, takes Vannes from the Franks; the Vannetais becomes Bro Waroch."
+  owners:
+    breton-kingdoms: [FR-56]
+- date: "585"
+  note: "Leovigild conquers the kingdom of the Suebi and makes it part of the Visigothic kingdom."
+  owners:
+    visigothic-kingdom: [ES-ZA, PT-01, PT-18, PT-09, PT-06, PT-05, ES-LE, ES-C, ES-LU, ES-PO, ES-OR, PT-16, PT-03, PT-13, PT-17, PT-04]
+- date: "c. 600"
+  note: "About 600. The Mercians of the Trent valley have kings: Bede names Cearl, and Penda, king from 626 or 633, makes Mercia a leading power."
+  owners:
+    mercia: [GB-STS, GB-STE, GB-WLV, GB-WLL, GB-DUD, GB-SAW, GB-BIR, GB-SOL, GB-WAR, GB-COV, GB-NTT, GB-NGM, GB-LEC, GB-LCE, GB-RUT, GB-NTH, GB-DBY, GB-DER]
+- date: "c. 604"
+  note: "About 604. Æthelfrith of Bernicia takes Deira and unites the two Anglian kingdoms north of the Humber as Northumbria."
+  owners:
+    northumbria: [GB-NBL, GB-NET, GB-NTY, GB-GAT, GB-STY, GB-SND, GB-DUR, GB-HPL, GB-ERY, GB-KHL, GB-YOR, GB-NYK, GB-MDB, GB-RCC, GB-STT, GB-DAL]
+- date: "c. 613"
+  note: "About 613. Sisebut’s general Rechila subdues the Astures and the Ruccones of the north coast."
+  owners:
+    visigothic-kingdom: [ES-O]
+- date: "c. 615"
+  note: "About 615. Sisebut takes Málaga and the western half of Byzantine Spania."
+  owners:
+    visigothic-kingdom: [ES-MA, ES-AL]
+- date: "c. 617"
+  note: "About 617. Edwin, king of Northumbria from 616, conquers the British kingdom of Elmet and drives out its king Ceretic."
+  owners:
+    northumbria: [GB-LDS, GB-BRD, GB-WKF, GB-KIR, GB-CLD, GB-SHF, GB-ROT, GB-BNS, GB-DNC]
+- date: "c. 625"
+  note: "About 625. Suinthila takes Cartagena and the last Byzantine towns on the mainland; the Balearics stay Byzantine."
+  owners:
+    visigothic-kingdom: [ES-MU, ES-A]
+- date: "c. 627"
+  note: "About 627. Edwin of Northumbria rules Lindsey, whose people Paulinus converts."
+  owners:
+    northumbria: [GB-LIN, GB-NEL, GB-NLN]
+- date: "628"
+  note: "Penda of Mercia fights the West Saxons at Cirencester; the Severn valley (the land of the Hwicce) passes to Mercia. Bath stays West Saxon."
+  owners:
+    mercia: [GB-GLS, GB-SGC, GB-BST, GB-WOR]
+- date: "638"
+  note: "The Northumbrians take Din Eidyn (Edinburgh) and end the kingdom of the Gododdin; Northumbria holds Lothian and the land to the Forth."
+  owners:
+    northumbria: [GB-EDH, GB-ELN, GB-MLN, GB-WLN, GB-SCB, GB-FAL, GB-STG, GB-CLK]
+- date: "c. 640"
+  note: "About 640. Rheged, around the Solway, has passed to Northumbria, perhaps through the marriage of Oswiu to its heiress Rhiainfellt; Northumbria holds the land west of the Pennines to the Mersey."
+  owners:
+    northumbria: [GB-CMA, GB-DGY, GB-LAN, GB-BPL, GB-BBD, GB-WGN, GB-BOL, GB-BUR, GB-RCH, GB-OLD, GB-MAN, GB-SLF, GB-TAM, GB-TRF, GB-SFT, GB-LIV, GB-KWL, GB-SHN, GB-WRT]
+- date: "c. 655"
+  note: "About 655. Mercia under Penda and his sons has taken the British lands of the Welsh border (the Magonsæte and Wreocensæte) and the Cheshire plain, and the Middle Angles under Peada, who founds Medeshamstede (Peterborough). Penda’s death at the Winwaed (655) gives Northumbria three years of rule over Mercia, not drawn."
+  owners:
+    mercia: [GB-SHR, GB-TFW, GB-HEF, GB-CHE, GB-CHW, GB-HAL, GB-WRL, GB-SKP, GB-BDF, GB-CBF, GB-LUT, GB-MIK, GB-BKM, GB-PTE]
+- date: "658"
+  note: "Cenwalh of Wessex defeats the Britons at Peonnum and takes Somerset to the Parrett; Dorset is West Saxon by the 660s."
+  owners:
+    england: [GB-SOM, GB-NSM, GB-DOR, GB-BMH, GB-POL]
+- date: "c. 661"
+  note: "About 661. Wulfhere of Mercia takes the upper Thames from the West Saxons, whose bishop moves from Dorchester to Winchester."
+  owners:
+    mercia: [GB-OXF]
+- date: "c. 672"
+  note: "About 672. Frithuwold rules Surrey as a sub-king of Wulfhere of Mercia."
+  owners:
+    mercia: [GB-SRY, GB-CRY, GB-STN, GB-KTT, GB-MRT, GB-LBH, GB-SWK, GB-WND, GB-RIC]
+- date: "c. 678"
+  note: "About 678. Aldgisl, king of the Frisians, receives Bishop Wilfrid; the Frisian kingdom holds the coast from the Scheldt estuary to beyond the Lauwers, with Utrecht and the trading town of Dorestad."
+  owners:
+    frisian-kingdom: [NL-ZE, NL-ZH, NL-UT, NL-NH, NL-FR, NL-GR]
+- date: "679"
+  note: "Æthelred of Mercia defeats Ecgfrith of Northumbria on the Trent; Lindsey passes to Mercia for good."
+  owners:
+    mercia: [GB-LIN, GB-NEL, GB-NLN]
+- date: "685-05-20"
+  note: "The Pictish king Bridei son of Bili defeats and kills Ecgfrith of Northumbria at Dun Nechtain (Nechtansmere); Northumbria loses its overlordship of the Picts and the land north of the Forth."
+  owners:
+    picts: [GB-STG, GB-CLK, GB-FAL]
+- date: "686"
+  note: "Cædwalla of Wessex conquers the Isle of Wight and kills its last king, Arwald."
+  owners:
+    england: [GB-IOW]
+- date: "c. 690"
+  note: "About 690. Pepin of Herstal defeats the Frisian king Redbad near Dorestad (689); the Franks take Utrecht, Dorestad and the Frisian lands south of the Rhine."
+  owners:
+    frankish-kingdom: [NL-ZE, NL-ZH, NL-UT, NL-GE]
+- date: "c. 700"
+  note: "About 700. Under Duke Odo (from about 700; his predecessor Lupus already ruled in the 670s) Aquitaine and Gascony are a duchy independent of the Frankish kings in all but name."
+  owners:
+    aquitaine: [FR-86, FR-79, FR-85, FR-17, FR-16, FR-87, FR-23, FR-19, FR-24, FR-33, FR-47, FR-46, FR-12, FR-81, FR-31, FR-82, FR-15, FR-63, FR-43, FR-48, FR-03, FR-18, FR-36, FR-32, FR-40, FR-64, FR-65, FR-09]
+- date: "c. 710"
+  note: "About 710. Septem (Ceuta), held by Count Julian, and the coast of the Rif come under the Umayyad governor Musa ibn Nusayr."
+  owners:
+    umayyad-caliphate: [ES-CE, ES-ML]
+- date: "710"
+  note: "Ine of Wessex and Nunna of Sussex fight Geraint, king of Dumnonia; Devon passes to Wessex, and Dumnonia keeps only Cornwall."
+  owners:
+    england: [GB-DEV, GB-PLY, GB-TOB]
+
+# ---- The Umayyad conquest, Asturias and the Carolingians, 711–800
+- date: "711-07"
+  note: "Tariq ibn Ziyad, who crossed the strait in April 711, defeats and kills King Roderic near the Guadalete (July 711)."
+  owners:
+    umayyad-caliphate: [ES-CA, ES-MA]
+- date: "711-10"
+  note: "Tariq takes Écija, Córdoba (October 711) and the royal city of Toledo."
+  owners:
+    umayyad-caliphate: [ES-CO, ES-J, ES-GR, ES-TO]
+- date: "712"
+  note: "Musa ibn Nusayr crosses with an Arab army and takes Seville, Carmona and Niebla."
+  owners:
+    umayyad-caliphate: [ES-SE, ES-H]
+- date: "713"
+  note: "Musa takes Mérida after a long siege (June 713); the Visigothic count Theodemir submits by the treaty of Orihuela (April 713) and keeps the region of Murcia as a tributary of the caliphate."
+  owners:
+    umayyad-caliphate: [PT-10, PT-14, PT-11, PT-12, PT-15, PT-07, PT-02, PT-08, ES-BA, ES-CC, ES-SA, ES-AV, ES-MU, ES-A, ES-AL, ES-AB, ES-CR, ES-M, ES-GU, ES-CU]
+- date: "714"
+  note: "Musa and Tariq take Zaragoza and the Ebro valley, cross the Meseta to León and Astorga and reach Lugo and Gijón; Musa is recalled to Damascus. A Visigothic king, Achila II, holds out in the north-east and in Septimania."
+  owners:
+    umayyad-caliphate: [ES-Z, ES-L!, ES-HU!, ES-LO, ES-NA~tudela, ES-SO, ES-BU, ES-P, ES-VA, ES-SG, ES-TE, ES-CS, ES-V, PT-01, PT-18, PT-09, PT-06, PT-05, ES-C, ES-LU, ES-PO, ES-OR, PT-16, PT-03, PT-13, ES-LE, ES-ZA, PT-17, PT-04, ES-O, ES-S]
+- date: "716"
+  note: "After Pepin of Herstal’s death the Frisian king Redbad takes back Utrecht and the Rhine delta and defeats Charles Martel near Cologne."
+  owners:
+    frisian-kingdom: [NL-ZH, NL-UT]
+- date: "c. 717"
+  note: "About 717. The governor al-Hurr takes Barcelona, Tarragona and Girona and the Pyrenean valleys."
+  owners:
+    umayyad-caliphate: [ES-B, ES-T, ES-GI, ES-L~pallars, ES-HU~jaca, AD-02, AD-03, AD-04, AD-05, AD-06, AD-07, AD-08]
+- date: "c. 718"
+  note: "About 718. Pamplona and the Basques of the upper Ebro submit by treaty."
+  owners:
+    umayyad-caliphate: [ES-NA!, ES-SS, ES-VI]
+- date: "719"
+  note: "Redbad dies; Charles Martel takes the Rhine delta again and West Frisia up to the Vlie."
+  owners:
+    frankish-kingdom: [NL-ZH, NL-UT, NL-NH]
+- date: "c. 720"
+  note: "About 720. The governor al-Samh takes Narbonne; the last Visigothic king, Ardo, dies about 721, and Gothic counts hold Nîmes, Béziers and Agde. Al-Samh is defeated and killed at Toulouse by Odo of Aquitaine (9 June 721)."
+  owners:
+    umayyad-caliphate: [FR-11, FR-66]
+- date: "c. 722"
+  note: "About 722 (some sources say 718). The Asturians under Pelagius (Pelayo) defeat an Umayyad force at Covadonga and expel the governor Munuza from Gijón: the beginning of the Kingdom of Asturias."
+  owners:
+    leon: [ES-O]
+- date: "725"
+  note: "The governor Anbasa takes Carcassonne and Nîmes; all of Septimania is under the Umayyads."
+  owners:
+    umayyad-caliphate: [FR-34, FR-30]
+- date: "c. 730"
+  note: "About 730. Æthelbald of Mercia rules London and the Middle Saxons; the East Saxon kings keep Essex under Mercian overlordship."
+  owners:
+    mercia: [GB-CMD, GB-ISL, GB-HCK, GB-TWH, GB-WSM, GB-BEN, GB-EAL, GB-HRW, GB-HIL, GB-HNS, GB-HMF, GB-BNE, GB-ENF, GB-HRY, GB-HRT]
+- date: "734"
+  note: "Charles Martel defeats the Frisians at the Boarn and kills their king Poppo; the Franks take Frisia west of the Lauwers. The Frisian kingdom ends; the Frisians east of the Lauwers have no king."
+  owners:
+    frankish-kingdom: [NL-FR]
+    "none": [NL-GR]
+- date: "739"
+  note: "Alfonso I, son of Duke Peter of Cantabria and son-in-law of Pelagius, becomes king of Asturias and joins Cantabria to it."
+  owners:
+    leon: [ES-S]
+- date: "c. 740"
+  note: "About 740. In the Berber revolt Ceuta is destroyed, and caliphal rule on the African shore of the strait ends."
+  owners:
+    "none": [ES-CE, ES-ML]
+- date: "741"
+  note: "Óengus son of Fergus, king of the Picts, conquers Dál Riata."
+  owners:
+    picts: [GB-AGB]
+- date: "c. 742"
+  note: "About 742. The Berber garrisons of Galicia and the Duero valley leave after the Berber revolt (740–741); Alfonso I of Asturias takes Galicia. The upper Duero valley, raided by both sides, is left with few settled rulers."
+  owners:
+    leon: [ES-LU, ES-C, ES-PO, ES-OR]
+- date: "750"
+  note: "The Abbasids overthrow the Umayyad caliphs. The governor Yusuf al-Fihri rules al-Andalus from Córdoba without a caliph above him; in May 756 the Umayyad prince Abd al-Rahman I defeats him and makes himself emir at Córdoba."
+  owners:
+    cordoba: [ES-CA, ES-SE, ES-H, ES-CO, ES-J, ES-MA, ES-GR, ES-AL, ES-A, ES-MU, ES-AB, ES-CU, ES-CR, ES-V, ES-GI, ES-B, ES-T, ES-CS, ES-L!, ES-HU!, ES-TO, ES-M, ES-Z, ES-LO, ES-NA~tudela, ES-TE, PT-08, PT-02, PT-07, PT-12, PT-15, PT-11, PT-14, ES-BA!, ES-BA~olivenza, ES-SO, ES-GU, ES-SG, ES-VA, ES-P, ES-BU, ES-ZA, ES-NA!, ES-HU~jaca, ES-L~pallars, AD-02, AD-03, AD-04, AD-05, AD-06, AD-07, AD-08, PT-01, PT-18, PT-09, PT-06, PT-05, PT-10, ES-SA, ES-AV, ES-CC, ES-LE, PT-16, PT-03, PT-13, PT-17, PT-04, ES-SS, ES-VI, FR-11, FR-66, FR-34, FR-30]
+- date: "c. 750"
+  note: "About 750. After the Britons of Alt Clut defeat the Picts (750), Dál Riata has kings of its own again; Áed Find (died 778) is the best known."
+  owners:
+    scotland: [GB-AGB]
+- date: "752"
+  note: "The Gothic count Ansemund hands Nîmes, Maguelone, Agde and Béziers to Pepin the Short."
+  owners:
+    frankish-kingdom: [FR-30, FR-34]
+- date: "759"
+  note: "Pepin takes Narbonne after a seven-year siege; Septimania and Roussillon are Frankish."
+  owners:
+    frankish-kingdom: [FR-11, FR-66]
+- date: "c. 760"
+  note: "About 760. Fruela I of Asturias subdues the Basques of Álava and Biscay."
+  owners:
+    leon: [ES-VI, ES-BI]
+- date: "761"
+  note: "Pepin begins the conquest of Aquitaine: he takes Bourbon and Clermont in the Auvergne."
+  owners:
+    frankish-kingdom: [FR-03, FR-63, FR-15, FR-43]
+- date: "762"
+  note: "Pepin takes Bourges and Thouars."
+  owners:
+    frankish-kingdom: [FR-18, FR-36, FR-79, FR-85]
+- date: "766"
+  note: "Pepin takes Agen, Périgueux and Angoulême and the land up to the Garonne."
+  owners:
+    frankish-kingdom: [FR-47, FR-24, FR-16, FR-17]
+- date: "767"
+  note: "Pepin takes Toulouse, Albi, the Rouergue and the Gévaudan."
+  owners:
+    frankish-kingdom: [FR-31, FR-81, FR-12, FR-48, FR-82, FR-46, FR-09]
+- date: "768-06"
+  note: "Duke Waifer is killed (June 768); Aquitaine is Frankish."
+  owners:
+    frankish-kingdom: [FR-86, FR-87, FR-23, FR-19, FR-33]
+- date: "769"
+  note: "Lupus, duke of the Gascons, hands over the rebel Hunald to Charlemagne and submits; Gascony is Frankish."
+  owners:
+    frankish-kingdom: [FR-32, FR-40, FR-64, FR-65]
+- date: "c. 772"
+  note: "About 772. Offa of Mercia subdues the South Saxons, whose kings become his ealdormen; Sussex is part of Mercia."
+  owners:
+    mercia: [GB-ESX, GB-WSX, GB-BNH]
+- date: "779"
+  note: "Offa defeats Cynewulf of Wessex at Bensington; Berkshire passes to Mercia."
+  owners:
+    mercia: [GB-WBK, GB-RDG, GB-WOK, GB-BRC, GB-WNM, GB-SLG]
+- date: "785"
+  note: "The people of Girona hand the city to the Franks. In Frisia, the rising of the Frisians east of the Lauwers with the Saxons ends; the Franks hold Frisia to the Ems, and the Saxon lands of Drenthe and Overijssel."
+  owners:
+    frankish-kingdom: [ES-GI, NL-GR, NL-DR, NL-OV]
+- date: "785"
+  note: "Offa takes direct rule of Kent after the death of its king Ealhmund."
+  owners:
+    mercia: [GB-KEN, GB-MDW, GB-BEX, GB-BRY, GB-GRE, GB-LEW]
+- date: "c. 789"
+  note: "About 789. Urgell, Cerdanya and the Andorran valleys are under Frankish counts."
+  owners:
+    frankish-kingdom: [ES-L~pallars, AD-02, AD-03, AD-04, AD-05, AD-06, AD-07, AD-08]
+- date: "794"
+  note: "Offa has Æthelberht, king of the East Angles, beheaded and takes East Anglia."
+  owners:
+    mercia: [GB-NFK, GB-SFK, GB-CAM, GB-PTE]
+- date: "796"
+  note: "After Offa’s death the Kentish noble Eadberht Præn makes himself king of Kent."
+  owners:
+    kent: [GB-KEN, GB-MDW, GB-BEX, GB-BRY, GB-GRE, GB-LEW]
+- date: "798"
+  note: "Coenwulf of Mercia captures Eadberht Præn and takes back Kent."
+  owners:
+    mercia: [GB-KEN, GB-MDW, GB-BEX, GB-BRY, GB-GRE, GB-LEW]
+- date: "c. 798"
+  note: "About 798. Upper Aragon, around Jaca, becomes a county on the Frankish frontier, held in the first years of the 9th century by Count Aureolus."
+  owners:
+    frankish-kingdom: [ES-HU~jaca]

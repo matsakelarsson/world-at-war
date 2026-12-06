@@ -1,0 +1,197 @@
+id: trajans-dacian-wars
+name: Trajan’s Dacian Wars
+start: "101"
+end: "106"
+tier: A
+summary: The two wars in which the emperor Trajan conquered the Dacian kingdom of Decebalus, in the Carpathian mountains and the Transylvanian basin north of the lower Danube. In 101 CE Trajan crossed the Danube with a great army and beat the Dacians at Tapae; a Dacian counter-attack into Moesia in the winter was defeated, and in 102 Trajan advanced on the capital, Sarmizegetusa Regia, and forced Decebalus to accept a peace that made him a client of Rome. While Apollodorus of Damascus built a stone bridge across the Danube at Drobeta, Decebalus rearmed, and in 105 he attacked again. In 106 Trajan took Sarmizegetusa; Decebalus killed himself to avoid capture, and his head was shown in Rome. Dacia became a Roman province, and its gold and the booty paid for Trajan’s Forum in Rome, where the spiral reliefs of Trajan’s Column tell the story of the wars.
+countries: [ro, rs, bg]
+sides:
+  - id: rom
+    name: Roman Empire
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: dac
+    name: Dacia under Decebalus, with the Roxolani and Buri
+    polities: [dacia]
+    ink: green
+    moves: Dacian moves
+    success: Dacian success
+notes:
+  - Trajan’s own account of the wars is lost; what is known comes from fragments and an abridgement of Cassius Dio, a few inscriptions, the reliefs of Trajan’s Column and the monument at Adamclisi. The routes of the armies and the sites of several battles are reconstructed from these and are disputed.
+sources:
+  - title: Trajan’s Dacian Wars (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Trajan%27s_Dacian_Wars
+  - title: Second Battle of Tapae (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Second_Battle_of_Tapae
+  - title: Dacia (Britannica)
+    url: https://www.britannica.com/place/Dacia
+  - title: Decebalus (Britannica)
+    url: https://www.britannica.com/biography/Decebalus
+  - title: "Julian Bennett, Trajan: Optimus Princeps (2nd ed., Routledge, 2001)"
+  - title: "Ioana A. Oltean, Dacia: Landscape, Colonisation and Romanisation (Routledge, 2007)"
+steps:
+  - title: Across the Danube and Tapae
+    date: 101 CE
+    when: "101"
+    borders: "101"
+    countries: [ro, rs]
+    body:
+      - "Trajan, a soldier emperor, regarded Domitian’s peace with Decebalus as a humiliation, and the growing power of Dacia, with Roman engineers in its service, as a danger to the Danube provinces. In the spring of 101 CE he gathered perhaps nine legions and many auxiliaries in Moesia and crossed the Danube on two bridges of boats near Viminacium and Lederata."
+      - "The army marched north through the Banat towards the Iron Gates of Transylvania, the pass leading to the Dacian heartland. At Tapae, where Tettius Julianus had won thirteen years earlier, the Romans defeated the Dacians in a hard battle fought, according to Dio, in a storm; Trajan tore up his own clothes for bandages. With winter coming, the advance stopped short of Sarmizegetusa."
+    facts:
+      - [Roman army, "perhaps nine legions with auxiliaries"]
+      - [Second battle of Tapae, "101 CE, Roman victory"]
+    markers:
+      - kind: event
+        side: rom
+        name: Viminacium and Lederata
+        date: spring 101 CE
+        text: The army crossed the Danube on two bridges of boats.
+        lonlat: [21.3, 44.75]
+        lp: b
+      - kind: battle
+        side: rom
+        name: Second battle of Tapae
+        date: 101 CE
+        text: Trajan defeated the Dacians at the gate to Transylvania.
+        lonlat: [22.72, 45.48]
+    arrows:
+      - side: rom
+        label: Trajan
+        via: [[21.3, 44.75], [21.4, 45.2], [21.9, 45.3], [22.4, 45.4], [22.7, 45.47]]
+  - title: The winter attack on Moesia
+    date: winter 101–102 CE
+    when: "101"
+    borders: "101-12"
+    countries: [ro, bg]
+    body:
+      - "In the winter Decebalus and his allies, the Roxolani, Sarmatian horsemen of the steppe, crossed the lower Danube into Moesia, hoping to draw Trajan away from Dacia. Trajan took a force down the river by ship and caught the invaders in the Dobruja; the reliefs of Trajan’s Column show heavily armoured Sarmatian riders sinking into the river."
+      - "One battle, perhaps at Adamclisi, cost the Romans heavy losses: an altar there lists nearly 4,000 soldiers who fell. Another column of invaders was defeated near the later Nicopolis ad Istrum, whose name, “city of victory on the Danube”, recalls it. Trajan later built a great victory monument, the Tropaeum Traiani, at Adamclisi."
+    facts:
+      - [Dacian allies, "Roxolani (Sarmatians)"]
+      - [Battle of Adamclisi, "winter 101–102 CE, Roman victory"]
+    markers:
+      - kind: battle
+        side: rom
+        name: Battle of Adamclisi
+        date: winter 101–102 CE
+        text: A costly Roman victory, remembered by an altar to the dead and later by the Tropaeum Traiani.
+        lonlat: [27.95, 44.09]
+      - kind: battle
+        side: rom
+        name: Nicopolis ad Istrum
+        date: 102 CE
+        text: The city founded where another column of invaders was beaten.
+        lonlat: [25.6, 43.22]
+        lp: b
+    arrows:
+      - side: dac
+        label: Decebalus and the Roxolani
+        via: [[26.5, 44.6], [27.3, 44.5], [27.9, 44.15]]
+      - side: rom
+        label: Trajan
+        via: [[22.6, 44.6], [24.0, 43.75], [25.5, 43.7], [27.0, 44.1], [27.85, 44.1]]
+  - title: The first peace
+    date: 102 CE
+    when: "102"
+    borders: "102"
+    countries: [ro]
+    body:
+      - "In 102 CE Trajan advanced on Sarmizegetusa Regia from several directions, among them, it is thought, the Olt valley through the Red Tower Pass. The Romans took the Dacian mountain forts one by one and found a captured eagle and Roman engineers among the defenders. Faced with the loss of his capital, Decebalus surrendered."
+      - "Under the peace Decebalus became a client of Rome: he gave up his weapons, siege engines and Roman deserters, demolished some forts and gave up land, including the Banat and parts of Oltenia, where Roman garrisons stayed. Trajan took the title Dacicus. To make the next crossing easier, Apollodorus of Damascus built a stone bridge more than a kilometre long across the Danube at Drobeta, finished by 105."
+    facts:
+      - [Peace with Decebalus, "102 CE"]
+      - [Trajan’s Bridge, "Drobeta, c. 103–105 CE, by Apollodorus of Damascus"]
+    markers:
+      - kind: siege
+        side: rom
+        name: Dacian forts in the Orăștie Mountains
+        date: 102 CE
+        text: The Roman armies took the fortresses guarding Sarmizegetusa.
+        lonlat: [23.2, 45.72]
+      - kind: treaty
+        name: Peace of 102
+        date: 102 CE
+        text: Decebalus submitted and became a client king of Rome.
+        lonlat: [23.31, 45.62]
+        lp: b
+      - kind: event
+        side: rom
+        name: Trajan’s Bridge
+        date: c. 103–105 CE
+        text: The stone bridge over the Danube built by Apollodorus of Damascus.
+        lonlat: [22.66, 44.62]
+    arrows:
+      - side: rom
+        label: Trajan
+        via: [[22.7, 45.47], [23.0, 45.6], [23.25, 45.65]]
+      - side: rom
+        via: [[24.4, 44.4], [24.3, 45.0], [24.2, 45.5], [23.6, 45.7], [23.35, 45.65]]
+  - title: The second war and the fall of Sarmizegetusa
+    date: 105–106 CE
+    when: "105"
+    borders: "106-08"
+    countries: [ro]
+    body:
+      - "Decebalus rebuilt his forts, gathered arms, took in deserters and attacked the Iazyges, allies of Rome. In 105 CE he attacked the Roman garrisons left in Dacia and captured the legate Gnaeus Pompeius Longinus by treachery, offering him in exchange for peace; Longinus took poison. The Senate declared war again, and Trajan crossed the bridge at Drobeta with an even larger army in 106."
+      - "The Romans besieged Sarmizegetusa Regia, cut its water supply and stormed it in the summer of 106; Dacian nobles are shown on the Column taking poison. Decebalus escaped to the mountains, and when Roman cavalry caught up with him he cut his own throat. The trooper Tiberius Claudius Maximus, whose tombstone tells the story, took his head and right hand to Trajan, and they were thrown down the Gemonian stairs in Rome. Decebalus’s treasure, hidden under a river, was revealed by a captive."
+    facts:
+      - [Fall of Sarmizegetusa Regia, "summer 106 CE"]
+      - [Death of Decebalus, "106 CE"]
+    markers:
+      - kind: event
+        side: rom
+        name: Drobeta
+        date: 106 CE
+        text: Trajan’s army crossed the Danube on the new bridge.
+        lonlat: [22.66, 44.62]
+        lp: l
+      - kind: siege
+        side: rom
+        name: Sarmizegetusa Regia
+        date: summer 106 CE
+        text: The Dacian capital in the mountains was stormed and destroyed.
+        lonlat: [23.31, 45.62]
+      - kind: event
+        side: rom
+        name: Death of Decebalus
+        date: 106 CE
+        text: Hunted by Roman cavalry, the king killed himself rather than be taken; the place is not known.
+        lonlat: [24.0, 45.9]
+    arrows:
+      - side: rom
+        label: Trajan
+        via: [[22.66, 44.62], [22.5, 45.0], [22.4, 45.4], [22.75, 45.5], [23.25, 45.62]]
+  - title: The province of Dacia
+    date: 106–113 CE
+    when: "106"
+    borders: "107"
+    countries: [ro]
+    body:
+      - "Dacia was annexed as a province in 106 CE, governed from a new colony of veterans, Ulpia Traiana Sarmizegetusa, in the Hațeg basin. The province held the Transylvanian basin, the Banat and Oltenia, with the gold mines of the Apuseni mountains; colonists were brought from across the empire, and many Dacians were killed, enslaved or left. Free Dacians, the Carpi and others, remained beyond the frontiers to the east and north."
+      - "The booty, which a modern reading of an ancient figure puts at about 165 tonnes of gold and twice as much silver, paid for games lasting 123 days in Rome and for Trajan’s Forum, where the Column, dedicated in 113, shows the two wars in a band of reliefs 200 metres long. Dacia was the last great conquest of the Roman Empire in Europe and was given up under Aurelian about 271–275."
+    facts:
+      - [Annexation, "106 CE"]
+      - [Provincial capital, "Ulpia Traiana Sarmizegetusa"]
+      - [Trajan’s Column, "dedicated 113 CE"]
+    markers:
+      - kind: capital
+        side: rom
+        name: Ulpia Traiana Sarmizegetusa
+        date: from 106 CE
+        text: The colony founded as the capital of the new province.
+        lonlat: [22.78, 45.51]
+        lp: l
+      - kind: event
+        side: rom
+        name: Tropaeum Traiani
+        date: 109 CE
+        text: Trajan’s victory monument at Adamclisi in the Dobruja.
+        lonlat: [27.95, 44.09]
+    areas:
+      - style: gained
+        side: rom
+        label: Province of Dacia, 106 CE (approximate)
+        atoms: [RO-HD, RO-AB, RO-SB, RO-CJ, RO-MS, RO-BV, RO-CV, RO-HR, RO-SJ, RO-BN, RO-CS, RO-TM, RO-MH, RO-GJ, RO-DJ, RO-VL, RO-OT]

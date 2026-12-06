@@ -1,0 +1,172 @@
+id: lombard-conquest-of-italy
+name: Lombard conquest of Italy
+start: "568-04"
+end: "c. 605"
+tier: B
+summary: The invasion in which the Lombards took most of Italy from the Byzantine Empire, fifteen years after the end of the Gothic War. In the spring of 568 King Alboin led the Lombards, with Saxons, Gepids and other followers, from Pannonia over the Julian Alps. Northern Italy, ruined by war and plague, offered little resistance; Milan fell in 569 and Pavia, after a three-year siege, in 572. After Alboin’s murder and that of his successor, the Lombard dukes ruled without a king for ten years and pushed south, founding the duchies of Spoleto and Benevento. The empire, its armies tied down by Persia, answered with subsidies to the Franks, who invaded several times in the 580s, and organised its remaining lands under an exarch at Ravenna. Under Agilulf the Lombards took Padua, Cremona and Mantua, and a truce in about 605 left Italy divided between the Lombard kingdom and duchies and the Byzantine coastlands, Rome, Ravenna and the south.
+countries: [it]
+sides:
+  - id: lom
+    name: Lombards
+    polities: [lombards, duchy-of-benevento]
+    ink: teal
+    moves: Lombard moves
+    success: Lombard success
+  - id: byz
+    name: Byzantine Empire and the Franks
+    polities: [byzantium, frankish-kingdom]
+    ink: purple
+    moves: Byzantine and Frankish moves
+    success: Byzantine and Frankish success
+notes:
+  - The main source is Paul the Deacon’s History of the Lombards, written in the 790s, which draws on the lost history of Secundus of Trent; letters of Pope Gregory the Great and of the Frankish kings, and the chronicles of Marius of Avenches and Gregory of Tours, add details. The dates of the founding of Spoleto and Benevento and of many towns’ capture are uncertain.
+sources:
+  - title: Kingdom of the Lombards (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kingdom_of_the_Lombards
+  - title: Alboin (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Alboin
+  - title: "Italy: Lombards and Byzantines (Britannica)"
+    url: https://www.britannica.com/place/Italy/Lombards-and-Byzantines
+  - title: "Paul the Deacon, History of the Lombards, books II–IV"
+  - title: "Chris Wickham, Early Medieval Italy: Central Power and Local Society, 400–1000 (Macmillan, 1981)"
+steps:
+  - title: Alboin crosses the Alps
+    date: 568–572
+    when: "568-04"
+    borders: "568-04"
+    countries: [it]
+    body:
+      - "After the war with the Gepids, Alboin agreed with the Avars that they would take over Pannonia. At Easter 568 the Lombards set out with their families, joined according to Paul the Deacon by 20,000 Saxons and by Gepids, Bulgars, Sarmatians and others, and entered Italy by the pass near the Isonzo. Alboin made his nephew Gisulf duke of Forum Iulii (Cividale), the first Lombard duchy, to guard the passes."
+      - "The Byzantine forces in the north held only walled towns. Vicenza and Verona fell, and on 3 September 569 Alboin entered Milan, whose archbishop fled to Genoa. Pavia held out for three years before surrendering in 572 and later became the Lombard capital. The same year, or the next, Alboin was murdered at Verona at the instigation of his wife Rosamund, the daughter of the Gepid king he had killed."
+    facts:
+      - [Lombards enter Italy, "spring 568"]
+      - [Milan taken, "3 September 569"]
+      - [Siege of Pavia, "569–572"]
+      - [Death of Alboin, "572 or 573"]
+    markers:
+      - kind: taken
+        side: lom
+        name: Forum Iulii
+        date: "568"
+        text: Cividale became the seat of the first Lombard duchy, under Gisulf.
+        lonlat: [13.43, 46.09]
+      - kind: taken
+        side: lom
+        name: Milan
+        date: 3 September 569
+        text: Alboin entered the city; its archbishop fled to Byzantine Genoa.
+        lonlat: [9.19, 45.46]
+        lp: l
+      - kind: siege
+        side: lom
+        name: Siege of Pavia
+        date: 569–572
+        text: The town surrendered after three years and became the Lombard capital.
+        lonlat: [9.16, 45.19]
+        lp: b
+      - kind: event
+        side: lom
+        name: Verona
+        date: 572 or 573
+        text: Alboin was murdered here in a plot led by Rosamund.
+        lonlat: [10.99, 45.44]
+    arrows:
+      - side: lom
+        label: Alboin
+        phase: 1
+        via: [[17.5, 46.4], [15.5, 46.2], [14.2, 46.0], [13.45, 46.08]]
+      - side: lom
+        phase: 2
+        via: [[13.4, 46.0], [12.2, 45.7], [11.0, 45.45], [9.25, 45.47]]
+  - title: The rule of the dukes
+    date: 574–584
+    when: "574"
+    borders: "575"
+    countries: [it]
+    body:
+      - "Alboin’s successor Cleph was murdered in 574, and for ten years the Lombards had no king; some thirty-five dukes ruled from the towns they held. Lombard bands pushed down the Apennines, and the duchies of Spoleto and Benevento, which grew up in these years under Faroald and Zotto, were largely independent of the north. Lombard raids into Frankish Gaul were beaten back by the Frankish general Mummolus."
+      - "The empire could send little help. An army sent in 575 under Baduarius, son-in-law of the emperor Justin II, was defeated, and Tiberius II later tried to buy over Lombard dukes with gold. From the 580s the Byzantine lands, Ravenna and the Pentapolis, Rome, Naples, Genoa and the coasts, Calabria and Apulia, were placed under a military governor, the exarch of Ravenna."
+    facts:
+      - [Rule of the dukes, "574–584"]
+      - [Duchy of Spoleto, "about 570s, Faroald"]
+      - [Duchy of Benevento, "about 570s, Zotto"]
+    markers:
+      - kind: event
+        side: lom
+        name: Spoleto
+        date: 570s
+        text: Seat of a Lombard duchy in central Italy, founded by Faroald.
+        lonlat: [12.74, 42.73]
+      - kind: event
+        side: lom
+        name: Benevento
+        date: 570s
+        text: Seat of the southern Lombard duchy, founded by Zotto.
+        lonlat: [14.78, 41.13]
+      - kind: held
+        side: byz
+        name: Ravenna
+        date: from the 580s
+        text: Seat of the exarch, the governor of Byzantine Italy.
+        lonlat: [12.2, 44.42]
+      - kind: held
+        side: byz
+        name: Rome
+        date: "574–584"
+        text: The city stayed in imperial hands, cut off by land from Ravenna for long periods.
+        lonlat: [12.48, 41.89]
+        lp: l
+    arrows:
+      - side: lom
+        phase: 1
+        via: [[11.3, 44.5], [12.2, 43.6], [12.7, 42.8]]
+      - side: lom
+        phase: 2
+        via: [[12.8, 42.6], [13.7, 42.0], [14.75, 41.18]]
+  - title: Franks, exarchs and Agilulf
+    date: 584–605
+    when: "584"
+    borders: "590"
+    countries: [it]
+    body:
+      - "In 584, with Frankish armies paid by the emperor Maurice threatening, the dukes made Authari, Cleph’s son, king and gave him half their lands. The Franks under Childebert II invaded in 584, 588 and 590; in 588 Authari beat them, and in 590 the Frankish dukes and the exarch Romanus failed to join forces, and the invaders withdrew after disease broke out in their army. Authari died the same year."
+      - "His successor Agilulf, married to Authari’s widow, the Bavarian Theodelinda, made peace with the Franks and in 593 besieged Rome, where Pope Gregory the Great negotiated his withdrawal. After the exarch broke a truce, Agilulf took and burned Padua in 601 and took Cremona and Mantua in 603. A truce with the exarch Smaragdus in about 605 left the Lombards masters of most of the north and of the duchies inland, while the empire kept Ravenna, Rome, Venetia’s lagoons, Liguria, Naples and the far south."
+    facts:
+      - [Authari king, "584–590"]
+      - [Frankish invasions, "584, 588, 590"]
+      - [Padua taken, "601"]
+      - [Cremona and Mantua taken, "603"]
+    markers:
+      - kind: siege
+        side: lom
+        name: Rome
+        date: "593"
+        text: Agilulf besieged the city until Pope Gregory the Great bought his withdrawal.
+        lonlat: [12.48, 41.89]
+        lp: l
+      - kind: taken
+        side: lom
+        name: Padua
+        date: "601"
+        text: Agilulf took the town and burned it.
+        lonlat: [11.88, 45.41]
+      - kind: taken
+        side: lom
+        name: Cremona
+        date: "603"
+        text: Taken by Agilulf with Avar and Slav help, according to Paul the Deacon.
+        lonlat: [10.02, 45.13]
+        lp: l
+      - kind: taken
+        side: lom
+        name: Mantua
+        date: "603"
+        text: The town surrendered to Agilulf.
+        lonlat: [10.79, 45.16]
+        lp: b
+    arrows:
+      - side: byz
+        label: Frankish invasion of 590
+        via: [[7.2, 46.0], [8.3, 45.7], [9.2, 45.5]]
+      - side: byz
+        via: [[11.1, 46.5], [11.1, 46.0], [11.0, 45.5]]

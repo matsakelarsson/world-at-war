@@ -1,0 +1,227 @@
+id: early-imperial-campaigns-in-germania
+name: Early Imperial campaigns in Germania
+start: "-12"
+end: "16"
+tier: A
+summary: The wars in which Augustus tried to bring the land between the Rhine and the Elbe under Roman rule. From 12 BCE his stepson Drusus led campaigns from the Rhine deep into Germania, reaching the Elbe in 9 BCE, and after his death his brother Tiberius completed the conquest and moved the Sugambri across the Rhine. The region seemed to be becoming a province, with Roman bases and a town in the making at Waldgirmes, but in 9 CE Arminius, a prince of the Cherusci who had served in the Roman army, led a coalition of Germanic peoples that destroyed three legions under Publius Quinctilius Varus in the Teutoburg Forest. Germanicus led three great campaigns of revenge in 14–16 CE and won battles at Idistaviso and the Angrivarian Wall, but at heavy cost, and Tiberius recalled him. Rome gave up the conquest; the Rhine remained the frontier of the empire for four centuries.
+countries: [de, nl, cz]
+sides:
+  - id: rom
+    name: Roman Empire
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: ger
+    name: Germanic peoples (Sugambri, Chatti, Cherusci, Bructeri and others)
+    polities: [germanic-peoples]
+    ink: olive
+    moves: Germanic moves
+    success: Germanic success
+notes:
+  - The Roman accounts are those of Velleius Paterculus, who served under Tiberius, Cassius Dio, Tacitus and Florus. The battlefield at Kalkriese near Osnabrück, found in 1987, is widely, though not universally, accepted as a site of the Varian disaster.
+  - Whether Germania between the Rhine and the Elbe was already a Roman province in 7 BCE–9 CE is debated. The areas drawn here are approximate.
+sources:
+  - title: Early Imperial campaigns in Germania (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Early_Imperial_campaigns_in_Germania
+  - title: Battle of the Teutoburg Forest (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Teutoburg_Forest
+  - title: Battle of the Teutoburg Forest (Britannica)
+    url: https://www.britannica.com/event/Battle-of-the-Teutoburg-Forest
+  - title: Arminius (Britannica)
+    url: https://www.britannica.com/biography/Arminius
+  - title: "Peter S. Wells, The Battle That Stopped Rome (W. W. Norton, 2003)"
+  - title: Tacitus, Annals, books 1–2
+steps:
+  - title: Drusus to the Elbe
+    date: 12–9 BCE
+    when: "-12"
+    borders: "-9"
+    countries: [de, nl]
+    body:
+      - "In 16 BCE the Sugambri and their allies had beaten the legate Marcus Lollius on the lower Rhine and taken a legion’s eagle. Augustus answered with a plan of conquest. His stepson Nero Claudius Drusus built bases on the Rhine, among them Vetera (Xanten) and Mogontiacum (Mainz), dug a canal to bring a fleet to the North Sea, and in 12 BCE sailed along the coast to the Frisians and the Chauci. In the following years he marched up the Lippe valley and against the Chatti, building forts such as Oberaden."
+      - "In 9 BCE Drusus led his army through the land of the Chatti and the Cherusci as far as the Elbe, near modern Magdeburg, where, it was later told, a woman of more than human size warned him to turn back. On the way home he fell from his horse and died of the injury, aged 29. His brother Tiberius rode day and night to reach him and led the funeral procession to Rome. The Senate gave Drusus and his descendants the name Germanicus."
+    facts:
+      - [Roman commander, "Nero Claudius Drusus, 12–9 BCE"]
+      - [Furthest point, "The Elbe, 9 BCE"]
+    markers:
+      - kind: event
+        side: rom
+        name: Vetera
+        date: c. 13 BCE
+        text: The legionary base on the lower Rhine from which the Lippe valley was invaded.
+        lonlat: [6.45, 51.66]
+        lp: l
+      - kind: event
+        side: rom
+        name: Mogontiacum
+        date: c. 13 BCE
+        text: The legionary base at the mouth of the Main, Drusus’s headquarters.
+        lonlat: [8.27, 50.0]
+        lp: l
+      - kind: event
+        side: rom
+        name: Elbe
+        date: 9 BCE
+        text: Drusus reached the river and set up a trophy before turning back; he died on the return march.
+        lonlat: [11.65, 52.13]
+    arrows:
+      - side: rom
+        label: Drusus
+        phase: 1
+        via: [[6.45, 51.66], [5.6, 52.7], [6.6, 53.45], [8.5, 53.75]]
+      - side: rom
+        label: Drusus
+        phase: 2
+        via: [[8.27, 50.0], [8.9, 50.6], [9.7, 51.3], [10.6, 51.9], [11.6, 52.1]]
+  - title: Tiberius and the Sugambri
+    date: 8 BCE – 1 CE
+    when: "-8"
+    borders: "-7"
+    countries: [de]
+    body:
+      - "Tiberius took over the command in 8 BCE. In a campaign that the Romans described as a pacification he forced the peoples between the Rhine and the Weser to submit, and moved tens of thousands of Sugambri and Suebi to the left bank of the Rhine, where they were settled under Roman supervision. Augustus accepted the title of imperator for the victory, and Tiberius celebrated a triumph in 7 BCE."
+      - "For the next years the sources say little. Lucius Domitius Ahenobarbus, commanding on the Danube, led an army from the upper Danube across Germania to the Elbe, and later built causeways through the marshes between the Rhine and the Ems, the pontes longi. Roman forts and supply bases spread along the Lippe, and Germanic nobles, among them the young Arminius and his brother, served as officers in the Roman auxiliary forces."
+    facts:
+      - [Roman commander, "Tiberius, 8–7 BCE"]
+      - [Settled west of the Rhine, "Sugambri and Suebi, c. 40,000 people"]
+    markers:
+      - kind: event
+        side: rom
+        name: Land of the Sugambri
+        date: 8 BCE
+        text: The Sugambri were moved across the Rhine and settled on the left bank.
+        lonlat: [7.4, 51.1]
+      - kind: event
+        side: rom
+        name: Elbe
+        date: c. 3–1 BCE
+        text: Domitius Ahenobarbus reached and crossed the river with an army from the Danube.
+        lonlat: [11.9, 51.4]
+    arrows:
+      - side: rom
+        label: Domitius Ahenobarbus
+        via: [[11.0, 48.8], [11.2, 49.8], [11.5, 50.6], [11.9, 51.35]]
+    areas:
+      - style: occupied
+        side: rom
+        label: Under Roman control, c. 7 BCE (approximate)
+        polygon: [[6.2, 51.8], [6.9, 53.35], [8.3, 53.6], [9.2, 53.3], [10.2, 52.6], [10.5, 51.8], [9.9, 51.0], [9.3, 50.4], [8.4, 50.1], [7.6, 50.4], [6.9, 50.9]]
+  - title: The immense war and Maroboduus
+    date: 1–6 CE
+    when: "1"
+    borders: "6"
+    countries: [de, cz]
+    body:
+      - "About 1 CE the peoples between the Rhine and the Weser rose in what Velleius Paterculus calls the immensum bellum, the immense war. Tiberius, returning from his retirement on Rhodes after being adopted by Augustus in 4 CE, campaigned in 4 and 5 CE among the Cananefates, Bructeri and Cherusci, wintered at the source of the Lippe, and sent a fleet round the North Sea coast to meet the army on the Elbe. The Langobardi on the lower Elbe were defeated."
+      - "Only one great power remained outside Roman control: Maroboduus, king of the Marcomanni, who had led his people into Bohemia and built a kingdom with a trained army said to number 70,000 foot and 4,000 horse. In 6 CE Tiberius and Gaius Sentius Saturninus advanced on Bohemia from Carnuntum on the Danube and from the Rhine, with some twelve legions. A few days’ march from the enemy, they learnt that Pannonia and Dalmatia had risen behind them; peace was made with Maroboduus, and the legions turned south."
+    facts:
+      - [Immensum bellum, "c. 1–5 CE"]
+      - [Campaign against Maroboduus, "6 CE, called off"]
+    markers:
+      - kind: battle
+        side: rom
+        name: Langobardi
+        date: 5 CE
+        text: Tiberius defeated the Langobardi and reached the Elbe, where his fleet met him.
+        lonlat: [10.8, 53.2]
+      - kind: event
+        side: rom
+        name: Carnuntum
+        date: 6 CE
+        text: Tiberius’s army set out from here against Maroboduus’s kingdom.
+        lonlat: [16.87, 48.11]
+      - kind: held
+        name: Kingdom of Maroboduus
+        date: c. 9 BCE – 19 CE
+        text: The Marcomannic kingdom in Bohemia, which Rome never conquered.
+        lonlat: [14.4, 50.0]
+    arrows:
+      - side: rom
+        label: Tiberius
+        via: [[16.87, 48.11], [16.3, 48.7], [15.5, 49.3]]
+      - side: rom
+        label: Sentius Saturninus
+        via: [[8.27, 50.0], [9.6, 50.2], [11.0, 50.2], [12.4, 50.1]]
+    areas:
+      - style: occupied
+        side: rom
+        label: Under Roman control, c. 6 CE (approximate)
+        polygon: [[6.2, 51.8], [6.9, 53.35], [8.3, 53.6], [9.5, 53.6], [10.6, 53.3], [11.4, 52.7], [11.6, 52.0], [10.7, 51.2], [9.9, 50.7], [9.3, 50.4], [8.4, 50.1], [7.6, 50.4], [6.9, 50.9]]
+  - title: The Teutoburg Forest
+    date: September 9 CE
+    when: "9"
+    borders: "9-09"
+    countries: [de]
+    body:
+      - "Publius Quinctilius Varus, the new governor, had been told to run Germania like a province, with Roman law courts and taxes. In the summer of 9 CE he was in the land of the Cherusci on the Weser with three legions, the Seventeenth, Eighteenth and Nineteenth. Arminius, a Cheruscan noble, Roman citizen and commander of auxiliaries, whom Varus trusted, had secretly organised a revolt. Ignoring a warning from another Cheruscan, Segestes, Varus took his army, with its baggage and camp followers, on a detour to put down a reported rising."
+      - "In wooded and marshy country the column was attacked from all sides for several days. At Kalkriese, where the army had to pass between a hill and a great bog, the Germans had built a turf wall along the route. The army was destroyed; Varus and his senior officers killed themselves, and captives were sacrificed in sacred groves. Some 15,000 to 20,000 soldiers died. All Roman bases east of the Rhine except Aliso were lost, and Augustus is said to have cried out, “Quinctilius Varus, give me back my legions!” The three legion numbers were never used again."
+    facts:
+      - [Battle of the Teutoburg Forest, "September 9 CE, Germanic victory"]
+      - [Roman losses, "three legions with auxiliaries, perhaps 15,000–20,000 men"]
+      - [Commanders, "Publius Quinctilius Varus; Arminius of the Cherusci"]
+    markers:
+      - kind: battle
+        side: ger
+        name: Battle of the Teutoburg Forest
+        date: September 9 CE
+        text: Arminius’s coalition destroyed Varus’s three legions; Kalkriese is the probable site of the last fighting.
+        lonlat: [8.13, 52.41]
+      - kind: held
+        side: rom
+        name: Aliso
+        date: 9 CE
+        text: The Roman fort on the Lippe held out for a time, and its garrison then broke through to the Rhine.
+        lonlat: [7.18, 51.74]
+        lp: l
+      - kind: event
+        side: rom
+        name: Varus’s summer camp
+        date: 9 CE
+        text: Varus spent the summer on the Weser in the land of the Cherusci; the place is not known.
+        lonlat: [9.0, 52.15]
+    arrows:
+      - side: rom
+        label: Varus
+        via: [[9.0, 52.15], [8.6, 52.3], [8.13, 52.41]]
+    areas:
+      - style: lost
+        side: rom
+        label: Lost by Rome, 9 CE (approximate)
+        polygon: [[6.2, 51.8], [6.9, 53.35], [8.3, 53.6], [9.5, 53.6], [10.6, 53.3], [11.4, 52.7], [11.6, 52.0], [10.7, 51.2], [9.9, 50.7], [9.3, 50.4], [8.4, 50.1], [7.6, 50.4], [6.9, 50.9]]
+  - title: Germanicus and the end of the conquest
+    date: 14–16 CE
+    when: "14"
+    borders: "16"
+    countries: [de]
+    body:
+      - "After Augustus died in 14 CE, his grandson by adoption Germanicus, son of Drusus, put down a mutiny of the Rhine legions and led them across the river. In 15 CE he visited the site of the Varian disaster and buried the bones of the dead, and recovered one of the lost eagles; on the way back, the legate Aulus Caecina was nearly trapped on the pontes longi. In 16 CE a fleet of a thousand ships carried the army by the North Sea and the Ems to the Weser."
+      - "At Idistaviso on the Weser and again at the Angrivarian Wall, Germanicus defeated Arminius and the Cherusci, and a second eagle was recovered; but the fleet was wrecked by a storm on the way home. Tiberius, now emperor, judged that Germania was not worth the cost and recalled Germanicus, who celebrated a triumph in 17 CE. The Germans were left to their own quarrels: Arminius fought Maroboduus in 17 CE, and was murdered by his own kinsmen in 21 CE. Rome kept a strip on the right bank of the Rhine and, later, the land behind the frontier wall between the Rhine and the Danube."
+    facts:
+      - [Battle of Idistaviso, "16 CE, Roman victory"]
+      - [Battle of the Angrivarian Wall, "16 CE, Roman victory"]
+      - [Outcome, "Rome gave up the conquest of Germania"]
+    markers:
+      - kind: event
+        side: rom
+        name: Site of the Varian disaster
+        date: 15 CE
+        text: Germanicus’s army buried the remains of Varus’s legions.
+        lonlat: [8.13, 52.41]
+        lp: l
+      - kind: battle
+        side: rom
+        name: Battle of Idistaviso
+        date: 16 CE
+        text: Germanicus defeated Arminius on the plain by the Weser.
+        lonlat: [8.92, 52.22]
+      - kind: battle
+        side: rom
+        name: Battle of the Angrivarian Wall
+        date: 16 CE
+        text: The Cherusci were defeated again at an earthwork on the border of the Angrivarii.
+        lonlat: [9.1, 52.5]
+    arrows:
+      - side: rom
+        label: Germanicus
+        via: [[6.0, 52.0], [5.5, 52.9], [6.6, 53.5], [7.3, 53.2], [7.5, 52.6], [8.5, 52.3], [8.9, 52.25]]

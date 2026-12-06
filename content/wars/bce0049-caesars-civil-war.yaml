@@ -1,0 +1,211 @@
+id: caesars-civil-war
+name: Caesar’s civil war
+start: "-49"
+end: "-45"
+tier: A
+summary: The civil war between Gaius Julius Caesar and the Senate party led by Gnaeus Pompeius Magnus (Pompey). When the Senate ordered Caesar to give up his army and his provinces, he crossed the Rubicon, the border of Italy, in January 49 BCE. Pompey and most of the Senate left Italy for Greece, and Caesar took Italy in two months, beat the Pompeian armies in Hispania at Ilerda and took Massilia, while his legate Curio was killed in Africa. In 48 BCE Caesar crossed to Greece; repulsed at Dyrrhachium, he destroyed Pompey’s army at Pharsalus, and Pompey was murdered in Egypt. After the Alexandrian War and a quick victory over Pharnaces of Pontus at Zela, Caesar defeated the Pompeians and their ally King Juba I of Numidia at Thapsus in Africa in 46 BCE, and the last Pompeian army under Pompey’s sons at Munda in Hispania in 45 BCE. Caesar became dictator for life, and was murdered on 15 March 44 BCE.
+countries: [it, es, fr, gr, al, tn, dz, eg, tr]
+sides:
+  - id: cae
+    name: Caesar and his supporters
+    polities: [roman-empire]
+    ink: red
+    moves: Caesarian moves
+    success: Caesarian success
+  - id: pom
+    name: Pompey and the Senate party (the Optimates), with Numidia
+    polities: [roman-empire, numidia]
+    ink: blue
+    moves: Pompeian moves
+    success: Pompeian success
+notes:
+  - Both sides claimed to defend the Roman Republic; the base map shows Rome as one state. Caesar’s own Commentaries on the Civil War cover 49–48 BCE; the African and Spanish wars are told in short works by officers of his. Dates are those of the Roman calendar before Caesar reformed it in 46 BCE, which ran about two months ahead of the seasons in 49–48 BCE.
+  - The war in Egypt in 48–47 BCE is told separately as the Alexandrian War.
+sources:
+  - title: Caesar’s civil war (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Caesar%27s_civil_war
+  - title: Battle of Pharsalus (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Pharsalus
+  - title: Battle of Thapsus (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Thapsus
+  - title: Battle of Munda (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Munda
+  - title: Julius Caesar (Britannica)
+    url: https://www.britannica.com/biography/Julius-Caesar-Roman-ruler
+  - title: Julius Caesar, Commentaries on the Civil War
+  - title: "Adrian Goldsworthy, Caesar: Life of a Colossus (Yale University Press, 2006)"
+steps:
+  - title: Across the Rubicon
+    date: January–March 49 BCE
+    when: "-49"
+    borders: "-49-01-10"
+    countries: [it]
+    body:
+      - "Caesar’s command in Gaul was ending, and his enemies in the Senate, now allied with Pompey, meant to prosecute him once he lost the immunity of office. On 7 January 49 BCE the Senate passed its emergency decree, and the tribunes who supported Caesar fled to him. About 10 January he led a single legion across the Rubicon, the stream that marked the border between his province and Italy, saying, it is reported, “the die is cast”."
+      - "Pompey had told the Senate that he could raise legions by stamping his foot, but the Italian towns opened their gates to Caesar. At Corfinium Lucius Domitius Ahenobarbus was trapped with some thirty cohorts, which went over to Caesar; he let Domitius go free, a mercy he used for propaganda. Pompey withdrew to Brundisium and in March shipped his army and the consuls to Greece, where he could draw on the resources of the East. Caesar, without a fleet, turned to Rome and then west."
+    facts:
+      - [Crossing of the Rubicon, "c. 10 January 49 BCE"]
+      - [Surrender of Corfinium, "February 49 BCE"]
+      - [Pompey leaves Italy, "17 March 49 BCE"]
+    markers:
+      - kind: event
+        side: cae
+        name: Rubicon
+        date: January 49 BCE
+        text: Caesar crossed the border of his province with the Thirteenth Legion.
+        lonlat: [12.4, 44.1]
+      - kind: taken
+        side: cae
+        name: Corfinium
+        date: February 49 BCE
+        text: Domitius Ahenobarbus’s army surrendered and joined Caesar.
+        lonlat: [13.84, 42.12]
+      - kind: siege
+        side: pom
+        name: Brundisium
+        date: March 49 BCE
+        text: Pompey held the port until his army had crossed to Greece.
+        lonlat: [17.94, 40.64]
+    arrows:
+      - side: cae
+        label: Caesar
+        via: [[12.4, 44.1], [13.2, 43.6], [13.7, 42.9], [13.84, 42.2], [15.5, 41.4], [17.8, 40.7]]
+      - side: pom
+        label: Pompey
+        via: [[18.0, 40.7], [18.8, 41.0], [19.4, 41.3]]
+  - title: Ilerda, Massilia and the Bagradas
+    date: April–September 49 BCE
+    when: "-49"
+    borders: "-49-08"
+    countries: [es, fr, tn]
+    body:
+      - "Caesar marched against Pompey’s seven legions in Hispania, leaving a force to besiege Massilia, which had shut its gates to him. At Ilerda, on the Segre, he outmanoeuvred the Pompeian legates Afranius and Petreius, cut them off from water and forced them to surrender in August without a pitched battle; their men were released. Marcus Terentius Varro in Further Spain submitted, and on his way back Caesar received the surrender of Massilia after a long siege, in which his legate Decimus Brutus had twice beaten its fleet."
+      - "In Africa the Caesarian Gaius Scribonius Curio landed near Utica and beat the Pompeian governor, but on the river Bagradas he was lured into a trap by King Juba I of Numidia and was killed with most of his two legions. In the Adriatic, Pompey’s fleet captured Caesarian forces on the island of Curicta. By the end of the year Caesar had been named dictator, held the elections, and was elected consul for 48 BCE."
+    facts:
+      - [Surrender at Ilerda, "2 August 49 BCE"]
+      - [Fall of Massilia, "September 49 BCE"]
+      - [Battle of the Bagradas, "August 49 BCE, victory of Juba I"]
+    markers:
+      - kind: battle
+        side: cae
+        name: Ilerda
+        date: June–August 49 BCE
+        text: Caesar forced the surrender of Afranius and Petreius by cutting their supplies.
+        lonlat: [0.62, 41.62]
+      - kind: siege
+        side: cae
+        name: Massilia
+        date: April–September 49 BCE
+        text: The Greek city surrendered to Caesar after a five-month siege.
+        lonlat: [5.37, 43.3]
+      - kind: battle
+        side: pom
+        name: Battle of the Bagradas
+        date: August 49 BCE
+        text: Juba I of Numidia destroyed Curio’s army.
+        lonlat: [10.0, 36.95]
+    arrows:
+      - side: cae
+        label: Caesar
+        via: [[7.0, 44.0], [5.0, 43.6], [3.0, 43.0], [1.5, 41.9], [0.7, 41.65]]
+      - side: cae
+        label: Curio
+        via: [[12.4, 37.9], [11.0, 37.3], [10.2, 37.05]]
+  - title: Dyrrhachium and Pharsalus
+    date: January–September 48 BCE
+    when: "-48"
+    borders: "-48-08-09"
+    countries: [al, gr, eg]
+    body:
+      - "Caesar slipped across the Adriatic in January 48 BCE past Pompey’s fleet, and Mark Antony followed with the rest of the army. At Dyrrhachium Caesar tried to wall in Pompey’s larger army with a line of forts some 25 kilometres long, but in July Pompey broke through at the southern end, and Caesar, having lost about a thousand men, withdrew into Thessaly."
+      - "Pompey followed him, urged on by the senators in his camp, and on 9 August 48 BCE the armies met at Pharsalus. Pompey’s cavalry, under Labienus, was to sweep round Caesar’s right, but Caesar had placed a fourth line of picked cohorts there, who routed it with their javelins; the Pompeian army broke. Pompey fled by sea to Egypt, where on 28 September he was stabbed to death as he came ashore, on the orders of the advisers of the young Ptolemy XIII. Caesar, arriving in Alexandria, was drawn into the Alexandrian War."
+    facts:
+      - [Battle of Dyrrhachium, "July 48 BCE, Pompeian victory"]
+      - [Battle of Pharsalus, "9 August 48 BCE, Caesarian victory"]
+      - [Death of Pompey, "28 September 48 BCE, in Egypt"]
+    markers:
+      - kind: battle
+        side: pom
+        name: Battle of Dyrrhachium
+        date: July 48 BCE
+        text: Pompey broke Caesar’s siege lines and forced him to retreat.
+        lonlat: [19.45, 41.32]
+        lp: l
+      - kind: battle
+        side: cae
+        name: Battle of Pharsalus
+        date: 9 August 48 BCE
+        text: Caesar’s army routed Pompey’s; many senators surrendered and were pardoned.
+        lonlat: [22.38, 39.3]
+      - kind: event
+        name: Death of Pompey
+        date: 28 September 48 BCE
+        text: Pompey was killed on landing at Pelusium in Egypt.
+        lonlat: [32.55, 31.04]
+    arrows:
+      - side: cae
+        label: Caesar
+        via: [[19.5, 41.0], [20.5, 40.4], [21.5, 39.7], [22.3, 39.35]]
+      - side: pom
+        label: Pompey
+        via: [[22.5, 39.3], [23.85, 40.8], [26.3, 39.1], [30.5, 36.4], [33.0, 34.9], [32.55, 31.1]]
+  - title: Thapsus
+    date: December 47 BCE – April 46 BCE
+    when: "-47"
+    borders: "-47-12"
+    countries: [tn, dz]
+    body:
+      - "After Alexandria and the five-day campaign against Pharnaces II at Zela, of which Caesar wrote “I came, I saw, I conquered”, Caesar put down a mutiny of his veterans in Italy and sailed for Africa. There the Pompeians, under Quintus Caecilius Metellus Scipio, with Cato, Labienus and King Juba I, had gathered ten legions and many elephants. Caesar landed with too few men at Hadrumetum, held out at Ruspina, and waited for reinforcements, while King Bocchus II of Mauretania and the adventurer Publius Sittius attacked Juba’s kingdom from the west."
+      - "In April 46 BCE Caesar laid siege to Thapsus, forcing Scipio to fight. On 6 April Caesar’s legions, attacking before the order was given, broke the Pompeian army, and in the slaughter that followed many who tried to surrender were killed. Cato took his own life in Utica rather than accept Caesar’s pardon; Juba and Petreius died in a suicide pact, and Scipio killed himself when his ships were caught off Hippo Regius. Caesar annexed the eastern part of Numidia as the province of Africa Nova, and gave lands in the west to Bocchus and Sittius."
+    facts:
+      - [Battle of Thapsus, "6 April 46 BCE, Caesarian victory"]
+      - [Outcome, "Numidia annexed as Africa Nova"]
+    markers:
+      - kind: battle
+        side: cae
+        name: Battle of Ruspina
+        date: January 46 BCE
+        text: Caesar’s small army fought its way out of an encirclement by Labienus’s cavalry.
+        lonlat: [10.83, 35.77]
+        lp: l
+      - kind: battle
+        side: cae
+        name: Battle of Thapsus
+        date: 6 April 46 BCE
+        text: The Pompeian army and Juba’s elephants were routed.
+        lonlat: [11.05, 35.62]
+      - kind: event
+        side: pom
+        name: Utica
+        date: April 46 BCE
+        text: Cato killed himself here rather than receive Caesar’s pardon.
+        lonlat: [10.06, 37.06]
+    arrows:
+      - side: cae
+        label: Caesar
+        via: [[12.4, 37.8], [11.5, 36.5], [10.65, 35.85]]
+  - title: Munda
+    date: 46–45 BCE
+    when: "-46"
+    borders: "-45-03-17"
+    countries: [es]
+    body:
+      - "Pompey’s sons Gnaeus and Sextus, with Labienus, raised thirteen legions in Further Spain, where the province resented its Caesarian governor. Caesar came himself late in 46 BCE, after celebrating four triumphs in Rome. The winter campaign was fought for the towns of Baetica, among them Ategua and Ucubi, with great cruelty on both sides."
+      - "On 17 March 45 BCE the armies met at Munda. The battle was long and close; Caesar said afterwards that he had often fought for victory, but this time for his life. The Pompeian line broke when Labienus was seen moving troops to meet a cavalry attack, and some 30,000 Pompeians were killed, Labienus among them. Gnaeus Pompeius was caught and killed; Sextus escaped and continued to fight from the sea. Caesar returned to Rome as dictator; a year later he was murdered by senators, among them men who had fought against him and been pardoned."
+    facts:
+      - [Battle of Munda, "17 March 45 BCE, Caesarian victory"]
+      - [Pompeian dead, "about 30,000, in Caesarian accounts"]
+    markers:
+      - kind: siege
+        side: cae
+        name: Ategua
+        date: February 45 BCE
+        text: The Pompeian town surrendered to Caesar after a winter siege.
+        lonlat: [-4.6, 37.77]
+      - kind: battle
+        side: cae
+        name: Battle of Munda
+        date: 17 March 45 BCE
+        text: Caesar’s hardest victory ended the Pompeian armies; the site is disputed.
+        lonlat: [-4.95, 37.45]
+        lp: b

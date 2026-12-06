@@ -1,0 +1,69 @@
+id: gallic-sack-of-rome
+name: Gallic sack of Rome
+start: "c. -390"
+end: "c. -390"
+tier: B
+summary: "The capture and plunder of Rome by a Gaulish war band, remembered by the Romans as their worst disaster. Gauls, in Roman tradition the Senones led by Brennus, came south into Etruria and besieged Clusium; when Roman envoys took part in the fighting, the Gauls marched on Rome. On 18 July, a day afterwards held unlucky, they routed the Roman army at the river Allia, 16 kilometres north of the city. Rome was left almost undefended and was plundered and partly burned, while a garrison held out on the Capitol. After some months the Gauls left, by the most reliable accounts after being paid a ransom in gold. Rome recovered quickly, and the city wall of the 4th century, the so-called Servian Wall, was built in the following years."
+countries: [it]
+sides:
+  - id: gau
+    name: Gauls
+    polities: [senones]
+    ink: brown
+    moves: Gaulish moves
+    success: Gaulish success
+  - id: rom
+    name: Roman Republic
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+notes:
+  - The traditional Roman (Varronian) date is 390 BCE; Polybius and Greek sources point to 387 or 386 BCE, which most modern historians prefer. Much of Livy’s account (the geese that woke the Capitol, Brennus’s “woe to the vanquished”, Camillus winning back the gold) is later legend; Greek writers of the 4th century BCE already knew of the sack.
+sources:
+  - title: Battle of the Allia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Allia
+  - title: Sack of Rome (390 BC) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sack_of_Rome_(390_BC)
+  - title: "Livy, History of Rome, book 5, 35–49 (Perseus Digital Library)"
+    url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0026
+  - title: "T. J. Cornell, The Beginnings of Rome (1995), chapter 13"
+steps:
+  - title: The Allia and the sack
+    date: c. 390 BCE
+    when: "-390"
+    borders: "-390-07"
+    countries: [it]
+    body:
+      - "In the early 4th century BCE Gaulish peoples who had settled in the Po valley raided far into Italy. A war band besieged the Etruscan city of Clusium, which asked Rome for help. The Roman envoys sent to negotiate, three sons of Marcus Fabius Ambustus, fought in a skirmish against the Gauls, and when Rome refused to hand them over, the Gauls marched straight on Rome."
+      - "The Roman army met them at the Allia, a stream flowing into the Tiber. Outflanked, it broke at the first charge; many drowned trying to cross the Tiber, and the survivors fled to Veii. Three days later the Gauls entered Rome, which was abandoned except for the Capitol. They plundered the city and besieged the citadel for months until, weakened by disease, they accepted a ransom of a thousand pounds of gold and left."
+    facts:
+      - [Battle of the Allia, "18 July, Gaulish victory"]
+      - [Ransom, "a thousand pounds of gold"]
+      - [Year, "390 BCE in the Roman chronology, probably 387 or 386 BCE"]
+    markers:
+      - kind: siege
+        side: gau
+        name: Clusium
+        date: c. 391 BCE
+        text: The Gauls besieged the Etruscan city, where Roman envoys joined in the fighting.
+        lonlat: [11.95, 43.02]
+      - kind: battle
+        side: gau
+        name: Battle of the Allia
+        date: 18 July
+        text: The Gauls routed the Roman army on the Tiber north of Rome.
+        lonlat: [12.55, 42.0]
+      - kind: taken
+        side: gau
+        name: Rome
+        date: c. 390 BCE
+        text: The city was plundered and burned; a garrison held out on the Capitol until the Gauls were paid to leave.
+        lonlat: [12.48, 41.89]
+        lp: b
+    arrows:
+      - side: gau
+        label: Gauls
+        via: [[11.95, 43.0], [12.15, 42.6], [12.45, 42.25], [12.55, 42.02]]
+      - side: gau
+        via: [[12.55, 42.0], [12.5, 41.94]]

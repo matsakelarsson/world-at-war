@@ -1,0 +1,362 @@
+id: gothic-war-535-554
+name: Gothic War (535–554)
+start: "535"
+end: "554"
+tier: A
+summary: The long war in which the armies of the emperor Justinian I took Italy, Sicily and Dalmatia from the Ostrogoths. It began in 535, after the murder of the Gothic queen Amalasuntha, with the invasion of Sicily by Belisarius and of Dalmatia by Mundus. Belisarius took Naples and Rome, held Rome through a year-long siege, and in 540 entered Ravenna and carried off King Vitiges. Under Totila the Goths then won back almost all of Italy, Rome included, in the 540s. A new army under the eunuch Narses defeated and killed Totila at Taginae in 552 and his successor Teia at Mons Lactarius, and destroyed a Frankish and Alemannic invasion on the Volturnus in 554. The war left Italy ruined and depopulated, and the last Gothic garrisons held out until 561–562; six years later the Lombards invaded.
+countries: [it, hr]
+sides:
+  - id: byz
+    name: Byzantine Empire
+    polities: [byzantium]
+    ink: purple
+    moves: Byzantine moves
+    success: Byzantine success
+  - id: got
+    name: Ostrogoths
+    polities: [ostrogoths]
+    ink: blue
+    moves: Gothic moves
+    success: Gothic success
+  - id: fra
+    name: Franks and Alemanni
+    polities: [frankish-kingdom, alemanni]
+    ink: gold
+    moves: Frankish and Alemannic moves
+    success: Frankish success
+notes:
+  - The war down to 552 is told in detail by Procopius of Caesarea, an eyewitness of its first years with Belisarius; its end by Agathias. Their numbers, and some dates, such as that of Mons Lactarius (October 552 or early 553), are uncertain.
+  - The Gothic garrisons of Compsa, in the south, held out until 555, and those of Verona and Brescia, in the north, until 561 or 562; this story ends with the Pragmatic Sanction of 554, by which Justinian restored imperial government in Italy.
+sources:
+  - title: Gothic War (535–554) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Gothic_War_(535%E2%80%93554)
+  - title: Siege of Rome (537–538) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Rome_(537%E2%80%93538)
+  - title: Totila (Britannica)
+    url: https://www.britannica.com/biography/Totila
+  - title: Battle of Taginae (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Taginae
+  - title: Battle of the Volturnus (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Volturnus
+  - title: "Procopius, History of the Wars, books V–VIII (The Gothic War)"
+  - title: "Peter Heather, Rome Resurgent: War and Empire in the Age of Justinian (Oxford University Press, 2018)"
+steps:
+  - title: Sicily, Dalmatia and Naples
+    date: 535–536
+    when: "535"
+    borders: "535-06"
+    countries: [it, hr]
+    body:
+      - "After Theodoric’s death in 526 his daughter Amalasuntha ruled for her young son Athalaric and kept on good terms with Constantinople. When her cousin Theodahad, whom she had made co-ruler, had her imprisoned and strangled in 535, Justinian treated it as a cause for war. Mundus marched into Dalmatia and took Salona, and Belisarius, with only about 7,500 men, landed in Sicily, which fell almost without a fight; Palermo held out until he sailed his ships into the harbour. He entered Syracuse on the last day of his consulship, 31 December 535."
+      - "In 536 Mundus was killed in a battle near Salona, which the Goths briefly retook. Belisarius crossed to the mainland, marched up through Calabria and besieged Naples, which he took after about three weeks when his men crept into the city through a disused aqueduct, and plundered. The Goths, blaming Theodahad, deposed and killed him and raised the soldier Vitiges as king. Vitiges withdrew north to gather his forces, and on 9 December 536 Belisarius entered Rome."
+    facts:
+      - [Byzantine army, "about 7,500 men under Belisarius"]
+      - [Sicily taken, "535"]
+      - [Naples taken, "November 536"]
+      - [Rome entered, "9 December 536"]
+    markers:
+      - kind: taken
+        side: byz
+        name: Syracuse
+        date: December 535
+        text: Belisarius entered the city at the end of his year as consul.
+        lonlat: [15.29, 37.07]
+      - kind: taken
+        side: byz
+        name: Palermo
+        date: "535"
+        text: The last Gothic garrison in Sicily surrendered.
+        lonlat: [13.36, 38.12]
+        lp: l
+      - kind: taken
+        side: byz
+        name: Salona
+        date: 535–536
+        text: Mundus took the capital of Dalmatia but was killed in a battle nearby in 536.
+        lonlat: [16.48, 43.54]
+      - kind: siege
+        side: byz
+        name: Siege of Naples
+        date: November 536
+        text: Byzantine soldiers entered through an aqueduct, and the city was sacked.
+        lonlat: [14.25, 40.85]
+      - kind: taken
+        side: byz
+        name: Rome
+        date: 9 December 536
+        text: The Gothic garrison left as Belisarius approached.
+        lonlat: [12.48, 41.89]
+        lp: l
+    arrows:
+      - side: byz
+        label: Belisarius
+        phase: 1
+        via: [[15.29, 37.07], [14.0, 37.6], [13.36, 38.1]]
+      - side: byz
+        phase: 2
+        via: [[15.6, 38.2], [16.2, 39.3], [15.6, 40.3], [14.3, 40.8]]
+      - side: byz
+        phase: 3
+        via: [[14.2, 40.9], [13.6, 41.3], [12.5, 41.85]]
+      - side: byz
+        label: Mundus
+        phase: 1
+        via: [[18.3, 44.3], [17.4, 43.9], [16.5, 43.55]]
+  - title: The siege of Rome
+    date: 537–538
+    when: "537-02"
+    borders: "537-03"
+    countries: [it]
+    body:
+      - "Vitiges came south with a large army and in February or March 537 began to besiege Rome, building seven camps around the Aurelian Walls and cutting the aqueducts, whose waters had driven the city’s mills. Belisarius, with perhaps 5,000 men, beat off a general assault, set up mills on boats in the Tiber and held the walls through the year with the help of reinforcements that slipped in, while disease and hunger struck both sides."
+      - "Late in 537 Belisarius sent his officer John, nephew of Vitalian, raiding into Picenum, and early in 538 John took Ariminum (Rimini), close to the Gothic capital Ravenna. In March 538, after a year and nine days, Vitiges burned his camps and lifted the siege, losing many men to a sally as they crossed the Milvian Bridge, and marched north to recover Ariminum."
+    facts:
+      - [Siege of Rome, "February/March 537 – March 538"]
+      - [Defenders, "about 5,000 men under Belisarius"]
+      - [Rimini taken by John, "early 538"]
+    markers:
+      - kind: siege
+        side: byz
+        name: Siege of Rome
+        date: 537–538
+        text: Belisarius held the city against Vitiges for a year and nine days.
+        lonlat: [12.48, 41.89]
+        lp: l
+      - kind: taken
+        side: byz
+        name: Ariminum
+        date: early 538
+        text: John’s raid on the Adriatic coast took the town, threatening Ravenna.
+        lonlat: [12.57, 44.06]
+    arrows:
+      - side: got
+        label: Vitiges
+        phase: 1
+        via: [[12.2, 44.4], [12.4, 43.6], [12.6, 42.8], [12.55, 42.05]]
+      - side: byz
+        label: John
+        phase: 2
+        via: [[12.6, 41.95], [13.4, 42.5], [13.8, 43.2], [12.65, 44.0]]
+  - title: Milan and Ravenna
+    date: 538–540
+    when: "538"
+    borders: "540-05"
+    countries: [it]
+    body:
+      - "Narses arrived with a second army in 538, and quarrels between him and Belisarius hampered the campaign. Milan, which had gone over to the empire, was retaken in 539 by the Goths and their Burgundian allies after a long siege; according to Procopius the men of the city were massacred. In the same year the Frankish king Theudebert crossed the Alps and attacked Goths and Byzantines alike, until dysentery drove his army home."
+      - "Narses was recalled, and Belisarius took the Gothic fortresses of central Italy one by one, Auximum and Faesulae among them, and closed in on Ravenna. Besieged and short of food, the Goths offered to make Belisarius emperor of the west. He appeared to accept, entered Ravenna in May 540 and took Vitiges, his queen and the royal treasure to Constantinople. Justinian, at war again with Persia, recalled him the same year."
+    facts:
+      - [Fall of Milan to the Goths, "539"]
+      - [Frankish invasion under Theudebert, "539"]
+      - [Ravenna surrendered, "May 540"]
+    markers:
+      - kind: taken
+        side: got
+        name: Milan
+        date: "539"
+        text: The Goths and Burgundians took the city, which had gone over to the empire, and destroyed it.
+        lonlat: [9.19, 45.46]
+        lp: l
+      - kind: siege
+        side: byz
+        name: Ravenna
+        date: 539–540
+        text: The Gothic capital surrendered to Belisarius, who had pretended to accept the western crown.
+        lonlat: [12.2, 44.42]
+      - kind: siege
+        side: byz
+        name: Auximum
+        date: "539"
+        text: Osimo surrendered after a siege of seven months.
+        lonlat: [13.48, 43.48]
+    arrows:
+      - side: fra
+        label: Theudebert
+        via: [[7.3, 45.75], [8.2, 45.5], [9.1, 45.25]]
+      - side: byz
+        label: Belisarius
+        via: [[13.4, 43.4], [12.9, 43.9], [12.3, 44.35]]
+  - title: Totila
+    date: 541–546
+    when: "541"
+    borders: "546-12"
+    countries: [it]
+    body:
+      - "The Goths north of the Po did not give up. After two short reigns they chose Totila, nephew of the late King Ildibad, in 541. He beat the badly led Byzantine armies at Faventia (Faenza) and in the Mugello in 542, marched south past Rome and took Naples in 543 after a siege, treating its people mildly. He won over many of the peasants and slaves of the great estates, while the Byzantine tax officials made the empire’s rule hated."
+      - "Belisarius, sent back in 544 with few troops and little money, could do little. Totila besieged Rome, where the population starved, and on 17 December 546 Isaurian soldiers of the garrison opened the Asinarian Gate to him. Totila is said to have planned to raze the city and, failing to get peace, to have pulled down part of its walls and driven out its remaining inhabitants."
+    facts:
+      - [Totila king, "541–552"]
+      - [Battles of Faventia and Mucellium, "542, Gothic victories"]
+      - [Naples taken, "543"]
+      - [Rome taken by Totila, "17 December 546"]
+    markers:
+      - kind: battle
+        side: got
+        name: Battle of Faventia
+        date: "542"
+        text: Totila defeated a much larger Byzantine army near Faenza.
+        lonlat: [11.88, 44.29]
+      - kind: battle
+        side: got
+        name: Battle of Mucellium
+        date: "542"
+        text: A second Byzantine army was routed in the Mugello, north of Florence.
+        lonlat: [11.4, 43.95]
+        lp: l
+      - kind: siege
+        side: got
+        name: Naples
+        date: "543"
+        text: The city surrendered to Totila after a siege.
+        lonlat: [14.25, 40.85]
+      - kind: taken
+        side: got
+        name: Rome
+        date: 17 December 546
+        text: Isaurian soldiers opened a gate to the Goths after a long blockade.
+        lonlat: [12.48, 41.89]
+        lp: l
+    arrows:
+      - side: got
+        label: Totila
+        phase: 1
+        via: [[11.0, 45.4], [11.6, 44.6], [11.85, 44.3]]
+      - side: got
+        phase: 2
+        via: [[11.9, 44.2], [12.6, 43.2], [13.4, 42.3], [14.0, 41.4], [14.2, 40.9]]
+      - side: got
+        phase: 3
+        via: [[14.2, 40.95], [13.5, 41.5], [12.6, 41.85]]
+  - title: Rome changes hands again
+    date: 547–551
+    when: "547"
+    borders: "551"
+    countries: [it]
+    body:
+      - "In the spring of 547 Belisarius reoccupied the empty city and rebuilt its walls in haste, and Totila failed to retake it. But Belisarius could not leave Rome, and in 549 he was recalled at his own request. Early in 550 Totila took Rome a second time, again through a gate opened by Isaurians, and this time repopulated and restored it, holding games in the Circus Maximus."
+      - "Totila then took the war to the sea. He crossed into Sicily and plundered it in 550, and Gothic ships raided the coasts of Greece and occupied Corsica and Sardinia. In 551 a Byzantine fleet destroyed the Gothic fleet off Sena Gallica on the Adriatic, while Justinian, after the death of his first choice of commander, gave Narses a large army and the money to pay it."
+    facts:
+      - [Rome reoccupied by Belisarius, "spring 547"]
+      - [Rome retaken by Totila, "January 550"]
+      - [Battle of Sena Gallica, "551, Byzantine naval victory"]
+    markers:
+      - kind: taken
+        side: got
+        name: Rome
+        date: January 550
+        text: Totila took the city for the second time and restored it.
+        lonlat: [12.48, 41.89]
+        lp: l
+      - kind: naval
+        side: byz
+        name: Battle of Sena Gallica
+        date: "551"
+        text: The Byzantine fleet destroyed the Gothic fleet off Senigallia.
+        lonlat: [13.3, 43.78]
+      - kind: event
+        side: got
+        name: Raid on Sicily
+        date: "550"
+        text: Totila crossed the strait and plundered the island.
+        lonlat: [14.6, 37.6]
+    arrows:
+      - side: got
+        label: Totila
+        via: [[12.6, 41.8], [14.0, 41.0], [15.6, 39.3], [15.65, 38.2], [15.0, 37.8]]
+  - title: Taginae and Mons Lactarius
+    date: "552"
+    when: "552-04"
+    borders: "552-06"
+    countries: [it]
+    body:
+      - "Narses led an army of some 20,000–30,000 men, among them Lombard, Herul and Gepid allies, round the head of the Adriatic, past the Franks who held Venetia, and along the coast to Ravenna. Marching south on the Via Flaminia, he met Totila in the Apennines at Taginae, also called Busta Gallorum, in June or July 552. Narses’s dismounted troops and archers broke the Gothic cavalry charge, and Totila was mortally wounded in the flight."
+      - "Narses took Rome, the fifth change of hands in the war. The Goths raised Teia as king, and he marched south to relieve his brother, besieged with the Gothic treasure at Cumae. At Mons Lactarius, near Vesuvius, after a stand-off of two months on the river Sarno, the last Gothic army fought to the end in October 552 (some sources say early 553). Teia was killed, and the survivors were allowed to leave Italy."
+    facts:
+      - [Battle of Taginae, "June or July 552, Byzantine victory"]
+      - [Death of Totila, "552"]
+      - [Battle of Mons Lactarius, "October 552 or 553, Byzantine victory"]
+    markers:
+      - kind: battle
+        side: byz
+        name: Battle of Taginae
+        date: June/July 552
+        text: Narses defeated the Goths in the Apennines; Totila died of his wounds.
+        lonlat: [12.78, 43.23]
+      - kind: taken
+        side: byz
+        name: Rome
+        date: "552"
+        text: Narses retook the city after Taginae.
+        lonlat: [12.48, 41.89]
+        lp: l
+      - kind: battle
+        side: byz
+        name: Battle of Mons Lactarius
+        date: October 552
+        text: The last Gothic army was destroyed near Vesuvius, and King Teia was killed.
+        lonlat: [14.55, 40.7]
+      - kind: siege
+        side: byz
+        name: Cumae
+        date: 552–553
+        text: The Gothic treasure was held here until the fortress surrendered.
+        lonlat: [14.05, 40.85]
+        lp: l
+    arrows:
+      - side: byz
+        label: Narses
+        phase: 1
+        via: [[19.5, 41.3], [19.0, 43.0], [16.4, 43.6], [14.2, 45.3], [13.4, 45.8], [12.3, 45.3], [12.2, 44.5]]
+      - side: byz
+        phase: 2
+        via: [[12.3, 44.3], [12.6, 43.7], [12.78, 43.3]]
+      - side: got
+        label: Teia
+        phase: 3
+        via: [[10.99, 45.44], [11.5, 44.0], [12.8, 42.6], [14.0, 41.3], [14.5, 40.8]]
+  - title: The Volturnus and the end of the war
+    date: 553–554
+    when: "553"
+    borders: "554-10"
+    countries: [it]
+    body:
+      - "In 553 two Alemannic brothers in Frankish service, Leutharis and Butilin, crossed the Alps with a large army of Franks and Alemanni, hoping to take Italy for themselves, and plundered their way down the peninsula to Campania and Apulia. Leutharis turned back with the booty, and his army was destroyed by disease near Lake Garda in 554."
+      - "Butilin stayed and met Narses on the river Volturnus near Casilinum (Capua) in the autumn of 554. Narses drew his army up in a crescent; the Frankish infantry column pushed into its centre and was surrounded and cut down by the Byzantine horse archers, and according to Agathias almost none escaped. In August 554 Justinian issued the Pragmatic Sanction to restore imperial government in Italy, ruined by nearly twenty years of war."
+    facts:
+      - [Frankish and Alemannic invasion, "553–554, Leutharis and Butilin"]
+      - [Battle of the Volturnus, "autumn 554, Byzantine victory"]
+      - [Pragmatic Sanction, "August 554"]
+    markers:
+      - kind: battle
+        side: byz
+        name: Battle of the Volturnus
+        date: autumn 554
+        text: Narses surrounded and destroyed Butilin’s army near Capua.
+        lonlat: [14.21, 41.1]
+      - kind: event
+        side: none
+        name: Lake Garda
+        date: "554"
+        text: Leutharis’s army, returning with its plunder, was destroyed by disease.
+        lonlat: [10.7, 45.6]
+      - kind: held
+        side: got
+        name: Verona
+        date: until 561/562
+        text: One of the last Gothic garrisons, which held out for years after the war.
+        lonlat: [10.99, 45.44]
+        lp: l
+    arrows:
+      - side: fra
+        label: Leutharis and Butilin
+        phase: 1
+        via: [[9.6, 46.5], [10.2, 45.5], [11.3, 44.5], [12.6, 43.2], [13.6, 42.0], [14.2, 41.2]]
+      - side: fra
+        label: Leutharis
+        phase: 2
+        via: [[15.5, 41.3], [14.5, 42.3], [13.2, 43.8], [11.4, 45.0], [10.75, 45.55]]
+    areas:
+      - style: gained
+        side: byz
+        label: Taken by the empire (approximate)
+        atoms: [IT-, HR-17, HR-13, HR-19, HR-15]

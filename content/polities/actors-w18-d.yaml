@@ -1,0 +1,78 @@
+# Wave 18, wars of 476–800 in Europe and the Maghreb: peoples, confederations
+# and rebel movements that appear as sides in the wars. None has aliases, so
+# the drafted keyframes are unchanged. None owns land on the base map; lands
+# they held or raided are drawn as areas in the war steps. `alemanni`,
+# `slavs` and `basques` may share their ids with heat marks of the same
+# peoples. Smaller groups that appear in one war only are sides with
+# `polities: []`.
+
+- id: alemanni
+  name: Alemanni
+  color: "#e3dcc4"
+  ink: olive
+  countries: [de, fr, ch]
+  # The Germanic confederation on the upper Rhine and in Alsace and Swabia,
+  # defeated by Clovis about 496–506 and later ruled by Frankish dukes.
+  sources:
+    - title: Alemanni (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Alemanni
+    - title: "Ian Wood, The Merovingian Kingdoms, 450–751 (Longman, 1994)"
+- id: thuringians
+  name: Thuringians
+  color: "#e3dcc4"
+  ink: green
+  countries: [de]
+  # The kingdom of the Thuringians between the Harz and the Danube, under
+  # kings such as Bisinus and Hermanfrid, conquered by the Franks in 531.
+  # Its extent is too poorly known to draw.
+  sources:
+    - title: Thuringi (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Thuringi
+    - title: "Ian Wood, The Merovingian Kingdoms, 450–751 (Longman, 1994)"
+- id: slavs
+  name: Slavs
+  color: "#e3dcc4"
+  ink: teal
+  countries: [ro, bg, rs, mk, gr, hr, si, cz, sk]
+  # The Sclaveni and Antes of the Byzantine sources, who raided and then
+  # settled south of the Danube from the 6th century, under many leaders
+  # and no single ruler.
+  sources:
+    - title: Sclaveni (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Sclaveni
+    - title: "Florin Curta, The Making of the Slavs: History and Archaeology of the Lower Danube Region, c. 500–700 (Cambridge University Press, 2001)"
+- id: kutrigurs
+  name: Kutrigurs
+  color: "#e3dcc4"
+  ink: brown
+  countries: [ua, bg, ro]
+  # Nomads of the Pontic steppe west of the Don, who crossed the Danube in
+  # 559 and were later absorbed by the Avars.
+  sources:
+    - title: Kutrigurs (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kutrigurs
+    - title: "Florin Curta, Southeastern Europe in the Middle Ages, 500–1250 (Cambridge University Press, 2006)"
+- id: berber-rebels
+  name: Berber rebels
+  color: "#e3dcc4"
+  ink: orange
+  countries: [ma, dz, tn, es]
+  # The Berbers of the Maghreb and al-Andalus who rose against the Umayyad
+  # governors in 740 under Kharijite leaders such as Maysara al-Matghari and
+  # Khalid ibn Hamid al-Zanati.
+  sources:
+    - title: Berber Revolt (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Berber_Revolt
+    - title: "Khalid Yahya Blankinship, The End of the Jihad State (State University of New York Press, 1994)"
+- id: basques
+  name: Basques
+  color: "#e3dcc4"
+  ink: red
+  countries: [es, fr]
+  # The Vascones of the western Pyrenees, between Pamplona and the Garonne,
+  # who resisted Visigothic and Frankish kings and destroyed Charlemagne’s
+  # rearguard at Roncevaux in 778.
+  sources:
+    - title: Vascones (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Vascones
+    - title: "Roger Collins, The Basques (Blackwell, 1986)"

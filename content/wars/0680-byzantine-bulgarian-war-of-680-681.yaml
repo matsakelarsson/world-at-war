@@ -1,0 +1,83 @@
+id: byzantine-bulgarian-war-of-680-681
+name: Byzantine–Bulgarian war of 680–681
+start: "680"
+end: "681"
+tier: B
+summary: The war that founded the Bulgarian state south of the Danube. Bulgars under Khan Asparukh, one of the heirs of Old Great Bulgaria on the steppe, had settled in the Ongal, the land around the Danube delta, and raided the empire’s lands. In 680 the emperor Constantine IV led a large army and fleet against them, but the Bulgars kept to their marshes and fortifications; the emperor left for treatment of gout, rumours spread that he had fled, and the army withdrew in disorder and was cut down by the pursuing Bulgars. Asparukh crossed the Danube, took the land between the river and the Balkan mountains with its Slav tribes, and in 681 Constantine agreed to pay him a yearly tribute. The treaty is taken as the beginning of the First Bulgarian Empire.
+countries: [bg, ro, ua]
+sides:
+  - id: bul
+    name: Bulgars
+    polities: [bulgaria]
+    ink: blue
+    moves: Bulgar moves
+    success: Bulgar success
+  - id: byz
+    name: Byzantine Empire
+    polities: [byzantium]
+    ink: purple
+    moves: Byzantine moves
+    success: Byzantine success
+notes:
+  - The war is told by the Byzantine chroniclers Theophanes the Confessor and Patriarch Nikephoros, writing more than a century later. Where the Ongal lay, north or south of the Danube delta, is debated, and so is the extent of Asparukh’s first realm.
+sources:
+  - title: Battle of Ongal (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Ongal
+  - title: Asparuh of Bulgaria (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Asparuh_of_Bulgaria
+  - title: Asparukh (Britannica)
+    url: https://www.britannica.com/biography/Asparukh
+  - title: "John V. A. Fine, The Early Medieval Balkans (University of Michigan Press, 1983)"
+steps:
+  - title: The Ongal and the treaty of 681
+    date: 680–681
+    when: "680"
+    borders: "680-06"
+    countries: [bg, ro]
+    body:
+      - "In 680 Constantine IV, having made peace with the Umayyad caliphate, shipped an army across the Black Sea to the mouths of the Danube and marched troops up through Thrace. The Bulgars withdrew into their fortified camp in the Ongal, protected by marshes and rivers, and refused battle. After a few days the emperor, suffering from gout, sailed to Mesembria to take the baths, leaving orders to keep up the siege."
+      - "His soldiers, believing he had fled, broke and ran, and the Bulgars attacked them as they crossed the Danube and pursued them south as far as Varna. Asparukh occupied the land between the Danube and the Balkan mountains, where seven Slav tribes and the Severi came under his rule. In 681 Constantine made peace and agreed to pay a yearly tribute; Pliska became the Bulgar seat."
+    facts:
+      - [Battle of Ongal, "summer 680, Bulgar victory"]
+      - [Byzantine commander, "Constantine IV"]
+      - [Peace treaty, "681"]
+    markers:
+      - kind: battle
+        side: bul
+        name: Battle of Ongal
+        date: "680"
+        text: The Byzantine army broke when the emperor left; the Bulgars pursued it across the Danube.
+        lonlat: [28.6, 45.1]
+      - kind: event
+        side: byz
+        name: Mesembria
+        date: "680"
+        text: Constantine IV went to the baths here, and his army took his departure for flight.
+        lonlat: [27.73, 42.66]
+      - kind: event
+        side: bul
+        name: Varna
+        date: "680"
+        text: The Bulgars pursued the fleeing army this far.
+        lonlat: [27.91, 43.21]
+      - kind: capital
+        side: bul
+        name: Pliska
+        date: from 681
+        text: The seat of the Bulgar khans.
+        lonlat: [27.12, 43.38]
+        lp: l
+    arrows:
+      - side: byz
+        label: Constantine IV
+        phase: 1
+        via: [[28.98, 41.1], [29.5, 42.5], [29.6, 44.2], [29.0, 45.0]]
+      - side: bul
+        label: Asparukh
+        phase: 2
+        via: [[28.5, 45.0], [28.2, 44.3], [27.9, 43.4]]
+    areas:
+      - style: gained
+        side: bul
+        label: Bulgar land after 681 (approximate)
+        atoms: [BG-08, BG-27, BG-03, BG-19, BG-17, BG-25, BG-04, BG-18, RO-CT, RO-TL]

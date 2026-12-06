@@ -1,0 +1,251 @@
+id: first-punic-war
+name: First Punic War
+start: "-264"
+end: "-241-03"
+tier: A
+summary: "The first war between Rome and Carthage, fought for twenty-three years over Sicily and the seas around it, the longest continuous war of antiquity according to Polybius. It began in 264 BCE when Rome sent an army to Messana, held by Campanian mercenaries, the Mamertines, against Carthage and Hiero II of Syracuse; Hiero soon changed sides. Rome took Agrigentum in 262 BCE and, to fight Carthage at sea, built its first large fleet, which won at Mylae in 260 BCE and at Ecnomus in 256 BCE. A Roman army under Regulus landed in Africa but was destroyed near Tunis in 255 BCE, and storms sank several Roman fleets. The war settled into sieges of the Carthaginian strongholds in western Sicily, where Hamilcar Barca held out for years. In 241 BCE a new Roman fleet, paid for by private loans, destroyed the Carthaginian relief fleet off the Aegates islands. Carthage gave up Sicily and paid a large indemnity, and western and central Sicily became Rome’s first province."
+countries: [it, tn]
+sides:
+  - id: rom
+    name: Roman Republic, with Syracuse from 263 BCE
+    polities: [roman-empire, syracuse]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: car
+    name: Carthage
+    polities: [carthage]
+    ink: purple
+    moves: Carthaginian moves
+    success: Carthaginian success
+notes:
+  - The main source is Polybius (book 1), writing about a century later from the histories of Fabius Pictor, a Roman, and Philinus of Akragas, who favoured Carthage. His figures for the fleets (330 Roman and 350 Carthaginian ships at Ecnomus) are debated. Hiero II of Syracuse fought on the side of Carthage in 264 BCE and of Rome from 263 BCE.
+sources:
+  - title: First Punic War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/First_Punic_War
+  - title: Punic Wars (Britannica)
+    url: https://www.britannica.com/event/Punic-Wars
+  - title: Battle of Mylae (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Mylae
+  - title: Battle of Cape Ecnomus (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Cape_Ecnomus
+  - title: Battle of the Aegates (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Aegates
+  - title: "Polybius, Histories, book 1 (LacusCurtius)"
+    url: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1*.html
+  - title: "J. F. Lazenby, The First Punic War: A Military History (Stanford University Press, 1996)"
+  - title: "Adrian Goldsworthy, The Fall of Carthage: The Punic Wars 265–146 BC (Cassell, 2000)"
+steps:
+  - title: Messana
+    date: 264–263 BCE
+    when: "-264"
+    borders: "-264"
+    countries: [it]
+    body:
+      - "About 288 BCE Campanian mercenaries who called themselves Mamertines, “sons of Mars”, seized Messana on the strait between Sicily and Italy and raided their neighbours. When Hiero II of Syracuse defeated them, one party called in a Carthaginian garrison and another appealed to Rome. After long debate the Roman assembly voted to help, and in 264 BCE the consul Appius Claudius Caudex crossed the strait. The Mamertines had meanwhile expelled the Carthaginians, and Carthage and Hiero, old enemies, joined to besiege Messana."
+      - "Claudius beat both armies, and in 263 BCE two consular armies advanced into the territory of Syracuse. Hiero made peace, paid 100 talents and became Rome’s ally for the rest of his long life, supplying its armies with grain. It was the first time a Roman army had fought outside the Italian peninsula."
+    facts:
+      - [Roman crossing to Messana, "264 BCE"]
+      - [Roman commander, "Appius Claudius Caudex"]
+      - [Treaty with Hiero II, "263 BCE"]
+    markers:
+      - kind: event
+        side: rom
+        name: Messana
+        date: 264 BCE
+        text: The Romans crossed the strait to help the Mamertines, starting the war with Carthage.
+        lonlat: [15.55, 38.19]
+      - kind: treaty
+        side: rom
+        name: Syracuse
+        date: 263 BCE
+        text: Hiero II made peace and became Rome’s ally and supplier.
+        lonlat: [15.29, 37.07]
+    arrows:
+      - side: rom
+        label: Appius Claudius
+        via: [[15.65, 38.11], [15.6, 38.16], [15.56, 38.18]]
+    areas:
+      - style: outline
+        side: car
+        label: Carthaginian Sicily, 264 BCE (approximate)
+        atoms: [IT-TP, IT-PA, IT-AG]
+  - title: Agrigentum
+    date: 262–261 BCE
+    when: "-262"
+    borders: "-262"
+    countries: [it]
+    body:
+      - "Carthage gathered mercenaries at Agrigentum, the old Greek city of Akragas on the south coast, and in 262 BCE both consuls besieged it. After five months the Carthaginian general Hanno came with a relief army and elephants and in turn cut off the Romans, who suffered from disease and hunger. When Hanno finally offered battle, the Romans defeated him, and the garrison commander Hannibal Gisco broke out through the siege lines at night."
+      - "The Romans sacked the city and sold some 25,000 of its people into slavery. According to Polybius, it was this victory that made the Romans aim at driving Carthage out of Sicily altogether. But the Carthaginian fleet still ruled the sea and raided the coasts of Italy, and the towns of the coast stayed loyal to Carthage."
+    facts:
+      - [Siege of Agrigentum, "262–261 BCE, about seven months"]
+      - [Enslaved, "about 25,000 people"]
+    markers:
+      - kind: siege
+        side: rom
+        name: Siege of Agrigentum
+        date: 262–261 BCE
+        text: The Romans defeated Hanno’s relief army and sacked the city.
+        lonlat: [13.58, 37.31]
+        lp: b
+    arrows:
+      - side: rom
+        label: Roman consuls
+        via: [[15.0, 37.4], [14.4, 37.45], [13.9, 37.35], [13.62, 37.32]]
+      - side: car
+        label: Hanno
+        via: [[12.7, 37.68], [13.0, 37.5], [13.35, 37.38], [13.55, 37.33]]
+  - title: The Roman fleet and Mylae
+    date: 260 BCE
+    when: "-260"
+    borders: "-260"
+    countries: [it]
+    body:
+      - "Rome had no war fleet worth the name. In 260 BCE, using a Carthaginian quinquereme that had run aground as a model, it built 100 quinqueremes and 20 triremes, within sixty days according to Pliny and Florus, and trained the rowers on benches on land. The first squadron, under the consul Gnaeus Cornelius Scipio, was trapped in the harbour of Lipara and captured."
+      - "To make up for their lack of skill the Romans fitted their ships with the corvus, a boarding bridge with a spike that dropped onto an enemy deck and let the legionaries cross. Off Mylae on the north coast of Sicily the consul Gaius Duilius met the Carthaginian fleet under Hannibal Gisco, who expected an easy win. The corvus caught ship after ship; the Carthaginians lost about 50 ships, and Duilius held the first Roman naval triumph and set up a column decorated with the rams of the captured ships in the Forum."
+    facts:
+      - [Roman fleet built, "260 BCE, 100 quinqueremes and 20 triremes"]
+      - [Battle of the Lipari Islands, "260 BCE, Carthaginian victory"]
+      - [Battle of Mylae, "260 BCE, Roman victory"]
+    markers:
+      - kind: naval
+        side: car
+        name: Lipara
+        date: 260 BCE
+        text: The consul Scipio was trapped in the harbour with seventeen ships and captured.
+        lonlat: [14.95, 38.47]
+        lp: t
+      - kind: naval
+        side: rom
+        name: Battle of Mylae
+        date: 260 BCE
+        text: Duilius’s ships, fitted with the corvus boarding bridge, won Rome’s first great sea battle.
+        lonlat: [15.22, 38.3]
+        lp: b
+  - title: Ecnomus and Regulus in Africa
+    date: 256–255 BCE
+    when: "-256"
+    borders: "-256"
+    countries: [it, tn]
+    body:
+      - "In 256 BCE Rome decided to strike at Africa. Polybius says that 330 Roman ships, carrying about 140,000 men, met 350 Carthaginian ships off Cape Ecnomus on the south coast of Sicily, in what may have been the largest naval battle in history by the number of men. The Romans won, crossed to Africa and landed at Aspis on Cape Bon. The consul Marcus Atilius Regulus, left with about 15,000 men for the winter, beat the Carthaginians at Adys and took Tunis, but offered terms so harsh that Carthage fought on."
+      - "Carthage hired a Spartan mercenary, Xanthippus, who trained its army to use its cavalry and elephants on open ground. In spring 255 BCE, near Tunis, the elephants trampled the Roman infantry; only about 2,000 Romans escaped, and Regulus was captured. The Roman fleet that came to take off the survivors won a battle off Cape Hermaeum, but on its way home it was caught by a storm off Camarina, and most of its 364 ships were wrecked, with perhaps 100,000 men."
+    facts:
+      - [Battle of Cape Ecnomus, "256 BCE, Roman victory"]
+      - [Battle of Tunis, "spring 255 BCE, Carthaginian victory, Regulus captured"]
+      - [Storm off Camarina, "255 BCE, about 280 ships lost"]
+    markers:
+      - kind: naval
+        side: rom
+        name: Battle of Cape Ecnomus
+        date: 256 BCE
+        text: The Roman fleet broke through the Carthaginian line and opened the way to Africa.
+        lonlat: [13.93, 37.0]
+        lp: b
+      - kind: taken
+        side: rom
+        name: Aspis
+        date: 256 BCE
+        text: The Romans landed and took the town on Cape Bon, which they called Clupea.
+        lonlat: [11.1, 36.85]
+      - kind: battle
+        side: car
+        name: Battle of Tunis
+        date: spring 255 BCE
+        text: Xanthippus’s elephants and cavalry destroyed Regulus’s army.
+        lonlat: [10.15, 36.78]
+        lp: l
+      - kind: event
+        side: car
+        name: Storm off Camarina
+        date: 255 BCE
+        text: Most of the Roman fleet was wrecked on the south coast of Sicily.
+        lonlat: [14.45, 36.85]
+        lp: b
+    arrows:
+      - side: rom
+        label: Roman fleet
+        phase: 1
+        via: [[15.2, 37.3], [14.6, 36.9], [13.93, 37.03]]
+      - side: rom
+        phase: 2
+        via: [[13.8, 36.95], [12.5, 36.9], [11.1, 36.88]]
+      - side: rom
+        label: Regulus
+        phase: 3
+        via: [[11.05, 36.85], [10.6, 36.6], [10.2, 36.78]]
+  - title: Panormus, Lilybaeum and Drepana
+    date: 254–249 BCE
+    when: "-254"
+    borders: "-250"
+    countries: [it]
+    body:
+      - "Rome built a new fleet and in 254 BCE took Panormus, the main Carthaginian city on the north coast. In 250 BCE the Carthaginian general Hasdrubal attacked it with elephants; the proconsul Lucius Caecilius Metellus drove the animals mad with missiles from the walls, routed his army and sent the captured elephants to be shown in Rome. The Romans then besieged Lilybaeum, the great Carthaginian fortress at the western tip of the island, which was supplied by sea and held out for nine years."
+      - "In 249 BCE the consul Publius Claudius Pulcher attacked the Carthaginian fleet in the harbour of Drepana by surprise and was beaten by Adherbal, losing about 93 ships; the story goes that when the sacred chickens would not eat before the battle he threw them overboard, saying “let them drink”. The same year another Roman fleet was destroyed by a storm, and Rome gave up the war at sea for several years."
+    facts:
+      - [Panormus taken, "254 BCE"]
+      - [Battle of Panormus, "250 BCE, Roman victory"]
+      - [Siege of Lilybaeum, "250–241 BCE"]
+      - [Battle of Drepana, "249 BCE, Carthaginian victory"]
+    markers:
+      - kind: battle
+        side: rom
+        name: Battle of Panormus
+        date: 250 BCE
+        text: Metellus routed Hasdrubal’s army and captured its elephants.
+        lonlat: [13.36, 38.12]
+        lp: t
+      - kind: siege
+        side: car
+        name: Siege of Lilybaeum
+        date: 250–241 BCE
+        text: The fortress, supplied by sea, held out until the end of the war.
+        lonlat: [12.44, 37.8]
+        lp: l
+      - kind: naval
+        side: car
+        name: Battle of Drepana
+        date: 249 BCE
+        text: Adherbal destroyed most of the fleet of Claudius Pulcher.
+        lonlat: [12.45, 38.05]
+        lp: l
+  - title: Hamilcar Barca and the Aegates
+    date: 247–241 BCE
+    when: "-247"
+    borders: "-241-03-10"
+    countries: [it, tn]
+    body:
+      - "From 247 BCE Hamilcar Barca, the father of Hannibal, led the Carthaginian forces in Sicily. He held a mountain stronghold above Panormus for three years and from there raided the coasts of Italy, and in 244 BCE seized the town of Eryx, where he held out against the Romans besieging the summit above him. Both states were exhausted; Carthage laid up much of its fleet."
+      - "In 242 BCE Rome built a new fleet of 200 quinqueremes, paid for by loans from wealthy citizens, and the consul Gaius Lutatius Catulus blockaded Lilybaeum and Drepana. Carthage hurriedly manned a fleet to bring supplies to Hamilcar. On 10 March 241 BCE Catulus caught it, heavily loaded, off the Aegates islands west of Sicily and sank about 50 ships and took 70. Carthage made peace: it left Sicily and the islands between Sicily and Italy and paid 3,200 talents over ten years. Rome made the land Carthage had held in Sicily its first province, while Hiero kept his kingdom in the south-east."
+    facts:
+      - [Hamilcar at Eryx, "244–241 BCE"]
+      - [Battle of the Aegates, "10 March 241 BCE, Roman victory"]
+      - [Peace of Lutatius, "241 BCE, Sicily and 3,200 talents"]
+    markers:
+      - kind: event
+        side: car
+        name: Eryx
+        date: 244–241 BCE
+        text: Hamilcar Barca held the town on the slopes of the mountain until the peace.
+        lonlat: [12.59, 38.04]
+        lp: t
+      - kind: naval
+        side: rom
+        name: Battle of the Aegates
+        date: 10 March 241 BCE
+        text: Lutatius Catulus destroyed the Carthaginian supply fleet and ended the war.
+        lonlat: [12.25, 37.98]
+        lp: l
+    arrows:
+      - side: car
+        label: Carthaginian fleet
+        via: [[10.4, 37.0], [11.3, 37.6], [12.0, 37.95], [12.2, 37.98]]
+      - side: rom
+        label: Lutatius Catulus
+        via: [[12.42, 37.8], [12.33, 37.9], [12.27, 37.97]]
+    areas:
+      - style: gained
+        side: rom
+        label: Ceded to Rome in 241 BCE (approximate)
+        atoms: [IT-TP, IT-PA, IT-AG, IT-CL, IT-EN, IT-ME]

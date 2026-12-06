@@ -1,0 +1,768 @@
+# Italy, Malta, Corsica and the Maghreb from 3000 BCE to 800 (curated range "Europe
+# and the Maghreb before 800" in curated.yaml): Italy and San Marino, Malta, Corsica,
+# Morocco, Western Sahara, Algeria, Tunisia and Libya. From 800 the regional files take
+# over (italy.yaml, north-africa-horn.yaml) with keyframe 0800 for Corsica, South
+# Tyrol and Trentino. Written for Wave 18; edit directly.
+#
+# How the map is drawn:
+# - Inside the range keyframes are ignored: every owner comes from these events, and an
+#   atom no event gives an owner is plain land. Before about 750 BCE no state in this
+#   region passes the state test (the Terramare and Apennine cultures, the Nuragic
+#   Sardinians, the Sicels and Sicani, the peoples of the Maghreb), so the file starts
+#   with Carthage and the first Phoenician and Greek colonies.
+# - Atoms are provinces and governorates; a province changes hands with its main town,
+#   so lines are approximate. Where several cities share an atom one leads it: Rome
+#   leads the province of Rome from about 509 BCE (Veii and Caere, Etruscan cities in
+#   the same atom, before that), Syracuse its province, Capua Caserta, Cumae and then
+#   Neapolis Naples, Volsinii (Orvieto) Terni, Aleria Haute-Corse. The Etruscan cities
+#   are drawn together (etruscan-cities), and so are the Greek cities where none ruled
+#   the others (greek-colonies); Syracuse is drawn on its own, with the lands of
+#   Gelon, Dionysius I and Agathocles.
+# - Peoples and confederations without a state have no owner: the Samnites,
+#   Lucanians, Bruttians, Messapians, Volsci, Aequi, Sabines and Umbrians before
+#   Rome, the Veneti, the Nuragic Sardinians, the Corsicans, the Sicels, the Elymians
+#   (Segesta, Eryx), the Berbers between the kingdoms and, after the Berber Revolt
+#   (740), the tribes outside the new states. Of these the Gauls of the Po plain,
+#   the Ligurians, the Raeti, the Gaetuli and the Mauri before their kingdoms are
+#   heat marks (peoples/europe-ancient.yaml). The Garamantes of the Fezzan are drawn as a
+#   kingdom (garamantes) from about 500 BCE to the 660s.
+# - Rome’s Italian allies (the socii) take Rome’s fill from their treaty with it; the
+#   conquest of Italy is drawn people by people, from Latium (338 BCE) to the Alps
+#   (15 BCE). Short occupations in war are left out: Hannibal in Italy (218–203 BCE),
+#   with the defection of Capua, Tarentum and much of the south, Pyrrhus in Italy and
+#   Sicily (280–275 BCE), Agathocles in Africa (310–307 BCE), Regulus in Africa
+#   (256–255 BCE), the Italian rebels of the Social War (91–88 BCE), the Visigoths in
+#   Italy (401–412), Liutprand at Ravenna (about 732–735), Desiderius in Spoleto and
+#   Benevento (758), and the Arab raids on Sicily and Sardinia (from 652).
+# - Client kings keep their own polity where they ruled a kingdom of their own: the
+#   Numidian and Mauretanian kings, Juba II and Ptolemy of Mauretania (25 BCE–40),
+#   Magas and Ptolemy Apion at Cyrene, Hieron II of Syracuse (to 212 BCE). Smaller
+#   dynasts take their overlord's fill.
+# - Africa under Rome: the province of Africa (146 BCE), Africa Nova with Tripolitania
+#   (46 BCE), Cyrenaica (74 BCE) and the Mauretanias (40). The frontier is drawn at
+#   three dates (Trajan about 100, Septimius Severus about 201, the withdrawal from
+#   southern Tingitana about 285); the Sahara, the Rif, the Moulouya and the high
+#   plateaus beyond the forts stay plain land. Sirte, between Tripolitania and
+#   Cyrenaica, is left without an owner throughout.
+# - After 429 the Vandals, the Mauro-Roman kingdom of Altava (to about 578), the
+#   kingdom of the Aurès (484–539 and 544–703) and the other Berber principalities,
+#   drawn together as moorish-kingdoms, share the Maghreb; Byzantium holds the coast
+#   from 533–534. Malta is assumed to follow Sicily under the Vandals, Odoacer and the
+#   Goths; the sources do not say who held it.
+# - Italy after 568: the Lombard kingdom (lombards), the duchies of Spoleto and
+#   Benevento, Byzantium (the Exarchate of Ravenna, the duchy of Rome, Naples,
+#   Calabria, the heel, the islands); the Papal States from 756; Charlemagne's
+#   Frankish kingdom (frankish-kingdom) from 774. The last events before 800 are the
+#   Idrisids at Tlemcen (about 789) and the Franks in Istria (about 788). No closing
+#   event is needed on 800: the 800 events of italy.yaml and north-africa-horn.yaml and
+#   keyframe 0800 give every atom of these countries an owner or none.
+
+# ---- Phoenicians, Greeks and Etruscans, 750–509 BCE
+- date: "c. -750"
+  note: "About 750 BCE. Carthage, a Phoenician colony of Tyre, is a city by the middle of the 8th century (tradition gives 814 BCE for its founding). Phoenician towns stand at Utica and on the south and west coasts of Sardinia (Karalis, Nora, Sulcis, Tharros)."
+  owners:
+    carthage: [TN-11]
+    phoenician-city-states: [TN-23, IT-CA, IT-CI, IT-OR]
+- date: "c. -740"
+  note: "About 740 BCE. Greeks from Euboea found Cumae on the coast of Campania, after the trading post on Pithekoussai (Ischia), the first Greek colony in the west."
+  owners:
+    greek-colonies: [IT-NA]
+- date: "c. -733"
+  note: "About 733 BCE. Corinthians found Syracuse, a year after Euboeans founded Naxos."
+  owners:
+    syracuse: [IT-SR]
+- date: "c. -730"
+  note: "About 730 BCE. Greek colonies at Zancle (Messina), Naxos, Catana and Leontini."
+  owners:
+    greek-colonies: [IT-ME, IT-CT]
+- date: "c. -720"
+  note: "About 720 BCE. Achaeans found Sybaris and Chalcidians Rhegion on the toe of Italy."
+  owners:
+    greek-colonies: [IT-CS, IT-RC]
+- date: "c. -710"
+  note: "About 710 BCE. Achaeans found Croton; Spartans found Taras (Tarentum) in 706 BCE."
+  owners:
+    greek-colonies: [IT-KR, IT-TA]
+- date: "c. -700"
+  note: "About 700 BCE. The Etruscan cities of central Italy take shape (Veii, Caere, Tarquinii, Vulci, Volsinii, Clusium, Perusia, Arretium, Volaterrae, Populonia); in Latium Rome is a town under kings. The Phoenicians settle at Motya, Panormus and Solus in western Sicily, beside the Elymian towns of Segesta and Eryx, and on Malta."
+  owners:
+    etruscan-cities: [IT-RM, IT-VT, IT-GR, IT-SI, IT-AR, IT-PI, IT-LI, IT-FI, IT-PT, IT-PO, IT-PG, IT-TR]
+    phoenician-city-states: [IT-TP, IT-PA, MT-]
+- date: "-688"
+  note: "Rhodians and Cretans found Gela on the south coast of Sicily (688 BCE)."
+  owners:
+    greek-colonies: [IT-CL]
+- date: "c. -631"
+  note: "About 631 BCE. Battus leads settlers from Thera to found Cyrene, the seat of the Battiad kings."
+  owners:
+    cyrenaica-greek-cities: [LY-JA]
+- date: "c. -630"
+  note: "About 630 BCE. Achaeans found Metapontum on the Gulf of Taranto."
+  owners:
+    greek-colonies: [IT-MT]
+- date: "c. -600"
+  note: "About 600 BCE. Sybarites found Poseidonia (Paestum) and Locri founds Hipponion. In Campania, Etruscans hold Capua."
+  owners:
+    greek-colonies: [IT-SA, IT-VV]
+    etruscan-cities: [IT-CE]
+- date: "c. -598"
+  note: "About 598 BCE. Syracuse founds Camarina on the south coast of Sicily."
+  owners:
+    syracuse: [IT-RG]
+- date: "-580"
+  note: "Gela founds Akragas (Agrigento) in 580 BCE."
+  owners:
+    greek-colonies: [IT-AG]
+- date: "c. -565"
+  note: "About 565 BCE. Phocaeans found Alalia on the east coast of Corsica."
+  owners:
+    greek-colonies: [FR-2B]
+- date: "c. -560"
+  note: "About 560 BCE. Barca is founded from Cyrene, and Greek towns spread along the coast of Cyrenaica."
+  owners:
+    cyrenaica-greek-cities: [LY-MJ, LY-QB]
+- date: "c. -550"
+  note: "About 550 BCE. Etruscans settle the Po plain, at Felsina (Bologna), Spina and Mantua. Carthage leads the Phoenicians of the west: its general Malchus fights in Sicily, and the Magonid generals take the Phoenician towns of Sicily and Malta under its protection; Utica becomes its ally."
+  owners:
+    etruscan-cities: [IT-BO, IT-FE, IT-MO, IT-MN]
+    carthage: [IT-TP, IT-PA, MT-, TN-23]
+- date: "c. -540"
+  note: "About 540 BCE. After the sea battle off Alalia, the Phocaeans leave Corsica; the Etruscans of Caere hold Alalia."
+  owners:
+    etruscan-cities: [FR-2B]
+- date: "c. -515"
+  note: "About 515 BCE. Carthage drives the Spartan Dorieus from the Cinyps and holds the Phoenician towns of Tripolitania (Leptis, Oea, Sabratha). Euhesperides (Benghazi) is founded about the same time."
+  owners:
+    carthage: [LY-NQ, LY-ZA, LY-TN, LY-MB, LY-MI]
+    cyrenaica-greek-cities: [LY-BA]
+- date: "c. -510"
+  note: "About 510 BCE. Carthage conquers the south and west of Sardinia under the Magonid generals Hasdrubal and Hamilcar; the Nuragic peoples of the mountains stay free. Croton destroys Sybaris (510 BCE)."
+  owners:
+    carthage: [IT-CA, IT-CI, IT-VS, IT-OR]
+
+# ---- Rome, Carthage and the western Greeks, 509–264 BCE
+- date: "c. -509"
+  note: "About 509 BCE, by Roman tradition. The last king, Tarquinius Superbus, is expelled and Rome becomes a republic; in a treaty with Carthage it claims the coast of Latium. Veii and Caere remain Etruscan."
+  owners:
+    roman-empire: [IT-RM]
+- date: "c. -500"
+  note: "About 500 BCE. The Garamantes of the Fezzan, known to Herodotus, rule the oases of the Wadi al-Ajal from their towns; their kingdom controls the Saharan routes."
+  owners:
+    garamantes: [LY-WD, LY-SB, LY-WS, LY-MQ~fezzan]
+- date: "-485"
+  note: "Gelon, tyrant of Gela, takes Syracuse and makes it his capital; Gela, left to his brother Hieron, stays under the Deinomenids, who defeat Carthage at Himera (480 BCE)."
+  owners:
+    syracuse: [IT-CL]
+- date: "-476"
+  note: "Hieron I of Syracuse expels the people of Catana and refounds the city as Aetna, with settlers of his own (476 BCE)."
+  owners:
+    syracuse: [IT-CT]
+- date: "-466"
+  note: "The tyranny of the Deinomenids falls at Syracuse; Gela is free again, the old citizens of Catana return (461 BCE), and Camarina is refounded by Gela (461 BCE)."
+  owners:
+    greek-colonies: [IT-CL, IT-CT, IT-RG]
+- date: "c. -450"
+  note: "About 450 BCE. After Himera, Carthage turns to Africa and wins a territory of its own from the Libyans: Cape Bon, the lower Bagradas valley and the coast of Byzacena to the Lesser Syrtis."
+  owners:
+    carthage: [TN-13, TN-14, TN-21, TN-22, TN-31, TN-34, TN-51, TN-52, TN-53, TN-61, TN-81, TN-82]
+- date: "c. -440"
+  note: "About 440 BCE. The last Battiad king, Arcesilaus IV, is overthrown and Cyrene becomes a republic."
+- date: "-423"
+  note: "Samnite settlers, the Campani, take Capua from the Etruscans (423 BCE) and Cumae from the Greeks (421 BCE); Neapolis stays Greek."
+  owners:
+    capua-ancient: [IT-CE]
+- date: "-405"
+  note: "Carthage takes Selinus and Himera (409 BCE) and Akragas (406 BCE) and destroys Gela and Camarina (405 BCE). By the peace of 405 BCE it holds western Sicily and Akragas, and Gela and Camarina pay it tribute; Dionysius I rules Syracuse."
+  owners:
+    carthage: [IT-AG, IT-CL, IT-RG]
+- date: "-403"
+  note: "Dionysius I takes Catana, Naxos and Leontini and the Sicel towns of the interior."
+  owners:
+    syracuse: [IT-CT, IT-EN]
+- date: "c. -400"
+  note: "About 400 BCE. The Lucanians take Poseidonia; Elea on the same coast stays Greek."
+  owners:
+    "none": [IT-SA]
+- date: "-392"
+  note: "Peace between Dionysius I and Carthage after the siege of Syracuse (396 BCE): Carthage keeps the west of Sicily, Dionysius the Sicels and Messana, which he refounds. Akragas, Gela and Camarina regain their freedom."
+  owners:
+    syracuse: [IT-ME]
+    greek-colonies: [IT-AG, IT-CL, IT-RG]
+- date: "c. -390"
+  note: "About 390 BCE. Celts from beyond the Alps overrun the Etruscan towns of the Po plain (Melpum falls in 396 BCE) and sack Rome (390 or 387 BCE). Spina survives as a trading town."
+  owners:
+    "none": [IT-BO, IT-FE, IT-MO, IT-MN]
+- date: "-387"
+  note: "Dionysius I takes Hipponion (389 BCE) and Rhegion (387 BCE)."
+  owners:
+    syracuse: [IT-RC, IT-VV]
+- date: "c. -387"
+  note: "About 387 BCE. Syracusan exiles found Ancona on the Adriatic."
+  owners:
+    greek-colonies: [IT-AN]
+- date: "c. -379"
+  note: "About 379 BCE. Dionysius I takes Croton."
+  owners:
+    syracuse: [IT-KR]
+- date: "-357"
+  note: "Dion lands in Sicily and drives out Dionysius II; the Syracusan empire breaks up. Rhegion, Croton and the Sicilian cities fall to local tyrants, and the Bruttians, breaking away from the Lucanians (356 BCE), take Consentia and Hipponion."
+  owners:
+    greek-colonies: [IT-RC, IT-KR, IT-CT, IT-ME]
+    "none": [IT-VV, IT-CS, IT-EN]
+- date: "-338"
+  note: "Rome defeats the Latins and Campanians (340–338 BCE) and dissolves the Latin League. Latium, the Volscian coast and Capua, with Fundi and Formiae, come under Roman rule."
+  owners:
+    roman-empire: [IT-LT, IT-CE]
+- date: "-326"
+  note: "Neapolis becomes an ally of Rome (326 BCE), at the start of the Second Samnite War."
+  owners:
+    roman-empire: [IT-NA]
+- date: "c. -322"
+  note: "About 322 BCE. Ptolemy, satrap of Egypt, sends Ophellas to take Cyrene and its sister cities."
+  owners:
+    ptolemaic-kingdom: [LY-JA, LY-MJ, LY-BA, LY-QB]
+- date: "c. -317"
+  note: "About 317 BCE. The Daunian towns of northern Apulia (Arpi, Teanum, Canusium) become allies of Rome; the Latin colony of Luceria follows in 314 BCE."
+  owners:
+    roman-empire: [IT-FG, IT-BT]
+- date: "-306"
+  note: "Rome subdues the Hernici (306 BCE) and founds a colony at Sora (303 BCE)."
+  owners:
+    roman-empire: [IT-FR]
+- date: "-306"
+  note: "Agathocles, tyrant of Syracuse since 317 BCE, makes peace with Carthage on the line of the Halycus (306 BCE) and rules the Greek cities of Sicily east of it; he takes the title of king in 304 BCE."
+  owners:
+    syracuse: [IT-CT, IT-ME, IT-CL, IT-RG, IT-EN, IT-AG]
+- date: "-304"
+  note: "The Marsi, Paeligni, Marrucini, Vestini and Frentani of the central Apennines make treaties with Rome (304–302 BCE)."
+  owners:
+    roman-empire: [IT-AQ, IT-PE, IT-CH]
+- date: "-295"
+  note: "Agathocles takes Croton (295 BCE) and Hipponion (294 BCE)."
+  owners:
+    syracuse: [IT-KR, IT-VV]
+- date: "-291"
+  note: "Rome founds a colony at Venusia on the border of Apulia and Lucania."
+  owners:
+    roman-empire: [IT-PZ]
+- date: "-290"
+  note: "The Third Samnite War ends (290 BCE): the Samnites become allies of Rome, and Manius Curius Dentatus conquers the Sabines and the Praetuttii."
+  owners:
+    roman-empire: [IT-IS, IT-CB, IT-BN, IT-AV, IT-RI, IT-TE]
+- date: "-289"
+  note: "Agathocles dies and the Syracusan kingdom falls apart; the Sicilian cities have tyrants of their own (Phintias at Akragas)."
+  owners:
+    greek-colonies: [IT-CT, IT-CL, IT-RG, IT-AG, IT-KR]
+    "none": [IT-EN, IT-VV]
+- date: "c. -288"
+  note: "About 288 BCE. Campanian mercenaries of Agathocles, the Mamertines, seize Messana."
+  owners:
+    mamertines: [IT-ME]
+- date: "-283"
+  note: "Rome conquers the Senones of the Adriatic coast (284–283 BCE) and founds Sena Gallica."
+  owners:
+    roman-empire: [IT-PU]
+- date: "-280"
+  note: "After Sentinum (295 BCE) and Lake Vadimon (283 BCE), the Etruscan and Umbrian cities make peace with Rome; Vulci and Volsinii are the last (280 BCE)."
+  owners:
+    roman-empire: [IT-VT, IT-GR, IT-SI, IT-AR, IT-PI, IT-LI, IT-FI, IT-PT, IT-PO, IT-PG, IT-TR]
+- date: "c. -280"
+  note: "About 280 BCE. Carthage holds Aleria in Corsica."
+  owners:
+    carthage: [FR-2B]
+- date: "c. -276"
+  note: "About 276 BCE. Magas, Ptolemaic governor of Cyrene, makes himself king of Cyrenaica."
+  owners:
+    cyrenaica-greek-cities: [LY-JA, LY-MJ, LY-BA, LY-QB]
+- date: "-272"
+  note: "Tarentum surrenders to Rome after Pyrrhus leaves Italy (275 BCE); the Lucanians, the Bruttians and the Greek cities of the south (Croton, Locri, Metapontum, Thurii) are subdued, and a colony is founded at Paestum (273 BCE)."
+  owners:
+    roman-empire: [IT-TA, IT-MT, IT-BA, IT-SA, IT-CS, IT-CZ, IT-KR, IT-VV]
+- date: "-270"
+  note: "Rome takes Rhegion back from the Campanian legion that had held it since 280 BCE."
+  owners:
+    roman-empire: [IT-RC]
+- date: "-268"
+  note: "Rome conquers the Picentes (269–268 BCE) and founds the colony of Ariminum; Ancona and the hill town that is now San Marino come under its rule."
+  owners:
+    roman-empire: [IT-AN, IT-MC, IT-FM, IT-AP, IT-RN, SM-]
+- date: "-266"
+  note: "Rome subdues the Sallentini and Messapians of the heel of Italy."
+  owners:
+    roman-empire: [IT-BR, IT-LE]
+
+# ---- The Punic wars and the Numidian kingdoms, 264–146 BCE
+- date: "-264"
+  note: "The Mamertines of Messana call on Rome against Hieron II of Syracuse and Carthage: the First Punic War begins."
+  owners:
+    roman-empire: [IT-ME]
+- date: "-263"
+  note: "Hieron II makes peace with Rome and keeps a small kingdom around Syracuse, Leontini and Tauromenium as its ally; Catana and the Sicel towns submit to Rome."
+  owners:
+    roman-empire: [IT-CT, IT-EN]
+- date: "-259"
+  note: "The consul Lucius Cornelius Scipio takes Aleria in Corsica."
+  owners:
+    roman-empire: [FR-2B]
+- date: "-258"
+  note: "Rome takes Akragas (261 BCE) and Camarina (258 BCE)."
+  owners:
+    roman-empire: [IT-AG, IT-CL, IT-RG]
+- date: "-254"
+  note: "Rome takes Panormus."
+  owners:
+    roman-empire: [IT-PA]
+- date: "c. -250"
+  note: "About 250 BCE. Hanno the Great extends Carthaginian rule into the interior of Africa, as far as Theveste (247 BCE)."
+  owners:
+    carthage: [TN-32, TN-33, TN-41]
+- date: "c. -246"
+  note: "About 246 BCE. Magas has died (250 BCE), and his daughter Berenice marries Ptolemy III: Cyrenaica returns to the Ptolemaic kingdom."
+  owners:
+    ptolemaic-kingdom: [LY-JA, LY-MJ, LY-BA, LY-QB]
+- date: "-241"
+  note: "Battle of the Aegates Islands. Carthage gives up Sicily (Lilybaeum and Drepana) by the treaty of Lutatius; western Sicily becomes Rome’s first province."
+  owners:
+    roman-empire: [IT-TP]
+- date: "-238"
+  note: "During Carthage’s Mercenary War, Rome takes Sardinia and Corsica, and Carthage cedes them (238 BCE); Rome holds the coastal plains, while the peoples of the mountains resist for decades."
+  owners:
+    roman-empire: [IT-CA, IT-CI, IT-VS, IT-OR]
+- date: "c. -220"
+  note: "About 220 BCE. Berber kingdoms appear in North Africa: the Masaesyli under Syphax, from the Mulucha (Moulouya) east towards Cirta, with their capital at Siga; the Massyli under Gala, between them and Carthage; and the Mauri of Mauretania (King Baga is named in 206 BCE)."
+  owners:
+    kingdom-of-syphax: [DZ-46, DZ-31, DZ-27, DZ-48, DZ-13, DZ-22, DZ-29, DZ-20, DZ-14, DZ-38, DZ-18, DZ-06, DZ-42, DZ-16, DZ-09, DZ-35, DZ-15, DZ-10, DZ-26, DZ-44, DZ-02, DZ-19, DZ-34, DZ-28, MA-04!]
+    numidia: [DZ-25, DZ-43, DZ-21, DZ-23, DZ-36, DZ-24, DZ-41, DZ-04, DZ-12, DZ-05, DZ-40]
+    mauretania: [MA-01, MA-02, MA-03, MA-05, MA-06!, MA-07, MA-04~nador]
+- date: "-218"
+  note: "Rome founds the colonies of Placentia and Cremona on the Po (218 BCE), just before Hannibal crosses the Alps; the consul Tiberius Sempronius Longus takes Malta."
+  owners:
+    roman-empire: [IT-PC, IT-CR, MT-]
+- date: "-212"
+  note: "Syracuse, which went over to Carthage after Hieron II died, falls to Marcellus after a siege of two years (212 BCE; the last quarter, Achradina, in 211 BCE). All Sicily is Roman."
+  owners:
+    roman-empire: [IT-SR]
+- date: "c. -205"
+  note: "About 205 BCE. Syphax, allied with Carthage, overruns the Massyli kingdom and takes Cirta; Masinissa flees."
+  owners:
+    kingdom-of-syphax: [DZ-25, DZ-43, DZ-21, DZ-23, DZ-36, DZ-24, DZ-41, DZ-04, DZ-12, DZ-05, DZ-40]
+- date: "-203"
+  note: "Masinissa and the Romans defeat and capture Syphax (203 BCE). Masinissa, recognised by Rome as king after Zama (202 BCE), rules all Numidia from Cirta; Syphax’s son Vermina keeps part of the west for a time."
+  owners:
+    numidia: [DZ-25, DZ-43, DZ-21, DZ-23, DZ-36, DZ-24, DZ-41, DZ-04, DZ-12, DZ-05, DZ-40, DZ-46, DZ-31, DZ-27, DZ-48, DZ-13, DZ-22, DZ-29, DZ-20, DZ-14, DZ-38, DZ-18, DZ-06, DZ-42, DZ-16, DZ-09, DZ-35, DZ-15, DZ-10, DZ-26, DZ-44, DZ-02, DZ-19, DZ-34, DZ-28, MA-04!, TN-42, TN-43, TN-71]
+- date: "-196"
+  note: "Rome defeats the Insubres at Comum (196 BCE); they and the Cenomani submit, and the Transpadane plain comes under Roman rule."
+  owners:
+    roman-empire: [IT-MI, IT-MB, IT-CO, IT-VA, IT-LC, IT-BG, IT-BS, IT-LO, IT-NO, IT-PV, IT-VR, IT-MN]
+- date: "-191"
+  note: "Rome defeats the Boii (191 BCE) and founds Bononia (189 BCE), Parma and Mutina (183 BCE) in their land."
+  owners:
+    roman-empire: [IT-BO, IT-MO, IT-RE, IT-PR, IT-FE, IT-RA, IT-FC]
+- date: "-181"
+  note: "Rome founds Aquileia (181 BCE) in the land of the Veneti, its allies since the Gallic wars."
+  owners:
+    roman-empire: [IT-VE, IT-PD, IT-VI, IT-TV, IT-RO, IT-UD, IT-PN, IT-GO]
+- date: "c. -180"
+  note: "About 180 BCE. Rome subdues the Ligurians of the coast and the Apennines (the Apuani are deported in 180 BCE; colonies at Luca in 180 BCE and Luna in 177 BCE)."
+  owners:
+    roman-empire: [IT-GE, IT-SV, IT-IM, IT-SP, IT-MS, IT-LU]
+- date: "-177"
+  note: "Rome conquers the Histri (178–177 BCE), and Tiberius Sempronius Gracchus subdues the peoples of inner Sardinia (177–176 BCE)."
+  owners:
+    roman-empire: [IT-TS, IT-SS, IT-OT, IT-NU, IT-OG]
+- date: "-173"
+  note: "Rome conquers the Ligurian Statielli of the upper Tanaro (173 BCE)."
+  owners:
+    roman-empire: [IT-AL, IT-AT]
+- date: "c. -163"
+  note: "About 163 BCE. The last campaigns in Corsica (173 and 163 BCE) bring the whole island under Rome."
+  owners:
+    roman-empire: [FR-2A]
+- date: "c. -161"
+  note: "About 161 BCE. Masinissa takes the Emporia, the Carthaginian towns of the Lesser Syrtis and Tripolitania."
+  owners:
+    numidia: [TN-81, TN-82, LY-NQ, LY-ZA, LY-TN, LY-MB, LY-MI]
+- date: "c. -152"
+  note: "About 152 BCE. Masinissa takes the Great Plains of the Bagradas and the district of Tusca from Carthage."
+  owners:
+    numidia: [TN-31, TN-32, TN-33, TN-34]
+- date: "-146-04"
+  note: "Rome destroys Carthage (spring 146 BCE). Its remaining territory, bounded by the fossa regia from Thabraca to Thaenae, becomes the province of Africa, governed from Utica."
+  owners:
+    roman-empire: [TN-11, TN-13, TN-14, TN-21, TN-22, TN-23, TN-41, TN-51, TN-52, TN-53, TN-61]
+
+# ---- Rome in Italy and Africa, 146 BCE–395
+- date: "-105"
+  note: "Bocchus I of Mauretania hands Jugurtha over to Sulla (105 BCE) and is rewarded with western Numidia; the east goes to Jugurtha’s half-brother Gauda."
+  owners:
+    mauretania: [DZ-46, DZ-31, DZ-27, DZ-48, DZ-13, DZ-22, DZ-29, DZ-20, MA-04!]
+- date: "c. -100"
+  note: "About 100 BCE. Rome holds the Piedmont plain, where the colony of Eporedia is founded (100 BCE), and the Cimbri are destroyed at Vercellae (101 BCE)."
+  owners:
+    roman-empire: [IT-TO, IT-VC, IT-BI, IT-CN]
+- date: "-96"
+  note: "Ptolemy Apion, king of Cyrene, dies and leaves his kingdom to Rome; the senate leaves the Greek cities free."
+  owners:
+    cyrenaica-greek-cities: [LY-JA, LY-MJ, LY-BA, LY-QB]
+- date: "-74"
+  note: "Cyrenaica, with Marmarica, becomes a Roman province (74 BCE)."
+  owners:
+    roman-empire: [LY-JA, LY-MJ, LY-BA, LY-QB, LY-BU~coast, LY-AJ~coast]
+- date: "-46"
+  note: "Caesar defeats the Pompeians and King Juba I at Thapsus (46 BCE). Juba’s kingdom becomes the province of Africa Nova, with Tripolitania; Bocchus II of Mauretania receives the lands of Masinissa II in the west of Numidia."
+  owners:
+    roman-empire: [DZ-25, DZ-43, DZ-21, DZ-23, DZ-36, DZ-24, DZ-41, DZ-04, DZ-12, DZ-05, DZ-40, TN-31, TN-32, TN-33, TN-34, TN-42, TN-43, TN-71, TN-81, TN-82, LY-NQ, LY-ZA, LY-TN, LY-MB, LY-MI]
+    mauretania: [DZ-14, DZ-38, DZ-18, DZ-06, DZ-42, DZ-16, DZ-09, DZ-35, DZ-15, DZ-10, DZ-26, DZ-44, DZ-02, DZ-19, DZ-34, DZ-28]
+- date: "-33"
+  note: "Bocchus II, who had united Mauretania in 38 BCE, dies and leaves it to Rome; Octavian governs it directly."
+  owners:
+    roman-empire: [MA-01, MA-02, MA-03, MA-05, MA-06!, MA-07, MA-04~nador, MA-04!, DZ-46, DZ-31, DZ-27, DZ-48, DZ-13, DZ-22, DZ-29, DZ-20, DZ-14, DZ-38, DZ-18, DZ-06, DZ-42, DZ-16, DZ-09, DZ-35, DZ-15, DZ-10, DZ-26, DZ-44, DZ-02, DZ-19, DZ-34, DZ-28]
+- date: "-25"
+  note: "Augustus makes Juba II, son of Juba I, king of Mauretania, with his capital at Iol, renamed Caesarea (Cherchell)."
+  owners:
+    mauretania: [MA-01, MA-02, MA-03, MA-05, MA-06!, MA-07, MA-04~nador, MA-04!, DZ-46, DZ-31, DZ-27, DZ-48, DZ-13, DZ-22, DZ-29, DZ-20, DZ-14, DZ-38, DZ-18, DZ-06, DZ-42, DZ-16, DZ-09, DZ-35, DZ-15, DZ-10, DZ-26, DZ-44, DZ-02, DZ-19, DZ-34, DZ-28]
+- date: "-25-06"
+  note: "Rome conquers the Salassi of the Aosta valley and founds Augusta Praetoria (25 BCE)."
+  owners:
+    roman-empire: [IT-AO]
+- date: "-15"
+  note: "Drusus and Tiberius conquer the Alpine peoples (15 BCE): the Raeti of the Adige and the valleys of the central Alps come under Rome."
+  owners:
+    roman-empire: [IT-BZ, IT-TN, IT-SO, IT-VB, IT-BL]
+- date: "40"
+  note: "Caligula has Ptolemy of Mauretania killed (40) and annexes his kingdom; after the revolt of Aedemon it is divided into Mauretania Tingitana and Caesariensis (42). Rome holds the north of Morocco to Sala and Volubilis, and the coast and Tell of Algeria; the Rif, the Moulouya and the west of the Tell are left to the Mauri."
+  owners:
+    roman-empire: [MA-01, MA-02, MA-07, MA-06!, DZ-46, DZ-31, DZ-27, DZ-48, DZ-18, DZ-06, DZ-42, DZ-16, DZ-09, DZ-35, DZ-15, DZ-10, DZ-26, DZ-44, DZ-02, DZ-19, DZ-34, DZ-28]
+    "none": [MA-03, MA-05, MA-04, DZ-13, DZ-22, DZ-29, DZ-20, DZ-14, DZ-38]
+- date: "c. 100"
+  note: "About 100. Under Trajan the frontier of Numidia moves south: Thamugadi (Timgad) is founded (100), the legion moves to Lambaesis (by about 128, under Hadrian), and forts guard the Zab and the Nefzaoua."
+  owners:
+    roman-empire: [DZ-07, TN-72, TN-73]
+- date: "c. 201"
+  note: "About 201. Septimius Severus pushes the frontier forward: forts at Gheriat el-Gharbia and Bu Njem guard Tripolitania (the limes Tripolitanus), and a new line (the nova praetentura) runs through western Mauretania Caesariensis to Altava and Numerus Syrorum."
+  owners:
+    roman-empire: [LY-JI, LY-MZ, TN-83~ksour, DZ-13, DZ-22, DZ-29, DZ-20, DZ-14, DZ-38]
+- date: "c. 285"
+  note: "About 285. Rome withdraws from the south of Mauretania Tingitana: Volubilis is given up, and the province keeps Tingis, Lixus and Sala."
+  owners:
+    "none": [MA-06!]
+
+# ---- The division of the empire, the Vandals, Odoacer and the Ostrogoths, 395–533
+- date: "395-01-17"
+  note: "Theodosius I dies and the empire is divided between his sons. Italy with its islands, the diocese of Africa, from Tripolitania to Mauretania Caesariensis, and Tingitana, a province of the diocese of Hispania, go to Honorius in the West; Cyrenaica (Libya Superior), part of the diocese of Egypt, goes to Arcadius in the East. Gildo, count of Africa, transfers his allegiance to the East in 397 but is defeated in 398."
+  owners:
+    western-roman-empire: [IT-, SM-, MT-, FR-2A, FR-2B, MA-01, MA-02, MA-07, DZ-25, DZ-43, DZ-21, DZ-23, DZ-36, DZ-24, DZ-41, DZ-04, DZ-12, DZ-05, DZ-40, DZ-19, DZ-34, DZ-28, DZ-07, DZ-18, DZ-06, DZ-42, DZ-16, DZ-09, DZ-35, DZ-15, DZ-10, DZ-26, DZ-44, DZ-02, DZ-14, DZ-38, DZ-46, DZ-31, DZ-27, DZ-48, DZ-13, DZ-22, DZ-29, DZ-20, TN-11, TN-13, TN-14, TN-21, TN-22, TN-23, TN-31, TN-32, TN-33, TN-34, TN-51, TN-52, TN-53, TN-61, TN-41, TN-42, TN-43, TN-71, TN-72, TN-73, TN-81, TN-82, TN-83~ksour, LY-NQ, LY-ZA, LY-TN, LY-MB, LY-MI, LY-JI, LY-MZ]
+    byzantium: [LY-JA, LY-MJ, LY-BA, LY-QB, LY-BU~coast, LY-AJ~coast]
+- date: "429-05"
+  note: "The Vandals and Alans under Gaiseric cross from Hispania into Africa (May 429). Roman rule in Tingitana ends."
+  owners:
+    "none": [MA-01, MA-02, MA-07]
+- date: "435-02-11"
+  note: "Treaty of Hippo: Valentinian III settles the Vandals as federates in coastal Numidia, with Hippo Regius, and in Mauretania Sitifensis."
+  owners:
+    vandals: [DZ-23, DZ-36, DZ-21, DZ-24, DZ-41, DZ-43, DZ-18, DZ-06, DZ-19, DZ-34, DZ-28]
+- date: "439-10-19"
+  note: "Gaiseric takes Carthage by surprise (19 October 439) and makes it his capital."
+  owners:
+    vandals: [TN-11, TN-13, TN-14, TN-21, TN-22, TN-23, TN-31, TN-32, TN-33, TN-34, TN-51, TN-52, TN-53, TN-61, TN-41, TN-42, TN-43, TN-71, DZ-25, DZ-04, DZ-12, DZ-05, DZ-40]
+- date: "442"
+  note: "A new treaty recognises the Vandal kingdom in Proconsularis, Byzacena, Tripolitania and eastern Numidia; Rome gets back the Mauretanias and western Numidia."
+  owners:
+    vandals: [TN-72, TN-73, TN-81, TN-82, TN-83~ksour, LY-NQ, LY-ZA, LY-TN, LY-MB, LY-MI, LY-JI, LY-MZ, DZ-07]
+    western-roman-empire: [DZ-18, DZ-06, DZ-19, DZ-34, DZ-28]
+- date: "455"
+  note: "After the murder of Valentinian III, Gaiseric sacks Rome (June 455) and takes the Mauretanias, Sardinia, Corsica and the Balearics."
+  owners:
+    vandals: [DZ-19, DZ-34, DZ-28, DZ-18, DZ-06, DZ-42, DZ-16, DZ-09, DZ-35, DZ-15, DZ-10, DZ-26, DZ-44, DZ-02, DZ-14, DZ-38, DZ-46, DZ-31, DZ-27, DZ-48, DZ-13, DZ-22, DZ-29, DZ-20, IT-CA, IT-CI, IT-VS, IT-OR, IT-SS, IT-OT, IT-NU, IT-OG, FR-2A, FR-2B]
+- date: "c. 468"
+  note: "About 468. The Vandals, who have raided Sicily since 440, hold the island, and probably Malta."
+  owners:
+    vandals: [IT-PA, IT-TP, IT-AG, IT-CL, IT-EN, IT-CT, IT-ME, IT-SR, IT-RG, MT-]
+- date: "476-09-04"
+  note: "Odoacer deposes Romulus Augustulus at Ravenna and rules Italy as king; the Western Roman Empire ends."
+  owners:
+    kingdom-of-odoacer: [IT-AL, IT-AN, IT-AO, IT-AP, IT-AQ, IT-AR, IT-AT, IT-AV, IT-BA, IT-BG, IT-BI, IT-BL, IT-BN, IT-BO, IT-BR, IT-BS, IT-BT, IT-BZ, IT-CB, IT-CE, IT-CH, IT-CN, IT-CO, IT-CR, IT-CS, IT-CZ, IT-FC, IT-FE, IT-FG, IT-FI, IT-FM, IT-FR, IT-GE, IT-GO, IT-GR, IT-IM, IT-IS, IT-KR, IT-LC, IT-LE, IT-LI, IT-LO, IT-LT, IT-LU, IT-MB, IT-MC, IT-MI, IT-MN, IT-MO, IT-MS, IT-MT, IT-NA, IT-NO, IT-PC, IT-PD, IT-PE, IT-PG, IT-PI, IT-PN, IT-PO, IT-PR, IT-PT, IT-PU, IT-PV, IT-PZ, IT-RA, IT-RC, IT-RE, IT-RI, IT-RM, IT-RN, IT-RO, IT-SA, IT-SI, IT-SO, IT-SP, IT-SV, IT-TA, IT-TE, IT-TN, IT-TO, IT-TR, IT-TS, IT-TV, IT-UD, IT-VA, IT-VB, IT-VC, IT-VE, IT-VI, IT-VR, IT-VT, IT-VV, SM-]
+- date: "476-10"
+  note: "Gaiseric cedes Sicily to Odoacer for a tribute (autumn 476), keeping Lilybaeum."
+  owners:
+    kingdom-of-odoacer: [IT-PA, IT-AG, IT-CL, IT-EN, IT-CT, IT-ME, IT-SR, IT-RG, MT-]
+- date: "c. 477"
+  note: "About 477. After Gaiseric’s death the Moors win control of most of Mauretania. In the west of Mauretania Caesariensis a Mauro-Roman kingdom forms around Altava, whose king Masuna calls himself king of the Moorish and Roman peoples (508); other Berber princes rule the Ouarsenis, the Hodna and Mauretania Sitifensis. The Vandals keep Caesarea and the coast of Numidia."
+  owners:
+    mauro-roman-kingdom: [DZ-46, DZ-31, DZ-27, DZ-48, DZ-13, DZ-22, DZ-29, DZ-20]
+    moorish-kingdoms: [DZ-14, DZ-38, DZ-06, DZ-16, DZ-09, DZ-35, DZ-15, DZ-10, DZ-26, DZ-44, DZ-02, DZ-19, DZ-34, DZ-28, DZ-07]
+- date: "484"
+  note: "At the death of Huneric (484) the Berbers of the Aurès under Masties are independent of the Vandals."
+  owners:
+    aures: [DZ-05, DZ-40]
+- date: "493"
+  note: "Theodoric the Great, sent by the emperor Zeno, takes Ravenna (March 493) and kills Odoacer; the Ostrogothic kingdom holds Italy and Sicily, including Lilybaeum, taken from the Vandals in 491."
+  owners:
+    ostrogoths: [IT-AL, IT-AN, IT-AO, IT-AP, IT-AQ, IT-AR, IT-AT, IT-AV, IT-BA, IT-BG, IT-BI, IT-BL, IT-BN, IT-BO, IT-BR, IT-BS, IT-BT, IT-BZ, IT-CB, IT-CE, IT-CH, IT-CN, IT-CO, IT-CR, IT-CS, IT-CZ, IT-FC, IT-FE, IT-FG, IT-FI, IT-FM, IT-FR, IT-GE, IT-GO, IT-GR, IT-IM, IT-IS, IT-KR, IT-LC, IT-LE, IT-LI, IT-LO, IT-LT, IT-LU, IT-MB, IT-MC, IT-MI, IT-MN, IT-MO, IT-MS, IT-MT, IT-NA, IT-NO, IT-PC, IT-PD, IT-PE, IT-PG, IT-PI, IT-PN, IT-PO, IT-PR, IT-PT, IT-PU, IT-PV, IT-PZ, IT-RA, IT-RC, IT-RE, IT-RI, IT-RM, IT-RN, IT-RO, IT-SA, IT-SI, IT-SO, IT-SP, IT-SV, IT-TA, IT-TE, IT-TN, IT-TO, IT-TR, IT-TS, IT-TV, IT-UD, IT-VA, IT-VB, IT-VC, IT-VE, IT-VI, IT-VR, IT-VT, IT-VV, SM-, IT-PA, IT-TP, IT-AG, IT-CL, IT-EN, IT-CT, IT-ME, IT-SR, IT-RG, MT-]
+- date: "500"
+  note: "Theodoric gives Lilybaeum to the Vandals as the dowry of his sister Amalafrida, who marries King Thrasamund."
+  owners:
+    vandals: [IT-TP]
+- date: "c. 525"
+  note: "About 525. Berber princes defeat the Vandals in the south: Cabaon in Tripolitania (about 523) and Antalas in Byzacena (about 530). The Vandals keep the coast."
+  owners:
+    moorish-kingdoms: [TN-42, TN-43, TN-71, TN-72, TN-73, TN-83~ksour, LY-JI, LY-MZ]
+
+# ---- Justinian’s reconquest, the Lombards and the Berber kingdoms, 533–641
+- date: "533-09-15"
+  note: "Belisarius defeats Gelimer at Ad Decimum and enters Carthage (15 September 533)."
+  owners:
+    byzantium: [TN-11, TN-13, TN-14, TN-21, TN-22, TN-23, TN-31, TN-32, TN-33, TN-34, TN-51, TN-52, TN-53, TN-61, TN-41, TN-81, TN-82]
+- date: "534-03"
+  note: "Gelimer surrenders (March 534): the Vandal kingdom ends. Byzantium takes Numidia, Tripolitania, Caesarea and, by sea, Sardinia and Corsica; the Ostrogoths seize Lilybaeum."
+  owners:
+    byzantium: [DZ-25, DZ-43, DZ-21, DZ-23, DZ-36, DZ-24, DZ-41, DZ-04, DZ-12, DZ-18, DZ-42, LY-NQ, LY-ZA, LY-TN, LY-MB, LY-MI, IT-CA, IT-CI, IT-VS, IT-OR, IT-SS, IT-OT, IT-NU, IT-OG, FR-2A, FR-2B]
+    ostrogoths: [IT-TP]
+- date: "535-12-31"
+  note: "Belisarius conquers Sicily, with Malta, for Justinian; Palermo is the last town to fall (December 535). The Gothic War begins."
+  owners:
+    byzantium: [IT-PA, IT-TP, IT-AG, IT-CL, IT-EN, IT-CT, IT-ME, IT-SR, IT-RG, MT-]
+- date: "536-12-09"
+  note: "Belisarius crosses to Italy, takes Naples (November 536) and enters Rome (9 December 536); the south of Italy goes over to him."
+  owners:
+    byzantium: [IT-RC, IT-VV, IT-CZ, IT-KR, IT-CS, IT-PZ, IT-MT, IT-TA, IT-BR, IT-LE, IT-BA, IT-BT, IT-FG, IT-CB, IT-IS, IT-BN, IT-AV, IT-SA, IT-NA, IT-CE, IT-LT, IT-FR, IT-RM]
+- date: "539"
+  note: "Solomon, prefect of Africa, conquers the Aurès from King Iaudas and takes Mauretania Sitifensis and the Zab back from the Berber princes; the south of Byzacena submits."
+  owners:
+    byzantium: [DZ-05, DZ-40, DZ-19, DZ-34, DZ-28, DZ-07, DZ-06, TN-42, TN-43, TN-71, TN-72, TN-73, TN-83~ksour]
+- date: "540-05"
+  note: "Witiges surrenders Ravenna to Belisarius (May 540). Byzantium holds Italy south of the Po and the coast of Venetia; the Goths keep Ticinum (Pavia), Verona and the Transpadane plain."
+  owners:
+    byzantium: [IT-AN, IT-AP, IT-AQ, IT-AR, IT-BO, IT-CH, IT-FC, IT-FE, IT-FI, IT-FM, IT-GE, IT-GO, IT-GR, IT-IM, IT-LI, IT-LU, IT-MC, IT-MO, IT-MS, IT-PC, IT-PD, IT-PE, IT-PG, IT-PI, IT-PN, IT-PO, IT-PR, IT-PT, IT-PU, IT-RA, IT-RE, IT-RI, IT-RN, IT-RO, IT-SI, IT-SP, IT-SV, IT-TE, IT-TR, IT-TS, IT-UD, IT-VE, IT-VT, SM-]
+- date: "543"
+  note: "King Totila, after his victories at Faventia and in the Mugello (542), marches south and takes Naples (spring 543); Campania, Samnium, Apulia, Lucania and Bruttium go over to the Goths. Byzantium keeps Rome, Ravenna, Otranto and the other fortresses of the coast."
+  owners:
+    ostrogoths: [IT-NA, IT-CE, IT-AV, IT-BN, IT-SA, IT-CB, IT-IS, IT-FG, IT-BA, IT-BT, IT-PZ, IT-MT, IT-CS, IT-CZ, IT-KR, IT-VV, IT-TA, IT-BR]
+- date: "544"
+  note: "The Aurès are independent again under Iaudas after the Moorish revolt of 544."
+  owners:
+    aures: [DZ-05, DZ-40]
+- date: "550-01-16"
+  note: "King Totila takes Rome a second time (16 January 550). The Goths have won back almost all of Italy since 542; Byzantium holds only Ravenna, Ancona, Otranto and Croton on the mainland."
+  owners:
+    ostrogoths: [IT-AL, IT-AO, IT-AP, IT-AQ, IT-AR, IT-AT, IT-AV, IT-BA, IT-BG, IT-BI, IT-BL, IT-BN, IT-BO, IT-BR, IT-BS, IT-BT, IT-BZ, IT-CB, IT-CE, IT-CH, IT-CN, IT-CO, IT-CR, IT-CS, IT-CZ, IT-FC, IT-FE, IT-FG, IT-FI, IT-FM, IT-FR, IT-GE, IT-GO, IT-GR, IT-IM, IT-IS, IT-LC, IT-LI, IT-LO, IT-LT, IT-LU, IT-MB, IT-MC, IT-MI, IT-MN, IT-MO, IT-MS, IT-MT, IT-NA, IT-NO, IT-PC, IT-PD, IT-PE, IT-PG, IT-PI, IT-PN, IT-PO, IT-PR, IT-PT, IT-PU, IT-PV, IT-PZ, IT-RC, IT-RE, IT-RI, IT-RM, IT-RN, IT-RO, IT-SA, IT-SI, IT-SO, IT-SP, IT-SV, IT-TA, IT-TE, IT-TN, IT-TO, IT-TR, IT-TS, IT-TV, IT-UD, IT-VA, IT-VB, IT-VC, IT-VE, IT-VI, IT-VR, IT-VT, IT-VV, SM-]
+- date: "551"
+  note: "A Gothic fleet takes Corsica and Sardinia."
+  owners:
+    ostrogoths: [FR-2A, FR-2B, IT-CA, IT-CI, IT-VS, IT-OR, IT-SS, IT-OT, IT-NU, IT-OG]
+- date: "553"
+  note: "Narses defeats Totila at Busta Gallorum (552) and Teia at Mons Lactarius (October 552 or 553); Byzantium retakes Rome, the south, Sardinia and Corsica. Goths and their Frankish allies still hold towns north of the Po."
+  owners:
+    byzantium: [IT-AP, IT-AQ, IT-AR, IT-AV, IT-BA, IT-BN, IT-BO, IT-BR, IT-BT, IT-CB, IT-CE, IT-CH, IT-CS, IT-CZ, IT-FC, IT-FE, IT-FG, IT-FI, IT-FM, IT-FR, IT-GE, IT-GO, IT-GR, IT-IM, IT-IS, IT-LI, IT-LT, IT-LU, IT-MC, IT-MO, IT-MS, IT-MT, IT-NA, IT-PC, IT-PD, IT-PE, IT-PG, IT-PI, IT-PN, IT-PO, IT-PR, IT-PT, IT-PU, IT-PZ, IT-RC, IT-RE, IT-RI, IT-RM, IT-RN, IT-RO, IT-SA, IT-SI, IT-SP, IT-SV, IT-TA, IT-TE, IT-TR, IT-TS, IT-UD, IT-VE, IT-VT, IT-VV, SM-, FR-2A, FR-2B, IT-CA, IT-CI, IT-VS, IT-OR, IT-SS, IT-OT, IT-NU, IT-OG]
+- date: "554-08-13"
+  note: "Narses defeats the Franks and Alemanni at Casilinum (554), and Justinian’s Pragmatic Sanction (13 August 554) restores imperial government in Italy. Only Verona and Brescia hold out."
+  owners:
+    byzantium: [IT-PV, IT-MI, IT-MB, IT-LO, IT-CO, IT-LC, IT-VA, IT-BG, IT-CR, IT-MN, IT-VI, IT-TV, IT-NO, IT-VC, IT-BI, IT-VB, IT-TO, IT-AT, IT-AL, IT-CN, IT-AO, IT-SO, IT-TN, IT-BZ, IT-BL]
+- date: "562"
+  note: "Narses takes Verona and Brescia, the last Gothic strongholds (562)."
+  owners:
+    byzantium: [IT-VR, IT-BS]
+- date: "568"
+  note: "Alboin leads the Lombards into Italy (spring 568) and takes Forum Iulii (Cividale), Vicenza and Verona."
+  owners:
+    lombards: [IT-UD, IT-PN, IT-GO, IT-VI, IT-VR, IT-BL, IT-TN, IT-BZ]
+- date: "569"
+  note: "The Lombards take Milan (3 September 569) and the plain of Liguria and Venetia beyond the Po; Treviso surrenders. Byzantium holds the lagoons, Padua, Cremona, Mantua and the island fortress of Comacina on Lake Como."
+  owners:
+    lombards: [IT-MI, IT-MB, IT-VA, IT-CO, IT-LC, IT-SO, IT-BG, IT-BS, IT-LO, IT-NO, IT-VC, IT-BI, IT-VB, IT-TO, IT-AT, IT-AL, IT-CN, IT-AO, IT-TV]
+- date: "c. 571"
+  note: "About 571. A Lombard band under Zotto founds the Duchy of Benevento in the south."
+  owners:
+    duchy-of-benevento: [IT-BN, IT-AV]
+- date: "572"
+  note: "Pavia surrenders to Alboin after a siege of three years and becomes the Lombard capital. The Lombards take Emilia west of Bologna and most of Tuscany in the following years."
+  owners:
+    lombards: [IT-PV, IT-PC, IT-PR, IT-RE, IT-MO, IT-LU, IT-PT, IT-PO, IT-FI, IT-SI, IT-AR, IT-GR, IT-PI, IT-LI]
+- date: "c. 575"
+  note: "About 575. After failed raids into Gaul, the Lombard dukes cede the valleys of Aosta and Susa to the Franks."
+  owners:
+    frankish-kingdom: [IT-AO]
+- date: "c. 576"
+  note: "About 576. The Lombard duke Faroald founds the Duchy of Spoleto in the central Apennines, between Byzantine Rome and Ravenna."
+  owners:
+    duchy-of-spoleto: [IT-TR, IT-RI]
+- date: "c. 578"
+  note: "About 578. The Byzantine general Gennadius defeats and kills Garmul (577–578). The Mauro-Roman kingdom breaks up into smaller Berber principalities around Altava and Tlemcen."
+  owners:
+    moorish-kingdoms: [DZ-46, DZ-31, DZ-27, DZ-48, DZ-13, DZ-22, DZ-29, DZ-20]
+- date: "c. 592"
+  note: "About 592. Duke Ariulf of Spoleto takes Picenum and the lands of the Paeligni and Vestini from the Byzantines."
+  owners:
+    duchy-of-spoleto: [IT-AQ, IT-TE, IT-PE, IT-CH, IT-MC, IT-FM, IT-AP]
+- date: "c. 595"
+  note: "About 595. Arechis I of Benevento (591–641) takes Capua, Venafro and the Lombard south: Samnium, Lucania and northern Apulia."
+  owners:
+    duchy-of-benevento: [IT-CE, IT-IS, IT-CB, IT-PZ, IT-FG, IT-BT, IT-FR~sora]
+- date: "603"
+  note: "King Agilulf takes Padua (601), and Cremona and Mantua (603)."
+  owners:
+    lombards: [IT-PD, IT-CR, IT-MN]
+- date: "c. 625"
+  note: "About 625. Arechis I takes Salerno and the north of Calabria with Cosenza; Byzantium keeps Naples, Amalfi, the south of Calabria and the ports of Apulia."
+  owners:
+    duchy-of-benevento: [IT-SA, IT-CS, IT-MT]
+
+# ---- The Arab conquest of the Maghreb, Lombard and papal Italy, 642–739
+- date: "642"
+  note: "After taking Egypt, ‘Amr ibn al-‘As occupies Barqa (Cyrenaica) without a fight; the Luwata Berbers pay tribute. He takes Tripoli in 643 but does not keep it."
+  owners:
+    rashidun: [LY-JA, LY-MJ, LY-BA, LY-QB, LY-BU~coast, LY-AJ~coast]
+- date: "643"
+  note: "King Rothari conquers Byzantine Liguria, from Luni to the Var (643)."
+  owners:
+    lombards: [IT-GE, IT-SV, IT-IM, IT-SP, IT-MS]
+- date: "661"
+  note: "Mu‘awiya is recognised as caliph; Barqa passes to the Umayyads."
+  owners:
+    umayyad-caliphate: [LY-JA, LY-MJ, LY-BA, LY-QB, LY-BU~coast, LY-AJ~coast]
+- date: "c. 663"
+  note: "About 663. Uqba ibn Nafi takes Ghadames (662) and Leptis (663); Tripoli becomes a base of the Arab fleet."
+  owners:
+    umayyad-caliphate: [LY-NQ, LY-ZA, LY-TN, LY-MB, LY-MI, LY-JI, LY-MZ]
+- date: "c. 666"
+  note: "About 666. Uqba ibn Nafi marches through the Fezzan, by Waddan and Germa, to Kawar and imposes tribute; the kingdom of the Garamantes comes to an end."
+  owners:
+    "none": [LY-WD, LY-SB, LY-WS, LY-MQ~fezzan]
+- date: "670"
+  note: "Uqba ibn Nafi founds Kairouan as the base of the conquest of Ifriqiya."
+  owners:
+    umayyad-caliphate: [TN-41, TN-42, TN-43, TN-71, TN-72, TN-73, TN-81, TN-82, TN-83~ksour]
+- date: "c. 675"
+  note: "About 675. Romuald I of Benevento takes Taranto and Brindisi; Bari is Lombard by then too. Byzantium keeps Otranto and Gallipoli in the heel."
+  owners:
+    duchy-of-benevento: [IT-TA, IT-BR, IT-BA]
+- date: "678"
+  note: "Abu al-Muhajir Dinar besieges Carthage; by the treaty that follows, Byzantium probably leaves Byzacena to the Arabs."
+  owners:
+    umayyad-caliphate: [TN-51, TN-52, TN-53, TN-61]
+- date: "683"
+  note: "Kusaila, king of the Awraba, and his Byzantine allies kill Uqba at Tahuda near Biskra (683); the Arabs abandon Kairouan and fall back to Barqa. Kusaila rules Ifriqiya from Kairouan."
+  owners:
+    moorish-kingdoms: [TN-41, TN-42, TN-43, TN-71, TN-51, TN-52, TN-53, TN-61]
+    "none": [TN-72, TN-73, TN-81, TN-82, TN-83~ksour, LY-NQ, LY-ZA, LY-TN, LY-MB, LY-MI, LY-JI, LY-MZ]
+- date: "688"
+  note: "Zuhayr ibn Qays defeats and kills Kusaila at Mamma (688) and retakes Kairouan."
+  owners:
+    umayyad-caliphate: [TN-41, TN-42, TN-43, TN-71, TN-51, TN-52, TN-53, TN-61, TN-72, TN-73, TN-81, TN-82, TN-83~ksour, LY-NQ, LY-ZA, LY-TN, LY-MB, LY-MI, LY-JI, LY-MZ]
+- date: "690"
+  note: "A Byzantine fleet lands in Cyrenaica; Zuhayr ibn Qays is killed near Barqa, and Barqa is lost to the caliphate for the first time since its conquest."
+  owners:
+    byzantium: [LY-JA, LY-MJ, LY-BA, LY-QB, LY-BU~coast, LY-AJ~coast]
+- date: "694"
+  note: "Hassan ibn al-Nu‘man, sent by Caliph Abd al-Malik with a large army, retakes Cyrenaica on his way west."
+  owners:
+    umayyad-caliphate: [LY-JA, LY-MJ, LY-BA, LY-QB, LY-BU~coast, LY-AJ~coast]
+- date: "695"
+  note: "Hassan ibn al-Nu‘man enters Carthage, which its people have abandoned (695/696)."
+  owners:
+    umayyad-caliphate: [TN-11, TN-13, TN-14, TN-21, TN-22, TN-23, TN-31, TN-32, TN-33, TN-34]
+- date: "697"
+  note: "A Byzantine fleet sent by Leontios retakes Carthage and the towns around it."
+  owners:
+    byzantium: [TN-11, TN-13, TN-14, TN-21, TN-23]
+- date: "698"
+  note: "Hassan ibn al-Nu‘man takes Carthage for good (698), and the Byzantines leave Africa; he founds Tunis nearby. In Numidia Dihya (al-Kahina), queen of the Aurès, defeats him on the Meskiana and holds the interior."
+  owners:
+    umayyad-caliphate: [TN-11, TN-13, TN-14, TN-21, TN-23]
+- date: "c. 703"
+  note: "About 703 (some sources give 701). Hassan defeats and kills Dihya; the Aurès and Numidia submit, and many of her followers join the Arab army."
+  owners:
+    umayyad-caliphate: [DZ-25, DZ-43, DZ-21, DZ-23, DZ-36, DZ-24, DZ-41, DZ-04, DZ-12, DZ-05, DZ-40, DZ-19, DZ-34, DZ-28, DZ-07, DZ-18, DZ-06]
+- date: "708"
+  note: "Musa ibn Nusayr, governor of Ifriqiya since 705, conquers the central and far Maghreb and takes Tangier, where Tariq ibn Ziyad is left in command; Ceuta, under Count Julian, pays tribute."
+  owners:
+    umayyad-caliphate: [DZ-42, DZ-16, DZ-09, DZ-35, DZ-15, DZ-10, DZ-26, DZ-44, DZ-02, DZ-14, DZ-38, DZ-46, DZ-31, DZ-27, DZ-48, DZ-13, DZ-22, DZ-29, DZ-20, MA-01, MA-02, MA-03, MA-04, MA-05, MA-06!, MA-07]
+- date: "710"
+  note: "Salih ibn Mansur receives the Rif from the caliph al-Walid and founds the Emirate of Nekor."
+  owners:
+    nekor: [MA-03~rif, MA-04~nador]
+- date: "c. 725"
+  note: "About 725. The Lombards under Liutprand take Corsica from Byzantium."
+  owners:
+    lombards: [FR-2A, FR-2B]
+- date: "c. 727"
+  note: "About 727. The Venetians of the lagoons elect their own duke (doge), Orso; Venice remains under nominal Byzantine rule. Tradition dates the first doge to 697."
+  owners:
+    venice: [IT-VE]
+- date: "728"
+  note: "King Liutprand takes Bologna and the towns of Emilia from the Exarchate; he gives Sutri to the pope."
+  owners:
+    lombards: [IT-BO]
+
+# ---- The Berber Revolt, the Abbasids and the Franks, 740–800
+- date: "740"
+  note: "The Berber Revolt breaks out at Tangier under Maysara al-Matghari (740). After the Battle of the Nobles (740) and Bagdoura (741), caliphal rule ends west of the Hodna; the governor Hanzala holds Kairouan at al-Qarn and al-Asnam (742)."
+  owners:
+    "none": [MA-01, MA-02, MA-03!, MA-04!, MA-05, MA-06!, MA-07, DZ-46, DZ-31, DZ-27, DZ-48, DZ-13, DZ-22, DZ-29, DZ-20, DZ-14, DZ-38, DZ-06, DZ-42, DZ-16, DZ-09, DZ-35, DZ-15, DZ-10, DZ-26, DZ-44, DZ-02]
+- date: "744"
+  note: "Salih ibn Tarif founds the kingdom of the Barghawata in the Tamesna, the Atlantic plain of Morocco (744)."
+  owners:
+    barghawata: [MA-08, MA-09, MA-10]
+- date: "750"
+  note: "The Abbasids overthrow the Umayyads. Barqa passes with Egypt to the Abbasid caliphate. In Ifriqiya the Fihrid emir Abd al-Rahman ibn Habib, who has ruled from Kairouan since 745, recognises the Abbasids at first but soon rules on his own."
+  owners:
+    abbasid: [LY-JA, LY-MJ, LY-BA, LY-QB, LY-BU~coast, LY-AJ~coast, TN-11, TN-13, TN-14, TN-21, TN-22, TN-23, TN-31, TN-32, TN-33, TN-34, TN-51, TN-52, TN-53, TN-61, TN-41, TN-42, TN-43, TN-71, TN-72, TN-73, TN-81, TN-82, TN-83~ksour, LY-NQ, LY-ZA, LY-TN, LY-MB, LY-MI, LY-JI, LY-MZ, DZ-25, DZ-43, DZ-21, DZ-23, DZ-36, DZ-24, DZ-41, DZ-04, DZ-12, DZ-05, DZ-40, DZ-19, DZ-34, DZ-28, DZ-07, DZ-18]
+- date: "751"
+  note: "King Aistulf takes Ravenna (751); the Exarchate of Ravenna ends, and the Pentapolis falls with it."
+  owners:
+    lombards: [IT-RA, IT-FC, IT-RN, IT-PU, IT-AN, IT-FE, IT-RO, SM-]
+- date: "756"
+  note: "Pepin the Short defeats Aistulf a second time and gives the Exarchate and the Pentapolis, with Narni, to Pope Stephen II (the Donation of Pepin); with the duchy of Rome, which no longer obeys Constantinople, they form the Papal States."
+  owners:
+    papal-states: [IT-RA, IT-FC, IT-RN, IT-PU, IT-AN, SM-, IT-RM, IT-VT, IT-LT!, IT-FR!, IT-PG, IT-TR]
+- date: "757"
+  note: "Ibadi Berbers proclaim Abu al-Khattab al-Ma‘afiri imam in Tripolitania."
+  owners:
+    ibadi-imamate-of-tripoli: [LY-NQ, LY-ZA, LY-TN, LY-MB, LY-MI, LY-JI, LY-MZ]
+- date: "c. 758"
+  note: "About 758. The Sufri Miknasa found Sijilmasa in the Tafilalet, the seat of the Midrarids."
+  owners:
+    midrarids: [MA-06~tafilalet]
+- date: "758"
+  note: "Abu al-Khattab takes Kairouan from the Sufri Warfajuma, who had seized it in 757; Abd al-Rahman ibn Rustam governs it for him. Numidia is held by Berber tribes."
+  owners:
+    ibadi-imamate-of-tripoli: [TN-11, TN-13, TN-14, TN-21, TN-22, TN-23, TN-31, TN-32, TN-33, TN-34, TN-51, TN-52, TN-53, TN-61, TN-41, TN-42, TN-43, TN-71, TN-72, TN-73, TN-81, TN-82, TN-83~ksour]
+    "none": [DZ-25, DZ-43, DZ-21, DZ-23, DZ-36, DZ-24, DZ-41, DZ-04, DZ-12, DZ-05, DZ-40, DZ-19, DZ-34, DZ-28, DZ-07, DZ-18]
+- date: "761"
+  note: "The Abbasid general Muhammad ibn al-Ash‘ath defeats and kills Abu al-Khattab at Tawargha (761) and retakes Tripoli and Kairouan; the Ibadis keep the Jebel Nafusa, and Ibn Rustam flees west to Tahert."
+  owners:
+    abbasid: [TN-11, TN-13, TN-14, TN-21, TN-22, TN-23, TN-31, TN-32, TN-33, TN-34, TN-51, TN-52, TN-53, TN-61, TN-41, TN-42, TN-43, TN-71, TN-72, TN-73, TN-81, TN-82, TN-83~ksour, LY-NQ, LY-ZA, LY-TN, LY-MB, LY-MI, LY-JI, DZ-25, DZ-43, DZ-21, DZ-23, DZ-36, DZ-24, DZ-41, DZ-04, DZ-12, DZ-05, DZ-40, DZ-19, DZ-34, DZ-28, DZ-07, DZ-18]
+    "none": [LY-MZ]
+- date: "c. 763"
+  note: "About 763. Duke Stephen II of Naples turns from Constantinople to the pope; the duchy, ruled by local dukes since 661, goes its own way."
+  owners:
+    duchy-of-naples: [IT-NA]
+- date: "774-06"
+  note: "Charlemagne takes Pavia (June 774) after a siege of nine months and makes himself king of the Lombards; Corsica passes to him. He confirms the papal claims to Bologna and Ferrara. Arechis II of Benevento takes the title of prince and stays independent."
+  owners:
+    frankish-kingdom: [IT-UD, IT-PN, IT-GO, IT-VI, IT-VR, IT-BL, IT-TN, IT-BZ, IT-MI, IT-MB, IT-VA, IT-CO, IT-LC, IT-SO, IT-BG, IT-BS, IT-LO, IT-NO, IT-VC, IT-BI, IT-VB, IT-TO, IT-AT, IT-AL, IT-CN, IT-TV, IT-PV, IT-PC, IT-PR, IT-RE, IT-MO, IT-LU, IT-PT, IT-PO, IT-FI, IT-SI, IT-AR, IT-GR, IT-PI, IT-LI, IT-PD, IT-CR, IT-MN, IT-GE, IT-SV, IT-IM, IT-SP, IT-MS, IT-RO, FR-2A, FR-2B]
+    papal-states: [IT-BO, IT-FE]
+- date: "776"
+  note: "Duke Hildeprand of Spoleto, who had placed himself under the pope in 774, submits to Charlemagne."
+  owners:
+    frankish-kingdom: [IT-AQ, IT-TE, IT-PE, IT-CH, IT-RI~cittaducale, IT-MC, IT-FM, IT-AP]
+- date: "777"
+  note: "Abd al-Rahman ibn Rustam, who founded Tahert about 761, is elected imam (777): the Ibadi Rustamid imamate rules the central Maghreb and is recognised in the Jebel Nafusa."
+  owners:
+    rustamids: [DZ-14, DZ-38, DZ-02, DZ-44, DZ-29, DZ-22, DZ-20, DZ-48, DZ-31, DZ-27, DZ-26, LY-MZ]
+- date: "781"
+  note: "Charlemagne grants the Sabina, with Rieti, to the pope."
+  owners:
+    papal-states: [IT-RI!]
+- date: "c. 788"
+  note: "About 788. The Franks take Istria and Trieste from Byzantium."
+  owners:
+    frankish-kingdom: [IT-TS]
+- date: "788"
+  note: "Idris ibn Abdallah, a descendant of Ali who escaped the Abbasids after the battle of Fakhkh (786), is received by the Awraba at Volubilis (Walila) and proclaimed imam (788–789)."
+  owners:
+    idrisids: [MA-06!, MA-05, MA-02, MA-07]
+- date: "c. 789"
+  note: "About 789–790. Idris I founds Fez (789), takes Tangier and the north, and takes Tlemcen from the Banu Ifran."
+  owners:
+    idrisids: [MA-01, MA-03!, MA-04!, DZ-13, DZ-46]

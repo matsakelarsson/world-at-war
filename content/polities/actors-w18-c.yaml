@@ -1,0 +1,135 @@
+# Wave 18, Roman wars in Europe and the Maghreb (146 BCE–476): peoples,
+# coalitions and rebel movements that appear as sides in the
+# wars but never own land on the base map. None has aliases, so the drafted
+# keyframes are unchanged; lands they held are drawn as areas in the war steps.
+# Rival Roman generals and emperors in the civil wars are sides of
+# `roman-empire` under their own names; smaller groups that appear in one war
+# only are sides with `polities: []`. `goths` may share its id with a heat mark
+# of the same people.
+
+- id: cimbri-and-teutons
+  name: Cimbri and Teutons
+  color: "#e6d1bd"
+  ink: brown
+  countries: [dk, de, at, fr, es, ch, it]
+  # The migrating Cimbri, Teutons and Ambrones, with the Tigurini and other
+  # Helvetian groups who joined them, 113–101 BCE.
+  sources:
+    - title: Cimbrian War (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Cimbrian_War
+    - title: Cimbri (Britannica)
+      url: https://www.britannica.com/topic/Cimbri
+- id: italian-rebels
+  name: Italian allies (Italia)
+  color: "#dfe7cf"
+  ink: green
+  countries: [it]
+  # The Marsi, Samnites and other allies of Rome who rose in 91 BCE and set up
+  # their own state, Italia, with its capital at Corfinium; drawn as an area.
+  sources:
+    - title: Social War (91–87 BC) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Social_War_(91%E2%80%9387_BC)
+    - title: Social War (Britannica)
+      url: https://www.britannica.com/event/Social-War-Roman-history
+- id: spartacus-army
+  name: Spartacus’s army
+  color: "#efdcc8"
+  ink: orange
+  countries: [it]
+  sources:
+    - title: Third Servile War (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Third_Servile_War
+    - title: Spartacus (Britannica)
+      url: https://www.britannica.com/biography/Spartacus-Roman-gladiator
+    - title: "Barry Strauss, The Spartacus War (Simon & Schuster, 2009)"
+- id: gallic-peoples
+  name: Gallic peoples
+  color: "#dfe7cf"
+  ink: green
+  countries: [fr, be, ch, lu, nl, de]
+  # The peoples (civitates) of Gaul who fought Caesar, alone or in alliances,
+  # 58–50 BCE, among them the Helvetii, Belgae, Veneti and the coalition of
+  # Vercingetorix.
+  sources:
+    - title: Gallic Wars (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Gallic_Wars
+    - title: Gaul (Britannica)
+      url: https://www.britannica.com/place/Gaul-ancient-region-Europe
+- id: cantabri-and-astures
+  name: Cantabri and Astures
+  color: "#e6d1bd"
+  ink: brown
+  countries: [es]
+  sources:
+    - title: Cantabrian Wars (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Cantabrian_Wars
+    - title: "David Magie, “Augustus’ War in Spain (26–25 B.C.)”, Classical Philology 15 (1920)"
+- id: germanic-peoples
+  name: Germanic peoples
+  color: "#e3dccb"
+  ink: olive
+  countries: [de, nl, cz, at, pl, dk]
+  # The peoples east of the Rhine and north of the Danube who fought Rome in
+  # alliances that formed and broke up, such as the Sugambri, Chatti and
+  # Cherusci under Augustus or the Alamanni and Franks in the 4th century.
+  sources:
+    - title: Germanic peoples (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Germanic_peoples
+    - title: Germanic peoples (Britannica)
+      url: https://www.britannica.com/topic/Germanic-peoples
+- id: pannonian-rebels
+  name: Pannonian and Dalmatian rebels
+  color: "#efdcc8"
+  ink: orange
+  countries: [hr, ba, rs, hu, si]
+  sources:
+    - title: Bellum Batonianum (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Bellum_Batonianum
+    - title: "John Wilkes, The Illyrians (Blackwell, 1992)"
+- id: british-peoples
+  name: British peoples
+  color: "#dce3ef"
+  ink: blue
+  countries: [gb]
+  # The peoples of Britain who resisted the Roman conquest, among them the
+  # Catuvellauni under Caratacus, the Iceni under Boudica, the Silures and the
+  # Caledonians.
+  sources:
+    - title: Roman conquest of Britain (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Roman_conquest_of_Britain
+    - title: "David Mattingly, An Imperial Possession: Britain in the Roman Empire (Penguin, 2006)"
+- id: batavian-rebels
+  name: Batavian rebels
+  color: "#efdcc8"
+  ink: orange
+  countries: [nl, de, be]
+  # Julius Civilis's Batavians and the Germanic and Gallic peoples who joined
+  # them in 69–70, including the short-lived “Empire of the Gauls”.
+  sources:
+    - title: Revolt of the Batavi (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Revolt_of_the_Batavi
+    - title: Tacitus, Histories, books 4–5
+- id: marcomannic-coalition
+  name: Marcomanni, Quadi and allies
+  color: "#e3dccb"
+  ink: olive
+  countries: [cz, sk, at, hu]
+  sources:
+    - title: Marcomannic Wars (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Marcomannic_Wars
+    - title: Marcomanni (Britannica)
+      url: https://www.britannica.com/topic/Marcomanni
+- id: goths
+  name: Goths
+  color: "#dfe3ef"
+  ink: navy
+  countries: [ua, md, ro, bg, rs, gr]
+  # The Goths before their kingdoms in Gaul, Hispania and Italy: the raiders of
+  # the 3rd century and the Tervingi and Greuthungi who crossed the Danube in
+  # 376.
+  sources:
+    - title: Goths (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Goths
+    - title: Goth (Britannica)
+      url: https://www.britannica.com/topic/Goth
+    - title: "Peter Heather, The Goths (Blackwell, 1996)"

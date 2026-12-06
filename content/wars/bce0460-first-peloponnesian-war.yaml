@@ -1,0 +1,117 @@
+id: first-peloponnesian-war
+name: First Peloponnesian War
+start: "-460"
+end: "-445"
+tier: B
+summary: "The first war between Athens and the Peloponnesian League of Sparta and Corinth, fought on and off for fifteen years. It began when Megara left the Spartan alliance for Athens in about 460 BCE. Athens beat Aegina and the Corinthians and built its Long Walls to the Piraeus; in 457 BCE the Spartans defeated it at Tanagra, but two months later the Athenians beat the Boeotians at Oenophyta and for ten years controlled most of central Greece. At the same time Athens lost a great fleet in Egypt. After a five-year truce in 451 BCE, Athenian power on land collapsed: the Boeotians won at Coronea in 447 BCE, and Euboea and Megara revolted in 446 BCE. Pericles won back Euboea, and in the Thirty Years’ Peace of 446/445 BCE Athens gave up its holdings in the Peloponnese and Megara, while each side recognised the other’s alliance."
+countries: [gr]
+sides:
+  - id: ath
+    name: Athens, Argos and Megara
+    polities: [athens]
+    ink: blue
+    moves: Athenian moves
+    success: Athenian success
+  - id: pel
+    name: Sparta, Corinth, Aegina and the Boeotians
+    polities: [sparta, corinth, thebes]
+    ink: red
+    moves: Peloponnesian and Boeotian moves
+    success: Peloponnesian and Boeotian success
+notes:
+  - The main source is Thucydides’ short account of the fifty years between the Persian and Peloponnesian wars (1.89–118), supplemented by Diodorus and Plutarch; many dates are uncertain by a year or two. The war in Egypt is told under the revolt of Inaros.
+sources:
+  - title: First Peloponnesian War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/First_Peloponnesian_War
+  - title: Battle of Tanagra (457 BC) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Tanagra_(457_BC)
+  - title: Thirty Years’ Peace (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Thirty_Years%27_Peace
+  - title: "Thucydides, History of the Peloponnesian War, book 1, 103–115 (Perseus Digital Library)"
+    url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0200:book=1:chapter=103
+  - title: "Russell Meiggs, The Athenian Empire (1972)"
+steps:
+  - title: Megara, Aegina and Tanagra
+    date: 460–457 BCE
+    when: "-460"
+    borders: "-457"
+    countries: [gr]
+    body:
+      - "About 460 BCE Megara, at war with Corinth over their border, left the Spartan alliance and joined Athens, which garrisoned its ports of Nisaea on the Saronic Gulf and Pegae on the Gulf of Corinth. The Corinthians and their allies fought the Athenians at Halieis and in the Saronic Gulf, and Athens beat the fleet of Aegina and besieged the island, which surrendered in 457 BCE. In those years Athens also built the Long Walls, which joined the city to the Piraeus and made it safe from a siege by land."
+      - "In 457 BCE a Spartan army that had come north to defend Doris against the Phocians found its way home blocked and camped at Tanagra in Boeotia. The Athenians and Argives attacked it and were beaten after heavy losses on both sides. The Spartans went home, and about two months later the Athenians under Myronides defeated the Boeotians at Oenophyta. Athens then controlled Boeotia, Phocis and Locris, and in 456 BCE Tolmides sailed round the Peloponnese and burned the Spartan dockyard at Gythium."
+    facts:
+      - [Megara joins Athens, "about 460 BCE"]
+      - [Battle of Tanagra, "457 BCE, Spartan victory"]
+      - [Battle of Oenophyta, "457 BCE, Athenian victory"]
+    markers:
+      - kind: event
+        side: ath
+        name: Megara
+        date: about 460 BCE
+        text: The city left the Spartan alliance for Athens, which built long walls from it to its port of Nisaea.
+        lonlat: [23.35, 38.0]
+        lp: l
+      - kind: event
+        side: ath
+        name: Long Walls
+        date: 458–457 BCE
+        text: The walls joined Athens to its harbours at the Piraeus and Phalerum.
+        lonlat: [23.68, 37.95]
+        lp: b
+      - kind: siege
+        side: ath
+        name: Aegina
+        date: 458–457 BCE
+        text: After losing a sea battle the island was besieged and forced to give up its fleet and pay tribute.
+        lonlat: [23.43, 37.75]
+        lp: l
+      - kind: battle
+        side: pel
+        name: Battle of Tanagra
+        date: 457 BCE
+        text: The Spartans beat the Athenians and Argives and opened their way home.
+        lonlat: [23.53, 38.32]
+      - kind: battle
+        side: ath
+        name: Battle of Oenophyta
+        date: 457 BCE
+        text: Myronides’ victory over the Boeotians gave Athens control of central Greece; the site is uncertain.
+        lonlat: [23.64, 38.38]
+        lp: t
+  - title: Coronea and the Thirty Years’ Peace
+    date: 447–445 BCE
+    when: "-447"
+    borders: "-446"
+    countries: [gr]
+    body:
+      - "In 451 BCE Cimon, back from exile, arranged a five years’ truce with Sparta, and Athens turned its fleet against Persia in Cyprus. In 447 BCE Boeotian exiles seized towns in the west of Boeotia; the Athenian force sent under Tolmides was beaten at Coronea, Tolmides was killed, and Athens gave up Boeotia to free its prisoners. Phocis and Locris were lost with it."
+      - "In 446 BCE Euboea revolted, and while Pericles crossed to the island Megara rose too and killed its Athenian garrison. A Peloponnesian army under the young Spartan king Pleistoanax invaded Attica and reached Eleusis, but then turned back, later said to have been bribed. Pericles returned to Euboea and subdued it, settling Athenians on the land of Histiaea. In the winter of 446/445 BCE Athens and Sparta made the Thirty Years’ Peace: Athens gave up Nisaea, Pegae, Troezen and Achaea, and each side agreed not to take the other’s allies, with disputes to go to arbitration."
+    facts:
+      - [Battle of Coronea, "447 BCE, Boeotian victory"]
+      - [Revolt of Euboea and Megara, "446 BCE"]
+      - [Thirty Years’ Peace, "winter 446/445 BCE"]
+    markers:
+      - kind: battle
+        side: pel
+        name: Battle of Coronea
+        date: 447 BCE
+        text: The Boeotians defeated Tolmides and ended Athenian rule in Boeotia.
+        lonlat: [22.97, 38.4]
+        lp: l
+      - kind: taken
+        side: ath
+        name: Euboea
+        date: 446 BCE
+        text: Pericles put down the revolt of the island and settled Athenian colonists at Histiaea.
+        lonlat: [23.6, 38.46]
+      - kind: event
+        side: pel
+        name: Eleusis
+        date: 446 BCE
+        text: The Peloponnesian army under Pleistoanax reached the plain of Eleusis and then went home without a battle.
+        lonlat: [23.54, 38.04]
+        lp: b
+    arrows:
+      - side: pel
+        label: Pleistoanax
+        via: [[22.88, 37.92], [23.15, 37.98], [23.5, 38.03]]

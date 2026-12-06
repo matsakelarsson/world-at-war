@@ -1,0 +1,104 @@
+id: bellum-batonianum
+name: Great Illyrian Revolt
+start: "6"
+end: "9"
+tier: B
+summary: The revolt of the peoples of Pannonia and Dalmatia against Roman rule, also called the Bellum Batonianum after its two leaders named Bato. In 6 CE, when the Roman armies were gathering for a campaign against Maroboduus in Bohemia, the Daesitiates of central Bosnia under Bato rose against the levying of troops and the burden of tribute, and the Breuci of the Sava valley under another Bato and Pinnes joined them. Suetonius called it the most serious of Rome’s foreign wars since the Punic wars. Tiberius, with ten legions and as many auxiliaries at the height of the war, wore the rebels down by burning their crops and blockading their strongholds. The Breucian Bato betrayed his allies and was killed by the Daesitiate Bato in 8 CE; the Pannonians surrendered that year, and in 9 CE Tiberius and Germanicus took the last Dalmatian fortresses, among them Andetrium. Bato surrendered and was allowed to live in exile at Ravenna. Days after the victory was celebrated in Rome, news came of the disaster in the Teutoburg Forest.
+countries: [hr, ba, rs, hu, si, me]
+sides:
+  - id: rom
+    name: Roman Empire
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: reb
+    name: Pannonian and Dalmatian rebels
+    polities: [pannonian-rebels]
+    ink: orange
+    moves: Rebel moves
+    success: Rebel success
+notes:
+  - Velleius Paterculus, who served under Tiberius in the war, and Cassius Dio are the main sources; Velleius gives the rebels 200,000 foot and 9,000 horse, which is not reliable. The sites of many of the strongholds are uncertain.
+sources:
+  - title: Bellum Batonianum (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Bellum_Batonianum
+  - title: Pannonia (Britannica)
+    url: https://www.britannica.com/place/Pannonia
+  - title: "John Wilkes, The Illyrians (Blackwell, 1992)"
+  - title: Velleius Paterculus, Roman History, book 2
+steps:
+  - title: The rising
+    date: 6–7 CE
+    when: "6"
+    borders: "6"
+    countries: [hr, ba, rs, si]
+    body:
+      - "Illyricum had been conquered in stages, most recently in the Pannonian war of 12–9 BCE, and the levy of young men for Tiberius’s campaign against Maroboduus was the spark. The Daesitiate Bato led the Dalmatians against Salona on the coast, where he was wounded, while the Breuci attacked Sirmium on the Sava and were beaten off by Aulus Caecina Severus, the governor of Moesia. The rebels raided as far as Macedonia, and there was fear in Rome that they would invade Italy, ten days’ march away; Augustus raised troops from freedmen and spoke of the danger in the Senate."
+      - "Tiberius made peace with Maroboduus and brought his army to Siscia. In 7 CE the rebels nearly destroyed the army of Caecina and Marcus Plautius Silvanus, arriving from the east with five legions, near the Volcaean Marshes, before the legions rallied. Tiberius would not risk pitched battles with his huge army, preferring to divide it into columns that laid waste the country, to the impatience of Augustus, who sent Germanicus to join him."
+    facts:
+      - [Rebel leaders, "Bato of the Daesitiates; Bato and Pinnes of the Breuci"]
+      - [Battle of the Volcaean Marshes, "7 CE, Roman victory after near defeat"]
+    markers:
+      - kind: siege
+        side: rom
+        name: Salona
+        date: 6 CE
+        text: The Daesitiate Bato was wounded in an attack on the provincial capital.
+        lonlat: [16.48, 43.54]
+        lp: l
+      - kind: siege
+        side: rom
+        name: Sirmium
+        date: 6 CE
+        text: The Breuci were driven off by Caecina Severus.
+        lonlat: [19.61, 44.97]
+      - kind: event
+        side: rom
+        name: Siscia
+        date: 6–9 CE
+        text: Tiberius’s base on the Sava.
+        lonlat: [16.37, 45.48]
+      - kind: battle
+        side: rom
+        name: Volcaean Marshes
+        date: 7 CE
+        text: Caecina and Silvanus fought off a surprise attack; the site is uncertain.
+        lonlat: [18.6, 45.4]
+        lp: b
+    areas:
+      - style: contested
+        side: reb
+        label: In revolt, 6–8 CE (approximate)
+        polygon: [[15.0, 44.3], [15.9, 43.6], [17.4, 43.1], [19.0, 43.2], [19.6, 44.0], [19.8, 45.2], [18.5, 45.6], [17.0, 45.9], [15.8, 45.7], [15.2, 45.1]]
+  - title: The last strongholds
+    date: 8–9 CE
+    when: "8"
+    borders: "9"
+    countries: [ba, hr]
+    body:
+      - "In 8 CE hunger and disease spread among the rebels. The Breucian Bato surrendered his ally Pinnes to the Romans and was rewarded, but the Daesitiate Bato caught him and had him executed. The Pannonians laid down their arms at the river Bathinus. The Dalmatians held out in their mountain fortresses."
+      - "In 9 CE Tiberius, Germanicus and Marcus Aemilius Lepidus took them one by one: Splonum, Raetinium, where the defenders set fire to the town over the attackers, Seretium, and finally Andetrium near Salona, a fortress on a crag that fell after a long siege. Bato came to Tiberius and asked for terms for his people; asked why they had rebelled, he is said to have answered, “You Romans are to blame, for you send as guardians of your flocks not dogs or shepherds, but wolves.” Illyricum was later divided into the provinces of Pannonia and Dalmatia."
+    facts:
+      - [Surrender of the Pannonians, "8 CE"]
+      - [Fall of Andetrium, "9 CE"]
+      - [Outcome, "Illyricum split into Pannonia and Dalmatia"]
+    markers:
+      - kind: event
+        side: rom
+        name: River Bathinus
+        date: 8 CE
+        text: The Pannonians surrendered to Silvanus; the river is perhaps the Bosna.
+        lonlat: [18.1, 44.6]
+      - kind: siege
+        side: rom
+        name: Raetinium
+        date: 9 CE
+        text: The defenders fired the town while the Romans were in it, then fled to the citadel.
+        lonlat: [15.85, 44.85]
+      - kind: siege
+        side: rom
+        name: Andetrium
+        date: 9 CE
+        text: The last Dalmatian stronghold fell to Tiberius, and Bato surrendered.
+        lonlat: [16.6, 43.67]

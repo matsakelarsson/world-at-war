@@ -1,0 +1,116 @@
+id: first-sicilian-war
+name: First Sicilian War
+start: "-480"
+end: "-480"
+tier: B
+summary: "The first of the wars between Carthage and the Greeks of Sicily, decided at Himera in 480 BCE. Theron, tyrant of Akragas, had driven Terillus, tyrant of Himera, out of his city; Terillus and his son-in-law Anaxilas of Rhegium called in Carthage. The Carthaginian commander Hamilcar, of the family of Mago, crossed to Panormus with a large army, losing his horse transports in a storm on the way, and besieged Theron in Himera. Gelon, tyrant of Syracuse and Theron's son-in-law, marched to relieve the city with a large army and cavalry. In the battle that followed Hamilcar was killed and his army destroyed or captured, and his fleet was burned. Carthage made peace and paid 2,000 talents, and for seventy years it did not make war on the Greek cities of Sicily again. Greek tradition put the battle on the same day as Salamis or as Thermopylae."
+countries: [it, tn]
+sides:
+  - id: car
+    name: Carthage, with Terillus of Himera and Anaxilas of Rhegium
+    polities: [carthage]
+    ink: red
+    moves: Carthaginian moves
+    success: Carthaginian success
+  - id: gr
+    name: Syracuse and Akragas
+    polities: [syracuse, greek-colonies]
+    ink: blue
+    moves: Syracusan and Akragantine moves
+    success: Syracusan and Akragantine success
+notes:
+  - "There are two accounts. Herodotus (Histories 7.165–167) gives Hamilcar's army as 300,000 men and says that he disappeared during the battle while he sacrificed at the altar, throwing himself into the fire. Diodorus (Library 11.20–26), probably following the Sicilian historian Timaeus, tells of a letter from Selinus promising cavalry to Hamilcar, which Gelon's men intercepted; Syracusan horsemen posing as the Selinuntines rode into the Carthaginian naval camp, killed Hamilcar and set the ships on fire. Modern historians reject the numbers and the link with Persia that later writers made."
+sources:
+  - title: Battle of Himera (480 BC) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Himera_(480_BC)
+  - title: Sicilian Wars (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sicilian_Wars
+  - title: Gelon (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Gelon
+  - title: Himera (480 BCE) (Livius.org)
+    url: https://www.livius.org/articles/battle/himera-480-bce/
+  - title: "Diodorus Siculus, Library of History, book 11 (LacusCurtius)"
+    url: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/11A*.html
+  - title: "M. I. Finley, Ancient Sicily, revised ed. (1979)"
+  - title: "Dexter Hoyos, The Carthaginians (2010)"
+steps:
+  - title: Hamilcar lands at Panormus
+    date: 483–480 BCE
+    when: "-480"
+    borders: "-480"
+    countries: [it]
+    body:
+      - In the 480s two families of tyrants dominated Greek Sicily. Gelon, master of Gela since 491, had taken Syracuse in 485 and made it his capital; his ally and father-in-law Theron ruled Akragas, and around 483 he took Himera on the north coast from its tyrant Terillus. Terillus turned to Carthage, whose people traded with Himera and whose leader Hamilcar was his guest-friend, and Anaxilas, tyrant of Rhegium and Zancle and Terillus' son-in-law, gave his own children to Hamilcar as hostages to persuade him.
+      - In 480 Hamilcar sailed from Carthage with a large army of Carthaginians, Libyans, Iberians, Sardinians, Corsicans and Ligurians. A storm sank the ships carrying his horses and chariots. He landed at Panormus, the Phoenician city of the north coast, marched along the coast to Himera, drew up his ships on the shore under a fortified camp, and laid siege to the city, in which Theron held out.
+    facts:
+      - [Carthaginian commander, "Hamilcar, of the family of Mago"]
+      - [Army, "300,000 (Herodotus and Diodorus; impossible)"]
+    markers:
+      - kind: event
+        side: car
+        name: Panormus
+        date: 480 BCE
+        text: Hamilcar landed at the Phoenician city, today's Palermo.
+        lonlat: [13.36, 38.12]
+        lp: l
+      - kind: siege
+        side: car
+        name: Himera
+        date: 480 BCE
+        text: Hamilcar besieged Theron of Akragas in the city.
+        lonlat: [13.82, 37.97]
+      - kind: event
+        side: car
+        name: Rhegium
+        date: 480 BCE
+        text: Anaxilas, tyrant of Rhegium and Zancle, backed Terillus and gave his children as hostages to Hamilcar.
+        lonlat: [15.65, 38.11]
+      - kind: capital
+        side: gr
+        name: Syracuse
+        date: 480 BCE
+        text: Gelon's capital since 485 BCE.
+        lonlat: [15.29, 37.07]
+      - kind: event
+        side: gr
+        name: Akragas
+        date: 480 BCE
+        text: The city of Theron, Gelon's ally.
+        lonlat: [13.59, 37.31]
+        lp: b
+    arrows:
+      - side: car
+        label: Hamilcar
+        phase: 1
+        via: [[10.33, 36.95], [11.5, 37.6], [12.7, 38.2], [13.36, 38.15]]
+      - side: car
+        phase: 2
+        via: [[13.4, 38.12], [13.6, 38.05], [13.8, 37.98]]
+  - title: The battle of Himera
+    date: 480 BCE
+    when: "-480"
+    borders: "-480"
+    countries: [it]
+    view:
+      center: [14.4, 37.6]
+      size: [240, 170]
+    body:
+      - Gelon marched across the island from Syracuse to relieve Himera; Diodorus gives him 50,000 foot and more than 5,000 horse. In the battle under the walls of Himera the Carthaginian army was routed. Hamilcar was killed, by Syracusan cavalry who had entered his naval camp by a trick according to Diodorus, or at the altar where he had been sacrificing all day according to the story Herodotus heard from the Carthaginians. The Carthaginian ships on the shore were burned, and the prisoners, many thousands, were shared out among the Greek cities as slaves.
+      - Carthage sued for peace. Gelon asked for an indemnity of 2,000 talents of silver and two temples in which the treaty would be kept; he left the Carthaginian cities of western Sicily alone. Himera stayed with Theron, and Anaxilas made his peace with Gelon. The victory paid for temples at Syracuse, Akragas and Himera, where the Doric Temple of Victory still stands, and Gelon sent golden tripods to Delphi and Olympia.
+    facts:
+      - [Battle of Himera, "480 BCE, Greek victory"]
+      - [Commanders, "Gelon and Theron; Hamilcar (killed)"]
+      - [Indemnity, "2,000 talents (Diodorus)"]
+    markers:
+      - kind: battle
+        side: gr
+        name: Battle of Himera
+        date: 480 BCE
+        text: Gelon and Theron destroyed the Carthaginian army and burned its fleet; Hamilcar was killed.
+        lonlat: [13.82, 37.97]
+        lp: b
+    arrows:
+      - side: gr
+        label: Gelon
+        phase: 1
+        via: [[15.25, 37.1], [14.8, 37.3], [14.3, 37.6], [13.9, 37.9]]

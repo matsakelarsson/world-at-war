@@ -1,0 +1,440 @@
+# Greece, Albania, North Macedonia, Bulgaria, Moldova and Ukraine from 3000 BCE
+# to 800 (part of the curated range "Europe and the Maghreb before 800" in
+# curated.yaml). Eastern Thrace, Anatolia and Cyprus are in the Near East files
+# (near-east-iron-age.yaml, near-east-classical.yaml), whose dates this file
+# shares for Thrace (475, 341, 323, 281, 279 and 31 BCE, 46) and for the division
+# of 395. From 800 balkans.yaml and rus-and-russia.yaml take over.
+#
+# How the map is drawn:
+# - Inside the range keyframes are ignored: every owner comes from these events,
+#   and an atom no event gives an owner is plain land. Before the Mycenaean
+#   palaces, in the centuries between them and the city-states, and in most of
+#   the Balkans, Moldova and Ukraine before Rome, peoples and chiefdoms have no
+#   owner; the Thracians, Illyrians, Getae, Scythians, Sarmatians, Goths, Huns
+#   before their empire, Kutrigurs and Slavs are heat marks
+#   (peoples/europe-ancient.yaml, peoples/near-east.yaml).
+# - Each Greek atom holds many cities. A city that led its atom
+#   is drawn there: Athens in Attica, Sparta in the Peloponnese (about 550–371
+#   BCE), Thebes in Boeotia and central Greece (371–338 BCE), Rhodes in the
+#   Dodecanese; the Achaean and Aetolian Leagues where they governed whole
+#   atoms. Elsewhere independent cities are greek-city-states, as are the free
+#   Greek cities with an atom of their own: Tyras (UA-51~ro1938!), Chersonesus
+#   (UA-40), Olbia (UA-48), Apollonia Pontica and Mesembria (BG-02), Odessos
+#   (BG-03), Epidamnus (AL-02) and Apollonia (AL-04). The many Greek colonies on
+#   coasts that also hold a Thracian or Illyrian hinterland (Abdera, Maroneia,
+#   Dionysopolis, the Chalcidice before Macedon) go with the hinterland.
+# - The Mycenaean palaces (Mycenae, Tiryns, Pylos, Thebes, Orchomenos, Athens,
+#   Iolkos, Knossos) were separate kingdoms; they are one polity,
+#   mycenaean-greece, because no atom separates them.
+# - Crimea is one atom (UA-43) and is drawn as the Bosporan Kingdom's, although
+#   the kingdom held only the Kerch peninsula and the east coast to Theodosia;
+#   the Crimean steppe was Scythian and the mountains Taurian. The late
+#   Scythian kingdom of Crimea (Neapolis, about 200 BCE–250 CE) is left out for
+#   that reason. The Royal Scythians of the steppe and Ateas's realm are a
+#   people, not a state.
+# - Clients and vassals: Macedon under Persia (about 512–479 BCE), Paeonia under
+#   Philip II, Seuthes III under Lysimachus, the Bosporan kings under Rome and
+#   the Thracian kings before 46 keep their own polity. The four Macedonian
+#   republics, Gentius's former kingdom and Epirus after 167 BCE, the Greek
+#   leagues and cities after 146 BCE (Athens after 86 BCE) take Rome's fill.
+# - Short occupations are left out: the Persian invasion of Greece (480–479 BCE),
+#   Antigonus and Demetrius in Greece (315–301 BCE), Pyrrhus in Macedon (274–272
+#   BCE), Cleomenes III in the Peloponnese (227–222 BCE), Philip V in Thrace and
+#   the Cyclades (200–196 and 183 BCE), Mithridates VI in Greece (88–86 BCE),
+#   Alaric's Goths in Greece and Epirus (395–401), Attila's strip south of the
+#   Danube (447–453), as in danube-north-before-800.yaml, the Goths settled as
+#   federates in Moesia (382) and Theodoric's Ostrogoths there (476–488), and
+#   the Arab garrison on Rhodes (672–679). The Odrysians' hold over the Getae
+#   north of the Haemus under Sitalces, the Ptolemaic towns of Aegean Thrace
+#   (about 245–200 BCE) and the cession of Zagore to Bulgaria (705) are smaller
+#   than the atoms or of uncertain extent and are not drawn.
+# - The Slav settlement (about 615) leaves the interior without an owner. The
+#   Byzantine recovery is drawn with the theme of Hellas (about 690) and
+#   Staurakios's campaign (783). Macedonia's interior, Epirus, inland Albania
+#   and the western Danube plain have no owner in the 790s; balkans.yaml gives
+#   them to Byzantium and Bulgaria on 800.
+
+# ---- The Aegean Bronze Age
+- date: "c. -1900"
+  note: "About 1900 BCE (the start of the Protopalatial period, Middle Minoan IB). The first palaces are built at Knossos, Phaistos and Malia, and Crete is governed from palace centres that keep records in Cretan hieroglyphic and later in Linear A. Whether the palaces formed one state or several is unknown; the island is drawn as one."
+  owners:
+    minoan: [GR-M]
+- date: "c. -1450"
+  note: "About 1450 BCE (Late Minoan IB–II). After the destruction of most Cretan palaces, a Greek-speaking dynasty rules from Knossos and keeps its records in Linear B."
+  owners:
+    mycenaean-greece: [GR-M]
+- date: "c. -1400"
+  note: "About 1400 BCE (Late Helladic IIIA). The palaces of mainland Greece are the seats of kings (wanax) who rule territories of their own and keep records in Linear B: Mycenae and Tiryns in the Argolid, Pylos in Messenia, Thebes and Orchomenos in Boeotia, Athens, and Iolkos in Thessaly. Whether a wider Mycenaean kingdom, the Ahhiyawa of the Hittite texts, stood above them is disputed."
+  owners:
+    mycenaean-greece: [GR-J, GR-H!, GR-A1, GR-E]
+- date: "c. -1200"
+  note: "About 1200 BCE (the end of Late Helladic IIIB). The palaces are destroyed or abandoned between about 1200 and 1180 BCE, and with them the palace administrations and Linear B. No state is known in the Aegean again until the city-states of the 8th century."
+  owners:
+    none: [GR-J, GR-H!, GR-A1, GR-E, GR-M]
+
+# ---- The Archaic city-states and the first colonies, 750–480 BCE
+- date: "c. -750"
+  note: "About 750 BCE. City-states (poleis) with their own magistrates and councils govern most of the Aegean: Corinth, Argos and Sparta in the Peloponnese, Athens, Thebes and the cities of Boeotia and Phocis, Chalcis and Eretria on Euboea, the cities of Thessaly and of Crete, and those of the islands. Aetolia, Acarnania, Epirus and Macedon are lands of peoples without cities."
+  owners:
+    greek-city-states: [GR-A1, GR-J, GR-G~achaea, GR-H!, GR-H~euboea, GR-E, GR-K, GR-L, GR-M]
+- date: "c. -733"
+  note: "About 733 BCE (the traditional date). Corinth founds Corcyra (Corfu), which is soon independent of its mother city; the two fight the first sea battle Thucydides knew of, in about 664 BCE (Thucydides 1.13)."
+  owners:
+    greek-city-states: [GR-F]
+- date: "c. -700"
+  note: "About 700 BCE. Attica is united under Athens: by the 7th century its villages and towns are all Athenian, governed by the archons and the council of the Areopagus. Tradition credits the union to Theseus."
+  owners:
+    athens: [GR-A1]
+- date: "c. -680"
+  note: "About 680 BCE. Settlers from Paros found Thasos; the Thasians take the facing coast with Neapolis (Kavala) and its gold and silver mines."
+  owners:
+    greek-city-states: [GR-A!]
+- date: "c. -655"
+  note: "About 655 BCE. Andros founds Acanthus at the neck of the Athos peninsula; the cities of the Chalcidice are founded in the 8th to 6th centuries."
+  owners:
+    greek-city-states: [GR-69]
+- date: "c. -627"
+  note: "About 627 BCE. Corcyra and Corinth found Epidamnus (Dyrrachium, Durrës) on the Illyrian coast."
+  owners:
+    greek-city-states: [AL-02]
+- date: "c. -610"
+  note: "About 610 BCE. Miletus founds Apollonia Pontica (Sozopol); Mesembria (Nesebar), a Megarian colony, follows in about 510 BCE."
+  owners:
+    greek-city-states: [BG-02]
+- date: "c. -600"
+  note: "About 600 BCE. Corinth and Corcyra found Apollonia near the mouth of the Aous (Vjosë)."
+  owners:
+    greek-city-states: [AL-04]
+- date: "c. -575"
+  note: "About 575 BCE (the dates given range from 585 to 560 BCE). Miletus founds Odessos (Varna)."
+  owners:
+    greek-city-states: [BG-03]
+- date: "c. -550"
+  note: "About 550 BCE. Milesians found Olbia on the estuary of the Bug, after the trading post on Berezan island (about 647 BCE)."
+  owners:
+    greek-city-states: [UA-48]
+- date: "c. -550"
+  note: "About 550 BCE. The Argead kings of Macedon rule Lower Macedonia from Aegae (Vergina); Amyntas I (died about 498 BCE) is the first king known from history, though Herodotus (8.137–139) traces the dynasty back to Perdiccas I. The Greek cities of the Thermaic Gulf and the Chalcidice keep their independence."
+  owners:
+    macedon: [GR-B]
+- date: "c. -550"
+  note: "About 550 BCE. Sparta, which has held Laconia and Messenia since the Messenian wars of the 8th and 7th centuries, leads the Peloponnese: Tegea becomes its ally soon after 550 BCE, Argos loses the Thyreatis in about 546 BCE, and the Peloponnesian League of Sparta and its allies takes shape."
+  owners:
+    sparta: [GR-J]
+- date: "c. -545"
+  note: "About 545 BCE. After the fall of Sardis the islanders of Lesbos and Chios submit to Cyrus (Herodotus 1.169); Samos becomes Persian in about 517 BCE."
+  owners:
+    achaemenid-empire: [GR-K]
+- date: "c. -512"
+  note: "About 512 BCE. After Darius I’s campaign against the Scythians, Megabazus subdues the coast of Thrace as far as the Strymon, and Amyntas I of Macedon becomes a vassal of Persia, keeping his kingdom (Herodotus 5.1–2, 5.17–18). Thasos submits to Mardonius in 492 BCE."
+  owners:
+    achaemenid-empire: [GR-A~thrace, GR-A!]
+- date: "c. -500"
+  note: "About 500 BCE. Milesians found Tyras at the mouth of the Dniester (Bilhorod-Dnistrovskyi); the date is uncertain, and sources give the 6th century BCE, some about 600 BCE."
+  owners:
+    greek-city-states: [UA-51~ro1938!]
+- date: "c. -480"
+  note: "About 480 BCE. The Greek cities on both sides of the Cimmerian Bosporus unite under the Archaeanactids of Panticapaeum (Kerch) (Diodorus 12.31); the Spartocids rule from 438 BCE and take Theodosia in the 4th century. The kingdom holds the east of Crimea and the Taman peninsula; the steppe of Crimea belongs to the Scythians and the mountains to the Taurians, but Crimea is one atom."
+  owners:
+    bosporan-kingdom: [UA-43]
+
+# ---- Classical Greece, 480–338 BCE
+- date: "-479"
+  note: "After the Greek victory at Mycale (479 BCE) Lesbos, Chios and Samos break away from Persia; from 478 BCE they are members of the Delian League led by Athens."
+  owners:
+    greek-city-states: [GR-K]
+- date: "-478"
+  note: "478 BCE. Persia loses the Thracian coast: Cimon takes Eion at the mouth of the Strymon in 476 BCE, and Doriscus holds out into the 460s (Herodotus 7.106–107). Thasos and its mainland towns are free and join the Delian League."
+  owners:
+    greek-city-states: [GR-A!]
+    none: [GR-A~thrace]
+- date: "c. -475"
+  note: "About 475 BCE. Teres I unites the Thracian tribes of the Hebrus (Maritsa) and Tonzos (Tundzha) valleys into the Odrysian kingdom. Under his son Sitalces (about 445–424 BCE) it reaches from Abdera to the mouth of the Danube and takes tribute from the Greek cities of the coast and from the Getae beyond the Haemus (Thucydides 2.96–97); the cities and the Getae are not drawn as Odrysian."
+  owners:
+    odrysian-kingdom: [GR-A~thrace, BG-16, BG-13, BG-26, BG-09, BG-24, BG-20, BG-28]
+- date: "-454"
+  note: "454 BCE. The treasury of the Delian League moves from Delos to Athens. The allies who pay tribute instead of providing ships, Euboea, the Cyclades and the cities of Rhodes among them, are Athens’s subjects: Athens settles cleruchies on their land, hears their lawsuits and imposes its coins and measures. Lesbos, Chios and Samos keep their fleets and are drawn as free."
+  owners:
+    athens: [GR-H~euboea, GR-L!, GR-L~dodecanese]
+- date: "c. -430"
+  note: "About 430 BCE. The Aeacid kings of the Molossians rule central Epirus around Dodona; Tharyps (about 430–392 BCE), brought up in Athens, gives the kingdom Greek institutions. The atom is drawn as Molossian, although Ambracia and the Thesprotians joined the Molossian state only in the 4th century."
+  owners:
+    epirus-ancient: [GR-D]
+- date: "c. -422"
+  note: "About 422 BCE (422 or 421). Heraclea Pontica and Delos found Chersonesus on the south-western tip of Crimea (Sevastopol); it governs the Heracleian peninsula and later the north-west coast of Crimea."
+  owners:
+    greek-city-states: [UA-40]
+- date: "-411"
+  note: "411 BCE. After the Athenian disaster in Sicily, the cities of Rhodes go over to Sparta (winter 412–411 BCE) and Euboea revolts after the Spartan victory off Eretria (Thucydides 8.44, 8.95)."
+  owners:
+    greek-city-states: [GR-H~euboea, GR-L~dodecanese]
+- date: "-408"
+  note: "408 BCE. Ialysos, Camirus and Lindos found the city of Rhodes together (Diodorus 13.75); Rhodes, the largest island, leads the atom."
+  owners:
+    rhodes: [GR-L~dodecanese]
+- date: "-404"
+  note: "404 BCE. After Aegospotami (405 BCE) and the surrender of Athens (April 404 BCE), Lysander puts Spartan governors (harmosts) and boards of ten in the cities of the Aegean (Xenophon, Hellenica 2.2–3). Athens keeps Attica, under the Thirty and a Spartan garrison until 403 BCE."
+  owners:
+    sparta: [GR-L!, GR-K]
+- date: "-394"
+  note: "394 BCE. Conon’s Persian fleet destroys the Spartan fleet off Cnidus, and the islands expel their Spartan governors."
+  owners:
+    greek-city-states: [GR-L!, GR-K]
+- date: "-371"
+  note: "Battle of Leuctra (July 371 BCE). Thebes defeats Sparta and leads Boeotia and central Greece; Epaminondas frees Messenia (Messene is founded in 369 BCE) and the Arcadians form a league of their own, so that Sparta no longer leads the Peloponnese."
+  owners:
+    thebes: [GR-H!]
+    greek-city-states: [GR-J]
+- date: "c. -370"
+  note: "About 370 BCE. The Aetolians, who had lived in villages under tribal assemblies, form a federal state, the Aetolian League, with a general elected each year and a council; it is first attested in 367 BCE. Acarnania, in the west of the atom, has a league of its own and is drawn with Aetolia."
+  owners:
+    aetolian-league: [GR-G!]
+- date: "c. -360"
+  note: "About 360 BCE. Kings of the Paeonians rule the middle Vardar (Axios) valley around Bylazora and Stobi. The first known king, Agis, dies in 359 BCE; his successor Lyppeius strikes coins. Philip II makes them his vassals in 358 BCE, but they keep their kings into the 3rd century BCE."
+  owners:
+    paeonia: [MK-13, MK-20, MK-67, MK-54, MK-24, MK-36, MK-80, MK-49, MK-69, MK-83, MK-37, MK-42, MK-33, MK-81, MK-63, MK-14, MK-64, MK-41, MK-73, MK-11, MK-07, MK-56, MK-03, MK-60, MK-23, MK-51, MK-43]
+- date: "-358"
+  note: "358 BCE. Philip II defeats the Illyrian king Bardylis and moves Macedon’s border west to Lake Lychnidus (Ohrid); the kingdoms of Upper Macedonia (Elimeia, Orestis, Lyncestis, Pelagonia) are joined to Macedon. The lower Vardar below the gorge of Demir Kapija, the border with Paeonia, is drawn with Macedon from here on. Bardylis’s kingdom, whose extent is uncertain, is not drawn."
+  owners:
+    macedon: [GR-C, MK-04, MK-55, MK-53, MK-45, MK-46, MK-62, MK-25, MK-27, MK-58, MK-72, MK-12, MK-22, MK-66, MK-18, MK-05, MK-26, MK-10]
+- date: "-356"
+  note: "356 BCE. Philip II takes Crenides, the Thasian colony in the gold country of Mount Pangaion, and refounds it as Philippi; Amphipolis had fallen to him in 357 BCE. The land between the Strymon and the Nestos is Macedonian."
+  owners:
+    macedon: [GR-A!]
+- date: "-352"
+  note: "352 BCE. After defeating the Phocians at the Crocus Field, Philip II is elected archon of the Thessalian League; he rules Thessaly through it and, from 344 BCE, through governors of its four tetrarchies."
+  owners:
+    macedon: [GR-E]
+- date: "-348"
+  note: "348 BCE. Philip II takes and destroys Olynthus; the Chalcidian League ends, and the Chalcidice with Mount Athos is Macedonian."
+  owners:
+    macedon: [GR-69]
+- date: "-341"
+  note: "341 BCE. Philip II completes the conquest of the Odrysian kingdom (342–340 BCE) and founds Philippopolis (Plovdiv) and Kabyle; Thrace south of the Haemus is governed by a Macedonian general. The Greek cities of the Black Sea coast stay independent, and Perinthus and Byzantion hold out against him in 340 BCE."
+  owners:
+    macedon: [GR-A~thrace, BG-16, BG-13, BG-26, BG-09, BG-24, BG-20, BG-28]
+- date: "-338"
+  note: "Battle of Chaeronea (August 338 BCE). Philip II defeats Athens and Thebes; a Macedonian garrison holds the Cadmea of Thebes, and in 337 BCE the Greek states, Sparta apart, join the League of Corinth under his leadership. The members keep their own governments."
+  owners:
+    greek-city-states: [GR-H!]
+
+# ---- Alexander and the Hellenistic kingdoms, 338–168 BCE
+- date: "-332"
+  note: "332 BCE. Rhodes surrenders to Alexander and receives a Macedonian garrison."
+  owners:
+    macedon: [GR-L~dodecanese]
+- date: "c. -330"
+  note: "About 330 BCE. The Molossians, Thesprotians and Chaonians form the Epirote alliance under the Molossian kings; Chaonia, with Phoenice and Bouthrotos (Butrint), is part of the Epirote state from here on."
+  owners:
+    epirus-ancient: [AL-05, AL-12]
+- date: "-323"
+  note: "Alexander dies (June 323 BCE). Lysimachus receives Thrace as its governor and rules it as his own; he puts down the revolt of the Greek cities of the west Pontic coast in 313 BCE. Rhodes expels its Macedonian garrison."
+  owners:
+    kingdom-of-lysimachus: [GR-A~thrace, BG-16, BG-13, BG-26, BG-09, BG-24, BG-20, BG-28, BG-02, BG-03]
+    rhodes: [GR-L~dodecanese]
+- date: "c. -320"
+  note: "About 320 BCE. The Odrysian king Seuthes III, who fought Lysimachus in 323 BCE, rules the valley of Kazanlak from his new capital Seuthopolis, as Lysimachus’s vassal after 313 BCE."
+  owners:
+    odrysian-kingdom: [BG-24]
+- date: "-288"
+  note: "288 BCE. Lysimachus and Pyrrhus of Epirus drive Demetrius Poliorcetes out of Macedon and divide it: Lysimachus takes the east, Pyrrhus the west (Plutarch, Pyrrhus 11–12). Demetrius’s son Antigonus keeps Thessaly and the fortresses of Greece."
+  owners:
+    kingdom-of-lysimachus: [GR-B, GR-A!, GR-69, MK-18, MK-05, MK-26, MK-10]
+    epirus-ancient: [GR-C, MK-04, MK-55, MK-53, MK-45, MK-46, MK-62, MK-25, MK-27, MK-58, MK-72, MK-12, MK-22, MK-66]
+- date: "c. -287"
+  note: "About 287 BCE. The League of the Islanders, founded under Antigonus in 314 BCE, passes to Ptolemy I; the Cyclades are overseen by a Ptolemaic governor (nesiarch)."
+  owners:
+    ptolemaic-kingdom: [GR-L!]
+- date: "-285"
+  note: "285 BCE. Lysimachus drives Pyrrhus out of western Macedon and takes Thessaly; he rules Macedon and Thrace together."
+  owners:
+    kingdom-of-lysimachus: [GR-C, GR-E, MK-04, MK-55, MK-53, MK-45, MK-46, MK-62, MK-25, MK-27, MK-58, MK-72, MK-12, MK-22, MK-66]
+- date: "-281-09"
+  note: "Lysimachus falls at Corupedium (February 281 BCE); Ptolemy Keraunos murders Seleucus (September) and makes himself king of Macedon and Thrace. The Greek cities of the west Pontic coast are free."
+  owners:
+    macedon: [GR-B, GR-C, GR-E, GR-A!, GR-69, MK-18, MK-05, MK-26, MK-10, MK-04, MK-55, MK-53, MK-45, MK-46, MK-62, MK-25, MK-27, MK-58, MK-72, MK-12, MK-22, MK-66, GR-A~thrace, BG-16, BG-13, BG-26, BG-09, BG-20, BG-28]
+    greek-city-states: [BG-02, BG-03]
+- date: "c. -280"
+  note: "About 280 BCE. The Dardanians of the upper Morava and Vardar (Kosovo and the basin of Skopje) are ruled by kings: one offers Ptolemy Keraunos 20,000 men against the Celts in 279 BCE (Justin 24.4), and later kings, Longarus (about 230 BCE) and Bato, raid Macedon."
+  owners:
+    dardania: [MK-85, MK-01, MK-09, MK-17, MK-38, MK-39, MK-29, MK-68, MK-02, MK-34, MK-82, MK-74, MK-70, MK-32, MK-47, MK-48, MK-71, MK-65, MK-44, MK-76, MK-35, MK-75, MK-30, MK-06, MK-16, MK-08, MK-19, MK-50]
+- date: "-280"
+  note: "280 BCE. Dyme, Patrae, Tritaea and Pharae revive the Achaean League; by 275 BCE all the Achaean cities have joined (Polybius 2.41). Elis, in the same atom, joins only in 191 BCE."
+  owners:
+    achaean-league: [GR-G~achaea]
+- date: "-279"
+  note: "Celtic armies overrun Macedon and Thrace (279 BCE); Keraunos is killed, and Macedon has short-lived kings until 277 BCE. In Thrace a Celtic kingdom centred on Tylis lives on tribute from the coastal cities until about 212 BCE (Polybius 4.45–46); the Celts are drawn as a people."
+  owners:
+    none: [GR-A~thrace, BG-16, BG-13, BG-26, BG-09, BG-24, BG-20, BG-28]
+- date: "-277"
+  note: "277 BCE. Antigonus Gonatas, son of Demetrius, defeats the Celts near Lysimachia and becomes king of Macedon. With Demetrias and Corinth he holds Chalcis, from which Euboea is ruled; Polybius calls the three fortresses the fetters of Greece."
+  owners:
+    macedon: [GR-H~euboea]
+- date: "c. -262"
+  note: "About 262 BCE. Athens surrenders to Antigonus Gonatas at the end of the Chremonidean War; Macedonian garrisons hold the Piraeus and the Mouseion hill, and Athens is governed under Macedonian control until 229 BCE."
+  owners:
+    macedon: [GR-A1]
+- date: "c. -250"
+  note: "About 250 BCE. The Ardiaei, under Pleuratus and his son Agron (died 231 BCE), build the strongest Illyrian kingdom, around the Gulf of Kotor and Lake Scodra (Shkodër). Earlier Illyrian kingdoms, those of Bardylis and Glaukias, are not drawn because their lands are uncertain."
+  owners:
+    illyria: [AL-10, AL-08]
+- date: "c. -245"
+  note: "About 245 BCE (the date is uncertain). After Antigonus Gonatas defeats the Ptolemaic fleet off Andros, the League of the Islanders breaks up and Ptolemaic rule in the Cyclades ends; Thera keeps a Ptolemaic garrison until 145 BCE."
+  owners:
+    greek-city-states: [GR-L!]
+- date: "c. -240"
+  note: "About 240 BCE. The Aetolian League, which has controlled Delphi since about 300 BCE, has taken in Locris, Phocis and Malis and governs central Greece north of Boeotia."
+  owners:
+    aetolian-league: [GR-H!]
+- date: "-229"
+  note: "229 BCE. After the death of Demetrius II, Athens pays the Macedonian garrisons to leave, with help from Aratus of Sicyon. Argos, Hermione and Phlius join the Achaean League, which with Corinth (243 BCE) and Megalopolis (235 BCE) now leads the Peloponnese; Sparta, Elis and Messene stay outside it."
+  owners:
+    athens: [GR-A1]
+    achaean-league: [GR-J]
+- date: "-217"
+  note: "217 BCE. Philip V takes Bylazora, the largest town of Paeonia and the key to the passes from Dardania (Polybius 5.97); Paeonia, which the Dardanians had been raiding, is ruled by Macedon from here on."
+  owners:
+    macedon: [MK-13, MK-20, MK-67, MK-54, MK-24, MK-36, MK-80, MK-49, MK-69, MK-83, MK-37, MK-42, MK-33, MK-81, MK-63, MK-14, MK-64, MK-41, MK-73, MK-11, MK-07, MK-56, MK-03, MK-60, MK-23, MK-51, MK-43]
+- date: "c. -212"
+  note: "About 212 BCE. The Thracians destroy the Celtic kingdom of Tylis (Polybius 4.46). Odrysian kings rule the upper Hebrus valley again: Cotys fights for Perseus against Rome in 171–168 BCE, and Philip V holds Philippopolis only briefly (183 BCE). How far their kingdom reached is uncertain."
+  owners:
+    odrysian-kingdom: [BG-16, BG-13]
+- date: "-196"
+  note: "196 BCE. After his defeat at Cynoscephalae (197 BCE) Philip V withdraws from Greece. At the Isthmian Games Flamininus declares the Thessalians, the Euboeans and the other Greeks Philip had ruled free, and the Thessalian League is restored. Rome gives Lychnidus (Ohrid) and the land around it to Pleuratus, king of the Illyrians (Polybius 18.47)."
+  owners:
+    greek-city-states: [GR-E, GR-H~euboea]
+    illyria: [MK-58, MK-72, MK-12, MK-22, MK-66]
+- date: "-189"
+  note: "189 BCE. The Aetolians, defeated as allies of Antiochus III, make peace with Rome and lose the towns of central Greece taken from them in the war (Polybius 21.32)."
+  owners:
+    greek-city-states: [GR-H!]
+
+# ---- Rome, 168 BCE–395
+- date: "-167"
+  note: "167 BCE. After Perseus’s defeat at Pydna (June 168 BCE) Rome ends the Macedonian monarchy and divides Macedon into four republics paying tribute to Rome. Gentius, the last king of the Illyrians, is captured and his kingdom divided into three tributary districts; Aemilius Paullus sacks the towns of the Epirotes who sided with Perseus. These clients of Rome are drawn with it. The Greek cities of Epidamnus (Dyrrachium) and Apollonia, Rome’s friends since 229 BCE, stay free."
+  owners:
+    roman-empire: [GR-B, GR-C, GR-A!, GR-69, GR-D, MK-18, MK-05, MK-26, MK-10, MK-04, MK-55, MK-53, MK-45, MK-46, MK-62, MK-25, MK-27, MK-58, MK-72, MK-12, MK-22, MK-66, MK-21, MK-78, MK-40, MK-57, MK-31, MK-52, MK-61, MK-28, MK-15, MK-13, MK-20, MK-67, MK-54, MK-24, MK-36, MK-80, MK-49, MK-69, MK-83, MK-37, MK-42, MK-33, MK-81, MK-63, MK-14, MK-64, MK-41, MK-73, MK-11, MK-07, MK-56, MK-03, MK-60, MK-23, MK-51, MK-43, AL-01, AL-03, AL-05, AL-06, AL-08, AL-09, AL-10, AL-11, AL-12]
+- date: "-146"
+  note: "146 BCE. Rome crushes the Achaean League and destroys Corinth, two years after putting down Andriscus in Macedon. Macedonia becomes a province, with Epirus and southern Illyria to Dyrrachium; the Greek leagues are dissolved and southern Greece is placed under the governor of Macedonia (it becomes the province of Achaea in 27 BCE). Athens, Sparta and a few other cities stay free allies of Rome; only Athens, whose atom is its own territory, is drawn apart."
+  owners:
+    roman-empire: [GR-J, GR-G, GR-H, GR-E, GR-F, GR-L!, AL-02, AL-04]
+- date: "-129"
+  note: "129 BCE. Rome makes the kingdom of Pergamon the province of Asia; Lesbos, Chios and Samos come under its governor, though Mytilene and Chios keep the rank of free allies."
+  owners:
+    roman-empire: [GR-K]
+- date: "c. -107"
+  note: "About 107 BCE. Mithridates VI of Pontus, whose general Diophantus had defended Chersonesus against the Scythians of Crimea (about 110 BCE), takes over the Bosporan Kingdom: King Paerisades V had left it to him, and Diophantus puts down the rising of the Scythian Saumacus. Chersonesus too is subject to Pontus."
+  owners:
+    pontus: [UA-43, UA-40]
+- date: "-86"
+  note: "Sulla takes Athens by storm (1 March 86 BCE) after it sided with Mithridates. Athens keeps the rank of a free city but no longer has a policy of its own, and is drawn with Rome."
+  owners:
+    roman-empire: [GR-A1]
+- date: "-67"
+  note: "67 BCE. Quintus Caecilius Metellus completes the conquest of Crete (69–67 BCE); it becomes a Roman province, later joined with Cyrene."
+  owners:
+    roman-empire: [GR-M]
+- date: "-63"
+  note: "63 BCE. Mithridates VI dies at Panticapaeum after his son Pharnaces rebels. Pompey confirms Pharnaces II as king of the Bosporus and a friend of Rome. Chersonesus stays subject to the Bosporan rulers (Strabo 7.4.3)."
+  owners:
+    bosporan-kingdom: [UA-43, UA-40]
+- date: "c. -60"
+  note: "About 60 BCE. Burebista, king of the Getae and Dacians, rules from the Tisza to the Dniester (see danube-north-before-800.yaml); the Getic lands of Moldova are drawn as his."
+  owners:
+    dacia: [MD-, MDA-]
+- date: "c. -55"
+  note: "About 55 BCE. Burebista, king of the Getae and Dacians, takes the Greek cities of the Black Sea coast from Olbia, which his army destroys, to Apollonia (Strabo 7.3.11; Dio Chrysostom 36.4; the decree of Dionysopolis for Acornion). His kingdom reaches from the middle Danube to the Bug; the Getic lands of north-eastern Bulgaria and the Budjak and the coastal cities are drawn as his. Olbia is resettled later as a small town."
+  owners:
+    dacia: [BG-02, BG-03, BG-08, BG-17, BG-18, BG-19, BG-25, BG-27, UA-51~ro1938]
+    none: [UA-48]
+- date: "-44"
+  note: "Burebista is murdered (44 BCE) and his kingdom breaks into four or five parts (Strabo 7.3.11); the Greek cities of the coast are free again."
+  owners:
+    greek-city-states: [BG-02, BG-03, UA-51~ro1938!]
+    none: [BG-08, BG-17, BG-18, BG-19, BG-25, BG-27, MD-, MDA-, UA-51~ro1938~1856]
+- date: "c. -31"
+  note: "About 31 BCE, soon after Actium, Rome makes the Sapaean dynasty of Bizye client kings of Thrace; Rhoemetalces I (about 12 BCE–12 CE) unites the Odrysian and Sapaean lands, from the Aegean coast and the Rhodopes to the Haemus."
+  owners:
+    kingdom-of-thrace: [GR-A~thrace, BG-16, BG-13, BG-26, BG-09, BG-24, BG-20, BG-28, BG-21, BG-22, BG-23, BG-14, BG-10, BG-01]
+- date: "-28"
+  note: "28 BCE. Marcus Licinius Crassus, proconsul of Macedonia, defeats the Bastarnae and subdues the Moesi and the Dardanians in 29–28 BCE (Cassius Dio 51.23–27). Their lands, governed at first from Macedonia, become the province of Moesia, first named in 6 CE."
+  owners:
+    roman-empire: [BG-05, BG-12, BG-06, BG-15, BG-11, AL-07, MK-85, MK-01, MK-09, MK-17, MK-38, MK-39, MK-29, MK-68, MK-02, MK-34, MK-82, MK-74, MK-70, MK-32, MK-47, MK-48, MK-71, MK-65, MK-44, MK-76, MK-35, MK-75, MK-30, MK-06, MK-16, MK-08, MK-19, MK-50]
+- date: "c. -25"
+  note: "About 25 BCE. Chersonesus counts its years from a new era of its own, from 25/24 BCE, usually taken to mark its freedom from the Bosporan kings under Augustus. It is a free city allied to Rome, with a Roman garrison from the later 1st century."
+  owners:
+    greek-city-states: [UA-40]
+- date: "c. 15"
+  note: "About 15. The province of Moesia, from 15 governed together with Macedonia and Achaea by Poppaeus Sabinus, runs along the Danube to the delta: the Getic lands between the Haemus and the lower Danube are Roman. The Greek cities of the coast stay free until 46."
+  owners:
+    roman-empire: [BG-18, BG-04, BG-07, BG-17, BG-25, BG-27, BG-19, BG-08]
+- date: "46"
+  note: "Rome dissolves the client kingdom of Thrace and makes it the province of Thracia; the Greek cities of the west Pontic coast are joined to Moesia and Thracia."
+  owners:
+    roman-empire: [GR-A~thrace, BG-16, BG-13, BG-26, BG-09, BG-24, BG-20, BG-28, BG-21, BG-22, BG-23, BG-14, BG-10, BG-01, BG-02, BG-03]
+- date: "c. 57"
+  note: "About 57. Tyras and the land between the lower Dniester and the Danube are joined to the province of Moesia; the city’s new era starts in 56/57."
+  owners:
+    roman-empire: [UA-51~ro1938]
+- date: "c. 74"
+  note: "About 74. Vespasian takes away the freedom of Rhodes, an ally of Rome since the 2nd century BCE, and joins the island to a Roman province."
+  owners:
+    roman-empire: [GR-L~dodecanese]
+- date: "c. 250"
+  note: "About 250. Tyras and the Roman posts north of the Danube delta disappear from the record during the Gothic wars of the mid-3rd century."
+  owners:
+    none: [UA-51~ro1938]
+- date: "c. 375"
+  note: "About 375. The Huns, who crossed the strait of Kerch in the 370s, defeat the Alans and the Greuthungi; the Bosporan Kingdom disappears from the record (its last coins date from the 340s). Panticapaeum lives on under Hunnic and then Byzantine overlords; Byzantium holds the city of Bosporus from about 528 to 576, too small for the atom."
+  owners:
+    none: [UA-43]
+
+# ---- The eastern empire, the Huns, the Slavs and the Bulgars, 395–800
+- date: "395-01-17"
+  note: "Theodosius I dies and the empire is divided between his sons; Arcadius rules the East from Constantinople, with the dioceses of Macedonia and Dacia."
+  owners:
+    byzantium: [GR-, AL-, MK-, BG-]
+- date: "c. 420"
+  note: "About 420. Under the kings Octar and Ruga the Huns rule one realm from the Hungarian plain to the steppe north of the Black Sea; Attila (434–453) rules it with his brother Bleda until 445 and then alone."
+  owners:
+    hunnic-empire: [UA-51, UA-48, UA-65, UA-23, MD-, MDA-]
+- date: "454"
+  note: "Attila dies (453) and his sons are defeated by the Gepids and their allies at the Nedao (454). The Hunnic empire breaks up, and the steppe north of the Black Sea is left to Hunnic and Bulgar peoples without a state (the Kutrigurs and Utigurs)."
+  owners:
+    none: [UA-51, UA-48, UA-65, UA-23, MD-, MDA-]
+- date: "c. 480"
+  note: "About 480. Cherson (Chersonesus), a free city allied to Rome, is under the emperors’ direct rule by the late 5th century: Zeno (474–491) grants it tax revenue to rebuild its walls."
+  owners:
+    byzantium: [UA-40]
+- date: "c. 615"
+  note: "About 615. After the Danube frontier gives way (602), Slavs, at times with the Avars, settle the interior of the Balkans: the towns of the Moesian plain are abandoned, Naissus falls, and Thessaloniki is besieged in 615–618 by the Drougoubitai, Sagoudatai, Belegezitai, Baiounitai and Berzitai (Miracles of St Demetrius). The Slavs live in groups the Byzantines call Sklaviniai, without a state, and are drawn as a people. Byzantium keeps Thrace, Thessaloniki, Athens, Euboea, Dyrrachium and the Adriatic coast, Odessos, the islands, and towns too small for their atoms such as Corinth and Monemvasia; Serdica, a Byzantine fortress again in 809, is drawn as held. The Chronicle of Monemvasia dates the Slav settlement of the Peloponnese to 587; archaeology points to the late 6th and early 7th centuries."
+  owners:
+    none: [BG-05, BG-12, BG-06, BG-15, BG-11, BG-18, BG-04, BG-07, BG-17, BG-25, BG-27, BG-19, BG-08, BG-14, BG-10, BG-01, MK-, AL-01, AL-03, AL-05, AL-06, AL-07, AL-09, AL-10, AL-11, GR-C, GR-D, GR-E, GR-H!, GR-J, GR-G]
+- date: "c. 632"
+  note: "About 632. Kubrat, khan of the Onogur Bulgars, throws off Avar rule and founds Old Great Bulgaria on the steppe between the Kuban and the Dnieper, an ally of Heraclius. How far west it reached is uncertain."
+  owners:
+    old-great-bulgaria: [UA-23, UA-14, UA-65, UA-12]
+- date: "c. 670"
+  note: "About 670. The Khazars defeat Kubrat’s son Batbayan and take the steppe north of the Sea of Azov to the Dnieper and the Bug; Old Great Bulgaria ends, and Asparukh leads his Bulgars west to the Danube."
+  owners:
+    khazars: [UA-23, UA-14, UA-65, UA-12, UA-48]
+- date: "681"
+  note: "681. Asparukh’s Bulgars, settled since the 670s at the Onglos north of the Danube delta, defeat Constantine IV (680) and cross into Moesia; in 681 the emperor makes peace and pays them tribute. The khan rules the Slavic tribes between the Danube and the Haemus from Pliska, and keeps the Onglos and the Budjak north of the delta. The western Danube plain (Vidin, Montana, Vratsa) is drawn without an owner: when it became Bulgarian is not known."
+  owners:
+    bulgaria: [BG-03, BG-08, BG-27, BG-19, BG-17, BG-25, BG-18, BG-04, BG-07, BG-11, BG-15, UA-51~ro1938, MD-CA, MD-TA, MD-GA, MD-CT, MD-LE, MD-CM, MD-BS, MD-CS]
+- date: "c. 690"
+  note: "About 690. Justinian II campaigns against the Slavs of Macedonia (688–689) and enters Thessaloniki; the theme of Hellas, attested from 695, governs central Greece."
+  owners:
+    byzantium: [GR-H!]
+- date: "c. 690"
+  note: "About 690. The Khazars hold most of Crimea, with Bosporus and, across the strait, Phanagoria, where the exiled Justinian II lives under Khazar protection in 704; Cherson stays Byzantine."
+  owners:
+    khazars: [UA-43]
+- date: "c. 750"
+  note: "About 750. The Khazars build stone hill forts along the Donets and the Oskil (the Saltovo-Mayaki culture, from the mid-8th century) and hold the forest steppe of Kharkiv and the Donets basin."
+  owners:
+    khazars: [UA-63, UA-09]
+- date: "783"
+  note: "783. Staurakios, minister of the empress Irene, leads an army through Thessaly and Hellas into the Peloponnese, subdues the Slavs there and makes them pay tribute (Theophanes); the Peloponnese becomes a theme soon after 800."
+  owners:
+    byzantium: [GR-E, GR-J, GR-G]

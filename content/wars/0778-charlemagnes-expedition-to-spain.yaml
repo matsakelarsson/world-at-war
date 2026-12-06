@@ -1,0 +1,91 @@
+id: charlemagnes-expedition-to-spain
+name: Charlemagne’s expedition to Spain
+start: "778"
+end: "778-08-15"
+tier: B
+summary: Charlemagne’s campaign of 778 into al-Andalus, which ended in the destruction of his rearguard at Roncevaux, remembered in the Song of Roland. At Paderborn in 777 Muslim governors of the Ebro valley who were at odds with the emir Abd al-Rahman I of Córdoba, among them Sulayman al-Arabi of Barcelona, offered Charlemagne their cities. In 778 two Frankish armies crossed the Pyrenees, one through Pamplona and one by the east, and met before Zaragoza; but its governor al-Husayn refused to open the gates. After a siege of some weeks, with news of a Saxon rising, Charlemagne withdrew, taking Sulayman as prisoner and pulling down the walls of Pamplona. On 15 August 778, as the army crossed the pass of Roncevaux, Basques ambushed the rearguard and the baggage and killed everyone in it, including the royal steward Eggihard and Roland, prefect of the Breton march.
+countries: [es, fr]
+sides:
+  - id: fra
+    name: Franks
+    polities: [frankish-kingdom]
+    ink: gold
+    moves: Frankish moves
+    success: Frankish success
+  - id: opp
+    name: Zaragoza and the Basques
+    polities: [basques]
+    ink: red
+    moves: Basque moves
+    success: Basque and Andalusi success
+notes:
+  - The Royal Frankish Annals, in their first version, are silent on the defeat; the revised version and Einhard’s Life of Charlemagne describe the ambush. Arabic writers add that Sulayman’s sons freed him on the way back. The Song of Roland, written about three centuries later, turns the Basques into Saracens and the episode into an epic of holy war.
+sources:
+  - title: Battle of Roncevaux Pass (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Roncevaux_Pass
+  - title: Sulayman al-Arabi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sulayman_al-Arabi
+  - title: "Charlemagne: military campaigns (Britannica)"
+    url: https://www.britannica.com/biography/Charlemagne/Military-campaigns
+  - title: "Einhard, Life of Charlemagne, ch. 9"
+  - title: "Roger Collins, The Basques (Blackwell, 1986)"
+steps:
+  - title: Pamplona and Zaragoza
+    date: "778"
+    when: "778-04"
+    borders: "778-04"
+    countries: [es, fr]
+    body:
+      - "Charlemagne celebrated Easter 778 in Aquitaine and led the western army over the Pyrenees to Pamplona, which submitted. The second army, of Austrasians, Bavarians, Lombards and Burgundians, crossed in the east and came up the Ebro, and the two met before Zaragoza in early summer, with Sulayman al-Arabi and his men in the Frankish camp."
+      - "Al-Husayn ibn Yahya, the governor of Zaragoza and Sulayman’s ally, now refused to hand over the city. The Franks besieged it for about a month without success. Faced with the city’s resistance and with news that the Saxons had risen and were raiding towards the Rhine, Charlemagne took hostages and a payment of gold and turned back, holding Sulayman in custody."
+    facts:
+      - [Pamplona, "submitted 778"]
+      - [Siege of Zaragoza, "about a month, summer 778"]
+      - [Governor of Zaragoza, "al-Husayn ibn Yahya"]
+    markers:
+      - kind: taken
+        side: fra
+        name: Pamplona
+        date: "778"
+        text: The town submitted to Charlemagne; on the way back he had its walls pulled down.
+        lonlat: [-1.64, 42.82]
+      - kind: siege
+        side: opp
+        name: Siege of Zaragoza
+        date: summer 778
+        text: The governor al-Husayn refused to open the gates, and the Franks withdrew.
+        lonlat: [-0.88, 41.65]
+    arrows:
+      - side: fra
+        label: Charlemagne
+        phase: 1
+        via: [[-0.6, 44.8], [-1.2, 43.6], [-1.32, 43.01], [-1.64, 42.82]]
+      - side: fra
+        phase: 2
+        via: [[-1.6, 42.75], [-1.3, 42.2], [-0.9, 41.7]]
+      - side: fra
+        label: Eastern army
+        phase: 1
+        via: [[3.0, 43.2], [2.85, 42.45], [2.3, 41.9], [0.6, 41.6], [-0.85, 41.66]]
+  - title: Roncevaux
+    date: 15 August 778
+    when: "778-08-15"
+    borders: "778-08-15"
+    countries: [es, fr]
+    body:
+      - "The army recrossed the Pyrenees by the pass of Roncevaux. On 15 August, Einhard writes, Basques lying in ambush on the wooded heights fell on the baggage train and the rearguard covering it, drove them into the valley and killed them to the last man. Lightly armed and knowing the ground, the attackers plundered the baggage and scattered in the dusk before the main army could turn back."
+      - "Among the dead were Eggihard, the royal steward, Anselm, count of the palace, and Roland, prefect of the Breton march. Charlemagne could not punish the attackers, who disappeared into the mountains. He later strengthened his hold on Aquitaine by making his infant son Louis its king in 781, and Frankish counts took Girona in 785 and Barcelona in 801."
+    facts:
+      - [Battle of Roncevaux Pass, "15 August 778, Basque victory"]
+      - [Frankish dead, "Eggihard, Anselm, Roland"]
+    markers:
+      - kind: battle
+        side: opp
+        name: Battle of Roncevaux Pass
+        date: 15 August 778
+        text: Basques ambushed and destroyed the Frankish rearguard and baggage train.
+        lonlat: [-1.32, 43.01]
+    arrows:
+      - side: fra
+        label: Frankish army
+        via: [[-0.9, 41.7], [-1.4, 42.3], [-1.6, 42.8], [-1.33, 43.0], [-1.2, 43.4]]

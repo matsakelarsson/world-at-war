@@ -1,0 +1,87 @@
+id: vandal-conquest-of-roman-africa
+name: Vandal conquest of Roman Africa
+start: "429"
+end: "442"
+tier: B
+summary: The conquest of the richest provinces of the western Roman Empire by the Vandals and Alans under King Gaiseric. In 429 the whole people, perhaps 80,000 men, women and children, crossed from Hispania to Africa, possibly invited by the comes of Africa, Boniface, who was at odds with the court at Ravenna, although that story is doubted. Boniface, reconciled with the empress Galla Placidia, failed to stop them; Hippo Regius, where Augustine was bishop, was besieged for over a year, and an eastern army under Aspar was defeated. A treaty in 435 let the Vandals settle in Numidia as allies. On 19 October 439 Gaiseric seized Carthage by surprise, and in 442 the western emperor Valentinian III recognised his kingdom in Proconsularis, Byzacena and part of Numidia, the heart of Roman Africa, which had fed Rome and paid much of the western empire’s taxes. With Carthage’s fleet the Vandals became a sea power that raided Sicily and Italy.
+countries: [ma, dz, tn, es]
+sides:
+  - id: rom
+    name: Western Roman Empire, with eastern troops
+    polities: [western-roman-empire, byzantium]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: van
+    name: Vandals and Alans
+    polities: [vandals]
+    ink: teal
+    moves: Vandal moves
+    success: Vandal success
+notes:
+  - The figure of 80,000 comes from Victor of Vita and may include the whole people, not only warriors. The story that Boniface invited the Vandals is told by Procopius and Jordanes a century later and is doubted by many historians.
+sources:
+  - title: Vandal Kingdom (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Vandal_Kingdom
+  - title: Gaiseric (Britannica)
+    url: https://www.britannica.com/biography/Gaiseric
+  - title: "Andy Merrills and Richard Miles, The Vandals (Wiley-Blackwell, 2010)"
+  - title: "Christian Courtois, Les Vandales et l’Afrique (Arts et métiers graphiques, 1955)"
+steps:
+  - title: The crossing and the siege of Hippo
+    date: 429–432
+    when: "429"
+    borders: "431"
+    countries: [es, ma, dz]
+    body:
+      - "The Vandals and Alans had held southern Hispania since 411 and had beaten a Roman and Gothic army there in 422. In May 429 Gaiseric, who had just succeeded his half-brother, took his people across the Strait of Gibraltar, probably from Iulia Traducta (Tarifa), and marched east along the coast of Mauretania, meeting little resistance."
+      - "In 430 Boniface was defeated and shut up in Hippo Regius, which the Vandals besieged for fourteen months; the aged bishop Augustine died during the siege. The Vandals then took the city, which they made their first capital. In 431 or 432 a joint army of Boniface and the eastern general Aspar was beaten, and in 435 the emperor Valentinian III made a treaty that let the Vandals settle as allies in Numidia and parts of Mauretania."
+    facts:
+      - [Crossing to Africa, "May 429"]
+      - [Siege of Hippo Regius, "430–431"]
+      - [Treaty of 435, "the Vandals settled as allies in Numidia"]
+    markers:
+      - kind: event
+        side: van
+        name: Iulia Traducta
+        date: May 429
+        text: The probable place where the Vandals and Alans crossed to Africa.
+        lonlat: [-5.6, 36.01]
+      - kind: siege
+        side: van
+        name: Hippo Regius
+        date: 430–431
+        text: The city held out for fourteen months; Augustine died during the siege.
+        lonlat: [7.76, 36.88]
+    arrows:
+      - side: van
+        label: Gaiseric
+        via: [[-5.6, 36.01], [-5.4, 35.6], [-3.0, 35.2], [0.0, 35.8], [3.0, 36.7], [6.0, 36.9], [7.7, 36.9]]
+  - title: Carthage
+    date: 439–442
+    when: "439"
+    borders: "442"
+    countries: [tn, dz]
+    body:
+      - "On 19 October 439, in peacetime, Gaiseric took Carthage by surprise, and made it his capital; this is the date from which the Vandal kingdom counted its years. Roman landowners were driven from their estates in Proconsularis, which were given to the Vandals, and the Catholic clergy were persecuted by the Arian Vandals."
+      - "A great eastern and western fleet gathered in Sicily in 441 to retake Africa, but it was recalled when the Huns invaded the Balkans. In 442 Valentinian III made peace, recognising Gaiseric as ruler of Proconsularis, Byzacena and western Tripolitania and part of Numidia, while Rome took back the Mauretanias and the rest of Numidia, which the Vandals had ravaged. Gaiseric’s son Huneric was betrothed to the emperor’s daughter Eudocia."
+    facts:
+      - [Fall of Carthage, "19 October 439"]
+      - [Treaty of 442, "the Vandal kingdom recognised"]
+    markers:
+      - kind: taken
+        side: van
+        name: Carthage
+        date: 19 October 439
+        text: Gaiseric seized the capital of Roman Africa without a fight.
+        lonlat: [10.32, 36.85]
+      - kind: event
+        side: rom
+        name: Fleet in Sicily
+        date: 441
+        text: The expedition gathered to retake Africa was recalled because of the Huns.
+        lonlat: [13.36, 38.12]
+    arrows:
+      - side: van
+        label: Gaiseric
+        via: [[7.76, 36.88], [8.8, 36.8], [9.7, 36.85], [10.3, 36.85]]

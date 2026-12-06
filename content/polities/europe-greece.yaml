@@ -1,0 +1,206 @@
+# Greece, the southern Balkans and the north coast of the Black Sea before 800
+# (Wave 18). Borders in content/borders/events/greece-before-800.yaml. Curated
+# entries that take over an automatic polity keep its
+# id and aliases: minoan, greek-city-states, dardania, bosporan-kingdom and
+# old-great-bulgaria.
+# Existing polities used as they are: roman-empire, byzantium, macedon,
+# kingdom-of-lysimachus, kingdom-of-thrace, odrysian-kingdom, rhodes, pontus,
+# ptolemaic-kingdom, achaemenid-empire (Wave 17), bulgaria and khazars
+# (polities.yaml); hunnic-empire and dacia (europe-danube-north.yaml).
+
+# ---- The Aegean Bronze Age
+
+- id: minoan
+  name: Minoan Crete
+  color: "#e6d1bd"
+  ink: teal
+  countries: [gr]
+  aliases: [Minoan]
+  sources:
+    - title: Minoan civilization (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Minoan_civilization
+    - title: Minoan civilization (Britannica)
+      url: https://www.britannica.com/topic/Minoan-civilization
+    - title: "Cynthia W. Shelmerdine (ed.), The Cambridge Companion to the Aegean Bronze Age (2008)"
+- id: mycenaean-greece
+  name: Mycenaean kingdoms
+  color: "#e6d1bd"
+  ink: brown
+  countries: [gr]
+  # The palace states of Late Helladic IIIA–B (Mycenae, Tiryns, Pylos, Thebes,
+  # Orchomenos, Athens, Iolkos, and Knossos on Crete). Each was a kingdom of its
+  # own; they are one polity because the atoms cannot separate them.
+  sources:
+    - title: Mycenaean Greece (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Mycenaean_Greece
+    - title: "Cynthia W. Shelmerdine (ed.), The Cambridge Companion to the Aegean Bronze Age (2008)"
+    - title: "Oliver Dickinson, The Aegean Bronze Age (1994)"
+
+# ---- Greek city-states and leagues
+
+- id: greek-city-states
+  name: Greek city-states
+  color: "#ffd7c2"
+  ink: orange
+  countries: [gr, tr, al, bg, ua, ro]
+  aliases: [Greek city-states]
+  # Independent poleis where no single city led the atom; also the free Greek
+  # cities with an atom of their own (Byzantion, Chersonesus, Tyras).
+  sources:
+    - title: Polis (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Polis
+    - title: Polis (Britannica)
+      url: https://www.britannica.com/topic/polis
+    - title: "Mogens Herman Hansen and Thomas Heine Nielsen (eds.), An Inventory of Archaic and Classical Poleis (2004)"
+- id: athens
+  name: Athens
+  color: "#bfddd3"
+  ink: blue
+  countries: [gr]
+  # The city-state of Athens and Attica, and its empire over the tribute-paying
+  # allies of the Delian League (454–411/404 BCE).
+  sources:
+    - title: Classical Athens (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Classical_Athens
+    - title: Delian League (Britannica)
+      url: https://www.britannica.com/topic/Delian-League
+    - title: "Russell Meiggs, The Athenian Empire (1972)"
+- id: sparta
+  name: Sparta
+  color: "#d3dbff"
+  ink: red
+  countries: [gr]
+  # Sparta as leader of the Peloponnesian League (about 550–371 BCE) and its
+  # rule over the Aegean after the Peloponnesian War (404–394 BCE).
+  sources:
+    - title: Sparta (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Sparta
+    - title: Peloponnesian League (Britannica)
+      url: https://www.britannica.com/topic/Peloponnesian-League
+    - title: "Paul Cartledge, Sparta and Lakonia: A Regional History 1300–362 BC, 2nd ed. (2002)"
+- id: thebes
+  name: Thebes
+  color: "#dde6c5"
+  ink: purple
+  countries: [gr]
+  # Thebes and the Boeotian League in the years of the Theban hegemony
+  # (371–338 BCE).
+  sources:
+    - title: Theban hegemony (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Theban_hegemony
+    - title: "John Buckler, The Theban Hegemony, 371–362 BC (1980)"
+- id: corinth
+  name: Corinth
+  color: "#f2dcc4"
+  ink: orange
+  countries: [gr]
+  # The city-state of Corinth on the Isthmus. It owns no land on the base map:
+  # the Peloponnese is one atom, led by Sparta in the Classical period. It is a
+  # side in wars.
+  sources:
+    - title: Ancient Corinth (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Ancient_Corinth
+    - title: "J. B. Salmon, Wealthy Corinth: A History of the City to 338 BC (1984)"
+- id: achaean-league
+  name: Achaean League
+  color: "#f2d4dc"
+  ink: green
+  countries: [gr]
+  sources:
+    - title: Achaean League (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Achaean_League
+    - title: Achaean League (Britannica)
+      url: https://www.britannica.com/topic/Achaean-League
+    - title: "Polybius, Histories, book 2.37–71"
+- id: aetolian-league
+  name: Aetolian League
+  color: "#d3dbff"
+  ink: gold
+  countries: [gr]
+  sources:
+    - title: Aetolian League (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Aetolian_League
+    - title: Aetolian League (Britannica)
+      url: https://www.britannica.com/topic/Aetolian-League
+    - title: "Joseph B. Scholten, The Politics of Plunder: Aitolians and their Koinon in the Early Hellenistic Era, 279–217 BC (2000)"
+
+# ---- Epirus, Illyria, Paeonia and Dardania
+
+- id: epirus-ancient
+  name: Epirote League
+  names: [["-330", Kingdom of the Molossians], ["-231", Kingdom of Epirus]]
+  color: "#cfe5c8"
+  ink: navy
+  countries: [gr, al]
+  # The Molossian kingdom of the Aeacids, the Epirote state they led from about
+  # 330 BCE (Pyrrhus 297–272 BCE), and the Epirote League after the monarchy
+  # ended (about 231 BCE) until Rome in 167 BCE. `epirus` is the medieval
+  # despotate.
+  sources:
+    - title: Epirus (ancient state) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Epirus_(ancient_state)
+    - title: Epirus (Britannica)
+      url: https://www.britannica.com/place/Epirus
+    - title: "N. G. L. Hammond, Epirus (1967)"
+- id: illyria
+  name: Illyrian kingdom
+  color: "#bedec9"
+  ink: brown
+  countries: [al, me, mk, hr]
+  # The kingdom of the Ardiaei (Agron, Teuta, Pleuratus, Gentius), about
+  # 250–168 BCE. Earlier Illyrian kingdoms (Bardylis, Glaukias) are not drawn.
+  sources:
+    - title: Ardiaei (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Ardiaei
+    - title: Illyria (Britannica)
+      url: https://www.britannica.com/place/Illyria
+    - title: "John Wilkes, The Illyrians (1992)"
+- id: paeonia
+  name: Paeonia
+  color: "#ead0b7"
+  ink: olive
+  countries: [mk]
+  # The kingdom of the Paeonians in the middle Vardar valley, from the first
+  # known kings (about 360 BCE) to Philip V's conquest (217 BCE).
+  sources:
+    - title: Paeonia (kingdom) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Paeonia_(kingdom)
+    - title: "N. G. L. Hammond and G. T. Griffith, A History of Macedonia, vol. 2 (1979)"
+- id: dardania
+  name: Dardania
+  color: "#b4e9e6"
+  ink: magenta
+  countries: [mk, xk, rs, al]
+  aliases: [Dardania]
+  # The kingdom of the Dardanians, in Kosovo and the Skopje basin, from about
+  # 280 BCE to the Roman conquest (29–28 BCE).
+  sources:
+    - title: Dardani (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Dardani
+    - title: "John Wilkes, The Illyrians (1992)"
+    - title: "Fanula Papazoglu, The Central Balkan Tribes in Pre-Roman Times (1978)"
+
+# ---- The Black Sea and the steppe
+
+- id: bosporan-kingdom
+  name: Bosporan Kingdom
+  color: "#cddac3"
+  ink: teal
+  countries: [ua, ru]
+  aliases: [Bosporan Kingdom]
+  sources:
+    - title: Bosporan Kingdom (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Bosporan_Kingdom
+    - title: "Viktor F. Gajdukevič, Das Bosporanische Reich (1971)"
+    - title: "Jakob Munk Højte (ed.), Mithridates VI and the Pontic Kingdom (2009)"
+- id: old-great-bulgaria
+  name: Old Great Bulgaria
+  color: "#ffd7ec"
+  ink: slate
+  countries: [ua, ru]
+  aliases: [Old Great Bulgaria]
+  # Kubrat's khanate of the Onogur Bulgars, about 632 to about 670.
+  sources:
+    - title: Old Great Bulgaria (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Old_Great_Bulgaria
+    - title: "Florin Curta, Southeastern Europe in the Middle Ages, 500–1250 (2006)"

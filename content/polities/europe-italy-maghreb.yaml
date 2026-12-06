@@ -1,0 +1,343 @@
+# Italy, Malta, Corsica and the Maghreb from 3000 BCE to 800 (Wave 18). Borders in
+# content/borders/events/italy-maghreb-before-800.yaml. Curated entries that take over an
+# automatic polity keep its id and aliases: western-roman-empire, carthage, numidia
+# (which also takes over `kingdom-of-gala`, the Massyli kingdom of Masinissa's
+# father, through its alias), kingdom-of-syphax (the Masaesyli), mauretania,
+# greek-colonies, ostrogoths, vandals and aures; `etruscan-cities` takes over the
+# automatic `etrurians`. The automatic `cyrenaica` is kept (its name is translated);
+# it is used only by drafted keyframes inside the curated range.
+# Existing polities used as they are: roman-empire, byzantium, ptolemaic-kingdom,
+# phoenician-city-states (the Phoenician towns of the west before Carthage led
+# them), rashidun, umayyad-caliphate, abbasid, frankish-kingdom (Charlemagne's
+# kingdom, 774–800), papal-states, duchy-of-benevento, duchy-of-naples, venice,
+# nekor, barghawata, midrarids, rustamids and idrisids. moorish-kingdoms, the land of
+# the smaller Berber kingdoms, is at the end of this file.
+# The Samnites, Lucanians, Bruttians, Messapians, Ligurians, the Gauls of the Po
+# valley, the Nuragic Sardinians, the Sicels and the Berber peoples before their
+# kingdoms fail the state test and own no land.
+
+# ---- Rome
+
+- id: western-roman-empire
+  name: Western Roman Empire
+  color: "#ace0e9"
+  ink: red
+  countries: [it, fr, es, pt, gb, be, nl, lu, ch, at, de, si, hr, ba, hu, ma, dz, tn, ly, mt, sm]
+  aliases: [Western Roman Empire]
+  # The western court from the division of 395 to the deposition of Romulus
+  # Augustulus (476); Julius Nepos held Dalmatia until 480.
+  sources:
+    - title: Western Roman Empire (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Western_Roman_Empire
+    - title: ancient Rome (Britannica)
+      url: https://www.britannica.com/place/ancient-Rome
+    - title: "Peter Heather, The Fall of the Roman Empire (Macmillan, 2005)"
+
+# ---- Carthage and the kingdoms of Africa
+
+- id: carthage
+  name: Carthage
+  color: "#f2dec1"
+  ink: purple
+  countries: [tn, ly, dz, it, mt, es]
+  aliases: [Carthage]
+  sources:
+    - title: Ancient Carthage (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Ancient_Carthage
+    - title: Carthage (Britannica)
+      url: https://www.britannica.com/place/Carthage-ancient-city-Tunisia
+    - title: "Dexter Hoyos, The Carthaginians (Routledge, 2010)"
+- id: numidia
+  name: Numidia
+  names: [["-203", Kingdom of the Massyli]]
+  color: "#b0e1d2"
+  ink: olive
+  countries: [dz, tn, ly]
+  aliases: [Numidia, Kingdom of Gala]
+  # The Massyli kingdom of Gala and Masinissa, which became Numidia when Masinissa
+  # took the kingdom of Syphax (203 BCE); annexed by Caesar in 46 BCE.
+  sources:
+    - title: Numidia (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Numidia
+    - title: Numidia (Britannica)
+      url: https://www.britannica.com/place/Numidia
+    - title: Massylii (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Massylii
+- id: kingdom-of-syphax
+  name: Kingdom of the Masaesyli
+  color: "#fccbcb"
+  ink: navy
+  countries: [dz, ma]
+  aliases: [Kingdom of Syphax]
+  sources:
+    - title: Masaesyli (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Masaesyli
+    - title: Syphax (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Syphax
+    - title: Syphax (Britannica)
+      url: https://www.britannica.com/biography/Syphax
+- id: mauretania
+  name: Mauretania
+  color: "#d7d6f0"
+  ink: brown
+  countries: [ma, dz]
+  aliases: [Mauretania]
+  sources:
+    - title: Mauretania (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Mauretania
+    - title: Mauretania (Britannica)
+      url: https://www.britannica.com/place/Mauretania
+- id: garamantes
+  name: Kingdom of the Garamantes
+  color: "#ded5bc"
+  ink: orange
+  countries: [ly]
+  # A kingdom of oasis towns in the Fezzan with its capital at Garama (Germa), from
+  # about the 6th century BCE until the Arab expeditions of the 660s.
+  sources:
+    - title: Garamantes (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Garamantes
+    - title: "David J. Mattingly (ed.), The Archaeology of Fazzan, vol. 1 (Society for Libyan Studies, 2003)"
+- id: cyrenaica-greek-cities
+  name: Greek cities of Cyrenaica
+  names: [["c. -440", Kingdom of Cyrene], ["-276", Greek cities of Cyrenaica], ["-246", Kingdom of Cyrene]]
+  color: "#fccbcb"
+  ink: teal
+  countries: [ly]
+  # Cyrene under the Battiad kings (c. 631–440 BCE), the free Greek cities of
+  # Cyrenaica, the kingdom of Magas (c. 276–250 BCE), and the cities Rome left
+  # free between Ptolemy Apion's bequest (96 BCE) and the province (74 BCE).
+  sources:
+    - title: Cyrenaica (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Cyrenaica
+    - title: Battiadae (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Battiadae
+    - title: Cyrene (Britannica)
+      url: https://www.britannica.com/place/Cyrene-ancient-city-Libya
+    - title: Magas of Cyrene (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Magas_of_Cyrene
+
+# ---- Greeks, Etruscans and Italic cities
+
+- id: greek-colonies
+  name: Greek colonies
+  color: "#b0e1d2"
+  ink: magenta
+  countries: [it, fr]
+  aliases: [Greek colonies]
+  # The Greek cities of southern Italy, Sicily and Corsica (Magna Graecia) where no
+  # single city ruled the atom; Syracuse is its own polity.
+  sources:
+    - title: Magna Graecia (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Magna_Graecia
+    - title: Magna Graecia (Britannica)
+      url: https://www.britannica.com/place/Magna-Graecia
+    - title: Greek colonisation (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Greek_colonisation
+- id: syracuse
+  name: Syracuse
+  color: "#ffd1c4"
+  ink: blue
+  countries: [it]
+  # The Greek city from its foundation (733 BCE) to the Roman conquest (212 BCE),
+  # including the realms of Gelon, Dionysius I, Agathocles and Hieron II.
+  sources:
+    - title: Syracuse, Sicily (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Syracuse,_Sicily
+    - title: Syracuse (Britannica)
+      url: https://www.britannica.com/place/Syracuse-Italy
+    - title: "M. I. Finley, Ancient Sicily (Chatto & Windus, 1979)"
+- id: etruscan-cities
+  name: Etruscan cities
+  color: "#dad7b5"
+  ink: orange
+  countries: [it, fr]
+  aliases: [Etrurians]
+  # The Etruscan city-states (Veii, Caere, Tarquinii, Vulci, Volsinii, Clusium,
+  # Arretium, Volaterrae, Perusia …), drawn together; they formed a religious
+  # league but no common state.
+  sources:
+    - title: Etruscan civilization (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Etruscan_civilization
+    - title: Etruria (Britannica)
+      url: https://www.britannica.com/place/Etruria
+    - title: "Graeme Barker and Tom Rasmussen, The Etruscans (Blackwell, 1998)"
+- id: capua-ancient
+  name: Capua
+  color: "#e2dcfd"
+  ink: green
+  countries: [it]
+  # The Oscan city of the Campani from the Samnite takeover (423 BCE) until it
+  # came under Rome (338 BCE); `capua` is the medieval principality.
+  sources:
+    - title: Capua (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Capua
+    - title: Capua (Britannica)
+      url: https://www.britannica.com/place/Capua
+- id: mamertines
+  name: Mamertine Messana
+  color: "#f6d7ed"
+  ink: teal
+  countries: [it]
+  # Campanian mercenaries of Agathocles who seized Messana about 288 BCE and ruled
+  # it until they called in Rome (264 BCE).
+  sources:
+    - title: Mamertines (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Mamertines
+    - title: "J. F. Lazenby, The First Punic War (UCL Press, 1996)"
+- id: latin-league
+  name: Latin League
+  color: "#e6e0c8"
+  ink: brown
+  countries: [it]
+  # The league of the Latin cities, Rome's ally and rival until Rome dissolved it in
+  # 338 BCE. It owns no land on the map: Rome leads the atom of Latium from about
+  # 509 BCE, and the other Latin towns share it. A side in Rome's early wars.
+  sources:
+    - title: Latin League (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Latin_League
+    - title: Latin League (Britannica)
+      url: https://www.britannica.com/topic/Latin-League
+    - title: "T. J. Cornell, The Beginnings of Rome (Routledge, 1995)"
+- id: samnites
+  name: Samnites
+  color: "#dde4c6"
+  ink: olive
+  countries: [it]
+  # The four Samnite peoples (Pentri, Caudini, Hirpini, Caraceni) and their league.
+  # A confederation, which fails the state test: it owns no land on the map, and the
+  # Samnites are a side in the Samnite wars and may be a heat mark.
+  sources:
+    - title: Samnites (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Samnites
+    - title: Samnite (Britannica)
+      url: https://www.britannica.com/topic/Samnite
+    - title: "E. T. Salmon, Samnium and the Samnites (Cambridge University Press, 1967)"
+
+# ---- The successor kingdoms in Italy and Africa
+
+- id: kingdom-of-odoacer
+  name: Kingdom of Odoacer
+  color: "#ffd1cc"
+  ink: slate
+  countries: [it, mt, ch, at, si, hr, ba, me]
+  sources:
+    - title: Kingdom of Odoacer (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kingdom_of_Odoacer
+    - title: Odoacer (Britannica)
+      url: https://www.britannica.com/biography/Odoacer
+- id: ostrogoths
+  name: Ostrogothic Kingdom
+  names: [["489", Ostrogoths]]
+  color: "#d3dbff"
+  ink: teal
+  countries: [it, mt, si, hr, ba, me, rs, at, ch, de, li, hu, fr]
+  aliases: [Ostrogoths]
+  # The Ostrogoths as federates in Pannonia (456–473), then Theodoric's kingdom in
+  # Italy (489/493–553).
+  sources:
+    - title: Ostrogothic Kingdom (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Ostrogothic_Kingdom
+    - title: Ostrogoth (Britannica)
+      url: https://www.britannica.com/topic/Ostrogoth
+    - title: Theodoric (Britannica)
+      url: https://www.britannica.com/biography/Theodoric
+- id: vandals
+  name: Vandal Kingdom
+  names: [["435-02-11", Vandals]]
+  color: "#c7ddc0"
+  ink: navy
+  countries: [tn, dz, ly, it, fr, es]
+  aliases: [Vandals]
+  # The Vandals and Alans in Hispania (409–429), then the kingdom in Africa from the
+  # treaty of 435 to Gelimer's surrender (534).
+  sources:
+    - title: Vandal Kingdom (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Vandal_Kingdom
+    - title: Vandal (Britannica)
+      url: https://www.britannica.com/topic/Vandal-people
+    - title: "Andy Merrills and Richard Miles, The Vandals (Wiley-Blackwell, 2010)"
+- id: lombards
+  name: Kingdom of the Lombards
+  names: [["568", Lombards]]
+  color: "#b0e1d2"
+  ink: green
+  countries: [it, fr, si, at, hu, hr]
+  # The Lombards in Pannonia (from about 547), then the kingdom in Italy (568–774);
+  # the duchies of Spoleto and Benevento are drawn on their own.
+  sources:
+    - title: Kingdom of the Lombards (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kingdom_of_the_Lombards
+    - title: Lombard (Britannica)
+      url: https://www.britannica.com/topic/Lombard-people
+    - title: "Chris Wickham, Early Medieval Italy: Central Power and Local Society 400–1000 (Macmillan, 1981)"
+- id: duchy-of-spoleto
+  name: Duchy of Spoleto
+  color: "#ffdbc6"
+  ink: gold
+  countries: [it]
+  sources:
+    - title: Duchy of Spoleto (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Duchy_of_Spoleto
+    - title: Spoleto (Britannica)
+      url: https://www.britannica.com/place/Spoleto
+
+# ---- The Berber kingdoms and the Maghreb under the caliphs
+
+- id: mauro-roman-kingdom
+  name: Mauro-Roman Kingdom
+  color: "#afe5e6"
+  ink: purple
+  countries: [dz, ma]
+  # The kingdom of Masuna, "king of the Moorish and Roman peoples" (inscription of
+  # 508 at Altava), in western Mauretania Caesariensis; its state ends with Garmul's
+  # defeat (578).
+  sources:
+    - title: Mauro-Roman Kingdom (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Mauro-Roman_Kingdom
+    - title: "Yves Modéran, Les Maures et l’Afrique romaine (IVe–VIIe siècle) (École française de Rome, 2003)"
+- id: aures
+  name: Kingdom of the Aurès
+  color: "#bde7e1"
+  ink: red
+  countries: [dz]
+  aliases: [Aures]
+  # The Berber kingdom of the Aurès mountains (Masties, Iaudas), independent of the
+  # Vandals from 484 and of Byzantium from 544; its last ruler was Dihya
+  # (al-Kahina), killed about 703.
+  sources:
+    - title: Kingdom of the Aurès (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kingdom_of_the_Aur%C3%A8s
+    - title: Kahina (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kahina
+    - title: "Yves Modéran, Les Maures et l’Afrique romaine (IVe–VIIe siècle) (École française de Rome, 2003)"
+- id: ibadi-imamate-of-tripoli
+  name: Ibadi Imamate of Abu al-Khattab
+  color: "#fcccc4"
+  ink: green
+  countries: [ly, tn]
+  # The Ibadi imamate proclaimed in Tripolitania in 757, which held Kairouan from 758
+  # until the Abbasid reconquest of 761.
+  sources:
+    - title: Abu al-Khattab al-Ma'afiri (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Abu_al-Khattab_al-Ma%27afiri
+    - title: Rustamid dynasty (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Rustamid_dynasty
+    - title: Ibadiyyah (Britannica)
+      url: https://www.britannica.com/topic/Ibadiyyah
+- id: moorish-kingdoms
+  name: Moorish kingdoms
+  color: "#f8d9d6"
+  ink: orange
+  countries: [dz, tn, ly, ma]
+  # The Berber (Moorish) principalities of Byzacena, Tripolitania and
+  # Mauretania, drawn together, that fought the Vandals, the Byzantine
+  # reconquest of Africa (leaders such as Antalas and Cusina) and the Arab
+  # conquest (Kusaila of the Awraba). The Kingdom of the Aurès (`aures`) and
+  # the Mauro-Roman Kingdom (`mauro-roman-kingdom`) have their own ids.
+  sources:
+    - title: Byzantine–Moorish wars (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Byzantine%E2%80%93Moorish_wars
+    - title: Kusaila (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kusaila
+    - title: "Yves Modéran, Les Maures et l’Afrique romaine (IVe–VIIe siècle) (École française de Rome, 2003)"

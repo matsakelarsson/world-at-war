@@ -1,0 +1,109 @@
+id: wars-of-penda
+name: Wars of Penda
+start: "633-10-12"
+end: "655-11-15"
+tier: B
+summary: The wars of Penda, the pagan king of Mercia, against Northumbria and the other English kingdoms, which made Mercia a great power in the Midlands. In 633, with the British king Cadwallon of Gwynedd, Penda defeated and killed Edwin of Northumbria at Hatfield Chase. Cadwallon ravaged Northumbria until Oswald of Bernicia killed him at Heavenfield in 634. Penda in turn killed Oswald at Maserfield in 642, killed three kings of East Anglia, drove Cenwalh of Wessex into exile and raided as far as Bamburgh. In 655 he invaded Northumbria with a great army of allies, but was defeated and killed by Oswald’s brother Oswiu on the river Winwaed, after which Oswiu ruled Mercia for three years.
+countries: [gb]
+sides:
+  - id: mer
+    name: Mercia and Gwynedd
+    polities: [mercia, wales]
+    ink: purple
+    moves: Mercian and British moves
+    success: Mercian and British success
+  - id: nor
+    name: Northumbria and East Anglia
+    polities: [northumbria, east-anglia]
+    ink: green
+    moves: Northumbrian moves
+    success: Northumbrian success
+notes:
+  - The story is told by Bede, a Northumbrian monk writing in 731, who wrote as a hostile witness of the pagan Penda; the Historia Brittonum, the Anglo-Saxon Chronicle and the Welsh annals add details. The date of Hatfield Chase is 12 October 633 in Bede, 632 in some modern reckonings, and the sites of Maserfield (often taken to be Oswestry) and of the Winwaed (perhaps near Leeds) are uncertain.
+sources:
+  - title: Penda of Mercia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Penda_of_Mercia
+  - title: Battle of the Winwaed (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Winwaed
+  - title: Penda (Britannica)
+    url: https://www.britannica.com/biography/Penda
+  - title: "Bede, Ecclesiastical History of the English People, books II–III"
+  - title: "N. J. Higham, The Kingdom of Northumbria, AD 350–1100 (Sutton, 1993)"
+steps:
+  - title: Hatfield Chase and Heavenfield
+    date: 633–634
+    when: "633-10"
+    borders: "633-10-12"
+    countries: [gb]
+    body:
+      - "Edwin of Northumbria, the first Christian king of the north, was the most powerful king in Britain, and had driven Cadwallon of Gwynedd from his kingdom for a time. On 12 October 633 Cadwallon and Penda defeated and killed Edwin at Hatfield Chase, near Doncaster. Northumbria split again into Deira and Bernicia, whose new kings went back to paganism; Cadwallon killed both in 634 and, Bede says, ravaged the land like a tyrant."
+      - "Late in 634 Oswald, brother of the dead king of Bernicia, who had grown up in exile among the Irish of Dál Riata and returned from Iona a Christian, met Cadwallon near Hexham. Bede tells that he set up a wooden cross before the battle. Cadwallon was defeated and killed at Heavenfield, by the Roman Wall, and Oswald reunited Northumbria and brought monks from Iona to Lindisfarne."
+    facts:
+      - [Battle of Hatfield Chase, "12 October 633, Mercian and British victory"]
+      - [Death of Edwin, "633"]
+      - [Battle of Heavenfield, "634, Northumbrian victory"]
+    markers:
+      - kind: battle
+        side: mer
+        name: Battle of Hatfield Chase
+        date: 12 October 633
+        text: Cadwallon and Penda defeated and killed Edwin of Northumbria.
+        lonlat: [-0.95, 53.58]
+      - kind: battle
+        side: nor
+        name: Battle of Heavenfield
+        date: "634"
+        text: Oswald defeated and killed Cadwallon near Hexham.
+        lonlat: [-2.08, 55.02]
+    arrows:
+      - side: mer
+        label: Cadwallon and Penda
+        phase: 1
+        via: [[-3.0, 53.0], [-2.0, 53.3], [-1.0, 53.55]]
+      - side: nor
+        label: Oswald
+        phase: 2
+        via: [[-1.7, 55.6], [-1.95, 55.3], [-2.08, 55.05]]
+  - title: Maserfield and the Winwaed
+    date: 642–655
+    when: "642-08"
+    borders: "655-11"
+    countries: [gb]
+    body:
+      - "On 5 August 642 Penda defeated and killed Oswald at Maserfield, probably near Oswestry on the Welsh border, and had his body dismembered. Penda was now the strongest king in the south of Britain. He drove Cenwalh of Wessex into exile, killed the East Anglian kings Sigeberht and Ecgric and, in 654, their successor Anna, and raided Bernicia, trying, Bede says, to burn the royal fortress of Bamburgh."
+      - "In 655 Penda invaded Northumbria with thirty war-bands under royal leaders, among them Æthelhere of East Anglia and Cadafael of Gwynedd. Oswiu, Oswald’s brother, offered treasure for peace in vain. On 15 November the armies met by the river Winwaed, swollen with rain; Cadafael had slipped away the night before, Penda and Æthelhere were killed, and more of their men drowned than fell in battle. Oswiu ruled Mercia until a revolt in 658 put Penda’s son Wulfhere on the throne."
+    facts:
+      - [Battle of Maserfield, "5 August 642, Mercian victory"]
+      - [Death of Anna of East Anglia, "654"]
+      - [Battle of the Winwaed, "15 November 655, Northumbrian victory"]
+    markers:
+      - kind: battle
+        side: mer
+        name: Battle of Maserfield
+        date: 5 August 642
+        text: Penda defeated and killed Oswald, probably near Oswestry.
+        lonlat: [-3.05, 52.86]
+        lp: l
+      - kind: siege
+        side: nor
+        name: Bamburgh
+        date: about 651
+        text: Penda tried to burn the royal fortress of Bernicia, according to Bede.
+        lonlat: [-1.71, 55.61]
+      - kind: battle
+        side: mer
+        name: Bulcamp
+        date: "654"
+        text: Penda defeated and killed King Anna of East Anglia.
+        lonlat: [1.6, 52.33]
+      - kind: battle
+        side: nor
+        name: Battle of the Winwaed
+        date: 15 November 655
+        text: Oswiu defeated and killed Penda; the site is probably near Leeds.
+        lonlat: [-1.45, 53.78]
+        lp: l
+    arrows:
+      - side: mer
+        label: Penda
+        via: [[-1.8, 52.7], [-1.6, 53.2], [-1.5, 53.7]]

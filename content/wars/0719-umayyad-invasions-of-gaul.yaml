@@ -1,0 +1,168 @@
+id: umayyad-invasions-of-gaul
+name: Umayyad invasions of Gaul
+start: "719"
+end: "759"
+tier: B
+summary: The campaigns in which the Muslim rulers of al-Andalus took Septimania and raided deep into Gaul, until the Franks drove them back over the Pyrenees. The governor al-Samh took Narbonne in 719 or 720 but was defeated and killed by Duke Odo of Aquitaine before Toulouse in 721; his successor Anbasa took Carcassonne and Nîmes and raided up the Rhône to Autun in 725. In 732 the governor Abd al-Rahman al-Ghafiqi defeated Odo, sacked Bordeaux and advanced on Tours, but was killed in battle with Charles Martel between Poitiers and Tours. Raids into Provence went on, and Charles took Avignon in 737 and failed to take Narbonne. Pepin the Short besieged Narbonne from 752, and in 759 its people handed it over, ending Muslim rule north of the Pyrenees.
+countries: [fr, es]
+sides:
+  - id: uma
+    name: Umayyads of al-Andalus
+    polities: [umayyad-caliphate, cordoba]
+    ink: green
+    moves: Umayyad moves
+    success: Umayyad success
+  - id: fra
+    name: Franks and Aquitaine
+    polities: [frankish-kingdom, aquitaine]
+    ink: gold
+    moves: Frankish and Aquitanian moves
+    success: Frankish and Aquitanian success
+notes:
+  - The main sources are the Chronicle of 754, written in Spain, the continuations of Fredegar, written for Charles Martel’s family, and later Arabic writers, who say little about Gaul. The date of the battle of Tours (or Poitiers) is traditionally given as October 732, but 733 has been argued. Its importance, long presented as the battle that saved Christian Europe, is now usually seen in more modest terms, as the defeat of one large raid that strengthened Charles Martel’s hold on Aquitaine.
+sources:
+  - title: Umayyad invasion of Gaul (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Umayyad_invasion_of_Gaul
+  - title: Battle of Toulouse (721) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Toulouse_(721)
+  - title: Battle of Tours (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Tours
+  - title: Battle of Tours (Britannica)
+    url: https://www.britannica.com/event/Battle-of-Tours-732
+  - title: "Roger Collins, The Arab Conquest of Spain, 710–797 (Blackwell, 1989)"
+  - title: "Paul Fouracre, The Age of Charles Martel (Longman, 2000)"
+steps:
+  - title: Narbonne, Toulouse and Autun
+    date: 719–725
+    when: "719"
+    borders: "719"
+    countries: [fr]
+    body:
+      - "Septimania, the Visigothic land between the Pyrenees and the Rhône, had held out under its own rulers after 711. In 719 or 720 the governor al-Samh ibn Malik took Narbonne, which became the base for raids into Gaul, and in 721 he besieged Toulouse, the chief city of Odo, the independent duke of Aquitaine. On 9 June 721 Odo’s relief army attacked the besiegers and routed them; al-Samh was mortally wounded."
+      - "The next governor, Anbasa ibn Suhaym, took Carcassonne and Nîmes in 725 and led a raid up the Rhône and the Saône; his army sacked Autun in August 725. Anbasa died on the way back. To protect his lands Odo later allied with a Berber commander in the Pyrenees, Uthman ibn Naissa, who had rebelled against the governor and married Odo’s daughter."
+    facts:
+      - [Narbonne taken, "719 or 720"]
+      - [Battle of Toulouse, "9 June 721, Aquitanian victory"]
+      - [Autun sacked, "August 725"]
+    markers:
+      - kind: taken
+        side: uma
+        name: Narbonne
+        date: 719 or 720
+        text: Al-Samh took the city, which became the Muslim base in Septimania.
+        lonlat: [3.0, 43.18]
+      - kind: battle
+        side: fra
+        name: Battle of Toulouse
+        date: 9 June 721
+        text: Odo of Aquitaine relieved the city and defeated al-Samh, who died of his wounds.
+        lonlat: [1.44, 43.6]
+        lp: l
+      - kind: taken
+        side: uma
+        name: Autun
+        date: August 725
+        text: Anbasa’s raid up the Rhône valley reached and sacked the town.
+        lonlat: [4.3, 46.95]
+    arrows:
+      - side: uma
+        label: Al-Samh
+        phase: 1
+        via: [[2.2, 41.5], [2.8, 42.5], [3.0, 43.15], [2.2, 43.4], [1.5, 43.6]]
+      - side: uma
+        label: Anbasa
+        phase: 2
+        via: [[3.05, 43.2], [4.36, 43.84], [4.8, 44.9], [4.85, 45.75], [4.3, 46.9]]
+  - title: Tours
+    date: "732"
+    when: "732"
+    borders: "732-06"
+    countries: [fr]
+    body:
+      - "In 731 the governor Abd al-Rahman al-Ghafiqi crushed Uthman ibn Naissa, and in 732 he crossed the western Pyrenees with a large army, probably by Pamplona. He defeated Odo near the Garonne, took and sacked Bordeaux and marched north, burning the church of Saint-Hilaire outside Poitiers, towards the rich shrine of Saint Martin at Tours. Odo went to Charles Martel, the mayor of the palace who ruled the Franks, and accepted his overlordship in return for help."
+      - "Charles met the invaders on the old Roman road between Poitiers and Tours, traditionally on 10 October 732. After days of waiting, the Arab cavalry attacked the Frankish infantry, which, the Chronicle of 754 says, stood like a wall of ice. Abd al-Rahman was killed, and during the night his army withdrew south, leaving its camp. The victory raised Charles’s prestige, and after Odo’s death in 735 Charles forced Odo’s son Hunald to swear fealty."
+    facts:
+      - [Bordeaux sacked, "732"]
+      - [Battle of Tours, "October 732 (perhaps 733), Frankish victory"]
+      - [Abd al-Rahman al-Ghafiqi, "killed in the battle"]
+    markers:
+      - kind: battle
+        side: uma
+        name: Battle of the Garonne
+        date: "732"
+        text: Abd al-Rahman defeated Odo of Aquitaine and sacked Bordeaux.
+        lonlat: [-0.4, 44.85]
+        lp: l
+      - kind: taken
+        side: uma
+        name: Poitiers
+        date: "732"
+        text: The invaders burned the church of Saint-Hilaire outside the walls.
+        lonlat: [0.34, 46.58]
+        lp: l
+      - kind: battle
+        side: fra
+        name: Battle of Tours
+        date: October 732
+        text: Charles Martel defeated the Umayyad army, and Abd al-Rahman was killed.
+        lonlat: [0.45, 46.75]
+      - kind: event
+        side: fra
+        name: Tours
+        date: "732"
+        text: The shrine of Saint Martin, the invaders’ goal.
+        lonlat: [0.69, 47.39]
+    arrows:
+      - side: uma
+        label: Abd al-Rahman al-Ghafiqi
+        phase: 1
+        via: [[-1.64, 42.82], [-1.3, 43.6], [-0.7, 44.4], [-0.45, 44.85]]
+      - side: uma
+        phase: 2
+        via: [[-0.4, 44.9], [0.0, 45.7], [0.34, 46.55], [0.45, 46.72]]
+      - side: fra
+        label: Charles Martel
+        phase: 2
+        via: [[2.3, 48.6], [1.5, 47.9], [0.69, 47.39], [0.5, 46.8]]
+  - title: Provence and Narbonne
+    date: 734–759
+    when: "734"
+    borders: "737"
+    countries: [fr]
+    body:
+      - "In 734 or 735 Yusuf ibn Abd al-Rahman al-Fihri, governor of Narbonne, occupied Avignon and raided Provence, helped, according to the Frankish chronicle, by the Provençal duke Maurontus. In 737 Charles Martel and his brother Childebrand stormed Avignon and besieged Narbonne. Charles defeated a relief army from al-Andalus at the mouth of the river Berre, but could not take the city; he burned Nîmes, Agde and Béziers on his way home. In 739, with the help of the Lombard king Liutprand, he drove the Muslims and Maurontus out of Provence."
+      - "The civil wars in al-Andalus after 740 weakened the Muslim hold on Septimania. In 752 Pepin the Short, Charles’s son and now king, won over the Gothic lords of Nîmes, Agde and Béziers and laid siege to Narbonne. In 759 its people killed the Muslim garrison and opened the gates to the Franks, on condition that they kept their own law."
+    facts:
+      - [Avignon taken by Charles Martel, "737"]
+      - [Battle of the River Berre, "737, Frankish victory"]
+      - [Siege of Narbonne, "752–759"]
+      - [Narbonne surrendered to Pepin, "759"]
+    markers:
+      - kind: taken
+        side: fra
+        name: Avignon
+        date: "737"
+        text: Charles Martel and Childebrand stormed the city.
+        lonlat: [4.81, 43.95]
+      - kind: battle
+        side: fra
+        name: Battle of the River Berre
+        date: "737"
+        text: Charles defeated an army sent from al-Andalus to relieve Narbonne.
+        lonlat: [3.05, 43.05]
+        lp: b
+      - kind: siege
+        side: fra
+        name: Narbonne
+        date: 752–759
+        text: Pepin the Short besieged the city until its people opened the gates in 759.
+        lonlat: [3.0, 43.18]
+        lp: l
+    arrows:
+      - side: fra
+        label: Charles Martel
+        phase: 1
+        via: [[4.85, 45.75], [4.8, 44.8], [4.81, 44.0]]
+      - side: fra
+        phase: 2
+        via: [[4.75, 43.9], [4.0, 43.6], [3.3, 43.3], [3.05, 43.2]]

@@ -1,0 +1,59 @@
+id: third-samnite-war
+name: Third Samnite War
+start: "-298"
+end: "-290"
+tier: B
+summary: "The last of the Samnite wars, in which Rome defeated a coalition of the Samnites, Etruscans, Umbrians and Gauls and became master of central Italy. War began in 298 BCE over Lucania. The Samnite leader Gellius Egnatius led an army north to join the Etruscans, Umbrians and Senone Gauls, and in 295 BCE the Romans won the decisive battle at Sentinum in Umbria, where the consul Publius Decius Mus is said to have devoted himself to death. Rome then carried the war into Samnium and won at Aquilonia in 293 BCE. In 290 BCE the Samnites made peace as Roman allies, and Manius Curius Dentatus conquered the Sabines, giving Rome land across the peninsula to the Adriatic."
+countries: [it]
+sides:
+  - id: rom
+    name: Roman Republic
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: coa
+    name: Samnites, Etruscans, Umbrians and Gauls
+    polities: [samnites, etruscan-cities, senones]
+    ink: green
+    moves: Moves of the coalition
+    success: Success of the coalition
+notes:
+  - The dates follow the Varronian chronology. The main source is Livy (book 10). The Greek historian Duris of Samos gave 100,000 dead at Sentinum, which is not credible; the site of Aquilonia is unknown.
+sources:
+  - title: Samnite Wars (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Samnite_Wars
+  - title: Battle of Sentinum (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Sentinum
+  - title: Samnite Wars (Britannica)
+    url: https://www.britannica.com/event/Samnite-Wars
+  - title: "Livy, History of Rome, book 10 (Perseus Digital Library)"
+    url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0026
+  - title: "E. T. Salmon, Samnium and the Samnites (Cambridge University Press, 1967)"
+steps:
+  - title: Sentinum
+    date: 296–295 BCE
+    when: "-296"
+    borders: "-295"
+    countries: [it]
+    body:
+      - "In 296 BCE Gellius Egnatius took a Samnite army north across the Apennines to join the Etruscans, the Umbrians and the Senones, the Gauls of the Adriatic coast, in the largest alliance Rome had yet faced. Rome raised an unusually large force under the consuls Quintus Fabius Rullianus and Publius Decius Mus, and in 295 BCE met the Samnites and Gauls at Sentinum, while a diversion drew the Etruscans and Umbrians home."
+      - "On the Roman left the Gaulish chariots and cavalry broke Decius’s legions. According to Livy, Decius then devoted himself and the enemy to the gods of the underworld, as his father had done in the Latin War, and charged to his death; his men rallied, and Fabius on the right broke the Samnites and then took the Gauls in the rear. Gellius Egnatius was killed. The victory decided the war, though fighting in Samnium went on until 290 BCE."
+    facts:
+      - [Battle of Sentinum, "295 BCE, Roman victory"]
+      - [Roman commanders, "Quintus Fabius Rullianus and Publius Decius Mus"]
+      - [Battle of Aquilonia, "293 BCE, Roman victory"]
+    markers:
+      - kind: battle
+        side: rom
+        name: Battle of Sentinum
+        date: 295 BCE
+        text: The Romans defeated the Samnites and Gauls in the battle that decided the war.
+        lonlat: [12.87, 43.37]
+    arrows:
+      - side: coa
+        label: Gellius Egnatius
+        via: [[14.47, 41.49], [13.9, 42.2], [13.1, 42.9], [12.9, 43.3]]
+      - side: rom
+        label: Fabius and Decius
+        via: [[12.48, 41.95], [12.6, 42.6], [12.75, 43.1], [12.85, 43.32]]

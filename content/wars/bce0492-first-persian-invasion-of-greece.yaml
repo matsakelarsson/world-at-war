@@ -1,0 +1,255 @@
+id: first-persian-invasion-of-greece
+name: First Persian invasion of Greece
+start: "-492"
+end: "-490-09"
+tier: A
+summary: "The first Achaemenid expeditions into Greece, sent by Darius I after the Ionian Revolt, in which Athens and Eretria had helped the rebels. In 492 BCE Mardonius brought Thrace and Macedon back under Persian rule, but much of his fleet was wrecked off Mount Athos and he turned back. In 491 Darius sent heralds to demand earth and water from the Greek cities; many gave them, but Athens and Sparta killed the envoys. In 490 a fleet under Datis and Artaphernes crossed the Aegean, burned Naxos, took Carystus and sacked Eretria after a siege of seven days, then landed at Marathon in Attica, guided by the exiled Athenian tyrant Hippias. There the Athenians and Plataeans, led by Miltiades and the polemarch Callimachus, defeated the Persian army before the Spartans arrived. The fleet sailed round to Phaleron, found the Athenian army back at the city, and went home. Darius began to prepare a greater invasion, which his son Xerxes led ten years later."
+countries: [gr, tr, bg, mk]
+sides:
+  - id: per
+    name: Achaemenid Empire
+    polities: [achaemenid-empire]
+    ink: teal
+    moves: Persian moves
+    success: Persian success
+  - id: gr
+    name: Athens, Plataea and Eretria
+    polities: [athens, eretria]
+    ink: blue
+    moves: Greek moves
+    success: Greek success
+notes:
+  - "The main source is Herodotus (Histories 6.43–120), who wrote about two generations later; Ctesias, Cornelius Nepos, Plutarch and Pausanias add details of doubtful value. His figures for the Persian forces (600 triremes in 490) are large, and modern estimates of the army at Marathon range from about 20,000 to 60,000 men. The day of Marathon is uncertain: the traditional date of 12 September 490 BCE rests on a nineteenth-century reckoning of the Spartan festival of the Carneia, and some historians prefer August."
+  - The Ionian Revolt (499–493 BCE) and Xerxes' invasion of 480–479 BCE have entries of their own.
+sources:
+  - title: First Persian invasion of Greece (Wikipedia)
+    url: https://en.wikipedia.org/wiki/First_Persian_invasion_of_Greece
+  - title: Battle of Marathon (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Marathon
+  - title: Siege of Eretria (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Eretria
+  - title: Mardonius (nephew of Darius I) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mardonius_(nephew_of_Darius_I)
+  - title: Marathon (490 BCE) (Livius.org)
+    url: https://www.livius.org/articles/battle/marathon-490-bce/
+  - title: Datis (Livius.org)
+    url: https://www.livius.org/articles/person/datis/
+  - title: "Herodotus, Histories, book 6 (Perseus Digital Library)"
+    url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=6
+  - title: "Peter Green, The Greco-Persian Wars (1996)"
+  - title: "J. F. Lazenby, The Defence of Greece 490–479 B.C. (1993)"
+steps:
+  - title: Mardonius in Thrace
+    date: 492 BCE
+    when: "-492"
+    borders: "-492"
+    countries: [gr, tr, bg, mk]
+    body:
+      - After the Ionian Revolt Darius I sent his son-in-law Mardonius, a young noble, to restore Persian power on the northern coast of the Aegean, where the revolt had shaken it, and to punish Athens and Eretria. Mardonius replaced the tyrants of the Ionian cities with democracies, crossed the Hellespont with a large army, and marched west through Thrace while his fleet kept pace along the coast. The island of Thasos submitted without a fight, and Macedon, whose king Amyntas I had given earth and water some twenty years before, became a subject kingdom.
+      - As the fleet rounded the peninsula of Mount Athos a storm from the north drove it onto the rocks; Herodotus says that some 300 ships and more than 20,000 men were lost. On land the Thracian Brygoi attacked the Persian camp by night and wounded Mardonius. He subdued them, but with his fleet broken he led the army back to Asia.
+    facts:
+      - [Commander, "Mardonius, son-in-law of Darius I"]
+      - [Losses off Mount Athos, "about 300 ships and 20,000 men (Herodotus)"]
+      - [Submitted, "Thasos and Macedon"]
+    markers:
+      - kind: event
+        side: per
+        name: Hellespont
+        date: 492 BCE
+        text: Mardonius crossed from Asia into Europe with the army.
+        lonlat: [26.40, 40.20]
+        lp: b
+      - kind: taken
+        side: per
+        name: Thasos
+        date: 492 BCE
+        text: The island submitted to the Persian fleet without resistance.
+        lonlat: [24.71, 40.78]
+      - kind: event
+        side: none
+        name: Mount Athos
+        date: 492 BCE
+        text: A storm wrecked much of the Persian fleet off the peninsula.
+        lonlat: [24.33, 40.16]
+        lp: b
+      - kind: held
+        side: per
+        name: Macedon
+        date: 492 BCE
+        text: The kingdom of Alexander I, son of Amyntas I, became a Persian subject kingdom. Marker at Aegae, the royal seat.
+        lonlat: [22.32, 40.48]
+        lp: l
+    arrows:
+      - side: per
+        label: Mardonius
+        phase: 1
+        via: [[26.45, 40.25], [26.0, 40.85], [25.0, 40.95], [24.0, 40.85], [23.2, 40.7]]
+      - side: per
+        label: Fleet
+        phase: 1
+        via: [[26.2, 40.15], [25.4, 40.5], [24.8, 40.6], [24.45, 40.3]]
+  - title: Earth and water
+    date: 491 BCE
+    when: "-491"
+    borders: "-491"
+    countries: [gr]
+    body:
+      - In 491 Darius sent heralds round the Greek cities to ask for earth and water, the tokens of submission. Many of the islands and several mainland cities gave them, among them Aegina, Athens' rival at sea. In Athens the heralds were thrown into the pit where criminals were executed, and in Sparta into a well, to fetch the earth and water from there, as Herodotus tells it. At the same time Darius ordered his subject cities on the coast to build warships and horse transports.
+      - The Athenians complained to Sparta about Aegina, and the Spartan king Cleomenes I went to the island and, at the second attempt, took ten leading Aeginetans as hostages, who were handed to the Athenians. The quarrel between Cleomenes and his fellow king Demaratus over this affair ended with Demaratus deposed; he fled to Darius.
+    facts:
+      - [Gave earth and water, "Aegina, many islands and some mainland cities"]
+      - [Refused, "Athens and Sparta, which killed the heralds"]
+    markers:
+      - kind: event
+        side: per
+        name: Aegina
+        date: 491 BCE
+        text: The island gave earth and water to Darius' heralds; Cleomenes I took hostages from it for Athens.
+        lonlat: [23.43, 37.75]
+        lp: l
+      - kind: event
+        side: gr
+        name: Athens
+        date: 491 BCE
+        text: The Athenians put Darius' heralds to death.
+        lonlat: [23.73, 37.97]
+      - kind: event
+        side: gr
+        name: Sparta
+        date: 491 BCE
+        text: The Spartans threw Darius' heralds into a well.
+        lonlat: [22.43, 37.07]
+  - title: Naxos, Carystus and Eretria
+    date: summer 490 BCE
+    when: "-490-07"
+    borders: "-490-07"
+    countries: [gr, tr]
+    body:
+      - In 490 an army and a fleet gathered in the Aleian plain of Cilicia under Datis, a Mede, and Artaphernes, the nephew of Darius. Instead of following the coast, where Mardonius' fleet had been lost, they sailed from Samos straight across the Aegean. The Naxians fled to the hills, and the Persians burned their town and temples. At Delos, Apollo's sacred island, Datis spared the shrine and offered incense on the altar. The fleet picked up troops and hostages from the islands on its way and landed in southern Euboea, where Carystus, which at first refused to give hostages or join the expedition, surrendered after a siege.
+      - Eretria, which had sent ships to the Ionian Revolt, was the first target. The Athenians sent the 4,000 settlers they kept on the land of Chalcis to help, but the Eretrians could not agree whether to fight or to flee, and on the advice of an Eretrian the settlers crossed back to the mainland at Oropus. The Persians landed and besieged the city; after six days of fighting two leading citizens opened the gates. The temples were burned in revenge for Sardis, and the people taken captive; Darius later settled them at Ardericca, near Susa.
+    facts:
+      - [Commanders, "Datis and Artaphernes the younger"]
+      - [Persian fleet, "600 triremes (Herodotus)"]
+      - [Siege of Eretria, "seven days, city betrayed"]
+    markers:
+      - kind: taken
+        side: per
+        name: Naxos
+        date: 490 BCE
+        text: The Persians burned the town and its temples; the Naxians fled to the hills.
+        lonlat: [25.38, 37.10]
+      - kind: event
+        side: per
+        name: Delos
+        date: 490 BCE
+        text: Datis spared Apollo's sanctuary and offered 300 talents of incense on the altar.
+        lonlat: [25.27, 37.40]
+        lp: l
+      - kind: siege
+        side: per
+        name: Carystus
+        date: 490 BCE
+        text: The city refused to join the expedition and surrendered after a siege.
+        lonlat: [24.42, 38.01]
+      - kind: siege
+        side: per
+        name: Eretria
+        date: 490 BCE
+        text: Taken on the seventh day of the siege when two citizens betrayed it; the temples were burned and the people deported to Persia.
+        lonlat: [23.79, 38.39]
+        lp: t
+    arrows:
+      - side: per
+        label: Datis and Artaphernes
+        phase: 1
+        via: [[26.98, 37.69], [26.2, 37.4], [25.6, 37.2], [25.38, 37.12]]
+      - side: per
+        phase: 2
+        via: [[25.38, 37.12], [25.25, 37.38], [24.7, 37.8], [24.42, 38.0]]
+      - side: per
+        phase: 3
+        via: [[24.42, 38.0], [24.1, 38.15], [23.8, 38.37]]
+  - title: Marathon
+    date: August or September 490 BCE
+    when: "-490-09"
+    borders: "-490-09"
+    countries: [gr]
+    view:
+      center: [23.85, 38.05]
+      size: [70, 60]
+    body:
+      - "On the advice of Hippias, the former tyrant of Athens, who hoped to be restored, the Persians landed in the bay of Marathon, north-east of Athens, where the plain suited their cavalry. The Athenians marched out with their full levy of about 9,000 to 10,000 hoplites and camped at the edge of the plain, blocking the roads to the city; about 1,000 men came from Plataea, their ally in Boeotia. The runner Pheidippides was sent to Sparta, but the Spartans were celebrating a festival and would not march before the full moon."
+      - "For several days the armies faced each other. The ten Athenian generals were divided, and the polemarch Callimachus gave the deciding vote for battle, as Miltiades urged. The Athenians thinned their centre to match the length of the Persian line and kept their wings strong; then they advanced, the last stretch at a run. The Persians broke the Greek centre, but the wings routed the troops facing them and turned inwards, and the Persians fled to their ships. Herodotus counts 6,400 Persian dead and 192 Athenian, among them Callimachus; the Athenians took seven ships. The Athenian dead were buried in the mound that still stands on the plain."
+    facts:
+      - [Battle of Marathon, "490 BCE, Athenian and Plataean victory"]
+      - [Greek army, "about 9,000–10,000 Athenians and 1,000 Plataeans"]
+      - [Dead, "6,400 Persians, 192 Athenians (Herodotus)"]
+      - [Commanders, "Callimachus and Miltiades; Datis and Artaphernes"]
+    markers:
+      - kind: battle
+        side: gr
+        name: Battle of Marathon
+        date: 490 BCE
+        text: The Athenians and Plataeans routed the Persian army, which fled to its ships.
+        lonlat: [23.98, 38.13]
+      - kind: event
+        side: gr
+        name: Athens
+        date: 490 BCE
+        text: The army marched out to Marathon, about 40 km away, and hurried back after the battle.
+        lonlat: [23.73, 37.97]
+        lp: l
+    arrows:
+      - side: gr
+        label: Athenians
+        phase: 1
+        via: [[23.73, 37.98], [23.85, 38.08], [23.95, 38.12]]
+      - side: per
+        label: Persian landing
+        phase: 1
+        via: [[24.12, 38.08], [24.06, 38.12], [24.0, 38.14]]
+  - title: The race to Athens
+    date: 490 BCE
+    when: "-490-09"
+    borders: "-490-09"
+    countries: [gr]
+    body:
+      - After the battle the Persian fleet, with the prisoners from Eretria it had left on an island off Euboea, sailed round Cape Sunium for Phaleron, the bay of Athens, perhaps hoping that the city was undefended or that friends of Hippias would open it; Herodotus reports that a shield was flashed on a mountain as a signal, and that the Alcmaeonid family was blamed. The Athenian army marched back the same day and was camped at the city when the fleet arrived. Datis lay off Phaleron for a while and then sailed for Asia.
+      - Two thousand Spartans arrived after the full moon, too late for the battle; they went to see the Persian dead at Marathon, praised the Athenians and went home. Marathon made Athens' name and Miltiades' fame, though he died the next year after a failed attack on Paros. Darius ordered a new and larger invasion, which revolts in Egypt and Babylonia and his own death in 486 delayed.
+    facts:
+      - [Outcome, "Persian withdrawal; Eretria destroyed, Athens unharmed"]
+      - [Spartans, "2,000, arrived after the battle"]
+    markers:
+      - kind: event
+        side: per
+        name: Phaleron
+        date: 490 BCE
+        text: The Persian fleet lay off the bay of Athens and then sailed home.
+        lonlat: [23.68, 37.92]
+        lp: l
+      - kind: held
+        side: gr
+        name: Athens
+        date: 490 BCE
+        text: The Athenian army was back before the Persian fleet arrived.
+        lonlat: [23.73, 37.97]
+      - kind: event
+        side: none
+        name: Cape Sunium
+        date: 490 BCE
+        text: The Persian fleet sailed round the cape towards Athens.
+        lonlat: [24.02, 37.65]
+        lp: r
+    arrows:
+      - side: per
+        label: Persian fleet
+        phase: 1
+        via: [[24.05, 38.1], [24.15, 37.85], [24.05, 37.63], [23.85, 37.75], [23.7, 37.9]]
+      - side: gr
+        label: Athenians
+        phase: 1
+        via: [[23.96, 38.12], [23.85, 38.06], [23.75, 37.99]]
+      - side: per
+        label: To Asia
+        phase: 2
+        via: [[23.7, 37.88], [24.4, 37.6], [25.5, 37.4], [26.6, 37.5]]

@@ -1,0 +1,98 @@
+id: ostrogothic-conquest-of-italy
+name: Ostrogothic conquest of Italy
+start: "489"
+end: "493-03-15"
+tier: B
+summary: The war in which Theodoric the Great and the Ostrogoths took Italy from Odoacer, who had deposed the last western emperor in 476. Encouraged by the emperor Zeno, who wanted the Goths out of the Balkans, Theodoric led his people from Moesia into Italy in 488–489, beat Odoacer on the Isonzo and at Verona in 489 and, with Visigothic help, on the Adda in 490. Odoacer shut himself up in Ravenna, which held out for two and a half years. In February 493 the two kings agreed to share Italy; a few days after entering the city Theodoric killed Odoacer with his own hand at a banquet and became sole ruler of Italy.
+countries: [it, si, rs]
+sides:
+  - id: ost
+    name: Ostrogoths
+    polities: [ostrogoths]
+    ink: blue
+    moves: Gothic moves
+    success: Gothic success
+  - id: odo
+    name: Odoacer
+    polities: [kingdom-of-odoacer]
+    ink: red
+    moves: Odoacer’s moves
+    success: Odoacer’s success
+notes:
+  - The main sources are the Anonymus Valesianus, the chronicles of Cassiodorus and Marius of Avenches, and later John of Antioch; they agree on the main battles but differ on details such as Odoacer’s brief recovery in 490, when he besieged the Goths in Pavia.
+sources:
+  - title: Theodoric the Great (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Theodoric_the_Great
+  - title: Odoacer (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Odoacer
+  - title: Ostrogoth (Britannica)
+    url: https://www.britannica.com/topic/Ostrogoth
+  - title: "Peter Heather, The Goths (Blackwell, 1996)"
+steps:
+  - title: Isonzo, Verona and the Adda
+    date: 489–490
+    when: "489"
+    borders: "489-08"
+    countries: [it, si, rs]
+    body:
+      - "In the autumn of 488 Theodoric set out from Novae on the lower Danube with the Ostrogoths, their families and wagons, perhaps 100,000 people in all. On the way they fought their way past the Gepids near Sirmium. They crossed the Julian Alps in the summer of 489 and on 28 August defeated Odoacer on the Isonzo, near Aquileia, and again at Verona on 30 September."
+      - "Odoacer fell back to Ravenna. His general Tufa went over to Theodoric and then back to Odoacer, and in 490 Odoacer took Milan and besieged the Goths in Pavia. A Visigothic army sent from Gaul relieved them, and on 11 August 490 Odoacer was defeated on the Adda and retreated into Ravenna."
+    facts:
+      - [Battle of the Isonzo, "28 August 489, Gothic victory"]
+      - [Battle of Verona, "30 September 489, Gothic victory"]
+      - [Battle of the Adda, "11 August 490, Gothic victory"]
+    markers:
+      - kind: battle
+        side: ost
+        name: Battle of the Isonzo
+        date: 28 August 489
+        text: Theodoric defeated Odoacer near the crossing of the Isonzo, east of Aquileia.
+        lonlat: [13.5, 45.85]
+      - kind: battle
+        side: ost
+        name: Battle of Verona
+        date: 30 September 489
+        text: A second victory that opened the Po valley to the Goths.
+        lonlat: [10.99, 45.44]
+        lp: l
+      - kind: battle
+        side: ost
+        name: Battle of the Adda
+        date: 11 August 490
+        text: With Visigothic help the Goths defeated Odoacer, who withdrew to Ravenna.
+        lonlat: [9.5, 45.35]
+        lp: l
+    arrows:
+      - side: ost
+        label: Theodoric
+        phase: 1
+        via: [[25.4, 43.6], [21.5, 44.6], [19.6, 45.0], [16.5, 45.6], [14.5, 46.0], [13.5, 45.85]]
+      - side: ost
+        phase: 2
+        via: [[13.4, 45.8], [12.2, 45.6], [11.0, 45.45]]
+  - title: The siege of Ravenna
+    date: 490–493
+    when: "490-08"
+    borders: "493-02"
+    countries: [it]
+    body:
+      - "Ravenna, protected by marshes and supplied from the sea, held out from the autumn of 490. Theodoric held the rest of Italy and in 492 gathered ships to blockade the port; famine set in. Through the mediation of the bishop of Ravenna the two kings agreed, on 25 February 493, to rule Italy together."
+      - "Theodoric entered the city on 5 March. On 15 March, at a banquet in the palace of the Laurel, he killed Odoacer with his own sword, and Odoacer’s men and family were killed or imprisoned. Theodoric ruled Italy as king until his death in 526, formally under the emperor in Constantinople."
+    facts:
+      - [Siege of Ravenna, "490–493"]
+      - [Agreement to share Italy, "25 February 493"]
+      - [Death of Odoacer, "15 March 493"]
+    markers:
+      - kind: siege
+        side: ost
+        name: Siege of Ravenna
+        date: 490–493
+        text: Odoacer held out for two and a half years, until famine forced him to negotiate.
+        lonlat: [12.2, 44.42]
+      - kind: event
+        side: ost
+        name: Death of Odoacer
+        date: 15 March 493
+        text: Theodoric killed Odoacer at a banquet ten days after entering Ravenna.
+        lonlat: [12.2, 44.42]
+        lp: l

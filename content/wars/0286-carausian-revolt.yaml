@@ -1,0 +1,94 @@
+id: carausian-revolt
+name: Carausian revolt
+start: "286"
+end: "296"
+tier: B
+summary: The breakaway of Britain and part of northern Gaul from the Roman Empire under Carausius and Allectus. Marcus Aurelius Mausaeus Carausius, a Menapian from the Low Countries, was given command of a fleet in the Channel against Frankish and Saxon raiders; accused of letting the raiders through and keeping their booty, he was condemned to death by the emperor Maximian, and in 286 or 287 he declared himself emperor in Britain and the coast of northern Gaul. A fleet Maximian sent against him failed in 289, and Carausius struck coins presenting himself as a colleague of Diocletian and Maximian. In 293 the new Caesar Constantius Chlorus took Gesoriacum (Boulogne) and the Gallic coast, and Carausius was murdered by his finance minister Allectus, who succeeded him. In 296 Constantius invaded Britain; his prefect Asclepiodotus landed in the fog, defeated and killed Allectus, and Constantius entered London, where a gold medallion shows him greeted as the restorer of the eternal light.
+countries: [gb, fr, be, nl]
+sides:
+  - id: rom
+    name: Roman Empire (the Tetrarchs)
+    polities: [roman-empire]
+    ink: red
+    moves: Moves of the Tetrarchs
+    success: Success of the Tetrarchs
+  - id: brt
+    name: Britannic Empire of Carausius and Allectus
+    polities: [britannic-empire]
+    ink: purple
+    moves: Moves of Carausius and Allectus
+    success: Success of Carausius and Allectus
+notes:
+  - “Britannic Empire” is a modern name; Carausius and Allectus called themselves Roman emperors. The story is known from short passages in Aurelius Victor and Eutropius, from panegyrics delivered to Maximian and Constantius, and from the coins of the two rulers.
+sources:
+  - title: Carausian revolt (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Carausian_revolt
+  - title: Carausius (Britannica)
+    url: https://www.britannica.com/biography/Marcus-Aurelius-Mausaeus-Carausius
+  - title: "P. J. Casey, Carausius and Allectus: The British Usurpers (Batsford, 1994)"
+steps:
+  - title: Carausius
+    date: 286–293
+    when: "286"
+    borders: "290"
+    countries: [gb, fr]
+    body:
+      - "Carausius had been a pilot and a soldier before Maximian put him in charge of the fleet at Gesoriacum to clear the Channel of raiders. When he was accused of waiting until the raiders had plundered before attacking them, and of enriching himself, he took the fleet and the British legions with him and proclaimed himself emperor. He held Britain and the Channel coast of Gaul around Gesoriacum and Rotomagus, and recruited Frankish warriors."
+      - "Maximian built a new fleet, but in 289 it was lost, by storm or in battle, and he had to accept Carausius for the time being. Carausius minted good coins, some of them showing himself with Diocletian and Maximian under the legend “Carausius and his brothers”. In 293 Constantius, newly made Caesar, besieged Gesoriacum, closed the harbour with a mole and took it, and then cleared the Franks from the Rhine mouths. Soon after, Carausius was killed by Allectus."
+    facts:
+      - [Proclamation of Carausius, "286 or 287"]
+      - [Siege of Gesoriacum, "293, taken by Constantius"]
+      - [Death of Carausius, "293, murdered by Allectus"]
+    markers:
+      - kind: event
+        side: brt
+        name: Londinium
+        date: 286–296
+        text: Carausius and Allectus ruled from Britain and minted coins at London.
+        lonlat: [-0.09, 51.51]
+      - kind: siege
+        side: rom
+        name: Gesoriacum
+        date: 293
+        text: Constantius blocked the harbour with a mole and took the town.
+        lonlat: [1.61, 50.73]
+    areas:
+      - style: outline
+        side: brt
+        label: Held by Carausius, c. 290 (approximate)
+        polygons:
+          - [[1.4, 51.2], [1.8, 52.8], [0.3, 53.4], [-0.1, 54.5], [-1.4, 55.0], [-3.2, 55.0], [-3.6, 54.6], [-3.1, 53.9], [-3.1, 53.3], [-4.6, 53.3], [-4.4, 52.3], [-5.2, 51.8], [-4.2, 51.6], [-5.7, 50.1], [-3.5, 50.3], [-1.0, 50.7]]
+          - [[1.5, 51.0], [2.5, 51.1], [2.6, 50.4], [1.6, 49.6], [0.8, 49.2], [0.1, 49.4], [0.2, 49.7], [1.4, 50.2]]
+  - title: Allectus and the reconquest
+    date: 293–296
+    when: "293"
+    borders: "295"
+    countries: [gb]
+    body:
+      - "Allectus held Britain for three more years while Constantius built a fleet. In 296 two fleets sailed: one under the praetorian prefect Asclepiodotus from the mouth of the Seine, which slipped past Allectus’s ships in a fog off the Isle of Wight and landed on the south coast, where Asclepiodotus burned his boats; the other under Constantius himself from Gesoriacum."
+      - "Allectus marched against Asclepiodotus and was defeated and killed, perhaps near Calleva (Silchester). His Frankish mercenaries, fleeing towards London to plunder it, were caught and killed there by part of Constantius’s fleet that had come up the Thames. A gold medallion found at Arras shows Constantius on horseback being welcomed at the gates of London, with the words “restorer of the eternal light”. Britain was later divided into four provinces."
+    facts:
+      - [Landing of Asclepiodotus, "296"]
+      - [Death of Allectus, "296"]
+      - [Outcome, "Britain returned to the empire"]
+    markers:
+      - kind: battle
+        side: rom
+        name: Defeat of Allectus
+        date: 296
+        text: Asclepiodotus defeated and killed Allectus; the site is not known, perhaps near Calleva.
+        lonlat: [-1.08, 51.36]
+        lp: l
+      - kind: taken
+        side: rom
+        name: Londinium
+        date: 296
+        text: Constantius’s men saved the city from Allectus’s fleeing mercenaries.
+        lonlat: [-0.09, 51.51]
+    arrows:
+      - side: rom
+        label: Asclepiodotus
+        via: [[0.1, 49.45], [-0.8, 50.1], [-1.3, 50.7], [-1.1, 51.3]]
+      - side: rom
+        label: Constantius
+        via: [[1.6, 50.73], [1.7, 51.2], [1.0, 51.47], [0.0, 51.5]]

@@ -1,0 +1,94 @@
+id: julians-campaigns-in-gaul
+name: Julian’s campaigns in Gaul
+start: "356"
+end: "360"
+tier: B
+summary: The campaigns of the Caesar Julian, cousin of Constantius II, against the Alamanni and Franks who had overrun the Rhine frontier. After the civil war of Magnentius, Germanic peoples had crossed the Rhine, taken Colonia Agrippinensis and settled on the left bank. Julian, a 23-year-old student of philosophy with no military experience, was sent to Gaul as Caesar in 355. In 356 he retook Cologne, and in 357, at Argentoratum (Strasbourg), he defeated a much larger army of Alamanni under King Chnodomar, who was captured. In the following years Julian crossed the Rhine to force the Alamannic kings to make peace and return their Roman captives, settled the Salian Franks in Toxandria as allies, rebuilt forts and restored the grain trade from Britain. In 360 his soldiers at Lutetia (Paris) proclaimed him Augustus.
+countries: [fr, de, nl, be]
+sides:
+  - id: rom
+    name: Roman Empire
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: ger
+    name: Alamanni and Franks
+    polities: [germanic-peoples]
+    ink: olive
+    moves: Moves of the Alamanni and Franks
+    success: Success of the Alamanni and Franks
+notes:
+  - The historian Ammianus Marcellinus, who served in Gaul and admired Julian, is the main source; his figures for Strasbourg (13,000 Romans against 35,000 Alamanni, 243 Romans and 6,000 Alamanni killed) may be exaggerated.
+sources:
+  - title: Battle of Strasbourg (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Strasbourg
+  - title: Julian (emperor) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Julian_(emperor)
+  - title: Julian (Britannica)
+    url: https://www.britannica.com/biography/Julian-Roman-emperor
+  - title: "John F. Drinkwater, The Alamanni and Rome 213–496 (Oxford University Press, 2007)"
+  - title: Ammianus Marcellinus, Res Gestae, books 16–20
+steps:
+  - title: Argentoratum
+    date: 356–357
+    when: "356"
+    borders: "357-08"
+    countries: [fr, de]
+    body:
+      - "In 356 Julian marched from Vienne through Autun to Reims, drove the Alamanni from the Rhine towns and reoccupied Colonia Agrippinensis, which the Franks had taken. During the winter he was besieged in Senonae (Sens) for a month. In 357 Constantius sent his general Barbatio with 25,000 men to trap the Alamanni between the two armies, but Barbatio was beaten and withdrew."
+      - "Seven Alamannic kings under Chnodomar and his nephew Serapio then gathered across the Rhine and demanded the land west of the river. In August 357 Julian attacked them near Argentoratum. The Roman cavalry was driven back, but the infantry held, and the Alamanni were routed; many drowned trying to cross the Rhine. Chnodomar was captured and sent to Constantius, and died in captivity in Rome."
+    facts:
+      - [Battle of Argentoratum, "August 357, Roman victory"]
+      - [Captured, "Chnodomar, king of the Alamanni"]
+    markers:
+      - kind: siege
+        side: rom
+        name: Senonae
+        date: winter 356–357
+        text: Julian held out against an Alamannic siege for a month.
+        lonlat: [3.28, 48.2]
+      - kind: taken
+        side: rom
+        name: Colonia Agrippinensis
+        date: 356
+        text: Julian retook the city the Franks had sacked.
+        lonlat: [6.96, 50.94]
+      - kind: battle
+        side: rom
+        name: Battle of Argentoratum
+        date: August 357
+        text: Julian defeated the Alamanni and captured their king Chnodomar.
+        lonlat: [7.75, 48.58]
+    arrows:
+      - side: rom
+        label: Julian
+        via: [[4.03, 49.26], [5.5, 49.0], [6.8, 48.7], [7.6, 48.6]]
+  - title: Across the Rhine
+    date: 358–360
+    when: "358"
+    borders: "360"
+    countries: [de, nl, be]
+    body:
+      - "In 358 Julian received the surrender of the Salian Franks, who had settled in Toxandria (in the modern Netherlands and Belgium), and let them stay as allies; he drove the Chamavi back across the Rhine. In 358 and 359 he crossed the river and laid waste the lands of the Alamannic kings who had fought at Strasbourg until they made peace, gave hostages and returned thousands of Roman captives. He rebuilt seven forts on the Rhine and had a fleet of 600 ships built to bring grain from Britain."
+      - "His success made Constantius suspicious. In 360 Constantius, preparing for war with Persia, ordered the best of Julian’s troops to the East. The soldiers, many of whom had joined on condition that they would not serve beyond the Alps, refused, and at Lutetia proclaimed Julian Augustus. Civil war was avoided only by Constantius’s death in 361."
+    facts:
+      - [Salian Franks settled in Toxandria, "358"]
+      - [Julian proclaimed Augustus, "360, at Lutetia"]
+    markers:
+      - kind: event
+        side: rom
+        name: Toxandria
+        date: 358
+        text: Julian allowed the Salian Franks to stay as allies of Rome.
+        lonlat: [5.2, 51.3]
+      - kind: event
+        side: rom
+        name: Lutetia
+        date: 360
+        text: Julian’s soldiers proclaimed him Augustus.
+        lonlat: [2.35, 48.86]
+    arrows:
+      - side: rom
+        label: Julian
+        via: [[8.27, 50.0], [8.9, 49.6], [9.4, 49.0]]

@@ -1,0 +1,103 @@
+id: gallic-invasion-of-greece
+name: Gallic invasion of Macedon and Greece
+start: "-279"
+end: "-277"
+tier: B
+summary: "The invasion of Macedon, Thrace and Greece by Celtic war bands from the middle Danube. In 279 BCE a Gaulish army under Bolgius defeated and killed the Macedonian king Ptolemy Keraunos, and Macedon fell into anarchy. A larger force under Brennus then marched into Greece. The Greeks held Thermopylae against him for a time, but the Gauls went round by the mountain path, sacked the Aetolian town of Callion and attacked the sanctuary of Delphi in the winter. They were driven off in snow and storms, which the Greeks saw as the work of the gods; Brennus, wounded, killed himself, and the retreating army was destroyed. Other bands crossed into Asia Minor in 278 BCE and became the Galatians, and one set up a kingdom at Tylis in Thrace. In 277 BCE Antigonus Gonatas beat a Gaulish army near Lysimachia and won the throne of Macedon."
+countries: [gr, mk, bg, tr]
+sides:
+  - id: gau
+    name: Gauls
+    polities: [gallic-invaders-of-greece]
+    ink: brown
+    moves: Gaulish moves
+    success: Gaulish success
+  - id: gre
+    name: Macedon, the Aetolians and the Greeks
+    polities: [macedon, aetolian-league, athens, greek-city-states]
+    ink: blue
+    moves: Greek and Macedonian moves
+    success: Greek and Macedonian success
+notes:
+  - The main source is Pausanias (10.19–23), writing four centuries later, with Justin’s summary of Pompeius Trogus; their figures (150,000 foot and 20,000 horse for Brennus) are far too high. The defence of Delphi was celebrated by the Aetolians with a new festival, the Soteria.
+sources:
+  - title: Celtic settlement of Southeast Europe (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Celtic_settlement_of_Southeast_Europe
+  - title: Battle of Lysimachia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Lysimachia
+  - title: Brennus (3rd century BC) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Brennus_(3rd_century_BC)
+  - title: "Pausanias, Description of Greece, book 10, 19–23 (Perseus Digital Library)"
+    url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0160:book=10:chapter=19
+  - title: "Peter Green, Alexander to Actium (University of California Press, 1990)"
+steps:
+  - title: Thermopylae and Delphi
+    date: 279 BCE
+    when: "-279"
+    borders: "-279"
+    countries: [gr, mk]
+    body:
+      - "Celtic peoples had settled along the middle Danube in the 4th century BCE. In 280 BCE, with Macedon weakened by the wars of the successors, they moved south in three armies. Early in 279 BCE the army of Bolgius defeated Ptolemy Keraunos, who had refused help offered by the Dardanians; the king was captured and beheaded. The Macedonian Sosthenes held off the plundering bands for a while."
+      - "Brennus then invaded Greece with a large army. Aetolians, Boeotians, Phocians, Athenians and others gathered at Thermopylae, with an Athenian fleet offshore. Brennus sent part of his force to sack Callion in Aetolia, which drew the Aetolians home, and led the rest round the pass by the mountain path, as the Persians had done in 480 BCE. He reached Delphi in winter, but the defenders, helped by an earthquake, thunderstorms and snow, threw back the attack. Brennus was wounded and took his own life; many of his men died on the retreat north."
+    facts:
+      - [Death of Ptolemy Keraunos, "early 279 BCE"]
+      - [Attack on Delphi, "winter 279–278 BCE, repulsed"]
+    markers:
+      - kind: battle
+        side: gre
+        name: Thermopylae
+        date: 279 BCE
+        text: The Greek coalition held the pass until the Gauls found the mountain path round it.
+        lonlat: [22.54, 38.8]
+        lp: t
+      - kind: taken
+        side: gau
+        name: Callion
+        date: 279 BCE
+        text: The Gauls sacked the Aetolian town with great cruelty to draw the Aetolians away from Thermopylae.
+        lonlat: [22.13, 38.63]
+        lp: l
+      - kind: battle
+        side: gre
+        name: Delphi
+        date: winter 279–278 BCE
+        text: The Phocians and Aetolians beat off the attack on the sanctuary.
+        lonlat: [22.5, 38.48]
+        lp: b
+    arrows:
+      - side: gau
+        label: Brennus
+        phase: 1
+        via: [[21.5, 42.0], [21.9, 41.2], [22.2, 40.3], [22.35, 39.5], [22.5, 38.95]]
+      - side: gau
+        phase: 2
+        via: [[22.45, 38.78], [22.38, 38.62], [22.48, 38.51]]
+  - title: Lysimachia and the Galatians
+    date: 278–277 BCE
+    when: "-278"
+    borders: "-277"
+    countries: [tr, bg]
+    body:
+      - "Two Gaulish bands under Leonnorius and Lutarius, who had split off in Thrace, crossed into Asia Minor in 278 BCE, hired by Nicomedes I of Bithynia. They raided widely and later settled in the interior of Anatolia, which became known as Galatia. Another group under Comontorius founded a kingdom at Tylis in eastern Thrace, which lasted about sixty years and took tribute from Byzantion."
+      - "In 277 BCE Antigonus Gonatas, son of Demetrius Poliorcetes, landed near Lysimachia on the Thracian Chersonese and ambushed a Gaulish army plundering the coast, killing thousands. The victory gave him the prestige to take the throne of Macedon, which his descendants held until 168 BCE; he hired Gauls as mercenaries afterwards."
+    facts:
+      - [Gauls cross into Asia, "278 BCE"]
+      - [Battle of Lysimachia, "277 BCE, Macedonian victory"]
+    markers:
+      - kind: event
+        side: gau
+        name: Crossing to Asia
+        date: 278 BCE
+        text: Nicomedes of Bithynia brought Gaulish bands across the straits as mercenaries.
+        lonlat: [28.98, 41.01]
+      - kind: battle
+        side: gre
+        name: Battle of Lysimachia
+        date: 277 BCE
+        text: Antigonus Gonatas destroyed a Gaulish army and won the throne of Macedon.
+        lonlat: [26.75, 40.55]
+        lp: l
+    arrows:
+      - side: gau
+        label: Leonnorius and Lutarius
+        via: [[27.5, 41.4], [28.5, 41.1], [29.2, 40.8], [30.0, 40.6]]

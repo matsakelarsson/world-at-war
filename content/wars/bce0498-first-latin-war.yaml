@@ -1,0 +1,97 @@
+id: first-latin-war
+name: Latin War (498–493 BCE)
+start: "c. -498"
+end: "-493"
+tier: B
+summary: "The war of the early Roman Republic against the Latin League, the alliance of about thirty towns of Latium led by Octavius Mamilius of Tusculum, son-in-law of Tarquinius Superbus, the last king of Rome, whom the Romans had driven out about 509 BCE. Its one recorded battle, at Lake Regillus near Tusculum, which Livy dates to 499 or 496 BCE, was remembered as a hard-won Roman victory under the dictator Aulus Postumius, in which Mamilius was killed; later legend said that Castor and Pollux fought for Rome. Tarquinius gave up hope of return and died at Cumae. In 493 the consul Spurius Cassius made a treaty with the Latins, the Foedus Cassianum, which set up a lasting alliance of equals: peace between Rome and the Latins, help against attack, shared booty and the rights of trade and marriage. It made Rome the leading power of Latium."
+countries: [it]
+sides:
+  - id: rom
+    name: Rome
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: lat
+    name: The Latin League, with Tarquinius Superbus
+    polities: [latin-league]
+    ink: green
+    moves: Latin moves
+    success: Latin success
+notes:
+  - "The sources, Livy (book 2) and Dionysius of Halicarnassus (books 5–6), wrote nearly five hundred years later, and their accounts of the war, the battle and its heroes are mostly legend. Livy gives two dates for Lake Regillus, 499 and 496 BCE; 496 is the more usual. The treaty itself is better attested: its bronze text stood in the Roman Forum, and Cicero saw it in the first century BCE."
+sources:
+  - title: Latin War (498–493 BC) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Latin_War_(498%E2%80%93493_BC)
+  - title: Battle of Lake Regillus (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Lake_Regillus
+  - title: Foedus Cassianum (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Foedus_Cassianum
+  - title: "Livy, History of Rome, book 2 (Perseus Digital Library)"
+    url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0026:book=2
+  - title: "T. J. Cornell, The Beginnings of Rome: Italy and Rome from the Bronze Age to the Punic Wars (1995), chapter 11"
+  - title: "Gary Forsythe, A Critical History of Early Rome (2005)"
+steps:
+  - title: Lake Regillus
+    date: c. 496 BCE
+    when: "-496"
+    borders: "-496"
+    view:
+      center: [12.6, 41.82]
+      size: [60, 50]
+    body:
+      - After the fall of the monarchy the Latin towns, which had followed the Roman kings, met at the grove of Ferentina and joined against Rome, with the exiled Tarquinius Superbus and his son-in-law Octavius Mamilius of Tusculum at their head. The Romans named a dictator, Aulus Postumius, who led the army out to Lake Regillus, a small lake below Tusculum that has since dried up.
+      - The battle was remembered as long and bloody, with the leaders fighting in the front rank. Mamilius was killed, and the Latin camp was taken. Later stories said that two young horsemen fought for Rome and afterwards watered their horses at the spring of Juturna in the Forum, and that Postumius vowed the temple of Castor that stands there. Tarquinius took refuge with the tyrant Aristodemus at Cumae, where he died in 495.
+    facts:
+      - [Battle of Lake Regillus, "c. 496 BCE, Roman victory"]
+      - [Commanders, "Aulus Postumius; Octavius Mamilius (killed)"]
+    markers:
+      - kind: battle
+        side: rom
+        name: Battle of Lake Regillus
+        date: c. 496 BCE
+        text: The Roman army defeated the Latins and Mamilius was killed. The lake has dried up; location approximate.
+        lonlat: [12.72, 41.84]
+      - kind: event
+        side: lat
+        name: Tusculum
+        date: c. 496 BCE
+        text: The city of Octavius Mamilius, leader of the Latins.
+        lonlat: [12.71, 41.80]
+        lp: b
+      - kind: capital
+        side: rom
+        name: Rome
+        date: c. 496 BCE
+        text: The Romans vowed a temple to Castor in the Forum after the victory.
+        lonlat: [12.48, 41.89]
+        lp: l
+    arrows:
+      - side: rom
+        label: Postumius
+        via: [[12.5, 41.88], [12.6, 41.86], [12.7, 41.84]]
+  - title: The treaty of Spurius Cassius
+    date: 493 BCE
+    when: "-493"
+    borders: "-493"
+    body:
+      - In 493 the consul Spurius Cassius made a treaty with the Latin towns. As Dionysius gives it, there was to be peace between Rome and the Latins as long as heaven and earth stood; neither was to help the other's enemies, both were to help each other when attacked with all their forces, and the booty of joint wars was to be shared equally. Romans and Latins could trade and marry with each other and settle in each other's towns.
+      - The alliance held for a century and a half and brought Rome and the Latins through their wars with the Aequi and Volsci, the mountain peoples who pressed on Latium in the fifth century. The Hernici joined it in 486. It ended only with the Latin War of 340–338 BCE.
+    facts:
+      - [Foedus Cassianum, "493 BCE"]
+      - [Terms, "perpetual peace, mutual help, equal shares of booty, rights of trade and marriage"]
+    markers:
+      - kind: treaty
+        side: none
+        name: Rome
+        date: 493 BCE
+        text: The bronze text of the treaty stood in the Forum.
+        lonlat: [12.48, 41.89]
+        lp: l
+      - kind: treaty
+        side: none
+        name: Grove of Ferentina
+        date: 493 BCE
+        text: The meeting place of the Latin League, near Aricia. Location approximate.
+        lonlat: [12.66, 41.72]
+        lp: r

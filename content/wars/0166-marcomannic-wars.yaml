@@ -1,0 +1,136 @@
+id: marcomannic-wars
+name: Marcomannic Wars
+start: "166"
+end: "180"
+tier: B
+summary: The wars of the emperor Marcus Aurelius against the Germanic and Sarmatian peoples beyond the middle Danube, above all the Marcomanni and Quadi in Bohemia, Moravia and western Slovakia and the Sarmatian Iazyges in the Hungarian plain. While the legions were weakened by the Parthian war and the plague it brought back, the Langobardi and Obii raided Pannonia in 166 or 167, and in about 170 the Marcomanni and Quadi broke through the frontier, crossed the Alps, besieged Aquileia and burned Opitergium, the first invasion of Italy for nearly three hundred years. Marcus spent most of his remaining years on the Danube. He drove the invaders back and from 172 carried the war across the river, defeating the Quadi, the Marcomanni and the Iazyges, and made peace in 175 when Avidius Cassius rebelled in the East. In 177 war broke out again, and Roman garrisons were posted deep in the lands of the Marcomanni and Quadi; Marcus may have planned new provinces there. He died in 180, and his son Commodus made peace, withdrawing the garrisons in return for tribute, recruits and a strip of land kept empty along the Danube.
+countries: [at, hu, sk, cz, it, si, rs]
+sides:
+  - id: rom
+    name: Roman Empire
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: mar
+    name: Marcomanni, Quadi, Iazyges and their allies
+    polities: [marcomannic-coalition]
+    ink: olive
+    moves: Moves of the Marcomanni and their allies
+    success: Success of the Marcomanni and their allies
+notes:
+  - The order of events is uncertain, because the main source, Cassius Dio, survives only in a later abridgement, and the Historia Augusta is unreliable; the dates of the invasion of Italy (167, 169 or 170) and of the “rain miracle” (172 or 174) are disputed. The reliefs of the Column of Marcus Aurelius in Rome show the wars.
+sources:
+  - title: Marcomannic Wars (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Marcomannic_Wars
+  - title: Marcus Aurelius (Britannica)
+    url: https://www.britannica.com/biography/Marcus-Aurelius-Roman-emperor
+  - title: "Anthony Birley, Marcus Aurelius: A Biography (revised ed., Routledge, 2000)"
+  - title: "Frank McLynn, Marcus Aurelius: Warrior, Philosopher, Emperor (Bodley Head, 2009)"
+steps:
+  - title: The invasion of Italy
+    date: 166–171
+    when: "166"
+    borders: "170"
+    countries: [at, hu, it, si]
+    body:
+      - "In 166 or 167 a band of 6,000 Langobardi and Obii crossed the Danube into Pannonia and was driven back, and the Marcomannic king Ballomar came with envoys of eleven peoples to negotiate. Marcus and his co-emperor Lucius Verus went to Aquileia in 168, but Lucius died in 169. With the legions thinned by the plague, Marcus raised new legions and even enrolled slaves and gladiators."
+      - "In about 170 a Roman army was heavily defeated, and the Marcomanni and Quadi swept through Pannonia and Noricum, over the Julian Alps into Italy. They burned Opitergium and besieged Aquileia, the gateway to Italy. In the same years the Costoboci from beyond the Carpathians raided through the Balkans as far as Eleusis near Athens. The invaders in Italy were driven back with heavy losses by the generals Claudius Pompeianus and the future emperor Pertinax."
+    facts:
+      - [Siege of Aquileia, "c. 170"]
+      - [Sack of Opitergium, "c. 170"]
+      - [Raid of the Costoboci, "c. 170, as far as Eleusis"]
+    markers:
+      - kind: siege
+        side: rom
+        name: Aquileia
+        date: c. 170
+        text: The Marcomanni and Quadi besieged the city that guarded the way into Italy.
+        lonlat: [13.37, 45.77]
+      - kind: taken
+        side: mar
+        name: Opitergium
+        date: c. 170
+        text: The town in Venetia was burned by the invaders.
+        lonlat: [12.49, 45.78]
+        lp: l
+      - kind: event
+        side: rom
+        name: Carnuntum
+        date: 171–173
+        text: Marcus Aurelius’s headquarters on the Danube.
+        lonlat: [16.87, 48.11]
+    arrows:
+      - side: mar
+        label: Marcomanni and Quadi
+        via: [[17.0, 48.4], [16.6, 47.5], [15.6, 46.6], [14.4, 46.1], [13.5, 45.85]]
+    areas:
+      - style: occupied
+        side: mar
+        label: Overrun by the invaders, c. 170 (approximate)
+        polygon: [[16.0, 48.2], [17.2, 48.1], [17.5, 47.3], [16.4, 46.6], [15.4, 46.3], [14.2, 45.9], [13.2, 45.7], [12.4, 45.8], [12.8, 46.3], [14.3, 46.6], [15.4, 47.3]]
+  - title: Across the Danube
+    date: 172–175
+    when: "172"
+    borders: "175"
+    countries: [at, sk, cz, hu]
+    body:
+      - "From 172 Marcus led the war into the enemy’s lands. Against the Marcomanni and then the Quadi the Romans won hard battles; in one, a Roman force surrounded by the Quadi and dying of thirst was saved by a sudden storm, the “rain miracle” that both pagans and Christians claimed for their gods. In the winter of 173–174 the Iazyges were beaten in a battle fought on the frozen Danube."
+      - "Marcus wrote much of his Meditations in camp on the Danube during these years. In 175 the news that Avidius Cassius, governor of Syria, had proclaimed himself emperor forced him to make peace. The Iazyges gave up 100,000 Roman captives and sent 8,000 horsemen, 5,500 of whom were posted to Britain; the Marcomanni and Quadi gave hostages and were forbidden to come near the river."
+    facts:
+      - [Rain miracle, "172 or 174, Roman victory over the Quadi"]
+      - [Battle on the frozen Danube, "winter 173–174, Roman victory over the Iazyges"]
+      - [Peace, "175"]
+    markers:
+      - kind: battle
+        side: rom
+        name: Rain miracle
+        date: 172 or 174
+        text: A thunderstorm saved a Roman army surrounded by the Quadi; the place is not known.
+        lonlat: [18.0, 48.6]
+      - kind: battle
+        side: rom
+        name: Battle on the frozen Danube
+        date: winter 173–174
+        text: The Roman infantry beat the Iazygian horsemen on the ice; the site is uncertain.
+        lonlat: [18.9, 47.4]
+    arrows:
+      - side: rom
+        label: Marcus Aurelius
+        via: [[16.87, 48.11], [17.1, 48.6], [17.6, 49.0], [18.0, 48.65]]
+  - title: The second war and the peace of Commodus
+    date: 177–180
+    when: "177"
+    borders: "180"
+    countries: [at, sk, cz]
+    body:
+      - "Fighting broke out again in 177, and Marcus and his son Commodus, now co-emperor, left for the Danube in 178. The Romans won a great victory under Tarruntenus Paternus in 179, and some 20,000 soldiers were stationed in forts in the lands of the Marcomanni and Quadi. An inscription cut into the rock at Laugaricio (Trenčín), more than 100 kilometres north of the Danube, records the winter quarters of 855 legionaries in 179–180."
+      - "Marcus died on 17 March 180, probably at Vindobona or Sirmium. Commodus, against the advice of his father’s generals, made peace: the Marcomanni and Quadi gave grain, weapons and thousands of recruits and paid a yearly tribute, and they could not settle within a belt along the river or assemble except under the eye of a Roman officer. The garrisons were withdrawn, and the Danube frontier held, but the wars had shown how open it was."
+    facts:
+      - [Laugaricio inscription, "179–180"]
+      - [Death of Marcus Aurelius, "17 March 180"]
+      - [Peace of Commodus, "180"]
+    markers:
+      - kind: held
+        side: rom
+        name: Laugaricio
+        date: 179–180
+        text: An inscription on the castle rock records a Roman winter camp deep in the land of the Quadi.
+        lonlat: [18.04, 48.89]
+      - kind: event
+        name: Vindobona
+        date: 17 March 180
+        text: Marcus Aurelius probably died here; some sources say Sirmium.
+        lonlat: [16.37, 48.21]
+        lp: l
+      - kind: treaty
+        name: Peace of 180
+        date: 180
+        text: Commodus made peace with the Marcomanni and Quadi and withdrew the garrisons.
+        lonlat: [16.87, 48.11]
+        lp: b
+    areas:
+      - style: occupied
+        side: rom
+        label: Roman garrisons, 179–180 (approximate)
+        polygon: [[15.2, 48.6], [15.6, 49.4], [16.6, 49.6], [17.8, 49.3], [18.5, 49.0], [18.6, 48.2], [17.6, 47.9], [16.9, 48.2]]

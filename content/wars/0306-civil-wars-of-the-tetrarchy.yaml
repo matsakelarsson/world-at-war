@@ -1,0 +1,266 @@
+id: civil-wars-of-the-tetrarchy
+name: Civil wars of the Tetrarchy
+start: "306"
+end: "324"
+tier: A
+summary: The wars in which the system of four emperors set up by Diocletian broke down and Constantine the Great made himself sole ruler of the Roman Empire. When Constantius I died at Eboracum (York) in 306, his army proclaimed his son Constantine, and in Rome the Praetorian Guard proclaimed Maxentius, son of the retired emperor Maximian. Attempts by the senior emperor Galerius and his colleague Severus to crush Maxentius failed, and a conference at Carnuntum in 308 could not restore order. In 312 Constantine invaded Italy and defeated Maxentius at the Milvian Bridge outside Rome, after the vision that led him to fight under a Christian sign. In 313 his ally Licinius defeated Maximinus Daia, emperor in the East, and the two victors shared the empire. They fought in 316–317, when Constantine took most of the Balkans, and again in 324, when Constantine won at Adrianople and Chrysopolis and became sole emperor. He refounded Byzantium as Constantinople, the new capital of the empire.
+countries: [it, gb, fr, de, at, tn, hr, rs, bg, tr, gr]
+sides:
+  - id: con
+    name: Constantine
+    polities: [roman-empire]
+    ink: red
+    moves: Moves of Constantine
+    success: Success of Constantine
+  - id: mxt
+    name: Maxentius
+    polities: [roman-empire]
+    ink: purple
+    moves: Moves of Maxentius
+    success: Success of Maxentius
+  - id: lic
+    name: Galerius, Severus and Licinius
+    polities: [roman-empire]
+    ink: blue
+    moves: Moves of Galerius, Severus and Licinius
+    success: Success of Galerius, Severus and Licinius
+  - id: dai
+    name: Maximinus Daia
+    polities: [roman-empire]
+    ink: teal
+    moves: Moves of Maximinus Daia
+    success: Success of Maximinus Daia
+notes:
+  - The base map shows the Roman Empire as one state throughout. The Christian writers Lactantius and Eusebius, who wrote under Constantine, and the panegyrics delivered to him are the main sources, with Zosimus, who was hostile to him; the date of the battle of Cibalae (316 or 314) is disputed.
+sources:
+  - title: Civil wars of the Tetrarchy (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Civil_wars_of_the_Tetrarchy
+  - title: Battle of the Milvian Bridge (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Milvian_Bridge
+  - title: Battle of Chrysopolis (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Chrysopolis
+  - title: Constantine I (Britannica)
+    url: https://www.britannica.com/biography/Constantine-I-Roman-emperor
+  - title: "Timothy D. Barnes, Constantine and Eusebius (Harvard University Press, 1981)"
+  - title: "Noel Lenski (ed.), The Cambridge Companion to the Age of Constantine (Cambridge University Press, 2006)"
+steps:
+  - title: Constantine and Maxentius proclaimed
+    date: 306–307
+    when: "306"
+    borders: "307"
+    countries: [gb, it]
+    body:
+      - "Diocletian and Maximian retired in 305, and Galerius and Constantius became the senior emperors, with Severus and Maximinus Daia as Caesars; the sons of Maximian and Constantius were passed over. When Constantius died at Eboracum on 25 July 306, his soldiers proclaimed Constantine, and Galerius grudgingly recognised him as Caesar. On 28 October the Praetorian Guard, threatened with disbandment, and the people of Rome, angry at being taxed, proclaimed Maxentius."
+      - "Early in 307 Severus marched on Rome from Mediolanum, but his soldiers, many of whom had served Maximian, deserted to Maxentius, whose father had returned to power beside him. Severus surrendered at Ravenna and was later put to death. Galerius invaded Italy himself in the summer and reached Interamna near Rome, but could not besiege the city and withdrew, losing men to desertion. Maximian went to Gaul and made an alliance with Constantine, who married his daughter Fausta."
+    facts:
+      - [Constantine proclaimed, "25 July 306, at Eboracum"]
+      - [Maxentius proclaimed, "28 October 306, at Rome"]
+      - [Death of Severus, "307"]
+    markers:
+      - kind: event
+        side: con
+        name: Eboracum
+        date: 25 July 306
+        text: The army of Constantius proclaimed his son Constantine emperor.
+        lonlat: [-1.08, 53.96]
+      - kind: event
+        side: mxt
+        name: Rome
+        date: 28 October 306
+        text: The Praetorian Guard proclaimed Maxentius.
+        lonlat: [12.48, 41.89]
+        lp: l
+      - kind: event
+        side: mxt
+        name: Ravenna
+        date: 307
+        text: Severus, deserted by his army, surrendered here.
+        lonlat: [12.2, 44.42]
+    arrows:
+      - side: lic
+        label: Severus
+        via: [[9.19, 45.46], [10.6, 44.8], [11.8, 44.0], [12.3, 42.6], [12.45, 42.0]]
+      - side: lic
+        label: Galerius
+        via: [[13.4, 45.8], [12.4, 44.6], [12.7, 43.4], [12.65, 42.56]]
+  - title: Carnuntum and the fall of Maximian
+    date: 308–311
+    when: "308"
+    borders: "310"
+    countries: [at, fr, tn]
+    body:
+      - "In November 308 Diocletian, Maximian and Galerius met at Carnuntum on the Danube. Maximian was made to retire again, Galerius’s friend Licinius was made Augustus in the West, although Maxentius still held Italy and Africa, and Constantine and Maximinus Daia were to be Caesars; both soon called themselves Augustus. In Africa the vicar Domitius Alexander broke away from Maxentius, who cut off the grain of Rome; Maxentius’s prefect retook Carthage in 310 and sacked it."
+      - "In 310 Maximian, living at Constantine’s court, claimed the throne again while Constantine was fighting the Franks on the Rhine. Constantine came back at speed, besieged him in Massilia, and Maximian died soon after, by his own hand according to the official account. Galerius died in May 311 after issuing an edict ending the persecution of the Christians. Licinius and Maximinus Daia divided his provinces, and the four surviving emperors formed two alliances: Constantine with Licinius, and Maxentius with Maximinus."
+    facts:
+      - [Conference of Carnuntum, "November 308"]
+      - [Death of Maximian, "310, at Massilia"]
+      - [Death of Galerius, "May 311"]
+    markers:
+      - kind: treaty
+        name: Conference of Carnuntum
+        date: November 308
+        text: Diocletian, Maximian and Galerius tried to restore the Tetrarchy; Licinius was made Augustus.
+        lonlat: [16.87, 48.11]
+      - kind: siege
+        side: con
+        name: Massilia
+        date: 310
+        text: Constantine besieged Maximian, who surrendered and soon died.
+        lonlat: [5.37, 43.3]
+      - kind: taken
+        side: mxt
+        name: Carthage
+        date: 310
+        text: Maxentius’s forces defeated Domitius Alexander and sacked the city.
+        lonlat: [10.32, 36.85]
+  - title: The Milvian Bridge
+    date: 312
+    when: "312"
+    borders: "312-10-28"
+    countries: [it]
+    body:
+      - "In the spring of 312 Constantine crossed the Alps with perhaps 40,000 men, a quarter of his army, and took Segusio. He defeated Maxentius’s heavy cavalry outside Augusta Taurinorum (Turin), and after a siege took Verona, whose commander, the praetorian prefect Ruricius Pompeianus, was killed in battle outside it. Northern Italy was his."
+      - "Maxentius had prepared Rome for a siege but chose to fight outside it. Before the battle, according to Lactantius, Constantine was told in a dream to mark his soldiers’ shields with a Christian sign; Eusebius later told of a cross of light seen in the sky with the words “in this sign, conquer”. On 28 October 312 the armies met on the Tiber north of the city. Maxentius’s army, with the river at its back, broke, and he drowned when the bridge of boats beside the Milvian Bridge collapsed under the fleeing men. Constantine entered Rome, disbanded the Praetorian Guard and in 313, with Licinius, proclaimed freedom of worship for Christians."
+    facts:
+      - [Battle of Turin, "312, victory of Constantine"]
+      - [Siege of Verona, "312, victory of Constantine"]
+      - [Battle of the Milvian Bridge, "28 October 312, victory of Constantine"]
+    markers:
+      - kind: battle
+        side: con
+        name: Battle of Turin
+        date: 312
+        text: Constantine’s army broke Maxentius’s armoured cavalry.
+        lonlat: [7.69, 45.07]
+      - kind: siege
+        side: con
+        name: Verona
+        date: 312
+        text: Constantine took the city after defeating the relieving army of Ruricius Pompeianus.
+        lonlat: [10.99, 45.44]
+      - kind: battle
+        side: con
+        name: Battle of the Milvian Bridge
+        date: 28 October 312
+        text: Maxentius was defeated and drowned in the Tiber.
+        lonlat: [12.47, 41.94]
+    arrows:
+      - side: con
+        label: Constantine
+        via: [[6.0, 45.1], [7.0, 45.1], [7.7, 45.05], [9.2, 45.45], [11.0, 45.42], [11.5, 44.5], [12.0, 43.3], [12.45, 42.0]]
+  - title: Licinius against Maximinus Daia
+    date: 313
+    when: "313"
+    borders: "313-04-30"
+    countries: [tr]
+    body:
+      - "Licinius met Constantine at Mediolanum early in 313 and married his half-sister Constantia; the two agreed the policy of religious toleration often called the Edict of Milan. Maximinus Daia, who ruled Asia Minor, Syria and Egypt, took the chance to cross into Europe in winter, and took Byzantium and Heraclea."
+      - "On 30 April 313 Licinius, with a smaller army, defeated him on the Campus Ergenus near Tzirallum in Thrace. Maximinus fled in disguise across Asia Minor and died at Tarsus in the summer. Licinius held the East, and the empire was divided between two emperors, Constantine in the West and Licinius in the East."
+    facts:
+      - [Battle of Tzirallum, "30 April 313, victory of Licinius"]
+      - [Death of Maximinus Daia, "313, at Tarsus"]
+    markers:
+      - kind: battle
+        side: lic
+        name: Battle of Tzirallum
+        date: 30 April 313
+        text: Licinius defeated Maximinus Daia on the Campus Ergenus.
+        lonlat: [27.5, 41.25]
+      - kind: taken
+        side: dai
+        name: Byzantium
+        date: 313
+        text: Maximinus took the city after crossing from Asia.
+        lonlat: [28.98, 41.01]
+        lp: b
+      - kind: event
+        name: Tarsus
+        date: summer 313
+        text: Maximinus Daia died here after his defeat.
+        lonlat: [34.9, 36.92]
+    arrows:
+      - side: dai
+        label: Maximinus Daia
+        via: [[29.5, 40.8], [29.0, 41.0], [28.0, 41.0], [27.5, 41.2]]
+      - side: lic
+        label: Licinius
+        via: [[25.3, 42.0], [26.56, 41.68], [27.45, 41.3]]
+  - title: Cibalae and Mardia
+    date: 316–317
+    when: "316"
+    borders: "317"
+    countries: [hr, bg, rs]
+    body:
+      - "Relations between the two emperors broke down over Constantine’s choice of a Caesar. In October 316 Constantine invaded Licinius’s Balkan lands and defeated him at Cibalae (Vinkovci) in Pannonia; Licinius retreated to Thrace and made his general Valerius Valens co-emperor. A second, indecisive battle was fought near Mardia in Thrace, after which Licinius slipped round Constantine’s army and threatened his supply lines."
+      - "In the peace of Serdica on 1 March 317 Licinius gave up all his European provinces except Thrace, Moesia Inferior and Scythia, and Valens was put to death. Constantine’s sons Crispus and Constantine and Licinius’s son Licinianus were made Caesars. The peace lasted seven years, while tension grew over Licinius’s treatment of the Christians and the defence of the Danube."
+    facts:
+      - [Battle of Cibalae, "8 October 316, victory of Constantine"]
+      - [Battle of Mardia, "316 or 317, indecisive"]
+      - [Peace of Serdica, "1 March 317"]
+    markers:
+      - kind: battle
+        side: con
+        name: Battle of Cibalae
+        date: 8 October 316
+        text: Constantine defeated Licinius in Pannonia.
+        lonlat: [18.8, 45.29]
+      - kind: battle
+        name: Battle of Mardia
+        date: 316 or 317
+        text: A hard, indecisive battle in Thrace.
+        lonlat: [25.9, 41.93]
+      - kind: treaty
+        name: Peace of Serdica
+        date: 1 March 317
+        text: Licinius ceded his European provinces except the diocese of Thrace.
+        lonlat: [23.32, 42.7]
+    areas:
+      - style: gained
+        side: con
+        label: Gained by Constantine, 317 (approximate)
+        atoms: [SI-, HR-, HRV-, BA-, BIH-, RS-, KOS-, ME-, AL-, MK-, GR-, BG-05, BG-06, BG-12, BG-22, BG-23, BG-14, BG-10, BG-01]
+  - title: Adrianople, Chrysopolis and Constantinople
+    date: 324
+    when: "324"
+    borders: "324-09-18"
+    countries: [tr, gr, bg]
+    body:
+      - "In 324 Constantine, having pursued Gothic raiders into Licinius’s lands, went to war with him. On 3 July he defeated Licinius’s larger army at Adrianople, and Licinius fell back into Byzantium. Constantine’s son Crispus destroyed Licinius’s fleet at the entrance to the Hellespont, and Licinius crossed into Asia."
+      - "On 18 September 324 Constantine defeated him again at Chrysopolis, on the Asian shore of the Bosporus. Licinius surrendered on the promise of his life, which his wife Constantia had begged from her brother, but he was executed the next year on a charge of plotting. Constantine was sole emperor. On 8 November 324 he marked out the new walls of Byzantium, which was dedicated in 330 as Constantinople, the capital of the eastern empire for more than a thousand years."
+    facts:
+      - [Battle of Adrianople, "3 July 324, victory of Constantine"]
+      - [Battle of the Hellespont, "324, victory of Crispus"]
+      - [Battle of Chrysopolis, "18 September 324, victory of Constantine"]
+    markers:
+      - kind: battle
+        side: con
+        name: Battle of Adrianople
+        date: 3 July 324
+        text: Constantine defeated Licinius’s army on the river Hebrus.
+        lonlat: [26.56, 41.68]
+      - kind: naval
+        side: con
+        name: Battle of the Hellespont
+        date: July 324
+        text: Crispus destroyed Licinius’s fleet under Abantus.
+        lonlat: [26.4, 40.15]
+      - kind: battle
+        side: con
+        name: Battle of Chrysopolis
+        date: 18 September 324
+        text: Licinius was defeated and surrendered soon after.
+        lonlat: [29.03, 41.02]
+      - kind: capital
+        side: con
+        name: Constantinople
+        date: 324–330
+        text: Constantine refounded Byzantium as his new capital, dedicated on 11 May 330.
+        lonlat: [28.98, 41.01]
+        lp: l
+    arrows:
+      - side: con
+        label: Constantine
+        via: [[26.56, 41.68], [27.5, 41.3], [28.6, 41.05]]
+      - side: con
+        label: Crispus
+        via: [[24.0, 39.9], [25.5, 40.0], [26.4, 40.2], [27.3, 40.6]]

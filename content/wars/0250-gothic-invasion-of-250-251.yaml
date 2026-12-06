@@ -1,0 +1,96 @@
+id: gothic-invasion-of-250-251
+name: Gothic invasion of 250–251
+start: "250"
+end: "251"
+tier: B
+summary: The invasion of the Roman Balkans by the Goths and their allies under King Cniva, which ended with the first death of a Roman emperor in battle against a foreign enemy. In 250 Cniva crossed the lower Danube into Moesia. The emperor Decius drove him away from Nicopolis ad Istrum, but was then surprised and defeated near Beroe (Augusta Traiana), and the Goths took Philippopolis (Plovdiv) after a siege, with the help, it is said, of its governor, who had himself proclaimed emperor. In the summer of 251, as the Goths withdrew with their booty and captives, Decius attacked them near Abritus (Razgrad) in Moesia. Lured into a marsh, the Roman army was destroyed, and Decius and his son Herennius Etruscus were killed. The new emperor, Trebonianus Gallus, let the Goths go home with their plunder and promised them a yearly payment.
+countries: [bg, ro]
+sides:
+  - id: rom
+    name: Roman Empire
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: got
+    name: Goths and their allies under Cniva
+    polities: [goths]
+    ink: navy
+    moves: Gothic moves
+    success: Gothic success
+notes:
+  - The main accounts are by Zosimus, Jordanes and Zonaras, written long after the events from lost works such as that of the Athenian Dexippus; the order and places of the battles of 250 are uncertain.
+sources:
+  - title: Battle of Abritus (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Abritus
+  - title: Cniva (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Cniva
+  - title: Decius (Britannica)
+    url: https://www.britannica.com/biography/Decius
+  - title: "David S. Potter, The Roman Empire at Bay, AD 180–395 (2nd ed., Routledge, 2014)"
+steps:
+  - title: Nicopolis, Beroe and Philippopolis
+    date: 250
+    when: "250"
+    borders: "250"
+    countries: [bg]
+    body:
+      - "Gothic and other raiders had attacked the lower Danube since the 230s, and the Roman payments that kept them away had stopped under the emperor Philip. In 250, while one force raided Dacia, Cniva crossed the Danube at Novae and besieged Nicopolis ad Istrum. Decius, who had become emperor the year before and was persecuting the Christians at the time, came up and drove him off."
+      - "Cniva turned south over the Haemus mountains. At Beroe Decius’s tired army was taken by surprise and scattered, and the emperor withdrew to regroup. The Goths besieged Philippopolis, the chief city of Thrace; its governor, Titus Julius Priscus, proclaimed himself emperor, perhaps hoping to save it, but the city fell, and many of its people were killed or carried off. Priscus was soon killed."
+    facts:
+      - [Battle of Beroe, "250, Gothic victory"]
+      - [Fall of Philippopolis, "250 or 251"]
+    markers:
+      - kind: siege
+        side: rom
+        name: Nicopolis ad Istrum
+        date: 250
+        text: Decius drove Cniva away from the besieged city.
+        lonlat: [25.6, 43.22]
+      - kind: battle
+        side: got
+        name: Battle of Beroe
+        date: 250
+        text: Cniva surprised and defeated Decius’s army.
+        lonlat: [25.63, 42.42]
+      - kind: taken
+        side: got
+        name: Philippopolis
+        date: 250
+        text: The Goths took and sacked the capital of Thrace.
+        lonlat: [24.75, 42.15]
+        lp: l
+    arrows:
+      - side: got
+        label: Cniva
+        phase: 1
+        via: [[25.4, 43.65], [25.5, 43.4], [25.6, 43.25]]
+      - side: got
+        label: Cniva
+        phase: 2
+        via: [[25.6, 43.2], [25.5, 42.8], [25.6, 42.45], [24.8, 42.15]]
+  - title: Abritus
+    date: 251
+    when: "251"
+    borders: "251-06"
+    countries: [bg]
+    body:
+      - "In 251 the Goths began to withdraw north with their captives and plunder, and Decius, with his son Herennius Etruscus, tried to cut off their retreat. Near Abritus, in what is now north-eastern Bulgaria, Cniva divided his army into three and placed one part behind a marsh."
+      - "Herennius was killed by an arrow early in the battle; Decius is said to have told his men that the loss of one soldier did not matter. Pursuing the Goths into the marsh, the Roman army was trapped and destroyed, and Decius died with it; his body was never found. The legions proclaimed Trebonianus Gallus, governor of Moesia, who was suspected by some of having betrayed Decius. He made peace on terms that let the Goths leave with their booty, and the raids by land and sea went on for twenty years."
+    facts:
+      - [Battle of Abritus, "June or July 251, Gothic victory"]
+      - [Killed, "the emperor Decius and his son Herennius Etruscus"]
+    markers:
+      - kind: battle
+        side: got
+        name: Battle of Abritus
+        date: 251
+        text: The Roman army was trapped in a marsh; Decius and his son were killed.
+        lonlat: [26.55, 43.53]
+    arrows:
+      - side: got
+        label: Cniva
+        via: [[24.8, 42.2], [25.6, 42.6], [26.3, 43.1], [26.5, 43.5]]
+      - side: rom
+        label: Decius
+        via: [[25.6, 43.2], [26.1, 43.4], [26.5, 43.52]]

@@ -1,0 +1,110 @@
+id: second-samnite-war
+name: Second Samnite War
+start: "-326"
+end: "-304"
+tier: B
+summary: "The long war between Rome and the Samnites for control of Campania and central Italy. It began in 326 BCE when Rome took Neapolis (Naples), which had a Samnite garrison, and was angered by the Roman colony at Fregellae on the Liris. In 321 BCE the Samnites under Gaius Pontius trapped a whole Roman army in the pass of the Caudine Forks and made it pass under a yoke of spears, and Rome made peace. Fighting resumed in 316 BCE; after a defeat at Lautulae, Rome built a ring of colonies and the Via Appia from Rome to Capua, and beat the Etruscans, who joined the war in 311 BCE. A Roman victory at Bovianum in 305 BCE led to peace in 304 BCE. The Samnites kept their homeland, but Rome now held Campania and was the strongest power in Italy."
+countries: [it]
+sides:
+  - id: rom
+    name: Roman Republic
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: sam
+    name: Samnites, with the Etruscans from 311 BCE
+    polities: [samnites, etruscan-cities]
+    ink: green
+    moves: Samnite moves
+    success: Samnite success
+notes:
+  - The dates follow the Varronian chronology. The main source, Livy (books 8–9), gives many battles that may be inventions of later Roman family histories; the outline of the war is more reliable than its details.
+sources:
+  - title: Samnite Wars (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Samnite_Wars
+  - title: Battle of the Caudine Forks (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Caudine_Forks
+  - title: Samnite Wars (Britannica)
+    url: https://www.britannica.com/event/Samnite-Wars
+  - title: "Livy, History of Rome, books 8–9 (Perseus Digital Library)"
+    url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0026
+  - title: "E. T. Salmon, Samnium and the Samnites (Cambridge University Press, 1967)"
+steps:
+  - title: The Caudine Forks
+    date: 326–321 BCE
+    when: "-326"
+    borders: "-321"
+    countries: [it]
+    body:
+      - "After the Latin War, Rome’s colony at Fregellae on the middle Liris, founded in 328 BCE, pushed into land the Samnites claimed. In 327 BCE the Greek city of Neapolis took in a Samnite garrison, and Rome besieged it; in 326 BCE the pro-Roman party let the Romans in and Neapolis became a Roman ally. The Samnites went to war."
+      - "In 321 BCE both consuls led their armies towards Samnium, misled by false reports that the Samnites were besieging Luceria in Apulia. In a narrow valley near Caudium the Samnites under Gaius Pontius blocked both ends of the pass. The Romans surrendered: they handed over 600 hostages, gave up Fregellae and other posts, and passed one by one under a yoke of spears, a humiliation Romans never forgot."
+    facts:
+      - [Neapolis allied to Rome, "326 BCE"]
+      - [Caudine Forks, "321 BCE, Roman surrender"]
+      - [Samnite commander, "Gaius Pontius"]
+    markers:
+      - kind: taken
+        side: rom
+        name: Neapolis
+        date: 326 BCE
+        text: The Greek city expelled its Samnite garrison and became an ally of Rome.
+        lonlat: [14.25, 40.84]
+        lp: b
+      - kind: event
+        side: rom
+        name: Fregellae
+        date: 328 BCE
+        text: The Latin colony on the Liris that the Samnites saw as a threat; they took it in 320 BCE.
+        lonlat: [13.52, 41.55]
+        lp: t
+      - kind: battle
+        side: sam
+        name: Caudine Forks
+        date: 321 BCE
+        text: A Roman army trapped in a pass surrendered and was sent under the yoke; the exact site is debated.
+        lonlat: [14.58, 41.05]
+    arrows:
+      - side: rom
+        label: Roman consuls
+        via: [[14.25, 41.08], [14.45, 41.07], [14.56, 41.05]]
+  - title: Lautulae to Bovianum
+    date: 316–304 BCE
+    when: "-316"
+    borders: "-304"
+    countries: [it]
+    body:
+      - "The war began again in 316 BCE. In 315 BCE the Samnites beat the Romans at Lautulae near Tarracina and roused the Campanians, but Rome recovered. It founded colonies at Luceria in Apulia and in the Liris valley, and in 312 BCE the censor Appius Claudius began the Via Appia, the first great Roman road, from Rome to Capua. In 311 BCE the Etruscan cities joined the Samnites; in 310 BCE the consul Quintus Fabius Rullianus crossed the Ciminian forest into Etruria, and the Etruscans were defeated at Lake Vadimo."
+      - "In 305 BCE the Romans won a decisive battle near Bovianum, the chief town of the Pentri, and captured it. In 304 BCE the Samnites made peace on terms that restored the old treaty. They kept their independence, but Rome now held the Liris valley and Campania, had allies in Apulia and Lucania, and controlled central Italy from the Tyrrhenian to the Adriatic."
+    facts:
+      - [Battle of Lautulae, "315 BCE, Samnite victory"]
+      - [Via Appia begun, "312 BCE"]
+      - [Battle of Bovianum, "305 BCE, Roman victory"]
+      - [Peace, "304 BCE"]
+    markers:
+      - kind: battle
+        side: sam
+        name: Battle of Lautulae
+        date: 315 BCE
+        text: The Samnites beat the Romans in the pass between Tarracina and Fundi.
+        lonlat: [13.3, 41.3]
+        lp: l
+      - kind: event
+        side: rom
+        name: Luceria
+        date: 314 BCE
+        text: A Latin colony of 2,500 settlers was founded in Apulia behind the Samnites.
+        lonlat: [15.33, 41.5]
+      - kind: battle
+        side: rom
+        name: Lake Vadimo
+        date: 310 BCE
+        text: The Romans beat the Etruscans who had joined the Samnites.
+        lonlat: [12.35, 42.47]
+        lp: l
+      - kind: battle
+        side: rom
+        name: Battle of Bovianum
+        date: 305 BCE
+        text: The Roman victory and capture of the Samnite town led to peace the next year.
+        lonlat: [14.47, 41.49]

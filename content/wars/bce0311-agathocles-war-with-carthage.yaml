@@ -1,0 +1,112 @@
+id: agathocles-war-with-carthage
+name: Agathocles’ war with Carthage
+start: "-311"
+end: "-306"
+tier: B
+summary: "The war between Agathocles, tyrant of Syracuse, and Carthage, in which a Greek army for the first time carried a war to Africa. In 311 BCE the Carthaginians under Hamilcar defeated Agathocles at the river Himera, near Ecnomus, and in 310 BCE besieged Syracuse. Agathocles slipped out of the harbour with about 14,000 men, landed on Cape Bon, burned his ships and defeated the Carthaginians before their city, taking Tunis and many towns. In Sicily Hamilcar was captured and killed attacking Syracuse in 309 BCE. In 308 BCE Ophellas, ruler of Cyrene, marched across the desert to join Agathocles, who had him murdered and took over his army. But Agathocles could not take Carthage; his son Archagathus was beaten in 307 BCE, and Agathocles fled back to Sicily, abandoning his army. A peace in 306 BCE restored the earlier border on the Halycus."
+countries: [it, tn, ly]
+sides:
+  - id: syr
+    name: Syracuse under Agathocles
+    polities: [syracuse]
+    ink: blue
+    moves: Moves of Agathocles
+    success: Success of Agathocles
+  - id: car
+    name: Carthage
+    polities: [carthage]
+    ink: purple
+    moves: Carthaginian moves
+    success: Carthaginian success
+notes:
+  - The main source is Diodorus Siculus (books 19–20), drawing on writers both hostile and friendly to Agathocles. The solar eclipse during his crossing to Africa, on 15 August 310 BCE, dates the landing.
+sources:
+  - title: Agathocles of Syracuse (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Agathocles_of_Syracuse
+  - title: Battle of the Himera River (311 BC) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Himera_River_(311_BC)
+  - title: Battle of White Tunis (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_White_Tunis
+  - title: Agathocles (Britannica)
+    url: https://www.britannica.com/biography/Agathocles
+  - title: "Diodorus Siculus, Library of History, book 20 (LacusCurtius)"
+    url: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/20A*.html
+  - title: "Richard Miles, Carthage Must Be Destroyed (Allen Lane, 2010)"
+steps:
+  - title: The Himera river and the siege of Syracuse
+    date: 311–310 BCE
+    when: "-311"
+    borders: "-311"
+    countries: [it]
+    body:
+      - "Agathocles, a former potter who seized power in Syracuse in 317 BCE with the support of the poor, extended his rule over the Greek cities of eastern Sicily and threatened the Carthaginian west. In 311 BCE Carthage sent a large army under Hamilcar, son of Gisgo, which camped on the hill of Ecnomus near the mouth of the southern Himera river. Agathocles attacked the camp and nearly took it, but fresh troops landing from Africa turned the battle, and his army was routed."
+      - "Many Sicilian cities went over to Carthage, and in 310 BCE Hamilcar blockaded Syracuse by land and sea. Agathocles decided to strike at Carthage itself."
+    facts:
+      - [Battle of the Himera river, "311 BCE, Carthaginian victory"]
+      - [Siege of Syracuse, "310–307 BCE"]
+    markers:
+      - kind: battle
+        side: car
+        name: Battle of the Himera River
+        date: 311 BCE
+        text: Reinforcements from Africa turned Agathocles’ attack on the Carthaginian camp into a rout.
+        lonlat: [13.93, 37.1]
+        lp: b
+      - kind: siege
+        side: syr
+        name: Siege of Syracuse
+        date: 310–307 BCE
+        text: The city held out while Agathocles fought in Africa; Hamilcar was captured and killed attacking it in 309 BCE.
+        lonlat: [15.29, 37.07]
+  - title: Agathocles in Africa
+    date: 310–306 BCE
+    when: "-310"
+    borders: "-310-08"
+    countries: [tn, ly]
+    body:
+      - "In August 310 BCE, when a gap opened in the blockade, Agathocles sailed out with sixty ships and about 14,000 men, leaving his brother to defend Syracuse. He landed on Cape Bon, burned his ships so that his men could not turn back, and marched on Carthage through rich farmland that had never seen war. Outside the city he defeated the Carthaginian levies under Hanno and Bomilcar, and took Tunis, which he made his base, and many towns of the coast."
+      - "In 308 BCE Ophellas, the ruler of Cyrene, nominally under Ptolemy, marched about 10,000 soldiers and many settlers along the desert coast to share in the conquest. Agathocles had him killed and took over his army, and in 307 BCE took Utica. But Carthage, supplied by sea, held out. While Agathocles was in Sicily, the Carthaginians defeated his son Archagathus; Agathocles returned, failed to restore the position and fled by night. His army killed his sons and made terms with Carthage. In 306 BCE Agathocles made peace, keeping eastern Sicily, and in 304 BCE he took the title of king."
+    facts:
+      - [Landing in Africa, "August 310 BCE"]
+      - [Battle of White Tunis, "310 BCE, victory of Agathocles"]
+      - [Murder of Ophellas, "308 BCE"]
+      - [Peace, "306 BCE"]
+    markers:
+      - kind: event
+        side: syr
+        name: Landing on Cape Bon
+        date: August 310 BCE
+        text: Agathocles burned his ships after landing, so that his men had to win or die.
+        lonlat: [10.95, 37.0]
+      - kind: battle
+        side: syr
+        name: Battle of White Tunis
+        date: 310 BCE
+        text: Agathocles defeated the Carthaginian levies outside their city.
+        lonlat: [10.2, 36.75]
+        lp: l
+      - kind: taken
+        side: syr
+        name: Utica
+        date: 307 BCE
+        text: Agathocles stormed the old Phoenician city.
+        lonlat: [10.06, 37.06]
+        lp: l
+      - kind: event
+        name: Carthage
+        date: 310–307 BCE
+        text: The city, supplied by sea, held out for three years with an enemy army at its gates.
+        lonlat: [10.32, 36.85]
+        lp: r
+    arrows:
+      - side: syr
+        label: Agathocles
+        phase: 1
+        via: [[15.3, 37.05], [14.2, 36.5], [12.5, 36.7], [11.05, 37.02]]
+      - side: syr
+        phase: 2
+        via: [[10.95, 36.95], [10.6, 36.8], [10.25, 36.78]]
+      - side: syr
+        label: Ophellas
+        phase: 3
+        via: [[21.86, 32.82], [20.1, 32.1], [19.6, 30.6], [17.5, 31.0], [15.5, 31.6], [13.2, 32.85], [11.2, 33.5], [10.6, 34.9], [10.35, 36.5]]

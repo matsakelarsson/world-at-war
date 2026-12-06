@@ -1,0 +1,108 @@
+id: final-war-of-the-roman-republic
+name: Final war of the Roman Republic
+start: "-32"
+end: "-30"
+tier: B
+summary: The last of the Roman Republic’s civil wars, between Octavian and Mark Antony with his ally and partner Cleopatra VII, queen of Ptolemaic Egypt. The alliance of the triumvirs had worn thin; Antony lived with Cleopatra in Alexandria and in 34 BCE gave her and her children kingdoms in the East, the “Donations of Alexandria”. In 32 BCE Octavian read out in Rome what he said was Antony’s will, and the Senate declared war on Cleopatra. Antony and Cleopatra gathered their fleet and army on the west coast of Greece, where Agrippa cut their supply lines and blockaded them in the Gulf of Ambracia. On 2 September 31 BCE they tried to break out at Actium; Cleopatra’s squadron and Antony escaped to Egypt, but most of the fleet was lost and the army surrendered. In 30 BCE Octavian took Alexandria; Antony and then Cleopatra killed themselves, and Egypt became a Roman province. Octavian was left sole ruler of the Roman world, and in 27 BCE took the name Augustus.
+countries: [gr, eg, it, ly]
+sides:
+  - id: oct
+    name: Octavian and the Senate
+    polities: [roman-empire]
+    ink: red
+    moves: Moves of Octavian
+    success: Success of Octavian
+  - id: ant
+    name: Antony and Cleopatra
+    polities: [roman-empire, ptolemaic-kingdom]
+    ink: purple
+    moves: Moves of Antony and Cleopatra
+    success: Success of Antony and Cleopatra
+notes:
+  - The war was declared on Cleopatra alone, so that Octavian could present it as a foreign war; Antony also held the Roman East and was supported by about a third of the Senate. The accounts were written under Augustus or later and favour him.
+sources:
+  - title: Final war of the Roman Republic (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Final_war_of_the_Roman_Republic
+  - title: Battle of Actium (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Actium
+  - title: Battle of Actium (Britannica)
+    url: https://www.britannica.com/event/Battle-of-Actium-ancient-Roman-history
+  - title: Cleopatra (Britannica)
+    url: https://www.britannica.com/biography/Cleopatra-queen-of-Egypt
+  - title: "Ronald Syme, The Roman Revolution (Oxford University Press, 1939)"
+steps:
+  - title: Actium
+    date: 32–31 BCE
+    when: "-32"
+    borders: "-31-09-02"
+    countries: [gr]
+    body:
+      - "Antony and Cleopatra wintered at Patrae in 32–31 BCE with some 500 warships and an army of about 100,000, spread along the west coast of Greece to guard the routes from Italy. Early in 31 BCE Agrippa took Methone in the south and attacked the supply lines from Egypt, and Octavian landed his army in Epirus and camped on the north side of the Gulf of Ambracia. Antony’s fleet and army were penned in around Actium, on the south side, through a summer of disease and desertions."
+      - "On 2 September 31 BCE Antony’s fleet rowed out of the gulf. Agrippa’s lighter ships held their line, and when a gap opened Cleopatra’s squadron of sixty ships, carrying the treasury, sailed through it and away south, and Antony followed her in a fast ship. The rest of the fleet was burned or surrendered, and a week later the land army, which had been marching towards Macedonia, went over to Octavian."
+    facts:
+      - [Battle of Actium, "2 September 31 BCE, victory of Octavian"]
+      - [Commanders, "Agrippa for Octavian; Antony and Cleopatra"]
+    markers:
+      - kind: naval
+        side: oct
+        name: Battle of Actium
+        date: 2 September 31 BCE
+        text: Antony’s fleet was defeated at the mouth of the Gulf of Ambracia; Antony and Cleopatra escaped to Egypt.
+        lonlat: [20.72, 38.95]
+      - kind: taken
+        side: oct
+        name: Methone
+        date: early 31 BCE
+        text: Agrippa took the base guarding Antony’s supply route from Egypt.
+        lonlat: [21.7, 36.82]
+      - kind: held
+        side: ant
+        name: Patrae
+        date: winter 32–31 BCE
+        text: Antony and Cleopatra’s headquarters during the winter.
+        lonlat: [21.73, 38.25]
+    arrows:
+      - side: oct
+        label: Octavian
+        via: [[17.94, 40.64], [19.0, 40.0], [20.0, 39.4], [20.7, 39.05]]
+      - side: ant
+        label: Cleopatra and Antony
+        via: [[20.6, 38.9], [20.4, 38.0], [21.4, 36.5], [24.0, 34.5], [28.0, 32.0], [29.9, 31.25]]
+  - title: Alexandria
+    date: 30 BCE
+    when: "-30"
+    borders: "-30-08-01"
+    countries: [eg, ly]
+    body:
+      - "Octavian, after settling his veterans and the East, advanced on Egypt in the summer of 30 BCE from Syria, while his general Cornelius Gallus came from Cyrenaica and took Paraetonium. Antony won a cavalry skirmish outside Alexandria, but on 1 August his fleet and cavalry went over to Octavian and the city was taken. Antony stabbed himself on hearing a false report of Cleopatra’s death, and died in her arms."
+      - "Cleopatra was taken alive, and Octavian meant to show her in his triumph; a few days later she killed herself, by tradition with the bite of an asp. Her son by Caesar, Caesarion, was hunted down and killed. Egypt became a province governed by a prefect of the equestrian order answerable to Octavian alone, and its grain and treasure paid his armies. The Ptolemaic dynasty, the last of the kingdoms of Alexander’s successors, was at an end."
+    facts:
+      - [Fall of Alexandria, "1 August 30 BCE"]
+      - [Outcome, "Egypt annexed by Rome"]
+    markers:
+      - kind: taken
+        side: oct
+        name: Alexandria
+        date: 1 August 30 BCE
+        text: Antony’s last troops deserted, and Antony and Cleopatra took their own lives.
+        lonlat: [29.92, 31.2]
+      - kind: taken
+        side: oct
+        name: Paraetonium
+        date: 30 BCE
+        text: Cornelius Gallus took the frontier town on the coast west of Egypt.
+        lonlat: [27.24, 31.35]
+        lp: l
+      - kind: taken
+        side: oct
+        name: Pelusium
+        date: 30 BCE
+        text: The gateway to Egypt from the east opened to Octavian.
+        lonlat: [32.55, 31.04]
+    arrows:
+      - side: oct
+        label: Octavian
+        via: [[34.8, 31.6], [33.5, 31.2], [32.55, 31.05], [31.0, 31.1], [30.0, 31.2]]
+      - side: oct
+        label: Cornelius Gallus
+        via: [[25.0, 31.7], [27.2, 31.35], [29.8, 31.1]]

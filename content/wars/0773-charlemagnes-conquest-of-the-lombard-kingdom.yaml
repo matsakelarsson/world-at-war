@@ -1,0 +1,112 @@
+id: charlemagnes-conquest-of-the-lombard-kingdom
+name: Charlemagne’s conquest of the Lombard kingdom
+start: "773"
+end: "776"
+tier: B
+summary: The war in which Charlemagne conquered the kingdom of the Lombards and made himself its king. King Desiderius had seized towns claimed by the papacy, and after Charlemagne repudiated Desiderius’s daughter and the widow and sons of his brother Carloman fled to the Lombard court, Pope Adrian I called on the Franks for help. In 773 two Frankish armies crossed the Alps, turned the Lombard defences in the Susa valley and besieged Desiderius in Pavia. During the siege Charlemagne went to Rome for Easter 774 and confirmed his father’s grant of lands to the pope. Pavia surrendered in June 774; Desiderius ended his days in a Frankish monastery, his son Adelchis fled to Constantinople, and Charlemagne took the title King of the Lombards. A revolt of Duke Hrodgaud of Friuli was put down in 776, while the duchy of Benevento in the south kept its independence.
+countries: [it]
+sides:
+  - id: fra
+    name: Franks and the papacy
+    polities: [frankish-kingdom, papal-states]
+    ink: gold
+    moves: Frankish moves
+    success: Frankish success
+  - id: lom
+    name: Lombards
+    polities: [lombards]
+    ink: teal
+    moves: Lombard moves
+    success: Lombard success
+notes:
+  - The main sources are the Royal Frankish Annals, the papal biography of Adrian I in the Liber Pontificalis and Einhard’s Life of Charlemagne, all written from the victors’ side. Later Frankish legend made much of the crossing of the Alps by a little-known pass shown to the Franks, it was said, by a Lombard deacon.
+sources:
+  - title: Desiderius (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Desiderius
+  - title: Siege of Pavia (773–774) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Pavia_(773%E2%80%93774)
+  - title: Charlemagne (Britannica)
+    url: https://www.britannica.com/biography/Charlemagne
+  - title: "Rosamond McKitterick, Charlemagne: The Formation of a European Identity (Cambridge University Press, 2008)"
+steps:
+  - title: Over the Alps to Pavia
+    date: "773"
+    when: "773-06"
+    borders: "773-06"
+    countries: [it]
+    body:
+      - "Charlemagne gathered his army at Geneva in the summer of 773 and divided it. He led one part over the Mont Cenis, while his uncle Bernard took the other over the Great Saint Bernard. Desiderius and Adelchis had fortified the narrows of the Susa valley, the Chiuse, but when a Frankish force came round through the mountains and appeared in their rear, the Lombard army fell back in disorder."
+      - "Desiderius shut himself up in Pavia, his capital, which the Franks besieged from September 773. Adelchis held Verona, where Carloman’s widow and sons had taken refuge, and when the Franks took the city he escaped to Constantinople; Carloman’s family surrendered and nothing more is heard of them."
+    facts:
+      - [Frankish armies cross the Alps, "summer 773"]
+      - [Lombard defences at the Chiuse of Susa, "turned in 773"]
+      - [Siege of Pavia begins, "September 773"]
+    markers:
+      - kind: battle
+        side: fra
+        name: Chiuse of Susa
+        date: "773"
+        text: The Lombards abandoned their defences when a Frankish force appeared behind them.
+        lonlat: [7.33, 45.13]
+        lp: l
+      - kind: siege
+        side: fra
+        name: Siege of Pavia
+        date: from September 773
+        text: Charlemagne besieged Desiderius in his capital.
+        lonlat: [9.16, 45.19]
+      - kind: taken
+        side: fra
+        name: Verona
+        date: 773–774
+        text: The Franks took the city; Adelchis fled to Constantinople.
+        lonlat: [10.99, 45.44]
+    arrows:
+      - side: fra
+        label: Charlemagne
+        phase: 1
+        via: [[6.15, 46.2], [6.4, 45.6], [6.9, 45.25], [7.3, 45.14]]
+      - side: fra
+        label: Bernard
+        phase: 1
+        via: [[6.15, 46.2], [7.0, 46.0], [7.17, 45.87], [7.32, 45.74]]
+      - side: fra
+        phase: 2
+        via: [[7.4, 45.12], [8.2, 45.1], [9.1, 45.18]]
+  - title: Rome and the fall of Pavia
+    date: 774–776
+    when: "774-04"
+    borders: "774-06"
+    countries: [it]
+    body:
+      - "Leaving the siege to his army, Charlemagne travelled to Rome and arrived on Holy Saturday, 2 April 774, the first Frankish king to visit the city. Pope Adrian received him with honour, and in Saint Peter’s Charlemagne renewed the promise of lands made by his father Pepin, in terms that the papal biographer later recorded as very generous."
+      - "Pavia, weakened by hunger and disease, surrendered in June 774. Desiderius and his wife were sent to the Frankish monastery of Corbie, and Charlemagne took the Lombard treasure and from then on called himself King of the Franks and the Lombards. In 776 he returned to crush a revolt led by Hrodgaud, duke of Friuli, and replaced many Lombard dukes with Franks. The southern duchy of Benevento, under Desiderius’s son-in-law Arechis II, remained independent."
+    facts:
+      - [Charlemagne in Rome, "Easter 774"]
+      - [Pavia surrendered, "June 774"]
+      - [Revolt of Hrodgaud of Friuli, "776, crushed"]
+    markers:
+      - kind: event
+        side: fra
+        name: Rome
+        date: April 774
+        text: Charlemagne celebrated Easter with Pope Adrian I and confirmed the grant of lands to the papacy.
+        lonlat: [12.48, 41.89]
+        lp: l
+      - kind: taken
+        side: fra
+        name: Pavia
+        date: June 774
+        text: The Lombard capital surrendered, and Desiderius was sent to a Frankish monastery.
+        lonlat: [9.16, 45.19]
+      - kind: battle
+        side: fra
+        name: Friuli
+        date: "776"
+        text: Charlemagne put down the revolt of Duke Hrodgaud, who was killed.
+        lonlat: [13.43, 46.09]
+    areas:
+      - style: gained
+        side: fra
+        label: Lombard kingdom, taken by Charlemagne (approximate)
+        atoms: [IT-TO, IT-VC, IT-NO, IT-CN, IT-AT, IT-AL, IT-BI, IT-VB, IT-AO, IT-VA, IT-CO, IT-SO, IT-MI, IT-BG, IT-BS, IT-PV, IT-CR, IT-MN, IT-LC, IT-LO, IT-MB, IT-TN, IT-BZ, IT-VR, IT-VI, IT-BL, IT-TV, IT-PD, IT-RO, IT-UD, IT-PN, IT-GO, IT-GE, IT-SV, IT-IM, IT-SP, IT-PC, IT-PR, IT-RE, IT-MO, IT-MS, IT-LU, IT-PT, IT-FI, IT-PO, IT-LI, IT-PI, IT-AR, IT-SI, IT-GR]

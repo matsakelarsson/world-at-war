@@ -390,7 +390,20 @@ in one go.
   Septimania, Ifriqiya and Libya from 711. Keyframe 700's Sasanian atoms
   are now Umayyad, Elam holds Khuzestan in 3000 and 2000 BCE, and the drafted
   Roman Republic is merged into `roman-empire`.*
-- [ ] Wave 18: Greece, Rome and the rest of Europe.
+- [x] Wave 18: Greece, Rome and the rest of Europe. *Done: 171 wars (17
+  tier A, 53 B, 101 C; 213 steps), from the Messenian wars to Charlemagne's
+  Avar war; a curated range "Europe and the Maghreb before 800" over Europe
+  west of Russia (Crimea, Iceland and the Atlantic islands included) and the
+  Maghreb with its Sahara, with 493 border events in four regional files; 64
+  polities (61 that hold land) and 34 war actors; 41 peoples, with the
+  Scythians, Sámi, Finns, Ests and Slavs carried back before 800. Most of
+  Europe north of the Alps has no owner before Rome (peoples as heat marks).
+  The Maghreb, which belonged to Rome's and Carthage's world, is part of it;
+  Russia waits for Wave 21 and the Caucasus for Wave 19. The regional files
+  replace Wave 17's interim events in events/world.yaml for Iberia,
+  Septimania, Ifriqiya and Libya. Wessex and Dál Riata are `england` and
+  `scotland` under their early names; the Saxon wars' Frankish side holds
+  land before 800.*
 - [ ] Wave 19: Iran and Central Asia.
 - [ ] Wave 20: South Asia.
 - [ ] Wave 21: China, Korea, Japan and the steppe.

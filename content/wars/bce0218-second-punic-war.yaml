@@ -1,0 +1,406 @@
+id: second-punic-war
+name: Second Punic War
+start: "-218-03"
+end: "-201"
+tier: A
+summary: "The war between Rome and Carthage in which Hannibal invaded Italy over the Alps, and which ended with Rome the dominant power in the western Mediterranean. After Hannibal took Saguntum, a Roman ally in Spain, in 219 BCE, Rome declared war. Hannibal marched from Spain through Gaul and over the Alps in 218 BCE and destroyed Roman armies at the Trebia, at Lake Trasimene in 217 BCE and at Cannae in 216 BCE, where most of an army of about 80,000 was killed. Capua, much of southern Italy and Syracuse went over to him, and Philip V of Macedon allied with him. But Rome raised new armies, avoided battle with Hannibal and won back Syracuse and Capua by siege. In Spain Publius Cornelius Scipio took New Carthage in 209 BCE and drove the Carthaginians out by 206 BCE, and Hannibal’s brother Hasdrubal, bringing reinforcements, was killed at the Metaurus in 207 BCE. Scipio invaded Africa in 204 BCE, and at Zama in 202 BCE he defeated Hannibal, who had been recalled from Italy. In the peace of 201 BCE Carthage gave up Spain and its fleet and paid 10,000 talents over fifty years."
+countries: [es, fr, it, tn, dz]
+sides:
+  - id: car
+    name: Carthage and its allies
+    polities: [carthage, cisalpine-gauls]
+    ink: purple
+    moves: Carthaginian moves
+    success: Carthaginian success
+  - id: rom
+    name: Roman Republic and its allies
+    polities: [roman-empire, numidia]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+notes:
+  - The main sources are Polybius (books 3, 7–15), who knew Scipio Aemilianus and survivors of the war, and Livy (books 21–30). Figures for armies and losses are those of the ancient writers and are debated.
+  - "The route of Hannibal across the Alps is not known; the passes proposed include the Col de la Traversette, the Col du Clapier, the Mont Cenis and the Little St Bernard. The site of the battle of Zama is also uncertain."
+  - Masinissa, prince of the Massyli, fought for Carthage in Spain and joined Rome in 206 BCE; his rival Syphax, king of the Masaesyli, sided with Carthage in Africa. Syracuse went over to Carthage in 214 BCE; Philip V of Macedon’s war with Rome is told under the First Macedonian War.
+sources:
+  - title: Second Punic War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Second_Punic_War
+  - title: Punic Wars (Britannica)
+    url: https://www.britannica.com/event/Punic-Wars
+  - title: Hannibal’s crossing of the Alps (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Hannibal%27s_crossing_of_the_Alps
+  - title: Battle of Cannae (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Cannae
+  - title: Battle of Zama (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Zama
+  - title: "Polybius, Histories, book 3 (LacusCurtius)"
+    url: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html
+  - title: "Livy, History of Rome, books 21–30 (Perseus Digital Library)"
+    url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0144
+  - title: "Adrian Goldsworthy, The Fall of Carthage: The Punic Wars 265–146 BC (Cassell, 2000)"
+  - title: "Dexter Hoyos (ed.), A Companion to the Punic Wars (Wiley-Blackwell, 2011)"
+steps:
+  - title: Saguntum
+    date: 219–218 BCE
+    when: "-219"
+    borders: "-220"
+    countries: [es]
+    body:
+      - "Hannibal, son of Hamilcar Barca, took command of the Carthaginian army in Spain in 221 BCE at the age of about 26. Saguntum, an Iberian town on the coast south of the Ebro, had put itself under Roman protection and quarrelled with a neighbour allied to Carthage. In spring 219 BCE Hannibal besieged it. Rome sent envoys but no help, and after eight months the town was stormed and sacked."
+      - "In spring 218 BCE a Roman embassy came to Carthage and demanded that Hannibal be handed over. According to Livy, its leader Quintus Fabius held up a fold of his toga and said that he carried peace and war in it; when the Carthaginians told him to give whichever he liked, he let it fall and said he gave war. Rome planned to send one consul to Spain and the other to Sicily and Africa."
+    facts:
+      - [Siege of Saguntum, "219 BCE, eight months"]
+      - [Roman declaration of war, "spring 218 BCE"]
+      - [Hannibal’s age, "about 28 in 219 BCE"]
+    markers:
+      - kind: siege
+        side: car
+        name: Siege of Saguntum
+        date: 219 BCE
+        text: Hannibal took the town after an eight-month siege while Rome debated.
+        lonlat: [-0.27, 39.68]
+        lp: r
+      - kind: event
+        side: car
+        name: New Carthage
+        date: 219 BCE
+        text: The capital of Carthaginian Spain, founded by Hasdrubal, and Hannibal’s base.
+        lonlat: [-0.98, 37.6]
+        lp: l
+    arrows:
+      - side: car
+        label: Hannibal
+        via: [[-0.98, 37.62], [-0.8, 38.4], [-0.45, 39.2], [-0.3, 39.62]]
+  - title: Across the Pyrenees and the Alps
+    date: 218 BCE
+    when: "-218"
+    borders: "-218-09"
+    countries: [es, fr, it]
+    body:
+      - "Hannibal left New Carthage in late spring 218 BCE with, by Polybius’s figures, about 90,000 foot, 12,000 horse and 37 elephants. He fought his way through the peoples north of the Ebro, left a force to hold them, and crossed the Pyrenees with about 50,000 foot and 9,000 horse. The consul Publius Cornelius Scipio, sailing for Spain, landed at Massilia and learned that Hannibal had already crossed the Rhône, where he had forced a crossing against the Volcae by sending a force upstream to attack them from behind; the elephants were ferried over on rafts. Scipio sent his army on to Spain under his brother Gnaeus and returned to Italy."
+      - "Hannibal climbed into the Alps in the autumn. Mountain peoples attacked his column in the passes, and on the summit snow had already fallen. On the descent a landslide blocked the track, which had to be cut through the rock. Fifteen days after entering the mountains he came down into the land of the Taurini, with, according to Polybius, 20,000 foot and 6,000 horse left. He stormed their chief town, near modern Turin, and the Gauls of the Po valley began to join him."
+    facts:
+      - [Army at the start, "about 90,000 foot, 12,000 horse and 37 elephants (Polybius)"]
+      - [Army in Italy, "about 20,000 foot and 6,000 horse"]
+      - [Crossing of the Alps, "autumn 218 BCE, fifteen days"]
+    markers:
+      - kind: battle
+        side: car
+        name: Crossing of the Rhône
+        date: 218 BCE
+        text: Hannibal forced the crossing of the river against the Volcae; its exact place is debated.
+        lonlat: [4.7, 43.95]
+        lp: l
+      - kind: event
+        side: car
+        name: The Alps
+        date: autumn 218 BCE
+        text: The army crossed the mountains by a pass that is still debated, losing many men and animals.
+        lonlat: [6.95, 45.2]
+        lp: t
+      - kind: taken
+        side: car
+        name: Taurasia
+        date: autumn 218 BCE
+        text: Hannibal stormed the chief town of the Taurini, near modern Turin.
+        lonlat: [7.68, 45.07]
+      - kind: event
+        side: rom
+        name: Emporiae
+        date: 218 BCE
+        text: Gnaeus Scipio landed the Roman army in Spain at the Greek port and won the coast north of the Ebro.
+        lonlat: [3.12, 42.13]
+        lp: r
+    arrows:
+      - side: car
+        label: Hannibal
+        phase: 1
+        via: [[-0.98, 37.62], [-0.3, 39.6], [0.6, 40.8], [1.8, 41.5], [2.8, 42.3], [3.0, 43.0], [3.9, 43.6], [4.68, 43.97]]
+      - side: car
+        phase: 2
+        via: [[4.75, 43.98], [5.3, 44.5], [6.1, 45.0], [6.9, 45.22], [7.65, 45.08]]
+      - side: rom
+        label: Gnaeus Scipio
+        phase: 2
+        via: [[5.35, 43.25], [4.3, 42.9], [3.5, 42.5], [3.15, 42.16]]
+  - title: Ticinus and Trebia
+    date: November–December 218 BCE
+    when: "-218"
+    borders: "-218-12"
+    countries: [it]
+    body:
+      - "Publius Scipio hurried back to the Po valley and met Hannibal’s cavalry on the river Ticinus in November. The Numidian horsemen routed the Romans, and Scipio was badly wounded, saved, the story goes, by his seventeen-year-old son, the future Africanus. Scipio fell back behind the river Trebia near Placentia, where the other consul, Tiberius Sempronius Longus, joined him with the army recalled from Sicily."
+      - "Around the winter solstice, Hannibal drew the eager Sempronius across the icy Trebia at dawn with his Numidian cavalry, before the Romans had eaten. When the tired legions came up against his line, Hannibal’s brother Mago, hidden with 2,000 men in a stream bed, attacked them from behind, and the elephants and cavalry broke their wings. About 10,000 Romans cut their way through to Placentia; most of the rest were killed. The Gauls of the Po valley now joined Hannibal in large numbers."
+    facts:
+      - [Battle of the Ticinus, "November 218 BCE, Carthaginian victory"]
+      - [Battle of the Trebia, "December 218 BCE, Carthaginian victory"]
+    markers:
+      - kind: battle
+        side: car
+        name: Battle of the Ticinus
+        date: November 218 BCE
+        text: Hannibal’s cavalry routed the Romans, and the consul Scipio was wounded.
+        lonlat: [8.95, 45.2]
+        lp: t
+      - kind: battle
+        side: car
+        name: Battle of the Trebia
+        date: December 218 BCE
+        text: An ambush by Mago turned the battle into a Roman disaster.
+        lonlat: [9.6, 44.98]
+    arrows:
+      - side: car
+        label: Hannibal
+        via: [[7.7, 45.07], [8.3, 45.15], [8.9, 45.2], [9.3, 45.05], [9.55, 44.98]]
+  - title: Lake Trasimene
+    date: 217 BCE
+    when: "-217"
+    borders: "-217-06"
+    countries: [it]
+    body:
+      - "In spring 217 BCE Hannibal crossed the Apennines and marched for four days through the flooded marshes of the Arno, where he lost an eye to infection. He passed the army of the consul Gaius Flaminius at Arretium and ravaged the country in front of it to draw it after him. On a misty morning in June, Flaminius followed him along the northern shore of Lake Trasimene into a narrow passage between the hills and the water, where the Carthaginians were waiting on the slopes."
+      - "In about three hours the Roman army was destroyed: some 15,000 were killed, Flaminius among them, and many drowned in the lake. Rome named Quintus Fabius Maximus dictator. He shadowed Hannibal without giving battle and harried his foraging parties, a strategy that won him the name Cunctator, “the delayer”, which was unpopular at the time; Hannibal ravaged Campania and escaped from a trap by driving cattle with burning torches on their horns."
+    facts:
+      - [Battle of Lake Trasimene, "June 217 BCE, Carthaginian victory"]
+      - [Roman losses, "about 15,000 killed and 15,000 captured"]
+      - [Dictator, "Quintus Fabius Maximus"]
+    markers:
+      - kind: event
+        side: car
+        name: Arno marshes
+        date: spring 217 BCE
+        text: The army waded through flooded country for four days; Hannibal lost the sight of one eye.
+        lonlat: [10.8, 43.75]
+        lp: l
+      - kind: battle
+        side: car
+        name: Battle of Lake Trasimene
+        date: June 217 BCE
+        text: Hannibal ambushed the army of Flaminius on the lake shore.
+        lonlat: [12.07, 43.19]
+    arrows:
+      - side: car
+        label: Hannibal
+        phase: 1
+        via: [[9.6, 44.9], [10.4, 44.5], [10.8, 44.0], [10.85, 43.72], [11.3, 43.55], [11.85, 43.35], [12.05, 43.2]]
+      - side: rom
+        label: Flaminius
+        phase: 1
+        via: [[11.88, 43.46], [11.95, 43.3], [12.03, 43.2]]
+  - title: Cannae
+    date: 216 BCE
+    when: "-216"
+    borders: "-216-08-02"
+    countries: [it]
+    body:
+      - "In 216 BCE Rome put the largest army in its history into the field, eight legions and as many allies, about 80,000 infantry and 6,000 cavalry, under the consuls Lucius Aemilius Paullus and Gaius Terentius Varro. Hannibal, with about 40,000 infantry and 10,000 cavalry, had seized the supply depot at Cannae in Apulia. On 2 August, on the plain by the river Aufidus, the Romans attacked in a deep, narrow formation."
+      - "Hannibal’s line of Gauls and Iberians bowed back under the pressure while his African infantry on both wings held, and his cavalry, having routed the Roman horse, fell on the rear of the legions. The Roman army was surrounded and cut down; Livy gives about 48,000 dead, Polybius 70,000, among them Paullus and some eighty senators. Capua, the second city of Italy, many of the Samnites, Lucanians and Bruttians and the Greek cities of the south went over to Hannibal, and in 215 BCE Philip V of Macedon made an alliance with him."
+    facts:
+      - [Battle of Cannae, "2 August 216 BCE, Carthaginian victory"]
+      - [Roman army, "about 80,000 infantry and 6,000 cavalry"]
+      - [Roman dead, "about 48,000 (Livy) to 70,000 (Polybius)"]
+    markers:
+      - kind: battle
+        side: car
+        name: Battle of Cannae
+        date: 2 August 216 BCE
+        text: Hannibal’s double envelopment destroyed the largest army Rome had ever raised.
+        lonlat: [16.13, 41.31]
+      - kind: event
+        side: car
+        name: Capua
+        date: 216 BCE
+        text: The second city of Italy went over to Hannibal after Cannae.
+        lonlat: [14.25, 41.08]
+        lp: l
+    arrows:
+      - side: car
+        label: Hannibal
+        via: [[15.25, 41.6], [15.7, 41.45], [16.08, 41.32]]
+  - title: Syracuse, Tarentum and Capua
+    date: 214–211 BCE
+    when: "-214"
+    borders: "-212"
+    countries: [it]
+    body:
+      - "Rome did not seek peace. It raised new legions, even of slaves, and fought Hannibal’s allies rather than Hannibal. Syracuse, Rome’s ally for half a century, went over to Carthage after the death of Hiero II, and from 214 BCE Marcus Claudius Marcellus besieged it; the war machines of the mathematician Archimedes held the Romans off until the city was taken in 212 BCE by surprise during a festival, and Archimedes was killed. In 212 BCE Hannibal took the city of Tarentum by treachery, but the Roman garrison held its citadel."
+      - "In 212 BCE the Romans besieged Capua. To draw them away, Hannibal marched on Rome in 211 BCE and camped a few kilometres from its walls, but the city was well defended and the siege of Capua went on. Capua surrendered later that year and its leaders were executed. In the same year the two Scipio brothers were defeated and killed in Spain."
+    facts:
+      - [Siege of Syracuse, "214–212 BCE"]
+      - [Death of Archimedes, "212 BCE"]
+      - [Hannibal before Rome, "211 BCE"]
+      - [Fall of Capua, "211 BCE"]
+    markers:
+      - kind: siege
+        side: rom
+        name: Siege of Syracuse
+        date: 214–212 BCE
+        text: Marcellus took the city after a long siege; Archimedes was killed in the sack.
+        lonlat: [15.29, 37.07]
+      - kind: taken
+        side: car
+        name: Tarentum
+        date: 212 BCE
+        text: Hannibal took the city, but not its citadel; the Romans retook it in 209 BCE.
+        lonlat: [17.24, 40.47]
+      - kind: siege
+        side: rom
+        name: Siege of Capua
+        date: 212–211 BCE
+        text: The Romans starved Capua into surrender despite Hannibal’s march on Rome.
+        lonlat: [14.25, 41.08]
+        lp: l
+      - kind: event
+        side: car
+        name: Hannibal before Rome
+        date: 211 BCE
+        text: Hannibal camped near the city to draw the Romans away from Capua, but did not attack.
+        lonlat: [12.48, 41.93]
+        lp: t
+    arrows:
+      - side: car
+        label: Hannibal
+        via: [[14.3, 41.1], [13.6, 41.6], [12.9, 41.85], [12.55, 41.92]]
+    areas:
+      - style: occupied
+        side: car
+        label: Held by Hannibal or his Italian allies, about 212 BCE (approximate)
+        atoms: [IT-CE, IT-AV, IT-FG, IT-PZ, IT-MT, IT-TA, IT-CS, IT-KR, IT-CZ, IT-VV, IT-RC]
+  - title: Spain, from New Carthage to Ilipa
+    date: 210–206 BCE
+    when: "-210"
+    borders: "-210"
+    countries: [es]
+    body:
+      - "In 210 BCE Rome sent the 25-year-old Publius Cornelius Scipio, son and nephew of the generals killed in Spain, to command there. In 209 BCE he marched on New Carthage while the three Carthaginian armies were far away, and took it in a day: learning that the lagoon behind the city could be waded at low tide, he sent men across it to scale the undefended wall. He captured the treasure, the arsenal and the Spanish hostages, whom he sent home, winning over many Iberian peoples."
+      - "In 208 BCE Scipio beat Hasdrubal Barca at Baecula, but Hasdrubal got away with much of his army to march to Italy. In 206 BCE, at Ilipa near modern Seville, Scipio reversed his usual battle order and destroyed the last Carthaginian army in Spain. Gades, the old Phoenician city, surrendered, and Mago sailed away. The Carthaginian empire in Spain was at an end, and the Numidian prince Masinissa, who had fought for Carthage there, went over to Rome."
+    facts:
+      - [New Carthage taken, "209 BCE"]
+      - [Battle of Baecula, "208 BCE, Roman victory"]
+      - [Battle of Ilipa, "206 BCE, Roman victory"]
+    markers:
+      - kind: taken
+        side: rom
+        name: New Carthage
+        date: 209 BCE
+        text: Scipio’s men waded the lagoon and took the Carthaginian capital in Spain in a single day.
+        lonlat: [-0.98, 37.6]
+        lp: r
+      - kind: battle
+        side: rom
+        name: Battle of Baecula
+        date: 208 BCE
+        text: Scipio beat Hasdrubal, who escaped with much of his army and set out for Italy.
+        lonlat: [-3.77, 38.07]
+        lp: t
+      - kind: battle
+        side: rom
+        name: Battle of Ilipa
+        date: 206 BCE
+        text: Scipio destroyed the last Carthaginian army in Spain.
+        lonlat: [-6.03, 37.48]
+        lp: l
+      - kind: taken
+        side: rom
+        name: Gades
+        date: 206 BCE
+        text: The Phoenician city came over to Rome, ending Carthaginian rule in Spain.
+        lonlat: [-6.29, 36.53]
+        lp: l
+    arrows:
+      - side: rom
+        label: Scipio
+        phase: 1
+        via: [[0.9, 41.1], [0.2, 40.2], [-0.4, 39.2], [-0.9, 37.65]]
+      - side: rom
+        phase: 2
+        via: [[-1.1, 37.7], [-2.3, 38.0], [-3.7, 38.05]]
+      - side: rom
+        phase: 3
+        via: [[-3.8, 38.0], [-4.8, 37.8], [-6.0, 37.5]]
+    areas:
+      - style: gained
+        side: rom
+        label: Carthaginian Spain, won by Rome 209–206 BCE (approximate)
+        atoms: [ES-V, ES-MU, ES-A, ES-AL, ES-GR, ES-J, ES-CO, ES-SE, ES-CA, ES-MA, ES-H, ES-AB, ES-CU, ES-CR]
+  - title: The Metaurus
+    date: 207 BCE
+    when: "-207"
+    borders: "-207-06"
+    countries: [it]
+    body:
+      - "Hasdrubal crossed the Alps in spring 207 BCE, faster and with fewer losses than his brother, and with Gaulish recruits marched down the Adriatic coast. His messengers to Hannibal, who was in the south, were captured. The consul Gaius Claudius Nero, facing Hannibal near Canusium in Apulia, left his camp in place and marched north with 7,000 picked men, covering the distance in about a week, to join his colleague Marcus Livius Salinator near Sena Gallica."
+      - "Hasdrubal, realising that two consuls faced him, tried to withdraw across the river Metaurus at night, but his guides deserted and he was forced to fight. The Romans broke his army, and Hasdrubal rode into the enemy line and was killed. Nero returned south and had his brother’s head thrown into Hannibal’s camp. Hannibal withdrew to Bruttium, at the toe of Italy, where he held out for four more years."
+    facts:
+      - [Battle of the Metaurus, "207 BCE, Roman victory"]
+      - [Nero’s march, "about 400 kilometres in a week"]
+      - [Death of Hasdrubal Barca, "207 BCE"]
+    markers:
+      - kind: battle
+        side: rom
+        name: Battle of the Metaurus
+        date: 207 BCE
+        text: The two consuls destroyed Hasdrubal’s army; the exact site on the river is debated.
+        lonlat: [12.9, 43.72]
+    arrows:
+      - side: car
+        label: Hasdrubal
+        phase: 1
+        via: [[6.9, 45.15], [8.0, 45.1], [9.7, 45.05], [11.3, 44.5], [12.56, 44.06], [12.88, 43.75]]
+      - side: rom
+        label: Claudius Nero
+        phase: 1
+        via: [[16.07, 41.22], [15.0, 41.9], [14.2, 42.4], [13.7, 43.0], [13.22, 43.68], [12.95, 43.72]]
+  - title: Scipio in Africa and Zama
+    date: 204–201 BCE
+    when: "-204"
+    borders: "-202-10"
+    countries: [tn, dz]
+    body:
+      - "In 204 BCE Scipio, now consul and given Sicily as his province, crossed to Africa with about 30,000 men and landed near Utica. He failed to take the town, but in 203 BCE burned the camps of Syphax, king of the Masaesyli, and of the Carthaginian Hasdrubal son of Gisco by night, and beat their armies at the Great Plains on the Bagradas. His officer Laelius and Masinissa captured Syphax, and Masinissa took his kingdom. Carthage asked for terms and recalled Hannibal, who left Italy after fifteen years."
+      - "In 202 BCE the armies met near Zama. Hannibal’s eighty elephants charged first, but Scipio had arranged his maniples in lanes, and most of the animals ran through or turned back. The Roman and Numidian cavalry under Laelius and Masinissa drove off Hannibal’s horse and returned to fall on the rear of his veteran infantry, which was destroyed. In 201 BCE Carthage accepted peace: it gave up Spain and the islands, all but ten warships and its elephants, paid 10,000 talents over fifty years, and agreed to make no war without Rome’s permission. Masinissa was recognised as king of Numidia, and Scipio took the name Africanus."
+    facts:
+      - [Scipio lands in Africa, "204 BCE"]
+      - [Battle of the Great Plains, "203 BCE, Roman victory"]
+      - [Battle of Zama, "202 BCE, Roman victory"]
+      - [Peace, "201 BCE, 10,000 talents over 50 years"]
+    markers:
+      - kind: siege
+        side: car
+        name: Utica
+        date: 204–203 BCE
+        text: Scipio landed nearby and besieged the city without success.
+        lonlat: [10.06, 37.06]
+        lp: l
+      - kind: battle
+        side: rom
+        name: Battle of the Great Plains
+        date: 203 BCE
+        text: Scipio beat the armies of Syphax and Hasdrubal son of Gisco in the valley of the Bagradas.
+        lonlat: [9.0, 36.55]
+        lp: t
+      - kind: taken
+        side: rom
+        name: Cirta
+        date: 203 BCE
+        text: Syphax was captured, and Masinissa took his capital and kingdom.
+        lonlat: [6.61, 36.36]
+      - kind: battle
+        side: rom
+        name: Battle of Zama
+        date: 202 BCE
+        text: Scipio and Masinissa defeated Hannibal; the site of the battle is uncertain.
+        lonlat: [9.1, 36.0]
+        lp: b
+    arrows:
+      - side: rom
+        label: Scipio
+        phase: 1
+        via: [[12.44, 37.8], [11.4, 37.45], [10.15, 37.12]]
+      - side: car
+        label: Hannibal
+        phase: 2
+        via: [[17.12, 39.08], [16.2, 37.6], [14.0, 36.3], [11.8, 35.9], [10.64, 35.83]]
+      - side: car
+        phase: 3
+        via: [[10.6, 35.85], [9.9, 35.95], [9.15, 36.0]]

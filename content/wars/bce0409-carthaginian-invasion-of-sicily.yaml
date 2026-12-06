@@ -1,0 +1,124 @@
+id: carthaginian-invasion-of-sicily
+name: Carthaginian invasion of Sicily (409–405 BCE)
+start: "-409"
+end: "-405"
+tier: B
+summary: "The war in which Carthage destroyed the Greek cities of western and southern Sicily, seventy years after its defeat at Himera. Answering an appeal from Segesta against Selinus, Hannibal Mago, grandson of the Hamilcar who had died at Himera, landed in 409 BCE and destroyed Selinus and then Himera. In 406 BCE he and Himilco returned with a larger army and besieged Akragas, which its people abandoned after eight months. The failure of the Syracusan generals helped Dionysius to seize power in Syracuse in 405 BCE, but he could not save Gela or Camarina, which were evacuated. Plague in the Carthaginian army led to a peace in 405 BCE that left Carthage master of the west and of the ruined Greek cities of the south, and recognised Dionysius as ruler of Syracuse."
+countries: [it]
+sides:
+  - id: car
+    name: Carthage
+    polities: [carthage]
+    ink: purple
+    moves: Carthaginian moves
+    success: Carthaginian success
+  - id: gre
+    name: Syracuse and the Sicilian Greeks
+    polities: [syracuse]
+    ink: blue
+    moves: Greek moves
+    success: Greek success
+notes:
+  - The main source is Diodorus Siculus (13.43–114), drawing on the Sicilian historians Timaeus and Philistus; his figures for the Carthaginian armies (over 100,000 men in 409 BCE) are too high.
+sources:
+  - title: Sicilian Wars (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sicilian_Wars
+  - title: Battle of Selinus (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Selinus
+  - title: Battle of Himera (409 BC) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Himera_(409_BC)
+  - title: Siege of Akragas (406 BC) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Akragas_(406_BC)
+  - title: "Diodorus Siculus, Library of History, book 13, 43–114 (LacusCurtius)"
+    url: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/13D*.html
+  - title: "Brian Caven, Dionysius I: War-Lord of Sicily (Yale University Press, 1990)"
+steps:
+  - title: Selinus and Himera
+    date: 409 BCE
+    when: "-409"
+    borders: "-409"
+    countries: [it]
+    body:
+      - "Segesta, an Elymian city in the west of Sicily, had called in Athens against its neighbour Selinus in 415 BCE; after the Athenian disaster it turned to Carthage. In 409 BCE Hannibal Mago landed near Motya with a large army of Libyans and Iberian mercenaries and marched on Selinus. Its walls had been neglected, and after nine days of assault with siege towers and rams the city was stormed and sacked before help came from Syracuse and Akragas."
+      - "Hannibal then marched across the island to Himera on the north coast, where his grandfather had been killed in 480 BCE. A Syracusan force under Diocles helped the defenders for a time, but withdrew by night, taking half of the people with it. The city fell, was razed, and Hannibal had some 3,000 prisoners put to death on the spot where Hamilcar had died. He then took his army home."
+    facts:
+      - [Siege of Selinus, "409 BCE, nine days"]
+      - [Siege of Himera, "409 BCE"]
+      - [Carthaginian commander, "Hannibal Mago, grandson of Hamilcar"]
+    markers:
+      - kind: event
+        side: car
+        name: Motya
+        date: 409 BCE
+        text: The Carthaginian army landed near the Phoenician island city in the far west of Sicily.
+        lonlat: [12.47, 37.87]
+        lp: l
+      - kind: taken
+        side: car
+        name: Selinus
+        date: 409 BCE
+        text: The city was stormed after nine days, and most of its people were killed or enslaved.
+        lonlat: [12.83, 37.58]
+        lp: b
+      - kind: taken
+        side: car
+        name: Himera
+        date: 409 BCE
+        text: The city was razed, and thousands of prisoners were killed to avenge Hamilcar.
+        lonlat: [13.82, 37.97]
+        lp: t
+    arrows:
+      - side: car
+        label: Hannibal Mago
+        phase: 1
+        via: [[10.6, 37.0], [11.6, 37.5], [12.4, 37.82]]
+      - side: car
+        phase: 2
+        via: [[12.5, 37.82], [12.7, 37.68], [12.82, 37.6]]
+      - side: car
+        phase: 3
+        via: [[12.9, 37.62], [13.3, 37.75], [13.8, 37.94]]
+  - title: Akragas and Gela
+    date: 406–405 BCE
+    when: "-406"
+    borders: "-405"
+    countries: [it]
+    body:
+      - "In 406 BCE Hannibal and his kinsman Himilco brought a larger army against Akragas, one of the richest cities of the Greek world. Hannibal died of plague in the camp, but Himilco pressed the siege. A relief army from Syracuse beat the Carthaginians in the field, but the generals did not follow up their victory, and when the Carthaginians cut off the city’s grain ships the people abandoned Akragas in the winter and fled to Gela. The city was plundered."
+      - "In Syracuse, Dionysius blamed the generals, won command and in 405 BCE made himself tyrant. When Himilco besieged Gela, Dionysius’s attempt to relieve it failed, and he evacuated Gela and Camarina. Plague struck the Carthaginian army again, and Himilco made peace: Carthage kept its own land and the Elymian and Sican peoples, the people of Selinus, Akragas, Himera, Gela and Camarina could return but paid tribute to Carthage and had no walls, and Dionysius was recognised as ruler of Syracuse."
+    facts:
+      - [Siege of Akragas, "406 BCE, about eight months"]
+      - [Dionysius I, "tyrant of Syracuse from 405 BCE"]
+      - [Peace, "405 BCE"]
+    markers:
+      - kind: siege
+        side: car
+        name: Siege of Akragas
+        date: 406 BCE
+        text: The city was abandoned by its people after an eight-month siege.
+        lonlat: [13.58, 37.31]
+        lp: b
+      - kind: taken
+        side: car
+        name: Gela
+        date: 405 BCE
+        text: Dionysius failed to relieve the city and evacuated it.
+        lonlat: [14.25, 37.07]
+        lp: b
+      - kind: event
+        side: gre
+        name: Camarina
+        date: 405 BCE
+        text: Its people left with the Syracusan army.
+        lonlat: [14.45, 36.87]
+        lp: b
+      - kind: treaty
+        name: Syracuse
+        date: 405 BCE
+        text: Dionysius made himself tyrant of the city, and the peace with Carthage recognised his rule.
+        lonlat: [15.29, 37.07]
+    arrows:
+      - side: car
+        label: Himilco
+        phase: 1
+        via: [[13.58, 37.31], [13.9, 37.15], [14.22, 37.08]]

@@ -1,0 +1,97 @@
+id: vandalic-war
+name: Vandalic War
+start: "533-06"
+end: "534-03"
+tier: B
+summary: The campaign in which the emperor Justinian I recovered Roman Africa from the Vandals, the first of his wars of reconquest in the west. Taking as a pretext the overthrow of the pro-Roman king Hilderic by his cousin Gelimer, Justinian sent Belisarius with about 15,000 soldiers by sea in June 533. While part of the Vandal army was away putting down a revolt in Sardinia, Belisarius landed in Byzacena, defeated Gelimer at Ad Decimum outside Carthage on 13 September and entered the city two days later. A second victory at Tricamarum in December destroyed the Vandal army, and Gelimer, besieged in the mountains of Numidia, surrendered in March 534. Africa, Sardinia, Corsica and the Balearic Islands passed to the empire, and the Vandal kingdom came to an end.
+countries: [tn, dz, ly]
+sides:
+  - id: byz
+    name: Byzantine Empire
+    polities: [byzantium]
+    ink: purple
+    moves: Byzantine moves
+    success: Byzantine success
+  - id: van
+    name: Vandals
+    polities: [vandals]
+    ink: red
+    moves: Vandal moves
+    success: Vandal success
+notes:
+  - The war is told almost entirely by Procopius of Caesarea, who sailed with Belisarius as his secretary; his numbers, and the date of Tricamarum, which he places in the middle of December, are not checked by other sources.
+sources:
+  - title: Vandalic War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Vandalic_War
+  - title: Battle of Ad Decimum (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Ad_Decimum
+  - title: Battle of Tricamarum (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Tricamarum
+  - title: "Procopius, History of the Wars, books III–IV (The Vandalic War)"
+  - title: "John Moorhead, Justinian (Longman, 1994)"
+steps:
+  - title: Ad Decimum and Carthage
+    date: "533"
+    when: "533-06"
+    borders: "533-09-01"
+    countries: [tn]
+    body:
+      - "The fleet, some 500 transports and 92 warships, left Constantinople in June 533 and sailed by way of Sicily, where the Ostrogothic regent Amalasuntha let it take on supplies. Gelimer had sent his brother Tzazon with 5,000 men and most of his ships to Sardinia, where the governor Godas had rebelled, and did not oppose the landing at Caput Vada, about 200 km south of Carthage, early in September."
+      - "Belisarius marched north along the coast with the fleet beside him. Gelimer planned to trap him ten miles from Carthage, at Ad Decimum, with three converging forces, but they arrived at different times. His brother Ammatas was killed, his nephew Gibamund’s force was routed, and Gelimer himself, after driving back the Byzantine vanguard, stopped to bury Ammatas and was beaten by Belisarius’s cavalry. On 15 September Belisarius entered Carthage."
+    facts:
+      - [Byzantine army, "about 10,000 infantry and 5,000 cavalry"]
+      - [Landing at Caput Vada, "early September 533"]
+      - [Battle of Ad Decimum, "13 September 533, Byzantine victory"]
+    markers:
+      - kind: event
+        side: byz
+        name: Caput Vada
+        date: September 533
+        text: Belisarius landed unopposed on the coast of Byzacena.
+        lonlat: [11.15, 35.23]
+      - kind: battle
+        side: byz
+        name: Battle of Ad Decimum
+        date: 13 September 533
+        text: Gelimer’s three columns were beaten one after another; his brother Ammatas was killed.
+        lonlat: [10.2, 36.75]
+        lp: l
+      - kind: taken
+        side: byz
+        name: Carthage
+        date: 15 September 533
+        text: Belisarius entered the Vandal capital without a fight.
+        lonlat: [10.32, 36.85]
+    arrows:
+      - side: byz
+        label: Belisarius
+        phase: 1
+        via: [[15.3, 37.1], [13.5, 36.3], [11.4, 35.4], [11.15, 35.25]]
+      - side: byz
+        phase: 2
+        via: [[11.1, 35.3], [10.75, 35.75], [10.55, 36.3], [10.25, 36.72]]
+  - title: Tricamarum and Gelimer’s surrender
+    date: 533–534
+    when: "533-12"
+    borders: "534-04"
+    countries: [tn, dz]
+    body:
+      - "Tzazon, having retaken Sardinia, brought his army back to Africa, and Gelimer gathered his forces west of Carthage and cut the aqueduct. In the middle of December 533 the armies met at Tricamarum, about 30 km from the city. Tzazon was killed in the first charges, and the Vandals broke; Gelimer fled, and the Byzantines took his camp and treasure."
+      - "Gelimer took refuge with Moorish allies on Mount Papua in Numidia, where the Herul officer Pharas besieged him through the winter. Hungry, he surrendered in March 534 on the promise of honourable treatment. Belisarius’s officers occupied Sardinia, Corsica, the Balearics and Septem (Ceuta), and in 534 Gelimer walked in Belisarius’s triumph in Constantinople and was given estates in Galatia."
+    facts:
+      - [Battle of Tricamarum, "December 533, Byzantine victory"]
+      - [Surrender of Gelimer, "March 534"]
+      - [Taken by the empire, "Africa, Sardinia, Corsica, the Balearics, Septem"]
+    markers:
+      - kind: battle
+        side: byz
+        name: Battle of Tricamarum
+        date: December 533
+        text: The last Vandal army was destroyed and Tzazon was killed.
+        lonlat: [10.0, 36.8]
+        lp: l
+    areas:
+      - style: gained
+        side: byz
+        label: Vandal kingdom, taken by the empire
+        atoms: [TN-11, TN-13, TN-14, TN-21, TN-22, TN-23, TN-31, TN-32, TN-33, TN-34, TN-41, TN-51, TN-52, TN-53, TN-61, TN-81, DZ-23, DZ-36, DZ-21, DZ-24, DZ-41, DZ-25, IT-CA, IT-CI, IT-VS, IT-OR, IT-NU, IT-OG, IT-SS, IT-OT, FR-2A, FR-2B, ES-PM]

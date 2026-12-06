@@ -1,0 +1,140 @@
+id: berber-revolt
+name: Berber Revolt
+start: "740"
+end: "743"
+tier: B
+summary: The great rising of the Berbers of the Maghreb against the Umayyad caliphate, which ended caliphal rule in the far west of North Africa. Angered by heavy tribute, the taking of slaves and their treatment as second-class Muslims, and inspired by the egalitarian teaching of the Sufri Kharijites, the Berbers around Tangier rose in 740 under Maysara al-Matghari. Under his successor Khalid ibn Hamid al-Zanati they destroyed the Arab nobility of Ifriqiya at the Battle of the Nobles in 740 and a great Syrian army sent by the caliph Hisham on the Sebou at Bagdoura in 741. The revolt spread to al-Andalus, where the Syrian survivors under Balj ibn Bishr crushed the Berber garrisons in 742 and stayed. In Ifriqiya the governor Hanzala ibn Safwan saved Kairouan in 742, but the western and central Maghreb were lost for good to Berber states.
+countries: [ma, dz, tn, es]
+sides:
+  - id: uma
+    name: Umayyad Caliphate
+    polities: [umayyad-caliphate]
+    ink: navy
+    moves: Umayyad moves
+    success: Umayyad success
+  - id: ber
+    name: Berber rebels
+    polities: [berber-rebels]
+    ink: orange
+    moves: Berber moves
+    success: Berber success
+notes:
+  - The sources are Arabic histories of the 9th century and later, such as Ibn Abd al-Hakam, al-Tabari, Ibn Idhari and Ibn Khaldun, and the Christian Chronicle of 754 for al-Andalus; they differ on dates, numbers and the sites of the battles, and Arab writers had little reason to explain the rebels’ grievances.
+sources:
+  - title: Berber Revolt (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Berber_Revolt
+  - title: Battle of Bagdoura (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Bagdoura
+  - title: "Khalid Yahya Blankinship, The End of the Jihad State (State University of New York Press, 1994)"
+  - title: "Hugh Kennedy, Muslim Spain and Portugal (Longman, 1996)"
+steps:
+  - title: Tangier and the Battle of the Nobles
+    date: "740"
+    when: "740"
+    borders: "739-12"
+    countries: [ma, dz]
+    body:
+      - "Early in 740, while the main army of Ifriqiya was away raiding Sicily, the Berbers of the far west rose under Maysara al-Matghari, a water-carrier according to the Arabic tradition, who is said to have taken the caliph’s title of Commander of the Faithful. They took Tangier and killed its governor, and the revolt spread east to Tlemcen and the central Maghreb. Later in the year the Berber leaders deposed and executed Maysara and chose Khalid ibn Hamid al-Zanati in his place."
+      - "The governor of Ifriqiya, Ubayd Allah ibn al-Habhab, sent the Arab cavalry of Kairouan under Khalid ibn Abi Habib al-Fihri. In the autumn of 740, near Tangier, the Berbers surrounded and destroyed it; so many leading Arabs fell that it was remembered as the Battle of the Nobles. The Umayyad garrisons of the west were driven out, and Ubayd Allah was recalled."
+    facts:
+      - [Rising at Tangier, "early 740"]
+      - [Battle of the Nobles, "autumn 740, Berber victory"]
+      - [Berber leaders, "Maysara al-Matghari, then Khalid ibn Hamid al-Zanati"]
+    markers:
+      - kind: taken
+        side: ber
+        name: Tangier
+        date: early 740
+        text: The rebels took the town and killed its governor.
+        lonlat: [-5.8, 35.77]
+      - kind: taken
+        side: ber
+        name: Tlemcen
+        date: "740"
+        text: A massacre by Umayyad troops set off a rising that drove them out.
+        lonlat: [-1.32, 34.88]
+      - kind: battle
+        side: ber
+        name: Battle of the Nobles
+        date: autumn 740
+        text: The Arab cavalry of Ifriqiya was destroyed; the exact site near Tangier is unknown.
+        lonlat: [-5.6, 35.4]
+        lp: b
+    arrows:
+      - side: uma
+        label: Khalid ibn Abi Habib
+        via: [[10.1, 35.68], [6.0, 36.0], [1.5, 35.8], [-2.5, 35.0], [-5.4, 35.4]]
+  - title: Bagdoura and al-Andalus
+    date: 741–742
+    when: "741"
+    borders: "741-10"
+    countries: [ma, es]
+    body:
+      - "The caliph Hisham sent Kulthum ibn Iyad with an army of about 30,000 men from the Syrian regiments, joined by the forces of Ifriqiya. In October or November 741 they met the Berbers on the river Sebou near the site of Fez, at Bagdoura. The Berber foot soldiers, heads shaved in the Sufri manner, broke the Syrian cavalry; Kulthum was killed, and his nephew Balj ibn Bishr fled with some 10,000 survivors to Ceuta, where the Berbers besieged them."
+      - "The Berber garrisons in al-Andalus rose too and marched on Toledo, Córdoba and Algeciras. The governor Abd al-Malik ibn Qatan let Balj’s Syrians cross the strait to fight them, and early in 742 they defeated the Berbers near Medina Sidonia and Córdoba. Balj then turned on the governor, had him killed, and was himself mortally wounded fighting the earlier Arab settlers; the Syrians stayed and were later settled in military districts in the south."
+    facts:
+      - [Battle of Bagdoura, "October–November 741, Berber victory"]
+      - [Kulthum ibn Iyad, "killed in the battle"]
+      - [Balj’s Syrians cross to al-Andalus, "early 742"]
+    markers:
+      - kind: battle
+        side: ber
+        name: Battle of Bagdoura
+        date: October–November 741
+        text: The Berbers destroyed the Syrian army on the Sebou; Kulthum ibn Iyad was killed.
+        lonlat: [-5.0, 34.2]
+      - kind: siege
+        side: ber
+        name: Ceuta
+        date: 741–742
+        text: Balj and the Syrian survivors held out until allowed to cross into al-Andalus.
+        lonlat: [-5.31, 35.89]
+        lp: t
+      - kind: battle
+        side: uma
+        name: Córdoba
+        date: spring 742
+        text: Balj’s Syrians defeated the main Berber army of al-Andalus.
+        lonlat: [-4.78, 37.88]
+    arrows:
+      - side: uma
+        label: Kulthum ibn Iyad
+        phase: 1
+        via: [[1.3, 35.4], [-1.3, 34.9], [-3.5, 34.4], [-4.9, 34.2]]
+      - side: uma
+        label: Balj ibn Bishr
+        phase: 2
+        via: [[-5.0, 34.3], [-5.3, 35.0], [-5.31, 35.85]]
+      - side: uma
+        phase: 3
+        via: [[-5.35, 35.95], [-5.6, 36.4], [-5.2, 37.2], [-4.85, 37.8]]
+  - title: Al-Qarn and al-Asnam
+    date: 742–743
+    when: "742-04"
+    borders: "742-05"
+    countries: [tn, dz, ma]
+    body:
+      - "In Ifriqiya two Berber armies, under Uqasha and Abd al-Wahid ibn Yazid, converged on Kairouan in 742. The new governor Hanzala ibn Safwan, who had arrived from Egypt in April, defeated Uqasha at al-Qarn and then, in perhaps the hardest battle of the revolt, Abd al-Wahid’s much larger army at al-Asnam, close to the city. Kairouan and the east were saved."
+      - "In 743 a new governor reached al-Andalus and settled the quarrels between the Syrians and the older settlers. But the caliphate never won back the far and central Maghreb. Berber states took its place: the Barghawata on the Atlantic coast, the emirate of Tlemcen, the Midrarids of Sijilmasa and later the Rustamids of Tahert; and in al-Andalus the Berbers’ withdrawal from the north-west let the kings of Asturias advance."
+    facts:
+      - [Battle of al-Qarn, "742, Umayyad victory"]
+      - [Battle of al-Asnam, "742, Umayyad victory"]
+      - [Lost to the caliphate, "the western and central Maghreb"]
+    markers:
+      - kind: battle
+        side: uma
+        name: Battle of al-Qarn
+        date: "742"
+        text: Hanzala ibn Safwan defeated the Berber army of Uqasha.
+        lonlat: [9.95, 35.55]
+        lp: l
+      - kind: battle
+        side: uma
+        name: Battle of al-Asnam
+        date: "742"
+        text: Hanzala defeated the main Berber army close to Kairouan.
+        lonlat: [10.2, 35.8]
+    arrows:
+      - side: ber
+        label: Abd al-Wahid ibn Yazid
+        via: [[5.5, 36.0], [7.5, 35.9], [9.0, 35.85], [10.1, 35.8]]

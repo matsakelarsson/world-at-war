@@ -1,0 +1,128 @@
+id: philip-iis-war-against-athens-and-thebes
+name: Philip II’s war against Athens and Thebes
+start: "-340"
+end: "-338"
+tier: B
+summary: "The war that made Philip II of Macedon master of Greece. In 340 BCE Philip besieged Perinthus and Byzantion, which guarded the grain route from the Black Sea to Athens; Athens sent help, and when Philip seized the Athenian grain fleet the Athenians declared war. Philip gave up the sieges in 339 BCE, but a new sacred war against Amphissa, declared by the Amphictyonic Council, brought him south with an army, and he seized Elatea, on the road into Boeotia. Demosthenes persuaded Thebes to join Athens. On 2 August 338 BCE, by the traditional date, Philip and his son Alexander crushed the Athenian and Theban army at Chaeronea. Philip put a garrison in Thebes, treated Athens leniently, and in 338/337 BCE gathered the Greek states, except Sparta, in the League of Corinth under his leadership for a war against Persia."
+countries: [gr, tr]
+sides:
+  - id: mac
+    name: Macedon
+    polities: [macedon]
+    ink: blue
+    moves: Macedonian moves
+    success: Macedonian success
+  - id: gre
+    name: Athens, Thebes and their allies
+    polities: [athens, thebes]
+    ink: green
+    moves: Athenian and Theban moves
+    success: Athenian and Theban success
+notes:
+  - The war against Amphissa in 339–338 BCE is also called the Fourth Sacred War. The speeches of Demosthenes and Aeschines are the main contemporary sources; the narrative comes from Diodorus (16.74–88) and Plutarch. The date of Chaeronea comes from Plutarch (7 Metageitnion); its conversion to 2 August is not certain.
+sources:
+  - title: Battle of Chaeronea (338 BC) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Chaeronea_(338_BC)
+  - title: Expansion of Macedonia under Philip II (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Expansion_of_Macedonia_under_Philip_II
+  - title: Siege of Perinthus (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Perinthus
+  - title: League of Corinth (Wikipedia)
+    url: https://en.wikipedia.org/wiki/League_of_Corinth
+  - title: Philip II (Britannica)
+    url: https://www.britannica.com/biography/Philip-II-king-of-Macedonia
+  - title: "N. G. L. Hammond and G. T. Griffith, A History of Macedonia, vol. 2 (Oxford, 1979)"
+steps:
+  - title: Perinthus and Byzantion
+    date: 340–339 BCE
+    when: "-340"
+    borders: "-340"
+    countries: [tr]
+    body:
+      - "By 340 BCE Philip had conquered the Odrysian kingdom in Thrace. In that year he besieged Perinthus on the Sea of Marmara with siege towers taller than its walls. The Perinthians held out with help from Byzantion and from the Persian satraps of Asia Minor, who sent mercenaries and supplies across the sea. Philip moved part of his army against Byzantion, and in the autumn seized some 230 grain ships gathered at Hieron, at the Black Sea end of the Bosporus, waiting for an Athenian escort. Athens declared war."
+      - "An Athenian fleet and ships from Chios, Rhodes and Cos came to the aid of Byzantion, and in 339 BCE Philip raised both sieges, the most serious setback of his reign. He turned north against the Scythians of King Ateas near the Danube delta, defeated them and on the way back was wounded in a fight with the Triballi."
+    facts:
+      - [Siege of Perinthus, "340 BCE, failed"]
+      - [Siege of Byzantion, "340–339 BCE, failed"]
+      - [Grain fleet seized, "about 230 ships, autumn 340 BCE"]
+    markers:
+      - kind: siege
+        side: gre
+        name: Siege of Perinthus
+        date: 340 BCE
+        text: The city held out against Philip’s siege towers with help from Byzantion and the Persian satraps.
+        lonlat: [27.96, 40.98]
+        lp: l
+      - kind: siege
+        side: gre
+        name: Siege of Byzantion
+        date: 340–339 BCE
+        text: An Athenian and allied fleet helped the city resist, and Philip withdrew.
+        lonlat: [28.98, 41.01]
+        lp: b
+      - kind: taken
+        side: mac
+        name: Hieron
+        date: autumn 340 BCE
+        text: Philip captured the grain fleet waiting there for an escort to Athens.
+        lonlat: [29.08, 41.17]
+        lp: t
+    arrows:
+      - side: mac
+        label: Philip II
+        phase: 1
+        via: [[26.7, 40.6], [27.4, 40.85], [27.92, 40.98]]
+      - side: mac
+        phase: 2
+        via: [[28.0, 41.0], [28.5, 41.08], [28.94, 41.03]]
+  - title: Chaeronea
+    date: 339–338 BCE
+    when: "-339"
+    borders: "-339-12"
+    countries: [gr]
+    body:
+      - "In 339 BCE the Amphictyonic Council declared a sacred war against Amphissa in Locris and asked Philip to lead it. Late in the year he marched through Thermopylae and seized Elatea in Phocis, from where the road led into Boeotia and on to Attica. When the news reached Athens, Demosthenes went to Thebes and persuaded the Thebans, until then Philip’s allies, to join Athens. Through the winter the allies held the passes; in spring 338 BCE Philip took Amphissa by a surprise march."
+      - "In early August the armies met on the plain of Chaeronea, perhaps 30,000 or more on each side. Philip, on the right, drew the Athenians forward by a feigned retreat, while the eighteen-year-old Alexander led the cavalry on the left against the Thebans. The allied line broke; about 1,000 Athenians were killed and 2,000 captured, and the Theban Sacred Band was destroyed where it stood. Philip garrisoned Thebes, freed the Athenian prisoners without ransom and in 337 BCE was elected leader of the League of Corinth."
+    facts:
+      - [Elatea seized, "late 339 BCE"]
+      - [Battle of Chaeronea, "2 August 338 BCE (traditional date), Macedonian victory"]
+      - [League of Corinth, "338/337 BCE"]
+    markers:
+      - kind: taken
+        side: mac
+        name: Elatea
+        date: late 339 BCE
+        text: Philip’s seizure of the town opened the way to Thebes and Athens.
+        lonlat: [22.77, 38.62]
+        lp: t
+      - kind: taken
+        side: mac
+        name: Amphissa
+        date: spring 338 BCE
+        text: Philip took the town by surprise, ending the sacred war.
+        lonlat: [22.38, 38.53]
+        lp: l
+      - kind: battle
+        side: mac
+        name: Battle of Chaeronea
+        date: August 338 BCE
+        text: Philip and Alexander defeated Athens and Thebes; the Theban Sacred Band fell to the last man.
+        lonlat: [22.84, 38.49]
+        lp: b
+      - kind: treaty
+        side: mac
+        name: League of Corinth
+        date: 338/337 BCE
+        text: The Greek states, Sparta excepted, swore to keep the peace and made Philip leader of a war against Persia.
+        lonlat: [22.88, 37.9]
+    arrows:
+      - side: mac
+        label: Philip II
+        phase: 1
+        via: [[22.4, 39.0], [22.55, 38.8], [22.7, 38.68], [22.77, 38.64]]
+      - side: mac
+        phase: 2
+        via: [[22.77, 38.6], [22.82, 38.52]]
+      - side: gre
+        phase: 2
+        via: [[23.3, 38.32], [23.05, 38.42], [22.88, 38.48]]

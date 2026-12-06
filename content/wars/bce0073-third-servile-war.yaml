@@ -1,0 +1,113 @@
+id: third-servile-war
+name: Third Servile War
+start: "-73"
+end: "-71"
+tier: B
+summary: The slave revolt led by the Thracian gladiator Spartacus, the last and largest of the Roman slave wars. In 73 BCE about seventy gladiators broke out of a training school at Capua and took refuge on Mount Vesuvius; they beat the forces sent against them, and slaves and poor herdsmen from the estates of southern Italy joined them in tens of thousands. In 72 BCE the rebels defeated both consuls and marched to the Alps, but turned back south. Marcus Licinius Crassus, given the command with six new legions, tried to shut them in the toe of Italy; they broke out, and in 71 BCE Crassus destroyed the army in Lucania. Spartacus was killed in the battle, and 6,000 captives were crucified along the Via Appia from Capua to Rome. Pompey, returning from Hispania, caught and killed fleeing survivors in the north and claimed a share of the credit.
+countries: [it]
+sides:
+  - id: rom
+    name: Roman Republic
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: spa
+    name: Spartacus’s army
+    polities: [spartacus-army]
+    ink: orange
+    moves: Moves of Spartacus
+    success: Success of Spartacus
+notes:
+  - The main accounts are Plutarch’s Life of Crassus and Appian’s Civil Wars, written long after the events; the figures for the rebel army (up to 70,000 or 120,000) and the route of the march north are uncertain.
+sources:
+  - title: Third Servile War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Third_Servile_War
+  - title: Spartacus (Britannica)
+    url: https://www.britannica.com/biography/Spartacus-Roman-gladiator
+  - title: "Barry Strauss, The Spartacus War (Simon & Schuster, 2009)"
+  - title: "Brent D. Shaw, Spartacus and the Slave Wars: A Brief History with Documents (Bedford/St. Martin’s, 2001)"
+steps:
+  - title: Vesuvius and the march north
+    date: 73–72 BCE
+    when: "-73"
+    borders: "-72"
+    countries: [it]
+    body:
+      - "The gladiators who escaped from the school of Lentulus Batiatus at Capua chose as leaders Spartacus, a Thracian who may once have served in the Roman auxiliaries, and the Gauls Crixus and Oenomaus. Besieged on Vesuvius by the praetor Gaius Claudius Glaber, they climbed down the cliffs on ropes of vine and surprised his camp. Through the winter they raided Campania, Lucania and Apulia, and the runaway slaves who joined them were armed and drilled."
+      - "In 72 BCE the Senate sent both consuls. Crixus, who had split off with a large band, was defeated and killed near Mount Garganus, but Spartacus beat the consuls one after the other in the Apennines and then the governor of Cisalpine Gaul at Mutina. The way over the Alps was open, but the army turned back to the south; the reason is unknown. Spartacus is said to have sacrificed 300 Roman prisoners at Crixus’s funeral."
+    facts:
+      - [Breakout from Capua, "73 BCE"]
+      - [Battle of Mount Garganus, "72 BCE, Roman victory, Crixus killed"]
+      - [Battle of Mutina, "72 BCE, victory of Spartacus"]
+    markers:
+      - kind: event
+        side: spa
+        name: Capua
+        date: 73 BCE
+        text: About seventy gladiators broke out of the school of Lentulus Batiatus.
+        lonlat: [14.25, 41.08]
+        lp: l
+      - kind: battle
+        side: spa
+        name: Mount Vesuvius
+        date: 73 BCE
+        text: The rebels climbed down the cliffs and routed Glaber’s besieging force.
+        lonlat: [14.43, 40.82]
+      - kind: battle
+        side: rom
+        name: Mount Garganus
+        date: 72 BCE
+        text: The consul Gellius destroyed the band of Crixus.
+        lonlat: [15.9, 41.8]
+      - kind: battle
+        side: spa
+        name: Mutina
+        date: 72 BCE
+        text: Spartacus defeated Gaius Cassius Longinus, governor of Cisalpine Gaul.
+        lonlat: [10.93, 44.65]
+    arrows:
+      - side: spa
+        label: Spartacus
+        phase: 1
+        via: [[14.5, 40.9], [15.5, 40.8], [15.8, 41.5], [14.5, 42.5], [13.3, 43.5], [11.5, 44.3], [10.95, 44.6]]
+      - side: spa
+        label: Spartacus
+        phase: 2
+        via: [[11.3, 44.3], [13.0, 43.0], [15.0, 41.3], [16.2, 39.8], [16.0, 38.5]]
+  - title: Crassus and the end of the revolt
+    date: 72–71 BCE
+    when: "-72"
+    borders: "-71"
+    countries: [it]
+    body:
+      - "Marcus Licinius Crassus, the richest man in Rome, took command late in 72 BCE with six new legions and restored discipline by decimating a unit that had fled. Spartacus planned to cross to Sicily, but the Cilician pirates who had promised him ships did not come. Crassus walled off the toe of Italy with a ditch and rampart across the isthmus, but the rebels broke through on a snowy night early in 71 BCE."
+      - "The Senate recalled Pompey from Hispania and Lucullus from Thrace, and Crassus pressed for a decision before they arrived. After defeating a breakaway band, he met Spartacus’s army in Lucania, near the upper Silarus. Spartacus was killed fighting; his body was never found. Six thousand captives were crucified along the Via Appia between Capua and Rome. About 5,000 who fled north were caught by Pompey, who wrote to the Senate that he had torn the war out by the roots; Crassus and Pompey were consuls together in 70 BCE."
+    facts:
+      - [Roman commander, "Marcus Licinius Crassus"]
+      - [Battle of the Silarus, "71 BCE, Roman victory, Spartacus killed"]
+      - [Crucified on the Via Appia, "6,000"]
+    markers:
+      - kind: event
+        side: rom
+        name: Crassus’s wall
+        date: winter 72–71 BCE
+        text: Crassus fortified a line across the isthmus to trap the rebels in Bruttium.
+        lonlat: [16.3, 38.8]
+      - kind: battle
+        side: rom
+        name: Battle of the Silarus
+        date: 71 BCE
+        text: Crassus destroyed the rebel army; Spartacus fell in the battle.
+        lonlat: [15.3, 40.55]
+      - kind: event
+        side: rom
+        name: Via Appia
+        date: 71 BCE
+        text: The captives were crucified along the road from Capua to Rome.
+        lonlat: [13.4, 41.5]
+        lp: l
+    arrows:
+      - side: spa
+        label: Spartacus
+        via: [[16.0, 38.6], [16.4, 39.3], [16.0, 40.0], [15.4, 40.5]]

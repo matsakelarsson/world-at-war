@@ -1,0 +1,822 @@
+# Peoples without a state in Europe and the Maghreb, 3000 BCE–800
+# (CONTENT_GUIDE.md, "Peoples" and "What counts as a border"). Inside the
+# curated range "Europe and the Maghreb before 800" their land has no owner
+# until a state took it; Rome, the Greek states and the successor kingdoms
+# are polities, and the peoples around them are drawn here as heat marks.
+# Shapes are rough on purpose: where a people lived and held the land at each
+# date, not every place it raided.
+#
+# Europe north of the Greek world has no written history before the Greeks
+# and Romans describe it, so a heat mark starts no earlier than the first
+# accounts of its region: about 700 BCE for Thrace and the Black Sea, about
+# 600–500 BCE for Gaul, Iberia, the Alps and the Danube, 325 BCE for the
+# British Isles (Pytheas), about 100 BCE for Germania, and 98 CE (Tacitus)
+# for Scandinavia and the Baltic. Peoples known only from archaeology are
+# left out. A heat mark ends when the people lost its land to a state,
+# merged into a kingdom of its own, or left; the note says which.
+# Several peoples share their ids with war sides (content/polities/
+# actors-w18-*.yaml): `celtiberians`, `lusitanians`, `cantabri-and-astures`,
+# `basques`, `cimbri-and-teutons`, `germanic-peoples`, `goths`, `alemanni`,
+# `thuringians`, `kutrigurs` and `slavs`. The Scythians are in
+# near-east.yaml. Peoples that continue past 800 under the same id (the West,
+# East and Polabian Slavs, the Estonians, the Finns and the Sámi) have their
+# earlier ranges in europe.yaml; the Balts here give way in 800 to the Baltic
+# peoples there. Every heat mark in this file ends by 800, where the medieval
+# files take over, even where the note tells how the people fared later (the
+# Basques, the Saxons, the Slavs of the Peloponnese).
+
+# ---- Gaul, the Alps and the Danube
+
+- id: gauls
+  name: Gauls
+  note: The Gauls were the Celtic peoples of Gaul and northern Italy, such as the Arverni, Aedui, Sequani, Helvetii and Belgae, and in Italy the Insubres, Boii, Cenomani and Senones. Each people (civitas) was led by its nobles, some by kings and others by elected magistrates, and from the second century BCE many had fortified towns (oppida), but no ruler stood over them all. Groups of them crossed the Alps around 400 BCE and sacked Rome in about 390 BCE. Rome took the land of the Senones in 283 BCE and the rest of the Po valley by 191 BCE, the south of Gaul in 125–121 BCE, and Julius Caesar conquered the rest of Gaul in 58–51 BCE.
+  sources:
+    - {title: "Gauls (Wikipedia)", url: "https://en.wikipedia.org/wiki/Gauls"}
+    - {title: "Gaul (Encyclopaedia Britannica)", url: "https://www.britannica.com/place/Gaul-ancient-region-Europe"}
+    - {title: "Barry Cunliffe, The Ancient Celts, 2nd ed. (2018)"}
+    - {title: "Julius Caesar, The Gallic War"}
+  ranges:
+    - from: "c. -500"
+      shape: [[-1.0, 47.3], [0.5, 48.5], [2.0, 49.3], [4.0, 49.9], [6.0, 50.0], [7.6, 49.6], [8.2, 48.9], [7.8, 47.6], [8.7, 47.6], [9.5, 47.5], [9.6, 46.6], [8.0, 46.0], [6.8, 45.9], [6.0, 45.2], [5.0, 45.0], [4.0, 45.2], [2.5, 45.3], [1.0, 45.8], [-0.3, 46.5]]
+    - from: "c. -400"
+      shape:
+        - [[-4.6, 48.4], [-3.0, 48.8], [-1.6, 48.7], [-1.3, 49.6], [0.2, 49.5], [1.6, 50.2], [1.7, 50.9], [2.6, 51.1], [3.5, 51.4], [4.3, 51.9], [5.9, 51.85], [7.0, 51.0], [7.6, 50.35], [8.3, 50.0], [8.4, 49.3], [7.9, 48.6], [7.6, 47.6], [9.4, 47.6], [9.6, 46.8], [8.0, 46.0], [6.8, 45.9], [6.6, 45.0], [5.6, 44.5], [4.6, 44.3], [3.4, 44.0], [2.0, 44.0], [0.8, 44.6], [-0.8, 45.4], [-1.2, 46.2], [-2.2, 47.0], [-3.4, 47.6]]
+        - [[7.4, 45.6], [8.6, 45.9], [10.0, 46.0], [11.0, 45.7], [12.2, 45.3], [12.5, 44.6], [12.6, 44.0], [13.6, 43.5], [12.6, 43.6], [11.4, 44.2], [10.0, 44.6], [8.6, 44.7], [7.6, 44.8]]
+    - from: "-283"
+      shape:
+        - [[-4.6, 48.4], [-3.0, 48.8], [-1.6, 48.7], [-1.3, 49.6], [0.2, 49.5], [1.6, 50.2], [1.7, 50.9], [2.6, 51.1], [3.5, 51.4], [4.3, 51.9], [5.9, 51.85], [7.0, 51.0], [7.6, 50.35], [8.3, 50.0], [8.4, 49.3], [7.9, 48.6], [7.6, 47.6], [9.4, 47.6], [9.6, 46.8], [8.0, 46.0], [6.8, 45.9], [6.6, 45.0], [5.6, 44.5], [4.6, 44.3], [3.4, 44.0], [2.0, 44.0], [0.8, 44.6], [-0.8, 45.4], [-1.2, 46.2], [-2.2, 47.0], [-3.4, 47.6]]
+        - [[7.4, 45.6], [8.6, 45.9], [10.0, 46.0], [11.0, 45.7], [12.2, 45.3], [12.5, 44.6], [12.4, 44.1], [11.4, 44.2], [10.0, 44.6], [8.6, 44.7], [7.6, 44.8]]
+    - from: "-191"
+      shape: [[-4.6, 48.4], [-3.0, 48.8], [-1.6, 48.7], [-1.3, 49.6], [0.2, 49.5], [1.6, 50.2], [1.7, 50.9], [2.6, 51.1], [3.5, 51.4], [4.3, 51.9], [5.9, 51.85], [7.0, 51.0], [7.6, 50.35], [8.3, 50.0], [8.4, 49.3], [7.9, 48.6], [7.6, 47.6], [9.4, 47.6], [9.6, 46.8], [8.0, 46.0], [6.8, 45.9], [6.6, 45.0], [5.6, 44.5], [4.6, 44.3], [3.4, 44.0], [2.0, 44.0], [0.8, 44.6], [-0.8, 45.4], [-1.2, 46.2], [-2.2, 47.0], [-3.4, 47.6]]
+    - from: "-121"
+      shape: [[-4.6, 48.4], [-3.0, 48.8], [-1.6, 48.7], [-1.3, 49.6], [0.2, 49.5], [1.6, 50.2], [1.7, 50.9], [2.6, 51.1], [3.5, 51.4], [4.3, 51.9], [5.9, 51.85], [7.0, 51.0], [7.6, 50.35], [8.3, 50.0], [8.4, 49.3], [7.9, 48.6], [7.6, 47.6], [9.4, 47.6], [9.6, 46.8], [8.0, 46.2], [7.0, 46.3], [6.1, 46.2], [5.5, 45.9], [4.8, 45.7], [4.3, 45.0], [3.6, 44.4], [2.4, 44.0], [1.4, 43.9], [0.4, 44.2], [-0.6, 44.9], [-1.2, 46.2], [-2.2, 47.0], [-3.4, 47.6]]
+  until: "-51"
+  countries: [fr, be, nl, lu, de, ch, it]
+  color: "#fdcbb5"
+
+- id: aquitani
+  name: Aquitani
+  note: The Aquitani lived between the Garonne and the Pyrenees, in many small peoples such as the Tarbelli and the Ausci under their own leaders. Caesar and Strabo set them apart from the Gauls in language and customs; their language was an early form of Basque. Caesar’s legate Publius Crassus conquered most of them in 56 BCE; the last of them rose against Rome in 28 BCE.
+  sources:
+    - {title: "Aquitani (Wikipedia)", url: "https://en.wikipedia.org/wiki/Aquitani"}
+    - {title: "Julius Caesar, The Gallic War, book 1, 1 and book 3, 20–27"}
+    - {title: "Roger Collins, The Basques (1986)"}
+  ranges:
+    - from: "c. -500"
+      shape: [[-1.25, 45.6], [-0.6, 45.0], [0.3, 44.4], [0.9, 44.1], [1.4, 43.7], [1.6, 43.2], [1.0, 42.8], [0.0, 42.7], [-1.0, 43.0], [-1.8, 43.35], [-1.5, 43.7], [-1.25, 44.6]]
+  until: "-56"
+  countries: [fr]
+  color: "#e8d6a7"
+
+- id: danube-celts
+  name: Celts of the Danube
+  note: Celtic peoples held the upper Danube and Bohemia, and from the 300s BCE the Carpathian basin; among them were the Boii, who gave Bohemia its name, the Vindelici, the Taurisci and, after the raids on Greece in 279 BCE, the Scordisci around the meeting of the Sava and the Danube. They lived in hillforts and fortified towns under their own leaders, with no ruler over them all; only Noricum, in the eastern Alps, became a kingdom, about 200 BCE. Germanic peoples drove the Boii from Bohemia and the Dacians of Burebista defeated them in the first century BCE. Rome conquered the Vindelici and Noricum in 15 BCE, and the Scordisci and the Celts of Pannonia by 9 CE.
+  sources:
+    - {title: "Boii (Wikipedia)", url: "https://en.wikipedia.org/wiki/Boii"}
+    - {title: "Scordisci (Wikipedia)", url: "https://en.wikipedia.org/wiki/Scordisci"}
+    - {title: "Barry Cunliffe, The Ancient Celts, 2nd ed. (2018)"}
+    - {title: "John Wilkes, The Illyrians (1992)"}
+  ranges:
+    - from: "c. -500"
+      shape: [[7.8, 47.6], [8.6, 48.9], [8.8, 49.8], [10.0, 50.4], [11.5, 50.6], [12.5, 50.6], [14.3, 51.0], [15.5, 50.8], [16.4, 50.2], [17.4, 49.6], [16.8, 48.8], [14.8, 48.8], [14.5, 48.3], [13.0, 47.8], [12.0, 47.6], [10.5, 47.4], [9.5, 47.5]]
+    - from: "c. -350"
+      shape: [[7.8, 47.6], [8.6, 48.9], [8.8, 49.8], [10.0, 50.4], [11.5, 50.6], [12.5, 50.6], [14.3, 51.0], [15.5, 50.8], [16.4, 50.3], [17.8, 49.8], [18.5, 49.2], [19.0, 48.4], [19.6, 47.6], [19.2, 46.8], [18.8, 46.0], [17.4, 45.8], [16.2, 46.2], [15.0, 46.4], [13.8, 46.6], [12.4, 46.8], [11.0, 47.2], [9.5, 47.5]]
+    - from: "c. -279"
+      shape:
+        - [[7.8, 47.6], [8.6, 48.9], [8.8, 49.8], [10.0, 50.4], [11.5, 50.6], [12.5, 50.6], [14.3, 51.0], [15.5, 50.8], [16.4, 50.3], [17.8, 49.8], [18.5, 49.2], [19.0, 48.4], [19.6, 47.6], [19.2, 46.8], [18.8, 46.0], [17.4, 45.8], [16.2, 46.2], [15.0, 46.4], [13.8, 46.6], [12.4, 46.8], [11.0, 47.2], [9.5, 47.5]]
+        - [[18.8, 45.4], [19.5, 45.5], [20.2, 45.6], [20.8, 45.3], [21.4, 45], [22.2, 44.5], [21.8, 43.8], [21, 43.6], [20, 44], [19, 44.6]]
+    - from: "c. -200"
+      shape:
+        - [[7.8, 47.6], [8.6, 48.9], [8.8, 49.8], [10.0, 50.4], [11.5, 50.6], [12.5, 50.6], [14.3, 51.0], [15.5, 50.8], [16.4, 50.3], [17.8, 49.8], [18.5, 49.2], [19.0, 48.4], [19.6, 47.6], [19.2, 46.8], [18.8, 46.0], [17.4, 45.8], [16.2, 46.2], [15.9, 47.0], [16.0, 47.8], [15.0, 48.3], [13.8, 48.4], [12.9, 47.9], [12.0, 47.6], [11.0, 47.2], [9.5, 47.5]]
+        - [[18.8, 45.4], [19.5, 45.5], [20.2, 45.6], [20.8, 45.3], [21.4, 45], [22.2, 44.5], [21.8, 43.8], [21, 43.6], [20, 44], [19, 44.6]]
+    - from: "c. -60"
+      shape:
+        - [[7.8, 47.6], [8.6, 48.6], [10.0, 49.0], [12.0, 49.2], [13.4, 48.8], [13.8, 48.4], [12.9, 47.9], [12.0, 47.6], [11.0, 47.2], [9.5, 47.5]]
+        - [[16, 47.8], [16.2, 48.1], [16.4, 48.4], [17.4, 48], [18.8, 47.6], [19.2, 46.8], [18.8, 46], [17.4, 45.8], [16.2, 46.2], [15.9, 47]]
+        - [[18.8, 45.4], [19.5, 45.5], [20.2, 45.6], [20.8, 45.3], [21.4, 45], [22.2, 44.5], [21.8, 43.8], [21, 43.6], [20, 44], [19, 44.6]]
+    - from: "-15"
+      shape:
+        - [[16.2, 48.2], [16.8, 48.1], [17.4, 48], [18.1, 47.85], [18.8, 47.7], [19.2, 46.8], [18.8, 46], [17.4, 45.8], [16.2, 46.2], [15.8, 47.2]]
+        - [[18.8, 45.4], [19.5, 45.5], [20.2, 45.6], [20.8, 45.3], [21.4, 45], [22.2, 44.5], [21.8, 43.8], [21, 43.6], [20, 44], [19, 44.6]]
+  until: "9"
+  countries: [de, cz, at, hu, sk, si, hr, rs, ch]
+  color: "#dddba9"
+
+- id: ligurians
+  name: Ligurians
+  note: The Ligurians lived in the Maritime Alps, the northern Apennines and on the coast from the Rhône to the Arno, in hill villages under their own leaders. Greek writers name them from the founding of Massalia, about 600 BCE. Rome fought them from 238 BCE and moved some 40,000 of the Apuani to Samnium in 180 BCE; it took the land of the Salyes behind Massalia in 125–122 BCE, and the last Alpine peoples submitted to Augustus by 14 BCE.
+  sources:
+    - {title: "Ligures (Wikipedia)", url: "https://en.wikipedia.org/wiki/Ligures"}
+    - {title: "Livy, History of Rome, books 39–40"}
+    - {title: "Barry Cunliffe, The Ancient Celts, 2nd ed. (2018)"}
+  ranges:
+    - from: "c. -600"
+      shape: [[4.8, 43.7], [5.6, 44.3], [6.4, 44.9], [7.0, 45.3], [7.6, 45.2], [8.4, 45.0], [9.2, 44.9], [9.9, 44.6], [10.6, 44.2], [10.6, 43.7], [10.3, 43.85], [9.8, 44.05], [8.95, 44.4], [8.2, 43.9], [7.5, 43.78], [6.9, 43.5], [6.2, 43.1], [5.4, 43.3], [4.8, 43.4]]
+    - from: "-180"
+      shape: [[4.8, 43.7], [5.6, 44.3], [6.4, 44.9], [7.0, 45.3], [7.6, 45.0], [8.4, 44.7], [8.95, 44.45], [8.2, 43.9], [7.5, 43.78], [6.9, 43.5], [6.2, 43.1], [5.4, 43.3], [4.8, 43.4]]
+    - from: "-122"
+      shape: [[6.4, 44.3], [6.3, 44.6], [6.2, 44.9], [6.8, 45.3], [7.4, 45], [7.8, 44.5], [7.8, 44], [7.5, 43.8], [7.2, 43.75], [6.8, 43.9]]
+  until: "-14"
+  countries: [it, fr, mc]
+  color: "#fdc6d6"
+
+- id: raeti
+  name: Raeti
+  note: The Raeti lived in the central Alps, in the valleys of the Inn, the upper Rhine and the Adige, under their own leaders; their inscriptions are in a language related to Etruscan. Drusus and Tiberius conquered them and the Vindelici in the Alpine campaign of 15 BCE, and their land became the province of Raetia.
+  sources:
+    - {title: "Raetians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Raetians"}
+    - {title: "Raetia (Encyclopaedia Britannica)"}
+  ranges:
+    - from: "c. -500"
+      shape: [[9.0, 46.2], [9.4, 46.9], [9.6, 47.3], [10.5, 47.4], [11.5, 47.3], [12.3, 47.0], [12.2, 46.5], [11.6, 45.9], [11.0, 45.8], [10.2, 46.1]]
+  until: "-15"
+  countries: [ch, at, it]
+  color: "#f1c9ec"
+
+# ---- Iberia
+
+- id: iberians
+  name: Iberians
+  note: Greek writers from Hecataeus, about 500 BCE, called the peoples of the Mediterranean coast of Spain Iberians; among them were the Turdetani of the Guadalquivir valley, heirs of Tartessos, the Bastetani, the Contestani, the Edetani, the Ilergetes of the Ebro valley and the Indigetes around Emporion. They lived in fortified towns under kings and chiefs and wrote in their own scripts, with no ruler over them all. Carthage took the south and east from 237 BCE; Rome drove Carthage out in 218–206 BCE and put down the last risings in Spain in 195 BCE, and the Iberians of Roussillon and Languedoc came under Rome with southern Gaul in 121 BCE.
+  sources:
+    - {title: "Iberians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Iberians"}
+    - {title: "Leonard A. Curchin, Roman Spain: Conquest and Assimilation (1991)"}
+    - {title: "J. S. Richardson, Hispaniae: Spain and the Development of Roman Imperialism, 218–82 BC (1986)"}
+  ranges:
+    - from: "c. -500"
+      shape: [[-7.4, 37.2], [-7.0, 37.9], [-5.4, 38.1], [-4.4, 38.4], [-3.0, 38.6], [-1.8, 39.2], [-1.2, 40.0], [-0.8, 40.6], [-1.0, 41.3], [-0.4, 42.0], [0.8, 42.3], [2.0, 42.5], [2.4, 43.0], [3.6, 43.5], [3.47, 43.28], [3.0, 43.15], [3.05, 42.7], [3.3, 42.3], [2.2, 41.4], [1.25, 41.1], [0.85, 40.7], [-0.3, 39.45], [0.1, 38.85], [-0.5, 38.35], [-1.0, 37.6], [-2.4, 36.8], [-4.4, 36.7], [-5.4, 36.15], [-6.3, 36.5], [-6.4, 36.8], [-7.0, 37.15]]
+    - from: "c. -220"
+      shape: [[0.85, 40.7], [0.3, 41.0], [-0.5, 41.4], [-0.4, 42.0], [0.8, 42.3], [2.0, 42.5], [2.4, 43.0], [3.6, 43.5], [3.47, 43.28], [3.0, 43.15], [3.05, 42.7], [3.3, 42.3], [2.2, 41.4], [1.25, 41.1]]
+    - from: "-195"
+      shape: [[2, 42.5], [2.2, 42.75], [2.4, 43], [3, 43.25], [3.6, 43.5], [3.47, 43.28], [3, 43.15], [3.05, 42.7], [3.1, 42.45], [2.6, 42.35]]
+  until: "-121"
+  countries: [es, fr]
+  color: "#aae1f8"
+
+- id: celtiberians
+  name: Celtiberians
+  note: The Celtiberians, Celtic-speaking peoples of the upper Ebro, Duero and Tagus such as the Arevaci, Belli, Titthi and Lusones, lived in hill towns such as Numantia and Segeda under their own councils and leaders. They fought Rome in 181–179 BCE and in the Celtiberian War of 153–133 BCE, which ended when Scipio Aemilianus took Numantia after a long siege.
+  sources:
+    - {title: "Celtiberians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Celtiberians"}
+    - {title: "Leonard A. Curchin, Roman Spain: Conquest and Assimilation (1991)"}
+    - {title: "Appian, The Spanish Wars"}
+  ranges:
+    - from: "c. -500"
+      shape: [[-3.6, 41.9], [-2.6, 42.2], [-1.6, 41.9], [-1.0, 41.3], [-0.8, 40.6], [-1.2, 40.0], [-2.0, 39.8], [-3.0, 40.2], [-3.6, 40.8], [-4.0, 41.4]]
+  until: "-133"
+  countries: [es]
+  color: "#e8cbf6"
+
+- id: lusitanians
+  name: Lusitanians
+  note: The Lusitanians lived between the Douro and the Tagus and in the hills of Extremadura, under their own leaders. From the 190s BCE they raided Roman Further Spain. In the Lusitanian War of 155–139 BCE Viriathus led them against Rome for years, until envoys whom Rome had bribed murdered him; Decimus Junius Brutus then campaigned through their land in 138–137 BCE.
+  sources:
+    - {title: "Lusitanians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Lusitanians"}
+    - {title: "J. S. Richardson, Hispaniae: Spain and the Development of Roman Imperialism, 218–82 BC (1986)"}
+    - {title: "Appian, The Spanish Wars"}
+  ranges:
+    - from: "c. -500"
+      shape: [[-8.9, 41.1], [-7.8, 41.2], [-6.6, 41.0], [-5.8, 40.6], [-5.6, 39.9], [-6.0, 39.3], [-7.0, 39.0], [-8.4, 39.0], [-9.4, 39.4], [-9.0, 40.2]]
+  until: "-138"
+  countries: [pt, es]
+  color: "#e8d6a7"
+
+- id: gallaeci
+  name: Gallaeci
+  note: The Gallaeci (Callaici) lived north of the Douro, in the hillforts (castros) of the castro culture, under their own leaders. Decimus Junius Brutus fought them in 137 BCE and Julius Caesar’s fleet reached Brigantium in 61 BCE, but their land came fully under Rome only with the Cantabrian wars, which ended in 19 BCE.
+  sources:
+    - {title: "Gallaeci (Wikipedia)", url: "https://en.wikipedia.org/wiki/Gallaeci"}
+    - {title: "Leonard A. Curchin, Roman Spain: Conquest and Assimilation (1991)"}
+  ranges:
+    - from: "c. -500"
+      shape: [[-8.6, 41.15], [-7.6, 41.3], [-6.8, 41.6], [-6.6, 42.2], [-6.9, 42.9], [-7.2, 43.5], [-7.9, 43.75], [-8.4, 43.4], [-9.3, 43.1], [-9.2, 42.4], [-8.9, 41.9]]
+  until: "-19"
+  countries: [es, pt]
+  color: "#fdc6d6"
+
+- id: cantabri-and-astures
+  name: Cantabri and Astures
+  note: The Astures and the Cantabri held the Cantabrian mountains and the valleys on both sides, in hill towns under their own leaders. They raided the Roman lands of the meseta until Augustus came in person to begin the Cantabrian wars in 26 BCE; Agrippa ended them in 19 BCE.
+  sources:
+    - {title: "Cantabrian Wars (Wikipedia)", url: "https://en.wikipedia.org/wiki/Cantabrian_Wars"}
+    - {title: "Astures (Wikipedia)", url: "https://en.wikipedia.org/wiki/Astures"}
+    - {title: "Leonard A. Curchin, Roman Spain: Conquest and Assimilation (1991)"}
+  ranges:
+    - from: "c. -500"
+      shape: [[-6.9, 42.9], [-7.2, 43.5], [-6.0, 43.6], [-4.5, 43.42], [-3.4, 43.45], [-3.2, 43.0], [-4.0, 42.6], [-5.0, 42.3], [-6.0, 42.2], [-6.6, 42.2]]
+  until: "-19"
+  countries: [es]
+  color: "#c5e2b7"
+
+- id: basques
+  name: Basques
+  note: The Vascones lived in the western Pyrenees and the upper Ebro valley around Pamplona, named after Pompey, who wintered there in 75–74 BCE; under Rome their land was part of Hispania Tarraconensis. As Roman rule ended, Visigothic and Frankish kings campaigned against the Basques again and again from the 400s to the 700s without holding their mountains, and the Franks set up a duchy of Vasconia north of the Pyrenees. The Basques destroyed Charlemagne’s rearguard at Roncesvalles in 778, and in the 820s those of Pamplona chose a king of their own.
+  sources:
+    - {title: "Vascones (Wikipedia)", url: "https://en.wikipedia.org/wiki/Vascones"}
+    - {title: "Roger Collins, The Basques (1986)"}
+  ranges:
+    - from: "c. -500"
+      shape: [[-2.4, 43.3], [-2, 43.35], [-1.6, 43.4], [-1.25, 43.22], [-0.9, 43.05], [-0.8, 42.6], [-1.4, 42.1], [-1.9, 42], [-2.4, 42.4], [-2.7, 42.9]]
+    - from: "-75"
+      shape: "-"
+    - from: "c. 475"
+      shape: [[-3.2, 43.4], [-2.4, 43.42], [-1.6, 43.45], [-1.3, 43.38], [-1, 43.3], [-0.7, 42.9], [-1.2, 42.4], [-1.8, 42.1], [-2.6, 42.4], [-3.2, 42.8]]
+  until: "800"
+  countries: [es, fr]
+  color: "#fdc6d6"
+
+# ---- The British Isles
+
+- id: britons
+  name: Britons
+  note: The Britons were the Celtic peoples of Britain, such as the Cantiaci, Catuvellauni, Iceni, Brigantes, Silures and Ordovices; Pytheas of Massalia sailed around the island about 325 BCE. They lived under their own kings and chiefs, some of whom struck coins in the first century BCE, with no ruler over them all. Rome conquered the south from 43 CE and Wales and the north of England by about 78. When Roman rule ended about 410 the Britons held the land again under their own rulers, until the Anglo-Saxons took the east and, about 500, the British kingdoms of the west, such as Dumnonia, Gwynedd and Powys, appear.
+  sources:
+    - {title: "Celtic Britons (Wikipedia)", url: "https://en.wikipedia.org/wiki/Celtic_Britons"}
+    - {title: "Barry Cunliffe, Iron Age Communities in Britain, 4th ed. (2005)"}
+    - {title: "Tacitus, Agricola"}
+  ranges:
+    - from: "c. -325"
+      shape: [[-5.7, 50.05], [-4.2, 50.35], [-3.0, 50.65], [-1.3, 50.75], [0.3, 50.75], [1.4, 51.15], [1.4, 51.4], [0.9, 51.55], [1.7, 51.95], [1.75, 52.5], [1.3, 52.95], [0.3, 52.95], [0.3, 53.4], [-0.1, 53.6], [-0.4, 54.1], [-1.2, 54.6], [-1.5, 55.1], [-2.0, 55.75], [-2.6, 56.05], [-2.6, 56.45], [-2.1, 57.15], [-1.8, 57.55], [-3.3, 57.7], [-4.1, 57.95], [-3.05, 58.6], [-5.0, 58.6], [-5.5, 58.0], [-5.8, 57.3], [-5.7, 56.5], [-5.4, 55.9], [-5.6, 55.3], [-4.9, 55.0], [-4.9, 54.65], [-3.6, 54.85], [-3.4, 54.4], [-3.0, 53.9], [-3.0, 53.35], [-4.4, 53.4], [-4.7, 52.8], [-4.1, 52.4], [-5.2, 51.9], [-4.2, 51.55], [-3.1, 51.4], [-3.0, 51.2], [-4.2, 51.2], [-5.1, 50.6]]
+    - from: "47"
+      shape:
+        - [[-5.7, 50.05], [-4.95, 50.2], [-4.2, 50.35], [-3.83, 50.48], [-3.45, 50.6], [-3.48, 50.8], [-3.5, 51], [-3.85, 51.1], [-4.2, 51.2], [-5.1, 50.6]]
+        - [[-4.2, 51.55], [-3.1, 51.45], [-2.65, 51.65], [-2.3, 51.95], [-1.9, 52.4], [-1.2, 52.8], [-0.6, 53.25], [-0.3, 53.7], [-0.4, 54.1], [-1.2, 54.6], [-1.5, 55.1], [-2.0, 55.75], [-2.6, 56.05], [-2.6, 56.45], [-2.1, 57.15], [-1.8, 57.55], [-3.3, 57.7], [-4.1, 57.95], [-3.05, 58.6], [-5.0, 58.6], [-5.5, 58.0], [-5.8, 57.3], [-5.7, 56.5], [-5.4, 55.9], [-5.6, 55.3], [-4.9, 55.0], [-4.9, 54.65], [-3.6, 54.85], [-3.4, 54.4], [-3.0, 53.9], [-3.0, 53.35], [-4.4, 53.4], [-4.7, 52.8], [-4.1, 52.4], [-5.2, 51.9]]
+    - from: "c. 78"
+      shape: [[-4.9, 54.65], [-3.6, 54.9], [-3.0, 54.95], [-2.0, 55.0], [-1.5, 55.1], [-2.0, 55.75], [-2.6, 56.05], [-3.8, 56.05], [-4.9, 55.9], [-5.6, 55.3], [-4.9, 55.0]]
+    - from: "c. 410"
+      shape: [[-5.7, 50.05], [-4.2, 50.35], [-3.0, 50.65], [-1.3, 50.75], [0.3, 50.75], [1.4, 51.15], [1.4, 51.4], [0.9, 51.55], [1.7, 51.95], [1.75, 52.5], [1.3, 52.95], [0.3, 52.95], [0.3, 53.4], [-0.1, 53.6], [-0.4, 54.1], [-1.2, 54.6], [-1.5, 55.1], [-2.0, 55.75], [-2.6, 56.05], [-3.8, 56.05], [-4.9, 55.9], [-5.6, 55.3], [-4.9, 55.0], [-4.9, 54.65], [-3.6, 54.85], [-3.4, 54.4], [-3.0, 53.9], [-3.0, 53.35], [-4.4, 53.4], [-4.7, 52.8], [-4.1, 52.4], [-5.2, 51.9], [-4.2, 51.55], [-3.1, 51.4], [-3.0, 51.2], [-4.2, 51.2], [-5.1, 50.6]]
+    - from: "c. 450"
+      shape: [[-5.7, 50.05], [-4.2, 50.35], [-3.0, 50.65], [-1.3, 50.75], [-0.8, 50.8], [-1.0, 51.4], [-1.3, 51.8], [-1.2, 52.6], [-0.8, 53.3], [-1.1, 54.0], [-1.2, 54.6], [-1.5, 55.1], [-2.0, 55.75], [-2.6, 56.05], [-3.8, 56.05], [-4.9, 55.9], [-5.6, 55.3], [-4.9, 55.0], [-4.9, 54.65], [-3.6, 54.85], [-3.4, 54.4], [-3.0, 53.9], [-3.0, 53.35], [-4.4, 53.4], [-4.7, 52.8], [-4.1, 52.4], [-5.2, 51.9], [-4.2, 51.55], [-3.1, 51.4], [-3.0, 51.2], [-4.2, 51.2], [-5.1, 50.6]]
+  until: "c. 500"
+  countries: [gb]
+  color: "#dddba9"
+
+- id: caledonians
+  name: Caledonians and Picts
+  note: North of the Forth and the Clyde lived the peoples the Romans called Caledonians, whom Agricola defeated at Mons Graupius in 83 or 84 but never conquered; Septimius Severus campaigned against them and the Maeatae in 208–211. From 297 Roman writers call the peoples of the north Picts. They lived under their own chiefs and kings until, in the later 500s, kings of the Picts, beginning with Bridei son of Maelchon, ruled the north as one kingdom.
+  sources:
+    - {title: "Caledonians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Caledonians"}
+    - {title: "Picts (Wikipedia)", url: "https://en.wikipedia.org/wiki/Picts"}
+    - {title: "Sally M. Foster, Picts, Gaels and Scots, 3rd ed. (2014)"}
+    - {title: "Tacitus, Agricola"}
+  ranges:
+    - from: "c. 78"
+      shape: [[-4.0, 56.1], [-2.6, 56.05], [-2.6, 56.45], [-2.1, 57.15], [-1.8, 57.55], [-3.3, 57.7], [-4.1, 57.95], [-3.05, 58.6], [-5.0, 58.6], [-5.5, 58.0], [-5.8, 57.3], [-5.7, 56.5], [-5.4, 55.9], [-4.9, 55.95]]
+    - from: "c. 500"
+      shape: [[-4.0, 56.1], [-2.6, 56.05], [-2.6, 56.45], [-2.1, 57.15], [-1.8, 57.55], [-3.3, 57.7], [-4.1, 57.95], [-3.05, 58.6], [-5.0, 58.6], [-5.5, 58.0], [-5.8, 57.3], [-5.6, 56.8], [-4.7, 56.4], [-4.3, 56.15]]
+  until: "c. 555"
+  countries: [gb]
+  color: "#fdc6d6"
+
+- id: gaels
+  name: Gaels
+  note: Ireland, the Ierne of Pytheas and the Hibernia of the Romans, was never part of the Roman Empire. Its people lived in many small kingdoms (túatha), each under its own king, with no ruler over them all; Ptolemy’s map of about 150 names peoples such as the Brigantes, the Voluntii and the Darini. From the late 300s Irish raiders attacked Roman Britain and settled in Wales and Argyll. From the 400s over-kings such as the Uí Néill, the Connachta, the Eóganachta and the Ulaid took tribute from the provinces of Ireland; the annals record them as they happen from about 560.
+  sources:
+    - {title: "Gaels (Wikipedia)", url: "https://en.wikipedia.org/wiki/Gaels"}
+    - {title: "Iron Age Ireland (Wikipedia)", url: "https://en.wikipedia.org/wiki/Iron_Age_Ireland"}
+    - {title: "Dáibhí Ó Cróinín, Early Medieval Ireland, 400–1200 (1995)"}
+  ranges:
+    - from: "c. -325"
+      shape: [[-6.0, 52.2], [-6.3, 52.9], [-6.0, 53.5], [-6.3, 54.0], [-5.5, 54.3], [-5.9, 54.8], [-6.2, 55.2], [-7.3, 55.35], [-8.3, 55.1], [-8.6, 54.6], [-10.0, 54.25], [-10.0, 53.5], [-9.3, 52.9], [-10.3, 52.2], [-10.0, 51.65], [-9.6, 51.5], [-8.4, 51.7], [-7.4, 52.0]]
+  until: "c. 560"
+  countries: [ie, gb]
+  color: "#aae1f8"
+
+- id: anglo-saxons
+  name: Anglo-Saxons
+  note: Angles, Saxons and Jutes from the coasts of the North Sea settled in eastern Britain from the mid-400s, at first, according to Gildas and Bede, as troops hired by British rulers. Their settlements spread over the east and the upper Thames valley, and in the later 500s their leaders became the kings of Bernicia and Deira, Kent, the East Angles and the West Saxons, and about 600 of Mercia.
+  sources:
+    - {title: "Anglo-Saxon settlement of Britain (Wikipedia)", url: "https://en.wikipedia.org/wiki/Anglo-Saxon_settlement_of_Britain"}
+    - {title: "Barbara Yorke, Kings and Kingdoms of Early Anglo-Saxon England (1990)"}
+    - {title: "Bede, Ecclesiastical History of the English People, book 1, 15"}
+  ranges:
+    - from: "c. 450"
+      shape: [[1.4, 51.15], [0.3, 50.75], [-0.8, 50.8], [-1.0, 51.4], [-1.3, 51.8], [-1.2, 52.6], [-0.8, 53.3], [-1.1, 54.0], [-0.4, 54.1], [-0.1, 53.6], [0.3, 53.4], [0.3, 52.95], [1.3, 52.95], [1.75, 52.5], [1.7, 51.95], [0.9, 51.55], [1.4, 51.4]]
+    - from: "c. 550"
+      shape: [[1.4, 51.15], [0.3, 50.75], [-1.3, 50.75], [-1.9, 51.1], [-1.9, 51.9], [-2.0, 52.6], [-1.8, 53.4], [-1.8, 54.2], [-1.9, 55.0], [-1.9, 55.6], [-1.6, 55.6], [-1.2, 54.6], [-0.4, 54.1], [-0.1, 53.6], [0.3, 53.4], [0.3, 52.95], [1.3, 52.95], [1.75, 52.5], [1.7, 51.95], [0.9, 51.55], [1.4, 51.4]]
+  until: "c. 575"
+  countries: [gb]
+  color: "#bbdaff"
+
+# ---- Thrace, Illyria and the lower Danube
+
+- id: thracians
+  name: Thracians
+  note: The Thracians were many peoples, among them the Odrysians, Bessi, Triballi, Edonians and Sapaeans, who lived between the Aegean, the Black Sea and the Danube; Homer names them among the allies of Troy. Herodotus calls them the most numerous people after the Indians, but divided. The Odrysian kings united much of Thrace in the 400s BCE, and Philip II of Macedon conquered the south; the Triballi of the north-west were overrun by the Celts in the 270s BCE, and the peoples of the mountains, such as the Bessi of the Rhodope and the Haemus, kept their own chiefs until the kings of Thrace, clients of Rome, ruled them from the 30s BCE; Rome made Thrace a province in 46 CE.
+  sources:
+    - {title: "Thracians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Thracians"}
+    - {title: "Thrace (Encyclopaedia Britannica)", url: "https://www.britannica.com/place/Thrace"}
+    - {title: "Christopher Webber, The Thracians, 700 BC–AD 46 (2001)"}
+    - {title: "Herodotus, Histories, book 5, 3–10"}
+  ranges:
+    - from: "c. -700"
+      shape: [[23.85, 40.78], [24.4, 40.93], [25.85, 40.85], [26.4, 40.6], [26.6, 40.35], [27.5, 40.95], [29.0, 41.2], [28.2, 41.5], [27.8, 42.0], [27.5, 42.5], [27.95, 43.2], [26.5, 43.05], [25.0, 43.1], [24.8, 43.7], [22.9, 44.0], [22.4, 43.6], [21.9, 43.3], [22.0, 42.4], [22.9, 42.0], [22.8, 41.3], [23.3, 40.95]]
+    - from: "c. -480"
+      shape:
+        - [[25.0, 43.1], [24.8, 43.7], [22.9, 44.0], [22.4, 43.6], [21.9, 43.3], [22.4, 42.6], [23.5, 42.8], [25.0, 42.75], [26.0, 42.75], [26.0, 43.0]]
+        - [[23, 41], [23.15, 41.45], [23.3, 41.9], [23.65, 42], [24, 42.1], [25, 41.9], [25.8, 41.5], [25.85, 40.85], [24.4, 40.93], [23.85, 40.78]]
+    - from: "-341"
+      shape:
+        - [[25.0, 43.1], [24.8, 43.7], [22.9, 44.0], [22.4, 43.6], [21.9, 43.3], [22.4, 42.6], [23.5, 42.8], [25.0, 42.75], [26.0, 42.75], [26.0, 43.0]]
+        - [[23.6, 41.4], [23.8, 41.75], [24, 42.1], [24.5, 42], [25, 41.9], [25.4, 41.7], [25.8, 41.5], [25.6, 41.3], [25.4, 41.1], [24.4, 41.2]]
+    - from: "c. -279"
+      shape:
+        - [[23.5, 42.85], [24.25, 42.9], [25, 42.95], [25.7, 42.92], [26.4, 42.9], [26.4, 42.75], [26.4, 42.6], [25.7, 42.6], [25, 42.6], [23.5, 42.6]]
+        - [[23.6, 41.4], [23.8, 41.75], [24, 42.1], [24.5, 42], [25, 41.9], [25.4, 41.7], [25.8, 41.5], [25.6, 41.3], [25.4, 41.1], [24.4, 41.2]]
+  until: "c. -31"
+  countries: [bg, gr, tr, rs, mk]
+  color: "#bbdaff"
+
+- id: illyrians
+  name: Illyrians
+  note: The Illyrians were many peoples of the western Balkans, among them the Liburni of the northern Adriatic, the Iapodes, the Dalmatae, the Ardiaei and the Taulantii, and in the interior the Pannonian peoples such as the Breuci and the Daesitiates; Greek writers name them from about 500 BCE. Some, such as the Ardiaei under Agron and Teuta, formed kingdoms, which Rome defeated in 229–168 BCE. The rest kept their own leaders through a long series of Roman wars, until Octavian took the coast in 35–33 BCE and Tiberius the interior in 12–9 BCE; Tiberius also put down the great revolt of the Pannonians and Dalmatians in 6–9 CE.
+  sources:
+    - {title: "Illyrians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Illyrians"}
+    - {title: "Illyria (Encyclopaedia Britannica)"}
+    - {title: "John Wilkes, The Illyrians (1992)"}
+  ranges:
+    - from: "c. -500"
+      shape: [[13.8, 45.6], [14.6, 45.6], [16.0, 45.9], [17.5, 45.95], [19.0, 45.2], [20.3, 44.7], [20.8, 43.6], [21.2, 42.6], [20.8, 41.7], [20.4, 40.9], [19.9, 40.1], [19.4, 40.4], [19.45, 41.3], [19.5, 42.0], [18.75, 42.4], [18.1, 42.65], [17.0, 43.2], [16.45, 43.5], [15.25, 44.1], [14.4, 45.3], [13.9, 45.1]]
+    - from: "c. -250"
+      shape: [[13.8, 45.6], [14.6, 45.6], [16.0, 45.9], [17.5, 45.95], [19.0, 45.2], [20.3, 44.7], [20.4, 43.6], [19.6, 43.0], [18.6, 42.9], [18.1, 42.65], [17.0, 43.2], [16.45, 43.5], [15.25, 44.1], [14.4, 45.3], [13.9, 45.1]]
+    - from: "-33"
+      shape: [[15.2, 45.4], [16.0, 45.9], [17.5, 45.95], [19.0, 45.2], [20.0, 44.6], [19.6, 43.4], [18.6, 43.1], [17.4, 43.4], [16.4, 43.9], [15.6, 44.6]]
+    - from: "-9"
+      shape: "-"
+    - from: "6"
+      shape: [[15.2, 45.4], [16.0, 45.9], [17.5, 45.95], [19.0, 45.2], [20.0, 44.6], [19.6, 43.4], [18.6, 43.1], [17.4, 43.4], [16.4, 43.9], [15.6, 44.6]]
+  until: "9"
+  countries: [hr, ba, me, al, rs, si]
+  color: "#fdc6d6"
+
+- id: dacians
+  name: Getae and Dacians
+  note: The Getae of the lower Danube and the Dacians of the Carpathians spoke one language, according to Strabo. Herodotus records that the Getae resisted Darius I on his march against the Scythians, about 513 BCE. They lived in hillforts and villages under many chiefs and kings; the Getic king Dromichaetes captured Lysimachus about 292 BCE. Burebista, king from about 82 BCE, united the Getae and the Dacians into one kingdom by about 60 BCE.
+  sources:
+    - {title: "Getae (Wikipedia)", url: "https://en.wikipedia.org/wiki/Getae"}
+    - {title: "Dacians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Dacians"}
+    - {title: "Ioana A. Oltean, Dacia: Landscape, Colonisation and Romanisation (2007)"}
+    - {title: "Herodotus, Histories, book 4, 93–96"}
+  ranges:
+    - from: "c. -513"
+      shape: [[24.8, 43.7], [25.0, 44.3], [26.0, 44.7], [27.0, 45.0], [28.0, 45.6], [29.7, 45.2], [28.9, 44.6], [28.6, 43.8], [27.95, 43.2], [26.5, 43.05], [25.0, 43.1]]
+    - from: "c. -300"
+      shape: [[22.0, 44.6], [22.5, 45.8], [21.5, 46.4], [22.0, 47.4], [23.5, 47.9], [25.0, 47.9], [26.2, 47.5], [27.0, 46.6], [27.8, 45.8], [29.7, 45.2], [28.9, 44.6], [28.6, 43.8], [27.95, 43.2], [26.5, 43.05], [25.0, 43.1], [24.8, 43.7], [23.0, 43.8]]
+  until: "c. -60"
+  countries: [ro, bg, md]
+  color: "#a9e6d9"
+
+- id: bastarnae
+  name: Bastarnae
+  note: The Bastarnae, whom ancient writers call Germanic or Celtic, came to the land between the eastern Carpathians and the Dniester about 200 BCE; the Peucini among them held the island of Peuce in the Danube delta. Philip V of Macedon sought their help against Rome, and they fought for Mithridates VI. Marcus Licinius Crassus defeated them south of the Danube in 29 BCE; they stayed north of the river until the emperor Probus settled many of them in Thrace about 280.
+  sources:
+    - {title: "Bastarnae (Wikipedia)", url: "https://en.wikipedia.org/wiki/Bastarnae"}
+    - {title: "Strabo, Geography, book 7, 3"}
+    - {title: "Cassius Dio, Roman History, book 51, 23–26"}
+  ranges:
+    - from: "c. -200"
+      shape: [[25.6, 48.6], [26.8, 48.6], [28.0, 48.2], [29.2, 47.4], [29.8, 46.4], [29.7, 45.2], [28.4, 45.4], [27.6, 46.2], [26.6, 47.0], [25.8, 47.8]]
+  until: "c. 280"
+  countries: [md, ro, ua]
+  color: "#dddba9"
+
+- id: free-dacians
+  name: Free Dacians
+  note: After Trajan made the heart of Dacia a Roman province in 106, Dacian peoples outside it, the Carpi in Moldavia and the Costoboci in the north-eastern Carpathians, kept their own leaders. The Costoboci raided as far as Greece about 170, and the Carpi attacked the Roman provinces on the lower Danube again and again in the 200s, until Diocletian and Galerius defeated them and settled many inside the empire in the 290s.
+  sources:
+    - {title: "Free Dacians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Free_Dacians"}
+    - {title: "Carpi (Wikipedia)", url: "https://en.wikipedia.org/wiki/Carpi_(people)"}
+    - {title: "Ioana A. Oltean, Dacia: Landscape, Colonisation and Romanisation (2007)"}
+  ranges:
+    - from: "106"
+      shape: [[23.0, 47.6], [24.5, 48.2], [25.5, 48.6], [26.6, 48.4], [27.6, 47.9], [28.2, 47.0], [27.8, 46.0], [27.0, 45.6], [26.2, 46.0], [25.6, 46.8], [24.6, 47.4]]
+  until: "c. 297"
+  countries: [ro, md, ua]
+  color: "#ffc8be"
+
+# ---- The steppe north of the Black Sea
+
+- id: sarmatians
+  name: Sarmatians
+  note: The Sarmatians were Iranian-speaking horse nomads; Herodotus places their forerunners, the Sauromatae, east of the Don. From the 200s BCE they moved west and took the steppe from the Scythians. Their peoples, among them the Iazyges, the Roxolani, the Aorsi and the Siraces, lived under their own chiefs and kings, with no ruler over them all. The Iazyges settled between the Danube and the Tisza in the first century CE and fought Rome in the Marcomannic wars. The Goths took the western steppe in the 200s, and the Huns overran the rest from about 370.
+  sources:
+    - {title: "Sarmatians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Sarmatians"}
+    - {title: "Iazyges (Wikipedia)", url: "https://en.wikipedia.org/wiki/Iazyges"}
+    - {title: "Tadeusz Sulimirski, The Sarmatians (1970)"}
+  ranges:
+    - from: "c. -500"
+      shape: [[41, 47.5], [41.5, 48.5], [42, 49.5], [44, 51], [47, 51.5], [50, 51], [50.5, 48.5], [48.5, 46.5], [46, 45.8], [43, 46.2]]
+    - from: "c. -200"
+      shape: [[32.0, 47.0], [33.5, 48.5], [36.0, 49.5], [39.0, 50.0], [42.0, 51.0], [45.0, 51.8], [48.5, 51.6], [50.5, 49.0], [49.0, 46.6], [46.5, 45.5], [43.0, 45.3], [40.0, 46.0], [38.0, 46.8], [35.5, 46.6], [33.6, 46.2]]
+    - from: "c. 20"
+      shape:
+        - [[28.4, 45.6], [28.6, 46.8], [30.5, 47.6], [33.5, 48.5], [36.0, 49.5], [39.0, 50.0], [42.0, 51.0], [45.0, 51.8], [48.5, 51.6], [50.5, 49.0], [49.0, 46.6], [46.5, 45.5], [43.0, 45.3], [40.0, 46.0], [38.0, 46.8], [35.5, 46.6], [33.6, 46.2], [32.0, 46.6], [30.2, 46.0], [29.6, 45.4]]
+        - [[19, 47.8], [19.6, 48], [20.2, 48.2], [20.6, 47.9], [21, 47.6], [20.8, 47.1], [20.6, 46.6], [20.2, 46], [19.2, 45.9], [18.9, 46.6]]
+    - from: "c. 250"
+      shape:
+        - [[39.0, 47.2], [39.5, 49.5], [42.0, 51.0], [45.0, 51.8], [48.5, 51.6], [50.5, 49.0], [49.0, 46.6], [46.5, 45.5], [43.0, 45.3], [40.0, 46.0]]
+        - [[19, 47.8], [19.6, 48], [20.2, 48.2], [20.6, 47.9], [21, 47.6], [20.8, 47.1], [20.6, 46.6], [20.2, 46], [19.2, 45.9], [18.9, 46.6]]
+    - from: "c. 370"
+      shape: [[19, 47.8], [19.6, 48], [20.2, 48.2], [20.6, 47.9], [21, 47.6], [20.8, 47.1], [20.6, 46.6], [20.2, 46], [19.2, 45.9], [18.9, 46.6]]
+  until: "c. 400"
+  countries: [ru, ua, hu, rs, ro, md, kz]
+  color: "#f1c9ec"
+
+- id: huns
+  name: Huns
+  note: The Huns, horse nomads from the east, appear north of the Caspian about 370. They defeated the Alans and, in 375, the Greuthungi Goths, and drove the Tervingi across the Danube in 376. For a generation they lived in many groups under their own leaders on the steppe and the lower Danube; from the 420s Ruga and then Attila ruled them and their subject peoples as an empire from the Hungarian plain. After Attila died in 453 his subject peoples defeated his sons at the Nedao, and the Huns withdrew to the steppe north of the Black Sea, where they fade from the record after Dengizich was killed in 469.
+  sources:
+    - {title: "Huns (Wikipedia)", url: "https://en.wikipedia.org/wiki/Huns"}
+    - {title: "Hun (Encyclopaedia Britannica)"}
+    - {title: "E. A. Thompson, The Huns, revised ed. (1996)"}
+    - {title: "Peter Heather, The Fall of the Roman Empire (2005)"}
+  ranges:
+    - from: "c. 370"
+      shape: [[38.0, 46.8], [39.0, 49.5], [42.0, 51.0], [45.0, 51.8], [48.5, 51.6], [50.5, 49.0], [49.0, 46.6], [46.5, 45.5], [43.0, 45.3], [40.0, 46.0]]
+    - from: "376"
+      shape: [[28.4, 45.6], [28.6, 46.8], [30.5, 47.8], [33.5, 48.6], [36.0, 49.5], [39.0, 50.0], [42.0, 51.0], [45.0, 51.8], [48.5, 51.6], [50.5, 49.0], [49.0, 46.6], [46.5, 45.5], [43.0, 45.3], [40.0, 46.0], [38.0, 46.8], [35.5, 46.6], [33.6, 46.2], [32.0, 46.6], [30.2, 46.0], [29.6, 45.4]]
+    - from: "c. 400"
+      shape:
+        - [[28.4, 45.6], [28.6, 46.8], [30.5, 47.8], [33.5, 48.6], [36.0, 49.5], [39.0, 50.0], [42.0, 51.0], [45.0, 51.8], [48.5, 51.6], [50.5, 49.0], [49.0, 46.6], [46.5, 45.5], [43.0, 45.3], [40.0, 46.0], [38.0, 46.8], [35.5, 46.6], [33.6, 46.2], [32.0, 46.6], [30.2, 46.0], [29.6, 45.4]]
+        - [[19, 47.8], [19.75, 48.05], [20.5, 48.3], [21.25, 48.15], [22, 48], [22.2, 47], [21.4, 46.2], [20.2, 45.6], [19.2, 45.9], [18.9, 46.6]]
+    - from: "c. 420"
+      shape: "-"
+    - from: "454"
+      shape: [[28.4, 45.6], [28.6, 46.8], [30.5, 47.8], [33.5, 48.6], [36.0, 49.5], [39.0, 49.5], [40.0, 47.5], [38.0, 46.8], [35.5, 46.6], [33.6, 46.2], [32.0, 46.6], [30.2, 46.0], [29.6, 45.4]]
+  until: "469"
+  countries: [ru, ua, md, ro, hu, kz]
+  color: "#fdc6d6"
+
+- id: kutrigurs
+  name: Kutrigurs
+  note: The Kutrigurs were Bulgar horse nomads of the steppe west of the Don. Procopius tells how they raided the Balkan provinces and how Justinian paid their eastern neighbours, the Utigurs, to attack them; in 559 a Kutrigur army under Zabergan reached the walls of Constantinople. From the 560s the Avars brought them under their rule.
+  sources:
+    - {title: "Kutrigurs (Wikipedia)", url: "https://en.wikipedia.org/wiki/Kutrigurs"}
+    - {title: "Peter B. Golden, An Introduction to the History of the Turkic Peoples (1992)"}
+    - {title: "Procopius, History of the Wars, book 8, 4–5 and 18–19"}
+  ranges:
+    - from: "c. 500"
+      shape: [[29.6, 45.4], [30.2, 46.6], [32.0, 47.6], [34.5, 48.6], [37.0, 49.0], [39.4, 48.4], [39.6, 47.2], [38.2, 46.9], [36.5, 46.4], [35.2, 46.2], [33.6, 46.2], [32.0, 46.6], [30.6, 46.4]]
+  until: "c. 568"
+  countries: [ua, ru, md]
+  color: "#f8cead"
+
+# ---- Germania
+
+- id: cimbri-and-teutons
+  name: Cimbri and Teutons
+  note: The Cimbri and the Teutons, Germanic peoples from Jutland and the coasts of the North Sea, left their homes about 120 BCE. They defeated a Roman army at Noreia in Noricum in 113 BCE, moved through Gaul, where they destroyed two Roman armies at Arausio in 105 BCE, and the Cimbri raided Spain. Gaius Marius destroyed the Teutons at Aquae Sextiae in 102 BCE and the Cimbri at Vercellae in 101 BCE.
+  sources:
+    - {title: "Cimbrian War (Wikipedia)", url: "https://en.wikipedia.org/wiki/Cimbrian_War"}
+    - {title: "Cimbri (Encyclopaedia Britannica)", url: "https://www.britannica.com/topic/Cimbri"}
+    - {title: "Plutarch, Life of Marius, 11–27"}
+  ranges:
+    - from: "c. -120"
+      shape: [[8.1, 55.5], [8.1, 56.6], [8.6, 57.1], [10.6, 57.7], [10.5, 57.2], [10.2, 56.5], [10.9, 56.4], [10.2, 56.0], [9.7, 55.5], [9.5, 55.0], [8.6, 54.9]]
+    - from: "-113"
+      shape: [[13, 48.2], [13.9, 48.3], [14.8, 48.4], [15.4, 48.1], [16, 47.8], [15.9, 47.3], [15.8, 46.8], [14.6, 46.5], [13.2, 46.8], [12.6, 47.6]]
+    - from: "-109"
+      shape: [[3.5, 46.8], [4.25, 47.1], [5, 47.4], [5.9, 47.3], [6.8, 47.2], [6.8, 46.2], [5.8, 45.2], [4.8, 44.4], [3.6, 44.4], [3, 45.4]]
+    - from: "-104"
+      shape:
+        - [[-0.8, 45.6], [0.4, 46.2], [1.6, 46.8], [2.55, 46.9], [3.5, 47], [4.05, 46.4], [4.6, 45.8], [3.6, 44.4], [1.4, 44], [-0.4, 44.6]]
+        - [[-3, 42], [-2.2, 42.5], [-1.4, 43], [-0.4, 42.8], [0.6, 42.6], [0.8, 42.1], [1, 41.6], [0, 41.4], [-1, 41.2], [-2.8, 41.4]]
+    - from: "-102"
+      shape:
+        - [[4.6, 43.6], [4.8, 44], [5, 44.4], [5.7, 44.5], [6.4, 44.6], [6.6, 44.3], [6.8, 44], [6.5, 43.7], [6.2, 43.4], [5, 43.4]]
+        - [[10.8, 46.6], [11.2, 46.7], [11.6, 46.8], [11.9, 46.3], [12.2, 45.8], [11.4, 45.2], [9.8, 45.2], [8.4, 45.3], [8.8, 45.8], [10.4, 46]]
+  until: "-101"
+  countries: [dk, de, at, fr, es, it]
+  color: "#bbdaff"
+
+- id: germanic-peoples
+  name: Germanic peoples
+  note: Roman writers from the first century BCE called the peoples east of the Rhine Germani; the Jastorf culture of the north German plain, from about 500 BCE, is usually taken as their forerunner. Caesar and Tacitus describe many peoples, among them the Frisii, Chauci, Cherusci, Chatti, Sugambri, Angrivarii and Rugii, living in villages under chiefs and assemblies of free men, some with kings, but with no ruler over them all. Rome campaigned up to the Elbe from 12 BCE, but after Arminius destroyed three legions in the Teutoburg Forest in 9 CE it kept the Rhine as its frontier. In the 200s the peoples east of the Rhine formed larger groups, such as the Franks, the Alemanni and the Saxons.
+  sources:
+    - {title: "Germanic peoples (Wikipedia)", url: "https://en.wikipedia.org/wiki/Germanic_peoples"}
+    - {title: "Germanic peoples (Encyclopaedia Britannica)", url: "https://www.britannica.com/topic/Germanic-peoples"}
+    - {title: "Malcolm Todd, The Early Germans, 2nd ed. (2004)"}
+    - {title: "Tacitus, Germania"}
+  ranges:
+    - from: "c. -100"
+      shape: [[4.6, 52.4], [4.8, 53.0], [6.0, 53.45], [7.2, 53.6], [8.5, 53.7], [8.6, 54.9], [8.1, 55.5], [8.1, 56.6], [8.6, 57.1], [10.6, 57.7], [10.5, 57.2], [10.2, 56.5], [10.9, 56.4], [10.2, 56.0], [9.7, 55.5], [9.6, 55.0], [10.0, 54.7], [11.0, 54.4], [12.1, 54.2], [13.4, 54.6], [14.5, 53.9], [16.5, 54.55], [17.4, 54.75], [17.0, 53.4], [16.5, 52.6], [15.0, 51.8], [13.5, 51.4], [12.0, 51.2], [10.2, 51.2], [8.7, 51.0], [7.6, 50.6], [7.0, 51.0], [6.0, 51.9], [5.0, 52.0]]
+    - from: "c. -9"
+      shape:
+        - [[4.6, 52.4], [4.8, 53.0], [6.0, 53.45], [7.2, 53.6], [8.5, 53.7], [8.6, 54.9], [8.1, 55.5], [8.1, 56.6], [8.6, 57.1], [10.6, 57.7], [10.5, 57.2], [10.2, 56.5], [10.9, 56.4], [10.2, 56.0], [9.7, 55.5], [9.6, 55.0], [10.0, 54.7], [10.8, 54.0], [10.2, 53.6], [9.8, 53.0], [10.0, 52.0], [10.4, 51.2], [9.4, 50.6], [8.6, 50.4], [7.6, 50.4], [7.0, 51.0], [6.0, 51.9], [5.0, 52.0]]
+        - [[12.1, 54.2], [13.4, 54.6], [14.5, 53.9], [16.5, 54.55], [17.4, 54.75], [17.2, 53.6], [16.0, 53.2], [14.6, 53.0], [13.2, 53.3], [12.0, 53.6]]
+  until: "c. 260"
+  countries: [de, nl, dk, pl]
+  color: "#fdc6d6"
+
+- id: suebians
+  name: Suebi
+  note: Caesar calls the Suebi the largest and most warlike of the Germanic peoples. Their leader Ariovistus crossed the Rhine about 71 BCE and settled in Gaul until Caesar defeated him in 58 BCE. Tacitus counts many peoples of the Elbe and beyond as Suebi, among them the Semnones, the Langobardi, the Hermunduri, the Marcomanni and the Quadi; the Marcomanni under Maroboduus moved into Bohemia about 9 BCE, where he ruled as king until 19 CE, and with the Quadi of Moravia they fought Rome in the Marcomannic wars of 166–180. On the last day of 406 Quadi and other Suebi crossed the Rhine with the Vandals and the Alans; in 411 they founded a kingdom in Gallaecia.
+  sources:
+    - {title: "Suebi (Wikipedia)", url: "https://en.wikipedia.org/wiki/Suebi"}
+    - {title: "Malcolm Todd, The Early Germans, 2nd ed. (2004)"}
+    - {title: "Tacitus, Germania, 38–45"}
+  ranges:
+    - from: "c. -71"
+      shape: [[7.2, 47.7], [7.3, 48.6], [8.2, 49.6], [8.6, 50.4], [9.4, 50.6], [10.4, 51.2], [12.0, 51.2], [12.4, 50.4], [11.2, 50.0], [10.0, 49.6], [8.8, 49.0], [8.2, 47.7]]
+    - from: "-58"
+      shape: [[8.2, 49.6], [8.4, 50], [8.6, 50.4], [9.4, 50.6], [10.4, 51.2], [12, 51.2], [12.4, 50.4], [11.2, 50], [10, 49.6], [8.8, 49.2]]
+    - from: "c. -9"
+      shape:
+        - [[9.8, 53.0], [10.2, 53.6], [10.8, 54.0], [11.8, 53.8], [13.2, 53.3], [14.6, 53.0], [15.0, 51.8], [14.6, 51.1], [13.0, 50.9], [12.2, 50.4], [11.0, 50.4], [10.0, 51.0], [10.4, 51.6], [10.0, 52.4]]
+        - [[16.4, 50.2], [17, 50], [17.6, 49.8], [18, 49.6], [18.4, 49.4], [18.3, 48.9], [18.2, 48.4], [17, 48.1], [16.2, 48.6], [15.6, 49.4]]
+    - from: "19"
+      shape: [[9.8, 53.0], [10.2, 53.6], [10.8, 54.0], [11.8, 53.8], [13.2, 53.3], [14.6, 53.0], [15.0, 51.8], [15.2, 51.0], [16.2, 50.4], [17.6, 49.8], [18.4, 49.4], [18.2, 48.4], [17.0, 48.1], [15.6, 48.6], [14.0, 48.7], [12.8, 49.4], [12.0, 50.2], [11.0, 50.4], [10.0, 51.0], [10.4, 51.6], [10.0, 52.4]]
+    - from: "c. 260"
+      shape: [[12.2, 50.3], [13.8, 50.9], [15.2, 50.9], [16.4, 50.4], [17.6, 49.9], [18.4, 49.4], [18.2, 48.4], [17.0, 48.1], [15.6, 48.6], [14.0, 48.7], [12.8, 49.4]]
+  until: "406"
+  countries: [de, cz, sk, fr, at]
+  color: "#a9e6d9"
+
+- id: goths
+  name: Goths
+  note: The Gutones of Tacitus and Ptolemy lived near the mouth of the Vistula, in the area of the archaeological Wielbark culture. In the 200s the Goths spread to the steppe and forest-steppe north of the Black Sea; they raided the Roman provinces, killed the emperor Decius at Abritus in 251, and after Rome left Dacia about 271 they held it too. Their two main groups, the Tervingi west of the Dniester and the Greuthungi east of it, lived under their own leaders. The Huns broke the Greuthungi in 375; the Tervingi crossed the Danube in 376, defeated the emperor Valens at Adrianople in 378 and were settled as allies in Moesia in 382. Under Alaric they moved through the Balkans and Italy, sacking Rome in 410, and then to Gaul and Spain, until in 418 Rome settled them in Aquitaine, where their kings ruled the Visigothic kingdom.
+  sources:
+    - {title: "Goths (Wikipedia)", url: "https://en.wikipedia.org/wiki/Goths"}
+    - {title: "Goth (Encyclopaedia Britannica)", url: "https://www.britannica.com/topic/Goth"}
+    - {title: "Peter Heather, The Goths (1996)"}
+    - {title: "Herwig Wolfram, History of the Goths (1988)"}
+  ranges:
+    - from: "c. 1"
+      shape: [[17.4, 54.75], [18, 54.58], [18.6, 54.4], [19.1, 54.4], [19.6, 54.4], [19.8, 53.8], [19.2, 53.2], [18, 52.8], [17, 53.2], [16.8, 54]]
+    - from: "c. 150"
+      shape: [[17.4, 54.75], [18.6, 54.4], [19.6, 54.4], [21.0, 54.0], [22.6, 53.0], [24.0, 52.0], [25.6, 51.0], [25.4, 50.2], [24.0, 50.4], [22.6, 51.2], [21.2, 51.8], [19.2, 52.6], [17.6, 53.0], [16.8, 54.0]]
+    - from: "c. 238"
+      shape: [[24.0, 50.4], [25.6, 51.0], [27.6, 50.8], [30.0, 51.0], [32.5, 50.6], [35.0, 50.4], [37.0, 50.0], [38.8, 48.6], [38.6, 47.2], [36.5, 46.6], [35.2, 46.4], [33.8, 46.3], [32.4, 46.5], [30.4, 46.4], [29.6, 45.4], [28.2, 45.5], [27.2, 46.2], [26.4, 47.2], [25.4, 48.0], [24.0, 49.2]]
+    - from: "c. 271"
+      shape: [[24.0, 50.4], [25.6, 51.0], [27.6, 50.8], [30.0, 51.0], [32.5, 50.6], [35.0, 50.4], [37.0, 50.0], [38.8, 48.6], [38.6, 47.2], [36.5, 46.6], [35.2, 46.4], [33.8, 46.3], [32.4, 46.5], [30.4, 46.4], [29.6, 45.4], [28.2, 45.3], [27.0, 44.4], [25.0, 43.75], [23.0, 43.85], [22.4, 44.5], [21.4, 45.2], [21.6, 46.2], [22.2, 47.2], [23.2, 47.9], [24.6, 48.4], [24.0, 49.2]]
+    - from: "376"
+      shape: [[22.6, 43.9], [23.8, 43.8], [25, 43.7], [27, 44.1], [28, 43.6], [27.5, 42.6], [26.4, 42.2], [25, 42.2], [23.4, 42.6], [22.4, 43.2]]
+    - from: "395"
+      shape: [[19.5, 41], [20, 41.3], [20.5, 41.6], [21.25, 41.6], [22, 41.6], [23.2, 41], [22.6, 40.2], [21.8, 39.4], [20.6, 39.2], [19.9, 39.8]]
+    - from: "408"
+      shape: [[8.0, 45.0], [9.5, 45.6], [12.0, 45.7], [12.6, 44.4], [13.6, 43.5], [14.4, 42.0], [15.6, 41.0], [16.2, 39.2], [15.6, 38.6], [15.0, 40.2], [13.6, 41.2], [12.4, 41.8], [11.0, 42.6], [10.2, 43.8], [9.0, 44.4]]
+    - from: "412"
+      shape: [[-1.2, 45.4], [0.6, 45.2], [2.4, 44.4], [3.8, 43.8], [3.47, 43.28], [3.0, 43.15], [3.05, 42.6], [1.4, 42.6], [-0.4, 43.0], [-1.4, 43.6]]
+    - from: "415"
+      shape: [[0.6, 42.6], [1.9, 42.5], [3.2, 42.4], [3.2, 42.1], [3.2, 41.8], [1, 40.8], [0, 40.2], [-1, 40.6], [-1.4, 41.6], [-1, 42.6]]
+  until: "418"
+  countries: [pl, ua, md, ro, bg, gr, it, fr, es]
+  color: "#aae1f8"
+
+- id: vandal-peoples
+  name: Vandals
+  note: The Vandals, among them the Hasdingi and the Silingi, are linked with the archaeological Przeworsk culture of Silesia and southern Poland, where Tacitus places the Lugii. The Hasdingi moved to the upper Tisza in the 170s, during the Marcomannic wars. On the last day of 406 the Vandals, with Alans and Suebi, crossed the Rhine into Gaul, and in 409 into Spain, where in 411 they shared out the provinces by lot, the Hasdingi taking Gallaecia and the Silingi Baetica. After the Visigoths destroyed the Silingi in 416–418, Gaiseric led the rest to Africa in 429, where he founded the Vandal kingdom.
+  sources:
+    - {title: "Vandals (Wikipedia)", url: "https://en.wikipedia.org/wiki/Vandals"}
+    - {title: "Andrew Merrills and Richard Miles, The Vandals (2010)"}
+    - {title: "Peter Heather, The Fall of the Roman Empire (2005)"}
+  ranges:
+    - from: "c. -100"
+      shape: [[15.2, 51.0], [15.0, 51.8], [16.5, 52.6], [18.4, 52.8], [20.6, 52.4], [21.8, 51.4], [22.0, 50.4], [20.6, 50.0], [19.0, 49.8], [17.6, 49.9], [16.2, 50.4]]
+    - from: "c. 170"
+      shape:
+        - [[15.2, 51.0], [15.0, 51.8], [16.5, 52.6], [18.4, 52.8], [20.6, 52.4], [21.8, 51.4], [22.0, 50.4], [20.6, 50.0], [19.0, 49.8], [17.6, 49.9], [16.2, 50.4]]
+        - [[21.6, 47.6], [22.1, 48], [22.6, 48.4], [23.1, 48.4], [23.6, 48.4], [23.8, 48.1], [24, 47.8], [23.6, 47.5], [23.2, 47.2], [22, 47.2]]
+    - from: "406-12-31"
+      shape: [[2, 50.6], [3.3, 50.6], [4.6, 50.6], [7, 49.8], [7, 48.2], [5, 46.8], [2, 45.6], [0, 45.6], [0.2, 47], [1, 48.6]]
+    - from: "409"
+      shape:
+        - [[-7.2, 43.5], [-6.6, 43.45], [-6, 43.4], [-5.7, 43], [-5.4, 42.6], [-5.8, 42.2], [-6.2, 41.8], [-6.7, 41.8], [-7.2, 41.8], [-7.6, 42.6]]
+        - [[-7.2, 37.4], [-6.6, 37.8], [-6, 38.2], [-4, 38.3], [-2.6, 37.6], [-2.4, 36.8], [-4.4, 36.7], [-5.4, 36.15], [-6.3, 36.5], [-7, 37.15]]
+  until: "411"
+  countries: [pl, ro, hu, ua, fr, es]
+  color: "#c7d6ff"
+
+- id: franks
+  name: Franks
+  note: The Franks, a league of peoples of the lower Rhine such as the Chamavi, the Chattuarii, the Bructeri and the Salii, appear in Roman sources in the mid-200s, when they raided Gaul. In 358 Julian allowed the Salian Franks to stay in Toxandria, south of the Rhine delta, and many Franks served in the Roman army. In the 400s Salian kings, among them Childeric I at Tournai, spread over northern Gaul as far as the Somme, and other Frankish kings ruled from Cologne. Childeric’s son Clovis, king at Tournai from 481, defeated Syagrius at Soissons in 486 and built the Frankish kingdom.
+  sources:
+    - {title: "Franks (Wikipedia)", url: "https://en.wikipedia.org/wiki/Franks"}
+    - {title: "Edward James, The Franks (1988)"}
+    - {title: "Ian Wood, The Merovingian Kingdoms, 450–751 (1994)"}
+  ranges:
+    - from: "c. 260"
+      shape: [[5.2, 52.3], [6.4, 52.6], [7.4, 52.4], [8.4, 52.0], [8.8, 51.4], [8.4, 50.8], [7.6, 50.4], [7.0, 51.0], [6.2, 51.8], [5.2, 51.9]]
+    - from: "358"
+      shape: [[4.4, 51.4], [5.2, 52.0], [6.4, 52.6], [7.4, 52.4], [8.4, 52.0], [8.8, 51.4], [8.4, 50.8], [7.6, 50.4], [7.0, 51.0], [6.2, 51.4], [5.6, 51.0], [4.6, 51.0]]
+    - from: "c. 450"
+      shape: [[1.6, 50.2], [2.6, 51.1], [3.5, 51.4], [4.4, 51.6], [5.2, 52.0], [6.4, 52.6], [7.4, 52.4], [8.4, 52.0], [8.8, 51.4], [8.4, 50.4], [7.6, 49.8], [6.4, 49.6], [5.0, 49.8], [3.6, 49.8], [2.4, 49.8]]
+  until: "481"
+  countries: [de, nl, be, fr]
+  color: "#a9e6d9"
+
+- id: alemanni
+  name: Alemanni
+  note: The Alemanni, a league of Germanic peoples whose name means “all men”, appear in Roman sources in 213, when Caracalla fought them near the Main. About 260 they took the land between the upper Rhine and the upper Danube, which Rome gave up, and from there raided Gaul, Raetia and Italy under many kings; Julian defeated seven of their kings at Strasbourg in 357. In the 400s they spread into Alsace and the north of Switzerland. Clovis defeated them about 496 and again about 506, and their land came under Frankish rule.
+  sources:
+    - {title: "Alemanni (Wikipedia)", url: "https://en.wikipedia.org/wiki/Alemanni"}
+    - {title: "Alemanni (Encyclopaedia Britannica)", url: "https://www.britannica.com/topic/Alemanni"}
+    - {title: "John F. Drinkwater, The Alamanni and Rome 213–496 (2007)"}
+  ranges:
+    - from: "c. 260"
+      shape: [[7.6, 47.6], [8.2, 48.9], [8.6, 49.8], [9.6, 50.2], [10.6, 49.8], [11.0, 49.0], [10.6, 48.4], [10.0, 48.0], [9.6, 47.6], [8.6, 47.6]]
+    - from: "c. 455"
+      shape: [[6.9, 47.4], [7.0, 48.4], [7.4, 49.2], [8.0, 50.0], [9.6, 50.2], [10.6, 49.8], [11.0, 49.0], [10.8, 48.0], [10.0, 47.4], [9.6, 47.2], [8.4, 47.0], [7.2, 46.9]]
+  until: "c. 506"
+  countries: [de, fr, ch]
+  color: "#e8d6a7"
+
+- id: thuringians
+  name: Thuringians
+  note: The Thuringians appear in Roman sources about 400, in the land between the Harz, the Elbe and the Main. In the later 400s they had kings, such as Bisinus and Herminafrid, the second married to a niece of Theodoric the Great, but little is known of how far their rule reached. The Frankish kings Theuderic I and Chlothar I defeated Herminafrid on the Unstrut in 531, and Thuringia came under Frankish rule.
+  sources:
+    - {title: "Thuringii (Wikipedia)", url: "https://en.wikipedia.org/wiki/Thuringii"}
+    - {title: "Ian Wood, The Merovingian Kingdoms, 450–751 (1994)"}
+    - {title: "Gregory of Tours, History of the Franks, book 3, 4–8"}
+  ranges:
+    - from: "c. 400"
+      shape: [[9.8, 51.2], [10.1, 51.5], [10.4, 51.8], [10.9, 51.85], [11.4, 51.9], [12.4, 51.6], [12.6, 50.8], [12, 50.3], [11, 50.2], [10, 50.4]]
+  until: "531"
+  countries: [de]
+  color: "#c5e2b7"
+
+- id: saxons
+  name: Saxons
+  note: Ptolemy, about 150, places the Saxons in what is now Holstein. From the late 200s Saxon seafarers raided the coasts of Britain and Gaul, and in the 400s many settled in Britain. On the continent the Saxons spread south and west over the land between the Elbe and the Ems, where they lived in districts under their nobles, with a yearly assembly at Marklo and no king over them all. Charlemagne fought them from 772 and, after many risings, conquered them by 804.
+  sources:
+    - {title: "Saxons (Wikipedia)", url: "https://en.wikipedia.org/wiki/Saxons"}
+    - {title: "Old Saxony (Wikipedia)", url: "https://en.wikipedia.org/wiki/Old_Saxony"}
+    - {title: "Matthias Springer, Die Sachsen (2004)"}
+  ranges:
+    - from: "c. 260"
+      shape: [[8.6, 53.9], [8.7, 54.1], [8.8, 54.3], [9.5, 54.35], [10.2, 54.4], [10.5, 54.2], [10.8, 54], [10.6, 53.4], [9.8, 53.2], [8.9, 53.4]]
+    - from: "c. 400"
+      shape: [[7, 53.3], [7.75, 53.5], [8.5, 53.7], [8.8, 54.3], [10.2, 54.4], [10.8, 54], [11, 53.2], [10, 52.6], [8.6, 52.6], [7.4, 52.8]]
+    - from: "c. 531"
+      shape: [[7.0, 53.3], [8.5, 53.7], [8.8, 54.3], [10.2, 54.4], [10.8, 54.0], [11.4, 53.0], [12.0, 52.0], [11.6, 51.4], [10.6, 51.6], [9.6, 51.8], [8.6, 52.2], [7.4, 52.6]]
+    - from: "c. 700"
+      shape: [[7.2, 53.1], [8.5, 53.6], [8.8, 54.3], [10.2, 54.4], [10.8, 54.0], [11.4, 53.0], [12.0, 52.0], [11.6, 51.4], [10.6, 51.4], [9.6, 51.4], [8.6, 51.3], [7.4, 51.4], [6.8, 51.7], [6.8, 52.4]]
+  until: "800"
+  countries: [de]
+  color: "#fdcbb5"
+
+- id: frisians
+  name: Frisians
+  note: The Frisii lived on the coast of the North Sea between the Rhine and the Ems; Rome made them tributaries from 12 BCE, and they rose against it in 28 CE. After a decline in the 300s and 400s the coast was settled again, and by the 600s the Frisians held it from the Zwin, near Bruges, to the Weser, trading through Dorestad; from about 678 kings such as Aldgisl and Redbad ruled the coast from the Scheldt to beyond the Lauwers. The Franks took Dorestad and the land south of the Rhine about 690, defeated the Frisians on the Boarn in 734, and conquered the land east of the Lauwers by 785.
+  sources:
+    - {title: "Frisii (Wikipedia)", url: "https://en.wikipedia.org/wiki/Frisii"}
+    - {title: "Frisian Kingdom (Wikipedia)", url: "https://en.wikipedia.org/wiki/Frisian_Kingdom"}
+    - {title: "Ian Wood, The Merovingian Kingdoms, 450–751 (1994)"}
+  ranges:
+    - from: "c. 260"
+      shape: [[4.7, 52.6], [4.75, 52.8], [4.8, 53], [5.4, 53.23], [6, 53.45], [7.2, 53.6], [7.4, 53.2], [6.8, 52.9], [6, 52.9], [5.4, 52.6]]
+    - from: "c. 650"
+      shape: [[3.2, 51.3], [3.6, 51.5], [4.2, 52.0], [4.6, 52.4], [4.8, 53.0], [6.0, 53.45], [7.2, 53.6], [8.5, 53.7], [8.6, 53.2], [7.4, 53.1], [6.6, 52.9], [5.8, 52.6], [5.4, 52.0], [4.6, 51.6], [3.8, 51.2]]
+    - from: "c. 678"
+      shape: [[7.1, 53.3], [7.15, 53.45], [7.2, 53.6], [7.85, 53.65], [8.5, 53.7], [8.55, 53.45], [8.6, 53.2], [8, 53.1], [7.4, 53], [7.25, 53.15]]
+    - from: "734"
+      shape: [[6.2, 53.4], [6.7, 53.5], [7.2, 53.6], [7.85, 53.65], [8.5, 53.7], [8.55, 53.45], [8.6, 53.2], [8, 53.1], [7.4, 53], [6.4, 53.1]]
+  until: "785"
+  countries: [nl, de, be]
+  color: "#f1c9ec"
+
+- id: angles-and-jutes
+  name: Angles and Jutes
+  note: Bede writes that the Angles came to Britain from Angeln, in the south of the Jutland peninsula, and the Jutes from the land north of them; Tacitus already names the Anglii about 98. Many of them left for Britain in the 400s and 500s, and the Danes took Jutland.
+  sources:
+    - {title: "Angles (Wikipedia)", url: "https://en.wikipedia.org/wiki/Angles"}
+    - {title: "Jutes (Wikipedia)", url: "https://en.wikipedia.org/wiki/Jutes"}
+    - {title: "Bede, Ecclesiastical History of the English People, book 1, 15"}
+  ranges:
+    - from: "c. 260"
+      shape: [[8.1, 55.5], [8.1, 56.6], [8.6, 57.1], [10.6, 57.7], [10.5, 57.2], [10.2, 56.5], [10.9, 56.4], [10.2, 56.0], [9.7, 55.5], [10.0, 54.7], [9.4, 54.45], [8.6, 54.5], [8.6, 54.9]]
+  until: "c. 500"
+  countries: [dk, de]
+  color: "#bbdaff"
+
+# ---- Scandinavia and the Baltic
+
+- id: scandinavians
+  name: Scandinavian peoples
+  note: Pliny and Tacitus are the first to describe Scandinavia, about 77–98; Tacitus names the Suiones, strong in ships and ruled by kings. Jordanes, in 551, lists many more peoples there, among them the Dani, the Suetidi and the Gauti. Chiefs and petty kings ruled from halls such as Gamla Uppsala, Gudme and Lejre, with no ruler over all of Scandinavia; by about 500 the Danes held Jutland, and from the 700s kings of the Danes and of the Svear ruled wider lands.
+  sources:
+    - {title: "Suiones (Wikipedia)", url: "https://en.wikipedia.org/wiki/Suiones"}
+    - {title: "Germanic Iron Age (Wikipedia)", url: "https://en.wikipedia.org/wiki/Germanic_Iron_Age"}
+    - {title: "Lotte Hedeager, Iron-Age Societies: From Tribe to State in Northern Europe, 500 BC to AD 700 (1992)"}
+    - {title: "Jordanes, Getica, 3"}
+  ranges:
+    - from: "c. 98"
+      shape:
+        - [[9.9, 55.1], [10.0, 55.6], [10.8, 55.8], [11.2, 56.1], [12.4, 56.1], [12.9, 56.4], [12.5, 56.9], [11.9, 57.6], [11.2, 58.4], [10.6, 59.0], [10.0, 59.0], [8.6, 58.4], [7.0, 58.0], [5.6, 58.6], [5.0, 59.6], [4.9, 60.8], [5.0, 61.9], [6.2, 62.6], [8.0, 63.2], [9.8, 63.8], [11.0, 64.6], [12.4, 64.0], [13.8, 63.0], [15.0, 62.6], [17.4, 62.4], [17.4, 61.6], [17.2, 60.8], [18.6, 60.2], [19.0, 59.6], [18.2, 59.2], [17.2, 58.6], [16.6, 57.8], [16.4, 56.6], [15.6, 56.1], [14.4, 56.0], [14.2, 55.4], [12.9, 55.4], [12.4, 55.6], [12.2, 55.0], [11.8, 54.6], [10.8, 54.8]]
+        - [[18.1, 57], [18.15, 57.23], [18.2, 57.45], [18.25, 57.67], [18.3, 57.9], [18.75, 57.9], [19.2, 57.9], [19, 57.55], [18.8, 57.2], [18.45, 57.1]]
+    - from: "c. 500"
+      shape:
+        - [[8.6, 54.9], [8.1, 55.5], [8.1, 56.6], [8.6, 57.1], [10.6, 57.7], [10.5, 57.2], [10.2, 56.5], [10.9, 56.4], [11.2, 56.1], [12.4, 56.1], [12.9, 56.4], [12.5, 56.9], [11.9, 57.6], [11.2, 58.4], [10.6, 59.0], [10.0, 59.0], [8.6, 58.4], [7.0, 58.0], [5.6, 58.6], [5.0, 59.6], [4.9, 60.8], [5.0, 61.9], [6.2, 62.6], [8.0, 63.2], [9.8, 63.8], [11.0, 64.6], [12.4, 64.0], [13.8, 63.0], [15.0, 62.6], [17.4, 62.4], [17.4, 61.6], [17.2, 60.8], [18.6, 60.2], [19.0, 59.6], [18.2, 59.2], [17.2, 58.6], [16.6, 57.8], [16.4, 56.6], [15.6, 56.1], [14.4, 56.0], [14.2, 55.4], [12.9, 55.4], [12.4, 55.6], [12.2, 55.0], [11.8, 54.6], [10.8, 54.6], [9.6, 54.45], [8.7, 54.4]]
+        - [[18.1, 57], [18.15, 57.23], [18.2, 57.45], [18.25, 57.67], [18.3, 57.9], [18.75, 57.9], [19.2, 57.9], [19, 57.55], [18.8, 57.2], [18.45, 57.1]]
+  until: "800"
+  countries: [se, no, dk]
+  color: "#e8d6a7"
+
+- id: balts
+  name: Balts
+  note: Tacitus, about 98, describes the Aestii on the eastern shore of the Baltic, who gathered amber and farmed, and Theodoric the Great received envoys from them in the 520s. They were the western Balts, forerunners of the Old Prussians; other Baltic peoples lived inland as far as the upper Dnieper. They lived in hillforts and villages under their own chiefs, with no ruler over them all. From the 500s Slavs settled in the eastern part of their land.
+  sources:
+    - {title: "Aesti (Wikipedia)", url: "https://en.wikipedia.org/wiki/Aesti"}
+    - {title: "Balts (Wikipedia)", url: "https://en.wikipedia.org/wiki/Balts"}
+    - {title: "Marija Gimbutas, The Balts (1963)"}
+    - {title: "Tacitus, Germania, 45"}
+  ranges:
+    - from: "c. 98"
+      shape: [[19.2, 54.4], [20.0, 54.95], [21.2, 55.2], [21.0, 56.0], [21.0, 57.0], [22.6, 57.7], [24.4, 57.4], [25.6, 57.4], [27.4, 57.5], [28.6, 56.6], [30.6, 56.0], [32.6, 55.4], [34.0, 54.6], [33.6, 53.4], [31.6, 52.6], [29.0, 52.6], [26.4, 52.6], [24.4, 52.6], [22.8, 53.0], [21.0, 53.3], [19.6, 53.4]]
+    - from: "c. 650"
+      shape: [[19.2, 54.4], [20.0, 54.95], [21.2, 55.2], [21.0, 56.0], [21.0, 57.0], [22.6, 57.7], [24.4, 57.4], [25.6, 57.4], [27.4, 57.5], [28.4, 56.6], [28.2, 55.4], [27.4, 54.2], [26.0, 53.4], [24.4, 53.0], [22.8, 53.0], [21.0, 53.3], [19.6, 53.4]]
+  until: "800"
+  countries: [lt, lv, pl, ru, by]
+  color: "#c5e2b7"
+
+# ---- The Slavs
+
+- id: slavs
+  name: Slavs
+  note: Jordanes and Procopius, writing in the 550s, describe the Sclaveni, who lived between the Vistula, the Carpathians and the lower Danube, and the Antes east of them as far as the Dnieper; the archaeological Prague–Korchak and Penkovka cultures are linked with them. They lived in small villages under many leaders, with no ruler over them all, and from the 520s raided across the Danube into the Balkans. By the 600s Slavs had settled from the Elbe and the Baltic to the Dnieper and in the Balkans, and north of the lower Danube they lived under the rule or the shadow of the Avars and the Bulgars.
+  sources:
+    - {title: "Early Slavs (Wikipedia)", url: "https://en.wikipedia.org/wiki/Early_Slavs"}
+    - {title: "Sclaveni (Wikipedia)", url: "https://en.wikipedia.org/wiki/Sclaveni"}
+    - {title: "Florin Curta, The Making of the Slavs: History and Archaeology of the Lower Danube Region, c. 500–700 (2001)"}
+    - {title: "Procopius, History of the Wars, book 7, 14"}
+  ranges:
+    - from: "c. 500"
+      shape: [[22.0, 51.6], [24.4, 52.4], [27.0, 52.0], [30.0, 51.6], [32.6, 51.0], [35.0, 50.4], [35.6, 49.0], [33.6, 48.2], [31.0, 47.6], [29.2, 47.4], [28.0, 46.4], [28.0, 45.4], [27.0, 44.2], [25.0, 43.7], [23.0, 43.85], [23.4, 44.8], [24.8, 45.6], [26.2, 46.4], [25.6, 47.6], [24.0, 48.4], [22.6, 49.2], [21.4, 50.4]]
+    - from: "c. 650"
+      shape: [[22.4, 44.5], [23.4, 45.0], [24.8, 45.6], [26.0, 46.4], [26.2, 47.8], [27.4, 48.4], [29.0, 48.0], [29.8, 46.6], [29.6, 45.4], [28.2, 45.3], [27.0, 44.2], [25.0, 43.7], [23.0, 43.85]]
+  until: "800"
+  countries: [ua, pl, ro, md, by]
+  color: "#b1deff"
+
+- id: balkan-slavs
+  name: Slavs of the Balkans
+  note: From the 580s Slavs, often together with the Avars, crossed the Danube and settled in the Balkans, in Moesia, Dardania, Macedonia, Thessaly and the Peloponnese; Byzantine writers call their lands Sclaviniae. Each group lived under its own leaders. According to the emperor Constantine VII, the Croats and the Serbs settled in the north-west under Heraclius. The Bulgars brought the Slavs of Moesia under their rule from 681; Byzantine campaigns, such as that of Staurakios in 783, subdued those of Greece, and the Slavs of the Peloponnese submitted after their defeat at Patras about 805.
+  sources:
+    - {title: "Sclaviniae (Wikipedia)", url: "https://en.wikipedia.org/wiki/Sclaviniae"}
+    - {title: "Slavic migrations to the Balkans (Wikipedia)", url: "https://en.wikipedia.org/wiki/Slavic_migrations_to_the_Balkans"}
+    - {title: "Florin Curta, Southeastern Europe in the Middle Ages, 500–1250 (2006)"}
+    - {title: "John V. A. Fine, The Early Medieval Balkans (1983)"}
+  ranges:
+    - from: "c. 580"
+      shape: [[19.6, 44.8], [22.4, 44.5], [24.0, 43.8], [26.4, 43.9], [28.0, 43.6], [27.4, 42.8], [25.0, 42.6], [23.6, 41.6], [22.4, 41.0], [21.0, 40.8], [20.4, 41.6], [20.2, 42.6], [19.4, 43.4]]
+    - from: "c. 620"
+      shape:
+        - [[13.8, 45.6], [15.6, 46.2], [17.4, 45.9], [19.0, 45.4], [22.4, 44.5], [24.0, 43.8], [26.4, 43.9], [28.0, 43.6], [27.4, 42.8], [25.0, 42.6], [23.6, 41.4], [22.8, 40.6], [22.2, 39.4], [21.4, 38.8], [20.8, 39.4], [20.0, 40.2], [19.8, 41.6], [19.4, 42.4], [18.4, 42.8], [17.0, 43.6], [15.8, 44.4], [14.6, 45.2]]
+        - [[21.4, 37], [21.5, 37.5], [21.6, 38], [22, 37.95], [22.4, 37.9], [22.6, 37.65], [22.8, 37.4], [22.7, 37], [22.6, 36.6], [22, 36.8]]
+    - from: "681"
+      shape:
+        - [[13.8, 45.6], [15.6, 46.2], [17.4, 45.9], [19.0, 45.4], [22.4, 44.5], [23.8, 43.8], [24.2, 42.8], [25.0, 42.4], [23.6, 41.4], [22.8, 40.6], [22.2, 39.4], [21.4, 38.8], [20.8, 39.4], [20.0, 40.2], [19.8, 41.6], [19.4, 42.4], [18.4, 42.8], [17.0, 43.6], [15.8, 44.4], [14.6, 45.2]]
+        - [[21.4, 37], [21.5, 37.5], [21.6, 38], [22, 37.95], [22.4, 37.9], [22.6, 37.65], [22.8, 37.4], [22.7, 37], [22.6, 36.6], [22, 36.8]]
+  until: "800"
+  countries: [rs, hr, ba, si, me, mk, bg, gr, al]
+  color: "#c5e2b7"
+
+# ---- The Maghreb
+
+- id: mauri
+  name: Mauri
+  note: The Mauri, after whom the Romans named Mauretania, were Berber peoples of what is now northern Morocco. Their kings ruled the kingdom of Mauretania from the 200s BCE until Rome annexed it in 40 CE. When Roman rule fell away in the interior in the 400s, Moorish leaders held the mountains and plains of Mauretania and Numidia, among them Masuna, who called himself “king of the Moors and Romans” at Altava about 508, and fought the Vandals and Byzantium. The Arab armies conquered the Maghreb by about 710.
+  sources:
+    - {title: "Mauri people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Mauri_people"}
+    - {title: "Mauro-Roman Kingdom (Wikipedia)", url: "https://en.wikipedia.org/wiki/Mauro-Roman_Kingdom"}
+    - {title: "Michael Brett and Elizabeth Fentress, The Berbers (1996)"}
+  ranges:
+    - from: "c. -300"
+      shape: [[-6.2, 35.8], [-5.75, 35.85], [-5.3, 35.9], [-4, 35.2], [-2.3, 35.1], [-2.4, 34.2], [-4, 33.6], [-6, 33.4], [-7, 33.6], [-6.8, 34.6]]
+    - from: "c. -225"
+      shape: "-"
+    - from: "c. 430"
+      shape: [[-6.0, 34.6], [-4.0, 35.2], [-2.0, 35.0], [0.0, 35.4], [1.6, 35.8], [3.6, 36.2], [5.4, 36.0], [6.6, 35.6], [7.2, 35.0], [6.8, 34.4], [5.0, 34.4], [3.0, 34.4], [1.0, 34.0], [-1.0, 33.6], [-3.0, 33.0], [-5.0, 32.4], [-6.6, 32.6], [-7.0, 33.4]]
+    - from: "c. 702"
+      shape: [[-6.0, 34.6], [-4.0, 35.2], [-2.0, 35.0], [0.0, 35.4], [0.6, 34.6], [-1.0, 33.6], [-3.0, 33.0], [-5.0, 32.4], [-6.6, 32.6], [-7.0, 33.4]]
+  until: "c. 710"
+  countries: [ma, dz]
+  color: "#fdcbb5"
+
+- id: gaetuli
+  name: Gaetuli
+  note: The Gaetuli were Berber herders of the steppe and desert edge south of Numidia and Mauretania, from the south of what is now Tunisia to the Atlantic. Sallust, writing of the war with Jugurtha in the 100s BCE, describes them as living without towns or rulers. Some fought for Jugurtha and later for Juba I, and Cossus Cornelius Lentulus defeated them in the Gaetulian War of 6 CE. In late antiquity the name fades from the record, as other Moorish peoples appear on the frontier.
+  sources:
+    - {title: "Gaetuli (Wikipedia)", url: "https://en.wikipedia.org/wiki/Gaetuli"}
+    - {title: "Sallust, The Jugurthine War, 18–19"}
+    - {title: "Michael Brett and Elizabeth Fentress, The Berbers (1996)"}
+  ranges:
+    - from: "c. -110"
+      shape: [[-9.6, 30.4], [-8.0, 31.0], [-6.0, 32.2], [-4.0, 32.6], [-2.0, 33.0], [0.0, 33.6], [2.0, 34.2], [4.0, 34.6], [5.6, 34.8], [7.4, 34.6], [9.0, 34.0], [10.0, 33.4], [9.6, 32.6], [8.0, 32.4], [6.0, 32.8], [4.0, 32.8], [2.0, 32.8], [0.0, 32.4], [-2.0, 31.8], [-4.0, 31.0], [-6.0, 30.4], [-8.0, 29.6], [-9.8, 29.6]]
+  until: "c. 300"
+  countries: [ma, dz, tn]
+  color: "#fdcbb5"
+
+- id: laguatan
+  name: Austuriani and Laguatan
+  note: From the 360s the Austuriani, Berber nomads of the desert south of Tripolitania and the Syrtes, raided the cities of Tripolitania and Cyrenaica. In the 500s Procopius and Corippus name the Laguatan (Leuathae), probably the same people or a related one, as the main enemy of Byzantine Africa; their leader Carcasan was killed in 548. After the Arab conquest of Tripolitania in 642–643 the Lawata appear among the Berber peoples of the Islamic Maghreb.
+  sources:
+    - {title: "Austuriani (Wikipedia)", url: "https://en.wikipedia.org/wiki/Austuriani"}
+    - {title: "Laguatan (Wikipedia)", url: "https://en.wikipedia.org/wiki/Laguatan"}
+    - {title: "David J. Mattingly, Tripolitania (1995)"}
+  ranges:
+    - from: "c. 360"
+      shape: [[11.0, 31.2], [12.6, 31.4], [14.0, 31.6], [15.4, 31.4], [16.8, 30.9], [18.4, 30.6], [19.6, 30.8], [20.4, 30.2], [19.6, 29.0], [17.6, 28.6], [15.6, 28.8], [13.6, 29.4], [11.8, 29.8], [10.8, 30.4]]
+  until: "643"
+  countries: [ly, tn]
+  color: "#aae1f8"

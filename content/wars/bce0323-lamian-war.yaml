@@ -1,0 +1,101 @@
+id: lamian-war
+name: Lamian War
+start: "-323"
+end: "-322"
+tier: B
+summary: "The war of Athens, the Aetolians and other Greek states against Macedonian rule after the death of Alexander the Great, named after the siege of Lamia. Led by the Athenian general Leosthenes, the Greeks beat Antipater, Alexander’s regent in Europe, near Thermopylae in autumn 323 BCE and shut him up in Lamia for the winter. Leosthenes was killed in the siege. In spring 322 BCE Leonnatus came from Asia with a relief army; he fell in battle, but Antipater escaped. The Macedonian fleet destroyed the Athenian navy in the Aegean, and after Craterus brought more troops from Asia, Antipater defeated the Greeks at Crannon in Thessaly. Athens surrendered: it received a Macedonian garrison in the Piraeus, its democracy was replaced by a government of the wealthier citizens, and Demosthenes and Hyperides were hunted down and died. The Aetolians held out in their mountains."
+countries: [gr]
+sides:
+  - id: gre
+    name: Athens, the Aetolians and their allies
+    polities: [athens, aetolian-league]
+    ink: green
+    moves: Greek moves
+    success: Greek success
+  - id: mac
+    name: Macedon
+    polities: [macedon]
+    ink: blue
+    moves: Macedonian moves
+    success: Macedonian success
+notes:
+  - The main source is Diodorus (18.8–18), with Plutarch’s lives of Phocion and Demosthenes. The sea battles of 322 BCE, at Abydos in the Hellespont and at Amorgos, are known only in outline.
+sources:
+  - title: Lamian War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Lamian_War
+  - title: Battle of Crannon (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Crannon
+  - title: Battle of Amorgos (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Amorgos
+  - title: Lamian War (Britannica)
+    url: https://www.britannica.com/event/Lamian-War
+  - title: "Christian Habicht, Athens from Alexander to Antony (Harvard University Press, 1997)"
+steps:
+  - title: The siege of Lamia
+    date: 323–322 BCE
+    when: "-323"
+    borders: "-323-11"
+    countries: [gr]
+    body:
+      - "When news came that Alexander had died at Babylon in June 323 BCE, Athens voted for war, using the money that Alexander’s fugitive treasurer Harpalus had brought to the city and the mercenaries that Leosthenes had gathered at Taenarum. The Aetolians, Thessalians and many smaller states joined. Leosthenes beat the Boeotians, who sided with Macedon, at Plataea and took Thermopylae."
+      - "Antipater marched south with too few men, as many Macedonians were still in Asia. The Greeks defeated him, helped by the defection of the Thessalian cavalry, and he took refuge in the fortified town of Lamia, where they besieged him through the winter. Leosthenes was killed by a stone thrown from the walls, and Antiphilus took over the command."
+    facts:
+      - [Death of Alexander, "June 323 BCE"]
+      - [Siege of Lamia, "winter 323–322 BCE"]
+      - [Greek commander, "Leosthenes, then Antiphilus"]
+    markers:
+      - kind: battle
+        side: gre
+        name: Thermopylae
+        date: autumn 323 BCE
+        text: The Greeks beat Antipater’s army after the Thessalian cavalry changed sides.
+        lonlat: [22.54, 38.8]
+        lp: b
+      - kind: siege
+        side: mac
+        name: Siege of Lamia
+        date: winter 323–322 BCE
+        text: Antipater held out in the town until a relief army came in spring 322 BCE.
+        lonlat: [22.43, 38.9]
+        lp: t
+    arrows:
+      - side: gre
+        label: Leosthenes
+        via: [[23.27, 38.22], [22.95, 38.5], [22.6, 38.78]]
+  - title: Amorgos and Crannon
+    date: 322 BCE
+    when: "-322"
+    borders: "-322-09"
+    countries: [gr]
+    body:
+      - "In spring 322 BCE Leonnatus, satrap of Hellespontine Phrygia, crossed to Europe with 20,000 foot and 1,500 horse. The Greeks lifted the siege and beat him in Thessaly, where he was killed, but Antipater joined his men and withdrew north. At sea the Macedonian admiral Cleitus defeated the Athenians in the Hellespont and then off the island of Amorgos, ending Athens’ long history as a naval power."
+      - "Craterus brought veterans from Asia, and the joint Macedonian army, now much larger, met the Greeks at Crannon in Thessaly in August or September 322 BCE. The Greeks lost only a few hundred men, but the alliance broke up as Antipater negotiated with each state separately. Athens accepted his terms: a garrison at Munychia in the Piraeus, citizenship limited to men worth 2,000 drachmas, which excluded more than half of them, and the surrender of the leaders of the war. Demosthenes poisoned himself on Calauria."
+    facts:
+      - [Death of Leonnatus, "spring 322 BCE"]
+      - [Battle of Amorgos, "322 BCE, Macedonian victory"]
+      - [Battle of Crannon, "August or September 322 BCE, Macedonian victory"]
+    markers:
+      - kind: naval
+        side: mac
+        name: Battle of Amorgos
+        date: 322 BCE
+        text: Cleitus the White destroyed the Athenian fleet under Euetion.
+        lonlat: [25.9, 36.83]
+      - kind: battle
+        side: mac
+        name: Battle of Crannon
+        date: 322 BCE
+        text: Antipater and Craterus defeated the Greeks, and their alliance fell apart.
+        lonlat: [22.3, 39.5]
+        lp: t
+      - kind: taken
+        side: mac
+        name: Munychia
+        date: September 322 BCE
+        text: A Macedonian garrison was placed on the hill above the Piraeus.
+        lonlat: [23.66, 37.94]
+        lp: b
+    arrows:
+      - side: mac
+        label: Craterus
+        via: [[22.9, 40.6], [22.6, 40.0], [22.35, 39.55]]

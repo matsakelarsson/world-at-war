@@ -1,0 +1,110 @@
+id: franco-visigothic-war
+name: Franco-Visigothic War
+start: "507"
+end: "511"
+tier: B
+summary: The war in which Clovis I and the Franks drove the Visigoths out of most of Gaul. In 507 Clovis, with Burgundian allies, invaded the Visigothic kingdom of Toulouse and defeated and killed King Alaric II at Vouillé, near Poitiers. Toulouse and Bordeaux fell, and the Franks and Burgundians advanced to the Rhône and besieged Arles and Carcassonne. In 508 the Ostrogothic king Theodoric, Alaric’s father-in-law, sent an army that relieved Arles and drove back the Franks and Burgundians; he took Provence for himself and ruled the Visigoths as regent for his grandson Amalaric. The Visigoths kept only Septimania, the coast from the Rhône to the Pyrenees, and their kingdom in Hispania.
+countries: [fr, es]
+sides:
+  - id: fra
+    name: Franks and Burgundians
+    polities: [frankish-kingdom, burgundians]
+    ink: gold
+    moves: Frankish and Burgundian moves
+    success: Frankish and Burgundian success
+  - id: vis
+    name: Visigoths and Ostrogoths
+    polities: [visigothic-kingdom, ostrogoths]
+    ink: blue
+    moves: Gothic moves
+    success: Gothic success
+notes:
+  - Gregory of Tours presents the war as a crusade of the Catholic Clovis against the Arian Visigoths; modern historians stress the rivalry over Aquitaine and Theodoric’s attempts to keep the peace. The site of the battle, the Campus Vogladensis, is usually identified with Vouillé, but Voulon, further south, has also been proposed.
+sources:
+  - title: Battle of Vouillé (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Vouill%C3%A9
+  - title: Clovis I (Britannica)
+    url: https://www.britannica.com/biography/Clovis-I
+  - title: Siege of Arles (507–508) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Arles_(507%E2%80%93508)
+  - title: "Ian Wood, The Merovingian Kingdoms, 450–751 (Longman, 1994)"
+  - title: "Roger Collins, Visigothic Spain, 409–711 (Blackwell, 2004)"
+steps:
+  - title: Vouillé
+    date: "507"
+    when: "507"
+    borders: "506-12"
+    countries: [fr]
+    body:
+      - "In the spring of 507 Clovis crossed the Loire into Visigothic Aquitaine, joined by a Burgundian army under Sigismund, son of King Gundobad. Alaric II met him near Poitiers, at the place the sources call Campus Vogladensis, and was defeated and killed; Gregory of Tours says that Clovis killed him with his own hand."
+      - "Clovis wintered at Bordeaux and in 508 took Toulouse, the Visigothic capital, and its treasure, while his son Theuderic overran the Auvergne and the Burgundians took the lands towards the Rhône. Clovis returned by way of Tours, where he received the insignia of a consul from the emperor Anastasius."
+    facts:
+      - [Battle of Vouillé, "507, Frankish victory"]
+      - [Alaric II, "killed in the battle"]
+      - [Toulouse taken, "508"]
+    markers:
+      - kind: battle
+        side: fra
+        name: Battle of Vouillé
+        date: "507"
+        text: Clovis defeated the Visigoths and Alaric II was killed.
+        lonlat: [0.17, 46.64]
+      - kind: taken
+        side: fra
+        name: Toulouse
+        date: "508"
+        text: The Visigothic capital and its royal treasure fell to Clovis.
+        lonlat: [1.44, 43.6]
+      - kind: taken
+        side: fra
+        name: Bordeaux
+        date: 507–508
+        text: Clovis wintered here after the battle.
+        lonlat: [-0.58, 44.84]
+        lp: l
+    arrows:
+      - side: fra
+        label: Clovis
+        phase: 1
+        via: [[0.69, 47.39], [0.4, 47.0], [0.22, 46.7]]
+      - side: fra
+        phase: 2
+        via: [[0.2, 46.5], [-0.3, 45.6], [-0.55, 44.9]]
+      - side: fra
+        phase: 3
+        via: [[-0.5, 44.8], [0.6, 44.2], [1.4, 43.65]]
+  - title: Arles and the Ostrogoths
+    date: 508–511
+    when: "508"
+    borders: "508-06"
+    countries: [fr]
+    body:
+      - "Franks and Burgundians besieged Carcassonne and Arles, the last Visigothic strongholds east of the Pyrenees. In 508 Theodoric sent an Ostrogothic army over the Alps under his general Ibbas. It relieved Arles after a long siege, in which the city’s bishop Caesarius was suspected of treason, and defeated the Franks and Burgundians, who are said to have lost thousands of men."
+      - "Theodoric added Provence to his kingdom and governed the Visigothic kingdom for Alaric’s young son Amalaric after removing Gesalec, an illegitimate son of Alaric whom the Visigoths had made king. The war was over by Clovis’s death in 511. Aquitaine stayed Frankish; the Visigoths kept Septimania and moved the centre of their kingdom into Hispania."
+    facts:
+      - [Siege of Arles, "507/508–508, relieved by the Ostrogoths"]
+      - [Provence, "Ostrogothic from 508/510"]
+      - [Visigoths keep, "Septimania and Hispania"]
+    markers:
+      - kind: siege
+        side: vis
+        name: Siege of Arles
+        date: "508"
+        text: The Ostrogoths relieved the city and drove off the Franks and Burgundians.
+        lonlat: [4.63, 43.68]
+      - kind: siege
+        side: vis
+        name: Carcassonne
+        date: "508"
+        text: The fortress held out against the Franks.
+        lonlat: [2.35, 43.21]
+        lp: l
+    arrows:
+      - side: vis
+        label: Ibbas
+        via: [[7.7, 45.1], [6.6, 44.6], [5.4, 43.9], [4.7, 43.7]]
+    areas:
+      - style: gained
+        side: fra
+        label: Taken by the Franks (approximate)
+        atoms: [FR-86, FR-79, FR-17, FR-16, FR-87, FR-23, FR-19, FR-24, FR-33, FR-47, FR-40, FR-32, FR-64, FR-65, FR-31, FR-82, FR-46, FR-15, FR-63, FR-43, FR-12, FR-81, FR-09, FR-36, FR-18, FR-03]

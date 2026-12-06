@@ -1,0 +1,107 @@
+id: jugurthine-war
+name: Jugurthine War
+start: "-112"
+end: "-105"
+tier: B
+summary: The war between the Roman Republic and Jugurtha, king of Numidia. After the death of Micipsa in 118 BCE, Jugurtha had one of his co-heirs, Hiempsal, murdered and drove out the other, Adherbal; a Roman commission divided the kingdom, but in 112 BCE Jugurtha took Cirta, killed Adherbal and let the Italian traders who had defended the town be massacred. Rome declared war. Early commanders were accused of taking bribes, and in 110 BCE a Roman army surrendered at Suthul. Quintus Caecilius Metellus restored discipline and won at the Muthul in 109 BCE, and Gaius Marius, consul in 107 BCE and enrolling volunteers without the property qualification, carried the war into the south and west. In 105 BCE King Bocchus I of Mauretania, Jugurtha’s father-in-law, handed him over to Marius’s quaestor Lucius Cornelius Sulla. Jugurtha was shown in Marius’s triumph and died in prison in Rome; Numidia passed to his half-brother Gauda, and Bocchus was rewarded with its western part.
+countries: [dz, tn, ma]
+sides:
+  - id: rom
+    name: Roman Republic
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: num
+    name: Numidia under Jugurtha, with Mauretania until 105 BCE
+    polities: [numidia, mauretania]
+    ink: orange
+    moves: Numidian moves
+    success: Numidian success
+notes:
+  - The main account is Sallust’s Jugurthine War, written some sixty years later and shaped by his view of a corrupt Roman nobility; its geography and the order of some events are unclear.
+sources:
+  - title: Jugurthine War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jugurthine_War
+  - title: Jugurtha (Britannica)
+    url: https://www.britannica.com/biography/Jugurtha
+  - title: Battle of the Muthul (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Muthul
+  - title: Sallust, The Jugurthine War
+steps:
+  - title: Cirta and the war of Metellus
+    date: 112–108 BCE
+    when: "-112"
+    borders: "-112"
+    countries: [dz, tn]
+    body:
+      - "Micipsa had left Numidia to his sons Adherbal and Hiempsal and to his adopted nephew Jugurtha, who had served with distinction under Scipio Aemilianus at Numantia. Jugurtha soon had Hiempsal killed, and when Rome divided the kingdom he received the larger and richer west. In 112 BCE he besieged Adherbal in Cirta; the Italian merchants of the town persuaded Adherbal to surrender, and Jugurtha had him and the Italians put to death. The massacre forced the Senate to declare war."
+      - "The consul Lucius Calpurnius Bestia made a quick peace in 111 BCE that was widely said to have been bought. Jugurtha, summoned to Rome to testify, had a rival claimant murdered in the city and was sent away. In 110 BCE Aulus Postumius Albinus was trapped near Suthul and his army sent under the yoke. Quintus Caecilius Metellus, consul in 109 BCE, trained his army and beat Jugurtha at the river Muthul, took Vaga and Thala and drove him into the desert, but could not catch him."
+    facts:
+      - [Fall of Cirta, "112 BCE"]
+      - [Surrender at Suthul, "110 BCE"]
+      - [Battle of the Muthul, "109 BCE, Roman victory"]
+    markers:
+      - kind: taken
+        side: num
+        name: Cirta
+        date: 112 BCE
+        text: Jugurtha took Adherbal’s capital and killed him and the Italian traders who had defended it.
+        lonlat: [6.61, 36.36]
+      - kind: battle
+        side: rom
+        name: Battle of the Muthul
+        date: 109 BCE
+        text: Metellus beat Jugurtha’s army, which had ambushed his column on the march.
+        lonlat: [9.3, 36.45]
+      - kind: taken
+        side: rom
+        name: Vaga
+        date: 109 BCE
+        text: The trading town was taken by Metellus, rose against its garrison and was retaken.
+        lonlat: [9.18, 36.73]
+      - kind: taken
+        side: rom
+        name: Thala
+        date: 108 BCE
+        text: Metellus took Jugurtha’s desert stronghold, but the king escaped with his treasure.
+        lonlat: [8.68, 35.57]
+  - title: Marius and the capture of Jugurtha
+    date: 107–105 BCE
+    when: "-107"
+    borders: "-105"
+    countries: [dz, tn, ma]
+    body:
+      - "Gaius Marius, a legate of Metellus, was elected consul for 107 BCE and given the command by the popular assembly. To fill his army he enrolled volunteers who had no property, a step that changed the Roman army. Marius took Capsa in the south by surprise and razed it, and then marched far to the west, taking a royal fortress near the river Muluccha. Jugurtha, with Bocchus of Mauretania now beside him, attacked him twice near Cirta in 106 BCE and was beaten off."
+      - "Bocchus then opened talks with Rome. Marius’s quaestor, Lucius Cornelius Sulla, travelled to the Mauretanian court, and in 105 BCE Bocchus lured Jugurtha to a meeting and handed him over. Jugurtha walked in Marius’s triumph in 104 BCE and died in the Tullianum prison. Rome annexed no new land; Numidia was given to Gauda, and its western part to Bocchus. Sulla’s later claim to the credit for the capture was one root of his enmity with Marius."
+    facts:
+      - [Roman commander, "Gaius Marius, consul 107 and 104 BCE"]
+      - [Capture of Jugurtha, "105 BCE, by Bocchus I of Mauretania"]
+      - [Outcome, "Western Numidia to Mauretania; Numidia under Gauda"]
+    markers:
+      - kind: taken
+        side: rom
+        name: Capsa
+        date: 107 BCE
+        text: Marius took the oasis town by a night march and razed it.
+        lonlat: [8.78, 34.42]
+      - kind: taken
+        side: rom
+        name: Fortress on the Muluccha
+        date: 106 BCE
+        text: Marius took a royal treasury-fortress near the Mauretanian border; its exact site is not known.
+        lonlat: [-2.35, 34.85]
+      - kind: battle
+        side: rom
+        name: Battles near Cirta
+        date: 106 BCE
+        text: Jugurtha and Bocchus attacked Marius’s army on its march back and were twice defeated.
+        lonlat: [6.61, 36.36]
+        lp: l
+    arrows:
+      - side: rom
+        label: Marius
+        via: [[6.61, 36.36], [8.0, 35.2], [8.78, 34.42]]
+      - side: rom
+        label: Marius
+        via: [[6.3, 36.2], [3.5, 35.6], [0.5, 35.2], [-2.3, 34.85]]

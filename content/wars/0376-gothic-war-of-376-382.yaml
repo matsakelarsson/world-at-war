@@ -1,0 +1,191 @@
+id: gothic-war-of-376-382
+name: Gothic War of 376–382
+start: "376"
+end: "382-10-03"
+tier: A
+summary: The war between the Roman Empire and the Goths who crossed the lower Danube in 376, fleeing the Huns. The emperor Valens let the Tervingi under Fritigern and Alavivus settle in Thrace, but the officials in charge exploited the starving refugees, and in 377 the Goths, joined by the Greuthungi, rose and plundered the Balkans. On 9 August 378 Valens attacked them near Adrianople without waiting for his nephew Gratian, emperor in the West; the Roman army was destroyed and Valens was killed. The Goths could not take the walled cities, and the new eastern emperor Theodosius I, unable to defeat them in the field, made peace in 382. The Goths were settled within the empire, on land south of the Danube, under their own leaders, owing military service but not ruled by Roman officials, a new kind of arrangement that foreshadowed the Germanic kingdoms on Roman soil.
+countries: [bg, ro, tr, gr, rs, mk, md, ua]
+sides:
+  - id: rom
+    name: Roman Empire
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: got
+    name: Goths (Tervingi and Greuthungi) with Alans and Huns
+    polities: [goths]
+    ink: navy
+    moves: Gothic moves
+    success: Gothic success
+notes:
+  - Ammianus Marcellinus, a retired officer writing in the 390s, gives a detailed account to 378; for the years after, the sources (Zosimus, Themistius, the church historians) are thin. The numbers of Goths who crossed and of the Roman dead at Adrianople (perhaps 10,000–20,000, two-thirds of the army in Ammianus’s words) are uncertain, as is the location of the battle of Ad Salices.
+sources:
+  - title: Gothic War (376–382) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Gothic_War_(376%E2%80%93382)
+  - title: Battle of Adrianople (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Adrianople
+  - title: Battle of Adrianople (Britannica)
+    url: https://www.britannica.com/event/Battle-of-Adrianople
+  - title: "Peter Heather, Goths and Romans 332–489 (Oxford University Press, 1991)"
+  - title: "Noel Lenski, Failure of Empire: Valens and the Roman State in the Fourth Century A.D. (University of California Press, 2002)"
+  - title: Ammianus Marcellinus, Res Gestae, book 31
+steps:
+  - title: The crossing of the Danube
+    date: 376
+    when: "376"
+    borders: "376"
+    countries: [ro, bg, md, ua]
+    body:
+      - "In the 370s the Huns, nomads from the east, overran the Alans and the Greuthungian kingdom of Ermanaric north of the Black Sea. The Tervingi, who lived in what is now Romania and Moldova, were divided; their leader Athanaric withdrew into the Carpathians, while a large group under Fritigern and Alavivus came to the Danube and asked to be admitted to the empire. Valens, busy with Persia, agreed, seeing a source of recruits."
+      - "The crossing, probably near Durostorum, was poorly controlled: the Goths were to give up their weapons, but many kept them, and far more crossed than expected. Other groups, the Greuthungi under Alatheus and Saphrax, crossed without permission while the river guard was busy. The Roman commanders, Lupicinus and Maximus, failed to supply food, and the Goths were made to sell their children as slaves in exchange for dog meat."
+    facts:
+      - [Crossing of the Danube, "376"]
+      - [Gothic leaders, "Fritigern and Alavivus (Tervingi); Alatheus and Saphrax (Greuthungi)"]
+    markers:
+      - kind: event
+        side: got
+        name: Crossing of the Danube
+        date: 376
+        text: The Tervingi were ferried across the river with Roman permission, probably near Durostorum.
+        lonlat: [27.26, 44.11]
+      - kind: event
+        name: Huns
+        date: c. 370–376
+        text: The Huns overran the Alans and the Greuthungi north of the Black Sea.
+        lonlat: [33.0, 47.0]
+    arrows:
+      - side: got
+        label: Tervingi
+        via: [[28.0, 46.8], [27.6, 45.5], [27.3, 44.5], [27.26, 44.1]]
+      - side: got
+        label: Greuthungi
+        via: [[31.0, 47.0], [29.5, 45.8], [28.3, 45.2], [27.8, 44.3]]
+  - title: Marcianopolis and Ad Salices
+    date: 376–377
+    when: "376"
+    borders: "377"
+    countries: [bg, ro]
+    body:
+      - "Early in 377 Lupicinus invited Fritigern and Alavivus to a banquet at Marcianopolis while the Goths waited outside the walls. A brawl broke out over food; Lupicinus had the Gothic guards killed, but Fritigern escaped and the Goths rose. Nine miles from the city they destroyed Lupicinus’s army. Gothic troops already in Roman service at Adrianople joined them, as did slaves and miners, and the Goths spread over Thrace."
+      - "Valens sent troops from the East and Gratian sent some from the West. Near a place called Ad Salices (“By the Willows”), probably in the Dobruja, they fought the Goths in their wagon fort in a bloody, indecisive battle. The Romans tried to shut the Goths north of the Haemus mountains, but the Goths, joined by bands of Huns and Alans, broke through into the plain of Thrace in the autumn."
+    facts:
+      - [Battle of Marcianopolis, "377, Gothic victory"]
+      - [Battle of Ad Salices, "377, indecisive"]
+    markers:
+      - kind: battle
+        side: got
+        name: Battle of Marcianopolis
+        date: early 377
+        text: After the failed banquet, the Goths destroyed Lupicinus’s army near the city.
+        lonlat: [27.6, 43.3]
+      - kind: battle
+        name: Battle of Ad Salices
+        date: 377
+        text: A bloody, indecisive battle; the site is uncertain.
+        lonlat: [28.6, 44.6]
+    arrows:
+      - side: got
+        label: Goths
+        via: [[27.6, 43.2], [27.0, 42.8], [26.5, 42.4], [26.0, 42.0]]
+    areas:
+      - style: occupied
+        side: got
+        label: Overrun by the Goths, 377 (approximate)
+        polygon: [[27.0, 44.1], [28.6, 44.6], [28.6, 43.3], [27.9, 42.5], [27.5, 41.9], [26.4, 41.4], [25.2, 41.6], [24.5, 42.2], [25.3, 42.8], [26.0, 43.4]]
+  - title: Adrianople
+    date: 9 August 378
+    when: "378"
+    borders: "378-08-09"
+    countries: [tr, bg]
+    body:
+      - "In 378 Valens came from Antioch with the eastern field army, while Gratian, after defeating the Alamanni on the Rhine, set out to join him. Told by his scouts that the Goths numbered only about 10,000, and perhaps unwilling to share the glory with his nephew, Valens marched out from Adrianople on 9 August to attack their wagon camp. Fritigern sent envoys to delay the battle while the Greuthungian cavalry was still away foraging."
+      - "The Roman army arrived tired and thirsty in the heat and attacked before it was fully deployed. The Gothic cavalry returned and fell on its flank, the Roman cavalry fled, and the infantry was crowded together and cut down. Valens was killed; his body was never found. Two-thirds of the army died with him, among them many senior officers. Ammianus compared the disaster to Cannae."
+    facts:
+      - [Battle of Adrianople, "9 August 378, Gothic victory"]
+      - [Killed, "the emperor Valens and most of his army"]
+    markers:
+      - kind: battle
+        side: got
+        name: Battle of Adrianople
+        date: 9 August 378
+        text: The Goths destroyed the eastern Roman army and killed the emperor Valens.
+        lonlat: [26.65, 41.78]
+      - kind: event
+        side: rom
+        name: Gratian’s army
+        date: August 378
+        text: The western emperor was still on his way down the Danube.
+        lonlat: [22.9, 43.8]
+    arrows:
+      - side: rom
+        label: Valens
+        via: [[28.98, 41.01], [27.8, 41.15], [26.56, 41.68], [26.65, 41.76]]
+      - side: rom
+        label: Gratian
+        via: [[19.6, 44.97], [21.2, 44.7], [22.9, 43.8]]
+  - title: Theodosius
+    date: 378–381
+    when: "378"
+    borders: "380"
+    countries: [tr, gr, mk, rs, bg]
+    body:
+      - "After their victory the Goths attacked Adrianople, whose walls held, and then rode to Constantinople, where Arab cavalry in Roman service frightened them off. Unable to take walled towns, they spread through Thrace, Moesia and Illyricum. In the East the general Julius had the Gothic recruits already in the army killed. In January 379 Gratian made Theodosius, a Spanish officer, emperor of the East."
+      - "Theodosius raised new troops, including Goths, and won some smaller fights, but in 380 his army was defeated in Macedonia by Fritigern’s Goths, and he fell seriously ill at Thessalonica. Gratian’s generals Bauto and Arbogast pushed the Goths back from Illyricum into Thrace, and the Greuthungi, who had moved into Pannonia, were either defeated there by Gratian’s forces or settled by agreement. In January 381 the old Tervingian leader Athanaric, driven out by his rivals, came to Constantinople and was received with honour; he died there two weeks later."
+    facts:
+      - [Theodosius made emperor, "19 January 379"]
+      - [Defeat in Macedonia, "380, Gothic victory"]
+    markers:
+      - kind: held
+        side: rom
+        name: Adrianople
+        date: August 378
+        text: The city beat off the Goths after the battle.
+        lonlat: [26.56, 41.68]
+        lp: l
+      - kind: held
+        side: rom
+        name: Constantinople
+        date: 378
+        text: The Goths turned back before the capital’s walls.
+        lonlat: [28.98, 41.01]
+      - kind: battle
+        side: got
+        name: Defeat of Theodosius
+        date: 380
+        text: Theodosius’s new army was beaten by the Goths in Macedonia; the place is not known.
+        lonlat: [22.0, 41.0]
+      - kind: event
+        side: rom
+        name: Thessalonica
+        date: 379–380
+        text: Theodosius’s headquarters during the war.
+        lonlat: [22.94, 40.64]
+        lp: b
+    arrows:
+      - side: got
+        label: Goths
+        via: [[26.6, 41.75], [24.5, 41.6], [23.0, 41.4], [22.1, 41.1]]
+  - title: The peace of 382
+    date: 3 October 382
+    when: "382"
+    borders: "382-10-03"
+    countries: [bg, rs]
+    body:
+      - "In 382 the generals Saturninus and Richomeres negotiated a peace with the Goths, concluded on 3 October. The Goths were given land in the northern Balkans, between the Danube and the Haemus mountains, and there they lived under their own leaders. They paid no taxes but were bound to fight for the emperor, as they did in Theodosius’s civil wars."
+      - "It was the first time a whole people was settled inside the empire as an autonomous group. The orator Themistius praised the peace as turning enemies into farmers and allies; others saw the Goths as a danger left within the frontier. Within a generation, under Alaric, these Goths would march on Rome itself."
+    facts:
+      - [Treaty, "3 October 382"]
+      - [Outcome, "The Goths settled south of the Danube as autonomous allies"]
+    markers:
+      - kind: treaty
+        name: Peace of 382
+        date: 3 October 382
+        text: The Goths were settled in the northern Balkans under their own leaders.
+        lonlat: [28.98, 41.01]
+        lp: b
+    areas:
+      - style: pledged
+        side: got
+        label: Gothic settlement, 382 (approximate)
+        polygon: [[22.4, 44.2], [24.0, 43.7], [25.5, 43.7], [27.0, 44.1], [28.0, 43.9], [27.6, 43.2], [26.0, 43.0], [24.5, 43.1], [23.0, 43.3]]

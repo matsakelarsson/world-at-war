@@ -1,0 +1,192 @@
+id: attilas-invasions-of-gaul-and-italy
+name: Attila’s invasions of Gaul and Italy
+start: "451"
+end: "452"
+tier: A
+summary: The invasions of the western Roman Empire by Attila, king of the Huns, and the peoples subject to him. In 451 Attila crossed the Rhine with a huge army of Huns, Ostrogoths, Gepids and others, sacked Metz and besieged Aurelianum (Orléans). The Roman general Flavius Aetius, with the Visigoths of King Theodoric I and other allies, relieved the city and met Attila on the Catalaunian Plains, in Champagne, in one of the largest battles of late antiquity. Theodoric was killed, but Attila was halted and withdrew. In 452 he invaded Italy, destroyed Aquileia after a long siege and took Mediolanum and Ticinum, but with famine and disease in his army and eastern troops attacking his homeland, he turned back after meeting an embassy led by Pope Leo I. Attila died in 453, and within a year his empire broke apart.
+countries: [fr, de, be, it, hu]
+sides:
+  - id: rom
+    name: Western Roman Empire, the Visigoths and allies
+    polities: [western-roman-empire, visigothic-kingdom]
+    ink: red
+    moves: Moves of Aetius and his allies
+    success: Success of Aetius and his allies
+  - id: hun
+    name: Huns, Ostrogoths, Gepids and other subject peoples
+    polities: [hunnic-empire]
+    ink: brown
+    moves: Moves of Attila
+    success: Success of Attila
+notes:
+  - The main account of the Catalaunian Plains is that of Jordanes, written a century later from a lost work of Cassiodorus, which gives 165,000 dead; modern estimates of the armies are far smaller. The battlefield lay somewhere between Troyes and Châlons-en-Champagne. The story that Pope Leo turned Attila back by his authority alone comes from later church tradition; the sources also mention plague, hunger and an eastern attack across the Danube.
+sources:
+  - title: Battle of the Catalaunian Plains (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Catalaunian_Plains
+  - title: Attila (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Attila
+  - title: Battle of the Catalaunian Plains (Britannica)
+    url: https://www.britannica.com/event/Battle-of-the-Catalaunian-Plains
+  - title: "E. A. Thompson, The Huns (revised by Peter Heather, Blackwell, 1996)"
+  - title: "Christopher Kelly, Attila the Hun: Barbarian Terror and the Fall of the Roman Empire (Bodley Head, 2008)"
+  - title: Jordanes, Getica
+steps:
+  - title: Attila turns west
+    date: 450–451
+    when: "450"
+    borders: "451-04-07"
+    countries: [de, fr, be]
+    body:
+      - "In 450 the new eastern emperor Marcian refused to go on paying tribute to the Huns, and Attila turned to the west, where he had grounds for war: a dispute over the Frankish succession, and a letter from Honoria, sister of the emperor Valentinian III, who had sent him her ring asking for help against an unwanted marriage. Attila claimed her as his bride, with half the western empire as dowry."
+      - "In the spring of 451 he crossed the Rhine with his Huns and the peoples under his rule, among them the Ostrogoths under Valamir and the Gepids under Ardaric. Cities across northern Gaul were attacked; Metz was sacked on 7 April, Easter eve, and Tongeren and Reims suffered; legend says Paris was spared through the prayers of Saint Genevieve."
+    facts:
+      - [Crossing of the Rhine, "spring 451"]
+      - [Sack of Metz, "7 April 451"]
+    markers:
+      - kind: taken
+        side: hun
+        name: Divodurum (Metz)
+        date: 7 April 451
+        text: The Huns sacked the city on Easter eve.
+        lonlat: [6.18, 49.12]
+      - kind: taken
+        side: hun
+        name: Durocortorum (Reims)
+        date: 451
+        text: One of the cities attacked by the Huns; its bishop Nicasius is said to have been killed.
+        lonlat: [4.03, 49.26]
+        lp: l
+      - kind: event
+        name: Lutetia (Paris)
+        date: 451
+        text: By tradition the city was spared through the prayers of Saint Genevieve.
+        lonlat: [2.35, 48.86]
+        lp: l
+    arrows:
+      - side: hun
+        label: Attila
+        via: [[8.4, 50.0], [7.4, 49.6], [6.2, 49.15], [5.0, 49.2], [4.1, 49.2]]
+  - title: Aurelianum
+    date: May–June 451
+    when: "451"
+    borders: "451-06"
+    countries: [fr]
+    body:
+      - "Attila marched on Aurelianum (Orléans), the crossing of the Loire, where Alans settled by Aetius held the region; their king Sangiban was suspected of planning to betray the city. The bishop, Anianus, led the defence, and the Huns broke into the walls."
+      - "Aetius had brought only a small army from Italy, and spent the spring persuading the Visigothic king Theodoric I at Tolosa that Attila was a danger to them both. Together with Franks, Burgundians, Saxons and Alans, they arrived as the city was falling, about 14 June, and the Huns withdrew east towards Champagne."
+    facts:
+      - [Siege of Aurelianum, "May–June 451, relieved"]
+      - [Allied commanders, "Aetius and Theodoric I of the Visigoths"]
+    markers:
+      - kind: siege
+        side: rom
+        name: Aurelianum
+        date: June 451
+        text: The city was relieved by Aetius and the Visigoths as the Huns were breaking in.
+        lonlat: [1.91, 47.9]
+    arrows:
+      - side: hun
+        label: Attila
+        phase: 1
+        via: [[4.0, 49.1], [3.0, 48.5], [2.2, 48.1], [1.95, 47.95]]
+      - side: rom
+        label: Aetius and Theodoric
+        phase: 1
+        via: [[1.44, 43.6], [1.5, 45.0], [1.7, 46.4], [1.9, 47.8]]
+      - side: hun
+        label: Attila
+        phase: 2
+        via: [[2.0, 47.95], [3.0, 48.2], [4.0, 48.4]]
+  - title: The Catalaunian Plains
+    date: 20 June 451
+    when: "451"
+    borders: "451-06-20"
+    countries: [fr]
+    body:
+      - "The armies met on the Catalaunian Plains, perhaps on 20 June 451. Attila is said to have consulted his soothsayers, who foretold defeat for the Huns but death for an enemy leader, and to have begun the battle late in the day so that night would cover a retreat. Aetius held the left with the Romans, Theodoric the right with the Visigoths, and Sangiban’s Alans the centre, where they could not desert."
+      - "The fight for a ridge between the armies was fierce; Theodoric was killed, but the Visigoths under his son Thorismund drove back the Huns, who withdrew into their wagon camp, where Attila is said to have prepared a pyre for himself. Aetius did not press home the victory. Thorismund returned to Tolosa to secure his throne, perhaps on Aetius’s advice, and Attila withdrew across the Rhine. The battle stopped the invasion of Gaul but did not break Attila’s power."
+    facts:
+      - [Battle of the Catalaunian Plains, "20 June 451 (date uncertain), Roman and Visigothic victory"]
+      - [Killed, "Theodoric I, king of the Visigoths"]
+    markers:
+      - kind: battle
+        side: rom
+        name: Battle of the Catalaunian Plains
+        date: 20 June 451
+        text: Aetius and the Visigoths halted Attila; the site lay between Troyes and Châlons.
+        lonlat: [4.1, 48.6]
+    arrows:
+      - side: hun
+        label: Attila
+        via: [[4.2, 48.65], [5.5, 48.8], [7.0, 49.2], [8.3, 49.7]]
+  - title: The invasion of Italy
+    date: 452
+    when: "452"
+    borders: "452"
+    countries: [it]
+    body:
+      - "In the spring of 452 Attila crossed the Julian Alps into Italy, which Aetius had left almost undefended. Aquileia, the great city at the head of the Adriatic, held out for about three months, and was then stormed and destroyed; refugees from it and the other towns of the coast fled to the islands of the lagoons, a story later told as the beginning of Venice."
+      - "The Huns then took Patavium, Verona, Mediolanum and Ticinum. In Milan, it is told, Attila saw a painting of the Roman emperors with Scythians at their feet, and had a painter show himself on the throne with the emperors pouring out gold before him. Aetius could only harass the invaders with his small forces."
+    facts:
+      - [Destruction of Aquileia, "452"]
+      - [Cities taken, "Aquileia, Patavium, Verona, Mediolanum, Ticinum"]
+    markers:
+      - kind: taken
+        side: hun
+        name: Aquileia
+        date: 452
+        text: The city was stormed after a three-month siege and destroyed.
+        lonlat: [13.37, 45.77]
+      - kind: taken
+        side: hun
+        name: Mediolanum
+        date: 452
+        text: The former imperial capital was taken by the Huns.
+        lonlat: [9.19, 45.46]
+      - kind: taken
+        side: hun
+        name: Ticinum
+        date: 452
+        text: Ticinum (Pavia) was also taken.
+        lonlat: [9.16, 45.19]
+        lp: b
+    arrows:
+      - side: hun
+        label: Attila
+        via: [[14.5, 46.0], [13.4, 45.8], [11.9, 45.4], [11.0, 45.44], [9.3, 45.45]]
+  - title: Pope Leo and the end of Attila’s empire
+    date: 452–454
+    when: "452"
+    borders: "453"
+    countries: [it, hu]
+    body:
+      - "On the Mincio, near Mantua, Attila received an embassy from Valentinian III: the former consul Gennadius Avienus, the former prefect Trigetius and Pope Leo I. Attila agreed to withdraw. Later church tradition credited Leo, and said that Saint Peter and Saint Paul had appeared beside him; the historian Hydatius records that the Hunnic army was suffering from hunger and plague, and that troops of the eastern emperor Marcian had crossed the Danube and attacked the Huns’ homeland."
+      - "Attila threatened to return unless Honoria was given to him, but early in 453 he died on the night of a new wedding, of a burst blood vessel, in his residence in the Hungarian plain. His sons quarrelled over the inheritance, and in 454 the Gepids under Ardaric and other subject peoples defeated them at the river Nedao in Pannonia. The Hunnic empire broke up, and the peoples it had ruled formed their own kingdoms along the Danube."
+    facts:
+      - [Embassy of Pope Leo I, "452, on the Mincio"]
+      - [Death of Attila, "453"]
+      - [Battle of Nedao, "454, defeat of Attila’s sons"]
+    markers:
+      - kind: treaty
+        name: Embassy on the Mincio
+        date: 452
+        text: Pope Leo I and two senior officials met Attila, who withdrew from Italy.
+        lonlat: [10.7, 45.2]
+        lp: b
+      - kind: event
+        side: hun
+        name: Death of Attila
+        date: 453
+        text: Attila died at his residence in the Hungarian plain; its site is unknown.
+        lonlat: [20.0, 46.9]
+      - kind: battle
+        side: none
+        name: Battle of Nedao
+        date: 454
+        text: The Gepids and other subject peoples defeated Attila’s sons; the river has not been identified.
+        lonlat: [18.5, 46.2]
+        lp: l
+    arrows:
+      - side: hun
+        label: Attila
+        via: [[10.7, 45.25], [12.5, 45.7], [14.5, 46.1], [17.0, 46.5], [19.8, 46.9]]

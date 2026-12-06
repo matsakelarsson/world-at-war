@@ -1,0 +1,154 @@
+id: persian-invasion-of-scythia
+name: Darius I's Scythian campaign
+start: "c. -513"
+end: "c. -511"
+tier: B
+summary: "The first Persian expedition into Europe. Around 513 BCE Darius I crossed the Bosporus on a bridge of boats with a large army, subdued the Thracians and the Getae on his way north, and crossed the Danube on a second bridge built by his Ionian Greek subjects, who were left to guard it. The Scythians of the steppe north of the Black Sea would not give battle; they retreated before him, burning the grass and filling the wells, and harried his columns. After weeks of fruitless marching Darius turned back, and the Ionians, who had been urged by the Scythians and by the Athenian Miltiades to break the bridge, kept it on the advice of Histiaeus of Miletus. The campaign won nothing in Scythia, but Darius' general Megabazus, left in Europe with an army, then conquered the Thracian coast from the Hellespont to the Strymon, deported Paeonians to Asia and received the submission of Macedon, so that Persia ruled a European province, Skudra, until 479 BCE."
+countries: [tr, bg, ro, md, ua, gr, mk]
+sides:
+  - id: per
+    name: Achaemenid Empire, with its Ionian Greek subjects
+    polities: [achaemenid-empire]
+    ink: teal
+    moves: Persian moves
+    success: Persian success
+  - id: scy
+    name: Scythians
+    polities: [scythians]
+    ink: brown
+    moves: Scythian moves
+    success: Scythian success
+notes:
+  - "The main source is Herodotus (Histories 4.1–4.144 and 5.1–5.27), whose account of the march through Scythia, as far as a river Oarus and the land of the Budini, mixes geography with storytelling; many historians doubt that Darius went beyond the Dniester or the Dnieper. The year is not certain: dates between 519 and 512 BCE have been proposed, and 513 is the most common. Persian inscriptions name “Scythians across the sea” among Darius' peoples, and the European province of Skudra appears in Persian lists after the campaign."
+  - The story that Miltiades, later the victor of Marathon, urged the Ionian tyrants to break the bridge may have been made up after the event to honour him; Herodotus tells it.
+sources:
+  - title: Persian invasion of Scythia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Persian_invasion_of_Scythia
+  - title: Megabazus (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Megabazus
+  - title: Darius the Great (Livius.org)
+    url: https://www.livius.org/articles/person/darius-the-great/
+  - title: "Herodotus, Histories, book 4 (Perseus Digital Library)"
+    url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=4
+  - title: "Pierre Briant, From Cyrus to Alexander: A History of the Persian Empire (2002), chapter 3"
+  - title: "N. G. L. Hammond, “The Expansion of Persia, 512–490 B.C.”, in The Cambridge Ancient History, vol. IV, 2nd ed. (1988)"
+steps:
+  - title: Across the Bosporus and the Danube
+    date: c. 513 BCE
+    when: "-513"
+    borders: "-513"
+    countries: [tr, bg, ro]
+    body:
+      - Darius gathered his army at Chalcedon and crossed into Europe on a bridge of boats that Mandrocles of Samos had built across the Bosporus, while a fleet of some 600 ships, manned by the Ionian and Hellespontine Greeks, sailed into the Black Sea for the mouth of the Danube. Herodotus gives the army as 700,000 men, an impossible figure. On the march north through Thrace most of the peoples submitted without a fight, but the Getae, between the Haemus mountains and the Danube, resisted and were subdued.
+      - The Greeks bridged the Danube two days' sail upstream from the sea, where the river divides into its mouths. Darius crossed, and ordered the Ionian tyrants to guard the bridge for sixty days; if he had not come back by then, they were to sail home.
+    facts:
+      - [Bosporus bridge, "built by Mandrocles of Samos"]
+      - [Fleet, "600 ships of the Ionian and Hellespontine Greeks (Herodotus)"]
+      - [Resisted, "the Getae, subdued"]
+    markers:
+      - kind: event
+        side: per
+        name: Bosporus bridge
+        date: c. 513 BCE
+        text: Darius crossed from Asia into Europe on a bridge of boats built by Mandrocles of Samos.
+        lonlat: [29.06, 41.10]
+        lp: r
+      - kind: battle
+        side: per
+        name: Getae
+        date: c. 513 BCE
+        text: The only Thracian people to resist Darius on the march, subdued. Marker approximate.
+        lonlat: [27.4, 43.6]
+      - kind: event
+        side: per
+        name: Danube bridge
+        date: c. 513 BCE
+        text: The Ionians bridged the river near the head of its delta and were left to guard it. Location approximate.
+        lonlat: [28.6, 45.3]
+        lp: r
+    arrows:
+      - side: per
+        label: Darius
+        phase: 1
+        via: [[29.0, 41.05], [28.3, 41.6], [27.8, 42.6], [27.6, 43.6], [28.2, 44.6], [28.6, 45.25]]
+      - side: per
+        label: Ionian fleet
+        phase: 1
+        via: [[29.1, 41.2], [29.0, 42.3], [29.4, 43.6], [29.6, 44.7], [28.8, 45.25]]
+  - title: Into Scythia
+    date: c. 513 BCE
+    when: "-513"
+    borders: "-513"
+    countries: [ro, md, ua]
+    body:
+      - The Scythian kings, Idanthyrsus, Scopasis and Taxacis, asked the neighbouring peoples for help, but most refused. They sent their wagons, families and herds north and fell back before Darius a day's march ahead of him, filling the wells and burning the grass, and attacked his foragers with their cavalry. Herodotus has Darius chase them east across the steppe to a river Oarus, where he began eight forts, and back through the lands of other peoples, while Idanthyrsus refused to fight unless the Persians found the tombs of the Scythian kings.
+      - With his army worn out, Darius left the sick and the camp followers behind one night with the fires burning and marched for the Danube. The Scythians reached the bridge first and urged the Ionians to break it. Miltiades, tyrant of the Thracian Chersonese, was for it, but Histiaeus of Miletus persuaded the other tyrants that they owed their rule to Darius, and the bridge was kept. Darius crossed back and returned to Asia by the Hellespont.
+    facts:
+      - [Scythian kings, "Idanthyrsus, Scopasis and Taxacis"]
+      - [Danube bridge kept, "on the advice of Histiaeus of Miletus"]
+      - [Outcome, "no battle; Persian withdrawal"]
+    markers:
+      - kind: held
+        side: per
+        name: Danube bridge
+        date: c. 513 BCE
+        text: The Ionian tyrants kept the bridge, against the advice of Miltiades, and Darius crossed back safely. Location approximate.
+        lonlat: [28.6, 45.3]
+        lp: l
+    arrows:
+      - side: per
+        label: Darius (route uncertain)
+        phase: 1
+        via: [[28.7, 45.4], [29.8, 46.3], [31.2, 46.8], [32.6, 47.1]]
+      - side: scy
+        label: Scythian retreat
+        phase: 1
+        via: [[30.0, 46.6], [31.5, 47.2], [33.2, 47.6]]
+      - side: per
+        label: Return
+        phase: 2
+        via: [[32.4, 47.0], [30.8, 46.4], [29.5, 45.8], [28.65, 45.35]]
+  - title: Megabazus in Thrace
+    date: c. 512–511 BCE
+    when: "-512"
+    borders: "-511"
+    countries: [tr, bg, gr, mk]
+    body:
+      - Darius left Megabazus in Europe with, Herodotus says, 80,000 men. Megabazus took Perinthus on the Propontis after a hard fight and subdued the Thracian coast westward as far as the Strymon. On Darius' orders he moved the Paeonians of the Strymon valley to Phrygia, and he sent envoys to Amyntas I of Macedon, who gave earth and water. Herodotus tells how Amyntas' son Alexander had the envoys killed for insulting the Macedonian women, and how the matter was hushed up by marriage; the story may have been told later in Alexander's favour.
+      - Megabazus' successor Otanes took Byzantium and Chalcedon, which had not joined the expedition, and the islands of Lemnos and Imbros. Persia now held a province in Europe, which its inscriptions call Skudra; the Ionian Revolt shook it, and Mardonius restored it in 492.
+    facts:
+      - [Taken, "Perinthus; later Byzantium, Chalcedon, Lemnos and Imbros"]
+      - [Submitted, "Macedon, under Amyntas I"]
+      - [Deported, "the Paeonians of the Strymon valley, to Phrygia"]
+    markers:
+      - kind: siege
+        side: per
+        name: Perinthus
+        date: c. 512 BCE
+        text: The Greek city on the Propontis resisted Megabazus and was taken.
+        lonlat: [27.96, 40.98]
+        lp: b
+      - kind: event
+        side: per
+        name: Paeonians
+        date: c. 511 BCE
+        text: Many Paeonians of the Strymon valley were deported to Phrygia. Marker approximate.
+        lonlat: [23.2, 41.3]
+      - kind: event
+        side: per
+        name: Macedon
+        date: c. 511 BCE
+        text: King Amyntas I gave earth and water to Megabazus' envoys. Marker at Aegae.
+        lonlat: [22.32, 40.48]
+        lp: l
+      - kind: taken
+        side: per
+        name: Byzantium
+        date: c. 511 BCE
+        text: Taken by Otanes, Megabazus' successor.
+        lonlat: [28.98, 41.01]
+        lp: r
+    arrows:
+      - side: per
+        label: Megabazus
+        via: [[27.9, 41.0], [26.6, 40.9], [25.4, 40.95], [24.2, 40.95], [23.4, 41.15]]

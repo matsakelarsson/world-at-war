@@ -1,0 +1,389 @@
+# The Danube lands, the Alps, the German lands and the north from 3000 BCE to
+# 800 (curated range "Europe and the Maghreb before 800" in curated.yaml):
+# Romania, Hungary, the former Yugoslavia without North Macedonia, Austria,
+# Switzerland, Liechtenstein, Germany, the Czech lands, Slovakia, Poland,
+# Belarus, Scandinavia, Finland, Iceland, the Faroes, Åland and the Baltic
+# states. Greece, Albania, North Macedonia, Bulgaria and Moldova are in
+# greece-before-800.yaml, Italy in italy-maghreb-before-800.yaml, France and
+# the Low Countries in west-before-800.yaml. From 800 the regional files take
+# over (balkans.yaml) and, for the German lands and the north, keyframe 0800.
+#
+# How the map is drawn:
+# - Inside the range keyframes are ignored: every owner comes from these events,
+#   and an atom no event gives an owner is plain land. Most of this land has no
+#   state before Rome: the Bronze and Iron Age cultures, the Celts (Boii,
+#   Taurisci, Scordisci, Helvetii, Vindelici), the Illyrian and Thracian
+#   peoples, the Getae and Dacians before Burebista, the Germanic peoples, the
+#   Iazyges and other Sarmatians, the Goths in Dacia after 271, the early Slavs,
+#   the Balts, the Finnic peoples and the Sámi have no owner; the peoples are
+#   heat marks in peoples/europe-ancient.yaml. The file's first owner is
+#   Histria on the Black Sea (about 630 BCE).
+# - The north stays plain land: no source before 800 names a kingdom there that
+#   held land, except the Danes under Sigfred, named in the Frankish annals
+#   from 777 and drawn over Jutland and Funen. Tacitus's king of the Suiones, the Danish
+#   king Ongendus (about 710) and the Danevirke (737) are not enough to draw a
+#   border.
+# - Atoms are counties, cantons, Länder and municipalities; an atom changes
+#   hands with its main town, so lines are approximate. Rome's provinces are all
+#   one polity (roman-empire); a province is drawn from the year Rome conquered
+#   its land, not from the year it was organised. Slovenia's municipalities are
+#   grouped: the coast of Istria, the Soča valley and the Karst, Upper Carniola
+#   and Lower Styria (Noricum, later Carantania), Ptuj and Prekmurje
+#   (Pannonia), and Inner and Lower Carniola.
+# - The atom of Franconia and Swabia (DE-BY~oger) holds both Augsburg, the
+#   capital of Raetia, and the Main valley, far beyond the frontier; it is
+#   drawn Roman only while the Raetian limes ran north of the Danube (about
+#   100–260), and Frankish from 531.
+# - Client kings with a kingdom of their own are drawn as their own states:
+#   Noricum before 16 BCE, Maroboduus's Marcomannic kingdom in Bohemia, Dacia
+#   under Decebalus between 89 and 101. Not drawn: the Getic kingdom of
+#   Dromichaetes (about 300 BCE), the kingdom of Vannius among the Quadi
+#   (about 19–50), the Rugian kingdom north of the Danube (about 453–487), the
+#   Heruli in Moravia (about 490–508), the Thuringian kingdom before 531, whose
+#   extent is too poorly known, and the Croatian and Serbian princes, who first
+#   appear at the end of the 8th century (the 800 events in balkans.yaml).
+# - Short occupations and campaigns are left out: Augustus's land between the
+#   Rhine and the Elbe (about 7 BCE–9 CE, forts along the Lippe rather than held
+#   land), Rome's garrisons beyond the Danube in the Marcomannic wars (about
+#   179–180), Postumus's brief hold on Raetia (260), Constantine's
+#   bridgeheads north of the Danube, the narrow limes Transalutanus in Muntenia
+#   (about 120–245), Attila's strip south of the Danube (447), the brief
+#   eastern Roman hold on Sirmium in 437 and Radulf's rising in Thuringia (641).
+# - The Gallic Empire (260–274) holds the left bank of the Rhine and the Swiss
+#   plateau, as in west-before-800.yaml.
+# - The Bavarian and Alemannic duchies, Thuringia and Saxony are drawn as part
+#   of the frankish-kingdom from their conquest; Carantania is its own state
+#   until Bavaria passes to Charlemagne (788). The last event is the Frankish
+#   conquest of Pannonia (796); from 800 the 800 events of balkans.yaml and
+#   keyframe 0800 take over.
+
+# ---- The Greek cities of the Dobruja, the Dardanians and the Illyrian kingdom
+- date: "c. -630"
+  note: "About 630 BCE. Milesian settlers found Histria on the Black Sea coast south of the Danube delta; Tomis and Callatis follow in the 6th century. The Greek cities hold the coast of the Dobruja among the Getae, who have no state."
+  owners:
+    greek-city-states: [RO-CT]
+- date: "c. -280"
+  note: "About 280 BCE. The Dardanians of the upper Morava and Kosovo are ruled by kings; one of them offers Ptolemy Keraunos of Macedon 20,000 men against the Celts in 279 BCE."
+  owners:
+    dardania: [KOS-, RS-23, RS-24]
+- date: "c. -250"
+  note: "About 250 BCE. Agron, king of the Ardiaei, rules an Illyrian kingdom on the Adriatic coast from the Neretva to the Bay of Kotor and Lake Shkodra, with Rhizon (Risan) and Scodra (Shkodër) as royal seats."
+  owners:
+    illyria: [ME-08, ME-10, ME-19, ME-05, ME-02, ME-20, ME-06, ME-16, ME-07, HR-19]
+
+# ---- Noricum and the first Roman provinces
+- date: "c. -200"
+  note: "About 200 BCE. The Celtic tribes of the eastern Alps unite in the kingdom of Noricum (Regnum Noricum), with its royal seat at Noreia, whose site is unknown, and in the 1st century BCE on the Magdalensberg in Carinthia; its iron makes it a trading partner and ally of Rome."
+  owners:
+    noricum: [AT-2, AT-5, AT-6, AT-4!, AT-4~inn, AT-7~osttirol, SI-003, SI-012, SI-014, SI-016, SI-023, SI-027, SI-030, SI-034, SI-041, SI-043, SI-05, SI-052, SI-057, SI-062, SI-067, SI-068, SI-071, SI-072, SI-077, SI-082, SI-095, SI-102, SI-117, SI-122, SI-131, SI-138, SI-146, SI-149, SI-154, SI-163, SI-164, SI-180, SI-186, SI-192, SI-011, SI-025, SI-026, SI-045, SI-055, SI-058, SI-069, SI-070, SI-074, SI-076, SI-079, SI-081, SI-083, SI-089, SI-093, SI-098, SI-101, SI-103, SI-106, SI-107, SI-108, SI-112, SI-113, SI-114, SI-115, SI-118, SI-120, SI-124, SI-125, SI-126, SI-127, SI-133, SI-137, SI-139, SI-141, SI-144, SI-151, SI-155, SI-159, SI-160, SI-167, SI-169, SI-171, SI-173, SI-174, SI-175, SI-177, SI-178, SI-181, SI-184, SI-189, SI-190, SI-191]
+- date: "-177"
+  note: "Rome conquers the Histri in the Istrian war (178–177 BCE); Istria is later joined to Italy."
+  owners:
+    roman-empire: [HR-18, SI-040, SI-050, SI-090]
+- date: "-167"
+  note: "Rome defeats Gentius, the last king of the Illyrians, at Scodra (168 BCE). In 167 BCE his kingdom is divided into three tributary districts under Roman oversight, later part of the province of Illyricum."
+  owners:
+    roman-empire: [ME-08, ME-10, ME-19, ME-05, ME-02, ME-20, ME-06, ME-16, ME-07, HR-19]
+- date: "-121"
+  note: "Rome defeats the Allobroges (121 BCE); Geneva, their town on the Rhône, becomes part of the province of Gallia Transalpina (Narbonensis)."
+  owners:
+    roman-empire: [CH-GE]
+- date: "-115"
+  note: "The consul Marcus Aemilius Scaurus defeats the Carni (115 BCE); the Karst and the Soča valley above Aquileia come under Roman rule."
+  owners:
+    roman-empire: [SI-001, SI-004, SI-006, SI-007, SI-044, SI-046, SI-049, SI-053, SI-075, SI-084, SI-111, SI-128, SI-183]
+
+# ---- Burebista, Caesar and Augustus
+- date: "c. -60"
+  note: "About 60 BCE. Burebista, king of the Getae and Dacians since about 82 BCE (some date his accession to about 61 BCE), has united the Geto-Dacian tribes into a kingdom from the Tisza to the Black Sea; he defeats the Boii and Taurisci on the middle Danube. Where his seat was is uncertain (Argedava has been proposed); his stone fortresses guard the mountains of Orăștie. His authority west of the Tisza is not drawn."
+  owners:
+    dacia: [RO-HD, RO-AB, RO-SB, RO-CJ, RO-MS, RO-SJ, RO-BN, RO-BV, RO-CV, RO-HR, RO-BH, RO-AR, RO-TM, RO-SM, RO-MM, RO-CS, RO-MH, RO-GJ, RO-DJ, RO-OT, RO-VL, RO-AG, RO-DB, RO-PH, RO-BZ, RO-TR, RO-GR, RO-IF, RO-B, RO-IL, RO-CL, RO-BR, RO-GL, RO-VN, RO-BC, RO-NT, RO-SV, RO-BT, RO-IS, RO-VS]
+- date: "-58"
+  note: "Julius Caesar defeats the Helvetii at Bibracte and Ariovistus’s Germans in Alsace (58 BCE). The Helvetii are sent back to the Swiss plateau as allies of Rome, and the left bank of the Rhine above the Nahe, where Ariovistus had settled the Vangiones and Nemetes, is under Roman control."
+  owners:
+    roman-empire: [CH-VD, CH-NE, CH-FR, CH-JU, CH-BE, CH-SO, CH-BL, CH-BS, CH-AG, CH-LU, CH-ZG, CH-ZH, CH-SH, CH-SZ, CH-OW, CH-NW, DE-RP~hd, DE-RP~pfalz, DE-SL~pfalz]
+- date: "c. -55"
+  note: "About 55 BCE. Burebista takes the Greek cities of the Black Sea coast from Olbia to Apollonia, among them Histria, Tomis and Callatis."
+  owners:
+    dacia: [RO-CT, RO-TL]
+- date: "-53"
+  note: "Caesar’s campaigns of 55–53 BCE against the Eburones of Ambiorix and the Treveri bring the left bank of the lower and middle Rhine and the Moselle under Rome."
+  owners:
+    roman-empire: [DE-RP!, DE-SL!, DE-NW~lb]
+- date: "-44"
+  note: "Burebista is murdered (44 BCE) and his kingdom breaks up into four, later five, parts. The kingdom of Dacia goes on in Transylvania and the mountains of the Banat and Oltenia around Sarmizegetusa, under Deceneus, Comosicus, Scorilo and Duras; the Greek cities of the coast are free again."
+  owners:
+    dacia: [RO-HD, RO-AB, RO-SB, RO-CJ, RO-MS, RO-SJ, RO-BN, RO-BV, RO-CV, RO-HR, RO-CS, RO-MH, RO-GJ, RO-VL]
+    greek-city-states: [RO-CT]
+    "none": [RO-BH, RO-AR, RO-TM, RO-SM, RO-MM, RO-DJ, RO-OT, RO-AG, RO-DB, RO-PH, RO-BZ, RO-TR, RO-GR, RO-IF, RO-B, RO-IL, RO-CL, RO-BR, RO-GL, RO-VN, RO-BC, RO-NT, RO-SV, RO-BT, RO-IS, RO-VS, RO-TL]
+- date: "-33"
+  note: "Octavian’s Illyrian war (35–33 BCE): Rome subdues the Iapydes, the Liburnians and the Delmatae and takes Siscia (Sisak) on the Sava and Emona (Ljubljana)."
+  owners:
+    roman-empire: [HR-08, HR-09, HR-04, HR-13, HR-15, HR-17, HR-03, BIH-2224, BIH-2227, BA-BIH, SI-005, SI-008, SI-009, SI-013, SI-017, SI-019, SI-020, SI-021, SI-022, SI-032, SI-035, SI-036, SI-037, SI-038, SI-039, SI-048, SI-051, SI-054, SI-060, SI-061, SI-064, SI-065, SI-066, SI-073, SI-085, SI-091, SI-092, SI-094, SI-099, SI-104, SI-109, SI-110, SI-119, SI-121, SI-123, SI-129, SI-130, SI-134, SI-136, SI-140, SI-147, SI-150, SI-157, SI-162, SI-165, SI-170, SI-179, SI-193, SI-194]
+- date: "-29"
+  note: "Marcus Licinius Crassus, proconsul of Macedonia, defeats the Bastarnae and subdues the Moesi and the Dardanians (29–28 BCE). The land south of the Danube from the Drina to the Iskar is Roman; it is organised as the province of Moesia by 6 CE."
+  owners:
+    roman-empire: [RS-00, RS-08, RS-09, RS-10, RS-11, RS-12, RS-13, RS-14, RS-15, RS-16, RS-17, RS-18, RS-19, RS-20, RS-21, RS-22, RS-23, RS-24, KOS-]
+- date: "-16"
+  note: "Noricum is incorporated into the Roman Empire (16 BCE), at first under its own princes and Roman prefects; the province reaches the Danube."
+  owners:
+    roman-empire: [AT-2, AT-5, AT-6, AT-4!, AT-4~inn, AT-7~osttirol, SI-003, SI-012, SI-014, SI-016, SI-023, SI-027, SI-030, SI-034, SI-041, SI-043, SI-05, SI-052, SI-057, SI-062, SI-067, SI-068, SI-071, SI-072, SI-077, SI-082, SI-095, SI-102, SI-117, SI-122, SI-131, SI-138, SI-146, SI-149, SI-154, SI-163, SI-164, SI-180, SI-186, SI-192, SI-011, SI-025, SI-026, SI-045, SI-055, SI-058, SI-069, SI-070, SI-074, SI-076, SI-079, SI-081, SI-083, SI-089, SI-093, SI-098, SI-101, SI-103, SI-106, SI-107, SI-108, SI-112, SI-113, SI-114, SI-115, SI-118, SI-120, SI-124, SI-125, SI-126, SI-127, SI-133, SI-137, SI-139, SI-141, SI-144, SI-151, SI-155, SI-159, SI-160, SI-167, SI-169, SI-171, SI-173, SI-174, SI-175, SI-177, SI-178, SI-181, SI-184, SI-189, SI-190, SI-191, AT-3]
+- date: "-15"
+  note: "Drusus and Tiberius conquer the Alps (15 BCE): the Raeti, the Vindelici between Lake Constance and the Inn, the valleys of the Valais and the Lepontii of Ticino. The province of Raetia reaches the Danube."
+  owners:
+    roman-empire: [CH-GR, CH-GL, CH-SG, CH-AI, CH-AR, CH-TG, CH-UR, CH-VS, CH-TI, AT-7!, AT-8, LI-, DE-BW!, DE-BY~bav!]
+
+# ---- Maroboduus
+- date: "c. -9"
+  note: "About 9 BCE. Maroboduus leads the Marcomanni from the Main into Bohemia and makes himself king; from his royal seat he rules the Marcomanni and holds sway over neighbouring peoples, with an army trained on the Roman model."
+  owners:
+    marcomanni: [CZ-PR, CZ-ST, CZ-JC, CZ-PL, CZ-KA, CZ-US, CZ-LI, CZ-KR, CZ-PA, CZ-VY]
+- date: "-9"
+  note: "Tiberius ends the Pannonian war (12–9 BCE): the land between the Drava and Sava, Bosnia and the Pannonian plain west of the Danube are Roman. The Great Illyrian Revolt of 6–9 CE is put down and the region is divided into the provinces of Pannonia and Dalmatia."
+  owners:
+    roman-empire: [HR-01, HR-21, HR-02, HR-05, HR-06, HR-07, HR-10, HR-12, HRV-1604, HR-20, HR-14, HR-16, RS-07, BIH-2225, BIH-4802, BIH-2226, BIH-2889, BIH-2890, BIH-2887, BIH-2891, BIH-4801, BIH-4804, BIH-4805, BIH-4806, BIH-4807, BIH-4808, BA-BRC, BA-SRP, ME-01, ME-03, ME-04, ME-09, ME-11, ME-12, ME-13, ME-14, ME-15, ME-17, ME-18, ME-21, HU-BA, HU-PS, HU-SO, HU-KV, HU-NK, HU-ZA, HU-ZE, HU-VA, HU-SH, HU-GS, HU-GY, HU-SN, HU-VE, HU-VM, HU-FE, HU-SF, HU-DU, HU-TO, HU-SS, HU-KE, HU-TB, HU-ED, HU-BU, AT-1, AT-9, SI-002, SI-015, SI-018, SI-024, SI-028, SI-029, SI-031, SI-033, SI-042, SI-047, SI-056, SI-059, SI-063, SI-078, SI-080, SI-087, SI-096, SI-097, SI-100, SI-105, SI-116, SI-132, SI-135, SI-148, SI-152, SI-153, SI-156, SI-158, SI-166, SI-168, SI-172, SI-182, SI-185, SI-187, SI-188, SI-195]
+- date: "19"
+  note: "Maroboduus is overthrown by the Gothic noble Catualda (18–19 CE) and flees to the Romans, who keep him at Ravenna; his kingdom falls apart."
+  owners:
+    "none": [CZ-PR, CZ-ST, CZ-JC, CZ-PL, CZ-KA, CZ-US, CZ-LI, CZ-KR, CZ-PA, CZ-VY]
+
+# ---- The Agri Decumates and Dacia
+- date: "46"
+  note: "Rome makes the client kingdom of Thrace a province; the Dobruja, with the Greek cities of Histria, Tomis and Callatis, is joined to Moesia."
+  owners:
+    roman-empire: [RO-CT, RO-TL]
+- date: "c. 74"
+  note: "About 73–74. Under Vespasian, Rome occupies the Agri Decumates between the upper Rhine and the upper Danube and builds a road across the Black Forest."
+  owners:
+    roman-empire: [DE-BW~baden, DE-BW~hohenz, DE-BW~wue, DE-BW~us1945]
+- date: "85"
+  note: "Domitian’s war against the Chatti (83–85) brings the Taunus and the Wetterau inside the frontier; the Upper Germanic limes runs from the Rhine at Rheinbrohl to the Main."
+  owners:
+    roman-empire: [DE-HE!, DE-HE~nassau, DE-RP~rb, DE-RP~nassau]
+- date: "c. 100"
+  note: "About 100. The Raetian frontier moves north of the Danube, to the line later fortified as the Raetian limes from Lorch to Eining; with it the Ries and southern Franconia are Roman."
+  owners:
+    roman-empire: [DE-BY~oger]
+- date: "102"
+  note: "Trajan’s first Dacian war (101–102): Decebalus, king since 87, becomes a client of Rome and gives up the Banat and Oltenia, where Roman garrisons stay."
+  owners:
+    roman-empire: [RO-CS, RO-MH, RO-GJ, RO-DJ, RO-OT, RO-VL]
+- date: "106"
+  note: "Trajan’s second Dacian war (105–106): Sarmizegetusa falls and Decebalus kills himself. Dacia becomes a Roman province; Muntenia and southern Moldavia are joined to Moesia Inferior."
+  owners:
+    roman-empire: [RO-HD, RO-AB, RO-SB, RO-CJ, RO-MS, RO-SJ, RO-BN, RO-BV, RO-CV, RO-HR, RO-AG, RO-DB, RO-PH, RO-BZ, RO-TR, RO-GR, RO-IF, RO-B, RO-IL, RO-CL, RO-BR, RO-GL]
+- date: "c. 118"
+  note: "About 118. Hadrian gives up the plain of Muntenia and southern Moldavia; the province of Dacia keeps Transylvania, the Banat and Oltenia."
+  owners:
+    "none": [RO-AG, RO-DB, RO-PH, RO-BZ, RO-TR, RO-GR, RO-IF, RO-B, RO-IL, RO-CL, RO-BR, RO-GL]
+
+# ---- The late empire
+- date: "c. 260"
+  note: "About 259–260. During the crisis of the third century, Rome gives up the Agri Decumates and the land beyond the Danube; the Alemanni settle between the Rhine, the Danube and the Iller."
+  owners:
+    "none": [DE-BW~baden, DE-BW~hohenz, DE-BW~wue, DE-BW~us1945, DE-BW!, DE-HE!, DE-HE~nassau, DE-RP~rb, DE-RP~nassau, DE-BY~oger]
+- date: "260"
+  note: "Postumus, commander on the Rhine, is proclaimed emperor after the capture of Valerian; the Gallic Empire, with its emperors at Cologne and Trier, holds the provinces of Germany and Gaul."
+  owners:
+    gallic-empire: [DE-NW~lb, DE-RP!, DE-RP~hd, DE-RP~pfalz, DE-SL, CH-VD, CH-NE, CH-FR, CH-JU, CH-BE, CH-SO, CH-BL, CH-BS, CH-AG, CH-LU, CH-ZG, CH-ZH, CH-SH, CH-SZ, CH-OW, CH-NW, CH-GE]
+- date: "c. 271"
+  note: "About 271–275. Aurelian withdraws the army and the administration from Dacia and settles them south of the Danube; the Goths, Carpi and Gepids who move into the former province have no state."
+  owners:
+    "none": [RO-HD, RO-AB, RO-SB, RO-CJ, RO-MS, RO-SJ, RO-BN, RO-BV, RO-CV, RO-HR, RO-CS, RO-MH, RO-GJ, RO-DJ, RO-OT, RO-VL]
+- date: "274"
+  note: "Aurelian defeats the last Gallic emperor, Tetricus, at Châlons; the provinces on the Rhine return to the empire."
+  owners:
+    roman-empire: [DE-NW~lb, DE-RP!, DE-RP~hd, DE-RP~pfalz, DE-SL, CH-VD, CH-NE, CH-FR, CH-JU, CH-BE, CH-SO, CH-BL, CH-BS, CH-AG, CH-LU, CH-ZG, CH-ZH, CH-SH, CH-SZ, CH-OW, CH-NW, CH-GE]
+
+# ---- The division of 395 and the Hunnic Empire
+- date: "395-01-17"
+  note: "Theodosius I dies and the empire is divided between his sons. The dioceses of Pannonia and Italy, with Dalmatia, Noricum, Raetia and the Pannonian provinces, go to Honorius in the West; eastern Illyricum (the dioceses of Dacia and Macedonia, with Moesia Prima, Dardania and Praevalitana) and the diocese of Thrace, with Scythia (the Dobruja), go to Arcadius in the East."
+  owners:
+    western-roman-empire: [HR-, HRV-1604, SI-, BIH-, BA-, ME-08, ME-10, ME-19, ME-14, ME-15, ME-21, RS-07, HU-BA, HU-PS, HU-SO, HU-KV, HU-NK, HU-ZA, HU-ZE, HU-VA, HU-SH, HU-GS, HU-GY, HU-SN, HU-VE, HU-VM, HU-FE, HU-SF, HU-DU, HU-TO, HU-SS, HU-KE, HU-TB, HU-ED, HU-BU, AT-1, AT-2, AT-3, AT-4!, AT-4~inn, AT-5, AT-6, AT-7, AT-8, AT-9, LI-, CH-, DE-BY~bav!, DE-NW~lb, DE-RP!, DE-RP~hd, DE-RP~pfalz, DE-SL]
+    byzantium: [RS-00, RS-08, RS-09, RS-10, RS-11, RS-12, RS-13, RS-14, RS-15, RS-16, RS-17, RS-18, RS-19, RS-20, RS-21, RS-22, RS-23, RS-24, KOS-, ME-01, ME-02, ME-03, ME-04, ME-05, ME-06, ME-07, ME-09, ME-11, ME-12, ME-13, ME-16, ME-17, ME-18, ME-20, RO-CT, RO-TL]
+- date: "411"
+  note: "The Burgundians under King Gundahar, who have crossed the Rhine, support the usurper Jovinus (411) and are then settled on the left bank as federates of Rome (413), traditionally around Worms."
+  owners:
+    burgundians: [DE-RP~hd]
+- date: "c. 420"
+  note: "About 420. Under Octar and Rua the Huns build an empire centred on the plain of the Tisza, ruling the Gepids, Ostrogoths and other peoples north of the Danube."
+  owners:
+    hunnic-empire: [HU-BC, HU-BE, HU-BK, HU-BZ, HU-CS, HU-DE, HU-EG, HU-HB, HU-HE, HU-HV, HU-JN, HU-KM, HU-MI, HU-NO, HU-NY, HU-PE, HU-SD, HU-SK, HU-ST, HU-SZ, RS-01, RS-02, RS-03, RS-04, RS-05, RS-06, RO-BH, RO-AR, RO-TM, RO-SM, RO-MM, RO-HD, RO-AB, RO-SB, RO-CJ, RO-MS, RO-SJ, RO-BN, RO-BV, RO-CV, RO-HR, RO-CS, RO-MH, RO-GJ, RO-DJ, RO-OT, RO-VL, RO-AG, RO-DB, RO-PH, RO-BZ, RO-TR, RO-GR, RO-IF, RO-B, RO-IL, RO-CL, RO-BR, RO-GL, RO-VN, RO-BC, RO-NT, RO-SV, RO-BT, RO-IS, RO-VS]
+- date: "433"
+  note: "The general Aetius cedes parts of Pannonia, along the Danube from Vindobona (Vienna) to Aquincum (Budapest), to the Hunnic king Rua."
+  owners:
+    hunnic-empire: [HU-BA, HU-PS, HU-SO, HU-KV, HU-NK, HU-ZA, HU-ZE, HU-VA, HU-SH, HU-GS, HU-GY, HU-SN, HU-VE, HU-VM, HU-FE, HU-SF, HU-DU, HU-TO, HU-SS, HU-KE, HU-TB, HU-ED, HU-BU, AT-1, AT-9]
+- date: "436"
+  note: "Aetius, with Hunnic troops, destroys the Burgundian kingdom on the Rhine; the survivors are settled in Sapaudia in 443."
+  owners:
+    western-roman-empire: [DE-RP~hd]
+- date: "441"
+  note: "Attila and Bleda cross the Danube and take Sirmium, Singidunum and Viminacium; Sirmium stays in Hunnic hands."
+  owners:
+    hunnic-empire: [RS-07, HR-16, HR-14]
+- date: "443"
+  note: "The Burgundians are settled as federates in Sapaudia, the land around Lake Geneva."
+  owners:
+    burgundians: [CH-GE, CH-VD]
+
+# ---- After the Huns
+- date: "454"
+  note: "Battle of Nedao (454): the Gepids under Ardaric and the other subject peoples defeat Attila’s sons, and the Hunnic Empire falls apart. The Gepids take the plain of the Tisza and Transylvania; Pannonia is left to federates of Rome."
+  owners:
+    gepids: [HU-BC, HU-BE, HU-BK, HU-BZ, HU-CS, HU-DE, HU-EG, HU-HB, HU-HE, HU-HV, HU-JN, HU-KM, HU-MI, HU-NO, HU-NY, HU-PE, HU-SD, HU-SK, HU-ST, HU-SZ, RS-01, RS-02, RS-03, RS-04, RS-05, RS-06, RO-BH, RO-AR, RO-TM, RO-SM, RO-MM, RO-HD, RO-AB, RO-SB, RO-CJ, RO-MS, RO-SJ, RO-BN, RO-BV, RO-CV, RO-HR, RO-CS]
+    "none": [RO-MH, RO-GJ, RO-DJ, RO-OT, RO-VL, RO-AG, RO-DB, RO-PH, RO-BZ, RO-TR, RO-GR, RO-IF, RO-B, RO-IL, RO-CL, RO-BR, RO-GL, RO-VN, RO-BC, RO-NT, RO-SV, RO-BT, RO-IS, RO-VS, HU-BA, HU-PS, HU-SO, HU-KV, HU-NK, HU-ZA, HU-ZE, HU-VA, HU-SH, HU-GS, HU-GY, HU-SN, HU-VE, HU-VM, HU-FE, HU-SF, HU-DU, HU-TO, HU-SS, HU-KE, HU-TB, HU-ED, HU-BU, AT-1, AT-9, RS-07, HR-16, HR-14]
+- date: "c. 456"
+  note: "About 456. The Ostrogoths under Valamir, Thiudimir and Vidimer settle as federates of the eastern emperor Marcian in Pannonia, from Sirmium to Vindobona."
+  owners:
+    ostrogoths: [HU-BA, HU-PS, HU-SO, HU-KV, HU-NK, HU-ZA, HU-ZE, HU-VA, HU-SH, HU-GS, HU-GY, HU-SN, HU-VE, HU-VM, HU-FE, HU-SF, HU-DU, HU-TO, HU-SS, HU-KE, HU-TB, HU-ED, HU-BU, AT-1, AT-9, RS-07, HR-16, HR-14]
+- date: "c. 459"
+  note: "About 459, after the death of Aetius (454), Roman rule on the Rhine ends. The Rhineland Franks take Cologne, the capital of Germania Secunda, and make it the seat of their own kingdom; the Alemanni spread over the left bank from Mainz to Basel and the north of the Swiss plateau. Cologne’s final fall is also dated 462."
+  owners:
+    kingdom-of-cologne: [DE-NW~lb, DE-NW~kleve]
+    "none": [DE-RP~hd, DE-RP~pfalz, DE-SL~pfalz, CH-BS, CH-BL, CH-AG, CH-ZH, CH-SH, CH-TG, CH-SO, CH-BE, CH-LU, CH-ZG, CH-SZ, CH-OW, CH-NW]
+- date: "c. 470"
+  note: "About 470. The Burgundian kingdom, now centred on Lyon and Geneva, has spread over the Jura and the Valais."
+  owners:
+    burgundians: [CH-VS, CH-FR, CH-NE, CH-JU]
+- date: "473"
+  note: "The Ostrogoths leave Pannonia for the Balkans; the Gepids take Sirmium."
+  owners:
+    gepids: [RS-07, HR-16, HR-14]
+    "none": [HU-BA, HU-PS, HU-SO, HU-KV, HU-NK, HU-ZA, HU-ZE, HU-VA, HU-SH, HU-GS, HU-GY, HU-SN, HU-VE, HU-VM, HU-FE, HU-SF, HU-DU, HU-TO, HU-SS, HU-KE, HU-TB, HU-ED, HU-BU, AT-1, AT-9]
+- date: "c. 475"
+  note: "About 475. Trier, held for Rome by Count Arbogast, passes to the Franks of the Rhineland."
+  owners:
+    kingdom-of-cologne: [DE-RP!, DE-SL!]
+
+# ---- Odoacer and the Ostrogoths
+- date: "476-09-04"
+  note: "Odoacer deposes Romulus Augustulus and rules Italy as king; Raetia, Noricum, Savia and Istria pass to him. Julius Nepos, the emperor recognised in Constantinople, holds Dalmatia until his murder in 480."
+  owners:
+    kingdom-of-odoacer: [CH-GR, CH-GL, CH-SG, CH-AI, CH-AR, CH-UR, AT-8, LI-, AT-7!, CH-TI, DE-BY~bav!, AT-2, AT-3, AT-4!, AT-4~inn, AT-5, AT-6, AT-7~osttirol, SI-, HR-18, HR-01, HR-21, HR-02, HR-03, HR-05, HR-06, HR-07, HR-10, HR-12, HRV-1604, HR-20]
+- date: "481"
+  note: "After the murder of Julius Nepos (480), Odoacer occupies Dalmatia."
+  owners:
+    kingdom-of-odoacer: [HR-04, HR-08, HR-09, HR-13, HR-15, HR-17, HR-19, BIH-, BA-, ME-08, ME-10, ME-19, ME-14, ME-15, ME-21]
+- date: "488"
+  note: "Odoacer destroys the kingdom of the Rugii north of the Danube (487) and orders the Roman population of Noricum Ripense to move to Italy (488); the province on the Danube is given up."
+  owners:
+    "none": [AT-3, AT-4!, AT-4~inn, AT-5]
+- date: "493"
+  note: "Theodoric the Great takes Ravenna and kills Odoacer; the Ostrogothic kingdom holds Italy with Raetia, Noricum, Savia and Dalmatia."
+  owners:
+    ostrogoths: [CH-GR, CH-GL, CH-SG, CH-AI, CH-AR, CH-UR, AT-8, LI-, AT-7!, CH-TI, DE-BY~bav!, AT-2, AT-6, AT-7~osttirol, SI-, HR-18, HR-01, HR-21, HR-02, HR-03, HR-05, HR-06, HR-07, HR-10, HR-12, HRV-1604, HR-20, HR-04, HR-08, HR-09, HR-13, HR-15, HR-17, HR-19, BIH-, BA-, ME-08, ME-10, ME-19, ME-14, ME-15, ME-21]
+
+# ---- The Franks east of the Rhine
+- date: "c. 496"
+  note: "About 496 (or 506). Clovis defeats the Alemanni. Their lands on the Main and the lower Neckar and on the left bank of the Rhine come under Frankish rule; the southern Alemanni seek the protection of Theodoric."
+  owners:
+    frankish-kingdom: [DE-RP~hd, DE-RP~pfalz, DE-SL~pfalz, DE-HE!, DE-HE~nassau, DE-RP~rb, DE-RP~nassau, DE-BW~baden~kpf, DE-BW~baden~us1945, DE-BW~wue~us1945, DE-BW~us1945]
+- date: "504"
+  note: "Theodoric’s general Pitzias drives the Gepids from Sirmium, which becomes the Ostrogothic province of Pannonia Sirmiensis."
+  owners:
+    ostrogoths: [RS-07, HR-16, HR-14]
+- date: "c. 509"
+  note: "About 509. After the murder of King Sigobert the Lame and his son Chloderic, the Franks of Cologne accept Clovis as their king."
+  owners:
+    frankish-kingdom: [DE-NW~lb, DE-NW~kleve, DE-RP!, DE-SL!]
+- date: "531"
+  note: "The Frankish kings Theuderic I and Chlothar I defeat Hermanfrid, king of the Thuringians, on the Unstrut. Thuringia south of the Harz and the Main valley come under Frankish rule, as do the Hessians to the north of the Main in the course of the century; the extent of the Thuringian kingdom before 531 is not drawn."
+  owners:
+    frankish-kingdom: [DE-TH!, DE-TH~pr1815, DE-BY~oger, DE-HE~hk, DE-HE~waldeck]
+- date: "534"
+  note: "The sons of Clovis conquer the kingdom of the Burgundians."
+  owners:
+    frankish-kingdom: [CH-GE, CH-VD, CH-VS, CH-FR, CH-NE, CH-JU]
+- date: "c. 536"
+  note: "About 536. As the Ostrogoths fight Justinian’s armies in Italy, the Gepids retake Sirmium."
+  owners:
+    gepids: [RS-07, HR-16, HR-14]
+- date: "536"
+  note: "In Justinian’s Gothic war the eastern Romans take Salona and Dalmatia (535–536) and hold it against the Ostrogothic counter-attack."
+  owners:
+    byzantium: [HR-04, HR-08, HR-09, HR-13, HR-15, HR-17, HR-19, BIH-, BA-, ME-08, ME-10, ME-19, ME-14, ME-15, ME-21]
+- date: "537"
+  note: "King Witiges cedes the Ostrogothic claims north of the Alps to the Franks: Raetia and the protectorate over the southern Alemanni come under Frankish rule."
+  owners:
+    frankish-kingdom: [CH-GR, CH-GL, CH-SG, CH-AI, CH-AR, CH-UR, AT-8, LI-, AT-7!, DE-BY~bav!, DE-BW, CH-BS, CH-BL, CH-AG, CH-ZH, CH-SH, CH-TG, CH-SO, CH-BE, CH-LU, CH-ZG, CH-SZ, CH-OW, CH-NW]
+- date: "539"
+  note: "The eastern Romans take Istria from the Ostrogoths."
+  owners:
+    byzantium: [HR-18, SI-040, SI-050, SI-090]
+
+# ---- Lombards, Avars and Slavs
+- date: "c. 547"
+  note: "About 546–547. King Audoin leads the Lombards from Rugiland into Pannonia south and west of the Danube; Justinian grants them a city in Noricum and strongholds in Pannonia as allies against the Gepids."
+  owners:
+    lombards: [HU-BA, HU-PS, HU-SO, HU-KV, HU-NK, HU-ZA, HU-ZE, HU-VA, HU-SH, HU-GS, HU-GY, HU-SN, HU-VE, HU-VM, HU-FE, HU-SF, HU-DU, HU-TO, HU-SS, HU-KE, HU-TB, HU-ED, HU-BU, AT-1, AT-9, AT-3, HR-01, HR-21, HR-02, HR-03, HR-05, HR-06, HR-07, HR-10, HR-12, HRV-1604, HR-20, AT-2, AT-6, AT-7~osttirol, SI-003, SI-012, SI-014, SI-016, SI-023, SI-027, SI-030, SI-034, SI-041, SI-043, SI-05, SI-052, SI-057, SI-062, SI-067, SI-068, SI-071, SI-072, SI-077, SI-082, SI-095, SI-102, SI-117, SI-122, SI-131, SI-138, SI-146, SI-149, SI-154, SI-163, SI-164, SI-180, SI-186, SI-192, SI-011, SI-025, SI-026, SI-045, SI-055, SI-058, SI-069, SI-070, SI-074, SI-076, SI-079, SI-081, SI-083, SI-089, SI-093, SI-098, SI-101, SI-103, SI-106, SI-107, SI-108, SI-112, SI-113, SI-114, SI-115, SI-118, SI-120, SI-124, SI-125, SI-126, SI-127, SI-133, SI-137, SI-139, SI-141, SI-144, SI-151, SI-155, SI-159, SI-160, SI-167, SI-169, SI-171, SI-173, SI-174, SI-175, SI-177, SI-178, SI-181, SI-184, SI-189, SI-190, SI-191, SI-002, SI-015, SI-018, SI-024, SI-028, SI-029, SI-031, SI-033, SI-042, SI-047, SI-056, SI-059, SI-063, SI-078, SI-080, SI-087, SI-096, SI-097, SI-100, SI-105, SI-116, SI-132, SI-135, SI-148, SI-152, SI-153, SI-156, SI-158, SI-166, SI-168, SI-172, SI-182, SI-185, SI-187, SI-188, SI-195, SI-005, SI-008, SI-009, SI-013, SI-017, SI-019, SI-020, SI-021, SI-022, SI-032, SI-035, SI-036, SI-037, SI-038, SI-039, SI-048, SI-051, SI-054, SI-060, SI-061, SI-064, SI-065, SI-066, SI-073, SI-085, SI-091, SI-092, SI-094, SI-099, SI-104, SI-109, SI-110, SI-119, SI-121, SI-123, SI-129, SI-130, SI-134, SI-136, SI-140, SI-147, SI-150, SI-157, SI-162, SI-165, SI-170, SI-179, SI-193, SI-194]
+- date: "553"
+  note: "The end of the Gothic war in Italy (552–553) brings northern Italy, with Friuli, the Karst and the Ticino valleys, under the eastern Romans."
+  owners:
+    byzantium: [SI-001, SI-004, SI-006, SI-007, SI-044, SI-046, SI-049, SI-053, SI-075, SI-084, SI-111, SI-128, SI-183, CH-TI]
+- date: "c. 555"
+  note: "About 555. The Bavarians, settled between the Lech and the Enns, appear under Agilolfing dukes, beginning with Garibald I, who rule under Frankish overlordship."
+  owners:
+    frankish-kingdom: [AT-4, AT-5, DE-BY~bav~opf, DE-BY!]
+- date: "567"
+  note: "The Lombards and the Avars destroy the kingdom of the Gepids. The Avars take the plain of the Tisza and Transylvania; the eastern Romans take Sirmium."
+  owners:
+    avars: [HU-BC, HU-BE, HU-BK, HU-BZ, HU-CS, HU-DE, HU-EG, HU-HB, HU-HE, HU-HV, HU-JN, HU-KM, HU-MI, HU-NO, HU-NY, HU-PE, HU-SD, HU-SK, HU-ST, HU-SZ, RS-01, RS-02, RS-03, RS-04, RS-05, RS-06, RO-BH, RO-AR, RO-TM, RO-SM, RO-MM, RO-HD, RO-AB, RO-SB, RO-CJ, RO-MS, RO-SJ, RO-BN, RO-BV, RO-CV, RO-HR, RO-CS]
+    byzantium: [RS-07, HR-16, HR-14]
+- date: "568"
+  note: "In the spring of 568 Alboin leads the Lombards into Italy and the Avars occupy Pannonia. Slavs under Avar rule move into the eastern Alps that the Lombards have left; Friuli is the first Lombard duchy in Italy."
+  owners:
+    avars: [HU-BA, HU-PS, HU-SO, HU-KV, HU-NK, HU-ZA, HU-ZE, HU-VA, HU-SH, HU-GS, HU-GY, HU-SN, HU-VE, HU-VM, HU-FE, HU-SF, HU-DU, HU-TO, HU-SS, HU-KE, HU-TB, HU-ED, HU-BU, AT-1, AT-9, AT-3, HR-01, HR-21, HR-02, HR-03, HR-05, HR-06, HR-07, HR-10, HR-12, HRV-1604, HR-20, SI-002, SI-015, SI-018, SI-024, SI-028, SI-029, SI-031, SI-033, SI-042, SI-047, SI-056, SI-059, SI-063, SI-078, SI-080, SI-087, SI-096, SI-097, SI-100, SI-105, SI-116, SI-132, SI-135, SI-148, SI-152, SI-153, SI-156, SI-158, SI-166, SI-168, SI-172, SI-182, SI-185, SI-187, SI-188, SI-195]
+    "none": [AT-2, AT-6, AT-7~osttirol, SI-003, SI-012, SI-014, SI-016, SI-023, SI-027, SI-030, SI-034, SI-041, SI-043, SI-05, SI-052, SI-057, SI-062, SI-067, SI-068, SI-071, SI-072, SI-077, SI-082, SI-095, SI-102, SI-117, SI-122, SI-131, SI-138, SI-146, SI-149, SI-154, SI-163, SI-164, SI-180, SI-186, SI-192, SI-011, SI-025, SI-026, SI-045, SI-055, SI-058, SI-069, SI-070, SI-074, SI-076, SI-079, SI-081, SI-083, SI-089, SI-093, SI-098, SI-101, SI-103, SI-106, SI-107, SI-108, SI-112, SI-113, SI-114, SI-115, SI-118, SI-120, SI-124, SI-125, SI-126, SI-127, SI-133, SI-137, SI-139, SI-141, SI-144, SI-151, SI-155, SI-159, SI-160, SI-167, SI-169, SI-171, SI-173, SI-174, SI-175, SI-177, SI-178, SI-181, SI-184, SI-189, SI-190, SI-191, SI-005, SI-008, SI-009, SI-013, SI-017, SI-019, SI-020, SI-021, SI-022, SI-032, SI-035, SI-036, SI-037, SI-038, SI-039, SI-048, SI-051, SI-054, SI-060, SI-061, SI-064, SI-065, SI-066, SI-073, SI-085, SI-091, SI-092, SI-094, SI-099, SI-104, SI-109, SI-110, SI-119, SI-121, SI-123, SI-129, SI-130, SI-134, SI-136, SI-140, SI-147, SI-150, SI-157, SI-162, SI-165, SI-170, SI-179, SI-193, SI-194]
+    lombards: [SI-001, SI-004, SI-006, SI-007, SI-044, SI-046, SI-049, SI-053, SI-075, SI-084, SI-111, SI-128, SI-183]
+- date: "569"
+  note: "The Lombards take Milan and the Alpine valleys north of it."
+  owners:
+    lombards: [CH-TI]
+- date: "582"
+  note: "The Avars take Sirmium after a siege of three years."
+  owners:
+    avars: [RS-07, HR-16, HR-14]
+- date: "c. 615"
+  note: "About 615. After the collapse of the Danube frontier under Phocas (602–610), Avars and Slavs overrun the interior of the Balkans: Salona, Naissus and the cities of the Dobruja are lost, and Slavs settle the land. The eastern Romans keep the coastal towns of Dalmatia (Zadar, Split, Trogir, Ragusa, Kotor and the islands of Krk and Cres) and the coast of Praevalitana; the Avars hold Singidunum."
+  owners:
+    "none": [RS-08, RS-09, RS-10, RS-11, RS-12, RS-13, RS-14, RS-15, RS-16, RS-17, RS-18, RS-19, RS-20, RS-21, RS-22, RS-23, RS-24, KOS-, ME-01, ME-03, ME-04, ME-09, ME-11, ME-12, ME-13, ME-14, ME-15, ME-17, ME-18, ME-21, ME-06, ME-07, ME-16, BIH-, BA-, HR-04, HR-09, HR-08!, HR-13!, HR-15, HR-17!, RO-CT, RO-TL]
+    avars: [RS-00]
+- date: "c. 623"
+  note: "About 623. The Frankish merchant Samo leads the Slavs (Wends) in a revolt against the Avars and is made their king; his realm, whose extent is uncertain, is drawn over Bohemia, Moravia and the west of Slovakia. In 631 he defeats King Dagobert I at Wogastisburg."
+  owners:
+    samo: [CZ-, SK-BL, SK-TA, SK-NI, SK-TC]
+- date: "c. 658"
+  note: "About 658. Samo dies and his realm does not outlive him."
+  owners:
+    "none": [CZ-, SK-BL, SK-TA, SK-NI, SK-TC]
+- date: "c. 660"
+  note: "About 660. The Slavs of the eastern Alps form the principality of Carantania, with its centre on the Zollfeld near Karnburg in Carinthia."
+  owners:
+    carantania: [AT-2, AT-6, AT-7~osttirol, SI-003, SI-012, SI-014, SI-016, SI-023, SI-027, SI-030, SI-034, SI-041, SI-043, SI-05, SI-052, SI-057, SI-062, SI-067, SI-068, SI-071, SI-072, SI-077, SI-082, SI-095, SI-102, SI-117, SI-122, SI-131, SI-138, SI-146, SI-149, SI-154, SI-163, SI-164, SI-180, SI-186, SI-192, SI-011, SI-025, SI-026, SI-045, SI-055, SI-058, SI-069, SI-070, SI-074, SI-076, SI-079, SI-081, SI-083, SI-089, SI-093, SI-098, SI-101, SI-103, SI-106, SI-107, SI-108, SI-112, SI-113, SI-114, SI-115, SI-118, SI-120, SI-124, SI-125, SI-126, SI-127, SI-133, SI-137, SI-139, SI-141, SI-144, SI-151, SI-155, SI-159, SI-160, SI-167, SI-169, SI-171, SI-173, SI-174, SI-175, SI-177, SI-178, SI-181, SI-184, SI-189, SI-190, SI-191]
+- date: "681"
+  note: "The eastern Romans recognise the Bulgars of Asparukh, who have crossed the Danube (680), in the land between the Danube and the Balkan mountains, with the Dobruja."
+  owners:
+    bulgaria: [RO-CT, RO-TL]
+
+# ---- Charlemagne
+- date: "774"
+  note: "Charlemagne conquers the Lombard kingdom; its Alpine valleys and Friuli come under Frankish rule."
+  owners:
+    frankish-kingdom: [CH-TI, SI-001, SI-004, SI-006, SI-007, SI-044, SI-046, SI-049, SI-053, SI-075, SI-084, SI-111, SI-128, SI-183]
+- date: "777"
+  note: "At the assembly of Paderborn, after the Frankish campaigns from 772, the Saxon nobles of Westphalia, Engria and Eastphalia submit to Charlemagne; Widukind flees to Sigfred, king of the Danes, who is named in the Frankish annals from this year; his kingdom is drawn over Jutland, Funen and Schleswig."
+  owners:
+    frankish-kingdom: [DE-NW!, DE-NW~mark, DE-NW~lippe, DE-NW~mr, DE-NI~oger!, DE-NI!, DE-NI~bs, DE-ST!, DE-ST~anhalt]
+    denmark: [DK-81, DK-82, DK-83, DE-SH~schleswig]
+- date: "785"
+  note: "Widukind submits and is baptised at Attigny. Frankish rule reaches the lower Weser and the Elbe; the Frisians east of the Lauwers are subdued in the same year. Nordalbingia north of the Elbe follows only in 804."
+  owners:
+    frankish-kingdom: [DE-NI~bv, DE-HB, DE-NI~oger~old, DE-NI~oger~ofr, DE-ST~bra]
+- date: "788"
+  note: "Charlemagne deposes Tassilo III of Bavaria, the last Agilolfing duke, and rules Bavaria and its Carantanian dependency directly; Istria passes from the eastern Romans to the Franks about the same time."
+  owners:
+    frankish-kingdom: [AT-2, AT-6, AT-7~osttirol, SI-003, SI-012, SI-014, SI-016, SI-023, SI-027, SI-030, SI-034, SI-041, SI-043, SI-05, SI-052, SI-057, SI-062, SI-067, SI-068, SI-071, SI-072, SI-077, SI-082, SI-095, SI-102, SI-117, SI-122, SI-131, SI-138, SI-146, SI-149, SI-154, SI-163, SI-164, SI-180, SI-186, SI-192, SI-011, SI-025, SI-026, SI-045, SI-055, SI-058, SI-069, SI-070, SI-074, SI-076, SI-079, SI-081, SI-083, SI-089, SI-093, SI-098, SI-101, SI-103, SI-106, SI-107, SI-108, SI-112, SI-113, SI-114, SI-115, SI-118, SI-120, SI-124, SI-125, SI-126, SI-127, SI-133, SI-137, SI-139, SI-141, SI-144, SI-151, SI-155, SI-159, SI-160, SI-167, SI-169, SI-171, SI-173, SI-174, SI-175, SI-177, SI-178, SI-181, SI-184, SI-189, SI-190, SI-191, HR-18, SI-040, SI-050, SI-090]
+- date: "796"
+  note: "Charlemagne’s Avar war (791–796): the Franks under Pepin of Italy plunder the Ring, the Avar khagan’s seat, and take Pannonia west of the Danube, the Sava valley, Carniola and Syrmia. The Avars keep the plain east of the Danube until Krum of Bulgaria destroys what is left of them about 805."
+  owners:
+    frankish-kingdom: [HU-BA, HU-PS, HU-SO, HU-KV, HU-NK, HU-ZA, HU-ZE, HU-VA, HU-SH, HU-GS, HU-GY, HU-SN, HU-VE, HU-VM, HU-FE, HU-SF, HU-DU, HU-TO, HU-SS, HU-KE, HU-TB, HU-ED, AT-1, AT-3, AT-9, HR-01, HR-21, HR-02, HR-03, HR-05, HR-06, HR-07, HR-10, HR-12, HRV-1604, HR-20, RS-07, HR-16, HR-14, SI-002, SI-015, SI-018, SI-024, SI-028, SI-029, SI-031, SI-033, SI-042, SI-047, SI-056, SI-059, SI-063, SI-078, SI-080, SI-087, SI-096, SI-097, SI-100, SI-105, SI-116, SI-132, SI-135, SI-148, SI-152, SI-153, SI-156, SI-158, SI-166, SI-168, SI-172, SI-182, SI-185, SI-187, SI-188, SI-195, SI-005, SI-008, SI-009, SI-013, SI-017, SI-019, SI-020, SI-021, SI-022, SI-032, SI-035, SI-036, SI-037, SI-038, SI-039, SI-048, SI-051, SI-054, SI-060, SI-061, SI-064, SI-065, SI-066, SI-073, SI-085, SI-091, SI-092, SI-094, SI-099, SI-104, SI-109, SI-110, SI-119, SI-121, SI-123, SI-129, SI-130, SI-134, SI-136, SI-140, SI-147, SI-150, SI-157, SI-162, SI-165, SI-170, SI-179, SI-193, SI-194]

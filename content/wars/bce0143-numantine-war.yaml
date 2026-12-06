@@ -1,0 +1,56 @@
+id: numantine-war
+name: Numantine War
+start: "-143"
+end: "-133"
+tier: B
+summary: The last of the Celtiberian wars, fought by the Roman Republic against the Arevaci and other Celtiberian peoples of the upper Duero, and above all against the hill town of Numantia. The war began in 143 BCE, while the Lusitanians under Viriathus were still fighting Rome. Numantia beat off one Roman commander after another; in 137 BCE the consul Gaius Hostilius Mancinus was surrounded and saved his army only by a treaty, which the Senate rejected, handing Mancinus over to the Numantines naked and bound. In 134 BCE Publius Cornelius Scipio Aemilianus, the destroyer of Carthage, was made consul again and given the command. He restored discipline, ringed Numantia with a wall and seven camps, and starved the town into surrender in the summer of 133 BCE. Most of the survivors were sold into slavery and the town destroyed, and Roman rule over central Hispania was not seriously challenged again for half a century.
+countries: [es]
+sides:
+  - id: rom
+    name: Roman Republic
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: cel
+    name: Celtiberians (Arevaci and Numantia)
+    polities: [celtiberians]
+    ink: olive
+    moves: Celtiberian moves
+    success: Celtiberian success
+notes:
+  - The main sources are Appian’s Iberian Wars and fragments of Polybius, who served with Scipio at Numantia. Some historians count this war as the Third Celtiberian War; the remains of Scipio’s siege works were excavated by Adolf Schulten in 1905–1912.
+sources:
+  - title: Numantine War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Numantine_War
+  - title: Numantia (Britannica)
+    url: https://www.britannica.com/place/Numantia
+  - title: "Leonard A. Curchin, Roman Spain: Conquest and Assimilation (Routledge, 1991)"
+  - title: Appian, The Iberian Wars
+steps:
+  - title: The siege of Numantia
+    date: 143–133 BCE
+    when: "-143"
+    borders: "-133"
+    countries: [es]
+    body:
+      - "Quintus Caecilius Metellus Macedonicus subdued much of Celtiberia in 143–142 BCE, but Numantia and Termantia held out. His successors failed before Numantia: Quintus Pompeius made a secret peace and denied it, and in 137 BCE Mancinus, retreating at night, was trapped and agreed to a treaty negotiated by his young quaestor Tiberius Gracchus. The Senate refused to honour it, and the failure, and the poverty of the Italian peasants who served in these long wars, helped turn Tiberius Gracchus to the land reforms of 133 BCE."
+      - "Scipio Aemilianus arrived in 134 BCE with volunteers and allied troops, including Numidian cavalry under the young Jugurtha, and spent months training the demoralised army. Rather than storm the town, he surrounded it with a wall about nine kilometres long, with towers and seven camps, and blocked the river Duero. The Numantines, perhaps 4,000 fighting men, tried in vain to bring help from the other Celtiberian towns. After eight months of hunger, or more by some accounts, they surrendered; many killed themselves first. Scipio took the name Numantinus."
+    facts:
+      - [Treaty of Mancinus, "137 BCE, rejected by the Senate"]
+      - [Siege of Numantia, "134–133 BCE, Roman victory"]
+      - [Roman commander, "Publius Cornelius Scipio Aemilianus"]
+    markers:
+      - kind: siege
+        side: rom
+        name: Numantia
+        date: 134–133 BCE
+        text: The Celtiberian town surrendered after a long blockade, eight months or more, and was destroyed.
+        lonlat: [-2.44, 41.81]
+      - kind: held
+        side: cel
+        name: Termantia
+        date: 143–141 BCE
+        text: The Arevacan town held out against Quintus Pompeius.
+        lonlat: [-3.16, 41.33]
+        lp: b

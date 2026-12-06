@@ -1,0 +1,164 @@
+id: maurices-balkan-campaigns
+name: Maurice’s Balkan campaigns
+start: "582"
+end: "602-11"
+tier: B
+summary: The wars of the emperor Maurice to defend the Balkan provinces against the Avars and the Slavs. With the empire’s best troops fighting Persia, the Avars took Singidunum and Viminacium in 583 and raided to the Black Sea, and Slavs raided as far as Greece, while Avars and Slavs besieged Thessalonica in 586. After peace with Persia in 591 Maurice sent his armies north. His generals Priscus and Peter, the emperor’s brother, carried the war across the Danube against the Slavs in what is now Wallachia from 593, and in 599 Priscus defeated the Avars near Viminacium and on the Tisza, in the heart of their land. In 602 Maurice ordered the army to winter north of the Danube; it mutinied, marched on Constantinople under the officer Phocas and overthrew him, and the Danube frontier soon gave way.
+countries: [rs, bg, ro, gr, mk]
+sides:
+  - id: byz
+    name: Byzantine Empire
+    polities: [byzantium]
+    ink: purple
+    moves: Byzantine moves
+    success: Byzantine success
+  - id: ava
+    name: Avars and Slavs
+    polities: [avars, slavs]
+    ink: orange
+    moves: Avar and Slav moves
+    success: Avar and Slav success
+notes:
+  - The campaigns are told by Theophylact Simocatta, writing about thirty years later, whose chronology is confused in places; historians date several events a year earlier or later. The Miracles of Saint Demetrius describe the Avar and Slav siege of Thessalonica, dated 586 by most but 597 by some.
+sources:
+  - title: Maurice’s Balkan campaigns (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Maurice%27s_Balkan_campaigns
+  - title: "Michael Whitby, The Emperor Maurice and His Historian (Oxford University Press, 1988)"
+  - title: "Florin Curta, The Making of the Slavs (Cambridge University Press, 2001)"
+steps:
+  - title: The Avar war of the 580s
+    date: 582–591
+    when: "583"
+    borders: "583"
+    countries: [rs, bg, gr]
+    body:
+      - "Maurice came to the throne in 582, the year Sirmium fell. When he refused the khagan Bayan an increase in his yearly payment, the Avars took Singidunum after a hard fight in 583, then Viminacium and Augustae, and raided as far as Anchialus on the Black Sea. Maurice bought peace in 584 at 100,000 solidi a year, but the Slavs, who were not bound by it, raided Thrace, Macedonia and Greece."
+      - "The general Comentiolus beat Slav raiders near Adrianople in 584 or 585. In 586 the Avars broke the peace, destroyed Ratiaria and Oescus on the Danube, and with Slav allies besieged Thessalonica, which the city’s people believed was saved by Saint Demetrius. Comentiolus nearly trapped Bayan near Tomis in 587, but the campaigns of the late 580s achieved little while the war with Persia lasted."
+    facts:
+      - [Singidunum taken by the Avars, "583"]
+      - [Peace and payment, "584, 100,000 solidi a year"]
+      - [Siege of Thessalonica, "586 (some date it 597)"]
+    markers:
+      - kind: taken
+        side: ava
+        name: Singidunum
+        date: "583"
+        text: The Avars took the fortress, modern Belgrade, after stiff resistance.
+        lonlat: [20.46, 44.82]
+      - kind: taken
+        side: ava
+        name: Viminacium
+        date: "583"
+        text: The provincial capital on the Danube fell to the Avars.
+        lonlat: [21.21, 44.74]
+        lp: b
+      - kind: event
+        side: ava
+        name: Anchialus
+        date: "583"
+        text: The furthest point of the Avar raid towards the Black Sea.
+        lonlat: [27.48, 42.65]
+      - kind: siege
+        side: byz
+        name: Siege of Thessalonica
+        date: "586"
+        text: Avars and Slavs besieged the city, which held out.
+        lonlat: [22.94, 40.64]
+    arrows:
+      - side: ava
+        label: Bayan
+        phase: 1
+        via: [[19.6, 45.0], [20.4, 44.85], [21.2, 44.7]]
+      - side: ava
+        phase: 2
+        via: [[21.5, 44.6], [23.5, 43.8], [25.5, 43.2], [27.3, 42.7]]
+  - title: Across the Danube
+    date: 593–598
+    when: "593"
+    borders: "593"
+    countries: [ro, bg]
+    body:
+      - "Peace with Persia in 591 freed Maurice’s eastern army. In 593 Priscus crossed the lower Danube, surprised the Slav leader Ardagast, and campaigned in the marshes of Wallachia until the autumn; he wintered south of the river against orders, and was replaced by Peter, who in 594 beat the Slavs near Marcianopolis and crossed the Danube in turn. Priscus, restored, stopped an Avar attempt on Singidunum in 595, and the Avars turned against Dalmatia."
+      - "In 597 the Avars besieged Priscus in Tomis on the Black Sea coast, and a relief army under Comentiolus was routed near Iatrus. The Avars marched south to Drizipera in Thrace, where plague struck their army, and in 598 Maurice bought them off with a treaty that left the Danube as the frontier but allowed the Romans to cross it against the Slavs. Theophylact says that Maurice refused to ransom some 12,000 prisoners, whom the khagan then had killed, which damaged the emperor’s standing."
+    facts:
+      - [Priscus north of the Danube, "593"]
+      - [Peter’s campaign, "594"]
+      - [Siege of Tomis, "597–598"]
+      - [Treaty with the Avars, "598"]
+    markers:
+      - kind: battle
+        side: byz
+        name: Ardagast’s Slavs
+        date: "593"
+        text: Priscus crossed the Danube and surprised the Slav leader Ardagast.
+        lonlat: [26.6, 44.4]
+      - kind: battle
+        side: byz
+        name: Marcianopolis
+        date: "594"
+        text: Peter defeated a Slav raiding force near the city.
+        lonlat: [27.6, 43.22]
+        lp: b
+      - kind: siege
+        side: byz
+        name: Siege of Tomis
+        date: 597–598
+        text: Priscus held the city against the Avars until they withdrew on 30 March 598.
+        lonlat: [28.65, 44.17]
+      - kind: battle
+        side: ava
+        name: Iatrus
+        date: "598"
+        text: The Avars routed Comentiolus’s relief army.
+        lonlat: [25.45, 43.6]
+        lp: l
+    arrows:
+      - side: byz
+        label: Priscus
+        phase: 1
+        via: [[27.3, 43.6], [26.9, 44.0], [26.6, 44.35]]
+      - side: ava
+        phase: 2
+        via: [[27.8, 45.3], [28.3, 44.8], [28.6, 44.25]]
+  - title: Viminacium, the Tisza and Phocas
+    date: 599–602
+    when: "599"
+    borders: "599"
+    countries: [rs, hu, ro]
+    body:
+      - "In 599 Priscus and Comentiolus crossed the Danube at Viminacium and defeated the Avars in open battle, in which several of Bayan’s sons are said to have died. Priscus then pushed into the Pannonian plain and won two more battles on the Tisza, taking thousands of prisoners. It was the empire’s greatest success against the Avars, and in 601 Peter held the line of the Danube at the Iron Gates."
+      - "In 602 Peter campaigned against the Slavs in Wallachia, and Maurice, to save money, ordered the army to spend the winter north of the river. The soldiers mutinied, raised the centurion Phocas on a shield and marched on Constantinople, where the circus factions rose against Maurice. Phocas was crowned in November 602, and Maurice and his sons were executed; the next year the war with Persia began again, and the troops were withdrawn from the Danube."
+    facts:
+      - [Battles near Viminacium, "599, Byzantine victories"]
+      - [Battles on the Tisza, "599, Byzantine victories"]
+      - [Mutiny of the Danube army, "autumn 602"]
+      - [Phocas crowned, "November 602"]
+    markers:
+      - kind: battle
+        side: byz
+        name: Battle of Viminacium
+        date: "599"
+        text: Priscus defeated the Avars after crossing the Danube.
+        lonlat: [21.21, 44.74]
+      - kind: battle
+        side: byz
+        name: Battles on the Tisza
+        date: "599"
+        text: Priscus won two more victories in the Avar heartland.
+        lonlat: [20.2, 45.8]
+        lp: l
+      - kind: event
+        side: none
+        name: Mutiny of the army
+        date: "602"
+        text: The army ordered to winter beyond the Danube rose and chose Phocas as its leader.
+        lonlat: [26.2, 44.0]
+    arrows:
+      - side: byz
+        label: Priscus
+        phase: 1
+        via: [[21.25, 44.7], [20.9, 45.2], [20.3, 45.75]]
+      - side: none
+        label: Phocas
+        phase: 2
+        via: [[26.2, 43.95], [27.0, 42.9], [27.8, 41.9], [28.9, 41.05]]

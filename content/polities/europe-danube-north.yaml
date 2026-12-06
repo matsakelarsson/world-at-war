@@ -1,0 +1,93 @@
+# The Danube lands, the Alps and the German lands before 800 (Wave 18).
+# Borders in content/borders/events/danube-north-before-800.yaml. `dacia` and `hunnic-empire` take over the automatic
+# polities of the same ids and keep their aliases.
+# Polities of other files used as they are: roman-empire, western-roman-empire,
+# byzantium, frankish-kingdom, ostrogoths, lombards, kingdom-of-odoacer,
+# burgundians, illyria, dardania, greek-city-states, avars, bulgaria, denmark.
+
+- id: noricum
+  name: Kingdom of Noricum
+  color: "#e4e4c2"
+  ink: green
+  countries: [at, si]
+  sources:
+    - title: Noricum (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Noricum
+    - title: Noricum (Britannica)
+      url: https://www.britannica.com/place/Noricum
+- id: dacia
+  name: Dacia
+  names: [["-44", Dacia under Burebista]]
+  color: "#cbe9df"
+  ink: teal
+  countries: [ro]
+  aliases: [Dacia]
+  sources:
+    - title: Dacia (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Dacia
+    - title: Burebista (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Burebista
+    - title: Decebalus (Britannica)
+      url: https://www.britannica.com/biography/Decebalus
+- id: marcomanni
+  name: Kingdom of Maroboduus
+  color: "#b0e1d2"
+  ink: brown
+  countries: [cz]
+  sources:
+    - title: Maroboduus (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Maroboduus
+    - title: Marcomanni (Britannica)
+      url: https://www.britannica.com/topic/Marcomanni
+    - title: "Tacitus, Annals, book 2, ch. 44–46 and 62–63"
+- id: hunnic-empire
+  name: Hunnic Empire
+  color: "#ffd1cc"
+  ink: slate
+  countries: [hu, ro, rs, at]
+  aliases: [Hunnic Empire]
+  sources:
+    - title: Huns (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Huns
+    - title: Hun (Britannica)
+      url: https://www.britannica.com/topic/Hun
+    - title: "Peter Heather, The Fall of the Roman Empire (Macmillan, 2005)"
+- id: gepids
+  name: Kingdom of the Gepids
+  color: "#dad7b5"
+  ink: purple
+  countries: [hu, ro, rs, hr]
+  sources:
+    - title: Gepids (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Gepids
+    - title: "Herwig Wolfram, The Roman Empire and Its Germanic Peoples (University of California Press, 1997)"
+- id: kingdom-of-cologne
+  name: Frankish kingdom of Cologne
+  color: "#c4e7d4"
+  ink: orange
+  countries: [de]
+  sources:
+    - title: Ripuarian Franks (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Ripuarian_Franks
+    - title: History of Cologne (Wikipedia)
+      url: https://en.wikipedia.org/wiki/History_of_Cologne
+    - title: "Ian Wood, The Merovingian Kingdoms, 450–751 (Longman, 1994)"
+- id: samo
+  name: Samo’s realm
+  color: "#e0e5c3"
+  ink: red
+  countries: [cz, sk]
+  sources:
+    - title: Samo (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Samo
+    - title: "Florin Curta, Southeastern Europe in the Middle Ages, 500–1250 (Cambridge University Press, 2006)"
+    - title: "Chronicle of Fredegar, book 4, ch. 48 and 68"
+- id: carantania
+  name: Carantania
+  color: "#dad7b5"
+  ink: navy
+  countries: [at, si]
+  sources:
+    - title: Carantania (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Carantania
+    - title: "Peter Štih, The Middle Ages between the Eastern Alps and the Northern Adriatic (Brill, 2010)"

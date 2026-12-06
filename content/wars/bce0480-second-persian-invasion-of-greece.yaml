@@ -1,0 +1,386 @@
+id: second-persian-invasion-of-greece
+name: Second Persian invasion of Greece
+start: "-480"
+end: "-479"
+tier: A
+summary: "Xerxes I's invasion of mainland Greece, the largest expedition of the Greco-Persian Wars. After years of preparation, with a canal cut through the Athos peninsula and bridges of boats over the Hellespont, the Persian army and fleet marched round the northern Aegean in 480 BCE. An alliance of Greek cities led by Sparta, formed at the Isthmus of Corinth in 481, abandoned Thessaly, and in August its army under the Spartan king Leonidas held the pass of Thermopylae for three days while its fleet fought off Artemisium, until a mountain path turned the pass. The Persians burned Athens, which had been evacuated, but in September the Greek fleet, on Themistocles' plan, destroyed much of the Persian fleet in the strait of Salamis, and Xerxes went back to Asia. His general Mardonius, left in Greece with a picked army, took Athens again in 479 but was defeated and killed at Plataea by the combined Greek army under the Spartan regent Pausanias. On the same day, tradition says, the Greek fleet burned the Persian ships and camp at Mycale in Ionia. The Greek victory ended Persian attempts to conquer Greece; the war at sea went on in the Aegean and Ionia under the Delian League."
+countries: [gr, tr, bg, mk]
+sides:
+  - id: per
+    name: Achaemenid Empire, with Macedon, Thessaly and Thebes
+    polities: [achaemenid-empire, macedon, thebes]
+    ink: teal
+    moves: Persian moves
+    success: Persian success
+  - id: gr
+    name: The Greek alliance (Sparta, Athens, Corinth, Aegina, Megara and others)
+    polities: [sparta, athens, corinth, aegina, megara, greek-city-states]
+    ink: blue
+    moves: Greek moves
+    success: Greek success
+notes:
+  - "The story rests almost entirely on Herodotus (Histories, books 7–9), with some details from Aeschylus' Persians (472 BCE), whose author fought at Salamis, and from later writers (Diodorus, Plutarch). Herodotus' figures for Xerxes' forces, 1,700,000 foot soldiers and 1,207 triremes, are impossible; modern estimates of the army mostly lie between about 100,000 and 300,000 men, and of the fleet between about 600 and 1,200 ships. The days of the battles are uncertain: Thermopylae and Artemisium in August or September 480 BCE, Salamis in late September, Plataea and Mycale in August 479 BCE."
+  - Thebes and most of Boeotia, Thessaly and Macedon fought on the Persian side once the Persian army reached them; 400 Thebans fought with Leonidas at Thermopylae. They are shown with Persia. The Greek alliance had no formal name; modern historians call it the Hellenic League. The cities that fought were later listed on the Serpent Column dedicated at Delphi, which names 31.
+  - The Carthaginian invasion of Sicily, defeated at Himera in the same year, has an entry of its own (First Sicilian War).
+sources:
+  - title: Second Persian invasion of Greece (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Second_Persian_invasion_of_Greece
+  - title: Battle of Thermopylae (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Thermopylae
+  - title: Battle of Artemisium (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Artemisium
+  - title: Battle of Salamis (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Salamis
+  - title: Battle of Plataea (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Plataea
+  - title: Battle of Mycale (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Mycale
+  - title: Thermopylae (480 BCE) (Livius.org)
+    url: https://www.livius.org/articles/battle/thermopylae-480-bce/
+  - title: Salamis (480 BCE) (Livius.org)
+    url: https://www.livius.org/articles/battle/salamis-480-bce/
+  - title: Plataea (479 BCE) (Livius.org)
+    url: https://www.livius.org/articles/battle/plataea-479-bce/
+  - title: Mycale (479 BCE) (Livius.org)
+    url: https://www.livius.org/articles/battle/mycale-479-bce/
+  - title: "Herodotus, Histories, books 7–9 (Perseus Digital Library)"
+    url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=7
+  - title: "Peter Green, The Greco-Persian Wars (1996)"
+  - title: "J. F. Lazenby, The Defence of Greece 490–479 B.C. (1993)"
+  - title: "Pierre Briant, From Cyrus to Alexander: A History of the Persian Empire (2002), chapter 13"
+steps:
+  - title: Bridges and a canal
+    date: 483–481 BCE
+    when: "-481"
+    borders: "-481"
+    countries: [gr, tr, bg, mk]
+    body:
+      - Darius I died in 486 BCE while preparing a new expedition, and his son Xerxes first had to put down revolts in Egypt and Babylonia. From about 483 Persian engineers cut a canal across the neck of the Athos peninsula, where Mardonius' fleet had been wrecked, bridged the Strymon and laid down stores of food along the road through Thrace and Macedon. Two bridges of boats were built across the Hellespont between Abydos and Sestos; when a storm broke the first, Xerxes had the sea whipped and the engineers beheaded, as Herodotus tells it. In the autumn of 481 the army gathered at Sardis, and heralds went to every Greek city except Athens and Sparta to ask for earth and water.
+      - In Athens, where silver had been found at Laurium, Themistocles had persuaded the assembly in 483/482 to spend it on a fleet of 200 triremes, at first for the war with Aegina. In the autumn of 481 envoys of the cities that would resist met at the Isthmus of Corinth. They agreed to end their own wars, Athens' with Aegina among them, gave Sparta the command on land and at sea, and sent to Argos, Crete, Corcyra and Gelon of Syracuse for help, which none of them gave.
+    facts:
+      - [Athos canal, "about 2 km long, dug from about 483 BCE"]
+      - [Greek congress, "Isthmus of Corinth, autumn 481 BCE"]
+      - [Athenian fleet, "200 triremes built from the Laurium silver"]
+    markers:
+      - kind: event
+        side: per
+        name: Xerxes' canal
+        date: 483–480 BCE
+        text: The canal across the neck of the Athos peninsula, dug so that the fleet could avoid the cape where Mardonius' ships had been wrecked; traces of it survive.
+        lonlat: [23.93, 40.38]
+        lp: l
+      - kind: event
+        side: per
+        name: Hellespont bridges
+        date: 481–480 BCE
+        text: Two bridges of boats from Abydos to the shore near Sestos.
+        lonlat: [26.40, 40.20]
+        lp: b
+      - kind: capital
+        side: per
+        name: Sardis
+        date: 481 BCE
+        text: Xerxes and the army wintered here before the march.
+        lonlat: [28.04, 38.49]
+      - kind: treaty
+        side: gr
+        name: Isthmus of Corinth
+        date: autumn 481 BCE
+        text: The resisting cities met, ended their wars with each other and gave Sparta the command.
+        lonlat: [22.98, 37.93]
+        lp: l
+  - title: Across the Hellespont, and Tempe
+    date: spring 480 BCE
+    when: "-480-05"
+    borders: "-480-05"
+    countries: [tr, bg, gr, mk]
+    body:
+      - In the spring of 480 the army crossed the Hellespont, which took seven days and nights according to Herodotus, and marched west along the coast through Thrace, where Xerxes counted it at Doriscus, while the fleet followed and passed through the Athos canal. At Therma, on the Thermaic Gulf, the army turned south towards Thessaly.
+      - The Thessalians asked the alliance to hold the northern passes, and 10,000 hoplites under the Spartan Euaenetus and Themistocles sailed north and took post in the Vale of Tempe, between Mount Olympus and Mount Ossa. After a few days they withdrew, warned by Alexander I of Macedon that the army was too small and that the pass could be turned by other routes. Thessaly then went over to Persia, and the Greeks fell back to the line of Thermopylae and Artemisium.
+    facts:
+      - [Crossing of the Hellespont, "spring 480 BCE, seven days (Herodotus)"]
+      - [Greeks at Tempe, "10,000 hoplites, withdrew without a fight"]
+    markers:
+      - kind: event
+        side: per
+        name: Doriscus
+        date: 480 BCE
+        text: Xerxes reviewed and counted his army on the plain at the mouth of the Hebrus.
+        lonlat: [26.03, 40.86]
+      - kind: event
+        side: per
+        name: Therma
+        date: 480 BCE
+        text: The army and fleet met here before marching into Thessaly.
+        lonlat: [22.94, 40.64]
+        lp: l
+      - kind: event
+        side: gr
+        name: Vale of Tempe
+        date: 480 BCE
+        text: The Greek army held the pass for a few days and withdrew.
+        lonlat: [22.58, 39.88]
+        lp: l
+    arrows:
+      - side: per
+        label: Xerxes
+        phase: 1
+        via: [[26.4, 40.25], [26.05, 40.85], [25.0, 40.95], [23.8, 40.85], [22.95, 40.65]]
+      - side: per
+        label: Fleet
+        phase: 1
+        via: [[26.2, 40.1], [25.3, 40.45], [24.4, 40.55], [23.93, 40.38], [23.4, 40.15], [22.95, 40.55]]
+      - side: gr
+        label: Euaenetus and Themistocles
+        phase: 1
+        via: [[22.95, 38.0], [23.4, 38.6], [23.0, 39.4], [22.6, 39.85]]
+  - title: Thermopylae and Artemisium
+    date: August or September 480 BCE
+    when: "-480-08"
+    borders: "-480-08"
+    countries: [gr]
+    body:
+      - "The Greeks chose to stop the Persians where the road from the north ran between the mountains and the sea at Thermopylae, while their fleet of 271 triremes, more than half of them Athenian, held the strait at Artemisium, at the northern tip of Euboea, so that the Persian fleet could not turn the position by sea. Leonidas, one of the Spartan kings, held the pass with about 7,000 men: his 300 Spartans, Arcadians, Corinthians, Thespians, Thebans, Phocians and Locrians. The rest of the Spartans were to follow after the Carneia, and the Olympic Games kept other allies at home."
+      - Xerxes waited four days, then attacked for two days without breaking the Greek line in the narrow pass. A local man, Ephialtes, showed the Persians the Anopaea path over the mountain, and the Immortals marched round by night and scattered the Phocians who guarded it. Leonidas sent most of the army away and stayed with the Spartans, 700 Thespians and 400 Thebans; on the third day they were killed, except the Thebans, who surrendered. At sea a storm wrecked part of the Persian fleet, and a squadron of 200 ships sent round Euboea was lost; in three days of fighting off Artemisium neither side won. When news of Thermopylae came, the Greek fleet withdrew to Salamis.
+    facts:
+      - [Battle of Thermopylae, "480 BCE, Persian victory after three days"]
+      - [Greeks at Thermopylae, "about 7,000, with 300 Spartans"]
+      - [Battle of Artemisium, "480 BCE, indecisive"]
+      - [Greek fleet, "271 triremes, later 324 (Herodotus)"]
+    markers:
+      - kind: battle
+        side: per
+        name: Battle of Thermopylae
+        date: 480 BCE
+        text: Leonidas held the pass for two days; on the third the Persians came round by the mountain path and killed the last defenders.
+        lonlat: [22.54, 38.80]
+        lp: l
+      - kind: naval
+        side: none
+        name: Battle of Artemisium
+        date: 480 BCE
+        text: Three days of fighting between the fleets without a decision; the Greeks withdrew after Thermopylae.
+        lonlat: [23.25, 39.02]
+      - kind: event
+        side: none
+        name: Hollows of Euboea
+        date: 480 BCE
+        text: A Persian squadron of 200 ships sent round Euboea to trap the Greek fleet was wrecked by a storm. Location approximate.
+        lonlat: [24.2, 38.25]
+    arrows:
+      - side: per
+        label: Xerxes
+        phase: 1
+        via: [[22.4, 39.4], [22.45, 39.05], [22.52, 38.83]]
+      - side: per
+        label: Immortals
+        phase: 2
+        via: [[22.5, 38.85], [22.42, 38.78], [22.5, 38.74], [22.58, 38.78]]
+      - side: gr
+        label: Greek fleet
+        phase: 2
+        via: [[23.25, 38.98], [23.6, 38.7], [23.75, 38.4], [23.6, 38.0]]
+  - title: Athens burned
+    date: September 480 BCE
+    when: "-480-09"
+    borders: "-480-09"
+    countries: [gr]
+    body:
+      - The Persians marched south through Phocis, burning its towns; Boeotia, Thebes at its head, went over to them, except Plataea and Thespiae, which were burned. A detachment sent to Delphi turned back, as the Delphians told it, when rocks fell from Parnassus. The Peloponnesians would not fight north of the Isthmus of Corinth and began to wall it off. Athens could not be held. On Themistocles' motion, backed by an oracle that told them to trust in the "wooden wall", the Athenians sent their families to Troezen, Aegina and Salamis and manned the fleet.
+      - The Persians took the empty city and stormed the Acropolis, where a few defenders had stayed behind a wooden barricade. The temples were burned, among them the old temple of Athena; their broken statues were later buried on the Acropolis, where they were found in the nineteenth century.
+    facts:
+      - [Athens taken, "September 480 BCE"]
+      - [Athenians evacuated to, "Troezen, Aegina and Salamis"]
+    markers:
+      - kind: taken
+        side: per
+        name: Athens
+        date: September 480 BCE
+        text: The Persians took the evacuated city, stormed the Acropolis and burned its temples.
+        lonlat: [23.73, 37.97]
+      - kind: event
+        side: per
+        name: Thebes
+        date: 480 BCE
+        text: Thebes and most of Boeotia went over to the Persians.
+        lonlat: [23.32, 38.32]
+      - kind: held
+        side: gr
+        name: Isthmus wall
+        date: 480 BCE
+        text: The Peloponnesians walled off the Isthmus of Corinth.
+        lonlat: [22.98, 37.93]
+        lp: l
+      - kind: event
+        side: gr
+        name: Troezen
+        date: 480 BCE
+        text: Many Athenian families were sent here across the Saronic Gulf.
+        lonlat: [23.35, 37.50]
+        lp: l
+    arrows:
+      - side: per
+        label: Persian army
+        via: [[22.55, 38.78], [22.75, 38.55], [23.3, 38.3], [23.7, 38.0]]
+  - title: Salamis
+    date: September 480 BCE
+    when: "-480-09"
+    borders: "-480-09"
+    countries: [gr]
+    view:
+      center: [23.55, 37.93]
+      size: [45, 38]
+    body:
+      - The Greek fleet, now some 370 ships, lay in the strait between the island of Salamis and the coast of Attica, and its commanders argued about whether to withdraw to the Isthmus. Themistocles, who wanted to fight in the narrows where the larger Persian fleet could not use its numbers, sent his slave Sicinnus to Xerxes with word that the Greeks were about to flee. That night the Persian fleet closed both ends of the strait, and at dawn it rowed in.
+      - In the narrows the Persian ships crowded and fouled each other, and the Greeks, with the Athenians on the left facing the Phoenicians and the Aeginetans prominent, broke their line. Xerxes watched from the slope of Mount Aigaleos. Aristides landed hoplites on the islet of Psyttaleia and killed the Persian troops there. The Greeks lost about 40 ships and the Persians about 200. Xerxes went back to Asia with much of his army, leaving Mardonius with picked troops to winter in Thessaly; the fleet withdrew to Asia.
+    facts:
+      - [Battle of Salamis, "September 480 BCE, Greek victory"]
+      - [Greek fleet, "about 370 triremes, 180 of them Athenian"]
+      - [Ships lost, "about 40 Greek, about 200 Persian"]
+    markers:
+      - kind: naval
+        side: gr
+        name: Battle of Salamis
+        date: September 480 BCE
+        text: The Greek fleet routed the Persian fleet in the narrow strait.
+        lonlat: [23.56, 37.95]
+        lp: b
+      - kind: event
+        side: per
+        name: Mount Aigaleos
+        date: 480 BCE
+        text: Xerxes watched the battle from his throne on the mountainside.
+        lonlat: [23.62, 37.98]
+        lp: r
+      - kind: taken
+        side: gr
+        name: Psyttaleia
+        date: 480 BCE
+        text: Aristides' hoplites killed the Persian troops on the islet.
+        lonlat: [23.59, 37.94]
+        lp: b
+    arrows:
+      - side: per
+        label: Persian fleet
+        phase: 1
+        via: [[23.66, 37.9], [23.62, 37.93], [23.57, 37.955]]
+      - side: gr
+        label: Greek fleet
+        phase: 2
+        via: [[23.5, 37.97], [23.54, 37.96], [23.58, 37.95]]
+  - title: Mardonius takes Athens again
+    date: winter 480 – summer 479 BCE
+    when: "-479-06"
+    borders: "-479-06"
+    countries: [gr]
+    body:
+      - Mardonius wintered in Thessaly. Through Alexander I of Macedon he offered the Athenians their land back, their freedom and an alliance if they changed sides; they refused, and asked Sparta to march north. In early summer 479 Mardonius moved south and took Athens a second time, ten months after Xerxes, while the Athenians again crossed to Salamis.
+      - The Spartans, finishing their wall at the Isthmus, delayed until the Athenians threatened to come to terms with Persia. Then 5,000 Spartans, each with seven helots, and 5,000 perioeci marched under Pausanias, regent for Leonidas' young son, and the allies gathered at the Isthmus. Mardonius burned what was left of Athens and withdrew to Boeotia, where the ground suited his cavalry and Thebes could feed his army.
+    facts:
+      - [Athens taken again, "June 479 BCE"]
+      - [Spartan army, "5,000 Spartiates, 5,000 perioeci and 35,000 helots (Herodotus)"]
+    markers:
+      - kind: taken
+        side: per
+        name: Athens
+        date: June 479 BCE
+        text: Mardonius took the city a second time and burned it when he left.
+        lonlat: [23.73, 37.97]
+      - kind: event
+        side: gr
+        name: Isthmus of Corinth
+        date: 479 BCE
+        text: The Spartans under Pausanias and their allies gathered here.
+        lonlat: [22.98, 37.93]
+        lp: l
+    arrows:
+      - side: per
+        label: Mardonius
+        phase: 1
+        via: [[22.4, 39.5], [22.6, 38.9], [23.3, 38.4], [23.7, 38.02]]
+      - side: per
+        phase: 2
+        via: [[23.7, 38.02], [23.5, 38.2], [23.32, 38.3]]
+      - side: gr
+        label: Pausanias
+        phase: 2
+        via: [[22.43, 37.1], [22.6, 37.5], [22.95, 37.9]]
+  - title: Plataea
+    date: August 479 BCE
+    when: "-479-08"
+    borders: "-479-08"
+    countries: [gr]
+    view:
+      center: [23.3, 38.22]
+      size: [50, 40]
+    body:
+      - The Greek army, the largest a Greek alliance had ever raised, crossed Mount Cithaeron and faced Mardonius on the Asopus river below Plataea. Herodotus gives 38,700 hoplites and some 70,000 light troops, mostly helots. For days the armies watched each other while the Persian cavalry harried the Greeks and choked their spring. When Pausanias ordered a withdrawal by night to better ground, the army fell apart into its contingents, and at dawn Mardonius attacked the Spartans and Tegeans, who were cut off.
+      - The Spartans held, Mardonius was killed by a Spartan named Arimnestus, and his guard broke; the Athenians beat the Boeotians on the other wing, and the Greeks stormed the Persian camp. Artabazus led about 40,000 men back to Asia. Ten days later the Greeks besieged Thebes until it gave up the leaders who had sided with Persia. From the spoils the Greeks dedicated at Delphi a gold tripod on a bronze column of three twisted snakes, which named the cities that had fought.
+    facts:
+      - [Battle of Plataea, "August 479 BCE, Greek victory"]
+      - [Greek army, "38,700 hoplites and about 70,000 light troops (Herodotus)"]
+      - [Commanders, "Pausanias and Aristides; Mardonius (killed)"]
+    markers:
+      - kind: battle
+        side: gr
+        name: Battle of Plataea
+        date: August 479 BCE
+        text: The Spartans and Tegeans routed the Persian attack; Mardonius was killed and his camp stormed.
+        lonlat: [23.27, 38.21]
+        lp: l
+      - kind: siege
+        side: gr
+        name: Thebes
+        date: 479 BCE
+        text: Besieged until the city handed over the leaders who had sided with Persia.
+        lonlat: [23.32, 38.32]
+    arrows:
+      - side: per
+        label: Mardonius
+        phase: 1
+        via: [[23.3, 38.3], [23.28, 38.25], [23.27, 38.22]]
+      - side: per
+        label: Artabazus
+        phase: 2
+        via: [[23.33, 38.29], [23.2, 38.35], [23.06, 38.4]]
+  - title: Mycale
+    date: August 479 BCE
+    when: "-479-08"
+    borders: "-479-08"
+    countries: [tr, gr]
+    body:
+      - The Greek fleet of about 110 ships, under the Spartan king Leotychidas and the Athenian Xanthippus, had gathered at Delos in the spring. Envoys from Samos urged it to free Ionia, and it crossed to Samos. The Persian fleet, which no longer dared to fight at sea, sent its Phoenician squadron home, drew its ships up on the shore under Mount Mycale, and walled them in, guarded by an army.
+      - The Greeks landed and attacked. The Samians and Milesians in the Persian army turned against it, and the Greeks stormed the wall and burned the ships. Tradition says that this happened on the same day as Plataea. Samos, Chios, Lesbos and other islands joined the alliance. The Peloponnesians went home; the Athenians stayed and besieged Sestos, on the European side of the Hellespont, which fell in the winter of 479/478.
+    facts:
+      - [Battle of Mycale, "August 479 BCE, Greek victory"]
+      - [Siege of Sestos, "autumn 479 – winter 479/478 BCE, Athenian victory"]
+    markers:
+      - kind: battle
+        side: gr
+        name: Battle of Mycale
+        date: August 479 BCE
+        text: The Greeks stormed the Persian camp on the shore and burned the beached fleet.
+        lonlat: [27.20, 37.66]
+        lp: b
+      - kind: siege
+        side: gr
+        name: Sestos
+        date: 479–478 BCE
+        text: The Athenians under Xanthippus besieged and took the last Persian stronghold on the Hellespont.
+        lonlat: [26.40, 40.23]
+      - kind: event
+        side: gr
+        name: Delos
+        date: spring 479 BCE
+        text: The Greek fleet gathered here before sailing to Samos.
+        lonlat: [25.27, 37.40]
+        lp: l
+    arrows:
+      - side: gr
+        label: Leotychidas and Xanthippus
+        phase: 1
+        via: [[25.27, 37.42], [26.2, 37.55], [26.95, 37.68], [27.18, 37.66]]
+      - side: gr
+        label: Athenians
+        phase: 2
+        via: [[27.1, 37.75], [26.6, 38.6], [26.2, 39.6], [26.38, 40.2]]

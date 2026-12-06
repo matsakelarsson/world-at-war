@@ -1,0 +1,153 @@
+id: year-of-the-four-emperors
+name: Year of the Four Emperors
+start: "68"
+end: "69-12"
+tier: B
+summary: The civil wars that followed the fall of Nero, in which four emperors ruled in turn within a year and the provincial armies learnt, in Tacitus’s words, that an emperor could be made elsewhere than at Rome. In 68 CE Gaius Julius Vindex, governor of Gallia Lugdunensis, rebelled and called on Servius Sulpicius Galba, governor of Hispania Tarraconensis, to take the throne. Vindex was defeated at Vesontio by the Rhine legions, but Nero, abandoned by the Senate and the Praetorian Guard, killed himself in June. Galba was murdered in January 69 by the guard, which proclaimed Marcus Salvius Otho, while the Rhine legions had already proclaimed their commander Aulus Vitellius. Vitellius’s armies beat Otho at the first battle of Bedriacum in April, and Otho killed himself. In July the legions of the East proclaimed Titus Flavius Vespasianus; the Danube legions, marching first for him, beat the Vitellians at the second battle of Bedriacum in October, sacked Cremona and took Rome in December, where Vitellius was killed. Vespasian founded the Flavian dynasty.
+countries: [it, fr, es, de]
+sides:
+  - id: gal
+    name: Vindex and Galba
+    polities: [roman-empire]
+    ink: gold
+    moves: Moves of Vindex and Galba
+    success: Success of Vindex and Galba
+  - id: oth
+    name: Otho
+    polities: [roman-empire]
+    ink: purple
+    moves: Moves of Otho
+    success: Success of Otho
+  - id: vit
+    name: Vitellius and the Rhine legions
+    polities: [roman-empire]
+    ink: blue
+    moves: Vitellian moves
+    success: Vitellian success
+  - id: ves
+    name: Vespasian and the legions of the East and the Danube
+    polities: [roman-empire]
+    ink: red
+    moves: Flavian moves
+    success: Flavian success
+notes:
+  - The base map shows the Roman Empire as one state throughout. The war is known mostly from Tacitus’s Histories, Plutarch’s lives of Galba and Otho and Suetonius. The Batavian revolt on the Rhine, which began during this war, is told separately.
+sources:
+  - title: Year of the Four Emperors (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Year_of_the_Four_Emperors
+  - title: Second Battle of Bedriacum (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Second_Battle_of_Bedriacum
+  - title: "Kenneth Wellesley, The Year of the Four Emperors (3rd ed., Routledge, 2000)"
+  - title: Tacitus, Histories, books 1–3
+steps:
+  - title: Vindex, Galba and the fall of Nero
+    date: March–June 68 CE
+    when: "68"
+    borders: "68-06-09"
+    countries: [fr, es, it]
+    body:
+      - "In March 68 CE Vindex, a Romanised Gallic noble governing Lugdunensis, declared against Nero and offered the throne to Galba, a 70-year-old aristocrat governing Hither Spain, who accepted the title of legate of the Senate and the Roman people. The Rhine legions under Lucius Verginius Rufus marched against Vindex and, apparently without orders from their commander, destroyed his army near Vesontio in May; Vindex killed himself."
+      - "But in Rome Nero had lost the support of the Senate and the Praetorian Guard, whose prefect Nymphidius Sabinus promised the guardsmen a huge payment in Galba’s name. Declared a public enemy, Nero fled the city and on 9 June 68 killed himself with the help of a freedman, saying, it is told, “what an artist dies with me”. Galba, recognised by the Senate, marched slowly to Rome."
+    facts:
+      - [Battle of Vesontio, "May 68 CE, defeat of Vindex"]
+      - [Death of Nero, "9 June 68 CE"]
+    markers:
+      - kind: battle
+        name: Battle of Vesontio
+        date: May 68 CE
+        text: The Rhine legions, still nominally loyal to Nero, destroyed Vindex’s Gallic army.
+        lonlat: [6.02, 47.24]
+      - kind: event
+        side: gal
+        name: Lugdunum
+        date: March 68 CE
+        text: Vindex, governor of Lugdunensis, rose against Nero.
+        lonlat: [4.83, 45.76]
+        lp: l
+      - kind: event
+        side: gal
+        name: Carthago Nova
+        date: April 68 CE
+        text: Galba was hailed by his troops and accepted the role of the Senate’s legate.
+        lonlat: [-0.98, 37.6]
+      - kind: event
+        name: Death of Nero
+        date: 9 June 68 CE
+        text: Nero killed himself in a villa outside Rome.
+        lonlat: [12.48, 41.89]
+  - title: Otho and Vitellius
+    date: January–April 69 CE
+    when: "69"
+    borders: "69-04-14"
+    countries: [it, de]
+    body:
+      - "Galba made enemies by his meanness and severity. On 1 January 69 the legions of Upper Germany refused to swear loyalty to him, and the next day those of Lower Germany proclaimed their governor, Vitellius. On 15 January Otho, a former friend of Nero who had hoped to be Galba’s heir, had the Praetorian Guard proclaim him, and Galba was killed in the Forum."
+      - "Vitellius’s generals Fabius Valens and Aulus Caecina Alienus crossed the Alps with the Rhine legions and their auxiliaries. Otho’s army met them on 14 April 69 at Bedriacum, between Cremona and Verona, before the Danube legions coming to his help had arrived, and was defeated. Otho, though he still had troops, killed himself two days later to end the bloodshed. Vitellius entered Rome in July."
+    facts:
+      - [Murder of Galba, "15 January 69 CE"]
+      - [First battle of Bedriacum, "14 April 69 CE, Vitellian victory"]
+    markers:
+      - kind: event
+        side: oth
+        name: Rome
+        date: 15 January 69 CE
+        text: The Praetorian Guard proclaimed Otho and murdered Galba.
+        lonlat: [12.48, 41.89]
+      - kind: battle
+        side: vit
+        name: First battle of Bedriacum
+        date: 14 April 69 CE
+        text: The Rhine legions of Vitellius defeated Otho’s army.
+        lonlat: [10.42, 45.15]
+      - kind: event
+        side: vit
+        name: Colonia Agrippinensis
+        date: 2 January 69 CE
+        text: The legions of Lower Germany proclaimed Vitellius emperor.
+        lonlat: [6.96, 50.94]
+    arrows:
+      - side: vit
+        label: Caecina
+        via: [[8.27, 50.0], [8.2, 47.48], [7.05, 46.85], [7.07, 46.1], [7.17, 45.87], [7.87, 45.47], [9.2, 45.3], [10.0, 45.15]]
+      - side: vit
+        label: Valens
+        via: [[6.6, 49.7], [5.2, 47.3], [5.9, 45.6], [7.2, 45.0], [9.5, 45.1]]
+  - title: Vespasian
+    date: July–December 69 CE
+    when: "69"
+    borders: "69-12-20"
+    countries: [it]
+    body:
+      - "On 1 July 69 the prefect of Egypt, Tiberius Julius Alexander, had his legions swear allegiance to Vespasian, the general fighting the Jewish revolt, and the armies of Judea and Syria followed. Vespasian held Egypt and its grain while Gaius Licinius Mucianus, governor of Syria, marched west. The Danube legions, under Marcus Antonius Primus, did not wait for him: they crossed the Julian Alps, and Caecina, Vitellius’s general, tried to change sides but was arrested by his own men."
+      - "On 24 and 25 October, in a battle that lasted through the night, the Flavians beat the Vitellians at the second battle of Bedriacum, and then sacked Cremona for four days. They advanced on Rome, where Vespasian’s brother Flavius Sabinus was killed when the Temple of Jupiter on the Capitol burned. On 20 December the Flavians stormed the city; Vitellius was dragged through the streets and killed. The Senate gave Vespasian the powers of emperor, and he reached Rome in 70."
+    facts:
+      - [Vespasian proclaimed, "1 July 69 CE, in Alexandria"]
+      - [Second battle of Bedriacum, "24–25 October 69 CE, Flavian victory"]
+      - [Fall of Rome to the Flavians, "20 December 69 CE"]
+    markers:
+      - kind: battle
+        side: ves
+        name: Second battle of Bedriacum
+        date: 24–25 October 69 CE
+        text: The Danube legions of Antonius Primus beat Vitellius’s army.
+        lonlat: [10.42, 45.15]
+      - kind: taken
+        side: ves
+        name: Cremona
+        date: October 69 CE
+        text: The Flavian soldiers sacked the town for four days.
+        lonlat: [10.02, 45.13]
+        lp: l
+      - kind: taken
+        side: ves
+        name: Rome
+        date: 20 December 69 CE
+        text: The Flavians stormed the city, and Vitellius was killed.
+        lonlat: [12.48, 41.89]
+    arrows:
+      - side: ves
+        label: Antonius Primus
+        via: [[15.0, 46.3], [13.4, 45.9], [12.0, 45.5], [10.5, 45.15]]
+      - side: ves
+        label: Antonius Primus
+        via: [[10.5, 45.0], [11.4, 44.4], [12.6, 43.6], [12.7, 42.6], [12.5, 41.95]]

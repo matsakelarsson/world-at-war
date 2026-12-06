@@ -1,0 +1,137 @@
+id: boeotian-war
+name: Boeotian War
+start: "-378"
+end: "-362"
+tier: B
+summary: "The war in which Thebes broke Spartan power and for a decade became the leading state in Greece. In 379 BCE Theban exiles freed their city from a Spartan garrison, and in 378 BCE Athens joined Thebes after a Spartan raid on the Piraeus. Thebes rebuilt the Boeotian League and in 371 BCE, under Epaminondas, crushed the Spartan army at Leuctra and killed King Cleombrotus. Epaminondas then invaded Laconia, the first enemy army there in centuries, freed the helots of Messenia and founded the cities of Messene and Megalopolis to contain Sparta, which lost half its land and its manpower for good. Athens, now fearing Thebes, went over to Sparta. In 362 BCE Epaminondas defeated the Spartans and their allies at Mantinea, but was killed, and the war ended in exhaustion, with no state able to lead Greece."
+countries: [gr]
+sides:
+  - id: the
+    name: Thebes and the Boeotian League
+    polities: [thebes]
+    ink: green
+    moves: Theban moves
+    success: Theban success
+  - id: spa
+    name: Sparta, with Athens from 369 BCE
+    polities: [sparta, athens]
+    ink: red
+    moves: Spartan and allied moves
+    success: Spartan and allied success
+notes:
+  - Athens fought on the side of Thebes from 378 to 371 BCE, winning a sea battle off Naxos in 376 BCE, and on the side of Sparta from 369 BCE. The main sources are Xenophon’s Hellenica (books 5–7), which says little about Epaminondas, Diodorus (book 15) and Plutarch’s Life of Pelopidas.
+sources:
+  - title: Theban–Spartan War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Theban%E2%80%93Spartan_War
+  - title: Battle of Leuctra (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Leuctra
+  - title: Battle of Mantinea (362 BC) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Mantinea_(362_BC)
+  - title: Epaminondas (Britannica)
+    url: https://www.britannica.com/biography/Epaminondas
+  - title: "John Buckler, The Theban Hegemony, 371–362 BC (Harvard University Press, 1980)"
+steps:
+  - title: Leuctra
+    date: 379–371 BCE
+    when: "-379"
+    borders: "-372"
+    countries: [gr]
+    body:
+      - "In 382 BCE a Spartan force had seized the Cadmea, the citadel of Thebes. In the winter of 379 BCE Theban exiles led by Pelopidas slipped back into the city disguised, killed the pro-Spartan leaders and, with Athenian help, forced the garrison to leave. When the Spartan Sphodrias tried to seize the Piraeus by surprise in 378 BCE and was acquitted at home, Athens allied with Thebes and founded the Second Athenian League. Spartan invasions of Boeotia achieved little, while Thebes rebuilt the Boeotian League; in 375 BCE Pelopidas and the Sacred Band beat a larger Spartan force at Tegyra."
+      - "At a peace conference in Sparta in 371 BCE, Epaminondas insisted on signing for all Boeotia, and Sparta excluded Thebes from the peace. King Cleombrotus invaded Boeotia from Phocis and met the Thebans at Leuctra in July. Epaminondas massed his best troops fifty ranks deep on his left, against the Spartans on the enemy right, and held back his weaker wing. The Spartan line was broken, Cleombrotus and about 400 of the 700 Spartan citizens in the army were killed, and the legend of Spartan invincibility ended."
+    facts:
+      - [Liberation of Thebes, "winter 379/378 BCE"]
+      - [Battle of Tegyra, "375 BCE, Theban victory"]
+      - [Battle of Leuctra, "July 371 BCE, Theban victory"]
+    markers:
+      - kind: event
+        side: the
+        name: Thebes
+        date: 379 BCE
+        text: The exiles under Pelopidas killed the pro-Spartan leaders and freed the city from the Spartan garrison.
+        lonlat: [23.32, 38.32]
+        lp: r
+      - kind: battle
+        side: the
+        name: Battle of Tegyra
+        date: 375 BCE
+        text: The Theban Sacred Band beat two Spartan regiments near Orchomenus.
+        lonlat: [23.0, 38.52]
+        lp: t
+      - kind: battle
+        side: the
+        name: Battle of Leuctra
+        date: July 371 BCE
+        text: Epaminondas’s deep left wing broke the Spartan line and killed King Cleombrotus.
+        lonlat: [23.18, 38.26]
+        lp: b
+    arrows:
+      - side: spa
+        label: Cleombrotus
+        via: [[22.6, 38.5], [22.85, 38.35], [23.0, 38.23], [23.15, 38.25]]
+  - title: The invasion of Laconia and the freeing of Messenia
+    date: 370–369 BCE
+    when: "-370"
+    borders: "-369"
+    countries: [gr]
+    body:
+      - "After Leuctra the Arcadians united in a federal league, and when Sparta threatened them they called on Thebes. In the winter of 370–369 BCE Epaminondas and Pelopidas led a huge allied army into Laconia, the first enemy invasion in centuries. They ravaged the valley of the Eurotas up to the edge of unwalled Sparta, which King Agesilaus defended, and then marched into Messenia."
+      - "The Messenian helots, who had worked the land for Spartan masters for some three centuries, were freed, and Epaminondas founded the city of Messene with strong walls on Mount Ithome. With the new Arcadian capital Megalopolis, founded in these years, it ringed Sparta with hostile cities. Athens, afraid of the new Theban power, made an alliance with Sparta in 369 BCE."
+    facts:
+      - [Invasion of Laconia, "winter 370–369 BCE"]
+      - [Foundation of Messene, "369 BCE"]
+      - [Athens allies with Sparta, "369 BCE"]
+    markers:
+      - kind: event
+        side: spa
+        name: Sparta
+        date: winter 370–369 BCE
+        text: The Thebans burned the countryside to the edge of the city, which they did not attack.
+        lonlat: [22.43, 37.07]
+      - kind: event
+        side: the
+        name: Messene
+        date: 369 BCE
+        text: The new capital of the freed Messenians was built on the slopes of Mount Ithome.
+        lonlat: [21.92, 37.18]
+        lp: l
+      - kind: event
+        side: the
+        name: Megalopolis
+        date: about 368 BCE
+        text: The “great city” was founded as the capital of the Arcadian League.
+        lonlat: [22.13, 37.4]
+        lp: l
+    arrows:
+      - side: the
+        label: Epaminondas
+        phase: 1
+        via: [[23.3, 38.3], [22.95, 37.95], [22.6, 37.7], [22.38, 37.45], [22.42, 37.12]]
+      - side: the
+        phase: 2
+        via: [[22.38, 37.07], [22.15, 37.12], [21.95, 37.17]]
+  - title: Mantinea
+    date: 364–362 BCE
+    when: "-364"
+    borders: "-362-07"
+    countries: [gr]
+    body:
+      - "Theban power reached its height in the 360s BCE. Pelopidas intervened in Thessaly and Macedon, from where the young Philip, later Philip II, was taken to Thebes as a hostage; in 364 BCE Pelopidas was killed while defeating Alexander of Pherae at Cynoscephalae. Epaminondas even built a fleet and sailed into the Aegean. But the Arcadians split, and Mantinea and its allies turned to Sparta and Athens."
+      - "In 362 BCE Epaminondas led a fourth invasion of the Peloponnese. After a failed surprise attack on Sparta, he met the Spartans, Athenians, Mantineans and their allies near Mantinea in July. Using the same deep wing as at Leuctra, he broke the enemy line, but was mortally wounded, and without him the Thebans did not pursue. A general peace followed, which Sparta refused because it recognised Messene. Xenophon ended his history with the battle, saying that it left Greece in more confusion than before."
+    facts:
+      - [Battle of Cynoscephalae, "364 BCE, Pelopidas killed"]
+      - [Battle of Mantinea, "July 362 BCE, Theban victory, Epaminondas killed"]
+    markers:
+      - kind: battle
+        side: the
+        name: Battle of Cynoscephalae
+        date: 364 BCE
+        text: The Thebans beat Alexander of Pherae, but Pelopidas fell in the battle.
+        lonlat: [22.55, 39.42]
+      - kind: battle
+        side: the
+        name: Battle of Mantinea
+        date: July 362 BCE
+        text: Said by Diodorus to be the largest battle ever fought between Greeks; Epaminondas won but was killed.
+        lonlat: [22.38, 37.6]
+        lp: l

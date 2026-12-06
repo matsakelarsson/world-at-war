@@ -1,0 +1,75 @@
+id: cleomenean-war
+name: Cleomenean War
+start: "-229"
+end: "-222"
+tier: B
+summary: "The war between Sparta under King Cleomenes III and the Achaean League, which brought Macedon back into the Peloponnese. From 229 BCE Cleomenes, who wanted to restore Spartan power, clashed with the league led by Aratus of Sicyon. He won at Mount Lycaeum and Ladoceia in 227 BCE, and the same year carried out a revolution at home, cancelling debts, sharing out land and enrolling new citizens. In 226 BCE he crushed the Achaeans at Hecatombaeum, and many cities, including Argos and Corinth, went over to him. Aratus then called in Antigonus III Doson of Macedon, at the price of the citadel of Corinth. Antigonus drove Cleomenes back, and at Sellasia in 222 BCE destroyed the Spartan army. Cleomenes fled to Egypt, and Sparta was occupied by an enemy for the first time in its history."
+countries: [gr]
+sides:
+  - id: spa
+    name: Sparta under Cleomenes III
+    polities: [sparta]
+    ink: red
+    moves: Spartan moves
+    success: Spartan success
+  - id: ach
+    name: Achaean League and Macedon
+    polities: [achaean-league, macedon]
+    ink: blue
+    moves: Achaean and Macedonian moves
+    success: Achaean and Macedonian success
+notes:
+  - The main sources are Polybius (book 2), who relied on the memoirs of Aratus and is hostile to Cleomenes, and Plutarch’s lives of Cleomenes and Aratus, which draw on the more sympathetic Phylarchus. The battle of Sellasia is dated to July 222 BCE, though some put it in 223 BCE.
+sources:
+  - title: Cleomenean War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Cleomenean_War
+  - title: Battle of Sellasia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Sellasia
+  - title: Cleomenes III (Britannica)
+    url: https://www.britannica.com/biography/Cleomenes-III
+  - title: "Paul Cartledge and Antony Spawforth, Hellenistic and Roman Sparta, 2nd ed. (Routledge, 2002)"
+steps:
+  - title: Hecatombaeum to Sellasia
+    date: 226–222 BCE
+    when: "-226"
+    borders: "-222-07"
+    countries: [gr]
+    body:
+      - "In 226 BCE Cleomenes routed the Achaean army at Hecatombaeum near Dyme, in the league’s home territory. Argos, Corinth and other cities, where the poor hoped for the same reforms as at Sparta, went over to him, and the Achaean League seemed about to collapse. Aratus, who had once freed Corinth from a Macedonian garrison, now offered its citadel, the Acrocorinth, to Antigonus Doson in return for help."
+      - "In 224 BCE Antigonus marched south and was made leader of a new Hellenic League. Corinth and Argos were recovered, and Cleomenes sacked Megalopolis in 223 BCE. In July 222 BCE Antigonus attacked Cleomenes at Sellasia, where he held the two hills guarding the road into Laconia. The Macedonian phalanx broke the Spartans, and of about 6,000 Spartiates very few survived. Cleomenes fled to Alexandria, where he died in 219 BCE; Antigonus entered Sparta and abolished his reforms."
+    facts:
+      - [Battle of Hecatombaeum, "226 BCE, Spartan victory"]
+      - [Acrocorinth given to Macedon, "224 BCE"]
+      - [Battle of Sellasia, "July 222 BCE, Macedonian and Achaean victory"]
+    markers:
+      - kind: battle
+        side: spa
+        name: Battle of Hecatombaeum
+        date: 226 BCE
+        text: Cleomenes routed the Achaean army near Dyme.
+        lonlat: [21.55, 38.1]
+        lp: l
+      - kind: event
+        side: ach
+        name: Acrocorinth
+        date: 224 BCE
+        text: The citadel of Corinth was handed to Antigonus Doson as the price of his help.
+        lonlat: [22.87, 37.89]
+        lp: t
+      - kind: taken
+        side: spa
+        name: Megalopolis
+        date: 223 BCE
+        text: Cleomenes took the city by surprise and destroyed it.
+        lonlat: [22.13, 37.4]
+        lp: l
+      - kind: battle
+        side: ach
+        name: Battle of Sellasia
+        date: July 222 BCE
+        text: Antigonus Doson destroyed the Spartan army; Cleomenes fled to Egypt.
+        lonlat: [22.42, 37.23]
+    arrows:
+      - side: ach
+        label: Antigonus Doson
+        via: [[22.88, 37.92], [22.72, 37.63], [22.5, 37.4], [22.43, 37.26]]

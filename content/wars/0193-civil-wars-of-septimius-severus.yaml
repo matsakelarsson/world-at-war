@@ -1,0 +1,108 @@
+id: civil-wars-of-septimius-severus
+name: Civil wars of Septimius Severus
+start: "193"
+end: "197"
+tier: B
+summary: The civil wars that followed the murder of Commodus at the end of 192, in which Lucius Septimius Severus, governor of Upper Pannonia, made himself master of the Roman Empire. In 193, the Year of the Five Emperors, the Praetorian Guard murdered the emperor Pertinax and auctioned the throne to Didius Julianus. The Danube legions proclaimed Severus, the Syrian legions Pescennius Niger, and the British legions Clodius Albinus. Severus marched on Rome, where Julianus was killed, and bought Albinus off with the title of Caesar. He then defeated Niger at Cyzicus, Nicaea and Issus in 193–194; Niger was killed, and Byzantium, which held out for Niger, was taken after a siege of more than two years. In 196 Albinus proclaimed himself Augustus and crossed to Gaul; on 19 February 197 Severus defeated him near Lugdunum (Lyon) in one of the largest battles between Roman armies. Albinus killed himself, and Lugdunum was sacked. Severus founded a dynasty that ruled until 235.
+countries: [it, fr, tr, gb]
+sides:
+  - id: sev
+    name: Septimius Severus
+    polities: [roman-empire]
+    ink: red
+    moves: Moves of Severus
+    success: Success of Severus
+  - id: jul
+    name: Didius Julianus
+    polities: [roman-empire]
+    ink: slate
+  - id: nig
+    name: Pescennius Niger
+    polities: [roman-empire]
+    ink: teal
+    moves: Moves of Niger
+    success: Success of Niger
+  - id: alb
+    name: Clodius Albinus
+    polities: [roman-empire]
+    ink: blue
+    moves: Moves of Albinus
+    success: Success of Albinus
+notes:
+  - The base map shows the Roman Empire as one state throughout. Cassius Dio, a senator in Rome at the time, and Herodian are the main sources; their figures of 150,000 men on each side at Lugdunum are thought too high.
+  - Severus’s wars against Parthia that followed are told separately as the Parthian wars of Septimius Severus.
+sources:
+  - title: Year of the Five Emperors (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Year_of_the_Five_Emperors
+  - title: Battle of Lugdunum (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Lugdunum
+  - title: Septimius Severus (Britannica)
+    url: https://www.britannica.com/biography/Septimius-Severus
+  - title: "Anthony Birley, Septimius Severus: The African Emperor (revised ed., Routledge, 1999)"
+steps:
+  - title: Rome and the war against Niger
+    date: 193–195
+    when: "193"
+    borders: "194"
+    countries: [it, tr]
+    body:
+      - "Pertinax, made emperor after Commodus was strangled on 31 December 192, tried to restore discipline and was killed by the Praetorian Guard after 87 days. The guard sold the throne to the senator Didius Julianus, who outbid his rival. Within days Severus was proclaimed at Carnuntum on the Danube and marched on Rome with the Pannonian legions; the Senate deposed Julianus, who was killed in the palace on 1 June 193. Severus disbanded the guard and replaced it with soldiers from his own legions."
+      - "In the East Pescennius Niger, governor of Syria, had also been proclaimed. Severus’s generals beat his armies at Cyzicus and at Nicaea in 193, and at Issus, where Alexander had defeated the Persians, in 194; Niger was caught and killed near Antioch. Byzantium, which had held out for Niger, resisted until the end of 195; Severus had its walls torn down and its leading men put to death."
+    facts:
+      - [Proclamation of Severus, "April 193, at Carnuntum"]
+      - [Battle of Issus, "194, victory of Severus"]
+      - [Siege of Byzantium, "193–195"]
+    markers:
+      - kind: event
+        side: sev
+        name: Carnuntum
+        date: April 193
+        text: The Danube legions proclaimed Septimius Severus emperor.
+        lonlat: [16.87, 48.11]
+      - kind: taken
+        side: sev
+        name: Rome
+        date: June 193
+        text: Severus entered Rome after the Senate deposed Didius Julianus.
+        lonlat: [12.48, 41.89]
+      - kind: battle
+        side: sev
+        name: Battle of Issus
+        date: 194
+        text: Severus’s army defeated Niger in the pass between Cilicia and Syria.
+        lonlat: [36.2, 36.85]
+      - kind: siege
+        side: sev
+        name: Byzantium
+        date: 193–195
+        text: The city held out for Niger for more than two years and was punished severely.
+        lonlat: [28.98, 41.01]
+    arrows:
+      - side: sev
+        label: Severus
+        via: [[16.87, 48.11], [15.3, 46.5], [13.4, 45.8], [11.5, 44.5], [12.4, 42.0]]
+  - title: Lugdunum
+    date: 196–197
+    when: "196"
+    borders: "197-02-19"
+    countries: [fr, gb]
+    body:
+      - "Severus had kept Clodius Albinus, governor of Britain, quiet with the title of Caesar and the promise of the succession, but in 195 he named his own son Caracalla as heir. Albinus had himself proclaimed Augustus and crossed to Gaul with the British legions, making Lugdunum his base and drawing support from the Gallic and Spanish provinces."
+      - "Severus returned from the East, and on 19 February 197 the two armies met north of Lugdunum. The battle swayed for a long time; Severus was unhorsed, and his cavalry under Julius Laetus arrived only late to decide it. Albinus killed himself in a house by the Rhône, and his body was mutilated; Lugdunum was plundered and many of his supporters in the Senate and the provinces were executed. Severus raised the soldiers’ pay and let them marry, and relied on the army as no emperor had before."
+    facts:
+      - [Battle of Lugdunum, "19 February 197, victory of Severus"]
+      - [Death of Clodius Albinus, "197"]
+    markers:
+      - kind: battle
+        side: sev
+        name: Battle of Lugdunum
+        date: 19 February 197
+        text: Severus defeated Albinus in one of the largest battles fought between Roman armies.
+        lonlat: [4.83, 45.76]
+    arrows:
+      - side: alb
+        label: Albinus
+        via: [[-0.1, 51.5], [1.6, 50.73], [2.8, 49.0], [4.0, 47.3], [4.8, 45.85]]
+      - side: sev
+        label: Severus
+        via: [[7.0, 46.0], [6.0, 45.9], [4.95, 45.85]]

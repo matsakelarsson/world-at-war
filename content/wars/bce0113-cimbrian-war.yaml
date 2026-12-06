@@ -1,0 +1,192 @@
+id: cimbrian-war
+name: Cimbrian War
+start: "-113"
+end: "-101"
+tier: A
+summary: The war between the Roman Republic and the migrating Cimbri and Teutons, peoples from the north, probably Jutland, who with the Ambrones and the Helvetian Tigurini wandered through central Europe, Gaul and Hispania for more than a decade. They defeated a Roman army at Noreia in Noricum in 113 BCE and several more in Gaul, culminating at Arausio (Orange) in 105 BCE, the worst Roman defeat since Cannae. The fear of an invasion of Italy led to Gaius Marius being elected consul five years in a row and to his reform of the legions. When the invaders finally turned on Italy, Marius destroyed the Teutons and Ambrones at Aquae Sextiae (Aix-en-Provence) in 102 BCE, and with Quintus Lutatius Catulus the Cimbri at Vercellae in northern Italy in 101 BCE.
+countries: [it, fr, at, es, ch, dk, de]
+sides:
+  - id: rom
+    name: Roman Republic
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: cim
+    name: Cimbri, Teutons and their allies
+    polities: [cimbri-and-teutons]
+    ink: brown
+    moves: Moves of the Cimbri and Teutons
+    success: Success of the Cimbri and Teutons
+notes:
+  - The figures for the dead at Arausio (80,000 soldiers and 40,000 camp followers, in Livy’s summary) and for the invaders are not reliable. The site of Noreia and of the battle of Vercellae (the Raudine Plain) are disputed; some historians place Vercellae near Rovigo in the Po delta rather than near Vercelli.
+  - The routes of the migration are known only in outline from Plutarch’s Life of Marius, the summaries of Livy and a few remarks in other writers; the arrows are approximate.
+sources:
+  - title: Cimbrian War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Cimbrian_War
+  - title: Battle of Arausio (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Arausio
+  - title: Battle of Aquae Sextiae (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Aquae_Sextiae
+  - title: Battle of Vercellae (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Vercellae
+  - title: Cimbri (Britannica)
+    url: https://www.britannica.com/topic/Cimbri
+  - title: Plutarch, Life of Marius
+  - title: "Erich S. Gruen, Roman Politics and the Criminal Courts, 149–78 B.C. (Harvard University Press, 1968)"
+steps:
+  - title: Noreia
+    date: 113 BCE
+    when: "-113"
+    borders: "-113"
+    countries: [at, it]
+    body:
+      - "Late in the 2nd century BCE the Cimbri left their homeland, which ancient writers placed on the shores of the North Sea, probably in Jutland, with the Teutons and others; floods or a lack of land are the reasons given. After being turned away by the Boii in Bohemia and the Scordisci on the Danube, they reached Noricum, whose people were allies of Rome and traded iron with its new colony of Aquileia."
+      - "The consul Gnaeus Papirius Carbo ordered them to leave. They agreed, but he ambushed them on their way out near Noreia, and his army was routed; only a storm saved it from destruction. The Cimbri did not follow up into Italy, but turned west along the Alps towards Gaul."
+    facts:
+      - [Battle of Noreia, "113 BCE, Cimbrian victory"]
+      - [Roman commander, "Gnaeus Papirius Carbo"]
+    markers:
+      - kind: battle
+        side: cim
+        name: Battle of Noreia
+        date: 113 BCE
+        text: Carbo attacked the Cimbri as they withdrew and was heavily defeated; the site is not known.
+        lonlat: [14.4, 46.8]
+      - kind: event
+        name: Aquileia
+        date: 113 BCE
+        text: The Roman colony at the head of the Adriatic, close to the passes into Noricum.
+        lonlat: [13.37, 45.77]
+        lp: b
+    arrows:
+      - side: cim
+        label: Cimbri and Teutons
+        via: [[9.5, 55.8], [10.5, 53.5], [12.5, 51.5], [14.5, 50.0], [17.5, 48.5], [16.0, 47.3], [14.4, 46.8]]
+  - title: From Burdigala to Arausio
+    date: 109–105 BCE
+    when: "-109"
+    borders: "-105-10-06"
+    countries: [fr]
+    body:
+      - "In Gaul the newcomers beat the consul Marcus Junius Silanus in 109 BCE, and in 107 BCE the Tigurini, a Helvetian people who had joined them, trapped and killed the consul Lucius Cassius Longinus in the land of the Nitiobroges near the Garonne; the survivors passed under the yoke. In the Roman province itself the Volcae Tectosages of Tolosa rose, and Quintus Servilius Caepio took the town in 106 BCE and carried off its temple treasure, the “gold of Tolosa”, which then disappeared."
+      - "In 105 BCE the Cimbri and Teutons moved down the Rhône. Caepio and the consul Gnaeus Mallius Maximus, who refused to work together, camped apart near Arausio. On 6 October the Cimbri overran first Caepio’s camp and then that of Mallius; ancient writers speak of 80,000 Romans dead. It was the worst defeat of Rome for over a century, and Italy lay open, but the invaders turned to Hispania."
+    facts:
+      - [Battle of Burdigala, "107 BCE, victory of the Tigurini"]
+      - [Battle of Arausio, "6 October 105 BCE, Cimbrian victory"]
+      - [Roman commanders at Arausio, "Quintus Servilius Caepio and Gnaeus Mallius Maximus"]
+    markers:
+      - kind: battle
+        side: cim
+        name: Defeat of Longinus
+        date: 107 BCE
+        text: The Tigurini under Divico ambushed the consul Lucius Cassius Longinus, who was killed with much of his army.
+        lonlat: [0.6, 44.2]
+        lp: l
+      - kind: taken
+        side: rom
+        name: Tolosa
+        date: 106 BCE
+        text: Caepio took the rebel town and its sacred treasure, which vanished on the way to Massilia.
+        lonlat: [1.44, 43.6]
+        lp: b
+      - kind: battle
+        side: cim
+        name: Battle of Arausio
+        date: 6 October 105 BCE
+        text: The two Roman armies, camped apart, were destroyed one after the other.
+        lonlat: [4.81, 44.14]
+    arrows:
+      - side: cim
+        label: Cimbri
+        via: [[8.0, 47.6], [6.0, 47.0], [4.9, 45.8], [4.85, 44.3]]
+  - title: Marius prepares
+    date: 104–103 BCE
+    when: "-104"
+    borders: "-104"
+    countries: [fr, es, it]
+    body:
+      - "After Arausio the Roman people elected Gaius Marius, the victor over Jugurtha, consul for 104 BCE, although he was away in Africa and a second consulship so soon was against the law. He was re-elected every year until 100 BCE. Marius used the respite the invaders gave him to train his legions in Gaul: soldiers carried their own baggage, the legion was organised in cohorts, and each was given an eagle standard. To supply the army his men dug a canal from the Rhône to the sea, the Fossa Mariana."
+      - "The Cimbri meanwhile crossed the Pyrenees, but were driven back by the Celtiberians in 103 BCE. Back in Gaul they joined the Teutons, who had been raiding the north, and the peoples agreed to invade Italy from two sides: the Teutons and Ambrones along the coast through the Roman province, the Cimbri over the eastern Alps. The baggage they could not take with them was left behind among the Belgae with 6,000 men to guard it, whose descendants, the Aduatuci, Caesar later found there."
+    facts:
+      - [Consulships of Marius, "104–100 BCE, five in a row"]
+      - [Fossa Mariana, "A canal from the Rhône to the sea, dug by Marius’s army"]
+    markers:
+      - kind: event
+        side: rom
+        name: Fossa Mariana
+        date: 104–102 BCE
+        text: The canal Marius’s soldiers dug to bring supplies from the sea to their camp on the Rhône.
+        lonlat: [4.85, 43.45]
+        lp: b
+      - kind: battle
+        name: Repulse in Hispania
+        date: 103 BCE
+        text: The Celtiberians drove the Cimbri back over the Pyrenees.
+        lonlat: [-2.0, 42.2]
+    arrows:
+      - side: cim
+        label: Cimbri
+        via: [[3.0, 44.5], [1.0, 43.3], [-1.6, 43.0], [-2.0, 42.2]]
+      - side: cim
+        label: Cimbri
+        via: [[-1.0, 42.8], [0.0, 44.5], [2.0, 47.0], [3.5, 49.5]]
+  - title: Aquae Sextiae
+    date: 102 BCE
+    when: "-102"
+    borders: "-102"
+    countries: [fr]
+    body:
+      - "The Teutons and Ambrones came down the Rhône in 102 BCE and tried for three days to storm Marius’s fortified camp. Marius kept his men inside, letting them grow used to the sight of the enemy, and then followed the invaders as they marched past towards the Alps, mocking the Romans and asking whether they had messages for their wives."
+      - "Near Aquae Sextiae the Ambrones, who had run ahead, were cut down at a river crossing. Two days later the Teutons attacked Marius’s position on a hill; while they were engaged, a force of 3,000 men under Claudius Marcellus, hidden in the woods, fell on their rear. The Teutons were destroyed, and their king Teutobod was captured. Ancient writers give 100,000 or more dead and captured."
+    facts:
+      - [Battle of Aquae Sextiae, "102 BCE, Roman victory"]
+      - [Captured, "Teutobod, king of the Teutons"]
+    markers:
+      - kind: battle
+        side: rom
+        name: Battle of Aquae Sextiae
+        date: 102 BCE
+        text: Marius destroyed the Ambrones and then the Teutons in two battles near the Roman spa town.
+        lonlat: [5.45, 43.53]
+    arrows:
+      - side: cim
+        label: Teutons and Ambrones
+        via: [[4.9, 45.0], [4.8, 44.3], [5.0, 43.8], [5.45, 43.53]]
+      - side: rom
+        label: Marius
+        via: [[4.75, 43.75], [5.1, 43.6], [5.4, 43.55]]
+  - title: Vercellae
+    date: 101 BCE
+    when: "-101"
+    borders: "-101-07-30"
+    countries: [it]
+    body:
+      - "The Cimbri crossed the Alps by the Brenner in the winter of 102 BCE. Catulus, who held the Adige valley, could not stop them, and his men fell back over the river; the Cimbri spread out over the plain of the Po. In 101 BCE Marius joined his army to that of Catulus, now proconsul. The Cimbri asked for land for themselves and for the Teutons; Marius replied that the Teutons already had land, for ever."
+      - "On 30 July 101 BCE, on the Raudine Plain near Vercellae, the Roman armies, about 52,000 men, met the Cimbri. The heat, the dust and the Roman cavalry broke the Cimbrian host; their king Boiorix fell, and the women in the wagon fort killed their children and themselves rather than be taken. The survivors were sold as slaves. Marius was hailed as the third founder of Rome; his army of volunteers, loyal to their general, would soon be used in Rome’s civil wars."
+    facts:
+      - [Battle of Vercellae, "30 July 101 BCE, Roman victory"]
+      - [Roman commanders, "Gaius Marius and Quintus Lutatius Catulus"]
+      - [Killed, "Boiorix, king of the Cimbri"]
+    markers:
+      - kind: battle
+        side: cim
+        name: The Adige
+        date: winter 102–101 BCE
+        text: Catulus’s army gave way before the Cimbri coming down from the Brenner.
+        lonlat: [11.12, 46.07]
+      - kind: battle
+        side: rom
+        name: Battle of Vercellae
+        date: 30 July 101 BCE
+        text: The Cimbri were destroyed on the Raudine Plain; the site is disputed.
+        lonlat: [8.42, 45.32]
+    arrows:
+      - side: cim
+        label: Cimbri
+        phase: 1
+        via: [[11.5, 47.0], [11.2, 46.4], [11.0, 45.6], [9.8, 45.3], [8.6, 45.3]]
+      - side: rom
+        label: Marius
+        phase: 2
+        via: [[7.2, 44.8], [8.0, 45.1], [8.35, 45.3]]

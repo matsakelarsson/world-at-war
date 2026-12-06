@@ -1,0 +1,284 @@
+id: gallic-wars
+name: Gallic Wars
+start: "-58"
+end: "-50"
+tier: A
+summary: The campaigns in which Gaius Julius Caesar, proconsul of Cisalpine Gaul, Illyricum and Transalpine Gaul, conquered the rest of Gaul for Rome between 58 and 50 BCE. Taking as his reasons the migration of the Helvetii and the power of the Germanic king Ariovistus, Caesar defeated both in 58 BCE, conquered the Belgae in the north in 57 BCE and the Veneti and other peoples of the Atlantic coast in 56 BCE. He bridged the Rhine and twice crossed to Britain in 55 and 54 BCE. Risings in the north in 54–53 BCE were followed in 52 BCE by a general revolt under Vercingetorix of the Arverni, which ended with the siege of Alesia. The last resistance was crushed by 50 BCE. Ancient writers speak of a million dead and a million enslaved; the figures are not reliable, but the war was among the most destructive Rome waged. Gaul became Roman, and the wealth and the loyal army it gave Caesar carried him into the civil war of 49 BCE.
+countries: [fr, be, ch, de, nl, lu, gb]
+sides:
+  - id: rom
+    name: Roman Republic and allied Gauls
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: gau
+    name: Gallic peoples
+    polities: [gallic-peoples]
+    ink: green
+    moves: Gallic moves
+    success: Gallic success
+  - id: ger
+    name: Germanic peoples (Ariovistus, the Usipetes and Tencteri)
+    polities: [germanic-peoples]
+    ink: olive
+    moves: Germanic moves
+    success: Germanic success
+  - id: bri
+    name: Britons
+    polities: [british-peoples]
+    ink: blue
+    moves: British moves
+    success: British success
+notes:
+  - The war is known almost entirely from Caesar’s own Commentaries on the Gallic War, written to justify him to the Roman public, with an eighth book by his officer Aulus Hirtius; the numbers of enemies and of the dead are certainly inflated. Several battle sites are disputed, among them the battle against Ariovistus and the battle of the Sabis.
+sources:
+  - title: Gallic Wars (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Gallic_Wars
+  - title: Gallic Wars (Britannica)
+    url: https://www.britannica.com/event/Gallic-Wars
+  - title: Battle of Alesia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Alesia
+  - title: Vercingetorix (Britannica)
+    url: https://www.britannica.com/biography/Vercingetorix
+  - title: Julius Caesar, Commentaries on the Gallic War
+  - title: "Adrian Goldsworthy, Caesar: Life of a Colossus (Yale University Press, 2006)"
+steps:
+  - title: The Helvetii and Ariovistus
+    date: 58 BCE
+    when: "-58"
+    borders: "-58"
+    countries: [fr, ch, de]
+    body:
+      - "In the spring of 58 BCE the Helvetii, with their neighbours, set out from the Swiss plateau to settle in western Gaul. Caesar, newly arrived in his province, refused them passage at Geneva and followed them as they took the route through the land of the Sequani. He attacked the Tigurini as they crossed the Saône and then defeated the main body near Bibracte, the capital of the Aedui, Rome’s allies. According to Caesar, only about a third of the 368,000 who had set out returned home, as he ordered."
+      - "The Gallic leaders then asked for help against Ariovistus, king of the Suebi, who had been invited into Gaul by the Sequani and the Arverni as an ally against the Aedui and was now settling his people on their land. Caesar marched to Vesontio, the chief town of the Sequani, and after failed talks defeated Ariovistus in the plain of Alsace; the Germans fled back over the Rhine. Caesar left his legions in winter quarters among the Sequani, outside his province."
+    facts:
+      - [Battle of Bibracte, "58 BCE, Roman victory over the Helvetii"]
+      - [Battle against Ariovistus, "September 58 BCE, Roman victory"]
+    markers:
+      - kind: event
+        side: rom
+        name: Genava
+        date: March 58 BCE
+        text: Caesar broke the bridge over the Rhône and blocked the Helvetii’s route through the Roman province.
+        lonlat: [6.14, 46.2]
+      - kind: battle
+        side: rom
+        name: Battle of the Arar
+        date: June 58 BCE
+        text: Caesar destroyed the Tigurini while they were crossing the Saône.
+        lonlat: [4.85, 46.3]
+        lp: l
+      - kind: battle
+        side: rom
+        name: Battle of Bibracte
+        date: 58 BCE
+        text: The Helvetii were defeated and sent back to their homeland.
+        lonlat: [4.04, 46.92]
+        lp: l
+      - kind: battle
+        side: rom
+        name: Battle against Ariovistus
+        date: September 58 BCE
+        text: Caesar defeated the Suebi of Ariovistus; the site, in Alsace, is disputed.
+        lonlat: [7.3, 47.85]
+    arrows:
+      - side: gau
+        label: Helvetii
+        via: [[7.4, 46.95], [6.6, 46.6], [5.8, 46.2], [4.9, 46.3], [4.3, 46.7]]
+      - side: rom
+        label: Caesar
+        via: [[4.1, 46.85], [5.2, 47.1], [6.0, 47.24], [7.0, 47.7]]
+  - title: The Belgae
+    date: 57 BCE
+    when: "-57"
+    borders: "-57"
+    countries: [fr, be]
+    body:
+      - "The Belgae of northern Gaul, alarmed by the Roman armies wintering in Gaul, formed an alliance against Caesar. The Remi went over to him, and their neighbours’ army broke up after failing to cross the Aisne at Bibrax. Caesar took the submission of the Suessiones, Bellovaci and Ambiani one after the other."
+      - "The Nervii, with the Atrebates and Viromandui, surprised the Romans while they were making camp on the river Sabis (probably the Sambre). The battle was nearly lost; Caesar himself took up a shield in the front line, and the arrival of two legions guarding the baggage turned it. The Nervii were almost destroyed. The Aduatuci, descended from the Cimbri and Teutons, surrendered their hill town and then attacked the Romans at night; Caesar sold 53,000 of them into slavery. In the same year Publius Crassus received the submission of the peoples of Armorica."
+    facts:
+      - [Battle of the Axona, "57 BCE, Roman victory"]
+      - [Battle of the Sabis, "57 BCE, Roman victory over the Nervii"]
+      - [Enslaved, "53,000 Aduatuci, according to Caesar"]
+    markers:
+      - kind: battle
+        side: rom
+        name: Battle of the Axona
+        date: 57 BCE
+        text: The Belgic army failed to cross the Aisne near Bibrax and dispersed.
+        lonlat: [3.85, 49.42]
+      - kind: battle
+        side: rom
+        name: Battle of the Sabis
+        date: 57 BCE
+        text: The Nervii surprised Caesar’s army and were destroyed after a desperate fight; the site is disputed.
+        lonlat: [3.97, 50.28]
+      - kind: taken
+        side: rom
+        name: Town of the Aduatuci
+        date: 57 BCE
+        text: After their night attack failed, the inhabitants were sold as slaves; the site is uncertain.
+        lonlat: [4.85, 50.45]
+        lp: b
+    arrows:
+      - side: rom
+        label: Caesar
+        via: [[4.0, 49.3], [3.0, 49.4], [2.3, 49.9], [3.4, 50.2], [3.95, 50.25]]
+  - title: The Veneti and Aquitania
+    date: 56 BCE
+    when: "-56"
+    borders: "-56"
+    countries: [fr]
+    body:
+      - "The Veneti of southern Brittany, a seafaring people who controlled the trade with Britain, seized Roman officers sent to requisition grain, and the peoples of the coast joined them. Their towns stood on headlands cut off by the tide, and when one was taken the defenders sailed away to the next. Caesar had a fleet built on the Loire under Decimus Brutus. In the bay of Quiberon the Romans cut the rigging of the tall Venetic sailing ships with hooks on long poles, and when the wind dropped the becalmed ships were taken one by one."
+      - "Caesar had the Venetic council put to death and the people sold as slaves. In the same summer his legate Quintus Titurius Sabinus defeated the Venelli in Normandy, and Publius Crassus conquered most of Aquitania in the south-west. Caesar’s campaign against the Morini and Menapii on the Channel coast was ended by the autumn rains."
+    facts:
+      - [Naval battle against the Veneti, "56 BCE, Roman victory"]
+      - [Roman commanders, "Caesar, Decimus Brutus, Publius Crassus, Titurius Sabinus"]
+    markers:
+      - kind: naval
+        side: rom
+        name: Battle of Morbihan
+        date: 56 BCE
+        text: The Roman galleys under Decimus Brutus destroyed the Venetic fleet in a calm.
+        lonlat: [-3.05, 47.5]
+      - kind: battle
+        side: rom
+        name: Aquitania
+        date: 56 BCE
+        text: Publius Crassus defeated the Sotiates and an army of Aquitani and Cantabrians.
+        lonlat: [-0.2, 43.9]
+    arrows:
+      - side: rom
+        label: Decimus Brutus
+        via: [[-1.0, 47.3], [-2.1, 47.25], [-2.9, 47.45]]
+      - side: rom
+        label: Crassus
+        via: [[0.3, 45.6], [0.0, 44.7], [-0.2, 43.95]]
+  - title: The Rhine, Britain and Ambiorix
+    date: 55–53 BCE
+    when: "-55"
+    borders: "-54"
+    countries: [de, gb, be, nl]
+    body:
+      - "In 55 BCE two Germanic peoples, the Usipetes and Tencteri, crossed the lower Rhine. Caesar detained their leaders who came to negotiate and attacked their camp; he claims 430,000 people, and some in the Senate called for him to be handed over to them. He then built a timber bridge over the Rhine in ten days, marched into Germany for eighteen days and destroyed it on his return. Late in the summer he crossed to Britain with two legions, and in 54 BCE returned with five; he crossed the Thames, defeated Cassivellaunus and imposed a tribute, but left no garrison."
+      - "In the winter of 54 BCE the Eburones under Ambiorix lured a legion and five cohorts under Sabinus and Cotta out of their camp at Atuatuca and destroyed them, and the Nervii besieged the camp of Quintus Cicero until Caesar relieved it. In 53 BCE Caesar raised new legions, crossed the Rhine again and laid waste the land of the Eburones; Ambiorix escaped. Acco, a leader of the Senones, was condemned for conspiracy and executed."
+    facts:
+      - [First bridge over the Rhine, "55 BCE"]
+      - [Expeditions to Britain, "55 and 54 BCE"]
+      - [Destruction at Atuatuca, "winter 54 BCE, 15 cohorts lost"]
+    markers:
+      - kind: event
+        side: rom
+        name: Caesar’s Rhine bridge
+        date: 55 BCE
+        text: Built in ten days, probably between Andernach and Neuwied.
+        lonlat: [7.45, 50.43]
+      - kind: event
+        side: rom
+        name: Landing in Britain
+        date: 55 and 54 BCE
+        text: Caesar landed on the Kent coast, probably near Deal or Pegwell Bay.
+        lonlat: [1.4, 51.25]
+      - kind: taken
+        side: rom
+        name: Cassivellaunus’s stronghold
+        date: 54 BCE
+        text: The British leader’s fortress north of the Thames was stormed; it may be Wheathampstead.
+        lonlat: [-0.29, 51.81]
+        lp: l
+      - kind: battle
+        side: gau
+        name: Atuatuca
+        date: winter 54 BCE
+        text: Ambiorix’s Eburones destroyed the army of Sabinus and Cotta.
+        lonlat: [5.47, 50.78]
+    arrows:
+      - side: rom
+        label: Caesar
+        phase: 1
+        via: [[1.6, 50.75], [1.45, 51.1], [1.4, 51.25]]
+      - side: rom
+        label: Caesar
+        phase: 2
+        via: [[1.3, 51.25], [0.6, 51.3], [-0.1, 51.45], [-0.28, 51.78]]
+  - title: Vercingetorix and Alesia
+    date: 52 BCE
+    when: "-52"
+    borders: "-52-09"
+    countries: [fr]
+    body:
+      - "Early in 52 BCE, while Caesar was in Italy, the Carnutes killed the Roman traders at Cenabum, and Vercingetorix, a young noble of the Arverni, rallied most of central Gaul. He tried to starve the Romans by burning towns and farms, but the Bituriges begged to spare their town of Avaricum; Caesar took it after a month’s siege and killed nearly all its 40,000 people. At Gergovia, the stronghold of the Arverni, Caesar’s assault failed, and he lost 700 men and 46 centurions. Even the Aedui now joined the revolt."
+      - "Vercingetorix’s cavalry attacked Caesar as he marched south-east to protect the Roman province, and was beaten off. Vercingetorix then shut himself up with some 80,000 men in Alesia. Caesar surrounded the hill with two lines of siege works, one facing in and one out, some 16 and 21 kilometres long. A relief army from all Gaul, said by Caesar to number a quarter of a million, attacked the outer line while the besieged attacked the inner one. On the third day the Romans, with their German cavalry, broke the relief army. Vercingetorix surrendered; he was kept prisoner for six years, shown in Caesar’s triumph in 46 BCE and then executed."
+    facts:
+      - [Siege of Avaricum, "52 BCE, Roman victory"]
+      - [Battle of Gergovia, "52 BCE, Gallic victory"]
+      - [Siege of Alesia, "September 52 BCE, Roman victory"]
+    markers:
+      - kind: event
+        side: gau
+        name: Cenabum
+        date: January 52 BCE
+        text: The massacre of Roman traders by the Carnutes started the revolt.
+        lonlat: [1.91, 47.9]
+      - kind: siege
+        side: rom
+        name: Avaricum
+        date: 52 BCE
+        text: Caesar stormed the town of the Bituriges, which the Gauls had spared from burning.
+        lonlat: [2.4, 47.08]
+        lp: l
+      - kind: battle
+        side: gau
+        name: Battle of Gergovia
+        date: 52 BCE
+        text: The assault on the hill town of the Arverni failed, with heavy Roman losses.
+        lonlat: [3.12, 45.71]
+      - kind: siege
+        side: rom
+        name: Siege of Alesia
+        date: September 52 BCE
+        text: Vercingetorix surrendered after the relief army was defeated.
+        lonlat: [4.5, 47.54]
+    arrows:
+      - side: rom
+        label: Caesar
+        phase: 1
+        via: [[3.3, 48.2], [2.5, 47.9], [2.4, 47.15]]
+      - side: rom
+        label: Caesar
+        phase: 2
+        via: [[2.5, 47.0], [3.0, 46.4], [3.12, 45.78]]
+      - side: rom
+        label: Caesar
+        phase: 3
+        via: [[3.3, 45.9], [3.6, 47.0], [4.4, 47.5]]
+      - side: gau
+        label: Vercingetorix
+        phase: 3
+        via: [[3.1, 45.8], [3.8, 46.6], [4.45, 47.45]]
+  - title: The last resistance
+    date: 51–50 BCE
+    when: "-51"
+    borders: "-50"
+    countries: [fr, be]
+    body:
+      - "In 51 BCE Caesar and his legates put down the last risings among the Bituriges, Carnutes and Bellovaci. The final stand was made at Uxellodunum, a hill town of the Cadurci on the Lot, seized by two leaders of the revolt, which held out until Caesar cut off its spring. Caesar had the hands of all who had borne arms cut off, as a warning to others."
+      - "By 50 BCE Gaul was quiet, and Caesar spent the year settling the conquered lands, fixing their tribute and winning over the Gallic nobility; a few years later the region was organised as provinces. Caesar’s term was ending, and his enemies in Rome were preparing to prosecute him; in January 49 BCE he crossed the Rubicon with the army he had led in Gaul."
+    facts:
+      - [Siege of Uxellodunum, "51 BCE, Roman victory"]
+      - [Outcome, "Gaul conquered for Rome"]
+    markers:
+      - kind: siege
+        side: rom
+        name: Uxellodunum
+        date: 51 BCE
+        text: The last Gallic stronghold surrendered after Caesar’s engineers diverted its spring.
+        lonlat: [1.65, 44.97]
+      - kind: event
+        side: rom
+        name: Nemetocenna
+        date: winter 51–50 BCE
+        text: Caesar’s winter quarters among the Atrebates (Arras), where he settled the conquered peoples.
+        lonlat: [2.78, 50.29]

@@ -1,0 +1,226 @@
+# Iberia, France, the Low Countries and the British Isles from 3000 BCE to 800
+# (Wave 18). Borders in content/borders/events/west-before-800.yaml. Curated entries that take over
+# an automatic polity keep its id and aliases: frankish-kingdom, visigothic-kingdom,
+# suebi, burgundians and dumnonia. frankish-kingdom also takes the alias of the
+# automatic `neustria`, so the Merovingian sub-kingdom is retired into the Frankish
+# kingdom. The automatic `asturias` is already replaced by `leon` (south.yaml).
+# Existing polities used as they are: roman-empire, western-roman-empire,
+# byzantium, carthage, mauretania, vandals, ostrogoths, umayyad-caliphate, cordoba,
+# leon, england (Wessex), scotland (Dál Riata), wales, strathclyde, picts, kent,
+# essex, east-anglia, mercia, northumbria, irish-lordships; gallic-empire and
+# britannic-empire, which hold land in these events, are at the end of this file.
+
+# ---- Colonies
+
+- id: gadir
+  name: Gadir
+  color: "#e3d2e8"
+  ink: purple
+  countries: [es]
+  # The Phoenician city on the site of Cádiz, from about 800 BCE until Hamilcar
+  # made it the base of Carthaginian Iberia in 237 BCE.
+  sources:
+    - title: Cádiz (Wikipedia)
+      url: https://en.wikipedia.org/wiki/C%C3%A1diz
+    - title: "Maria Eugenia Aubet, The Phoenicians and the West (2nd ed., Cambridge University Press, 2001)"
+- id: massalia
+  name: Massalia
+  color: "#efd2c9"
+  ink: teal
+  countries: [fr]
+  # The Phocaean Greek city of Marseille, from about 600 BCE until Caesar took it
+  # in 49 BCE.
+  sources:
+    - title: Massalia (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Massalia
+    - title: "A. Trevor Hodge, Ancient Greek France (Duckworth, 1998)"
+
+# ---- Successor kingdoms of the west
+
+- id: alan-kingdom
+  name: Kingdom of the Alans
+  color: "#d3dbff"
+  ink: brown
+  countries: [es, pt]
+  # The Alans of Addac and Respendial, who took Lusitania and Carthaginiensis in
+  # the division of 411 and were broken by the Visigoths in 416–418.
+  sources:
+    - title: Alans (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Alans
+    - title: "Bernard S. Bachrach, A History of the Alans in the West (University of Minnesota Press, 1973)"
+- id: suebi
+  name: Kingdom of the Suebi
+  color: "#f8d6ea"
+  ink: teal
+  countries: [es, pt]
+  aliases: [Suebi]
+  sources:
+    - title: Kingdom of the Suebi (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kingdom_of_the_Suebi
+    - title: "Roger Collins, Visigothic Spain 409–711 (Blackwell, 2004)"
+- id: visigothic-kingdom
+  name: Visigothic Kingdom
+  names: [["507", Visigothic Kingdom of Toulouse]]
+  color: "#e0e4ca"
+  ink: orange
+  countries: [es, pt, fr, ad]
+  aliases: [Visigothic Kingdom]
+  sources:
+    - title: Visigothic Kingdom (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Visigothic_Kingdom
+    - title: "Roger Collins, Visigothic Spain 409–711 (Blackwell, 2004)"
+- id: burgundians
+  name: Kingdom of the Burgundians
+  color: "#f5dccc"
+  ink: purple
+  countries: [fr, ch, de]
+  aliases: [Burgundians]
+  # The Burgundian kingdom on the Rhine (411–436) and in Sapaudia and the Rhône
+  # valley (443–534).
+  sources:
+    - title: Kingdom of the Burgundians (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kingdom_of_the_Burgundians
+    - title: "Ian Wood, The Merovingian Kingdoms 450–751 (Longman, 1994)"
+- id: domain-of-soissons
+  name: Domain of Soissons
+  color: "#dfdef8"
+  ink: slate
+  countries: [fr]
+  # The Roman realm of Aegidius and his son Syagrius in northern Gaul, 461–486.
+  sources:
+    - title: Domain of Soissons (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Domain_of_Soissons
+    - title: "Penny MacGeorge, Late Roman Warlords (Oxford University Press, 2002)"
+- id: frankish-kingdom
+  name: Frankish Kingdom
+  names: [["486", Kingdom of the Salian Franks]]
+  color: "#ffcfd3"
+  ink: olive
+  countries: [fr, be, nl, lu, de, ch, es, ad]
+  aliases: [Frankish Kingdom, Neustria]
+  # The Franks from Clovis (481) to the imperial coronation of 800, when
+  # `carolingian` takes over; the Merovingian sub-kingdoms are not drawn.
+  sources:
+    - title: Francia (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Francia
+    - title: Merovingian dynasty (Britannica)
+      url: https://www.britannica.com/topic/Merovingian-dynasty
+    - title: "Ian Wood, The Merovingian Kingdoms 450–751 (Longman, 1994)"
+- id: breton-kingdoms
+  name: Breton kingdoms
+  color: "#cfdac1"
+  ink: olive
+  countries: [fr]
+  # Domnonée, Cornouaille and Bro Waroch in western Armorica, from about 555 until
+  # Brittany passes into the Carolingian age (`brittany` from 800).
+  sources:
+    - title: History of Brittany (Wikipedia)
+      url: https://en.wikipedia.org/wiki/History_of_Brittany
+    - title: "Julia M. H. Smith, Province and Empire: Brittany and the Carolingians (Cambridge University Press, 1992)"
+- id: aquitaine
+  name: Duchy of Aquitaine
+  color: "#e2dfff"
+  ink: red
+  countries: [fr]
+  # Aquitaine and Gascony under dukes independent of the Frankish kings in all
+  # but name, from about 700 (Odo) until Pepin's conquest (761–769).
+  sources:
+    - title: Duchy of Aquitaine (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Duchy_of_Aquitaine
+    - title: "Michel Rouche, L’Aquitaine des Wisigoths aux Arabes, 418–781 (EHESS, 1979)"
+    - title: "Paul Fouracre, The Age of Charles Martel (Longman, 2000)"
+- id: frisian-kingdom
+  name: Frisian Kingdom
+  color: "#bfddd3"
+  ink: teal
+  countries: [nl, de]
+  # The kings of the Frisians (Aldgisl, Redbad, Poppo), from about 678 until the
+  # battle of the Boarn (734). The people has its own heat mark (`frisians`).
+  sources:
+    - title: Frisian Kingdom (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Frisian_Kingdom
+    - title: "Paul Fouracre, The Age of Charles Martel (Longman, 2000)"
+
+# ---- Britain after Rome
+
+- id: british-kingdoms
+  name: British kingdoms
+  color: "#ace0e9"
+  ink: brown
+  countries: [gb]
+  # The British kingdoms of the north and the west Midlands drawn together:
+  # Rheged, Elmet, the Gododdin and the kingdoms of the lower Severn, about
+  # 500 until the English conquests (577–about 640).
+  sources:
+    - title: Hen Ogledd (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Hen_Ogledd
+    - title: "T. M. Charles-Edwards, Wales and the Britons 350–1064 (Oxford University Press, 2013)"
+- id: dumnonia
+  name: Dumnonia
+  color: "#ead0b7"
+  ink: purple
+  countries: [gb]
+  aliases: [Dumnonia]
+  # The British kingdom of the south-west, about 500 until 800; Cornwall alone
+  # after 710, `cornwall` from 800.
+  sources:
+    - title: Dumnonia (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Dumnonia
+    - title: "T. M. Charles-Edwards, Wales and the Britons 350–1064 (Oxford University Press, 2013)"
+- id: bernicia
+  name: Bernicia
+  color: "#ffd1c4"
+  ink: green
+  countries: [gb]
+  sources:
+    - title: Bernicia (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Bernicia
+    - title: "N. J. Higham, The Kingdom of Northumbria AD 350–1100 (Sutton, 1993)"
+- id: deira
+  name: Deira
+  color: "#e2dfff"
+  ink: blue
+  countries: [gb]
+  sources:
+    - title: Deira (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Deira
+    - title: "N. J. Higham, The Kingdom of Northumbria AD 350–1100 (Sutton, 1993)"
+- id: sussex
+  name: Kingdom of Sussex
+  color: "#c0e3d0"
+  ink: teal
+  countries: [gb]
+  sources:
+    - title: Kingdom of Sussex (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kingdom_of_Sussex
+    - title: "Barbara Yorke, Kings and Kingdoms of Early Anglo-Saxon England (Seaby, 1990)"
+
+# ---- War sides asked for by the lead (Wave 18). On the map before 800 these
+# kingdoms are drawn with the continuous ids that british-isles.yaml uses from
+# 800: Wessex as `england` (named Wessex until 927), Dál Riata as `scotland`
+# (named Dál Riata until 843) and Gwynedd inside `wales` (the Welsh kingdoms).
+# These three hold no land; merging them into those ids
+# (tools/rename-polity.mjs) is left to the lead.
+
+- id: gallic-empire
+  name: Gallic Empire
+  color: "#ace0e9"
+  ink: gold
+  countries: [fr, gb, es, de, be, nl]
+  # The breakaway regime of Postumus and his successors in Gaul, Germania,
+  # Britain and for a time Hispania, 260–274; it holds land on the map.
+  sources:
+    - title: Gallic Empire (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Gallic_Empire
+    - title: "J. F. Drinkwater, The Gallic Empire (Franz Steiner, 1987)"
+- id: britannic-empire
+  name: Britannic Empire
+  color: "#ace0e9"
+  ink: purple
+  countries: [gb, fr]
+  # The regime of Carausius and Allectus in Britain and northern Gaul,
+  # 286–296; it holds land on the map.
+  sources:
+    - title: Carausian revolt (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Carausian_revolt
+    - title: "P. J. Casey, Carausius and Allectus: The British Usurpers (Batsford, 1994)"

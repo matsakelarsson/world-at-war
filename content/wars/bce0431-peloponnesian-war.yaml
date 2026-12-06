@@ -1,0 +1,361 @@
+id: peloponnesian-war
+name: Peloponnesian War
+start: "-431-03"
+end: "-404-04"
+tier: A
+summary: "The war between Athens and its empire and the Peloponnesian League led by Sparta, which ended Athenian power and is known above all through the history of Thucydides, an Athenian general who fought in it. It began in 431 BCE after disputes over Corcyra, Potidaea and Megara. In the first ten years, the Archidamian War, Sparta ravaged Attica each summer while Athens, safe behind its Long Walls, raided by sea; a plague killed perhaps a quarter of the Athenians, Pericles among them. The capture of Spartans on Sphacteria in 425 BCE and the deaths of Cleon and Brasidas at Amphipolis led to the Peace of Nicias in 421 BCE. Athens then sent a great expedition against Syracuse, which was destroyed in 413 BCE. Sparta, now fortified in Attica at Decelea and paid by Persia, built fleets that raised the Athenian allies in Ionia. Athens won at Cyzicus and Arginusae, but in 405 BCE Lysander destroyed its last fleet at Aegospotami. Starved by blockade, Athens surrendered in April 404 BCE, pulled down its walls and lost its empire."
+countries: [gr, it, tr]
+sides:
+  - id: ath
+    name: Athens and the Delian League
+    polities: [athens, delian-league]
+    ink: blue
+    moves: Athenian moves
+    success: Athenian success
+  - id: pel
+    name: Sparta and the Peloponnesian League, Thebes and Syracuse
+    polities: [sparta, corinth, thebes, syracuse]
+    ink: red
+    moves: Peloponnesian moves
+    success: Peloponnesian success
+  - id: per
+    name: Achaemenid Empire (from 412 BCE)
+    polities: [achaemenid-empire]
+    ink: teal
+    moves: Persian moves
+    success: Persian success
+notes:
+  - The main source is Thucydides, whose history breaks off in 411 BCE; Xenophon’s Hellenica (books 1–2) continues it, with Diodorus and Plutarch’s lives of Pericles, Nicias, Alcibiades and Lysander. Thucydides counts the years by summers and winters; dates in months are approximate.
+  - Argos, Mantinea and Elis fought on the Athenian side in 419–418 BCE, and Persia supported Sparta with money from 412 BCE. The Delian League is drawn here with Athens; the extent of its members on the map is approximate.
+sources:
+  - title: Peloponnesian War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Peloponnesian_War
+  - title: Peloponnesian War (Britannica)
+    url: https://www.britannica.com/event/Peloponnesian-War
+  - title: Battle of Sphacteria (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Sphacteria
+  - title: Sicilian Expedition (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sicilian_Expedition
+  - title: Battle of Aegospotami (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Aegospotami
+  - title: "Thucydides, History of the Peloponnesian War (Perseus Digital Library)"
+    url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0200
+  - title: "Xenophon, Hellenica, books 1–2 (Perseus Digital Library)"
+    url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0206
+  - title: "Donald Kagan, The Peloponnesian War (Viking, 2003)"
+  - title: "Simon Hornblower, The Greek World 479–323 BC, 4th ed. (Routledge, 2011)"
+steps:
+  - title: Corcyra, Potidaea and the first invasion of Attica
+    date: 433–431 BCE
+    when: "-433"
+    borders: "-431-05"
+    countries: [gr]
+    body:
+      - "Thucydides held that the real cause of the war was Spartan fear of the growth of Athenian power. The immediate quarrels came with Corinth, Sparta’s ally. In 433 BCE Athens made a defensive alliance with Corcyra, which had the second-largest fleet in Greece and was at war with Corinth, its mother city; Athenian ships stood by at the battle of Sybota and stopped the Corinthians from finishing off the Corcyraeans. In 432 BCE Potidaea in Chalcidice, a Corinthian colony in the Athenian empire, revolted and was besieged, and Athens barred the Megarians from the harbours of its empire."
+      - "The Peloponnesian League voted for war. In March 431 BCE Thebans tried to seize Plataea, Athens’ ally in Boeotia, by night and were killed or captured. In May King Archidamus II led the Peloponnesian army into Attica. Pericles had the country people move inside the walls that joined Athens to the Piraeus, refused battle and sent the fleet to raid the Peloponnesian coasts. At the end of the first year he gave the funeral speech for the fallen that Thucydides reports."
+    facts:
+      - [Battle of Sybota, "433 BCE"]
+      - [Siege of Potidaea, "432–430 BCE"]
+      - [First invasion of Attica, "May 431 BCE"]
+      - [Strategy of Pericles, "avoid battle on land, hold the sea"]
+    markers:
+      - kind: naval
+        name: Battle of Sybota
+        date: 433 BCE
+        text: Corinth beat Corcyra, but the Athenian squadron stopped it from exploiting the victory.
+        lonlat: [20.2, 39.4]
+        lp: l
+      - kind: siege
+        side: ath
+        name: Siege of Potidaea
+        date: 432–430 BCE
+        text: The Athenians starved the rebel city into surrender after more than two years.
+        lonlat: [23.33, 40.19]
+      - kind: siege
+        side: pel
+        name: Plataea
+        date: 431–427 BCE
+        text: The Theban night attack failed; the Peloponnesians besieged the town from 429 BCE and took it in 427 BCE.
+        lonlat: [23.27, 38.22]
+        lp: l
+      - kind: event
+        side: ath
+        name: Athens
+        date: 431 BCE
+        text: The people of Attica took refuge between the Long Walls while the enemy burned their farms.
+        lonlat: [23.73, 37.98]
+        lp: r
+    arrows:
+      - side: pel
+        label: Archidamus
+        via: [[22.88, 37.92], [23.3, 38.02], [23.55, 38.05], [23.75, 38.12]]
+    areas:
+      - style: outline
+        side: ath
+        label: Athens and its empire (approximate)
+        atoms: [GR-A1, GR-H~euboea, GR-K, GR-L, GR-L~dodecanese, TR-35, TR-09, TR-48]
+      - style: outline
+        side: pel
+        label: Sparta’s allies (approximate)
+        atoms: [GR-J, GR-G~achaea]
+  - title: The plague and the revolt of Mytilene
+    date: 430–427 BCE
+    when: "-430"
+    borders: "-428"
+    countries: [gr, tr]
+    body:
+      - "In 430 BCE, during the second invasion, a plague broke out in crowded Athens; Thucydides, who caught it and survived, describes its symptoms in detail. It returned in 427 BCE and killed perhaps a quarter or a third of the population. Pericles was removed from office, re-elected, and died of the plague in 429 BCE. At sea the Athenian admiral Phormio twice beat larger Peloponnesian fleets off Naupactus at the mouth of the Gulf of Corinth."
+      - "In 428 BCE Mytilene, the main city of Lesbos, revolted. Athens blockaded it and, when it surrendered in 427 BCE, the assembly first voted to kill all its men and enslave the women and children; a second debate the next day reversed the decision, and a fast trireme arrived just in time. The same summer Plataea surrendered to the Peloponnesians, who executed its defenders, and civil war broke out on Corcyra between democrats and oligarchs."
+    facts:
+      - [Plague of Athens, "430–426 BCE"]
+      - [Death of Pericles, "429 BCE"]
+      - [Revolt of Mytilene, "428–427 BCE"]
+    markers:
+      - kind: event
+        name: Plague of Athens
+        date: 430–426 BCE
+        text: The epidemic killed a large part of the crowded population, Pericles among them; its cause is still debated.
+        lonlat: [23.73, 37.98]
+        lp: b
+      - kind: naval
+        side: ath
+        name: Naupactus
+        date: 429 BCE
+        text: Phormio’s twenty ships beat Peloponnesian fleets several times their size.
+        lonlat: [21.83, 38.39]
+        lp: l
+      - kind: siege
+        side: ath
+        name: Siege of Mytilene
+        date: 428–427 BCE
+        text: The rebel city surrendered; the Athenians first voted to kill all its men and then changed their minds.
+        lonlat: [26.55, 39.1]
+  - title: Pylos and Sphacteria
+    date: 425 BCE
+    when: "-425"
+    borders: "-425-08"
+    countries: [gr]
+    body:
+      - "In spring 425 BCE an Athenian fleet bound for Corcyra and Sicily was driven by a storm into the bay of Pylos in Messenia. The general Demosthenes stayed behind with five ships and fortified the headland. The Spartans hurried back from Attica, attacked the fort and landed 420 hoplites on the island of Sphacteria, across the bay. When the Athenian fleet returned and beat the Spartan ships in the bay, the men on the island were cut off."
+      - "Sparta asked for peace, which Athens, led by Cleon, refused. After weeks of blockade Cleon, who had boasted in the assembly that he would finish the job in twenty days, landed with Demosthenes and light troops, who wore the Spartans down with arrows and stones. The 292 survivors, about 120 of them Spartan citizens, surrendered, a shock to the Greek world, which had believed that Spartans never gave up. Athens kept them as hostages against further invasions of Attica, and held Pylos, from where Messenian helots raided Spartan land."
+    facts:
+      - [Fort at Pylos, "spring 425 BCE"]
+      - [Surrender on Sphacteria, "summer 425 BCE, 292 prisoners, about 120 of them Spartiates"]
+      - [Athenian commanders, "Demosthenes and Cleon"]
+    markers:
+      - kind: taken
+        side: ath
+        name: Pylos
+        date: 425 BCE
+        text: Demosthenes fortified the headland and held it against the Spartan assault.
+        lonlat: [21.67, 36.95]
+        lp: r
+      - kind: battle
+        side: ath
+        name: Sphacteria
+        date: summer 425 BCE
+        text: The Spartan hoplites on the island surrendered after a siege of about seventy days.
+        lonlat: [21.66, 36.92]
+        lp: l
+    arrows:
+      - side: ath
+        label: Athenian fleet
+        via: [[22.9, 36.4], [22.2, 36.6], [21.75, 36.9]]
+  - title: Delium, Amphipolis and the Peace of Nicias
+    date: 424–421 BCE
+    when: "-424"
+    borders: "-422"
+    countries: [gr]
+    body:
+      - "In 424 BCE an Athenian attempt to win Boeotia ended at Delium, where the Thebans used a deep phalanx and a surprise cavalry attack to rout the Athenian army; the philosopher Socrates was among those who retreated. The same year the Spartan Brasidas marched through Thessaly to Chalcidice with 1,700 hoplites, many of them helots, and won over the Athenian allies there with promises of freedom. In winter he took Amphipolis, the key Athenian colony on the Strymon; the historian Thucydides, who commanded a fleet nearby and came too late, was exiled for it."
+      - "In 422 BCE Cleon came to win back Amphipolis. Brasidas attacked his army as it marched past the city and routed it; both Cleon and Brasidas were killed. With the two men most eager for war gone, Nicias for Athens and King Pleistoanax for Sparta negotiated a peace for fifty years in spring 421 BCE: prisoners and places taken were to be returned. Amphipolis was never handed back, and several of Sparta’s allies refused to sign."
+    facts:
+      - [Battle of Delium, "424 BCE, Boeotian victory"]
+      - [Amphipolis taken by Brasidas, "winter 424–423 BCE"]
+      - [Battle of Amphipolis, "422 BCE, Cleon and Brasidas killed"]
+      - [Peace of Nicias, "spring 421 BCE"]
+    markers:
+      - kind: battle
+        side: pel
+        name: Battle of Delium
+        date: 424 BCE
+        text: The Boeotians routed the Athenian army that had fortified the sanctuary of Apollo at Delium.
+        lonlat: [23.65, 38.33]
+      - kind: battle
+        side: pel
+        name: Battle of Amphipolis
+        date: 422 BCE
+        text: Brasidas defeated Cleon outside the city; both commanders were killed.
+        lonlat: [23.85, 40.82]
+      - kind: treaty
+        name: Peace of Nicias
+        date: spring 421 BCE
+        text: A fifty-year peace between Athens and Sparta that lasted, uneasily, until 414 BCE.
+        lonlat: [22.43, 37.07]
+    arrows:
+      - side: pel
+        label: Brasidas
+        via: [[22.88, 37.92], [22.6, 38.5], [22.4, 39.2], [22.4, 39.7], [22.6, 40.3], [23.2, 40.6], [23.8, 40.8]]
+  - title: Mantinea and Melos
+    date: 418–416 BCE
+    when: "-418"
+    borders: "-416"
+    countries: [gr]
+    body:
+      - "The peace did not end the rivalry. Alcibiades, a young and ambitious relative of Pericles, built an alliance of Athens with Argos, Mantinea and Elis against Sparta in the Peloponnese. In 418 BCE King Agis II met the allied army at Mantinea and won a complete victory, the largest land battle of the war, which restored Spartan prestige and control of the Peloponnese."
+      - "In 416 BCE Athens demanded that the neutral island of Melos, a colony of Sparta, join its empire. Thucydides gives the debate between the Athenian envoys and the Melian council, in which the Athenians argued that the strong do what they can and the weak suffer what they must. Melos refused and was besieged; when it surrendered in the winter, the Athenians killed its men, sold its women and children into slavery and settled the island with their own colonists."
+    facts:
+      - [Battle of Mantinea, "418 BCE, Spartan victory"]
+      - [Siege of Melos, "416 BCE"]
+    markers:
+      - kind: battle
+        side: pel
+        name: Battle of Mantinea
+        date: 418 BCE
+        text: Agis II defeated Argos, Mantinea and their Athenian allies.
+        lonlat: [22.38, 37.62]
+        lp: l
+      - kind: siege
+        side: ath
+        name: Siege of Melos
+        date: 416 BCE
+        text: The Athenians killed the men of the island and enslaved the women and children.
+        lonlat: [24.43, 36.73]
+  - title: The Sicilian expedition
+    date: 415–413 BCE
+    when: "-415"
+    borders: "-414"
+    countries: [it]
+    body:
+      - "In 415 BCE Segesta asked Athens for help against Selinus, an ally of Syracuse, and the Athenians, persuaded by Alcibiades, sent 134 triremes and over 5,000 hoplites to Sicily under Nicias, who had opposed the expedition, Alcibiades and Lamachus. Just before it sailed the statues of Hermes in Athens were mutilated in one night. Alcibiades was recalled to stand trial, escaped and went to Sparta, where he advised sending help to Syracuse and fortifying a post in Attica."
+      - "In 414 BCE the Athenians began a wall round Syracuse, but Lamachus was killed, and the Spartan Gylippus slipped into the city and blocked the wall. In 413 BCE Demosthenes brought a second fleet; a night attack on the heights of Epipolae failed, and the Athenians lost two battles in the Great Harbour, where their ships were trapped. They tried to escape overland; the army was cut to pieces at the river Assinarus, Nicias and Demosthenes were executed, and some 7,000 prisoners were held in the stone quarries of Syracuse, where many died. Athens had lost about 200 ships and tens of thousands of men."
+    facts:
+      - [Fleet sent in 415 BCE, "134 triremes and over 5,000 hoplites"]
+      - [Siege of Syracuse, "414–413 BCE"]
+      - [Destruction of the Athenian army, "September 413 BCE"]
+    markers:
+      - kind: event
+        side: ath
+        name: Catana
+        date: 415 BCE
+        text: The Athenian fleet made its base here before moving against Syracuse.
+        lonlat: [15.09, 37.5]
+      - kind: siege
+        side: pel
+        name: Siege of Syracuse
+        date: 414–413 BCE
+        text: Gylippus and the Syracusans broke the Athenian siege and trapped the fleet in the Great Harbour.
+        lonlat: [15.27, 37.06]
+      - kind: battle
+        side: pel
+        name: Assinarus
+        date: September 413 BCE
+        text: The retreating army of Nicias was slaughtered at the river crossing and the survivors captured.
+        lonlat: [15.08, 36.86]
+        lp: l
+    arrows:
+      - side: ath
+        label: Athenian expedition
+        phase: 1
+        via: [[23.62, 37.93], [22.9, 36.45], [21.6, 36.9], [21.0, 38.1], [19.9, 39.6], [18.4, 39.8], [17.0, 39.0], [16.2, 38.2], [15.65, 38.1], [15.12, 37.48]]
+      - side: ath
+        phase: 2
+        via: [[15.12, 37.45], [15.22, 37.2], [15.26, 37.09]]
+      - side: pel
+        label: Gylippus
+        phase: 2
+        via: [[13.82, 37.97], [14.3, 37.6], [14.9, 37.2], [15.22, 37.08]]
+  - title: Decelea and the war in Ionia
+    date: 413–410 BCE
+    when: "-413"
+    borders: "-411"
+    countries: [gr, tr]
+    body:
+      - "In 413 BCE King Agis, on Alcibiades’ advice, fortified Decelea in the north of Attica and held it all year round. Athens lost its farms and the silver mines of Laurium, and more than 20,000 slaves deserted. After the Sicilian disaster Chios, Miletus and other allies in Ionia revolted in 412 BCE, and Sparta made treaties with the Persian satrap Tissaphernes, recognising the king’s claim to the Greek cities of Asia in return for money to pay its fleet."
+      - "In 411 BCE an oligarchy of Four Hundred seized power in Athens, but the fleet at Samos stayed democratic and recalled Alcibiades. The oligarchy fell within months. The Athenians won at Cynossema in the Hellespont, and in 410 BCE Alcibiades destroyed the Peloponnesian fleet at Cyzicus, killing the Spartan admiral Mindarus. Sparta offered peace, which Athens refused."
+    facts:
+      - [Decelea fortified, "spring 413 BCE"]
+      - [Revolt of Ionia, "412 BCE"]
+      - [Oligarchy of the Four Hundred, "411 BCE"]
+      - [Battle of Cyzicus, "410 BCE, Athenian victory"]
+    markers:
+      - kind: taken
+        side: pel
+        name: Decelea
+        date: 413 BCE
+        text: The Spartan fort in Attica cut Athens off from its land and its silver mines.
+        lonlat: [23.8, 38.17]
+        lp: t
+      - kind: treaty
+        side: per
+        name: Miletus
+        date: 412 BCE
+        text: Sparta and Tissaphernes made the first of their treaties here; Persian money paid for Spartan fleets.
+        lonlat: [27.28, 37.53]
+        lp: b
+      - kind: naval
+        side: ath
+        name: Battle of Cynossema
+        date: 411 BCE
+        text: The Athenians beat the Peloponnesian fleet in the narrows of the Hellespont.
+        lonlat: [26.38, 40.15]
+        lp: l
+      - kind: naval
+        side: ath
+        name: Battle of Cyzicus
+        date: 410 BCE
+        text: Alcibiades destroyed the Peloponnesian fleet and Mindarus was killed.
+        lonlat: [27.88, 40.38]
+  - title: Arginusae, Aegospotami and the fall of Athens
+    date: 407–404 BCE
+    when: "-407"
+    borders: "-404-04"
+    countries: [gr, tr]
+    body:
+      - "From 407 BCE the Persian prince Cyrus the Younger gave full support to the Spartan admiral Lysander. In 406 BCE Lysander beat an Athenian squadron at Notium, and Alcibiades went into exile again. Athens melted down temple treasures and freed slaves to man a new fleet, which defeated the Spartans at the Arginusae islands; but a storm stopped the rescue of the crews of the sunken ships, and six of the victorious generals were executed at home."
+      - "In 405 BCE Lysander took Lampsacus on the Hellespont, through which the grain of the Black Sea reached Athens. The Athenian fleet camped on the open beach of Aegospotami opposite; on the fifth day, when the crews had scattered for food, Lysander attacked and took about 170 ships, and he had some 3,000 Athenian prisoners put to death. Athens was blockaded by land and sea and in April 404 BCE surrendered: its Long Walls and the walls of the Piraeus were pulled down to the music of flute girls, its fleet was cut to twelve ships, its empire dissolved, and a Spartan-backed oligarchy, the Thirty, took power."
+    facts:
+      - [Battle of Notium, "406 BCE, Spartan victory"]
+      - [Battle of Arginusae, "406 BCE, Athenian victory"]
+      - [Battle of Aegospotami, "405 BCE, Spartan victory"]
+      - [Surrender of Athens, "April 404 BCE"]
+    markers:
+      - kind: naval
+        side: pel
+        name: Battle of Notium
+        date: 406 BCE
+        text: Lysander beat the Athenian squadron while Alcibiades was away.
+        lonlat: [27.19, 38.0]
+        lp: l
+      - kind: naval
+        side: ath
+        name: Battle of Arginusae
+        date: 406 BCE
+        text: One of the largest sea battles fought between Greeks; Athens won, then executed its generals.
+        lonlat: [26.85, 39.03]
+      - kind: naval
+        side: pel
+        name: Battle of Aegospotami
+        date: 405 BCE
+        text: Lysander caught the Athenian fleet on the beach and destroyed it.
+        lonlat: [26.62, 40.32]
+        lp: l
+      - kind: taken
+        side: pel
+        name: Athens
+        date: April 404 BCE
+        text: Starved by blockade, the city surrendered and pulled down its walls.
+        lonlat: [23.73, 37.98]
+    arrows:
+      - side: pel
+        label: Lysander
+        phase: 1
+        via: [[27.25, 38.0], [26.5, 39.3], [26.5, 40.0], [26.68, 40.33]]
+      - side: pel
+        phase: 2
+        via: [[26.4, 40.1], [25.4, 39.0], [24.3, 38.1], [23.65, 37.93]]
+    areas:
+      - style: lost
+        side: ath
+        label: Athenian empire, lost in 405–404 BCE (approximate)
+        atoms: [GR-H~euboea, GR-K, GR-L, GR-L~dodecanese, TR-35, TR-09, TR-48]

@@ -1,0 +1,118 @@
+id: battle-of-alalia
+name: Battle of Alalia
+start: "c. -540"
+end: "c. -535"
+tier: B
+summary: "A sea battle off Corsica between the Phocaean Greeks of Alalia and an allied fleet of Carthaginians and Etruscans from Caere. Phocaea, a Greek city of Ionia, had founded Massalia and, around 565 BCE, Alalia on the east coast of Corsica. When the Persians besieged Phocaea in 546 BCE, many of its people sailed west to Alalia, where for five years they raided their neighbours. Carthage and Caere then sent 60 ships each against them. The 60 Phocaean ships won, but lost 40 of their number and had the rest disabled, a victory as costly as a defeat. The Phocaeans abandoned Alalia, sailed to Rhegium and founded Elea (Velia) on the coast of Italy south of Paestum. Corsica passed under Etruscan influence and Sardinia under Carthaginian, and the western Mediterranean was divided between the Carthaginians, the Etruscans and the Greeks of Massalia."
+countries: [fr, it, tn, tr]
+sides:
+  - id: pho
+    name: Phocaeans of Alalia
+    polities: [phocaeans]
+    ink: navy
+    moves: Phocaean moves
+    success: Phocaean success
+  - id: ce
+    name: Carthage and the Etruscans of Caere
+    polities: [carthage, etruscan-cities]
+    ink: red
+    moves: Carthaginian and Etruscan moves
+    success: Carthaginian and Etruscan success
+notes:
+  - "The only account is Herodotus (Histories 1.163–167), who calls the victory “Cadmean”, a win that cost the winner as much as the loser. He does not name the place of the battle beyond “the Sardinian sea” or give its year; it is usually dated between 540 and 535 BCE. Antiochus of Syracuse and later writers place the founding of Elea around the same years. Later Greek writers also told of victories of the Massaliots over Carthaginian fleets, which cannot be dated."
+sources:
+  - title: Battle of Alalia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Alalia
+  - title: Phocaea (Livius.org)
+    url: https://www.livius.org/articles/place/phocaea/
+  - title: "Herodotus, Histories, book 1 (Perseus Digital Library)"
+    url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=1
+  - title: "Dexter Hoyos, The Carthaginians (2010)"
+  - title: "John Boardman, The Greeks Overseas, 4th ed. (1999)"
+steps:
+  - title: The Phocaeans come to Corsica
+    date: c. 546–540 BCE
+    when: "-546"
+    borders: "-545"
+    countries: [tr, fr]
+    body:
+      - The Phocaeans were the boldest Greek seafarers of the west; Herodotus says they were the first to sail to the Adriatic, Etruria and Tartessos in Spain, in fifty-oared warships rather than round merchantmen. Around 600 BCE they founded Massalia, and around 565 Alalia, on the east coast of Corsica, facing Etruria.
+      - In 546 the Persian general Harpagus besieged Phocaea. The Phocaeans asked for a day to consider his terms, loaded their families and goods into their ships and sailed away. More than half of them soon went home, but the rest sailed to Alalia. There they lived for five years beside the first settlers, built temples and plundered the peoples around them.
+    facts:
+      - [Alalia founded, "c. 565 BCE"]
+      - [Phocaea besieged by the Persians, "546 BCE"]
+    markers:
+      - kind: siege
+        side: none
+        name: Phocaea
+        date: 546 BCE
+        text: Besieged by the Persian general Harpagus; much of its people sailed away rather than submit.
+        lonlat: [26.75, 38.67]
+        lp: r
+      - kind: event
+        side: pho
+        name: Alalia
+        date: c. 546 BCE
+        text: The Phocaean settlement on the east coast of Corsica, at today's Aléria.
+        lonlat: [9.51, 42.10]
+      - kind: event
+        side: pho
+        name: Massalia
+        date: c. 600 BCE
+        text: The Phocaean colony at today's Marseille.
+        lonlat: [5.37, 43.30]
+    arrows:
+      - side: pho
+        label: Phocaeans
+        via: [[26.5, 38.6], [24.0, 37.3], [21.0, 37.4], [17.5, 38.6], [14.0, 40.3], [11.0, 41.6], [9.6, 42.1]]
+  - title: Battle in the Sardinian Sea
+    date: c. 540–535 BCE
+    when: "-540"
+    borders: "-540"
+    countries: [fr, it, tn]
+    body:
+      - Carthage, whose trading posts held the west of Sicily and the coasts of Sardinia, and Caere, the Etruscan city whose port faced Corsica, agreed to act together, and each sent 60 ships. The Phocaeans manned 60 ships and met them in what Herodotus calls the Sardinian Sea. They won, but 40 of their ships were destroyed and the other 20 had their rams bent and were useless.
+      - The Phocaeans went back to Alalia, took their families and what their ships could carry, and left Corsica for Rhegium. From there they founded Hyele, later Elea and in Latin Velia, on the coast of Lucania. Most of the Phocaeans taken prisoner were stoned to death by the people of Caere, who later, on the advice of the Delphic oracle, held games for them in atonement.
+    facts:
+      - [Fleets, "60 Phocaean ships against 60 Carthaginian and 60 Etruscan"]
+      - [Phocaean losses, "40 ships destroyed, 20 disabled"]
+      - [Outcome, "Alalia abandoned; Elea founded in Italy"]
+    markers:
+      - kind: naval
+        side: pho
+        name: Battle of Alalia
+        date: c. 540 BCE
+        text: The Phocaeans won but lost two-thirds of their fleet. Location approximate.
+        lonlat: [9.9, 41.6]
+      - kind: event
+        side: ce
+        name: Caere
+        date: c. 540 BCE
+        text: The Etruscan city, today's Cerveteri, which sent 60 ships.
+        lonlat: [12.10, 42.00]
+        lp: r
+      - kind: event
+        side: ce
+        name: Carthage
+        date: c. 540 BCE
+        text: Carthage sent 60 ships.
+        lonlat: [10.32, 36.85]
+      - kind: event
+        side: pho
+        name: Elea
+        date: c. 535 BCE
+        text: The Phocaeans who left Alalia founded Hyele (Elea, Velia) here, by way of Rhegium.
+        lonlat: [15.15, 40.16]
+    arrows:
+      - side: ce
+        label: Etruscan fleet
+        phase: 1
+        via: [[12.05, 41.95], [11.2, 41.7], [10.1, 41.6]]
+      - side: ce
+        label: Carthaginian fleet
+        phase: 1
+        via: [[10.3, 37.0], [9.9, 38.6], [9.95, 40.3], [9.95, 41.5]]
+      - side: pho
+        label: Phocaeans
+        phase: 2
+        via: [[9.6, 42.05], [11.5, 40.6], [13.8, 39.2], [15.6, 38.15], [15.6, 39.0], [15.2, 40.1]]

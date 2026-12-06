@@ -1,0 +1,94 @@
+id: second-macedonian-war
+name: Second Macedonian War
+start: "-200"
+end: "-197"
+tier: B
+summary: "The war in which Rome broke the power of Philip V of Macedon in Greece. In 201 BCE Philip’s campaigns in the Aegean and Asia Minor alarmed Pergamon and Rhodes, which appealed to Rome together with Athens. Rome, just victorious over Carthage, declared war in 200 BCE. After two years of indecisive fighting, the consul Titus Quinctius Flamininus forced the pass of the Aous in 198 BCE, and the Achaean League joined Rome. In June 197 BCE the Roman legions defeated the Macedonian phalanx at Cynoscephalae in Thessaly. Philip had to give up all his possessions in Greece and the Aegean, surrender his fleet and pay an indemnity, and at the Isthmian Games of 196 BCE Flamininus proclaimed the freedom of the Greeks."
+countries: [gr, al, tr]
+sides:
+  - id: rom
+    name: Rome, Pergamon, Rhodes, Athens and the Aetolians
+    polities: [roman-empire, pergamon, rhodes, athens, aetolian-league]
+    ink: red
+    moves: Roman and allied moves
+    success: Roman and allied success
+  - id: mac
+    name: Macedon
+    polities: [macedon]
+    ink: blue
+    moves: Macedonian moves
+    success: Macedonian success
+notes:
+  - The main sources are Polybius (books 16–18) and Livy (books 31–33), who follows him. The Achaean League joined Rome in 198 BCE.
+sources:
+  - title: Second Macedonian War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Second_Macedonian_War
+  - title: Battle of Cynoscephalae (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Cynoscephalae
+  - title: Macedonian Wars (Britannica)
+    url: https://www.britannica.com/event/Macedonian-Wars
+  - title: "F. W. Walbank, Philip V of Macedon (Cambridge University Press, 1940)"
+  - title: "Erich S. Gruen, The Hellenistic World and the Coming of Rome (University of California Press, 1984)"
+steps:
+  - title: Abydos and the Aous
+    date: 200–198 BCE
+    when: "-200"
+    borders: "-198-06"
+    countries: [gr, al, tr]
+    body:
+      - "In 201 BCE Philip fought the Rhodians and Attalus I of Pergamon at sea off Chios and Lade and plundered the coast of Asia Minor. In 200 BCE his forces ravaged Attica, and he besieged Abydos on the Hellespont, where a Roman envoy, Marcus Aemilius Lepidus, gave him an ultimatum to leave the Greeks alone. Many of the people of Abydos killed themselves rather than surrender. The Roman assemblies, at first against a new war, were persuaded to declare it."
+      - "Roman armies landed at Apollonia in Illyria in 200 and 199 BCE but made little progress. In 198 BCE the young consul Flamininus found Philip holding the narrow gorge of the Aous river near Antigonea; a local shepherd guided a Roman force round to the heights behind the Macedonians, and Philip retreated to Thessaly with heavy losses. The Achaean League now joined Rome."
+    facts:
+      - [Siege of Abydos, "200 BCE"]
+      - [Battle of the Aous, "198 BCE, Roman victory"]
+    markers:
+      - kind: siege
+        side: mac
+        name: Siege of Abydos
+        date: 200 BCE
+        text: Philip took the city after many of its defenders had killed their families and themselves.
+        lonlat: [26.4, 40.2]
+      - kind: event
+        side: rom
+        name: Apollonia
+        date: 200 BCE
+        text: The Roman armies landed at the port in Illyria.
+        lonlat: [19.47, 40.72]
+        lp: l
+      - kind: battle
+        side: rom
+        name: Battle of the Aous
+        date: 198 BCE
+        text: Flamininus turned Philip’s position in the gorge and drove him out of Epirus.
+        lonlat: [20.2, 40.2]
+        lp: b
+    arrows:
+      - side: rom
+        label: Flamininus
+        via: [[19.5, 40.7], [19.8, 40.5], [20.15, 40.25]]
+  - title: Cynoscephalae
+    date: 197–196 BCE
+    when: "-197"
+    borders: "-197-06"
+    countries: [gr]
+    body:
+      - "In June 197 BCE Flamininus, with about 26,000 men including Aetolian cavalry and elephants, met Philip in Thessaly among the hills called Cynoscephalae, the “dog’s heads”, where the armies blundered into each other in fog. Philip’s right wing charged downhill and drove back the Roman left, but his left wing was still forming up when the Romans attacked it with elephants. A Roman officer then led twenty maniples from the victorious wing into the rear of the Macedonian phalanx, which could not turn. About 8,000 Macedonians were killed and 5,000 captured."
+      - "In the peace of 196 BCE Philip gave up all his possessions in Greece, including the fortresses of Demetrias, Chalcis and the Acrocorinth, the “fetters of Greece”, surrendered his fleet and paid 1,000 talents. At the Isthmian Games at Corinth, Flamininus announced that the Greeks were to be free, ungarrisoned and governed by their own laws; the Roman troops left Greece in 194 BCE."
+    facts:
+      - [Battle of Cynoscephalae, "June 197 BCE, Roman victory"]
+      - [Macedonian losses, "about 8,000 killed and 5,000 captured"]
+      - [Freedom of the Greeks proclaimed, "Isthmian Games, 196 BCE"]
+    markers:
+      - kind: battle
+        side: rom
+        name: Battle of Cynoscephalae
+        date: June 197 BCE
+        text: The Roman maniples took the Macedonian phalanx in the rear on broken ground.
+        lonlat: [22.55, 39.42]
+      - kind: treaty
+        side: rom
+        name: Isthmian Games
+        date: 196 BCE
+        text: Flamininus proclaimed the freedom of the Greeks at the games near Corinth.
+        lonlat: [22.99, 37.92]
+        lp: r

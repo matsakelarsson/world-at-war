@@ -1,0 +1,90 @@
+id: third-punic-war
+name: Third Punic War
+start: "-149"
+end: "-146"
+tier: B
+summary: "The war in which Rome besieged and destroyed Carthage. After 201 BCE Carthage recovered its wealth, while the Numidian king Masinissa, Rome’s ally, took more and more of its land; when Carthage finally fought him in 150 BCE, against the peace terms, Rome, urged on by Cato the Elder, declared war in 149 BCE. Carthage handed over hostages and its weapons, but refused the final demand to abandon the city and move inland, and prepared to defend itself. The siege went badly for Rome until Scipio Aemilianus took command in 147 BCE, cut the city off by land and sea and, in spring 146 BCE, stormed it after six days of street fighting. The survivors, about 50,000, were sold into slavery, and the city was razed. Its land became the Roman province of Africa."
+countries: [tn]
+sides:
+  - id: rom
+    name: Roman Republic and Numidia
+    polities: [roman-empire, numidia]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: car
+    name: Carthage
+    polities: [carthage]
+    ink: purple
+    moves: Carthaginian moves
+    success: Carthaginian success
+notes:
+  - The main source is Appian (Libyca 69–135), drawing on Polybius, who was present at the fall of Carthage with Scipio. The story that the Romans sowed the ground with salt is a modern invention.
+sources:
+  - title: Third Punic War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Third_Punic_War
+  - title: Siege of Carthage (Third Punic War) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)
+  - title: Punic Wars (Britannica)
+    url: https://www.britannica.com/event/Punic-Wars
+  - title: "Appian, The Punic Wars (Livius.org)"
+    url: https://www.livius.org/sources/content/appian/appian-the-punic-wars/
+  - title: "Adrian Goldsworthy, The Fall of Carthage: The Punic Wars 265–146 BC (Cassell, 2000)"
+  - title: "Richard Miles, Carthage Must Be Destroyed (Allen Lane, 2010)"
+steps:
+  - title: The siege
+    date: 149–147 BCE
+    when: "-149"
+    borders: "-148"
+    countries: [tn]
+    body:
+      - "In 149 BCE a Roman army of about 80,000 landed at Utica, which had gone over to Rome. Carthage sent envoys who surrendered the city to Roman discretion, handed over 300 children of noble families as hostages and gave up some 200,000 sets of armour and 2,000 catapults. The consuls then announced the last demand: the Carthaginians were to leave their city and settle at least 15 kilometres from the sea. They refused, freed slaves to fight, and worked day and night making new weapons."
+      - "The great walls of Carthage, across the isthmus on which it stood, held off the Roman attacks. The commanders of 149 and 148 BCE made little progress, and Carthaginian forces in the country under Hasdrubal held out at Nepheris. In 147 BCE the Roman people elected Scipio Aemilianus, adoptive grandson of Scipio Africanus, consul, though he was too young. He sealed off the isthmus and built a mole across the harbour mouth; the Carthaginians dug a new channel to the sea, but their fleet was beaten."
+    facts:
+      - [Roman landing at Utica, "149 BCE"]
+      - [Weapons handed over, "about 200,000 sets of armour and 2,000 catapults"]
+      - [Scipio Aemilianus in command, "147 BCE"]
+    markers:
+      - kind: event
+        side: rom
+        name: Utica
+        date: 149 BCE
+        text: The city went over to Rome and became the Roman base, and later the capital of the province.
+        lonlat: [10.06, 37.06]
+        lp: l
+      - kind: siege
+        side: rom
+        name: Siege of Carthage
+        date: 149–146 BCE
+        text: The city held out behind its triple wall across the isthmus for three years.
+        lonlat: [10.32, 36.85]
+      - kind: battle
+        side: rom
+        name: Nepheris
+        date: winter 147–146 BCE
+        text: Scipio’s men took the Carthaginian stronghold in the country, cutting off the last supplies.
+        lonlat: [10.35, 36.68]
+        lp: b
+    arrows:
+      - side: rom
+        label: Roman army
+        via: [[10.06, 37.03], [10.15, 36.93], [10.27, 36.86]]
+  - title: The fall of Carthage
+    date: 146 BCE
+    when: "-146"
+    borders: "-146-03"
+    countries: [tn]
+    body:
+      - "In spring 146 BCE the Romans broke in at the harbours and fought their way through the streets towards the citadel of the Byrsa for six days, burning the houses as they went. About 50,000 people who had taken refuge on the Byrsa surrendered and were sold as slaves. The Roman deserters held out in the temple of Eshmun and burned it over themselves; the general Hasdrubal surrendered, and his wife, according to the story, threw herself and her children into the flames."
+      - "Polybius, standing beside Scipio, saw him weep as the city burned and quote Homer on the fall of Troy, thinking of the fate of Rome. On the Senate’s orders the city was razed and the site cursed. Carthage’s land became the province of Africa, governed from Utica and divided from Numidia by a ditch, the Fossa Regia. The same year, Corinth was destroyed."
+    facts:
+      - [Storm of Carthage, "spring 146 BCE, six days"]
+      - [Survivors enslaved, "about 50,000"]
+      - [Province of Africa, "146 BCE"]
+    markers:
+      - kind: taken
+        side: rom
+        name: Carthage
+        date: spring 146 BCE
+        text: The city was taken after six days of street fighting and razed.
+        lonlat: [10.32, 36.85]

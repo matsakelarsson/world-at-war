@@ -1,0 +1,112 @@
+id: revolt-of-the-batavi
+name: Revolt of the Batavi
+start: "69"
+end: "70"
+tier: B
+summary: A rising on the lower Rhine led by Gaius Julius Civilis, a Batavian noble and Roman auxiliary commander, during the civil war of 69 CE. Claiming at first to act for Vespasian against Vitellius, Civilis raised the Batavi, who lived in the Rhine delta and supplied the Roman army with soldiers instead of tribute, together with the Cananefates, Frisii and peoples from across the Rhine. Eight Batavian auxiliary cohorts joined him; he besieged the legionary base of Vetera, which surrendered in March 70 and whose garrison was massacred. Gallic leaders of the Treveri and Lingones, Julius Classicus, Julius Tutor and Julius Sabinus, then proclaimed an “Empire of the Gauls”, and the legions on the Rhine swore allegiance to it. Vespasian sent Quintus Petillius Cerialis with eight legions; he beat the Treveri at Rigodulum, held Augusta Treverorum against a surprise attack and defeated Civilis near Vetera. Civilis came to terms late in 70; the Batavi returned to their alliance with Rome.
+countries: [nl, de, be, lu, fr]
+sides:
+  - id: rom
+    name: Roman Empire
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: bat
+    name: Batavian rebels and the “Empire of the Gauls”
+    polities: [batavian-rebels]
+    ink: orange
+    moves: Rebel moves
+    success: Rebel success
+notes:
+  - Tacitus’s Histories, books 4 and 5, are the only detailed account, and they break off in the middle of the negotiations between Civilis and Cerialis; how the revolt ended is not known in detail.
+sources:
+  - title: Revolt of the Batavi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Revolt_of_the_Batavi
+  - title: Gaius Julius Civilis (Britannica)
+    url: https://www.britannica.com/biography/Gaius-Julius-Civilis
+  - title: "Kenneth Wellesley, The Year of the Four Emperors (3rd ed., Routledge, 2000)"
+  - title: Tacitus, Histories, books 4–5
+steps:
+  - title: The siege of Vetera
+    date: 69 CE – March 70 CE
+    when: "69"
+    borders: "69-09"
+    countries: [nl, de]
+    body:
+      - "In the summer of 69 CE the levy of young Batavians for Vitellius’s army, carried out with brutality, gave Civilis his chance. He had been sent to Rome in chains under Nero and freed by Galba, and now, encouraged by Flavian agents, he raised the Batavi and the Cananefates, who stormed the Roman forts on the coast. The Roman flotilla on the Rhine, crewed partly by Batavians, went over to him, and so did eight veteran Batavian cohorts marching to Italy, who beat a legion at Bonna on their way to join him."
+      - "Civilis besieged the two legions, much reduced, in Vetera. After the Flavian victory at Bedriacum his claim to act for Vespasian became hollow, and he openly fought for freedom from Rome, seeking help from across the Rhine; the Bructeri and Tencteri joined, and the prophetess Veleda of the Bructeri foretold his success. A relief army under Dillius Vocula fought its way through, but in March 70 the starving garrison of Vetera surrendered, and was massacred after marching out."
+    facts:
+      - [Rebel leader, "Gaius Julius Civilis"]
+      - [Surrender of Vetera, "March 70 CE"]
+    markers:
+      - kind: siege
+        side: bat
+        name: Vetera
+        date: autumn 69 CE – March 70 CE
+        text: The legionary base surrendered after a long siege, and its garrison was killed.
+        lonlat: [6.45, 51.66]
+      - kind: battle
+        side: bat
+        name: Bonna
+        date: 69 CE
+        text: The Batavian cohorts defeated the legion that tried to stop their march north.
+        lonlat: [7.1, 50.73]
+        lp: l
+      - kind: taken
+        side: bat
+        name: Insula Batavorum
+        date: 69 CE
+        text: The Batavian homeland between the Rhine and the Waal, where the revolt began.
+        lonlat: [5.6, 51.9]
+        lp: l
+    areas:
+      - style: occupied
+        side: bat
+        label: Held by the rebels, 69 CE (approximate)
+        polygon: [[4.0, 51.9], [4.6, 52.4], [5.4, 52.6], [6.4, 52.3], [6.9, 51.8], [6.5, 51.5], [5.7, 51.6], [4.8, 51.7]]
+  - title: The Empire of the Gauls and Cerialis
+    date: 70 CE
+    when: "70"
+    borders: "70-10"
+    countries: [de, lu, nl]
+    body:
+      - "Early in 70 CE the Treveri Julius Classicus and Julius Tutor and the Lingon Julius Sabinus proclaimed an Empire of the Gauls. Vocula was murdered, and the legions at Novaesium and Bonna, demoralised by defeat and by the civil war, swore loyalty to the new state. But most of Gaul did not join: a council of the Gallic peoples at Durocortorum (Reims) chose to stay with Rome, and the Sequani defeated Sabinus."
+      - "Mucianus sent Cerialis with legions from Italy, Hispania and Britain. He stormed the Treveran position at Rigodulum, entered Augusta Treverorum, beat off a dawn attack by Civilis and Classicus on his camp there, and then defeated Civilis in a two-day battle near Vetera. Civilis withdrew into the Batavian island and fought on from the water, and Cerialis was nearly captured when his flagship was taken at night. In the autumn both sides were exhausted, and Civilis met Cerialis on a broken bridge to negotiate; there Tacitus’s account ends."
+    facts:
+      - [Battle of Rigodulum, "70 CE, Roman victory"]
+      - [Battle of Augusta Treverorum, "70 CE, Roman victory"]
+      - [Second battle of Vetera, "70 CE, Roman victory"]
+    markers:
+      - kind: battle
+        side: rom
+        name: Battle of Rigodulum
+        date: 70 CE
+        text: Cerialis stormed the Treveran position on the Moselle.
+        lonlat: [6.8, 49.79]
+        lp: r
+      - kind: battle
+        side: rom
+        name: Augusta Treverorum
+        date: 70 CE
+        text: Civilis and Classicus surprised Cerialis’s camp at dawn and were driven off.
+        lonlat: [6.64, 49.75]
+        lp: l
+      - kind: battle
+        side: rom
+        name: Second battle of Vetera
+        date: 70 CE
+        text: Cerialis defeated Civilis in a battle fought over flooded ground.
+        lonlat: [6.45, 51.66]
+      - kind: event
+        name: Durocortorum
+        date: 70 CE
+        text: A council of the Gallic peoples refused to join the revolt.
+        lonlat: [4.03, 49.26]
+    arrows:
+      - side: rom
+        label: Cerialis
+        via: [[7.4, 49.3], [6.9, 49.7], [6.65, 49.76]]
+      - side: rom
+        label: Cerialis
+        via: [[6.65, 49.8], [7.0, 50.4], [7.0, 51.0], [6.5, 51.6]]

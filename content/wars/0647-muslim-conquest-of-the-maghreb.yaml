@@ -1,0 +1,289 @@
+id: muslim-conquest-of-the-maghreb
+name: Muslim conquest of the Maghreb
+start: "647"
+end: "709"
+tier: A
+summary: The conquest of Byzantine Africa and the Berber lands of the Maghreb by the armies of the caliphate, which took more than half a century. After taking Cyrenaica and Tripoli in 642–643, an army from Egypt defeated and killed the exarch Gregory at Sufetula in 647 but withdrew for tribute. Under the Umayyads Uqba ibn Nafi founded Kairouan in 670 as a permanent base, and in 682 rode to the Atlantic, but on his way back he was killed by the Berber leader Kusaila and his Byzantine allies, and Kusaila held Kairouan for some five years. The Arabs returned, killed Kusaila, and under Hassan ibn al-Nu’man took and destroyed Carthage in 698, ending Byzantine rule; the Berbers of the Aurès under the woman known as al-Kahina resisted until about 701. Musa ibn Nusayr completed the conquest of the far west by about 709, and many Berbers, converted to Islam, joined the armies that crossed into Spain in 711.
+countries: [ly, tn, dz, ma]
+sides:
+  - id: cal
+    name: Caliphate
+    polities: [rashidun, umayyad-caliphate]
+    ink: green
+    moves: Arab moves
+    success: Arab success
+  - id: byz
+    name: Byzantine Empire
+    polities: [byzantium]
+    ink: purple
+    moves: Byzantine moves
+    success: Byzantine success
+  - id: ber
+    name: Berbers
+    polities: [moorish-kingdoms, aures]
+    ink: orange
+    moves: Berber moves
+    success: Berber success
+notes:
+  - The Arabic accounts, by Ibn Abd al-Hakam in the 9th century and later writers such as Ibn Idhari and Ibn Khaldun, were written long after the events and are often contradictory and legendary; Byzantine sources say little. Dates differ by several years for Kusaila’s defeat (686 to 690), the capture of Carthage (695 to 698) and the death of al-Kahina (698 to 703); the dates here follow the more usual ones.
+sources:
+  - title: Muslim conquest of the Maghreb (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Muslim_conquest_of_the_Maghreb
+  - title: Uqba ibn Nafi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Uqba_ibn_Nafi
+  - title: Kahina (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kahina
+  - title: Musa ibn Nusayr (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Musa_ibn_Nusayr
+  - title: "Hugh Kennedy, The Great Arab Conquests (Weidenfeld & Nicolson, 2007)"
+  - title: "Michael Brett and Elizabeth Fentress, The Berbers (Blackwell, 1996)"
+steps:
+  - title: Tripoli and Sufetula
+    date: 642–648
+    when: "642"
+    borders: "647"
+    countries: [ly, tn]
+    body:
+      - "After the conquest of Egypt, Amr ibn al-As marched west and took Barqa in Cyrenaica without a fight in 642, and Tripoli after a siege of about a month in 643. The caliph Umar is said to have forbidden him to go further. Byzantine Africa, the exarchate of Carthage, was then torn by religious quarrels, and in 646 or 647 its exarch Gregory rebelled against the emperor Constans II and declared himself emperor."
+      - "In 647 the governor of Egypt, Abdallah ibn Sa’d ibn Abi Sarh, led some 20,000 men into Byzacena. Near Sufetula (Sbeitla), where Gregory had moved his seat, the Byzantine army was defeated and Gregory was killed. The Arabs plundered the countryside, and after the cities paid a large tribute, said to be 300 hundredweight of gold, they returned to Egypt in 648. The civil war in the caliphate then gave Africa almost twenty years of respite."
+    facts:
+      - [Barqa taken, "642"]
+      - [Tripoli taken, "643"]
+      - [Battle of Sufetula, "647, Arab victory"]
+      - [Exarch Gregory, "killed in the battle"]
+    markers:
+      - kind: taken
+        side: cal
+        name: Barqa
+        date: "642"
+        text: The town in Cyrenaica surrendered to Amr ibn al-As.
+        lonlat: [20.83, 32.49]
+      - kind: taken
+        side: cal
+        name: Tripoli
+        date: "643"
+        text: Taken after a siege of about a month.
+        lonlat: [13.18, 32.89]
+      - kind: battle
+        side: cal
+        name: Battle of Sufetula
+        date: "647"
+        text: Abdallah ibn Sa’d defeated the Byzantines, and the exarch Gregory was killed.
+        lonlat: [9.12, 35.24]
+        lp: l
+    arrows:
+      - side: cal
+        label: Amr ibn al-As
+        phase: 1
+        via: [[29.9, 31.2], [25.0, 31.6], [20.9, 32.45], [15.5, 31.5], [13.2, 32.85]]
+      - side: cal
+        label: Abdallah ibn Sa’d
+        phase: 2
+        via: [[13.1, 32.8], [11.3, 33.3], [10.1, 34.2], [9.2, 35.2]]
+  - title: Kairouan
+    date: 665–681
+    when: "665"
+    borders: "670"
+    countries: [tn]
+    body:
+      - "Under the Umayyad caliph Mu’awiya the raids began again. In 665 Mu’awiya ibn Hudayj led an army into Ifriqiya, as the Arabs called the province, and took Bizerte before withdrawing. In 670 Uqba ibn Nafi, a nephew of Amr ibn al-As who had raided the oases of the Fezzan, came with 10,000 men and founded Kairouan, inland from the Byzantine-held coast and out of reach of the imperial fleet, as a permanent camp-city and base for the conquest."
+      - "In about 675 Uqba was replaced by Abu al-Muhajir Dinar, who built his own base near Kairouan and sought alliances with the Berbers instead of raiding them. He campaigned far to the west, towards Tlemcen, and won over Kusaila, leader of the Awraba, who became a Muslim."
+    facts:
+      - [Raid of Mu’awiya ibn Hudayj, "665"]
+      - [Kairouan founded, "670, by Uqba ibn Nafi"]
+      - [Governor Abu al-Muhajir Dinar, "about 675–681"]
+    markers:
+      - kind: taken
+        side: cal
+        name: Bizerte
+        date: "665"
+        text: Hippo Diarrhytus was taken in the raid of Mu’awiya ibn Hudayj.
+        lonlat: [9.87, 37.27]
+      - kind: capital
+        side: cal
+        name: Kairouan
+        date: "670"
+        text: Founded by Uqba ibn Nafi as the base of Arab power in Ifriqiya.
+        lonlat: [10.1, 35.68]
+        lp: l
+      - kind: held
+        side: byz
+        name: Carthage
+        date: 665–698
+        text: The capital of Byzantine Africa, supplied by sea.
+        lonlat: [10.32, 36.85]
+    arrows:
+      - side: cal
+        label: Uqba ibn Nafi
+        via: [[13.2, 32.8], [11.5, 33.6], [10.5, 34.8], [10.12, 35.62]]
+  - title: To the Atlantic, and Tahuda
+    date: 681–683
+    when: "681"
+    borders: "682"
+    countries: [dz, ma, tn]
+    body:
+      - "In 681 the caliph Yazid I sent Uqba back to Ifriqiya. He put Abu al-Muhajir and Kusaila in chains and in 682 set out on a great raid to the west, by way of Baghaya and Lambaesis in the Aurès, Tahert, and Tangier, where, according to later tradition, the Byzantine count Julian of Ceuta submitted to him. He went on into the Sous and, as the story goes, rode his horse into the Atlantic, calling God to witness that there was no more land to conquer."
+      - "On the way back Uqba divided his army and went ahead with a small force. Kusaila, who had escaped, gathered the Berbers with Byzantine help and trapped him at Tahuda, near Biskra, in 683; Uqba, Abu al-Muhajir and their men were killed. Kusaila took Kairouan, and the remaining Arabs withdrew to Cyrenaica. Uqba’s tomb at Sidi Okba became a place of pilgrimage."
+    facts:
+      - [Uqba’s second governorship, "681–683"]
+      - [March to the Atlantic, "682"]
+      - [Battle of Tahuda, "683, Berber and Byzantine victory"]
+    markers:
+      - kind: taken
+        side: cal
+        name: Tangier
+        date: "682"
+        text: Uqba reached the Strait of Gibraltar; later writers say Count Julian of Ceuta submitted to him.
+        lonlat: [-5.8, 35.77]
+      - kind: event
+        side: cal
+        name: The Atlantic
+        date: "682"
+        text: Uqba is said to have ridden into the ocean in the Sous.
+        lonlat: [-9.6, 30.4]
+      - kind: battle
+        side: ber
+        name: Battle of Tahuda
+        date: "683"
+        text: Kusaila and his Byzantine allies destroyed Uqba’s force; Uqba was killed.
+        lonlat: [5.9, 34.74]
+      - kind: taken
+        side: ber
+        name: Kairouan
+        date: "683"
+        text: Kusaila entered the Arab base, which he held for some five years.
+        lonlat: [10.1, 35.68]
+        lp: l
+    arrows:
+      - side: cal
+        label: Uqba ibn Nafi
+        phase: 1
+        via: [[10.1, 35.68], [7.1, 35.5], [6.3, 35.5], [1.3, 35.4], [-2.0, 34.8], [-5.8, 35.7]]
+      - side: cal
+        phase: 2
+        via: [[-5.8, 35.6], [-6.8, 33.5], [-8.0, 31.6], [-9.5, 30.4]]
+      - side: cal
+        phase: 3
+        via: [[-8.0, 31.8], [-3.0, 33.5], [1.0, 34.6], [4.0, 34.8], [5.85, 34.75]]
+      - side: ber
+        label: Kusaila
+        phase: 4
+        via: [[6.0, 34.8], [8.0, 35.2], [10.05, 35.65]]
+  - title: Kusaila’s death
+    date: 683–690
+    when: "683"
+    borders: "688"
+    countries: [tn, ly]
+    body:
+      - "The Umayyads, caught up in the second civil war of the caliphate, could not answer at once. Kusaila ruled from Kairouan over Byzacena and Numidia, apparently tolerating the Muslims who stayed there. Once Abd al-Malik had restored Umayyad power, his governor Zuhayr ibn Qays marched west with a few thousand Arabs and Berbers."
+      - "In 688 or 689 Zuhayr met Kusaila at Mamma, near Kairouan, defeated him and killed him, and retook the city. Returning east, he found that a Byzantine fleet had landed in Cyrenaica, and in 690 he was killed near Barqa in a fight with the Byzantines."
+    facts:
+      - [Kusaila rules Kairouan, "683–688"]
+      - [Battle of Mamma, "688 or 689, Arab victory"]
+      - [Death of Zuhayr ibn Qays, "690, near Barqa"]
+    markers:
+      - kind: battle
+        side: cal
+        name: Battle of Mamma
+        date: 688 or 689
+        text: Zuhayr defeated and killed Kusaila and retook Kairouan; the exact site is unknown.
+        lonlat: [10.1, 35.68]
+        lp: l
+      - kind: battle
+        side: byz
+        name: Barqa
+        date: "690"
+        text: Zuhayr was killed fighting Byzantine troops landed from the sea.
+        lonlat: [20.83, 32.49]
+    arrows:
+      - side: cal
+        label: Zuhayr ibn Qays
+        phase: 1
+        via: [[20.8, 32.5], [15.5, 31.4], [12.0, 33.0], [10.15, 35.6]]
+      - side: cal
+        phase: 2
+        via: [[10.2, 35.6], [12.5, 32.9], [16.5, 31.3], [20.75, 32.5]]
+  - title: Carthage and al-Kahina
+    date: 694–701
+    when: "694"
+    borders: "697"
+    countries: [tn, dz]
+    body:
+      - "In 694 Abd al-Malik sent Hassan ibn al-Nu’man with a large army. Hassan entered Carthage in 695, its people having fled by sea, but a Byzantine fleet under the patrician John retook it. Meanwhile the Berbers of the Aurès, led by a woman the Arabic sources call al-Kahina, the prophetess, defeated Hassan on the river Meskiana and drove him back to Tripolitania or Cyrenaica, where he waited for reinforcements."
+      - "In 698 Hassan returned, took Carthage after a siege and destroyed it, building Tunis nearby as a port and naval base; Byzantine rule in Africa ended. Al-Kahina, according to the later sources, laid waste the land to make it worthless to the invaders, which turned many Berbers against her. In about 701 Hassan defeated and killed her; the Arabic tradition places her last stand at a well, Bir al-Kahina, in the Aurès, while other accounts place the battle at Tabarka or elsewhere. Her sons joined the Arab army."
+    facts:
+      - [Carthage entered, "695"]
+      - [Battle of the Meskiana, "about 697, Berber victory"]
+      - [Carthage taken and destroyed, "698"]
+      - [Death of al-Kahina, "about 701"]
+    markers:
+      - kind: battle
+        side: ber
+        name: Battle of the Meskiana
+        date: about 697
+        text: Al-Kahina defeated Hassan ibn al-Nu’man, who retreated to Tripolitania.
+        lonlat: [7.67, 35.63]
+        lp: l
+      - kind: taken
+        side: cal
+        name: Carthage
+        date: "698"
+        text: Hassan took the city after a siege and destroyed it, ending Byzantine rule in Africa.
+        lonlat: [10.32, 36.85]
+      - kind: battle
+        side: cal
+        name: Death of al-Kahina
+        date: about 701
+        text: Hassan defeated the Berbers of the Aurès; the place of the battle is disputed.
+        lonlat: [6.6, 35.3]
+        lp: b
+    arrows:
+      - side: cal
+        label: Hassan ibn al-Nu’man
+        phase: 1
+        via: [[13.2, 32.85], [11.0, 33.8], [10.2, 35.7], [10.3, 36.8]]
+      - side: byz
+        label: Byzantine fleet
+        phase: 2
+        via: [[15.3, 37.1], [12.5, 37.4], [10.4, 36.9]]
+  - title: Musa ibn Nusayr and the far west
+    date: 705–709
+    when: "705"
+    borders: "709"
+    countries: [dz, ma]
+    body:
+      - "In about 705 Hassan was replaced by Musa ibn Nusayr, who governed Ifriqiya, now a province in its own right, directly under the caliph. Musa subdued the Berbers of the central and western Maghreb in a series of campaigns, taking large numbers of captives, and installed governors and garrisons; his fleets raided Sicily, Sardinia and the Balearics."
+      - "By about 708–709 Musa held Tangier, where he left his freedman Tariq ibn Ziyad, a Berber, as governor with an army made up largely of newly converted Berbers. Only Ceuta, under Count Julian, remained outside Muslim rule, and Julian soon came to terms with Musa. From Tangier the invasion of the Visigothic kingdom was launched in 711."
+    facts:
+      - [Governor Musa ibn Nusayr, "about 705–714"]
+      - [Tangier taken, "about 708"]
+      - [Governor of Tangier, "Tariq ibn Ziyad"]
+    markers:
+      - kind: taken
+        side: cal
+        name: Tangier
+        date: about 708
+        text: Musa took the town and left Tariq ibn Ziyad as its governor.
+        lonlat: [-5.8, 35.77]
+      - kind: held
+        side: byz
+        name: Ceuta
+        date: until about 710
+        text: Count Julian, whose ties to the empire or the Visigoths are uncertain, held out and then made terms.
+        lonlat: [-5.31, 35.89]
+        lp: t
+      - kind: capital
+        side: cal
+        name: Kairouan
+        date: from about 705
+        text: Seat of the governors of Ifriqiya and the west.
+        lonlat: [10.1, 35.68]
+    arrows:
+      - side: cal
+        label: Musa ibn Nusayr
+        via: [[10.1, 35.68], [6.5, 36.2], [3.0, 36.0], [-1.0, 35.0], [-4.0, 34.8], [-5.75, 35.7]]
+    areas:
+      - style: gained
+        side: cal
+        label: Under the caliphate by about 709 (approximate)
+        atoms: [LY-TN, LY-ZA, LY-JI, TN-, DZ-36, DZ-23, DZ-21, DZ-24, DZ-41, DZ-25, DZ-43, DZ-18, DZ-04, DZ-12, DZ-40, DZ-05, DZ-07, DZ-19, DZ-06, DZ-34, DZ-28, DZ-10, DZ-15, DZ-35, DZ-16, DZ-09, DZ-42, DZ-26, DZ-44, DZ-02, DZ-38, DZ-14, DZ-48, DZ-27, DZ-29, DZ-31, DZ-46, DZ-22, DZ-20, DZ-13, MA-01, MA-02, MA-03, MA-04, MA-05, MA-06, MA-07, MA-08, MA-09, MA-10, MA-11, MA-12]

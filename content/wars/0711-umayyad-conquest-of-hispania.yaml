@@ -1,0 +1,256 @@
+id: umayyad-conquest-of-hispania
+name: Umayyad conquest of Hispania
+start: "711-04"
+end: "718"
+tier: A
+summary: The conquest of the Visigothic kingdom by the armies of the Umayyad caliphate. In 711 Tariq ibn Ziyad, the Berber governor of Tangier, crossed the strait with an army mostly of Berbers and defeated King Roderic, who was killed, by the river Guadalete. The kingdom, divided by a disputed succession, fell apart; Córdoba was taken and Toledo, the capital, was found deserted. In 712 the governor of Ifriqiya, Musa ibn Nusayr, followed with an Arab army, took Seville and, in 713, Mérida, while local lords such as Theodemir in the south-east kept their lands by treaty. Musa and Tariq pushed into the Ebro valley and the north-west before the caliph recalled them in 714. By about 718 the Muslims held almost all the peninsula, which they called al-Andalus, apart from the mountains of the far north, where the kingdom of Asturias began.
+countries: [es, pt]
+sides:
+  - id: uma
+    name: Umayyad Caliphate
+    polities: [umayyad-caliphate]
+    ink: green
+    moves: Umayyad moves
+    success: Umayyad success
+  - id: vis
+    name: Visigothic kingdom
+    polities: [visigothic-kingdom]
+    ink: blue
+    moves: Visigothic moves
+    success: Visigothic success
+notes:
+  - The Chronicle of 754, written in Spain by a Christian, is the only near-contemporary account; the Arabic histories, from Ibn Abd al-Hakam in the 9th century on, mix history with legend, such as the story that Count Julian of Ceuta brought in the Arabs to avenge his daughter, whom Roderic had seduced. Dates, numbers and routes are uncertain. Coins and the lists of kings show that Achila II, a rival of Roderic, ruled in the north-east for some years after 711.
+sources:
+  - title: Muslim conquest of the Iberian Peninsula (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Muslim_conquest_of_the_Iberian_Peninsula
+  - title: Battle of Guadalete (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Guadalete
+  - title: Roderick (Britannica)
+    url: https://www.britannica.com/biography/Roderick
+  - title: "Roger Collins, The Arab Conquest of Spain, 710–797 (Blackwell, 1989)"
+  - title: "Hugh Kennedy, Muslim Spain and Portugal: A Political History of al-Andalus (Longman, 1996)"
+steps:
+  - title: Across the strait
+    date: 710–711
+    when: "710"
+    borders: "711-04"
+    countries: [es, ma]
+    body:
+      - "The Visigothic kingdom was divided after the death of King Wittiza, probably in 710: Roderic had taken the throne in the south and centre, while Achila, perhaps Wittiza’s son, ruled in the north-east. On the other side of the strait Musa ibn Nusayr had brought the Maghreb under the caliphate, and his freedman Tariq ibn Ziyad governed Tangier. In 710 a small force under Tarif ibn Malik raided the coast at the place later named Tarifa after him."
+      - "In the spring of 711 Tariq crossed with about 7,000 men, most of them Berbers, using ships provided, according to the Arabic tradition, by Count Julian of Ceuta. He landed below the rock that took his name, Jabal Tariq, Gibraltar, and secured the coast around Algeciras while Roderic was fighting the Basques in the north. Musa sent him another 5,000 men."
+    facts:
+      - [Raid of Tarif, "710"]
+      - [Tariq’s landing, "April or May 711"]
+      - [Invading army, "about 7,000, later 12,000 men, mostly Berbers"]
+    markers:
+      - kind: event
+        side: uma
+        name: Tarifa
+        date: "710"
+        text: Tarif ibn Malik’s raid, a test of the Visigothic defences.
+        lonlat: [-5.6, 36.01]
+        lp: b
+      - kind: event
+        side: uma
+        name: Gibraltar
+        date: spring 711
+        text: Tariq landed below the rock that bears his name.
+        lonlat: [-5.35, 36.14]
+      - kind: event
+        side: uma
+        name: Tangier
+        date: "711"
+        text: Tariq’s base, where the army gathered.
+        lonlat: [-5.8, 35.77]
+    arrows:
+      - side: uma
+        label: Tariq ibn Ziyad
+        via: [[-5.8, 35.8], [-5.55, 35.95], [-5.37, 36.12]]
+  - title: Guadalete
+    date: July 711
+    when: "711-07"
+    borders: "711-06"
+    countries: [es]
+    body:
+      - "Roderic hurried south with the Visigothic army, much larger than Tariq’s. The armies met in July 711 by a river the sources call Wadi Lakka, usually identified with the Guadalete near Medina Sidonia, though the Barbate and other rivers have been proposed. During the fighting the wings of Roderic’s army, led, according to later accounts, by supporters of Wittiza’s family, abandoned him."
+      - "Roderic’s army was destroyed and he was killed or disappeared, and with him died much of the Visigothic nobility. There was no army left to resist, and Tariq, instead of waiting for Musa, marched inland."
+    facts:
+      - [Battle of Guadalete, "July 711, Umayyad victory"]
+      - [King Roderic, "killed or missing"]
+    markers:
+      - kind: battle
+        side: uma
+        name: Battle of Guadalete
+        date: July 711
+        text: Tariq defeated the Visigothic army; King Roderic was killed or disappeared.
+        lonlat: [-5.85, 36.6]
+        lp: l
+    arrows:
+      - side: uma
+        label: Tariq
+        via: [[-5.4, 36.15], [-5.55, 36.35], [-5.8, 36.55]]
+      - side: vis
+        label: Roderic
+        via: [[-4.0, 39.8], [-4.8, 38.6], [-5.5, 37.3], [-5.8, 36.65]]
+  - title: Córdoba and Toledo
+    date: 711–712
+    when: "711-08"
+    borders: "711-12"
+    countries: [es]
+    body:
+      - "Tariq defeated a remnant of the Visigothic army near Écija and divided his forces. His freedman Mughith al-Rumi, with 700 horsemen, took Córdoba, where the garrison held out in a church for three months before it was stormed. Other detachments took Málaga and the area of Granada, where, the sources say, the Jews of the towns were armed and left as garrisons."
+      - "Tariq himself marched on Toledo, the Visigothic capital, and found it abandoned by its nobles and its bishop. He wintered there and in 712 raided north as far as Guadalajara and beyond, taking much of the treasure of the Visigothic kings."
+    facts:
+      - [Córdoba taken, "autumn 711, by Mughith al-Rumi"]
+      - [Toledo occupied, "late 711"]
+    markers:
+      - kind: battle
+        side: uma
+        name: Écija
+        date: "711"
+        text: Tariq defeated the remains of the Visigothic army.
+        lonlat: [-5.08, 37.54]
+      - kind: taken
+        side: uma
+        name: Córdoba
+        date: autumn 711
+        text: Mughith al-Rumi took the city; its garrison held out in a church for three months.
+        lonlat: [-4.78, 37.88]
+      - kind: taken
+        side: uma
+        name: Toledo
+        date: late 711
+        text: The Visigothic capital, abandoned by its leaders, was occupied without a fight.
+        lonlat: [-4.03, 39.86]
+    arrows:
+      - side: uma
+        label: Tariq
+        phase: 1
+        via: [[-5.8, 36.6], [-5.3, 37.2], [-5.08, 37.5]]
+      - side: uma
+        label: Mughith
+        phase: 2
+        via: [[-5.0, 37.6], [-4.8, 37.85]]
+      - side: uma
+        phase: 2
+        via: [[-5.0, 37.6], [-4.6, 38.3], [-4.2, 39.1], [-4.03, 39.82]]
+  - title: Musa ibn Nusayr, Seville and Mérida
+    date: 712–713
+    when: "712-06"
+    borders: "713-07"
+    countries: [es, pt]
+    body:
+      - "In June 712 Musa crossed with an army of about 18,000, mostly Arabs, and took a different road from Tariq, through the cities of the west. Medina Sidonia and Carmona fell, and Seville after a siege of some months. Mérida, the old Roman capital of the west, held out longest and surrendered on 30 June 713, on terms that let its people keep their property but gave the Muslims the goods of the church and of those who had fled or died."
+      - "In April 713 Musa’s son Abd al-Aziz made a treaty with Theodemir, the Visigothic lord of the south-east around Orihuela, whose text survives: Theodemir kept his seven towns and their people their churches in return for a yearly tribute in money, wheat, barley, vinegar, honey and oil. Musa met Tariq near Toledo, and is said to have had him whipped for disobeying orders."
+    facts:
+      - [Musa’s army, "about 18,000 men, from June 712"]
+      - [Mérida surrendered, "30 June 713"]
+      - [Treaty of Orihuela with Theodemir, "April 713"]
+    markers:
+      - kind: taken
+        side: uma
+        name: Seville
+        date: "712"
+        text: Taken by Musa after a siege; it rose again later and was retaken by Abd al-Aziz.
+        lonlat: [-5.98, 37.39]
+        lp: l
+      - kind: siege
+        side: uma
+        name: Mérida
+        date: 712–713
+        text: The city surrendered to Musa on terms after a long siege.
+        lonlat: [-6.34, 38.92]
+        lp: l
+      - kind: treaty
+        side: uma
+        name: Treaty of Orihuela
+        date: April 713
+        text: Theodemir kept his lands and towns as a tributary of the caliphate.
+        lonlat: [-0.94, 38.08]
+    arrows:
+      - side: uma
+        label: Musa ibn Nusayr
+        phase: 1
+        via: [[-5.4, 36.15], [-5.93, 36.47], [-5.64, 37.47], [-5.98, 37.4]]
+      - side: uma
+        phase: 2
+        via: [[-6.0, 37.5], [-6.2, 38.3], [-6.34, 38.88]]
+      - side: uma
+        phase: 3
+        via: [[-6.3, 38.95], [-5.2, 39.5], [-4.1, 39.85]]
+  - title: The north
+    date: "714"
+    when: "714"
+    borders: "714"
+    countries: [es]
+    body:
+      - "In 714 Musa and Tariq marched up the Ebro valley and took Zaragoza; the north-eastern kingdom of Achila soon came to an end. They then turned to the north-west, Musa through the upper Ebro towards Lugo in Galicia, Tariq by way of León and Astorga, taking towns and installing garrisons and settling Berbers in the hills."
+      - "In the late summer of 714 messengers from the caliph al-Walid I ordered both commanders to Damascus. They left with an immense booty and many captives; Musa fell into disgrace under al-Walid’s successor Sulayman. Musa left his son Abd al-Aziz as governor in Seville."
+    facts:
+      - [Zaragoza taken, "714"]
+      - [Campaign in Galicia and León, "714"]
+      - [Musa and Tariq recalled, "714"]
+    markers:
+      - kind: taken
+        side: uma
+        name: Zaragoza
+        date: "714"
+        text: The chief city of the Ebro valley fell to Musa and Tariq.
+        lonlat: [-0.88, 41.65]
+      - kind: taken
+        side: uma
+        name: Lugo
+        date: "714"
+        text: Musa reached Galicia, according to the Arabic accounts.
+        lonlat: [-7.56, 43.01]
+        lp: l
+      - kind: taken
+        side: uma
+        name: Astorga
+        date: "714"
+        text: Tariq took León and Astorga on his march to the north-west.
+        lonlat: [-6.06, 42.46]
+        lp: b
+    arrows:
+      - side: uma
+        label: Musa and Tariq
+        phase: 1
+        via: [[-4.0, 39.9], [-2.6, 40.6], [-1.6, 41.3], [-0.9, 41.62]]
+      - side: uma
+        label: Musa
+        phase: 2
+        via: [[-0.95, 41.7], [-2.5, 42.4], [-4.5, 42.7], [-7.5, 43.0]]
+      - side: uma
+        label: Tariq
+        phase: 2
+        via: [[-1.0, 41.6], [-3.5, 41.7], [-5.6, 42.6], [-6.0, 42.47]]
+  - title: Al-Andalus
+    date: 714–718
+    when: "714-09"
+    borders: "718"
+    countries: [es, pt]
+    body:
+      - "Abd al-Aziz ibn Musa took Évora, Santarém and Coimbra in the west and married Egilona, Roderic’s widow. In 716 he was murdered, according to some sources on orders from Damascus. His successor al-Hurr moved the seat of the governor to Córdoba and began to lead raids over the Pyrenees into Septimania, where the Visigoth Ardo still ruled from Narbonne."
+      - "By about 718 the Muslims held all the peninsula apart from the mountains of the north coast. There, in Asturias, the Visigothic noble Pelagius rose against them, the beginning of the Christian kingdom of Asturias. Most of the Christian population of al-Andalus stayed under Muslim rule as tributaries, with their own counts and bishops."
+    facts:
+      - [Governor Abd al-Aziz ibn Musa, "714–716"]
+      - [Seat moved to Córdoba, "716–717"]
+      - [Asturian rising under Pelagius, "about 718"]
+    markers:
+      - kind: capital
+        side: uma
+        name: Córdoba
+        date: from 716–717
+        text: The seat of the governors of al-Andalus.
+        lonlat: [-4.78, 37.88]
+      - kind: event
+        side: vis
+        name: Asturias
+        date: about 718
+        text: Pelagius led a rising in the mountains of the north coast.
+        lonlat: [-5.85, 43.3]
+    areas:
+      - style: gained
+        side: uma
+        label: Taken by the caliphate by about 718 (approximate)
+        atoms: [ES-NA, ES-HU, ES-L, ES-GI, AD-, ES-BA, PT-07, PT-12, ES-CA, ES-OR, PT-16, ES-CC, PT-05, PT-09, ES-SA, PT-04, ES-ZA, PT-17, PT-03, ES-PO, ES-H, PT-08, PT-02, ES-B, ES-T, ES-CS, ES-V, ES-A, ES-MU, ES-AL, ES-GR, ES-MA, ES-SE, PT-15, PT-11, PT-14, PT-10, PT-06, PT-01, PT-13, ES-C, ES-LU, ES-Z, ES-LO, ES-VI, ES-AB, ES-TE, ES-CU, ES-TO, ES-LE, ES-SO, ES-BU, ES-AV, PT-18, ES-P, ES-CR, ES-CO, ES-GU, ES-J, ES-M, ES-SG, ES-VA]

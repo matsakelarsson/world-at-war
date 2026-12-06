@@ -1,0 +1,108 @@
+id: sertorian-war
+name: Sertorian War
+start: "-80"
+end: "-72"
+tier: B
+summary: The war in Hispania between the government of Sulla and his successors and Quintus Sertorius, a follower of Marius who had been governor of Hither Spain. Expelled in 81 BCE, Sertorius returned in 80 BCE at the invitation of the Lusitanians and, with them and the Celtiberians, built a rival Roman government in Hispania with its own senate of Roman exiles and a school for the sons of the Iberian nobility at Osca. Using the terrain and guerrilla tactics, he held off Quintus Caecilius Metellus Pius from 79 BCE and Gnaeus Pompeius, sent with a second army, from 77 BCE, and made an alliance with Mithridates VI of Pontus. From 75 BCE the two Roman generals slowly wore down his strength. In 73 or 72 BCE Sertorius was murdered at a banquet by his lieutenant Marcus Perperna, whom Pompey soon defeated and executed.
+countries: [es, pt]
+sides:
+  - id: gov
+    name: The government in Rome (Metellus Pius and Pompey)
+    polities: [roman-empire]
+    ink: red
+    moves: Moves of Metellus and Pompey
+    success: Success of Metellus and Pompey
+  - id: ser
+    name: Sertorius, the Roman exiles and their Lusitanian and Celtiberian allies
+    polities: [roman-empire]
+    ink: purple
+    moves: Sertorian moves
+    success: Sertorian success
+notes:
+  - Both sides claimed to be Roman; Sertorius never proclaimed an independent state, and the base map shows Roman Hispania as one. Much of the narrative rests on Plutarch’s Life of Sertorius and fragments of Sallust’s Histories, and the dates of several battles are uncertain.
+sources:
+  - title: Sertorian War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sertorian_War
+  - title: Quintus Sertorius (Britannica)
+    url: https://www.britannica.com/biography/Quintus-Sertorius
+  - title: "Philip O. Spann, Quintus Sertorius and the Legacy of Sulla (University of Arkansas Press, 1987)"
+  - title: Plutarch, Life of Sertorius
+steps:
+  - title: Sertorius in Hispania
+    date: 80–76 BCE
+    when: "-80"
+    borders: "-76"
+    countries: [es, pt]
+    body:
+      - "Sertorius landed in 80 BCE and beat a governor on the river Baetis; Lusitanian and Celtiberian warriors, drawn by his skill and by the white fawn he claimed brought him messages from the goddess Diana, flocked to him. Metellus Pius, sent against him in 79 BCE, was worn down by ambushes and raids. Roman exiles, many from the defeated Marian side, gathered at Osca, where Sertorius set up a senate of three hundred and a school where the children of the Iberian nobility, also his hostages, learnt Latin and Greek."
+      - "In 77 BCE Marcus Perperna joined him with the remains of a failed rising in Italy, and the Senate sent Pompey with a second army. Pompey crossed the Pyrenees, but in 76 BCE Sertorius trapped him at Lauron, on the east coast, and burned the town in front of him. By then Sertorius’s rule reached over most of Hispania except the far south, and he negotiated an alliance with Mithridates of Pontus, promising him lands in Asia in return for money and ships."
+    facts:
+      - [Sertorian capital, "Osca (Huesca)"]
+      - [Battle of Lauron, "76 BCE, Sertorian victory"]
+    markers:
+      - kind: capital
+        side: ser
+        name: Osca
+        date: 77–72 BCE
+        text: Seat of Sertorius’s senate and of his school for young Iberian nobles.
+        lonlat: [-0.41, 42.14]
+      - kind: battle
+        side: ser
+        name: Battle of Lauron
+        date: 76 BCE
+        text: Sertorius defeated Pompey and burned the town while Pompey watched; the site is uncertain.
+        lonlat: [-0.6, 39.6]
+        lp: l
+      - kind: battle
+        side: ser
+        name: River Baetis
+        date: 80 BCE
+        text: Sertorius defeated the governor Lucius Fufidius soon after landing.
+        lonlat: [-5.8, 37.4]
+    arrows:
+      - side: gov
+        label: Pompey
+        via: [[2.9, 42.6], [1.5, 41.6], [0.5, 40.7], [-0.4, 39.8]]
+  - title: Sucro, Segontia and the end of Sertorius
+    date: 75–72 BCE
+    when: "-75"
+    borders: "-72"
+    countries: [es]
+    body:
+      - "Metellus twice defeated Sertorius’s lieutenant Hirtuleius in the south, near Italica in 76 BCE and again in 75 BCE, when Hirtuleius fell, and Pompey won at Valentia. Sertorius then fought Pompey on the river Sucro, where Pompey was wounded and only saved by the arrival of Metellus, and the two Roman generals beat him at Segontia, which some historians identify with Saguntum. Sertorius withdrew to the Celtiberian hill towns, and the war became a slow struggle for towns such as Calagurris and Pallantia, in which his Iberian allies began to fall away."
+      - "Sertorius grew suspicious and harsh, and in 73 or 72 BCE Perperna and other Roman officers stabbed him to death at a banquet. Perperna took over the army, but Pompey defeated and captured him at the first battle. Perperna offered Pompey letters from senators in Rome who had written to Sertorius; Pompey burned them unread and had him executed. The last towns, Uxama, Calagurris and Osca, surrendered or were taken, and Pompey returned to Italy in 71 BCE."
+    facts:
+      - [Battle of the Sucro, "75 BCE, indecisive"]
+      - [Battle of Segontia, "75 BCE, victory of Metellus and Pompey"]
+      - [Death of Sertorius, "73 or 72 BCE, murdered by Perperna"]
+    markers:
+      - kind: battle
+        side: gov
+        name: Battle of Valentia
+        date: 75 BCE
+        text: Pompey defeated the Sertorians Herennius and Perperna and took the town.
+        lonlat: [-0.38, 39.47]
+      - kind: battle
+        name: Battle of the Sucro
+        date: 75 BCE
+        text: Sertorius routed Pompey’s wing while Afranius broke into the Sertorian camp; when Metellus came up the next day, Sertorius withdrew.
+        lonlat: [-0.32, 39.18]
+        lp: l
+      - kind: battle
+        side: gov
+        name: Battle of Segontia
+        date: 75 BCE
+        text: Metellus and Pompey defeated Sertorius in a hard battle; the site is uncertain, perhaps near Saguntum.
+        lonlat: [-0.27, 39.68]
+      - kind: siege
+        side: gov
+        name: Calagurris
+        date: 74–72 BCE
+        text: The Sertorian town held out against a long siege, and fell only after Sertorius’s death.
+        lonlat: [-1.97, 42.3]
+      - kind: event
+        side: ser
+        name: Osca
+        date: 73 or 72 BCE
+        text: Sertorius was murdered at a banquet by Perperna and other officers.
+        lonlat: [-0.41, 42.14]

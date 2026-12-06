@@ -1,0 +1,106 @@
+id: gothic-invasions-of-267-270
+name: Gothic invasions of 267–270
+start: "267"
+end: "270"
+tier: B
+summary: The great sea and land invasions of the Roman Balkans and the Aegean by the Goths, the Heruli and other peoples from north of the Black Sea, at a time when the empire was split by the Gallic and Palmyrene breakaways. In 267 the Heruli sailed through the Bosporus into the Aegean and sacked cities in Greece, Athens among them, before the emperor Gallienus defeated them on the Nestus in 268. Later in 268 a still larger force crossed the sea and the Danube, besieged Thessalonica and spread through Macedonia. The emperor Claudius II defeated it at Naissus (Niš) in 268 or 269 and hunted down the survivors, many of whom died of hunger and plague or were settled as farmers and soldiers in the empire. Claudius took the name Gothicus and died of the plague in 270; his successor Aurelian ended the last raids. Large-scale Gothic invasions of the empire then stopped for a century.
+countries: [gr, bg, rs, mk, tr]
+sides:
+  - id: rom
+    name: Roman Empire
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: got
+    name: Goths, Heruli and their allies
+    polities: [goths]
+    ink: navy
+    moves: Moves of the Goths and Heruli
+    success: Success of the Goths and Heruli
+notes:
+  - The sources (Zosimus, the Historia Augusta, Zonaras and fragments of Dexippus, who led the defence of Athens) disagree on whether the sack of Athens, the battle of the Nestus and the battle of Naissus belong to one invasion or two, and on whether Gallienus or Claudius won at Naissus. Fragments of Dexippus found in a Vienna manuscript in 2010 have added detail. The figures of 320,000 invaders and 2,000 or 6,000 ships are not reliable.
+sources:
+  - title: Battle of Naissus (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Naissus
+  - title: Heruli (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Heruli
+  - title: Claudius II Gothicus (Britannica)
+    url: https://www.britannica.com/biography/Claudius-II-Gothicus
+  - title: "David S. Potter, The Roman Empire at Bay, AD 180–395 (2nd ed., Routledge, 2014)"
+steps:
+  - title: The Heruli in the Aegean
+    date: 267–268
+    when: "267"
+    borders: "267"
+    countries: [gr, tr, bg]
+    body:
+      - "In 267 a fleet of the Heruli, a people then living by the Sea of Azov, sailed through the Bosporus, attacked Byzantium and Cyzicus, and raided the islands of the Aegean. Landing in Greece, they sacked Athens, Corinth, Argos and Sparta; at Athens the historian Dexippus gathered 2,000 men in the hills and ambushed the raiders. The damage can still be seen in the Athenian Agora, after which the city was walled in a much smaller circuit."
+      - "Gallienus came from Italy and in 268 defeated the Heruli on the river Nestus on the border of Thrace and Macedonia. Their leader Naulobatus went over to Rome and was given consular honours. Gallienus had to return to Italy to deal with the rebellion of his general Aureolus at Mediolanum, where he was murdered by his own officers later in the year."
+    facts:
+      - [Sack of Athens, "267"]
+      - [Battle of the Nestus, "268, Roman victory"]
+    markers:
+      - kind: taken
+        side: got
+        name: Athens
+        date: 267
+        text: The Heruli sacked the city; Dexippus led a small force against them from the hills.
+        lonlat: [23.73, 37.97]
+      - kind: taken
+        side: got
+        name: Corinth
+        date: 267
+        text: One of the Greek cities sacked by the Heruli.
+        lonlat: [22.88, 37.91]
+        lp: l
+      - kind: battle
+        side: rom
+        name: Battle of the Nestus
+        date: 268
+        text: Gallienus defeated the Heruli; their leader Naulobatus took Roman service.
+        lonlat: [24.6, 41.2]
+    arrows:
+      - side: got
+        label: Heruli
+        via: [[30.5, 43.5], [29.1, 41.3], [28.0, 40.6], [26.4, 40.2], [25.0, 39.0], [24.0, 38.2], [23.75, 37.95]]
+  - title: Thessalonica and Naissus
+    date: 268–270
+    when: "268"
+    borders: "269"
+    countries: [gr, mk, rs, bg]
+    body:
+      - "In 268 a great host of Goths and others set out, by the ancient accounts in thousands of ships, from the mouth of the Dniester. Failing at Tomis, Marcianopolis and Byzantium, they sailed into the Aegean, besieged Thessalonica and Cassandreia, and spread into Macedonia and Thrace, while others came over the Danube by land."
+      - "Claudius II, a Danubian officer who had succeeded Gallienus, marched against them and won a great victory at Naissus in the Morava valley, where his cavalry under the future emperor Aurelian played a large part; ancient writers put the Gothic dead at 50,000. The survivors, retreating through the Haemus mountains, were worn down by hunger, winter and plague, and many surrendered and were enrolled in the army or settled on the land. Claudius himself died of the plague at Sirmium in 270."
+    facts:
+      - [Siege of Thessalonica, "268"]
+      - [Battle of Naissus, "268 or 269, Roman victory"]
+      - [Roman commanders, "Claudius II, with Aurelian commanding the cavalry"]
+    markers:
+      - kind: siege
+        side: rom
+        name: Thessalonica
+        date: 268
+        text: The city held out against the invaders.
+        lonlat: [22.94, 40.64]
+      - kind: battle
+        side: rom
+        name: Battle of Naissus
+        date: 268 or 269
+        text: Claudius II destroyed the main Gothic army.
+        lonlat: [21.9, 43.32]
+      - kind: event
+        name: Sirmium
+        date: 270
+        text: Claudius II died of the plague here.
+        lonlat: [19.61, 44.97]
+    arrows:
+      - side: got
+        label: Goths
+        via: [[30.3, 46.3], [30.0, 44.5], [29.2, 41.4], [26.5, 40.3], [24.0, 40.1], [23.0, 40.5]]
+      - side: got
+        label: Goths
+        via: [[22.9, 40.8], [22.3, 41.6], [21.9, 42.5], [21.9, 43.25]]
+      - side: rom
+        label: Claudius II
+        via: [[19.6, 44.95], [20.6, 44.6], [21.3, 44.0], [21.85, 43.4]]
