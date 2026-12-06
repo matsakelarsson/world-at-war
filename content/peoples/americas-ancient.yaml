@@ -44,6 +44,13 @@
     - from: "c. -2500"
       shape: [[-163.6, 55.0], [-160.0, 56.0], [-157.0, 57.6], [-155.4, 59.4], [-156.6, 61.4], [-158.0, 63.6], [-157.0, 66.0], [-152.0, 67.6], [-149.0, 68.6], [-151.0, 70.4], [-156.8, 71.4], [-162.0, 70.2], [-166.4, 68.6], [-163.6, 66.8], [-168.2, 65.6], [-165.0, 64.4], [-166.4, 61.8], [-164.4, 60.2], [-162.0, 58.6], [-161.0, 57.4], [-162.6, 56.4]]
   until: "c. -1000"
+  moves:
+    - from: "c. -2500"
+      until: "c. -2400"
+      path: [[-162.6, 66.9], [-156.8, 71.3], [-148.0, 70.3], [-135.5, 69.4], [-124.0, 70.6], [-112.0, 68.6], [-100.0, 68.0], [-89.5, 68.5], [-81.8, 69.4]]
+    - from: "c. -2500"
+      until: "c. -2400"
+      path: [[-123.0, 71.0], [-118.5, 72.6], [-110.0, 74.2], [-95.0, 75.0], [-84.0, 77.5], [-75.0, 79.0], [-66.0, 80.6], [-56.0, 82.0], [-45.0, 82.8], [-34.0, 82.6]]
   countries: [us]
   color: "#fdcbb5"
 
@@ -88,12 +95,12 @@
 
 - id: pre-dorset
   name: Pre-Dorset
-  note: The Pre-Dorset people, who came east from Alaska with the Arctic Small Tool tradition, lived in the eastern Canadian Arctic from about 2500 BCE, around Foxe Basin, Hudson Strait and northern Hudson Bay, on Baffin Island and in northern Labrador, with forays into the High Arctic. They hunted seals, walrus and caribou and lived in skin tents. Dating Arctic sites is hard, and some date the earliest finds centuries earlier; the Pre-Dorset gave way to the Dorset culture, which grew out of it, between about 800 and 500 BCE.
+  note: The Pre-Dorset people, who came east from Alaska with the Arctic Small Tool tradition, lived in the eastern Canadian Arctic from about 2500–2400 BCE, around Foxe Basin, Hudson Strait and northern Hudson Bay, on Baffin Island and in northern Labrador, with forays into the High Arctic. They hunted seals, walrus and caribou and lived in skin tents. Dating Arctic sites is hard, and some date the earliest finds centuries earlier; the Pre-Dorset gave way to the Dorset culture, which grew out of it, between about 800 and 500 BCE.
   sources:
     - {title: "Pre-Dorset (Wikipedia)", url: "https://en.wikipedia.org/wiki/Pre-Dorset"}
     - {title: "Robert McGhee, Ancient People of the Arctic (1996)"}
   ranges:
-    - from: "c. -2500"
+    - from: "c. -2400"
       shape: [[-96.0, 70.0], [-90.0, 72.0], [-82.0, 73.6], [-74.0, 72.8], [-66.0, 70.0], [-61.5, 66.6], [-64.0, 62.4], [-62.4, 59.6], [-63.6, 58.4], [-65.6, 60.4], [-68.0, 61.0], [-72.0, 62.0], [-78.0, 62.2], [-82.0, 63.8], [-87.0, 64.6], [-93.0, 66.4], [-96.0, 68.2]]
   until: "c. -500"
   countries: [ca]
@@ -568,6 +575,10 @@
         - [[-61.5, 11.9], [-61.0, 13.0], [-60.8, 13.8], [-60.9, 14.8], [-61.0, 15.6], [-61.1, 16.4], [-61.6, 17.2], [-62.6, 17.8], [-63.1, 18.3], [-63.4, 18.0], [-62.8, 17.3], [-62.0, 16.8], [-61.8, 16.0], [-61.5, 15.0], [-61.4, 14.0], [-61.4, 13.0], [-61.9, 12.0]]
         - [[-67.3, 18.6], [-66.5, 18.6], [-65.6, 18.5], [-64.6, 18.5], [-64.5, 18.2], [-65.2, 18.0], [-65.9, 17.9], [-66.7, 17.9], [-67.3, 18.0], [-67.4, 18.3]]
   until: "c. 600"
+  moves:
+    - from: "c. -500"
+      until: "c. -250"
+      path: [[-63.0, 8.3], [-61.6, 8.6], [-61.2, 10.3], [-61.7, 12.1], [-61.2, 13.25], [-61.0, 14.6], [-61.55, 16.2], [-61.8, 17.07], [-62.75, 17.3], [-64.7, 18.3], [-65.9, 18.4]]
   countries: [ve, tt, pr, vi, vg, ag, kn, dm, lc, vc, gd]
   color: "#aae1f8"
 
@@ -589,6 +600,10 @@
         - [[-70.6, 19.9], [-69.4, 19.4], [-68.4, 18.8], [-68.6, 18.2], [-69.6, 18.3], [-70.6, 18.2], [-71.2, 18.4], [-71.4, 19.0], [-71.4, 19.6], [-71.0, 19.9]]
         - [[-78.3, 18.45], [-77.6, 18.5], [-76.9, 18.45], [-76.2, 18.2], [-76.3, 17.9], [-76.9, 17.85], [-77.5, 17.8], [-78.0, 18.1], [-78.4, 18.2], [-78.4, 18.35]]
   until: "800"
+  moves:
+    - from: "c. 600"
+      until: "c. 650"
+      path: [[-70.0, 18.4], [-71.5, 17.9], [-73.0, 18.1], [-74.4, 18.3], [-76.3, 17.95]]
   countries: [pr, vi, do, jm]
   color: "#fdcbb5"
 

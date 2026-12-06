@@ -12,40 +12,67 @@
     - {title: "Handbook of Texas: Comanche Indians", url: "https://www.tshaonline.org/handbook/entries/comanche-indians"}
   ranges:
     - from: "1706"
-      shape: [[-106.2, 41.6], [-103.0, 41.8], [-100.6, 40.6], [-100.2, 38.6], [-101.6, 37.2], [-104.0, 36.7], [-105.3, 37.4], [-106.0, 39.4]]
+      shape: [[-106.2, 41.6], [-104.6, 41.7], [-103.0, 41.8], [-100.6, 40.6], [-100.2, 38.6], [-101.6, 37.2], [-104.0, 36.7], [-105.3, 37.4], [-106.0, 39.4], [-106.1, 40.5]]
     - from: "1750"
       shape: [[-104.6, 38.4], [-101.0, 38.7], [-98.6, 37.8], [-97.6, 36.0], [-97.5, 33.5], [-97.8, 31.5], [-98.8, 30.1], [-100.5, 29.7], [-102.0, 30.3], [-103.2, 31.6], [-104.5, 33.5], [-105.1, 35.5], [-105.1, 37.2]]
   until: "1875-06-02"
+  moves:
+    - from: "c. 1690"
+      until: "1706"
+      path: [[-108.8, 43.0], [-108.9, 42.3], [-108.0, 41.0], [-106.4, 40.7], [-105.9, 39.2], [-105.4, 38.4], [-104.6, 38.3]]
+    - from: "1725"
+      until: "1750"
+      path: [[-103.6, 38.1], [-102.6, 36.8], [-101.8, 35.6], [-101.8, 33.5], [-100.6, 31.6], [-99.8, 30.8]]
   color: "#fdc6d6"
 
 - id: apache
-  note: Apachean peoples, who came south from the subarctic before 1500, lived on the southern Plains and in the mountains of the Southwest. Pushed off the Plains by the Comanche in the early 1700s, the Western Apache, Chiricahua, Mescalero, Jicarilla and Lipan held Apachería, the mountains and deserts on both sides of today's border, against Spain, Mexico and the United States. Geronimo's band surrendered in 1886.
+  note: Apachean peoples, who came south from the subarctic between about 1300 and 1500 (by which ways is debated; the evidence points to more than one route), lived on the southern Plains and in the mountains of the Southwest. Pushed off the Plains by the Comanche in the early 1700s, the Western Apache, Chiricahua, Mescalero, Jicarilla and Lipan held Apachería, the mountains and deserts on both sides of today's border, against Spain, Mexico and the United States. Geronimo's band surrendered in 1886, and the Chiricahua were sent by train as prisoners of war to Florida.
   sources:
     - {title: "Handbook of North American Indians, vol. 10: Southwest (1983)"}
     - {title: "Edward H. Spicer, Cycles of Conquest (1962)", url: "https://uapress.arizona.edu/book/cycles-of-conquest"}
+    - {title: "Apache (Wikipedia)", url: "https://en.wikipedia.org/wiki/Apache"}
   ranges:
-    - from: "1550"
+    - from: "c. 1500"
       shape:
-        - [[-105.5, 38.5], [-102.0, 38.6], [-100.0, 36.5], [-100.4, 33.0], [-102.5, 31.6], [-104.4, 31.9], [-105.4, 34.0], [-105.3, 36.5]]
+        - [[-105.5, 38.5], [-103.75, 38.55], [-102.0, 38.6], [-100.0, 36.5], [-100.2, 34.75], [-100.4, 33.0], [-102.5, 31.6], [-104.4, 31.9], [-105.4, 34.0], [-105.3, 36.5]]
         - [[-112.0, 34.8], [-109.6, 35.0], [-107.6, 34.4], [-106.9, 32.8], [-105.4, 32.4], [-104.9, 30.6], [-107.5, 30.2], [-109.5, 30.8], [-111.0, 31.8], [-112.2, 33.5]]
     - from: "1725"
       shape:
         - [[-112.0, 34.8], [-109.8, 35.0], [-108.0, 34.2], [-106.9, 33.6], [-105.3, 34.0], [-104.0, 32.8], [-102.8, 30.6], [-103.5, 29.2], [-105.5, 29.0], [-107.8, 29.6], [-109.5, 30.3], [-111.0, 31.5], [-112.2, 33.5]]
-        - [[-101.6, 31.6], [-99.0, 31.2], [-97.8, 30.2], [-98.6, 28.8], [-100.5, 28.6], [-101.9, 29.7]]
-        - [[-106.0, 37.4], [-104.2, 37.6], [-103.6, 36.2], [-104.8, 35.6], [-105.8, 36.0]]
+        - [[-101.6, 31.6], [-100.3, 31.4], [-99.0, 31.2], [-97.8, 30.2], [-98.6, 28.8], [-99.55, 28.7], [-100.5, 28.6], [-101.2, 29.15], [-101.9, 29.7], [-101.75, 30.65]]
+        - [[-106.0, 37.4], [-105.1, 37.5], [-104.2, 37.6], [-103.9, 36.9], [-103.6, 36.2], [-104.2, 35.9], [-104.8, 35.6], [-105.3, 35.8], [-105.8, 36.0], [-105.9, 36.7]]
   until: "1886-09-04"
+  moves:
+    - from: "c. 1300"
+      until: "c. 1500"
+      path: [[-116.5, 55.5], [-113.5, 53.5], [-114.0, 51.0], [-112.5, 48.5], [-111.0, 46.8], [-108.5, 44.5], [-106.0, 42.0], [-105.0, 39.5], [-104.5, 37.0], [-104.0, 34.5]]
+    - from: "1886-09-08"
+      until: "1887"
+      path: [[-109.5, 32.3], [-108.7, 32.35], [-107.8, 32.3], [-106.5, 31.8], [-103.5, 30.6], [-98.5, 29.4], [-95.4, 29.8], [-93.2, 30.2], [-90.1, 29.95], [-88.0, 30.7], [-87.2, 30.4]]
   color: "#fdcbb5"
 
 - id: navajo
-  note: The Diné, an Apachean people, farmed and herded in Dinétah, the San Juan basin of north-western New Mexico, and spread west into north-eastern Arizona in the 1700s with the sheep and horses they took from the Spaniards. The United States Army burned their fields and forced them on the Long Walk to Bosque Redondo in 1864; by the treaty of 1868 they returned to a reservation in their homeland.
+  note: The Diné, an Apachean people whose ancestors came south from the subarctic, probably by more than one route (the dates and ways are debated), farmed and herded in Dinétah, the San Juan basin of north-western New Mexico, by about 1500. They spread west into north-eastern Arizona in the 1700s with the sheep and horses they took from the Spaniards. The United States Army burned their fields and forced them on the Long Walk to Bosque Redondo in 1864; by the treaty of 1868 they returned to a reservation in their homeland.
   sources:
     - {title: "Peter Iverson, Diné: A History of the Navajos (2002)", url: "https://unmpress.com/9780826327147/dine/"}
+    - {title: "Ronald H. Towner, Defending the Dinétah: Pueblitos of the Ancestral Navajo (2003)"}
+    - {title: "Apache: the Southern Athabaskan migration (Wikipedia)", url: "https://en.wikipedia.org/wiki/Apache"}
   ranges:
-    - from: "1550"
-      shape: [[-108.7, 37.0], [-106.9, 37.0], [-106.5, 36.0], [-107.3, 35.3], [-108.8, 35.6]]
+    - from: "c. 1500"
+      shape: [[-108.7, 37.0], [-107.8, 37.0], [-106.9, 37.0], [-106.7, 36.5], [-106.5, 36.0], [-106.9, 35.65], [-107.3, 35.3], [-108.05, 35.45], [-108.8, 35.6], [-108.75, 36.3]]
     - from: "1750"
-      shape: [[-111.5, 37.0], [-107.0, 37.0], [-106.8, 36.0], [-107.6, 35.2], [-109.5, 35.0], [-111.3, 35.6]]
+      shape: [[-111.5, 37.0], [-110.38, 37.0], [-109.25, 37.0], [-108.12, 37.0], [-107.0, 37.0], [-106.8, 36.0], [-107.6, 35.2], [-109.5, 35.0], [-110.4, 35.3], [-111.3, 35.6]]
   until: "1864-01"
+  moves:
+    - from: "c. 1300"
+      until: "c. 1500"
+      path: [[-116.5, 55.5], [-113.5, 53.5], [-114.0, 51.0], [-112.5, 48.5], [-111.0, 46.8], [-108.5, 44.5], [-106.0, 42.0], [-105.0, 39.5], [-106.0, 37.6], [-107.3, 36.6]]
+    - from: "1864"
+      until: "1867"
+      path: [[-109.1, 35.7], [-108.7, 35.5], [-107.9, 35.1], [-107.0, 35.0], [-106.65, 35.08], [-106.4, 35.08], [-105.9, 35.0], [-105.2, 35.0], [-104.7, 34.7], [-104.24, 34.4]]
+    - from: "1868-06"
+      until: "1869"
+      path: [[-104.24, 34.4], [-104.7, 34.7], [-105.2, 35.0], [-105.9, 35.0], [-106.4, 35.08], [-106.65, 35.08], [-107.0, 35.0], [-107.9, 35.1], [-108.7, 35.5], [-109.1, 35.7]]
   color: "#bae4c1"
 
 - id: hopi
@@ -169,10 +196,15 @@
   note: The Ute (Núuchi-u) lived in the mountains and parks of Colorado and the valleys of eastern Utah, and were among the first peoples of the region to take up the horse in the 1600s. After the Meeker fight of 1879 the United States removed most of them from Colorado to a reservation in Utah in 1881.
   sources:
     - {title: "Handbook of North American Indians, vol. 11: Great Basin (1986)"}
+    - {title: "Virginia McConnell Simmons, The Ute Indians of Utah, Colorado, and New Mexico (2000)"}
   ranges:
     - from: "1500"
-      shape: [[-112.3, 40.8], [-109.0, 41.0], [-105.2, 40.6], [-104.9, 39.0], [-105.5, 37.2], [-107.4, 36.9], [-109.5, 37.3], [-111.6, 38.3], [-112.5, 39.6]]
+      shape: [[-112.3, 40.8], [-109.0, 41.0], [-107.1, 40.8], [-105.2, 40.6], [-104.9, 39.0], [-105.5, 37.2], [-107.4, 36.9], [-109.5, 37.3], [-111.6, 38.3], [-112.5, 39.6]]
   until: "1881-09-07"
+  moves:
+    - from: "1881-09"
+      until: "1882"
+      path: [[-107.8, 38.3], [-108.07, 38.74], [-108.55, 39.07], [-109.1, 39.1], [-109.5, 39.4], [-109.6, 39.8], [-109.67, 40.09]]
   color: "#e8d6a7"
 
 - id: southern-paiute
@@ -252,36 +284,72 @@
   sources:
     - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
     - {title: "Pekka Hämäläinen, Lakota America (2019)", url: "https://yalebooks.yale.edu/book/9780300215595/lakota-america/"}
+    - {title: "Lakota people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Lakota_people"}
   ranges:
     - from: "1650"
-      shape: [[-99.5, 47.5], [-96.0, 47.3], [-95.8, 45.0], [-97.0, 43.8], [-99.6, 44.0], [-100.4, 45.8]]
+      shape: [[-99.5, 47.5], [-97.75, 47.4], [-96.0, 47.3], [-95.9, 46.15], [-95.8, 45.0], [-97.0, 43.8], [-98.3, 43.9], [-99.6, 44.0], [-100.0, 44.9], [-100.4, 45.8]]
+    - from: "1750"
+      shape: [[-101.0, 46.3], [-99.5, 46.6], [-98.0, 46.2], [-97.6, 45.0], [-97.6, 43.6], [-98.6, 43.0], [-100.0, 43.3], [-100.8, 44.2], [-100.6, 45.2], [-101.2, 45.8]]
     - from: "1776"
-      shape: [[-106.8, 46.0], [-101.0, 46.4], [-99.2, 45.0], [-99.6, 43.0], [-101.5, 42.0], [-104.5, 41.2], [-106.6, 42.6], [-107.3, 44.5]]
+      shape: [[-106.8, 46.0], [-103.9, 46.2], [-101.0, 46.4], [-99.2, 45.0], [-99.6, 43.0], [-101.5, 42.0], [-103.0, 41.6], [-104.5, 41.2], [-106.6, 42.6], [-107.3, 44.5]]
   until: "1877-05-06"
+  moves:
+    - from: "1720"
+      until: "1750"
+      path: [[-95.6, 45.4], [-96.6, 45.6], [-97.6, 45.3], [-98.4, 45.0], [-99.4, 44.8], [-100.3, 44.6]]
+    - from: "1760"
+      until: "1776"
+      path: [[-100.4, 44.35], [-101.5, 44.1], [-102.8, 43.9], [-103.6, 44.0]]
   color: "#fdcbb5"
 
 - id: dakota
   note: The Dakota, the eastern division of the Očhéthi Šakówiŋ, lived along the upper Mississippi and the Minnesota River, hunting, fishing and gathering wild rice. After the treaties of 1851 and the Dakota War of 1862, the United States expelled them from Minnesota.
   sources:
     - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
+    - {title: "Dakota War of 1862 (Wikipedia)", url: "https://en.wikipedia.org/wiki/Dakota_War_of_1862"}
   ranges:
     - from: "1500"
-      shape: [[-95.6, 47.5], [-92.4, 47.0], [-92.0, 45.0], [-93.0, 43.6], [-95.8, 43.5], [-96.6, 45.5]]
+      shape: [[-95.6, 47.5], [-94.0, 47.25], [-92.4, 47.0], [-92.0, 45.0], [-93.0, 43.6], [-94.4, 43.55], [-95.8, 43.5], [-96.2, 44.5], [-96.6, 45.5], [-96.1, 46.5]]
   until: "1862-12-26"
+  moves:
+    - from: "1863"
+      until: "1864"
+      path: [[-93.18, 44.89], [-92.5, 44.5], [-91.6, 44.0], [-91.1, 42.5], [-90.6, 41.5], [-91.4, 40.0], [-90.19, 38.63], [-92.17, 38.58], [-94.58, 39.1], [-95.9, 41.26], [-96.4, 42.5], [-97.4, 42.87], [-98.4, 43.1], [-99.3, 44.05]]
   color: "#d2d2ff"
 
 - id: cheyenne
-  note: The Cheyenne (Tsétsėhéstȧhese) farmed on the Minnesota and Sheyenne rivers before moving west to the Black Hills in the 1700s and taking up the horse. By the 1830s they ranged from the North Platte to the Arkansas with the Arapaho; the last free bands surrendered in 1877.
+  note: The Cheyenne (Tsétsėhéstȧhese) lived on the upper Mississippi and the Minnesota River in the 1600s. From about 1724 one group farmed in an earth-lodge town on the Sheyenne River, while others went on to the Missouri and the Black Hills and took up the horse; the Ojibwe burned the Sheyenne town about 1790, and its people went west to join them. From about 1811 they ranged south with the Arapaho to the Arkansas; the last free bands surrendered in 1877. Most of these dates are approximate.
   sources:
     - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
+    - {title: "John H. Moore, The Cheyenne (1996)"}
+    - {title: "Biesterfeldt Site (Wikipedia)", url: "https://en.wikipedia.org/wiki/Biesterfeldt_Site"}
   ranges:
     - from: "1650"
-      shape: [[-97.6, 47.4], [-95.0, 46.8], [-94.8, 45.3], [-96.5, 45.0], [-97.8, 46.0]]
+      shape: [[-97.6, 47.4], [-96.3, 47.1], [-95.0, 46.8], [-94.9, 46.05], [-94.8, 45.3], [-95.65, 45.15], [-96.5, 45.0], [-97.15, 45.5], [-97.8, 46.0], [-97.7, 46.7]]
+    - from: "1724"
+      shape: [[-98.6, 47.4], [-97.6, 47.5], [-96.9, 47.1], [-96.6, 46.5], [-96.8, 45.9], [-97.5, 45.7], [-98.2, 45.9], [-98.6, 46.4], [-98.8, 46.9], [-98.7, 47.2]]
     - from: "1760"
-      shape: [[-104.6, 45.0], [-101.6, 45.0], [-101.0, 43.4], [-102.4, 42.6], [-104.4, 43.0]]
+      shape:
+        - [[-98.6, 47.4], [-97.6, 47.5], [-96.9, 47.1], [-96.6, 46.5], [-96.8, 45.9], [-97.5, 45.7], [-98.2, 45.9], [-98.6, 46.4], [-98.8, 46.9], [-98.7, 47.2]]
+        - [[-104.6, 45.0], [-103.1, 45.0], [-101.6, 45.0], [-101.3, 44.2], [-101.0, 43.4], [-101.7, 43.0], [-102.4, 42.6], [-103.4, 42.8], [-104.4, 43.0], [-104.5, 44.0]]
+    - from: "1791"
+      shape: [[-104.6, 45.0], [-103.1, 45.0], [-101.6, 45.0], [-101.3, 44.2], [-101.0, 43.4], [-101.7, 43.0], [-102.4, 42.6], [-103.4, 42.8], [-104.4, 43.0], [-104.5, 44.0]]
     - from: "1825"
-      shape: [[-106.0, 43.6], [-102.0, 43.8], [-100.0, 40.4], [-99.8, 38.0], [-101.8, 37.4], [-104.6, 38.2], [-105.4, 40.4]]
+      shape: [[-106.0, 43.6], [-104.0, 43.7], [-102.0, 43.8], [-101.0, 42.1], [-100.0, 40.4], [-99.8, 38.0], [-101.8, 37.4], [-104.6, 38.2], [-105.4, 40.4], [-105.7, 42.0]]
   until: "1877-04"
+  moves:
+    - from: "1700"
+      until: "1724"
+      path: [[-95.4, 45.0], [-96.5, 45.4], [-96.7, 46.0], [-96.9, 46.4], [-97.5, 46.4]]
+    - from: "1740"
+      until: "1760"
+      path: [[-97.5, 46.4], [-98.8, 46.3], [-100.4, 46.0], [-101.6, 45.5], [-102.8, 44.8], [-103.4, 44.3]]
+    - from: "1790"
+      until: "1791"
+      path: [[-97.5, 46.4], [-98.8, 46.3], [-100.4, 46.0], [-101.6, 45.5], [-102.8, 44.8], [-103.4, 44.3]]
+    - from: "1811"
+      until: "1825"
+      path: [[-103.6, 43.8], [-104.4, 42.2], [-104.8, 40.4], [-104.2, 39.2], [-103.4, 38.05]]
   color: "#aae1f8"
 
 - id: arapaho
@@ -295,15 +363,26 @@
   color: "#c7d6ff"
 
 - id: kiowa
-  note: The Kiowa (Gáuigú) lived near the Black Hills until the Lakota pushed them south, and made peace with the Comanche in about 1790, sharing the southern Plains with them. They surrendered at Fort Sill in 1875, after the Red River War.
+  note: The Kiowa (Gáuigú) came down from the headwaters of the Missouri to the Black Hills around 1700 and lived there until the Lakota pushed them south. In about 1790 they made peace with the Comanche and shared the southern Plains with them. They surrendered at Fort Sill in 1875, after the Red River War.
   sources:
     - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
+    - {title: "James Mooney, Calendar History of the Kiowa Indians (1898)"}
+    - {title: "Kiowa (Wikipedia)", url: "https://en.wikipedia.org/wiki/Kiowa"}
   ranges:
+    - from: "c. 1650"
+      shape: [[-112.6, 46.6], [-111.4, 46.8], [-110.2, 46.5], [-109.6, 45.8], [-110.0, 45.0], [-110.9, 44.7], [-111.8, 44.9], [-112.6, 45.3], [-112.9, 45.9], [-112.8, 46.3]]
     - from: "1700"
-      shape: [[-105.0, 45.5], [-103.0, 45.5], [-102.7, 43.6], [-104.4, 43.4]]
+      shape: [[-105.0, 45.5], [-104.0, 45.5], [-103.0, 45.5], [-102.85, 44.55], [-102.7, 43.6], [-103.55, 43.5], [-104.4, 43.4], [-104.55, 43.92], [-104.7, 44.45], [-104.85, 44.98]]
     - from: "1790"
-      shape: [[-102.8, 38.2], [-99.6, 38.0], [-98.4, 36.0], [-99.0, 34.4], [-101.4, 34.6], [-103.0, 36.3]]
+      shape: [[-102.8, 38.2], [-101.2, 38.1], [-99.6, 38.0], [-99.0, 37.0], [-98.4, 36.0], [-99.0, 34.4], [-100.2, 34.5], [-101.4, 34.6], [-102.2, 35.45], [-103.0, 36.3]]
   until: "1875-02"
+  moves:
+    - from: "c. 1680"
+      until: "1700"
+      path: [[-111.5, 45.9], [-110.5, 45.7], [-108.5, 45.8], [-106.6, 45.3], [-105.2, 44.7], [-104.2, 44.4]]
+    - from: "1776"
+      until: "1790"
+      path: [[-104.0, 44.0], [-104.6, 42.2], [-104.9, 40.3], [-104.6, 38.3], [-103.0, 36.5], [-101.5, 35.8]]
   color: "#e8cbf6"
 
 - id: pawnee
@@ -337,22 +416,32 @@
   note: The Wichita lived in grass-house towns on the Arkansas River in Kansas, the Quivira that Coronado reached in 1541, and moved south to the Red River in the 1700s, where they traded French goods to the Comanche. They were moved to a reservation in Indian Territory in 1859.
   sources:
     - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
+    - {title: "F. Todd Smith, The Wichita Indians: Traders of Texas and the Southern Plains, 1540–1845 (2000)"}
   ranges:
     - from: "1500"
-      shape: [[-99.2, 38.8], [-96.6, 38.8], [-96.4, 37.2], [-98.5, 36.9], [-99.6, 37.8]]
+      shape: [[-99.2, 38.8], [-97.9, 38.8], [-96.6, 38.8], [-96.5, 38.0], [-96.4, 37.2], [-97.45, 37.05], [-98.5, 36.9], [-99.05, 37.35], [-99.6, 37.8], [-99.4, 38.3]]
     - from: "1750"
-      shape: [[-99.6, 35.0], [-96.6, 34.9], [-96.4, 33.3], [-98.4, 33.0], [-99.8, 33.8]]
+      shape: [[-99.6, 35.0], [-98.1, 34.95], [-97.35, 34.92], [-96.6, 34.9], [-96.5, 34.1], [-96.4, 33.3], [-97.4, 33.15], [-98.4, 33.0], [-99.1, 33.4], [-99.8, 33.8]]
   until: "1859-08"
+  moves:
+    - from: "1719"
+      until: "1750"
+      path: [[-98.2, 38.3], [-97.3, 37.6], [-97.0, 37.0], [-96.0, 36.2], [-95.8, 35.8], [-96.5, 35.0], [-97.2, 34.4], [-97.6, 33.95]]
   color: "#a9e6d9"
 
 - id: crow
-  note: The Crow (Apsáalooke) split from the Hidatsa and settled in the Yellowstone valley and the Bighorn Mountains, which they held against the Lakota and the Blackfoot. The Fort Laramie treaty of 1868 confined them to a reservation in Montana.
+  note: The Crow (Apsáalooke) split from the Hidatsa between about 1675 and 1700 and settled in the Yellowstone valley and the Bighorn Mountains, which they held against the Lakota and the Blackfoot. The Fort Laramie treaty of 1868 confined them to a reservation in Montana.
   sources:
     - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
+    - {title: "Crow people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Crow_people"}
   ranges:
-    - from: "1650"
-      shape: [[-111.4, 46.6], [-106.0, 47.2], [-104.6, 45.6], [-106.2, 44.2], [-109.0, 44.2], [-110.8, 45.0]]
+    - from: "1700"
+      shape: [[-111.4, 46.6], [-110.05, 46.75], [-108.7, 46.9], [-106.0, 47.2], [-105.3, 46.4], [-104.6, 45.6], [-106.2, 44.2], [-107.6, 44.2], [-109.0, 44.2], [-110.8, 45.0]]
   until: "1868-05-07"
+  moves:
+    - from: "1675"
+      until: "1700"
+      path: [[-101.4, 47.33], [-102.9, 47.6], [-104.0, 48.0], [-104.7, 47.1], [-106.0, 46.4], [-107.6, 46.2]]
   color: "#e8d6a7"
 
 - id: blackfoot
@@ -473,8 +562,12 @@
     - {title: "Bruce G. Trigger, The Children of Aataentsic (1976)"}
   ranges:
     - from: "1400"
-      shape: [[-80.2, 44.9], [-79.3, 44.9], [-79.1, 44.4], [-79.7, 44.2], [-80.3, 44.5]]
+      shape: [[-80.2, 44.9], [-79.75, 44.9], [-79.3, 44.9], [-79.2, 44.65], [-79.1, 44.4], [-79.4, 44.3], [-79.7, 44.2], [-80.0, 44.35], [-80.3, 44.5], [-80.25, 44.7]]
   until: "1649-03-16"
+  moves:
+    - from: "1650"
+      until: "1651"
+      path: [[-80.2, 44.82], [-80.6, 45.4], [-80.5, 46.0], [-79.8, 46.25], [-78.7, 46.32], [-77.0, 45.9], [-75.7, 45.42], [-73.55, 45.5], [-72.5, 46.3], [-71.2, 46.8]]
   color: "#c5e2b7"
 
 - id: susquehannock
@@ -488,13 +581,33 @@
   color: "#c5e2b7"
 
 - id: lenape
-  note: The Lenape (Delaware) lived in the Delaware valley, New Jersey and the lower Hudson. They sold land to Dutch, Swedish and English settlers, and the fraudulent Walking Purchase of 1737 took the last of their land in the Delaware valley, driving them west.
+  note: The Lenape (Delaware) lived in the Delaware valley, New Jersey and the lower Hudson. They sold land to Dutch, Swedish and English settlers, and the fraudulent Walking Purchase of 1737 took the last of their land in the Delaware valley. They moved west to the Susquehanna and the Allegheny, and after 1756 to the Tuscarawas and the Muskingum in Ohio, which they ceded in the Treaty of Greenville of 1795.
   sources:
     - {title: "Handbook of North American Indians, vol. 15: Northeast (1978)"}
+    - {title: "C. A. Weslager, The Delaware Indians: A History (1972)"}
+    - {title: "Amy C. Schutt, Peoples of the River Valleys: The Odyssey of the Delaware Indians (2007)"}
   ranges:
     - from: "1300"
-      shape: [[-75.8, 41.6], [-74.0, 41.6], [-73.8, 40.6], [-74.0, 39.0], [-75.2, 38.6], [-75.9, 39.6]]
-  until: "1737-09-19"
+      shape: [[-75.8, 41.6], [-74.9, 41.6], [-74.0, 41.6], [-73.8, 40.6], [-73.9, 39.8], [-74.0, 39.0], [-75.2, 38.6], [-75.55, 39.1], [-75.9, 39.6], [-75.85, 40.6]]
+    - from: "1724"
+      shape:
+        - [[-75.8, 41.6], [-74.9, 41.6], [-74.0, 41.6], [-73.8, 40.6], [-73.9, 39.8], [-74.0, 39.0], [-75.2, 38.6], [-75.55, 39.1], [-75.9, 39.6], [-75.85, 40.6]]
+        - [[-80.2, 41.4], [-79.4, 41.4], [-78.9, 41.0], [-78.9, 40.5], [-79.3, 40.2], [-79.9, 40.2], [-80.4, 40.4], [-80.6, 40.7], [-80.5, 41.1], [-80.4, 41.3]]
+    - from: "1737-09-19"
+      shape: [[-80.2, 41.4], [-79.4, 41.4], [-78.9, 41.0], [-78.9, 40.5], [-79.3, 40.2], [-79.9, 40.2], [-80.4, 40.4], [-80.6, 40.7], [-80.5, 41.1], [-80.4, 41.3]]
+    - from: "1765"
+      shape: [[-82.4, 40.8], [-81.5, 40.9], [-80.9, 40.6], [-81.0, 40.0], [-81.4, 39.6], [-82.0, 39.6], [-82.4, 39.9], [-82.6, 40.3], [-82.6, 40.6], [-82.5, 40.7]]
+  until: "1795-08-03"
+  moves:
+    - from: "1720"
+      until: "1724"
+      path: [[-75.6, 40.6], [-76.3, 40.3], [-76.9, 40.3], [-77.6, 40.5], [-78.6, 40.6], [-79.5, 40.8]]
+    - from: "1737-09-19"
+      until: "1742"
+      path: [[-75.2, 40.7], [-75.6, 40.8], [-75.8, 41.0], [-75.9, 41.25]]
+    - from: "1756"
+      until: "1765"
+      path: [[-79.5, 40.8], [-79.8, 40.6], [-80.0, 40.44], [-80.3, 40.7], [-80.9, 40.7], [-81.45, 40.45], [-81.86, 40.27]]
   color: "#aae1f8"
 
 - id: wampanoag
@@ -566,8 +679,12 @@
     - {title: "David La Vere, The Tuscarora War (2013)"}
   ranges:
     - from: "1500"
-      shape: [[-78.4, 36.2], [-76.8, 36.2], [-76.8, 35.2], [-78.0, 35.0]]
+      shape: [[-78.4, 36.2], [-78.0, 36.2], [-77.6, 36.2], [-77.2, 36.2], [-76.8, 36.2], [-76.8, 35.7], [-76.8, 35.2], [-77.4, 35.1], [-78.0, 35.0], [-78.2, 35.6]]
   until: "1713-03-23"
+  moves:
+    - from: "1713"
+      until: "1722"
+      path: [[-77.6, 35.5], [-77.1, 36.0], [-77.4, 37.2], [-77.5, 38.3], [-77.4, 39.3], [-76.9, 40.3], [-76.8, 41.0], [-76.4, 41.8], [-75.9, 42.1], [-75.6, 42.6], [-75.6, 42.95]]
   color: "#dddba9"
 
 - id: timucua
@@ -610,66 +727,118 @@
   note: The Cherokee (Aniyunwiya) lived in towns in the southern Appalachians, from the Overhill towns on the Little Tennessee to the Lower towns of South Carolina. Cession after cession shrank their land; it was taken in the forced removal along the Trail of Tears in 1838–1839.
   sources:
     - {title: "Theda Perdue and Michael D. Green, The Cherokee Nation and the Trail of Tears (2007)"}
+    - {title: "Trail of Tears National Historic Trail (National Park Service)", url: "https://www.nps.gov/trte/"}
   ranges:
     - from: "1600"
-      shape: [[-85.6, 36.6], [-82.0, 36.6], [-81.6, 35.0], [-83.0, 34.2], [-85.4, 33.8], [-86.2, 35.0]]
+      shape: [[-85.6, 36.6], [-83.8, 36.6], [-82.0, 36.6], [-81.8, 35.8], [-81.6, 35.0], [-83.0, 34.2], [-84.2, 34.0], [-85.4, 33.8], [-86.2, 35.0], [-85.9, 35.8]]
     - from: "1785-11-28"
-      shape: [[-85.8, 35.6], [-83.4, 35.8], [-83.0, 34.6], [-85.0, 33.9], [-86.0, 34.5]]
+      shape: [[-85.8, 35.6], [-84.6, 35.7], [-83.4, 35.8], [-83.2, 35.2], [-83.0, 34.6], [-84.0, 34.25], [-85.0, 33.9], [-85.5, 34.2], [-86.0, 34.5], [-85.9, 35.05]]
   until: "1838-05-23"
+  moves:
+    - from: "1838-06"
+      until: "1839"
+      path: [[-85.31, 35.05], [-86.3, 34.36], [-86.98, 34.6], [-88.06, 34.92], [-88.2, 35.6], [-88.1, 36.5], [-88.6, 37.08], [-89.18, 37.0], [-89.6, 36.0], [-90.6, 34.6], [-91.1, 33.8], [-91.4, 34.1], [-92.29, 34.75], [-93.2, 35.3], [-94.42, 35.39], [-94.62, 35.25]]
+    - from: "1838-09"
+      until: "1839-04"
+      path: [[-84.76, 35.29], [-85.77, 35.68], [-86.78, 36.16], [-87.49, 36.87], [-88.49, 37.37], [-89.27, 37.45], [-89.52, 37.3], [-89.7, 37.4], [-91.77, 37.95], [-93.29, 37.21], [-94.16, 36.06], [-94.97, 35.91]]
   color: "#a5e4ef"
 
 - id: muscogee
   note: The Muscogee (Creek) Confederacy joined the Upper and Lower towns of Alabama and Georgia, heirs of Coosa and other chiefdoms. The Treaty of Fort Jackson after the Creek War of 1813–1814 took half their land, and they were removed to Indian Territory in 1836.
   sources:
     - {title: "Steven C. Hahn, The Invention of the Creek Nation (2004)"}
+    - {title: "Trail of Tears National Historic Trail (National Park Service)", url: "https://www.nps.gov/trte/"}
   ranges:
     - from: "1600"
-      shape: [[-87.6, 34.0], [-84.0, 33.8], [-83.0, 32.0], [-84.6, 31.2], [-87.4, 31.4], [-88.0, 32.6]]
+      shape: [[-87.6, 34.0], [-85.8, 33.9], [-84.0, 33.8], [-83.5, 32.9], [-83.0, 32.0], [-83.8, 31.6], [-84.6, 31.2], [-86.0, 31.3], [-87.4, 31.4], [-88.0, 32.6]]
     - from: "1814-08-09"
-      shape: [[-87.0, 33.6], [-85.0, 33.6], [-85.0, 32.4], [-86.6, 32.2]]
+      shape: [[-87.0, 33.6], [-86.5, 33.6], [-86.0, 33.6], [-85.5, 33.6], [-85.0, 33.6], [-85.0, 33.0], [-85.0, 32.4], [-85.8, 32.3], [-86.6, 32.2], [-86.8, 32.9]]
   until: "1836-07"
+  moves:
+    - from: "1836-07"
+      until: "1837"
+      path: [[-85.02, 32.35], [-86.3, 32.38], [-87.4, 31.6], [-88.04, 30.69], [-89.0, 30.3], [-90.07, 29.95], [-91.2, 30.5], [-91.1, 32.3], [-91.1, 33.8], [-91.2, 34.6], [-92.29, 34.75], [-93.2, 35.3], [-94.42, 35.39], [-95.25, 35.8]]
+    - from: "1836-09"
+      until: "1837-03"
+      path: [[-85.9, 32.54], [-87.0, 33.5], [-88.0, 34.3], [-89.3, 34.9], [-90.05, 35.15], [-90.7, 35.0], [-91.3, 34.9], [-92.29, 34.75], [-93.2, 35.3], [-94.42, 35.39], [-95.25, 35.8]]
   color: "#c5e2b7"
 
 - id: choctaw
   note: The Choctaw lived in some fifty towns in central and southern Mississippi and played the French, British and Spanish off against each other. The Treaty of Dancing Rabbit Creek of 1830 ceded their land, and most were removed to Indian Territory in 1831–1833.
   sources:
     - {title: "Handbook of North American Indians, vol. 14: Southeast (2004)"}
+    - {title: "Trail of Tears National Historic Trail (National Park Service)", url: "https://www.nps.gov/trte/"}
   ranges:
     - from: "1600"
-      shape: [[-90.6, 33.6], [-88.4, 33.6], [-88.0, 31.4], [-89.8, 31.2], [-91.0, 32.2]]
+      shape: [[-90.6, 33.6], [-89.5, 33.6], [-88.4, 33.6], [-88.2, 32.5], [-88.0, 31.4], [-88.9, 31.3], [-89.8, 31.2], [-90.4, 31.7], [-91.0, 32.2], [-90.8, 32.9]]
   until: "1830-09-27"
+  moves:
+    - from: "1831-11"
+      until: "1832-04"
+      path: [[-89.6, 32.6], [-90.88, 32.35], [-91.2, 32.8], [-92.12, 32.5], [-92.83, 33.58], [-93.68, 33.77], [-94.5, 33.8], [-95.27, 34.03]]
+    - from: "1831-11"
+      until: "1834-03"
+      path: [[-89.2, 33.6], [-89.6, 34.5], [-90.05, 35.15], [-90.4, 34.4], [-91.1, 33.8], [-91.35, 34.02], [-92.29, 34.75], [-93.0, 34.2], [-93.68, 33.77], [-94.5, 33.8], [-95.27, 34.03]]
   color: "#fdc6d6"
 
 - id: chickasaw
   note: The Chickasaw of northern Mississippi, allies of the British, defeated French invasions in 1736 and 1740. The Treaty of Pontotoc Creek of 1832 ceded their land, and they moved to Indian Territory in 1837.
   sources:
     - {title: "Handbook of North American Indians, vol. 14: Southeast (2004)"}
+    - {title: "Trail of Tears National Historic Trail (National Park Service)", url: "https://www.nps.gov/trte/"}
   ranges:
     - from: "1600"
-      shape: [[-90.0, 35.6], [-87.8, 35.6], [-87.8, 33.8], [-89.6, 33.8]]
+      shape: [[-90.0, 35.6], [-88.9, 35.6], [-87.8, 35.6], [-87.8, 34.7], [-87.8, 33.8], [-88.7, 33.8], [-89.6, 33.8], [-89.7, 34.25], [-89.8, 34.7], [-89.9, 35.15]]
   until: "1832-10-20"
+  moves:
+    - from: "1837-07"
+      until: "1838-03"
+      path: [[-89.0, 34.25], [-89.6, 34.8], [-90.05, 35.15], [-90.7, 35.0], [-91.3, 34.9], [-92.29, 34.75], [-93.2, 35.3], [-94.42, 35.39], [-94.62, 35.2], [-95.4, 34.6], [-96.2, 34.4]]
   color: "#f8cead"
 
 - id: seminole
-  note: The Seminole formed in Florida in the 1700s from Creek migrants, the remnants of Florida's peoples and people who had escaped slavery. After the Treaty of Moultrie Creek of 1823 they held central Florida; the Second Seminole War ended in 1842 with most of them removed, a few hundred staying in the Everglades.
+  note: The Seminole formed in Florida in the 1700s from Creek migrants, the remnants of Florida's peoples and people who had escaped slavery; after the Creek War of 1813–1814 many Red Stick Creeks fled to them. After the Treaty of Moultrie Creek of 1823 they held central Florida; the Second Seminole War ended in 1842 with most of them removed, a few hundred staying in the Everglades.
   sources:
     - {title: "John K. Mahon, History of the Second Seminole War (1967)"}
+    - {title: "Brent R. Weisman, Like Beads on a String: A Culture History of the Seminole Indians (1989)"}
   ranges:
     - from: "1750"
-      shape: [[-83.8, 30.6], [-81.6, 30.4], [-81.2, 28.6], [-82.4, 27.6], [-83.0, 29.0]]
+      shape: [[-83.8, 30.6], [-82.7, 30.5], [-81.6, 30.4], [-81.4, 29.5], [-81.2, 28.6], [-81.8, 28.1], [-82.4, 27.6], [-82.7, 28.3], [-83.0, 29.0], [-83.4, 29.8]]
     - from: "1823-09-18"
-      shape: [[-82.6, 29.0], [-81.4, 29.0], [-80.6, 26.4], [-81.6, 25.6], [-82.0, 27.0]]
+      shape: [[-82.6, 29.0], [-81.4, 29.0], [-81.2, 28.35], [-81.0, 27.7], [-80.8, 27.05], [-80.6, 26.4], [-81.6, 25.6], [-81.8, 26.3], [-82.0, 27.0], [-82.3, 28.0]]
   until: "1842-08-14"
+  moves:
+    - from: "1740"
+      until: "1750"
+      path: [[-85.0, 32.2], [-84.6, 31.4], [-84.2, 30.9], [-83.5, 30.4], [-82.8, 30.0], [-82.3, 29.6]]
+    - from: "1814"
+      until: "1815"
+      path: [[-85.75, 32.8], [-86.0, 31.8], [-86.6, 31.0], [-87.2, 30.45], [-86.2, 30.4], [-85.0, 30.2], [-84.3, 30.4], [-83.3, 30.3]]
+    - from: "1836"
+      until: "1842-08-14"
+      path: [[-82.46, 27.95], [-82.9, 27.6], [-86.0, 28.5], [-89.25, 29.15], [-89.7, 29.5], [-90.07, 29.95], [-91.2, 30.5], [-91.1, 32.3], [-91.1, 33.8], [-91.4, 34.1], [-92.29, 34.75], [-93.2, 35.3], [-94.42, 35.39], [-95.25, 35.8]]
   color: "#e8cbf6"
 
 - id: shawnee
-  note: The Shawnee, scattered by the Beaver Wars, regathered in the Ohio country in the 1720s and 1730s and led the resistance to settlement north of the Ohio. After their defeat at Fallen Timbers, the Treaty of Greenville of 1795 ceded most of Ohio.
+  note: The Shawnee, scattered by the Beaver Wars, lived for a time on the Savannah River, from the 1670s, and in Pennsylvania, where many of them moved in the early 1700s. They regathered in the Ohio country in the 1720s and 1730s and led the resistance to settlement north of the Ohio. After their defeat at Fallen Timbers, the Treaty of Greenville of 1795 ceded most of Ohio.
   sources:
     - {title: "Colin G. Calloway, The Shawnees and the War for America (2007)"}
+    - {title: "Stephen Warren, The Worlds the Shawnees Made (2014)"}
   ranges:
+    - from: "1674"
+      shape: [[-83.3, 34.0], [-82.9, 34.1], [-82.55, 33.9], [-82.25, 33.65], [-82.0, 33.45], [-82.1, 33.2], [-82.5, 33.0], [-82.9, 33.1], [-83.3, 33.4], [-83.4, 33.7]]
+    - from: "1715"
+      shape: "-"                       # in Pennsylvania, on land the colony held
     - from: "1730"
-      shape: [[-84.8, 40.8], [-82.0, 40.8], [-81.4, 39.2], [-82.8, 38.5], [-84.8, 39.1]]
+      shape: [[-84.8, 40.8], [-83.4, 40.8], [-82.0, 40.8], [-81.7, 40.0], [-81.4, 39.2], [-82.1, 38.85], [-82.8, 38.5], [-83.8, 38.8], [-84.8, 39.1], [-84.8, 39.95]]
   until: "1795-08-03"
+  moves:
+    - from: "1707"
+      until: "1715"
+      path: [[-82.1, 33.5], [-81.0, 34.4], [-80.4, 35.4], [-79.6, 36.6], [-78.6, 37.6], [-77.9, 38.6], [-77.5, 39.5], [-76.8, 39.9], [-76.3, 39.95]]
+    - from: "1724"
+      until: "1730"
+      path: [[-76.3, 40.1], [-76.9, 40.3], [-77.4, 40.5], [-78.2, 40.5], [-78.8, 40.6], [-79.5, 40.8], [-80.0, 40.44], [-80.6, 40.6], [-80.9, 39.9], [-81.5, 39.4], [-82.2, 38.9], [-83.0, 38.73]]
   color: "#d2deaf"
 
 - id: miami
@@ -678,22 +847,36 @@
   note: The Miami lived on the upper Wabash and the Maumee, around their town of Kekionga at today's Fort Wayne. Under Little Turtle they defeated two American armies in 1790 and 1791; after a string of cessions most were removed to Kansas in 1846.
   sources:
     - {title: "Handbook of North American Indians, vol. 15: Northeast (1978)"}
+    - {title: "Stewart Rafert, The Miami Indians of Indiana (1996)"}
   ranges:
     - from: "1700"
-      shape: [[-87.4, 41.6], [-84.6, 41.6], [-84.6, 40.2], [-87.0, 40.0]]
+      shape: [[-87.4, 41.6], [-86.7, 41.6], [-86.0, 41.6], [-85.3, 41.6], [-84.6, 41.6], [-84.6, 40.9], [-84.6, 40.2], [-85.8, 40.1], [-87.0, 40.0], [-87.2, 40.8]]
   until: "1846-10"
+  moves:
+    - from: "1846-10"
+      until: "1847"
+      path: [[-86.07, 40.75], [-85.14, 41.08], [-84.4, 41.2], [-84.4, 40.6], [-84.2, 39.76], [-84.51, 39.1], [-85.7, 38.3], [-87.6, 37.9], [-88.6, 37.08], [-89.18, 37.0], [-89.5, 37.3], [-90.19, 38.63], [-92.17, 38.58], [-93.2, 39.2], [-94.6, 39.1], [-94.8, 38.5]]
   color: "#fdc6d6"
 
 - id: odawa
-  note: The Odawa (Ottawa), traders of the upper Great Lakes, lived on Manitoulin Island and moved to Michilimackinac and the northern Lower Peninsula of Michigan after the Beaver Wars. Pontiac led the rising of 1763; the Treaty of Washington of 1836 ceded their land in Michigan.
+  note: The Odawa (Ottawa), traders of the upper Great Lakes, lived on Manitoulin Island. Fleeing the Haudenosaunee in the Beaver Wars, they went west to Chequamegon Bay on Lake Superior in the 1650s, and in 1670–1671 came back to Michilimackinac and the northern Lower Peninsula of Michigan. Pontiac led the rising of 1763; the Treaty of Washington of 1836 ceded their land in Michigan.
   sources:
     - {title: "Helen Hornbeck Tanner (ed.), Atlas of Great Lakes Indian History (1987)"}
   ranges:
     - from: "1500"
-      shape: [[-83.2, 46.1], [-81.4, 46.0], [-80.6, 45.0], [-81.6, 44.6], [-83.0, 45.4]]
-    - from: "1700"
-      shape: [[-86.4, 46.0], [-84.0, 45.9], [-83.4, 44.6], [-85.6, 43.6], [-86.6, 44.6]]
+      shape: [[-83.2, 46.1], [-82.3, 46.05], [-81.4, 46.0], [-81.0, 45.5], [-80.6, 45.0], [-81.1, 44.8], [-81.6, 44.6], [-82.3, 45.0], [-83.0, 45.4], [-83.1, 45.75]]
+    - from: "1660"
+      shape: [[-91.4, 46.9], [-90.6, 47.0], [-90.0, 46.8], [-89.9, 46.5], [-90.2, 46.2], [-90.8, 46.1], [-91.3, 46.2], [-91.6, 46.4], [-91.7, 46.6], [-91.6, 46.8]]
+    - from: "1671"
+      shape: [[-86.4, 46.0], [-85.2, 45.95], [-84.0, 45.9], [-83.7, 45.25], [-83.4, 44.6], [-84.5, 44.1], [-85.6, 43.6], [-86.1, 44.1], [-86.6, 44.6], [-86.5, 45.3]]
   until: "1836-03-28"
+  moves:
+    - from: "1650"
+      until: "1660"
+      path: [[-82.2, 45.8], [-83.4, 46.1], [-84.35, 46.5], [-85.5, 46.7], [-86.6, 46.45], [-88.4, 46.85], [-89.7, 46.6], [-90.8, 46.7]]
+    - from: "1670"
+      until: "1671"
+      path: [[-90.8, 46.7], [-89.7, 46.6], [-88.4, 46.85], [-86.6, 46.45], [-85.5, 46.7], [-84.35, 46.5], [-84.5, 46.0], [-84.75, 45.87]]
   color: "#aae1f8"
 
 - id: ojibwe
@@ -704,10 +887,19 @@
     - {title: "Helen Hornbeck Tanner (ed.), Atlas of Great Lakes Indian History (1987)"}
   ranges:
     - from: "1500"
-      shape: [[-88.0, 48.4], [-84.0, 48.0], [-83.6, 46.2], [-87.0, 46.2], [-88.6, 47.2]]
+      shape: [[-88.0, 48.4], [-86.0, 48.2], [-85.0, 48.1], [-84.0, 48.0], [-83.8, 47.1], [-83.6, 46.2], [-85.3, 46.2], [-87.0, 46.2], [-87.8, 46.7], [-88.6, 47.2]]
+    - from: "1700"
+      shape: [[-92.4, 47.0], [-90.0, 47.6], [-88.0, 48.6], [-85.0, 48.2], [-84.0, 47.6], [-83.6, 46.2], [-85.4, 46.2], [-87.4, 46.3], [-89.6, 46.3], [-91.2, 46.4], [-92.4, 46.5]]
     - from: "1750"
-      shape: [[-95.0, 49.0], [-88.0, 49.2], [-84.0, 48.2], [-83.6, 46.2], [-88.0, 46.0], [-92.6, 45.6], [-95.0, 46.6]]
+      shape: [[-95.0, 49.0], [-91.5, 49.1], [-88.0, 49.2], [-84.0, 48.2], [-83.6, 46.2], [-85.8, 46.1], [-88.0, 46.0], [-90.3, 45.8], [-92.6, 45.6], [-95.0, 46.6]]
   until: "1854-09-30"
+  moves:
+    - from: "1680"
+      until: "1700"
+      path: [[-84.35, 46.5], [-85.5, 46.7], [-86.6, 46.45], [-88.4, 46.85], [-89.7, 46.6], [-90.8, 46.75], [-92.1, 46.7]]
+    - from: "1730"
+      until: "1750"
+      path: [[-92.2, 46.7], [-92.6, 46.75], [-93.0, 46.8], [-93.3, 46.8], [-93.5, 46.5], [-93.65, 46.25]]
   color: "#f8c7e1"
 
 - id: potawatomi
@@ -716,10 +908,20 @@
   note: The Potawatomi moved south around Lake Michigan in the late 1600s and held the country from Detroit to Chicago and Milwaukee. The Treaty of Chicago of 1833 ceded the last of it, and the Potawatomi of Indiana were marched west on the Trail of Death in 1838.
   sources:
     - {title: "Helen Hornbeck Tanner (ed.), Atlas of Great Lakes Indian History (1987)"}
+    - {title: "Potawatomi Trail of Death (Wikipedia)", url: "https://en.wikipedia.org/wiki/Potawatomi_Trail_of_Death"}
   ranges:
+    - from: "1650"
+      shape: [[-88.4, 45.3], [-87.6, 45.4], [-86.9, 45.3], [-86.9, 44.9], [-87.4, 44.6], [-87.8, 44.4], [-88.2, 44.3], [-88.5, 44.6], [-88.6, 45.0], [-88.5, 45.2]]
     - from: "1700"
-      shape: [[-88.6, 42.6], [-85.6, 42.6], [-85.0, 41.2], [-87.6, 40.8], [-88.8, 41.6]]
+      shape: [[-88.6, 42.6], [-87.85, 42.6], [-87.1, 42.6], [-85.6, 42.6], [-85.3, 41.9], [-85.0, 41.2], [-86.3, 41.0], [-87.6, 40.8], [-88.2, 41.2], [-88.8, 41.6]]
   until: "1838-09"
+  moves:
+    - from: "1680"
+      until: "1700"
+      path: [[-87.9, 44.6], [-87.7, 44.0], [-87.9, 43.0], [-87.8, 42.4], [-87.6, 41.9], [-87.1, 41.65], [-86.5, 41.75], [-86.3, 41.8]]
+    - from: "1838-09"
+      until: "1839"
+      path: [[-86.3, 41.33], [-86.36, 40.75], [-86.88, 40.42], [-87.63, 40.12], [-88.95, 39.84], [-89.65, 39.8], [-90.23, 39.73], [-91.41, 39.94], [-91.52, 39.79], [-92.55, 39.44], [-93.5, 39.36], [-93.88, 39.18], [-94.42, 39.09], [-94.95, 38.5]]
   color: "#e8cbf6"
 
 - id: ho-chunk
@@ -740,9 +942,15 @@
   sources:
     - {title: "Helen Hornbeck Tanner (ed.), Atlas of Great Lakes Indian History (1987)"}
   ranges:
+    - from: "1667"
+      shape: [[-89.2, 44.8], [-88.4, 44.8], [-87.9, 44.6], [-88.1, 44.2], [-88.3, 43.8], [-88.8, 43.6], [-89.3, 43.6], [-89.6, 43.9], [-89.6, 44.3], [-89.5, 44.6]]
     - from: "1735"
-      shape: [[-91.6, 43.0], [-89.0, 42.6], [-89.2, 41.0], [-91.2, 40.6], [-91.8, 41.6]]
+      shape: [[-91.6, 43.0], [-90.3, 42.8], [-89.0, 42.6], [-89.1, 41.8], [-89.2, 41.0], [-90.2, 40.8], [-91.2, 40.6], [-91.5, 41.1], [-91.8, 41.6], [-91.7, 42.3]]
   until: "1832-08-02"
+  moves:
+    - from: "1733"
+      until: "1735"
+      path: [[-88.0, 44.5], [-88.4, 44.2], [-88.6, 44.0], [-89.3, 43.8], [-89.46, 43.54], [-90.0, 43.25], [-90.6, 43.1], [-91.1, 43.0], [-91.2, 42.5], [-90.6, 41.9], [-90.57, 41.48]]
   color: "#f8cead"
 
 # ---- The Pacific coast and the Plateau
@@ -902,16 +1110,32 @@
 - id: inuit
   name: Inuit
   countries: [ca]
-  note: The Inuit descend from the Thule people, whale hunters who spread east from Alaska across the Arctic from about 1000 to 1300, reaching Labrador and Greenland. Canada claimed the Arctic islands in 1880, but the Inuit kept their land until the Nunavut Land Claims Agreement of 1993.
+  note: The Inuit descend from the Thule people, whale hunters who spread east from northern Alaska across the Arctic within a few generations from about 1200, reaching Smith Sound and Greenland by about 1300 and Labrador in the 1400s; older works date the start to about 1000. Canada claimed the Arctic islands in 1880, but the Inuit kept their land until the Nunavut Land Claims Agreement of 1993.
   sources:
     - {title: "Robert McGhee, Ancient People of the Arctic (1996)"}
     - {title: "Handbook of North American Indians, vol. 5: Arctic (1984)"}
+    - {title: "T. Max Friesen and Charles D. Arnold, The Timing of the Thule Migration: New Dates from the Western Canadian Arctic, American Antiquity 73 (2008)", url: "https://doi.org/10.1017/S0002731600046850"}
   ranges:
-    - from: "1150"
-      shape: [[-141.0, 69.6], [-128.0, 70.4], [-115.0, 70.0], [-110.0, 68.6], [-120.0, 68.0], [-128.0, 69.0]]
+    - from: "1250"
+      shape: [[-141.0, 69.6], [-134.5, 70.0], [-128.0, 70.4], [-121.5, 70.2], [-115.0, 70.0], [-110.0, 68.6], [-115.0, 68.3], [-120.0, 68.0], [-128.0, 69.0], [-134.5, 69.3]]
     - from: "1300"
-      shape: [[-141.0, 69.6], [-128.0, 70.4], [-115.0, 70.0], [-100.0, 72.0], [-90.0, 74.6], [-80.0, 74.0], [-66.0, 68.0], [-64.0, 61.0], [-60.6, 55.4], [-64.0, 58.6], [-70.0, 61.8], [-78.0, 62.6], [-78.6, 58.4], [-77.4, 55.8], [-80.0, 57.8], [-88.0, 57.2], [-94.4, 59.0], [-94.6, 63.0], [-102.0, 64.6], [-115.0, 67.0], [-128.0, 68.6], [-139.0, 68.8]]
+      shape: [[-141.0, 69.6], [-128.0, 70.4], [-115.0, 70.0], [-100.0, 72.0], [-90.0, 74.6], [-88.0, 76.4], [-80.0, 78.6], [-73.0, 79.2], [-73.0, 78.0], [-78.0, 76.4], [-80.0, 74.0], [-66.0, 68.0], [-64.4, 63.6], [-66.4, 61.8], [-70.0, 61.8], [-78.0, 62.6], [-78.6, 58.4], [-77.4, 55.8], [-80.0, 57.8], [-88.0, 57.2], [-94.4, 59.0], [-94.6, 63.0], [-102.0, 64.6], [-115.0, 67.0], [-128.0, 68.6], [-139.0, 68.8]]
+    - from: "1500"
+      shape: [[-141.0, 69.6], [-128.0, 70.4], [-115.0, 70.0], [-100.0, 72.0], [-90.0, 74.6], [-88.0, 76.4], [-80.0, 78.6], [-73.0, 79.2], [-73.0, 78.0], [-78.0, 76.4], [-80.0, 74.0], [-66.0, 68.0], [-64.0, 61.0], [-60.6, 55.4], [-64.0, 58.6], [-70.0, 61.8], [-78.0, 62.6], [-78.6, 58.4], [-77.4, 55.8], [-80.0, 57.8], [-88.0, 57.2], [-94.4, 59.0], [-94.6, 63.0], [-102.0, 64.6], [-115.0, 67.0], [-128.0, 68.6], [-139.0, 68.8]]
   until: "1993-05-25"
+  moves:
+    - from: "1200"
+      until: "1250"
+      path: [[-156.8, 71.3], [-152.0, 70.9], [-148.0, 70.4], [-141.0, 69.7], [-135.5, 69.4], [-129.0, 70.0], [-124.0, 70.6], [-118.0, 69.4], [-112.0, 68.6]]
+    - from: "1250"
+      until: "1300"
+      path: [[-123.0, 71.0], [-118.5, 72.6], [-112.0, 74.2], [-104.0, 74.4], [-95.0, 74.3], [-86.0, 74.3], [-80.0, 74.2], [-76.0, 75.8], [-74.0, 78.3]]
+    - from: "1250"
+      until: "1300"
+      path: [[-108.0, 68.2], [-100.0, 68.0], [-94.5, 67.0], [-90.0, 66.2], [-87.0, 64.5], [-91.0, 62.6], [-93.5, 60.5], [-94.3, 59.0]]
+    - from: "1400"
+      until: "1500"
+      path: [[-68.0, 66.0], [-65.0, 63.5], [-65.6, 61.9], [-64.6, 60.3], [-63.0, 58.6], [-61.8, 57.0], [-60.6, 55.6]]
   color: "#f1d2a8"
 
 - id: inupiat

@@ -20,6 +20,34 @@
   countries: [mx]
   color: "#bae4c1"
 
+- id: mexica
+  name: Mexica
+  note: The Mexica, a Nahuatl-speaking people, told that they had set out from Aztlan, a homeland in the north whose place is unknown and which many scholars regard as legendary. Their chronicles bring them by way of Coatepec, near Tula, into the Valley of Mexico, where they settled on the hill of Chapultepec around 1280. Driven out by Culhuacan in 1299, they lived at Tizaapan as its subjects, then fled to the islands of Lake Texcoco and founded Tenochtitlan, by tradition in 1325 (some scholars prefer 1345). From about 1370 they were tributaries of the Tepanecs of Azcapotzalco, whom they overthrew in 1428.
+  sources:
+    - {title: "Nigel Davies, The Aztecs: A History (1973)"}
+    - {title: "Michael E. Smith, The Aztecs, 3rd ed. (2012)"}
+    - {title: "Mexica (Wikipedia)", url: "https://en.wikipedia.org/wiki/Mexica"}
+  ranges:
+    - from: "c. 1280"
+      shape: [[-99.06, 19.42], [-99.08, 19.48], [-99.13, 19.52], [-99.19, 19.54], [-99.25, 19.52], [-99.30, 19.48], [-99.32, 19.42], [-99.30, 19.36], [-99.25, 19.32], [-99.19, 19.30], [-99.13, 19.32], [-99.08, 19.36]]
+    - from: "1300"
+      shape: [[-99.00, 19.33], [-99.02, 19.38], [-99.06, 19.42], [-99.11, 19.43], [-99.16, 19.42], [-99.20, 19.38], [-99.22, 19.33], [-99.20, 19.28], [-99.16, 19.24], [-99.11, 19.23], [-99.06, 19.24], [-99.02, 19.28]]
+    - from: "1325"
+      shape: [[-99.03, 19.44], [-99.04, 19.49], [-99.08, 19.53], [-99.14, 19.54], [-99.19, 19.53], [-99.23, 19.49], [-99.24, 19.44], [-99.23, 19.39], [-99.19, 19.35], [-99.14, 19.34], [-99.08, 19.35], [-99.04, 19.39]]
+  until: "1370"
+  moves:
+    - from: "c. 1250"
+      until: "c. 1280"
+      path: [[-99.34, 20.06], [-99.2, 19.95], [-99.1, 19.8], [-99.05, 19.6], [-99.17, 19.53], [-99.19, 19.48], [-99.19, 19.42]]
+    - from: "1299"
+      until: "1300"
+      path: [[-99.19, 19.42], [-99.15, 19.37], [-99.11, 19.33]]
+    - from: "1323"
+      until: "1325"
+      path: [[-99.11, 19.33], [-99.12, 19.36], [-99.12, 19.4], [-99.135, 19.435]]
+  countries: [mx]
+  color: "#f1c9ec"
+
 - id: raramuri
   name: Rarámuri
   note: The Rarámuri (Tarahumara) farmed the valleys and canyons of the Sierra Madre in Chihuahua. Jesuit missions reached them in 1607, and they rose against the missions and the mining towns several times; the last great rising, in 1696–1697, was put down, and many Rarámuri withdrew into the canyons, where many still live.
@@ -73,44 +101,63 @@
 # ---- The Caribbean
 
 - id: taino
-  note: The Taíno lived in villages ruled by caciques in Hispaniola, Puerto Rico, eastern Cuba, Jamaica and, as the Lucayans, the Bahamas. Within thirty years of Columbus they had been conquered, enslaved and decimated by war and disease; Enriquillo’s rising in the Bahoruco mountains of Hispaniola (1519–1533) ended with a treaty that gave his people a town of their own.
+  note: The Taíno lived in villages ruled by caciques in Hispaniola, Puerto Rico, eastern Cuba, Jamaica and, as the Lucayans, the Bahamas. Within thirty years of Columbus they had been conquered, enslaved and decimated by war and disease; in 1509–1513 Spanish slavers carried off most of the Lucayans to Hispaniola. Enriquillo’s rising in the Bahoruco mountains of Hispaniola (1519–1533) ended with a treaty that gave his people a town of their own.
   sources:
     - {title: "Irving Rouse, The Tainos (1992)"}
+    - {title: "William F. Keegan, The People Who Discovered Columbus: The Prehistory of the Bahamas (1992)"}
+    - {title: "Lucayan people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Lucayan_people"}
   ranges:
     - from: "1000"
       shape:
         - [[-74.5, 20.2], [-72.8, 19.9], [-71.6, 19.9], [-69.9, 19.7], [-68.3, 18.6], [-68.6, 18.2], [-70.0, 18.1], [-71.5, 17.6], [-72.8, 18.2], [-74.5, 18.4]]
-        - [[-67.3, 18.6], [-65.6, 18.5], [-65.6, 17.9], [-67.2, 17.9]]
-        - [[-78.4, 18.5], [-76.2, 18.4], [-76.2, 17.7], [-78.4, 18.1]]
-        - [[-80.0, 22.2], [-77.0, 21.6], [-74.1, 20.3], [-75.0, 19.8], [-77.7, 19.8], [-80.0, 21.3]]
-        - [[-79.0, 27.0], [-76.5, 26.8], [-73.0, 22.5], [-74.5, 21.6], [-77.8, 23.5], [-79.3, 25.0]]
+        - [[-67.3, 18.6], [-66.88, 18.58], [-66.45, 18.55], [-66.03, 18.52], [-65.6, 18.5], [-65.6, 17.9], [-66.0, 17.9], [-66.4, 17.9], [-66.8, 17.9], [-67.2, 17.9]]
+        - [[-78.4, 18.5], [-77.85, 18.48], [-77.3, 18.45], [-76.75, 18.42], [-76.2, 18.4], [-76.2, 17.7], [-76.75, 17.8], [-77.3, 17.9], [-77.85, 18.0], [-78.4, 18.1]]
+        - [[-80.0, 22.2], [-78.5, 21.9], [-77.0, 21.6], [-75.55, 20.95], [-74.1, 20.3], [-75.0, 19.8], [-76.35, 19.8], [-77.7, 19.8], [-78.85, 20.55], [-80.0, 21.3]]
+        - [[-79.0, 27.0], [-76.5, 26.8], [-75.62, 25.73], [-74.75, 24.65], [-73.88, 23.57], [-73.0, 22.5], [-74.5, 21.6], [-76.15, 22.55], [-77.8, 23.5], [-79.3, 25.0]]
     - from: "1504"
       shape:
-        - [[-67.3, 18.6], [-65.6, 18.5], [-65.6, 17.9], [-67.2, 17.9]]
-        - [[-80.0, 22.2], [-77.0, 21.6], [-74.1, 20.3], [-75.0, 19.8], [-77.7, 19.8], [-80.0, 21.3]]
-        - [[-79.0, 27.0], [-76.5, 26.8], [-73.0, 22.5], [-74.5, 21.6], [-77.8, 23.5], [-79.3, 25.0]]
+        - [[-67.3, 18.6], [-66.88, 18.58], [-66.45, 18.55], [-66.03, 18.52], [-65.6, 18.5], [-65.6, 17.9], [-66.0, 17.9], [-66.4, 17.9], [-66.8, 17.9], [-67.2, 17.9]]
+        - [[-80.0, 22.2], [-78.5, 21.9], [-77.0, 21.6], [-75.55, 20.95], [-74.1, 20.3], [-75.0, 19.8], [-76.35, 19.8], [-77.7, 19.8], [-78.85, 20.55], [-80.0, 21.3]]
+        - [[-79.0, 27.0], [-76.5, 26.8], [-75.62, 25.73], [-74.75, 24.65], [-73.88, 23.57], [-73.0, 22.5], [-74.5, 21.6], [-76.15, 22.55], [-77.8, 23.5], [-79.3, 25.0]]
+    - from: "1513"
+      shape:
+        - [[-67.3, 18.6], [-66.88, 18.58], [-66.45, 18.55], [-66.03, 18.52], [-65.6, 18.5], [-65.6, 17.9], [-66.0, 17.9], [-66.4, 17.9], [-66.8, 17.9], [-67.2, 17.9]]
+        - [[-80.0, 22.2], [-78.5, 21.9], [-77.0, 21.6], [-75.55, 20.95], [-74.1, 20.3], [-75.0, 19.8], [-76.35, 19.8], [-77.7, 19.8], [-78.85, 20.55], [-80.0, 21.3]]
     - from: "1514"
       shape: "-"
     - from: "1519"
-      shape: [[-71.9, 18.5], [-71.1, 18.5], [-71.0, 18.0], [-71.8, 17.9]]
+      shape: [[-71.9, 18.5], [-71.5, 18.5], [-71.1, 18.5], [-71.05, 18.25], [-71.0, 18.0], [-71.2, 17.98], [-71.4, 17.95], [-71.6, 17.92], [-71.8, 17.9], [-71.85, 18.2]]
   until: "1533-08"
+  moves:
+    - from: "1509"
+      until: "1513"
+      path: [[-77.5, 25.0], [-75.5, 23.5], [-73.5, 21.5], [-72.0, 20.4], [-70.7, 19.8]]
   countries: [do, ht, pr, cu, jm, bs]
   color: "#e8d6a7"
 
 - id: kalinago
-  note: The Kalinago (Island Caribs) held the Lesser Antilles from Grenada to Guadeloupe, travelling and raiding between the islands in large canoes. After the French and English settled the other islands, a treaty of 1660 left Dominica and St Vincent to them; on St Vincent the Garifuna, of Kalinago and African descent, fought two wars with Britain and were deported to the Bay of Honduras in 1797.
+  note: The Kalinago (Island Caribs) held the Lesser Antilles from Grenada to Guadeloupe, travelling and raiding between the islands in large canoes. Their traditions told of a migration from the mainland of South America; when and how it happened is debated, and the pottery of the Cayo complex, from about 1250, is its likeliest trace. After the French and English settled the other islands, a treaty of 1660 left Dominica and St Vincent to them; on St Vincent the Garifuna, of Kalinago and African descent, fought two wars with Britain and were deported to the Bay of Honduras in 1797.
   sources:
     - {title: "Philip P. Boucher, Cannibal Encounters: Europeans and Island Caribs, 1492–1763 (1992)"}
+    - {title: "Arie Boomert, The Cayo Complex of St. Vincent: Ethnohistorical and Archaeological Aspects of the Island Carib Problem, Antropológica 66 (1986)"}
+    - {title: "Garifuna (Wikipedia)", url: "https://en.wikipedia.org/wiki/Garifuna"}
   ranges:
     - from: "1300"
       shape: [[-61.9, 11.9], [-61.4, 12.2], [-61.0, 13.3], [-60.8, 14.1], [-61.0, 15.0], [-61.3, 16.4], [-61.7, 16.3], [-61.5, 15.0], [-61.4, 14.0], [-61.4, 13.0]]
     - from: "1660"
       shape:
-        - [[-61.6, 15.15], [-61.2, 15.15], [-61.2, 15.7], [-61.5, 15.7]]
-        - [[-61.35, 13.1], [-61.05, 13.1], [-61.05, 13.4], [-61.3, 13.4]]
+        - [[-61.6, 15.15], [-61.4, 15.15], [-61.2, 15.15], [-61.2, 15.29], [-61.2, 15.43], [-61.2, 15.7], [-61.35, 15.7], [-61.5, 15.7], [-61.55, 15.43], [-61.58, 15.29]]
+        - [[-61.35, 13.1], [-61.2, 13.1], [-61.05, 13.1], [-61.05, 13.25], [-61.05, 13.4], [-61.17, 13.4], [-61.3, 13.4], [-61.31, 13.32], [-61.33, 13.25], [-61.34, 13.18]]
     - from: "1763"
-      shape: [[-61.35, 13.1], [-61.05, 13.1], [-61.05, 13.4], [-61.3, 13.4]]
+      shape: [[-61.35, 13.1], [-61.2, 13.1], [-61.05, 13.1], [-61.05, 13.25], [-61.05, 13.4], [-61.17, 13.4], [-61.3, 13.4], [-61.31, 13.32], [-61.33, 13.25], [-61.34, 13.18]]
   until: "1797-03"
+  moves:
+    - from: "c. 1250"
+      until: "1300"
+      path: [[-58.5, 7.0], [-61.0, 8.8], [-61.0, 10.4], [-60.7, 11.25], [-61.7, 12.1], [-61.2, 13.25], [-60.95, 13.9], [-61.0, 14.6], [-61.35, 15.4], [-61.55, 16.2]]
+    - from: "1797"
+      until: "1798"
+      path: [[-61.2, 13.25], [-61.13, 12.95], [-64.0, 14.5], [-70.0, 16.5], [-76.85, 17.93], [-82.0, 17.0], [-86.5, 16.33]]
   countries: [gd, vc, lc, mq, dm, gp]
   color: "#fdcbb5"
 
@@ -176,16 +223,21 @@
 
 - id: tupinamba
   name: Tupinambá
-  note: Tupi-speaking peoples, the Tupinambá, Tupiniquim, Potiguar, Caeté and Tamoio among them, held the Brazilian coast from the Amazon to São Paulo when the Portuguese arrived. Their villages were conquered, enslaved or wiped out by disease in the 1500s; the last, the Tupinambá of Maranhão and Pará, rose against the Portuguese in 1617–1619 and were crushed.
+  note: Tupi-speaking peoples, the Tupinambá, Tupiniquim, Potiguar, Caeté and Tamoio among them, held the Brazilian coast from the Amazon to São Paulo when the Portuguese arrived; how and when their ancestors spread along it is debated. Their villages were conquered, enslaved or wiped out by disease in the 1500s, and many Tupinambá fled north along the coast from Pernambuco to Maranhão. The last of them, the Tupinambá of Maranhão and Pará, rose against the Portuguese in 1617–1619 and were crushed.
   sources:
     - {title: "John Hemming, Red Gold: The Conquest of the Brazilian Indians (1978)"}
     - {title: "Handbook of South American Indians, vol. 3: The Tropical Forest Tribes (1948)"}
+    - {title: "Alfred Métraux, Migrations historiques des Tupi-Guarani, Journal de la Société des Américanistes 19 (1927)"}
   ranges:
     - from: "1000"
       shape: [[-48.5, -1.0], [-44.0, -2.3], [-39.0, -3.0], [-35.0, -5.0], [-34.8, -8.0], [-37.0, -11.0], [-38.8, -13.5], [-39.0, -17.5], [-40.5, -21.5], [-42.0, -23.0], [-45.0, -24.0], [-47.8, -25.1], [-48.5, -24.3], [-45.5, -22.6], [-42.0, -21.0], [-40.6, -18.0], [-40.0, -14.0], [-39.2, -11.5], [-37.0, -8.0], [-37.5, -5.5], [-40.5, -4.0], [-44.5, -3.5], [-48.0, -2.4], [-49.0, -1.6]]
     - from: "1600"
-      shape: [[-49.0, -0.8], [-44.0, -2.0], [-42.5, -2.9], [-44.5, -3.6], [-48.5, -2.3]]
+      shape: [[-49.0, -0.8], [-47.75, -1.1], [-46.5, -1.4], [-45.25, -1.7], [-44.0, -2.0], [-42.5, -2.9], [-43.5, -3.25], [-44.5, -3.6], [-46.5, -2.95], [-48.5, -2.3]]
   until: "1619"
+  moves:
+    - from: "c. 1570"
+      until: "1600"
+      path: [[-35.0, -8.0], [-35.2, -5.8], [-37.3, -4.9], [-38.5, -3.7], [-40.0, -2.9], [-40.9, -3.6], [-42.5, -2.9], [-44.3, -2.55]]
   countries: [br]
   color: "#c5e2b7"
 
@@ -205,16 +257,21 @@
 
 - id: xavante
   name: Xavante
-  note: The Xavante, a Jê-speaking people, lived in northern Goiás until the gold rush of the 1700s, then moved west across the Araguaia to the Rio das Mortes in Mato Grosso, where they kept outsiders away for a century. An expedition of the Indian Protection Service under Francisco Meireles made peace with them in 1946.
+  note: The Xavante, a Jê-speaking people, lived in northern Goiás, where some of them were settled in government villages in the late 1700s. Between about 1830 and 1860 they moved west across the Araguaia to the Rio das Mortes in Mato Grosso, where they kept outsiders away for a century. An expedition of the Indian Protection Service under Francisco Meireles made peace with them in 1946.
   sources:
     - {title: "David Maybury-Lewis, Akwẽ-Shavante Society (1967)"}
     - {title: "John Hemming, Die If You Must: Brazilian Indians in the Twentieth Century (2003)"}
+    - {title: "Xavante (Wikipedia)", url: "https://en.wikipedia.org/wiki/Xavante"}
   ranges:
     - from: "1700"
-      shape: [[-50.0, -9.0], [-47.5, -9.0], [-47.5, -13.0], [-49.5, -13.5], [-50.5, -11.5]]
-    - from: "1850"
-      shape: [[-53.0, -12.0], [-51.0, -12.0], [-50.6, -14.0], [-51.5, -15.6], [-53.0, -15.4], [-53.6, -13.6]]
+      shape: [[-50.4, -8.8], [-49.7, -8.6], [-49.1, -8.9], [-49.0, -9.8], [-49.0, -10.8], [-49.1, -11.8], [-49.6, -12.6], [-50.2, -12.4], [-50.6, -11.4], [-50.6, -10.0]]
+    - from: "1860"
+      shape: [[-53.0, -12.0], [-52.0, -12.0], [-51.0, -12.0], [-50.8, -13.0], [-50.6, -14.0], [-51.05, -14.8], [-51.5, -15.6], [-53.0, -15.4], [-53.3, -14.5], [-53.6, -13.6]]
   until: "1946"
+  moves:
+    - from: "1830"
+      until: "1860"
+      path: [[-49.4, -11.0], [-49.9, -12.0], [-50.6, -12.6], [-51.5, -13.4], [-52.2, -14.2]]
   countries: [br]
   color: "#fdcbb5"
 
@@ -232,27 +289,37 @@
 # ---- Paraguay, the Chaco and the Río de la Plata
 
 - id: guarani
-  note: The Guaraní farmed the forests of the Paraguay, Paraná and Uruguay basins and the coast of southern Brazil. Many allied with the Spaniards of Asunción or lived in the Jesuit missions; slave raiders from São Paulo destroyed the missions of the Guairá in the 1620s. Guaraní who stayed outside the missions, the Kaiowá and Mbyá, kept the forests of eastern Paraguay and Mato Grosso until settlers and the mate companies took them; from 1915 Brazil’s Indian Protection Service moved the Kaiowá to small reserves.
+  note: The Guaraní farmed the forests of the Paraguay, Paraná and Uruguay basins and the coast of southern Brazil. Many allied with the Spaniards of Asunción or lived in the Jesuit missions; when slave raiders from São Paulo destroyed the missions of the Guairá, in 1631 the Jesuits led some 12,000 survivors down the Paraná to new missions further south. Guaraní who stayed outside the missions, the Kaiowá and Mbyá, kept the forests of eastern Paraguay and Mato Grosso until settlers and the mate companies took them; from 1915 Brazil’s Indian Protection Service moved the Kaiowá to small reserves.
   sources:
     - {title: "Barbara Ganson, The Guaraní under Spanish Rule in the Río de la Plata (2003)"}
     - {title: "Handbook of South American Indians, vol. 3: The Tropical Forest Tribes (1948)"}
+    - {title: "Antonio Ruiz de Montoya, Conquista espiritual hecha por los religiosos de la Compañía de Jesús (1639)"}
   ranges:
     - from: "1000"
-      shape: [[-58.0, -22.0], [-54.0, -21.0], [-50.0, -23.0], [-48.5, -26.0], [-49.5, -29.5], [-52.5, -32.0], [-56.0, -30.5], [-58.5, -27.5], [-58.0, -24.5]]
-    - from: "1640"
-      shape: [[-56.5, -22.5], [-54.0, -22.5], [-52.5, -24.5], [-53.0, -26.5], [-54.5, -27.0], [-55.8, -25.5]]
+      shape: [[-58.0, -22.0], [-54.0, -21.0], [-52.0, -22.0], [-50.0, -23.0], [-48.5, -26.0], [-49.5, -29.5], [-52.5, -32.0], [-56.0, -30.5], [-58.5, -27.5], [-58.0, -24.5]]
+    - from: "1632"
+      shape: [[-56.5, -22.5], [-55.25, -22.5], [-54.0, -22.5], [-53.25, -23.5], [-52.5, -24.5], [-52.75, -25.5], [-53.0, -26.5], [-54.5, -27.0], [-55.8, -25.5], [-56.15, -24.0]]
   until: "1915"
+  moves:
+    - from: "1631"
+      until: "1632"
+      path: [[-51.5, -23.0], [-52.3, -22.65], [-53.1, -22.6], [-54.0, -23.6], [-54.25, -24.05], [-54.6, -25.5], [-55.3, -26.8], [-55.55, -27.27]]
   countries: [py, br, ar]
   color: "#fdcbb5"
 
 - id: chiriguano
-  note: The Chiriguano, Guaraní-speaking farmers of the Andean foothills of south-eastern Bolivia, held back the Inca and then Spain, whose forts and missions on the Cordillera frontier advanced only slowly. Bolivian ranchers and Franciscan missions took more of their land in the 1800s; their last great rising, under Apiaguaiki Tumpa, was crushed at Kuruyuki in January 1892.
+  note: The Chiriguano, Guaraní who crossed the Chaco from the Paraguay in the late 1400s and early 1500s and settled as farmers in the Andean foothills of south-eastern Bolivia, held back the Inca and then Spain, whose forts and missions on the Cordillera frontier advanced only slowly. Bolivian ranchers and Franciscan missions took more of their land in the 1800s; their last great rising, under Apiaguaiki Tumpa, was crushed at Kuruyuki in January 1892.
   sources:
     - {title: "Erick D. Langer, Expecting Pears from an Elm Tree: Franciscan Missions on the Chiriguano Frontier (2009)"}
+    - {title: "Thierry Saignes, Ava y Karai: ensayos sobre la frontera chiriguano, siglos XVI–XX (1990)"}
   ranges:
     - from: "1500"
-      shape: [[-64.2, -18.5], [-62.6, -18.5], [-62.6, -21.8], [-63.6, -22.2], [-64.4, -20.5]]
+      shape: [[-64.2, -18.5], [-62.6, -18.5], [-62.6, -19.32], [-62.6, -20.15], [-62.6, -20.98], [-62.6, -21.8], [-63.6, -22.2], [-64.0, -21.35], [-64.4, -20.5], [-64.3, -19.5]]
   until: "1892-01-28"
+  moves:
+    - from: "c. 1470"
+      until: "1500"
+      path: [[-57.6, -25.3], [-58.6, -24.0], [-59.8, -23.2], [-61.0, -22.4], [-62.2, -21.4], [-63.4, -20.3]]
   countries: [bo]
   color: "#fdc6d6"
 
@@ -304,26 +371,31 @@
   sources:
     - {title: "José Bengoa, Historia del pueblo mapuche (1985)"}
     - {title: "The Cambridge History of the Native Peoples of the Americas, vol. III: South America (1999)"}
+    - {title: "Araucanization of the Pampas (Wikipedia)", url: "https://en.wikipedia.org/wiki/Araucanization_of_the_Pampas"}
   ranges:
     - from: "1500"
-      shape: [[-72.6, -35.3], [-71.0, -35.5], [-71.2, -38.0], [-71.6, -40.0], [-72.0, -41.6], [-73.8, -41.8], [-73.6, -39.5], [-73.6, -37.5], [-72.8, -36.0]]
+      shape: [[-72.6, -35.3], [-71.0, -35.5], [-71.1, -36.75], [-71.2, -38.0], [-71.6, -40.0], [-72.0, -41.6], [-73.8, -41.8], [-73.6, -39.5], [-73.6, -37.5], [-72.8, -36.0]]
     - from: "1600"
-      shape: [[-73.4, -37.2], [-71.8, -37.3], [-71.2, -38.5], [-71.6, -40.5], [-72.5, -41.2], [-73.6, -40.8], [-73.4, -39.0], [-73.6, -37.8]]
+      shape: [[-73.4, -37.2], [-71.8, -37.3], [-71.2, -38.5], [-71.4, -39.5], [-71.6, -40.5], [-72.5, -41.2], [-73.6, -40.8], [-73.5, -39.9], [-73.4, -39.0], [-73.6, -37.8]]
     - from: "1750"
       shape:
-        - [[-73.4, -37.2], [-71.8, -37.3], [-71.2, -38.5], [-71.6, -40.5], [-72.5, -41.2], [-73.6, -40.8], [-73.4, -39.0], [-73.6, -37.8]]
-        - [[-70.8, -36.0], [-67.0, -35.0], [-63.5, -35.5], [-62.0, -37.5], [-63.0, -39.0], [-66.0, -39.5], [-69.0, -40.5], [-71.0, -40.5], [-71.0, -38.0]]
+        - [[-73.4, -37.2], [-71.8, -37.3], [-71.2, -38.5], [-71.4, -39.5], [-71.6, -40.5], [-72.5, -41.2], [-73.6, -40.8], [-73.5, -39.9], [-73.4, -39.0], [-73.6, -37.8]]
+        - [[-70.8, -36.0], [-68.9, -35.5], [-67.0, -35.0], [-63.5, -35.5], [-62.0, -37.5], [-63.0, -39.0], [-66.0, -39.5], [-69.0, -40.5], [-71.0, -40.5], [-71.0, -38.0]]
     - from: "1862"
       shape:
-        - [[-73.0, -37.9], [-71.6, -37.9], [-71.2, -39.0], [-71.7, -40.2], [-72.8, -40.0], [-73.3, -38.8]]
-        - [[-70.8, -36.0], [-67.0, -35.0], [-63.5, -35.5], [-62.0, -37.5], [-63.0, -39.0], [-66.0, -39.5], [-69.0, -40.5], [-71.0, -40.5], [-71.0, -38.0]]
+        - [[-73.0, -37.9], [-72.3, -37.9], [-71.6, -37.9], [-71.4, -38.45], [-71.2, -39.0], [-71.45, -39.6], [-71.7, -40.2], [-72.8, -40.0], [-73.05, -39.4], [-73.3, -38.8]]
+        - [[-70.8, -36.0], [-68.9, -35.5], [-67.0, -35.0], [-63.5, -35.5], [-62.0, -37.5], [-63.0, -39.0], [-66.0, -39.5], [-69.0, -40.5], [-71.0, -40.5], [-71.0, -38.0]]
     - from: "1879"
       shape:
-        - [[-73.0, -37.9], [-71.6, -37.9], [-71.2, -39.0], [-71.7, -40.2], [-72.8, -40.0], [-73.3, -38.8]]
-        - [[-71.2, -37.0], [-69.5, -37.0], [-69.0, -39.5], [-70.0, -41.0], [-71.6, -41.0], [-71.4, -39.0]]
+        - [[-73.0, -37.9], [-72.3, -37.9], [-71.6, -37.9], [-71.4, -38.45], [-71.2, -39.0], [-71.45, -39.6], [-71.7, -40.2], [-72.8, -40.0], [-73.05, -39.4], [-73.3, -38.8]]
+        - [[-71.2, -37.0], [-69.5, -37.0], [-69.25, -38.25], [-69.0, -39.5], [-69.5, -40.25], [-70.0, -41.0], [-71.6, -41.0], [-71.5, -40.0], [-71.4, -39.0], [-71.3, -38.0]]
     - from: "1883-01-01"
-      shape: [[-71.2, -37.0], [-69.5, -37.0], [-69.0, -39.5], [-70.0, -41.0], [-71.6, -41.0], [-71.4, -39.0]]
+      shape: [[-71.2, -37.0], [-69.5, -37.0], [-69.25, -38.25], [-69.0, -39.5], [-69.5, -40.25], [-70.0, -41.0], [-71.6, -41.0], [-71.5, -40.0], [-71.4, -39.0], [-71.3, -38.0]]
   until: "1885-01-01"
+  moves:
+    - from: "1700"
+      until: "1750"
+      path: [[-72.6, -38.7], [-71.5, -38.6], [-70.9, -38.65], [-70.0, -38.9], [-68.0, -38.9], [-66.0, -38.0], [-64.0, -37.0]]
   countries: [cl, ar]
   color: "#aae1f8"
 

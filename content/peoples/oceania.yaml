@@ -174,19 +174,89 @@
 
 - id: maori
   name: Māori
-  note: The Māori, who settled New Zealand from eastern Polynesia in about 1250–1300, lived in iwi and hapū under their rangatira, with no ruler over them all. By the Treaty of Waitangi (1840) many chiefs ceded sovereignty to Britain while keeping their lands; Ngāi Tahu sold most of the South Island in 1848, and after the wars of the 1860s the Crown confiscated land in Waikato and Taranaki. The King Country was opened to the Crown in 1883–1885.
+  note: The Māori, who settled New Zealand from eastern Polynesia in about 1250–1300, lived in iwi and hapū under their rangatira, with no ruler over them all. In the Musket Wars of the 1820s and 1830s whole iwi migrated. Ngāti Toa under Te Rauparaha went south from Kawhia to Kapiti in 1821–1822, and in 1835 Ngāti Mutunga and Ngāti Tama sailed from Wellington to take the Chatham Islands. By the Treaty of Waitangi (1840) many chiefs ceded sovereignty to Britain while keeping their lands; Ngāi Tahu sold most of the South Island in 1848, and after the wars of the 1860s the Crown confiscated land in Waikato and Taranaki. The King Country was opened to the Crown in 1883–1885.
   sources:
     - {title: "Ranginui Walker, Ka Whawhai Tonu Matou: Struggle without End (1990)"}
     - {title: "James Belich, The New Zealand Wars and the Victorian Interpretation of Racial Conflict (1986)"}
+    - {title: "Janet M. Wilmshurst et al., High-precision radiocarbon dating shows recent and rapid initial human colonization of East Polynesia, PNAS 108 (2011)", url: "https://doi.org/10.1073/pnas.1015876108"}
+    - {title: "Angela Ballara, Taua: Musket Wars, Land Wars or Tikanga? (2003)"}
   ranges:
     - from: "1300"
       shape:
         - [[172.6, -34.4], [173.5, -35.0], [174.8, -36.0], [175.9, -37.0], [178.0, -37.6], [178.6, -38.6], [177.0, -39.3], [176.2, -40.3], [175.2, -41.6], [174.6, -41.3], [174.9, -40.0], [174.0, -39.4], [173.8, -39.1], [174.6, -38.0], [174.6, -37.0], [173.9, -36.0], [173.0, -35.2]]
         - [[172.7, -40.5], [174.3, -41.0], [174.2, -41.8], [173.0, -43.0], [172.8, -43.9], [171.2, -44.4], [170.7, -45.9], [169.0, -46.7], [166.5, -46.0], [166.8, -45.2], [168.4, -44.0], [170.5, -43.0], [171.4, -41.8], [172.1, -40.9]]
+    - from: "1836"
+      shape:
+        - [[172.6, -34.4], [173.5, -35.0], [174.8, -36.0], [175.9, -37.0], [178.0, -37.6], [178.6, -38.6], [177.0, -39.3], [176.2, -40.3], [175.2, -41.6], [174.6, -41.3], [174.9, -40.0], [174.0, -39.4], [173.8, -39.1], [174.6, -38.0], [174.6, -37.0], [173.9, -36.0], [173.0, -35.2]]
+        - [[172.7, -40.5], [174.3, -41.0], [174.2, -41.8], [173.0, -43.0], [172.8, -43.9], [171.2, -44.4], [170.7, -45.9], [169.0, -46.7], [166.5, -46.0], [166.8, -45.2], [168.4, -44.0], [170.5, -43.0], [171.4, -41.8], [172.1, -40.9]]
+        - [[-176.06, -43.90], [-176.13, -43.73], [-176.31, -43.60], [-176.55, -43.55], [-176.79, -43.60], [-176.97, -43.73], [-177.04, -43.90], [-176.97, -44.07], [-176.79, -44.20], [-176.55, -44.25], [-176.31, -44.20], [-176.13, -44.07]]
     - from: "1848"
-      shape: [[172.6, -34.4], [173.5, -35.0], [174.8, -36.0], [175.9, -37.0], [178.0, -37.6], [178.6, -38.6], [177.0, -39.3], [176.2, -40.3], [175.2, -41.6], [174.6, -41.3], [174.9, -40.0], [174.0, -39.4], [173.8, -39.1], [174.6, -38.0], [174.6, -37.0], [173.9, -36.0], [173.0, -35.2]]
+      shape:
+        - [[172.6, -34.4], [173.5, -35.0], [174.8, -36.0], [175.9, -37.0], [178.0, -37.6], [178.6, -38.6], [177.0, -39.3], [176.2, -40.3], [175.2, -41.6], [174.6, -41.3], [174.9, -40.0], [174.0, -39.4], [173.8, -39.1], [174.6, -38.0], [174.6, -37.0], [173.9, -36.0], [173.0, -35.2]]
+        - [[-176.06, -43.90], [-176.13, -43.73], [-176.31, -43.60], [-176.55, -43.55], [-176.79, -43.60], [-176.97, -43.73], [-177.04, -43.90], [-176.97, -44.07], [-176.79, -44.20], [-176.55, -44.25], [-176.31, -44.20], [-176.13, -44.07]]
     - from: "1865"
       shape: [[174.6, -37.9], [175.4, -37.9], [176.2, -38.0], [177.0, -37.6], [178.4, -37.7], [178.2, -38.5], [177.0, -38.9], [176.2, -39.4], [175.5, -39.6], [174.9, -39.2], [174.6, -38.6]]
   until: "1885"
+  moves:
+    - from: "c. 1250"
+      until: "1300"
+      path: [[-151.45, -16.83], [-159.78, -21.23], [-177.92, -29.27], [175.9, -36.8]]
+    - from: "1821"
+      until: "1823"
+      path: [[174.82, -38.07], [174.62, -38.7], [174.24, -38.99], [174.48, -39.76], [175.05, -39.93], [175.15, -40.75], [174.92, -40.85]]
+    - from: "1835-11"
+      until: "1836"
+      path: [[174.82, -41.28], [176.5, -42.3], [-176.55, -43.9]]
   countries: [nz]
+  color: "#fdcbb5"
+
+- id: moriori
+  name: Moriori
+  note: The Moriori, descendants of Polynesians who reached the Chatham Islands (Rēkohu), most of them from mainland New Zealand, lived there by fishing, sealing and gathering, and under the law of Nunuku they gave up war. When they arrived is debated; estimates range from about 1000 to about 1500. In November and December 1835 some 900 Māori of Ngāti Mutunga and Ngāti Tama, from Taranaki by way of Wellington, landed from the brig Lord Rodney, took the islands and killed or enslaved the Moriori.
+  sources:
+    - {title: "Michael King, Moriori: A People Rediscovered (1989)"}
+    - {title: "Moriori (Wikipedia)", url: "https://en.wikipedia.org/wiki/Moriori"}
+  ranges:
+    - from: "1500"
+      shape: [[-176.06, -43.90], [-176.13, -43.73], [-176.31, -43.60], [-176.55, -43.55], [-176.79, -43.60], [-176.97, -43.73], [-177.04, -43.90], [-176.97, -44.07], [-176.79, -44.20], [-176.55, -44.25], [-176.31, -44.20], [-176.13, -44.07]]
+  until: "1835-11-19"
+  moves:
+    - from: "c. 1450"
+      until: "1500"
+      path: [[173.0, -43.8], [178.0, -43.9], [-176.55, -43.9]]
+  countries: [nz]
+  color: "#fdcbb5"
+
+- id: kanaka-maoli
+  name: Hawaiians (Kānaka Maoli)
+  note: Polynesian voyagers from the Society Islands or the Marquesas settled the Hawaiian Islands; radiocarbon dates of the 2010s put the settlement at about 1220–1270, though some archaeologists argue for about 1000. The Kānaka Maoli farmed taro in irrigated terraces and kept fishponds, under chiefs (aliʻi) of districts and islands, and for some generations kept up voyages to Tahiti. By about 1600 the chiefs of the main islands had become kings, and the islands are drawn as their kingdoms from then on.
+  sources:
+    - {title: "Patrick V. Kirch, How Chiefs Became Kings: Divine Kingship and the Rise of Archaic States in Ancient Hawai‘i (2010)"}
+    - {title: "Janet M. Wilmshurst et al., High-precision radiocarbon dating shows recent and rapid initial human colonization of East Polynesia, PNAS 108 (2011)", url: "https://doi.org/10.1073/pnas.1015876108"}
+  ranges:
+    - from: "c. 1250"
+      shape: [[-160.4, 22.3], [-159.3, 22.4], [-157.8, 21.8], [-156.6, 21.3], [-155.8, 20.5], [-154.8, 19.6], [-155.6, 18.8], [-156.2, 19.6], [-156.8, 20.5], [-158.0, 21.2], [-159.4, 21.7], [-160.4, 21.8]]
+  until: "1600"
+  moves:
+    - from: "c. 1200"
+      until: "c. 1250"
+      path: [[-151.45, -16.83], [-150.5, -5.0], [-153.5, 10.0], [-155.68, 18.91]]
+  countries: [us]
+  color: "#fdcbb5"
+
+- id: rapanui
+  name: Rapanui
+  note: Polynesians, most likely from Mangareva or the Marquesas by way of Pitcairn and Henderson, settled Rapa Nui (Easter Island) in about the 12th century; older estimates were much earlier. Their descendants, the Rapanui, lived in clans under a paramount chief, the ariki mau, raised the moai and later held the birdman rite at Orongo. Peruvian slave raiders carried off some 1,500 of them in 1862–1863, and epidemics followed. In 1888 Chile annexed the island and leased it as a sheep ranch, confining the Rapanui to Hanga Roa until the 1960s.
+  sources:
+    - {title: "Terry Hunt and Carl Lipo, The Statues that Walked: Unraveling the Mystery of Easter Island (2011)"}
+    - {title: "Easter Island (Wikipedia)", url: "https://en.wikipedia.org/wiki/Easter_Island"}
+  ranges:
+    - from: "c. 1200"
+      shape: [[-109.15, -27.12], [-109.17, -27.03], [-109.25, -26.96], [-109.35, -26.94], [-109.45, -26.96], [-109.53, -27.03], [-109.55, -27.12], [-109.53, -27.21], [-109.45, -27.28], [-109.35, -27.30], [-109.25, -27.28], [-109.17, -27.21]]
+  until: "1888-09-09"
+  moves:
+    - from: "c. 1150"
+      until: "c. 1200"
+      path: [[-134.95, -23.12], [-130.1, -25.07], [-128.32, -24.37], [-109.35, -27.12]]
+  countries: [cl]
   color: "#fdcbb5"
