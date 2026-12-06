@@ -1,0 +1,79 @@
+# Lakes that were not on the map at every date (CONTENT_GUIDE.md, "Rivers and lakes").
+#
+# Natural Earth gives each reservoir the year its dam was finished. The map
+# shows a reservoir from that year on, and before it the river the reservoir
+# drowned. Names are Natural Earth's.
+
+# Reservoirs that were lakes before their dam raised or regulated them: shown
+# at every date.
+natural:
+  - Akkajaure
+  - Cedar Lake
+  - Kemijärvi
+  - Koitere
+  - Lac Bermen
+  - Lac Saint-Jean
+  - Lake Abitibi
+  - Lake Chelan
+  - Lake Habbaniyah
+  - Lake Hawea
+  - Lake Il'Men'
+  - Lake Imandra
+  - Lake Kovdozero
+  - Lake Manapouri
+  - Lake Pukaki
+  - Lake Te Anau
+  - Lake Zaysan
+  - Lough Mask
+  - Lower Arrow Lake
+  - Mjøsa
+  - Ondozero
+  - Oulujärvi
+  - Ozero Kubenskoye
+  - Rikkavesi
+  - Southern Indian Lake
+  - Stora Lulevatten
+  - Storsjøen
+  - Umbozero Lake
+
+# Reservoirs Natural Earth gives no year or the wrong one, and those that are
+# gone again.
+reservoirs:
+  Kakhovka Reservoir: {from: "1956", until: "2023-06-06"}   # the dam was blown up
+  Wheeler Lake: {from: "1936"}
+  Embalse de Orellana: {from: "1961"}
+  _untitled_8: {from: "1985"}                # Victoria, Sri Lanka
+  Baidagang Shuiku: {from: "1974"}
+  Buhayrat ath Tharthar: {from: "1956"}
+  Danjiangkou Shuiku: {from: "1973"}
+  Embalse de Buendía: {from: "1958"}
+  Embalse de Entrepeas: {from: "1956"}
+  Embalse de Guárico: {from: "1957"}
+  Embalse de Guri: {from: "1978"}
+  Hinakud Dam: {from: "1957"}
+  Kauno marios: {from: "1959"}
+  Khashm el Girba Dam: {from: "1964"}
+  Kostroma Reservoir: {from: "1955"}
+  Krasnodarsk Reservoir: {from: "1973"}
+  Nagarjuna Sagar Dam: {from: "1967"}
+  Ossokmanuan Lake: {from: "1961"}
+  Repressa de Jupia: {from: "1974"}
+  Réservoir de La Grande 2: {from: "1979"}
+  Senanayake Samudra: {from: "1953"}
+  Serebryanskoe Reservoir: {from: "1970"}
+  Sheksinskoe Reservoir: {from: "1964"}
+  Veselovskoe Reservoir: {from: "1941"}
+  Vilyuy Reservoir: {from: "1967"}
+  Xinanjiang Shuiku: {from: "1959"}
+  Xinfengjiang Shuiku: {from: "1960"}
+
+# Lakes as they were before they shrank or were drained (Natural Earth's
+# historic lakes), each until the date the shape of today is closer. The
+# lakes of today inside one (North and South Aral Sea, Lake Chad) show from
+# that date, and the rivers that end in it reach on to them.
+historic:
+  Aral Sea: {until: "1987"}        # the shore of the late 1950s; split in two in 1987
+  Lake Chad: {until: "1973"}       # the shore of the early 1960s, before the Sahel drought
+  Lop Nur: {until: "1972"}         # dry since the Tarim was dammed
+  Lake Texcoco: {until: "1900"}    # the shore of the early 1500s; drained by the Gran Canal
+

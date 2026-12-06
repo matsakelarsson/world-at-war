@@ -3,7 +3,8 @@
 // East): the rest of the world follows right after the first render.
 //
 //   first: a TopoJSON topology with the core atoms, and the world land, lakes
-//          and rivers that lie near them. The other atoms are kept as
+//          and rivers that lie near them (but not the water `isFarWater`
+//          picks: the finer water, drawn only when zoomed in). The other atoms are kept as
 //          placeholders ({type: null, properties: {id}}), so atom indices are
 //          the same as in the full topology.
 //   far:   { arcs, atoms: [[index, {type, arcs}], …], world, lakes, rivers }:
@@ -13,8 +14,11 @@
 // The site appends `far` to `first` with joinTopology and gets
 // back the full topology, arc for arc.
 
-/** isFar(atom id) -> true for atoms that go to the second file. */
-export function splitTopology(topo, isFar) {
+/**
+ * isFar(atom id) -> true for atoms that go to the second file;
+ * isFarWater(lake or river geometry) -> true for water that does, wherever it lies.
+ */
+export function splitTopology(topo, isFar, isFarWater = () => false) {
   const { scale: [kx, ky], translate: [tx, ty] } = topo.transform;
   const box = topo.arcs.map((arc) => {
     let x = 0, y = 0, x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
@@ -38,11 +42,11 @@ export function splitTopology(topo, isFar) {
   const farAtom = atoms.map((g) => isFar(g.properties.id));
   atoms.forEach((g, i) => { if (!farAtom[i]) for (const a of arcsOf(g)) { near[a] = 1; grow(box[a]); } });
   // Land, lakes and rivers go with the first file when they reach into the
-  // box of the core atoms.
+  // box of the core atoms (water only when not isFarWater).
   const overlapsCore = (g) => arcsOf(g).some((a) => box[a][0] <= nearBox[2] && box[a][2] >= nearBox[0] && box[a][1] <= nearBox[3] && box[a][3] >= nearBox[1]);
   const others = {};
   for (const k of ['world', 'lakes', 'rivers']) {
-    others[k] = topo.objects[k].geometries.map((g) => ({ g, near: overlapsCore(g) }));
+    others[k] = topo.objects[k].geometries.map((g) => ({ g, near: overlapsCore(g) && (k === 'world' || !isFarWater(g)) }));
     for (const { g, near: n } of others[k]) if (n) for (const a of arcsOf(g)) near[a] = 1;
   }
 

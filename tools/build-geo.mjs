@@ -30,9 +30,9 @@ const PREFILTER = [-75, 0, 130, 90]; // lon/lat box that covers DATA_CLIP
 // Simplification in metres: atoms in the curated core and the water near them,
 // atoms elsewhere, and the land and water that belong to no atom.
 const DETAIL = 1400, MID = +(process.env.GEO_MID || 5000), COARSE = 8000;
-// Rivers near the core: thin lines need less detail than coasts (lakes keep
-// DETAIL, their shores are also the atoms' coasts).
-const RIVER = +(process.env.GEO_RIVER || 3000);
+// Rivers near the core: nearly the coasts' detail, as battles are seen up
+// close (lakes keep DETAIL, their shores are also the atoms' coasts).
+const RIVER = +(process.env.GEO_RIVER || 1500);
 const NO_ATOMS = new Set(['ATA']); // Antarctica stays plain land
 const TILE = 30;
 
@@ -170,33 +170,119 @@ async function main() {
   const worldFeatures = layers.find((fs) => fs[0]?.properties.kind === 'w').filter((f) => f.geometry);
   if (atomFeatures.length !== kept.size) { const have = new Set(atomFeatures.map((f) => f.properties.id)); throw new Error(`land: atoms lost: ${[...kept].filter((id) => !have.has(id)).join(' ')}`); }
 
-  // Lakes and rivers: those near the atoms in detail, the rest of the world coarser.
+  // Lakes and rivers: those near the atoms in detail, the rest of the world
+  // coarser. Each keeps its Natural Earth rank `r` (0 the largest, 12 the
+  // smallest), which the globe uses to show the finer ones only when zoomed
+  // in. Reservoirs keep the year their dam was finished (`y`), and historic
+  // lakes are marked `h`: content/water.yaml dates them (build.mjs).
   const near = (g) => overlaps(bboxOf(g), PREFILTER);
-  const water = async (file, maxRank, farRank, extra, detail) => {
-    const raw = await readJSON(join(CACHE, `ne/${file}.geojson`));
-    const fs = raw.features.filter((f) => f.geometry && f.properties.featurecla !== 'Lake Centerline' &&
-      f.properties.scalerank <= (near(f.geometry) ? maxRank : farRank))
-      .map((f) => ({ properties: { name: f.properties.name || '', far: near(f.geometry) ? 0 : 1 }, geometry: f.geometry }));
+  const read = async (file) => (await readJSON(join(CACHE, `ne/${file}.geojson`))).features.filter((f) => f.geometry);
+  // Sources are [file, highest rank kept near the core, elsewhere].
+  const pick = async (sources) => {
+    const out = [];
+    for (const [file, nearRank, farRank] of sources) {
+      for (const f of await read(file)) {
+        const n = near(f.geometry), r = +f.properties.scalerank;
+        // The few historic lakes keep their detail anywhere: Lake Texcoco is the scene of a siege.
+        if (r <= (n ? nearRank : farRank)) out.push({ p: f.properties, geometry: f.geometry, r, far: n || file === 'lakes_historic' ? 0 : 1 });
+      }
+    }
+    return out;
+  };
+  const simplify = async (file, list, props, extra, detail) => {
     const out = await mapshaper.applyCommands(`-i ${file}.json -simplify variable interval="far ? ${COARSE} : ${detail}" keep-shapes ${extra} -o format=geojson precision=0.000001 ${file}.json`,
-      { [`${file}.json`]: collection(fs) });
+      { [`${file}.json`]: collection(list.map((x) => ({ properties: { ...props(x), r: x.r, far: x.far }, geometry: x.geometry }))) });
     return JSON.parse(out[`${file}.json`]).features.filter((f) => f.geometry);
   };
-  const lakes = await water('lakes', 5, 3, '-filter "this.area > 30e6"', DETAIL);
-  const rivers = await water('rivers', 5, 4, '', RIVER);
+  const lakeList = await pick([['lakes', 9, 6], ['lakes_europe', 11, -1], ['lakes_historic', 9, 9]]);
+  const lakes = await simplify('lakes', lakeList, ({ p }) => (p.featurecla === 'Reservoir' ? { name: p.name || p.dam_name || p.name_alt || p.note, y: p.year > 0 ? p.year : 0 }
+    : /^Historic/i.test(p.featurecla) ? { name: p.name, h: 1 } : { name: p.name }), '-filter "this.area > 10e6"', DETAIL);
+  const inRing = ([x, y], ring) => {
+    let odd = false;
+    for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+      const [xi, yi] = ring[i], [xj, yj] = ring[j];
+      if ((yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) odd = !odd;
+    }
+    return odd;
+  };
+  const shapes = lakes.map((f) => ({ f, box: bboxOf(f.geometry), polys: toMulti(f.geometry) }));
+  const inShape = (pt, l) => pt[0] >= l.box[0] && pt[0] <= l.box[2] && pt[1] >= l.box[1] && pt[1] <= l.box[3] &&
+    l.polys.some((rings) => inRing(pt, rings[0]) && !rings.slice(1).some((h) => inRing(pt, h)));
+  // A lake that lies in a historic lake (today's Aral Sea in the old one) is
+  // what is left of it, or its dry bed: `after`, the historic lake's name.
+  const historic = shapes.filter((l) => l.f.properties.h);
+  for (const l of shapes) {
+    if (l.f.properties.h || l.f.properties.y != null) continue;
+    const pts = l.polys.map((rings) => rings[0]).flat();
+    const old = historic.find((hl) => pts.filter((pt) => inShape(pt, hl)).length * 2 > pts.length);
+    if (old) l.f.properties.after = old.f.properties.name;
+  }
+  // Natural Earth runs each river on through its lakes as centre lines. Where
+  // a lake is drawn, its centre line is left out, except in a reservoir or a
+  // historic lake: there it is the river when the lake is not on the map
+  // (`in`: the lake, as content/water.yaml names it). Where no lake is drawn
+  // (one too small to keep), it is kept as river. A lake shows at the zoom
+  // of the finest river it swallows (its rank is at most theirs), so the
+  // river never breaks off at a lake not yet drawn.
+  const keyOf = ({ y, h, name }) => (h ? 'historic:' + name : y != null ? 'reservoir:' + name : null);
+  const lakeAt = (pt) => shapes.find((l) => inShape(pt, l));
+  // A centre line cut into runs, each in one lake or in none; a segment belongs
+  // to the lake its first point is in, else to the lake its second point is in.
+  const centreRuns = (x) => {
+    const out = [];
+    for (const line of x.geometry.type === 'LineString' ? [x.geometry.coordinates] : x.geometry.coordinates) {
+      const at = line.map(lakeAt);
+      let run = null;
+      for (let i = 0; i + 1 < line.length; i++) {
+        const lake = at[i] || at[i + 1] || null;
+        if (!run || run.lake !== lake) { if (run) out.push(run); run = { lake, pts: [line[i]] }; }
+        run.pts.push(line[i + 1]);
+      }
+      if (run) out.push(run);
+    }
+    for (const { lake } of out) if (lake) lake.f.properties.r = Math.min(lake.f.properties.r, x.r);
+    return out.filter((r) => !r.lake || keyOf(r.lake.f.properties))
+      .map((r) => ({ ...x, geometry: { type: 'LineString', coordinates: r.pts }, ...(r.lake ? { in: keyOf(r.lake.f.properties) } : {}) }));
+  };
+  const riverList = (await pick([['rivers', 9, 7], ['rivers_europe', 11, -1], ['rivers_north_america', 10, 10]]))
+    .flatMap((x) => (x.p.featurecla === 'Lake Centerline' ? centreRuns(x) : [x]));
+  const rivers = await simplify('rivers', riverList, (x) => ({ name: x.p.name || '', ...(x.in != null ? { in: x.in } : {}) }), '', RIVER);
 
   const strip = (fs, keep) => collection(fs.map((f) => ({ properties: Object.fromEntries(keep.map((k) => [k, f.properties[k]])), geometry: f.geometry })));
   const out = await mapshaper.applyCommands([
-    '-i atoms.json world.json lakes.json rivers.json combine-files snap snap-interval=0.000002',
+    '-i atoms.json world.json lakes.json combine-files snap snap-interval=0.000002',
     // Tile edges must come out as shared arcs, or the globe draws them as coast.
     '-clean target=world',
     '-o format=topojson quantization=200000 atoms.topo.json target=*',
   ].join(' '), {
     'atoms.json': strip(atomFeatures, ['id']),
     'world.json': strip(tile(worldFeatures), []),
-    'lakes.json': strip(lakes, ['name']),
-    'rivers.json': strip(rivers, ['name']),
+    'lakes.json': strip(lakes, ['name', 'r', 'y', 'h', 'after']),
   });
   const topo = JSON.parse(out['atoms.topo.json']);
+  // Rivers get arcs of their own, in the same quantized grid: built into the
+  // land's topology, every river that a border follows would cut that
+  // border's arcs at each shared point, and the file would grow by a third.
+  const { scale: [kx, ky], translate: [tx, ty] } = topo.transform;
+  const riverArc = (line) => {
+    const arc = [];
+    let px = 0, py = 0;
+    for (const [lon, lat] of line) {
+      const x = Math.round((lon - tx) / kx), y = Math.round((lat - ty) / ky);
+      if (arc.length && x === px && y === py) continue;
+      arc.push([x - px, y - py]); px = x; py = y;
+    }
+    if (arc.length < 2) return null;
+    topo.arcs.push(arc);
+    return topo.arcs.length - 1;
+  };
+  topo.objects.rivers = { type: 'GeometryCollection', geometries: rivers.flatMap((f) => {
+    const arcs = (f.geometry.type === 'LineString' ? [f.geometry.coordinates] : f.geometry.coordinates).map(riverArc).filter((a) => a != null);
+    if (!arcs.length) return [];
+    const { name, r, in: res } = f.properties;
+    return [{ type: arcs.length === 1 ? 'LineString' : 'MultiLineString', arcs: arcs.length === 1 ? [arcs[0]] : arcs.map((a) => [a]),
+      properties: { name, r, ...(res != null ? { in: res } : {}) } }];
+  }) };
   for (const k of ['atoms', 'world', 'lakes', 'rivers']) if (!topo.objects[k]) throw new Error('missing object ' + k);
   for (const g of topo.objects.world.geometries) delete g.properties;
 

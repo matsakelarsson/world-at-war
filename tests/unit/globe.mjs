@@ -135,3 +135,38 @@ test('new geometry drops the merged fills and any merge under way', () => {
   assert.equal(globe.merged, null);
   assert.equal(globe.mergeJob, null);
 });
+
+test('finer water shows only when zoomed in, and dated water only in its period', () => {
+  // A large river, a small one that a reservoir drowned (dated water entry 0)
+  // and the reservoir (entry 1).
+  const line = (props, coordinates) => ({ type: 'Feature', properties: props, geometry: { type: 'LineString', coordinates } });
+  const topo = topology({
+    atoms: collection([square('A', 0), square('B', 1), square('C', 2)]), world: collection([square('', 5)]),
+    lakes: collection([{ ...square('', 1.2), properties: { r: 9, w: 1 } }]),
+    rivers: collection([line({ name: 'Big', r: 3 }, [[0.1, 0.5], [2.9, 0.5]]), line({ name: 'Small', r: 8, w: 0 }, [[1.5, 0.1], [1.5, 0.9]])]),
+  }, 1e5);
+  const base = canvas();
+  const globe = new Globe(topo, { base, lines: canvas(), colors, merge, requestFrame: () => 1, createCanvas: canvas,
+    theme: () => ({ dark: false, colors: { space: '#000000', sea: '#0000ff', seaCenter: '#0000ff', seaEdge: '#0000ff', seaInk: '#000000', land: LAND, river: '#0000ff', riverMajor: '#0000ff', bline: '#333333', coast: '#444444', line: '#555555' } }) });
+  globe.setProjector(projector({ lon: 1.5, lat: 0.5, k: 4000 }, 400, 300));
+  globe.setOwners(Int16Array.from([0, 0, 1]), null, false);
+  const riverArcs = (name) => topo.objects.rivers.geometries.find((g) => g.properties.name === name).arcs.map((a) => (a < 0 ? ~a : a));
+  const shown = () => {
+    const arcs = new Set(), lakes = [];
+    const { strokeArcs, trace } = globe;
+    globe.strokeArcs = function (ctx, list, vis) { if (ctx === base.getContext()) for (const a of list) arcs.add(a); return strokeArcs.call(this, ctx, list, vis); };
+    globe.trace = function (ctx, s) { if (this.lakes.includes(s)) lakes.push(s); return trace.call(this, ctx, s); };
+    globe.draw(true);
+    Object.assign(globe, { strokeArcs, trace });
+    const has = (name) => riverArcs(name).every((a) => arcs.has(a));
+    return { big: has('Big'), small: has('Small'), lake: lakes.length > 0 };
+  };
+  globe.waterZoom = 1;
+  assert.deepEqual(shown(), { big: true, small: false, lake: false }, 'rank 8 and 9 wait for zoom 1.6');
+  globe.waterZoom = 2;
+  assert.deepEqual(shown(), { big: true, small: true, lake: true }, 'all water shows until dated');
+  globe.setWater([true, false]);
+  assert.deepEqual(shown(), { big: true, small: true, lake: false }, 'before the dam: the river');
+  globe.setWater([false, true]);
+  assert.deepEqual(shown(), { big: true, small: false, lake: true }, 'after it: the reservoir');
+});

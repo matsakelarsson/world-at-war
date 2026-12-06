@@ -12,7 +12,7 @@ const borders = BorderTimeline.fromBuckets({polities, atoms: 0, keys, buckets: b
 await borders.ready();
 
 // The seats the map shows on a date (site/map-at-date.js).
-const mapData = {borders, polities, capitalTimeline, labels: [], peoples: [], lines: []};
+const mapData = {borders, polities, capitalTimeline, labels: [], peoples: [], lines: [], water: []};
 function seats(date, owner) {
   return mapAt(mapData, {key: date}).seats.map(i => capitals[i]).filter(c => polities[c.owner].id === owner);
 }

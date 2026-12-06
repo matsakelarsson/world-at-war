@@ -24,6 +24,12 @@ const files = [
   ['ne/admin0.geojson', NE + 'ne_10m_admin_0_countries.geojson'],
   ['ne/lakes.geojson', NE + 'ne_10m_lakes.geojson'],
   ['ne/rivers.geojson', NE + 'ne_10m_rivers_lake_centerlines.geojson'],
+  // Finer rivers and lakes for Europe and North America, and lakes that have
+  // since shrunk or been drained (the Aral Sea, Lake Texcoco).
+  ['ne/rivers_europe.geojson', NE + 'ne_10m_rivers_europe.geojson'],
+  ['ne/rivers_north_america.geojson', NE + 'ne_10m_rivers_north_america.geojson'],
+  ['ne/lakes_europe.geojson', NE + 'ne_10m_lakes_europe.geojson'],
+  ['ne/lakes_historic.geojson', NE + 'ne_10m_lakes_historic.geojson'],
   ['ne/land.geojson', NE + 'ne_10m_land.geojson'],
   ...HB_YEARS.map((y) => [`hb/${hbFile(y)}`, HB + hbFile(y)]),
 ];

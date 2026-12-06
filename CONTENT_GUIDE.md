@@ -1367,6 +1367,38 @@ Punjab) has `from: "800"` at the latest, so that it does not show in
 antiquity; physical names (the Alps, the Sahara) and old geographic names
 (Mesopotamia, Nubia, Anatolia) have no `from`.
 
+## Rivers and lakes: `content/water.yaml`
+
+Rivers and lakes come from Natural Earth (`tools/build-geo.mjs`): its main
+files, its finer files for Europe (near the curated core) and North America,
+and its historic lakes. Each keeps its Natural Earth rank, and the map shows
+finer water as the reader zooms in: rank 0–5 at every zoom, 6–7 from 0.9,
+8–9 from 1.6 and finer from 2.6 (`WATER_TIERS` in `site/globe.js`, on the
+labels' `min_zoom` scale). A lake shows no later than the rivers that run
+through it. A river's label has a `min_zoom` no lower than its river's; the
+build checks it.
+
+Some lakes were not there at every date. `content/water.yaml` dates them,
+by their Natural Earth names:
+
+```yaml
+natural: [Lake Il'Men', Mjøsa]     # reservoirs that were lakes before their dam
+reservoirs:                        # reservoirs with no year, the wrong one, or gone again
+  Kakhovka Reservoir: {from: "1956", until: "2023-06-06"}
+historic:                          # lakes as they were before they shrank or were drained
+  Aral Sea: {until: "1987"}
+```
+
+A reservoir shows from the year Natural Earth gives its dam (`from` under
+`reservoirs` replaces it, `until` adds an end): before that, and after
+`until`, the map shows the river it drowned (Natural Earth's centre line
+through it). A natural lake later dammed or raised (Lake Ilmen, Oulujärvi)
+goes under `natural`, so that it shows at every date. A historic lake shows
+until its date; the lakes of today inside it (the North and South Aral Sea)
+show from then, and the rivers that ran into it reach on to them. The build
+fails on a reservoir with no year that is not listed, a historic lake with
+no date, and a name that is not on the map.
+
 ## Capitals and geographic references
 
 `content/capitals.yaml` records the polity, period name, longitude and latitude,

@@ -35,6 +35,7 @@ import { BorderTimeline } from '../site/border-timeline.js';
 import { loadLocales, prepareLocaleOutput, warStrings, mapStrings, compileTranslations, localeFiles } from './locales.mjs';
 import { bucketOf, bucketStarts } from '../site/buckets.js';
 import { splitTopology } from '../site/topology.js';
+import { waterTier, WATER_TIERS } from '../site/globe.js';
 import { INKS, MARKER_KINDS, AREA_STYLES, FIRST_DATA } from '../site/lists.js';
 import { stepView } from './step-view.mjs';
 import { buildModules } from './dev-build.mjs';
@@ -205,13 +206,72 @@ async function buildLabels(pol, borders, topo) {
         if (d < best) { best = d; ll = point.map(r4); }
       }
       if (best > 100) err('Missing river near label ' + l.text);
+      // The river shows from its tier's zoom (site/globe.js); its name may not come in before it.
+      const shows = Math.min(...rivers.filter(g => g.properties.name === l.river).map(g => WATER_TIERS[waterTier(g.properties.r)][1]));
+      if ((l.min_zoom || 0) < shows) err(`label ${l.text}: min_zoom ${l.min_zoom || 0} is before the river shows (${shows})`);
     }
     return { t: l.text, ll, cls: l.class || 'lbl-reg', minZoom: l.min_zoom || 0, from: dateKey(l.from), until: dateKey(l.until), anchor: l.anchor || 'middle' };
   });
   const rows = await readYAML(join(CONTENT, 'capitals.yaml'));
+  const water = buildWater(await readYAML(join(CONTENT, 'water.yaml')), topo);
   const {audit, ...seats} = compileCapitals(rows, pol, borders.timeline, err);
   await emit('data/capital-coverage.json', JSON.stringify(audit, null, 2));
-  return {labels, ...seats};
+  return {labels, water, ...seats};
+}
+
+/**
+ * Date the lakes, and the rivers through dated lakes (content/water.yaml).
+ * A reservoir shows from its dam's year, a historic lake until its date, and
+ * a lake inside a historic lake (build-geo.mjs: `after`) from that date; a
+ * river through a reservoir or a historic lake (`in`) shows when the lake
+ * does not. Each gets `w`: its entry in the list returned,
+ * [{ periods: [[from, until], …] }] (null: open), which goes to labels.json
+ * for the map at a date. Lakes keep only their rank and `w`; rivers their
+ * name, rank and `w` (topology properties, build-geo.mjs).
+ */
+function buildWater(spec, topo) {
+  const water = [], ids = new Map();
+  const natural = new Set(spec.natural || []);
+  const used = new Set();
+  const entry = (key, periods) => {
+    if (!ids.has(key)) { ids.set(key, water.length); water.push({ periods }); }
+    return ids.get(key);
+  };
+  const period = (d) => [d.from != null ? dateKey(d.from) : null, d.until != null ? dateKey(d.until) : null];
+  // The period of each dated lake, by the key rivers name it with (`in`).
+  const dated = new Map();
+  for (const g of topo.objects.lakes.geometries) {
+    const { name, h, y } = g.properties;
+    if (h) {
+      const d = spec.historic?.[name];
+      if (!d) err(`water.yaml: historic lake ${name} needs a date under historic`);
+      else { used.add('historic:' + name); dated.set('historic:' + name, period(d)); }
+    } else if (y != null) {
+      if (natural.has(name)) { used.add('natural:' + name); continue; }
+      if (spec.reservoirs?.[name]) used.add('reservoirs:' + name);
+      const d = { ...(y ? { from: String(y) } : {}), ...spec.reservoirs?.[name] };
+      if (!d.from) err(`water.yaml: reservoir ${name} has no year: give it one under reservoirs, or list it as natural`);
+      else dated.set('reservoir:' + name, period(d));
+    }
+  }
+  for (const g of topo.objects.lakes.geometries) {
+    const { name, r, h, y, after } = g.properties;
+    const key = h ? 'historic:' + name : y != null ? 'reservoir:' + name : null;
+    const old = after != null ? dated.get('historic:' + after) : null;
+    const p = key ? dated.get(key) : old?.[1] ? [old[1], null] : null;
+    g.properties = { r, ...(p ? { w: entry(key || 'after:' + after, [p]) } : {}) };
+  }
+  // A river through a dated lake shows when the lake does not: before a dam
+  // and after it is gone, or once a historic lake has shrunk.
+  for (const g of topo.objects.rivers.geometries) {
+    const { name, r, in: lake } = g.properties;
+    const p = lake != null ? dated.get(lake) : null;
+    const periods = p && [...(p[0] ? [[null, p[0]]] : []), ...(p[1] ? [[p[1], null]] : [])];
+    g.properties = { name, r, ...(periods ? { w: entry('river:' + lake, periods) } : {}) };
+  }
+  for (const n of natural) if (!used.has('natural:' + n)) err(`water.yaml: no reservoir named ${n} on the map`);
+  for (const k of ['reservoirs', 'historic']) for (const n of Object.keys(spec[k] || {})) if (!used.has(`${k}:${n}`)) err(`water.yaml: no ${k === 'historic' ? 'historic lake' : 'reservoir'} named ${n} on the map`);
+  return water;
 }
 
 // ---------------------------------------------------------------- countries
@@ -723,7 +783,8 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
   // after the first render (site/topology.js). An atom is in the core when
   // its interior point is inside DATA_CLIP, where build-geo keeps full detail.
   const inCore = ({ xy: [x, y] }) => x >= DATA_CLIP.x0 && x <= DATA_CLIP.x1 && y >= DATA_CLIP.y0 && y <= DATA_CLIP.y1;
-  const { first: topoFirst, far: topoFar } = splitTopology(topo, (id) => !inCore(store.atom(id)));
+  // Water that shows only when zoomed in past the home view comes with them (site/globe.js).
+  const { first: topoFirst, far: topoFar } = splitTopology(topo, (id) => !inCore(store.atom(id)), (g) => waterTier(g.properties.r) >= 2);
   await emit('data/atoms.topo.json', JSON.stringify(topoFirst));
   await emit('data/atoms-far.json', JSON.stringify(topoFar));
   await emit('data/borders.json', JSON.stringify(bordersOut));

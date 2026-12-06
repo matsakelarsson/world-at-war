@@ -14,6 +14,8 @@
 //   labels,           [{ from, until }]: the map labels, each shown in its period
 //   peoples,          [{ ranges: [{ k, e, cap }] }]: cap as globe.js capOf gives it
 //   lines,            [{ periods: [[from, until], …] }]: colonial treaty lines
+//   water,            [{ periods: [[from, until], …] }]: dated lakes, and the
+//                     rivers that reservoirs drowned (data/labels.json)
 // }
 import { inPeriod } from './dates.js';
 
@@ -61,6 +63,7 @@ export function mapAt(data, { key, nameKey = key, focus = null }) {
     labels: data.labels.map((l) => inPeriod(key, l.from, l.until)),
     peoples,
     lines: data.lines.filter((l) => l.periods.some(([from, until]) => inPeriod(key, from, until))),
+    water: data.water.map((w) => w.periods.some(([from, until]) => inPeriod(key, from, until))),
   };
 }
 
@@ -69,7 +72,7 @@ const sameList = (a, b, same = (x, y) => x === y) => a.length === b.length && a.
 /**
  * What differs between the map shown (`before`, null when nothing is shown
  * yet) and the next one: { borders, fills, seats, labels, names, peoples,
- * lines }. `borders`: the owners changed; `fills`: the owners or the focus.
+ * lines, water }. `borders`: the owners changed; `fills`: the owners or the focus.
  */
 export function mapChanges(before, after, polities) {
   if (!before) {
@@ -79,6 +82,7 @@ export function mapChanges(before, after, polities) {
       labels: after.labels.some((on) => !on),
       peoples: after.peoples.length > 0,
       lines: after.lines.length > 0,
+      water: after.water.some((on) => !on),
     };
   }
   const borders = before.entry !== after.entry;
@@ -90,5 +94,6 @@ export function mapChanges(before, after, polities) {
     names: before.nameKey !== after.nameKey && polities.some((p) => p.names?.length && polityName(p, before.nameKey) !== polityName(p, after.nameKey)),
     peoples: !sameList(before.peoples, after.peoples, (x, y) => x.r === y.r),
     lines: !sameList(before.lines, after.lines),
+    water: !sameList(before.water, after.water),
   };
 }

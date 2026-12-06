@@ -221,7 +221,7 @@ const borders = BorderTimeline.fromBuckets({
 // What the map shows comes from mapAt (site/map-at-date.js); `shown` is the
 // map on screen, and showMap draws what differs from it. Peoples and treaty
 // lines join mapData when they are loaded.
-const mapData = { borders, polities: POL, capitalTimeline: LBL.capitalTimeline, labels: LBL.labels, peoples: [], lines: [] };
+const mapData = { borders, polities: POL, capitalTimeline: LBL.capitalTimeline, labels: LBL.labels, peoples: [], lines: [], water: LBL.water };
 let shown = null;
 
 // ---------- Build the map ----------
@@ -421,6 +421,8 @@ function apply(v) {
   globe.showGraticule = cw * S >= 4600;
   // Fade the atlas-resolution relief where its pixels would stand out.
   globe.reliefAlpha = Math.min(1, Math.max(0, (S - 0.58) * 0.76));
+  const zoom = REF_W * v.k / (R * 700);
+  globe.waterZoom = zoom;
   globe.drawIfChanged();
   syncCapitals();
   const place = (it, horizon) => {
@@ -428,7 +430,6 @@ function apply(v) {
     it.sx = x; it.sy = y; it.vis = z > horizon;
     if (it.vis) it.g.setAttribute('transform', `translate(${x.toFixed(1)},${y.toFixed(1)})`);
   };
-  const zoom = REF_W * v.k / (R * 700);
   for (const l of staticLabels) { place(l, NEAR_HORIZON); show(l.g, l.vis && zoom >= l.minZoom && l.dateOk && !l.coll); }
   for (const l of polScalables) { place(l, NEAR_HORIZON); show(l.g, l.vis && !l.coll && l.wr * v.k > l.tw && l.hr * v.k > l.th); }
   for (const it of stepScalables) { place(it, 0.02); show(it.g, it.vis); }
@@ -757,6 +758,7 @@ function showMap(next, deferLabels = false) {
     globe.setTreatyLines(next.lines.map((l) => ({ lines: l.vec, cap: l.cap, light: l.light, dark: l.dark })));
     wrap.querySelector('.treaty-key').hidden = !next.lines.length;
   }
+  if (c.water) globe.setWater(next.water);
   if (c.fills) globe.setOwners(next.owners, next.focus, !first && !reduceMotion);
   if (!deferLabels && (c.fills || c.names || c.seats || c.labels || c.peoples)) placeLabels();
   return c;

@@ -46,7 +46,7 @@ Every **Atom**'s **Owner** on every date, worked out from the **Keyframes**, **B
 _Avoid_: history, state (as names for it)
 
 **Map at a date**:
-Everything the map shows for a **Border date**, a **Name date** and a **Focus**: each **Atom**'s **Owner**, the capitals, the polity names, the **People** heat marks, the treaty lines and the dated labels. The same dates always give the same map.
+Everything the map shows for a **Border date**, a **Name date** and a **Focus**: each **Atom**'s **Owner**, the capitals, the polity names, the **People** heat marks, the treaty lines, the dated labels and the dated lakes (reservoirs from their dam, historic shores until they shrank) with the rivers they drowned. The same dates always give the same map.
 
 **Focus**:
 The polities on the sides of the war being shown; the map fades every other **Owner**.

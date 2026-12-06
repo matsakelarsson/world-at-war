@@ -37,6 +37,11 @@ const PEOPLE_EDGE_KM = 60, PEOPLE_ALPHA = { light: 0.5, dark: 0.6 };
 // to size; once it stops (settled, or drawn twice more at the same view) they
 // are drawn at their settled detail (draw: sharp).
 const MOVING_PIXELS = 60000;
+// Rivers and lakes come in tiers by their Natural Earth rank (0 the largest):
+// a tier shows from the map zoom given here (the labels' min_zoom scale), so
+// the finer water comes in as the reader zooms in.
+export const WATER_TIERS = [[5, 0], [7, 0.9], [9, 1.6], [Infinity, 2.6]]; // [highest rank, zoom]
+export const waterTier = (r) => WATER_TIERS.findIndex(([rank]) => r <= rank);
 
 export function unit(lon, lat) {
   const l = lon * RAD, p = lat * RAD, c = Math.cos(p);
@@ -331,6 +336,9 @@ export class Globe {
     this.relief = null;
     this.reliefAlpha = 0;
     this.showGraticule = false;
+    // The map zoom on the labels' min_zoom scale, set by the site: which water tiers show.
+    this.waterZoom = Infinity;
+    this.waterOn = null;
     this.pj = null; this.dpr = 1;
     this.drawnView = null; this.raf = 0; this.lastDraw = 0;
     this.readTheme();
@@ -394,7 +402,11 @@ export class Globe {
     const shapes = (obj) => obj.geometries.map((g) => { const ps = polys(g).map((p) => p.map((r) => Int32Array.from(r))); return { polys: ps, cap: ps.length ? geomCap(ps) : [0, 0, 1, -1] }; });
     this.atoms = shapes(topo.objects.atoms);
     this.world = shapes(topo.objects.world);
-    this.lakes = shapes(topo.objects.lakes);
+    // Lakes, with their tier and `w`: the dated water entry that shows them, if any.
+    this.lakes = shapes(topo.objects.lakes).map((l, i) => {
+      const { r = 0, w } = topo.objects.lakes.geometries[i].properties || {};
+      return { ...l, tier: waterTier(r), w };
+    });
     this.NA = this.atoms.length;
     this.geomCap = geomCap;
     // The merged fills and any merge under way are for the old geometry
@@ -411,25 +423,42 @@ export class Globe {
     this.coastArcs = Int32Array.from([...Array(A).keys()].filter((i) => uses[i] === 1 && !seam[i]));
     this.sharedArcs = Int32Array.from([...Array(A).keys()].filter((i) => uses[i] === 2 && use0[i] !== use1[i]));
 
-    // Rivers: lines of arcs, split into major and minor by the river's length.
+    // Rivers: lines of arcs, drawn wider for a river at least 500 km long, in
+    // groups by width, tier and dated water entry. A river is the pieces of
+    // one name that meet end to end, so that the Severn of Wales is not
+    // lengthened by the Severn of Canada.
     const lineArcs = (g) => (g.type === 'LineString' ? [g.arcs] : g.type === 'MultiLineString' ? g.arcs : []);
-    const lengths = new Map();
     const rivers = topo.objects.rivers.geometries.map((g) => {
-      const ls = lineArcs(g);
+      const arcs = lineArcs(g).flat().map((a) => (a < 0 ? ~a : a));
       let len = 0;
-      for (const l of ls) for (const a of l) {
-        const i = a < 0 ? ~a : a;
+      for (const i of arcs) {
         for (let q = start[i] + 1; q < start[i + 1]; q++) {
           const d = P[3 * q] * P[3 * q - 3] + P[3 * q + 1] * P[3 * q - 2] + P[3 * q + 2] * P[3 * q - 1];
           len += Math.acos(Math.min(1, d)) * R;
         }
       }
-      const name = g.properties?.name || '';
-      if (name) lengths.set(name, (lengths.get(name) || 0) + len);
-      return { name, arcs: ls.flat() };
+      const { name = '', r = 0, w } = g.properties || {};
+      return { name, tier: waterTier(r), w, arcs, len };
     });
-    this.riverMajor = Int32Array.from(rivers.filter((r) => lengths.get(r.name) >= 500).flatMap((r) => r.arcs.map((a) => (a < 0 ? ~a : a))));
-    this.riverMinor = Int32Array.from(rivers.filter((r) => !(lengths.get(r.name) >= 500)).flatMap((r) => r.arcs.map((a) => (a < 0 ? ~a : a))));
+    const root = rivers.map((_, i) => i);
+    const find = (i) => { while (root[i] !== i) i = root[i] = root[root[i]]; return i; };
+    const ends = new Map();
+    rivers.forEach((rv, i) => {
+      if (!rv.name) return;
+      for (const a of rv.arcs) for (const q of [start[a], start[a + 1] - 1]) {
+        const key = `${rv.name}|${P[3 * q]},${P[3 * q + 1]},${P[3 * q + 2]}`;
+        if (ends.has(key)) root[find(i)] = find(ends.get(key)); else ends.set(key, i);
+      }
+    });
+    const lengths = new Map();
+    rivers.forEach((rv, i) => { const k = find(i); lengths.set(k, (lengths.get(k) || 0) + rv.len); });
+    const groups = new Map();
+    rivers.forEach((rv, i) => {
+      const major = rv.name !== '' && lengths.get(find(i)) >= 500, key = `${major}|${rv.tier}|${rv.w}`;
+      if (!groups.has(key)) groups.set(key, { major, tier: rv.tier, w: rv.w, arcs: [] });
+      groups.get(key).arcs.push(...rv.arcs);
+    });
+    this.riverGroups = [...groups.values()].map((g) => ({ ...g, arcs: Int32Array.from(g.arcs) }));
 
     // Borders and shapes per set of owners, worked out again for new geometry.
     this.arcCache = new WeakMap();
@@ -546,6 +575,8 @@ export class Globe {
   setPeoples(list) { this.peoples = list; this.drawnView = null; this.invalidate(); }
   /** Colonial treaty lines: [{lines (flat unit vectors), cap, light: [ink, ink], dark: [ink, ink]}]. */
   setTreatyLines(list) { this.treatyLines = list; this.drawnView = null; this.invalidate(); }
+  /** Dated water (site/map-at-date.js): on[w] says whether water entry w shows. Until set, all of it does. */
+  setWater(on) { this.waterOn = on; this.drawnView = null; this.invalidate(); }
   /**
    * The shaded relief: a longitude/latitude raster, bounds [west, north, east,
    * south] in degrees. Each pixel is kept as one signed byte, shadow below
@@ -750,12 +781,16 @@ export class Globe {
     if (this.relief && this.reliefAlpha > 0) this.drawRelief(ctx);
 
     const vis = this.arcVisibility();
-    ctx.beginPath(); this.strokeArcs(ctx, this.riverMinor, vis);
-    ctx.strokeStyle = C.river; ctx.lineWidth = 0.8; ctx.stroke();
-    ctx.beginPath(); this.strokeArcs(ctx, this.riverMajor, vis);
-    ctx.strokeStyle = C.riverMajor; ctx.lineWidth = 1.1; ctx.stroke();
+    const wet = (x) => WATER_TIERS[x.tier][1] <= this.waterZoom && (x.w == null || this.waterOn?.[x.w] !== false);
+    // Rivers widen as the reader zooms in, up to 1.7 times.
+    const widen = Math.min(1.7, Math.max(1, Math.sqrt(this.waterZoom / 1.5)));
+    for (const major of [false, true]) {
+      ctx.beginPath();
+      for (const g of this.riverGroups) if (g.major === major && wet(g)) this.strokeArcs(ctx, g.arcs, vis);
+      ctx.strokeStyle = major ? C.riverMajor : C.river; ctx.lineWidth = (major ? 1.1 : 0.8) * widen; ctx.stroke();
+    }
     ctx.beginPath();
-    for (const s of this.lakes) if (shown(s)) this.trace(ctx, s);
+    for (const s of this.lakes) if (wet(s) && shown(s)) this.trace(ctx, s);
     ctx.fillStyle = C.sea; ctx.fill();
     ctx.strokeStyle = C.coast; ctx.lineWidth = 0.78; ctx.stroke();
 

@@ -665,3 +665,91 @@ labels:
   - {text: New Guinea Highlands, lonlat: [144.5, -6.0], class: lbl-reg lbl-dim lbl-small, min_zoom: 1.6}
   - {text: Owen Stanley Range, lonlat: [147.6, -8.9], class: lbl-reg lbl-dim lbl-small, min_zoom: 2.0}
   - {text: Southern Alps, lonlat: [170.5, -43.6], class: lbl-reg lbl-dim lbl-small, min_zoom: 1.8}
+  # Rivers and lakes. A river's label comes in no sooner than the river
+  # itself (site/globe.js, WATER_TIERS): rank 6–7 from 0.9, 8–9 from 1.6, finer from 2.6.
+  - {text: Thames, lonlat: [-0.95, 51.55], class: lbl-sea lbl-small, min_zoom: 2.0, river: Thames}
+  - {text: Severn, lonlat: [-2.3, 52.2], class: lbl-sea lbl-small, min_zoom: 2.4, river: Severn}
+  - {text: Trent, lonlat: [-0.85, 53.2], class: lbl-sea lbl-small, min_zoom: 2.8, river: Trent}
+  - {text: Shannon, lonlat: [-8.15, 53.3], class: lbl-sea lbl-small, min_zoom: 2.4, river: Shannon}
+  - {text: Seine, lonlat: [1.4, 49.2], class: lbl-sea lbl-small, min_zoom: 1.8, river: Seine}
+  - {text: Marne, lonlat: [3.4, 48.95], class: lbl-sea lbl-small, min_zoom: 2.8, river: Marne}
+  - {text: Somme, lonlat: [2.3, 49.95], class: lbl-sea lbl-small, min_zoom: 3.0, river: Somme}
+  - {text: Meuse, lonlat: [5.35, 49.2], class: lbl-sea lbl-small, min_zoom: 2.4, river: Maas}
+  - {text: Moselle, lonlat: [6.6, 49.85], class: lbl-sea lbl-small, min_zoom: 2.4, river: Mosel}
+  - {text: Loire, lonlat: [0.6, 47.35], class: lbl-sea lbl-small, min_zoom: 1.8, river: Loire}
+  - {text: Garonne, lonlat: [0.6, 44.3], class: lbl-sea lbl-small, min_zoom: 2.2, river: Garonne}
+  - {text: Rhône, lonlat: [4.75, 44.6], class: lbl-sea lbl-small, min_zoom: 2.0, river: Rhône}
+  - {text: Ebro, lonlat: [-1.0, 41.7], class: lbl-sea lbl-small, min_zoom: 1.8, river: Ebro}
+  - {text: Douro, lonlat: [-5.0, 41.5], class: lbl-sea lbl-small, min_zoom: 2.0, river: Duero}
+  - {text: Tagus, lonlat: [-6.0, 39.7], class: lbl-sea lbl-small, min_zoom: 1.8, river: Tejo}
+  - {text: Guadiana, lonlat: [-6.5, 38.9], class: lbl-sea lbl-small, min_zoom: 2.4, river: Guadiana}
+  - {text: Guadalquivir, lonlat: [-5.2, 37.6], class: lbl-sea lbl-small, min_zoom: 2.4, river: Guadalquivir}
+  - {text: Po, lonlat: [10.5, 45.05], class: lbl-sea lbl-small, min_zoom: 2.0, river: Po}
+  - {text: Adige, lonlat: [11.3, 45.3], class: lbl-sea lbl-small, min_zoom: 2.8, river: Adige}
+  - {text: Piave, lonlat: [12.3, 45.85], class: lbl-sea lbl-small, min_zoom: 3.0, river: Piave}
+  - {text: Arno, lonlat: [11.0, 43.75], class: lbl-sea lbl-small, min_zoom: 3.0, river: Arno}
+  - {text: Tiber, lonlat: [12.4, 42.4], class: lbl-sea lbl-small, min_zoom: 2.2, river: Tevere}
+  - {text: Weser, lonlat: [9.2, 52.4], class: lbl-sea lbl-small, min_zoom: 2.2, river: Weser}
+  - {text: Main, lonlat: [9.6, 50.0], class: lbl-sea lbl-small, min_zoom: 2.4, river: Main}
+  - {text: Elbe, lonlat: [11.7, 52.2], class: lbl-sea lbl-small, min_zoom: 1.8, river: Elbe}
+  - {text: Oder, lonlat: [14.4, 52.6], class: lbl-sea lbl-small, min_zoom: 1.8, river: Oder}
+  - {text: Vistula, lonlat: [19.7, 52.55], class: lbl-sea lbl-small, min_zoom: 1.8, river: Vistula}
+  - {text: Narew, lonlat: [21.5, 53.0], class: lbl-sea lbl-small, min_zoom: 3.0, river: Narew}
+  - {text: Bug, lonlat: [23.6, 51.6], class: lbl-sea lbl-small, min_zoom: 2.4, river: Bug}
+  - {text: Neman, lonlat: [23.9, 54.9], class: lbl-sea lbl-small, min_zoom: 2.2, river: Neman}
+  - {text: Daugava, lonlat: [26.5, 56.0], class: lbl-sea lbl-small, min_zoom: 2.0, river: Daugava}
+  - {text: Neva, lonlat: [30.8, 59.85], class: lbl-sea lbl-small, min_zoom: 2.8, river: Neva}
+  - {text: Berezina, lonlat: [28.8, 53.5], class: lbl-sea lbl-small, min_zoom: 3.0, river: Byarezina}
+  - {text: Pripyat, lonlat: [27.0, 52.0], class: lbl-sea lbl-small, min_zoom: 2.2, river: Pripyat}
+  - {text: Desna, lonlat: [32.5, 51.6], class: lbl-sea lbl-small, min_zoom: 2.4, river: Desna}
+  - {text: Dniester, lonlat: [28.5, 47.5], class: lbl-sea lbl-small, min_zoom: 2.0, river: Dniester}
+  - {text: Prut, lonlat: [27.9, 47.0], class: lbl-sea lbl-small, min_zoom: 2.4, river: Prut}
+  - {text: Tisza, lonlat: [20.1, 46.5], class: lbl-sea lbl-small, min_zoom: 2.0, river: Tisa}
+  - {text: Drava, lonlat: [17.6, 45.9], class: lbl-sea lbl-small, min_zoom: 2.2, river: Drau}
+  - {text: Sava, lonlat: [17.5, 45.15], class: lbl-sea lbl-small, min_zoom: 2.2, river: Sava}
+  - {text: Maritsa, lonlat: [25.5, 42.15], class: lbl-sea lbl-small, min_zoom: 2.2, river: Evros}
+  - {text: Don, lonlat: [40.5, 49.5], class: lbl-sea lbl-small, min_zoom: 2.0, river: Don}
+  - {text: Oka, lonlat: [41.0, 55.3], class: lbl-sea lbl-small, min_zoom: 2.2, river: Oka}
+  - {text: Kama, lonlat: [52.0, 56.5], class: lbl-sea lbl-small, min_zoom: 2.0, river: Kama}
+  - {text: Northern Dvina, lonlat: [43.0, 63.0], class: lbl-sea lbl-small, min_zoom: 1.9, river: Severnaya Dvina}
+  - {text: Ural, lonlat: [51.5, 49.5], class: lbl-sea lbl-small, min_zoom: 1.9, river: Ural}
+  - {text: Kuban, lonlat: [39.5, 45.1], class: lbl-sea lbl-small, min_zoom: 2.4, river: Kuban}
+  - {text: Kura, lonlat: [47.5, 40.4], class: lbl-sea lbl-small, min_zoom: 2.4, river: Kura}
+  - {text: Aras, lonlat: [45.5, 39.6], class: lbl-sea lbl-small, min_zoom: 2.4, river: Aras}
+  - {text: Sakarya, lonlat: [30.5, 40.2], class: lbl-sea lbl-small, min_zoom: 2.4, river: Sakarya}
+  - {text: Jordan, lonlat: [35.55, 32.3], class: lbl-sea lbl-small, min_zoom: 2.4, river: Jordan}
+  - {text: Jhelum, lonlat: [73.4, 32.9], class: lbl-sea lbl-small, min_zoom: 2.2, river: Jhelum}
+  - {text: Chenab, lonlat: [72.8, 31.6], class: lbl-sea lbl-small, min_zoom: 2.2, river: Chenab}
+  - {text: Beas, lonlat: [75.4, 31.6], class: lbl-sea lbl-small, min_zoom: 2.4, river: Beas}
+  - {text: Sutlej, lonlat: [74.5, 30.6], class: lbl-sea lbl-small, min_zoom: 2.2, river: Sutlej}
+  - {text: Yamuna, lonlat: [78.5, 26.6], class: lbl-sea lbl-small, min_zoom: 2.2, river: Yamuna}
+  - {text: Huai, lonlat: [116.5, 32.6], class: lbl-sea lbl-small, min_zoom: 2.2, river: Huai}
+  - {text: Han, lonlat: [112.0, 32.0], class: lbl-sea lbl-small, min_zoom: 2.2, river: Han}
+  - {text: Liao, lonlat: [122.6, 42.0], class: lbl-sea lbl-small, min_zoom: 2.2, river: Liao}
+  - {text: Yalu, lonlat: [125.0, 40.4], class: lbl-sea lbl-small, min_zoom: 2.4, river: Yalu}
+  - {text: Red River, lonlat: [105.0, 21.4], class: lbl-sea lbl-small, min_zoom: 2.2, river: Hong}
+  - {text: Potomac, lonlat: [-77.5, 39.3], class: lbl-sea lbl-small, min_zoom: 2.4, river: Potomac}
+  - {text: Rappahannock, lonlat: [-77.5, 38.3], class: lbl-sea lbl-small, min_zoom: 3.0, river: Rappahannock}
+  - {text: Hudson, lonlat: [-73.95, 42.0], class: lbl-sea lbl-small, min_zoom: 2.4, river: Hudson}
+  - {text: Tennessee, lonlat: [-87.9, 35.4], class: lbl-sea lbl-small, min_zoom: 2.2, river: Tennessee}
+  - {text: Lake Peipus, lonlat: [27.5, 58.7], class: lbl-sea lbl-small, min_zoom: 1.6}
+  - {text: Lake Onega, lonlat: [35.5, 61.7], class: lbl-sea lbl-small, min_zoom: 1.4}
+  - {text: Lake Ilmen, lonlat: [31.3, 58.27], class: lbl-sea lbl-small, min_zoom: 2.4}
+  - {text: Vänern, lonlat: [13.2, 58.9], class: lbl-sea lbl-small, min_zoom: 1.6}
+  - {text: Vättern, lonlat: [14.55, 58.3], class: lbl-sea lbl-small, min_zoom: 2.0}
+  - {text: Mälaren, lonlat: [17.1, 59.45], class: lbl-sea lbl-small, min_zoom: 2.4}
+  - {text: Lake Geneva, lonlat: [6.55, 46.43], class: lbl-sea lbl-small, min_zoom: 2.4}
+  - {text: Lake Constance, lonlat: [9.4, 47.6], class: lbl-sea lbl-small, min_zoom: 2.4}
+  - {text: Lake Garda, lonlat: [10.65, 45.65], class: lbl-sea lbl-small, min_zoom: 2.8}
+  - {text: Lake Trasimene, lonlat: [12.1, 43.13], class: lbl-sea lbl-small, min_zoom: 3.0}
+  - {text: Lake Balaton, lonlat: [17.75, 46.85], class: lbl-sea lbl-small, min_zoom: 2.4}
+  - {text: Lough Neagh, lonlat: [-6.45, 54.6], class: lbl-sea lbl-small, min_zoom: 2.6}
+  - {text: Lake Van, lonlat: [42.9, 38.6], class: lbl-sea lbl-small, min_zoom: 1.8}
+  - {text: Lake Urmia, lonlat: [45.4, 37.7], class: lbl-sea lbl-small, min_zoom: 1.8}
+  - {text: Lake Sevan, lonlat: [45.3, 40.35], class: lbl-sea lbl-small, min_zoom: 2.4}
+  - {text: Sea of Galilee, lonlat: [35.6, 32.82], class: lbl-sea lbl-small, min_zoom: 2.8}
+  - {text: Dead Sea, lonlat: [35.5, 31.5], class: lbl-sea lbl-small, min_zoom: 2.4}
+  - {text: Issyk-Kul, lonlat: [77.3, 42.45], class: lbl-sea lbl-small, min_zoom: 2.0}
+  - {text: Lake Champlain, lonlat: [-73.3, 44.6], class: lbl-sea lbl-small, min_zoom: 2.4}
+  - {text: Lake Texcoco, lonlat: [-99.0, 19.45], class: lbl-sea lbl-small, min_zoom: 2.6, until: "1900"}
+  - {text: Lake Titicaca, lonlat: [-69.4, -15.8], class: lbl-sea lbl-small, min_zoom: 2.0}
