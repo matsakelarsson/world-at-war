@@ -10,6 +10,7 @@
   --sea-ink: #5f7d91;
   --river: #82a9c6;
   --river-major: #5f8db1;
+  --marsh: #5f8db1;
   --land: #e5e5de;
   --space: #e3e6e6;
   --bline: rgba(38, 44, 52, 0.42);
@@ -31,6 +32,7 @@
   --bg: #11161c; --surface: #1a2129; --ink: #e6eaee; --muted: #9ba7b3; --line: #2c3640;
   --sea: #172633; --sea-ink: #7f9db3; --river: #3f6582; --land: #262c31; --space: #0b0f13; --bline: rgba(220, 228, 236, 0.38); --coast: rgba(127, 157, 179, 0.6);
   --river-major: #5f8fb3;
+  --marsh: #6f9dc0;
   --sea-center: #1c2e3d; --sea-edge: #14222e;
   --accent: #86b0e8; --gold: #f2c94c; --gold-fill: #8f7019;
   --ink-blue: #86b0e8; --ink-red: #f0857d; --ink-purple: #c2b4e0; --ink-orange: #f59a4a;
@@ -115,7 +117,7 @@ h1 a.home:hover { color: var(--accent); }
 .yearbadge:empty { display: none; }
 
 /* Map. The base map is drawn on canvas by globe.js from these colours:
-   --space, --sea*, --land, --river*, --bline, --coast and the polity colours. */
+   --space, --sea*, --land, --river*, --marsh, --bline, --coast and the polity colours. */
 .lbl { pointer-events: none; }
 
 .ov { pointer-events: none; stroke-width: 1.2; animation: ovin 0.5s ease; }
@@ -146,6 +148,9 @@ h1 a.home:hover { color: var(--accent); }
 .lbl-sea { font-family: var(--display) !important; font-style: italic; font-size: 13px; fill: var(--sea-ink); }
 .lbl-small { font-size: 11.5px; }
 .lbl-other { fill: var(--muted); opacity: 0.85; }
+/* The symbol of a pass or a ford (site/lists.js, LABEL_SYMBOLS), on a halo like the names. */
+.sym-line { fill: none; stroke: var(--muted); stroke-width: 1.5px; stroke-linecap: round; filter: drop-shadow(0 0 1.2px var(--halo)); }
+.sym-pass { stroke: var(--ink); stroke-width: 2px; opacity: 0.7; }
 
 .arrow { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 3.2px; }
 .ah { stroke: none; }

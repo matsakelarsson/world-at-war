@@ -16,7 +16,7 @@ import { yearScale, sliderTicks } from './year-scale.js';
 import { YearDial } from './year-dial.js';
 import { BorderTimeline } from './border-timeline.js';
 import { mapAt, mapChanges, polityName } from './map-at-date.js';
-import { AREA_STYLES, FIRST_DATA, labelPlacement, markerShape } from './lists.js';
+import { AREA_STYLES, FIRST_DATA, labelPlacement, labelSymbol, markerShape } from './lists.js';
 import { joinTopology } from './topology.js';
 import { peopleCSS, peopleColors, polityCSS } from './colors.js';
 import { Globe, R, arcLine, boxAround, capOf, capVisible, fitBox, laeaInvert, linesPath, lonLat, projector, ringsPath, screenLines, screenRings, unit, vecRings } from './globe.js';
@@ -221,7 +221,9 @@ const borders = BorderTimeline.fromBuckets({
 // What the map shows comes from mapAt (site/map-at-date.js); `shown` is the
 // map on screen, and showMap draws what differs from it. Peoples and treaty
 // lines join mapData when they are loaded.
-const mapData = { borders, polities: POL, capitalTimeline: LBL.capitalTimeline, labels: LBL.labels, peoples: [], lines: [], water: LBL.water };
+// Marshes and deltas as unit vectors, with the cap the globe culls them by.
+const marshes = LBL.marshes.map((m) => { const rings = vecRings(m.rings); return { ...m, vec: rings, cap: capOf(rings) }; });
+const mapData = { borders, polities: POL, capitalTimeline: LBL.capitalTimeline, labels: LBL.labels, peoples: [], lines: [], water: LBL.water, marshes };
 let shown = null;
 
 // ---------- Build the map ----------
@@ -232,7 +234,7 @@ function readTheme() {
     dark: themeRoot.dataset.theme === 'dark',
     colors: {
       space: v('--space'), sea: v('--sea'), seaCenter: v('--sea-center'), seaEdge: v('--sea-edge'), seaInk: v('--sea-ink'),
-      land: v('--land'), river: v('--river'), riverMajor: v('--river-major'), bline: v('--bline'), coast: v('--coast'), line: v('--line'),
+      land: v('--land'), river: v('--river'), riverMajor: v('--river-major'), marsh: v('--marsh'), bline: v('--bline'), coast: v('--coast'), line: v('--line'),
     },
   };
 }
@@ -332,7 +334,9 @@ let stepScalables = [], polScalables = [];
 const staticLabels = [];
 for (const l of LBL.labels) {
   const g = el('g', null, gLbl);
-  const t = el('text', { class: l.cls, 'text-anchor': l.anchor, y: 4 }, g);
+  // A pass or a ford: its symbol on the spot, the name beside it.
+  if (l.sym) g.insertAdjacentHTML('beforeend', labelSymbol(l.sym));
+  const t = el('text', { class: l.cls, 'text-anchor': l.sym ? 'start' : l.anchor, y: 4, ...(l.sym ? { x: 10 } : {}) }, g);
   t.textContent = l.t;
   staticLabels.push({ g, v: unit(l.ll[0], l.ll[1]), minZoom: l.minZoom, dateOk: true });
 }
@@ -759,6 +763,7 @@ function showMap(next, deferLabels = false) {
     wrap.querySelector('.treaty-key').hidden = !next.lines.length;
   }
   if (c.water) globe.setWater(next.water);
+  if (c.marshes) globe.setMarshes(next.marshes.map((m) => ({ kind: m.kind, rings: m.vec, cap: m.cap })));
   if (c.fills) globe.setOwners(next.owners, next.focus, !first && !reduceMotion);
   if (!deferLabels && (c.fills || c.names || c.seats || c.labels || c.peoples)) placeLabels();
   return c;

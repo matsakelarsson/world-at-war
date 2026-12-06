@@ -4,7 +4,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { topology } from 'topojson-server';
 import { merge, mergeArcs } from 'topojson-client';
-import { Globe, projector } from '../../site/globe.js';
+import { Globe, capOf, projector, vecRings } from '../../site/globe.js';
 import { darkFill, mutedFill } from '../../site/colors.js';
 
 // Three atoms in a row, west to east: A, B and C, each a degree square.
@@ -169,4 +169,24 @@ test('finer water shows only when zoomed in, and dated water only in its period'
   assert.deepEqual(shown(), { big: true, small: true, lake: false }, 'before the dam: the river');
   globe.setWater([false, true]);
   assert.deepEqual(shown(), { big: true, small: false, lake: true }, 'after it: the reservoir');
+});
+
+test('marshes show from zoom 0.5, when on screen', () => {
+  const { globe } = makeGlobe();
+  const ring = (lon, lat) => vecRings([[[lon, lat], [lon + 0.5, lat], [lon + 0.5, lat + 0.5], [lon, lat + 0.5], [lon, lat]]]);
+  const near = ring(1.2, 0.2), far = ring(90, 0);
+  globe.setMarshes([{ kind: 'marsh', rings: near, cap: capOf(near) }, { kind: 'delta', rings: far, cap: capOf(far) }]);
+  const drawn = () => {
+    const kinds = [], { marshTile } = globe;
+    globe.marshTile = function (ctx, kind) { kinds.push(kind); return marshTile.call(this, ctx, kind); };
+    globe.draw(true);
+    globe.marshTile = marshTile;
+    return kinds;
+  };
+  globe.waterZoom = 0.4;
+  assert.deepEqual(drawn(), []);
+  globe.waterZoom = 1;
+  assert.deepEqual(drawn(), ['marsh'], 'the delta on the far side is not drawn');
+  globe.setMarshes([]);
+  assert.deepEqual(drawn(), []);
 });

@@ -36,13 +36,13 @@ import { loadLocales, prepareLocaleOutput, warStrings, mapStrings, compileTransl
 import { bucketOf, bucketStarts } from '../site/buckets.js';
 import { splitTopology } from '../site/topology.js';
 import { waterTier, WATER_TIERS } from '../site/globe.js';
-import { INKS, MARKER_KINDS, AREA_STYLES, FIRST_DATA } from '../site/lists.js';
+import { INKS, MARKER_KINDS, AREA_STYLES, FIRST_DATA, LABEL_SYMBOLS, MARSH_KINDS } from '../site/lists.js';
 import { stepView } from './step-view.mjs';
 import { buildModules } from './dev-build.mjs';
 import { compileCapitals } from './capitals.mjs';
 import { feature } from 'topojson-client';
 import { geoArea } from 'd3-geo';
-import { project, DATA_CLIP, FRAME, CENTER, boxView, localProjection, sphericalCenter } from './projection.mjs';
+import { project, DATA_CLIP, FRAME, CENTER, RADIUS, boxView, localProjection, sphericalCenter } from './projection.mjs';
 // A YAML string containing ": " without quotes parses as a mapping and would show as "[object Object]".
 /**
  * index.html must preload exactly the data a first visit fetches at once
@@ -194,29 +194,64 @@ async function buildLabels(pol, borders, topo) {
   const rivers = topo.objects.rivers.geometries;
   const labels = L.labels.map(l => {
     let ll = l.lonlat.map(r4);
+    if (l.symbol === 'ford' && !l.river) err(`label ${l.text}: a ford needs its river`);
     if (l.river) {
       // Put a river's name on the river: its nearest vertex to the given point.
+      // A ford goes onto the river where it is nearest, as it marks the spot.
       const lines = rivers.filter(g => g.properties.name === l.river)
         .flatMap(g => { const f = feature(topo, g).geometry; return f.type === 'LineString' ? [f.coordinates] : f.coordinates; });
       const hint = project(l.lonlat);
       let best = Infinity;
-      for (const line of lines) for (const point of line) {
-        const [x, y] = project(point);
+      for (const line of lines) for (let i = 0; i < line.length; i++) {
+        const [x, y] = project(line[i]);
         const d = Math.hypot(x - hint[0], y - hint[1]);
-        if (d < best) { best = d; ll = point.map(r4); }
+        if (d < best) { best = d; ll = line[i].map(r4); }
       }
-      if (best > 100) err('Missing river near label ' + l.text);
+      if (l.symbol === 'ford') {
+        // km on a plane true near the ford: the atlas projection stretches far from Europe.
+        const ky = RADIUS * Math.PI / 180, kx = ky * Math.cos(l.lonlat[1] * Math.PI / 180), [hx, hy] = l.lonlat;
+        best = Infinity;
+        for (const line of lines) for (let i = 1; i < line.length; i++) {
+          const [px, py] = line[i - 1], dx = (line[i][0] - px) * kx, dy = (line[i][1] - py) * ky;
+          const t = Math.max(0, Math.min(1, ((hx - px) * kx * dx + (hy - py) * ky * dy) / (dx * dx + dy * dy || 1)));
+          const d = Math.hypot((px - hx) * kx + t * dx, (py - hy) * ky + t * dy);
+          if (d < best) { best = d; ll = [px + t * dx / kx, py + t * dy / ky].map(r4); }
+        }
+      }
+      if (best > (l.symbol === 'ford' ? 15 : 100)) err(`label ${l.text}: no river ${l.river} near it (${Math.round(best)} km)`);
       // The river shows from its tier's zoom (site/globe.js); its name may not come in before it.
       const shows = Math.min(...rivers.filter(g => g.properties.name === l.river).map(g => WATER_TIERS[waterTier(g.properties.r)][1]));
       if ((l.min_zoom || 0) < shows) err(`label ${l.text}: min_zoom ${l.min_zoom || 0} is before the river shows (${shows})`);
     }
-    return { t: l.text, ll, cls: l.class || 'lbl-reg', minZoom: l.min_zoom || 0, from: dateKey(l.from), until: dateKey(l.until), anchor: l.anchor || 'middle' };
+    if (l.symbol && !LABEL_SYMBOLS.includes(l.symbol)) err(`label ${l.text}: symbol ${l.symbol} is not one of ${LABEL_SYMBOLS.join(', ')}`);
+    return { t: l.text, ll, cls: l.class || 'lbl-reg', minZoom: l.min_zoom || 0, from: dateKey(l.from), until: dateKey(l.until), anchor: l.anchor || 'middle',
+      ...(l.symbol ? { sym: l.symbol } : {}) };
   });
+  const marshes = buildMarshes(await readYAML(join(CONTENT, 'marshes.yaml')), labels);
   const rows = await readYAML(join(CONTENT, 'capitals.yaml'));
   const water = buildWater(await readYAML(join(CONTENT, 'water.yaml')), topo);
   const {audit, ...seats} = compileCapitals(rows, pol, borders.timeline, err);
   await emit('data/capital-coverage.json', JSON.stringify(audit, null, 2));
-  return {labels, water, ...seats};
+  return {labels, water, marshes, ...seats};
+}
+
+/**
+ * Marshes and deltas (content/marshes.yaml): [{ kind, rings, from, until }]
+ * for labels.json, each drawn with its kind's texture in its period. Each
+ * one's name joins `labels`, in the same period.
+ */
+function buildMarshes(spec, labels) {
+  const out = [];
+  for (const m of spec.marshes) {
+    const where = `marshes.yaml: ${m.name}`;
+    if (!MARSH_KINDS.includes(m.kind)) err(`${where}: kind ${m.kind} is not one of ${MARSH_KINDS.join(', ')}`);
+    if (!m.rings?.length || m.rings.some((r) => r.length < 4)) { err(`${where}: needs rings of at least four points`); continue; }
+    if (!m.source) err(`${where}: needs a source`);
+    const from = dateKey(m.from), until = dateKey(m.until);
+    out.push({ kind: m.kind, rings: m.rings.map((r) => r.map(([lon, lat]) => [r4(lon), r4(lat)])), from, until });
+    if (m.label) labels.push({ t: m.name, ll: m.label.map(r4), cls: 'lbl-reg lbl-dim lbl-small', minZoom: m.min_zoom || 0, from, until, anchor: 'middle' });
+  }
+  return out;
 }
 
 /**
@@ -224,8 +259,9 @@ async function buildLabels(pol, borders, topo) {
  * A reservoir shows from its dam's year, a historic lake until its date, and
  * a lake inside a historic lake (build-geo.mjs: `after`) from that date; a
  * river through a reservoir or a historic lake (`in`) shows when the lake
- * does not. Each gets `w`: its entry in the list returned,
- * [{ periods: [[from, until], …] }] (null: open), which goes to labels.json
+ * does not, and a canal from its opening (`canals`). Each gets `w`: its
+ * entry in the list returned, [{ periods: [[from, until], …] }] (null:
+ * open), which goes to labels.json
  * for the map at a date. Lakes keep only their rank and `w`; rivers their
  * name, rank and `w` (topology properties, build-geo.mjs).
  */
@@ -263,14 +299,18 @@ function buildWater(spec, topo) {
   }
   // A river through a dated lake shows when the lake does not: before a dam
   // and after it is gone, or once a historic lake has shrunk.
+  // A canal shows from the day it opened.
   for (const g of topo.objects.rivers.geometries) {
     const { name, r, in: lake } = g.properties;
     const p = lake != null ? dated.get(lake) : null;
-    const periods = p && [...(p[0] ? [[null, p[0]]] : []), ...(p[1] ? [[p[1], null]] : [])];
-    g.properties = { name, r, ...(periods ? { w: entry('river:' + lake, periods) } : {}) };
+    const canal = spec.canals?.[name];
+    if (canal) used.add('canals:' + name);
+    const periods = canal ? [period(canal)] : p && [...(p[0] ? [[null, p[0]]] : []), ...(p[1] ? [[p[1], null]] : [])];
+    g.properties = { name, r, ...(periods ? { w: entry(canal ? 'canal:' + name : 'river:' + lake, periods) } : {}) };
   }
   for (const n of natural) if (!used.has('natural:' + n)) err(`water.yaml: no reservoir named ${n} on the map`);
-  for (const k of ['reservoirs', 'historic']) for (const n of Object.keys(spec[k] || {})) if (!used.has(`${k}:${n}`)) err(`water.yaml: no ${k === 'historic' ? 'historic lake' : 'reservoir'} named ${n} on the map`);
+  const what = { reservoirs: 'reservoir', historic: 'historic lake', canals: 'canal' };
+  for (const k of Object.keys(what)) for (const n of Object.keys(spec[k] || {})) if (!used.has(`${k}:${n}`)) err(`water.yaml: no ${what[k]} named ${n} on the map`);
   return water;
 }
 

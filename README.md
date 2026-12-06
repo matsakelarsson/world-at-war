@@ -37,8 +37,8 @@ whose 67 steps are included here as the Sweden view (`#/country/se`).
 - **The map at a date.** Who owns each atom on a date comes from the border
   timeline (`site/border-timeline.js`), which the build, the tools and the
   site share. Everything else the map shows for that date (capitals, polity
-  names, heat marks, treaty lines, dated labels and lakes) is worked out from
-  it in one place (`site/map-at-date.js`), so a date always looks the same
+  names, heat marks, treaty lines, dated labels, lakes, canals and marshes)
+  is worked out from it in one place (`site/map-at-date.js`), so a date always looks the same
   however the reader got there.
 - **The year control.** A dial turns through the years one at a time (drag,
   flick, swipe sideways or the arrow keys; `site/year-dial.js`), above a long

@@ -25,6 +25,8 @@ const data = {
   lines: [{ id: 'line', periods: [['1600-00-00', '1680-00-00']] }],
   // A reservoir from 1515, and the river it drowned.
   water: [{ periods: [['1515-00-00', null]] }, { periods: [[null, '1515-00-00']] }],
+  // A marsh drained in 1505.
+  marshes: [{ kind: 'marsh', from: null, until: '1505-00-00' }],
 };
 
 test('owners on the border date, and the focus', () => {
@@ -51,7 +53,7 @@ test('the seats come in timeline order, whatever date was shown before', () => {
   assert.deepEqual(mapAt(data, { key: '1400-00-00' }).seats, []);
 });
 
-test('labels, peoples, treaty lines and dated water are shown in their periods, large peoples first', () => {
+test('labels, peoples, treaty lines, dated water and marshes are shown in their periods, large peoples first', () => {
   const at = (key) => mapAt(data, { key });
   assert.deepEqual(at('1599-12-31').labels, [true, false]);
   assert.deepEqual(at('1600-00-00').labels, [false, true]);
@@ -61,22 +63,26 @@ test('labels, peoples, treaty lines and dated water are shown in their periods, 
   assert.deepEqual(at('1679-12-31').lines.map((l) => l.id), ['line']);
   assert.deepEqual(at('1514-12-31').water, [false, true]);
   assert.deepEqual(at('1515-00-00').water, [true, false]);
+  assert.deepEqual(at('1504-12-31').marshes, data.marshes);
+  assert.deepEqual(at('1505-00-00').marshes, []);
 });
 
 test('mapChanges lists only what differs', () => {
-  const none = { borders: false, fills: false, seats: false, labels: false, names: false, peoples: false, lines: false, water: false };
+  const none = { borders: false, fills: false, seats: false, labels: false, names: false, peoples: false, lines: false, water: false, marshes: false };
   const a = mapAt(data, { key: '1520-00-00' });
   assert.deepEqual(mapChanges(a, mapAt(data, { key: '1530-00-00' }), polities), none);
   assert.deepEqual(mapChanges(a, mapAt(data, { key: '1520-00-00', focus: new Set([0]) }), polities), { ...none, fills: true });
   assert.deepEqual(mapChanges(a, mapAt(data, { key: '1560-00-00' }), polities), { ...none, peoples: true });
   assert.deepEqual(mapChanges(mapAt(data, { key: '1510-00-00' }), mapAt(data, { key: '1520-00-00' }), polities), { ...none, water: true });
+  assert.deepEqual(mapChanges(mapAt(data, { key: '1500-00-00' }), mapAt(data, { key: '1510-00-00' }), polities), { ...none, marshes: true });
   assert.deepEqual(mapChanges(a, mapAt(data, { key: '1520-00-00', nameKey: '1620-00-00' }), polities), { ...none, names: true });
   assert.deepEqual(mapChanges(mapAt(data, { key: '1690-00-00' }), mapAt(data, { key: '1700-00-00' }), polities), { ...none, borders: true, fills: true });
   assert.deepEqual(mapChanges(mapAt(data, { key: '1599-00-00' }), mapAt(data, { key: '1600-00-00' }), polities), { ...none, labels: true, lines: true, names: true });
 });
 
 test('with nothing shown yet, everything there is to draw is a change', () => {
-  // In 1400 the second label (from 1600) and the reservoir are hidden, which is a change from the start.
+  // In 1400 the second label (from 1600) and the reservoir are hidden, and the marsh is shown, which are changes from the start.
   assert.deepEqual(mapChanges(null, mapAt(data, { key: '1400-00-00' }), polities),
-    { borders: true, fills: true, names: true, seats: false, labels: true, peoples: false, lines: false, water: true });
+    { borders: true, fills: true, names: true, seats: false, labels: true, peoples: false, lines: false, water: true, marshes: true });
+  assert.equal(mapChanges(null, mapAt(data, { key: '1600-00-00' }), polities).marshes, false, 'no marsh to draw');
 });

@@ -4,7 +4,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { AREA_STYLES, FIRST_DATA, INKS, MARKER_KINDS, labelPlacement, labelReach, labelWidth, markerShape } from '../../site/lists.js';
+import { AREA_STYLES, FIRST_DATA, INKS, LABEL_SYMBOLS, MARKER_KINDS, labelPlacement, labelReach, labelSymbol, labelWidth, markerShape } from '../../site/lists.js';
 import { locales } from '../../site/locales/index.js';
 import { checkPreloads } from '../../tools/build.mjs';
 import { MAP_PX, ZOOM_BUTTONS_PX, stepView } from '../../tools/step-view.mjs';
@@ -37,6 +37,14 @@ test('every marker kind has a glyph whose classes are styled', () => {
   for (const kind of MARKER_KINDS) {
     const shape = markerShape(kind);
     for (const [, cls] of shape.matchAll(/class="([^"]+)"/g)) assert.ok(rules(`.${cls}`).length, `${kind}: .${cls}`);
+  }
+});
+
+test('every label symbol has a glyph whose classes are styled', () => {
+  for (const symbol of LABEL_SYMBOLS) {
+    for (const [, list] of labelSymbol(symbol).matchAll(/class="([^"]+)"/g)) {
+      for (const cls of list.split(' ')) assert.ok(rules(`.${cls}`).length, `${symbol}: .${cls}`);
+    }
   }
 });
 

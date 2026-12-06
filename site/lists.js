@@ -29,6 +29,21 @@ export const markerShape = (kind) => MARKER_SHAPES[kind] ?? '<circle r="5" class
 export const AREA_STYLES = { occupied: 'hatch', gained: 'own', pledged: 'own', lost: 'own', outline: 'own', contested: 'hatch', front: 'line' };
 
 /**
+ * The symbols a map label can have before its name (content/labels.yaml,
+ * `symbol`), each a glyph drawn around (0, 0): a mountain pass, the two
+ * slopes facing each other, and a ford, water running across the way.
+ */
+const LABEL_SYMBOL_SHAPES = {
+  pass: '<path d="M-5,-5.5Q-0.6,0 -5,5.5M5,-5.5Q0.6,0 5,5.5" class="sym-line sym-pass"/>',
+  ford: '<path d="M-4.5,-1.4q2.25,-2 4.5,0t4.5,0M-4.5,2.4q2.25,-2 4.5,0t4.5,0" class="sym-line"/>',
+};
+export const LABEL_SYMBOLS = Object.keys(LABEL_SYMBOL_SHAPES);
+export const labelSymbol = (symbol) => LABEL_SYMBOL_SHAPES[symbol];
+
+/** The kinds of marsh area (content/marshes.yaml), each drawn with a texture of its own (site/globe.js). */
+export const MARSH_KINDS = ['marsh', 'delta'];
+
+/**
  * Where a marker's name goes: `lp` 'r' (the default), 'l', 't' or 'b' of the
  * marker. `x`, `y` place the text in px from the marker, `a` is its anchor.
  */

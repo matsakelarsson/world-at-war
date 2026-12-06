@@ -1360,7 +1360,21 @@ labels:
     min_zoom: 1.6           # only when zoomed in this far (1 ≈ the Sweden at War map scale)
     from: "1658"            # optional date range
     until: "1720"
+  - text: Brenner Pass
+    lonlat: [11.508, 47.004]
+    class: lbl-reg lbl-dim lbl-small
+    min_zoom: 2.2
+    symbol: pass            # pass or ford: a glyph on the spot, the name beside it
 ```
+
+A mountain pass (`symbol: pass`) or a ford (`symbol: ford`) is placed at the
+spot itself: the summit of the pass, the crossing of the ford, from a
+coordinate with a source (Wikipedia's, or the battle's). A ford that was a
+bridge or dam later keeps no end date: the place is still where the armies
+crossed. One named after what was built there or after the people who
+settled by it (Jiayu Pass, a Ming fort; Kelly's Ford) has a `from`, as a
+region name does. Give the passes and fords that campaigns turned on, not
+every one.
 
 A region name coined in the Middle Ages or later (Scania, Livonia, Manchuria,
 Punjab) has `from: "800"` at the latest, so that it does not show in
@@ -1387,6 +1401,8 @@ reservoirs:                        # reservoirs with no year, the wrong one, or 
   Kakhovka Reservoir: {from: "1956", until: "2023-06-06"}
 historic:                          # lakes as they were before they shrank or were drained
   Aral Sea: {until: "1987"}
+canals:                            # canals, from the day they opened to through traffic
+  Suez Canal: {from: "1869-11-17"}
 ```
 
 A reservoir shows from the year Natural Earth gives its dam (`from` under
@@ -1397,7 +1413,37 @@ goes under `natural`, so that it shows at every date. A historic lake shows
 until its date; the lakes of today inside it (the North and South Aral Sea)
 show from then, and the rivers that ran into it reach on to them. The build
 fails on a reservoir with no year that is not listed, a historic lake with
-no date, and a name that is not on the map.
+no date, and a name that is not on the map. A canal in Natural Earth's
+rivers shows from its `from` under `canals`; list a canal dug in modern
+times there, so that it does not show before it was dug (an ancient one,
+like the Gharraf, shows at every date).
+
+## Marshes and deltas: `content/marshes.yaml`
+
+Marshes and deltas are wet ground that armies went round, got stuck in or
+hid in. Each is drawn with its kind's texture from map zoom 0.5 (`marsh`:
+tufts of reeds, `delta`: fine dots; `MARSH_KINDS` in `site/lists.js`), with
+no outline, as its extent is approximate:
+
+```yaml
+marshes:
+  - name: Pontine Marshes
+    kind: marsh                  # marsh or delta
+    label: [13.05, 41.42]        # where its name goes; leave out if labels.yaml names it
+    min_zoom: 1.6                # the name's
+    until: "1939"                # from/until: dates; drained, flooded or formed
+    source: <where the extent and the dates come from>
+    rings: [[[12.62, 41.55], [12.98, 41.60], …]]
+```
+
+Some come from Natural Earth's geography regions, simplified; the rest are
+outlined from their sources. Where a marsh lies in a delta, the delta's
+rings leave it out, so that the two textures do not overlap. A marsh's
+rings follow its extent at its largest within its period, from the
+places its source names as its edges. A marsh drained in stages ends at
+the date the most of it was gone; what was left after, if large, is a second
+entry from that date. The build fails on an unknown kind, a missing source
+and a ring of fewer than four points.
 
 ## Capitals and geographic references
 

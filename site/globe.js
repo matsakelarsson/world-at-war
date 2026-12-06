@@ -42,6 +42,8 @@ const MOVING_PIXELS = 60000;
 // the finer water comes in as the reader zooms in.
 export const WATER_TIERS = [[5, 0], [7, 0.9], [9, 1.6], [Infinity, 2.6]]; // [highest rank, zoom]
 export const waterTier = (r) => WATER_TIERS.findIndex(([rank]) => r <= rank);
+// Marshes and deltas show from this map zoom.
+const MARSH_ZOOM = 0.5;
 
 export function unit(lon, lat) {
   const l = lon * RAD, p = lat * RAD, c = Math.cos(p);
@@ -339,6 +341,8 @@ export class Globe {
     // The map zoom on the labels' min_zoom scale, set by the site: which water tiers show.
     this.waterZoom = Infinity;
     this.waterOn = null;
+    this.marshes = [];
+    this.marshTiles = new Map();
     this.pj = null; this.dpr = 1;
     this.drawnView = null; this.raf = 0; this.lastDraw = 0;
     this.readTheme();
@@ -577,6 +581,8 @@ export class Globe {
   setTreatyLines(list) { this.treatyLines = list; this.drawnView = null; this.invalidate(); }
   /** Dated water (site/map-at-date.js): on[w] says whether water entry w shows. Until set, all of it does. */
   setWater(on) { this.waterOn = on; this.drawnView = null; this.invalidate(); }
+  /** Marshes and deltas: [{kind, rings (unit vectors), cap}], each drawn with its kind's texture (site/lists.js, MARSH_KINDS). */
+  setMarshes(list) { this.marshes = list; this.drawnView = null; this.invalidate(); }
   /**
    * The shaded relief: a longitude/latitude raster, bounds [west, north, east,
    * south] in degrees. Each pixel is kept as one signed byte, shadow below
@@ -779,6 +785,7 @@ export class Globe {
 
     if (this.peoples.length) this.drawPeoples(ctx);
     if (this.relief && this.reliefAlpha > 0) this.drawRelief(ctx);
+    if (this.marshes.length && this.waterZoom >= MARSH_ZOOM) this.drawMarshes(ctx);
 
     const vis = this.arcVisibility();
     const wet = (x) => WATER_TIERS[x.tier][1] <= this.waterZoom && (x.w == null || this.waterOn?.[x.w] !== false);
@@ -888,6 +895,61 @@ export class Globe {
     lc.restore();
   }
 
+  /**
+   * Marshes and deltas: each filled with its kind's texture, in device pixels
+   * so it stays crisp, and tied to a spot on the ground so it moves with the
+   * globe. No outline: the extents are approximate.
+   */
+  drawMarshes(ctx) {
+    const pj = this.pj, dpr = this.dpr;
+    for (const m of this.marshes) {
+      if (!capVisible(pj, m.cap, 0)) continue;
+      const tile = this.marshTile(ctx, m.kind);
+      if (!tile.pattern) continue;
+      ctx.save();
+      ctx.beginPath();
+      for (const r of screenRings(pj, m.rings, 0.5)) { ctx.moveTo(r[0][0], r[0][1]); for (let i = 1; i < r.length; i++) ctx.lineTo(r[i][0], r[i][1]); ctx.closePath(); }
+      ctx.clip('evenodd');
+      const [ax, ay] = pj.vec(m.rings[0][0], m.rings[0][1], m.rings[0][2]);
+      const mod = (v, n) => ((Math.round(v) % n) + n) % n;
+      ctx.setTransform(1, 0, 0, 1, mod(ax * dpr, tile.w), mod(ay * dpr, tile.h));
+      ctx.fillStyle = tile.pattern;
+      ctx.fillRect(-tile.w, -tile.h, pj.w * dpr + 2 * tile.w, pj.h * dpr + 2 * tile.h);
+      ctx.restore();
+    }
+  }
+  /** A marsh kind's texture tile, in device pixels: tufts of reeds for a marsh, fine dots for a delta. */
+  marshTile(ctx, kind) {
+    const dpr = this.dpr, color = this.colors.marsh, key = `${kind}|${color}|${dpr}`;
+    let tile = this.marshTiles.get(key);
+    if (tile) return tile;
+    const [w, h] = kind === 'marsh' ? [22, 16] : [8, 8];
+    const c = this.createCanvas();
+    c.width = Math.round(w * dpr); c.height = Math.round(h * dpr);
+    const g = c.getContext('2d');
+    g.setTransform(dpr, 0, 0, dpr, 0, 0);
+    g.strokeStyle = g.fillStyle = color;
+    g.lineWidth = 1; g.lineCap = 'round';
+    if (kind === 'marsh') {
+      g.globalAlpha = 0.8;
+      g.beginPath();
+      for (const [x, y] of [[5.5, 5], [16.5, 13]]) {
+        g.moveTo(x - 4, y); g.lineTo(x + 4, y);
+        g.moveTo(x - 2.4, y - 0.5); g.lineTo(x - 3, y - 3);
+        g.moveTo(x, y - 0.5); g.lineTo(x, y - 4);
+        g.moveTo(x + 2.4, y - 0.5); g.lineTo(x + 3, y - 3);
+      }
+      g.stroke();
+    } else {
+      g.globalAlpha = 0.6;
+      g.beginPath();
+      for (const [x, y] of [[2, 2], [6, 6]]) { g.moveTo(x + 0.8, y); g.arc(x, y, 0.8, 0, 2 * Math.PI); }
+      g.fill();
+    }
+    tile = { pattern: ctx.createPattern(c, 'repeat'), w: c.width, h: c.height };
+    this.marshTiles.set(key, tile);
+    return tile;
+  }
   /**
    * Heat marks: each people's shape filled in its colour on a small canvas,
    * blurred so that it has no edge, and laid over the land half transparent.
