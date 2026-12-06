@@ -32,9 +32,10 @@ const AREA_MOVING = 0.6, AREA_SETTLED = 0.12;
 // Heat marks (peoples without a state): the width of their soft edge on the
 // ground, and how strongly they tint the land below.
 const PEOPLE_EDGE_KM = 60, PEOPLE_ALPHA = { light: 0.5, dark: 0.6 };
-// While the globe moves, the relief and the heat marks are worked out on
-// canvases of at most about this many pixels, then smoothed up to size; once
-// it settles they are drawn at their settled detail.
+// While the view changes between drawings, the relief and the heat marks are
+// worked out on canvases of at most about this many pixels, then smoothed up
+// to size; once it stops (settled, or drawn twice more at the same view) they
+// are drawn at their settled detail (draw: sharp).
 const MOVING_PIXELS = 60000;
 
 export function unit(lon, lat) {
@@ -324,6 +325,7 @@ export class Globe {
     this.fading = null; // {t0, atoms: Int32Array}
     this.borderArcs = new Int32Array(0);
     this.peoples = [];
+    this.viewKey = ''; this.repeats = 0; this.sharp = false; // draw
     this.treatyLines = [];
     this.peopleCanvas = null;
     this.relief = null;
@@ -678,6 +680,16 @@ export class Globe {
     const now = performance.now();
     this.lastDraw = now;
     this.settled = settled;
+    // The relief and the heat marks depend only on the view (and the heat
+    // marks on their list and the theme), not on the fills, so their canvases
+    // are kept while the view stays put. Redrawn at the same view, such as
+    // the borders fading to a new year, they are drawn sharp. It takes two
+    // repeats: a view that flies while the borders fade is drawn twice in one
+    // animation frame, once at the last frame's view.
+    const key = [pj.k, pj.cx, pj.cy, pj.w, pj.h, ...pj.f, ...pj.e, ...pj.n].join();
+    this.repeats = key === this.viewKey ? this.repeats + 1 : 0;
+    this.viewKey = key;
+    this.sharp = settled || this.repeats >= 2;
     this.thr = (settled ? AREA_SETTLED : AREA_MOVING) / (pj.k * pj.k);
     if (!settled) this.settleLater();
     this.drawnView = { ...pj.view, w: pj.w, h: pj.h };
@@ -845,22 +857,40 @@ export class Globe {
    * Heat marks: each people's shape filled in its colour on a small canvas,
    * blurred so that it has no edge, and laid over the land half transparent.
    * The blur is a box blur on premultiplied pixels (three passes each way,
-   * close to a Gaussian, once the globe settles); the canvas is a fraction of
-   * the screen's size, smaller still while the globe moves, and is smoothed
-   * when drawn back.
+   * close to a Gaussian, when sharp); the canvas is a fraction of the
+   * screen's size, smaller still while the view changes, and is smoothed
+   * when drawn back. It is kept while its view, list and theme stay (draw).
    */
   drawPeoples(ctx) {
-    const pj = this.pj, { k, w, h } = pj;
+    const { k } = this.pj;
     const blur = Math.max(2, PEOPLE_EDGE_KM * k / R); // edge width in CSS pixels
     const pad = Math.ceil(blur);
-    // The settled canvas scale and blur radius; moving frames match their spread.
-    const s3 = Math.max(2, Math.min(10, blur / 3)), r3 = Math.max(1, Math.round(blur / s3 / 2));
-    const s = this.settled ? s3 : Math.max(2, Math.min(10, blur / 2), Math.sqrt((w + 2 * pad) * (h + 2 * pad) / MOVING_PIXELS));
-    const visible = this.peoples.filter((p) => capVisible(pj, p.cap, pad));
-    if (!visible.length) return;
-    const ow = Math.ceil((w + 2 * pad) / s), oh = Math.ceil((h + 2 * pad) / s);
+    const dark = this.dark, key = this.viewKey + dark, sharp = this.sharp;
     let pc = this.peopleCanvas;
     if (!pc) pc = this.peopleCanvas = { canvas: this.createCanvas() };
+    if (pc.key !== key || pc.list !== this.peoples || (sharp && !pc.sharp)) {
+      this.samplePeoples(pc, blur, pad, sharp);
+      Object.assign(pc, { key, list: this.peoples, sharp });
+    }
+    if (!pc.shown) return;
+    const { canvas, scale: s } = pc;
+    ctx.save();
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = 'high';
+    ctx.globalAlpha = PEOPLE_ALPHA[dark ? 'dark' : 'light'];
+    ctx.drawImage(canvas, -pad, -pad, canvas.width * s, canvas.height * s);
+    ctx.restore();
+  }
+  samplePeoples(pc, blur, pad, sharp) {
+    const pj = this.pj, { w, h } = pj;
+    // The settled canvas scale and blur radius; moving frames match their spread.
+    const s3 = Math.max(2, Math.min(10, blur / 3)), r3 = Math.max(1, Math.round(blur / s3 / 2));
+    const s = sharp ? s3 : Math.max(2, Math.min(10, blur / 2), Math.sqrt((w + 2 * pad) * (h + 2 * pad) / MOVING_PIXELS));
+    const visible = this.peoples.filter((p) => capVisible(pj, p.cap, pad));
+    pc.shown = visible.length > 0;
+    pc.scale = s;
+    if (!pc.shown) return;
+    const ow = Math.ceil((w + 2 * pad) / s), oh = Math.ceil((h + 2 * pad) / s);
     if (pc.canvas.width !== ow || pc.canvas.height !== oh) { pc.canvas.width = ow; pc.canvas.height = oh; pc.ctx = pc.canvas.getContext('2d', { willReadFrequently: true }); }
     const g = pc.ctx;
     g.setTransform(1, 0, 0, 1, 0, 0);
@@ -874,7 +904,7 @@ export class Globe {
       g.fill('evenodd');
     }
     const img = g.getImageData(0, 0, ow, oh);
-    if (this.settled) boxBlur(img.data, ow, oh, r3, 3);
+    if (sharp) boxBlur(img.data, ow, oh, r3, 3);
     else {
       // One pass each way does half the work. Its radius r gives a spread
       // (variance) of s²·r(r+1)/3 square pixels; three passes of radius r3 on
@@ -884,23 +914,29 @@ export class Globe {
       boxBlur(img.data, ow, oh, Math.max(1, Math.round((Math.sqrt(1 + 4 * rr) - 1) / 2)), 1);
     }
     g.putImageData(img, 0, 0);
-    ctx.save();
-    ctx.imageSmoothingEnabled = true;
-    ctx.imageSmoothingQuality = 'high';
-    ctx.globalAlpha = PEOPLE_ALPHA[dark ? 'dark' : 'light'];
-    ctx.drawImage(pc.canvas, -pad, -pad, ow * s, oh * s);
-    ctx.restore();
   }
 
+  /** The shaded relief, kept while its view stays (draw). */
+  drawRelief(ctx) {
+    const { w, h } = this.pj, rel = this.relief, key = this.viewKey, sharp = this.sharp;
+    if (rel.key !== key || (sharp && !rel.sharp)) this.sampleRelief(key, sharp);
+    ctx.save();
+    ctx.imageSmoothingEnabled = true;
+    ctx.globalAlpha = this.reliefAlpha;
+    ctx.drawImage(rel.canvas, 0, 0, w, h);
+    ctx.restore();
+  }
   /**
    * Sample the shaded relief for each pixel of a small canvas, about as fine
    * as the raster itself at this zoom, and let drawImage smooth it up to size.
    */
-  drawRelief(ctx) {
+  sampleRelief(key, sharp) {
     const pj = this.pj, rel = this.relief, { k, cx, cy, w, h } = pj;
+    rel.key = key;
+    rel.sharp = sharp;
     const [west, north, east, south] = rel.bounds;
     const kmPerSource = (north - south) * RAD * R / rel.levels[0].h, kmPerPx = R / k;
-    const q = Math.min(this.settled ? 1 : Math.min(0.5, Math.sqrt(MOVING_PIXELS / (w * h))), kmPerPx / kmPerSource);
+    const q = Math.min(sharp ? 1 : Math.min(0.5, Math.sqrt(MOVING_PIXELS / (w * h))), kmPerPx / kmPerSource);
     const level = rel.levels[Math.max(0, Math.min(rel.levels.length - 1, Math.floor(Math.log2(kmPerPx / kmPerSource))))];
     const src = level.data, lw = level.w, lh = level.h;
     const ow = Math.max(2, Math.ceil(w * q)), oh = Math.max(2, Math.ceil(h * q));
@@ -930,10 +966,5 @@ export class Globe {
       }
     }
     rel.ctx.putImageData(rel.img, 0, 0);
-    ctx.save();
-    ctx.imageSmoothingEnabled = true;
-    ctx.globalAlpha = this.reliefAlpha;
-    ctx.drawImage(oc, 0, 0, w, h);
-    ctx.restore();
   }
 }
