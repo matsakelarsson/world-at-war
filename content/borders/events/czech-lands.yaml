@@ -1,0 +1,35 @@
+# The Czech lands from 800 until 1100 (curated range "The Czech lands before
+# 1100"): Bohemia, Moravia and Czech Silesia, from the Moravian state to the
+# Přemyslid duchy that held both. Before 800 the Czech atoms are in
+# danube-north-before-800.yaml (Samo's realm, about 623–658), from 1240 in
+# german-lands.yaml; between 1100 and 1240 the drafts draw them.
+#
+# The range starts with no owner: the Bohemians (from 805) and the Moravians
+# (from 822) have heat marks in peoples/europe.yaml until a state took their
+# land. The Magyar victory at Pressburg (907-07-04), which leaves Bohemia to
+# the Přemyslid dukes and Moravia to the Magyars, is in german-lands.yaml;
+# the Slovak half of Great Moravia (833) is in balkans.yaml. Great Moravia's
+# rule over Bohemia (890–895) was overlordship, so Bohemia keeps its own fill.
+# Czech Silesia (`CZ-MO~sud`, Opava) and the land around Cieszyn
+# (`CZ-MO~pl1938`) have no owner until 907.
+
+- date: "833"
+  note: Mojmír I, prince of the Moravians, drives Pribina from Nitra and unites the two principalities into Great Moravia, whose heart is the valley of the Morava.
+  owners:
+    great-moravia: [CZ-JM, CZ-ZL, CZ-OL, CZ-MO!]
+- date: "880"
+  note: Bořivoj I, the first Přemyslid duke the sources name, moves his seat to Prague Castle and brings central Bohemia, on the lower Vltava, under his rule. The other Bohemian dukes keep their own lands.
+  owners:
+    bohemia: [CZ-PR, CZ-ST]
+- date: "955-08-10"
+  note: Otto I defeats the Magyars on the Lechfeld, with Bohemian troops on his side. After the battle Boleslaus I of Bohemia takes Moravia.
+  owners:
+    bohemia: [CZ-JM, CZ-ZL, CZ-OL, CZ-MO]
+- date: "999"
+  note: Bolesław I of Poland takes Moravia from Bohemia, and Kraków with it; Poland holds Moravia until 1019.
+  owners:
+    poland: [CZ-JM, CZ-ZL, CZ-OL, CZ-MO]
+- date: "1019"
+  note: Bretislaus, son of Duke Oldřich, takes Moravia back for Bohemia; some historians date it 1029. The land around Cieszyn stays with Poland.
+  owners:
+    bohemia: [CZ-JM, CZ-ZL, CZ-OL, CZ-MO!, CZ-MO~sud]

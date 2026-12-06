@@ -496,6 +496,7 @@ they ever border, keeping curated colours.
   | 800–1240 | Uppland, Södermanland, Västmanland, Närke, Västergötland, Dalsland, Östergötland, Småland, Öland and Gotland | `sweden.yaml` (the kingdom of the Svear from about 750 is in `danube-north-before-800.yaml`) |
   | 1240–1815 | Sweden at War's map (Nordic, Baltic, Polish and Russian lands; in Germany only Swedish Pomerania, Bremen-Verden and Schleswig-Holstein) | `sweden-at-war.yaml`, `sapmi.yaml` |
   | 1240–today | Germany, Austria, the Czech lands, Switzerland, Liechtenstein, South Tyrol and Trentino (from 1815 also Swedish Pomerania and Bremen-Verden) | `german-lands.yaml` |
+  | 800–1100 | The Czech lands: Bohemia, Moravia and Czech Silesia | `czech-lands.yaml` (907 in `german-lands.yaml`) |
   | 1815–today | Sweden, Norway, Denmark | `denmark.yaml` |
   | 800–today | Iceland, the Faroes, Greenland, Svalbard, Jan Mayen | `denmark.yaml` |
   | 1815–1945 | Schleswig-Holstein | `denmark.yaml` |
@@ -559,8 +560,9 @@ they ever border, keeping curated colours.
   the 1914 and 1938 keyframes by `tools/migrate/libya-keyframes.mjs`), and `iberia.yaml` ends with three North African
   events (1031, 1069, 1147) that correct the drafts until the next keyframe. `german-lands.yaml` also
   opens with a few events before 1240 (907, 948, 962, 976, 983) that correct
-  the drafts until the next keyframe, and `france-low-countries.yaml` does the
-  same before 1066 (Verdun 843, Brittany 851, the kingdoms of Burgundy 879/888,
+  the drafts until the next keyframe (in the Czech lands, curated from 800
+  to 1100, the 907 event holds until the next event), and
+  `france-low-countries.yaml` does the same before 1066 (Verdun 843, Brittany 851, the kingdoms of Burgundy 879/888,
   Ribemont 880, Lotharingia in the Empire 962, Burgundy in the Empire 1033). `southeast-asia.yaml`
   opens with ten events before 800 (111 BCE to 622) that hand the Red River delta
   from each Chinese dynasty to the next until the next keyframe.
@@ -665,6 +667,13 @@ they ever border, keeping curated colours.
   Kosovo is shown from its declaration of independence (2008-02-17). The
   Second World War is in the war files, except the Vienna Awards and the
   Treaty of Craiova. Fiume (Rijeka) is too small to be an atom; use a marker.
+- **The Czech lands before 1100.** No owner in 800; the Bohemians (805) and
+  the Moravians (822) have heat marks. Great Moravia holds Moravia from 833
+  (its overlordship over Bohemia, 890–895, is not a fill), the Přemyslids
+  Prague and central Bohemia from 880 and all Bohemia from 907, when the
+  Magyars take Moravia. Boleslaus I takes Moravia after the Lechfeld
+  (955-08-10); Poland holds it 999–1019, and keeps the land around Cieszyn
+  (`CZ-MO~pl1938`). From 1100 the drafts take over.
 - **Anatolia and the Levant.** The Abbasid frontier (thughur) and the
   Byzantine reconquest (934–1045); Rum, the Danishmendids and the crusader
   states after 1081; the Ilkhanate (1243) and the Turkish beyliks
@@ -679,22 +688,31 @@ they ever border, keeping curated colours.
   are war-step areas, and Palestine is shown from the 1988 declaration.
 - **Rus' and the steppe.** The forest peoples before the Rus' and the
   nomads of the steppe have no state and are `none`, with heat marks
-  (`peoples/europe.yaml`): the East Slavic tribes (to 981), the Veps, the
-  Merya and Muroma, the Mari and Mordvins (to 1552), the Komi (to 1472) and
-  the Bashkirs (to 1557); on the steppe the Pechenegs (from the Urals to the
-  Danube, 895–1061) and the Cumans and Kipchaks (1050–1239). The Khazars,
-  the Magyars of Etelköz (830–895), the Oghuz east of the Volga and Volga
-  Bulgaria are states. Kievan Rus' grows from Novgorod (862)
-  and Kiev (882) to the Vyatichi (965), Rostov and Murom (988) and Volhynia
+  (`peoples/europe.yaml`): the East Slavs one by one, from the date a
+  source first names each (the Volhynians about 845; the Slovenes of Lake
+  Ilmen, the Krivichs, Polans, Severians and Vyatichi 859; the White Croats
+  907; the Dregovichs about 950) until Rus' took its land (862–993), the
+  Veps, the Merya and Muroma, the Mari and Mordvins (to 1552), the Komi (to
+  1472) and the Bashkirs (to 1557); on the steppe the Pechenegs (from the
+  Urals to the Danube, 895–1061) and the Cumans and Kipchaks (1050–1239).
+  The Khazars, the Magyars of Etelköz (830–895), the Oghuz east of the Volga
+  and Volga Bulgaria are states. Kievan Rus' grows from Novgorod (862) and
+  Kiev (882) to the Vyatichi (965), Rostov and Murom (988) and Volhynia
   (993); Polotsk has its own princes from 1001, and the principalities of the
   break-up start in 1132. Three cuts in Siberia (`RU-IRK~north`,
   `RU-KYA~minusinsk`, `RU-KHA~amur`) follow no survey line and are drawn
   irregular.
-- **The Baltic, the Slavs of the west and Sápmi.** The Polabian Slavs (to
-  1167), the West Slavic tribes (to 1121), the Old Prussians and Yotvingians
-  (to 1283), the Lithuanians before Mindaugas (to 1236), the Curonians,
-  Semigallians, Latgalians and Livonians, the Estonians (to 1227), the Votes
-  and Izhorians, the Finns and Tavastians (to 1249) and the Karelians (to 1278)
+- **The Baltic, the Slavs of the west and Sápmi.** The West Slavs are drawn
+  one by one, from the date a source first names each (the Bohemians 805,
+  the Moravians 822, and from the Bavarian Geographer, about 845, the
+  Silesians, Vistulans, Lendians, Goplans and Wolinians), until Great
+  Moravia, Bohemia, Poland or Rus' took their land (833–999); the
+  Pomeranians from 1100, when the drafts stop drawing Pomerania Polish, to
+  1121. Land no source names a people for has no heat mark. The Polabian
+  Slavs (to 1167), the Old Prussians and Yotvingians (to 1283), the
+  Lithuanians before Mindaugas (to 1236), the Curonians, Semigallians,
+  Latgalians and Livonians, the Estonians (to 1227), the Votes and
+  Izhorians, the Finns and Tavastians (to 1249) and the Karelians (to 1278)
   are `none` with heat marks until a state took their land. The Sámi have a
   heat mark until the Treaty of Strömstad (1751), and in the east until
   Sør-Varanger was divided (1826). The Swedish and Norwegian coasts follow the
