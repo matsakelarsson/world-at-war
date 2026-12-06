@@ -21,13 +21,14 @@
 # actors-w18-*.yaml): `celtiberians`, `lusitanians`, `cantabri-and-astures`,
 # `basques`, `cimbri-and-teutons`, `germanic-peoples`, `goths`, `alemanni`,
 # `thuringians`, `kutrigurs` and `slavs`. The Scythians are in
-# near-east.yaml. Peoples that continue past 800 under the same id (the West,
-# East and Polabian Slavs, the Estonians, the Finns and the Sámi, the Baltic
+# near-east.yaml. Peoples that continue past 800 under the same id (the West
+# and East Slavs, the Sorbs, the Estonians, the Finns and the Sámi, the Baltic
 # peoples, the Karelians and the Veps) have their earlier ranges in
 # europe.yaml; the Balts here give way about 650 to the Baltic peoples
 # there. Every heat mark in this file ends by 800, where the medieval files
 # take over, even where the note tells how the people fared later (the
-# Basques, the Saxons, the Slavs of the Peloponnese).
+# Basques, the Slavs of the Peloponnese); only the Saxons north of the Elbe
+# run on to 804.
 
 # ---- Gaul, the Alps and the Danube
 
@@ -807,10 +808,11 @@
 
 - id: saxons
   name: Saxons
-  note: Ptolemy, about 150, places the Saxons in what is now Holstein. From the late 200s Saxon seafarers raided the coasts of Britain and Gaul, and in the 400s many settled in Britain. On the continent the Saxons spread south and west over the land between the Elbe and the Ems, where they lived in districts under their nobles, with a yearly assembly at Marklo and no king over them all. Charlemagne fought them from 772 and, after many risings, conquered them by 804.
+  note: Ptolemy, about 150, places the Saxons in what is now Holstein. From the late 200s Saxon seafarers raided the coasts of Britain and Gaul, and in the 400s many settled in Britain. On the continent the Saxons spread south and west over the land between the Elbe and the Ems, where they lived in districts under their nobles, with a yearly assembly at Marklo and no king over them all. Charlemagne fought them from 772; the Saxons between the Rhine and the Elbe submitted at Paderborn in 777 and with Widukind in 785, and in 804, after the last rising, he deported the Nordalbingian Saxons north of the Elbe and gave their land to the Obotrites.
   sources:
     - {title: "Saxons (Wikipedia)", url: "https://en.wikipedia.org/wiki/Saxons"}
     - {title: "Old Saxony (Wikipedia)", url: "https://en.wikipedia.org/wiki/Old_Saxony"}
+    - {title: "Saxon Wars (Wikipedia)", url: "https://en.wikipedia.org/wiki/Saxon_Wars"}
     - {title: "Matthias Springer, Die Sachsen (2004)"}
   ranges:
     - from: "c. 260"
@@ -821,7 +823,13 @@
       shape: [[7.0, 53.3], [8.5, 53.7], [8.8, 54.3], [10.2, 54.4], [10.8, 54.0], [11.4, 53.0], [12.0, 52.0], [11.6, 51.4], [10.6, 51.6], [9.6, 51.8], [8.6, 52.2], [7.4, 52.6]]
     - from: "c. 700"
       shape: [[7.2, 53.1], [8.5, 53.6], [8.8, 54.3], [10.2, 54.4], [10.8, 54.0], [11.4, 53.0], [12.0, 52.0], [11.6, 51.4], [10.6, 51.4], [9.6, 51.4], [8.6, 51.3], [7.4, 51.4], [6.8, 51.7], [6.8, 52.4]]
-  until: "800"
+    - from: "777"
+      shape:
+        - [[7.9, 53.0], [7.95, 53.45], [8.3, 53.55], [8.55, 53.9], [8.85, 54.05], [8.9, 54.3], [9.5, 54.35], [10.15, 54.42], [10.28, 54.2], [10.3, 53.95], [10.4, 53.5], [10.0, 53.42], [9.7, 53.5], [9.6, 53.25], [9.3, 52.95], [8.95, 52.85], [8.6, 52.95], [8.2, 52.85]]
+        - [[10.8, 52.85], [11.15, 53.0], [11.55, 53.05], [11.95, 52.85], [12.05, 52.6], [11.9, 52.4], [11.5, 52.35], [11.1, 52.45], [10.85, 52.6], [10.75, 52.75]]
+    - from: "785"
+      shape: [[8.85, 54.05], [8.9, 54.3], [9.5, 54.35], [10.15, 54.42], [10.25, 54.2], [10.3, 53.95], [10.38, 53.6], [10.25, 53.45], [10.0, 53.42], [9.7, 53.52], [9.3, 53.75], [9.0, 53.88]]
+  until: "804"
   countries: [de]
   color: "#fdcbb5"
 

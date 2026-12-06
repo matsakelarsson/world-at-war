@@ -3,8 +3,11 @@
 # in the events and the drafted keyframes until a state took it. Ranges
 # before 800 carry on from the heat marks of europe-ancient.yaml (the Balts
 # give way to the Baltic peoples about 650; the Götar, the small lands of
-# Småland and the Gutar, named from about 150 and 551, run on past 800);
-# where they rest on archaeology, the sources name the culture's article.
+# Småland and the Gutar, named from about 150 and 551, run on past 800;
+# between the Elbe and the Oder the Sorbs are named from about 631, and the
+# Polabian Slavs of the north give way in 789 to the peoples the Frankish
+# annals and later sources name); where they rest on archaeology, the
+# sources name the culture's article.
 
 - id: east-slavs
   name: East Slavic tribes
@@ -29,22 +32,119 @@
 
 - id: polabian-slavs
   name: Polabian Slavs
-  note: The Slavs between the Elbe and the Oder, among them the Obotrites, the Lutici, the Hevelli and the Sorbs, lived in tribes and leagues, some under princes and the Lutici under a council meeting at the temple of Rethra. The German kings took the Sorbian lands and Brandenburg in 928–929; the Slav rising of 983 won back the north, which fell to Albert the Bear (1157) and Henry the Lion, whose vassal Pribislav became the first Duke of Mecklenburg (1167).
+  note: Slavs settled the land between the lower Elbe and the Oder from about 650, in small districts around their hill forts. No source names their peoples before the Frankish annals of 789; from then on the map draws them one by one, as the sources name them (the Obotrites, the Wilzi, the Hevelli and the Rani). To the south the Sorbs, named from 631, have a mark of their own.
   sources:
     - {title: "Christian Lübke, Fremde im östlichen Mitteleuropa (2001)"}
     - {title: "Eric Christiansen, The Northern Crusades (1997)"}
   ranges:
     - from: "c. 650"
-      shape: [[10.8, 54.0], [11.5, 54.1], [13.0, 54.6], [14.3, 53.9], [14.6, 52.3], [15.0, 51.2], [14.3, 50.8], [12.3, 51.0], [11.8, 51.8], [11.4, 52.6], [11.0, 53.4]]
-    - from: "800"
-      shape: [[10.6, 54.2], [11.5, 54.1], [13.0, 54.6], [14.3, 53.9], [14.6, 52.3], [15.0, 51.2], [14.3, 50.8], [12.3, 51.0], [11.8, 51.8], [11.0, 52.5], [10.6, 53.4]]
-    - from: "0929"
-      shape: [[10.6, 54.2], [11.5, 54.1], [13.0, 54.6], [14.3, 53.9], [14.5, 52.8], [12.5, 52.6], [11.3, 53.0], [10.6, 53.4]]
-    - from: "1157"
-      shape: [[10.6, 54.2], [11.5, 54.1], [12.6, 54.4], [13.0, 53.8], [12.2, 53.3], [11.0, 53.3]]
+      shape: [[10.8, 54.0], [11.5, 54.1], [13.0, 54.6], [14.3, 53.9], [14.4, 53.0], [14.2, 52.5], [13.4, 52.15], [12.6, 52.15], [12.0, 52.3], [11.6, 52.9], [11.0, 53.4]]
+  until: "789"
+  countries: [de]
+  color: "#a9e6d9"
+
+- id: obotrites
+  name: Obotrites
+  note: The Obotrites lived in Wagria (eastern Holstein), Polabia and western Mecklenburg, under princes who ruled from Mecklenburg castle (Veligrad) over several peoples, among them the Wagri, the Polabians and the Warnowi. Allies of Charlemagne, they joined his campaign against the Wilzi in 789 and defeated the Nordalbingian Saxons at Bornhöved in 798, and in 804 he gave them Nordalbingia, which the Franks took back about 810. Count Adolf II of Holstein and Henry of Badewide divided Wagria and Polabia in 1143; Henry the Lion conquered the rest in 1160 and restored Prince Pribislav as his vassal in 1167.
+  sources:
+    - {title: "Obotrites (Wikipedia)", url: "https://en.wikipedia.org/wiki/Obotrites"}
+    - {title: "Dragovit (Wikipedia)", url: "https://en.wikipedia.org/wiki/Dragovit"}
+    - {title: "Saxon Wars (Wikipedia)", url: "https://en.wikipedia.org/wiki/Saxon_Wars"}
+    - {title: "Pribislav of Mecklenburg (Wikipedia)", url: "https://en.wikipedia.org/wiki/Pribislav_of_Mecklenburg"}
+  ranges:
+    - from: "789"
+      shape: [[10.2, 54.42], [10.6, 54.38], [11.05, 54.5], [11.25, 54.4], [11.05, 54.1], [11.5, 54.0], [11.9, 54.15], [12.1, 54.17], [12.0, 53.9], [12.25, 53.65], [12.25, 53.4], [11.9, 53.2], [11.5, 53.15], [11.25, 53.15], [10.8, 53.35], [10.45, 53.45], [10.38, 53.7], [10.3, 53.95], [10.28, 54.2]]
+    - from: "804"
+      shape: [[8.85, 54.05], [8.9, 54.3], [9.5, 54.35], [10.2, 54.42], [10.6, 54.38], [11.05, 54.5], [11.25, 54.4], [11.05, 54.1], [11.5, 54.0], [11.9, 54.15], [12.1, 54.17], [12.0, 53.9], [12.25, 53.65], [12.25, 53.4], [11.9, 53.2], [11.5, 53.15], [11.25, 53.15], [10.8, 53.35], [10.45, 53.45], [10.0, 53.42], [9.7, 53.52], [9.3, 53.75], [9.0, 53.88]]
+    - from: "c. 810"
+      shape: [[10.2, 54.42], [10.6, 54.38], [11.05, 54.5], [11.25, 54.4], [11.05, 54.1], [11.5, 54.0], [11.9, 54.15], [12.1, 54.17], [12.0, 53.9], [12.25, 53.65], [12.25, 53.4], [11.9, 53.2], [11.5, 53.15], [11.25, 53.15], [10.8, 53.35], [10.45, 53.45], [10.38, 53.7], [10.3, 53.95], [10.28, 54.2]]
+    - from: "1143"
+      shape: [[10.95, 53.95], [11.5, 54.0], [11.9, 54.15], [12.1, 54.17], [12.0, 53.9], [12.25, 53.65], [12.25, 53.4], [11.9, 53.2], [11.5, 53.15], [11.25, 53.2], [10.95, 53.45], [10.85, 53.75]]
   until: "1167"
   countries: [de]
   color: "#a9e6d9"
+
+- id: wilzi
+  name: Wilzi
+  note: The Wilzi or Veleti lived between the Warnow and the Oder, south to the upper Havel, in peoples such as the Kessini on the lower Warnow, the Circipani on the Peene, the Tollensians and the Redarii, under kings of their own. Charlemagne led his army against them in 789, with Obotrite, Sorbian, Saxon and Frisian troops, and their king Dragovit submitted. Their name fades from the written records in the later 800s; peoples among them rose against the Empire in 983 as the Lutici.
+  sources:
+    - {title: "Veleti (Wikipedia)", url: "https://en.wikipedia.org/wiki/Veleti"}
+    - {title: "Dragovit (Wikipedia)", url: "https://en.wikipedia.org/wiki/Dragovit"}
+    - {title: "Lutici (Wikipedia)", url: "https://en.wikipedia.org/wiki/Lutici"}
+    - {title: "Christian Lübke, Fremde im östlichen Mitteleuropa (2001)"}
+  ranges:
+    - from: "789"
+      shape: [[12.1, 54.18], [12.45, 54.42], [12.9, 54.42], [13.1, 54.28], [13.45, 54.12], [13.8, 54.15], [14.2, 53.95], [14.3, 53.6], [14.3, 53.2], [14.1, 52.9], [13.7, 52.85], [13.25, 52.8], [12.9, 52.95], [12.5, 53.15], [12.25, 53.4], [12.25, 53.65], [12.0, 53.9]]
+    - from: "948"
+      shape: [[12.1, 54.18], [12.45, 54.42], [12.9, 54.42], [13.1, 54.28], [13.45, 54.12], [13.8, 54.15], [14.2, 53.95], [14.3, 53.6], [14.0, 53.45], [13.7, 53.45], [13.2, 53.25], [12.6, 53.3], [12.25, 53.45], [12.25, 53.65], [12.0, 53.9]]
+  until: "983-06-29"
+  countries: [de]
+  color: "#c5e2b7"
+
+- id: lutici
+  name: Lutici
+  note: The Lutici, at least in part the heirs of the Wilzi, were a league of four peoples, the Redarii, Tollensians, Kessini and Circipani, ruled by an assembly that met at the temple of Rethra, with no prince over them. They led the Slav rising of 983, which drove the Empire out of the land between the Elbe and the Oder; Wartislaw I of Pomerania subdued their eastern lands by 1128, the rest passed to Albert the Bear's Brandenburg (1157) and to Mecklenburg, Kessin and Rostock under Henry the Lion's vassal Pribislav (1167).
+  sources:
+    - {title: "Lutici (Wikipedia)", url: "https://en.wikipedia.org/wiki/Lutici"}
+    - {title: "Pribislav of Mecklenburg (Wikipedia)", url: "https://en.wikipedia.org/wiki/Pribislav_of_Mecklenburg"}
+    - {title: "Christian Lübke, Fremde im östlichen Mitteleuropa (2001)"}
+  ranges:
+    - from: "983-06-29"
+      shape: [[12.1, 54.18], [12.45, 54.42], [12.9, 54.42], [13.1, 54.28], [13.45, 54.12], [13.8, 54.15], [14.2, 53.95], [14.3, 53.6], [14.3, 53.2], [14.1, 52.9], [13.7, 52.85], [13.25, 52.8], [12.9, 52.95], [12.5, 53.15], [12.25, 53.4], [12.25, 53.65], [12.0, 53.9]]
+    - from: "c. 1128"
+      shape: [[12.1, 54.18], [12.45, 54.42], [12.7, 54.3], [12.75, 54.0], [12.9, 53.7], [13.15, 53.4], [13.5, 53.1], [13.7, 52.85], [13.25, 52.8], [12.9, 52.95], [12.5, 53.15], [12.25, 53.4], [12.25, 53.65], [12.0, 53.9]]
+    - from: "1157-06-11"
+      shape: [[12.1, 54.18], [12.45, 54.42], [12.7, 54.3], [12.75, 54.0], [12.9, 53.7], [13.1, 53.4], [12.7, 53.25], [12.4, 53.3], [12.25, 53.45], [12.25, 53.65], [12.0, 53.9]]
+  until: "1167"
+  countries: [de]
+  color: "#c5e2b7"
+
+- id: hevelli
+  name: Hevelli
+  note: The Hevelli lived on the middle Havel around their stronghold of Brenna (Brandenburg), which the Bavarian Geographer, about 850, credits with eight forts. Henry I took Brenna in 928–929, and Otto I founded a bishopric there in 948, but the Slav rising of 983 freed them. Their last prince, Pribislav-Henry, left his land to Albert the Bear, who took Brandenburg in 1157.
+  sources:
+    - {title: "Hevelli (Wikipedia)", url: "https://en.wikipedia.org/wiki/Hevelli"}
+    - {title: "Bavarian Geographer (Wikipedia)", url: "https://en.wikipedia.org/wiki/Bavarian_Geographer"}
+    - {title: "Margraviate of Brandenburg (Wikipedia)", url: "https://en.wikipedia.org/wiki/Margraviate_of_Brandenburg"}
+  ranges:
+    - from: "c. 850"
+      shape: [[12.0, 52.85], [12.35, 52.75], [12.7, 52.7], [13.0, 52.68], [13.25, 52.6], [13.3, 52.45], [13.1, 52.33], [12.8, 52.3], [12.5, 52.3], [12.25, 52.28], [12.1, 52.4], [12.0, 52.6]]
+    - from: "948"
+      shape: "-"
+    - from: "983-06-29"
+      shape: [[12.0, 52.85], [12.35, 52.75], [12.7, 52.7], [13.0, 52.68], [13.25, 52.6], [13.3, 52.45], [13.1, 52.33], [12.8, 52.3], [12.5, 52.3], [12.25, 52.28], [12.1, 52.4], [12.0, 52.6]]
+  until: "1157-06-11"
+  countries: [de]
+  color: "#f8cead"
+
+- id: rani
+  name: Rani
+  note: The Rani lived on Rügen and the mainland across the Strelasund, with their princes' seat at Charenza and the temple of Svantevit at Arkona. They are first named in 955, fighting on Otto I's side against the Obotrites on the Recknitz. Valdemar I of Denmark took Arkona in 1168, and their princes became Danish vassals.
+  sources:
+    - {title: "Rani (Wikipedia)", url: "https://en.wikipedia.org/wiki/Rani_(Slavic_tribe)"}
+  ranges:
+    - from: "955"
+      shape: [[13.1, 54.25], [12.9, 54.35], [13.0, 54.45], [13.3, 54.6], [13.4, 54.7], [13.65, 54.55], [13.7, 54.35], [13.5, 54.2], [13.3, 54.15], [13.15, 54.18]]
+  until: "1168"
+  countries: [de]
+  color: "#b1deff"
+
+- id: sorbs
+  name: Sorbs
+  note: The Sorbs settled between the Saale and the Elbe and in Lusatia in the 500s and 600s. Fredegar names their duke Dervan, who joined Samo after Samo's victory over King Dagobert in 631; the Bavarian Geographer, about 850, lists the Surbi with fifty forts, the Milceni of Upper Lusatia and the Lusici of Lower Lusatia with thirty each. Henry I took Gana, the stronghold of the Daleminzi, early in 929 and made the Sorbs between the Saale and the Elbe tributary; the margrave Gero subdued Lusatia by 963.
+  sources:
+    - {title: "Sorbs (Wikipedia)", url: "https://en.wikipedia.org/wiki/Sorbs"}
+    - {title: "Daleminzi (Wikipedia)", url: "https://en.wikipedia.org/wiki/Daleminzi"}
+    - {title: "Gero (Wikipedia)", url: "https://en.wikipedia.org/wiki/Gero"}
+    - {title: "Bavarian Geographer (Wikipedia)", url: "https://en.wikipedia.org/wiki/Bavarian_Geographer"}
+  ranges:
+    - from: "c. 631"
+      shape: [[11.92, 50.32], [11.45, 50.62], [11.6, 50.93], [11.85, 51.17], [12.0, 51.48], [12.35, 51.62], [12.6, 51.85], [13.0, 51.95], [13.5, 52.05], [13.9, 52.05], [14.3, 52.1], [14.7, 51.9], [14.95, 51.5], [14.95, 51.1], [14.6, 50.9], [14.0, 50.85], [13.4, 50.65], [12.8, 50.45], [12.3, 50.3]]
+    - from: "929"
+      shape: [[14.0, 51.0], [14.0, 51.45], [13.65, 51.6], [13.6, 52.0], [14.2, 52.1], [14.7, 51.95], [14.95, 51.5], [14.95, 51.1], [14.6, 50.9], [14.2, 50.95]]
+  until: "963"
+  countries: [de]
+  color: "#d2d2ff"
 
 - id: west-slavs
   name: West Slavic tribes
