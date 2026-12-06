@@ -14,9 +14,10 @@
 import { writeFile, mkdir } from 'node:fs/promises';
 import { join } from 'node:path';
 import { CONTENT, readJSON, readYAML, listFiles, exists } from './lib.mjs';
+import { dateKey } from '../site/dates.js';
 
-/** The file name of a year's keyframe: 800 -> "0800.json". */
-export const keyframeFile = (year) => `${String(year).padStart(4, '0')}.json`;
+/** The file name of a year's keyframe: 800 -> "0800.json", -480 (480 BCE) -> "bce0480.json". */
+export const keyframeFile = (year) => (year < 0 ? `bce${String(-year).padStart(4, '0')}.json` : `${String(year).padStart(4, '0')}.json`);
 
 /** A keyframe as written to disk: one polity per line keeps diffs readable. */
 export function formatKeyframe(kf) {
@@ -130,7 +131,7 @@ export async function openContent(dir = CONTENT) {
     return once('keyframes', async () => {
       const out = [];
       for (const file of await listFiles(join(dir, 'borders/keyframes'), '.json')) out.push({ file, ...(await readJSON(join(dir, 'borders/keyframes', file))) });
-      return out;
+      return out.sort((a, b) => (dateKey(a.date) < dateKey(b.date) ? -1 : dateKey(a.date) > dateKey(b.date) ? 1 : 0));
     });
   }
 

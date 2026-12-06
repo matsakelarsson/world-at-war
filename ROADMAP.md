@@ -322,6 +322,57 @@ below are the number of new war entries (tiers A, B and C).
 That is about 850 new wars, roughly 1,300 in all. More can follow at the same
 cost per war (about 50 KB of site each, in three languages).
 
+## Phase 4: from 3000 BCE
+
+Decided 2026-12-06: the site goes back to 3000 BCE. English writes years before
+year 1 as "480 BCE". Content writes them with a minus sign and the year as
+historians count it, with no year 0 (`start: "-480"` is 480 BCE); the site never
+shows the minus sign. The year control gets a dial for small steps (100 years in
+view, a flat arc) above a long slider for big jumps, whose scale gives recent
+centuries more room (curve 0.75; tried on a test page against straight and
+other curves). Everything after 800 keeps working as it does, and each batch
+either leaves the site unchanged (checked with `tools/compare.mjs`) or only adds.
+French and Swedish texts for the new wars, polities and peoples come later,
+in one go.
+
+- [x] **Batch 17: one date module for every year.** `site/dates.js` is the only
+  code that knows how a date key is written: `dateKey`, `yearOfKey`,
+  `keyOfYear`, and the number of years between two dates across the missing
+  year 0. Keys for years 1–9999 stay as they are, so the built site is
+  byte-identical; a year before 1 is written as `-` and 10000 minus the year
+  (480 BCE is `-9520-00-00`), so keys still sort in date order as plain text.
+  Every place that read a year with `slice(0, 4)` goes through it: buckets,
+  the build, the tools, the year list and the slider. *Done: `dist/data/` is
+  byte-identical and every compared page the same; a BCE century's file is
+  named by its first year (`-9500` for 500–401 BCE); keyframes for years before
+  1 are `bce0480.json`, war files `bce0499-….yaml`; a step's sort date reads
+  "480 BCE" as -480.*
+- [ ] **Batch 18: the dial and the long slider.** The year control gets a dial
+  for single years (drag, flick, scroll, arrow keys) above a long slider for
+  big jumps, both moving together with ‹ › and the year shown as today. The
+  slider runs from the first date the content has, so it starts at 800 until
+  there is content before it. Years before 1 show as "480 BCE".
+- [ ] **Batch 19: approximate dates.** A war, border event, polity name or
+  capital may have a date that is only known roughly; it sorts and draws like
+  the plain year and shows as "c. 2334 BCE". CONTENT_GUIDE.md says which
+  chronology to follow (the middle chronology for Mesopotamia).
+- [ ] **Batch 20: drafted borders before 800.** Keyframes drafted from the
+  historical-basemaps maps for 3000, 2000, 1500, 1000, 700, 500, 400, 323, 300,
+  200, 100 and 1 BCE and 100–700, with automatic polities for names that have
+  no curated polity yet. The first load stays within its budget. Coastlines
+  stay modern.
+- [ ] Wave 17: the Near East, Egypt and the eastern Mediterranean, 3000 BCE–800:
+  Sumer and Akkad to the Abbasids; curated borders, peoples and wars.
+- [ ] Wave 18: Greece, Rome and the rest of Europe.
+- [ ] Wave 19: Iran and Central Asia.
+- [ ] Wave 20: South Asia.
+- [ ] Wave 21: China, Korea, Japan and the steppe.
+- [ ] Wave 22: Africa.
+- [ ] Wave 23: the Americas (Oceania has next to no record before 800 and
+  keeps its drafted map).
+- [ ] Words that say "800": the subtitle, README, GLOSSARY and the curated
+  ranges in CONTENT_GUIDE.md, as the content arrives.
+
 ## Later
 
 - [x] Step bodies of the new waves in French and Swedish. *Done 2026-12-03:

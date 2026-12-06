@@ -30,6 +30,15 @@ script in `tools/migrate/` that updates every file, and a note here.
 - **Borders are approximate.** Do not add precision the atoms cannot show.
   If a border matters to a story and no atom line follows it, add a split.
 
+## Dates
+
+Every date in the content (wars, steps, border events, keyframes, polity names,
+capitals, peoples, labels) is written `YYYY`, `YYYY-MM` or `YYYY-MM-DD`,
+quoted. A year before 1 has a minus sign and is counted as historians count it,
+with no year 0: `"-480"` is 480 BCE, `"-44-03-15"` the Ides of March 44 BCE,
+and the year after `"-1"` is `"1"`. The site shows such a year as "480 BCE".
+Text that is shown as written (a step's `date`) says "480 BCE".
+
 ## Content tiers
 
 | Tier | What it has |
@@ -44,13 +53,15 @@ shown as a card in the war list instead of a link.
 
 ## Wars: `content/wars/<startyear>-<id>.yaml`
 
-One file per war. A war shared by several countries is one file; tag each step
+One file per war. A war that starts before year 1 is named with `bce` and the
+year in four digits: `bce0499-greco-persian-wars.yaml`. Such files list in
+reverse date order (the build sorts wars by date, whatever their names). A war shared by several countries is one file; tag each step
 with the `countries` it involves so country views only show relevant steps.
 
 ```yaml
 id: scanian-war              # used in links: #/war/scanian-war
 name: Scanian War
-start: "1674"                # YYYY, YYYY-MM or YYYY-MM-DD (quote it)
+start: "1674"                # YYYY, YYYY-MM or YYYY-MM-DD (quote it); "-480" is 480 BCE
 end: "1679"                  # or ongoing
 tier: A
 summary: One paragraph for the catalogue and search.
@@ -72,6 +83,8 @@ steps:
     date: 1676–1677          # shown as written
     when: "1676"             # sort date for country views, and the date for polity
                              # names and capitals; default: first year in `date`
+                             # ("490–479 BCE" counts as -490; for a day range
+                             # before year 1, add when:)
     borders: "1676-12-04"    # border state to show; default: `date`
     countries: [se, dk]      # optional, for country views
     view:                    # optional; default fits markers, arrows, areas and marker names
@@ -335,7 +348,8 @@ build removed.
 The owner of an atom on a date is the most recent assignment on or before that
 date, from two sources merged by date:
 
-1. **Keyframes**, `content/borders/keyframes/<year>.json`, drafted from
+1. **Keyframes**, `content/borders/keyframes/<year>.json` (`bce0480.json` for
+   480 BCE; the build sorts them by date), drafted from
    historical-basemaps snapshots (and Natural Earth for today). They are drafts:
    correct them with `node tools/set-owner.mjs <years> <polity> <atoms…>`
    (atom references; a country prefix is written out atom by atom).

@@ -62,6 +62,7 @@ export default {
   close: 'Stäng',
   today: 'i dag',
   yearRange: '{start}–{end}',
+  yearBce: '{year} f.Kr.',
   searchResults: 'Sökresultat ({count})',
   brief: 'kortfattat',
   stepCount: { one: '{count} steg', other: '{count} steg' },

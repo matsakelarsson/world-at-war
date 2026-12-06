@@ -12,6 +12,7 @@
 //     them with buckets(): each file has the owners before its first change,
 //     and load(bucket) fetches one. ready(key) loads what a date needs.
 import { bucketOf } from './buckets.js';
+import { AFTER_ALL } from './dates.js';
 
 const SNAPSHOTS = 40;
 
@@ -120,7 +121,7 @@ export class BorderTimeline {
         since[a] = { from: e.k, owner, s: e.s, d: e.d };
       }
     }
-    since.forEach((s, a) => s && out[a].push({ ...s, to: '9999-99-99' }));
+    since.forEach((s, a) => s && out[a].push({ ...s, to: AFTER_ALL }));
     return out;
   }
 

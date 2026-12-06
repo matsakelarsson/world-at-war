@@ -62,6 +62,7 @@ export default {
   close: 'Close',
   today: 'today',
   yearRange: '{start}–{end}',
+  yearBce: '{year} BCE',
   searchResults: 'Search results ({count})',
   brief: 'brief',
   stepCount: { one: '{count} step', other: '{count} steps' },

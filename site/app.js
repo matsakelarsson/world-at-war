@@ -6,10 +6,11 @@
 // step areas in an SVG between them (#mapareas), and an SVG on top (#map) for
 // labels, capitals, arrows and markers. Everything on the SVGs is placed in
 // screen pixels from longitude and latitude, again on every view change.
-import { applyLocale, count, esc, formatDate, locale, number, rich, t } from './i18n.js';
+import { applyLocale, count, esc, formatDate, formatYear, formatYears, locale, rich, t } from './i18n.js';
 import { defaultLocale } from './locales/index.js';
 import { localizeMap, localizeWar, translateText } from './localized-content.js';
 import { bucketOf } from './buckets.js';
+import { keyOfYear, yearOfKey } from './dates.js';
 import { BorderTimeline } from './border-timeline.js';
 import { mapAt, mapChanges, polityName } from './map-at-date.js';
 import { AREA_STYLES, FIRST_DATA, labelPlacement, markerShape } from './lists.js';
@@ -53,11 +54,10 @@ function el(tag, attrs, parent) {
   if (parent) parent.appendChild(e);
   return e;
 }
-const yearOf = (k) => (k ? parseInt(k.slice(0, 4), 10) : null);
+const yearOf = yearOfKey;
 function fmtYears(w) {
-  const start = number(yearOf(w.sk));
-  const end = w.end === 'ongoing' ? t('today') : number(yearOf(w.ek));
-  return start === end ? start : t('yearRange', { start, end });
+  if (w.end === 'ongoing') return t('yearRange', { start: formatYear(yearOf(w.sk)), end: t('today') });
+  return formatYears(yearOf(w.sk), yearOf(w.ek));
 }
 
 
@@ -183,7 +183,7 @@ const polityStyle = document.createElement('style');
 polityStyle.textContent = polityCSS(POL.map((p) => p.color));
 document.head.appendChild(polityStyle);
 const datedPolities = POL.filter(p => p.names?.length);
-let curKey = '1648-12-31';
+let curKey = keyOfYear(1648, '12-31');
 /** A polity's name at a date (site/map-at-date.js), by default the map's name date. */
 const polName = (p, key = curKey) => polityName(p, key);
 const geoms = topo.objects.atoms.geometries;
@@ -816,7 +816,7 @@ function openPeople(hit, x, y, lines = []) {
   peopleAnchor.innerHTML = '<circle class="hit" r="1" fill="none"/>';
   peopleAnchor.setAttribute('transform', `translate(${x.toFixed(1)},${y.toFixed(1)})`);
   const sources = (list) => (list?.length ? `<p class="psrc">${esc(t('peopleSources'))}: ${list.map((s) => s.url ? `<a href="${esc(s.url)}">${esc(s.title)}</a>` : esc(s.title)).join(' · ')}</p>` : '');
-  const years = (l) => l.periods.map(([k, e]) => number(+k.slice(0, 4)) + '–' + (e ? number(+e.slice(0, 4)) : '')).join(', ');
+  const years = (l) => l.periods.map(([k, e]) => formatYear(yearOf(k)) + '–' + (e ? formatYear(yearOf(e)) : '')).join(', ');
   const html = lines.map((l) => `<p class="pk">${esc(t('treatyLine'))} · ${esc(years(l))}</p><h3>${esc(l.name)}</h3>` +
     (l.note ? `<p>${esc(l.note)}</p>` : '') + sources(l.sources)).join('') +
     hit.map(({ p }) => `<h3>${esc(p.name)}</h3>` +
@@ -1015,9 +1015,9 @@ function renderWarList() {
     list = WARS.filter((w) => (!cc || w.countries.includes(cc)) && searchIndex.get(w.id).some(text => text.includes(q)));
     head = t('searchResults', { count: list.length });
   } else {
-    const k0 = `${String(year).padStart(4, '0')}-00-00`, k1 = `${String(year).padStart(4, '0')}-99-99`;
+    const k0 = keyOfYear(year), k1 = keyOfYear(year, '99-99');
     list = WARS.filter((w) => (!cc || w.countries.includes(cc)) && w.sk <= k1 && w.ek >= k0);
-    head = t(cc ? 'warsInCountryYear' : 'warsInYear', { year: number(year), country: countryName(cc) });
+    head = t(cc ? 'warsInCountryYear' : 'warsInYear', { year: formatYear(year), country: countryName(cc) });
   }
   // The list shows summaries, search reads every summary, and the country view
   // needs every step of the country's wars. Until those are loaded, show what
@@ -1048,12 +1048,12 @@ function setYear(y, opts = {}) {
   const token = ++goToken;
   $('storyError').hidden = true;
   year = Math.max(timelineStart, Math.min(timelineEnd, Math.round(y)));
-  yearEl.value = year; yearOut.textContent = number(year); badge.textContent = number(year);
-  yearEl.setAttribute('aria-valuetext', number(year));
+  yearEl.value = year; yearOut.textContent = formatYear(year); badge.textContent = formatYear(year);
+  yearEl.setAttribute('aria-valuetext', formatYear(year));
   yearPrev.disabled = year === timelineStart;
   yearNext.disabled = year === timelineEnd;
   timelineEl.style.setProperty('--year-position', timelinePosition(year));
-  const key = `${String(year).padStart(4, '0')}-12-31`;
+  const key = keyOfYear(year, '12-31');
   closePop();
   renderWarList(); markTimeline();
   // The borders follow when their bucket is loaded (at once if it is).

@@ -19,7 +19,7 @@ import { HB_YEARS } from './fetch-data.mjs';
 
 const args = process.argv.slice(2);
 const force = args.includes('--force');
-const onlyYears = args.filter((a) => /^\d+$/.test(a)).map(Number);
+const onlyYears = args.filter((a) => /^-?\d+$/.test(a)).map(Number);
 const TODAY = { year: 2008, date: '2008-02-17', note: 'Natural Earth admin-0 (de jure borders after Kosovo’s declaration of independence)' };
 // The 2010 snapshot is replaced by the exact modern borders of the atoms.
 const YEARS = HB_YEARS.filter((y) => y !== 2010);

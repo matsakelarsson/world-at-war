@@ -62,6 +62,7 @@ export default {
   close: 'Fermer',
   today: 'aujourd’hui',
   yearRange: '{start}–{end}',
+  yearBce: '{year} av. J.-C.',
   searchResults: 'Résultats de recherche ({count})',
   brief: 'en bref',
   stepCount: { one: '{count} étape', many: '{count} étapes', other: '{count} étapes' },

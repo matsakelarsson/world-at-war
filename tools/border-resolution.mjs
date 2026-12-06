@@ -13,7 +13,7 @@ import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { ROOT } from './lib.mjs';
 import { openContent } from './content-store.mjs';
-import { dateKey, inPeriod } from '../site/dates.js';
+import { dateKey, inPeriod, yearOfKey, yearsBetween } from '../site/dates.js';
 import { BorderTimeline } from '../site/border-timeline.js';
 
 /**
@@ -56,6 +56,7 @@ export async function resolveBorders(store, { polities, order, allFlips = false 
     for (const u of unknown) warn(`keyframe ${f}: atom ${u.ref} no longer exists`);
     const set = new Map([...byAtom].map(([id, p]) => [aidx.get(id), pis.get(p)]));
     const key = dateKey(kf.date);
+    if (!key) { err(`keyframe ${f}: bad date ${kf.date}`); continue; }
     const raw = new Map(set);
     for (const i of [...set.keys()]) if (isCurated(i, key)) set.delete(i);
     entries.push({ key, date: String(kf.date), src: kf.source || f, kind: 'keyframe', set, raw });
@@ -104,8 +105,8 @@ export async function resolveBorders(store, { polities, order, allFlips = false 
     const h = history[i];
     for (let k = 2; k < h.length; k++) {
       if (h[k].p === h[k - 2].p && h[k].p !== h[k - 1].p && (h[k].kind === 'keyframe' || h[k - 1].kind === 'keyframe')) {
-        const y0 = +h[k - 1].key.slice(0, 4), y1 = +h[k].key.slice(0, 4);
-        if (y1 - y0 <= 60 && (h[k].kind === 'event' || h[k - 1].kind === 'event') && !reviewed.has(`${order[i]}@${h[k - 1].key}`)) flips.push(`${order[i]}: ${pname(h[k - 2].p)} → ${pname(h[k - 1].p)} (${h[k - 1].key.slice(0, 4)}, ${h[k - 1].kind}) → ${pname(h[k].p)} (${h[k].key.slice(0, 4)}, ${h[k].kind})`);
+        const y0 = yearOfKey(h[k - 1].key), y1 = yearOfKey(h[k].key);
+        if (yearsBetween(y0, y1) <= 60 && (h[k].kind === 'event' || h[k - 1].kind === 'event') && !reviewed.has(`${order[i]}@${h[k - 1].key}`)) flips.push(`${order[i]}: ${pname(h[k - 2].p)} → ${pname(h[k - 1].p)} (${y0}, ${h[k - 1].kind}) → ${pname(h[k].p)} (${y1}, ${h[k].kind})`);
       }
     }
   }

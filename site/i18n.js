@@ -1,4 +1,5 @@
 import { defaultLocale, locales, matchLocale } from './locales/index.js';
+import { yearNumber } from './dates.js';
 
 const url = new URL(location.href);
 const preferenceKey = 'europe-at-war.language';
@@ -14,18 +15,34 @@ const countFormat = new Intl.NumberFormat(locale);
 const dates = {
   full: new Intl.DateTimeFormat(locale, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC', calendar: 'gregory' }),
   month: new Intl.DateTimeFormat(locale, { year: 'numeric', month: 'long', timeZone: 'UTC', calendar: 'gregory' }),
+  dayMonth: new Intl.DateTimeFormat(locale, { month: 'long', day: 'numeric', timeZone: 'UTC', calendar: 'gregory' }),
+  monthOnly: new Intl.DateTimeFormat(locale, { month: 'long', timeZone: 'UTC', calendar: 'gregory' }),
 };
 
 export const number = (value) => integer.format(value);
 export const count = (value) => countFormat.format(value);
 
+/** A year as the reader sees it: 1648 -> "1648", -480 (a year before 1) -> "480 BCE", never a minus sign. */
+export const formatYear = (year) => (year < 0 ? t('yearBce', { year: number(-year) }) : number(year));
+
+/** A war's years: "1618–1648", "490–479 BCE", "44 BCE–14"; one year once. */
+export function formatYears(start, end) {
+  if (start === end) return formatYear(start);
+  return t('yearRange', { start: start < 0 && end < 0 ? number(-start) : formatYear(start), end: formatYear(end) });
+}
+
+/** A content date as the reader sees it ("1658-02-26" -> "26 February 1658"); other text as written. */
 export function formatDate(value) {
-  const iso = /^(\d{3,4})(?:-(0[1-9]|1[0-2])(?:-(0[1-9]|[12]\d|3[01]))?)?$/.exec(value);
-  if (!iso) return value;
-  const [, year, month, day] = iso;
-  if (!month) return number(+year);
-  const date = new Date(Date.UTC(+year, +month - 1, +(day || 1)));
+  const iso = /^(-?)(\d{1,4})(?:-(0[1-9]|1[0-2])(?:-(0[1-9]|[12]\d|3[01]))?)?$/.exec(value);
+  if (!iso || +iso[2] === 0) return value;
+  const [, minus, digits, month, day] = iso;
+  const year = minus ? -digits : +digits;
+  if (!month) return formatYear(year);
+  const date = new Date(Date.UTC(2000, +month - 1, +(day || 1)));
+  date.setUTCFullYear(yearNumber(year));
   if (day && date.getUTCDate() !== +day) return value;
+  // Before year 1 the year is written by formatYear, after the day and month.
+  if (year < 0) return `${(day ? dates.dayMonth : dates.monthOnly).format(date)} ${formatYear(year)}`;
   return dates[day ? 'full' : 'month'].format(date);
 }
 

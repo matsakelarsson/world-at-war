@@ -1,5 +1,5 @@
 // Resolve capital tenures once at build time and audit each mapped owner-period.
-import { dateKey } from '../site/dates.js';
+import { dateKey, isDate, BEFORE_ALL } from '../site/dates.js';
 
 /** `borders` is the border timeline (site/border-timeline.js), owners numbered as in `pol`. */
 export function compileCapitals(rows, pol, borders, err) {
@@ -9,14 +9,7 @@ export function compileCapitals(rows, pol, borders, err) {
     if (!map.has(key)) map.set(key, []);
     map.get(key).push(value);
   };
-  const validDate = value => {
-    if (value == null) return true;
-    const s = String(value);
-    if (!/^\d{3,4}(-\d\d(-\d\d)?)?$/.test(s)) return false;
-    const [year, month = 1, day = 1] = s.split('-').map(Number);
-    const d = new Date(Date.UTC(year, month - 1, day));
-    return d.getUTCMonth() === month - 1 && d.getUTCDate() === day;
-  };
+  const validDate = value => value == null || isDate(value);
   for (const row of rows) {
     const {polity, name, lonlat, source, from, until, role} = row || {};
     const location = Array.isArray(lonlat) && lonlat.length === 2 && lonlat.every(Number.isFinite) &&
@@ -39,7 +32,7 @@ export function compileCapitals(rows, pol, borders, err) {
     records.push({name, ll, owner, role, inFrame, auditName, pointOnly: row.point_only});
     if (row.point_only) pointOwners.add(owner);
     add(byOwner, owner, id);
-    add(starts, dateKey(from) || '0000-00-00', id);
+    add(starts, dateKey(from) || BEFORE_ALL, id);
     if (until) add(ends, dateKey(until), id);
   }
   const changes = new Map();

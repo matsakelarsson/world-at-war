@@ -29,7 +29,7 @@ import { gzipSync } from 'node:zlib';
 import { ROOT, CONTENT, readJSON, readYAML, listFiles, exists, linesHash } from './lib.mjs';
 import { openContent } from './content-store.mjs';
 import { resolveBorders } from './border-resolution.mjs';
-import { dateKey } from '../site/dates.js';
+import { dateKey, keyYearPart, BEFORE_ALL } from '../site/dates.js';
 import { BorderTimeline } from '../site/border-timeline.js';
 import { loadLocales, prepareLocaleOutput, warStrings, mapStrings, compileTranslations, localeFiles } from './locales.mjs';
 import { bucketOf, bucketStarts } from '../site/buckets.js';
@@ -347,6 +347,18 @@ function validLink(u, where, internal = false) {
   if (!ok) err(`${where}: link must be a web link (https://…)${internal ? ' or a link inside the site (#/…)' : ''}, got ${JSON.stringify(u)}`);
 }
 
+/**
+ * The sort date a step's shown date gives when it has no `when`, as content
+ * writes dates: in a date that says BCE, the first year that runs on to "BCE"
+ * or to a dash ("490–479 BCE" -> "-490", "14 March 44 BCE" -> "-44"); else
+ * its first four-digit year ("1676–1677" -> "1676"); undefined if there is none.
+ */
+export function sortYear(date) {
+  const text = String(date ?? '');
+  const bce = /BCE/.test(text) && text.match(/(\d{1,4})\s*(?:BCE|[–-])/);
+  return bce ? '-' + bce[1] : (text.match(/\d{4}/) || [])[0];
+}
+
 function buildWar(w, file, ctx) {
   const where = `war ${file}`;
   for (const k of ['id', 'name', 'start', 'tier']) if (w[k] === undefined) err(`${where}: missing ${k}`);
@@ -468,7 +480,7 @@ function buildWar(w, file, ctx) {
     for (const a of arrows) if (a.auto && view) { const off = Math.max(view[2], view[3]) * 0.025; a.lxy = [r1(a.lxy[0] + a.auto[0] * off), r1(a.lxy[1] + a.auto[1] * off)]; }
     for (const a of arrows) { if (a.lxy) a.lab = toLL(a.lxy); delete a.lxy; delete a.auto; }
     if (view) view = boxView(view);
-    const when = dateKey(s.when ?? (String(s.date ?? '').match(/\d{4}/) || [])[0] ?? w.start);
+    const when = dateKey(s.when ?? sortYear(s.date) ?? w.start);
     if (!when) err(`${sw}: cannot work out a sort date (add when:)`);
     return {
       title: s.title, date: String(s.date ?? ''), when, borders: bkey, countries: s.countries || null,
@@ -564,7 +576,7 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
       seen.add(w.id);
       const { war, core, detail } = buildWar(w, f, { pol, borders, renumber, store });
       wars.push(core);
-      catalogue.push({ id: core.id, sk: core.sk || '0000', detail });
+      catalogue.push({ id: core.id, sk: core.sk || BEFORE_ALL, detail });
       if (!warSources.has(war.id)) warSources.set(war.id, { ...warStrings(war), entry: { name: core.name, detail } });
       return war;
     });
@@ -612,11 +624,11 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
   // file stays under the limit.
   const largestNote = (s) => Math.max(textSize(s ?? null), ...translations.map(({ notes }) => textSize(notes.get(s) ?? s ?? null)));
   const borderStarts = bucketStarts(
-    timeline.map((t) => ({ year: t.k.slice(0, 4), size: textSize({ d: t.d, c: t.c }) + largestNote(t.s) })),
+    timeline.map((t) => ({ year: keyYearPart(t.k), size: textSize({ d: t.d, c: t.c }) + largestNote(t.s) })),
     BORDERS_FILE_LIMIT, textSize(new Array(borders.order.length).fill(pol.list.length)));
   catalogue.sort((a, b) => (a.sk < b.sk ? -1 : a.sk > b.sk ? 1 : a.id.localeCompare(b.id)));
   const catalogueStarts = bucketStarts(catalogue.map(({ id, sk, detail }) => ({
-    year: sk.slice(0, 4),
+    year: keyYearPart(sk),
     size: id.length + Math.max(textSize(detail), ...translations.map(({ details }) => (details.has(id) ? textSize(details.get(id)) : 0))),
   })), CATALOGUE_FILE_LIMIT);
   bordersOut.buckets = { borders: borderStarts, catalogue: catalogueStarts };

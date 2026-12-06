@@ -1,12 +1,15 @@
+import { keyYearPart } from './dates.js';
+
 // The catalogue details and the border changes are split into files by date:
 // one per century, and a century with a lot in it is cut at year boundaries
-// into smaller files. A file is named by its first year ("1900", "1939"), and
+// into smaller files. A file is named by the year part of its first date key
+// ("1900", "1939"; "-9500" for 500 BCE, site/dates.js), and
 // borders.json lists the names (B.buckets). The build (tools/build.mjs) and the
 // site both use bucketOf to find the file a date is in.
 
 /** The file a date key ("1648-12-31") is in: the last start year not after it. */
 export function bucketOf(starts, key) {
-  const year = (key || '0000').slice(0, 4);
+  const year = key ? keyYearPart(key) : '';
   let lo = 0, hi = starts.length - 1, found = 0;
   while (lo <= hi) {
     const mid = (lo + hi) >> 1;
@@ -16,7 +19,8 @@ export function bucketOf(starts, key) {
 }
 
 /**
- * The start years for items sorted by date ({ year: "1914", size: bytes }):
+ * The start years for items sorted by date ({ year: "1914", size: bytes }, with
+ * `year` the year part of the item's key):
  * one file per century, and a century whose items add up to more than
  * `limit` bytes (counting `overhead` per file) is cut at year boundaries into
  * parts of about equal size. Items of the same year stay in the same file.
@@ -24,7 +28,7 @@ export function bucketOf(starts, key) {
 export function bucketStarts(items, limit, overhead = 0) {
   const centuries = new Map();
   for (const { year, size } of items) {
-    const century = year.slice(0, 2) + '00';
+    const century = year.slice(0, -2) + '00';
     if (!centuries.has(century)) centuries.set(century, new Map());
     const years = centuries.get(century);
     years.set(year, (years.get(year) || 0) + size);

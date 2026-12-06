@@ -100,6 +100,10 @@ The date whose **Owners** the map shows. For a war step it is the step's `border
 **Name date**:
 The date whose polity names and capitals the map shows. For a war step it is the step's `when`, which may differ from its **Border date**; in the year view the two are the same.
 
+**Year before 1**:
+A year BCE. Content writes it with a minus sign, counted as historians count it, with no year 0: `"-480"` is 480 BCE, and the year after `-1` is `1`. The site shows it as "480 BCE", never with the minus sign.
+_Avoid_: negative year (on screen), BC
+
 **Period**:
 A dated range that includes its start date and excludes its end date, so a change on the end date already belongs to what comes next. Every dated range in the content is a period.
 _Avoid_: span, interval

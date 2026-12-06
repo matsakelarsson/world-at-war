@@ -25,11 +25,13 @@ import * as topojson from 'topojson-client';
 import { geoArea } from 'd3-geo';
 import { contentTimeline } from './border-resolution.mjs';
 import { ROOT } from './lib.mjs';
+import { keyOfYear, yearOfKey, yearsBetween, AFTER_ALL } from '../site/dates.js';
 
 const args = process.argv.slice(2);
 const opt = (name, def) => { const i = args.indexOf(`--${name}`); return i >= 0 ? args[i + 1] : def; };
 const ATOMS = new RegExp(opt('atoms', '^(US|CA|MX)-'));
-const BEFORE = String(opt('before', '1850')).padStart(4, '0');
+const BEFORE_YEAR = +opt('before', '1850');
+const BEFORE = keyOfYear(BEFORE_YEAR);
 const MIN_KM = +opt('min-km', 150);
 const MIN_AREA = +opt('min-area', 150000);
 const TOP = +opt('top', 60);
@@ -43,7 +45,9 @@ const topo = JSON.parse(readFileSync(join(ROOT, 'site-data/atoms.topo.json'), 'u
 const geoms = topo.objects.atoms.geometries;
 const index = new Map(B.atoms.map((id, i) => [id, i]));
 const pid = (o) => (o < 0 ? '—' : timeline.polity(o).id);
-const year = (k) => k.slice(0, 4).replace(/^0/, '');
+const year = (k) => String(yearOfKey(k));
+/** Years from a period's start to its end or BEFORE, whichever is first. */
+const yearsUntilBefore = (from, to) => yearsBetween(yearOfKey(from), Math.min(yearOfKey(to), BEFORE_YEAR));
 
 // Owners through time, as periods per atom: [{from, to, owner, s, d}].
 const periods = timeline.periods();
@@ -122,17 +126,17 @@ function sectionStraight() {
       drawn.push({ from: k, to: cuts[i + 1], oa, ob, s: cause?.s || '' });
     }
     if (!drawn.length) continue;
-    const years = drawn.reduce((t, d) => t + (Math.min(+d.to.slice(0, 4), +BEFORE) - +d.from.slice(0, 4)), 0);
+    const years = drawn.reduce((t, d) => t + yearsUntilBefore(d.from, d.to), 0);
     rows.push({ a, b, km, runs, drawn, score: km * years });
   }
   rows.sort((p, q) => q.score - p.score);
-  console.log(`## A. Straight lines drawn as borders before ${+BEFORE}\n`);
+  console.log(`## A. Straight lines drawn as borders before ${BEFORE_YEAR}\n`);
   console.log(`${rows.length} atom pairs with straight runs of ${MIN_KM} km or more drawn as a border. Sorted by km × years.\n`);
   for (const r of rows.slice(0, TOP)) {
     const kinds = [...new Set(r.runs.map((x) => x.kind))].join(', ');
     const ll = ([x, y]) => `${x.toFixed(2)},${y.toFixed(2)}`;
     console.log(`- **${B.atoms[r.a]} | ${B.atoms[r.b]}**: ${r.km} km (${kinds}; ${r.runs.map((x) => `${ll(x.from)}→${ll(x.to)}`).join(' ')})`);
-    for (const d of r.drawn) console.log(`  - ${year(d.from)}–${d.to.startsWith('9999') ? '' : year(d.to)}: ${pid(d.oa)} | ${pid(d.ob)}  _${String(d.s).slice(0, 90)}_`);
+    for (const d of r.drawn) console.log(`  - ${year(d.from)}–${d.to === AFTER_ALL ? '' : year(d.to)}: ${pid(d.oa)} | ${pid(d.ob)}  _${String(d.s).slice(0, 90)}_`);
   }
   if (rows.length > TOP) console.log(`\n…and ${rows.length - TOP} more (--top).`);
   console.log();
@@ -150,13 +154,13 @@ function sectionLarge() {
     if (km2 < MIN_AREA) return;
     for (const v of periods[a]) {
       if (v.owner < 0 || v.from >= BEFORE) continue;
-      rows.push({ id, km2, ...v, years: Math.min(+v.to.slice(0, 4), +BEFORE) - +v.from.slice(0, 4) });
+      rows.push({ id, km2, ...v, years: yearsUntilBefore(v.from, v.to) });
     }
   });
   rows.sort((p, q) => q.km2 * q.years - p.km2 * p.years);
-  console.log(`## B. Atoms over ${MIN_AREA.toLocaleString('en')} km² owned by a state before ${+BEFORE}\n`);
+  console.log(`## B. Atoms over ${MIN_AREA.toLocaleString('en')} km² owned by a polity before ${BEFORE_YEAR}\n`);
   console.log('Check each against the land the state held, or the treaty that fixed its limits.\n');
-  for (const r of rows.slice(0, TOP)) console.log(`- **${r.id}** (${Math.round(r.km2 / 1000)}k km²) ${pid(r.owner)} ${year(r.from)}–${r.to.startsWith('9999') ? '' : year(r.to)}  _${String(r.s).slice(0, 100)}_`);
+  for (const r of rows.slice(0, TOP)) console.log(`- **${r.id}** (${Math.round(r.km2 / 1000)}k km²) ${pid(r.owner)} ${year(r.from)}–${r.to === AFTER_ALL ? '' : year(r.to)}  _${String(r.s).slice(0, 100)}_`);
   if (rows.length > TOP) console.log(`\n…and ${rows.length - TOP} more (--top).`);
   console.log();
 }
@@ -172,7 +176,7 @@ function sectionStateless() {
   console.log();
 }
 
-console.log(`# Anachronism audit: atoms ${ATOMS}, before ${+BEFORE}\n`);
+console.log(`# Anachronism audit: atoms ${ATOMS}, before ${BEFORE_YEAR}\n`);
 if (!ONLY || ONLY === 'straight') sectionStraight();
 if (!ONLY || ONLY === 'large') sectionLarge();
 if (!ONLY || ONLY === 'stateless') sectionStateless();

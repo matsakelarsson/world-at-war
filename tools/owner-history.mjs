@@ -2,12 +2,13 @@
 //   node tools/owner-history.mjs 'IS-|FRO' [from-year] [to-year]
 // Prints each change: date, atom, new owner, and the entry's source.
 import { contentTimeline } from './border-resolution.mjs';
-const [pat, from = '0', to = '9999'] = process.argv.slice(2);
+import { yearOfKey } from '../site/dates.js';
+const [pat, from, to] = process.argv.slice(2);
 const re = new RegExp(pat);
 const { timeline } = await contentTimeline();
 for (const t of timeline.entries()) {
-  const y = +t.k.slice(0, 4);
-  if (y < +from || y > +to) continue;
+  const y = yearOfKey(t.k);
+  if ((from !== undefined && y < +from) || (to !== undefined && y > +to)) continue;
   const by = new Map();
   for (let j = 0; j < t.c.length; j += 2) {
     const id = timeline.atoms[t.c[j]];

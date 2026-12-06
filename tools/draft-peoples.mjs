@@ -59,7 +59,7 @@ for (const year of years) {
     if (!thin.length) continue;
     const pid = polityOf(n), id = pid && !onMap.has(pid) ? pid : slug(n);
     const p = peoples.get(id) || peoples.set(id, { id, name: pid ? byId.get(pid).name : n, color: pid ? byId.get(pid).color : hashColor(id), countries: [], note: '', sources: [{ title: `historical-basemaps world_${year}`, url: 'https://github.com/aourednik/historical-basemaps' }], ranges: [] }).get(id);
-    p.ranges.push({ from: String(year).padStart(4, '0'), shape: thin.length === 1 ? thin[0] : thin });
+    p.ranges.push({ from: year < 0 ? String(year) : String(year).padStart(4, '0'), shape: thin.length === 1 ? thin[0] : thin });
   }
 }
 const dir = join(CONTENT, 'peoples/drafts');
