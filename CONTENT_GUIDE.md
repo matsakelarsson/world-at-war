@@ -1389,8 +1389,11 @@ region name does. Give the passes and fords that campaigns turned on, not
 every one.
 
 A region name coined in the Middle Ages or later (Scania, Livonia, Manchuria,
-Punjab) has `from: "800"` at the latest, so that it does not show in
-antiquity; physical names (the Alps, the Sahara) and old geographic names
+Punjab) has a `from`, so that it does not show in antiquity. Where the
+year the name is first recorded has been looked up (so far the Nordic and
+Baltic names, such as Scania 811 and Livonia about 1000), it is that year,
+with the record and its source in a comment on the line; elsewhere it is
+`"800"`; physical names (the Alps, the Sahara) and old geographic names
 (Mesopotamia, Nubia, Anatolia) have no `from`.
 
 ## Rivers and lakes: `content/water.yaml`

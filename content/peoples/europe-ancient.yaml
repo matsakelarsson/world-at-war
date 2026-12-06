@@ -12,17 +12,21 @@
 # 600–500 BCE for Gaul, Iberia, the Alps and the Danube, 325 BCE for the
 # British Isles (Pytheas), about 100 BCE for Germania, and 98 CE (Tacitus)
 # for Scandinavia and the Baltic. Peoples known only from archaeology are
-# left out. A heat mark ends when the people lost its land to a state,
-# merged into a kingdom of its own, or left; the note says which.
+# left out, but a people the written sources name later may start earlier
+# where historians tie an archaeological culture to it (the Baltic peoples,
+# the Karelians and the East Slavic tribes around Lake Ilmen, `east-slavs`,
+# in europe.yaml). A heat mark ends when the people lost its land to a
+# polity, merged into a kingdom of its own, or left; the note says which.
 # Several peoples share their ids with war sides (content/polities/
 # actors-w18-*.yaml): `celtiberians`, `lusitanians`, `cantabri-and-astures`,
 # `basques`, `cimbri-and-teutons`, `germanic-peoples`, `goths`, `alemanni`,
 # `thuringians`, `kutrigurs` and `slavs`. The Scythians are in
 # near-east.yaml. Peoples that continue past 800 under the same id (the West,
-# East and Polabian Slavs, the Estonians, the Finns and the Sámi) have their
-# earlier ranges in europe.yaml; the Balts here give way in 800 to the Baltic
-# peoples there. Every heat mark in this file ends by 800, where the medieval
-# files take over, even where the note tells how the people fared later (the
+# East and Polabian Slavs, the Estonians, the Finns and the Sámi, the Baltic
+# peoples, the Karelians and the Veps) have their earlier ranges in
+# europe.yaml; the Balts here give way about 650 to the Baltic peoples
+# there. Every heat mark in this file ends by 800, where the medieval files
+# take over, even where the note tells how the people fared later (the
 # Basques, the Saxons, the Slavs of the Peloponnese).
 
 # ---- Gaul, the Alps and the Danube
@@ -695,12 +699,17 @@
 
 - id: scandinavians
   name: Scandinavian peoples
-  note: Pliny and Tacitus are the first to describe Scandinavia, about 77–98; Tacitus names the Suiones, strong in ships and ruled by kings. Jordanes, in 551, lists many more peoples there, among them the Dani, the Suetidi and the Gauti. Chiefs and petty kings ruled from halls such as Gamla Uppsala, Gudme and Lejre, with no ruler over all of Scandinavia; by about 500 the Danes held Jutland, and from the 700s kings of the Danes and of the Svear ruled wider lands.
+  note: Pliny and Tacitus are the first to describe Scandinavia, about 77–98; Tacitus names the Suiones, strong in ships and ruled by kings. Jordanes, in 551, lists many more peoples there, among them the Dani, the Suetidi and the Gauti. Chiefs and petty kings ruled from halls such as Gamla Uppsala, Gudme and Lejre, with no ruler over all of Scandinavia; by about 500 the Danes held Jutland. The map shows the Norwegian petty kingdoms from about 700, and the kingdom of the Danes in Jutland and Funen from about 710 and on Zealand from 726. For the lands of the Svear and the Götar, and for Scania, Halland and Bohuslän, no source before 800 tells how far the kings of the Svear and the Danes ruled.
   sources:
     - {title: "Suiones (Wikipedia)", url: "https://en.wikipedia.org/wiki/Suiones"}
     - {title: "Germanic Iron Age (Wikipedia)", url: "https://en.wikipedia.org/wiki/Germanic_Iron_Age"}
     - {title: "Lotte Hedeager, Iron-Age Societies: From Tribe to State in Northern Europe, 500 BC to AD 700 (1992)"}
     - {title: "Jordanes, Getica, 3"}
+    - {title: "Petty kingdoms of Norway (Wikipedia)", url: "https://en.wikipedia.org/wiki/Petty_kingdoms_of_Norway"}
+    - {title: "Dagfinn Skre (ed.), Avaldsnes: A Sea-Kings’ Manor in First-Millennium Western Scandinavia (2018)", url: "https://library.oapen.org/bitstream/20.500.12657/23221/1/1006933.pdf"}
+    - {title: "Ongendus (Wikipedia)", url: "https://en.wikipedia.org/wiki/Ongendus"}
+    - {title: "Kanhave Canal (Wikipedia)", url: "https://en.wikipedia.org/wiki/Kanhave_Canal"}
+    - {title: "The beginning of the Viking Age (Aarhus University, Danish History online course)", url: "https://cas.au.dk/en/danish-history/modules/translate-to-english-lektion-1-vikingetiden-790-1050/translate-to-english-1-vikingetidens-forudsaetninger-og-begyndelse"}
   ranges:
     - from: "c. 98"
       shape:
@@ -710,13 +719,25 @@
       shape:
         - [[8.6, 54.9], [8.1, 55.5], [8.1, 56.6], [8.6, 57.1], [10.6, 57.7], [10.5, 57.2], [10.2, 56.5], [10.9, 56.4], [11.2, 56.1], [12.4, 56.1], [12.9, 56.4], [12.5, 56.9], [11.9, 57.6], [11.2, 58.4], [10.6, 59.0], [10.0, 59.0], [8.6, 58.4], [7.0, 58.0], [5.6, 58.6], [5.0, 59.6], [4.9, 60.8], [5.0, 61.9], [6.2, 62.6], [8.0, 63.2], [9.8, 63.8], [11.0, 64.6], [12.4, 64.0], [13.8, 63.0], [15.0, 62.6], [17.4, 62.4], [17.4, 61.6], [17.2, 60.8], [18.6, 60.2], [19.0, 59.6], [18.2, 59.2], [17.2, 58.6], [16.6, 57.8], [16.4, 56.6], [15.6, 56.1], [14.4, 56.0], [14.2, 55.4], [12.9, 55.4], [12.4, 55.6], [12.2, 55.0], [11.8, 54.6], [10.8, 54.6], [9.6, 54.45], [8.7, 54.4]]
         - [[18.1, 57], [18.15, 57.23], [18.2, 57.45], [18.25, 57.67], [18.3, 57.9], [18.75, 57.9], [19.2, 57.9], [19, 57.55], [18.8, 57.2], [18.45, 57.1]]
+    - from: "c. 700"
+      shape:
+        - [[8.6, 54.9], [8.1, 55.5], [8.1, 56.6], [8.6, 57.1], [10.6, 57.7], [10.5, 57.2], [10.2, 56.5], [10.9, 56.4], [11.2, 56.1], [12.4, 56.1], [12.9, 56.4], [12.5, 56.9], [11.9, 57.6], [11.2, 58.4], [11.1, 59.0], [11.8, 59.8], [12.5, 60.4], [12.3, 61.3], [12.2, 62.3], [12.6, 63.2], [13.8, 63.0], [15.0, 62.6], [17.4, 62.4], [17.4, 61.6], [17.2, 60.8], [18.6, 60.2], [19.0, 59.6], [18.2, 59.2], [17.2, 58.6], [16.6, 57.8], [16.4, 56.6], [15.6, 56.1], [14.4, 56.0], [14.2, 55.4], [12.9, 55.4], [12.4, 55.6], [12.2, 55.0], [11.8, 54.6], [10.8, 54.6], [9.6, 54.45], [8.7, 54.4]]
+        - [[18.1, 57], [18.15, 57.23], [18.2, 57.45], [18.25, 57.67], [18.3, 57.9], [18.75, 57.9], [19.2, 57.9], [19, 57.55], [18.8, 57.2], [18.45, 57.1]]
+    - from: "c. 710"
+      shape:
+        - [[11.0, 54.7], [10.95, 55.2], [11.0, 55.7], [11.2, 56.1], [12.4, 56.1], [12.9, 56.4], [12.5, 56.9], [11.9, 57.6], [11.2, 58.4], [11.1, 59.0], [11.8, 59.8], [12.5, 60.4], [12.3, 61.3], [12.2, 62.3], [12.6, 63.2], [13.8, 63.0], [15.0, 62.6], [17.4, 62.4], [17.4, 61.6], [17.2, 60.8], [18.6, 60.2], [19.0, 59.6], [18.2, 59.2], [17.2, 58.6], [16.6, 57.8], [16.4, 56.6], [15.6, 56.1], [14.4, 56.0], [14.2, 55.4], [12.9, 55.4], [12.4, 55.6], [12.2, 55.0], [11.8, 54.6]]
+        - [[18.1, 57], [18.15, 57.23], [18.2, 57.45], [18.25, 57.67], [18.3, 57.9], [18.75, 57.9], [19.2, 57.9], [19, 57.55], [18.8, 57.2], [18.45, 57.1]]
+    - from: "726"
+      shape:
+        - [[12.9, 55.35], [12.85, 55.7], [12.55, 56.1], [12.75, 56.45], [12.5, 56.9], [11.9, 57.6], [11.2, 58.4], [11.1, 59.0], [11.8, 59.8], [12.5, 60.4], [12.3, 61.3], [12.2, 62.3], [12.6, 63.2], [13.8, 63.0], [15.0, 62.6], [17.4, 62.4], [17.4, 61.6], [17.2, 60.8], [18.6, 60.2], [19.0, 59.6], [18.2, 59.2], [17.2, 58.6], [16.6, 57.8], [16.4, 56.6], [15.6, 56.1], [14.4, 56.0], [14.2, 55.4]]
+        - [[18.1, 57], [18.15, 57.23], [18.2, 57.45], [18.25, 57.67], [18.3, 57.9], [18.75, 57.9], [19.2, 57.9], [19, 57.55], [18.8, 57.2], [18.45, 57.1]]
   until: "800"
   countries: [se, no, dk]
   color: "#e8d6a7"
 
 - id: balts
   name: Balts
-  note: Tacitus, about 98, describes the Aestii on the eastern shore of the Baltic, who gathered amber and farmed, and Theodoric the Great received envoys from them in the 520s. They were the western Balts, forerunners of the Old Prussians; other Baltic peoples lived inland as far as the upper Dnieper. They lived in hillforts and villages under their own chiefs, with no ruler over them all. From the 500s Slavs settled in the eastern part of their land.
+  note: Tacitus, about 98, describes the Aestii on the eastern shore of the Baltic, who gathered amber and farmed, and Theodoric the Great received envoys from them in the 520s. They were the western Balts, forerunners of the Old Prussians; other Baltic peoples lived inland as far as the upper Dnieper. They lived in hillforts and villages under their own chiefs, with no ruler over them all. From the 500s Slavs settled in the eastern part of their land. By about 650 the separate Baltic peoples can be told apart by their graves (the Prussians of Sambia, the Yotvingians, whom Ptolemy already names about 150, the Lithuanians of the eastern barrows, the Curonians, the Semigallians and the Latgalians), and from then on they have heat marks of their own; land that no source ties to one of them is left without a mark.
   sources:
     - {title: "Aesti (Wikipedia)", url: "https://en.wikipedia.org/wiki/Aesti"}
     - {title: "Balts (Wikipedia)", url: "https://en.wikipedia.org/wiki/Balts"}
@@ -725,9 +746,7 @@
   ranges:
     - from: "c. 98"
       shape: [[19.2, 54.4], [20.0, 54.95], [21.2, 55.2], [21.0, 56.0], [21.0, 57.0], [22.6, 57.7], [24.4, 57.4], [25.6, 57.4], [27.4, 57.5], [28.6, 56.6], [30.6, 56.0], [32.6, 55.4], [34.0, 54.6], [33.6, 53.4], [31.6, 52.6], [29.0, 52.6], [26.4, 52.6], [24.4, 52.6], [22.8, 53.0], [21.0, 53.3], [19.6, 53.4]]
-    - from: "c. 650"
-      shape: [[19.2, 54.4], [20.0, 54.95], [21.2, 55.2], [21.0, 56.0], [21.0, 57.0], [22.6, 57.7], [24.4, 57.4], [25.6, 57.4], [27.4, 57.5], [28.4, 56.6], [28.2, 55.4], [27.4, 54.2], [26.0, 53.4], [24.4, 53.0], [22.8, 53.0], [21.0, 53.3], [19.6, 53.4]]
-  until: "800"
+  until: "c. 650"
   countries: [lt, lv, pl, ru, by]
   color: "#c5e2b7"
 
