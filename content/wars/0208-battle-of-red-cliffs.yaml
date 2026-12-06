@@ -1,0 +1,297 @@
+id: battle-of-red-cliffs
+name: Battle of Red Cliffs
+start: "208"
+end: "210"
+tier: A
+summary: "The campaign of 208–209 in which Cao Cao, who ruled northern China in the name of the last Han emperor, tried to conquer the south and was stopped on the Yangtze by the allied armies of Sun Quan and Liu Bei. In the autumn of 208 Cao Cao marched on Jing province; its ruler Liu Biao died and his son surrendered, and Cao Cao’s cavalry routed Liu Bei at Changban and took the naval base of Jiangling. Liu Bei fled east and, with his adviser Zhuge Liang, made an alliance with Sun Quan, who held the lower Yangtze. In the winter of 208–209 Sun Quan’s commander Zhou Yu met Cao Cao’s fleet at the Red Cliffs; Huang Gai’s fire ships burned it, and Cao Cao, his army weakened by disease, retreated north through the marshes. In 209 Zhou Yu took Jiangling after a long siege, and Liu Bei took the commanderies of southern Jing. The battle ended Cao Cao’s hope of uniting China and led to the division of the empire into the Three Kingdoms of Wei, Shu and Wu."
+countries: [cn]
+sides:
+  - id: cao
+    name: Cao Cao
+    polities: [han-dynasty]
+    ink: navy
+    moves: Moves of Cao Cao
+    success: Success of Cao Cao
+  - id: sun
+    name: Sun Quan
+    polities: [eastern-wu]
+    ink: red
+    moves: Moves of Sun Quan
+    success: Success of Sun Quan
+  - id: liu
+    name: Liu Bei
+    polities: [shu-han]
+    ink: green
+    moves: Moves of Liu Bei
+    success: Success of Liu Bei
+notes:
+  - "The map shows the north, which Cao Cao ruled in the name of the Han emperor, as the Han dynasty, the lands of the Sun family from about 199 as Wu, and Liu Bei’s lands from 209 as Shu Han. The battle is known from Chen Shou’s Records of the Three Kingdoms (late 3rd century) and the notes added by Pei Songzhi in 429; the 14th-century novel Romance of the Three Kingdoms added many famous episodes, such as Zhuge Liang borrowing the arrows and calling up the wind, which the histories do not tell. Cao Cao claimed 800,000 men; Zhou Yu put his army at about 220,000, and modern estimates are lower still. The site of the Red Cliffs is debated; most historians place it at Chibi in Hubei."
+sources:
+  - title: Battle of Red Cliffs (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Red_Cliffs
+  - title: Battle of Changban (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Changban
+  - title: Battle of Jiangling (208) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Jiangling_(208)
+  - title: "Rafe de Crespigny, Imperial Warlord: A Biography of Cao Cao, 155–220 AD (Brill, 2010)"
+  - title: "Rafe de Crespigny, Generals of the South: The Foundation and Early History of the Three Kingdoms State of Wu (Australian National University, 1990)"
+steps:
+  - title: Cao Cao marches south
+    date: autumn 208
+    when: "208"
+    borders: "208-09"
+    countries: [cn]
+    view:
+      center: [113.5, 31.5]
+      size: [1100, 1000]
+    body:
+      - "By 207 Cao Cao had destroyed the Yuan family and their Wuhuan allies and held all of northern China. He had himself made chancellor and in the seventh month of 208 led his army south against Jing province, the middle Yangtze, ruled by Liu Biao from Xiangyang. Liu Biao died in the eighth month, and his younger son Liu Cong, who succeeded him, surrendered without a fight."
+      - "Liu Bei, the wandering warlord whom Liu Biao had stationed at Fancheng on the frontier, learned of the surrender only when Cao Cao was close. He fled south with his followers and a crowd of refugees, making for Jiangling, the naval base and arsenal of the province."
+    facts:
+      - [Surrender of Jing province, "Liu Cong, ninth month of 208"]
+      - [Liu Bei’s base, "Fancheng, on the Han river"]
+    markers:
+      - kind: taken
+        side: cao
+        name: Xiangyang
+        date: 208
+        text: The capital of Jing province, surrendered to Cao Cao by Liu Cong.
+        lonlat: [112.14, 32.02]
+        lp: l
+      - kind: capital
+        side: cao
+        name: Xu
+        date: 208
+        text: The seat of the Han emperor under Cao Cao’s control.
+        lonlat: [113.83, 34.03]
+      - kind: event
+        side: liu
+        name: Fancheng
+        date: 208
+        text: Liu Bei fled from here when he learned of the surrender.
+        lonlat: [112.16, 32.1]
+        lp: r
+    arrows:
+      - side: cao
+        label: Cao Cao
+        via: [[113.8, 34.0], [113.1, 33.2], [112.6, 32.6], [112.2, 32.15]]
+      - side: liu
+        label: Liu Bei
+        via: [[112.2, 32.05], [112.0, 31.4], [111.85, 30.9]]
+  - title: Changban and Jiangling
+    date: autumn 208
+    when: "208"
+    borders: "208-10"
+    countries: [cn]
+    view:
+      center: [113.0, 30.9]
+      size: [700, 550]
+    body:
+      - "Cao Cao took 5,000 light horsemen and rode some 300 li in a day and a night after Liu Bei. He caught him at Changban near Dangyang and scattered his army and the refugees; Liu Bei abandoned his wife and children and escaped with Zhuge Liang, Zhang Fei, Zhao Yun and a few dozen riders. Zhang Fei held a bridge behind them, and Zhao Yun saved Liu Bei’s infant son Liu Shan."
+      - "Cao Cao went on to Jiangling and took its fleet and stores. Liu Bei turned east to the Han river, where Guan Yu met him with boats, and reached Xiakou, held by Liu Biao’s elder son Liu Qi with more than 10,000 men."
+    facts:
+      - [Battle of Changban, "208, victory of Cao Cao"]
+      - [Jiangling, "taken by Cao Cao with the Jing fleet"]
+    markers:
+      - kind: battle
+        side: cao
+        name: Changban
+        date: 208
+        text: Cao Cao’s cavalry routed Liu Bei’s army and the refugees with it.
+        lonlat: [111.8, 30.82]
+        lp: l
+      - kind: taken
+        side: cao
+        name: Jiangling
+        date: 208
+        text: The naval base of Jing province, taken by Cao Cao.
+        lonlat: [112.19, 30.35]
+        lp: b
+      - kind: held
+        side: liu
+        name: Xiakou
+        date: 208
+        text: Liu Qi’s fortress at the mouth of the Han river, where Liu Bei took refuge.
+        lonlat: [114.27, 30.57]
+    arrows:
+      - side: cao
+        label: Cao Cao’s cavalry
+        via: [[112.1, 32.0], [111.9, 31.3], [111.85, 30.85]]
+      - side: cao
+        via: [[111.9, 30.75], [112.1, 30.4]]
+      - side: liu
+        label: Liu Bei
+        via: [[111.9, 30.8], [112.6, 30.9], [113.5, 30.65], [114.2, 30.6]]
+  - title: The alliance
+    date: autumn 208
+    when: "208"
+    borders: "208-11"
+    countries: [cn]
+    view:
+      center: [115.0, 30.2]
+      size: [900, 650]
+    body:
+      - "Sun Quan, who ruled the lower Yangtze from Wu, had sent his officer Lu Su to Jing province on the news of Liu Biao’s death; Lu Su met Liu Bei after Changban and urged an alliance. Zhuge Liang went with him to Sun Quan’s camp at Chaisang. Cao Cao wrote to Sun Quan that he would hunt with him in Wu with 800,000 men, and many of Sun Quan’s advisers urged surrender."
+      - "Lu Su and Zhou Yu argued that Cao Cao’s northern troops were tired, sick and unused to boats, and that the men of Jing did not trust him. Sun Quan drew his sword, cut the corner off his desk and said that anyone who spoke again of surrender would share its fate. He gave Zhou Yu and Cheng Pu 30,000 men, who sailed up the Yangtze to join Liu Bei."
+    facts:
+      - [Sun Quan’s army, "30,000 under Zhou Yu and Cheng Pu"]
+      - [Liu Bei and Liu Qi, "about 20,000 men"]
+    markers:
+      - kind: treaty
+        side: sun
+        name: Chaisang
+        date: 208
+        text: Sun Quan’s camp, where Zhuge Liang came to propose the alliance.
+        lonlat: [115.99, 29.7]
+      - kind: held
+        side: liu
+        name: Xiakou
+        date: 208
+        text: Liu Bei and Liu Qi waited here for Sun Quan’s fleet.
+        lonlat: [114.27, 30.57]
+    arrows:
+      - side: sun
+        label: Zhou Yu
+        via: [[116.0, 29.75], [115.3, 30.1], [114.8, 30.3], [114.3, 30.55]]
+      - side: cao
+        label: Cao Cao’s fleet
+        via: [[112.2, 30.3], [112.9, 29.9], [113.6, 29.85]]
+  - title: The Red Cliffs
+    date: winter 208–209
+    when: "208"
+    borders: "209-01"
+    countries: [cn]
+    view:
+      center: [113.4, 29.9]
+      size: [450, 350]
+    body:
+      - "The allied fleet met Cao Cao’s army as it came down the Yangtze, at the Red Cliffs on the south bank. In a first clash Cao Cao was beaten and withdrew to Wulin on the north bank, where he chained his ships together. Zhou Yu’s officer Huang Gai sent word that he would defect, then sailed towards the enemy with ten ships filled with dry reeds and oil. Near the camp they were set alight, and the wind drove them into Cao Cao’s fleet, which burned with the camps on the shore."
+      - "Zhou Yu’s men crossed and attacked. Cao Cao retreated by land through the marshes on the road to Huarong; his soldiers cut reeds to fill the mud for the horses, and many were trampled. Disease had already struck his army, and the losses from sickness, fire and flight were great. He left Cao Ren to hold Jiangling and went north."
+    facts:
+      - [Battle of Red Cliffs, "winter 208–209, allied victory"]
+      - [Fire ships, "Huang Gai"]
+      - [Allied commanders, "Zhou Yu, Cheng Pu, Liu Bei"]
+    markers:
+      - kind: naval
+        side: sun
+        name: Red Cliffs
+        date: winter 208–209
+        text: The allied fleet beat Cao Cao’s first attack here, below the cliffs on the south bank.
+        lonlat: [113.69, 29.82]
+        lp: b
+      - kind: battle
+        side: sun
+        name: Wulin
+        date: winter 208–209
+        text: Huang Gai’s fire ships burned Cao Cao’s fleet and camps here, on the north bank.
+        lonlat: [113.58, 29.95]
+        lp: t
+      - kind: event
+        side: cao
+        name: Huarong road
+        date: winter 208–209
+        text: Cao Cao’s retreat through the marshes.
+        lonlat: [113.0, 29.95]
+        lp: t
+    arrows:
+      - side: sun
+        label: Fire ships
+        via: [[113.9, 29.85], [113.75, 29.9], [113.6, 29.94]]
+      - side: cao
+        label: Retreat
+        via: [[113.5, 29.97], [113.1, 30.0], [112.6, 30.2], [112.25, 30.35]]
+  - title: Jiangling and southern Jing
+    date: 209
+    when: "209"
+    borders: "209-12"
+    countries: [cn]
+    view:
+      center: [113.5, 29.5]
+      size: [1100, 1000]
+    body:
+      - "Zhou Yu followed up the river and besieged Cao Ren in Jiangling. The siege lasted more than a year; Zhou Yu was wounded by an arrow, and late in 209 Cao Ren gave up the city. In the east Sun Quan besieged Hefei over the winter, but withdrew when he heard, by a false report sent by the governor, that a great relief army was coming."
+      - "Liu Bei, who had named Liu Qi governor of Jing, marched south of the Yangtze, and the four commanderies of Wuling, Changsha, Guiyang and Lingling submitted to him. When Liu Qi died in 209, Liu Bei took the title himself and set up his seat at Gong’an."
+    facts:
+      - [Siege of Jiangling, "208–209, taken by Zhou Yu"]
+      - [Siege of Hefei, "208–209, abandoned by Sun Quan"]
+      - [Southern Jing, "Wuling, Changsha, Guiyang and Lingling to Liu Bei"]
+    markers:
+      - kind: siege
+        side: sun
+        name: Jiangling
+        date: 208–209
+        text: Zhou Yu besieged Cao Ren here for more than a year and took the city.
+        lonlat: [112.19, 30.35]
+        lp: l
+      - kind: siege
+        side: cao
+        name: Hefei
+        date: 208–209
+        text: Sun Quan besieged the city over the winter and withdrew.
+        lonlat: [117.27, 31.86]
+      - kind: capital
+        side: liu
+        name: Gong’an
+        date: 209
+        text: Liu Bei’s seat as governor of Jing.
+        lonlat: [112.23, 30.06]
+        lp: b
+    arrows:
+      - side: liu
+        label: Liu Bei
+        via: [[112.3, 30.0], [112.5, 29.2], [112.98, 28.2]]
+      - side: liu
+        via: [[112.4, 29.6], [111.7, 29.1]]
+      - side: liu
+        via: [[112.9, 28.0], [112.2, 26.9], [111.6, 26.4]]
+      - side: liu
+        via: [[113.0, 27.9], [113.1, 26.6], [113.0, 25.8]]
+    areas:
+      - style: gained
+        side: liu
+        label: Submitted to Liu Bei
+        atoms: [CN-HN]
+  - title: The three kingdoms take shape
+    date: 210–214
+    when: "210"
+    borders: "210"
+    countries: [cn]
+    view:
+      center: [111.5, 31.0]
+      size: [1900, 1500]
+    body:
+      - "In 210 Zhou Yu died while preparing a campaign against Yi province in Sichuan, and Sun Quan, on Lu Su’s advice, let Liu Bei have Jiangling, the key to the upper river. Liu Bei had married Sun Quan’s sister in 209. The allies soon fell out over Jing province: Sun Quan held that he had only lent it, Liu Bei that he had won it."
+      - "In 211 Liu Zhang, governor of Yi province, invited Liu Bei to Sichuan; Liu Bei turned on him and took Chengdu in 214. Cao Cao kept the north and the Han emperor. The three powers that faced one another after Red Cliffs became, after the end of the Han in 220, the Three Kingdoms of Wei, Shu and Wu."
+    facts:
+      - [Death of Zhou Yu, "210"]
+      - [Liu Bei takes Chengdu, "214"]
+    markers:
+      - kind: event
+        side: liu
+        name: Jiangling
+        date: 210
+        text: Lent to Liu Bei by Sun Quan after Zhou Yu’s death.
+        lonlat: [112.19, 30.35]
+        lp: b
+      - kind: taken
+        side: liu
+        name: Chengdu
+        date: 214
+        text: Liu Bei took the capital of Yi province from Liu Zhang.
+        lonlat: [104.07, 30.66]
+      - kind: capital
+        side: sun
+        name: Jingkou
+        date: 210
+        text: Sun Quan’s seat; he moved to Moling, later Jianye, in 211.
+        lonlat: [119.45, 32.2]
+        lp: l
+    arrows:
+      - side: liu
+        label: Liu Bei to Yi province
+        via: [[112.2, 30.35], [110.5, 30.9], [108.5, 30.6], [106.5, 30.5], [104.2, 30.65]]
+    areas:
+      - style: gained
+        side: liu
+        label: Lent to Liu Bei
+        atoms: [CN-HB]

@@ -1,0 +1,109 @@
+id: battle-of-dafei-river
+name: Battle of Dafei River
+start: "670"
+end: "670-09"
+tier: B
+summary: "The war of 670 in which the Tibetan Empire drove the Tang out of the Tarim Basin and destroyed a Tang army sent to restore the Tuyuhun. In the early summer of 670 Tibetan armies, with Khotanese help, took Bohuan (Aksu) and the Tang garrisons of the Western Regions, and the Tang gave up the Four Garrisons of Anxi. Emperor Gaozong sent Xue Rengui, with Ashina Daozhen and Guo Daifeng, with an army of about 100,000 to win back the Qinghai region for the exiled Tuyuhun king. Xue Rengui left the baggage at the Dafei River under Guo Daifeng and pushed ahead to Wuhai, where he defeated a Tibetan force. Guo Daifeng disobeyed his orders and followed with the baggage, and the Tibetans destroyed his column. Xue Rengui fell back to the Dafei River, where the Tibetan commander Gar Trinring, son of the minister Gar Tongtsen, routed him with a far larger army. Xue Rengui made a truce and withdrew; he and his generals were reduced to commoners. Tibet kept Qinghai, and apart from a few years after 679 the Tarim Basin, until 692."
+countries: [cn]
+sides:
+  - id: tng
+    name: Tang dynasty
+    polities: [tang]
+    ink: red
+    moves: Tang moves
+    success: Tang success
+  - id: tib
+    name: Tibetan Empire and Khotan
+    polities: [tibet, khotan-kingdom]
+    ink: slate
+    moves: Tibetan moves
+    success: Tibetan success
+notes:
+  - "The war is known from the Tang histories and the Zizhi Tongjian, which give the Tibetan army as 200,000 or 400,000 men, and from a brief entry in the Old Tibetan Annals. The Dafei River is generally placed on the grasslands south-west of Qinghai Lake and Wuhai further west on the plateau; both sites are approximate."
+sources:
+  - title: Battle of Dafei River (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Dafei_River
+  - title: Xue Rengui (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Xue_Rengui
+  - title: Four Garrisons of Anxi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Four_Garrisons_of_Anxi
+  - title: "Christopher I. Beckwith, The Tibetan Empire in Central Asia (Princeton University Press, 1987)"
+steps:
+  - title: The Four Garrisons
+    date: 665–670
+    when: "670"
+    borders: "670-03"
+    countries: [cn]
+    body:
+      - "From 665 the Tibetans supported the Western Turkic tribes and the king of Kashgar against Khotan, and Khotan went over to Tibet. In the early summer of 670 a Tibetan army, joined by the Khotanese, took Bohuan, the Tang town at Aksu, and the Tang garrisons of the Western Regions could not hold out."
+      - "The Tang abandoned the Four Garrisons of Anxi at Kucha, Khotan, Kashgar and Karasahr and drew the Anxi Protectorate back to Xi prefecture in Turfan."
+    facts:
+      - [Bohuan taken, "spring 670"]
+      - [Four Garrisons abandoned, "670"]
+    markers:
+      - kind: taken
+        side: tib
+        name: Bohuan
+        date: "670"
+        text: The Tibetans and the Khotanese took the Tang town at Aksu.
+        lonlat: [80.26, 41.17]
+      - kind: event
+        side: tng
+        name: Kucha
+        date: "670"
+        text: The seat of the Anxi Protectorate, given up by the Tang.
+        lonlat: [82.96, 41.72]
+      - kind: event
+        side: tib
+        name: Khotan
+        date: 665–670
+        text: The kingdom went over to the Tibetans.
+        lonlat: [79.92, 37.11]
+    arrows:
+      - side: tib
+        via: [[80.5, 35.5], [80.0, 37.0], [80.2, 39.5], [80.25, 41.1]]
+      - side: tng
+        via: [[82.9, 41.8], [85.5, 42.1], [88.0, 42.6], [89.4, 42.85]]
+  - title: Dafei River
+    date: July–September 670
+    when: "670"
+    borders: "670-09"
+    countries: [cn]
+    view:
+      center: [99.5, 36.0]
+      size: [700, 550]
+    body:
+      - "Xue Rengui, who had led armies in the conquest of Goguryeo, marched into the Qinghai highlands. He built a fortified camp at the Dafei River, left the heavy baggage there with Guo Daifeng and went on with light troops to Wuhai, where he surprised and defeated a Tibetan army. Guo Daifeng, resenting his subordinate role, did not stay in the camp but followed slowly with the baggage, and Gar Trinring fell on his column and destroyed it."
+      - "Without supplies Xue Rengui fell back to the Dafei River. There the Tibetans attacked him with an army the histories put at 200,000 men, and the Tang army was routed. Xue Rengui agreed a truce with Gar Trinring and led the survivors home. The Tuyuhun lands stayed Tibetan, and their exiled king was settled inside the Tang frontier."
+    facts:
+      - [Battle of Dafei River, "August or September 670, Tibetan victory"]
+      - [Commanders, "Gar Trinring; Xue Rengui"]
+    markers:
+      - kind: battle
+        side: tng
+        name: Wuhai
+        date: "670"
+        text: Xue Rengui defeated a Tibetan force here; the site is approximate.
+        lonlat: [98.3, 35.4]
+        lp: l
+      - kind: battle
+        side: tib
+        name: Dafei River
+        date: "670"
+        text: Gar Trinring routed the Tang army; the site is approximate.
+        lonlat: [100.0, 36.25]
+      - kind: event
+        side: tng
+        name: Shanzhou
+        date: "670"
+        text: The Tang frontier prefecture facing Qinghai, at today’s Ledu, east of Xining.
+        lonlat: [102.4, 36.48]
+    arrows:
+      - side: tng
+        phase: 1
+        label: Xue Rengui
+        via: [[102.4, 36.48], [101.2, 36.4], [100.1, 36.3], [99.2, 35.8], [98.4, 35.45]]
+      - side: tib
+        phase: 2
+        label: Gar Trinring
+        via: [[99.0, 34.6], [99.5, 35.3], [99.95, 36.15]]

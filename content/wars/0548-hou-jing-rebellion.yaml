@@ -1,0 +1,138 @@
+id: hou-jing-rebellion
+name: Hou Jing rebellion
+start: "548-09"
+end: "552-05"
+tier: B
+summary: "The rebellion of Hou Jing, a general of the Eastern Wei who had gone over to the Liang dynasty, which ruined the Liang and its capital Jiankang, the greatest city of southern China. Hou Jing, governor of Henan for Gao Huan, rebelled when Gao Huan died in 547 and offered his lands to Emperor Wu of Liang; the Eastern Wei drove him out, and he fled to Shouyang with a few hundred men. When the Liang negotiated with the Eastern Wei, Hou Jing, fearing he would be handed over, rose in the eighth month of 548 with the help of the emperor’s nephew Xiao Zhengde, crossed the Yangtze and besieged the palace city of Jiankang. The Liang princes’ relief armies, quarrelling, did not attack; after four and a half months the palace city fell in the third month of 549, and the old emperor died soon after. Hou Jing ruled the lower Yangtze through puppet emperors and in 551 took the throne himself. Xiao Yi, Prince of Xiangdong, sent Wang Sengbian and Chen Baxian down the river from Jiangling; they took Jiankang in the third month of 552, and Hou Jing was killed as he fled by sea. Meanwhile the Northern Qi and the Western Wei had seized the Liang lands north of the Yangtze and in Sichuan, and in 557 Chen Baxian founded the Chen dynasty."
+countries: [cn]
+sides:
+  - id: liang
+    name: Liang dynasty
+    polities: [liang-dynasty]
+    ink: green
+    moves: Liang moves
+    success: Liang success
+  - id: hou
+    name: Hou Jing
+    polities: []
+    ink: brown
+    moves: Moves of Hou Jing
+    success: Success of Hou Jing
+notes:
+  - The rebellion is told in the Book of Liang, the History of the Southern Dynasties and the Zizhi Tongjian, and in Yan Zhitui’s poem and family instructions, written by a witness. The sources say that Jiankang lost most of its people in the siege and the famine; the figures are uncertain.
+sources:
+  - title: Hou Jing (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Hou_Jing
+  - title: Emperor Wu of Liang (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Emperor_Wu_of_Liang
+  - title: Wang Sengbian (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Wang_Sengbian
+  - title: "Albert E. Dien and Keith N. Knapp (eds.), The Cambridge History of China, vol. 2: The Six Dynasties, 220–589 (Cambridge University Press, 2019)"
+  - title: "Mark Edward Lewis, China between Empires: The Northern and Southern Dynasties (Harvard University Press, 2009)"
+steps:
+  - title: Across the Yangtze
+    date: 548
+    when: "548"
+    borders: "548-11"
+    countries: [cn]
+    view:
+      center: [117.8, 32.2]
+      size: [600, 500]
+    body:
+      - "Emperor Wu of Liang, 84 years old and devoted to Buddhism, had welcomed Hou Jing and sent an army north under his nephew Xiao Yuanming to support him; it was destroyed by the Eastern Wei at Hanshan late in 547, and Hou Jing himself was routed at Woyang. When the Liang court began to talk peace with the Eastern Wei, Hou Jing forged a letter offering to exchange him for Xiao Yuanming, and the emperor’s answer told him what he feared."
+      - "In the eighth month of 548 he rose at Shouyang with some 8,000 men. Xiao Zhengde, the emperor’s nephew, who hoped to be emperor himself, sent him boats; in the tenth month Hou Jing crossed the Yangtze at Caishi and marched on Jiankang, where Xiao Zhengde opened the gate of the outer city to him."
+    facts:
+      - [Hou Jing’s rising, "eighth month of 548, at Shouyang"]
+      - [Crossing at Caishi, "tenth month of 548"]
+    markers:
+      - kind: event
+        side: hou
+        name: Shouyang
+        date: eighth month of 548
+        text: Hou Jing rose here, on the Huai.
+        lonlat: [116.78, 32.57]
+        lp: l
+      - kind: event
+        side: hou
+        name: Caishi
+        date: tenth month of 548
+        text: Hou Jing crossed the Yangtze here with boats sent by Xiao Zhengde.
+        lonlat: [118.47, 31.73]
+        lp: l
+    arrows:
+      - side: hou
+        label: Hou Jing
+        via: [[116.8, 32.55], [117.6, 32.0], [118.3, 31.75], [118.75, 32.0]]
+  - title: The siege of Taicheng
+    date: 548–549
+    when: "548"
+    borders: "549-04"
+    countries: [cn]
+    view:
+      center: [118.78, 32.06]
+      size: [250, 200]
+    body:
+      - "The emperor, the court and some 100,000 people shut themselves in Taicheng, the palace city, with 20,000 soldiers. Hou Jing built towers and earth mounds, dug tunnels and freed the slaves of the city to join him. Armies of the Liang princes, said to number 300,000, gathered on the far bank of the Qinhuai, but their commanders distrusted one another and did not attack."
+      - "After four and a half months of siege and famine Taicheng fell in the third month of 549. Hou Jing kept the emperor as a prisoner; he died in the fifth month, starving, the sources say, and calling for honey. The capital, which had held perhaps a million people, was left half empty."
+    facts:
+      - [Siege of Taicheng, "tenth month of 548 to third month of 549"]
+      - [Death of Emperor Wu of Liang, "fifth month of 549"]
+    markers:
+      - kind: siege
+        side: hou
+        name: Taicheng
+        date: 548–549
+        text: The palace city of Jiankang fell to Hou Jing after four and a half months.
+        lonlat: [118.79, 32.06]
+    arrows:
+      - side: hou
+        via: [[118.72, 31.98], [118.76, 32.02], [118.785, 32.05]]
+  - title: The recapture of Jiankang
+    date: 551–552
+    when: "551"
+    borders: "552-05"
+    countries: [cn]
+    view:
+      center: [115.5, 31.0]
+      size: [1200, 750]
+    body:
+      - "The Liang princes fought one another instead of Hou Jing. Xiao Yi, the emperor’s seventh son, held Jiangling. In 551 Hou Jing sailed up the Yangtze against him, but Wang Sengbian held Baling against him and he was beaten. Back in Jiankang, Hou Jing killed his puppet emperor and proclaimed himself Emperor of Han."
+      - "In 552 Wang Sengbian sailed down the river from Jiangling and joined Chen Baxian, who had come north from Guangdong. In the third month they defeated Hou Jing outside Jiankang. He fled by sea with a few followers, who killed him; his body was cut up and eaten by the people of the capital. Xiao Yi took the throne at Jiangling as Emperor Yuan, but the Western Wei took Sichuan in 553 and Jiangling in 554, where he was killed."
+    facts:
+      - [Siege of Baling, "551, Liang victory"]
+      - [Jiankang retaken, "third month of 552"]
+      - [Death of Hou Jing, "552"]
+    markers:
+      - kind: siege
+        side: liang
+        name: Baling
+        date: "551"
+        text: Wang Sengbian held the city against Hou Jing.
+        lonlat: [113.1, 29.37]
+        lp: b
+      - kind: taken
+        side: liang
+        name: Jiankang
+        date: third month of 552
+        text: Wang Sengbian and Chen Baxian defeated Hou Jing and retook the capital.
+        lonlat: [118.78, 32.06]
+      - kind: capital
+        side: liang
+        name: Jiangling
+        date: "552"
+        text: The seat of Xiao Yi, Emperor Yuan of Liang.
+        lonlat: [112.19, 30.35]
+        lp: l
+    arrows:
+      - side: hou
+        phase: 1
+        label: Hou Jing
+        via: [[118.7, 32.0], [117.0, 30.6], [115.5, 29.8], [113.3, 29.5]]
+      - side: liang
+        phase: 2
+        label: Wang Sengbian
+        via: [[113.1, 29.4], [114.3, 30.55], [116.0, 29.8], [117.6, 30.9], [118.7, 32.0]]
+      - side: liang
+        phase: 2
+        label: Chen Baxian
+        via: [[115.9, 28.7], [116.4, 29.6], [117.4, 30.6]]

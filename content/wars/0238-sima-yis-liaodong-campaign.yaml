@@ -1,0 +1,118 @@
+id: sima-yis-liaodong-campaign
+name: Sima Yi’s Liaodong campaign
+start: "237"
+end: "238"
+tier: B
+summary: "The war in which the Cao Wei dynasty ended the rule of the Gongsun family in Liaodong. Since 189 Gongsun Du, his son Gongsun Kang and his grandson Gongsun Yuan had ruled Liaodong and the commanderies of Lelang and Daifang in Korea as their own, nominally serving the Han and then the Wei. Gongsun Yuan negotiated with the rival Eastern Wu, and when Wei summoned him in 237 he defeated Guanqiu Jian’s army at Liaosui and proclaimed himself King of Yan. In 238 Emperor Cao Rui sent Sima Yi with 40,000 men. Sima Yi feinted south, by-passed Gongsun Yuan’s fortified camps and laid siege to his capital Xiangping (Liaoyang), holding on through a month of floods; Goguryeo sent troops to help him. Xiangping fell on 29 September 238, Gongsun Yuan was killed in flight, and thousands of his officials and soldiers were put to death. A Wei fleet took Lelang and Daifang, and Wei’s new frontier soon brought it into war with Goguryeo."
+countries: [cn, kp]
+sides:
+  - id: wei
+    name: Cao Wei, with Goguryeo
+    polities: [cao-wei, goguryeo]
+    ink: red
+    moves: Wei moves
+    success: Wei success
+  - id: gon
+    name: Gongsun Yuan (Yan)
+    polities: [gongsun-yan]
+    ink: slate
+    moves: Gongsun moves
+    success: Gongsun success
+notes:
+  - "The Records of the Three Kingdoms (Sanguozhi), the Book of Jin and the Comprehensive Mirror are the sources; Western dates follow the conversion of their lunar dates by modern historians."
+sources:
+  - title: Sima Yi’s Liaodong campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sima_Yi%27s_Liaodong_campaign
+  - title: Gongsun Yuan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Gongsun_Yuan
+  - title: "K. H. J. Gardiner, “The Kung-sun Warlords of Liao-tung (189–238)”, Papers on Far Eastern History 5–6 (1972)"
+    url: https://openresearch-repository.anu.edu.au/bitstream/1885/155160/1/The%20Kung-Sun%20warlords.pdf
+  - title: "Rafe de Crespigny, A Biographical Dictionary of Later Han to the Three Kingdoms (Brill, 2007)"
+steps:
+  - title: The King of Yan
+    date: 237–238
+    when: "237"
+    borders: "238-06"
+    countries: [cn]
+    view:
+      center: [119.0, 39.0]
+      size: [1700, 1300]
+    body:
+      - "Gongsun Yuan had seized power in Liaodong from his uncle in 228. In 233 he accepted titles from Sun Quan of Wu, then killed the Wu envoys and sent their heads to the Wei court. Wei did not trust him, and in 237 Guanqiu Jian, the inspector of You province, crossed the Liao with Wuhuan and Xianbei auxiliaries to summon him. Gongsun Yuan’s troops beat him at Liaosui, and summer rains forced him back. Gongsun Yuan then proclaimed himself King of Yan, with an era name of his own, and sought allies among the Xianbei."
+      - "In 238 Emperor Cao Rui gave the command to the Grand Commandant Sima Yi, who had fought Zhuge Liang in the west, with 40,000 infantry and cavalry; the march of four thousand li, he told the emperor, would take a hundred days there, a hundred back, a hundred for fighting and sixty for rest. The army left Luoyang early in the year and reached the Liao in the sixth month."
+    facts:
+      - [Guanqiu Jian beaten at Liaosui, "237"]
+      - [Gongsun Yuan King of Yan, "237"]
+      - [Sima Yi’s army, "40,000 infantry and cavalry"]
+    markers:
+      - kind: battle
+        side: gon
+        name: Liaosui
+        date: "237"
+        text: Gongsun Yuan’s troops beat Guanqiu Jian here, near today’s Haicheng.
+        lonlat: [122.75, 40.95]
+        lp: b
+      - kind: capital
+        side: gon
+        name: Xiangping
+        date: "237"
+        text: The Gongsun capital, today’s Liaoyang.
+        lonlat: [123.17, 41.27]
+      - kind: event
+        side: wei
+        name: Luoyang
+        date: early 238
+        text: The Wei capital, from where Sima Yi set out.
+        lonlat: [112.45, 34.62]
+    arrows:
+      - side: wei
+        label: Sima Yi
+        via: [[112.45, 34.62], [114.5, 36.6], [116.4, 39.6], [118.8, 39.9], [120.8, 40.6], [122.2, 41.2]]
+  - title: The siege of Xiangping
+    date: "238"
+    when: "238"
+    borders: "238-10"
+    countries: [cn, kp]
+    view:
+      center: [124.0, 40.2]
+      size: [900, 800]
+    body:
+      - "Gongsun Yuan’s generals Bei Yan and Yang Zuo waited for Sima Yi in walled camps stretching twenty li at Liaosui. Sima Yi sent Hu Zun south-east with banners to draw them off, crossed the Liao to the north and marched straight on Xiangping. The Liaodong army hurried back, and Sima Yi beat it three times on the way. He began the siege in the seventh month, and then the rains came: for more than a month the plain was flooded, boats sailed up from the sea to the walls, and the defenders went out to forage. Sima Yi executed an officer who urged him to move his camp and refused to give up. A Goguryeo force of several thousand men came to help him."
+      - "When the waters fell, the Wei closed the ring with mounds, tunnels, rams and catapults. Famine broke out in the city, and Sima Yi put to death the envoys who came to offer terms. On 29 September 238 Xiangping fell. Gongsun Yuan and his son broke out with a few hundred horsemen and were killed on the Liang River. Sima Yi had the officials of Yan and 7,000 soldiers aged fifteen and over executed and their bodies heaped into a mound. A fleet under Liu Xin and Xianyu Si had meanwhile taken Lelang and Daifang. Wei gained 40,000 households and 300,000 people, and in 239 envoys of Himiko, queen of Wa in Japan, came to the Wei court for the first time."
+    facts:
+      - [Siege of Xiangping, "seventh month to 29 September 238"]
+      - [Death of Gongsun Yuan, "September 238, on the Liang (Taizi) River"]
+      - [Executed, "the officials of Yan and 7,000 soldiers"]
+    markers:
+      - kind: taken
+        side: wei
+        name: Xiangping
+        date: 29 September 238
+        text: The Gongsun capital fell after a siege of some two months, held through a month of floods.
+        lonlat: [123.17, 41.27]
+      - kind: event
+        side: wei
+        name: Liang River
+        date: September 238
+        text: Gongsun Yuan and his son were killed here, on today’s Taizi River, as they fled.
+        lonlat: [123.35, 41.3]
+        lp: t
+      - kind: taken
+        side: wei
+        name: Lelang
+        date: "238"
+        text: Taken over, with Daifang, by a Wei fleet under Liu Xin and Xianyu Si.
+        lonlat: [125.75, 39.02]
+    arrows:
+      - side: wei
+        phase: 1
+        label: Hu Zun’s feint
+        via: [[122.3, 41.1], [122.6, 40.9], [122.75, 40.98]]
+      - side: wei
+        phase: 1
+        label: Sima Yi
+        via: [[122.2, 41.3], [122.6, 41.55], [123.0, 41.4], [123.15, 41.3]]
+      - side: wei
+        phase: 2
+        label: Liu Xin and Xianyu Si
+        via: [[121.2, 37.9], [123.0, 38.3], [124.8, 38.7], [125.7, 38.98]]

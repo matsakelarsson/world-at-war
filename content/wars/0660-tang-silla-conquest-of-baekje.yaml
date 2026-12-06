@@ -1,0 +1,198 @@
+id: tang-silla-conquest-of-baekje
+name: Tang–Silla conquest of Baekje
+start: "660"
+end: "663"
+tier: B
+summary: "The war in which the Tang dynasty and Silla destroyed the kingdom of Baekje and defeated the attempt to restore it with Japanese help. Baekje under King Uija had taken many Silla fortresses since 642, and Silla’s King Muyeol turned to the Tang. In 660 a Tang fleet under Su Dingfang landed at the mouth of the Geum River while Kim Yusin led the Silla army west; Gyebaek’s last stand at Hwangsanbeol could not stop him, the capital Sabi fell, and Uija surrendered at Ungjin. Within weeks Baekje loyalists under Boksin and the monk Dochim rose, besieged the Tang garrison in Sabi and called back Prince Buyeo Pung from Japan, where the Yamato court of Empress Saimei and Prince Naka no Ōe raised armies to help. The loyalists fell out among themselves, and in the autumn of 663 a Tang fleet destroyed the Yamato fleet at the mouth of the Baek River, and the loyalist stronghold of Juryu fell. Japan withdrew behind new fortresses, and the Tang turned against Goguryeo."
+countries: [kr, cn, jp]
+sides:
+  - id: tang
+    name: Tang dynasty
+    polities: [tang]
+    ink: red
+    moves: Tang moves
+    success: Tang success
+  - id: sil
+    name: Silla
+    polities: [silla]
+    ink: purple
+    moves: Silla moves
+    success: Silla success
+  - id: bae
+    name: Baekje and its restorers
+    polities: [baekje, baekje-restoration-forces]
+    ink: gold
+    moves: Baekje moves
+    success: Baekje success
+  - id: wa
+    name: Yamato Japan
+    polities: [japan]
+    ink: blue
+    moves: Japanese moves
+    success: Japanese success
+notes:
+  - "The Samguk sagi, the Tang histories and the Nihon Shoki all tell the war; their numbers differ, and the Nihon Shoki’s figures for the Japanese armies (5,000 men in 661, 27,000 in 662–663) are those of the court chronicle. The Baek River is usually taken to be the lower Geum, though some historians place the battle at the mouth of the Dongjin; where Juryu stood is also debated."
+  - "Months are those of the lunar calendar; the battle of Baekgang, on the 27th and 28th of the eighth month of 663, fell on 4–5 October."
+sources:
+  - title: Baekje–Tang War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Baekje%E2%80%93Tang_War
+  - title: Battle of Hwangsanbeol (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Hwangsanbeol
+  - title: Battle of Baekgang (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Baekgang
+  - title: Heukchi Sangji (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Heukchi_Sangji
+  - title: Uija of Baekje (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Uija_of_Baekje
+  - title: Paekche (Britannica)
+  - title: "Jonathan W. Best, A History of the Early Korean Kingdom of Paekche (Harvard University Asia Center, 2006)"
+  - title: "Delmer M. Brown (ed.), The Cambridge History of Japan, vol. 1: Ancient Japan (Cambridge University Press, 1993)"
+steps:
+  - title: Hwangsanbeol and the fall of Sabi
+    date: "660"
+    when: "660"
+    borders: "660-06"
+    countries: [kr]
+    view:
+      center: [127.4, 36.2]
+      size: [500, 380]
+    body:
+      - "In 642 King Uija of Baekje took some forty fortresses from Silla, and Silla’s envoy Kim Chunchu, king from 654 as Muyeol, spent years winning the Tang emperors to an alliance. In 660 Emperor Gaozong sent Su Dingfang with 130,000 men by sea from Shandong, and Muyeol sent Kim Yusin with 50,000. In the seventh month the Tang fleet landed at Gibeolpo, the mouth of the Geum River, and broke the Baekje force waiting there."
+      - "The Baekje general Gyebaek, with 5,000 men, met Kim Yusin’s army on the plain of Hwangsanbeol and held it off in four engagements, until the young Silla warrior Gwanchang rode alone into the Baekje lines and was killed, rousing the Silla army to a last attack in which Gyebaek fell. The two allied armies met before Sabi, the Baekje capital, which fell a few days later. Uija fled to Ungjin and surrendered on the 18th of the seventh month. Su Dingfang took him, the crown prince, 88 officials and 12,807 people to Chang’an, and the Tang divided Baekje into five area commands under the Ungjin commandery."
+    facts:
+      - [Tang army, "130,000 under Su Dingfang (Samguk sagi)"]
+      - [Silla army, "50,000 under Kim Yusin"]
+      - [Battle of Hwangsanbeol, "seventh month of 660; Gyebaek killed"]
+      - [Surrender of King Uija, "18th day of the seventh month of 660"]
+    markers:
+      - kind: battle
+        side: tang
+        name: Gibeolpo
+        date: seventh month of 660
+        text: The Tang fleet landed at the mouth of the Geum River and broke the Baekje force there.
+        lonlat: [126.72, 36.0]
+        lp: l
+      - kind: battle
+        side: sil
+        name: Hwangsanbeol
+        date: seventh month of 660
+        text: Gyebaek’s 5,000 men held off the Silla army four times before they were overwhelmed.
+        lonlat: [127.24, 36.2]
+      - kind: taken
+        side: tang
+        name: Sabi
+        date: seventh month of 660
+        text: The Baekje capital, today’s Buyeo, taken by the Tang and Silla armies.
+        lonlat: [126.91, 36.28]
+        lp: l
+      - kind: event
+        side: tang
+        name: Ungjin
+        date: 18th day of the seventh month of 660
+        text: King Uija surrendered here, in today’s Gongju.
+        lonlat: [127.12, 36.46]
+    arrows:
+      - side: tang
+        label: Su Dingfang
+        via: [[125.6, 36.3], [126.2, 36.1], [126.7, 36.02], [126.88, 36.25]]
+      - side: sil
+        label: Kim Yusin
+        via: [[128.15, 36.4], [127.7, 36.3], [127.25, 36.2], [126.95, 36.27]]
+    areas:
+      - style: occupied
+        side: tang
+        label: Overrun by the Tang and Silla, 660 (approximate)
+        atoms: [KR-44, KR-50, KR-30]
+  - title: The restoration movement
+    date: 660–662
+    when: "660"
+    borders: "661-06"
+    countries: [kr, jp]
+    view:
+      center: [128.2, 35.4]
+      size: [900, 700]
+    body:
+      - "Within weeks of the surrender, Baekje loyalists took to the hills: Heukchi Sangji at Imjon fortress, and the general Boksin and the monk Dochim at Juryu, from where they besieged the small Tang garrison of Liu Renyuan in Sabi. More than two hundred fortresses are said to have joined them. Boksin sent to Japan, where Prince Buyeo Pung had lived for decades as a hostage, asking for him to come back as king and for an army."
+      - "The Yamato court took up the cause. Empress Saimei moved the court to Tsukushi in northern Kyushu in 661 to direct the war and died there; her son Prince Naka no Ōe carried on. Buyeo Pung went back in 661 with 5,000 men, and in 662 the court sent ships, arms and grain, and then a larger army. The Tang sent Liu Rengui with reinforcements, and Tang and Silla troops cleared the roads to Sabi. Among the loyalists Boksin killed Dochim, and in 663 Buyeo Pung, fearing Boksin, had him killed."
+    facts:
+      - [Loyalist leaders, "Boksin, Dochim, Heukchi Sangji, Buyeo Pung"]
+      - [Saimei at Tsukushi, "661"]
+      - [Japanese troops with Buyeo Pung, "5,000 (Nihon Shoki)"]
+    markers:
+      - kind: held
+        side: bae
+        name: Juryu
+        date: 660–663
+        text: The loyalists’ main stronghold; its site is debated, perhaps near Seocheon or Buan.
+        lonlat: [126.7, 36.08]
+        lp: l
+      - kind: held
+        side: bae
+        name: Imjon
+        date: 660–663
+        text: Heukchi Sangji’s fortress in the hills of Yesan.
+        lonlat: [126.83, 36.6]
+        lp: l
+      - kind: siege
+        side: tang
+        name: Sabi
+        date: 660–661
+        text: The Tang garrison held out against the loyalists until relieved.
+        lonlat: [126.91, 36.28]
+      - kind: event
+        side: wa
+        name: Asakura
+        date: "661"
+        text: Empress Saimei moved the court here, in Tsukushi, to direct the war, and died.
+        lonlat: [130.66, 33.42]
+    arrows:
+      - side: wa
+        label: Buyeo Pung (661)
+        via: [[130.4, 33.6], [129.4, 34.3], [127.8, 34.7], [126.6, 35.2], [126.65, 35.95]]
+  - title: Baekgang
+    date: "663"
+    when: "663"
+    borders: "663-12"
+    countries: [kr, jp]
+    view:
+      center: [126.9, 36.1]
+      size: [360, 300]
+    body:
+      - "In the summer of 663 Silla’s King Munmu and the Tang armies laid siege to Juryu, and the Japanese fleet, carrying a relief army, made for the mouth of the Baek River. A Tang fleet of 170 ships under Liu Rengui and Du Shuang, with the former Baekje crown prince Buyeo Yung on the Tang side, was waiting in battle order. On 4 October the Japanese vanguard attacked and was driven off; on 5 October the Japanese ships attacked again and again without order, and the Tang closed in from both flanks. The Tang histories say 400 ships were burned, the smoke and flames rose to the sky and the sea turned red."
+      - "Buyeo Pung fled to Goguryeo, Juryu surrendered, and the last fortress, Imjon, fell before the end of the year. The Japanese took Baekje refugees home with them. Fearing an invasion, the Yamato court built the Mizuki dyke before Dazaifu in 664 and fortresses in Korean style with the help of Baekje refugees, and in 667 moved the capital to Ōtsu on Lake Biwa."
+    facts:
+      - [Battle of Baekgang, "4–5 October 663, Tang victory"]
+      - [Tang fleet, "170 ships"]
+      - [Japanese losses, "400 ships burned (Tang histories)"]
+    markers:
+      - kind: naval
+        side: tang
+        name: Baekgang
+        date: 4–5 October 663
+        text: The Tang fleet destroyed the Japanese fleet at the mouth of the Baek River.
+        lonlat: [126.6, 35.98]
+        lp: l
+      - kind: taken
+        side: sil
+        name: Juryu
+        date: ninth month of 663
+        text: The loyalist stronghold surrendered after the defeat at sea.
+        lonlat: [126.7, 36.08]
+      - kind: taken
+        side: tang
+        name: Imjon
+        date: late 663
+        text: The last loyalist fortress.
+        lonlat: [126.83, 36.6]
+    arrows:
+      - side: wa
+        phase: 1
+        via: [[126.2, 35.8], [126.45, 35.92], [126.58, 35.97]]
+      - side: tang
+        phase: 1
+        label: Liu Rengui
+        via: [[126.9, 36.2], [126.75, 36.05], [126.65, 36.0]]
+      - side: sil
+        phase: 1
+        label: Munmu
+        via: [[127.12, 36.4], [126.9, 36.2], [126.73, 36.1]]

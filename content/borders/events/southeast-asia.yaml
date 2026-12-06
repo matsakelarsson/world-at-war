@@ -1,7 +1,53 @@
-# Southeast Asia from 800: Myanmar, Thailand, Laos, Cambodia, Vietnam, Malaysia,
+# Southeast Asia from 800 (and, at the top, the Red River delta before 800): Myanmar, Thailand, Laos, Cambodia, Vietnam, Malaysia,
 # Singapore, Brunei, Indonesia, the Philippines and Timor-Leste (curated range
 # "Southeast Asia" in curated.yaml). Splits in splits/99c-southeast-asia.geojson.
 # Written for wave 11; edit directly.
+
+# Before 800 the drafted keyframes hold northern Vietnam; the events below
+# hand the Chinese commanderies of the Red River delta (Jiaozhi, Jiuzhen,
+# Rinan) from each Chinese dynasty to the next between keyframes, so that no
+# dynasty keeps them after its fall.
+
+- date: "-111"
+  note: "Han armies end Nanyue (winter 112–111 BCE), and its commanderies of Jiaozhi and Jiuzhen in the Red River delta pass to the Han."
+  owners:
+    han-dynasty: [VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP]
+- date: "210"
+  note: "Shi Xie, master of Jiao province, submits to Sun Quan (210), who sends Bu Zhi to govern it; the Red River delta passes to Wu with the rest of Lingnan."
+  owners:
+    eastern-wu: [LA-BL, LA-HO, VN-01, VN-02, VN-03, VN-04, VN-05, VN-06, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP, VN-22, VN-23, VN-71]
+- date: "280-05"
+  note: "Wu surrenders to the Jin (May 280); Jiao province passes to the Jin."
+  owners:
+    jin-dynasty: [LA-BL, LA-HO, VN-01, VN-02, VN-03, VN-04, VN-05, VN-06, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP, VN-22, VN-23, VN-71]
+- date: "420-07"
+  note: "Liu Yu ends the Eastern Jin and founds the Song; Jiao province passes to it."
+  owners:
+    liu-song: [LA-BL, LA-HO, VN-01, VN-02, VN-03, VN-04, VN-05, VN-06, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP, VN-22, VN-23, VN-71]
+- date: "479-05"
+  note: "Xiao Daocheng ends the Liu Song and founds the Southern Qi; Jiao province passes to it."
+  owners:
+    southern-qi: [LA-BL, LA-HO, VN-01, VN-02, VN-03, VN-04, VN-05, VN-06, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP, VN-22, VN-23, VN-71]
+- date: "502-04"
+  note: "Xiao Yan ends the Southern Qi and founds the Liang; Jiao province passes to it."
+  owners:
+    liang-dynasty: [LA-BL, LA-HO, VN-01, VN-02, VN-03, VN-04, VN-05, VN-06, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP, VN-22, VN-23, VN-71]
+- date: "557-11"
+  note: "Chen Baxian ends the Liang and founds the Chen, which claims Jiao province; Lý Bí’s Early Lý kingdom (from 544) is not drawn apart."
+  owners:
+    chen-dynasty: [LA-BL, LA-HO, VN-01, VN-02, VN-03, VN-04, VN-05, VN-06, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP, VN-22, VN-23, VN-71]
+- date: "589-02"
+  note: "The Sui take Jiankang and end the Chen (February 589); the Lý rulers of the delta submit to the Sui in name until the Sui general Liu Fang ends their rule in 602."
+  owners:
+    sui: [LA-BL, LA-HO, VN-01, VN-02, VN-03, VN-04, VN-05, VN-06, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP, VN-22, VN-23, VN-71]
+- date: "618-04"
+  note: "Emperor Yang of Sui is killed (April 618). Qiu He, the Sui governor of Jiaozhi, submits in name to Xiao Xian’s Liang but rules the delta himself until 622."
+  owners:
+    none: [LA-BL, LA-HO, LA-KH, VN-04, VN-22, VN-23, VN-24, VN-25, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP]
+- date: "622"
+  note: "Qiu He submits to the Tang, who make the delta the area command of Jiaozhou, later the protectorate of Annan."
+  owners:
+    tang: [LA-BL, LA-HO, LA-KH, VN-04, VN-22, VN-23, VN-24, VN-25, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP]
 
 - date: "800"
   note: "About 800. In Burma the Pyu city-states (Sri Ksetra near Prome, Halin) hold the dry zone and the Mon city-states of Thaton and Pegu the coast; Arakan is a kingdom of its own (Waithali). In Thailand the Mon city-states of Dvaravati hold the Chao Phraya plain and Hariphunchai (Lamphun) the north. The Khmer lands of Chenla, divided at this time, stretch from southern Laos and the Khorat plateau over Cambodia to the Mekong delta. The Tang protectorate of Annan rules the Red River delta down to Hà Tĩnh, and Champa the coast to the south. Srivijaya, from Palembang, rules southern Sumatra and the Strait of Malacca with the Malay peninsula; the Sailendra and Sanjaya kings of Mataram (Medang) rule Central Java, and the kingdom of Sunda West Java. Bali has kings of its own. The rest of the islands — northern Sumatra, Borneo, Sulawesi, the Moluccas, the Philippines, Timor and New Guinea — are the land of smaller polities and peoples outside these kingdoms. The northern hills of Burma, Laos and Vietnam are outside any state."

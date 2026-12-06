@@ -1,0 +1,157 @@
+id: liu-yus-northern-expeditions
+name: Liu Yu’s northern expeditions
+start: "409-04"
+end: "418-12"
+tier: B
+summary: "The campaigns in which Liu Yu, the general who ruled the Eastern Jin in all but name, conquered the Southern Yan in Shandong and the Later Qin in the Wei valley, the greatest advance of a southern dynasty into the north between the 4th and the 6th centuries. In 409 he marched through the mountain passes of Shandong, defeated the Southern Yan emperor Murong Chao at Linqu and besieged his capital Guanggu, which fell early in 410. In 416, after the death of the Later Qin emperor Yao Xing, Liu Yu sent his generals north: Tan Daoji and Wang Zhen’e took Luoyang, and Liu Yu led a fleet up the Huai, the canals and the Yellow River, driving off the Northern Wei cavalry on the north bank. In 417 Wang Zhen’e sailed up the Wei river and took Chang’an, and the last Later Qin emperor, Yao Hong, surrendered. Liu Yu went back south to secure his power, leaving his young son in Chang’an; in 418 the Helian Xia of Helian Bobo took the city. Liu Yu took the throne in 420 as the first emperor of the Liu Song dynasty."
+countries: [cn]
+sides:
+  - id: jin
+    name: Eastern Jin (Liu Yu)
+    polities: [jin-dynasty]
+    ink: blue
+    moves: Jin moves
+    success: Jin success
+  - id: yan
+    name: Southern Yan
+    polities: [southern-yan]
+    ink: purple
+    moves: Southern Yan moves
+    success: Southern Yan success
+  - id: qin
+    name: Later Qin and Helian Xia
+    polities: [later-qin, helian-xia]
+    ink: orange
+    moves: Later Qin and Xia moves
+    success: Later Qin and Xia success
+notes:
+  - The campaigns are told in the Book of Song, the Book of Jin and the Zizhi Tongjian. In 410, while Liu Yu was besieging Guanggu, the rebel Lu Xun came down the Yangtze and threatened Jiankang; Liu Yu hurried back and defeated him, a war not told here.
+sources:
+  - title: Emperor Wu of Liu Song (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Emperor_Wu_of_Liu_Song
+  - title: Southern Yan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Southern_Yan
+  - title: Later Qin (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Later_Qin
+  - title: "Albert E. Dien and Keith N. Knapp (eds.), The Cambridge History of China, vol. 2: The Six Dynasties, 220–589 (Cambridge University Press, 2019)"
+  - title: "David A. Graff, Medieval Chinese Warfare, 300–900 (Routledge, 2002)"
+steps:
+  - title: Guanggu
+    date: 409–410
+    when: "409"
+    borders: "410-03"
+    countries: [cn]
+    view:
+      center: [118.5, 35.5]
+      size: [700, 600]
+    body:
+      - "The Southern Yan of the Murong Xianbei held Shandong from its capital Guanggu, and its emperor Murong Chao raided the Jin lands on the Huai for slaves. In the fourth month of 409 Liu Yu led his army north by water to Xiapi, then on foot through the Daxian pass, which Murong Chao, against advice, had left unguarded, hoping to destroy the Jin in the open."
+      - "At Linqu Liu Yu’s 4,000 war carts held off the Yan cavalry while a detachment slipped round and took the town behind them; the Yan army broke. Liu Yu besieged Guanggu for eight months. In the second month of 410 the city fell; Liu Yu had the Yan nobles killed and sent Murong Chao to Jiankang, where he was beheaded."
+    facts:
+      - [Battle of Linqu, "409, Jin victory"]
+      - [Fall of Guanggu, "second month of 410"]
+    markers:
+      - kind: battle
+        side: jin
+        name: Linqu
+        date: "409"
+        text: Liu Yu’s carts held off the Yan cavalry, and the Yan army broke.
+        lonlat: [118.53, 36.51]
+        lp: l
+      - kind: siege
+        side: jin
+        name: Guanggu
+        date: 409–410
+        text: The Southern Yan capital fell after eight months.
+        lonlat: [118.48, 36.69]
+      - kind: event
+        side: jin
+        name: Daxian pass
+        date: "409"
+        text: Liu Yu crossed the mountains here unopposed.
+        lonlat: [118.66, 36.13]
+    arrows:
+      - side: jin
+        label: Liu Yu
+        via: [[118.0, 33.9], [118.3, 34.9], [118.66, 36.13], [118.5, 36.45]]
+    areas:
+      - style: gained
+        side: jin
+        label: Taken by the Jin
+        atoms: [CN-SD]
+  - title: Luoyang and the Yellow River
+    date: 416–417
+    when: "416"
+    borders: "416-12"
+    countries: [cn]
+    view:
+      center: [114.5, 34.8]
+      size: [1100, 700]
+    body:
+      - "When Yao Xing of the Later Qin died early in 416 and his sons fought over the throne, Liu Yu moved north again. Tan Daoji and Wang Zhen’e marched up the Huai and across Henan, and in the tenth month of 416 Luoyang surrendered. They pressed on to the Tong pass, the gate of the Wei valley, but were held there."
+      - "Liu Yu brought the main army and the fleet up the canals into the Yellow River early in 417. The Northern Wei, allied to the Later Qin by marriage, shadowed the fleet on the north bank. Liu Yu landed a small force behind a crescent of carts on the bank, and when 30,000 Wei horsemen charged, his crossbowmen and men with long spears broke them."
+    facts:
+      - [Luoyang, "surrendered, tenth month of 416"]
+      - [Battle on the Yellow River, "417, Jin victory over the Northern Wei"]
+    markers:
+      - kind: taken
+        side: jin
+        name: Luoyang
+        date: tenth month of 416
+        text: The city surrendered to Tan Daoji and Wang Zhen’e.
+        lonlat: [112.62, 34.72]
+      - kind: battle
+        side: jin
+        name: The crescent of carts
+        date: "417"
+        text: Liu Yu’s men beat off the Northern Wei cavalry on the north bank; the place is approximate.
+        lonlat: [115.0, 35.5]
+      - kind: held
+        side: qin
+        name: Tong pass
+        date: 416–417
+        text: The Later Qin held the pass into the Wei valley.
+        lonlat: [110.25, 34.6]
+        lp: l
+    arrows:
+      - side: jin
+        label: Tan Daoji and Wang Zhen’e
+        via: [[117.2, 34.2], [115.5, 34.3], [113.8, 34.6], [112.7, 34.72]]
+      - side: jin
+        label: Liu Yu’s fleet
+        via: [[117.2, 34.3], [116.5, 35.2], [115.2, 35.5], [113.5, 35.0], [112.6, 34.85]]
+  - title: Chang’an
+    date: 417–418
+    when: "417"
+    borders: "417-10"
+    countries: [cn]
+    view:
+      center: [109.5, 34.6]
+      size: [700, 500]
+    body:
+      - "In the eighth month of 417 Wang Zhen’e took his men up the Wei river in covered boats that the Qin soldiers on the bank could not see rowed, landed below Chang’an and told them that, with the boats gone downstream, they had no way home but forward. They routed the Qin army, and Yao Hong surrendered and was beheaded in Jiankang."
+      - "Liu Yu stayed only a few months. Hearing that his deputy in the capital had died, he went back south late in 417, leaving his young son Liu Yizhen in Chang’an with a quarrelling staff of generals. Helian Bobo of the Xia, who had waited for this, attacked, and late in 418 the Jin army fled from Chang’an and was destroyed on the way back. The Wei valley was lost, but Henan and Shandong stayed southern for a generation."
+    facts:
+      - [Chang’an, "taken by Wang Zhen’e, eighth month of 417"]
+      - [End of the Later Qin, "417"]
+      - [Chang’an lost to the Xia, "418"]
+    markers:
+      - kind: taken
+        side: jin
+        name: Chang’an
+        date: eighth month of 417
+        text: Wang Zhen’e took the city, and Yao Hong surrendered.
+        lonlat: [108.95, 34.27]
+      - kind: capital
+        side: qin
+        name: Tongwancheng
+        date: "418"
+        text: The capital of Helian Bobo’s Xia, from where he attacked Chang’an.
+        lonlat: [108.85, 37.99]
+    arrows:
+      - side: jin
+        label: Wang Zhen’e
+        via: [[110.3, 34.6], [109.7, 34.5], [109.0, 34.35]]
+      - side: qin
+        label: Helian Bobo
+        via: [[108.85, 37.9], [108.9, 36.5], [108.95, 34.4]]

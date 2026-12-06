@@ -1,0 +1,123 @@
+id: tibetan-conquest-of-the-hexi-corridor
+name: Tibetan conquest of the Hexi Corridor
+start: "764"
+end: "c. 787"
+tier: B
+summary: "The conquest of the Hexi Corridor, the Tang road to Central Asia between the Qilian Mountains and the Gobi, by the Tibetan Empire. Cut off from the Tang heartland after Tibet took Longyou in 763, the Hexi prefectures fell one by one: Liangzhou (Wuwei) in 764, Ganzhou (Zhangye) and Suzhou (Jiuquan) in 766, Guazhou in 776 and Yizhou (Hami) in about 781. In 783 the Tang accepted the loss in the Treaty of Qingshui, which drew the frontier along the Long mountains. Shazhou (Dunhuang), the seat of the last Tang military governor of Hexi, held out under siege for about a decade and surrendered in 786 or 787, on condition that its people would not be moved. Tibet ruled the corridor and Dunhuang until the Chinese rising of Zhang Yichao in 848; the Tang garrisons further west, in Beiting and Anxi, were left isolated."
+countries: [cn]
+sides:
+  - id: tib
+    name: Tibetan Empire
+    polities: [tibet]
+    ink: slate
+    moves: Tibetan moves
+    success: Tibetan success
+  - id: tng
+    name: Tang dynasty
+    polities: [tang]
+    ink: red
+    moves: Tang moves
+    success: Tang success
+notes:
+  - "The dates of the fall of the Hexi prefectures come from the Tang histories and the Zizhi Tongjian and differ by a year or two between them; the surrender of Dunhuang is dated 781, 786 or 787 in different studies. Documents from the Dunhuang library cave record the town under Tibetan rule."
+sources:
+  - title: Tang–Tibet relations (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tang%E2%80%93Tibet_relations
+  - title: Dunhuang (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Dunhuang
+  - title: Tibetan Empire (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tibetan_Empire
+  - title: "Christopher I. Beckwith, The Tibetan Empire in Central Asia (Princeton University Press, 1987)"
+  - title: "Valerie Hansen, The Silk Road: A New History (Oxford University Press, 2012)"
+steps:
+  - title: Liangzhou, Ganzhou and Suzhou
+    date: 764–766
+    when: "764"
+    borders: "766-12"
+    countries: [cn]
+    body:
+      - "With Longyou in Tibetan hands, the Hexi Corridor could be supplied from China only through the steppe. The Tibetans took Liangzhou, the largest town of the corridor, in 764, and the military governor of Hexi moved west to Ganzhou. In 766 Ganzhou and Suzhou fell too, and the governor withdrew to Shazhou (Dunhuang) at the western end of the corridor."
+    facts:
+      - [Liangzhou falls, "764"]
+      - [Ganzhou and Suzhou fall, "766"]
+    markers:
+      - kind: taken
+        side: tib
+        name: Liangzhou
+        date: "764"
+        text: The largest town of the Hexi Corridor fell to Tibet.
+        lonlat: [102.64, 37.93]
+      - kind: taken
+        side: tib
+        name: Ganzhou
+        date: "766"
+        text: The Tibetans took the town, today’s Zhangye.
+        lonlat: [100.45, 38.93]
+      - kind: taken
+        side: tib
+        name: Suzhou
+        date: "766"
+        text: The Tibetans took the town, today’s Jiuquan.
+        lonlat: [98.49, 39.73]
+    arrows:
+      - side: tib
+        via: [[101.8, 36.8], [102.3, 37.4], [102.6, 37.85]]
+      - side: tib
+        via: [[100.2, 37.6], [100.4, 38.4], [100.45, 38.85]]
+      - side: tng
+        via: [[100.3, 39.0], [98.5, 39.8], [96.5, 40.3], [94.8, 40.15]]
+  - title: Guazhou and the Treaty of Qingshui
+    date: 776–783
+    when: "776"
+    borders: "783-06"
+    countries: [cn]
+    body:
+      - "Guazhou fell in 776, and Yizhou (Hami), beyond the desert, in about 781. Shazhou was besieged and cut off. Emperor Dezong, who came to the throne in 779, wanted peace in the west to deal with the rebellious governors in the east, and in 783 Tang and Tibetan envoys swore a treaty at Qingshui."
+      - "The treaty drew the frontier along the Long mountains, the upper Yellow River and the borders of Sichuan, and left the Hexi Corridor to Tibet. It held only a few years."
+    facts:
+      - [Guazhou falls, "776"]
+      - [Yizhou falls, "c. 781"]
+      - [Treaty of Qingshui, "783"]
+    markers:
+      - kind: taken
+        side: tib
+        name: Guazhou
+        date: "776"
+        text: The Tibetans took the town east of Dunhuang.
+        lonlat: [95.78, 40.52]
+      - kind: taken
+        side: tib
+        name: Yizhou
+        date: c. 781
+        text: The Tibetans took Hami, the gateway to the Western Regions.
+        lonlat: [93.5, 42.82]
+      - kind: treaty
+        side: none
+        name: Qingshui
+        date: "783"
+        text: Tang and Tibetan envoys swore a treaty fixing the frontier here.
+        lonlat: [106.14, 34.75]
+  - title: Dunhuang
+    date: 786–787
+    when: "786"
+    borders: "787"
+    countries: [cn]
+    body:
+      - "Shazhou held out for about ten years under the Tang governors Zhou Ding and then Yan Chao, who took command after Zhou Ding was killed for planning to abandon the town. When food and weapons ran out, Yan Chao surrendered in 786 or 787, on condition that the people would not be moved away."
+      - "Dunhuang became a Tibetan town, ruled with Tibetan officials and laws, where Chinese, Tibetan and Sogdian monks and scribes worked together; many of the manuscripts later found in its library cave date from these years."
+    facts:
+      - [Surrender of Dunhuang, "786 or 787"]
+      - [Last Tang commanders, "Zhou Ding, Yan Chao"]
+      - [Tibetan rule, "until 848"]
+    markers:
+      - kind: taken
+        side: tib
+        name: Dunhuang
+        date: 786–787
+        text: The last Tang town in the Hexi Corridor surrendered after a long siege.
+        lonlat: [94.66, 40.14]
+    areas:
+      - style: gained
+        side: tib
+        label: Taken by Tibet, 764–787
+        atoms: [CN-GS~hexi, CN-GS~dunhuang]

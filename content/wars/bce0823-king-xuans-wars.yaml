@@ -1,0 +1,154 @@
+id: king-xuans-wars
+name: King Xuan’s wars
+start: "-823"
+end: "-789"
+tier: B
+summary: "The wars of King Xuan of Zhou (827–782 BCE), who after the exile of his father King Li and the Gonghe regency tried to restore the power of the Western Zhou kings. In the north-west his commanders fought the Xianyun, who had raided towards the royal capital: the Xi Jia pan, a bronze basin cast for the general Yin Jifu, records the king’s campaign against them in 823 BCE, and the Guo Jizi Bai pan a victory north of the Luo River in 816 BCE. In the south and east royal armies and the king himself campaigned against the Huai Yi, the state of Xu and the Jing (Chu), as the odes of the Shijing celebrate. The king’s later years went badly: in 789 BCE his army was routed by the Jiang Rong at Qianmu, and the royal armies of the south were lost."
+countries: [cn]
+sides:
+  - id: zhou
+    name: Zhou
+    polities: [zhou]
+    ink: red
+    moves: Zhou moves
+    success: Zhou success
+  - id: xy
+    name: Xianyun
+    polities: [xianyun]
+    ink: brown
+    moves: Xianyun moves
+    success: Xianyun success
+  - id: hy
+    name: Huai Yi, Xu and the Jing
+    polities: [huaiyi]
+    ink: olive
+    moves: Moves of the southern and eastern peoples
+    success: Success of the southern and eastern peoples
+  - id: jr
+    name: Jiang Rong
+    polities: []
+    ink: orange
+    moves: Moves of the Jiang Rong
+    success: Success of the Jiang Rong
+notes:
+  - From 841 BCE Chinese dates are exact. Which bronze inscriptions belong to King Xuan’s reign is debated; the Xi Jia pan is dated by its text to his fifth year (823 BCE), and the Guo Jizi Bai pan, dated to a twelfth year, is placed by most scholars in 816 BCE. The odes “Liu yue”, “Cai qi”, “Jiang Han” and “Chang wu” of the Shijing are traditionally linked with his campaigns.
+  - Where the places named in the sources lay is often unknown; the markers for Taiyuan, the Luo River and Qianmu are placed approximately.
+sources:
+  - title: King Xuan of Zhou (Wikipedia)
+    url: https://en.wikipedia.org/wiki/King_Xuan_of_Zhou
+  - title: Xianyun (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Xianyun
+  - title: Guoji Zibai pan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Guoji_Zibai_pan
+  - title: "Li Feng, Landscape and Power in Early China: The Crisis and Fall of the Western Zhou, 1045–771 BC (Cambridge University Press, 2006)"
+  - title: "Edward L. Shaughnessy, “Western Zhou History”, in Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (Cambridge University Press, 1999)"
+steps:
+  - title: Against the Xianyun
+    date: 823–816 BCE
+    when: "-823"
+    borders: "-823"
+    countries: [cn]
+    body:
+      - "Under King Li and during the regency the Xianyun had raided down the Jing and Luo valleys towards the Zhou capital. In the third month of his fifth year, 823 BCE, King Xuan led an army against them himself; his general Yin Jifu, who cast the Xi Jia pan, fought beside him and took heads and captives. The ode “Liu yue” of the Shijing says that Yin Jifu drove the Xianyun back as far as Taiyuan, the “great plain”."
+      - "The fighting went on. In 816 BCE, according to the inscription of the Guo Jizi Bai pan, a commander of the Guo lineage defeated the Xianyun north of the Luo River, killing 500 and taking 50 captives, and was rewarded by the king with horses, a bow and a battle-axe."
+    facts:
+      - [Campaign of 823 BCE, "led by the king, with Yin Jifu (Xi Jia pan)"]
+      - [Victory of 816 BCE, "north of the Luo; 500 killed, 50 captured (Guo Jizi Bai pan)"]
+    markers:
+      - kind: capital
+        side: zhou
+        name: Hao
+        date: 823 BCE
+        text: The Zhou royal seat, Zongzhou, near modern Xi’an.
+        lonlat: [108.78, 34.24]
+        lp: b
+      - kind: event
+        side: zhou
+        name: Taiyuan
+        date: 823 BCE
+        text: The “great plain” to which Yin Jifu drove the Xianyun; many scholars place it in the upper Jing valley, and the marker is placed approximately.
+        lonlat: [106.3, 35.9]
+        lp: l
+      - kind: battle
+        side: zhou
+        name: North of the Luo
+        date: 816 BCE
+        text: Where Guo Jizi Bai defeated the Xianyun; placed approximately on the Northern Luo River.
+        lonlat: [109.5, 35.5]
+    arrows:
+      - side: xy
+        label: Xianyun raids
+        phase: 1
+        via: [[106.6, 36.6], [107.6, 35.4], [108.4, 34.6]]
+      - side: zhou
+        label: Yin Jifu
+        phase: 2
+        via: [[108.7, 34.35], [107.6, 35.1], [106.4, 35.85]]
+      - side: zhou
+        label: Guo Jizi Bai
+        phase: 2
+        via: [[109.0, 34.5], [109.3, 35.0], [109.5, 35.45]]
+  - title: The Huai and the Han
+    date: 820s BCE
+    when: "-822"
+    borders: "-822"
+    countries: [cn]
+    body:
+      - "The Xi Jia pan also records that the king ordered Yin Jifu to collect the tribute of the Southern Huai Yi at Chengzhou, and warned that any of them who did not obey would be attacked. The odes of the Shijing tell of the campaigns that followed: in “Jiang Han” the Duke of Shao, Hu, marches along the Yangtze and the Han to bring the Huai Yi to submission; in “Cai qi” Fang Shu leads 3,000 chariots against the Jing, as the Zhou called Chu; and in “Chang wu” the king himself attacks the state of Xu on the lower Huai, which submits."
+    facts:
+      - [Commanders, "Duke Mu of Shao (Hu), Fang Shu, Yin Jifu"]
+      - [Enemies, "the Southern Huai Yi, Xu and the Jing (Chu)"]
+    markers:
+      - kind: capital
+        side: zhou
+        name: Chengzhou
+        date: 820s BCE
+        text: The eastern capital near Luoyang, where the tribute of the south was gathered.
+        lonlat: [112.45, 34.62]
+        lp: l
+      - kind: event
+        side: hy
+        name: Huai Yi
+        date: 820s BCE
+        text: The peoples of the Huai valley; placed approximately.
+        lonlat: [116.4, 32.8]
+      - kind: event
+        side: hy
+        name: Xu
+        date: 820s BCE
+        text: A state on the lower Huai attacked by the king; placed approximately near modern Sihong.
+        lonlat: [118.2, 33.4]
+      - kind: event
+        side: hy
+        name: Jing (Chu)
+        date: 820s BCE
+        text: The Jing of the middle Yangtze, attacked by Fang Shu; placed approximately.
+        lonlat: [112.4, 31.2]
+        lp: l
+    arrows:
+      - side: zhou
+        label: Duke of Shao
+        via: [[112.5, 34.5], [114.0, 33.5], [115.6, 32.9], [116.3, 32.8]]
+      - side: zhou
+        label: King Xuan
+        via: [[112.7, 34.6], [115.0, 34.2], [117.0, 33.7], [118.1, 33.45]]
+      - side: zhou
+        label: Fang Shu
+        via: [[112.3, 34.4], [112.4, 33.0], [112.4, 31.4]]
+  - title: Qianmu
+    date: 789 BCE
+    when: "-789"
+    borders: "-789"
+    countries: [cn]
+    body:
+      - "In the thirty-ninth year of his reign, 789 BCE, King Xuan fought the Jiang Rong at Qianmu, and the royal army was routed. The Guoyu adds that, having lost the armies of the southern states, the king took a census of the people at Taiyuan to raise new troops, against the advice of his minister Zhong Shanfu."
+      - "The defeats of these years left the Zhou weaker than before King Xuan’s restoration. His son King You came to the throne in 781 BCE, and within ten years the Western Zhou fell."
+    facts:
+      - [Battle of Qianmu, "789 BCE; Jiang Rong victory"]
+    markers:
+      - kind: battle
+        side: jr
+        name: Qianmu
+        date: 789 BCE
+        text: The royal army was routed by the Jiang Rong; the place is usually sought in central Shanxi, and the marker is placed approximately.
+        lonlat: [111.9, 37.0]

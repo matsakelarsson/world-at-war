@@ -1,0 +1,123 @@
+id: tang-campaign-against-the-eastern-turks
+name: Tang campaign against the Eastern Turks
+start: "629"
+end: "630-04"
+tier: B
+summary: "The war in which the Tang dynasty destroyed the Eastern Turkic Khaganate. Under Illig Qaghan the Eastern Turks had raided Tang China almost every year, and in 626 they reached the Wei River near Chang’an. Then a hard winter killed their herds, the Tiele tribes of the north, led by the Xueyantuo and the Uyghurs, rebelled, and Illig quarrelled with his nephew Tuli Qaghan, who went over to the Tang. In the winter of 629 Emperor Taizong sent several armies north under Li Jing and Li Shiji. In early 630 Li Jing took Illig’s camp at Dingxiang by surprise with a few thousand horsemen; Illig fled, asked for peace, and was routed again in the Yin Mountains while the talks went on. He was captured and brought to Chang’an, where he died in 634. The Turkic tribes submitted, and Taizong took the title of Heavenly Qaghan. Most of the Turks were settled under their own chiefs south of the Gobi, along the Tang frontier, until they rose again in 679."
+countries: [cn, mn]
+sides:
+  - id: tng
+    name: Tang dynasty
+    polities: [tang]
+    ink: red
+    moves: Tang moves
+    success: Tang success
+  - id: tur
+    name: Eastern Turks
+    polities: [gokturks]
+    ink: olive
+    moves: Turkic moves
+    success: Turkic success
+notes:
+  - "The war is known from the Tang histories and the Zizhi Tongjian. Li Jing’s night attack on Dingxiang is dated to the first month of the fourth year of Zhenguan, February or March 630; Illig was captured in the third month. The numbers the histories give for the Turks who submitted (hundreds of thousands of people) are not reliable."
+sources:
+  - title: Tang campaign against the Eastern Turks (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tang_campaign_against_the_Eastern_Turks
+  - title: Illig Qaghan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Illig_Qaghan
+  - title: Li Jing (Tang dynasty) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Li_Jing_(Tang_dynasty)
+  - title: "David A. Graff, Medieval Chinese Warfare, 300–900 (Routledge, 2002)"
+  - title: "Peter B. Golden, An Introduction to the History of the Turkic Peoples (Harrassowitz, 1992)"
+steps:
+  - title: Illig Qaghan and the Tang
+    date: 626–629
+    when: "629"
+    borders: "629-06"
+    countries: [cn, mn]
+    body:
+      - "In 626, weeks after Li Shimin had seized the throne as Emperor Taizong, Illig Qaghan led the Eastern Turks to the Wei River within sight of Chang’an. Taizong rode out to meet him across the river, and the qaghan withdrew after a treaty sworn at the Bian Bridge, with rich gifts."
+      - "Then the Turks’ fortunes turned. Heavy snows in 627 killed many of their horses and sheep; the Tiele tribes north of the Gobi rebelled, and the Xueyantuo chief Yi’nan took the title of qaghan with Tang support; Illig’s nephew Tuli Qaghan, who ruled the eastern tribes, fell out with him and surrendered to the Tang. In 628 the Tang took Shuofang from Liang Shidu, the Turks’ last Chinese client."
+    facts:
+      - [Treaty of the Bian Bridge, "626"]
+      - [Revolt of the Tiele, "627–628"]
+      - [Tuli Qaghan surrenders, "629"]
+    markers:
+      - kind: treaty
+        side: none
+        name: Bian Bridge
+        date: "626"
+        text: Taizong and Illig Qaghan made peace here across the Wei River.
+        lonlat: [108.75, 34.36]
+      - kind: event
+        side: none
+        name: Revolt of the Tiele
+        date: 627–628
+        text: The Xueyantuo, the Uyghurs and other Tiele tribes north of the Gobi threw off Turkic rule.
+        lonlat: [104.0, 47.0]
+    arrows:
+      - side: tur
+        label: Illig Qaghan, 626
+        via: [[110.5, 40.6], [109.8, 38.5], [109.0, 36.0], [108.8, 34.5]]
+  - title: Dingxiang
+    date: 629–630
+    when: "630"
+    borders: "629-12"
+    countries: [cn, mn]
+    body:
+      - "In the winter of 629 Taizong sent armies north under Li Jing, Li Shiji, Chai Shao and other generals. Early in 630 Li Jing advanced from Mayi with 3,000 picked horsemen and took Illig’s camp at Dingxiang by a night attack. Illig fled north-west across the Yin Mountains, while Li Shiji defeated the Turks at Baidao."
+      - "Illig sent envoys to Chang’an to offer submission. While the Tang envoy was in his camp, Li Jing and Li Shiji attacked again in a fog and scattered his army; the Sui princess Yicheng, his wife, was killed. Illig tried to flee to the Tuyuhun and was captured by Zhang Baoxiang, an officer of the prince Li Daozong."
+    facts:
+      - [Night attack on Dingxiang, "early 630"]
+      - [Battle in the Yin Mountains, "630, Tang victory"]
+      - [Illig captured, "630"]
+    markers:
+      - kind: battle
+        side: tng
+        name: Dingxiang
+        date: early 630
+        text: Li Jing took Illig Qaghan’s camp by a night attack.
+        lonlat: [111.82, 40.38]
+      - kind: battle
+        side: tng
+        name: Baidao
+        date: "630"
+        text: Li Shiji defeated the retreating Turks.
+        lonlat: [111.65, 40.95]
+        lp: l
+      - kind: battle
+        side: tng
+        name: Yin Mountains
+        date: "630"
+        text: Li Jing scattered Illig’s army while peace talks went on; the site is approximate.
+        lonlat: [110.0, 41.6]
+    arrows:
+      - side: tng
+        phase: 1
+        label: Li Jing
+        via: [[112.43, 39.33], [112.2, 39.9], [111.85, 40.35]]
+      - side: tur
+        phase: 2
+        label: Illig Qaghan
+        via: [[111.8, 40.4], [111.0, 41.0], [110.1, 41.5]]
+      - side: tng
+        phase: 2
+        via: [[111.8, 40.4], [111.0, 41.1], [110.2, 41.6]]
+  - title: The Heavenly Qaghan
+    date: "630"
+    when: "630"
+    borders: "630-04"
+    countries: [cn, mn]
+    body:
+      - "Illig was brought to Chang’an and lived there as a captive until his death in 634. The chiefs of the Turkic tribes came to the capital to submit, and Taizong accepted from them the title of Heavenly Qaghan (Tian Kehan), ruler of the steppe as well as emperor of China."
+      - "After a debate at court, most of the Turks were settled under their own chiefs, with Tang titles, in the lands south of the Gobi between the Ordos and Youzhou. North of the Gobi the Xueyantuo became the leading power."
+    facts:
+      - [Taizong’s title, "Heavenly Qaghan, 630"]
+      - [Illig Qaghan, "died in Chang’an, 634"]
+    markers:
+      - kind: capital
+        side: tng
+        name: Chang’an
+        date: "630"
+        text: Illig was brought here, and the Turkic chiefs hailed Taizong as Heavenly Qaghan.
+        lonlat: [108.94, 34.26]

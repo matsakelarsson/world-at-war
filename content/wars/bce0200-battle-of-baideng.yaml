@@ -1,0 +1,75 @@
+id: battle-of-baideng
+name: Battle of Baideng
+start: "-200"
+end: "-200"
+tier: B
+summary: "The campaign in the winter of 201–200 BCE in which Emperor Gaozu, the founder of the Han dynasty, marched north against the Xiongnu and was surrounded by Modu Chanyu on the hill of Baideng near Pingcheng (Datong). Han Xin, the King of Han (not the general of the same name), had gone over to the Xiongnu at Mayi in 201 BCE. Gaozu led an army of 320,000 men, most of them on foot, north in bitter cold; Modu hid his best men and horses, drew the emperor ahead of his main force and closed the ring around him with, by the sources, 300,000 to 400,000 horsemen. After seven days Gaozu escaped, the sources say by bribing Modu’s consort, on a plan of his adviser Chen Ping. The defeat led to the heqin treaty of 198 BCE: the Han gave a princess in marriage to the chanyu and sent yearly gifts of silk, wine and grain, and the two empires treated each other as equals for more than sixty years."
+countries: [cn]
+sides:
+  - id: han
+    name: Han dynasty
+    polities: [han-dynasty]
+    ink: red
+    moves: Han moves
+    success: Han success
+  - id: xn
+    name: Xiongnu
+    polities: [xiongnu]
+    ink: brown
+    moves: Xiongnu moves
+    success: Xiongnu success
+notes:
+  - The campaign is told in the Records of the Grand Historian (chapters 8 and 110) and the History of the Former Han; the size of both armies is that of the sources and is probably exaggerated. The battle is dated to the winter of the seventh year of Gaozu, which ran from late 201 to early 200 BCE.
+sources:
+  - title: Battle of Baideng (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Baideng
+  - title: Heqin (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Heqin
+  - title: Modu Chanyu (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Modu_Chanyu
+  - title: "Thomas J. Barfield, The Perilous Frontier: Nomadic Empires and China (Blackwell, 1989)"
+  - title: "Nicola Di Cosmo, Ancient China and Its Enemies: The Rise of Nomadic Power in East Asian History (Cambridge University Press, 2002)"
+steps:
+  - title: Surrounded at Baideng
+    date: winter 201–200 BCE
+    when: "-200"
+    borders: "-200"
+    countries: [cn]
+    view:
+      center: [112.8, 39.4]
+      size: [800, 750]
+    body:
+      - "Gaozu beat Han Xin’s men at Tongdi and pursued the Xiongnu north through Jinyang in snow so deep that two or three soldiers in ten lost fingers to frostbite. His scouts reported only old men, thin cattle and weak horses, and he hurried on ahead of his infantry with his vanguard. Near Pingcheng Modu’s horsemen surrounded him on the hill of Baideng, by the sources with white horses to the west, grey to the east, black to the north and red to the south."
+      - "For seven days the emperor’s men were cut off from food. Chen Ping sent gifts to Modu’s consort, who told the chanyu that he could not hold Han land in any case; Modu also doubted his Chinese allies, who were late. He opened a corner of the ring, and Gaozu’s men slipped out through the fog with their crossbows drawn and joined the main army. Gaozu turned back and sent Liu Jing to negotiate the first heqin treaty."
+    facts:
+      - [Han army, "320,000 men by the sources"]
+      - [Siege, "seven days"]
+      - [Heqin treaty, "198 BCE"]
+    markers:
+      - kind: siege
+        side: xn
+        name: Baideng
+        date: 200 BCE
+        text: Modu Chanyu surrounded Gaozu on this hill east of Pingcheng for seven days.
+        lonlat: [113.45, 40.1]
+      - kind: battle
+        side: han
+        name: Tongdi
+        date: 201–200 BCE
+        text: Gaozu beat the army of Han Xin, the defector King of Han.
+        lonlat: [112.7, 36.7]
+        lp: l
+      - kind: event
+        side: xn
+        name: Mayi
+        date: 201 BCE
+        text: Han Xin, King of Han, surrendered to the Xiongnu here.
+        lonlat: [112.43, 39.33]
+        lp: l
+    arrows:
+      - side: han
+        label: Gaozu
+        via: [[112.55, 37.85], [112.6, 38.6], [112.9, 39.5], [113.35, 40.05]]
+      - side: xn
+        label: Modu
+        via: [[112.5, 41.5], [113.0, 40.8], [113.4, 40.2]]

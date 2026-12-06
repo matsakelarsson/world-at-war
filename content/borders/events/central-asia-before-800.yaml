@@ -32,10 +32,12 @@
 #   provinces with Osh, Jalal-Abad and Batken; Chach is Tashkent and Sirdaryo;
 #   Zhetysu is the Chuy, Talas, Issyk-Kul and Naryn provinces.
 # - Nomads without a state have no owner: the Saka and Massagetae, the Yuezhi
-#   between the fall of Greek Bactria and the Kushans, the Kangju and Wusun of
-#   the northern steppe, and the Saka of Drangiana before the Parthians. The
-#   Sogdian towns are drawn as sogdian-city-states from the loss of Greek
-#   Sogdiana until the Arab conquest, under the overlordship of the Kangju,
+#   between the fall of Greek Bactria and the Kushans, and the Saka of
+#   Drangiana before the Parthians. The Wusun hold Zhetysu but Talas (about
+#   132 BCE–440) and the Kangju Chach and Talas (about 128 BCE–270), as in
+#   steppe-west-before-800.yaml. The Sogdian towns are drawn as
+#   sogdian-city-states from the loss of Greek Sogdiana until the Arab
+#   conquest, under the overlordship of the Kangju,
 #   Kidarites and Turks, except under the Hephthalites (509–about 560), who
 #   took the land. Ustrushana is drawn with them. Ferghana (`dayuan`) is drawn
 #   as one kingdom from Zhang Qian's visit (about 128 BCE) until the Abbasids.
@@ -127,6 +129,10 @@
   note: "About 140 BCE. No Seleucid rule in Drangiana is attested after Antiochus III, who went home from his expedition to Bactria (208–206 BCE) by Arachosia, Drangiana and Carmania; who held it after the Seleucids is not known. The Saka settle it from about 130 BCE."
   owners:
     none: [AF-FRA, AF-NIM~sistan]
+- date: "c. -132"
+  note: "About 133–132 BCE. The Wusun drive the Yuezhi from the Ili valley and take Zhetysu; their royal seat, Chigu, lies in a valley by Lake Issyk-Kul."
+  owners:
+    wusun: [KG-Y, KG-N, KG-C]
 - date: "c. -130"
   note: "About 130 BCE. The Yuezhi, driven west by the Xiongnu, cross the Oxus and take Bactria; the last Greco-Bactrian king, Heliocles, withdraws south of the Hindu Kush. When the Chinese envoy Zhang Qian visits in about 128 BCE, the Yuezhi king lives north of the Oxus and Daxia (Bactria) has no king of its own, only the lords of its towns."
   owners:
@@ -135,6 +141,10 @@
   note: "About 128 BCE. Zhang Qian describes Dayuan (Ferghana), a kingdom of farmers with some seventy walled towns, ruled by a king from Guishan. In the war of 104–101 BCE the Han besiege its capital and install a king friendly to them."
   owners:
     dayuan: [UZ-FA, UZ-AN, UZ-NG, KG-O, KG-J, KG-B]
+- date: "c. -128"
+  note: "About 128 BCE. Zhang Qian visits Kangju, a kingdom of nomads on the middle Syr Darya, which holds Chach and the Talas valley; in 36 BCE a Han army kills the Xiongnu chanyu Zhizhi, the Kangju king's son-in-law, in his fort on the Talas."
+  owners:
+    kangju: [UZ-TO, UZ-TK, KG-T]
 
 # ---- Parthians, Saka and Kushans, 100 BCE–230
 - date: "c. -100"
@@ -164,6 +174,10 @@
   owners:
     sasanian-empire: [TM-M~merv, TM-L~amu, TM-A, TM-B, AF-HER, AF-BDG, AF-FRA, AF-NIM~sistan, AF-KAN, AF-HEL, AF-ZAB, AF-URU, AF-GHA]
     kushanshahr: [AF-BAL, AF-JOW, AF-FYB, AF-SAR, AF-SAM, AF-KDZ, AF-BGL, AF-TAK, AF-BAM, UZ-SU, TJ-KT, TJ-DU, TJK-368, AF-KAB, AF-KAP, AF-PAR, AFG-1772, AF-WAR, AF-LOG, AF-NAN, AF-LAG]
+- date: "c. 270"
+  note: "About 270. The Kangju are subdued by the Chionites (Xionites) and are not heard of again as a power; who held Chach and Talas after them is not known."
+  owners:
+    none: [UZ-TO, UZ-TK, KG-T]
 - date: "c. 365"
   note: "About 360–370. The Kidarites, Huns under their king Kidara, take Bactria from the Kushanshahs; the Sasanians keep Merv. The Kidarites force later Sasanian kings to pay them tribute."
   owners:
@@ -172,6 +186,10 @@
   note: "About 380–388. The Alchon Huns take Kabulistan and Kapisa from the Kushanshahs, the Sasanian princes of Kabulistan; Kapisa is one of their capitals."
   owners:
     alchon-huns: [AF-KAB, AF-KAP, AF-PAR, AFG-1772, AF-WAR, AF-LOG, AF-NAN, AF-LAG]
+- date: "c. 440"
+  note: "About 440. The Wusun, harried by the Rouran, withdraw from Zhetysu into the mountains; a Northern Wei envoy visits them in 436, the last time Chinese sources mention them."
+  owners:
+    none: [KG-Y, KG-N, KG-C]
 - date: "c. 450"
   note: "About 450. The Hephthalites defeat the Kidarites and take Bactria; the Kidarites hold on in Gandhara. From 474 the Sasanian king Peroz fights three wars with the Hephthalites and pays them tribute."
   owners:

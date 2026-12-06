@@ -1,0 +1,106 @@
+id: battle-of-guandu
+name: Battle of Guandu
+start: "200-02"
+end: "200-11"
+tier: B
+summary: "The campaign of 200 in which Cao Cao, who held the Han emperor at Xu and ruled the lands south of the Yellow River, defeated Yuan Shao, the most powerful warlord of the north. Yuan Shao had conquered the four northern provinces and in 200 marched south with an army of more than 100,000 men. Cao Cao relieved Baima, where Guan Yu, then serving him, killed Yuan Shao’s general Yan Liang, and won again at Yan ford, where Wen Chou was killed, but had to fall back to his fortified line at Guandu. For months the armies faced each other while Cao Cao’s food ran low. In the tenth month Xu You deserted Yuan Shao and told Cao Cao where his grain was stored; Cao Cao led 5,000 men by night to Wuchao, burned the stores and killed their commander Chunyu Qiong. Yuan Shao’s generals Zhang He and Gao Lan went over, his army broke, and he fled north across the river with 800 horsemen. Yuan Shao died in 202; Cao Cao took his capital Ye in 204 and the whole north by 207."
+countries: [cn]
+sides:
+  - id: cao
+    name: Cao Cao
+    polities: [han-dynasty]
+    ink: navy
+    moves: Moves of Cao Cao
+    success: Success of Cao Cao
+  - id: yuan
+    name: Yuan Shao
+    polities: [han-dynasty]
+    ink: orange
+    moves: Moves of Yuan Shao
+    success: Success of Yuan Shao
+notes:
+  - The map shows the Han realm as one polity, for both warlords claimed to serve the Han emperor. The campaign is told in Chen Shou’s Records of the Three Kingdoms and Pei Songzhi’s notes, which doubt that Cao Cao had as few men as the records say; Yuan Shao’s army is given as 100,000 foot and 10,000 horse.
+sources:
+  - title: Battle of Guandu (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Guandu
+  - title: Battle of Boma (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Boma
+  - title: Yuan Shao (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Yuan_Shao
+  - title: "Rafe de Crespigny, Imperial Warlord: A Biography of Cao Cao, 155–220 AD (Brill, 2010)"
+steps:
+  - title: Baima and Yan ford
+    date: spring 200
+    when: "200"
+    borders: "200-04"
+    countries: [cn]
+    view:
+      center: [114.5, 35.2]
+      size: [600, 500]
+    body:
+      - "In the second month of 200 Yuan Shao sent Yan Liang to besiege Baima on the south bank of the Yellow River and brought his main army to Liyang on the north bank. Cao Cao feinted towards Yan ford in the west, as if to cross behind Yuan Shao, and when Yuan Shao turned to meet him, hurried east to Baima. Guan Yu, who had been captured with Liu Bei’s family and was serving Cao Cao, rode into the enemy lines and killed Yan Liang; the siege was lifted."
+      - "Yuan Shao crossed the river and pursued. Near Yan ford Cao Cao left his baggage on the road as bait; when Yuan Shao’s horsemen under Wen Chou and Liu Bei broke ranks to plunder it, Cao Cao’s 600 riders charged, and Wen Chou was killed. Cao Cao withdrew to his line at Guandu, on the road to Xu."
+    facts:
+      - [Battle of Baima, "fourth month of 200, Yan Liang killed"]
+      - [Battle of Yan ford, "200, Wen Chou killed"]
+    markers:
+      - kind: battle
+        side: cao
+        name: Baima
+        date: fourth month of 200
+        text: Guan Yu killed Yan Liang, and Cao Cao lifted the siege.
+        lonlat: [114.6, 35.58]
+      - kind: battle
+        side: cao
+        name: Yan ford
+        date: "200"
+        text: Cao Cao’s horsemen charged Wen Chou’s men as they plundered the baggage.
+        lonlat: [114.2, 35.2]
+        lp: l
+      - kind: capital
+        side: yuan
+        name: Liyang
+        date: "200"
+        text: Yuan Shao’s main army camped here on the north bank.
+        lonlat: [114.5, 35.75]
+        lp: t
+    arrows:
+      - side: cao
+        via: [[114.0, 34.75], [114.2, 35.15], [114.6, 35.55]]
+      - side: yuan
+        label: Yuan Shao
+        via: [[114.4, 36.3], [114.5, 35.75], [114.3, 35.25]]
+  - title: Wuchao
+    date: autumn 200
+    when: "200"
+    borders: "200-11"
+    countries: [cn]
+    view:
+      center: [114.2, 34.9]
+      size: [450, 400]
+    body:
+      - "From the eighth month the armies faced each other at Guandu. Yuan Shao built earth mounds and towers to shoot into Cao Cao’s camp; Cao Cao answered with stone-throwing engines and countermined Yuan Shao’s tunnels. Cao Cao’s men were few, tired and short of food, and he wrote to Xun Yu in Xu that he thought of retreating; Xun Yu told him to hold."
+      - "In the tenth month Yuan Shao’s adviser Xu You, angry that his family had been arrested, deserted to Cao Cao and told him that Yuan Shao’s grain was stored at Wuchao under Chunyu Qiong. Cao Cao led 5,000 men there by night, in Yuan Shao’s colours, each carrying a bundle of brushwood, burned the stores and killed Chunyu Qiong. Zhang He and Gao Lan, sent to attack Cao Cao’s camp, went over to him. Yuan Shao’s army broke, and he fled across the river with 800 horsemen; the sources say that Cao Cao had more than 70,000 prisoners killed."
+    facts:
+      - [Raid on Wuchao, "tenth month of 200"]
+      - [Yuan Shao’s losses, "more than 70,000 by the sources"]
+    markers:
+      - kind: battle
+        side: cao
+        name: Guandu
+        date: eighth–tenth month of 200
+        text: Cao Cao’s fortified line, which he held for months against Yuan Shao.
+        lonlat: [114.0, 34.73]
+      - kind: taken
+        side: cao
+        name: Wuchao
+        date: tenth month of 200
+        text: Cao Cao burned Yuan Shao’s grain stores here.
+        lonlat: [114.25, 35.0]
+    arrows:
+      - side: cao
+        label: Cao Cao
+        via: [[114.0, 34.75], [114.05, 34.9], [114.22, 34.99]]
+      - side: yuan
+        label: Flight of Yuan Shao
+        via: [[114.15, 34.85], [114.4, 35.3], [114.5, 35.75]]

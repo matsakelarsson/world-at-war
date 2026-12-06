@@ -1,0 +1,84 @@
+id: battle-of-zhizhi
+name: Battle of Zhizhi
+start: "-36"
+end: "-36"
+tier: B
+summary: "The Han expedition of 36 BCE that destroyed Zhizhi Chanyu, the Xiongnu ruler who had lost the Xiongnu civil war to his brother Huhanye and gone west. In about 44 BCE Zhizhi killed a Han envoy and moved to the lands of the Kangju, whose king gave him his daughter; he then quarrelled with the Kangju, made them build him a walled town on the Talas River and raided the Wusun and Ferghana. Chen Tang, deputy to the Protector General of the Western Regions Gan Yanshou, forged an imperial order, raised some 40,000 Han soldiers and troops of the oasis states, and marched in six columns over the Tian Shan and the Pamirs to the Talas. After a day and a night of fighting the town was stormed and burned, Zhizhi was killed, and his head was sent to Chang’an. Kangju horsemen who came to his aid could not save him. Zhizhi was the only Xiongnu chanyu ever killed by a Chinese army."
+countries: [kz, kg, cn]
+sides:
+  - id: han
+    name: Han dynasty and the Western Regions
+    polities: [han-dynasty]
+    ink: red
+    moves: Han moves
+    success: Han success
+  - id: zhi
+    name: Zhizhi Chanyu and the Kangju
+    polities: [zhizhi-xiongnu, kangju]
+    ink: brown
+    moves: Xiongnu and Kangju moves
+    success: Xiongnu success
+notes:
+  - "The Book of Han (Hanshu, chapter 70, the biographies of Chen Tang and Gan Yanshou) is the source. Where Zhizhi’s town stood is not known for certain: the Hanshu places it on the Dulai River, usually taken to be the Talas, near today’s Taraz. In 1941 Homer Dubs suggested that the soldiers drawn up in a “fish-scale formation” at its gate were Roman legionaries captured at Carrhae; historians have not accepted the idea."
+sources:
+  - title: Battle of Zhizhi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Zhizhi
+  - title: Zhizhi Chanyu (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Zhizhi_Chanyu
+  - title: Kangju (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kangju
+  - title: "Nicola Di Cosmo, Ancient China and Its Enemies (Cambridge University Press, 2002)"
+  - title: "Michael Loewe, A Biographical Dictionary of the Qin, Former Han and Xin Periods (Brill, 2000)"
+steps:
+  - title: The town on the Talas
+    date: 36 BCE
+    when: "-36"
+    borders: "-36"
+    countries: [kz, kg, cn]
+    view:
+      center: [75.5, 41.6]
+      size: [1500, 900]
+    body:
+      - "Zhizhi had fought his brother Huhanye for the Xiongnu throne since 56 BCE. When Huhanye submitted to the Han and won their support, Zhizhi went west, killed the Han envoy Gu Ji in about 44 BCE and accepted the invitation of the king of the Kangju, who hoped to use him against the Wusun. He soon fell out with his hosts, killed the king’s daughter and hundreds of Kangju, and had a fortified town built on the Dulai River, probably the Talas, by 500 men a day for two years. From there he raided the Wusun and Ferghana and demanded tribute from their neighbours."
+      - "In 36 BCE Chen Tang, the deputy of the Protector General Gan Yanshou, persuaded his sick superior that Zhizhi had to be destroyed before he grew stronger, and when Gan Yanshou hesitated he forged an imperial order and called up the Han military colonies and the troops of fifteen oasis states, some 40,000 men. Three columns took the southern road over the Pamirs and through Ferghana; three, with the two commanders, the northern road through the Wusun capital Chigu by Lake Issyk-Kul and into the Kangju lands, where Kangju horsemen raided their baggage."
+      - "The Han army camped three li from the town, which had an earth wall behind a double wooden palisade. Zhizhi stood on the wall in armour, his wives shooting arrows beside him. The Han burned the palisade, broke into the outer town at midnight and beat off some 10,000 Kangju horsemen who came to relieve it; at dawn they climbed into the burning citadel. Zhizhi, wounded by an arrow, was killed in his palace and beheaded. The Hanshu counts 1,518 dead, among them his queen and heir, 145 captured and more than a thousand who surrendered. Chen Tang wrote to the emperor that whoever offended the mighty Han would be put to death however far away he was."
+    facts:
+      - [Han army, "about 40,000 Han and oasis troops"]
+      - [Commanders, "Gan Yanshou and Chen Tang"]
+      - [Xiongnu losses, "1,518 killed, 145 captured, over 1,000 surrendered (Hanshu)"]
+    markers:
+      - kind: taken
+        side: han
+        name: Zhizhi’s town
+        date: 36 BCE
+        text: The walled town Zhizhi built on the Dulai River, probably the Talas near today’s Taraz; stormed and burned.
+        lonlat: [71.4, 42.9]
+      - kind: event
+        side: han
+        name: Chigu
+        date: 36 BCE
+        text: The Wusun capital by Lake Issyk-Kul, on the northern road of the Han army.
+        lonlat: [77.6, 42.25]
+      - kind: event
+        side: han
+        name: Ferghana
+        date: 36 BCE
+        text: The southern columns crossed the Pamirs and passed through Ferghana (Dayuan).
+        lonlat: [71.8, 40.75]
+        lp: b
+      - kind: event
+        side: han
+        name: Wulei
+        date: 36 BCE
+        text: The seat of the Protector General of the Western Regions, near today’s Luntai.
+        lonlat: [84.25, 41.8]
+    arrows:
+      - side: han
+        label: Chen Tang and Gan Yanshou
+        via: [[84.25, 41.8], [81.0, 41.9], [78.6, 42.3], [76.5, 42.6], [74.0, 42.8], [71.6, 42.9]]
+      - side: han
+        label: Southern columns
+        via: [[84.0, 41.6], [80.0, 40.2], [75.99, 39.47], [73.6, 40.0], [71.8, 40.8], [71.4, 42.0], [71.4, 42.75]]
+      - side: zhi
+        label: Kangju horsemen
+        via: [[68.5, 43.2], [69.9, 43.0], [71.2, 42.95]]

@@ -1,0 +1,106 @@
+id: battle-of-xiaoting
+name: Battle of Xiaoting
+start: "221-08"
+end: "222-09"
+tier: B
+summary: "The war, also called the battle of Yiling, in which Liu Bei, emperor of Shu Han, tried to win back Jing province from Sun Quan of Wu and was defeated by Lu Xun. In the winter of 219–220 Sun Quan’s general Lü Meng had taken Jing province while its commander Guan Yu was attacking the Wei at Fancheng, and Guan Yu had been captured and executed. Liu Bei, who proclaimed himself emperor in 221, led his army down the Yangtze gorges that autumn, though his general Zhang Fei was murdered by his own officers before it set out. Sun Quan accepted the title of King of Wu from the Wei emperor to keep his northern border quiet and gave the command to the young Lu Xun, who gave up the gorges and waited. Liu Bei’s camps stretched for hundreds of li through the hills. In the summer of 222, when the Shu soldiers were worn by the heat, Lu Xun attacked with fire and broke the camps one after another. Liu Bei fled to Baidicheng, where he died the next year, leaving his chancellor Zhuge Liang to make peace with Wu."
+countries: [cn]
+sides:
+  - id: shu
+    name: Shu Han
+    polities: [shu-han]
+    ink: green
+    moves: Shu moves
+    success: Shu success
+  - id: wu
+    name: Wu
+    polities: [eastern-wu]
+    ink: red
+    moves: Wu moves
+    success: Wu success
+notes:
+  - The war is told in Chen Shou’s Records of the Three Kingdoms (the biographies of Liu Bei and Lu Xun) and Pei Songzhi’s notes. The size of Liu Bei’s army is uncertain; later accounts give 40,000 or more. The battle was fought in the intercalary sixth month of 222.
+sources:
+  - title: Battle of Xiaoting (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Xiaoting
+  - title: Lu Xun (Three Kingdoms) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Lu_Xun_(Three_Kingdoms)
+  - title: "Rafe de Crespigny, Generals of the South: The Foundation and Early History of the Three Kingdoms State of Wu (Australian National University, 1990)"
+  - title: "Albert E. Dien and Keith N. Knapp (eds.), The Cambridge History of China, vol. 2: The Six Dynasties, 220–589 (Cambridge University Press, 2019)"
+steps:
+  - title: Down the gorges
+    date: 221–222
+    when: "221"
+    borders: "221-09"
+    countries: [cn]
+    view:
+      center: [110.8, 30.8]
+      size: [600, 450]
+    body:
+      - "In the seventh month of 221 Liu Bei led his army east from Baidicheng into the Wu gorges. His vanguard beat the Wu troops at Wu and Zigui, and tribal leaders of Wuling, south of the river, joined him. Sun Quan sent envoys asking for peace and was refused; he moved his capital to Wuchang to be near the front, and declared himself a vassal of Cao Pi, the Wei emperor, who made him King of Wu."
+      - "Lu Xun, with some 50,000 men, withdrew from the gorges to Yiling and Xiaoting, where they open onto the plain, and refused battle. Liu Bei set up his camps in a line of some 700 li from the gorges to Yiling, and besieged Sun Huan at Yidao, but Lu Xun would not be drawn."
+    facts:
+      - [Liu Bei’s advance, "from the seventh month of 221"]
+      - [Wu commander, "Lu Xun, about 50,000 men"]
+    markers:
+      - kind: capital
+        side: shu
+        name: Baidicheng
+        date: "221"
+        text: The fortress at the head of the gorges, from where Liu Bei set out.
+        lonlat: [109.57, 31.04]
+        lp: l
+      - kind: taken
+        side: shu
+        name: Zigui
+        date: "221"
+        text: Taken by Liu Bei’s vanguard.
+        lonlat: [110.98, 30.82]
+        lp: t
+      - kind: siege
+        side: shu
+        name: Yidao
+        date: "222"
+        text: Sun Huan held out here against the Shu army.
+        lonlat: [111.45, 30.4]
+        lp: b
+    arrows:
+      - side: shu
+        label: Liu Bei
+        via: [[109.6, 31.0], [110.4, 31.0], [111.0, 30.82], [111.3, 30.75]]
+  - title: Fire at Xiaoting
+    date: summer 222
+    when: "222"
+    borders: "222-08"
+    countries: [cn]
+    view:
+      center: [110.8, 30.8]
+      size: [600, 450]
+    body:
+      - "Liu Bei had moved his camps into the woods to escape the summer heat. In the intercalary sixth month of 222 Lu Xun, after a failed probe, had each of his men carry a bundle of reeds and set fire to the Shu camps, then attacked all along the line. More than forty camps fell; the generals Feng Xi and Zhang Nan were killed and Huang Quan, cut off north of the river, surrendered to Wei."
+      - "Liu Bei fled by night up the gorges, his rearguard burning its armour to block the road, and reached Baidicheng, which he named Yong’an. He fell ill and died there in the fourth month of 223. Zhuge Liang, regent for his son Liu Shan, renewed the alliance with Wu against Wei."
+    facts:
+      - [Battle of Xiaoting, "intercalary sixth month of 222, Wu victory"]
+      - [Death of Liu Bei, "223, at Yong’an (Baidicheng)"]
+    markers:
+      - kind: battle
+        side: wu
+        name: Xiaoting
+        date: summer 222
+        text: Lu Xun’s fire attack broke the Shu camps.
+        lonlat: [111.35, 30.6]
+        lp: b
+      - kind: event
+        side: shu
+        name: Yong’an
+        date: "223"
+        text: Liu Bei died here, at Baidicheng.
+        lonlat: [109.57, 31.04]
+        lp: l
+    arrows:
+      - side: wu
+        label: Lu Xun
+        via: [[111.6, 30.55], [111.4, 30.65], [111.1, 30.78]]
+      - side: shu
+        label: Flight of Liu Bei
+        via: [[111.1, 30.8], [110.4, 31.0], [109.65, 31.03]]

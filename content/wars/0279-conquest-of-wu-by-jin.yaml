@@ -1,0 +1,114 @@
+id: conquest-of-wu-by-jin
+name: Conquest of Wu by Jin
+start: "279-12"
+end: "280-05"
+tier: B
+summary: "The campaign in which the Jin dynasty conquered Wu, the last of the Three Kingdoms, and reunited China. Emperor Wu of Jin, Sima Yan, had taken the throne from the Wei in 266; for years his general Wang Jun built a great fleet in Sichuan, while the Wu emperor Sun Hao made himself hated by his cruelty. In the eleventh month of 279 six Jin armies, some 200,000 men, attacked along the whole Yangtze front. Wang Jun sailed down the gorges, burned the iron chains the Wu had stretched across the river and took Xiling; Du Yu took Jiangling, Wang Rong took Wuchang, and Wang Hun defeated the Wu chancellor Zhang Ti north of the river. In the third month of 280 Wang Jun’s fleet reached the Wu capital Jianye, and Sun Hao surrendered. The Wu lands were divided into Jin provinces. The unity lasted little more than twenty years, until the War of the Eight Princes and the risings of the northern peoples."
+countries: [cn, vn]
+sides:
+  - id: jin
+    name: Jin dynasty
+    polities: [jin-dynasty]
+    ink: blue
+    moves: Jin moves
+    success: Jin success
+  - id: wu
+    name: Wu
+    polities: [eastern-wu]
+    ink: red
+    moves: Wu moves
+    success: Wu success
+notes:
+  - The campaign is told in the Book of Jin (the biographies of Wang Jun, Du Yu and Wang Hun) and in Chen Shou’s Records of the Three Kingdoms, finished soon after it.
+sources:
+  - title: Conquest of Wu by Jin (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Conquest_of_Wu_by_Jin
+  - title: Wang Jun (Jin dynasty) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Wang_Jun_(Jin_dynasty)
+  - title: Sun Hao (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sun_Hao
+  - title: "Albert E. Dien and Keith N. Knapp (eds.), The Cambridge History of China, vol. 2: The Six Dynasties, 220–589 (Cambridge University Press, 2019)"
+  - title: "Mark Edward Lewis, China between Empires: The Northern and Southern Dynasties (Harvard University Press, 2009)"
+steps:
+  - title: Six armies on the Yangtze
+    date: winter 279–280
+    when: "279"
+    borders: "280-03"
+    countries: [cn]
+    view:
+      center: [114.0, 31.0]
+      size: [1700, 900]
+    body:
+      - "Wang Jun’s ships, built over seven years at Chengdu, were said to carry 2,000 men each, with towers and gates on their decks. In the eleventh month of 279 the Jin attacked: Sima Zhou towards Tuzhong, Wang Hun towards Jiangxi, Wang Rong towards Wuchang, Hu Fen towards Xiakou, Du Yu towards Jiangling, and Wang Jun and Tang Bin down the river from Ba and Shu."
+      - "In the second month of 280 Wang Jun reached the gorges. The Wu had blocked the river with iron chains and spikes; he sent rafts ahead to catch the spikes and burned through the chains with torches soaked in oil, then took Xiling. Du Yu took Jiangling, and the cities of the middle Yangtze surrendered. Wang Hun destroyed the Wu army under Zhang Ti, who had crossed the river to meet him, and Zhang Ti was killed."
+    facts:
+      - [Jin armies, "six, about 200,000 men"]
+      - [Xiling, "taken by Wang Jun, second month of 280"]
+    markers:
+      - kind: taken
+        side: jin
+        name: Xiling
+        date: second month of 280
+        text: Wang Jun burned the chains across the river and took the city.
+        lonlat: [111.3, 30.7]
+        lp: t
+      - kind: taken
+        side: jin
+        name: Jiangling
+        date: "280"
+        text: Taken by Du Yu.
+        lonlat: [112.19, 30.35]
+        lp: b
+      - kind: taken
+        side: jin
+        name: Wuchang
+        date: "280"
+        text: Taken by Wang Rong.
+        lonlat: [114.89, 30.39]
+      - kind: battle
+        side: jin
+        name: Banqiao
+        date: third month of 280
+        text: Wang Hun destroyed Zhang Ti’s army north of the river.
+        lonlat: [118.2, 31.75]
+        lp: l
+    arrows:
+      - side: jin
+        label: Wang Jun
+        via: [[104.1, 30.6], [106.5, 29.6], [108.4, 30.8], [110.0, 31.0], [111.3, 30.7]]
+      - side: jin
+        label: Du Yu
+        via: [[112.1, 32.0], [112.2, 31.2], [112.2, 30.4]]
+      - side: jin
+        label: Wang Hun
+        via: [[117.3, 32.6], [117.8, 32.1], [118.2, 31.8]]
+  - title: Jianye
+    date: 280
+    when: "280"
+    borders: "280-05"
+    countries: [cn, vn]
+    view:
+      center: [114.0, 28.0]
+      size: [2000, 1700]
+    body:
+      - "Wang Jun sailed on past Wuchang to Jianye with some 80,000 men. The last Wu fleet sent against him deserted at the sight of his ships. On the fifteenth day of the third month of 280 he entered the city; Sun Hao came out to him bound, with a coffin, in token of surrender. Wang Hun, who had wanted the honour, accused Wang Jun of disobeying orders, but the emperor rewarded them both."
+      - "Wu handed over four provinces, 43 commanderies, some 520,000 households and 230,000 soldiers. Sun Hao was taken to Luoyang and made Marquis of Guiming. For the first time since the end of the Han, all of China was under one ruler."
+    facts:
+      - [Surrender of Sun Hao, "third month of 280"]
+      - [Wu households, "about 520,000"]
+    markers:
+      - kind: taken
+        side: jin
+        name: Jianye
+        date: third month of 280
+        text: Wang Jun entered the Wu capital, and Sun Hao surrendered.
+        lonlat: [118.78, 32.06]
+    arrows:
+      - side: jin
+        label: Wang Jun
+        via: [[114.9, 30.4], [116.0, 29.8], [117.2, 30.6], [118.2, 31.6], [118.75, 32.05]]
+    areas:
+      - style: gained
+        side: jin
+        label: Taken by the Jin
+        atoms: [CN-JS!, CN-SH, CN-ZJ, CN-JX, CN-FJ, CN-HB, CN-HN, CN-GD, CN-GX, CN-AH!]

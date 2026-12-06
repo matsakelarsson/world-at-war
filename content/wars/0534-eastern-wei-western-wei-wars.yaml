@@ -1,0 +1,141 @@
+id: eastern-wei-western-wei-wars
+name: Eastern Wei–Western Wei wars
+start: "534"
+end: "550"
+tier: B
+summary: "The wars between the two halves into which the Northern Wei split in 534: the Eastern Wei, ruled in fact by the general Gao Huan from Ye and Jinyang, and the Western Wei, ruled by Yuwen Tai from Chang’an. The east was much richer and more populous, and Gao Huan tried again and again to crush the west. In 537 his attacks failed: Yuwen Tai destroyed one army at Xiaoguan and, with fewer than 10,000 men, ambushed Gao Huan’s main army in the reed beds at Shayuan. The two sides fought for Luoyang and the land between at Heqiao in 538 and Mangshan in 543, where Gao Huan won a great victory but could not follow it up. In 546 Gao Huan besieged Yubi, the Western Wei fortress on the Fen river, for fifty days; its commander Wei Xiaokuan beat every assault, and Gao Huan, ill, withdrew and died early in 547. The wars went on between the Northern Qi and the Northern Zhou, which replaced the Eastern and the Western Wei in 550 and 557, until the Zhou conquered the Qi in 577."
+countries: [cn]
+sides:
+  - id: east
+    name: Eastern Wei (Gao Huan)
+    polities: [eastern-wei]
+    ink: purple
+    moves: Eastern Wei moves
+    success: Eastern Wei success
+  - id: west
+    name: Western Wei (Yuwen Tai)
+    polities: [western-wei]
+    ink: teal
+    moves: Western Wei moves
+    success: Western Wei success
+notes:
+  - The wars are told in the Book of Northern Qi, the Book of Zhou and the History of the Northern Dynasties, written for the dynasties founded by Gao Huan’s and Yuwen Tai’s sons, and in the Zizhi Tongjian; the numbers of men are those of these sources.
+sources:
+  - title: Battle of Shayuan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Shayuan
+  - title: Wei Xiaokuan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Wei_Xiaokuan
+  - title: Gao Huan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Gao_Huan
+  - title: Yuwen Tai (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Yuwen_Tai
+  - title: "David A. Graff, Medieval Chinese Warfare, 300–900 (Routledge, 2002)"
+  - title: "Albert E. Dien and Keith N. Knapp (eds.), The Cambridge History of China, vol. 2: The Six Dynasties, 220–589 (Cambridge University Press, 2019)"
+steps:
+  - title: Xiaoguan and Shayuan
+    date: 537
+    when: "537"
+    borders: "537-11"
+    countries: [cn]
+    view:
+      center: [110.5, 34.8]
+      size: [600, 450]
+    body:
+      - "Early in 537 Gao Huan attacked the west from three sides. Yuwen Tai left his main force facing Gao Huan at Puban and fell on the army of Dou Tai, which had crossed the Yellow River at the Tong pass; at Xiaoguan Dou Tai’s army was destroyed and he killed himself. Gao Huan withdrew."
+      - "In the autumn Gao Huan came back with, by the sources, 200,000 men, crossed the Yellow River and marched on Chang’an. Yuwen Tai, with fewer than 10,000, waited for him at Shayuan, the sandy bend of the Wei and Luo rivers, hiding his men in the reeds. When the Eastern Wei army, scornful of his numbers, advanced in disorder, the Western Wei rose from the reeds and struck it in the flank. Gao Huan fled, leaving, by the sources, some 70,000 men as prisoners."
+    facts:
+      - [Battle of Xiaoguan, "first month of 537, Western Wei victory"]
+      - [Battle of Shayuan, "tenth month of 537, Western Wei victory"]
+    markers:
+      - kind: battle
+        side: west
+        name: Xiaoguan
+        date: early 537
+        text: Yuwen Tai destroyed Dou Tai’s army here.
+        lonlat: [110.25, 34.55]
+        lp: b
+      - kind: battle
+        side: west
+        name: Shayuan
+        date: tenth month of 537
+        text: The Western Wei ambushed Gao Huan’s army from the reeds.
+        lonlat: [109.95, 34.8]
+        lp: l
+      - kind: capital
+        side: west
+        name: Chang’an
+        date: "537"
+        text: The Western Wei capital.
+        lonlat: [108.95, 34.27]
+    arrows:
+      - side: east
+        label: Gao Huan
+        via: [[110.6, 35.6], [110.4, 35.0], [110.05, 34.82]]
+      - side: west
+        label: Yuwen Tai
+        via: [[109.0, 34.3], [109.5, 34.6], [109.9, 34.78]]
+  - title: Heqiao and Mangshan
+    date: 538–543
+    when: "538"
+    borders: "543-04"
+    countries: [cn]
+    view:
+      center: [112.2, 34.75]
+      size: [500, 350]
+    body:
+      - "In 538 Yuwen Tai advanced to Luoyang to relieve its Western Wei garrison. In the battle of Heqiao, by the bridge over the Yellow River, the fighting swung back and forth in the dust; the Western Wei general Dugu Xin and others gave way, and Yuwen Tai withdrew, his army in disorder, though Luoyang was relieved for a time."
+      - "In 543 an Eastern Wei official at Hulao went over to the west, and Yuwen Tai marched to support him. On the slopes of Mangshan, north of Luoyang, Gao Huan won a great victory, by the sources killing or taking tens of thousands; Yuwen Tai fled west. The frontier settled around Luoyang and along the Yellow River between the two powers."
+    facts:
+      - [Battle of Heqiao, "538, indecisive"]
+      - [Battle of Mangshan, "543, Eastern Wei victory"]
+    markers:
+      - kind: battle
+        side: none
+        name: Heqiao
+        date: "538"
+        text: The battle by the bridge over the Yellow River near Mengjin.
+        lonlat: [112.45, 34.85]
+        lp: t
+      - kind: battle
+        side: east
+        name: Mangshan
+        date: "543"
+        text: Gao Huan defeated Yuwen Tai on the slopes north of Luoyang.
+        lonlat: [112.55, 34.75]
+        lp: b
+    arrows:
+      - side: west
+        label: Yuwen Tai
+        via: [[110.4, 34.6], [111.3, 34.7], [112.3, 34.75]]
+  - title: Yubi
+    date: 546
+    when: "546"
+    borders: "546-12"
+    countries: [cn]
+    view:
+      center: [111.5, 36.3]
+      size: [500, 450]
+    body:
+      - "In the autumn of 546 Gao Huan besieged Yubi, the fortress that guarded the Fen valley for the west, with his whole army. For fifty days he tried everything: earth mounds, tunnels, rams, fire carts and threats. Its commander Wei Xiaokuan raised the towers higher, dug trenches to catch the tunnels and filled them with fire, cut the rams with hooked blades on poles and threw down Gao Huan’s offer of reward."
+      - "The Eastern Wei lost, by the sources, 70,000 men dead of wounds and sickness. Gao Huan fell ill and withdrew; at a feast he had his general Hulü Jin sing the Chile song to keep up the army’s spirits, and he died at Jinyang early in 547. His general Hou Jing, governor of Henan, rebelled at once."
+    facts:
+      - [Siege of Yubi, "546, fifty days"]
+      - [Death of Gao Huan, "first month of 547"]
+    markers:
+      - kind: siege
+        side: west
+        name: Yubi
+        date: "546"
+        text: Wei Xiaokuan held the fortress for fifty days against Gao Huan.
+        lonlat: [110.96, 35.6]
+        lp: l
+      - kind: capital
+        side: east
+        name: Jinyang
+        date: "546"
+        text: Gao Huan’s military base, where he died.
+        lonlat: [112.55, 37.85]
+    arrows:
+      - side: east
+        label: Gao Huan
+        via: [[112.5, 37.8], [112.0, 37.0], [111.5, 36.2], [111.05, 35.65]]

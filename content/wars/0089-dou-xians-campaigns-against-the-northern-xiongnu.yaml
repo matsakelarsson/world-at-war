@@ -1,0 +1,92 @@
+id: dou-xians-campaigns-against-the-northern-xiongnu
+name: Dou Xian’s campaigns against the Northern Xiongnu
+start: "89"
+end: "91"
+tier: B
+summary: "The campaigns in which the Eastern Han and the Southern Xiongnu destroyed the power of the Northern Xiongnu in Mongolia. The Xiongnu had split in 48 into a southern group, which settled inside the Han frontier as allies, and a northern one; in the 80s the Northern Xiongnu were weakened by famine, desertions and attacks by the Xianbei. In 89 Dou Xian, brother of the regent Empress Dowager Dou, who had been sent to the frontier to atone for a murder, led a Han and Southern Xiongnu army north and routed the northern chanyu at the Jiluo mountain, the battle often called Ikh Bayan; by the Han report 13,000 were killed and 81 tribes, some 200,000 people, surrendered. Dou Xian climbed the Yanran mountain and had the historian Ban Gu carve an inscription there, found in Mongolia in 2017. In 91 Geng Kui and Ren Shang surprised the northern chanyu in the Altai and he fled west, out of Chinese history. The Xianbei moved into Mongolia in his place."
+countries: [mn, cn]
+sides:
+  - id: han
+    name: Han dynasty and the Southern Xiongnu
+    polities: [han-dynasty, southern-xiongnu]
+    ink: red
+    moves: Han moves
+    success: Han success
+  - id: nx
+    name: Northern Xiongnu
+    polities: [xiongnu]
+    ink: brown
+    moves: Northern Xiongnu moves
+    success: Northern Xiongnu success
+notes:
+  - The campaigns are told in the History of the Later Han, in the biography of Dou Xian and the account of the Southern Xiongnu. The places of the battles are uncertain and their markers are placed approximately; the Yanran inscription was found in 2017 on a cliff in the Delgerkhangai mountains of Dundgovi province.
+sources:
+  - title: Battle of the Altai Mountains (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Altai_Mountains
+  - title: Dou Xian (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Dou_Xian
+  - title: Xiongnu (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Xiongnu
+  - title: "Rafe de Crespigny, Northern Frontier: The Policies and Strategy of the Later Han Empire (Australian National University, 1984)"
+  - title: "Thomas J. Barfield, The Perilous Frontier: Nomadic Empires and China (Blackwell, 1989)"
+steps:
+  - title: Ikh Bayan and the Yanran mountain
+    date: "89"
+    when: "89"
+    borders: "89"
+    countries: [mn, cn]
+    view:
+      center: [106.0, 44.0]
+      size: [1600, 1300]
+    body:
+      - "In 89 Dou Xian and Geng Bing led three columns north from Shuofang, Manyi and Guyang, some 40,000 men in all, most of them Southern Xiongnu, with Han horsemen and Qiang allies. At the Jiluo mountain they caught the northern chanyu and routed his army; the chanyu fled, and the Han pursued as far as the Siqu lake. By the Han report 13,000 were killed and 81 tribes, some 200,000 people, surrendered with their herds."
+      - "Dou Xian climbed the Yanran mountain, some 3,000 li beyond the frontier, and had the historian Ban Gu compose an inscription to celebrate the victory, which was carved on the rock. In 2017 Mongolian and Chinese scholars identified the inscription on a cliff in the Delgerkhangai mountains."
+    facts:
+      - [Battle of Ikh Bayan, "89, Han and Southern Xiongnu victory"]
+      - [Surrendered, "81 tribes, about 200,000 people, by the Han report"]
+      - [Yanran inscription, "composed by Ban Gu"]
+    markers:
+      - kind: battle
+        side: han
+        name: Jiluo mountain
+        date: "89"
+        text: The northern chanyu was routed here; the mountain is not located with certainty.
+        lonlat: [102.0, 45.0]
+      - kind: event
+        side: han
+        name: Yanran inscription
+        date: "89"
+        text: Ban Gu’s inscription for Dou Xian, found on this cliff in 2017.
+        lonlat: [105.0, 45.6]
+    arrows:
+      - side: han
+        via: [[107.0, 40.6], [105.0, 42.5], [102.5, 44.7]]
+      - side: han
+        via: [[110.0, 41.0], [107.5, 43.5], [105.2, 45.4]]
+  - title: The Altai
+    date: "91"
+    when: "91"
+    borders: "91"
+    countries: [mn, cn]
+    view:
+      center: [96.0, 45.0]
+      size: [1800, 1300]
+    body:
+      - "In 90 a Southern Xiongnu force struck the northern chanyu again and captured his consort. In 91 Geng Kui and Ren Shang led 800 picked horsemen out from Juyan and surprised him at the Jinwei mountain in the Altai, 5,000 li beyond the frontier. They captured his mother and, by the Han report, killed more than 5,000 men, and the chanyu fled west; his later history is unknown."
+      - "The Han tried to set up a new northern chanyu, but he rebelled and was killed in 93. The Xianbei, a people from the east, moved into the empty lands and took in, the sources say, some 100,000 tents of Xiongnu who stayed behind, who called themselves Xianbei from then on."
+    facts:
+      - [Battle of the Jinwei mountain, "91, Han victory"]
+      - [Han commanders, "Geng Kui and Ren Shang"]
+    markers:
+      - kind: battle
+        side: han
+        name: Jinwei mountain
+        date: "91"
+        text: Geng Kui surprised the northern chanyu in the Altai; the place is not known.
+        lonlat: [92.5, 46.0]
+    arrows:
+      - side: han
+        label: Geng Kui and Ren Shang
+        via: [[101.1, 41.9], [97.5, 43.5], [93.0, 45.8]]
+      - side: nx
+        via: [[92.3, 46.1], [89.0, 46.8], [86.0, 47.0]]

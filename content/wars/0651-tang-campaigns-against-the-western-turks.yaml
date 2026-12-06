@@ -1,0 +1,122 @@
+id: tang-campaigns-against-the-western-turks
+name: Tang campaigns against the Western Turks
+start: "651"
+end: "658-06"
+tier: B
+summary: "The wars in which the Tang dynasty defeated Ashina Helu, the last great qaghan of the Western Turks, and brought the Western Turkic tribes under its protectorates. Helu, a Western Turkic prince who had submitted to the Tang in 648, rebelled after Emperor Taizong’s death, took the title of Shabolüe Qaghan in 651, united the ten tribes of the On Oq and raided Ting prefecture; the Tang withdrew the Anxi Protectorate from Kucha to Turfan. Tang armies won victories over his allies in 652 and over his own army in 656, but without lasting result. In 657 Emperor Gaozong sent Su Dingfang with Uyghur horsemen across Dzungaria, while the Turkic princes Ashina Mishe and Ashina Buzhen, in Tang service, led a second army along the Tian Shan. Su Dingfang defeated Helu near the Irtysh River and pursued him through the snow; Helu fled to Shash (Tashkent), where he was handed over to the Tang. In 658 the Tang divided the Western Turkic tribes between two protectorates under Mishe and Buzhen and restored the Anxi Protectorate at Kucha."
+countries: [cn, kz, kg]
+sides:
+  - id: tng
+    name: Tang dynasty
+    polities: [tang]
+    ink: red
+    moves: Tang moves
+    success: Tang success
+  - id: tur
+    name: Western Turks (Ashina Helu)
+    polities: [western-gokturk-khaganate]
+    ink: teal
+    moves: Western Turkic moves
+    success: Western Turkic success
+notes:
+  - "The campaigns are known from the Tang histories and the Zizhi Tongjian. The battle of 657 was fought by the Yexi River, usually identified with the Irtysh; its site and the route of the pursuit are approximate."
+sources:
+  - title: Tang campaigns against the Western Turks (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tang_campaigns_against_the_Western_Turks
+  - title: Battle of Irtysh River (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Irtysh_River
+  - title: Ashina Helu (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ashina_Helu
+  - title: Su Dingfang (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Su_Dingfang
+  - title: "Christopher I. Beckwith, The Tibetan Empire in Central Asia (Princeton University Press, 1987)"
+  - title: "Peter B. Golden, An Introduction to the History of the Turkic Peoples (Harrassowitz, 1992)"
+steps:
+  - title: Helu’s revolt
+    date: 651–656
+    when: "651"
+    borders: "652"
+    countries: [cn, kz, kg]
+    body:
+      - "Ashina Helu had come over to the Tang in 648 and was given command of the Turks settled near Ting prefecture. When Taizong died in 649 he gathered the Western Turkic tribes, made his camp in the Tian Shan, took the title of Shabolüe Qaghan in 651 and raided Ting prefecture. The Tang drew the Anxi Protectorate back from Kucha to Xi prefecture (Turfan)."
+      - "A Tang army under Liang Jianfang and Qibi Heli defeated Helu’s allies, the Chuyue, in 652. In 655–656 Cheng Zhijie led a larger campaign; his officer Su Dingfang beat a Turkic army, but the commanders quarrelled, sacked a town that had surrendered and withdrew."
+    facts:
+      - [Helu takes the title of qaghan, "651"]
+      - [Campaigns, "652 (Liang Jianfang); 655–656 (Cheng Zhijie)"]
+    markers:
+      - kind: siege
+        side: tur
+        name: Ting prefecture
+        date: "651"
+        text: Helu’s Turks raided the Tang prefecture north of the Tian Shan.
+        lonlat: [89.18, 44.08]
+      - kind: event
+        side: tur
+        name: Kucha
+        date: "651"
+        text: The Tang drew the Anxi Protectorate back from Kucha to Turfan.
+        lonlat: [82.96, 41.72]
+        lp: l
+    arrows:
+      - side: tur
+        label: Ashina Helu
+        via: [[84.0, 43.8], [86.0, 44.0], [88.0, 44.1], [89.0, 44.1]]
+  - title: The Irtysh
+    date: "657"
+    when: "657"
+    borders: "656-12"
+    countries: [cn, kz]
+    body:
+      - "In 657 Emperor Gaozong sent Su Dingfang with Ren Yaxiang, Xiao Siye and Uyghur horsemen north of the Tian Shan, while the Turkic princes Ashina Mishe and Ashina Buzhen led a second army by the southern route."
+      - "Su Dingfang met Helu near the Yexi River, probably the Irtysh, where the qaghan had gathered the ten tribes. The Tang infantry held its ground against the Turkic cavalry, and the Tang horse then broke it; many of the On Oq tribes surrendered, and Helu fled west."
+    facts:
+      - [Battle of the Irtysh, "657, Tang victory"]
+      - [Tang commanders, "Su Dingfang; Ashina Mishe and Ashina Buzhen"]
+    markers:
+      - kind: battle
+        side: tng
+        name: Irtysh River
+        date: "657"
+        text: Su Dingfang defeated Ashina Helu; the site is approximate.
+        lonlat: [86.8, 47.6]
+    arrows:
+      - side: tng
+        phase: 1
+        label: Su Dingfang
+        via: [[89.18, 44.08], [88.3, 45.5], [87.4, 46.7], [86.9, 47.5]]
+      - side: tng
+        phase: 1
+        label: Ashina Mishe and Ashina Buzhen
+        via: [[89.2, 42.9], [87.0, 43.6], [84.5, 43.9], [81.5, 43.9]]
+  - title: Shash and the protectorates
+    date: 657–658
+    when: "658"
+    borders: "658-06"
+    countries: [kz, kg, uz]
+    body:
+      - "Su Dingfang pursued Helu through heavy snow beyond the Ili. Helu reached Shash on the Syr Darya, where the local rulers handed him over to the Tang officer Xiao Siye. He was taken to Chang’an, pardoned by Gaozong and died there in 659."
+      - "The Tang divided the Western Turkic tribes between two protectorates, Kunling and Mengchi, ruled by Ashina Mishe and Ashina Buzhen with Tang titles, and moved the Anxi Protectorate back to Kucha. Tang overlordship now reached, at least in name, far into Central Asia, but the rivalry of the two princes and the rise of Tibet soon weakened it."
+    facts:
+      - [Helu handed over, "657–658, at Shash"]
+      - [Protectorates, "Kunling and Mengchi, 658"]
+      - [Anxi Protectorate, "back at Kucha, 658"]
+    markers:
+      - kind: taken
+        side: tng
+        name: Shash
+        date: 657–658
+        text: Helu was handed over to the Tang here.
+        lonlat: [69.28, 41.31]
+      - kind: event
+        side: tng
+        name: Kucha
+        date: "658"
+        text: The Anxi Protectorate returned here.
+        lonlat: [82.96, 41.72]
+    arrows:
+      - side: tur
+        label: Ashina Helu
+        via: [[86.5, 47.0], [81.5, 44.5], [76.5, 43.2], [72.5, 42.0], [69.4, 41.35]]
+      - side: tng
+        label: Su Dingfang
+        via: [[86.6, 47.3], [82.0, 44.8], [77.0, 43.5]]

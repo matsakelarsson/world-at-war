@@ -1,0 +1,113 @@
+id: rebellion-of-the-seven-states
+name: Rebellion of the Seven States
+start: "-154"
+end: "-154-09"
+tier: B
+summary: "The revolt in 154 BCE of seven of the kingdoms that the founder of the Han had granted to his relatives, against Emperor Jing and his minister Chao Cuo, who was cutting their lands. Led by Liu Pi, King of Wu, whose salt and copper made him rich, the kings of Wu, Chu, Zhao, Jiaoxi, Jiaodong, Zichuan and Jinan rose in the first month of 154 BCE. The emperor had Chao Cuo executed to appease them, but the rebels marched on. The kingdom of Liang held its capital Suiyang against the armies of Wu and Chu, while the Han general Zhou Yafu refused battle and cut their supply line on the Huai and Si rivers. Starving, the Wu army broke; Liu Pi fled south to the Dong’ou, who killed him. In the north Zhao was besieged and the kings of the east were beaten at Linzi. The armies of Wu and Chu were destroyed within three months, and Handan, the last to hold out, fell after a siege of several months. The kingdoms lost most of their power, and the Han emperors ruled through their own commanderies."
+countries: [cn]
+sides:
+  - id: han
+    name: Han emperor and the loyal kingdoms
+    polities: [han-dynasty]
+    ink: red
+    moves: Imperial moves
+    success: Imperial success
+  - id: reb
+    name: Seven kingdoms
+    polities: [han-dynasty]
+    ink: blue
+    moves: Rebel moves
+    success: Rebel success
+notes:
+  - The map shows the Han empire as one polity; the kingdoms were part of it and held only part of its land. The rebellion is told in the Records of the Grand Historian and the History of the Former Han, in the biographies of Liu Pi, Chao Cuo and Zhou Yafu.
+sources:
+  - title: Rebellion of the Seven States (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Rebellion_of_the_Seven_States
+  - title: Zhou Yafu (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Zhou_Yafu
+  - title: Chao Cuo (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Chao_Cuo
+  - title: "Michael Loewe and Denis Twitchett (eds.), The Cambridge History of China, vol. 1: The Ch’in and Han Empires, 221 B.C.–A.D. 220 (Cambridge University Press, 1986)"
+  - title: "Sima Qian, Records of the Grand Historian: Han Dynasty I, trans. Burton Watson (Columbia University Press, 1993)"
+steps:
+  - title: Wu and Chu march on Liang
+    date: early 154 BCE
+    when: "-154"
+    borders: "-154-02"
+    countries: [cn]
+    view:
+      center: [116.5, 34.0]
+      size: [1200, 1000]
+    body:
+      - "Chao Cuo argued that the kings would rebel whether their lands were cut or not, and better soon than late. When the court took commanderies from Chu, Zhao and Jiaoxi and then from Wu, Liu Pi, who had refused to come to court for years since the emperor, as heir, had killed his son over a board game, called the kings to arms “to clear the emperor’s side” of Chao Cuo. He raised every man in Wu between 14 and 62 years old, and crossed the Huai with the army of Chu."
+      - "The emperor, frightened, had Chao Cuo cut in two in the market of Chang’an, but Liu Pi now called himself “Eastern Emperor”. The rebels attacked Liang, whose king Liu Wu, the emperor’s brother, held his capital Suiyang. Zhou Yafu, the Han commander, would not relieve him; he camped at Changyi to the north-east and sent light horsemen to cut the rebels’ grain route at the mouth of the Si river."
+    facts:
+      - [Rebel kings, "Wu, Chu, Zhao, Jiaoxi, Jiaodong, Zichuan, Jinan"]
+      - [Execution of Chao Cuo, "154 BCE"]
+    markers:
+      - kind: siege
+        side: han
+        name: Suiyang
+        date: 154 BCE
+        text: The capital of Liang held out against the armies of Wu and Chu.
+        lonlat: [115.65, 34.42]
+        lp: l
+      - kind: capital
+        side: reb
+        name: Guangling
+        date: 154 BCE
+        text: The capital of Wu, where Liu Pi raised his army.
+        lonlat: [119.42, 32.39]
+      - kind: event
+        side: han
+        name: Changyi
+        date: 154 BCE
+        text: Zhou Yafu camped here and refused battle.
+        lonlat: [116.2, 35.35]
+    arrows:
+      - side: reb
+        label: Wu and Chu
+        via: [[119.4, 32.4], [118.6, 33.3], [117.2, 34.25], [115.8, 34.4]]
+      - side: han
+        label: Zhou Yafu’s horsemen
+        via: [[116.3, 34.95], [117.3, 34.2], [118.3, 33.6]]
+  - title: The collapse of Wu
+    date: 154 BCE
+    when: "-154"
+    borders: "-154-05"
+    countries: [cn]
+    view:
+      center: [117.5, 34.5]
+      size: [1400, 1200]
+    body:
+      - "Cut off from their grain, the armies of Wu and Chu turned against Zhou Yafu’s camp, failed to take it, and broke up in hunger. The King of Chu killed himself. Liu Pi fled south across the Yangtze with a few thousand men to the Dong’ou of today’s Zhejiang, who, bribed by the Han, killed him and sent his head to Chang’an."
+      - "In the east the kings of Jiaoxi, Jiaodong, Zichuan and Jinan had besieged Linzi, the capital of Qi, which had stayed loyal; a Han army relieved it and the four kings died. In the north the general Li Ji besieged Liu Sui, King of Zhao, in Handan for seven months, until Luan Bu, back from Qi, joined him and they flooded the city and the king killed himself. The kingdoms survived, but smaller and governed by imperial officials."
+    facts:
+      - [Death of Liu Pi, "killed by the Dong’ou"]
+      - [Handan, "taken by flooding; King of Zhao killed himself"]
+      - [Defeat of Wu and Chu, "within about three months"]
+    markers:
+      - kind: battle
+        side: han
+        name: Xiayi
+        date: 154 BCE
+        text: The starving Wu army was routed here after failing to take Zhou Yafu’s camp.
+        lonlat: [116.3, 34.45]
+        lp: b
+      - kind: siege
+        side: han
+        name: Linzi
+        date: 154 BCE
+        text: The loyal capital of Qi, besieged by four kings and relieved by the Han.
+        lonlat: [118.35, 36.85]
+      - kind: siege
+        side: han
+        name: Handan
+        date: 154 BCE
+        text: The capital of Zhao, flooded and taken by Li Ji.
+        lonlat: [114.49, 36.6]
+        lp: l
+    arrows:
+      - side: reb
+        label: Flight of Liu Pi
+        via: [[116.4, 34.3], [118.0, 33.0], [119.4, 32.2], [120.2, 30.3]]

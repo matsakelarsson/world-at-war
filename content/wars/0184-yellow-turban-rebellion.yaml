@@ -1,0 +1,121 @@
+id: yellow-turban-rebellion
+name: Yellow Turban Rebellion
+start: "184-03"
+end: "185"
+tier: B
+summary: "The great peasant rising led by Zhang Jue and his brothers, healers and leaders of the religious movement of the Way of Great Peace, against the Eastern Han. Zhang Jue had organised hundreds of thousands of followers in eight provinces into 36 districts, and planned a rising for the beginning of the new sixty-year cycle in 184, the jiazi year, under the slogan “the Blue Heaven is dead, the Yellow Heaven will rise”. Betrayed, the rebels, wearing yellow headbands, rose early, in the second month of 184. The court freed the scholars banned in the partisan proscriptions and sent its generals Huangfu Song, Zhu Jun and Lu Zhi against them. Huangfu Song burned the rebel camp at Changshe in the summer, Zhu Jun took Wancheng after a long siege, and Huangfu Song took Guangzong, where Zhang Jue had died of illness, and Xiaquyang, where his brother Zhang Bao was killed, by the end of the year. Bands calling themselves Yellow Turbans fought on for twenty years, and the generals and local leaders raised to fight them became the warlords who divided the empire."
+countries: [cn]
+sides:
+  - id: han
+    name: Han dynasty
+    polities: [han-dynasty]
+    ink: red
+    moves: Han moves
+    success: Han success
+  - id: yt
+    name: Yellow Turbans
+    polities: [yellow-turbans]
+    ink: gold
+    moves: Yellow Turban moves
+    success: Yellow Turban success
+notes:
+  - The rising is told in the History of the Later Han (the biographies of Huangfu Song and Zhu Jun) and in Sima Guang’s Zizhi Tongjian. The rebels’ own writings are lost; the numbers given in the sources, of 360,000 men under arms, are uncertain. Zhang Jue’s name is also read Zhang Jiao.
+sources:
+  - title: Yellow Turban Rebellion (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Yellow_Turban_Rebellion
+  - title: Zhang Jue (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Zhang_Jue
+  - title: Huangfu Song (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Huangfu_Song
+  - title: "Rafe de Crespigny, Fire over Luoyang: A History of the Later Han Dynasty, 23–220 AD (Brill, 2016)"
+  - title: "Michael Loewe and Denis Twitchett (eds.), The Cambridge History of China, vol. 1: The Ch’in and Han Empires, 221 B.C.–A.D. 220 (Cambridge University Press, 1986)"
+steps:
+  - title: The rising
+    date: spring 184
+    when: "184"
+    borders: "184-04"
+    countries: [cn]
+    view:
+      center: [115.0, 35.0]
+      size: [1300, 1100]
+    body:
+      - "The rising was set for the fifth day of the third month of 184, but in the first month a follower betrayed the plan; Ma Yuanyi, who was to lead the rising in the capital Luoyang, was torn apart by chariots and more than a thousand believers there were killed. Zhang Jue ordered the rising at once. In the second month the Yellow Turbans rose across the plains, burned the government offices, and the officials fled."
+      - "Zhang Jue, calling himself the General of Heaven, held the north around Julu with his brothers Zhang Bao and Zhang Liang. In Nanyang Zhang Mancheng killed the grand administrator; in Yingchuan Bo Cai beat Zhu Jun and besieged Huangfu Song at Changshe. The court set guards at the passes round Luoyang and pardoned the partisans, so that they would not join the rebels."
+    facts:
+      - [Rising, "second month of 184"]
+      - [Leaders, "Zhang Jue, Zhang Bao and Zhang Liang"]
+      - [Han generals, "Huangfu Song, Zhu Jun, Lu Zhi"]
+    markers:
+      - kind: event
+        side: yt
+        name: Julu
+        date: "184"
+        text: Zhang Jue’s home and base, where the rising began in the north.
+        lonlat: [115.04, 37.22]
+      - kind: siege
+        side: yt
+        name: Changshe
+        date: spring 184
+        text: Bo Cai’s Yellow Turbans besieged Huangfu Song here.
+        lonlat: [113.78, 34.22]
+      - kind: event
+        side: yt
+        name: Wancheng
+        date: "184"
+        text: Zhang Mancheng’s Yellow Turbans killed the grand administrator of Nanyang.
+        lonlat: [112.53, 33.0]
+      - kind: capital
+        side: han
+        name: Luoyang
+        date: "184"
+        text: The Eastern Han capital, where the rising was betrayed.
+        lonlat: [112.45, 34.62]
+        lp: l
+  - title: Changshe, Wancheng and Guangzong
+    date: summer–winter 184
+    when: "184"
+    borders: "184-12"
+    countries: [cn]
+    view:
+      center: [114.0, 35.0]
+      size: [1100, 1000]
+    body:
+      - "In the fifth month of 184 a wind rose at Changshe, and Huangfu Song’s men set fire to the grass around the rebel camp and sallied; with Zhu Jun and the cavalry of the young Cao Cao they broke Bo Cai’s army. Zhu Jun then besieged Wancheng, where the rebels held out under new leaders until the eleventh month."
+      - "In the north Lu Zhi besieged Zhang Jue at Guangzong but was recalled, and Dong Zhuo failed. Huangfu Song took over. Zhang Jue had died of illness; in the tenth month Huangfu Song stormed Guangzong and killed Zhang Liang, and in the eleventh month he took Xiaquyang and killed Zhang Bao. The sources say that tens of thousands died in each battle. The main rising was over, but bands in the Black Mountains, in Qingzhou and elsewhere fought on for years."
+    facts:
+      - [Battle of Changshe, "fifth month of 184, Han victory"]
+      - [Guangzong taken, "tenth month of 184"]
+      - [Wancheng taken, "eleventh month of 184"]
+    markers:
+      - kind: battle
+        side: han
+        name: Changshe
+        date: summer 184
+        text: Huangfu Song burned the rebel camp and broke the siege.
+        lonlat: [113.78, 34.22]
+      - kind: siege
+        side: han
+        name: Wancheng
+        date: summer–winter 184
+        text: Zhu Jun besieged and took the city.
+        lonlat: [112.53, 33.0]
+      - kind: taken
+        side: han
+        name: Guangzong
+        date: tenth month of 184
+        text: Huangfu Song stormed the city; Zhang Liang was killed.
+        lonlat: [115.15, 37.07]
+        lp: l
+      - kind: taken
+        side: han
+        name: Xiaquyang
+        date: eleventh month of 184
+        text: Huangfu Song took the town and killed Zhang Bao.
+        lonlat: [115.2, 38.0]
+    arrows:
+      - side: han
+        label: Huangfu Song
+        via: [[113.8, 34.25], [114.6, 35.3], [115.0, 36.4], [115.15, 37.0]]
+      - side: han
+        label: Zhu Jun
+        via: [[113.7, 34.1], [113.1, 33.5], [112.6, 33.05]]

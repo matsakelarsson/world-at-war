@@ -1,0 +1,106 @@
+id: tianbao-war
+name: Tianbao War
+start: "750"
+end: "754"
+tier: B
+summary: "The war between Tang China and the kingdom of Nanzhao in Yunnan, named after the Tianbao era of Emperor Xuanzong. Nanzhao, whose king Piluoge had united the six principalities around Erhai Lake with Tang support in the 730s, broke with the Tang under his son Geluofeng. In 750 Zhang Qiantuo, the Tang governor of Yunnan commandery, insulted and falsely accused Geluofeng, who attacked his seat at Yaozhou, killed him and took the Tang tributary prefectures around it. In 751 Xianyu Zhongtong, the military governor of Jiannan (Sichuan), marched on Nanzhao with, the histories say, 80,000 men, refused Geluofeng’s offer of peace and was routed on the Xi’er River below the Nanzhao capital; most of his army was lost. Geluofeng allied himself with Tibet, whose emperor gave him the title of younger brother. In 754 a second Tang army under Li Mi advanced to the capital, wasted by disease and hunger, and was destroyed; Li Mi was killed. The chief minister Yang Guozhong concealed the defeats from the emperor. Nanzhao remained independent and allied to Tibet until 794."
+countries: [cn]
+sides:
+  - id: tng
+    name: Tang dynasty
+    polities: [tang]
+    ink: red
+    moves: Tang moves
+    success: Tang success
+  - id: nan
+    name: Nanzhao and Tibet
+    polities: [dali, tibet]
+    ink: purple
+    moves: Nanzhao moves
+    success: Nanzhao success
+notes:
+  - "The war is told in the Tang histories and the Zizhi Tongjian, which give the Tang losses as about 60,000 in 751 and nearly 200,000 men in all, and from the Nanzhao side in the Dehua stele, put up at the capital Taihe in 766 to explain why Geluofeng broke with the Tang. The general Li Mi of 754 is not the Li Mi of the Sui rebellions."
+sources:
+  - title: Tianbao War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tianbao_War
+  - title: Nanzhao (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Nanzhao
+  - title: Yang Guozhong (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Yang_Guozhong
+  - title: "Charles Backus, The Nan-chao Kingdom and T'ang China's Southwestern Frontier (Cambridge University Press, 1981)"
+steps:
+  - title: Yaozhou and the Xi’er River
+    date: 750–751
+    when: "751"
+    borders: "751"
+    countries: [cn]
+    view:
+      center: [102.0, 27.8]
+      size: [900, 900]
+    body:
+      - "Geluofeng became king of Nanzhao in 748. Zhang Qiantuo, the Tang governor at Yaozhou, demanded gifts, insulted the king and reported him to the court as a rebel. In 750 Geluofeng attacked Yaozhou, killed Zhang Qiantuo and took the thirty-two tributary prefectures of the region."
+      - "In the summer of 751 Xianyu Zhongtong led an army from Sichuan against Nanzhao. Geluofeng offered to return his conquests and warned that if the Tang attacked he would turn to Tibet; Xianyu refused and advanced to the Xi’er River, which flows out of Erhai Lake below the capital Taihe. There the Nanzhao army destroyed his army, and he escaped with a few followers."
+    facts:
+      - [Yaozhou taken, "750"]
+      - [Battle of the Xi’er River, "751, Nanzhao victory"]
+      - [Tang losses, "about 60,000 men, according to the histories"]
+    markers:
+      - kind: taken
+        side: nan
+        name: Yaozhou
+        date: "750"
+        text: Geluofeng took the town and killed the Tang governor Zhang Qiantuo.
+        lonlat: [101.24, 25.5]
+      - kind: battle
+        side: nan
+        name: Xi’er River
+        date: "751"
+        text: Nanzhao destroyed the army of Xianyu Zhongtong below the capital.
+        lonlat: [100.24, 25.58]
+        lp: b
+      - kind: capital
+        side: nan
+        name: Taihe
+        date: "751"
+        text: The Nanzhao capital on the western shore of Erhai Lake.
+        lonlat: [100.16, 25.68]
+        lp: l
+      - kind: event
+        side: tng
+        name: Chengdu
+        date: "751"
+        text: The seat of the military governor of Jiannan, Xianyu Zhongtong.
+        lonlat: [104.07, 30.67]
+    arrows:
+      - side: tng
+        label: Xianyu Zhongtong
+        via: [[104.07, 30.67], [104.6, 28.8], [103.6, 27.0], [102.0, 25.9], [100.4, 25.6]]
+  - title: Li Mi’s campaign
+    date: 752–754
+    when: "754"
+    borders: "754"
+    countries: [cn]
+    view:
+      center: [102.0, 26.0]
+      size: [900, 800]
+    body:
+      - "In 752 Geluofeng accepted from the Tibetan emperor the title of “younger brother of the emperor”, and Nanzhao joined Tibet against the Tang. Yang Guozhong, now chief minister and also military governor of Jiannan, raised new armies by force in the north."
+      - "In 754 Li Mi led an army of the histories’ 70,000 men into Yunnan, while another force came up from Annam. The Nanzhao people withdrew before them; the Tang army reached Taihe, but disease and hunger wore it down, and when it turned back Nanzhao attacked. Li Mi drowned in the Xi’er River, and the army was destroyed. Yang Guozhong reported a victory to the court."
+    facts:
+      - [Nanzhao allies with Tibet, "752"]
+      - [Li Mi’s defeat, "754, Nanzhao victory"]
+    markers:
+      - kind: battle
+        side: nan
+        name: Taihe
+        date: "754"
+        text: Li Mi’s army was destroyed near the capital, and he drowned in the Xi’er River.
+        lonlat: [100.16, 25.68]
+        lp: l
+    arrows:
+      - side: tng
+        label: Li Mi
+        via: [[104.07, 30.67], [103.5, 28.5], [102.2, 26.6], [100.4, 25.7]]
+      - side: tng
+        label: From Annam
+        via: [[105.84, 21.03], [104.0, 22.8], [102.6, 24.4], [100.6, 25.4]]

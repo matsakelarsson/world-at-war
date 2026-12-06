@@ -1,0 +1,135 @@
+id: northern-wei-unification-of-northern-china
+name: Northern Wei unification of northern China
+start: "426"
+end: "439-11"
+tier: B
+summary: "The wars in which Emperor Taiwu of the Northern Wei, Tuoba Tao, conquered the last of the Sixteen Kingdoms and ended more than a century of division in northern China. In 426 and 427 he attacked the Helian Xia, took its capital Tongwancheng and much of its treasure; its emperor Helian Chang was captured in 428, and the last Xia ruler, Helian Ding, after destroying the Western Qin in 431, was captured by the Tuyuhun and handed over to the Wei. From 432 Taiwu besieged the Northern Yan at Longcheng year after year; in 436 its ruler Feng Hong fled to Goguryeo. In 439 he marched across the desert against the Northern Liang in the Hexi Corridor and took its capital Guzang; its ruler Juqu Mujian surrendered, though his brothers held out further west until 442. With all the north in Wei hands, China was divided between the Northern and the Southern Dynasties until 589."
+countries: [cn]
+sides:
+  - id: wei
+    name: Northern Wei
+    polities: [northern-wei]
+    ink: slate
+    moves: Northern Wei moves
+    success: Northern Wei success
+  - id: opp
+    name: Helian Xia, Northern Yan and Northern Liang
+    polities: [helian-xia, northern-yan, northern-liang]
+    ink: orange
+    moves: Moves of the northern kingdoms
+    success: Success of the northern kingdoms
+notes:
+  - The wars are told in the Book of Wei, written for the successors of the Northern Wei in the 6th century, and in the Zizhi Tongjian.
+sources:
+  - title: Emperor Taiwu of Northern Wei (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Emperor_Taiwu_of_Northern_Wei
+  - title: Helian Xia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Helian_Xia
+  - title: Northern Liang (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Northern_Liang
+  - title: Northern Yan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Northern_Yan
+  - title: "Albert E. Dien and Keith N. Knapp (eds.), The Cambridge History of China, vol. 2: The Six Dynasties, 220–589 (Cambridge University Press, 2019)"
+  - title: "Mark Edward Lewis, China between Empires: The Northern and Southern Dynasties (Harvard University Press, 2009)"
+steps:
+  - title: Tongwancheng
+    date: 426–431
+    when: "426"
+    borders: "427-08"
+    countries: [cn]
+    view:
+      center: [109.0, 37.5]
+      size: [1000, 800]
+    body:
+      - "Helian Bobo, the Xiongnu ruler of the Xia, had built his capital Tongwancheng with walls of rammed earth so hard, the story goes, that the builders were killed if an awl could pierce them. After his death in 425 his sons fought for the throne. In 426 Taiwu raided Tongwancheng and the Wei took Chang’an; in the sixth month of 427 he came back with light horsemen, drew Helian Chang out of the city with a feigned retreat, beat him in a storm of wind and rain, and took the capital with its treasury and the Xia palace women."
+      - "Helian Chang was captured in 428. His brother Helian Ding fought on from Pingliang, retook Chang’an for a time and in 431 destroyed the Western Qin, but as he crossed the Yellow River to flee west he was captured by the Tuyuhun, who handed him over to the Wei."
+    facts:
+      - [Tongwancheng, "taken, sixth month of 427"]
+      - [Helian Chang captured, "428"]
+      - [End of the Xia, "431"]
+    markers:
+      - kind: taken
+        side: wei
+        name: Tongwancheng
+        date: sixth month of 427
+        text: Taiwu took the Xia capital and its treasury.
+        lonlat: [108.85, 37.99]
+      - kind: capital
+        side: wei
+        name: Pingcheng
+        date: "427"
+        text: The Northern Wei capital, today’s Datong.
+        lonlat: [113.3, 40.08]
+      - kind: event
+        side: opp
+        name: Pingliang
+        date: 428–431
+        text: The last base of Helian Ding.
+        lonlat: [106.67, 35.54]
+        lp: l
+    arrows:
+      - side: wei
+        label: Taiwu
+        via: [[113.3, 40.0], [111.5, 39.8], [110.0, 39.0], [108.9, 38.05]]
+    areas:
+      - style: gained
+        side: wei
+        label: Taken by the Northern Wei
+        atoms: [CN-SN!, CN-SN~xiazhou, CN-NM~ordos, CN-NX!]
+  - title: Longcheng
+    date: 432–436
+    when: "432"
+    borders: "436-06"
+    countries: [cn]
+    view:
+      center: [119.0, 40.5]
+      size: [1000, 700]
+    body:
+      - "The Northern Yan, ruled by the Feng family from Longcheng in the west of Liaoning, was the last kingdom in the north-east. From 432 Taiwu invaded it nearly every year, besieged Longcheng and carried off its people."
+      - "In 436, with the Wei at the gates, Feng Hong sent for help to Goguryeo, whose army came to Longcheng, plundered it and escorted him and his people east. The city was burned. Feng Hong was killed in Goguryeo two years later, when he tried to go on to the Liu Song."
+    facts:
+      - [Sieges of Longcheng, "432–436"]
+      - [Flight of Feng Hong, "436, to Goguryeo"]
+    markers:
+      - kind: taken
+        side: wei
+        name: Longcheng
+        date: "436"
+        text: The Northern Yan capital, today’s Chaoyang, burned as Feng Hong fled.
+        lonlat: [120.45, 41.57]
+    arrows:
+      - side: wei
+        via: [[113.3, 40.1], [116.0, 40.6], [118.5, 41.0], [120.3, 41.55]]
+      - side: opp
+        label: Feng Hong
+        via: [[120.5, 41.6], [122.5, 41.6], [124.5, 41.4]]
+  - title: Guzang
+    date: 439
+    when: "439"
+    borders: "439-11"
+    countries: [cn]
+    view:
+      center: [104.5, 38.5]
+      size: [1300, 900]
+    body:
+      - "The Northern Liang of the Juqu family, a clan of the Lushui Hu, a Xiongnu people, ruled the Hexi Corridor from Guzang (Wuwei), a rich centre of Buddhism on the road to the west. In 439 Taiwu, accusing its ruler Juqu Mujian of disloyalty, marched across the Ordos and the desert, and found the grass around Guzang good for his horses, against the warnings of his ministers."
+      - "Guzang fell in the ninth month of 439 and Juqu Mujian surrendered; the Wei moved some 30,000 households, among them monks and craftsmen, to Pingcheng. His brothers held Dunhuang and Jiuquan until 442, then went west to Gaochang. The north was united under the Wei."
+    facts:
+      - [Guzang, "taken, ninth month of 439"]
+      - [Households moved to Pingcheng, "about 30,000"]
+    markers:
+      - kind: taken
+        side: wei
+        name: Guzang
+        date: ninth month of 439
+        text: The Northern Liang capital, today’s Wuwei; Juqu Mujian surrendered.
+        lonlat: [102.64, 37.93]
+    arrows:
+      - side: wei
+        label: Taiwu
+        via: [[113.3, 40.1], [110.0, 40.2], [106.5, 39.5], [104.0, 38.6], [102.7, 37.95]]
+    areas:
+      - style: gained
+        side: wei
+        label: Taken by the Northern Wei
+        atoms: [CN-GS~hexi]

@@ -1,0 +1,126 @@
+id: qi-wei-wars
+name: Qi–Wei wars of Guiling and Maling
+start: "-354"
+end: "-341"
+tier: B
+summary: "Two wars in which Qi broke the power of Wei, the strongest of the Warring States in the early 4th century BCE. In 354 BCE Wei, under King Hui, besieged Handan, the capital of Zhao. Qi sent an army under Tian Ji, with the strategist Sun Bin, which instead of going to Handan marched on the Wei capital Daliang; the Wei general Pang Juan hurried back and was beaten at Guiling in 353 BCE, the origin of the saying “besiege Wei to save Zhao”. In 342 BCE Wei attacked Han, and Qi again marched on Daliang. When Pang Juan pursued, Sun Bin had his men light fewer cooking fires each day, so that Wei believed the Qi army was melting away, and ambushed the pursuers at Maling. The Wei army was destroyed, Pang Juan died and the crown prince Shen was taken. Wei never recovered its lead, and Qi and Qin became the great powers."
+countries: [cn]
+sides:
+  - id: qi
+    name: Qi
+    polities: [qi]
+    ink: orange
+    moves: Qi moves
+    success: Qi success
+  - id: wei
+    name: Wei
+    polities: [wei]
+    ink: purple
+    moves: Wei moves
+    success: Wei success
+  - id: zh
+    name: Zhao and Han
+    polities: [zhao, han]
+    ink: blue
+    moves: Zhao and Han moves
+    success: Zhao and Han success
+notes:
+  - The wars are told in the Shiji, in the biography of Sun Bin and the chronicles of Qi and Wei, which give 341 BCE for Maling; other dates in use are 343 and 342 BCE. The text of Sun Bin’s Art of War found in 1972 at Yinqueshan includes a chapter, “The Capture of Pang Juan”, which says that Pang Juan was taken at Guiling.
+  - Guiling is placed near modern Changyuan, in Henan, and Maling in western Shandong, near modern Shen county, though other sites have been proposed for both.
+sources:
+  - title: Battle of Guiling (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Guiling
+  - title: Battle of Maling (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Maling
+  - title: Sun Bin (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sun_Bin
+  - title: "D. C. Lau and Roger T. Ames (trans.), Sun Pin: The Art of Warfare (Ballantine Books, 1996)"
+  - title: "Mark Edward Lewis, “Warring States Political History”, in Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (Cambridge University Press, 1999)"
+steps:
+  - title: Guiling
+    date: 354–353 BCE
+    when: "-354"
+    borders: "-353-06"
+    countries: [cn]
+    body:
+      - "In 354 BCE Wei besieged Handan, the capital of Zhao, which asked Qi for help. King Wei of Qi sent Tian Ji with Sun Bin, who as a young man had been mutilated in Wei through the jealousy of his fellow student Pang Juan and smuggled to Qi. Instead of going to Handan, Sun Bin advised, Qi should strike at Daliang, the Wei capital, left bare while its army was in Zhao: “to untangle a knot, do not pull at it”."
+      - "Pang Juan left Handan and marched back in haste, and in 353 BCE the Qi army, rested and waiting, defeated him at Guiling. Handan fell to Wei all the same, but Wei could not hold it, and gave it back to Zhao in 351 BCE."
+    facts:
+      - [Siege of Handan, "354–353 BCE, by Wei"]
+      - [Battle of Guiling, "353 BCE; Qi victory"]
+      - [Qi commanders, "Tian Ji and Sun Bin"]
+    markers:
+      - kind: siege
+        side: wei
+        name: Handan
+        date: 354–353 BCE
+        text: The capital of Zhao, besieged by Wei.
+        lonlat: [114.48, 36.6]
+      - kind: capital
+        side: wei
+        name: Daliang
+        date: 353 BCE
+        text: The Wei capital, at modern Kaifeng.
+        lonlat: [114.35, 34.8]
+        lp: b
+      - kind: battle
+        side: qi
+        name: Guiling
+        date: 353 BCE
+        text: Qi defeated Pang Juan as he hurried back from Handan; placed approximately near modern Changyuan.
+        lonlat: [114.68, 35.2]
+    arrows:
+      - side: wei
+        label: Pang Juan
+        phase: 1
+        via: [[114.35, 34.85], [114.4, 35.6], [114.48, 36.55]]
+      - side: qi
+        label: Tian Ji and Sun Bin
+        phase: 2
+        via: [[118.3, 36.8], [117.2, 36.0], [116.0, 35.4], [114.75, 35.2]]
+      - side: wei
+        label: Pang Juan returns
+        phase: 2
+        via: [[114.55, 36.5], [114.6, 35.8], [114.66, 35.25]]
+  - title: Maling
+    date: 342–341 BCE
+    when: "-342"
+    borders: "-341-06"
+    countries: [cn]
+    body:
+      - "In 342 BCE Wei attacked Han, which turned to Qi. Qi let Han fight on alone for a time and then sent Tian Ji and Sun Bin to march on Daliang once more. Pang Juan, with King Hui’s heir, Prince Shen, came after them. Sun Bin had his army light cooking fires for 100,000 men on the first night, 50,000 on the second and 30,000 on the third; Pang Juan, sure that the Qi soldiers were deserting, left his foot behind and pressed on with his lightest troops."
+      - "At Maling, a narrow road between hills, Sun Bin hid 10,000 crossbowmen and had a tree stripped and written on: “Pang Juan will die under this tree.” Pang Juan arrived at nightfall and lit a torch to read it, and the crossbows loosed together. His men broke; Pang Juan killed himself, or was killed, and Prince Shen was taken. The Shiji makes Sun Bin’s name with this battle."
+    facts:
+      - [Battle of Maling, "341 BCE in the Shiji; Qi victory"]
+      - [Wei losses, "Pang Juan dead, Prince Shen captured"]
+    markers:
+      - kind: siege
+        side: wei
+        name: Xinzheng
+        date: 342 BCE
+        text: The capital of Han, attacked by Wei.
+        lonlat: [113.74, 34.4]
+        lp: l
+      - kind: battle
+        side: qi
+        name: Maling
+        date: 341 BCE
+        text: Sun Bin’s crossbowmen ambushed the Wei army; placed approximately near modern Shen county, Shandong.
+        lonlat: [115.67, 36.18]
+    arrows:
+      - side: wei
+        label: Pang Juan
+        phase: 1
+        via: [[114.35, 34.8], [114.0, 34.6], [113.8, 34.45]]
+      - side: qi
+        label: Sun Bin
+        phase: 2
+        via: [[117.4, 36.3], [116.3, 35.7], [115.2, 35.2], [114.7, 35.0]]
+      - side: qi
+        label: Qi feigns retreat
+        phase: 3
+        via: [[114.7, 35.05], [115.2, 35.6], [115.62, 36.12]]
+      - side: wei
+        label: Pang Juan
+        phase: 3
+        via: [[114.4, 34.95], [114.9, 35.5], [115.4, 35.95], [115.6, 36.15]]

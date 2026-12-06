@@ -1,0 +1,71 @@
+id: roman-bosporan-war
+name: Roman–Bosporan War
+start: "45"
+end: "49"
+tier: B
+summary: "The war over the Bosporan throne between King Mithridates, whom the emperor Claudius had deposed, and his younger brother Cotys I, whom Claudius put in his place in about 45. Rome withdrew its army under Aulus Didius Gallus and left only a few cohorts under Gaius Julius Aquila. Mithridates drove out the king of the Dandaridae, a people on the lower Kuban, took his lands and allied with Zorsines, king of the Sarmatian Siraces. Aquila and Cotys won over Eunones, king of the Aorsi. In 49 the allies marched east, took the town of Soza, crossed the river Panda and stormed Uspe, a town of the Siraces, killing its people; Zorsines submitted and gave hostages. Mithridates threw himself on Eunones’ mercy, and Eunones asked Claudius to spare him. He was taken to Rome and paraded, but allowed to live. Cotys ruled the Bosporan Kingdom as a Roman client until the 60s."
+countries: [ru, ua]
+sides:
+  - id: rom
+    name: Rome, Cotys I and the Aorsi
+    polities: [roman-empire, bosporan-kingdom, aorsi]
+    ink: red
+    moves: Roman and allied moves
+    success: Roman and allied success
+  - id: mit
+    name: Mithridates and the Siraces
+    polities: [siraces]
+    ink: brown
+    moves: Moves of Mithridates and the Siraces
+    success: Success of Mithridates and the Siraces
+notes:
+  - "Tacitus (Annals 12.15–21) is the main source; the coins of Cotys date his accession to 45, and Tacitus has Mithridates brought to Rome in 49. Mithridates is numbered variously (Mithridates III or VIII). Where Soza, the Panda and Uspe lay is not known; they were east of the strait of Kerch, in the steppe of the Kuban."
+sources:
+  - title: Roman–Bosporan War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Roman%E2%80%93Bosporan_War
+  - title: Siege of Uspe (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Uspe
+  - title: Tacitus, Annals, book 12, chapters 15–21
+    url: http://classics.mit.edu/Tacitus/annals.8.xii.html
+  - title: "Viktor F. Gajdukevič, Das Bosporanische Reich (Akademie-Verlag, 1971)"
+steps:
+  - title: Soza and Uspe
+    date: 45–49
+    when: "49"
+    borders: "49"
+    countries: [ru]
+    view:
+      center: [37.8, 45.2]
+      size: [420, 300]
+    body:
+      - "The Bosporan kings ruled the cities on both sides of the strait of Kerch as friends of Rome. In about 45 Claudius deposed King Mithridates, son of Aspurgus, and gave the throne to his brother Cotys. Aulus Didius Gallus, who had installed Cotys, withdrew with his army, leaving a few cohorts under the Roman knight Gaius Julius Aquila. Mithridates gathered followers, expelled the king of the Dandaridae and seized his lands, and made an alliance with Zorsines, king of the Siraces. Aquila and Cotys, fearing his numbers, sent to Eunones, king of the Aorsi, whose horsemen were the strongest of the steppe, and he joined them."
+      - "In 49 the allies marched east, Aquila’s cohorts and the Bosporans armed in the Roman manner in the centre, the Aorsi on the wings. They beat Mithridates’ forces, entered Dandarica, took Soza, which Mithridates had abandoned, and crossed the river Panda to Uspe, a town of the Siraces on high ground, walled with wickerwork filled with earth. The townspeople offered 10,000 slaves to be spared; the Romans refused, stormed the walls and killed them. Zorsines gave hostages and bowed before the image of Claudius. Mithridates went to Eunones as a suppliant, and Eunones wrote to Claudius on his behalf; he was brought to Rome, displayed on the rostra and spared. On the way home several Roman ships were wrecked on the Crimean coast, and their crews were killed by the Tauri."
+    facts:
+      - [Mithridates deposed, "about 45"]
+      - [Roman force, "a few cohorts under Gaius Julius Aquila"]
+      - [Uspe stormed, "49"]
+    markers:
+      - kind: capital
+        side: rom
+        name: Panticapaeum
+        date: "49"
+        text: The Bosporan capital, today’s Kerch, seat of Cotys I.
+        lonlat: [36.47, 45.35]
+        lp: l
+      - kind: taken
+        side: rom
+        name: Soza
+        date: "49"
+        text: A town of Dandarica, abandoned by Mithridates; its site is unknown.
+        lonlat: [38.1, 45.25]
+        lp: t
+      - kind: taken
+        side: rom
+        name: Uspe
+        date: "49"
+        text: A town of the Siraces beyond the river Panda, stormed by the Romans and the Aorsi; its site is unknown.
+        lonlat: [39.0, 45.05]
+    arrows:
+      - side: rom
+        label: Aquila, Cotys and Eunones
+        via: [[36.6, 45.32], [37.2, 45.3], [38.0, 45.26], [38.6, 45.12], [38.95, 45.06]]

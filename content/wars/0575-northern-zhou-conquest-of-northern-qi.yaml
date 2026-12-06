@@ -1,0 +1,109 @@
+id: northern-zhou-conquest-of-northern-qi
+name: Northern Zhou conquest of Northern Qi
+start: "575-08"
+end: "577-03"
+tier: B
+summary: "The war in which Emperor Wu of the Northern Zhou conquered the Northern Qi and reunited northern China. The Qi, heirs of Gao Huan’s Eastern Wei, were richer and had long been stronger, but under Gao Wei, the last Qi emperor, the court was ruled by favourites, and its best general, Hulü Guang, had been put to death in 572. In 575 Emperor Wu attacked towards Luoyang, but fell ill and turned back. In the tenth month of 576 he struck into Shanxi and took Pingyang. Gao Wei, who had delayed, it was said, to finish a hunt with his consort Feng Xiaolian, came to retake it; in the twelfth month the Zhou routed his army outside the city. The Zhou took Jinyang, the Qi military capital, and in the first month of 577 Ye, the capital; Gao Wei, who had passed the throne to his young son, fled east and was captured. One Qi prince, Gao Shaoyi, fled to the Türks. Emperor Wu died in 578, and in 581 his general Yang Jian took the throne of the Zhou and founded the Sui."
+countries: [cn]
+sides:
+  - id: zhou
+    name: Northern Zhou
+    polities: [northern-zhou]
+    ink: teal
+    moves: Northern Zhou moves
+    success: Northern Zhou success
+  - id: qi
+    name: Northern Qi
+    polities: [northern-qi]
+    ink: purple
+    moves: Northern Qi moves
+    success: Northern Qi success
+notes:
+  - The war is told in the Book of Zhou and the Book of Northern Qi, written under the Tang, and in the Zizhi Tongjian; the stories of Gao Wei’s frivolity come from these hostile sources.
+sources:
+  - title: Emperor Wu of Northern Zhou (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Emperor_Wu_of_Northern_Zhou
+  - title: Gao Wei (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Gao_Wei
+  - title: Northern Qi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Northern_Qi
+  - title: "David A. Graff, Medieval Chinese Warfare, 300–900 (Routledge, 2002)"
+  - title: "Albert E. Dien and Keith N. Knapp (eds.), The Cambridge History of China, vol. 2: The Six Dynasties, 220–589 (Cambridge University Press, 2019)"
+steps:
+  - title: Pingyang
+    date: 576
+    when: "576"
+    borders: "576-12"
+    countries: [cn]
+    view:
+      center: [112.0, 36.8]
+      size: [600, 650]
+    body:
+      - "In the tenth month of 576 Emperor Wu led some 140,000 men into the Fen valley and took Pingyang, the Qi stronghold in southern Shanxi, before the Qi could relieve it. He left the general Liang Shiyan to hold it and fell back. Gao Wei came with a large army and besieged the city for a month; its walls were breached, but the defenders held."
+      - "In the twelfth month Emperor Wu returned with 80,000 men and attacked the besiegers. In the battle outside Pingyang the Qi army broke when Gao Wei and Feng Xiaolian fled from the field. Gao Wei rode back to Jinyang, then left it for Ye; Emperor Wu followed, and after fierce street fighting took Jinyang."
+    facts:
+      - [Pingyang, "taken by the Zhou, tenth month of 576"]
+      - [Battle of Pingyang, "twelfth month of 576, Zhou victory"]
+      - [Jinyang, "taken, twelfth month of 576"]
+    markers:
+      - kind: battle
+        side: zhou
+        name: Pingyang
+        date: twelfth month of 576
+        text: The Zhou routed Gao Wei’s army besieging the city.
+        lonlat: [111.52, 36.08]
+        lp: l
+      - kind: taken
+        side: zhou
+        name: Jinyang
+        date: twelfth month of 576
+        text: The Qi military capital, taken after street fighting.
+        lonlat: [112.55, 37.85]
+    arrows:
+      - side: zhou
+        label: Emperor Wu
+        via: [[110.4, 34.9], [110.9, 35.5], [111.5, 36.05]]
+      - side: zhou
+        via: [[111.6, 36.2], [112.0, 37.0], [112.5, 37.8]]
+      - side: qi
+        label: Gao Wei
+        via: [[111.6, 36.2], [112.0, 37.0], [112.6, 37.9], [113.6, 37.0], [114.4, 36.35]]
+  - title: Ye
+    date: 577
+    when: "577"
+    borders: "577-03"
+    countries: [cn]
+    view:
+      center: [115.5, 37.0]
+      size: [1300, 1200]
+    body:
+      - "At Ye Gao Wei passed the throne to his young son Gao Heng, but the court was in disarray. In the first month of 577 the Zhou army stormed the capital. Gao Wei and Gao Heng fled east towards Qingzhou, hoping to escape to the Chen across the Huai, and were captured; they were taken to Chang’an and put to death later that year."
+      - "The Qi provinces surrendered one after another. Gao Shaoyi, a son of an earlier Qi emperor, fled to the Türk khagan Taspar, who proclaimed him emperor and raided the Zhou frontier until he was handed over in 580. Emperor Wu ruled all of northern China, but died in 578, at 35, on campaign against the Türks."
+    facts:
+      - [Ye, "taken, first month of 577"]
+      - [Gao Wei captured, "577"]
+    markers:
+      - kind: taken
+        side: zhou
+        name: Ye
+        date: first month of 577
+        text: The Northern Qi capital, stormed by the Zhou.
+        lonlat: [114.4, 36.3]
+        lp: l
+      - kind: event
+        side: zhou
+        name: Qingzhou
+        date: "577"
+        text: Gao Wei and his son were captured on their flight east.
+        lonlat: [118.48, 36.69]
+    arrows:
+      - side: zhou
+        via: [[112.5, 37.8], [113.6, 37.0], [114.35, 36.35]]
+      - side: qi
+        label: Flight of Gao Wei
+        via: [[114.45, 36.3], [116.0, 36.5], [117.5, 36.6], [118.4, 36.7]]
+    areas:
+      - style: gained
+        side: zhou
+        label: Taken by the Zhou
+        atoms: [CN-HE, CN-BJ, CN-TJ, CN-SX, CN-SD, CN-HA, CN-JS~huaibei, CN-AH~huaibei, CN-LN~liaoxi]

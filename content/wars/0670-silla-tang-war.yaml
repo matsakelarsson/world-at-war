@@ -1,0 +1,141 @@
+id: silla-tang-war
+name: Silla–Tang War
+start: "670"
+end: "676"
+tier: B
+summary: "The war in which Silla turned on its ally, the Tang dynasty, after the fall of Baekje and Goguryeo, and drove the Tang out of the south of the Korean peninsula. The Tang ruled Baekje’s lands through the Ungjin commandery and Goguryeo’s from Pyongyang, and had named Silla itself an area command under its king. In 670 Silla sent troops with Goguryeo loyalists across the Yalu and took Geom Mojam’s Goguryeo restoration movement under its protection, and in 670–671 it took the lands of Baekje, with the old capital Sabi. Tang armies under Gao Kan and Li Jinxing crushed the Goguryeo loyalists in the north and defeated Silla in several battles, but in 675 a great Tang army was beaten at Maeso fortress, and in the eleventh month of 676 a Silla fleet defeated Xue Rengui at Gibeolpo. The Tang, also at war with Tibet, moved their protectorate back to Liaodong. Silla held the peninsula up to the Yesong River, and later up to the Taedong, a frontier the Tang recognised in 735."
+countries: [kr, kp, cn]
+sides:
+  - id: sil
+    name: Silla and the Goguryeo loyalists
+    polities: [silla, goguryeo-restoration-forces]
+    ink: purple
+    moves: Silla moves
+    success: Silla success
+  - id: tang
+    name: Tang dynasty
+    polities: [tang]
+    ink: red
+    moves: Tang moves
+    success: Tang success
+notes:
+  - "The Samguk sagi gives the Silla side, with large numbers (200,000 Tang soldiers at Maeso and 30,380 horses taken) that some historians read as the whole Tang force on the frontier; the Chinese histories pass quickly over the Tang defeats. Months are those of the lunar calendar."
+sources:
+  - title: Silla–Tang War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Silla%E2%80%93Tang_War
+  - title: Battle of Maeso (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Maeso
+  - title: Silla (Britannica)
+  - title: "Zhenping Wang, Tang China in Multi-Polar Asia: A History of Diplomacy and War (University of Hawai‘i Press, 2013)"
+  - title: "Ki-baik Lee, A New History of Korea (Harvard University Press, 1984)"
+steps:
+  - title: Silla turns on the Tang
+    date: 670–673
+    when: "670"
+    borders: "672"
+    countries: [kr, kp]
+    view:
+      center: [126.5, 37.9]
+      size: [800, 1000]
+    body:
+      - "After 668 the Tang ruled Goguryeo’s lands from Pyongyang and Baekje’s through the Ungjin commandery under the former Baekje crown prince Buyeo Yung, and in 663 they had made Silla itself the Gyerim area command, with King Munmu as its governor. Silla had expected the lands south of Pyongyang. In the third month of 670 the Silla general Seol Odu and the Goguryeo general Go Yeonmu crossed the Yalu with 20,000 men and fought Tang and Mohe troops beyond it. The same year the Goguryeo loyalist Geom Mojam rose, set up Prince Anseung as king at Hanseong in Hwanghae, and was taken under Silla’s protection; after Anseung killed Geom Mojam, Silla settled him and his followers in the south."
+      - "In the seventh month of 670 Silla took some eighty fortresses in Baekje’s lands, and in 671 it took Sabi and made the region a Silla province, Soburi. The Tang answered by sending Gao Kan and Li Jinxing with Tang and Mohe armies into the north, where they defeated the Goguryeo loyalists in battle after battle until 673 and beat Silla at Seokmun in 672."
+    facts:
+      - [Crossing of the Yalu, "third month of 670, 20,000 Silla and Goguryeo troops"]
+      - [Sabi taken, "671; province of Soburi set up"]
+      - [Goguryeo loyalists, "Geom Mojam and Prince Anseung, 670"]
+    markers:
+      - kind: battle
+        side: sil
+        name: Beyond the Yalu
+        date: third month of 670
+        text: Seol Odu and Go Yeonmu fought Tang and Mohe troops north of the river.
+        lonlat: [124.9, 40.6]
+      - kind: event
+        side: sil
+        name: Hanseong (Hwanghae)
+        date: "670"
+        text: Geom Mojam set up Prince Anseung as king of Goguryeo here, probably at today’s Jaeryeong.
+        lonlat: [125.4, 38.4]
+        lp: l
+      - kind: taken
+        side: sil
+        name: Sabi
+        date: "671"
+        text: The old Baekje capital, taken from the Tang.
+        lonlat: [126.91, 36.28]
+        lp: l
+    arrows:
+      - side: sil
+        phase: 1
+        label: Seol Odu and Go Yeonmu
+        via: [[125.75, 39.1], [125.2, 39.8], [124.9, 40.5]]
+      - side: tang
+        phase: 2
+        label: Gao Kan and Li Jinxing
+        via: [[123.17, 41.27], [124.3, 40.3], [125.2, 39.4], [125.8, 38.6]]
+    areas:
+      - style: gained
+        side: sil
+        label: Taken by Silla from the Tang, 670–671
+        atoms: [KR-44, KR-30, KR-50, KR-45, KR-46, KR-29]
+  - title: Maeso and Gibeolpo
+    date: 675–676
+    when: "675"
+    borders: "676-12"
+    countries: [kr, kp, cn]
+    view:
+      center: [126.4, 38.4]
+      size: [900, 1050]
+    body:
+      - "In 674 Emperor Gaozong stripped Munmu of his titles and named his brother Kim Inmun king of Silla in his place. In the second month of 675 Liu Rengui defeated Silla at Chiljung fortress on the Imjin River, and Munmu sent envoys to apologise. But the Tang were drawn west by their war with Tibet, and Silla fought on. In the ninth month of 675, says the Samguk sagi, Li Jinxing’s army camped at Maeso fortress, near today’s Yeoncheon, was defeated, leaving 30,380 horses and as many weapons; Silla won some eighteen battles that year."
+      - "In 676 the Tang moved the Protectorate General to Pacify the East from Pyongyang to Liaodong city. In the eleventh month a Silla fleet under Sideuk met Xue Rengui’s fleet at Gibeolpo, the mouth of the Geum River, lost the first encounter and won the next twenty-two, killing some 4,000 men. The Tang gave up their attempts on the south. Silla now held the land up to the Yesong River in the west and the Wonsan area in the east; the north was left to the Tang protectorate and, from 698, to Balhae, and Silla moved up to the Taedong in the 8th century. Tang and Silla restored relations in the early 8th century, and in 735 the Tang recognised Silla’s rule south of the Taedong."
+    facts:
+      - [Chiljung fortress, "second month of 675, Tang victory"]
+      - [Maeso fortress, "ninth month of 675, Silla victory"]
+      - [Gibeolpo, "eleventh month of 676, Silla victory"]
+    markers:
+      - kind: battle
+        side: tang
+        name: Chiljung fortress
+        date: second month of 675
+        text: Liu Rengui defeated Silla here, on the Imjin River near today’s Paju.
+        lonlat: [126.95, 37.95]
+        lp: l
+      - kind: battle
+        side: sil
+        name: Maeso fortress
+        date: ninth month of 675
+        text: Li Jinxing’s army was defeated near today’s Yeoncheon and left 30,380 horses behind (Samguk sagi).
+        lonlat: [127.07, 38.08]
+      - kind: naval
+        side: sil
+        name: Gibeolpo
+        date: eleventh month of 676
+        text: Sideuk’s fleet defeated Xue Rengui at the mouth of the Geum River.
+        lonlat: [126.6, 36.0]
+        lp: l
+      - kind: event
+        side: tang
+        name: Liaodong city
+        date: "676"
+        text: The Tang moved the Protectorate General to Pacify the East here from Pyongyang.
+        lonlat: [123.17, 41.27]
+    arrows:
+      - side: tang
+        phase: 1
+        label: Li Jinxing
+        via: [[125.75, 39.0], [126.5, 38.5], [127.0, 38.15]]
+      - side: tang
+        phase: 2
+        label: Xue Rengui
+        via: [[124.5, 37.3], [125.8, 36.4], [126.5, 36.05]]
+      - side: tang
+        phase: 2
+        label: Protectorate moved
+        via: [[125.75, 39.1], [124.6, 40.2], [123.3, 41.2]]
+    areas:
+      - style: gained
+        side: sil
+        label: Held by Silla after the war (approximate)
+        atoms: [KP-05~s38, KP-06~s38]

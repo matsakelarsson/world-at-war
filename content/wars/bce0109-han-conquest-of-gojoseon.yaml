@@ -1,0 +1,110 @@
+id: han-conquest-of-gojoseon
+name: Han conquest of Gojoseon
+start: "-109"
+end: "-108"
+tier: B
+summary: "The war in which Emperor Wu of Han destroyed Gojoseon, the kingdom ruled from Wanggeom, near today’s Pyongyang, by King Ugeo, grandson of the refugee Wiman who had seized its throne about 194 BCE. Gojoseon had taken in deserters from Han and stood between the Han and the chiefdoms further south. In 109 BCE the Han envoy She He killed a Gojoseon officer who was escorting him home and was in turn killed in a raid. In the autumn Emperor Wu sent Yang Pu with 7,000 men across the sea from Qi and Xun Zhi overland from Liaodong. Both were beaten at first, and the siege of Wanggeom dragged on for months while the two generals quarrelled. In the summer of 108 BCE ministers of Gojoseon killed Ugeo and surrendered; the minister Seong Gi held out until he too was killed. The Han set up the commanderies of Lelang, Zhenfan and Lintun, and Xuantu in 107 BCE. Lelang, at Pyongyang, lasted until 313 CE."
+countries: [kp, cn]
+sides:
+  - id: han
+    name: Han dynasty
+    polities: [han-dynasty]
+    ink: red
+    moves: Han moves
+    success: Han success
+  - id: goj
+    name: Gojoseon
+    polities: [gojoseon]
+    ink: brown
+    moves: Gojoseon moves
+    success: Gojoseon success
+notes:
+  - "The account is that of the Shiji (chapter 115), written by Sima Qian within a few years of the war, and the Hanshu, which follows it. They name the Gojoseon kingdom Chaoxian. Where the Pae River lay, the frontier both armies crossed, is debated: the Yalu and the Chongchon are the usual candidates."
+  - "The Shiji ends with the punishment of the Han generals: Xun Zhi was executed for his quarrel with Yang Pu and for arresting him, and Yang Pu was spared death by paying a ransom and became a commoner."
+sources:
+  - title: Han conquest of Old Chosŏn (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Han_conquest_of_Old_Chos%C5%8Fn
+  - title: Wiman Joseon (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Wiman_Joseon
+  - title: Four Commanderies of Han (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Four_Commanderies_of_Han
+  - title: Wiman (Britannica)
+  - title: "Mark E. Byington (ed.), The Han Commanderies in Early Korean History (Early Korea Project, Harvard University, 2013)"
+  - title: "Sima Qian, Records of the Grand Historian (Shiji), chapter 115, tr. Burton Watson (Columbia University Press, 1993)"
+steps:
+  - title: She He and the two armies
+    date: 109 BCE
+    when: "-109"
+    borders: "-109"
+    countries: [kp, cn]
+    view:
+      center: [123.8, 39.5]
+      size: [900, 750]
+    body:
+      - "Gojoseon under Wiman’s grandson Ugeo had grown rich on its position between the Han and the peoples of the peninsula, and it blocked the chiefs of the south from sending envoys to the Han court. In 109 BCE Emperor Wu sent She He to reprove the king. On his way home She He had the Gojoseon officer escorting him killed at the Pae River, and the emperor rewarded him with the post of commandant of eastern Liaodong; Gojoseon soldiers then attacked and killed him."
+      - "In the autumn the emperor sent two armies, both largely of men condemned for crimes. Yang Pu, General of the Towered Ships, sailed from Qi across the Bohai and reached Wanggeom first with 7,000 men; the king saw how few they were, sallied and routed them, and Yang Pu hid in the hills for ten days gathering his scattered troops. Xun Zhi, General of the Left, marched from Liaodong and was beaten west of the Pae River. The emperor sent the envoy Wei Shan to negotiate, and the king’s son set out for the Han court with 5,000 horses and an escort of 10,000 men, but when the Han demanded that the escort lay down its arms at the river, he turned back."
+    facts:
+      - [Yang Pu’s army, "by sea from Qi; 7,000 reached Wanggeom"]
+      - [Xun Zhi’s army, "from Liaodong, overland"]
+      - [Outcome, "both Han armies beaten at first"]
+    markers:
+      - kind: capital
+        side: goj
+        name: Wanggeom
+        date: 109 BCE
+        text: The Gojoseon capital, near today’s Pyongyang.
+        lonlat: [125.75, 39.02]
+      - kind: battle
+        side: goj
+        name: Defeat of Yang Pu
+        date: autumn 109 BCE
+        text: The king sallied from Wanggeom and routed Yang Pu’s small army.
+        lonlat: [125.45, 38.85]
+        lp: l
+      - kind: battle
+        side: goj
+        name: Pae River
+        date: 109 BCE
+        text: Xun Zhi’s army was beaten at the frontier river, perhaps the Chongchon.
+        lonlat: [125.65, 39.62]
+    arrows:
+      - side: han
+        label: Yang Pu
+        via: [[120.6, 37.6], [122.4, 38.3], [124.4, 38.7], [125.4, 38.85]]
+      - side: han
+        label: Xun Zhi
+        via: [[123.17, 41.27], [124.2, 40.5], [125.1, 39.95], [125.6, 39.65]]
+  - title: Wanggeom and the commanderies
+    date: 108 BCE
+    when: "-108"
+    borders: "-108-10"
+    countries: [kp]
+    view:
+      center: [126.0, 39.3]
+      size: [600, 560]
+    body:
+      - "The two armies laid siege to Wanggeom, Xun Zhi from the north-west and Yang Pu from the south, but the generals distrusted each other: Yang Pu, whose men had lost heart, was negotiating with the king’s ministers, while Xun Zhi wanted to storm the city. The emperor sent Gongsun Sui to settle the matter; Xun Zhi persuaded him that Yang Pu was plotting, and the two arrested Yang Pu and joined his troops to Xun Zhi’s."
+      - "In the summer of 108 BCE the Gojoseon ministers No In, Han Eum and Sam and the general Wang Gyeop, who had urged surrender in vain, went over to the Han, and Sam had King Ugeo killed. The minister Seong Gi held Wanggeom until he too was murdered, and the city surrendered. The Han set up the commanderies of Lelang, Zhenfan and Lintun in Gojoseon’s lands, and Xuantu among the peoples of the north-east the following year; Zhenfan and Lintun were given up in 82 BCE. Lelang, ruled from a walled town by the Taedong River, remained a centre of Han culture in Korea for four centuries."
+    facts:
+      - [Death of King Ugeo, "summer 108 BCE"]
+      - [Fall of Wanggeom, "summer 108 BCE"]
+      - [Commanderies, "Lelang, Zhenfan, Lintun (108 BCE), Xuantu (107 BCE)"]
+    markers:
+      - kind: taken
+        side: han
+        name: Wanggeom
+        date: summer 108 BCE
+        text: The capital surrendered after the murder of King Ugeo and of the minister Seong Gi. Lelang commandery was set up here.
+        lonlat: [125.75, 39.02]
+    arrows:
+      - side: han
+        label: Xun Zhi
+        via: [[125.4, 39.6], [125.6, 39.3], [125.72, 39.08]]
+      - side: han
+        label: Yang Pu
+        via: [[125.5, 38.75], [125.65, 38.88], [125.74, 38.98]]
+    areas:
+      - style: gained
+        side: han
+        label: Lelang commandery (approximate)
+        atoms: [KP-01, KP-02]

@@ -1,0 +1,339 @@
+id: han-xiongnu-war
+name: Han–Xiongnu war
+start: "-133"
+end: "-51"
+tier: A
+summary: "The long war in which the Han dynasty broke the power of the Xiongnu, the steppe empire that had held the upper hand over China since the Han defeat at Baideng in 200 BCE. Emperor Wu ended the policy of peace through marriage and gifts with a failed ambush at Mayi in 133 BCE. From 129 BCE his generals Wei Qing and Huo Qubing led great cavalry armies into the steppe: they took the Ordos in 127 BCE, the Hexi Corridor in 121 BCE, which opened the road to the Western Regions, and in 119 BCE crossed the Gobi and defeated the chanyu and the Xiongnu king of the east north of the desert. The war then turned against the Han: Li Ling surrendered in 99 BCE and Li Guangli in 90 BCE, and Emperor Wu renounced further campaigns. Under his successors the Han and their Wusun allies defeated the Xiongnu in 71 BCE, the Han set up the Protectorate of the Western Regions in 60 BCE, and the Xiongnu split among rival chanyus. Huhanye submitted and came to the Han court in 51 BCE, and the Xiongnu became tributaries of the Han; his rival Zhizhi went west."
+countries: [cn, mn, kz, kg]
+sides:
+  - id: han
+    name: Han dynasty and its allies
+    polities: [han-dynasty, wusun]
+    ink: red
+    moves: Han moves
+    success: Han success
+  - id: xn
+    name: Xiongnu
+    polities: [xiongnu]
+    ink: brown
+    moves: Xiongnu moves
+    success: Xiongnu success
+notes:
+  - "The war is known almost only from the Chinese side, from Sima Qian’s Records of the Grand Historian (chapters 110 on the Xiongnu and 111 on Wei Qing and Huo Qubing), written while it was being fought, and from the History of the Former Han. The numbers of men killed and captured are those of the Han reports and are often exaggerated. Many places in the steppe, such as the Langjuxu mountain, cannot be located with certainty, and their markers are placed approximately."
+  - The end of Zhizhi, Huhanye’s rival, who went west and was killed by a Han army on the Talas river in 36 BCE, is told under the Battle of Zhizhi; the Xiongnu wars of the Eastern Han are told under Dou Xian’s campaigns against the Northern Xiongnu.
+sources:
+  - title: Han–Xiongnu War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Han%E2%80%93Xiongnu_War
+  - title: Battle of Mobei (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Mobei
+  - title: "Sima Qian, Records of the Grand Historian: Han Dynasty II, trans. Burton Watson (Columbia University Press, 1993)"
+  - title: "Nicola Di Cosmo, Ancient China and Its Enemies: The Rise of Nomadic Power in East Asian History (Cambridge University Press, 2002)"
+  - title: "Thomas J. Barfield, The Perilous Frontier: Nomadic Empires and China (Blackwell, 1989)"
+steps:
+  - title: The ambush at Mayi
+    date: 133 BCE
+    when: "-133"
+    borders: "-133"
+    countries: [cn]
+    view:
+      center: [111.5, 40.0]
+      size: [1200, 900]
+    body:
+      - "For seventy years the Han had bought peace from the Xiongnu with princesses, silk, wine and grain, and still suffered raids. In 133 BCE Emperor Wu, persuaded by the merchant Nie Yi of Mayi, laid a trap: Nie Yi was to offer the chanyu the town of Mayi, and some 300,000 Han soldiers waited in the valleys nearby."
+      - "The chanyu Junchen rode in with 100,000 horsemen, but seeing herds without herdsmen he grew suspicious, captured a Han officer at a watchtower and learned of the plot. He turned back before the trap closed. The general Wang Hui, who had not dared to attack the retreating Xiongnu, killed himself. The peace was over, and the Xiongnu raided the frontier in force."
+    facts:
+      - [Han ambush, "about 300,000 men"]
+      - [Chanyu, "Junchen (r. 161–126 BCE)"]
+    markers:
+      - kind: event
+        side: xn
+        name: Mayi
+        date: 133 BCE
+        text: The town offered to the chanyu as bait; the ambush failed.
+        lonlat: [112.43, 39.33]
+      - kind: capital
+        side: han
+        name: Chang’an
+        date: 133 BCE
+        text: The Han capital.
+        lonlat: [108.95, 34.27]
+    arrows:
+      - side: xn
+        phase: 1
+        label: Junchen
+        via: [[111.5, 41.6], [112.0, 40.6], [112.4, 39.6]]
+      - side: xn
+        phase: 2
+        via: [[112.2, 39.7], [111.4, 40.7], [110.8, 41.8]]
+  - title: The Ordos
+    date: 129–127 BCE
+    when: "-129"
+    borders: "-127"
+    countries: [cn]
+    view:
+      center: [110.0, 39.5]
+      size: [1100, 850]
+    body:
+      - "In 129 BCE four Han cavalry armies of 10,000 each struck into the steppe. Three were beaten or lost their way, but Wei Qing, the brother of the emperor’s consort Wei Zifu, reached Longcheng, where the Xiongnu held their gatherings, and returned with prisoners: the first Han victory over the Xiongnu."
+      - "In 127 BCE Wei Qing marched from Yunzhong west along the Yellow River and drove the Loufan and Baiyang kings out of the Ordos, the land inside the great bend of the river that Meng Tian had taken for the Qin. The Han founded the commanderies of Shuofang and Wuyuan there, settled 100,000 colonists and repaired the old Qin walls."
+    facts:
+      - [Raid on Longcheng, "129 BCE, Wei Qing"]
+      - [Ordos taken, "127 BCE"]
+      - [New commanderies, "Shuofang and Wuyuan"]
+    markers:
+      - kind: taken
+        side: han
+        name: Shuofang
+        date: 127 BCE
+        text: The new commandery in the north of the Ordos, settled with colonists.
+        lonlat: [107.1, 40.4]
+      - kind: event
+        side: han
+        name: Yunzhong
+        date: 127 BCE
+        text: Wei Qing set out from here along the Yellow River.
+        lonlat: [111.1, 40.6]
+    arrows:
+      - side: han
+        label: Wei Qing
+        via: [[111.1, 40.6], [109.8, 40.6], [108.0, 40.6], [106.8, 39.6], [106.3, 38.6]]
+    areas:
+      - style: gained
+        side: han
+        label: Taken by the Han
+        atoms: [CN-NM~ordos]
+  - title: Huo Qubing in the Hexi Corridor
+    date: 121 BCE
+    when: "-121"
+    borders: "-121-12"
+    countries: [cn]
+    view:
+      center: [100.5, 38.5]
+      size: [1500, 1000]
+    body:
+      - "In the spring of 121 BCE Huo Qubing, Wei Qing’s nineteen-year-old nephew, led 10,000 horsemen west from Longxi past the Yanzhi mountain, and in the summer he struck again round the Juyan lake to the Qilian mountains, killing and capturing, by the Han reports, more than 30,000 Xiongnu."
+      - "The chanyu Yizhixie summoned the two kings who held the corridor, the Hunye king and the Xiuchu king, to answer for their defeats. They decided to surrender to the Han instead; when the Xiuchu king wavered the Hunye king killed him, and Huo Qubing crossed the Yellow River to receive some 40,000 of their people. The corridor between the Qilian mountains and the desert, the road to the Western Regions, passed to the Han, who later organised it in the commanderies of Wuwei, Zhangye, Jiuquan and Dunhuang."
+    facts:
+      - [Spring and summer campaigns, "121 BCE, Huo Qubing"]
+      - [Surrender of the Hunye king, "autumn 121 BCE, about 40,000 people"]
+    markers:
+      - kind: battle
+        side: han
+        name: Yanzhi mountain
+        date: spring 121 BCE
+        text: Huo Qubing’s first campaign passed the mountain and beat the Xiongnu beyond it.
+        lonlat: [101.3, 38.4]
+      - kind: battle
+        side: han
+        name: Qilian mountains
+        date: summer 121 BCE
+        text: Huo Qubing’s second campaign, round the Juyan lake, ended here.
+        lonlat: [98.5, 39.3]
+        lp: l
+      - kind: event
+        side: han
+        name: Surrender of the Hunye king
+        date: autumn 121 BCE
+        text: Huo Qubing crossed the Yellow River to receive the Hunye king and his people.
+        lonlat: [103.8, 36.5]
+    arrows:
+      - side: han
+        phase: 1
+        label: Huo Qubing
+        via: [[104.6, 35.0], [103.5, 36.2], [102.5, 37.6], [101.3, 38.4]]
+      - side: han
+        phase: 2
+        via: [[106.0, 37.5], [104.3, 39.5], [101.0, 41.9], [99.4, 40.6], [98.6, 39.4]]
+    areas:
+      - style: gained
+        side: han
+        label: Taken by the Han
+        atoms: [CN-GS~hexi]
+  - title: North of the desert
+    date: 119 BCE
+    when: "-119"
+    borders: "-119"
+    countries: [cn, mn]
+    view:
+      center: [109.0, 44.5]
+      size: [1700, 1500]
+    body:
+      - "In 119 BCE Emperor Wu sent Wei Qing and Huo Qubing across the Gobi, each with 50,000 horsemen, followed by several hundred thousand foot soldiers and supply troops. Wei Qing met the chanyu Yizhixie north of the desert. He drew his wagons into a laager and sent in his cavalry; as night fell a sandstorm blew up, the Han horsemen surrounded the Xiongnu, and the chanyu fled with a few hundred riders. Wei Qing burned the fort of Zhao Xin and turned back."
+      - "Huo Qubing, further east, crossed some 2,000 li, beat the Xiongnu king of the east and, by the Han report, killed or captured more than 70,000. He made sacrifices on the Langjuxu and Guyan mountains and reached the shore of the Hanhai, a great lake or sea. The Xiongnu court withdrew north of the desert. The victory cost the Han most of their horses: of 140,000, fewer than 30,000 came back, and no great campaign followed for years. The old general Li Guang, who lost his way in the desert, killed himself rather than face trial."
+    facts:
+      - [Battle of Mobei, "119 BCE, Han victory"]
+      - [Han cavalry, "about 100,000 horsemen"]
+      - [Horses lost, "more than 100,000"]
+    markers:
+      - kind: battle
+        side: han
+        name: Wei Qing’s battle
+        date: 119 BCE
+        text: Wei Qing defeated the chanyu Yizhixie north of the Gobi; the place is not known.
+        lonlat: [106.5, 45.5]
+        lp: l
+      - kind: battle
+        side: han
+        name: Huo Qubing’s battle
+        date: 119 BCE
+        text: Huo Qubing defeated the Xiongnu king of the east; the place is not known.
+        lonlat: [111.5, 46.0]
+      - kind: event
+        side: han
+        name: Langjuxu mountain
+        date: 119 BCE
+        text: Huo Qubing sacrificed to Heaven here; the mountain is often placed in the Khentii range.
+        lonlat: [109.5, 48.3]
+    arrows:
+      - side: han
+        label: Wei Qing
+        via: [[112.5, 40.4], [111.0, 42.5], [108.5, 44.5], [106.6, 45.4]]
+      - side: han
+        label: Huo Qubing
+        via: [[114.6, 40.8], [114.0, 43.0], [112.0, 45.5], [110.0, 47.8]]
+      - side: xn
+        via: [[106.4, 45.6], [105.0, 47.0], [103.5, 47.8]]
+  - title: Li Ling and Li Guangli
+    date: 99–90 BCE
+    when: "-99"
+    borders: "-95"
+    countries: [mn, cn]
+    view:
+      center: [100.0, 43.5]
+      size: [2000, 1500]
+    body:
+      - "In the last decades of Emperor Wu’s reign the war turned against the Han. In 99 BCE Li Guangli, the conqueror of Dayuan, attacked the Xiongnu Wise King of the Right near the Tian Shan, while Li Ling, the grandson of Li Guang, led 5,000 foot soldiers into the steppe. Surrounded by tens of thousands of horsemen near the Junji mountain, Li Ling’s men fought their way south for days until their arrows ran out, and Li Ling surrendered. When the historian Sima Qian defended him at court, he was condemned and castrated."
+      - "In 90 BCE Li Guangli led 70,000 men north. While he was in the steppe his family was arrested in the witchcraft affair that destroyed the heir apparent; hoping to win pardon with a victory he pressed on, was beaten at the Yanran mountains and surrendered. In 89 BCE the emperor rejected a plan to colonise Luntai in the Tarim and turned to the needs of his exhausted people."
+    facts:
+      - [Surrender of Li Ling, "99 BCE"]
+      - [Surrender of Li Guangli, "90 BCE"]
+      - [Luntai edict, "89 BCE"]
+    markers:
+      - kind: battle
+        side: xn
+        name: Li Ling’s last stand
+        date: 99 BCE
+        text: Li Ling’s 5,000 foot soldiers were surrounded and he surrendered; the Junji mountain is not located with certainty.
+        lonlat: [103.0, 42.5]
+      - kind: battle
+        side: xn
+        name: Yanran mountains
+        date: 90 BCE
+        text: Li Guangli was beaten and surrendered to the chanyu; the mountains are placed approximately.
+        lonlat: [104.5, 45.2]
+        lp: l
+      - kind: battle
+        side: xn
+        name: Tian Shan
+        date: 99 BCE
+        text: Li Guangli fought the Wise King of the Right here and lost most of his army on the way back.
+        lonlat: [93.5, 43.2]
+        lp: b
+    arrows:
+      - side: han
+        label: Li Ling
+        via: [[101.0, 41.9], [102.0, 43.0], [103.0, 42.7]]
+      - side: han
+        label: Li Guangli
+        via: [[106.5, 40.5], [105.8, 42.8], [104.6, 45.0]]
+  - title: The Han and the Wusun
+    date: 72–71 BCE
+    when: "-72"
+    borders: "-71"
+    countries: [kz, kg, mn, cn]
+    view:
+      center: [90.0, 44.5]
+      size: [2600, 1600]
+    body:
+      - "The Wusun of the Ili valley were the Han’s allies in the west: two Han princesses had married their kings, and the second, Liu Jieyou, was the wife of the king Wengguimi. When the Xiongnu attacked the Wusun, the Han in 72 BCE sent five generals with about 150,000 horsemen into the steppe, while the Wusun, with the Han envoy Chang Hui, attacked from the west with 50,000. The Han armies found little, but the Wusun took the camp of the Luli king, by their report with some 39,000 prisoners and 700,000 head of livestock."
+      - "In the winter of 71 BCE a Xiongnu raid on the Wusun was caught in a great snowfall and few men and animals came back. The subject peoples rose: the Dingling attacked from the north, the Wuhuan from the east and the Wusun from the west. The Han sources say that the Xiongnu lost three tenths of their people and half their herds."
+    facts:
+      - [Han armies, "five generals, about 150,000 horsemen"]
+      - [Wusun victory, "72–71 BCE"]
+      - [Wusun king, "Wengguimi, husband of Princess Liu Jieyou"]
+    markers:
+      - kind: battle
+        side: han
+        name: Wusun victory
+        date: 71 BCE
+        text: The Wusun and the Han envoy Chang Hui took the camp of the Luli king; the place is not known.
+        lonlat: [88.5, 46.5]
+      - kind: capital
+        side: han
+        name: Chigu
+        date: 72 BCE
+        text: The Wusun royal seat, near Lake Issyk-Kul.
+        lonlat: [78.0, 42.3]
+    arrows:
+      - side: han
+        label: Wusun and Chang Hui
+        via: [[80.5, 43.9], [84.5, 45.0], [88.3, 46.4]]
+      - side: han
+        label: Han armies
+        via: [[106.0, 40.5], [104.0, 43.0], [101.0, 45.0]]
+  - title: The protectorate and the split
+    date: 60–54 BCE
+    when: "-60"
+    borders: "-59"
+    countries: [cn, mn]
+    view:
+      center: [92.0, 43.0]
+      size: [2800, 1800]
+    body:
+      - "In 60 BCE the Rizhu king, who ruled the western Xiongnu lands, quarrelled with the new chanyu and surrendered to the Han with his people. The Han set up the Protectorate of the Western Regions under Zheng Ji, with its seat at Wulei near Luntai, to supervise the oasis kingdoms of the Tarim basin and keep the Xiongnu out of them."
+      - "Soon after, the Xiongnu empire broke apart. By 57 BCE five rivals claimed the title of chanyu. Two half-brothers emerged: Zhizhi, who held the north, and Huhanye, who was beaten by Zhizhi in 54 BCE and moved south towards the Han frontier."
+    facts:
+      - [Protectorate of the Western Regions, "60 BCE, Zheng Ji"]
+      - [Seat of the protector, "Wulei"]
+      - [Rival chanyus, "five by 57 BCE"]
+    markers:
+      - kind: event
+        side: han
+        name: Wulei
+        date: 60 BCE
+        text: The seat of the Protector General of the Western Regions.
+        lonlat: [84.25, 41.75]
+      - kind: event
+        side: han
+        name: Surrender of the Rizhu king
+        date: 60 BCE
+        text: The Xiongnu king of the west went over to the Han; the place is not known.
+        lonlat: [91.0, 44.0]
+        lp: l
+      - kind: battle
+        side: none
+        name: Zhizhi defeats Huhanye
+        date: 54 BCE
+        text: The war of the rival chanyus; the place is not known.
+        lonlat: [104.0, 47.0]
+  - title: Huhanye at Ganquan
+    date: 53–51 BCE
+    when: "-51"
+    borders: "-51"
+    countries: [cn, mn]
+    view:
+      center: [107.5, 39.0]
+      size: [1300, 1300]
+    body:
+      - "In 53 BCE Huhanye decided to submit to the Han, and early in 51 BCE he came in person to the Ganquan palace, north of Chang’an, for the New Year audience. Emperor Xuan received him with honours above the princes, gave him a golden seal, gifts of silk and grain and an escort, and let him camp with his people near the frontier."
+      - "The submission of a chanyu was a turning point: from now on the Han court treated the Xiongnu as a tributary people, though for decades it paid more in gifts than it received. In 33 BCE Huhanye was given the court lady Wang Zhaojun as a wife."
+    facts:
+      - [Huhanye’s submission, "53 BCE"]
+      - [Audience at Ganquan, "51 BCE"]
+    markers:
+      - kind: treaty
+        side: han
+        name: Ganquan palace
+        date: 51 BCE
+        text: Huhanye attended the New Year audience here.
+        lonlat: [108.55, 34.85]
+      - kind: event
+        side: han
+        name: Huhanye’s camp
+        date: 51 BCE
+        text: Huhanye’s people camped near the frontier, north of the Ordos.
+        lonlat: [109.5, 41.3]
+    arrows:
+      - side: xn
+        label: Huhanye
+        via: [[107.0, 44.5], [108.5, 42.0], [109.2, 39.5], [108.7, 35.2]]

@@ -1,0 +1,143 @@
+id: sui-turkic-war
+name: Sui–Turkic war
+start: "581"
+end: "603"
+tier: B
+summary: "The wars between the Sui dynasty and the First Turkic Khaganate, from the founding of the Sui in 581 to the collapse of Tardu’s power in 603. Emperor Wen of Sui stopped the gifts of silk the northern dynasties had paid the Turks, and in 582 Ishbara Qaghan and the other qaghans invaded along the whole frontier and plundered the commanderies of Gansu and northern Shaanxi. The Sui answered with offensives in 583 and with the policy of the envoy Zhangsun Sheng, to divide the qaghans: Ishbara fell out with Apa Qaghan and Tardu, and in 585 he accepted Sui overlordship. From 597 the Sui backed the eastern prince Tolis against the qaghan Dulan. When Dulan and Tardu drove Tolis out in 599, Sui armies under Yang Su and Gao Jiong defeated them; Dulan was killed by his own men, and the Sui made Tolis Qimin Qaghan of the eastern Turks. Tardu fought on until a revolt of the Tiele tribes broke his power in 603. For a decade the eastern Turks were Sui clients."
+countries: [cn, mn]
+sides:
+  - id: sui
+    name: Sui dynasty
+    polities: [sui]
+    ink: gold
+    moves: Sui moves
+    success: Sui success
+  - id: tur
+    name: Turkic qaghans
+    polities: [gokturks, western-gokturk-khaganate]
+    ink: olive
+    moves: Turkic moves
+    success: Turkic success
+notes:
+  - "The war is known almost only from the Chinese histories (the Sui shu, the Bei shi and the Zizhi Tongjian), which give Turkic armies of several hundred thousand horsemen; such numbers are not reliable. The struggle among the qaghans that the Sui exploited is told under the Göktürk civil war."
+sources:
+  - title: Sui–Turkic war (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sui%E2%80%93Turkic_war
+  - title: Ishbara Qaghan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ishbara_Qaghan
+  - title: Yami Qaghan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Yami_Qaghan
+  - title: Zhangsun Sheng (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Zhangsun_Sheng
+  - title: "Arthur F. Wright, The Sui dynasty (581–617), in Denis Twitchett (ed.), The Cambridge History of China, volume 3 (Cambridge University Press, 1979)"
+  - title: "Peter B. Golden, An Introduction to the History of the Turkic Peoples (Harrassowitz, 1992)"
+steps:
+  - title: Ishbara’s invasion
+    date: 581–582
+    when: "582"
+    borders: "582-06"
+    countries: [cn]
+    body:
+      - "In 581 the Northern Zhou minister Yang Jian took the throne as Emperor Wen of Sui. He ended the yearly gifts of silk with which the Northern Zhou and Northern Qi had bought peace from the Turks, and Ishbara Qaghan’s wife, a Zhou princess, urged him to avenge her family."
+      - "In 582 Ishbara and the other qaghans crossed the frontier from the Ordos to Gansu. They defeated the Sui commanders at Mayi and elsewhere and plundered Wuwei, Tianshui, Yan’an and other commanderies, driving off their livestock. According to the Chinese histories Ishbara turned back when Tardu, the western qaghan, withdrew his troops and the Tiele threatened from the north."
+    facts:
+      - [Sui founded, "581"]
+      - [Turkic invasion, "582"]
+      - [Turkic leaders, "Ishbara Qaghan, with Tardu, Apa Qaghan and others"]
+    markers:
+      - kind: battle
+        side: tur
+        name: Mayi
+        date: "582"
+        text: The Turks defeated a Sui army here.
+        lonlat: [112.43, 39.33]
+      - kind: taken
+        side: tur
+        name: Wuwei
+        date: "582"
+        text: One of the commanderies of the Hexi Corridor plundered by the Turks.
+        lonlat: [102.64, 37.93]
+        lp: l
+      - kind: taken
+        side: tur
+        name: Yan’an
+        date: "582"
+        text: The Turks plundered the commandery and drove off its livestock.
+        lonlat: [109.49, 36.6]
+      - kind: capital
+        side: sui
+        name: Daxing
+        date: "582"
+        text: The new Sui capital, built beside the old city of Chang’an from 582.
+        lonlat: [108.94, 34.26]
+    arrows:
+      - side: tur
+        via: [[111.8, 41.2], [112.3, 40.2], [112.4, 39.4]]
+      - side: tur
+        via: [[108.8, 39.6], [109.2, 37.8], [109.4, 36.7]]
+      - side: tur
+        via: [[103.8, 39.6], [103.0, 38.6], [102.7, 38.0]]
+  - title: Baidao and the split
+    date: 583–585
+    when: "583"
+    borders: "584"
+    countries: [cn, mn]
+    body:
+      - "In 583 the Sui went on the offensive with several armies. Yang Shuang, the emperor’s brother, defeated Ishbara at Baidao, north of the Yin Mountains, and Dou Rongding defeated Apa Qaghan near Liangzhou. Zhangsun Sheng persuaded Apa to make peace with the Sui; Ishbara then attacked Apa’s camp, and Apa fled west to Tardu."
+      - "With the Turks at war among themselves and the Khitans pressing from the east, Ishbara asked the Sui for help and in 585 accepted the overlordship of Emperor Wen, who allowed him to camp south of the Gobi and sent troops to help him against Apa."
+    facts:
+      - [Battle of Baidao, "583, Sui victory"]
+      - [Ishbara accepts Sui overlordship, "585"]
+    markers:
+      - kind: battle
+        side: sui
+        name: Baidao
+        date: "583"
+        text: Yang Shuang defeated Ishbara Qaghan here.
+        lonlat: [111.65, 40.95]
+      - kind: battle
+        side: sui
+        name: Liangzhou
+        date: "583"
+        text: Dou Rongding defeated Apa Qaghan near here; the site is approximate.
+        lonlat: [102.64, 38.2]
+        lp: l
+    arrows:
+      - side: sui
+        label: Yang Shuang
+        via: [[112.0, 38.6], [111.8, 39.8], [111.7, 40.9]]
+      - side: sui
+        label: Dou Rongding
+        via: [[103.8, 36.1], [103.2, 37.2], [102.7, 38.1]]
+  - title: Tolis and Tardu
+    date: 597–603
+    when: "599"
+    borders: "600"
+    countries: [cn, mn]
+    body:
+      - "In 597 Emperor Wen gave a Sui princess in marriage to Tolis, a son of Ishbara’s brother, and the reigning qaghan Dulan broke with the Sui. In 599 Dulan and Tardu attacked Tolis, who fled to the Sui with a few followers. Sui armies under Gao Jiong and Yang Su marched out; Yang Su defeated the Turks in the Ordos, and Dulan was killed by his own men."
+      - "Emperor Wen made Tolis Qimin Qaghan and settled him and his people in the Ordos, inside the bend of the Yellow River. Tardu took the title of supreme qaghan and raided the frontier for two more years, until in 603 the Tiele tribes rose against him and he fled to the Tuyuhun. The eastern Turks stayed Sui clients under Qimin Qaghan and, from 609 or 611, his son Shibi, until 615."
+    facts:
+      - [Tolis becomes Qimin Qaghan, "599"]
+      - [Sui commanders, "Gao Jiong, Yang Su, Shi Wansui"]
+      - [Fall of Tardu, "603"]
+    markers:
+      - kind: battle
+        side: sui
+        name: Yang Su’s victory
+        date: "599"
+        text: Yang Su defeated the Turks after marching out from Lingzhou; the site is approximate.
+        lonlat: [106.9, 38.8]
+      - kind: event
+        side: sui
+        name: Qimin Qaghan
+        date: "599"
+        text: The Sui settled Tolis and his people in the Ordos.
+        lonlat: [109.5, 39.6]
+    arrows:
+      - side: tur
+        label: Dulan and Tardu
+        via: [[103.5, 42.5], [105.5, 41.0], [106.7, 39.3]]
+      - side: sui
+        label: Yang Su
+        via: [[106.27, 38.0], [106.6, 38.5], [106.9, 38.75]]

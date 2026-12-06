@@ -1,0 +1,103 @@
+id: turkic-revival
+name: Turkic revival (679–687)
+start: "679"
+end: "687"
+tier: B
+summary: "The risings in which the Turks settled on the northern frontier of Tang China threw off Tang rule and founded the Second Turkic Khaganate. In 679 Ashina Nishufu, with the Turkic tribes of the Chanyu Protectorate, rebelled and was proclaimed qaghan; the next year Pei Xingjian defeated him, and his own followers killed him. Ashina Funian then took up the cause, but Pei Xingjian divided the rebels, and Funian surrendered in 681, only to be executed in Chang’an against Pei’s promise. In 682 Kutlug, an Ashina prince, rose with a few hundred followers at the Black Sands north of the Yin Mountains, took the title of Ilterish Qaghan and, with his adviser Tonyukuk, gathered the Turks and raided the Tang frontier year after year. In 687 the Tang general Heichi Changzhi defeated a Turkic army at Huanghuadui near Shuozhou, but the khaganate survived. Ilterish had meanwhile subdued the Tiele tribes north of the Gobi and taken the Ötüken highlands, the old heart of Turkic power. The Orkhon inscriptions, put up by his sons, tell the story from the Turkic side."
+countries: [cn, mn]
+sides:
+  - id: tng
+    name: Tang dynasty
+    polities: [tang]
+    ink: red
+    moves: Tang moves
+    success: Tang success
+  - id: tur
+    name: Turkic rebels and the Second Turkic Khaganate
+    polities: [second-turkic-khaganate]
+    ink: olive
+    moves: Turkic moves
+    success: Turkic success
+notes:
+  - "The war is told in the Tang histories and the Zizhi Tongjian, and from the Turkic side in the Orkhon inscriptions of Bilge Qaghan, Kul Tigin and Tonyukuk, put up in the 720s and 730s, which say that the Turks had served the Chinese for fifty years before Ilterish rose with seventeen men, soon seventy, then seven hundred. The year of the move to the Ötüken highlands is uncertain."
+sources:
+  - title: Second Turkic Khaganate (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Second_Turkic_Khaganate
+  - title: Ilterish Qaghan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ilterish_Qaghan
+  - title: Ashina Nishufu (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ashina_Nishufu
+  - title: Pei Xingjian (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Pei_Xingjian
+  - title: Tonyukuk (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tonyukuk
+  - title: "Peter B. Golden, An Introduction to the History of the Turkic Peoples (Harrassowitz, 1992)"
+steps:
+  - title: Nishufu and Funian
+    date: 679–681
+    when: "679"
+    borders: "680"
+    countries: [cn]
+    body:
+      - "After 630 the Eastern Turks had lived under their own chiefs in the Chanyu Protectorate, north of the Yellow River bend. In the autumn of 679 the chiefs Ashina Nishufu and Ashina Fengzhi rebelled and proclaimed Nishufu qaghan, and the tribes of twenty-four prefectures joined them. A first Tang army was defeated. In the spring of 680 Pei Xingjian led a large army north and defeated the rebels, and Nishufu was killed by his own men."
+      - "In the same year Ashina Funian was proclaimed qaghan. Pei Xingjian sowed distrust between him and his ally Ashina Wenfu, and Funian surrendered in 681 on the promise that his life would be spared. The court had him and his followers executed in Chang’an; Pei Xingjian is said to have remarked that no more Turks would surrender."
+    facts:
+      - [Rising of Nishufu, "679"]
+      - [Pei Xingjian’s victory, "680"]
+      - [Funian executed, "681"]
+    markers:
+      - kind: event
+        side: tur
+        name: Chanyu Protectorate
+        date: "679"
+        text: The Turkic tribes settled here rose against the Tang.
+        lonlat: [111.82, 40.38]
+      - kind: event
+        side: tng
+        name: Chang’an
+        date: "681"
+        text: Ashina Funian and his followers were executed here.
+        lonlat: [108.94, 34.26]
+    arrows:
+      - side: tng
+        label: Pei Xingjian
+        via: [[108.94, 34.4], [110.0, 36.5], [111.0, 38.6], [111.6, 40.2]]
+  - title: Ilterish Qaghan
+    date: 682–687
+    when: "682"
+    borders: "687"
+    countries: [cn, mn]
+    body:
+      - "In 682 Kutlug, of the Ashina clan, rose at the Black Sands, north of the Yin Mountains, with a small band that grew into an army. He took the title of Ilterish Qaghan, and Tonyukuk, a Turk brought up in China, became his adviser. Year after year the Turks raided the Tang frontier from Hebei to Gansu, and the Tang armies could not bring them to battle."
+      - "In 687 Ilterish and Tonyukuk raided Shuozhou. The Tang general Heichi Changzhi defeated them at Huanghuadui, but a rash pursuit by another commander ended in disaster. By then Ilterish had defeated the Toquz Oghuz north of the Gobi and taken the Ötüken highlands on the Orkhon, where his successors would rule the steppe for half a century."
+    facts:
+      - [Ilterish Qaghan, "r. 682–691"]
+      - [Battle of Huanghuadui, "687, Tang victory"]
+      - [Capital, "the Ötüken highlands"]
+    markers:
+      - kind: event
+        side: tur
+        name: Black Sands
+        date: "682"
+        text: Kutlug rose here and took the title of Ilterish Qaghan; the site is approximate.
+        lonlat: [111.2, 41.4]
+      - kind: battle
+        side: tng
+        name: Huanghuadui
+        date: "687"
+        text: Heichi Changzhi defeated the Turks near Shuozhou; the site is approximate.
+        lonlat: [112.6, 39.6]
+      - kind: capital
+        side: tur
+        name: Ötüken
+        date: c. 685
+        text: The forested highlands on the Orkhon, the heart of the khaganate.
+        lonlat: [101.5, 47.5]
+    arrows:
+      - side: tur
+        phase: 2
+        via: [[111.3, 41.3], [111.9, 40.5], [112.4, 39.7]]
+      - side: tur
+        phase: 1
+        label: Ilterish Qaghan
+        via: [[111.3, 41.6], [108.0, 43.5], [104.5, 45.8], [101.8, 47.3]]

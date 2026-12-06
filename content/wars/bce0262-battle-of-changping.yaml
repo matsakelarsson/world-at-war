@@ -1,0 +1,184 @@
+id: battle-of-changping
+name: Battle of Changping
+start: "-262"
+end: "-260"
+tier: A
+summary: "The war of 262–260 BCE between Qin and Zhao for Shangdang, the upland of south-eastern Shanxi, which ended in the greatest slaughter of the Warring States. Qin had cut Han’s commandery of Shangdang off from the rest of Han by taking Yewang, and the governor, Feng Ting, gave it to Zhao rather than to Qin. Zhao sent its veteran general Lian Po, who after early losses held fortified lines in the valley of the Dan River near Changping and refused battle. After two years of stalemate King Xiaocheng of Zhao, swayed by Qin agents, replaced him with the young Zhao Kuo, and Qin secretly sent its best general, Bai Qi. Zhao Kuo attacked, Bai Qi let him advance and cut his army off from its camps and supplies, and after 46 days of hunger the Zhao army surrendered in the ninth month of 260 BCE. The Shiji says that Bai Qi had more than 400,000 prisoners killed, sparing only 240 boys; even if the figure is too high, Zhao never recovered its strength."
+countries: [cn]
+sides:
+  - id: qin
+    name: Qin
+    polities: [qin]
+    ink: slate
+    moves: Qin moves
+    success: Qin success
+  - id: zhao
+    name: Zhao and Shangdang
+    polities: [zhao, han]
+    ink: blue
+    moves: Zhao moves
+    success: Zhao success
+notes:
+  - The war is known mainly from the Shiji, in the biographies of Bai Qi and of Lian Po and Lin Xiangru, written more than 160 years later; it gives Zhao’s dead as 450,000 in all. Mass graves found near Gaoping since the 1990s, among them the pit at Yonglu excavated in 1995, confirm a great killing but cannot give its size. The years of the first moves (265–262 BCE) differ between the sources.
+  - Shangdang was a commandery of Han until its governor gave it to Zhao; Han is shown on the Zhao side for that reason.
+sources:
+  - title: Battle of Changping (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Changping
+  - title: Bai Qi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Bai_Qi
+  - title: Lian Po (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Lian_Po
+  - title: "Mark Edward Lewis, “Warring States Political History”, in Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (Cambridge University Press, 1999)"
+  - title: "Ralph D. Sawyer, Ancient Chinese Warfare (Basic Books, 2011)"
+  - title: Sima Qian, Records of the Grand Historian (Shiji), chapters 5, 43, 73 and 81
+steps:
+  - title: Shangdang changes hands
+    date: 264–262 BCE
+    when: "-264"
+    borders: "-262-03"
+    countries: [cn]
+    body:
+      - "Shangdang, the high basin of the upper Zhang and Qin rivers behind the Taihang Mountains, belonged to Han, but its only easy road to the rest of Han ran south through the Taihang passes. From 264 BCE Bai Qi’s armies took Han towns south of the mountains, and in 262 BCE Qin took Yewang, on the north bank of the Yellow River, cutting Shangdang off. Han offered the commandery to Qin to buy peace."
+      - "Its governor, Feng Ting, would not serve Qin. He sent to King Xiaocheng of Zhao, offering seventeen towns: better, he reasoned, that Qin should fight Zhao for them, which would drive Zhao and Han together. The Lord of Pingyang warned the king that taking land for nothing would bring disaster, but the Lord of Pingyuan urged him to accept, and Zhao took Shangdang."
+    facts:
+      - [Yewang, "taken by Qin, 262 BCE (Shiji)"]
+      - [Shangdang, "given to Zhao by its governor Feng Ting"]
+    markers:
+      - kind: taken
+        side: qin
+        name: Yewang
+        date: 262 BCE
+        text: A Han town north of the Yellow River, at modern Qinyang; its fall cut Shangdang off from Han.
+        lonlat: [112.95, 35.09]
+      - kind: event
+        side: zhao
+        name: Shangdang
+        date: 262 BCE
+        text: The seat of the commandery, near modern Changzhi; its governor Feng Ting gave it to Zhao.
+        lonlat: [113.1, 36.2]
+      - kind: capital
+        side: zhao
+        name: Handan
+        date: 262 BCE
+        text: The capital of Zhao.
+        lonlat: [114.48, 36.6]
+    arrows:
+      - side: qin
+        label: Bai Qi
+        via: [[112.0, 34.9], [112.5, 35.0], [112.95, 35.1]]
+    areas:
+      - style: pledged
+        side: zhao
+        label: Shangdang, given to Zhao by Feng Ting, 262 BCE (approximate)
+        polygon: [[112.5, 36.75], [113.55, 36.75], [113.75, 36.1], [113.45, 35.5], [112.85, 35.45], [112.3, 35.75], [112.25, 36.3]]
+  - title: Lian Po at Changping
+    date: 262–261 BCE
+    when: "-262"
+    borders: "-261"
+    countries: [cn]
+    body:
+      - "Qin’s general Wang He invaded Shangdang, and its people fled east to Zhao. Zhao sent Lian Po with a great army to hold the region, and he camped around Changping, near modern Gaoping. In the first clashes the Zhao vanguard was beaten and its forts west of the Dan River lost, and Lian Po decided not to fight in the open. He held fortified lines along the east side of the Dan valley and waited for Qin, whose supplies came over long mountain roads, to wear itself out."
+      - "The stalemate lasted two years. Both sides poured in men until, by some estimates, close to a million soldiers faced each other in the narrow valley."
+    facts:
+      - [Zhao commander, "Lian Po"]
+      - [Qin commander, "Wang He"]
+      - [Lines, "along the Dan River, near modern Gaoping"]
+    markers:
+      - kind: event
+        side: zhao
+        name: Changping
+        date: 262–260 BCE
+        text: The Zhao camps and walls around Changping, north of modern Gaoping.
+        lonlat: [112.9, 35.85]
+    arrows:
+      - side: qin
+        label: Wang He
+        via: [[112.95, 35.15], [112.7, 35.45], [112.75, 35.75]]
+      - side: zhao
+        label: Lian Po
+        via: [[114.4, 36.55], [113.7, 36.3], [113.2, 36.0], [112.95, 35.88]]
+    areas:
+      - style: front
+        side: zhao
+        label: Lian Po’s lines along the Dan River (approximate)
+        line: [[112.98, 36.0], [112.95, 35.85], [112.92, 35.72], [112.9, 35.6]]
+  - title: Zhao Kuo and Bai Qi
+    date: summer 260 BCE
+    when: "-260"
+    borders: "-260-07"
+    countries: [cn]
+    body:
+      - "The war was ruining Zhao, and the king was angry that Lian Po would not fight. Qin agents spread the word that Qin feared only Zhao Kuo, son of the great general Zhao She. The king gave him the command, although, the Shiji says, his own mother and the minister Lin Xiangru warned that he had learned war only from books. Qin secretly made Bai Qi its commander and threatened death to anyone who revealed it."
+      - "Zhao Kuo abandoned Lian Po’s plan and attacked across the Dan. Bai Qi’s front line gave way and fell back to fortified positions in the hills, drawing the Zhao army after it; then 25,000 Qin troops cut in behind it, and 5,000 horsemen severed it from its walls and camps. Zhao Kuo’s army was split in two and trapped. King Zhaoxiang of Qin went himself to Henei, gave every man there a step in rank and called up everyone over fifteen to block the roads by which help or food might reach Zhao."
+    facts:
+      - [New Zhao commander, "Zhao Kuo"]
+      - [New Qin commander, "Bai Qi, appointed in secret"]
+      - [Qin levy, "all men over fifteen in Henei"]
+    markers:
+      - kind: battle
+        side: qin
+        name: Changping
+        date: summer 260 BCE
+        text: Bai Qi drew Zhao Kuo across the Dan River and cut his army off.
+        lonlat: [112.9, 35.85]
+      - kind: event
+        side: qin
+        name: Henei
+        date: 260 BCE
+        text: The land north of the Yellow River where King Zhaoxiang called up every man over fifteen; placed approximately.
+        lonlat: [113.3, 35.2]
+    arrows:
+      - side: zhao
+        label: Zhao Kuo
+        phase: 1
+        via: [[112.98, 35.8], [112.88, 35.82], [112.78, 35.84]]
+      - side: qin
+        label: 25,000 men
+        phase: 2
+        via: [[112.6, 35.7], [112.65, 36.0], [112.85, 36.05], [113.0, 35.98]]
+      - side: qin
+        label: 5,000 horsemen
+        phase: 2
+        via: [[112.75, 35.6], [112.9, 35.68], [113.02, 35.72]]
+  - title: The surrender
+    date: ninth month of 260 BCE
+    when: "-260"
+    borders: "-260-10"
+    countries: [cn]
+    body:
+      - "For 46 days the trapped Zhao army had no food, and the Shiji says its men began to kill and eat one another. Zhao Kuo divided his best troops into four bands and tried again and again to break out, and was shot dead leading them. Then the army surrendered."
+      - "Bai Qi, saying that the men of Zhao had changed sides once and would do so again, had the prisoners killed, burying many alive, and let only 240 of the youngest go home to tell the tale. The Shiji puts the Zhao dead at 450,000 in the whole war. Even if these numbers are too high, mass graves around Gaoping show that the killing was real."
+    facts:
+      - [Surrender, "ninth month of 260 BCE, after 46 days"]
+      - [Death of Zhao Kuo, "shot leading a breakout"]
+      - [Prisoners killed, "over 400,000 by the Shiji’s count; 240 spared"]
+    markers:
+      - kind: battle
+        side: qin
+        name: Changping
+        date: ninth month of 260 BCE
+        text: The Zhao army surrendered and the prisoners were killed; mass graves have been found around Gaoping.
+        lonlat: [112.9, 35.85]
+  - title: After Changping
+    date: 260–259 BCE
+    when: "-260"
+    borders: "-260-12"
+    countries: [cn]
+    body:
+      - "Bai Qi wanted to march on Handan at once and finish Zhao. But Zhao and Han sent envoys with bribes to the Qin chancellor Fan Ju, who persuaded the king to let the armies rest and to accept six towns from Zhao instead. Qin took the rest of Shangdang and the Taiyuan region in the following months, and the rivalry between the chancellor and the general grew bitter."
+      - "Zhao, on the advice of its minister Yu Qing, then refused to hand over the six towns and sought allies. In 259 BCE Qin attacked again and laid siege to Handan; but the siege failed, and Bai Qi, who refused to command it, was ordered to kill himself in 257 BCE."
+    facts:
+      - [Qin gains, "the rest of Shangdang and Taiyuan"]
+      - [Next war, "the siege of Handan, 259–257 BCE"]
+    markers:
+      - kind: capital
+        side: zhao
+        name: Handan
+        date: 260 BCE
+        text: The capital of Zhao, which Qin would besiege from 259 BCE.
+        lonlat: [114.48, 36.6]
+    areas:
+      - style: gained
+        side: qin
+        label: Shangdang, taken by Qin (approximate)
+        polygon: [[112.5, 36.75], [113.55, 36.75], [113.75, 36.1], [113.45, 35.5], [112.85, 35.45], [112.3, 35.75], [112.25, 36.3]]

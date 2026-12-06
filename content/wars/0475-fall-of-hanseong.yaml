@@ -1,0 +1,85 @@
+id: fall-of-hanseong
+name: Fall of Hanseong
+start: "475-09"
+end: "475"
+tier: B
+summary: "The campaign in which King Jangsu of Goguryeo took Hanseong, the capital of Baekje on the Han River, in the autumn of 475 and put King Gaero to death. Jangsu had moved his capital to Pyongyang in 427 and pressed south; Baekje and Silla allied against him, and in 472 Gaero asked the Northern Wei in vain for help. In the ninth month of 475 Jangsu besieged Hanseong with 30,000 men. The northern fortress fell after seven days, Gaero fled and was caught and killed at Acha fortress by two former Baekje men in Goguryeo’s service. His son Munju, who had gone to Silla for help, came back with 10,000 Silla soldiers too late, became king and moved the capital south to Ungjin (Gongju). Goguryeo held the Han River basin and the upper Han for three quarters of a century, until Baekje and Silla took it back in 551."
+countries: [kr]
+sides:
+  - id: gog
+    name: Goguryeo
+    polities: [goguryeo]
+    ink: teal
+    moves: Goguryeo moves
+    success: Goguryeo success
+  - id: bae
+    name: Baekje
+    polities: [baekje]
+    ink: gold
+    moves: Baekje moves
+    success: Baekje success
+notes:
+  - "The account is the Samguk sagi’s (1145), which includes the story of the monk Dorim, a Goguryeo spy who is said to have won Gaero’s trust over the game of baduk and led him to exhaust his treasury on palaces and walls. Gaero’s letter to the Northern Wei of 472 survives in the Book of Wei."
+sources:
+  - title: Gaero of Baekje (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Gaero_of_Baekje
+  - title: Jangsu of Goguryeo (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jangsu_of_Goguryeo
+  - title: Munju of Baekje (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Munju_of_Baekje
+  - title: Paekche (Britannica)
+  - title: "Jonathan W. Best, A History of the Early Korean Kingdom of Paekche (Harvard University Asia Center, 2006)"
+steps:
+  - title: Seven days at Hanseong
+    date: autumn 475
+    when: "475"
+    borders: "475-12"
+    countries: [kr, kp]
+    view:
+      center: [126.9, 37.7]
+      size: [480, 560]
+    body:
+      - "In 427 King Jangsu moved the Goguryeo capital from Gungnae to Pyongyang, and Baekje and Silla, threatened alike, became allies in 433. In 472 King Gaero of Baekje wrote to the Northern Wei that Goguryeo was cruel and weak and asked for an army against it; the Wei emperor would not break with Goguryeo. In the ninth month of 475 Jangsu came south with 30,000 men and laid siege to Hanseong, Baekje’s twin-walled capital on the south bank of the Han."
+      - "After seven days the northern fortress fell, and the southern one was attacked. Gaero fled with a few dozen horsemen, was caught, and was taken to Acha fortress across the river, where Jaejeung Geollu and Goi Mannyeon, Baekje men who had gone over to Goguryeo, spat in his face, listed his crimes and killed him. His son Munju had gone to Silla for help and returned with 10,000 soldiers to find the city taken. He became king and in the tenth month moved the court south to Ungjin, today’s Gongju, behind the Geum River. Goguryeo set its frontier deep in the south: a Goguryeo stele stands at Chungju on the upper Han."
+    facts:
+      - [Goguryeo army, "30,000 under King Jangsu"]
+      - [Siege of Hanseong, "ninth month of 475, seven days"]
+      - [New Baekje capital, "Ungjin (Gongju), from the tenth month of 475"]
+    markers:
+      - kind: taken
+        side: gog
+        name: Hanseong
+        date: ninth month of 475
+        text: The Baekje capital on the south bank of the Han, in today’s Seoul; the northern fortress fell after seven days.
+        lonlat: [127.12, 37.52]
+      - kind: event
+        side: gog
+        name: Acha fortress
+        date: "475"
+        text: King Gaero was killed here, on Mount Acha across the Han.
+        lonlat: [127.1, 37.57]
+        lp: l
+      - kind: capital
+        side: bae
+        name: Ungjin
+        date: tenth month of 475
+        text: Today’s Gongju, where Munju moved the Baekje court.
+        lonlat: [127.12, 36.46]
+      - kind: event
+        side: gog
+        name: Chungju stele
+        date: probably late 5th century
+        text: A Goguryeo stele on the upper Han marks how far south its rule reached.
+        lonlat: [127.88, 37.01]
+    arrows:
+      - side: gog
+        label: Jangsu
+        via: [[125.75, 39.0], [126.4, 38.4], [126.9, 37.85], [127.1, 37.58]]
+      - side: bae
+        label: Munju
+        via: [[127.2, 37.45], [127.3, 37.0], [127.15, 36.5]]
+    areas:
+      - style: gained
+        side: gog
+        label: Taken by Goguryeo (approximate)
+        atoms: [KR-11, KR-28, KR-41, KR-42, KR-43]

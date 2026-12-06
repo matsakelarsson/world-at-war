@@ -1,0 +1,343 @@
+# Korea, Japan, Manchuria (Liaoning, Jilin, Heilongjiang) and the Russian Far
+# East (Primorye, Amur, the Jewish Autonomous Oblast, Khabarovsk, Sakhalin and
+# the Kurils) from 3000 BCE to 800 (curated range "East Asia and northern
+# Eurasia before 800" in curated.yaml). China proper is in
+# china-before-800.yaml, Mongolia, Inner Mongolia and Siberia in
+# inner-asia-before-800.yaml; from 800 korea-japan.yaml and east-asia.yaml take
+# over.
+#
+# How the map is drawn:
+# - Inside the range keyframes are ignored: every owner comes from these events,
+#   and an atom no event gives an owner is plain land.
+# - Before about 323 BCE no atom has an owner. The Neolithic and Bronze Age
+#   cultures of Manchuria and Korea (Hongshan, the Liaoning bronze daggers,
+#   Mumun) and the Jōmon and Yayoi cultures of Japan are known from
+#   archaeology only. Dangun's founding of Gojoseon in 2333 BCE is legend, and
+#   so are Jizi (Gija) and his descendants as kings of Joseon.
+# - Chronology: Korea follows the Chinese histories (the Shiji, Hanshu,
+#   Sanguozhi) for Gojoseon and the Han commanderies. The Samguk sagi's founding
+#   dates for Silla (57 BCE), Goguryeo (37 BCE) and Baekje (18 BCE) are
+#   traditional; the three are drawn from when historians see a state:
+#   Goguryeo by 12, Baekje by the middle of the 3rd century, Silla under Naemul
+#   (from about 356). Japan: the Nihon Shoki's dates before the 6th century are
+#   not used (no Emperor Jimmu, no conquest of Korea by Empress Jingū); the
+#   Yamato kingship is drawn from about 300, in the Kofun period, and grows as
+#   the Chinese histories, the Gwanggaeto stele and the inscribed swords of the
+#   5th century show.
+# - Atoms are provinces; a province changes hands with its main town, so lines
+#   are approximate. The atoms stand for these historical regions: Liaoxi
+#   (`CN-LN~liaoxi`) the land west of the Liao River, with Liucheng (Longcheng,
+#   Yingzhou; Chaoyang); `CN-LN!` the Liaodong plain, with Xiangping (Liaoyang)
+#   and Xincheng (Fushun), and `CN-LN~kwantung` the tip of the Liaodong
+#   peninsula; Jianzhou (`CN-LN~jianzhou`) the mountains of the Hun and middle
+#   Yalu valleys, with Jolbon (Huanren), Goguryeo's first heartland. Jilin is
+#   one atom: it goes with the Songhua plain (Buyeo, then Goguryeo's north),
+#   although Goguryeo's capital Gungnae (Ji'an, 3–427) lay in its far south.
+#   In Korea Pyongyang and the Pyongan provinces are the land of Lelang, the
+#   Hwanghae provinces (`KP-05`, `KP-06`) that of Daifang, South Hamgyong
+#   (`KP-08`) Okjeo, and North Hamgyong with Rason and Ryanggang Northern
+#   Okjeo; the Han River basin is Seoul, Incheon and Gyeonggi.
+# - Peoples and chiefdoms without a state have no owner: the Donghu, Wuhuan,
+#   Xianbei (before the Murong) and Khitan of Liaoxi, the Sushen, Yilou, Wuji
+#   and Mohe of the north-east, the Ye and Okjeo of the east coast outside the
+#   Han commanderies and Goguryeo, the Samhan (Mahan, Jinhan, Byeonhan) of the
+#   south before Baekje and Silla, the Emishi of northern Tōhoku and the
+#   Hayato of southern Kyushu before the court's provinces, and the peoples of
+#   Hokkaido, Sakhalin, the Kurils, the Ryukyu Islands, Heilongjiang (before
+#   Balhae) and the Russian Far East.
+# - The Gaya kingdoms of the lower Nakdong (Geumgwan Gaya at Gimhae, Ara Gaya
+#   at Haman, Daegaya at Goryeong) were a league of small kingdoms that never
+#   had one ruler and did not become a centralised kingdom: South Gyeongsang
+#   and Busan have no owner until Silla takes them (532, 562).
+# - Small vassals take their overlord's fill: Buyeo after Goguryeo's conquest
+#   of 410 (its last king surrendered in 494) and the regional chiefs of the
+#   Yamato kingship. Tamna (Jeju), which sent tribute to Baekje and later
+#   Silla, keeps its own polity.
+# - Short occupations and raids are left out: the Wei sack of Hwando (244–245),
+#   the Murong sacks of Buyeo (285) and Hwando (342), Goguryeo in Liaodong in
+#   385, Wa armies in Korea (391–404), the Sui campaigns (598–614), Tang
+#   Taizong's capture of the Liaodong forts in 645, the Baekje restoration
+#   movement (660–663), the Goguryeo restoration movement (669–673) and the
+#   Silla–Tang war before its end in 676, the Iwai rebellion in Kyushu (527–528)
+#   and the court's expeditions to Akita and Tsugaru (658–660).
+
+- date: "-3000"
+  note: "No polity holds land in Manchuria, Korea, Japan or the Russian Far East. The farming and fishing cultures of the region are known from archaeology only."
+  owners:
+    none: [CN-LN!, CN-LN~liaoxi, CN-LN~jianzhou, CN-LN~kwantung, CN-JL, CN-HL, RU-AMU, RU-YEV, RU-KHA, RU-PRI, KR-, KP-, JP-, RU-SAK]
+
+# ---- Gojoseon, Yan and Qin, 323–206 BCE
+- date: "c. -323"
+  note: "About 323 BCE. According to the Weilüe (3rd century), when the ruler of Yan took the title of king (323 BCE), the ruler of Joseon did the same. Gojoseon is the first Korean kingdom the Chinese sources name. Where its centre lay before about 300 BCE is debated; it is drawn in Liaodong and north-western Korea, following the view that it moved to the Taedong basin after the attack of Yan. Its traditional founding by Dangun in 2333 BCE is legend."
+  owners:
+    gojoseon: [CN-LN!, CN-LN~kwantung, KP-01, KP-02, KP-03]
+- date: "c. -300"
+  note: "About 300 BCE, under King Zhao of Yan (311–279 BCE). The Yan general Qin Kai drives back the Donghu and attacks Joseon, which loses some 2,000 li of land in the west; the new border is at Manpanhan, whose place is debated. Yan builds a wall and sets up the commanderies of Liaoxi and Liaodong."
+  owners:
+    yan: [CN-LN~liaoxi, CN-LN!, CN-LN~kwantung]
+- date: "-222"
+  note: "222 BCE. The Qin general Wang Ben takes Liaodong, where King Xi of Yan had fled after the fall of his capital Ji (226 BCE), and ends Yan. Qin keeps the commanderies of Liaoxi and Liaodong."
+  owners:
+    qin: [CN-LN~liaoxi, CN-LN!, CN-LN~kwantung]
+- date: "-207-12"
+  note: "At the fall of Qin (December 207 BCE) Han Guang, king of Yan since 209 BCE, holds the north-east; in 206 BCE Xiang Yu makes him king of Liaodong and Zang Tu king of Yan, and Zang Tu kills Han Guang and takes his land. He submits to Liu Bang of Han in 204 BCE."
+  owners:
+    yan: [CN-LN~liaoxi, CN-LN!, CN-LN~kwantung]
+
+# ---- Wiman Joseon and the Han, 202 BCE–220
+- date: "-202-02"
+  note: "February 202 BCE. Liu Bang becomes emperor of Han; Liaoxi and Liaodong are part of the Han kingdom of Yan, then of Han commanderies. The Han fall back from Qin's outer frontier and make the Pae River the border with Joseon."
+  owners:
+    han-dynasty: [CN-LN~liaoxi, CN-LN!, CN-LN~kwantung]
+- date: "c. -190"
+  note: "Wiman, a refugee from Yan, seizes the throne of Joseon in about 194 BCE and rules from Wanggeom (Pyongyang). According to the Shiji he subdues the neighbouring lands of Jinbeon and Imdun, which are drawn here in Hwanghae and on the east coast (Kangwon and South Hamgyong)."
+  owners:
+    gojoseon: [KP-05, KP-06, KP-07, KP-08]
+- date: "c. -150"
+  note: "By the 2nd century BCE (the date is not known), Buyeo is a kingdom of farmers and herders on the Songhua plain, with a king and officials named after animals. The Shiji (about 94 BCE) names it as a northern neighbour of Yan."
+  owners:
+    buyeo: [CN-JL]
+- date: "-108-06"
+  note: "Summer 108 BCE. After a war of a year, Wanggeom falls to the armies of Emperor Wu of Han and Gojoseon ends. The Han set up the commanderies of Lelang (Pyongyang), Zhenfan and Lintun; Zhenfan and Lintun are merged into Lelang and Xuantu in 82 BCE."
+  owners:
+    han-dynasty: [KP-01, KP-02, KP-03, KP-05, KP-06, KP-07, KP-08]
+- date: "-107"
+  note: "107 BCE. The Han set up Xuantu commandery among the Okjeo and the Yemaek of the Hun and middle Yalu valleys. Its seat moves from Okjeo to the Hun valley (Xinbin) in 75 BCE, and to Fushun in 107 CE."
+  owners:
+    han-dynasty: [KP-04, CN-LN~jianzhou]
+- date: "12"
+  note: "12. When Wang Mang's general Yan You kills Zou, the ruler of Goguryeo, for refusing to march against the Xiongnu, the Hanshu shows Goguryeo as a polity of its own in the Hun and middle Yalu valleys, whose ruler already called himself king. Its founding by Jumong in 37 BCE and the move of the capital to Gungnae (Ji'an) in 3 are the Samguk sagi's traditional dates."
+  owners:
+    goguryeo: [CN-LN~jianzhou, KP-04]
+- date: "30"
+  note: "30. The Han give up the seven counties of Lelang east of the mountains (Lingdong); the chiefs of the Ye and Okjeo become marquises under their own rule."
+  owners:
+    none: [KP-07, KP-08]
+- date: "c. 56"
+  note: "About 56 (the Samguk sagi's date). Goguryeo under King Taejo subdues the Okjeo of the east coast, who pay it tribute in cloth, fish and salt through their own chiefs, as the Sanguozhi describes."
+  owners:
+    goguryeo: [KP-08, KP-09, KP-10, KP-13]
+
+# ---- The Gongsun, Wei and Jin, 190–319
+- date: "190"
+  note: "190. Gongsun Du, appointed governor of Liaodong in 189, rules it as his own realm, independent of the failing Han court; he calls himself Marquis of Liaodong."
+  owners:
+    gongsun-yan: [CN-LN!, CN-LN~kwantung]
+- date: "c. 204"
+  note: "About 204. Gongsun Kang, son of Gongsun Du, takes over Lelang and sets up Daifang commandery in its southern part (Hwanghae)."
+  owners:
+    gongsun-yan: [KP-01, KP-02, KP-03, KP-05, KP-06]
+- date: "220-12"
+  note: "December 220. The Han dynasty ends; Liaoxi passes to Cao Wei."
+  owners:
+    cao-wei: [CN-LN~liaoxi]
+- date: "238-09"
+  note: "September 238. Sima Yi takes Xiangping (Liaoyang) and kills Gongsun Yuan, who had called himself King of Yan in 237. Wei forces sent by sea have already taken over Lelang and Daifang."
+  owners:
+    cao-wei: [CN-LN!, CN-LN~kwantung, KP-01, KP-02, KP-03, KP-05, KP-06]
+- date: "c. 250"
+  note: "By the middle of the 3rd century, Baekje, one of the Mahan polities, rules the lower Han River basin from Wiryeseong (Seoul); under King Goi (234–286 in the traditional dates) it has ranks of officials. The Samguk sagi's founding in 18 BCE is a traditional date; a Chinese history first records an embassy from a Baekje king in 372."
+  owners:
+    baekje: [KR-11, KR-28, KR-41]
+- date: "266-02"
+  note: "February 266. The Jin dynasty replaces Wei and takes over Liaoxi, Liaodong, Lelang and Daifang."
+  owners:
+    jin-dynasty: [CN-LN~liaoxi, CN-LN!, CN-LN~kwantung, KP-01, KP-02, KP-03, KP-05, KP-06]
+- date: "307"
+  note: "307. Murong Hui, chief of the Murong Xianbei, who had settled at Jicheng, near Chaoyang in 294, calls himself Grand Chanyu and rules Liaoxi as his own realm, with refugees from the north China plain as officials and farmers. His son Murong Huang takes the title Prince of Yan in 337: the Former Yan."
+  owners:
+    former-yan: [CN-LN~liaoxi]
+
+# ---- The Three Kingdoms of Korea, 313–475
+- date: "313"
+  note: "313. Goguryeo under King Micheon takes Lelang and ends four centuries of Chinese commanderies around Pyongyang. Goguryeo also holds the Ye of the east coast."
+  owners:
+    goguryeo: [KP-01, KP-02, KP-03, KP-07]
+- date: "314"
+  note: "314. Goguryeo takes Daifang (Hwanghae)."
+  owners:
+    goguryeo: [KP-05, KP-06]
+- date: "319"
+  note: "319. Murong Hui defeats Cui Bi, the Jin inspector of Pingzhou, who flees to Goguryeo, and takes Liaodong."
+  owners:
+    former-yan: [CN-LN!, CN-LN~kwantung]
+- date: "c. 356"
+  note: "About 356. Under Naemul (356–402), the first ruler to take the title maripgan, Saro (Silla) rules the Jinhan lands of the Gyeongsang basin from Gyeongju; in 377 and 382 it sends envoys to the Former Qin. The Samguk sagi's founding in 57 BCE is a traditional date."
+  owners:
+    silla: [KR-47, KR-27, KR-31]
+- date: "c. 369"
+  note: "About 369. Baekje under King Geunchogo extends its rule south over the Mahan polities of the Chungcheong and North Jeolla lands."
+  owners:
+    baekje: [KR-44, KR-30, KR-50, KR-43, KR-45]
+- date: "370-11"
+  note: "November 370. The Former Qin take Ye, the capital of the Former Yan, and then Longcheng and Liaodong."
+  owners:
+    former-qin: [CN-LN~liaoxi, CN-LN!, CN-LN~kwantung]
+- date: "371"
+  note: "371. King Geunchogo of Baekje attacks Pyongyang, where King Gogugwon of Goguryeo is killed, and takes the land south of the Yesong River."
+  owners:
+    baekje: [KP-05~s38, KP-06~s38]
+- date: "385-11"
+  note: "November 385. Murong Nong of the Later Yan takes Longcheng and drives Goguryeo out of Liaodong and Xuantu, which it had seized in the summer."
+  owners:
+    later-yan: [CN-LN~liaoxi, CN-LN!, CN-LN~kwantung]
+- date: "396"
+  note: "396. King Gwanggaeto of Goguryeo takes 58 fortresses from Baekje, whose king Asin swears to be his subject, as the Gwanggaeto stele (414) records."
+  owners:
+    goguryeo: [KP-05~s38, KP-06~s38, KR-41~n38]
+- date: "c. 404"
+  note: "Between about 400 and 405. Goguryeo under Gwanggaeto takes Liaodong from the Later Yan, which fails to win it back in 405 and 406."
+  owners:
+    goguryeo: [CN-LN!, CN-LN~kwantung]
+- date: "407-08"
+  note: "August 407. Feng Ba and Gao Yun kill the Later Yan emperor Murong Xi at Longcheng; Gao Yun becomes emperor of the Northern Yan."
+  owners:
+    northern-yan: [CN-LN~liaoxi]
+- date: "410"
+  note: "410. Gwanggaeto campaigns against East Buyeo, which submits; Goguryeo rules the Songhua plain. Buyeo's last king surrenders to Goguryeo in 494."
+  owners:
+    goguryeo: [CN-JL]
+- date: "436-05"
+  note: "May 436. The Northern Wei take Longcheng; the last Northern Yan emperor, Feng Hong, flees to Goguryeo."
+  owners:
+    northern-wei: [CN-LN~liaoxi]
+- date: "475-09"
+  note: "Autumn 475. King Jangsu of Goguryeo takes Hanseong, the Baekje capital, and kills King Gaero; Baekje moves its capital south to Ungjin (Gongju). Goguryeo holds the Han River basin and the upper Han up to Chungju, where its stele stands."
+  owners:
+    goguryeo: [KR-11, KR-28, KR-41, KR-42, KR-43]
+- date: "476"
+  note: "476. Tamna (Jeju) sends tribute to Baekje, the first record of the island kingdom."
+  owners:
+    tamna: [KR-49]
+
+# ---- Baekje and Silla, 500–562
+- date: "c. 500"
+  note: "About 500. Baekje brings the Mahan polities of the Yeongsan River basin under its rule; King Dongseong marches to Mujin (Gwangju) in 498. When the region lost its own rulers is debated."
+  owners:
+    baekje: [KR-46, KR-29]
+- date: "532"
+  note: "532. King Guhae of Geumgwan Gaya (Gimhae) surrenders to Silla. Busan, beside Gimhae at the mouth of the Nakdong, is drawn with it; the rest of the Gaya kingdoms keep their independence until 562."
+  owners:
+    silla: [KR-26]
+- date: "534-11"
+  note: "November 534. The Northern Wei split; Liaoxi goes to the Eastern Wei."
+  owners:
+    eastern-wei: [CN-LN~liaoxi]
+- date: "550-06"
+  note: "June 550. Gao Yang ends the Eastern Wei and founds the Northern Qi."
+  owners:
+    northern-qi: [CN-LN~liaoxi]
+- date: "551"
+  note: "551. Baekje under King Seong and Silla under King Jinheung take the Han River basin from Goguryeo: Baekje the six commanderies of the lower Han, Silla the ten of the upper Han."
+  owners:
+    baekje: [KR-11, KR-28, KR-41!]
+    silla: [KR-42, KR-43, KR-41~n38]
+- date: "553-07"
+  note: "July 553. Silla turns on Baekje, takes the lower Han and sets up the province of Sinju there. King Seong of Baekje is killed at Gwansan in 554 trying to win it back."
+  owners:
+    silla: [KR-11, KR-28, KR-41!]
+- date: "556"
+  note: "556. Silla sets up the province of Biyeolhol (Anbyeon) on the north-east coast; Jinheung's steles of 568 at Hwangchoryeong and Maunryeong stand further north."
+  owners:
+    silla: [KP-07]
+- date: "562-09"
+  note: "September 562. Silla's general Isabu conquers Daegaya and the last Gaya kingdoms."
+  owners:
+    silla: [KR-48]
+- date: "577-02"
+  note: "February 577. The Northern Zhou conquer the Northern Qi. Gao Baoning, the Qi governor of Yingzhou (Chaoyang), holds out with Khitan and Turkic help until 583."
+  owners:
+    northern-zhou: [CN-LN~liaoxi]
+- date: "581-03"
+  note: "March 581. Yang Jian ends the Northern Zhou and founds the Sui."
+  owners:
+    sui: [CN-LN~liaoxi]
+- date: "618-06"
+  note: "June 618. The Tang dynasty replaces the Sui; Yingzhou (Liaoxi) passes to the Tang."
+  owners:
+    tang: [CN-LN~liaoxi]
+
+# ---- The fall of Baekje and Goguryeo, and Unified Silla, 660–800
+- date: "660-08"
+  note: "August 660 (the 7th month of the lunar calendar). A Tang army under Su Dingfang and the Silla army take Sabi, the Baekje capital, and King Uija surrenders. The Tang set up the Ungjin commandery and four others in Baekje's lands."
+  owners:
+    tang: [KR-44, KR-30, KR-50, KR-45, KR-46, KR-29]
+- date: "668-10"
+  note: "October 668. Tang and Silla armies take Pyongyang (22 October) and King Bojang of Goguryeo surrenders. The Tang set up the Protectorate General to Pacify the East (Andong) at Pyongyang to rule Goguryeo's lands."
+  owners:
+    tang: [KP-01, KP-02, KP-03, KP-04, KP-05, KP-06, KP-08, KP-09, KP-10, KP-13, CN-LN!, CN-LN~kwantung, CN-LN~jianzhou, CN-JL]
+- date: "671"
+  note: "671. In its war with the Tang (670–676), Silla takes Sabi and the lands of Baekje and sets up the province of Soburi there."
+  owners:
+    silla: [KR-44, KR-30, KR-50, KR-45, KR-46, KR-29]
+- date: "676"
+  note: "676. After the defeat at Maeso fortress (675) the Tang move the Andong protectorate from Pyongyang to Liaodong (early 676; to Xincheng, Fushun, in 677), and Silla's naval victory at Gibeolpo (late 676) ends the war. Silla holds the land up to the Yesong River; the rest of northern Korea and the interior of Manchuria are left to the Goguryeo people and the Mohe under their own chiefs."
+  owners:
+    silla: [KP-05~s38, KP-06~s38]
+    none: [KP-01, KP-02, KP-03, KP-04, KP-05!, KP-06!, KP-08, KP-09, KP-10, KP-13, CN-LN~jianzhou, CN-JL]
+- date: "696-06"
+  note: "June 696. The Khitan chiefs Li Jinzhong and Sun Wanrong rise against the Zhou (Tang) court and take Yingzhou. After the rising is put down in 697, Yingzhou's government stays in exile until 717, and the Khitan and Xi live under Turkic overlordship."
+  owners:
+    none: [CN-LN~liaoxi]
+- date: "698"
+  note: "698. After defeating a Zhou army at Tianmenling, Dae Joyeong, a former Goguryeo commander, founds the kingdom of Jin near Mount Dongmo (Dunhua) with Goguryeo and Mohe followers. The Tang invest him as King of Bohai (Balhae) in 713."
+  owners:
+    balhae: [CN-JL]
+- date: "705"
+  note: "705. The Andong protectorate moves from Xincheng to Youzhou, and in 714 to Pingzhou west of the Liao; Tang rule in Liaodong ends but for the name. Historians disagree on whether Balhae held Liaodong before its King Seon (818–830) invaded it; many see it as a buffer that neither Balhae nor Silla occupied."
+  owners:
+    none: [CN-LN!, CN-LN~kwantung]
+- date: "717"
+  note: "717. The Tang restore Yingzhou at Liucheng (Chaoyang), with its garrison against the Khitan and Xi; in 743 the Andong protectorate moves there."
+  owners:
+    tang: [CN-LN~liaoxi]
+- date: "c. 720"
+  note: "About 720. Under King Mu (719–737) Balhae extends its rule over the Mohe tribes and the former Goguryeo lands of the Yalu valley, the Hamgyong coast and Primorye; his letter to the Japanese court of 727 says that Balhae has recovered the lands of Goguryeo. In 721 Silla builds a wall on its northern frontier. The Heishui Mohe of the lower Amur stay outside his realm."
+  owners:
+    balhae: [KP-03, KP-04, KP-08, KP-09, KP-10, KP-13, CN-LN~jianzhou, RU-PRI]
+- date: "735"
+  note: "735. The Tang recognise Silla's rule south of the Taedong River. Silla organises the land between the Yesong and the Taedong with fourteen counties in 748 and the Paegang garrison in 782."
+  owners:
+    silla: [KP-05!, KP-06!]
+- date: "c. 755"
+  note: "About 755. King Mun of Balhae moves his capital to Sanggyeong (Ning'an), in the Mudanjiang valley of Heilongjiang."
+  owners:
+    balhae: [CN-HL]
+- date: "761"
+  note: "761. After the An Lushan rebellion the Tang give up Yingzhou: the Pinglu army withdraws by sea to Shandong, and the Andong protectorate ends. Liaoxi is left to the Khitan and Xi tribes."
+  owners:
+    none: [CN-LN~liaoxi]
+
+# ---- Japan: the Yamato kingship, about 300–800
+- date: "c. 300"
+  note: "About 300. In the Kofun period a kingship centred in Yamato (Nara), whose rulers are buried in great keyhole-shaped mounds from Hashihaka (late 3rd century) on, rules the Kinai region. Whether it grew out of Himiko's Yamatai of the Chinese histories (3rd century) is debated."
+  owners:
+    japan: [JP-29, JP-27, JP-26, JP-28, JP-30]
+- date: "c. 400"
+  note: "About 400. The Yamato kingship rules western Japan from northern Kyushu to the Tōkai and Hokuriku through regional chiefs; its armies fight in Korea (391–404, Gwanggaeto stele), and the kings of Wa send envoys to the Eastern Jin (413) and the Liu Song."
+  owners:
+    japan: [JP-40, JP-41, JP-42, JP-44, JP-35, JP-34, JP-33, JP-31, JP-32, JP-36, JP-37, JP-38, JP-39, JP-24, JP-25, JP-23, JP-21, JP-18, JP-17, JP-16]
+- date: "471"
+  note: "471. A sword from the Inariyama mound (Saitama), dated 471, and one from Eta Funayama (Kumamoto) name the great king Wakatakeru (Yūryaku), whom chiefs from the Kantō to central Kyushu served. In 478 King Bu of Wa writes to the Liu Song court that his forebears conquered 55 lands of the hairy men in the east and 66 lands in the west."
+  owners:
+    japan: [JP-43, JP-45, JP-22, JP-19, JP-20, JP-07, JP-08, JP-09, JP-10, JP-11, JP-12, JP-13, JP-14]
+- date: "647"
+  note: "647. The court builds the Nutari stockade at the mouth of the Shinano River (Niigata) on the frontier with the Emishi, and the Iwafune stockade further north in 648."
+  owners:
+    japan: [JP-15]
+- date: "c. 650"
+  note: "About the middle of the 7th century, after the Taika reforms, the court sets up the province of Michinoku, with a government office at Kōriyama in the Sendai plain. Taga Castle becomes its seat in 724."
+  owners:
+    japan: [JP-04]
+- date: "702"
+  note: "702. After a campaign against the Hayato, the court sets up the province of Satsuma in southern Kyushu; Ōsumi follows in 713, and the last Hayato rising is put down in 721."
+  owners:
+    japan: [JP-46]
+- date: "712"
+  note: "712. The court makes the Dewa district (708) on the Sea of Japan coast a province of its own, Dewa."
+  owners:
+    japan: [JP-06]
+- date: "733"
+  note: "733. The Dewa stockade moves north to Akita (Akita Castle)."
+  owners:
+    japan: [JP-05]

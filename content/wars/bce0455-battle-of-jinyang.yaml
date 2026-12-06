@@ -1,0 +1,88 @@
+id: battle-of-jinyang
+name: Battle of Jinyang
+start: "-455"
+end: "-453"
+tier: B
+summary: "The war of 455–453 BCE among the great lineages that ruled the state of Jin, which led to its partition and opened the Warring States period. Zhi Yao, head of the Zhi lineage and the most powerful man in Jin, demanded land from the Han, Wei and Zhao lineages. Han and Wei gave way; Zhao Xiangzi refused and shut himself up in Jinyang, near modern Taiyuan. The armies of Zhi, Han and Wei besieged the city for two years and flooded it by turning the Jin River (the Fen, in the Shiji) against its walls. When it was near its end, Zhao’s minister Zhang Mengtan secretly persuaded the heads of Han and Wei that they would be next. In 453 BCE they broke the dykes on to the Zhi camp, and with Zhao destroyed the Zhi army; Zhi Yao was killed and his lands divided. The three lineages, Han, Zhao and Wei, ruled Jin between them, and in 403 BCE the king of Zhou recognised them as lords in their own right."
+countries: [cn]
+sides:
+  - id: zhao
+    name: Zhao
+    polities: [zhao]
+    ink: blue
+    moves: Zhao moves
+    success: Zhao success
+  - id: zhi
+    name: Zhi
+    polities: []
+    ink: red
+    moves: Zhi moves
+    success: Zhi success
+  - id: hw
+    name: Han and Wei
+    polities: [han, wei]
+    ink: purple
+    moves: Han and Wei moves
+    success: Han and Wei success
+notes:
+  - The war is told in the Zhanguo ce, the Guoyu and the Shiji, and it opens Sima Guang’s Zizhi tongjian. Han, Zhao and Wei were lineages of the ministers of Jin; on the map their lands were still part of Jin until it was divided.
+sources:
+  - title: Battle of Jinyang (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Jinyang
+  - title: Partition of Jin (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Partition_of_Jin
+  - title: "Mark Edward Lewis, “Warring States Political History”, in Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (Cambridge University Press, 1999)"
+  - title: Sima Qian, Records of the Grand Historian (Shiji), chapters 39 and 43
+steps:
+  - title: The siege of Jinyang
+    date: 455–453 BCE
+    when: "-455"
+    borders: "-455"
+    countries: [cn]
+    body:
+      - "By the middle of the 5th century BCE the dukes of Jin had no power; four lineages of ministers, Zhi, Zhao, Han and Wei, had divided the state among them, and Zhi Yao was the strongest. When he demanded land from the others, Han and Wei gave him a town of 10,000 households each, but Zhao Xiangzi refused to give up Lin and Gaolang. Zhi Yao called out the armies of Han and Wei, and Zhao Xiangzi withdrew to Jinyang, whose walls and granaries had been kept in good order by his father’s governors."
+      - "The besiegers could not take the city by assault. They dammed the river and turned it against the city, until the water was only a few feet below the top of the walls; the people of Jinyang hung their pots from the rafters to cook, and in the end, the sources say, exchanged their children to eat."
+    facts:
+      - [Besiegers, "the Zhi, Han and Wei lineages"]
+      - [Defender, "Zhao Xiangzi"]
+      - [Siege, "from 455 BCE; the city flooded from the Jin River (the Fen, in the Shiji)"]
+    markers:
+      - kind: siege
+        side: zhi
+        name: Jinyang
+        date: 455–453 BCE
+        text: The Zhao stronghold, south-west of modern Taiyuan, besieged and flooded by Zhi, Han and Wei.
+        lonlat: [112.47, 37.72]
+      - kind: capital
+        side: none
+        name: Xintian
+        date: 455 BCE
+        text: The capital of the dukes of Jin, near modern Houma.
+        lonlat: [111.35, 35.62]
+        lp: l
+    arrows:
+      - side: zhi
+        label: Zhi Yao
+        via: [[111.6, 36.0], [111.9, 36.6], [112.2, 37.2], [112.42, 37.65]]
+      - side: hw
+        label: Han and Wei
+        via: [[111.9, 35.8], [112.2, 36.5], [112.45, 37.1], [112.5, 37.65]]
+  - title: The turn of Han and Wei
+    date: 453 BCE
+    when: "-453"
+    borders: "-453-06"
+    countries: [cn]
+    body:
+      - "When Jinyang was close to surrender, Zhang Mengtan slipped out of the city and met Han Kangzi and Wei Huanzi. Zhi Yao, he told them, would turn on them once Zhao was gone. They had reason to fear it: looking over the flood with them, Zhi Yao had said that he now knew water could destroy a state, and each of them had a chief city that a river could drown. They agreed. One night the Han and Wei troops killed the guards on the dykes and let the water into the Zhi camp, and while the Zhi army fought the flood, Zhao came out of the city and the three attacked it together."
+      - "The Zhi army was destroyed and Zhi Yao killed; Zhao Xiangzi had his skull lacquered and used as a drinking cup. The three lineages divided the Zhi lands and with them the real power in Jin. The last dukes kept only a small domain, and in 403 BCE King Weilie of Zhou recognised the heads of Han, Zhao and Wei as marquises."
+    facts:
+      - [Turn of Han and Wei, "453 BCE"]
+      - [Death of Zhi Yao, "453 BCE"]
+      - ["Recognition of Han, Zhao and Wei", "403 BCE"]
+    markers:
+      - kind: battle
+        side: zhao
+        name: Jinyang
+        date: 453 BCE
+        text: Han and Wei flooded the Zhi camp, and with Zhao destroyed the Zhi army.
+        lonlat: [112.47, 37.72]

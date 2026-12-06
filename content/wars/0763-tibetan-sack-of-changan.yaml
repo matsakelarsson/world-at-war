@@ -1,0 +1,99 @@
+id: tibetan-sack-of-changan
+name: Tibetan sack of Chang’an
+start: "763"
+end: "763-12"
+tier: B
+summary: "The Tibetan invasion of 763, in which the army of the Tibetan emperor Trisong Detsen took the Tang provinces of Longyou and occupied the Tang capital Chang’an. The Tang had drawn their western armies east to fight the An Lushan rebellion, and the Tibetans had been taking frontier towns since 756. In the summer of 763 they overran the prefectures of the upper Yellow and Wei valleys, from Lanzhou to Qinzhou. In the autumn they advanced on Chang’an with Tuyuhun and other allies, and Emperor Daizong fled east to Shanzhou. In November the Tibetans entered the capital, enthroned Li Chenghong, a brother of the Tang princess married to Trisong Detsen’s father, as a puppet emperor and plundered the city for about fifteen days. As Guo Ziyi gathered troops and spread reports of a great army coming, they withdrew. The Tang recovered their capital, but the lands west of the Long mountains stayed Tibetan, and Tibet went on to take the Hexi Corridor."
+countries: [cn]
+sides:
+  - id: tib
+    name: Tibetan Empire
+    polities: [tibet]
+    ink: slate
+    moves: Tibetan moves
+    success: Tibetan success
+  - id: tng
+    name: Tang dynasty
+    polities: [tang]
+    ink: red
+    moves: Tang moves
+    success: Tang success
+notes:
+  - "The invasion is known from the Tang histories and the Zizhi Tongjian, and from the Tibetan side from the Zhol pillar in Lhasa, which praises the minister Ngenlam Takdra Lukhong for leading the campaign that took the Chinese capital. The Chinese sources put the Tibetan army at 200,000 men."
+sources:
+  - title: Tang–Tibet relations (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tang%E2%80%93Tibet_relations
+  - title: Trisong Detsen (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Trisong_Detsen
+  - title: Guo Ziyi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Guo_Ziyi
+  - title: Emperor Daizong of Tang (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Emperor_Daizong_of_Tang
+  - title: "Christopher I. Beckwith, The Tibetan Empire in Central Asia (Princeton University Press, 1987)"
+steps:
+  - title: Longyou
+    date: summer 763
+    when: "763"
+    borders: "763-06"
+    countries: [cn]
+    body:
+      - "During the An Lushan rebellion the Tang garrisons of the north-west were called east, and from 756 the Tibetans took one frontier fort after another. In the summer of 763, as the rebellion ended, they overran the province of Longyou: Lan, Kuo, Shan, He, Tao, Min, Qin, Cheng and Wei prefectures in the upper valleys of the Yellow and Wei rivers."
+    facts:
+      - [Prefectures lost, "Lan, Kuo, Shan, He, Tao, Min, Qin, Cheng, Wei"]
+      - [Tibetan emperor, "Trisong Detsen (r. 755–c. 797)"]
+    markers:
+      - kind: taken
+        side: tib
+        name: Lanzhou
+        date: "763"
+        text: One of the Longyou prefectures taken by the Tibetans.
+        lonlat: [103.83, 36.06]
+      - kind: taken
+        side: tib
+        name: Qinzhou
+        date: "763"
+        text: The Tibetans took the prefecture in the upper Wei valley.
+        lonlat: [105.72, 34.58]
+    arrows:
+      - side: tib
+        via: [[101.8, 36.6], [102.8, 36.2], [103.7, 36.05]]
+      - side: tib
+        via: [[102.9, 35.0], [104.0, 34.7], [105.6, 34.6]]
+  - title: Chang’an
+    date: November 763
+    when: "763"
+    borders: "763-12"
+    countries: [cn]
+    body:
+      - "In the autumn the Tibetans advanced down the Jing and Wei valleys towards the capital, with the Tuyuhun and other allies. Warnings were kept from Emperor Daizong by the eunuch Cheng Yuanzhen, and when the enemy was near he fled east to Shanzhou. In November the Tibetans entered Chang’an. They put Li Chenghong, a prince of the Tang house, on the throne and plundered the city."
+      - "Guo Ziyi, recalled to command, gathered scattered soldiers south of the capital at Shangzhou and had drums beaten and fires lit to make his force seem larger. After about fifteen days the Tibetans left the city, and Daizong returned at the end of the year."
+    facts:
+      - [Chang’an occupied, "November 763, about fifteen days"]
+      - [Puppet emperor, "Li Chenghong"]
+      - [Tibetan commander, "Ngenlam Takdra Lukhong"]
+    markers:
+      - kind: taken
+        side: tib
+        name: Chang’an
+        date: November 763
+        text: The Tibetans occupied and plundered the Tang capital.
+        lonlat: [108.94, 34.26]
+      - kind: event
+        side: tng
+        name: Shanzhou
+        date: November 763
+        text: Emperor Daizong fled here.
+        lonlat: [111.2, 34.78]
+      - kind: event
+        side: tng
+        name: Shangzhou
+        date: November 763
+        text: Guo Ziyi gathered troops here to retake the capital.
+        lonlat: [109.94, 33.87]
+        lp: b
+    arrows:
+      - side: tib
+        via: [[106.7, 35.5], [107.5, 34.9], [108.3, 34.5], [108.9, 34.3]]
+      - side: tng
+        label: Daizong
+        via: [[109.0, 34.3], [110.0, 34.5], [111.1, 34.75]]

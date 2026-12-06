@@ -1,0 +1,245 @@
+id: wu-yue-wars
+name: Wu–Yue wars
+start: "-496"
+end: "-473"
+tier: A
+summary: "The wars between the neighbouring kingdoms of Wu and Yue on the lower Yangtze, which ended with the destruction of Wu. In 496 BCE King Helü of Wu attacked Yue on the death of its king and was mortally wounded at Zuili by the army of the young Goujian. His son Fuchai took revenge in 494 BCE, defeating Yue at Fujiao and besieging Goujian on Mount Kuaiji, but accepted his submission instead of destroying him, against the advice of Wu Zixu. Fuchai turned north: he dug a canal to the Huai, crushed Qi at Ailing in 484 BCE and in 482 BCE disputed the leadership of the states with Jin at Huangchi. Goujian, who had rebuilt his kingdom and, the story goes, tasted gall each day to remember his shame, struck at Wu while its army was away, defeated it at Lize in 478 BCE, and from 475 BCE besieged its capital. In 473 BCE Wu fell, Fuchai killed himself, and Goujian, master of the lower Yangtze, was recognised as leader of the states."
+countries: [cn]
+sides:
+  - id: yue
+    name: Yue
+    polities: [yue]
+    ink: olive
+    moves: Yue moves
+    success: Yue success
+  - id: wu
+    name: Wu
+    polities: [wu]
+    ink: teal
+    moves: Wu moves
+    success: Wu success
+  - id: qi
+    name: Qi
+    polities: [qi]
+    ink: orange
+    moves: Qi moves
+    success: Qi success
+notes:
+  - The wars are told in the Zuo zhuan, the Guoyu (the books of Wu and Yue) and the Shiji. Later works, the Wu Yue chunqiu and the Yuejue shu of the Han period, add much that is legend, such as the story of Xi Shi, the Yue beauty sent to Fuchai, and the details of Goujian’s years as a servant in Wu.
+  - Many places of the wars are known only roughly. Fujiao is placed by some in Lake Tai and by others near Shaoxing; the markers are placed approximately.
+sources:
+  - title: Goujian (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Goujian
+  - title: Fuchai (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Fuchai
+  - title: Battle of Lize (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Lize
+  - title: Wu Zixu (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Wu_Zixu
+  - title: "Stephen Durrant, Wai-yee Li and David Schaberg (trans.), Zuo Tradition / Zuozhuan: Commentary on the “Spring and Autumn Annals” (University of Washington Press, 2016)"
+  - title: "Olivia Milburn, The Glory of Yue: An Annotated Translation of the Yuejue shu (Brill, 2010)"
+  - title: "Cho-yun Hsu, “The Spring and Autumn Period”, in Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (Cambridge University Press, 1999)"
+steps:
+  - title: Zuili
+    date: 496 BCE
+    when: "-496"
+    borders: "-496-06"
+    countries: [cn]
+    body:
+      - "Wu and Yue had fought before, but in 496 BCE, when King Yunchang of Yue died, Helü of Wu, fresh from his triumph over Chu, invaded Yue. The young King Goujian met him at Zuili, near modern Jiaxing. To unsettle the Wu ranks, the Zuo zhuan says, Goujian sent out three lines of men who walked up to the Wu army and cut their own throats; while the Wu soldiers stared, the Yue army attacked and won."
+      - "A Yue officer, Ling Gufu, struck Helü with a dagger-axe and cut off his big toe, and the king died of the wound at Xing, a few miles from the battlefield. His son Fuchai had a servant stand in the courtyard and call to him each time he passed: “Fuchai, have you forgotten that the king of Yue killed your father?”"
+    facts:
+      - [Battle of Zuili, "496 BCE; Yue victory"]
+      - [Death of Helü, "of a wound to the foot, at Xing"]
+    markers:
+      - kind: battle
+        side: yue
+        name: Zuili
+        date: 496 BCE
+        text: Goujian defeated Helü near modern Jiaxing; placed approximately.
+        lonlat: [120.75, 30.75]
+      - kind: capital
+        side: wu
+        name: Wu
+        date: 496 BCE
+        text: The capital of Wu, at modern Suzhou.
+        lonlat: [120.6, 31.3]
+      - kind: capital
+        side: yue
+        name: Kuaiji
+        date: 496 BCE
+        text: The capital of Yue, at modern Shaoxing.
+        lonlat: [120.58, 30.0]
+        lp: b
+    arrows:
+      - side: wu
+        label: Helü
+        via: [[120.6, 31.25], [120.68, 31.0], [120.74, 30.8]]
+      - side: yue
+        label: Goujian
+        via: [[120.58, 30.05], [120.7, 30.4], [120.75, 30.7]]
+  - title: Fujiao and Mount Kuaiji
+    date: 494 BCE
+    when: "-494"
+    borders: "-494-06"
+    countries: [cn]
+    body:
+      - "Two years later Fuchai was ready. Goujian, against the advice of his minister Fan Li, struck first, and was crushed at Fujiao. With 5,000 men he fled to Mount Kuaiji, south of his capital, and was surrounded there. Through his minister Wen Zhong he bribed the Wu chief minister Bo Pi and offered to submit, with his wife and himself as servants of Wu."
+      - "Wu Zixu urged Fuchai to destroy Yue while he could: Wu and Yue, he said, could not both live on the same rivers and lakes. Fuchai, who wanted to turn north, accepted Goujian’s submission and withdrew. Goujian, later tradition says, served Fuchai in Wu for three years before he was allowed home."
+    facts:
+      - [Battle of Fujiao, "494 BCE; Wu victory"]
+      - [Siege of Mount Kuaiji, "Goujian surrounded with 5,000 men; submitted to Wu"]
+    markers:
+      - kind: battle
+        side: wu
+        name: Fujiao
+        date: 494 BCE
+        text: Fuchai defeated Goujian; the site is uncertain, placed here approximately in Lake Tai.
+        lonlat: [120.25, 31.1]
+        lp: l
+      - kind: siege
+        side: wu
+        name: Mount Kuaiji
+        date: 494 BCE
+        text: Goujian held out here with 5,000 men until he submitted to Wu.
+        lonlat: [120.65, 29.88]
+        lp: b
+    arrows:
+      - side: wu
+        label: Fuchai
+        phase: 1
+        via: [[120.55, 31.25], [120.35, 31.15], [120.27, 31.1]]
+      - side: wu
+        phase: 2
+        via: [[120.3, 31.0], [120.45, 30.6], [120.6, 30.1], [120.64, 29.92]]
+  - title: Fuchai in the north
+    date: 486–484 BCE
+    when: "-486"
+    borders: "-484-08"
+    countries: [cn]
+    body:
+      - "Fuchai now set out to make Wu the leader of the states. In 486 BCE he built a walled town at Han, near modern Yangzhou, and dug a canal from the Yangtze to the Huai, the Hangou, to carry his armies north. In the fifth month of 484 BCE, allied with Lu, he met the army of Qi at Ailing and destroyed it, taking its commander Guo Shu and 800 chariots."
+      - "Wu Zixu warned again that Yue, not Qi, was the real danger, “a sickness in the belly”. Bo Pi accused him of treason, and Fuchai sent him a sword with which to kill himself. Before he died, the Shiji says, he asked that his eyes be hung on the east gate of the capital so that he could watch the Yue army march in."
+    facts:
+      - [Hangou canal, "486 BCE, from the Yangtze to the Huai"]
+      - [Battle of Ailing, "484 BCE; Wu and Lu defeat Qi"]
+      - [Death of Wu Zixu, "484 BCE, ordered to kill himself"]
+    markers:
+      - kind: event
+        side: wu
+        name: Han
+        date: 486 BCE
+        text: The walled town near modern Yangzhou where the Hangou canal left the Yangtze.
+        lonlat: [119.42, 32.4]
+      - kind: battle
+        side: wu
+        name: Ailing
+        date: 484 BCE
+        text: Wu and Lu destroyed the army of Qi; placed approximately south-east of modern Tai’an.
+        lonlat: [117.67, 36.2]
+      - kind: capital
+        side: qi
+        name: Linzi
+        date: 484 BCE
+        text: The capital of Qi.
+        lonlat: [118.35, 36.85]
+    arrows:
+      - side: wu
+        label: Fuchai
+        via: [[120.4, 31.5], [119.42, 32.4], [119.1, 33.6], [118.2, 34.6], [117.6, 35.6], [117.65, 36.15]]
+  - title: Huangchi and the Yue attack
+    date: 482 BCE
+    when: "-482"
+    borders: "-482-08"
+    countries: [cn]
+    body:
+      - "In 482 BCE Fuchai took his army north to Huangchi, on the Ji River, to meet Duke Ding of Jin and the rulers of the central states, and claimed the first place in the covenant, which Jin had held for a century. While he was away Goujian attacked. In the sixth month the Yue army defeated the Wu forces left at home, captured and killed the crown prince You, and entered the Wu capital."
+      - "Fuchai kept the news secret, it is said by killing the messengers, until the covenant was sworn, and then hurried south. Unable to fight on two fronts, he made peace with Yue with rich gifts. Goujian, judging Wu still too strong, withdrew."
+    facts:
+      - [Meeting at Huangchi, "482 BCE; Fuchai and Duke Ding of Jin"]
+      - [Yue attack, "sixth month of 482 BCE; crown prince You killed"]
+    markers:
+      - kind: event
+        side: wu
+        name: Huangchi
+        date: 482 BCE
+        text: Where Fuchai met the duke of Jin and the rulers of the central states; near modern Fengqiu, placed approximately.
+        lonlat: [114.42, 35.04]
+      - kind: taken
+        side: yue
+        name: Wu
+        date: 482 BCE
+        text: The Yue army defeated the forces left at home, killed the crown prince and entered the Wu capital.
+        lonlat: [120.6, 31.3]
+    arrows:
+      - side: wu
+        label: Fuchai
+        phase: 1
+        via: [[118.9, 33.4], [117.0, 34.2], [115.6, 34.8], [114.5, 35.03]]
+      - side: yue
+        label: Goujian
+        phase: 2
+        via: [[120.58, 30.05], [120.7, 30.6], [120.62, 31.25]]
+      - side: wu
+        label: Fuchai returns
+        phase: 3
+        via: [[114.5, 34.95], [116.4, 34.3], [118.6, 33.0], [120.4, 31.5]]
+  - title: Lize
+    date: 478 BCE
+    when: "-478"
+    borders: "-478-06"
+    countries: [cn]
+    body:
+      - "In 478 BCE, with Wu weakened by famine, Goujian invaded again. The armies faced each other across the Lize, the river south of the Wu capital. At night Goujian sent detachments up and down the river beating drums, so that Fuchai split his army to meet them; then the main Yue army crossed in silence and broke the Wu centre. Wu was beaten three times, and after Lize it could no longer face Yue in the field."
+    facts:
+      - [Battle of Lize, "478 BCE; Yue victory"]
+    markers:
+      - kind: battle
+        side: yue
+        name: Lize
+        date: 478 BCE
+        text: Yue crossed the river by night and broke the Wu army; placed approximately south of Suzhou.
+        lonlat: [120.6, 31.05]
+        lp: l
+    arrows:
+      - side: yue
+        label: Goujian
+        via: [[120.58, 30.05], [120.65, 30.5], [120.62, 30.9], [120.6, 31.03]]
+  - title: The fall of Wu
+    date: 475–473 BCE
+    when: "-475"
+    borders: "-473-12"
+    countries: [cn]
+    body:
+      - "In the eleventh month of 475 BCE the Yue army laid siege to the Wu capital, and it held out for two years. When the city fell in the eleventh month of 473 BCE, Fuchai asked for the terms he had once given Goujian; Goujian, urged by Fan Li, offered him only an estate at Yongdong, on the islands off the coast, with a hundred families. Fuchai refused and hanged himself, covering his face, the story goes, because he could not face Wu Zixu among the dead."
+      - "Yue took the lands of Wu. Goujian crossed the Huai, met the rulers of Qi and Jin at Xuzhou and sent tribute to the king of Zhou, who recognised him as leader of the states; he gave the Huai lands to Chu and returned to Song and Lu land that Wu had taken. Fan Li left his service, and Wen Zhong was ordered to kill himself. Yue stayed a great power for more than a century, until it was broken by Chu."
+    facts:
+      - [Siege of the Wu capital, "475–473 BCE"]
+      - [Death of Fuchai, "473 BCE, by his own hand"]
+      - [Goujian, "recognised as leader of the states"]
+    markers:
+      - kind: taken
+        side: yue
+        name: Wu
+        date: 473 BCE
+        text: The Wu capital, taken by Yue after a siege of two years.
+        lonlat: [120.6, 31.3]
+      - kind: event
+        side: yue
+        name: Xuzhou
+        date: 473 BCE
+        text: Where Goujian met the rulers of Qi and Jin; placed approximately near modern Tengzhou, in Shandong.
+        lonlat: [117.15, 35.1]
+    arrows:
+      - side: yue
+        label: Goujian
+        phase: 1
+        via: [[120.58, 30.05], [120.7, 30.5], [120.68, 31.0], [120.62, 31.25]]
+      - side: yue
+        phase: 2
+        via: [[120.5, 31.5], [119.4, 32.5], [118.6, 33.6], [117.2, 35.0]]
+    areas:
+      - style: gained
+        side: yue
+        label: Wu, taken by Yue, 473 BCE (approximate)
+        atoms: [CN-JS!, CN-SH, CN-AH!, CN-JS~jianghuai]

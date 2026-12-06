@@ -1,0 +1,406 @@
+id: transition-from-sui-to-tang
+name: Transition from Sui to Tang
+start: "613"
+end: "628-06"
+tier: A
+summary: "The rebellions and civil wars in which the Sui dynasty fell and the Tang dynasty reunited China. Emperor Yang of Sui’s costly wars against Goguryeo and his great building works provoked risings from 611 on, and in 613 the aristocrat Yang Xuangan rebelled and besieged Luoyang. By 617, with the emperor living at Jiangdu on the Yangtze, the empire had broken up among rebel leaders and Sui generals: Li Mi and the Wagang army in Henan, Dou Jiande in Hebei, Xue Ju in Gansu, Liu Wuzhou and Liang Shidu on the northern frontier with the backing of the Eastern Turks, Xiao Xian on the middle Yangtze and many others. Li Yuan, the governor of Taiyuan, rose in 617 and took Chang’an. After Emperor Yang was murdered at Jiangdu in 618, Li Yuan proclaimed the Tang dynasty, and his son Li Shimin defeated the rivals one by one: Xue Rengao at Qianshuiyuan in 618, Liu Wuzhou in 620, and Wang Shichong and Dou Jiande, who had come to relieve Luoyang, at Hulao in 621. Xiao Xian surrendered in 621, the risings of Liu Heita and Fu Gongshi were put down by 624, and the fall of Liang Shidu in 628 completed the reunification."
+countries: [cn]
+sides:
+  - id: tng
+    name: Tang (Li Yuan)
+    polities: [tang]
+    ink: red
+    moves: Tang moves
+    success: Tang success
+  - id: sui
+    name: Sui dynasty
+    polities: [sui]
+    ink: gold
+    moves: Sui moves
+    success: Sui success
+  - id: wag
+    name: Wagang army (Li Mi)
+    polities: [wagang-army]
+    ink: green
+    moves: Wagang moves
+    success: Wagang success
+  - id: zhe
+    name: Zheng (Wang Shichong)
+    polities: [zheng-wang-shichong]
+    ink: purple
+    moves: Wang Shichong’s moves
+    success: Wang Shichong’s success
+  - id: xia
+    name: Xia (Dou Jiande, Liu Heita)
+    polities: [xia-dou-jiande]
+    ink: blue
+    moves: Xia moves
+    success: Xia success
+  - id: nor
+    name: Northern rivals and the Eastern Turks
+    polities: [qin-xue-ju, liu-wuzhou, liang-shidu, gokturks]
+    ink: brown
+    moves: Moves of the northern rivals
+    success: Success of the northern rivals
+  - id: lia
+    name: Southern rivals (Xiao Xian, Li Zitong, Fu Gongshi)
+    polities: [liang-xiao-xian, wu-li-zitong, song-fu-gongshi]
+    ink: teal
+    moves: Moves of the southern rivals
+    success: Success of the southern rivals
+notes:
+  - "The war is known from the Tang histories (the Old and New Books of Tang) and the Zizhi Tongjian, written after the Tang victory. They give Li Shimin, the future Emperor Taizong, most of the credit for the founding of the dynasty and say little of his father Li Yuan’s part; modern historians think this reflects the official record kept under Taizong."
+  - "Dates are given as the histories give them, converted to the Western calendar where the day is known; the numbers of soldiers they report are not reliable. Many rebel leaders are left out here, among them Lin Shihong, Shen Faxing, Zhu Can and Gao Kaidao."
+sources:
+  - title: Transition from Sui to Tang (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Transition_from_Sui_to_Tang
+  - title: Battle of Huoyi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Huoyi
+  - title: Battle of Qianshuiyuan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Qianshuiyuan
+  - title: Battle of Yanshi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Yanshi
+  - title: Battle of Hulao (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Hulao
+  - title: Yang Xuangan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Yang_Xuangan
+  - title: Liang Shidu (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Liang_Shidu
+  - title: "Howard J. Wechsler, The founding of the T'ang dynasty: Kao-tsu (reign 618–26), in Denis Twitchett (ed.), The Cambridge History of China, volume 3 (Cambridge University Press, 1979)"
+  - title: "David A. Graff, Medieval Chinese Warfare, 300–900 (Routledge, 2002)"
+steps:
+  - title: Yang Xuangan’s rebellion
+    date: "613"
+    when: "613"
+    borders: "613-07"
+    countries: [cn]
+    body:
+      - "Emperor Yang of Sui raised huge armies for his wars against Goguryeo in Korea, and the levies and the floods of 611 drove the peasants of Shandong and Hebei into revolt. In 613, while the emperor was in Liaodong on his second campaign, Yang Xuangan, the president of the Board of Rites and son of the great minister Yang Su, rebelled at Liyang, where he was in charge of the army’s supplies, and laid siege to the eastern capital Luoyang."
+      - "The emperor broke off the campaign and sent his armies back. Within two months Yang Xuangan was defeated and killed, and thousands of his followers were executed. His adviser Li Mi escaped and later became the leader of the Wagang rebels."
+    facts:
+      - [Rising, "summer 613, at Liyang"]
+      - [Siege of Luoyang, "613, broken off"]
+      - [Yang Xuangan, "killed 613"]
+    markers:
+      - kind: event
+        side: none
+        name: Liyang
+        date: "613"
+        text: Yang Xuangan rebelled here, at the granary that supplied the Sui army in Liaodong.
+        lonlat: [114.55, 35.67]
+      - kind: siege
+        side: sui
+        name: Luoyang
+        date: "613"
+        text: The eastern capital held out against Yang Xuangan until Sui armies came to relieve it.
+        lonlat: [112.45, 34.62]
+        lp: l
+    arrows:
+      - side: none
+        label: Yang Xuangan
+        via: [[114.55, 35.67], [113.8, 35.1], [113.0, 34.8], [112.55, 34.65]]
+  - title: The empire breaks up
+    date: 616–617
+    when: "617"
+    borders: "617-06"
+    countries: [cn]
+    body:
+      - "In 616 Emperor Yang left the north for Jiangdu, today’s Yangzhou, and stayed there. Rebel leaders and Sui officials set themselves up across the empire. In Henan the Wagang army, led from 617 by Li Mi, took the great Xingluo granary near Luoyang and fed hundreds of thousands of followers from it. In Hebei Dou Jiande proclaimed himself prince of Changle. On the frontier Xue Ju rose at Jincheng (Lanzhou), and Liu Wuzhou at Mayi and Liang Shidu at Shuofang took titles from the Eastern Turks, who supported them. On the middle Yangtze Xiao Xian, a descendant of the Liang emperors, revived the Liang dynasty."
+      - "In Luoyang the Sui general Wang Shichong held the eastern capital against Li Mi."
+    facts:
+      - [Emperor Yang at Jiangdu, "from 616"]
+      - [Xingluo granary, "taken by Li Mi, 617"]
+      - [Rival rulers, "Li Mi, Dou Jiande, Xue Ju, Liu Wuzhou, Liang Shidu, Xiao Xian and others"]
+    markers:
+      - kind: event
+        side: sui
+        name: Jiangdu
+        date: "616"
+        text: Emperor Yang withdrew here and never returned to the north.
+        lonlat: [119.42, 32.39]
+      - kind: taken
+        side: wag
+        name: Xingluo granary
+        date: "617"
+        text: Li Mi took the granary and opened it to the hungry.
+        lonlat: [112.98, 34.75]
+      - kind: siege
+        side: zhe
+        name: Luoyang
+        date: 617–618
+        text: Wang Shichong held the eastern capital against the Wagang army.
+        lonlat: [112.45, 34.62]
+        lp: l
+      - kind: event
+        side: xia
+        name: Leshou
+        date: "617"
+        text: Dou Jiande proclaimed himself prince of Changle here.
+        lonlat: [116.12, 38.19]
+      - kind: event
+        side: nor
+        name: Jincheng
+        date: "617"
+        text: Xue Ju rose here and proclaimed himself emperor of Qin.
+        lonlat: [103.83, 36.06]
+        lp: l
+      - kind: event
+        side: nor
+        name: Mayi
+        date: "617"
+        text: Liu Wuzhou killed the Sui governor and allied himself with the Eastern Turks.
+        lonlat: [112.43, 39.33]
+      - kind: event
+        side: nor
+        name: Shuofang
+        date: "617"
+        text: Liang Shidu proclaimed the kingdom of Liang here under Turkic protection.
+        lonlat: [108.85, 37.99]
+        lp: l
+      - kind: event
+        side: lia
+        name: Baling
+        date: "617"
+        text: Xiao Xian revived the Liang dynasty here; he moved to Jiangling in 618.
+        lonlat: [113.13, 29.37]
+  - title: Li Yuan takes Chang’an
+    date: "617"
+    when: "617"
+    borders: "617-12"
+    countries: [cn]
+    body:
+      - "Li Yuan, the Duke of Tang, a cousin of the emperor and governor of Taiyuan, raised an army in the summer of 617, having made peace with the Eastern Turks, who sent him horses. He marched south down the Fen valley, defeated the Sui general Song Laosheng at Huoyi in September, crossed the Yellow River and took Chang’an in December."
+      - "He put the emperor’s grandson Yang You on the throne in Chang’an and declared Emperor Yang retired, ruling himself as regent. The Wei valley, the old heartland of the northern dynasties, was his."
+    facts:
+      - [Rising at Taiyuan, "617"]
+      - [Battle of Huoyi, "September 617, Li Yuan victorious"]
+      - [Chang’an taken, "December 617"]
+    markers:
+      - kind: event
+        side: tng
+        name: Taiyuan
+        date: "617"
+        text: Li Yuan raised his army here.
+        lonlat: [112.55, 37.87]
+      - kind: battle
+        side: tng
+        name: Huoyi
+        date: September 617
+        text: Li Yuan and his sons defeated and killed the Sui general Song Laosheng.
+        lonlat: [111.72, 36.57]
+      - kind: taken
+        side: tng
+        name: Chang’an
+        date: December 617
+        text: Li Yuan took the western capital and enthroned Yang You.
+        lonlat: [108.94, 34.26]
+    arrows:
+      - side: tng
+        label: Li Yuan
+        via: [[112.55, 37.87], [111.9, 37.0], [111.6, 36.0], [110.4, 34.9], [109.4, 34.4], [108.95, 34.28]]
+    areas:
+      - style: occupied
+        side: tng
+        label: Held by Li Yuan (approximate)
+        atoms: [CN-SX!, CN-SX~south, CN-SN!]
+  - title: The end of the Sui
+    date: "618"
+    when: "618"
+    borders: "618-10"
+    countries: [cn]
+    body:
+      - "In April 618 Emperor Yang was murdered at Jiangdu by his guards, led by Yuwen Huaji. When the news reached Chang’an, Li Yuan deposed his puppet and in June proclaimed himself emperor of the Tang dynasty; he is known as Gaozu. In Luoyang Wang Shichong set another Sui prince, Yang Tong, on the throne."
+      - "Yuwen Huaji led the emperor’s army north, and Li Mi fought him off at Tongshan in the summer, but at heavy cost. In October Wang Shichong surprised the weakened Wagang army at Yanshi and destroyed it. Li Mi went over to the Tang with the rest of his men, rebelled again within weeks and was killed early in 619."
+    facts:
+      - [Emperor Yang murdered, "April 618"]
+      - [Tang dynasty proclaimed, "June 618"]
+      - [Battle of Yanshi, "October 618, Wang Shichong victorious"]
+    markers:
+      - kind: event
+        side: none
+        name: Jiangdu
+        date: April 618
+        text: Emperor Yang was strangled by his guards.
+        lonlat: [119.42, 32.39]
+      - kind: capital
+        side: tng
+        name: Chang’an
+        date: June 618
+        text: Li Yuan proclaimed the Tang dynasty.
+        lonlat: [108.94, 34.26]
+      - kind: battle
+        side: zhe
+        name: Yanshi
+        date: October 618
+        text: Wang Shichong destroyed the Wagang army.
+        lonlat: [112.79, 34.73]
+    arrows:
+      - side: zhe
+        label: Wang Shichong
+        via: [[112.45, 34.62], [112.6, 34.68], [112.75, 34.72]]
+  - title: Qianshuiyuan
+    date: "618"
+    when: "618"
+    borders: "618-12"
+    countries: [cn]
+    body:
+      - "The greatest danger to the new dynasty came from the west. In the summer of 618 Xue Ju defeated a Tang army at Qianshuiyuan, north-west of Chang’an, while Li Shimin lay ill. Xue Ju died soon afterwards, and in the autumn Li Shimin returned against his son Xue Rengao."
+      - "He waited in his fortified camp for more than two months until the enemy ran short of food, then attacked and pursued the broken army to its stronghold, where Xue Rengao surrendered. He was executed in Chang’an, and the Tang held the north-west."
+    facts:
+      - [First battle, "summer 618, Xue Ju victorious"]
+      - [Second battle, "late 618, Tang victory"]
+      - [Commander, "Li Shimin"]
+    markers:
+      - kind: battle
+        side: tng
+        name: Qianshuiyuan
+        date: "618"
+        text: Xue Ju defeated the Tang here in the summer; in the autumn Li Shimin defeated his son Xue Rengao.
+        lonlat: [107.79, 35.2]
+    arrows:
+      - side: tng
+        label: Li Shimin
+        via: [[108.94, 34.26], [108.3, 34.6], [107.9, 35.1]]
+      - side: nor
+        label: Xue Rengao
+        via: [[105.8, 35.7], [106.8, 35.4], [107.7, 35.2]]
+  - title: Liu Wuzhou
+    date: 619–620
+    when: "619"
+    borders: "620-06"
+    countries: [cn]
+    body:
+      - "In 619 Liu Wuzhou and his general Song Jingang, with Turkic support, invaded the Fen valley, took Taiyuan, which Li Yuan’s son Li Yuanji abandoned, and advanced towards the Yellow River. In the same year the Tang won the Hexi Corridor when Li Gui, who had made himself emperor of Liang at Wuwei, was overthrown by one of his own officers."
+      - "Li Shimin crossed the frozen Yellow River in the winter of 619 and held his ground until Song Jingang’s army ran out of supplies. In the spring of 620 he pursued it, won a series of battles near Jiexiu and retook Taiyuan. Liu Wuzhou fled to the Turks, who later killed him, and Song Jingang’s best officer, Yuchi Jingde, joined the Tang."
+    facts:
+      - [Taiyuan lost, "619"]
+      - [Taiyuan retaken, "620"]
+      - [Liu Wuzhou, "fled to the Turks"]
+    markers:
+      - kind: taken
+        side: nor
+        name: Taiyuan
+        date: "619"
+        text: Liu Wuzhou took the city; Li Shimin retook it in 620.
+        lonlat: [112.55, 37.87]
+      - kind: battle
+        side: tng
+        name: Jiexiu
+        date: "620"
+        text: Li Shimin defeated Song Jingang in a series of battles near here.
+        lonlat: [111.92, 37.03]
+        lp: l
+    arrows:
+      - side: nor
+        phase: 1
+        label: Song Jingang
+        via: [[112.43, 39.33], [112.6, 38.6], [112.55, 37.9], [111.9, 37.0], [111.5, 36.2]]
+      - side: tng
+        phase: 2
+        label: Li Shimin
+        via: [[110.6, 35.3], [111.3, 36.0], [111.9, 37.0], [112.5, 37.8]]
+  - title: Hulao
+    date: 620–621
+    when: "621"
+    borders: "621-07"
+    countries: [cn]
+    body:
+      - "In 619 Wang Shichong deposed his Sui prince and proclaimed himself emperor of Zheng. In the summer of 620 Li Shimin marched on Luoyang, took the towns around it and laid siege to the city. Dou Jiande, now emperor of Xia in Hebei, who had destroyed Yuwen Huaji in 619, came south to relieve his rival with a large army."
+      - "Li Shimin left part of his army before Luoyang and took the pass of Hulao with the rest, blocking Dou Jiande’s way for a month. On 28 May 621 he attacked the Xia army as it stood waiting for battle, broke it and captured Dou Jiande. Wang Shichong surrendered Luoyang days later. Dou Jiande was executed in Chang’an, and Wang Shichong was killed by a personal enemy on his way into exile."
+    facts:
+      - [Siege of Luoyang, "620–621"]
+      - [Battle of Hulao, "28 May 621, Tang victory"]
+      - [Luoyang surrenders, "June 621"]
+    markers:
+      - kind: siege
+        side: tng
+        name: Luoyang
+        date: 620–621
+        text: Li Shimin besieged Wang Shichong in Luoyang until he surrendered in June 621.
+        lonlat: [112.45, 34.62]
+        lp: l
+      - kind: battle
+        side: tng
+        name: Hulao
+        date: 28 May 621
+        text: Li Shimin defeated and captured Dou Jiande.
+        lonlat: [113.22, 34.85]
+    arrows:
+      - side: tng
+        phase: 1
+        label: Li Shimin
+        via: [[110.3, 34.6], [111.3, 34.7], [112.3, 34.65]]
+      - side: xia
+        phase: 2
+        label: Dou Jiande
+        via: [[114.5, 36.78], [114.3, 35.9], [113.8, 35.2], [113.3, 34.9]]
+      - side: tng
+        phase: 2
+        via: [[112.5, 34.65], [112.9, 34.78], [113.15, 34.84]]
+    areas:
+      - style: gained
+        side: tng
+        label: Taken from Wang Shichong (approximate)
+        atoms: [CN-HA]
+  - title: The south and Hebei
+    date: 621–624
+    when: "621"
+    borders: "623-06"
+    countries: [cn]
+    body:
+      - "In the autumn of 621 a Tang fleet under Li Xiaogong and Li Jing sailed down the Yangtze from Sichuan and besieged Jiangling, and Xiao Xian surrendered; he was executed in Chang’an. On the lower Yangtze Li Zitong, who called himself emperor of Wu, was defeated the same winter by Wang Xiongdan, the general of Du Fuwei, master of the Huai region, who had submitted to the Tang. The lands further south submitted over the following years."
+      - "In Hebei Dou Jiande’s officer Liu Heita rose in 621 and won back much of his master’s kingdom. Li Shimin defeated him on the Ming River in 622, and after a second rising the crown prince Li Jiancheng crushed him early in 623. In 623 Du Fuwei’s deputy Fu Gongshi rebelled at Danyang and proclaimed himself emperor of Song; Li Xiaogong and Li Jing defeated him in 624."
+    facts:
+      - [Xiao Xian and Li Zitong defeated, "621"]
+      - [Liu Heita, "risings 621–623"]
+      - [Fu Gongshi, "rebellion 623–624"]
+    markers:
+      - kind: taken
+        side: tng
+        name: Jiangling
+        date: "621"
+        text: Xiao Xian surrendered his capital to the Tang.
+        lonlat: [112.19, 30.35]
+      - kind: battle
+        side: tng
+        name: Ming River
+        date: "622"
+        text: Li Shimin defeated Liu Heita, who fled to the Turks and returned the same year.
+        lonlat: [114.5, 36.78]
+      - kind: taken
+        side: tng
+        name: Danyang
+        date: "624"
+        text: The Tang took the capital of Fu Gongshi’s Song.
+        lonlat: [118.78, 32.06]
+    arrows:
+      - side: tng
+        label: Li Xiaogong and Li Jing
+        via: [[108.4, 30.8], [110.3, 30.8], [111.5, 30.4], [112.1, 30.35]]
+  - title: Liang Shidu
+    date: 624–628
+    when: "626"
+    borders: "628-06"
+    countries: [cn]
+    body:
+      - "Only the Ordos stayed outside Tang rule. Under the protection of the Eastern Turks, Liang Shidu held Shuofang, and Turkic armies raided the Tang frontier almost every year; in 626, weeks after Li Shimin had seized the throne from his father as Emperor Taizong, the Turkic qaghan Illig reached the Wei River near Chang’an before agreeing to peace."
+      - "By 628 a civil war and a hard winter had weakened the Turks. A Tang army besieged Shuofang, and Liang Shidu was killed by his cousin, who surrendered the city. Every rival of the Tang had now fallen, and in 629 Taizong turned against the Eastern Turks themselves."
+    facts:
+      - [Shuofang surrenders, "628"]
+      - [Emperor Taizong, "r. 626–649"]
+    markers:
+      - kind: taken
+        side: tng
+        name: Shuofang
+        date: "628"
+        text: Liang Shidu was killed by his cousin, who surrendered the city to the Tang.
+        lonlat: [108.85, 37.99]
+      - kind: event
+        side: nor
+        name: Wei River
+        date: "626"
+        text: The Turkic qaghan Illig reached the river near Chang’an and agreed to peace with Taizong.
+        lonlat: [108.75, 34.36]
+    arrows:
+      - side: tng
+        via: [[108.9, 34.4], [109.3, 35.6], [109.2, 36.9], [108.9, 37.9]]

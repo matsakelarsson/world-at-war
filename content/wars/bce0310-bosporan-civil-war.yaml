@@ -1,0 +1,83 @@
+id: bosporan-civil-war
+name: Bosporan Civil War
+start: "-310"
+end: "-309"
+tier: B
+summary: "The war between the sons of King Paerisades I for the throne of the Bosporan Kingdom, the Greek realm on both sides of the strait of Kerch. When Paerisades died in 310 BCE, his eldest son Satyros II succeeded him, but his brother Eumelos claimed the throne with the help of Aripharnes, king of the Thateis, a people east of the Bosporus. Satyros marched against them with Greek and Thracian mercenaries and a great force of Scythian allies, won a hard battle by the river Thatis, and laid siege to Aripharnes’ fortress, where he was mortally wounded after nine months as king. His brother Prytanis took over the army, but Eumelos beat him by the Sea of Azov; Prytanis fled to Kepoi and was killed there. Eumelos put his brothers’ families and friends to death, won over Panticapaeum with promises, and ruled until 304 BCE; only Satyros’ son Paerisades escaped, to the Scythian king Agarus."
+countries: [ru, ua]
+sides:
+  - id: sat
+    name: Satyros II and Prytanis, with Scythian allies
+    polities: [bosporan-kingdom, scythians]
+    ink: teal
+    moves: Moves of Satyros and Prytanis
+    success: Success of Satyros and Prytanis
+  - id: eum
+    name: Eumelos and the Thateis
+    polities: [thateis]
+    ink: olive
+    moves: Moves of Eumelos and Aripharnes
+    success: Success of Eumelos and Aripharnes
+notes:
+  - "The only account is that of Diodorus Siculus (book 20, chapters 22–26), probably drawn from a Bosporan source; his numbers may be exaggerated. Where the river Thatis and Aripharnes’ fortress lay is not known: they were east of the Bosporus, probably in the Kuban basin, and some historians identify the Thateis with the Siraces, a Sarmatian people later known there."
+sources:
+  - title: Bosporan Civil War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Bosporan_Civil_War
+  - title: Battle of the River Thatis (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_River_Thatis
+  - title: Eumelus of Bosporus (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Eumelus_of_Bosporus
+  - title: Diodorus Siculus, Library of History, book 20, chapters 22–26
+  - title: "Viktor F. Gajdukevič, Das Bosporanische Reich (Akademie-Verlag, 1971)"
+steps:
+  - title: The river Thatis
+    date: 310–309 BCE
+    when: "-310"
+    borders: "-310"
+    countries: [ru, ua]
+    view:
+      center: [37.6, 45.2]
+      size: [360, 260]
+    body:
+      - "Paerisades I had ruled the Bosporan Kingdom for 38 years, from Panticapaeum (Kerch) on the European side of the strait and Phanagoria on the Asian side, over the Greek towns and the Sindi and Maeotian peoples of the Taman peninsula and the lower Kuban. When he died in 310 BCE, his eldest son Satyros took the throne, and his second son Eumelos, refused a share, went to Aripharnes, king of the Thateis, who had 20,000 horsemen and 22,000 foot. Satyros crossed the strait with 2,000 Greek mercenaries, 2,000 Thracians and, Diodorus says, more than 20,000 Scythian foot and 10,000 horse."
+      - "The armies met by the river Thatis. Satyros led the charge of his picked troops in the centre against Aripharnes’ guard and broke it, and the Thateis fled. Aripharnes and Eumelos shut themselves in the royal fortress, which was protected by the river, by cliffs and by thick forest. Satyros spent four days clearing a way through the woods, took the outer works and was storming the gate when a spear struck him in the arm; he died that night. His mercenary captain Meniscus raised the siege and brought his body back to Panticapaeum."
+      - "Prytanis, the youngest brother, took command and refused Eumelos’ offer to share the kingdom. Eumelos took the towns along the Asian shore, beat Prytanis in battle near the Sea of Azov and made him give up the army. Prytanis tried again in Panticapaeum, failed, fled to Kepoi and was killed. Eumelos had the wives, children and friends of his brothers killed, then called an assembly in Panticapaeum, promised the citizens their old rights and freedom from taxes, and reigned until 304 BCE."
+    facts:
+      - [Satyros’ army, "2,000 Greek mercenaries, 2,000 Thracians, over 20,000 Scythian foot and 10,000 horse (Diodorus)"]
+      - [Aripharnes’ army, "20,000 horse and 22,000 foot (Diodorus)"]
+      - [Death of Satyros II, "309 BCE, after nine months as king"]
+    markers:
+      - kind: capital
+        side: sat
+        name: Panticapaeum
+        date: 310 BCE
+        text: The Bosporan capital, today’s Kerch.
+        lonlat: [36.47, 45.35]
+        lp: l
+      - kind: battle
+        side: sat
+        name: River Thatis
+        date: 310 or 309 BCE
+        text: Satyros defeated Aripharnes and Eumelos; the river was east of the Bosporus, probably in the Kuban basin, and the site is unknown.
+        lonlat: [38.3, 45.15]
+      - kind: siege
+        side: eum
+        name: Aripharnes’ fortress
+        date: 309 BCE
+        text: Protected by the river, cliffs and forest; Satyros was mortally wounded at its gate. The site is unknown.
+        lonlat: [38.7, 44.95]
+      - kind: event
+        side: eum
+        name: Kepoi
+        date: 309 BCE
+        text: Prytanis fled here after his last defeat and was killed.
+        lonlat: [37.05, 45.27]
+        lp: b
+    arrows:
+      - side: sat
+        phase: 1
+        label: Satyros II
+        via: [[36.5, 45.33], [37.0, 45.3], [37.7, 45.25], [38.25, 45.17]]
+      - side: sat
+        phase: 2
+        via: [[38.3, 45.12], [38.5, 45.03], [38.65, 44.98]]

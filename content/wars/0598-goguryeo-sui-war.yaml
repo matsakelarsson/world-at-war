@@ -1,0 +1,294 @@
+id: goguryeo-sui-war
+name: Goguryeo–Sui War
+start: "598"
+end: "614"
+tier: A
+summary: "The four invasions of Goguryeo by the Sui dynasty, which had reunified China in 589. Goguryeo, ruling Manchuria east of the Liao River and the north of the Korean peninsula, refused to submit as a vassal, and in 598 King Yeongyang raided Liaoxi with Mohe allies. Emperor Wen answered with an army and a fleet that were ruined by rain, disease and storms. His son Emperor Yang, who had found a Goguryeo envoy at the camp of the Eastern Turks, gathered one of the largest armies of the ancient world, more than a million soldiers by the official count, and crossed the Liao in 612. Liaodong city held out, the fleet was beaten at Pyongyang, and the army sent against the capital was destroyed by the general Eulji Mundeok at the Salsu River. A second invasion in 613 was broken off when Yang Xuangan rebelled in China, and a third in 614 ended with a Goguryeo offer of peace. The cost of the wars fed the rebellions that brought down the Sui in 618."
+countries: [cn, kp]
+sides:
+  - id: sui
+    name: Sui dynasty
+    polities: [sui]
+    ink: red
+    moves: Sui moves
+    success: Sui success
+  - id: gog
+    name: Goguryeo
+    polities: [goguryeo]
+    ink: teal
+    moves: Goguryeo moves
+    success: Goguryeo success
+  - id: yxg
+    name: Yang Xuangan’s rebels
+    polities: []
+    ink: orange
+    moves: Rebel moves
+    success: Rebel success
+notes:
+  - "The Book of Sui and the Comprehensive Mirror (Zizhi tongjian) are the main sources; the Korean Samguk sagi, compiled in 1145, largely follows them. Their numbers, above all the 1,133,800 soldiers of 612 and the 2,700 survivors of the Salsu, are those of the Chinese court’s records and are generally thought exaggerated, though the scale of the mobilisation is not in doubt."
+  - "Months are those of the Chinese lunar calendar, which ran about one month behind the Western one. The Salsu is usually identified with the Chongchon River."
+sources:
+  - title: Goguryeo–Sui War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Goguryeo%E2%80%93Sui_War
+  - title: Battle of Salsu (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Salsu
+  - title: Eulji Mundeok (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Eulji_Mundeok
+  - title: Yang Xuangan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Yang_Xuangan
+  - title: Koguryŏ (Britannica)
+  - title: "Arthur F. Wright, The Sui Dynasty (Knopf, 1978)"
+  - title: "David A. Graff, Medieval Chinese Warfare, 300–900 (Routledge, 2002)"
+  - title: "Denis Twitchett (ed.), The Cambridge History of China, vol. 3: Sui and T’ang China, 589–906, part 1 (Cambridge University Press, 1979)"
+steps:
+  - title: Yeongyang’s raid and the campaign of 598
+    date: "598"
+    when: "598"
+    borders: "598"
+    countries: [cn, kp]
+    body:
+      - "When the Sui conquered the Chen in 589 and reunited China, Goguryeo was the strongest kingdom on its borders after the Turks. Its kings ruled from Pyongyang over the north of the Korean peninsula and, since the early 5th century, over Liaodong, the land east of the Liao River, behind a line of mountain fortresses. King Pyeongwon and his son Yeongyang accepted Sui titles but strengthened their defences, and Emperor Wen sent letters reproaching them."
+      - "Early in 598 Yeongyang led some 10,000 Mohe horsemen across the Liao against the Sui commandery of Liaoxi, around Yingzhou (today’s Chaoyang). They were driven back, and the emperor ordered his son Yang Liang and the general Wang Shiji to invade with 300,000 men, while Zhou Luohou sailed with a fleet from Donglai in Shandong. The land army marched through the Linyu Pass in the rainy season; floods cut its supplies and disease spread among the soldiers before they reached Goguryeo. The fleet was scattered by storms. The Book of Sui says that eight or nine in ten of the soldiers died. Yeongyang sent an envoy who apologised, calling himself the “dung-soil subject of Liaodong”, and the emperor called off the war."
+    facts:
+      - [Goguryeo raid on Liaoxi, "598, with about 10,000 Mohe"]
+      - [Sui army, "300,000 (Book of Sui)"]
+      - [Outcome, "Sui army ruined by floods and disease; fleet scattered by storms"]
+    markers:
+      - kind: battle
+        side: sui
+        name: Yingzhou
+        date: "598"
+        text: The seat of the Sui commandery of Liaoxi, today’s Chaoyang. Yeongyang’s raid was driven back by its governor Wei Chong.
+        lonlat: [120.45, 41.57]
+        lp: l
+      - kind: event
+        side: gog
+        name: Linyu Pass
+        date: summer 598
+        text: The Sui army marched through the pass by the sea in the rainy season; floods and disease ruined it before it reached the Liao.
+        lonlat: [119.75, 40.0]
+        lp: b
+      - kind: event
+        side: gog
+        name: Fleet scattered
+        date: "598"
+        text: Zhou Luohou’s fleet, sailing from Donglai for Pyongyang, was wrecked by storms.
+        lonlat: [122.6, 38.4]
+        lp: b
+      - kind: capital
+        side: gog
+        name: Pyongyang
+        date: "598"
+        text: The Goguryeo capital since 427.
+        lonlat: [125.75, 39.02]
+    arrows:
+      - side: gog
+        phase: 1
+        via: [[123.17, 41.27], [122.0, 41.5], [120.6, 41.6]]
+      - side: sui
+        phase: 2
+        label: Yang Liang
+        via: [[117.2, 39.8], [119.75, 40.0], [121.0, 40.9], [121.9, 41.3]]
+      - side: sui
+        phase: 2
+        label: Zhou Luohou
+        via: [[120.0, 37.4], [121.3, 38.0], [122.6, 38.4]]
+  - title: The great army crosses the Liao
+    date: "612"
+    when: "612"
+    borders: "612"
+    countries: [cn, kp]
+    body:
+      - "Emperor Yang, who came to the throne in 604, demanded that Yeongyang come to his court in person, and the king refused. The emperor had the Yongji Canal dug from the Yellow River to Zhuo commandery, near today’s Beijing, and for years gathered grain, weapons and ships there. Early in 612 he reviewed an army that the Book of Sui counts at 1,133,800 soldiers in twenty-four columns, with twice as many porters; it took forty days for the columns to march out."
+      - "In the third month the army reached the Liao. The first pontoon bridge was too short, and the general Mai Tiezhang was killed fighting his way to the far bank; a second bridge was built and the army crossed and defeated the Goguryeo troops on the east bank. It then laid siege to Liaodong city, the chief Goguryeo fortress, near today’s Liaoyang. The emperor had ordered his generals to refer every decision to him, and the defenders, whenever the walls were about to fall, offered to surrender, so that the attack was halted while messengers rode to the emperor; by then the walls were manned again. Liaodong held out through the summer."
+    facts:
+      - [Sui army, "1,133,800 soldiers in 24 columns (Book of Sui)"]
+      - [Crossing of the Liao, "third month of 612"]
+      - [Liaodong city, "besieged from spring 612; not taken"]
+    markers:
+      - kind: event
+        side: sui
+        name: Zhuo commandery
+        date: early 612
+        text: The assembly point of the Sui army, at the end of the Yongji Canal, near today’s Beijing.
+        lonlat: [116.4, 39.9]
+      - kind: battle
+        side: sui
+        name: Crossing of the Liao
+        date: third month of 612
+        text: The Sui forced the river on pontoon bridges; the general Mai Tiezhang was killed in the first attempt.
+        lonlat: [122.4, 41.45]
+        lp: t
+      - kind: siege
+        side: gog
+        name: Liaodong city
+        date: "612"
+        text: The chief Goguryeo fortress east of the Liao, near today’s Liaoyang. It held out against the emperor’s army.
+        lonlat: [123.17, 41.27]
+    arrows:
+      - side: sui
+        label: Emperor Yang
+        via: [[116.4, 39.9], [118.6, 39.9], [119.75, 40.05], [121.2, 41.1], [122.3, 41.45]]
+      - side: sui
+        via: [[122.5, 41.45], [122.9, 41.35], [123.1, 41.3]]
+    areas:
+      - style: front
+        side: gog
+        label: The Liao River, the Goguryeo frontier
+        line: [[122.0, 42.3], [122.3, 41.8], [122.4, 41.4], [122.2, 40.9], [122.05, 40.7]]
+  - title: Lai Hu’er’s fleet at Pyongyang
+    date: summer 612
+    when: "612"
+    borders: "612"
+    countries: [cn, kp]
+    body:
+      - "While the main army was held at Liaodong, the admiral Lai Hu’er sailed from Donglai across the Yellow Sea with a fleet carrying tens of thousands of men and entered the Taedong River. He defeated a Goguryeo force some sixty li from Pyongyang and, without waiting for the land army, led 40,000 picked men against the city."
+      - "The defenders let them into the outer city, where the soldiers scattered to plunder; troops hidden in a Buddhist monastery then fell on them, led, according to the Samguk sagi, by the king’s younger brother Geonmu. Only a few thousand of Lai Hu’er’s men got back to the ships, and the fleet withdrew to the coast to wait for the land army, which never came."
+    facts:
+      - [Picked troops sent against Pyongyang, "40,000"]
+      - [Goguryeo commander, "Prince Geonmu (Samguk sagi)"]
+      - [Outcome, "Sui force routed in the outer city"]
+    markers:
+      - kind: battle
+        side: gog
+        name: Pyongyang
+        date: summer 612
+        text: Lai Hu’er’s troops were ambushed in the outer city and routed.
+        lonlat: [125.75, 39.02]
+      - kind: event
+        side: sui
+        name: Donglai
+        date: "612"
+        text: The fleet sailed from here, on the north coast of Shandong.
+        lonlat: [119.94, 37.18]
+        lp: l
+    arrows:
+      - side: sui
+        phase: 1
+        label: Lai Hu’er
+        via: [[120.0, 37.4], [121.6, 38.1], [123.6, 38.5], [124.9, 38.7], [125.35, 38.75]]
+      - side: sui
+        phase: 2
+        via: [[125.35, 38.75], [125.55, 38.88], [125.72, 39.0]]
+      - side: gog
+        phase: 3
+        via: [[125.78, 39.05], [125.55, 38.9], [125.4, 38.78]]
+  - title: Eulji Mundeok and the Salsu
+    date: summer 612
+    when: "612"
+    borders: "612"
+    countries: [kp, cn]
+    body:
+      - "To reach Pyongyang by land, the emperor sent nine columns under Yu Zhongwen and Yuwen Shu, 305,000 men, each soldier carrying a hundred days’ rations, arms and clothing. Many buried their grain at night to lighten their loads, and the army was short of food before it crossed the Yalu. The Goguryeo general Eulji Mundeok came to its camp as if to surrender, saw its state and slipped away. He then fought the Sui in many small actions, each time giving way, and drew them south across the Salsu until they camped some thirty li from Pyongyang. Eulji sent Yu Zhongwen a poem mocking his victories and offered that the king would come to the emperor if the army withdrew."
+      - "The exhausted army turned back. As it was crossing the Salsu, the Goguryeo army fell on its rear; the general Xin Shixiong was killed and the columns broke. The Book of Sui says that of the 305,000 men who had crossed the Liao, only 2,700 returned. In the seventh month the emperor ended the campaign; the Sui kept only Wuliluo, a Goguryeo post on the west bank of the Liao, which they made into a commandery called Liaodong."
+    facts:
+      - [Sui columns, "nine, 305,000 men under Yu Zhongwen and Yuwen Shu"]
+      - [Battle of the Salsu, "summer 612, Goguryeo victory"]
+      - [Sui survivors, "2,700 (Book of Sui)"]
+    markers:
+      - kind: battle
+        side: gog
+        name: Salsu River
+        date: summer 612
+        text: Eulji Mundeok’s army fell on the Sui as they recrossed the river, usually identified with the Chongchon.
+        lonlat: [125.65, 39.62]
+      - kind: event
+        side: sui
+        name: Crossing of the Yalu
+        date: summer 612
+        text: The Sui columns crossed the Yalu, already short of food.
+        lonlat: [124.4, 40.1]
+        lp: l
+      - kind: held
+        side: gog
+        name: Pyongyang
+        date: "612"
+        text: The Sui came within some thirty li of the capital before turning back.
+        lonlat: [125.75, 39.02]
+    arrows:
+      - side: sui
+        phase: 1
+        label: Yu Zhongwen and Yuwen Shu
+        via: [[123.1, 41.2], [123.9, 40.6], [124.4, 40.15], [125.2, 39.8], [125.6, 39.45], [125.7, 39.2]]
+      - side: gog
+        phase: 2
+        label: Eulji Mundeok
+        via: [[125.8, 39.15], [125.8, 39.45], [125.68, 39.66], [125.2, 39.95]]
+  - title: Liaodong again and Yang Xuangan’s rising
+    date: "613"
+    when: "613"
+    borders: "613"
+    countries: [cn]
+    body:
+      - "In the fourth month of 613 Emperor Yang crossed the Liao again and this time let his generals act on their own. Liaodong city was attacked day and night for some twenty days with siege towers, rams, tunnels and a great ramp of bags filled with earth, and was close to falling when news came from China. Yang Xuangan, son of the late chief minister Yang Su, who was in charge of the army’s supplies at Liyang on the Yellow River, had rebelled in the sixth month and laid siege to the eastern capital, Luoyang."
+      - "The emperor withdrew by night, leaving his siege engines and stores behind, and Goguryeo troops harried his rearguard. The vice-minister of war Hu Sizheng, a friend of Yang Xuangan, fled to Goguryeo. Yuwen Shu and other generals hurried back and defeated the rebels, and Yang Xuangan was killed in the eighth month. Other risings were already spreading across the north of China."
+    facts:
+      - [Second siege of Liaodong, "fourth to sixth month of 613"]
+      - [Yang Xuangan’s rebellion, "sixth to eighth month of 613"]
+      - [Defector, "Hu Sizheng, vice-minister of war"]
+    markers:
+      - kind: siege
+        side: gog
+        name: Liaodong city
+        date: "613"
+        text: Besieged again for some twenty days; the emperor abandoned the siege when he heard of the rebellion.
+        lonlat: [123.17, 41.27]
+      - kind: event
+        side: yxg
+        name: Liyang
+        date: sixth month of 613
+        text: Yang Xuangan, in charge of the army’s supplies here, rebelled.
+        lonlat: [114.55, 35.68]
+      - kind: battle
+        side: sui
+        name: Luoyang
+        date: "613"
+        text: The rebels besieged the eastern capital before Sui armies returning from the Liao defeated them.
+        lonlat: [112.45, 34.62]
+        lp: b
+    arrows:
+      - side: yxg
+        phase: 1
+        label: Yang Xuangan
+        via: [[114.55, 35.68], [113.6, 35.1], [112.6, 34.7]]
+      - side: sui
+        phase: 2
+        label: Withdrawal from Liaodong
+        via: [[123.1, 41.3], [121.0, 41.0], [118.5, 39.9], [116.5, 38.5], [114.0, 35.6], [112.7, 34.75]]
+  - title: The last campaign and the fall of the Sui
+    date: 614–618
+    when: "614"
+    borders: "614"
+    countries: [cn, kp]
+    body:
+      - "Against the advice of many of his officials, the emperor ordered a third campaign in 614. Conscripts deserted on the way and rebels held much of the country behind him. The fleet under Lai Hu’er sailed again, took the fortress of Beisha at the tip of the Liaodong peninsula, beat a Goguryeo army and prepared to move on Pyongyang. Goguryeo too was exhausted. Yeongyang sent envoys asking for peace and handed over the fugitive Hu Sizheng, and the emperor, who needed a way out, accepted and withdrew in the eighth month. Hu Sizheng was put to death in the capital."
+      - "Yeongyang never came to court as he had promised. The emperor talked of a fourth campaign, but rebellion had spread across China, and he took refuge in the south at Jiangdu, where his own officers killed him in 618. The same year Li Yuan, who had taken Chang’an, founded the Tang dynasty. Goguryeo had survived, and its victories, above all the Salsu, became a lasting part of Korean memory."
+    facts:
+      - [Beisha taken, "614"]
+      - [Peace, "eighth month of 614; Hu Sizheng handed over"]
+      - [Death of Emperor Yang, "618, at Jiangdu"]
+    markers:
+      - kind: taken
+        side: sui
+        name: Beisha
+        date: "614"
+        text: Fortress on Mount Dahei at the tip of the Liaodong peninsula, taken by Lai Hu’er’s fleet.
+        lonlat: [121.95, 39.13]
+        lp: l
+      - kind: treaty
+        side: none
+        name: Peace of 614
+        date: eighth month of 614
+        text: Yeongyang asked for peace and handed over Hu Sizheng; the emperor withdrew.
+        lonlat: [123.17, 41.27]
+      - kind: event
+        side: none
+        name: Jiangdu
+        date: "618"
+        text: Emperor Yang was killed here by his officers, today’s Yangzhou.
+        lonlat: [119.43, 32.39]
+        lp: b
+    arrows:
+      - side: sui
+        label: Lai Hu’er
+        via: [[120.0, 37.4], [120.9, 38.3], [121.8, 39.0]]

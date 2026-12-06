@@ -1,0 +1,167 @@
+id: ban-chaos-campaigns-in-the-western-regions
+name: Ban Chao’s campaigns in the Western Regions
+start: "73"
+end: "94"
+tier: B
+summary: "The campaigns in which the Eastern Han general Ban Chao won back the oasis kingdoms of the Tarim basin from the Northern Xiongnu and their allies, with few Han soldiers and the armies of the oases. Sent west in 73 as an envoy with 36 men after Dou Gu’s victory over the Xiongnu at Yiwu (Hami), he killed a Xiongnu embassy at Shanshan, won over Khotan and set a new king over Kashgar (Shule). When Karashahr and Kucha killed the newly restored Protector General Chen Mu in 75, the court gave up the west, but Ban Chao stayed at Kashgar against orders. For twenty years he fought with the troops of Khotan, Kashgar and other allies: he put down a revolt in Kashgar, took Yarkand in 87, and in 90 starved out a Kushan army of 70,000 that had crossed the Pamirs. In 91 Kucha submitted and Ban Chao became Protector General; in 94 he took Karashahr and killed its king. More than fifty kingdoms, the History of the Later Han says, sent hostages to the Han. In 97 he sent his officer Gan Ying towards the Roman empire; he reached the Persian Gulf or Mesopotamia and turned back. Ban Chao returned to Luoyang in 102 and died there."
+countries: [cn, tj]
+sides:
+  - id: han
+    name: Han dynasty and its Tarim allies
+    polities: [han-dynasty, khotan-kingdom, shule]
+    ink: red
+    moves: Han and allied moves
+    success: Han success
+  - id: opp
+    name: Northern Xiongnu, Kucha, Karashahr and the Kushans
+    polities: [xiongnu, kucha, karashahr, kushan-empire]
+    ink: brown
+    moves: Moves of Ban Chao’s enemies
+    success: Success of Ban Chao’s enemies
+notes:
+  - The campaigns are told in the History of the Later Han, in the biography of Ban Chao, written in the 5th century from Han records and the work of his brother Ban Gu and sister Ban Zhao. The Kushans appear in it as the Yuezhi. Most dates are given to the year, and the figures are those of Ban Chao’s reports.
+sources:
+  - title: Ban Chao (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ban_Chao
+  - title: Protectorate of the Western Regions (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Protectorate_of_the_Western_Regions
+  - title: Gan Ying (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Gan_Ying
+  - title: "Rafe de Crespigny, A Biographical Dictionary of Later Han to the Three Kingdoms (23–220 AD) (Brill, 2007)"
+  - title: "John E. Hill, Through the Jade Gate to Rome: A Study of the Silk Routes during the Later Han Dynasty, 1st to 2nd Centuries CE (BookSurge, 2009)"
+steps:
+  - title: Thirty-six men
+    date: 73–76
+    when: "73"
+    borders: "74"
+    countries: [cn]
+    view:
+      center: [84.0, 40.0]
+      size: [2000, 1300]
+    body:
+      - "In 73 Dou Gu defeated the Northern Xiongnu and took Yiwu, the Hami oasis, and sent Ban Chao, a former clerk, with 36 men to the kingdom of Shanshan. When a Xiongnu embassy arrived and the king grew cold, Ban Chao told his men that “without entering the tiger’s lair you cannot catch its cubs”, set fire to the embassy’s camp at night and killed it; the king submitted. Khotan followed after Ban Chao killed a shaman who had demanded his horse as a sacrifice."
+      - "In 74 he went to Kashgar, whose king Douti had been set up by Kucha, had him seized and put a prince of the old royal house, Zhong, on the throne. The same year the Han took Jushi (Turfan) and restored the Protector General, but in 75 Karashahr and Kucha killed him, and the Xiongnu besieged the Han garrisons in Jushi. In 76 the new emperor recalled the garrisons; Ban Chao, begged by the people of Kashgar and Khotan to stay, stayed at Kashgar."
+    facts:
+      - [Battle of Yiwu, "73, Dou Gu"]
+      - [Ban Chao’s first mission, "36 men"]
+      - [Death of Chen Mu, "75, killed by Karashahr and Kucha"]
+    markers:
+      - kind: event
+        side: han
+        name: Shanshan
+        date: "73"
+        text: Ban Chao burned the camp of the Xiongnu embassy, and the king submitted.
+        lonlat: [88.17, 39.03]
+      - kind: event
+        side: han
+        name: Khotan
+        date: "73"
+        text: The king of Khotan killed the Xiongnu envoy and submitted to the Han.
+        lonlat: [79.93, 37.11]
+      - kind: event
+        side: han
+        name: Kashgar
+        date: "74"
+        text: Ban Chao deposed the king set up by Kucha and made a prince of the old line king.
+        lonlat: [75.99, 39.47]
+        lp: l
+      - kind: battle
+        side: opp
+        name: Karashahr
+        date: "75"
+        text: Karashahr and Kucha killed the Protector General Chen Mu.
+        lonlat: [86.57, 42.06]
+      - kind: battle
+        side: han
+        name: Yiwu
+        date: "73"
+        text: Dou Gu defeated the Northern Xiongnu and took the oasis of Hami.
+        lonlat: [93.5, 42.8]
+    arrows:
+      - side: han
+        phase: 1
+        label: Ban Chao
+        via: [[94.7, 40.1], [91.5, 39.6], [88.2, 39.05]]
+      - side: han
+        phase: 2
+        via: [[88.0, 38.9], [84.0, 37.6], [80.0, 37.1]]
+      - side: han
+        phase: 3
+        via: [[79.8, 37.3], [77.6, 38.4], [76.1, 39.4]]
+  - title: Yarkand and the Kushans
+    date: 78–90
+    when: "78"
+    borders: "90"
+    countries: [cn, tj]
+    view:
+      center: [78.5, 39.0]
+      size: [1100, 900]
+    body:
+      - "With the troops of Kashgar, Khotan and their neighbours Ban Chao took Gumo (Aksu) in 78, and in 80 the court sent him reinforcements. In 84 Zhong of Kashgar turned against him with the help of Kangju; Ban Chao drove him out, and when Zhong came back in 86 pretending to submit, had him killed. The next year (87) Ban Chao marched on Yarkand with 25,000 men of Khotan and other kingdoms; Kucha sent 50,000 men to its relief. Ban Chao pretended to withdraw, drew the relief army away by night and fell on Yarkand, which surrendered."
+      - "In 90 the Kushans, angry that the Han had refused their king a princess, sent the viceroy Xie with 70,000 men over the Pamirs. Ban Chao gathered the harvest into his walled towns and waited. When Xie, short of food, sent envoys to Kucha for grain, Ban Chao’s men ambushed them and brought back their heads. Xie asked for peace and was allowed to go home, and the Kushans paid tribute."
+    facts:
+      - [Yarkand, "taken 87"]
+      - [Kushan invasion, "90, 70,000 men under Xie"]
+    markers:
+      - kind: taken
+        side: han
+        name: Yarkand
+        date: "87"
+        text: Ban Chao drew off the relief army from Kucha and took the city.
+        lonlat: [77.25, 38.42]
+      - kind: siege
+        side: han
+        name: Kushan army starved out
+        date: "90"
+        text: Xie’s army, short of food, asked for peace; where it camped is not known.
+        lonlat: [76.4, 38.8]
+        lp: l
+      - kind: event
+        side: opp
+        name: Tashkurgan
+        date: "90"
+        text: The road over the Pamirs by which the Kushan army came.
+        lonlat: [75.23, 37.77]
+        lp: l
+    arrows:
+      - side: han
+        label: Ban Chao
+        via: [[79.9, 37.2], [78.5, 37.8], [77.4, 38.35]]
+      - side: opp
+        label: Kucha’s relief army
+        via: [[82.9, 41.7], [80.3, 40.6], [78.0, 39.0]]
+      - side: opp
+        label: Xie
+        via: [[71.0, 37.5], [73.5, 37.4], [75.2, 37.8], [76.3, 38.7]]
+  - title: Protector General
+    date: 91–97
+    when: "91"
+    borders: "94"
+    countries: [cn]
+    view:
+      center: [84.0, 40.5]
+      size: [1500, 1000]
+    body:
+      - "In 91, after the Han had driven the Northern Xiongnu from Mongolia, Kucha, Gumo and Wensu submitted. Ban Chao was made Protector General and set up his seat at Tuoqian in Kucha, where he placed a new king. In 94 he marched on Karashahr with 70,000 men of eight kingdoms, crossed the river whose bridge the king had broken, and beheaded the kings of Karashahr and Weili at the place where Chen Mu had been killed."
+      - "The History of the Later Han says that more than fifty kingdoms then sent hostages to the Han court. In 97 Ban Chao sent his officer Gan Ying to seek Daqin, the Roman empire. Gan Ying reached Tiaozhi, on the Persian Gulf or in Mesopotamia, but turned back when sailors there told him the voyage might take two years. Ban Chao, now over seventy, asked to come home and returned to Luoyang in 102, where he died a month later."
+    facts:
+      - [Ban Chao Protector General, "91"]
+      - [Karashahr taken, "94"]
+      - [Gan Ying’s journey, "97"]
+    markers:
+      - kind: capital
+        side: han
+        name: Tuoqian
+        date: "91"
+        text: Ban Chao’s seat as Protector General, in the kingdom of Kucha.
+        lonlat: [82.96, 41.72]
+      - kind: taken
+        side: han
+        name: Karashahr
+        date: "94"
+        text: Ban Chao beheaded the kings of Karashahr and Weili.
+        lonlat: [86.57, 42.06]
+    arrows:
+      - side: han
+        label: Ban Chao
+        via: [[83.0, 41.7], [84.6, 41.7], [86.4, 42.0]]

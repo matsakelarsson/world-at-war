@@ -458,6 +458,10 @@ they ever border, keeping curated colours.
   | 3000 BCE–800 | Pakistan, Kashmir and Ladakh, Himachal Pradesh, Punjab, Haryana, Delhi, Rajasthan and Gujarat | `south-asia-northwest-before-800.yaml` |
   | 3000 BCE–800 | The Ganges plain, Madhya Pradesh, Chhattisgarh, Odisha, Bengal and Bangladesh, the north-east, Nepal and Bhutan | `south-asia-north-east-before-800.yaml` |
   | 3000 BCE–800 | The Deccan and south India, the Andaman and Nicobar Islands, Lakshadweep, the Maldives and Sri Lanka | `south-asia-south-before-800.yaml` |
+  | 3000 BCE–800 | China proper, Hainan, Hong Kong, Macau and Taiwan | `china-before-800.yaml` |
+  | 3000 BCE–800 | Mongolia, Inner Mongolia but the Ordos, Xinjiang, Tibet, Qinghai and southern and eastern Siberia | `inner-asia-before-800.yaml` |
+  | 3000 BCE–800 | Korea, Manchuria with Liaoning, Japan and the Russian Far East | `korea-japan-before-800.yaml` |
+  | 3000 BCE–800 | Kazakhstan, European Russia, the Urals and western Siberia | `steppe-west-before-800.yaml` |
   | 800–today | Syria, Lebanon, Israel, Palestine, Jordan, Egypt | `levant.yaml` |
   | 800–today | Iran (without Azerbaijan before 1801), Iraq, Afghanistan, Uzbekistan, Turkmenistan, Tajikistan, Kyrgyzstan | `iran-central-asia.yaml` (`russia.yaml` for 1991) |
   | 1801–today | Iranian Azerbaijan (East and West Azerbaijan, Ardabil) | `iran-central-asia.yaml` |
@@ -485,7 +489,9 @@ they ever border, keeping curated colours.
   opens with a few events before 1240 (907, 948, 962, 976, 983) that correct
   the drafts until the next keyframe, and `france-low-countries.yaml` does the
   same before 1066 (Verdun 843, Brittany 851, the kingdoms of Burgundy 879/888,
-  Ribemont 880, Lotharingia in the Empire 962, Burgundy in the Empire 1033).
+  Ribemont 880, Lotharingia in the Empire 962, Burgundy in the Empire 1033). `southeast-asia.yaml`
+  opens with ten events before 800 (111 BCE to 622) that hand the Red River delta
+  from each Chinese dynasty to the next until the next keyframe.
 - **What the base map shows.** The base map follows the borders states
   recognised at the time, by treaty or in practice. Military occupation,
   breakaway regions and front lines are drawn as areas in a war's steps,

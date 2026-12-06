@@ -1,0 +1,123 @@
+id: uyghur-overthrow-of-the-second-turkic-khaganate
+name: Uyghur overthrow of the Second Turkic Khaganate
+start: "742"
+end: "745"
+tier: B
+summary: "The rising in which the Basmyls, the Uyghurs and the Karluks destroyed the Second Turkic Khaganate and the Uyghurs took its place as rulers of the Mongolian steppe. After the death of Bilge Qaghan in 734 the khaganate was torn by quarrels within the Ashina clan, and in 741 the qaghan was murdered by his own kinsman. In 742 the three subject peoples rose together, encouraged by the Tang, and killed the reigning qaghan; the chief of the Basmyls took the title of qaghan, while the Turks set up Ozmish as theirs. In 744 the Uyghurs and Karluks turned on the Basmyls and crushed them, the Turkic qaghan Ozmish was killed, and the Uyghur chief Kutlug Bilge Kül proclaimed himself qaghan in the Ötüken highlands. In 745 the Uyghurs killed Baimei, the last Turkic qaghan, and sent his head to Chang’an. The Karluks, pushed aside by the Uyghurs, moved west towards the Ili and Zhetysu. The Uyghur Khaganate ruled the steppe for a century, until the Yenisei Kyrgyz destroyed it in 840."
+countries: [mn, cn]
+sides:
+  - id: tur
+    name: Second Turkic Khaganate
+    polities: [second-turkic-khaganate]
+    ink: olive
+    moves: Turkic moves
+    success: Turkic success
+  - id: uyg
+    name: Uyghurs and Karluks
+    polities: [uyghur-khaganate, karluks]
+    ink: green
+    moves: Uyghur and Karluk moves
+    success: Uyghur and Karluk success
+  - id: bas
+    name: Basmyls
+    polities: [basmyls]
+    ink: brown
+    moves: Basmyl moves
+    success: Basmyl success
+  - id: tng
+    name: Tang dynasty
+    polities: [tang]
+    ink: red
+    moves: Tang moves
+    success: Tang success
+notes:
+  - "The war is known from the Tang histories and the Zizhi Tongjian and from the Uyghur inscriptions of the 750s (the Terkhin and Shine Usu inscriptions of Kutlug Bilge Kül’s son Bayanchur). The order of the killings of the last Turkic qaghans and their exact years differ between the sources."
+sources:
+  - title: Second Turkic Khaganate (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Second_Turkic_Khaganate
+  - title: Uyghur Khaganate (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Uyghur_Khaganate
+  - title: Kutlug I Bilge Qaghan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kutlug_I_Bilge_Qaghan
+  - title: Basmyls (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Basmyls
+  - title: "Peter B. Golden, An Introduction to the History of the Turkic Peoples (Harrassowitz, 1992)"
+  - title: "Colin Mackerras, The Uighurs, in Denis Sinor (ed.), The Cambridge History of Early Inner Asia (Cambridge University Press, 1990)"
+steps:
+  - title: The rising of the three peoples
+    date: 742–743
+    when: "742"
+    borders: "743"
+    countries: [mn, cn]
+    body:
+      - "Bilge Qaghan, who with his brother Kul Tigin and the adviser Tonyukuk had made the Second Turkic Khaganate strong again, was poisoned in 734. Under his young sons power passed to rival princes, and in 741 the qaghan was killed by his uncle. The Tang commander Wang Zhongsi watched for a chance to strike."
+      - "In 742 the Basmyls of the Beiting region, the Uyghurs of the Selenga and the Karluks of the Altai rose together and killed the reigning qaghan. The Basmyl chief took the title of qaghan, with the Uyghur and Karluk chiefs as his yabgus, while the surviving Turkic nobles made Ozmish their qaghan."
+    facts:
+      - [Death of Bilge Qaghan, "734"]
+      - [Rising, "742"]
+      - [Allies, "Basmyls, Uyghurs, Karluks"]
+    markers:
+      - kind: capital
+        side: tur
+        name: Ötüken
+        date: "742"
+        text: The highlands on the Orkhon, seat of the Turkic qaghans.
+        lonlat: [102.0, 47.4]
+      - kind: event
+        side: bas
+        name: Basmyls
+        date: "742"
+        text: The Basmyls, whose chief became qaghan, lived around Beiting; the place is approximate.
+        lonlat: [89.5, 44.6]
+      - kind: event
+        side: uyg
+        name: Uyghurs
+        date: "742"
+        text: The Uyghur tribes lived on the Selenga and the Orkhon; the place is approximate.
+        lonlat: [104.5, 48.8]
+      - kind: event
+        side: uyg
+        name: Karluks
+        date: "742"
+        text: The Karluks lived west of the Altai, around the Black Irtysh; the place is approximate.
+        lonlat: [86.5, 47.8]
+        lp: l
+    arrows:
+      - side: uyg
+        via: [[104.5, 48.8], [103.3, 48.0], [102.2, 47.5]]
+      - side: bas
+        via: [[89.5, 44.8], [94.0, 46.0], [98.5, 46.9], [101.7, 47.3]]
+  - title: Kutlug Bilge Kül Qaghan
+    date: 744–745
+    when: "744"
+    borders: "745"
+    countries: [mn, cn]
+    body:
+      - "In 744 the Uyghurs and the Karluks turned on the Basmyls, killed their qaghan and scattered them; the Turkic qaghan Ozmish was killed too, and Wang Zhongsi’s Tang army struck the Turks from the south. The Uyghur chief Kutlug Bilge Kül took the title of qaghan and made the Ötüken highlands his seat. The Tang emperor Xuanzong recognised him."
+      - "In 745 the Uyghurs killed Baimei, the last Turkic qaghan, and sent his head to Chang’an. The Turkic nobles and their people were scattered or absorbed. The Karluks fell out with the Uyghurs and moved west, where they took Zhetysu from the Türgesh in 766."
+    facts:
+      - [Uyghur Khaganate founded, "744"]
+      - [Baimei Qaghan killed, "745"]
+      - [First Uyghur qaghan, "Kutlug Bilge Kül (r. 744–747)"]
+    markers:
+      - kind: capital
+        side: uyg
+        name: Ötüken
+        date: "744"
+        text: Kutlug Bilge Kül made the old Turkic heartland the seat of the Uyghur qaghans.
+        lonlat: [102.0, 47.4]
+      - kind: event
+        side: tng
+        name: Chang’an
+        date: "745"
+        text: The head of Baimei, the last Turkic qaghan, was sent to the Tang court.
+        lonlat: [108.94, 34.26]
+    arrows:
+      - side: uyg
+        via: [[101.8, 47.2], [96.5, 46.3], [91.5, 45.2], [89.8, 44.6]]
+      - side: tng
+        label: Wang Zhongsi
+        via: [[111.0, 40.6], [109.5, 42.5], [107.5, 44.5]]
+      - side: uyg
+        label: Karluks move west
+        via: [[87.0, 47.5], [84.0, 46.0], [81.0, 44.5]]

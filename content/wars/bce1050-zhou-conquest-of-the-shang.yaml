@@ -1,0 +1,225 @@
+id: zhou-conquest-of-the-shang
+name: Zhou conquest of the Shang
+start: "c. -1050"
+end: "-1046"
+tier: A
+summary: "The war in which the Zhou, a people of the Wei River valley in the west, overthrew the Shang kings who had ruled the central Yellow River plain from their capital at Yin, near modern Anyang. King Wen of Zhou, once a vassal of the Shang, subdued the Shang’s allies in the west and moved his capital east to Feng; after his death about 1050 BCE his son King Wu gathered the Zhou and their allies, assembled them at the Meng ford of the Yellow River, and in the winter of 1047–1046 BCE marched on the Shang. On a jiazi day, dated 20 January 1046 BCE by the Xia–Shang–Zhou Chronology Project, the Zhou army defeated the much larger army of Di Xin, the last Shang king, at Muye, south of his residence at Chaoge; Di Xin died in the burning of his palace, and the Zhou took Yin. King Wu left Di Xin’s son Wu Geng to rule the Shang people, watched by three of his brothers, and returned west. The conquest made the Zhou the rulers of the north China plain and gave rise to the idea of the Mandate of Heaven."
+countries: [cn]
+sides:
+  - id: zhou
+    name: Zhou and its allies
+    polities: [zhou]
+    ink: red
+    moves: Zhou moves
+    success: Zhou success
+  - id: shang
+    name: Shang
+    polities: [shang]
+    ink: gold
+    moves: Shang moves
+    success: Shang success
+notes:
+  - The dates follow the Xia–Shang–Zhou Chronology Project, which puts King Wen’s death in 1050 BCE and the battle of Muye on 20 January 1046 BCE. Other scholars have proposed 1045 BCE (Edward Shaughnessy, David Nivison) or other years between 1050 BCE (the “current” Bamboo Annals) and 1027 BCE (worked out from the ancient text of the Bamboo Annals).
+  - The only account of the battle written at the time is the inscription of the Li gui, a bronze vessel found at Lintong in 1976, which says that King Wu attacked Shang on the morning of a jiazi day and held Shang by evening. The Book of Documents (the “Speech at Mu”), the Yi Zhou shu, the Shijing and the Shiji tell the story at greater length, and their portrait of Di Xin as a cruel drunkard grew darker with time; the oracle bones of his reign do not show it.
+sources:
+  - title: Battle of Muye (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Muye
+  - title: King Wu of Zhou (Wikipedia)
+    url: https://en.wikipedia.org/wiki/King_Wu_of_Zhou
+  - title: King Wen of Zhou (Wikipedia)
+    url: https://en.wikipedia.org/wiki/King_Wen_of_Zhou
+  - title: Di Xin (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Di_Xin
+  - title: Zhou dynasty (Britannica)
+    url: https://www.britannica.com/topic/Zhou-dynasty
+  - title: "Edward L. Shaughnessy, “Western Zhou History”, in Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (Cambridge University Press, 1999)"
+  - title: "Li Feng, Landscape and Power in Early China: The Crisis and Fall of the Western Zhou, 1045–771 BC (Cambridge University Press, 2006)"
+  - title: Sima Qian, Records of the Grand Historian (Shiji), chapters 3 and 4
+steps:
+  - title: King Wen and the rise of Zhou
+    date: before 1050 BCE
+    when: "-1056"
+    borders: "-1050"
+    countries: [cn]
+    body:
+      - "In the 11th century BCE the Shang kings ruled the middle Yellow River plain from Yin, near modern Anyang, and held the loyalty of many lords around it through war, alliances and ritual. One of them was the lord of Zhou, whose people lived on the plain of Zhouyuan below Mount Qi, in the Wei River valley far to the west. The Shang king Di Xin named him Lord of the West, but, according to the later texts, also held him prisoner for a time."
+      - "Ji Chang, remembered as King Wen, built up a league of the peoples of the west and attacked the Shang’s allies one by one: the Quanrong, Mixu in the west, and Li, a lordship in the hills of south-eastern Shanxi, little more than 100 kilometres from Yin, whose fall the Book of Documents says alarmed the Shang court. He then destroyed Chong, the most powerful Shang ally in the Wei valley, and built a new capital at Feng on its land. In the Zhou tradition a conjunction of the five planets in 1059 BCE was the sign that Heaven had given him its mandate."
+    facts:
+      - [Zhou homeland, "Zhouyuan, below Mount Qi in the Wei River valley"]
+      - [New capital, "Feng, on the land of Chong"]
+      - [Death of King Wen, "1050 BCE (Chronology Project)"]
+    markers:
+      - kind: capital
+        side: zhou
+        name: Zhouyuan
+        date: before 1050 BCE
+        text: The plain below Mount Qi, the old seat of the Zhou lords.
+        lonlat: [107.9, 34.45]
+        lp: l
+      - kind: taken
+        side: zhou
+        name: Chong and Feng
+        date: before 1050 BCE
+        text: King Wen destroyed Chong, the strongest Shang ally in the Wei valley, and built his new capital at Feng on the Feng River.
+        lonlat: [108.72, 34.22]
+        lp: b
+      - kind: taken
+        side: zhou
+        name: Li
+        date: before 1050 BCE
+        text: A Shang ally in the hills of south-eastern Shanxi, attacked by King Wen; placed approximately near modern Licheng.
+        lonlat: [113.4, 36.5]
+      - kind: capital
+        side: shang
+        name: Yin
+        date: 11th century BCE
+        text: The capital of the later Shang kings, near modern Anyang, where tens of thousands of oracle bones have been found.
+        lonlat: [114.32, 36.12]
+    arrows:
+      - side: zhou
+        label: King Wen
+        phase: 1
+        via: [[107.9, 34.45], [108.3, 34.3], [108.72, 34.22]]
+      - side: zhou
+        phase: 2
+        via: [[108.9, 34.4], [110.6, 35.2], [112.2, 36.0], [113.3, 36.45]]
+  - title: The gathering at the Meng ford
+    date: c. 1048 BCE
+    when: "-1048"
+    borders: "-1048"
+    countries: [cn]
+    body:
+      - "King Wen’s son Ji Fa, King Wu, carried his father’s spirit tablet with the army. According to the Shiji he marched east about two years before the battle and met his allies at Mengjin, the Meng ford on the Yellow River north of modern Luoyang, where, the story goes, eight hundred lords gathered without being summoned. All urged him to attack, but he said that the time had not come, and led the army home."
+      - "Di Xin, for his part, had spent his strength on long campaigns in the east against the Renfang and other peoples of the Huai and Shandong, which the oracle bones of the last Shang kings record, and much of his army was still there."
+    facts:
+      - [The gathering, "at Mengjin, about two years before the battle (Shiji)"]
+      - [Zhou capital, Feng]
+    markers:
+      - kind: event
+        side: zhou
+        name: Mengjin
+        date: c. 1048 BCE
+        text: The Meng ford on the Yellow River, where King Wu met his allies; placed approximately.
+        lonlat: [112.6, 34.85]
+      - kind: capital
+        side: zhou
+        name: Feng
+        date: c. 1048 BCE
+        text: The Zhou capital founded by King Wen.
+        lonlat: [108.72, 34.22]
+        lp: b
+      - kind: capital
+        side: shang
+        name: Yin
+        date: c. 1048 BCE
+        text: The Shang capital near Anyang.
+        lonlat: [114.32, 36.12]
+    arrows:
+      - side: zhou
+        label: King Wu
+        via: [[108.72, 34.22], [109.8, 34.5], [111.0, 34.75], [112.6, 34.85]]
+  - title: The march on Shang
+    date: winter 1047–1046 BCE
+    when: "-1047"
+    borders: "-1047-12"
+    countries: [cn]
+    body:
+      - "Late in 1047 BCE King Wu set out again. The Shiji gives him 300 chariots, 3,000 “tiger warriors” of his guard and 45,000 armoured men, and names his allies in the “Speech at Mu”: the Yong, Shu, Qiang, Mao, Wei, Lu, Peng and Pu, peoples of the west and south-west. The army crossed the Yellow River at the Meng ford and marched north-east along the foot of the Taihang Mountains towards Di Xin’s residence at Chaoge."
+      - "At dawn on a jiazi day the army stood on the plain of Muye, south of Chaoge. There King Wu made the speech that the Book of Documents preserves: he accused Di Xin of listening only to his woman, neglecting the sacrifices to his ancestors and casting off his kinsmen."
+    facts:
+      - [Zhou army, "300 chariots, 3,000 guards, 45,000 armoured men (Shiji)"]
+      - [Allies, "Yong, Shu, Qiang, Mao, Wei, Lu, Peng and Pu"]
+    markers:
+      - kind: event
+        side: zhou
+        name: Crossing at Mengjin
+        date: winter 1047–1046 BCE
+        text: The Zhou army crossed the Yellow River at the Meng ford.
+        lonlat: [112.6, 34.85]
+        lp: b
+      - kind: capital
+        side: shang
+        name: Chaoge
+        date: 1046 BCE
+        text: Di Xin’s residence, near modern Qi county (Qixian) in northern Henan.
+        lonlat: [114.2, 35.6]
+    arrows:
+      - side: zhou
+        label: King Wu
+        via: [[112.6, 34.85], [113.2, 35.05], [113.7, 35.25], [114.0, 35.38]]
+  - title: The battle of Muye
+    date: 20 January 1046 BCE
+    when: "-1046"
+    borders: "-1047-12-31"
+    countries: [cn]
+    body:
+      - "Di Xin met the Zhou with an army far larger than theirs; the Shiji’s figure of 700,000 men is not credible, but the Shang clearly had the numbers. The Shijing ode “Da ming” says that the Shang host stood like a forest, and that the Zhou commander Shangfu, Jiang Ziya, “was like an eagle on the wing”. King Wu’s chariots and guards charged, and the Shang army broke; later writers said that its men turned their spears against their own side, and that the blood ran enough “to float a pestle”."
+      - "The Li gui, a bronze vessel cast for one of King Wu’s officers a few days after the battle, says simply that on the morning of the jiazi day the king attacked Shang, and that by evening he held it."
+    facts:
+      - [Battle of Muye, "jiazi day, 20 January 1046 BCE (Chronology Project); Zhou victory"]
+      - [Zhou commander, "Shangfu (Jiang Ziya, Lü Shang)"]
+      - [Contemporary record, "the Li gui inscription"]
+    markers:
+      - kind: battle
+        side: zhou
+        name: Muye
+        date: 20 January 1046 BCE
+        text: The plain south of Chaoge where the Zhou defeated the Shang; placed approximately near modern Weihui.
+        lonlat: [114.05, 35.38]
+        lp: b
+      - kind: capital
+        side: shang
+        name: Chaoge
+        date: 1046 BCE
+        text: Di Xin’s residence.
+        lonlat: [114.2, 35.6]
+    arrows:
+      - side: zhou
+        label: King Wu
+        phase: 1
+        via: [[113.6, 35.2], [113.9, 35.32], [114.05, 35.38]]
+      - side: zhou
+        phase: 2
+        via: [[114.08, 35.42], [114.16, 35.52], [114.2, 35.58]]
+  - title: The fall of Yin
+    date: 1046 BCE
+    when: "-1046"
+    borders: "-1046-03"
+    countries: [cn]
+    body:
+      - "Di Xin fled to the Deer Terrace in Chaoge, put on his jade, and burned himself with his palace. King Wu shot three arrows into his body, cut off his head with a bronze axe and hung it on a white banner, the later texts say. The Zhou took Yin and the Shang lands around it, and King Wu made sacrifices to announce his victory to Heaven and his ancestors."
+      - "With too few men to rule the east directly, King Wu left Di Xin’s son Wu Geng in charge of the Shang people, and set three of his own brothers, the lords of Guan, Cai and Huo, to watch him. He then returned to the west and moved his court across the Feng River to Hao. He died about three years later, and the rebellion that followed was the true test of the conquest."
+    facts:
+      - [Death of Di Xin, "in the burning of his palace at Chaoge"]
+      - [Ruler of the Shang people, "Wu Geng, son of Di Xin, under Zhou watch"]
+      - [The Three Guards, "Guanshu, Caishu and Huoshu, brothers of King Wu"]
+    markers:
+      - kind: taken
+        side: zhou
+        name: Chaoge
+        date: 1046 BCE
+        text: Di Xin died here in the burning of the Deer Terrace.
+        lonlat: [114.2, 35.6]
+        lp: l
+      - kind: taken
+        side: zhou
+        name: Yin
+        date: 1046 BCE
+        text: The Shang capital, left to Wu Geng under the watch of King Wu’s brothers.
+        lonlat: [114.32, 36.12]
+      - kind: capital
+        side: zhou
+        name: Hao
+        date: 1046 BCE
+        text: The new Zhou royal seat across the Feng River from Feng, near modern Xi’an.
+        lonlat: [108.78, 34.24]
+        lp: b
+    arrows:
+      - side: zhou
+        label: King Wu returns west
+        via: [[114.0, 35.4], [112.6, 34.8], [110.5, 34.55], [108.85, 34.26]]
+    areas:
+      - style: gained
+        side: zhou
+        label: Shang lands taken by the Zhou, 1046 BCE (approximate)
+        atoms: [CN-HA, CN-HE!, CN-SD!]

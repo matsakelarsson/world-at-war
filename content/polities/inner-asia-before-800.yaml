@@ -1,0 +1,141 @@
+# Mongolia, Xinjiang, Tibet, Qinghai and Siberia from 3000 BCE to 800. Borders
+# in content/borders/events/inner-asia-before-800.yaml. Curated entries that
+# take over an automatic polity keep its id and aliases: xiongnu, gokturks and
+# zhangzhung-kingdom; rouran takes the alias of the automatic ruanruan.
+# Karashahr and Shanshan hold no atom: the rest of the Tarim basin (CN-XJ!) is
+# drawn as Kucha. Polities of other files used there: han-dynasty, cao-wei,
+# jin-dynasty, former-liang, former-qin, later-liang, western-liang,
+# southern-liang, western-qin, northern-liang, northern-wei, western-wei,
+# northern-zhou, sui, tang, tibet, khotan-kingdom, uyghur-khaganate,
+# yenisei-kyrgyz, wusun, western-gokturk-khaganate, turgesh and karluks.
+
+# ---- The steppe empires
+
+- id: xiongnu
+  name: Northern Xiongnu
+  names: [["48", Xiongnu]]
+  color: "#e4d2bd"
+  ink: red
+  countries: [mn, cn, ru]
+  aliases: [Xiongnu]
+  sources:
+    - title: Xiongnu (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Xiongnu
+    - title: Xiongnu (Britannica)
+      url: https://www.britannica.com/topic/Xiongnu
+    - title: "Nicola Di Cosmo, Ancient China and Its Enemies: The Rise of Nomadic Power in East Asian History (2002)"
+- id: rouran
+  name: Rouran Khaganate
+  color: "#f7dad2"
+  ink: teal
+  countries: [mn, cn, ru]
+  aliases: [Ruanruan]
+  sources:
+    - title: Rouran Khaganate (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Rouran_Khaganate
+    - title: Juan-juan (Britannica)
+      url: https://www.britannica.com/topic/Juan-juan
+    - title: "Peter B. Golden, An Introduction to the History of the Turkic Peoples (1992)"
+- id: gokturks
+  name: Eastern Turkic Khaganate
+  names: [["583", Turkic Khaganate]]
+  color: "#dedbff"
+  ink: blue
+  countries: [mn, cn, ru]
+  aliases: [Göktürks]
+  sources:
+    - title: First Turkic Khaganate (Wikipedia)
+      url: https://en.wikipedia.org/wiki/First_Turkic_Khaganate
+    - title: Eastern Turkic Khaganate (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Eastern_Turkic_Khaganate
+    - title: "Denis Sinor (ed.), The Cambridge History of Early Inner Asia (1990)"
+- id: xueyantuo
+  name: Xueyantuo Khaganate
+  color: "#dedbff"
+  ink: orange
+  countries: [mn, ru]
+  sources:
+    - title: Xueyantuo (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Xueyantuo
+    - title: "Jonathan Karam Skaff, Sui-Tang China and Its Turko-Mongol Neighbors (2012)"
+- id: second-turkic-khaganate
+  name: Second Turkic Khaganate
+  color: "#d3dbff"
+  ink: navy
+  countries: [mn, cn, ru]
+  sources:
+    - title: Second Turkic Khaganate (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Second_Turkic_Khaganate
+    - title: "Peter B. Golden, An Introduction to the History of the Turkic Peoples (1992)"
+
+# ---- Qinghai and Tibet
+
+- id: tuyuhun
+  name: Tuyuhun
+  color: "#f0d0d0"
+  ink: brown
+  countries: [cn]
+  sources:
+    - title: Tuyuhun (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Tuyuhun
+    - title: "Gabriella Molè, The T’u-yü-hun from the Northern Wei to the Time of the Five Dynasties (1970)"
+- id: zhangzhung-kingdom
+  name: Zhangzhung
+  color: "#ace1de"
+  ink: purple
+  countries: [cn]
+  aliases: [Zhangzhung Kingdom]
+  sources:
+    - title: Zhangzhung (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Zhangzhung
+    - title: "Christopher I. Beckwith, The Tibetan Empire in Central Asia (1987)"
+
+# ---- The Tarim basin and Turfan
+
+- id: kucha
+  name: Kingdom of Kucha
+  color: "#f1d8f3"
+  ink: magenta
+  countries: [cn]
+  sources:
+    - title: Kucha (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kucha
+    - title: "John E. Hill, Through the Jade Gate to Rome: A Study of the Silk Routes during the Later Han Dynasty (2009)"
+    - title: "Valerie Hansen, The Silk Road: A New History (2012)"
+- id: shule
+  name: Kingdom of Shule
+  color: "#d3dbff"
+  ink: olive
+  countries: [cn]
+  sources:
+    - title: Shule Kingdom (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Shule_Kingdom
+    - title: "John E. Hill, Through the Jade Gate to Rome: A Study of the Silk Routes during the Later Han Dynasty (2009)"
+- id: karashahr
+  name: Kingdom of Karashahr
+  color: "#e6d3ee"
+  ink: gold
+  countries: [cn]
+  sources:
+    - title: Karasahr (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Karasahr
+    - title: "John E. Hill, Through the Jade Gate to Rome: A Study of the Silk Routes during the Later Han Dynasty (2009)"
+- id: shanshan
+  name: Shanshan
+  names: [["-77", Loulan]]
+  color: "#f2e0c9"
+  ink: slate
+  countries: [cn]
+  sources:
+    - title: Shanshan (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Shanshan
+    - title: "Valerie Hansen, The Silk Road: A New History (2012)"
+- id: gaochang
+  name: Kingdom of Gaochang
+  color: "#cfe5c8"
+  ink: green
+  countries: [cn]
+  sources:
+    - title: Gaochang (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Gaochang
+    - title: "Valerie Hansen, The Silk Road: A New History (2012)"

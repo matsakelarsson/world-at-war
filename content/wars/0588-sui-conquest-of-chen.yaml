@@ -1,0 +1,166 @@
+id: sui-conquest-of-chen
+name: Sui conquest of Chen
+start: "588-11"
+end: "589-12"
+tier: B
+summary: "The campaign in which the Sui dynasty conquered the Chen, the last of the Southern Dynasties, and reunited China after nearly three centuries of division. Yang Jian, Emperor Wen of Sui, who had taken the throne of the Northern Zhou in 581, prepared for years: he annexed the small Western Liang at Jiangling in 587, and his general Yang Su built a fleet of great warships on the upper Yangtze. In the tenth month of 588 the emperor’s son Yang Guang, Prince of Jin, took command of some 518,000 men in eight armies along the whole river. Yang Su’s fleet forced the gorges at Langwei and the iron chains of Lü Zhongsu at Qiting. On the first day of 589, while the Chen court celebrated the new year, Heruo Bi crossed the Yangtze to Jingkou and Han Qinhu to Caishi. Heruo Bi broke the Chen army at the Zhongshan hill, and Han Qinhu entered Jiankang, where the Chen emperor Chen Shubao was found hiding in a well. The Chen commanders up the river laid down their arms on his orders, and later in 589 the south, with Lingnan, where Lady Xian led the local peoples, submitted to the Sui."
+countries: [cn, vn]
+sides:
+  - id: sui
+    name: Sui dynasty
+    polities: [sui]
+    ink: gold
+    moves: Sui moves
+    success: Sui success
+  - id: chen
+    name: Chen dynasty
+    polities: [chen-dynasty]
+    ink: red
+    moves: Chen moves
+    success: Chen success
+notes:
+  - The campaign is told in the Book of Sui and the Book of Chen, written under the Tang, and in the Zizhi Tongjian; the figure of 518,000 men is that of the Book of Sui. The new year of 589 fell on 22 January by the Western calendar.
+sources:
+  - title: Chen dynasty (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Chen_dynasty
+  - title: Chen Shubao (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Chen_Shubao
+  - title: Yang Su (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Yang_Su
+  - title: "Arthur F. Wright, The Sui Dynasty: The Unification of China, A.D. 581–617 (Knopf, 1978)"
+  - title: "Denis Twitchett (ed.), The Cambridge History of China, vol. 3: Sui and T’ang China, 589–906, Part 1 (Cambridge University Press, 1979)"
+  - title: "David A. Graff, Medieval Chinese Warfare, 300–900 (Routledge, 2002)"
+steps:
+  - title: The eight armies
+    date: 588
+    when: "588"
+    borders: "588-12"
+    countries: [cn]
+    view:
+      center: [114.0, 31.2]
+      size: [1700, 900]
+    body:
+      - "In the third month of 588 Emperor Wen issued an edict listing twenty crimes of Chen Shubao, a ruler given to poetry, palaces and favourites, and had 300,000 copies spread south of the river. In the tenth month the armies moved: Yang Guang from Liuhe opposite Jiankang, Yang Jun, Prince of Qin, from Xiangyang towards Hankou, Yang Su from Yong’an down the gorges, and other columns from Shouyang, Lujiang and the coast, where a fleet sailed from Shandong towards Wu."
+      - "Yang Su’s fleet, with its five-decked “Five-Tooth” warships carrying 800 men each, came down the Yangtze gorges. At Langwei the Chen general Qi Xin blocked the river; Yang Su attacked by night with boats and with troops on both banks and broke through, and further down he forced the iron chains of Lü Zhongsu at Qiting. The Chen armies up the river were held there."
+    facts:
+      - [Sui army, "518,000 men in eight armies, by the Book of Sui"]
+      - [Commander-in-chief, "Yang Guang, Prince of Jin"]
+      - [Langwei, "forced by Yang Su"]
+    markers:
+      - kind: naval
+        side: sui
+        name: Langwei
+        date: late 588
+        text: Yang Su’s night attack broke the Chen blockade of the river.
+        lonlat: [111.0, 30.85]
+        lp: t
+      - kind: event
+        side: sui
+        name: Liuhe
+        date: tenth month of 588
+        text: Yang Guang’s headquarters on the north bank opposite Jiankang.
+        lonlat: [118.83, 32.35]
+        lp: t
+      - kind: capital
+        side: chen
+        name: Jiankang
+        date: "588"
+        text: The Chen capital.
+        lonlat: [118.78, 32.06]
+        lp: b
+    arrows:
+      - side: sui
+        label: Yang Su
+        via: [[109.5, 31.0], [110.4, 31.0], [111.0, 30.85], [111.6, 30.5]]
+      - side: sui
+        label: Yang Jun
+        via: [[112.1, 32.0], [113.0, 31.2], [114.0, 30.7]]
+      - side: sui
+        label: Yang Guang
+        via: [[117.3, 32.9], [118.2, 32.5], [118.8, 32.35]]
+  - title: Jiankang
+    date: first month of 589
+    when: "589"
+    borders: "589-03"
+    countries: [cn]
+    view:
+      center: [118.9, 32.0]
+      size: [300, 250]
+    body:
+      - "On the first day of the new year, as fog covered the river and the Chen court celebrated, Heruo Bi crossed from Guangling to Jingkou and took it within days, while Han Qinhu crossed by night at Hengjiang with 500 men and took Caishi, whose garrison was drunk. The two generals closed on Jiankang from east and west. Chen Shubao, who had laughed at the danger, still had more than 100,000 men in the city, but would not let his generals strike first."
+      - "On the twentieth day Heruo Bi fought the Chen army at the Zhongshan hill east of the city; the Chen generals did not support one another, and their army broke. The same day the Chen general Ren Zhong went over and led Han Qinhu through the Zhuque gate into the city. Chen Shubao hid with two of his consorts in a well in the palace and was pulled out with a rope. He was taken to Chang’an, where he lived out his life in comfort."
+    facts:
+      - [Crossings, "first day of the first month of 589"]
+      - [Battle of the Zhongshan hill, "twentieth day of the first month, Sui victory"]
+      - [Fall of Jiankang, "twentieth day of the first month of 589"]
+    markers:
+      - kind: taken
+        side: sui
+        name: Jingkou
+        date: first month of 589
+        text: Heruo Bi crossed the river from Guangling and took the city.
+        lonlat: [119.45, 32.2]
+      - kind: taken
+        side: sui
+        name: Caishi
+        date: first month of 589
+        text: Han Qinhu crossed by night and took the fort.
+        lonlat: [118.47, 31.73]
+        lp: l
+      - kind: battle
+        side: sui
+        name: Zhongshan
+        date: first month of 589
+        text: Heruo Bi broke the Chen army east of the capital.
+        lonlat: [118.85, 32.07]
+        lp: r
+      - kind: taken
+        side: sui
+        name: Jiankang
+        date: first month of 589
+        text: Han Qinhu entered the city through the Zhuque gate, and Chen Shubao was captured.
+        lonlat: [118.78, 32.04]
+        lp: b
+    arrows:
+      - side: sui
+        label: Heruo Bi
+        via: [[119.42, 32.4], [119.45, 32.22], [119.1, 32.1], [118.88, 32.07]]
+      - side: sui
+        label: Han Qinhu
+        via: [[118.35, 31.85], [118.47, 31.75], [118.65, 31.9], [118.77, 32.02]]
+  - title: The south submits
+    date: 589
+    when: "589"
+    borders: "589-12"
+    countries: [cn, vn]
+    view:
+      center: [114.0, 27.0]
+      size: [1900, 1700]
+    body:
+      - "On Chen Shubao’s written orders his generals up the river, among them Zhou Luohou, surrendered to Yang Jun and Yang Su, and the provinces of the middle Yangtze and Jiangxi submitted. Yang Guang entered Jiankang, executed the favourites blamed for the misrule and sealed the treasury and archives; the city itself was razed and ploughed over."
+      - "In the far south Lady Xian, a leader of the Li people and widow of a Chen governor, held Lingnan for the Chen. When the Sui sent her a letter from Chen Shubao with the rhinoceros-horn staff she had once given him as tribute, she gathered the local chiefs, wept for the Chen and submitted; her grandson met the Sui envoy Wei Guang and escorted him to Guangzhou. China was one empire again."
+    facts:
+      - [Chen provinces taken, "30 provinces, 100 commanderies, about 500,000 households"]
+      - [Lingnan, "submitted under Lady Xian, 589"]
+    markers:
+      - kind: event
+        side: sui
+        name: Guangzhou
+        date: "589"
+        text: Lady Xian’s grandson escorted the Sui envoy here, and Lingnan submitted.
+        lonlat: [113.26, 23.13]
+      - kind: event
+        side: sui
+        name: Jiankang
+        date: "589"
+        text: The Chen capital was razed after the conquest.
+        lonlat: [118.78, 32.06]
+    arrows:
+      - side: sui
+        label: Wei Guang
+        via: [[115.9, 28.7], [114.6, 26.0], [113.6, 24.5], [113.3, 23.2]]
+    areas:
+      - style: gained
+        side: sui
+        label: Taken by the Sui
+        atoms: [CN-JS!, CN-SH, CN-ZJ, CN-JX, CN-FJ, CN-HN, CN-GD, CN-GX, CN-AH!]

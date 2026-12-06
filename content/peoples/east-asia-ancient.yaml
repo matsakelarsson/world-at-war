@@ -1,0 +1,866 @@
+# Peoples and cultures without a state in East Asia, Siberia and the steppe,
+# 3000 BCE–800 (CONTENT_GUIDE.md, "Peoples" and "What counts as a border").
+# Inside the curated range "East Asia and northern Eurasia before 800" their
+# land has no owner until a polity took it; the Shang, the Zhou and the
+# polities after them, the steppe empires, the Korean kingdoms and Yamato are
+# polities, and the peoples around them are drawn here as heat marks. Shapes
+# are rough on purpose: where a people or culture lived at each date, not
+# every place it reached.
+#
+# China, Korea, Japan and the steppe have no written history before the Shang
+# oracle bones (about 1250 BCE), the Zhou texts and, beyond China, the Chinese
+# histories from Sima Qian (about 100 BCE) on. Before those, and where the
+# texts never reach, the heat marks are archaeological cultures, named after
+# a site and dated by their finds: who their people were, and whether they had
+# rulers, is not known. The Xia of the traditional histories is not attested
+# in any text of its own time; the Erlitou culture is drawn as a culture.
+# Later, a heat mark starts no earlier than the first written accounts of its
+# people. A heat mark ends when the people lost its land, merged into a
+# kingdom or empire, or the culture gave way to another; where the sources
+# only stop naming a people, the note says that instead. Every heat mark in
+# this file ends by 800, where the medieval files take over, even where the
+# people lived on (the Li of Hainan, the Shiwei).
+#
+# The Taiwanese peoples (formosan-peoples), the Emishi, the Ainu with the
+# Okhotsk and Satsumon cultures before them, and the Jurchens with the Mohe
+# before them continue past 800 under the same ids, and their earlier ranges
+# are in east-asia.yaml. The Merya and the Mari and Mordvins have ranges from
+# about 550 in europe.yaml: Jordanes' Getica, written in 551, names the Merens
+# and the Mordens among the peoples of the forest zone. The Scythians are in near-east.yaml, the Sarmatians, Huns and
+# Kutrigurs in europe-ancient.yaml, and the Sakas and Yuezhi in
+# iran-central-asia-ancient.yaml. `dongyi`, `hayato` and `utigurs` share their
+# ids with war sides (content/polities/actors-w21-a.yaml and actors-w21-d.yaml)
+# and their names.
+
+# ---- China before the Shang
+
+- id: yangshao-culture
+  name: Yangshao culture
+  note: The Yangshao culture of the middle Yellow River, known for its painted red pottery, flourished from about 5000 BCE in the Wei valley, western Henan and southern Shanxi, in farming villages of millet growers, some of them walled. Its late phase and the Miaodigou II phase that followed, to about 2600 BCE, saw larger settlements and growing differences in wealth between graves. It gave way to the Longshan culture.
+  sources:
+    - {title: "Yangshao culture (Wikipedia)", url: "https://en.wikipedia.org/wiki/Yangshao_culture"}
+    - {title: "Yangshao culture (Encyclopaedia Britannica)", url: "https://www.britannica.com/topic/Yangshao-culture"}
+    - {title: "Li Liu and Xingcan Chen, The Archaeology of China: From the Late Paleolithic to the Early Bronze Age (2012)"}
+  ranges:
+    - from: "-3000"
+      shape: [[105.0, 34.2], [105.6, 35.2], [107.0, 35.6], [108.6, 36.2], [110.4, 37.0], [111.6, 37.9], [112.8, 38.0], [113.6, 36.8], [114.4, 35.6], [114.6, 34.6], [114.0, 33.6], [112.6, 33.2], [111.0, 33.4], [109.4, 33.6], [107.6, 33.8], [106.0, 33.9]]
+  until: "c. -2600"
+  countries: [cn]
+  color: "#c5e2b7"
+
+- id: majiayao-culture
+  name: Majiayao culture
+  note: The Majiayao culture of the upper Yellow River, in central Gansu, eastern Qinghai and southern Ningxia, lasted from about 3300 to 2000 BCE through its Majiayao, Banshan and Machang phases. Its farmers grew millet and made some of the finest painted pottery of prehistoric China; a bronze knife from Linjia, about 3000 BCE, is among the oldest bronze objects found in China. It gave way to the Qijia culture.
+  sources:
+    - {title: "Majiayao culture (Wikipedia)", url: "https://en.wikipedia.org/wiki/Majiayao_culture"}
+    - {title: "Li Liu and Xingcan Chen, The Archaeology of China: From the Late Paleolithic to the Early Bronze Age (2012)"}
+  ranges:
+    - from: "-3000"
+      shape: [[100.6, 36.4], [101.4, 37.4], [102.6, 37.9], [103.8, 37.5], [104.8, 36.8], [105.8, 36.2], [106.2, 35.4], [105.6, 34.6], [104.6, 34.0], [103.6, 34.2], [102.6, 34.8], [101.6, 35.4], [100.8, 35.8]]
+  until: "c. -2000"
+  countries: [cn]
+  color: "#aae1f8"
+
+- id: dawenkou-culture
+  name: Dawenkou culture
+  note: The Dawenkou culture of Shandong and northern Jiangsu and Anhui lasted from about 4100 to 2600 BCE. Its cemeteries show a growing gap between rich and poor graves, with jade, ivory and fine pottery in the richest, and some of its pots bear signs that may be forerunners of writing. It gave way to the Shandong Longshan culture.
+  sources:
+    - {title: "Dawenkou culture (Wikipedia)", url: "https://en.wikipedia.org/wiki/Dawenkou_culture"}
+    - {title: "Kwang-chih Chang, The Archaeology of Ancient China, 4th ed. (1986)"}
+    - {title: "Li Liu and Xingcan Chen, The Archaeology of China: From the Late Paleolithic to the Early Bronze Age (2012)"}
+  ranges:
+    - from: "-3000"
+      shape: [[115.6, 36.2], [116.8, 37.2], [118.2, 37.6], [119.6, 37.4], [120.8, 37.8], [122.4, 37.4], [121.6, 36.6], [120.4, 36.0], [119.4, 35.2], [119.0, 34.4], [118.0, 33.4], [116.8, 33.2], [115.8, 33.6], [115.4, 34.6]]
+  until: "c. -2600"
+  countries: [cn]
+  color: "#fdcbb5"
+
+- id: liangzhu-culture
+  name: Liangzhu culture
+  note: The Liangzhu culture of the Lake Tai basin and the Yangtze delta, about 3300 to 2300 BCE, grew rice in large fields and is known for its jade cong and bi. Its centre at Liangzhu near Hangzhou had walls enclosing about 300 hectares, a raised palace platform and a system of dams upstream, works that needed many hands and some central direction; many archaeologists see an early state there. Whether one ruler governed the wider region is not known. The culture ended about 2300 BCE, perhaps after floods.
+  sources:
+    - {title: "Liangzhu culture (Wikipedia)", url: "https://en.wikipedia.org/wiki/Liangzhu_culture"}
+    - {title: "Archaeological Ruins of Liangzhu City (UNESCO World Heritage Centre)", url: "https://whc.unesco.org/en/list/1592/"}
+    - {title: "Li Liu and Xingcan Chen, The Archaeology of China: From the Late Paleolithic to the Early Bronze Age (2012)"}
+  ranges:
+    - from: "-3000"
+      shape: [[119.2, 30.4], [119.4, 31.2], [119.8, 31.9], [120.6, 32.0], [121.3, 31.8], [121.9, 31.0], [121.4, 30.6], [120.8, 30.1], [120.2, 29.9], [119.6, 30.0]]
+  until: "c. -2300"
+  countries: [cn]
+  color: "#c5e2b7"
+
+- id: shijiahe-culture
+  name: Qujialing and Shijiahe cultures
+  note: The Qujialing culture, about 3400 to 2500 BCE, and the Shijiahe culture that followed it, to about 2000 BCE, were the rice-growing cultures of the middle Yangtze, in the Jianghan plain of Hubei and around Lake Dongting. They built walled towns, the largest at Shijiahe near Tianmen, with about 120 hectares inside its walls. The walled towns were abandoned around 2000 BCE.
+  sources:
+    - {title: "Shijiahe culture (Wikipedia)", url: "https://en.wikipedia.org/wiki/Shijiahe_culture"}
+    - {title: "Qujialing culture (Wikipedia)", url: "https://en.wikipedia.org/wiki/Qujialing_culture"}
+    - {title: "Li Liu and Xingcan Chen, The Archaeology of China: From the Late Paleolithic to the Early Bronze Age (2012)"}
+  ranges:
+    - from: "-3000"
+      shape: [[110.6, 30.2], [111.0, 31.4], [111.8, 32.6], [112.8, 33.0], [113.8, 32.4], [114.6, 31.4], [115.0, 30.4], [114.2, 29.4], [113.2, 28.6], [112.0, 28.6], [111.2, 29.2]]
+  until: "c. -2000"
+  countries: [cn]
+  color: "#c7d6ff"
+
+- id: longshan-culture
+  name: Longshan culture
+  note: The Longshan culture of the late Neolithic, about 2600 to 1900 BCE, spread over the lower and middle Yellow River, from Shandong to the Wei valley, with regional forms in Shandong, Henan, Shanxi and Shaanxi. It is known for its thin black pottery and for many walled towns, such as Chengziya in Shandong and Taosi in southern Shanxi, whose walls enclosed about 280 hectares. Graves show a ranked society; whether any of its centres ruled a wider territory is debated. Around 1900 BCE many of the walled towns were abandoned.
+  sources:
+    - {title: "Longshan culture (Wikipedia)", url: "https://en.wikipedia.org/wiki/Longshan_culture"}
+    - {title: "Longshan culture (Encyclopaedia Britannica)", url: "https://www.britannica.com/topic/Longshan-culture"}
+    - {title: "Li Liu and Xingcan Chen, The Archaeology of China: From the Late Paleolithic to the Early Bronze Age (2012)"}
+  ranges:
+    - from: "c. -2600"
+      shape: [[107.0, 34.0], [107.2, 34.8], [108.6, 35.4], [110.2, 36.2], [111.4, 36.8], [112.4, 37.6], [113.6, 37.4], [114.6, 36.8], [115.6, 37.2], [116.8, 37.6], [118.4, 37.6], [120.0, 37.6], [121.0, 37.8], [122.4, 37.4], [121.4, 36.6], [120.2, 35.9], [119.2, 35.0], [118.6, 34.2], [117.4, 33.6], [116.0, 33.2], [114.6, 33.0], [113.2, 32.8], [111.6, 33.2], [110.0, 33.6], [108.6, 33.8]]
+  until: "c. -1900"
+  countries: [cn]
+  color: "#fdcbb5"
+
+- id: qijia-culture
+  name: Qijia culture
+  note: The Qijia culture of Gansu, eastern Qinghai and southern Ningxia, about 2200 to 1600 BCE, followed the Majiayao culture. Its people farmed millet and raised sheep, cattle and pigs, and made some of the earliest copper and bronze tools and mirrors found in China. It gave way to several regional cultures.
+  sources:
+    - {title: "Qijia culture (Wikipedia)", url: "https://en.wikipedia.org/wiki/Qijia_culture"}
+    - {title: "Li Liu and Xingcan Chen, The Archaeology of China: From the Late Paleolithic to the Early Bronze Age (2012)"}
+  ranges:
+    - from: "c. -2200"
+      shape: [[100.6, 36.4], [101.4, 37.4], [102.6, 37.9], [103.8, 37.6], [105.0, 37.2], [106.0, 36.8], [106.6, 36.0], [106.2, 35.2], [105.4, 34.4], [104.4, 34.0], [103.4, 34.3], [102.4, 34.9], [101.4, 35.5], [100.8, 35.9]]
+  until: "c. -1600"
+  countries: [cn]
+  color: "#c5e2b7"
+
+- id: lower-xiajiadian-culture
+  name: Lower Xiajiadian culture
+  note: The Lower Xiajiadian culture, about 2200 to 1600 BCE, lay north of the Yan Mountains, in south-eastern Inner Mongolia, western Liaoning and northern Hebei. Its farmers lived in villages walled with stone on hilltops along the rivers, and used some bronze.
+  sources:
+    - {title: "Lower Xiajiadian culture (Wikipedia)", url: "https://en.wikipedia.org/wiki/Lower_Xiajiadian_culture"}
+    - {title: "Gideon Shelach-Lavi, The Archaeology of Early China: From Prehistory to the Han Dynasty (2015)"}
+  ranges:
+    - from: "c. -2200"
+      shape: [[115.6, 40.0], [116.4, 41.2], [117.6, 42.4], [118.8, 43.4], [120.2, 43.6], [121.2, 42.8], [121.6, 41.6], [121.0, 40.6], [120.0, 40.0], [118.8, 39.6], [117.6, 39.6], [116.4, 39.6]]
+  until: "c. -1600"
+  countries: [cn]
+  color: "#c5e2b7"
+
+- id: erlitou-culture
+  name: Erlitou culture
+  note: The Erlitou culture, named after its centre at Erlitou near Luoyang, flourished from about 1900 BCE (radiocarbon dates suggest about 1750) in the Yiluo basin, western Henan and southern Shanxi. Erlitou had palace compounds, workshops casting the earliest bronze vessels of China, and roads, and its finds spread over a wide area. Many Chinese scholars identify it with the Xia dynasty of the traditional histories, written a thousand years later; no text of its own time names it, and the identification is not proven. Its last phase, to about 1500 BCE, overlaps the rise of the Shang centre at Zhengzhou; the map ends it at about 1600 BCE, where the Shang begin.
+  sources:
+    - {title: "Erlitou culture (Wikipedia)", url: "https://en.wikipedia.org/wiki/Erlitou_culture"}
+    - {title: "Xia dynasty (Wikipedia)", url: "https://en.wikipedia.org/wiki/Xia_dynasty"}
+    - {title: "Li Liu and Xingcan Chen, The Archaeology of China: From the Late Paleolithic to the Early Bronze Age (2012)"}
+    - {title: "Robert L. Thorp, China in the Early Bronze Age: Shang Civilization (2006)"}
+  ranges:
+    - from: "c. -1900"
+      shape: [[110.6, 34.4], [111.0, 35.2], [111.6, 35.9], [112.4, 35.8], [113.4, 35.2], [114.2, 34.8], [114.2, 34.0], [113.6, 33.4], [112.6, 33.4], [111.6, 33.6], [110.8, 33.9]]
+  until: "c. -1600"
+  countries: [cn]
+  color: "#a9e6d9"
+
+- id: yueshi-culture
+  name: Yueshi culture
+  note: The Yueshi culture of Shandong and northern Jiangsu, about 1900 to 1500 BCE, followed the Shandong Longshan culture. Its villages were smaller and its pottery plainer than before; it is often linked with the Yi whom later texts place in the east. From about 1500 BCE the Shang spread into western Shandong.
+  sources:
+    - {title: "Yueshi culture (Wikipedia)", url: "https://en.wikipedia.org/wiki/Yueshi_culture"}
+    - {title: "Li Liu and Xingcan Chen, The Archaeology of China: From the Late Paleolithic to the Early Bronze Age (2012)"}
+  ranges:
+    - from: "c. -1900"
+      shape: [[116.2, 36.0], [117.0, 37.0], [118.4, 37.6], [120.0, 37.6], [121.0, 37.8], [122.4, 37.4], [121.4, 36.6], [120.2, 35.9], [119.2, 35.0], [118.6, 34.2], [117.6, 34.0], [116.6, 34.6]]
+  until: "c. -1500"
+  countries: [cn]
+  color: "#fdc6d6"
+
+- id: baodun-culture
+  name: Baodun culture
+  note: The Baodun culture of the Chengdu plain in Sichuan, about 2500 to 1700 BCE, built at least eight walled towns of rammed earth, the largest at Baodun. Its farmers grew rice and millet. It was followed by the Sanxingdui culture.
+  sources:
+    - {title: "Baodun culture (Wikipedia)", url: "https://en.wikipedia.org/wiki/Baodun_culture"}
+    - {title: "Rowan K. Flad and Pochan Chen, Ancient Central China: Centers and Peripheries along the Yangzi River (2013)"}
+  ranges:
+    - from: "c. -2500"
+      shape: [[102.9, 30.2], [103.2, 30.8], [103.6, 31.3], [104.2, 31.4], [104.6, 31.0], [104.6, 30.4], [104.2, 29.9], [103.6, 29.8], [103.1, 29.9], [102.9, 30.0]]
+  until: "c. -1700"
+  countries: [cn]
+  color: "#e8cbf6"
+
+- id: sanxingdui-culture
+  name: Sanxingdui and Jinsha cultures
+  note: The Sanxingdui culture of the Chengdu plain, about 1700 to 1150 BCE, had a walled centre of about 360 hectares at Sanxingdui. Pits found there in 1986 and since held bronze masks, heads and a standing figure 2.6 metres tall, unlike anything of the Shang, with gold, jade and ivory. After about 1150 BCE the centre moved to Jinsha in Chengdu, where the culture went on until about 650 BCE. No writing has been found; these cultures are usually linked with the ancient Shu of later texts.
+  sources:
+    - {title: "Sanxingdui (Wikipedia)", url: "https://en.wikipedia.org/wiki/Sanxingdui"}
+    - {title: "Jinsha site (Wikipedia)", url: "https://en.wikipedia.org/wiki/Jinsha_site"}
+    - {title: "Rowan K. Flad and Pochan Chen, Ancient Central China: Centers and Peripheries along the Yangzi River (2013)"}
+  ranges:
+    - from: "c. -1700"
+      shape: [[102.8, 30.0], [103.1, 30.8], [103.6, 31.5], [104.3, 31.6], [104.9, 31.2], [105.0, 30.5], [104.6, 29.8], [103.9, 29.5], [103.2, 29.6], [102.9, 29.8]]
+  until: "c. -650"
+  countries: [cn]
+  color: "#c7d6ff"
+
+# ---- The peoples around the Shang and Zhou
+
+- id: dongyi
+  name: Eastern Yi
+  note: The Yi, later called the Dongyi or Eastern Yi, were the peoples of Shandong and the Huai river in Shang and Zhou texts. The last Shang kings campaigned against the Renfang, usually taken to be Yi, in the eleventh century BCE. After the Zhou conquest the Duke of Zhou put down the Yi who rose with the Shang loyalists, and the Zhou founded Qi and Lu in western and central Shandong. Lai on the peninsula held out until Qi annexed it in 567 BCE; the Huai Yi, among them Xu, fought the Zhou kings and later Chu and Wu, until Wu destroyed Xu in 512 BCE.
+  sources:
+    - {title: "Dongyi (Wikipedia)", url: "https://en.wikipedia.org/wiki/Dongyi"}
+    - {title: "Huaiyi (Wikipedia)", url: "https://en.wikipedia.org/wiki/Huaiyi"}
+    - {title: "Li Feng, Early China: A Social and Cultural History (2013)"}
+    - {title: "Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (1999)"}
+  ranges:
+    - from: "c. -1100"
+      shape: [[116.6, 36.4], [117.6, 37.2], [118.8, 37.6], [120.0, 37.6], [121.0, 37.8], [122.4, 37.4], [121.4, 36.6], [120.2, 35.9], [119.4, 35.0], [119.0, 34.0], [118.4, 33.0], [117.4, 32.6], [116.6, 33.0], [116.2, 34.0], [116.4, 35.2]]
+    - from: "-1046"
+      shape:
+        - [[118.8, 36.8], [119.2, 37.4], [120.0, 37.6], [121.0, 37.8], [122.4, 37.4], [121.4, 36.6], [120.2, 35.9], [119.6, 35.6], [119.0, 35.9], [118.7, 36.3]]
+        - [[116.6, 33.8], [117.6, 34.4], [118.6, 34.6], [119.4, 34.6], [120.2, 34.2], [119.8, 33.4], [119.0, 32.8], [118.0, 32.4], [117.0, 32.6], [116.4, 33.2]]
+    - from: "-567"
+      shape: [[116.6, 33.8], [117.6, 34.4], [118.6, 34.6], [119.4, 34.6], [120.2, 34.2], [119.8, 33.4], [119.0, 32.8], [118.0, 32.4], [117.0, 32.6], [116.4, 33.2]]
+  until: "-512"
+  countries: [cn]
+  color: "#f8cead"
+
+- id: rong
+  name: Rong
+  note: The Rong, or Western Rong, were the peoples west and north-west of the Zhou in Zhou texts, among them the Quanrong, the Yiqu and the Mianzhu, in eastern Gansu, southern Ningxia and the north of Shaanxi; some farmed and some herded, under their own chiefs. In 771 BCE the Quanrong, allied with the Marquis of Shen, sacked the Zhou capital Hao and killed King You. Qin, which grew up among them, fought them for centuries; Duke Mu of Qin (659–621 BCE) is said to have brought twelve Rong peoples under his rule, and in 272 BCE Qin destroyed the Yiqu and made their land its commanderies of Longxi and Beidi.
+  sources:
+    - {title: "Xirong (Wikipedia)", url: "https://en.wikipedia.org/wiki/Xirong"}
+    - {title: "Nicola Di Cosmo, Ancient China and Its Enemies (2002)"}
+    - {title: "Li Feng, Landscape and Power in Early China: The Crisis and Fall of the Western Zhou, 1045–771 BC (2006)"}
+  ranges:
+    - from: "-1046"
+      shape: [[104.2, 35.0], [104.6, 36.2], [105.4, 37.2], [106.6, 37.6], [107.8, 37.6], [109.0, 38.2], [110.4, 38.6], [110.8, 37.6], [110.2, 36.6], [109.0, 36.0], [107.8, 35.2], [106.6, 34.8], [105.4, 34.4], [104.6, 34.4]]
+    - from: "c. -623"
+      shape: [[104.2, 35.4], [104.6, 36.4], [105.4, 37.2], [106.6, 37.6], [107.8, 37.6], [109.0, 38.2], [110.0, 38.4], [109.8, 37.4], [108.8, 36.6], [107.6, 36.0], [106.4, 35.6], [105.2, 35.2]]
+  until: "-272"
+  countries: [cn]
+  color: "#fdcbb5"
+
+- id: northern-di
+  name: Di
+  note: The Di were peoples of the mountains and valleys of Shanxi and western Hebei in the Zuo zhuan, divided into the Red Di, the White Di and the Long Di, each under its own chiefs. In 660 BCE they overran the state of Wey, which Duke Huan of Qi then helped to rebuild at Chuqiu. Jin fought them for a century and destroyed the Red Di, the Lushi and their neighbours, in 594–593 BCE. The White Di held on in western Hebei, where their state of Xianyu grew into Zhongshan.
+  sources:
+    - {title: "Beidi (Wikipedia)", url: "https://en.wikipedia.org/wiki/Beidi"}
+    - {title: "Nicola Di Cosmo, Ancient China and Its Enemies (2002)"}
+    - {title: "Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (1999)"}
+  ranges:
+    - from: "c. -680"
+      shape: [[111.2, 36.2], [111.6, 37.6], [112.4, 38.6], [113.4, 39.0], [114.6, 38.8], [115.2, 38.0], [115.0, 37.0], [114.2, 36.2], [113.4, 35.6], [112.6, 35.6], [111.8, 35.8]]
+    - from: "-593"
+      shape: [[113.6, 37.6], [113.7, 38.2], [113.9, 38.7], [114.4, 39.0], [114.9, 38.9], [115.4, 38.6], [115.5, 38.2], [115.3, 37.8], [114.8, 37.4], [114.2, 37.2]]
+  until: "c. -500"
+  countries: [cn]
+  color: "#aae1f8"
+
+- id: linhu-and-loufan
+  name: Linhu and Loufan
+  note: The Linhu and the Loufan were herding peoples north of Jin, in the Ordos and the north of Shanxi; Sima Qian names them among the northern peoples of the Spring and Autumn period. King Wuling of Zhao (325–299 BCE) had his army take up their dress and mounted archery, defeated them and drove them out, and set up the commanderies of Yunzhong, Yanmen and Dai on their land. Some of them later joined the Xiongnu.
+  sources:
+    - {title: "Loufan (Wikipedia)"}
+    - {title: "Nicola Di Cosmo, Ancient China and Its Enemies (2002)"}
+    - {title: "Sima Qian, Records of the Grand Historian, chapter 110, tr. Burton Watson (1993)"}
+  ranges:
+    - from: "c. -500"
+      shape: [[107.0, 38.0], [107.2, 39.4], [108.0, 40.6], [109.6, 41.0], [111.2, 40.8], [112.8, 40.6], [113.8, 40.0], [113.4, 39.2], [112.4, 38.6], [111.2, 38.4], [110.2, 38.2], [109.0, 37.8], [108.0, 37.6]]
+  until: "-300"
+  countries: [cn]
+  color: "#c5e2b7"
+
+- id: donghu
+  name: Donghu
+  note: The Donghu, the Eastern Hu, were herders east of the Xiongnu, in south-eastern Inner Mongolia and the north of Hebei and Liaoning. About 300 BCE the Yan general Qin Kai, who had been a hostage among them, drove them back a thousand li, and Yan built walls and the commanderies of Shanggu, Yuyang, Youbeiping, Liaoxi and Liaodong on the land they lost. About 206 BCE Modu Chanyu of the Xiongnu destroyed them; the Wuhuan and the Xianbei are said to descend from those who fled.
+  sources:
+    - {title: "Donghu people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Donghu_people"}
+    - {title: "Nicola Di Cosmo, Ancient China and Its Enemies (2002)"}
+    - {title: "Sima Qian, Records of the Grand Historian, chapter 110, tr. Burton Watson (1993)"}
+  ranges:
+    - from: "c. -400"
+      shape: [[115.0, 41.2], [115.6, 42.6], [116.8, 43.8], [118.4, 44.8], [120.0, 45.4], [121.6, 45.0], [122.6, 44.0], [122.4, 42.8], [121.4, 41.8], [120.2, 41.0], [118.8, 40.6], [117.2, 40.8], [116.0, 40.8]]
+    - from: "c. -300"
+      shape: [[115.4, 42.2], [116.0, 43.4], [117.2, 44.4], [118.6, 45.4], [120.2, 46.0], [121.8, 45.6], [122.8, 44.6], [122.6, 43.4], [121.4, 42.6], [120.0, 42.2], [118.4, 42.0], [116.8, 41.9]]
+  until: "c. -206"
+  countries: [cn]
+  color: "#fdc6d6"
+
+- id: xiongnu-tribes
+  name: Xiongnu tribes
+  note: The Xiongnu first appear in Chinese texts in 318 BCE, when they joined an alliance against Qin. They were horse herders of the Ordos and the lands north of the Yellow River bend, under chiefs and a chanyu with no lasting rule over the other peoples of the steppe. In 215 BCE the Qin general Meng Tian drove them out of the Ordos. About 209 BCE Modu killed his father, the chanyu Touman, and made the Xiongnu the centre of a steppe empire.
+  sources:
+    - {title: "Xiongnu (Wikipedia)", url: "https://en.wikipedia.org/wiki/Xiongnu"}
+    - {title: "Nicola Di Cosmo, Ancient China and Its Enemies (2002)"}
+    - {title: "Sima Qian, Records of the Grand Historian, chapter 110, tr. Burton Watson (1993)"}
+  ranges:
+    - from: "c. -318"
+      shape: [[106.0, 38.6], [106.4, 40.2], [106.8, 41.8], [108.0, 42.8], [109.8, 43.6], [111.6, 44.0], [113.2, 43.6], [114.0, 42.6], [113.2, 41.6], [111.6, 40.8], [110.6, 39.6], [109.4, 38.4], [108.0, 38.0], [106.8, 37.9]]
+    - from: "-215"
+      shape: [[106.0, 40.6], [106.6, 41.8], [108.0, 42.8], [109.8, 43.6], [111.6, 44.0], [113.2, 43.6], [114.0, 42.6], [113.2, 41.6], [111.6, 41.0], [110.0, 40.8], [108.4, 40.6], [107.0, 40.2]]
+  until: "c. -209"
+  countries: [cn, mn]
+  color: "#aae1f8"
+
+- id: qiang
+  name: Qiang
+  note: The Qiang were herders and farmers of the upper Yellow River and the Huang valley, in eastern Qinghai, southern Gansu and north-western Sichuan, in many clans under their own chiefs; the name already appears in Shang oracle bones for peoples to the west. The Book of the Later Han traces the Western Qiang to Wuyi Yuanjian, who escaped from Qin in the fifth century BCE. The Han fought them in long wars, in 61 BCE and from 107 to 169. From the 320s the Tuyuhun ruled the Qinghai lake region, and the Qiang groups to the south, among them the Dangxiang, kept their own chiefs until the Tibetan Empire conquered them in the 660s and 670s.
+  sources:
+    - {title: "Qiang (historical people) (Wikipedia)", url: "https://en.wikipedia.org/wiki/Qiang_(historical_people)"}
+    - {title: "Rafe de Crespigny, Northern Frontier: The Policies and Strategy of the Later Han Empire (1984)"}
+    - {title: "Book of the Later Han, chapter 87 (Western Qiang)"}
+  ranges:
+    - from: "c. -450"
+      shape: [[99.6, 35.0], [100.2, 36.6], [101.4, 37.4], [102.6, 37.0], [103.4, 36.0], [104.2, 35.0], [104.2, 33.8], [103.6, 32.6], [102.6, 32.0], [101.6, 32.6], [100.6, 33.4], [99.8, 34.2]]
+    - from: "c. 330"
+      shape: [[100.6, 32.6], [101.2, 33.8], [102.0, 34.4], [103.0, 34.4], [103.8, 33.8], [104.2, 33.0], [103.8, 32.0], [103.2, 31.2], [102.2, 31.0], [101.2, 31.6]]
+  until: "c. 670"
+  countries: [cn]
+  color: "#e8cbf6"
+
+- id: baiyue
+  name: Baiyue
+  note: The Baiyue, the Hundred Yue, were the many peoples of the south in Warring States and Han texts, among them the Ou Yue of southern Zhejiang, the Min Yue of Fujian, the Nan Yue of Guangdong and the Xi Ou and Luo Yue of Guangxi and northern Vietnam. They grew rice, tattooed themselves and lived under many chiefs and kings. In 214 BCE Qin conquered the lands south of the Nanling mountains and made them the commanderies of Nanhai, Guilin and Xiang. After the fall of Qin the Han recognised Min Yue in Fujian as a kingdom in 202 BCE, and the commander Zhao Tuo founded Nanyue in the south.
+  sources:
+    - {title: "Baiyue (Wikipedia)", url: "https://en.wikipedia.org/wiki/Baiyue"}
+    - {title: "Erica Fox Brindley, Ancient China and the Yue: Perceptions and Identities on the Southern Frontier, c. 400 BCE–50 CE (2015)"}
+    - {title: "Sima Qian, Records of the Grand Historian, chapters 113–114, tr. Burton Watson (1993)"}
+  ranges:
+    - from: "c. -500"
+      shape: [[109.6, 21.6], [107.6, 21.6], [106.2, 22.6], [105.6, 24.0], [106.6, 25.0], [108.6, 25.4], [110.6, 26.2], [112.6, 26.6], [114.0, 27.0], [115.6, 27.6], [117.4, 28.6], [119.0, 29.0], [120.4, 29.2], [121.8, 29.4], [121.0, 27.8], [119.8, 26.6], [119.0, 25.2], [117.6, 23.8], [116.4, 22.8], [114.6, 22.2], [113.0, 21.8], [111.6, 21.4], [110.4, 20.4]]
+    - from: "-214"
+      shape:
+        - [[116.0, 24.6], [116.4, 26.0], [117.4, 27.6], [118.4, 28.6], [119.6, 29.0], [120.4, 29.2], [121.8, 29.4], [121.0, 27.8], [119.8, 26.6], [119.0, 25.2], [117.6, 23.8], [116.8, 23.6]]
+        - [[105.6, 22.6], [105.9, 23.3], [105.6, 24.0], [106.6, 25.0], [107.8, 24.8], [108.3, 24.3], [108.4, 23.6], [108.0, 22.4], [107.0, 21.8], [106.2, 22.0]]
+  until: "-202"
+  countries: [cn, vn]
+  color: "#a9e6d9"
+
+- id: shanyue
+  name: Shanyue
+  note: The Shanyue, the Hill Yue, were the peoples of the hills of southern Anhui, western Zhejiang, north-eastern Jiangxi and northern Fujian in the Later Han and the Three Kingdoms period, descendants of the Yue and of Han settlers who lived outside the rule of the commanderies. They raided the lowlands, and the Sun family of Wu fought them for decades for land and soldiers. In 234–237 Zhuge Ke surrounded their hills in Danyang, starved them out and moved about 100,000 of them into the lowlands, where many were enrolled in Wu's armies.
+  sources:
+    - {title: "Shanyue (Wikipedia)", url: "https://en.wikipedia.org/wiki/Shanyue"}
+    - {title: "Rafe de Crespigny, Generals of the South: The Foundation and Early History of the Three Kingdoms State of Wu (1990)"}
+  ranges:
+    - from: "c. 150"
+      shape: [[116.6, 28.6], [117.2, 29.8], [118.0, 30.6], [118.8, 31.0], [119.6, 30.6], [120.2, 29.6], [120.4, 28.6], [119.8, 27.6], [118.8, 26.8], [117.8, 26.6], [117.0, 27.2], [116.6, 27.8]]
+  until: "237"
+  countries: [cn]
+  color: "#aae1f8"
+
+- id: hlai
+  name: Li (Hlai)
+  note: The Li, or Hlai, are the people of Hainan. The Han set up the commanderies of Zhuya and Dan'er on the island in 110 BCE; after repeated risings the court gave up Zhuya on Jia Juanzhi's advice in 46 BCE, and the island was left to its own chiefs. In the 530s, at the request of Lady Xian of the Li and Yue of Gaoliang, the Liang court set up Yazhou, and the Sui and Tang held the coasts with their prefectures, while the Li of the mountains in the interior kept their own chiefs.
+  sources:
+    - {title: "Hlai people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Hlai_people"}
+    - {title: "Lady Xian (Wikipedia)", url: "https://en.wikipedia.org/wiki/Lady_Xian"}
+    - {title: "Edward H. Schafer, Shore of Pearls: Hainan Island in Early Times (1970)"}
+  ranges:
+    - from: "c. -46"
+      shape: [[108.6, 19.2], [108.7, 19.8], [109.2, 20.0], [110.0, 20.1], [110.7, 20.0], [111.0, 19.6], [110.6, 18.9], [110.0, 18.4], [109.4, 18.2], [108.8, 18.5]]
+    - from: "c. 540"
+      shape: [[109.0, 19.0], [109.3, 19.5], [109.8, 19.6], [110.2, 19.4], [110.4, 19.0], [110.2, 18.6], [109.8, 18.4], [109.4, 18.4], [109.1, 18.6], [108.95, 18.8]]
+  until: "800"
+  countries: [cn]
+  color: "#fdcbb5"
+
+- id: kunming-people
+  name: Kunming
+  note: The Kunming were herders of western Yunnan, around Lake Erhai. Sima Qian, about 100 BCE, writes that the Sui and the Kunming, west of the kingdom of Dian, wore their hair in plaits, moved with their herds and had no lord. Han envoys seeking a road to India were stopped by them, and the Han set up Yongchang commandery on their western edge in 69. In Tang times the name still covered the peoples of the Erhai region, until one of the six zhao, Mengshe, united them as Nanzhao in the 730s.
+  sources:
+    - {title: "Dian Kingdom (Wikipedia)", url: "https://en.wikipedia.org/wiki/Dian_Kingdom"}
+    - {title: "Sima Qian, Records of the Grand Historian, chapter 116, tr. Burton Watson (1993)"}
+    - {title: "Charles Backus, The Nan-chao Kingdom and T'ang China's Southwestern Frontier (1981)"}
+  ranges:
+    - from: "c. -130"
+      shape: [[98.8, 24.6], [99.0, 25.8], [99.4, 26.8], [100.2, 27.2], [101.0, 26.8], [101.4, 25.8], [101.2, 24.8], [100.6, 24.2], [99.8, 24.0], [99.2, 24.2]]
+  until: "c. 738"
+  countries: [cn]
+  color: "#fdcbb5"
+
+# ---- The steppe and southern Siberia before the Xiongnu
+
+- id: afanasievo-culture
+  name: Afanasievo culture
+  note: The Afanasievo culture of the Altai, the Minusinsk basin, western Mongolia and eastern Kazakhstan, about 3300 to 2500 BCE, was the first herding culture of the eastern steppe, with cattle, sheep and horses, wagons and copper. Its people came from the west; ancient DNA links them closely to the Yamnaya of the Pontic–Caspian steppe, and many scholars see in them the ancestors of the Tocharian speakers of the Tarim basin.
+  sources:
+    - {title: "Afanasievo culture (Wikipedia)", url: "https://en.wikipedia.org/wiki/Afanasievo_culture"}
+    - {title: "David W. Anthony, The Horse, the Wheel, and Language (2007)"}
+  ranges:
+    - from: "-3000"
+      shape: [[82.0, 50.0], [82.6, 52.0], [84.0, 53.4], [86.6, 54.2], [89.0, 55.4], [91.4, 55.6], [92.4, 54.2], [91.6, 52.8], [90.4, 51.4], [92.0, 50.6], [93.4, 49.6], [93.0, 48.4], [91.0, 47.8], [89.0, 48.2], [87.4, 49.0], [85.6, 49.2], [83.6, 49.4]]
+  until: "c. -2500"
+  countries: [ru, mn, kz]
+  color: "#fdcbb5"
+
+- id: okunevo-culture
+  name: Okunevo culture
+  note: The Okunevo culture of the Minusinsk basin and Tuva, about 2500 to 1800 BCE, followed the Afanasievo culture there. Its people herded and hunted, worked copper and bronze, and carved stone stelae with faces and fantastic creatures.
+  sources:
+    - {title: "Okunevo culture (Wikipedia)", url: "https://en.wikipedia.org/wiki/Okunevo_culture"}
+    - {title: "Mikhail P. Gryaznov, The Ancient Civilization of Southern Siberia (1969)"}
+  ranges:
+    - from: "c. -2500"
+      shape: [[88.8, 52.2], [89.2, 53.6], [89.8, 54.8], [91.0, 55.6], [92.4, 55.2], [92.6, 53.8], [93.4, 52.6], [95.0, 51.8], [94.6, 50.6], [92.6, 50.4], [90.6, 50.8], [89.4, 51.4]]
+  until: "c. -1800"
+  countries: [ru]
+  color: "#aae1f8"
+
+- id: andronovo-culture
+  name: Andronovo culture
+  note: The Andronovo culture is the name for a group of related Bronze Age cultures, among them the Alakul and the Fedorovo, that spread from about 2000 BCE over the southern Urals, Kazakhstan and southern Siberia; the Sintashta culture of the southern Urals, about 2100 to 1800 BCE, with its fortified settlements and the earliest known spoke-wheeled chariots, is often seen as its forerunner. Its people herded cattle, sheep and horses, farmed a little and mined copper and tin. They are widely held to have spoken early Indo-Iranian languages. The map follows the dates of about 2000 to 1200 BCE; from about 1500 BCE the Karasuk culture holds its eastern lands, and later cultures of the region continued many of its ways.
+  sources:
+    - {title: "Andronovo culture (Wikipedia)", url: "https://en.wikipedia.org/wiki/Andronovo_culture"}
+    - {title: "Sintashta culture (Wikipedia)", url: "https://en.wikipedia.org/wiki/Sintashta_culture"}
+    - {title: "Elena E. Kuzmina, The Origin of the Indo-Iranians (2007)"}
+    - {title: "David W. Anthony, The Horse, the Wheel, and Language (2007)"}
+  ranges:
+    - from: "c. -2000"
+      shape: [[56.0, 51.0], [57.0, 53.4], [59.0, 55.4], [61.6, 56.2], [64.6, 56.4], [68.0, 56.2], [71.6, 55.8], [75.0, 55.4], [78.6, 55.0], [82.0, 54.6], [85.0, 54.2], [86.4, 52.6], [86.6, 51.0], [85.0, 49.6], [83.0, 48.4], [80.6, 46.6], [79.0, 44.0], [76.0, 43.0], [73.0, 43.4], [70.0, 44.0], [67.0, 45.6], [64.0, 46.8], [61.0, 48.2], [58.0, 49.4]]
+    - from: "c. -1800"
+      shape: [[56.0, 51.0], [57.0, 53.4], [59.0, 55.4], [61.6, 56.2], [64.6, 56.4], [68.0, 56.2], [71.6, 55.8], [75.0, 55.4], [78.6, 55.0], [82.0, 54.6], [85.0, 54.6], [88.0, 55.6], [91.0, 55.8], [92.0, 54.0], [90.6, 52.6], [87.6, 51.0], [85.0, 49.6], [83.0, 48.4], [80.6, 46.6], [79.0, 44.0], [76.0, 43.0], [73.0, 43.4], [70.0, 44.0], [67.0, 45.6], [64.0, 46.8], [61.0, 48.2], [58.0, 49.4]]
+    - from: "c. -1500"
+      shape: [[56.0, 51.0], [57.0, 53.4], [59.0, 55.4], [61.6, 56.2], [64.6, 56.4], [68.0, 56.2], [71.6, 55.8], [75.0, 55.4], [78.6, 55.0], [81.6, 54.6], [81.6, 51.0], [81.0, 47.6], [79.0, 44.0], [76.0, 43.0], [73.0, 43.4], [70.0, 44.0], [67.0, 45.6], [64.0, 46.8], [61.0, 48.2], [58.0, 49.4]]
+  until: "c. -1200"
+  countries: [kz, ru]
+  color: "#fdcbb5"
+
+- id: xiaohe-culture
+  name: Xiaohe culture
+  note: The Xiaohe culture of the Lop Nur region in the eastern Tarim basin, about 2000 to 1450 BCE, is known from its cemeteries at Xiaohe and Gumugou, where the dry desert preserved the bodies of the dead, their woollen clothes and felt hats, and the grain, cheese and kefir laid with them. Ancient DNA shows them to be descended mainly from an ancient population of Inner Asia, not from steppe herders from the west.
+  sources:
+    - {title: "Xiaohe Tomb complex (Wikipedia)", url: "https://en.wikipedia.org/wiki/Xiaohe_Tomb_complex"}
+    - {title: "J. P. Mallory and Victor H. Mair, The Tarim Mummies (2000)"}
+    - {title: "Fan Zhang et al., The genomic origins of the Bronze Age Tarim Basin mummies, Nature 599 (2021)"}
+  ranges:
+    - from: "c. -2000"
+      shape: [[87.4, 39.8], [87.6, 40.6], [88.2, 41.0], [89.0, 41.0], [89.8, 40.8], [90.4, 40.4], [90.4, 39.8], [89.8, 39.4], [89.0, 39.4], [88.0, 39.5]]
+  until: "c. -1450"
+  countries: [cn]
+  color: "#aae1f8"
+
+- id: karasuk-culture
+  name: Karasuk culture
+  note: The Karasuk culture of the Minusinsk basin, the Altai and the upper Ob, about 1500 to 800 BCE, followed the Andronovo culture there. Its herders made bronze knives and daggers with animal-headed handles, of a kind also found in Mongolia and northern China.
+  sources:
+    - {title: "Karasuk culture (Wikipedia)", url: "https://en.wikipedia.org/wiki/Karasuk_culture"}
+    - {title: "Karasuk culture (Encyclopaedia Britannica)"}
+  ranges:
+    - from: "c. -1500"
+      shape: [[82.0, 51.0], [82.4, 53.0], [84.0, 54.4], [86.6, 55.0], [89.0, 56.0], [91.4, 56.2], [92.8, 55.0], [92.6, 53.4], [93.6, 52.0], [92.0, 50.8], [90.0, 50.0], [88.0, 49.6], [85.6, 49.6], [83.6, 50.0]]
+  until: "c. -800"
+  countries: [ru, kz]
+  color: "#aae1f8"
+
+- id: deer-stone-culture
+  name: Deer stone–khirigsuur culture
+  note: Herders of western and central Mongolia and Tuva, about 1300 to 700 BCE, raised deer stones, standing stones carved with flying deer, and khirigsuurs, burial mounds within stone fences, with many small mounds holding horse heads around them. They are known from these monuments; their people and language are unknown.
+  sources:
+    - {title: "Deer stone (Wikipedia)", url: "https://en.wikipedia.org/wiki/Deer_stone"}
+    - {title: "William W. Fitzhugh, The Mongolian Deer Stone–Khirigsuur Complex: Dating and Organization of a Late Bronze Age Menagerie, in Current Archaeological Research in Mongolia (2009)"}
+    - {title: "William Honeychurch, Inner Asia and the Spatial Politics of Empire (2015)"}
+  ranges:
+    - from: "c. -1300"
+      shape: [[89.0, 48.6], [89.6, 50.2], [91.4, 51.2], [93.6, 51.6], [96.0, 52.0], [98.6, 51.8], [101.0, 51.0], [103.6, 50.2], [105.4, 49.4], [106.6, 48.2], [106.0, 46.8], [104.0, 45.8], [101.4, 45.6], [98.6, 45.8], [96.0, 46.0], [93.4, 46.6], [91.0, 47.2]]
+  until: "c. -700"
+  countries: [mn, ru]
+  color: "#fdcbb5"
+
+- id: slab-grave-culture
+  name: Slab Grave culture
+  note: The Slab Grave culture of eastern and central Mongolia, Transbaikalia and the north of Inner Mongolia, about 1100 to 300 BCE, is named after its graves lined with upright stone slabs. Its people herded horses, cattle and sheep and made bronze ornaments and weapons. It ended as the Xiongnu rose; many scholars see its people among the ancestors of the Xiongnu or the Donghu.
+  sources:
+    - {title: "Slab Grave culture (Wikipedia)"}
+    - {title: "William Honeychurch, Inner Asia and the Spatial Politics of Empire (2015)"}
+  ranges:
+    - from: "c. -1100"
+      shape: [[104.0, 47.4], [104.6, 49.4], [105.6, 51.4], [107.6, 52.4], [110.0, 53.0], [113.0, 52.6], [116.0, 51.6], [118.0, 50.4], [119.0, 49.0], [118.4, 47.4], [116.8, 46.2], [114.6, 45.2], [112.0, 44.8], [109.4, 45.0], [107.0, 45.6], [105.2, 46.4]]
+  until: "c. -300"
+  countries: [mn, ru, cn]
+  color: "#c5e2b7"
+
+- id: tagar-culture
+  name: Tagar culture
+  note: The Tagar culture of the Minusinsk basin on the middle Yenisei, about 800 to 200 BCE, followed the Karasuk culture. Its farmers and herders built large burial mounds ringed with stone slabs, and made bronze tools and weapons in the animal style of the steppe; many scholars link them with the Iranian-speaking peoples of the Saka world.
+  sources:
+    - {title: "Tagar culture (Wikipedia)", url: "https://en.wikipedia.org/wiki/Tagar_culture"}
+    - {title: "Mikhail P. Gryaznov, The Ancient Civilization of Southern Siberia (1969)"}
+  ranges:
+    - from: "c. -800"
+      shape: [[89.0, 52.6], [89.4, 53.8], [89.8, 55.0], [90.8, 55.8], [92.0, 56.2], [93.0, 55.6], [93.0, 54.6], [92.4, 53.6], [91.6, 52.6], [90.6, 52.2], [89.6, 52.2]]
+  until: "c. -200"
+  countries: [ru]
+  color: "#aae1f8"
+
+- id: eastern-sakas
+  name: Sakas of the eastern steppe
+  note: The Saka cultures of central and eastern Kazakhstan, about 800 to 200 BCE, the Tasmola culture of the Kazakh uplands and the culture of the Chilikty kurgans by Lake Zaysan, buried their chiefs in large mounds with gold in the animal style, horses and weapons. Their people were Iranian-speaking horse nomads, kin to the Sakas whom Persian inscriptions name farther south; their chiefdoms had no ruler over them all.
+  sources:
+    - {title: "Saka (Wikipedia)", url: "https://en.wikipedia.org/wiki/Saka"}
+    - {title: "Tasmola culture (Wikipedia)"}
+    - {title: "Joan Aruz et al. (eds.), The Golden Deer of Eurasia: Scythian and Sarmatian Treasures from the Russian Steppes (2000)"}
+  ranges:
+    - from: "c. -800"
+      shape: [[68.0, 48.0], [68.6, 50.2], [70.0, 51.8], [72.4, 52.8], [75.0, 53.0], [77.4, 52.4], [79.6, 51.4], [82.0, 50.6], [84.0, 50.0], [85.6, 48.8], [85.6, 47.0], [84.2, 46.6], [82.0, 47.0], [80.0, 46.6], [77.6, 46.6], [75.6, 46.6], [73.0, 46.4], [70.4, 47.0]]
+  until: "c. -200"
+  countries: [kz]
+  color: "#c5e2b7"
+
+- id: pazyryk-culture
+  name: Pazyryk culture
+  note: The Pazyryk culture of the Altai Mountains, about 600 to 250 BCE, is known from the frozen tombs of its chiefs at Pazyryk, Berel and on the Ukok plateau, where ice preserved bodies with tattoos, felt hangings, the oldest known knotted-pile carpet, and horses in masked harness. Its people were horse nomads, kin to the Scythians and Sakas.
+  sources:
+    - {title: "Pazyryk culture (Wikipedia)", url: "https://en.wikipedia.org/wiki/Pazyryk_culture"}
+    - {title: "Sergei I. Rudenko, Frozen Tombs of Siberia: The Pazyryk Burials of Iron Age Horsemen (1970)"}
+  ranges:
+    - from: "c. -600"
+      shape: [[84.6, 49.0], [85.0, 50.4], [85.8, 51.4], [86.8, 52.0], [88.0, 51.6], [89.2, 51.0], [90.0, 50.0], [90.6, 49.0], [90.0, 48.0], [88.6, 47.8], [87.2, 48.2], [85.8, 48.6]]
+  until: "c. -250"
+  countries: [ru, kz, mn]
+  color: "#fdc6d6"
+
+- id: sargat-culture
+  name: Sargat culture
+  note: The Sargat culture of the forest steppe of western Siberia, between the Tobol, the Ishim and the Irtysh, lasted from about the fifth century BCE into the fourth century CE. Its people farmed and herded from fortified settlements, and buried their leaders in kurgans with weapons and goods traded from Central Asia and the steppe; it is usually linked with Iranian-speaking peoples.
+  sources:
+    - {title: "Sargat culture (Wikipedia)", url: "https://en.wikipedia.org/wiki/Sargat_culture"}
+    - {title: "Ludmila Koryakova and Andrej Epimakhov, The Urals and Western Siberia in the Bronze and Iron Ages (2007)"}
+  ranges:
+    - from: "c. -500"
+      shape: [[62.0, 54.6], [62.6, 56.2], [64.6, 57.2], [67.6, 57.6], [70.6, 57.4], [73.6, 57.0], [76.6, 56.4], [78.6, 55.6], [78.4, 54.4], [75.6, 53.8], [72.6, 53.6], [69.6, 53.6], [66.6, 53.8], [63.6, 54.0]]
+  until: "c. 400"
+  countries: [ru, kz]
+  color: "#e8cbf6"
+
+- id: ymyyakhtakh-culture
+  name: Ymyyakhtakh culture
+  note: The Ymyyakhtakh culture, about 2200 to 1300 BCE, spread from the middle Lena over much of north-eastern Siberia, from the Taymyr to Chukotka. Its people hunted reindeer and elk and fished, and made pottery stamped with a net pattern. Some scholars see them among the forebears of the Yukaghirs.
+  sources:
+    - {title: "Ymyyakhtakh culture (Wikipedia)", url: "https://en.wikipedia.org/wiki/Ymyyakhtakh_culture"}
+    - {title: "S. A. Fedoseeva, Ymyiakhtakhskaia kul'tura Severo-Vostochnoi Azii (1980)"}
+  ranges:
+    - from: "c. -2200"
+      shape: [[106.0, 58.0], [110.0, 60.6], [112.6, 63.6], [116.0, 66.6], [121.0, 69.6], [128.0, 71.6], [135.0, 71.0], [142.0, 70.0], [150.0, 69.0], [155.0, 67.0], [152.0, 64.6], [145.0, 63.0], [138.0, 61.0], [133.0, 58.6], [126.0, 57.6], [118.0, 57.4], [111.0, 57.0]]
+  until: "c. -1300"
+  countries: [ru]
+  color: "#fdcbb5"
+
+# ---- The northern peoples from the Xiongnu to the Uyghurs
+
+- id: tashtyk-culture
+  name: Tashtyk culture
+  note: The Tashtyk culture of the Minusinsk basin, from about the second century BCE to the fourth century CE, followed the Tagar culture. It is known for clay and plaster death masks laid over the faces of the dead. It is usually linked with the Gekun or Jiankun of Chinese records, whom Modu Chanyu brought under the Xiongnu about 201 BCE, and who are held to be the forebears of the Yenisei Kyrgyz.
+  sources:
+    - {title: "Tashtyk culture (Wikipedia)", url: "https://en.wikipedia.org/wiki/Tashtyk_culture"}
+    - {title: "Peter B. Golden, An Introduction to the History of the Turkic Peoples (1992)"}
+  ranges:
+    - from: "c. -200"
+      shape: [[89.0, 52.6], [89.4, 53.8], [89.8, 55.0], [90.8, 55.8], [92.0, 56.2], [93.0, 55.6], [93.0, 54.6], [92.4, 53.6], [91.6, 52.6], [90.6, 52.2], [89.6, 52.2]]
+  until: "c. 400"
+  countries: [ru]
+  color: "#fdcbb5"
+
+- id: dingling
+  name: Dingling
+  note: The Dingling were a people north of the Xiongnu, around Lake Baikal and on the Angara, whom Modu Chanyu brought under the Xiongnu about 201 BCE. When the Xiongnu weakened, the Dingling attacked them from the north, in 71 BCE and again in the 80s CE, while the Xianbei attacked from the east. Chinese histories of the fourth century and later call their descendants the Gaoche and the Tiele, who moved south into the lands of the Rouran and the Turks.
+  sources:
+    - {title: "Dingling (Wikipedia)", url: "https://en.wikipedia.org/wiki/Dingling"}
+    - {title: "Peter B. Golden, An Introduction to the History of the Turkic Peoples (1992)"}
+  ranges:
+    - from: "c. -200"
+      shape: [[99.0, 52.0], [99.6, 53.8], [101.0, 55.4], [103.0, 56.6], [105.6, 57.0], [107.6, 56.0], [108.0, 54.4], [107.0, 53.0], [105.4, 52.0], [104.0, 51.6], [102.4, 51.6], [100.6, 51.4]]
+  until: "c. 400"
+  countries: [ru]
+  color: "#aae1f8"
+
+- id: wuhuan
+  name: Wuhuan
+  note: The Wuhuan were herders descended, Chinese histories say, from the Donghu who fled from Modu Chanyu about 206 BCE to the Wuhuan mountains, north of the Xar Moron. They were ruled by chiefs chosen for their ability, with no hereditary ruler over them all. In 49 the Han settled many of them inside the frontier commanderies from Liaodong to the Ordos, under a Protector of the Wuhuan, as allies against the Xiongnu and Xianbei. Cao Cao defeated the Wuhuan of the north-east at White Wolf Mountain in 207 and enrolled their horsemen in his armies.
+  sources:
+    - {title: "Wuhuan (Wikipedia)", url: "https://en.wikipedia.org/wiki/Wuhuan"}
+    - {title: "Rafe de Crespigny, Northern Frontier: The Policies and Strategy of the Later Han Empire (1984)"}
+  ranges:
+    - from: "c. -206"
+      shape: [[117.0, 42.6], [117.6, 43.8], [118.8, 44.8], [120.2, 45.4], [121.6, 45.0], [122.4, 44.0], [122.0, 42.8], [120.8, 42.2], [119.4, 41.8], [118.0, 42.0]]
+    - from: "49"
+      shape: [[115.0, 40.6], [116.0, 41.6], [117.6, 42.2], [119.4, 42.4], [121.0, 42.4], [122.2, 41.8], [121.6, 41.0], [120.2, 40.6], [118.6, 40.6], [117.2, 40.6], [116.0, 40.2]]
+  until: "207"
+  countries: [cn]
+  color: "#aae1f8"
+
+- id: xianbei
+  name: Xianbei
+  note: The Xianbei were herders of the Greater Khingan, descended, Chinese histories say, from the Donghu who fled from Modu Chanyu about 206 BCE. After the Han and their allies broke the Northern Xiongnu in 89–91, the Xianbei moved into Mongolia and about 100,000 Xiongnu tents took their name. Tanshihuai united them in a confederation from about 156 until his death about 181; after him they split again under many chiefs, among them the Murong, Yuwen and Duan in the east and the Tuoba in the south, several of whom founded kingdoms in northern China. The Rouran took the steppe from about 402.
+  sources:
+    - {title: "Xianbei (Wikipedia)", url: "https://en.wikipedia.org/wiki/Xianbei"}
+    - {title: "Rafe de Crespigny, Northern Frontier: The Policies and Strategy of the Later Han Empire (1984)"}
+    - {title: "Peter B. Golden, An Introduction to the History of the Turkic Peoples (1992)"}
+  ranges:
+    - from: "c. -206"
+      shape: [[118.0, 46.6], [118.4, 48.6], [119.4, 50.4], [121.0, 51.6], [123.0, 51.8], [124.6, 50.6], [125.4, 48.8], [124.8, 47.0], [123.4, 45.8], [121.6, 45.4], [119.8, 45.6]]
+    - from: "91"
+      shape: [[98.0, 46.0], [98.6, 48.6], [100.4, 50.6], [103.6, 51.0], [106.6, 50.6], [109.6, 50.8], [113.0, 50.6], [116.6, 50.6], [119.4, 51.0], [121.4, 51.8], [123.6, 51.4], [125.0, 49.6], [124.6, 47.4], [123.2, 45.8], [121.0, 45.0], [118.2, 44.2], [115.6, 43.2], [112.6, 42.4], [109.6, 41.8], [106.6, 41.8], [103.6, 42.2], [100.6, 43.4], [98.8, 44.6]]
+  until: "402"
+  countries: [mn, cn, ru]
+  color: "#fdcbb5"
+
+- id: khitan-tribes
+  name: Khitans
+  note: The Khitans were herders of the Xar Moron and Laoha valleys in south-eastern Inner Mongolia, in eight tribes under their own chiefs, who chose a leader among them for war. Chinese histories first name them as a people apart about 388, when the Northern Wei defeated them and the Kumo Xi. They paid tribute in turn to the Northern Wei, the Turks and the Tang; in 696–697 Li Jinzhong and Sun Wanrong led them in a great rising against the Tang. The Yila tribe's chief Abaoji made himself their khagan in 907 and founded the Liao.
+  sources:
+    - {title: "Khitan people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Khitan_people"}
+    - {title: "Denis Twitchett and Klaus-Peter Tietze, The Liao, in The Cambridge History of China, vol. 6 (1994)"}
+  ranges:
+    - from: "c. 388"
+      shape: [[117.6, 42.6], [118.2, 43.6], [119.0, 44.4], [120.2, 44.8], [121.4, 44.6], [122.4, 44.0], [122.6, 43.0], [121.8, 42.2], [120.6, 41.8], [119.4, 41.8], [118.4, 42.0]]
+  until: "800"
+  countries: [cn]
+  color: "#bae4c1"
+
+- id: kumo-xi
+  name: Kumo Xi
+  note: The Kumo Xi, or Xi, were herders and farmers of the hills between the Khitans and the Chinese frontier, in the north of Hebei and the upper Laoha valley, in five tribes under their own chiefs. The Northern Wei defeated them and the Khitans about 388. They paid tribute to the Turks and the Tang, which set up a commandery for them in 648, and fought beside or against the Khitans and the Tang through the eighth century; the Khitans brought them under their rule in the early tenth century.
+  sources:
+    - {title: "Kumo Xi (Wikipedia)", url: "https://en.wikipedia.org/wiki/Kumo_Xi"}
+    - {title: "Denis Twitchett and Klaus-Peter Tietze, The Liao, in The Cambridge History of China, vol. 6 (1994)"}
+  ranges:
+    - from: "c. 388"
+      shape: [[115.8, 40.6], [116.2, 41.6], [117.0, 42.4], [118.0, 42.8], [119.0, 42.4], [119.4, 41.6], [119.0, 40.8], [118.2, 40.4], [117.2, 40.4], [116.4, 40.4]]
+  until: "800"
+  countries: [cn]
+  color: "#c7d6ff"
+
+- id: shiwei
+  name: Shiwei
+  note: The Shiwei were Mongolic-speaking peoples of the Greater Khingan, the Hulunbuir steppe and the upper Amur, north of the Khitans, in many tribes under their own chiefs; they hunted, fished, raised pigs and farmed a little. Chinese histories name them from the sixth century. They paid tribute to the Turks, the Uyghurs and the Tang; among their tribes the Old Book of Tang names the Mengwu Shiwei, usually taken to be the forebears of the Mongols.
+  sources:
+    - {title: "Shiwei people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Shiwei_people"}
+    - {title: "Christopher P. Atwood, Encyclopedia of Mongolia and the Mongol Empire (2004)"}
+  ranges:
+    - from: "c. 550"
+      shape: [[116.6, 47.8], [117.4, 49.6], [118.8, 51.4], [120.4, 52.8], [122.6, 53.4], [125.0, 53.0], [126.6, 51.8], [127.0, 50.0], [125.6, 48.6], [124.0, 47.6], [122.2, 47.0], [120.0, 47.0], [118.0, 47.2]]
+  until: "800"
+  countries: [cn, ru]
+  color: "#ffc7ca"
+
+- id: kurykans
+  name: Kurykans
+  note: The Kurykans, the Guligan of Chinese records, lived west of Lake Baikal, on the Angara and the upper Lena, where they bred horses and cattle and farmed in the river valleys. They sent envoys to the Tang in the 640s, and the Orkhon inscriptions of the Second Turkic Khaganate name the Three Kurykans among the peoples who sent mourners to the funeral of the first khagans. Many scholars see them as forebears of the Sakha.
+  sources:
+    - {title: "Kurykans (Wikipedia)", url: "https://en.wikipedia.org/wiki/Kurykans"}
+    - {title: "Peter B. Golden, An Introduction to the History of the Turkic Peoples (1992)"}
+  ranges:
+    - from: "c. 600"
+      shape: [[101.6, 52.6], [102.0, 54.4], [103.0, 56.0], [104.6, 57.4], [106.6, 57.8], [108.4, 57.0], [109.0, 55.6], [107.6, 54.0], [106.0, 52.8], [104.6, 52.2], [103.0, 52.0]]
+  until: "800"
+  countries: [ru]
+  color: "#fdcbb5"
+
+# ---- Manchuria and Korea
+
+- id: jeulmun-culture
+  name: Jeulmun culture
+  note: The Jeulmun culture, named after its comb-patterned pottery, lasted in Korea from about 8000 to 1500 BCE. Its people fished, gathered shellfish and hunted from villages on the coasts and rivers, and in its later phases grew millet.
+  sources:
+    - {title: "Jeulmun pottery period (Wikipedia)", url: "https://en.wikipedia.org/wiki/Jeulmun_pottery_period"}
+    - {title: "Sarah Milledge Nelson, The Archaeology of Korea (1993)"}
+  ranges:
+    - from: "-3000"
+      shape: [[124.4, 40.0], [125.6, 40.6], [126.6, 41.4], [127.6, 41.6], [128.2, 41.6], [129.0, 42.0], [129.8, 42.4], [130.6, 42.4], [130.0, 41.6], [129.6, 41.0], [129.0, 40.6], [128.2, 40.0], [127.6, 39.6], [127.4, 39.1], [128.0, 38.7], [128.6, 38.2], [129.0, 37.6], [129.4, 37.0], [129.5, 36.0], [129.3, 35.4], [129.0, 35.1], [128.4, 34.9], [127.6, 34.6], [126.5, 34.3], [126.3, 34.9], [126.6, 35.9], [126.2, 36.7], [126.6, 37.4], [126.0, 37.8], [125.4, 38.0], [125.2, 38.6], [125.4, 39.2], [124.8, 39.6]]
+  until: "c. -1500"
+  countries: [kr, kp]
+  color: "#aae1f8"
+
+- id: mumun-culture
+  name: Mumun culture
+  note: The Mumun culture, named after its plain pottery, lasted in Korea from about 1500 to 300 BCE. Its farmers grew rice in paddy fields and millet in dry fields, and from about 850 BCE lived in large villages, some ringed with ditches and palisades, and buried their leaders under dolmens and in stone cists with bronze daggers.
+  sources:
+    - {title: "Mumun pottery period (Wikipedia)", url: "https://en.wikipedia.org/wiki/Mumun_pottery_period"}
+    - {title: "Sarah Milledge Nelson, The Archaeology of Korea (1993)"}
+  ranges:
+    - from: "c. -1500"
+      shape: [[124.4, 40.0], [125.6, 40.6], [126.6, 41.4], [127.6, 41.6], [128.2, 41.6], [129.0, 42.0], [129.8, 42.4], [130.6, 42.4], [130.0, 41.6], [129.6, 41.0], [129.0, 40.6], [128.2, 40.0], [127.6, 39.6], [127.4, 39.1], [128.0, 38.7], [128.6, 38.2], [129.0, 37.6], [129.4, 37.0], [129.5, 36.0], [129.3, 35.4], [129.0, 35.1], [128.4, 34.9], [127.6, 34.6], [126.5, 34.3], [126.3, 34.9], [126.6, 35.9], [126.2, 36.7], [126.6, 37.4], [126.0, 37.8], [125.4, 38.0], [125.2, 38.6], [125.4, 39.2], [124.8, 39.6]]
+  until: "c. -300"
+  countries: [kr, kp]
+  color: "#b1deff"
+
+- id: okjeo-and-dongye
+  name: Okjeo and Dongye
+  note: The Okjeo and the Dongye (Eastern Ye) lived on the north-east coast of Korea, the Okjeo from the Hamhung plain to the Tumen, the Dongye south of them along the coast. The Han placed them under the commanderies of Xuantu and Lintun from 107 BCE but withdrew in 82 and 75 BCE. The Records of the Three Kingdoms, of the late third century, describes them as farming and fishing villages under their own elders, with no great ruler. The Samguk sagi dates Goguryeo’s conquest of the Okjeo to 56 (the Records of the Three Kingdoms says only that they paid tribute to Goguryeo), taking tribute through their chiefs, and held the Ye of the coast by 313.
+  sources:
+    - {title: "Okjeo (Wikipedia)", url: "https://en.wikipedia.org/wiki/Okjeo"}
+    - {title: "Dongye (Wikipedia)", url: "https://en.wikipedia.org/wiki/Dongye"}
+    - {title: "Mark E. Byington, The Ancient State of Puyŏ in Northeast Asia (2016)"}
+  ranges:
+    - from: "c. -75"
+      shape: [[127.6, 37.6], [127.2, 38.4], [126.9, 39.2], [127.2, 40.0], [128.0, 40.8], [128.8, 41.6], [129.6, 42.4], [130.4, 42.8], [130.7, 42.3], [129.9, 41.4], [129.4, 40.8], [128.6, 40.2], [127.8, 39.7], [127.5, 39.2], [128.0, 38.6], [128.6, 38.0], [129.0, 37.5], [128.4, 37.3]]
+    - from: "c. 56"
+      shape: [[127.6, 37.6], [127.3, 38.2], [127.1, 38.8], [127.2, 39.3], [127.6, 39.5], [128.0, 38.9], [128.6, 38.1], [129.0, 37.5], [128.8, 37.2], [128.3, 37.3]]
+  until: "313"
+  countries: [kp, kr]
+  color: "#aae1f8"
+
+- id: yilou
+  name: Yilou
+  note: The Yilou lived in the forests east of Buyeo, from the Ussuri to the sea, in what is now Primorye and the east of Heilongjiang. The Records of the Three Kingdoms describes them as farmers, pig breeders and hunters in villages under their own chiefs, living in pit houses in winter and using poisoned arrows; they were subject to Buyeo under the Han and threw off its rule in the 220s. The Book of Wei calls their successors in the fifth century the Wuji, and from the sixth century they are known as the Mohe.
+  sources:
+    - {title: "Yilou (Wikipedia)", url: "https://en.wikipedia.org/wiki/Yilou"}
+    - {title: "Mark E. Byington, The Ancient State of Puyŏ in Northeast Asia (2016)"}
+  ranges:
+    - from: "c. 50"
+      shape: [[129.4, 43.0], [130.0, 44.6], [131.0, 46.0], [132.6, 47.4], [134.6, 48.4], [136.4, 47.6], [137.6, 46.4], [138.4, 45.4], [136.6, 43.8], [135.0, 43.2], [133.4, 42.8], [132.0, 43.0], [130.8, 42.6]]
+  until: "c. 550"
+  countries: [ru, cn]
+  color: "#c5e2b7"
+
+- id: mahan
+  name: Mahan
+  note: Mahan was the largest of the Samhan, the three groups of chiefdoms of southern Korea, in the west of the peninsula. The Records of the Three Kingdoms, of the late third century, lists 54 of its "countries", each under its own chief. One of them, Baekje on the Han river, grew into a kingdom that ruled the lower Han basin by the middle of the third century and, under King Geunchogo about 369, the Mahan lands of Chungcheong and North Jeolla. The chiefdoms of the Yeongsan river in the far south-west kept their own rulers and burial customs until Baekje brought them under its rule about 500.
+  sources:
+    - {title: "Mahan confederacy (Wikipedia)", url: "https://en.wikipedia.org/wiki/Mahan_confederacy"}
+    - {title: "Mark E. Byington (ed.), Early Korea 2: The Samhan Period in Korean History (2009)"}
+    - {title: "Ki-baik Lee, A New History of Korea (1984)"}
+  ranges:
+    - from: "c. -100"
+      shape: [[126.6, 37.5], [127.2, 37.7], [127.6, 37.2], [127.8, 36.6], [127.6, 36.0], [127.6, 35.4], [127.5, 34.8], [126.5, 34.3], [126.3, 34.9], [126.6, 35.9], [126.2, 36.7]]
+    - from: "c. 250"
+      shape: [[126.3, 36.9], [127.0, 37.0], [127.7, 36.9], [127.8, 36.4], [127.6, 35.9], [127.6, 35.4], [127.5, 34.8], [126.5, 34.3], [126.3, 34.9], [126.6, 35.9], [126.2, 36.5]]
+    - from: "c. 369"
+      shape: [[126.3, 35.3], [126.9, 35.4], [127.4, 35.3], [127.6, 35.0], [127.5, 34.7], [127.0, 34.5], [126.5, 34.3], [126.2, 34.6], [126.3, 34.9], [126.4, 35.1]]
+  until: "c. 500"
+  countries: [kr]
+  color: "#c5e2b7"
+
+- id: jinhan
+  name: Jinhan
+  note: Jinhan was one of the Samhan, the three groups of chiefdoms of southern Korea, in the east, in the Nakdong valley and around Gyeongju. The Records of the Three Kingdoms, of the late third century, lists twelve of its "countries", each under its own chief. One of them, Saro at Gyeongju, grew into the kingdom of Silla and in the fourth century brought the others under its rule.
+  sources:
+    - {title: "Jinhan confederacy (Wikipedia)", url: "https://en.wikipedia.org/wiki/Jinhan_confederacy"}
+    - {title: "Mark E. Byington (ed.), Early Korea 2: The Samhan Period in Korean History (2009)"}
+    - {title: "Ki-baik Lee, A New History of Korea (1984)"}
+  ranges:
+    - from: "c. -100"
+      shape: [[127.9, 36.4], [128.2, 36.9], [128.8, 37.0], [129.4, 36.9], [129.5, 36.0], [129.4, 35.5], [129.0, 35.4], [128.6, 35.5], [128.3, 35.8], [128.0, 36.0]]
+  until: "c. 356"
+  countries: [kr]
+  color: "#e8cbf6"
+
+- id: byeonhan
+  name: Byeonhan and Gaya
+  note: Byeonhan was one of the Samhan, the three groups of chiefdoms of southern Korea, on the lower Nakdong and the south coast. The Records of the Three Kingdoms, of the late third century, lists twelve of its "countries" and says that they produced iron, which they traded to the Han commanderies, the other Samhan and Wa. From the fourth century they are known as the Gaya, a league of small kingdoms led first by Geumgwan Gaya at Gimhae and later by Daegaya at Goryeong, with no ruler over them all. Silla annexed Geumgwan Gaya in 532 and Daegaya and the last Gaya kingdoms in 562.
+  sources:
+    - {title: "Byeonhan confederacy (Wikipedia)", url: "https://en.wikipedia.org/wiki/Byeonhan_confederacy"}
+    - {title: "Gaya confederacy (Wikipedia)", url: "https://en.wikipedia.org/wiki/Gaya_confederacy"}
+    - {title: "Mark E. Byington (ed.), Early Korea 2: The Samhan Period in Korean History (2009)"}
+  ranges:
+    - from: "c. -100"
+      shape: [[127.6, 35.4], [128.0, 35.7], [128.4, 35.7], [128.7, 35.4], [129.05, 35.15], [128.6, 34.9], [128.2, 34.85], [127.8, 34.85], [127.6, 35.0], [127.55, 35.2]]
+    - from: "532"
+      shape: [[127.6, 35.4], [128.0, 35.75], [128.35, 35.7], [128.55, 35.5], [128.6, 35.25], [128.5, 35.0], [128.2, 34.85], [127.8, 34.85], [127.6, 35.0], [127.55, 35.2]]
+  until: "562-09"
+  countries: [kr]
+  color: "#fdc6d6"
+
+# ---- Japan and the Ryukyu islands
+
+- id: jomon-culture
+  name: Jōmon culture
+  note: The Jōmon culture, named after its cord-marked pottery, lasted in the Japanese islands from about 14,000 BCE. Its people hunted, fished and gathered nuts, and lived in villages of pit houses, some large and long-lived, such as Sannai-Maruyama in Aomori, about 3900 to 2200 BCE. From about 300 BCE rice farming spread with the Yayoi culture from northern Kyushu, and the last Jōmon communities of eastern Honshu took it up in the following centuries; in Hokkaido the Epi-Jōmon culture followed.
+  sources:
+    - {title: "Jōmon period (Wikipedia)", url: "https://en.wikipedia.org/wiki/J%C5%8Dmon_period"}
+    - {title: "Junko Habu, Ancient Jomon of Japan (2004)"}
+    - {title: "Koji Mizoguchi, The Archaeology of Japan: From the Earliest Rice Farming Villages to the Rise of the State (2013)"}
+  ranges:
+    - from: "-3000"
+      shape:
+        - [[129.6, 33.4], [130.4, 33.9], [131.0, 33.95], [131.7, 33.6], [131.9, 32.9], [131.6, 32.3], [131.4, 31.4], [131.0, 31.0], [130.6, 31.0], [130.2, 31.3], [130.2, 32.0], [129.8, 32.6], [129.6, 33.0]]
+        - [[132.5, 33.2], [132.8, 33.9], [133.6, 34.3], [134.4, 34.3], [134.7, 34.0], [134.6, 33.6], [134.2, 33.2], [133.6, 33.3], [133.0, 32.8], [132.6, 32.8]]
+        - [[130.9, 34.0], [131.4, 34.5], [132.2, 35.0], [133.2, 35.6], [134.4, 35.6], [135.4, 35.7], [136.0, 35.8], [136.6, 36.6], [136.8, 37.3], [137.4, 37.1], [138.2, 37.0], [139.0, 37.9], [139.6, 38.6], [139.9, 39.6], [139.9, 40.6], [140.3, 41.2], [140.9, 41.5], [141.5, 41.4], [141.8, 40.4], [142.1, 39.6], [141.6, 38.4], [141.0, 37.8], [141.0, 36.9], [140.6, 36.0], [140.8, 35.6], [139.9, 34.9], [139.2, 35.3], [138.6, 34.6], [137.6, 34.6], [136.8, 34.6], [136.6, 34.2], [135.8, 33.4], [135.0, 33.9], [135.2, 34.6], [134.2, 34.7], [133.2, 34.4], [132.2, 34.0], [131.4, 33.9]]
+        - [[140.0, 41.4], [140.0, 42.6], [140.4, 43.2], [141.4, 43.4], [141.6, 45.3], [142.0, 45.5], [143.4, 44.3], [145.3, 44.3], [145.6, 43.3], [144.2, 42.9], [143.3, 41.9], [141.2, 41.8], [140.6, 41.7]]
+    - from: "c. -300"
+      shape: [[136.6, 36.6], [136.8, 37.3], [137.4, 37.1], [138.2, 37.0], [139.0, 37.9], [139.6, 38.6], [139.9, 39.6], [139.9, 40.6], [140.3, 41.2], [140.9, 41.5], [141.5, 41.4], [141.8, 40.4], [142.1, 39.6], [141.6, 38.4], [141.0, 37.8], [141.0, 36.9], [140.6, 36.0], [140.8, 35.6], [139.9, 34.9], [139.2, 35.3], [138.6, 34.6], [137.6, 34.6], [136.9, 35.0], [137.0, 35.6], [136.6, 36.2]]
+  until: "c. -100"
+  countries: [jp]
+  color: "#c5e2b7"
+
+- id: yayoi-culture
+  name: Yayoi culture
+  note: The Yayoi culture brought wet rice farming, bronze and iron to the Japanese islands, with settlers from the Korean peninsula. It began in northern Kyushu, conventionally about 300 BCE, though radiocarbon dates put its start there several centuries earlier, and spread east through western Japan and by about 100 BCE into eastern Honshu. Its villages, some surrounded by moats like Yoshinogari, grew into many small polities; Chinese histories tell of the Wa, divided into about a hundred communities, and of Himiko, queen of Yamatai, who sent envoys to the Wei in 239. The Yayoi period gave way to the Kofun period in the late third century.
+  sources:
+    - {title: "Yayoi period (Wikipedia)", url: "https://en.wikipedia.org/wiki/Yayoi_period"}
+    - {title: "Koji Mizoguchi, The Archaeology of Japan: From the Earliest Rice Farming Villages to the Rise of the State (2013)"}
+    - {title: "Gina L. Barnes, Archaeology of East Asia: The Rise of Civilization in China, Korea and Japan (2015)"}
+  ranges:
+    - from: "c. -300"
+      shape:
+        - [[129.6, 33.4], [130.4, 33.9], [131.0, 33.95], [131.7, 33.6], [131.9, 32.9], [131.6, 32.3], [131.4, 31.4], [131.0, 31.0], [130.6, 31.0], [130.2, 31.3], [130.2, 32.0], [129.8, 32.6], [129.6, 33.0]]
+        - [[132.5, 33.2], [132.8, 33.9], [133.6, 34.3], [134.4, 34.3], [134.7, 34.0], [134.6, 33.6], [134.2, 33.2], [133.6, 33.3], [133.0, 32.8], [132.6, 32.8]]
+        - [[130.9, 34.0], [131.4, 34.5], [132.2, 35.0], [133.2, 35.6], [134.4, 35.6], [135.4, 35.7], [136.0, 35.8], [136.6, 36.2], [137.0, 35.6], [136.9, 35.0], [136.8, 34.6], [136.6, 34.2], [135.8, 33.4], [135.0, 33.9], [135.2, 34.6], [134.2, 34.7], [133.2, 34.4], [132.2, 34.0], [131.4, 33.9]]
+    - from: "c. -100"
+      shape:
+        - [[129.6, 33.4], [130.4, 33.9], [131.0, 33.95], [131.7, 33.6], [131.9, 32.9], [131.6, 32.3], [131.4, 31.4], [131.0, 31.0], [130.6, 31.0], [130.2, 31.3], [130.2, 32.0], [129.8, 32.6], [129.6, 33.0]]
+        - [[132.5, 33.2], [132.8, 33.9], [133.6, 34.3], [134.4, 34.3], [134.7, 34.0], [134.6, 33.6], [134.2, 33.2], [133.6, 33.3], [133.0, 32.8], [132.6, 32.8]]
+        - [[130.9, 34.0], [131.4, 34.5], [132.2, 35.0], [133.2, 35.6], [134.4, 35.6], [135.4, 35.7], [136.0, 35.8], [136.6, 36.6], [136.8, 37.3], [137.4, 37.1], [138.2, 37.0], [139.0, 37.9], [139.6, 38.6], [139.9, 39.6], [139.9, 40.6], [140.3, 41.2], [140.9, 41.5], [141.5, 41.4], [141.8, 40.4], [142.1, 39.6], [141.6, 38.4], [141.0, 37.8], [141.0, 36.9], [140.6, 36.0], [140.8, 35.6], [139.9, 34.9], [139.2, 35.3], [138.6, 34.6], [137.6, 34.6], [136.8, 34.6], [136.6, 34.2], [135.8, 33.4], [135.0, 33.9], [135.2, 34.6], [134.2, 34.7], [133.2, 34.4], [132.2, 34.0], [131.4, 33.9]]
+  until: "c. 300"
+  countries: [jp]
+  color: "#fdcbb5"
+
+- id: epi-jomon-culture
+  name: Epi-Jōmon culture
+  note: The Epi-Jōmon culture followed the Jōmon in Hokkaido from about 300 BCE, among peoples who kept to hunting, fishing and gathering, with iron tools traded from the south. From about the fourth to the sixth century its people also lived in northern Tohoku, which the Yayoi farmers had left. It gave way to the Satsumon culture about 700.
+  sources:
+    - {title: "Epi-Jōmon period (Wikipedia)", url: "https://en.wikipedia.org/wiki/Epi-J%C5%8Dmon_period"}
+    - {title: "Mark J. Hudson, Ruins of Identity: Ethnogenesis in the Japanese Islands (1999)"}
+  ranges:
+    - from: "c. -300"
+      shape: [[140.0, 41.4], [140.0, 42.6], [140.4, 43.2], [141.4, 43.4], [141.6, 45.3], [142.0, 45.5], [143.4, 44.3], [145.3, 44.3], [145.6, 43.3], [144.2, 42.9], [143.3, 41.9], [141.2, 41.8], [140.6, 41.7]]
+    - from: "c. 300"
+      shape:
+        - [[140.0, 41.4], [140.0, 42.6], [140.4, 43.2], [141.4, 43.4], [141.6, 45.3], [142.0, 45.5], [143.4, 44.3], [145.3, 44.3], [145.6, 43.3], [144.2, 42.9], [143.3, 41.9], [141.2, 41.8], [140.6, 41.7]]
+        - [[139.9, 40.0], [139.9, 40.6], [140.3, 41.2], [140.9, 41.5], [141.5, 41.4], [141.8, 40.4], [141.9, 39.8], [141.2, 39.6], [140.6, 39.7], [140.1, 39.8]]
+    - from: "c. 600"
+      shape: [[140.0, 41.4], [140.0, 42.6], [140.4, 43.2], [141.4, 43.4], [141.6, 45.3], [142.0, 45.5], [143.4, 44.3], [145.3, 44.3], [145.6, 43.3], [144.2, 42.9], [143.3, 41.9], [141.2, 41.8], [140.6, 41.7]]
+  until: "c. 700"
+  countries: [jp]
+  color: "#f1c9ec"
+
+- id: hayato
+  name: Hayato
+  note: The Hayato were the people of southern Kyushu, in Satsuma and Ōsumi, outside the provinces of the Japanese court. The Nihon Shoki records Hayato coming to court with tribute from the 680s. They resisted the court's new provinces, Satsuma about 702 and Ōsumi in 713, and rose in 720, killing the governor of Ōsumi; Ōtomo no Tabito's army put the rising down in 721, and afterwards Hayato served at court as guards and performers.
+  sources:
+    - {title: "Hayato people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Hayato_people"}
+    - {title: "William Wayne Farris, Heavenly Warriors: The Evolution of Japan's Military, 500–1300 (1992)"}
+  ranges:
+    - from: "c. 680"
+      shape: [[129.9, 31.5], [130.2, 32.0], [130.6, 32.1], [131.1, 31.9], [131.4, 31.4], [131.1, 31.0], [130.8, 31.0], [130.6, 31.2], [130.3, 31.0], [130.0, 31.2]]
+  until: "721"
+  countries: [jp]
+  color: "#e8d6a7"
+
+- id: shellmidden-culture
+  name: Shellmidden culture
+  note: The islands of Amami and Okinawa were home, through the whole period before 800, to communities of fishers and gatherers who left great shell middens, the source of the archaeologists' name for their culture; they traded shells to Kyushu for metal and pottery. Japanese records tell of islanders from the south bringing tribute to the court from the 680s, but the islands remained outside its provinces.
+  sources:
+    - {title: "Shellmidden period (Wikipedia)"}
+    - {title: "Richard Pearson, Ancient Ryukyu: An Archaeological Study of Island Communities (2013)"}
+  ranges:
+    - from: "-3000"
+      shape: [[127.6, 26.0], [127.6, 26.8], [128.0, 27.4], [128.6, 27.8], [129.2, 28.4], [129.8, 28.6], [129.6, 28.0], [129.0, 27.6], [128.4, 26.9], [128.0, 26.2], [127.8, 25.9]]
+  until: "800"
+  countries: [jp]
+  color: "#c7d6ff"
+
+# ---- European Russia
+
+- id: utigurs
+  name: Utigurs
+  note: The Utigurs were Bulgar horse nomads east of the Sea of Azov and the Don, neighbours of the Kutrigurs to the west. Procopius tells how Justinian paid them to attack the Kutrigurs, and their chief Sandilch did so in 551 and again after the Kutrigur raid of 559. In 576 their chief Anagai joined the Turks in taking Bosporus. After that the sources no longer name them apart from the other Bulgars, who rose under Kubrat in the 630s.
+  sources:
+    - {title: "Utigurs (Wikipedia)", url: "https://en.wikipedia.org/wiki/Utigurs"}
+    - {title: "Peter B. Golden, An Introduction to the History of the Turkic Peoples (1992)"}
+    - {title: "Procopius, History of the Wars, book 8, 4–5 and 18–19"}
+    - {title: "Agathias, Histories, book 5"}
+  ranges:
+    - from: "c. 500"
+      shape: [[38.6, 45.4], [38.8, 46.6], [39.6, 47.4], [40.8, 48.0], [42.4, 48.2], [43.6, 47.6], [44.0, 46.6], [43.4, 45.8], [42.2, 45.4], [40.6, 45.0], [39.4, 45.0]]
+  until: "c. 630"
+  countries: [ru]
+  color: "#a5e4ef"

@@ -1,0 +1,148 @@
+id: zhuge-liangs-northern-expeditions
+name: Zhuge Liang’s Northern Expeditions
+start: "228"
+end: "234-10"
+tier: B
+summary: "The five campaigns that Zhuge Liang, chancellor of Shu Han, led north from Hanzhong against the Wei between 228 and 234, to win the Wei valley and restore the Han in the north. In the spring of 228 he advanced on Qishan and three commanderies of Wei went over to him, but his general Ma Su was routed at Jieting by Zhang He and he had to withdraw. That winter he besieged Chencang for twenty days in vain. In 229 he took the commanderies of Wudu and Yinping. In 231 he returned to Qishan against Sima Yi; he won a battle but ran out of food, and Zhang He was killed in an ambush as he pursued. In 234 he marched by the Xie valley to the Wuzhang plains on the Wei river, where Sima Yi refused battle for more than a hundred days. Zhuge Liang died in his camp in the eighth month of 234 and the Shu army withdrew. His successor Jiang Wei led further campaigns north, which also failed."
+countries: [cn]
+sides:
+  - id: shu
+    name: Shu Han
+    polities: [shu-han]
+    ink: green
+    moves: Shu moves
+    success: Shu success
+  - id: wei
+    name: Wei
+    polities: [cao-wei]
+    ink: navy
+    moves: Wei moves
+    success: Wei success
+notes:
+  - The campaigns are told in Chen Shou’s Records of the Three Kingdoms and Pei Songzhi’s notes. The novel Romance of the Three Kingdoms counts six expeditions and adds many episodes, such as the Empty Fort Strategy, which the histories do not support.
+sources:
+  - title: Zhuge Liang's Northern Expeditions (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Zhuge_Liang%27s_Northern_Expeditions
+  - title: Battle of Jieting (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Jieting
+  - title: Battle of Wuzhang Plains (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Wuzhang_Plains
+  - title: "Albert E. Dien and Keith N. Knapp (eds.), The Cambridge History of China, vol. 2: The Six Dynasties, 220–589 (Cambridge University Press, 2019)"
+  - title: "Rafe de Crespigny, A Biographical Dictionary of Later Han to the Three Kingdoms (23–220 AD) (Brill, 2007)"
+steps:
+  - title: Qishan and Jieting
+    date: spring 228
+    when: "228"
+    borders: "228-03"
+    countries: [cn]
+    view:
+      center: [106.0, 34.0]
+      size: [700, 550]
+    body:
+      - "In the spring of 228 Zhuge Liang spread word that he would march through the Xie valley, where Zhao Yun and Deng Zhi drew the Wei army, and led his main force west to Qishan. The commanderies of Tianshui, Nan’an and Anding went over to him, and among the Wei officers who joined him was Jiang Wei."
+      - "The Wei emperor Cao Rui sent Zhang He with 50,000 men. Zhuge Liang gave his vanguard to Ma Su, who, against orders, camped on a hill at Jieting away from water. Zhang He cut off his water and routed him. With his flank open Zhuge Liang withdrew to Hanzhong, taking the people of Xi county with him; he had Ma Su put to death (by another account Ma Su died in prison) and demoted himself."
+    facts:
+      - [Battle of Jieting, "spring 228, Wei victory"]
+      - [Commanderies that joined Shu, "Tianshui, Nan’an, Anding"]
+    markers:
+      - kind: battle
+        side: wei
+        name: Jieting
+        date: spring 228
+        text: Zhang He cut off Ma Su’s water on his hill and routed him.
+        lonlat: [105.95, 35.0]
+      - kind: event
+        side: shu
+        name: Qishan
+        date: spring 228
+        text: Zhuge Liang’s base in the hills above the Wei river.
+        lonlat: [105.25, 34.1]
+        lp: l
+      - kind: event
+        side: shu
+        name: Xie valley
+        date: spring 228
+        text: Zhao Yun’s feint drew the Wei army here.
+        lonlat: [107.4, 34.0]
+    arrows:
+      - side: shu
+        label: Zhuge Liang
+        via: [[107.0, 33.1], [106.0, 33.5], [105.3, 34.05]]
+      - side: wei
+        label: Zhang He
+        via: [[108.9, 34.3], [107.2, 34.4], [106.0, 34.95]]
+  - title: Chencang, Wudu and Lucheng
+    date: 228–231
+    when: "228"
+    borders: "231"
+    countries: [cn]
+    view:
+      center: [106.0, 34.0]
+      size: [700, 550]
+    body:
+      - "In the winter of 228 Zhuge Liang marched through the San pass and besieged Chencang, held by Hao Zhao with about 1,000 men. For twenty days he tried ladders, rams, towers and tunnels; Hao Zhao burned the ladders, crushed the rams with millstones and countermined, and when Wei relief came near Zhuge Liang, out of food, withdrew. In 229 his general Chen Shi took Wudu and Yinping, south of the Wei valley."
+      - "In 231 Zhuge Liang returned to Qishan, using wooden oxen to carry grain over the mountains. Sima Yi, now Wei commander in the west, kept to his camps; when his officers forced a battle, the Shu army won. But the grain ran out, and as Zhuge Liang withdrew Zhang He, pursuing him against Sima Yi’s wishes, was killed by arrows at Mumen."
+    facts:
+      - [Siege of Chencang, "winter 228–229, twenty days"]
+      - [Wudu and Yinping, "taken by Shu, 229"]
+      - [Death of Zhang He, "231, at Mumen"]
+    markers:
+      - kind: siege
+        side: wei
+        name: Chencang
+        date: winter 228–229
+        text: Hao Zhao held the fortress for twenty days against Zhuge Liang.
+        lonlat: [107.14, 34.36]
+        lp: b
+      - kind: taken
+        side: shu
+        name: Wudu
+        date: "229"
+        text: Taken by Chen Shi for Shu with Yinping.
+        lonlat: [105.4, 33.4]
+        lp: b
+      - kind: battle
+        side: shu
+        name: Mumen
+        date: "231"
+        text: Zhang He was killed in an ambush as he pursued the Shu army.
+        lonlat: [105.5, 34.35]
+        lp: l
+    arrows:
+      - side: shu
+        via: [[107.0, 33.1], [106.9, 33.8], [107.1, 34.3]]
+      - side: shu
+        via: [[106.2, 33.0], [105.7, 33.2], [105.4, 33.4]]
+  - title: The Wuzhang plains
+    date: 234
+    when: "234"
+    borders: "234-09"
+    countries: [cn]
+    view:
+      center: [107.5, 34.0]
+      size: [500, 400]
+    body:
+      - "In the spring of 234, in agreement with Wu, which attacked in the east, Zhuge Liang led some 100,000 men through the Xie valley and camped on the Wuzhang plains, south of the Wei river. He set his soldiers to farm among the local people so that the army could stay. Sima Yi fortified the north bank and refused battle, even when, the story goes, Zhuge Liang sent him women’s clothing to mock him."
+      - "After more than a hundred days Zhuge Liang fell ill and died in his camp in the eighth month of 234. The Shu army withdrew in good order; the people said that “a dead Zhuge put a living Zhongda to flight”, for Sima Yi, thinking the retreat a trap, did not pursue."
+    facts:
+      - [Battle of the Wuzhang plains, "234, stalemate"]
+      - [Death of Zhuge Liang, "eighth month of 234"]
+    markers:
+      - kind: event
+        side: shu
+        name: Wuzhang plains
+        date: "234"
+        text: Zhuge Liang’s last camp, where he died.
+        lonlat: [107.66, 34.27]
+        lp: b
+      - kind: held
+        side: wei
+        name: Sima Yi’s camp
+        date: "234"
+        text: Sima Yi held the north bank of the Wei river and refused battle.
+        lonlat: [107.75, 34.4]
+        lp: t
+    arrows:
+      - side: shu
+        label: Zhuge Liang
+        via: [[107.0, 33.1], [107.4, 33.6], [107.62, 34.2]]

@@ -1,0 +1,373 @@
+# Mongolia, Inner Mongolia (without the Ordos), Xinjiang, Tibet, Qinghai and
+# southern and eastern Siberia (without the Far East) from 3000 BCE to 800
+# (curated range "East Asia and northern Eurasia before 800" in curated.yaml).
+# China proper is in china-before-800.yaml, Manchuria and Korea in
+# korea-japan-before-800.yaml, Kazakhstan in steppe-west-before-800.yaml; from
+# 800 east-asia.yaml takes over.
+#
+# How the map is drawn:
+# - Inside the range keyframes are ignored: every owner comes from these events,
+#   and an atom no event gives an owner is plain land.
+# - Before the Xiongnu empire of Modu Chanyu (about 209 BCE) no atom has an
+#   owner. The Bronze and Iron Age cultures of the steppe and Siberia
+#   (Afanasievo, Andronovo, Karasuk, the slab graves, Pazyryk, Tagar) and the
+#   Qiang of Qinghai are known from archaeology or as peoples without a state.
+# - Atoms are provinces; lines are approximate. Inner Mongolia is the steppe and
+#   the Hohhot and Hetao plains (CN-NM!), the Alxa desert with the Juyan oasis
+#   (CN-NM~alxa), Chifeng on the Xar Moron (CN-NM~chifeng), Tongliao and
+#   Hinggan (CN-NM~east) and Hulunbuir. In Xinjiang, Kashgar and Yarkand stand
+#   for Shule, Khotan to Niya for Khotan, Turfan with Ürümqi and Beshbalik for
+#   Jushi, Gaochang and the Tang prefectures of Xizhou and Tingzhou, and Hami
+#   for Yiwu. The rest of the Tarim (CN-XJ!: Aksu, Kucha, Karashahr and the
+#   Lop Nur basin) is drawn as Kucha, the largest of its kingdoms; Karashahr
+#   and Shanshan (Loulan) have no atom of their own. Central Tibet is CN-XZ!,
+#   western Tibet (Ngari) Zhangzhung, Chamdo western Kham, and Xining the
+#   Huangshui valley, which follows the polities of Gansu.
+# - The oasis kingdoms of the Tarim are drawn as their own polities under the
+#   overlordship of the Xiongnu, the Rouran, the Hephthalites and the Turks;
+#   under the Han and Tang protectorates, which kept garrisons and
+#   protectors-general there, they take the Han or Tang fill.
+# - Nomads without a state have no owner: the Donghu, the Yuezhi, the Dingling,
+#   the Xianbei and Wuhuan (Tanshihuai's confederation of about 156–181
+#   included), the Gaoche, the Tiele tribes under Tang overlordship (646–685),
+#   the Shiwei, the Khitan and Kumo Xi of Chifeng and Tongliao, and the peoples
+#   of the taiga and tundra, which have no owner throughout. The Ili valley
+#   follows the Wusun and Zhetysu (steppe-west-before-800.yaml).
+# - Short occupations and raids are left out: the Han colonies at Luntai and
+#   Quli (from about 101 BCE), Wang Mang's Xihai commandery at Lake Qinghai
+#   (4–23), the Wei and Jin chief clerks at Loulan, Lü Guang's conquest of
+#   Karashahr and Kucha for the Former Qin (383–385), the Northern Wei
+#   expeditions to Shanshan, Karashahr and Kucha (445–448) and their campaigns
+#   north of the Gobi, the Sui commandery of Yiwu (from 608), the Tang
+#   restoration of the Four Garrisons between 679 and 686, the Turkic campaign
+#   in Dzungaria (711) and the Tang destruction of Suyab (748).
+
+# ---- The Xiongnu and the Han, about 209 BCE–220
+- date: "c. -209"
+  note: "About 209 BCE. Modu kills his father Touman and becomes chanyu of the Xiongnu, whose pastures lie in the Gobi and north of the Yellow River loop. As the Qin empire falls, the Xiongnu retake the lands south of the Yinshan that Meng Tian had taken from them in 215 BCE."
+  owners:
+    xiongnu: [CN-NM!, MN-053, MN-059, MN-063, MN-064, MN-055, MN-069]
+- date: "c. -203"
+  note: "About 206–203 BCE. Modu destroys the Donghu in the east and defeats the Yuezhi in the west, then subdues the Hunyu, Qushe, Dingling, Gekun (Kyrgyz) and Xinli in the north (Records of the Grand Historian, ch. 110). The Xiongnu empire holds the Mongolian plateau with Transbaikalia, where the walled town of Ivolga stands, and Tuva."
+  owners:
+    xiongnu: [MN-073, MN-035, MN-067, MN-047, MN-1, MN-039, MN-061, MN-051, MN-071, MN-046, MN-043, MN-057, MN-065, MN-041, MN-049, MN-037, RU-BU, RU-ZAB, RU-TY]
+- date: "c. -176"
+  note: "About 177–176 BCE. The Xiongnu Wise King of the Right drives the Yuezhi out of Gansu, and in a letter to the Han emperor of 176 BCE Modu claims Loulan, the Wusun, the Hujie and twenty-six neighbouring states. The Xiongnu hold Dzungaria, the Turfan basin, where Jushi is their ally, Hami (Yiwu) and the Alxa desert north of the Hexi Corridor."
+  owners:
+    xiongnu: [CN-XJ~dzungaria, CN-XJ~turfan, CN-XJ~hami, CN-NM~alxa]
+- date: "c. -132"
+  note: "About 133–132 BCE. The Wusun under their king (kunmo) Liejiaomi drive the Yuezhi from the Ili valley and take Zhetysu."
+  owners:
+    wusun: [CN-XJ~ili]
+- date: "c. -128"
+  note: "About 128–126 BCE. Zhang Qian, coming back from the Yuezhi along the southern edge of the Tarim basin, brings the first report of its walled oasis kingdoms to the Han court. The Book of Han names some fifty of them; Kucha, Shule (Kashgar) and Khotan are among the largest. Their kings pay tribute to the Xiongnu, whose Commandant of Slaves taxes them from near Karashahr."
+  owners:
+    kucha: [CN-XJ!]
+    shule: [CN-XJ~kashgar]
+    khotan-kingdom: [CN-XJ~khotan]
+- date: "-119-06"
+  note: "Summer 119 BCE. Wei Qing and Huo Qubing defeat the Xiongnu north of the Gobi (the battle of Mobei); afterwards the chanyu’s court stays north of the desert. The Han hold the frontier commanderies of Yunzhong, Wuyuan and Shuofang on the Yellow River (Wuyuan and Shuofang founded in 127 BCE), and in 102 BCE they build a line of forts north of the Yinshan."
+  owners:
+    han-dynasty: [CN-NM!]
+- date: "-102"
+  note: "The Han build the forts and watchtowers of Juyan on the Ejin River, north of Zhangye, and settle soldier-farmers there; the Juyan wooden slips record the garrison into the 1st century."
+  owners:
+    han-dynasty: [CN-NM~alxa]
+- date: "-60"
+  note: "Zhao Chongguo defeats the Xianling Qiang (61–60 BCE) and settles soldier-farmers in the Huangshui valley, which joins the Han commandery of Jincheng."
+  owners:
+    han-dynasty: [CN-QH~xining]
+- date: "-60-09"
+  note: "Autumn 60 BCE. The Xiongnu Rizhu king, who ruled the western lands, surrenders to the Han; Zheng Ji, who had subdued Jushi in the Turfan basin (68–67 BCE), becomes the first Protector-General of the Western Regions, with his seat at Wulei near Kucha. The oasis kingdoms keep their kings under him."
+  owners:
+    han-dynasty: [CN-XJ!, CN-XJ~kashgar, CN-XJ~khotan, CN-XJ~turfan]
+    none: [CN-XJ~dzungaria]
+- date: "23-10"
+  note: "The Xin dynasty of Wang Mang falls (October 23). Karashahr had killed the Protector-General Dan Qin in 13 and destroyed Wang Jun’s army in 16; the last Protector-General, Li Chong, held out in Kucha until the fall of the Xin. The oasis kingdoms go back to Xiongnu overlordship, and Yarkand under its king Xian is the strongest of them (33–61). Jushi in the Turfan basin sides with the Xiongnu."
+  owners:
+    kucha: [CN-XJ!]
+    shule: [CN-XJ~kashgar]
+    khotan-kingdom: [CN-XJ~khotan]
+    xiongnu: [CN-XJ~turfan]
+- date: "73"
+  note: "Dou Gu defeats the Xiongnu Huyan king in the Tian Shan and takes Yiwulu (Hami), where the Han settle soldier-farmers. Ban Chao, sent on to the oasis kingdoms, wins over Shanshan, Khotan and Shule (73–74)."
+  owners:
+    han-dynasty: [CN-XJ~hami]
+- date: "74-12"
+  note: "Winter 74. Dou Gu and Geng Bing make Jushi submit. The Han restore the Protector-General, Chen Mu, and station the Wuji colonels in the Turfan basin."
+  owners:
+    han-dynasty: [CN-XJ~turfan]
+- date: "77-03"
+  note: "Karashahr and Kucha kill Chen Mu (75), and the Xiongnu besiege Geng Gong in Jushi until a relief army brings him out (early 76). In 77 the Han give up Yiwu and the Western Regions; only Ban Chao stays on in Shule and Khotan."
+  owners:
+    xiongnu: [CN-XJ~turfan, CN-XJ~hami]
+- date: "91-03"
+  note: "Dou Xian defeats the Northern Xiongnu at Ikh Bayan (89), and early in 91 Geng Kui routs the chanyu in the Altai; the chanyu flees west and is not heard of again. The Xianbei move into the Mongolian plateau and take in many Xiongnu."
+  owners:
+    none: [MN-071, MN-046, MN-043, MN-057, MN-065, MN-041, MN-073, MN-035, MN-067, MN-055, MN-069, MN-047, MN-1, MN-059, MN-064, MN-049, MN-037, MN-053, MN-063, MN-039, MN-061, MN-051, RU-BU, RU-ZAB, RU-TY]
+    han-dynasty: [CN-XJ~turfan, CN-XJ~hami]
+- date: "91-12"
+  note: "Kucha, Gumo and Wensu submit, and Ban Chao becomes Protector-General with his seat in Kucha; Karashahr is taken in 94. All the oasis kingdoms are under Han rule."
+  owners:
+    han-dynasty: [CN-XJ!, CN-XJ~kashgar, CN-XJ~khotan]
+- date: "107-06"
+  note: "The oasis kingdoms rise against the Protector-General Ren Shang, and Duan Xi is besieged in Kucha (106). In June 107, with the Qiang in revolt behind them, the Han give up the Protector-General, Yiwu and the Wuji colonels; Northern Xiongnu remnants and Jushi raid the Hexi Corridor."
+  owners:
+    kucha: [CN-XJ!]
+    shule: [CN-XJ~kashgar]
+    khotan-kingdom: [CN-XJ~khotan]
+    none: [CN-XJ~turfan, CN-XJ~hami]
+- date: "124"
+  note: "Ban Yong, Ban Chao’s son, as Chief Clerk of the Western Regions, settles soldier-farmers at Liuzhong in the Turfan basin, defeats the Xiongnu Huyan king (126) and makes Karashahr submit (127)."
+  owners:
+    han-dynasty: [CN-XJ~turfan]
+- date: "131"
+  note: "The Han restore the soldier-farmers at Yiwu under a commandant."
+  owners:
+    han-dynasty: [CN-XJ~hami]
+- date: "215"
+  note: "Cao Cao abolishes the frontier commanderies of Yunzhong, Dingxiang, Wuyuan and Shuofang, whose people had long been moving south; the land north of the Yellow River is left to the Xianbei and the Southern Xiongnu."
+  owners:
+    none: [CN-NM!]
+
+# ---- Wei, Jin, the Sixteen Kingdoms, the Rouran and the Northern Wei, 220–552
+- date: "220-12"
+  note: "The Han dynasty ends; Cao Pi founds the Wei. The Wei hold the Huangshui valley as their commandery of Xiping, keep the Wuji colonel in the Turfan basin and in 222 receive envoys from Shanshan, Kucha and Khotan. No garrisons are recorded at Juyan and Yiwu after the Han."
+  owners:
+    cao-wei: [CN-XJ~turfan, CN-QH~xining]
+    none: [CN-NM~alxa, CN-XJ~hami]
+- date: "266-02"
+  note: "Sima Yan founds the Jin dynasty in place of the Wei. The Jin keep Xiping and the posts in the Turfan basin."
+  owners:
+    jin-dynasty: [CN-XJ~turfan, CN-QH~xining]
+- date: "310"
+  note: "The Jin governor Liu Kun gives the Tuoba chief Yilu the land north of the Juzhu pass (310); Yilu, made duke and in 315 prince of Dai, rules the Tuoba from Shengle near Hohhot."
+  owners:
+    northern-wei: [CN-NM!]
+- date: "320"
+  note: "Zhang Mao succeeds his brother Zhang Shi as governor of Liangzhou; the Zhang family rules Hexi with Xiping as the Former Liang."
+  owners:
+    former-liang: [CN-QH~xining]
+- date: "327"
+  note: "Zhang Jun, ruler of Former Liang at Guzang (Wuwei), captures the rebel Wuji colonel Zhao Zhen and makes Gaochang in the Turfan basin a commandery."
+  owners:
+    former-liang: [CN-XJ~turfan]
+- date: "c. 329"
+  note: "About 329. Yeyan, grandson of Murong Tuyuhun, a Xianbei chief who had led his people west from Liaodong in the 280s, names his people and his realm after his grandfather. The Tuyuhun rule the Qiang of the pastures around Lake Qinghai and later have their capital at Fuqi, west of the lake."
+  owners:
+    tuyuhun: [CN-QH!]
+- date: "376-09"
+  note: "The Former Qin of Fu Jian conquer the Former Liang and take over Xiping and the Turfan basin."
+  owners:
+    former-qin: [CN-XJ~turfan, CN-QH~xining]
+- date: "376-12"
+  note: "Former Qin destroys the Tuoba kingdom of Dai (late 376) and divides its people between the chiefs Liu Kuren and Liu Weichen."
+  owners:
+    former-qin: [CN-NM!]
+- date: "386"
+  note: "Lü Guang, back from his conquest of Karashahr and Kucha for the Former Qin, who took Guzang in 385, proclaims himself governor of Liang in 386 on hearing of Fu Jian’s death and founds the Later Liang, to which Xiping and Gaochang belong."
+  owners:
+    later-liang: [CN-XJ~turfan, CN-QH~xining]
+- date: "386-02"
+  note: "February 386. Tuoba Gui restores the realm of Dai, proclaimed at Niuchuan and later seated at Shengle near Hohhot, and in May takes the title King of Wei: the Northern Wei. In 429 Emperor Taiwu drives the Rouran north of the Gobi, and the Wei guard the steppe south of it with garrisons along the Yinshan."
+  owners:
+    northern-wei: [CN-NM!]
+- date: "397"
+  note: "Tufa Wugu, chief of the Tufa Xianbei, breaks with the Later Liang and founds the Southern Liang, with his seat at Ledu and later at Xiping in the Huangshui valley."
+  owners:
+    southern-liang: [CN-QH~xining]
+- date: "400"
+  note: "Li Gao founds the Western Liang at Dunhuang; Gaochang passes to him."
+  owners:
+    western-liang: [CN-XJ~turfan]
+- date: "c. 402"
+  note: "About 402. Shelun, leader of the Rouran, takes the title of khagan. The Book of Wei says that his realm reached west to Karashahr and north across the Gobi to the Baikal; its kings fight the Northern Wei for the rest of the century."
+  owners:
+    rouran: [MN-071, MN-046, MN-043, MN-057, MN-065, MN-041, MN-073, MN-035, MN-067, MN-055, MN-069, MN-047, MN-1, MN-059, MN-064, MN-049, MN-037, MN-053, MN-063, MN-039, MN-061, MN-051, RU-BU, RU-ZAB, RU-TY, RU-AL, CN-XJ~dzungaria]
+- date: "414"
+  note: "Qifu Chipan of the Western Qin takes Ledu and ends the Southern Liang."
+  owners:
+    western-qin: [CN-QH~xining]
+- date: "421"
+  note: "Juqu Mengxun of the Northern Liang conquers the Western Liang and with it Gaochang."
+  owners:
+    northern-liang: [CN-XJ~turfan]
+- date: "431"
+  note: "The Western Qin fall to the Xia; the Northern Liang take their western lands with the Huangshui valley."
+  owners:
+    northern-liang: [CN-QH~xining]
+- date: "439-10"
+  note: "The Northern Wei conquer the Northern Liang."
+  owners:
+    northern-wei: [CN-QH~xining]
+- date: "c. 440"
+  note: "About 440. The Wusun, harried by the Rouran, withdraw from the Ili valley and Zhetysu into the mountains towards the Pamirs."
+  owners:
+    none: [CN-XJ~ili]
+- date: "460"
+  note: "The Rouran take Gaochang from Juqu Anzhou, last of the Northern Liang house, who had held it since 442, and make Kan Bozhou its king: the kingdom of Gaochang, later ruled by the Zhang, Ma and, from 501, the Qu families."
+  owners:
+    gaochang: [CN-XJ~turfan]
+- date: "487"
+  note: "The Gaoche (Tiele) under Afuzhiluo break away from the Rouran and move into Dzungaria."
+  owners:
+    none: [CN-XJ~dzungaria]
+- date: "524"
+  note: "The Six Garrisons on the northern frontier rise against the Wei (523–524). The Rouran help to crush the rising, and the Wei move the garrison people into Hebei (525); the steppe north of the Yinshan is lost."
+  owners:
+    none: [CN-NM!]
+- date: "535"
+  note: "The Northern Wei split; the Western Wei hold the north-west."
+  owners:
+    western-wei: [CN-QH~xining]
+
+# ---- The Turks, the Tuyuhun and the rise of Tibet, 552–682
+- date: "552"
+  note: "Bumin of the Ashina clan, whose Turks had worked iron for the Rouran in the Altai, defeats the Rouran khagan Anagui, who kills himself, and takes the title of khagan: the Turkic khaganate. The Rouran remnants are destroyed by 555."
+  owners:
+    gokturks: [MN-071, MN-046, MN-043, MN-057, MN-065, MN-041, MN-073, MN-035, MN-067, MN-055, MN-069, MN-047, MN-1, MN-059, MN-064, MN-049, MN-037, MN-053, MN-063, MN-039, MN-061, MN-051, RU-BU, RU-ZAB, RU-TY, RU-AL, CN-NM!, CN-NM~alxa]
+- date: "557-02"
+  note: "Yuwen Jue founds the Northern Zhou in place of the Western Wei."
+  owners:
+    northern-zhou: [CN-QH~xining]
+- date: "c. 560"
+  note: "About 560. Istämi, yabghu of the western wing of the Turkic khaganate, rules the steppe west of the Altai, Dzungaria and the Ili valley, and with the Sasanian king Khosrow I destroys the Hephthalites. The oasis kingdoms of the Tarim and Gaochang pay tribute to the Turks under their own kings. The western wing becomes a khaganate of its own after the civil war of the 580s."
+  owners:
+    western-gokturk-khaganate: [CN-XJ~dzungaria, CN-XJ~ili]
+- date: "581-03"
+  note: "Yang Jian founds the Sui dynasty in place of the Northern Zhou."
+  owners:
+    sui: [CN-QH~xining]
+- date: "609-06"
+  note: "Summer 609. After the Tiele defeat the Tuyuhun (608), Emperor Yang of Sui leads an army into their land; the khagan Murong Fuyun flees, and the Sui make his realm the commanderies of Xihai and Heyuan, with Shanshan and Qiemo in the Tarim."
+  owners:
+    sui: [CN-QH!]
+- date: "617-07"
+  note: "Li Gui proclaims himself prince of Liang at Wuwei (617) and takes Xiping (Xining) with the Hexi Corridor."
+  owners:
+    liang-li-gui: [CN-QH~xining]
+- date: "c. 618"
+  note: "About 617–619. As Sui rule collapses, Murong Fuyun comes back and recovers the Tuyuhun lands."
+  owners:
+    tuyuhun: [CN-QH!]
+- date: "c. 618"
+  note: "About 618 (the dates of this time are uncertain). Songtsen Gampo succeeds his father Namri Songtsen, who had united the clans of central Tibet under the kings of Yarlung; Lhasa becomes the seat of the Tibetan Empire. Zhangzhung (Yangtong in Chinese sources), a kingdom of western Tibet with its royal seat at Khyunglung on the upper Sutlej, is allied to Tibet by marriage; the Tang annals say it submitted to Songtsen Gampo in 634, but it kept its own king until the Tibetan conquest of about 644."
+  owners:
+    tibet: [CN-XZ!]
+    zhangzhung-kingdom: [CN-XZ~ngari]
+- date: "619-05"
+  note: "May 619. Li Gui, who had made himself king of Liang at Wuwei in 617, is defeated; the Tang take Shanzhou (Xining) in the Huangshui valley."
+  owners:
+    tang: [CN-QH~xining]
+- date: "630-03"
+  note: "The Tang general Li Jing defeats the Eastern Turks, and their khagan Illig is captured: the Turkic khaganate in the east ends. The Tang settle the Turks on the frontier and rule the steppe north of the Yellow River through area commands. North of the Gobi the Xueyantuo, whose Yinan had taken the title of khagan in 628, rule the Tiele tribes from the Tula river. The lord of Yiwu (Hami) submits to the Tang, who make it the prefecture of Xiyizhou."
+  owners:
+    xueyantuo: [MN-071, MN-046, MN-043, MN-057, MN-065, MN-041, MN-073, MN-035, MN-067, MN-055, MN-069, MN-047, MN-1, MN-059, MN-064, MN-049, MN-037, MN-053, MN-063, MN-039, MN-061, MN-051, RU-BU, RU-ZAB, RU-TY, RU-AL]
+    tang: [CN-NM!, CN-XJ~hami]
+    none: [CN-NM~alxa]
+- date: "632"
+  note: "The Kyrgyz of the upper Yenisei, who live by farming and herding in the Minusinsk basin under their own ruler, receive an envoy of the Tang (632); a Kyrgyz chief comes to the Tang court in 648. In the 690s their ruler Bars Beg takes the title of khagan."
+  owners:
+    yenisei-kyrgyz: [RU-KK, RU-KYA~minusinsk, RU-KEM]
+- date: "638"
+  note: "Songtsen Gampo’s army, having subdued the peoples of the upper Yangtze and Mekong, attacks the Tang at Songzhou in Sichuan; western Kham is under Tibetan rule."
+  owners:
+    tibet: [CN-XZ~chamdo]
+- date: "640-09"
+  note: "A Tang army under Hou Junji takes Gaochang; its last king, Qu Wentai, dies as it approaches. The Tang make the Turfan basin the prefecture of Xizhou, with the Anxi Protectorate, and add Tingzhou at Beshbalik."
+  owners:
+    tang: [CN-XJ~turfan]
+- date: "c. 644"
+  note: "About 644 (R. A. Stein: 645). Songtsen Gampo has the king of Zhangzhung, Ligmikya, ambushed and killed, and annexes his kingdom; it rises again after 677 and is brought back under Tibetan rule."
+  owners:
+    tibet: [CN-XZ~ngari]
+- date: "646-07"
+  note: "The Tang and the Uyghurs destroy the Xueyantuo (646). The Tiele tribes of Mongolia, led by the Uyghurs, submit to the Tang, who rule them through their own chiefs under the Yanran and later the Hanhai protectorates."
+  owners:
+    none: [MN-071, MN-046, MN-043, MN-057, MN-065, MN-041, MN-073, MN-035, MN-067, MN-055, MN-069, MN-047, MN-1, MN-059, MN-064, MN-049, MN-037, MN-053, MN-063, MN-039, MN-061, MN-051, RU-BU, RU-ZAB, RU-TY, RU-AL]
+- date: "648-12"
+  note: "After taking Karashahr (644), a Tang army under the Turkic general Ashina She’er conquers Kucha (648–649); the Anxi Protectorate moves to Kucha."
+  owners:
+    tang: [CN-XJ!]
+- date: "651"
+  note: "Ashina Helu, khagan of the Western Turks, breaks with the Tang; after the murder of the Protector-General, the Anxi Protectorate moves back to Xizhou, and Kucha has its own king again."
+  owners:
+    kucha: [CN-XJ!]
+- date: "658"
+  note: "After Su Dingfang defeats Ashina Helu (657), the Tang move the Anxi Protectorate back to Kucha and set up the Four Garrisons at Kucha, Khotan, Shule and Karashahr; the kings stay on under Tang protectors-general."
+  owners:
+    tang: [CN-XJ!, CN-XJ~kashgar, CN-XJ~khotan]
+- date: "663"
+  note: "The Tibetan minister Gar Tongtsen conquers the Tuyuhun; their khagan Nuohebo flees to the Tang at Liangzhou. A Tang army sent to restore him is destroyed at the Dafei River in 670."
+  owners:
+    tibet: [CN-QH!]
+- date: "670-04"
+  note: "The Tibetans, with Khotan as their ally, take Kucha and the Four Garrisons, and the Tang give them up. Tibet holds the Tarim and the routes to it across the Aksai Chin; the Tang come back for some years after 679, and leave again in 686."
+  owners:
+    tibet: [CN-XJ!, CN-XJ~kashgar, CN-XJ~aksaichin, CN-XZ~aksaichin]
+    khotan-kingdom: [CN-XJ~khotan]
+
+# ---- The Second Turkic Khaganate and the Tang in the Tarim, 682–744
+- date: "682-07"
+  note: "Ilterish (Qutlugh) of the Ashina raises the Turks against the Tang from the Yinshan and the Black Sands, and raids the frontier from July 682: the Second Turkic Khaganate."
+  owners:
+    second-turkic-khaganate: [CN-NM!, CN-NM~alxa]
+- date: "c. 685"
+  note: "About 685. Ilterish and his adviser Tonyukuk defeat the Toquz Oghuz and take the Ötüken, the sacred mountains of the Orkhon and Khangai; the khaganate holds the Mongolian plateau."
+  owners:
+    second-turkic-khaganate: [MN-071, MN-046, MN-043, MN-057, MN-065, MN-041, MN-073, MN-035, MN-067, MN-055, MN-069, MN-047, MN-1, MN-059, MN-064, MN-049, MN-037, MN-053, MN-063, MN-039, MN-061, MN-051]
+- date: "692-11"
+  note: "Wang Xiaojie defeats the Tibetans and retakes Kucha, Khotan and Shule; the Anxi Protectorate goes back to Kucha with a standing garrison of 30,000 men."
+  owners:
+    tang: [CN-XJ!, CN-XJ~kashgar, CN-XJ~khotan]
+- date: "703"
+  note: "Wuzhile, khagan of the Turgesh since 699, takes Suyab and rules from Chach to Turfan."
+  owners:
+    turgesh: [CN-XJ~dzungaria, CN-XJ~ili]
+- date: "707"
+  note: "Khagan Qapaghan defeats the Bayirku (706–707); the Turks hold the land from the upper Kerulen to Lake Baikal."
+  owners:
+    second-turkic-khaganate: [RU-BU, RU-ZAB]
+- date: "709"
+  note: "The Turks take Tuva and the Altai and cross the Sayan Mountains against the Kyrgyz, whose khagan Bars Beg falls in the battle of the winter of 710–711; the Kyrgyz rulers keep their land under Turkish overlordship."
+  owners:
+    second-turkic-khaganate: [RU-TY, RU-AL]
+- date: "739"
+  note: "After the murder of the Turgesh khagan Suluk (737 or 738) the Turgesh fall into civil war; the Karluk, Basmyl and Chuyue tribes of Dzungaria answer to no khagan."
+  owners:
+    none: [CN-XJ~dzungaria]
+
+# ---- The Uyghurs and Tibet, 744–800
+- date: "744"
+  note: "The Basmyls, Uyghurs and Karluks, who rose in 742, overthrow the Second Turkic Khaganate; the Basmyls take the Ötüken and kill the khagan, and the Uyghurs and Karluks then defeat the Basmyls. Kutlug Bilge Khagan founds the Uyghur Khaganate and builds Ordu-Baliq on the Orkhon."
+  owners:
+    uyghur-khaganate: [MN-071, MN-046, MN-043, MN-057, MN-065, MN-041, MN-073, MN-035, MN-067, MN-055, MN-069, MN-047, MN-1, MN-059, MN-064, MN-049, MN-037, MN-053, MN-063, MN-039, MN-061, MN-051, RU-BU, RU-ZAB, RU-TY, RU-AL, CN-NM!, CN-NM~alxa]
+- date: "c. 750"
+  note: "About 749–750. Bayanchur (Moyun Chur), the second Uyghur khagan, subdues the Tatars of eastern Mongolia; the Uyghurs rule the steppe to the Greater Khingan."
+  owners:
+    uyghur-khaganate: [CN-NM~hulunbuir]
+- date: "763"
+  note: "With the Tang armies drawn east by the An Lushan rebellion (755–763), the Tibetans take the Huangshui valley and the rest of Longyou, and in November 763 they hold Chang’an for fifteen days."
+  owners:
+    tibet: [CN-QH~xining]
+- date: "766"
+  note: "The Karluks take Zhetysu and the Ili valley and end the Turgesh khaganate."
+  owners:
+    karluks: [CN-XJ~ili]
+- date: "781"
+  note: "The Tibetans take Yizhou (Hami), cut off from the Tang since the fall of the Hexi Corridor."
+  owners:
+    tibet: [CN-XJ~hami]
+- date: "790"
+  note: "The Tibetans, with the Karluks and the Shatuo, take Beiting (Beshbalik) and defeat the Uyghur and Tang army that comes to relieve it; Kucha and Shule fall to them. The Chinese monk Wukong had still found Tang commanders in the Four Garrisons in 789."
+  owners:
+    tibet: [CN-XJ!, CN-XJ~kashgar]
+- date: "791"
+  note: "The Uyghurs defeat the Tibetans and Karluks near Beiting and hold Dzungaria."
+  owners:
+    uyghur-khaganate: [CN-XJ~dzungaria]
+- date: "792"
+  note: "The Tibetans take Khotan, whose kings rule on as their vassals, and Xizhou, the last Tang town of the Turfan basin. The Uyghurs defeat the Tibetans and Karluks and take Gaochang, and rout the Tibetans at Yushu east of Kucha: the Turfan basin and the northern Tarim come under the Uyghurs, who take Gaochang again in 803."
+  owners:
+    khotan-kingdom: [CN-XJ~khotan]
+    uyghur-khaganate: [CN-XJ~turfan, CN-XJ!]

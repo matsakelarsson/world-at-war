@@ -1,0 +1,104 @@
+id: battle-of-fei-river
+name: Battle of Fei River
+start: "383-08"
+end: "383-12"
+tier: B
+summary: "The battle in which the Eastern Jin defeated the great army of Fu Jian, emperor of the Former Qin, who had united northern China and set out to conquer the south. Against the advice of his ministers Fu Jian gathered, by the sources, 600,000 foot soldiers and 270,000 horsemen, drawn from all the peoples of his empire, and marched south in the eighth month of 383. His brother Fu Rong took Shouchun on the Huai. The Jin court gave Xie Shi and Xie Xuan some 80,000 men, among them the veteran Northern Garrison army. In the eleventh month Liu Laozhi’s 5,000 men broke a Qin force at Luojian. Fu Jian’s army then faced the Jin across the Fei River. Xie Xuan asked him to draw back so that the Jin could cross and fight; Fu Jian agreed, meaning to strike them as they crossed, but the withdrawal turned into a rout when the Jin captive Zhu Xu cried that the Qin were defeated. Fu Rong was killed, and Fu Jian fled north wounded by an arrow. The defeat broke the Former Qin: Murong Chui and Yao Chang founded the Later Yan and the Later Qin in 384, Fu Jian was killed by Yao Chang in 385, and the north fell apart again. The south stayed independent for two more centuries."
+countries: [cn]
+sides:
+  - id: fq
+    name: Former Qin
+    polities: [former-qin]
+    ink: orange
+    moves: Former Qin moves
+    success: Former Qin success
+  - id: jin
+    name: Eastern Jin
+    polities: [jin-dynasty]
+    ink: blue
+    moves: Jin moves
+    success: Jin success
+notes:
+  - "The battle is told in the Book of Jin, compiled in the 7th century, and in the Zizhi Tongjian. The size of Fu Jian’s army, 870,000 men, is that of these sources, and some historians doubt the whole account; only part of his army reached the front. The proverbs “every bush and tree looks like an enemy soldier” and “the cry of the crane and the sound of the wind” come from the story of the rout."
+sources:
+  - title: Battle of Fei River (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Fei_River
+  - title: Fu Jian (337–385) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Fu_Jian_(337%E2%80%93385)
+  - title: Xie Xuan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Xie_Xuan
+  - title: "Michael C. Rogers, The Chronicle of Fu Chien: A Case of Exemplar History (University of California Press, 1968)"
+  - title: "David A. Graff, Medieval Chinese Warfare, 300–900 (Routledge, 2002)"
+steps:
+  - title: Shouchun and Luojian
+    date: autumn 383
+    when: "383"
+    borders: "383-11"
+    countries: [cn]
+    view:
+      center: [115.5, 33.0]
+      size: [1100, 900]
+    body:
+      - "Fu Jian, sure that his army could “dam the Yangtze by throwing in their whips”, set out from Chang’an in the eighth month of 383. While the troops from the west and north were still on the road, his brother Fu Rong with the vanguard reached the Huai and in the tenth month took Shouchun. Fu Jian hurried ahead from Xiangcheng with 8,000 light horsemen to join him."
+      - "The Jin commanders Xie Shi and Xie Xuan, brother and nephew of the chancellor Xie An, advanced with some 80,000 men. In the eleventh month Liu Laozhi, with 5,000 men of the Northern Garrison army, crossed the Luo stream by night and routed 50,000 Qin soldiers under Liang Cheng, who was killed. Looking out from the walls of Shouchun at the Jin army drawn up on the far bank, Fu Jian is said to have taken the trees on Mount Bagong for soldiers."
+    facts:
+      - [Fu Jian’s army, "870,000 men by the sources"]
+      - [Shouchun, "taken by Fu Rong, tenth month of 383"]
+      - [Battle of Luojian, "eleventh month of 383, Jin victory"]
+    markers:
+      - kind: taken
+        side: fq
+        name: Shouchun
+        date: tenth month of 383
+        text: Fu Rong took the city on the Huai.
+        lonlat: [116.78, 32.57]
+        lp: l
+      - kind: battle
+        side: jin
+        name: Luojian
+        date: eleventh month of 383
+        text: Liu Laozhi’s night attack routed Liang Cheng’s army.
+        lonlat: [117.0, 32.65]
+        lp: r
+      - kind: capital
+        side: jin
+        name: Jiankang
+        date: "383"
+        text: The Eastern Jin capital.
+        lonlat: [118.78, 32.06]
+    arrows:
+      - side: fq
+        label: Fu Rong
+        via: [[114.9, 33.7], [115.8, 33.1], [116.7, 32.6]]
+      - side: jin
+        label: Xie Xuan
+        via: [[118.7, 32.1], [118.1, 32.4], [117.1, 32.6]]
+  - title: The Fei River
+    date: eleventh month of 383
+    when: "383"
+    borders: "383-12"
+    countries: [cn]
+    view:
+      center: [116.8, 32.7]
+      size: [300, 250]
+    body:
+      - "The Qin army drew up on the west bank of the Fei River, which flows into the Huai below Shouchun. Xie Xuan sent word that if Fu Jian would pull back a little, the Jin would cross and settle the matter in battle. Fu Jian agreed, meaning to fall on the Jin with his horsemen as they crossed. But when his men began to move back, they could not be stopped; Zhu Xu, a Jin officer captured at Xiangyang in 379, shouted from the rear that the Qin army was beaten, and the withdrawal became a flight."
+      - "The Jin crossed and attacked. Fu Rong, trying to rally the men, fell from his horse and was killed. The fleeing soldiers, says the Book of Jin, took the cry of cranes and the sound of the wind for the pursuing Jin, and died in their thousands of hunger and cold. Fu Jian, wounded by an arrow, reached Luoyang with some 100,000 men; only Murong Chui’s corps came back whole. Within two years the Former Qin had broken up."
+    facts:
+      - [Battle of the Fei River, "eleventh month of 383, Jin victory"]
+      - [Death of Fu Rong, "383"]
+      - [Death of Fu Jian, "385, killed by Yao Chang"]
+    markers:
+      - kind: battle
+        side: jin
+        name: Fei River
+        date: eleventh month of 383
+        text: The Qin withdrawal to let the Jin cross turned into a rout.
+        lonlat: [116.75, 32.68]
+    arrows:
+      - side: jin
+        label: Xie Xuan
+        via: [[117.05, 32.65], [116.9, 32.67], [116.7, 32.7]]
+      - side: fq
+        label: Flight of Fu Jian
+        via: [[116.7, 32.75], [116.4, 33.1], [115.5, 33.7]]

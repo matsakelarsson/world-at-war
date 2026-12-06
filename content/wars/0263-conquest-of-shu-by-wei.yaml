@@ -1,0 +1,111 @@
+id: conquest-of-shu-by-wei
+name: Conquest of Shu by Wei
+start: "263-09"
+end: "264-03"
+tier: B
+summary: "The campaign in which the Wei, ruled in fact by the regent Sima Zhao, conquered Shu Han, the smallest of the Three Kingdoms. In the autumn of 263 Zhong Hui led the main Wei army, more than 100,000 men, through the Qinling valleys into Hanzhong, while Deng Ai and Zhuge Xu advanced from the west against the Shu general Jiang Wei. Jiang Wei fell back to the pass of Jiange and held Zhong Hui there. Deng Ai then led a small force through the mountains of Yinping, some 700 li without roads, came down on Jiangyou, defeated Zhuge Liang’s son Zhuge Zhan at Mianzhu and marched on Chengdu. The emperor Liu Shan surrendered in the eleventh month of 263, and Jiang Wei, on his orders, laid down his arms. Early in 264 Zhong Hui, after having Deng Ai arrested, plotted with Jiang Wei to make himself independent in Sichuan; his officers rose and killed them both, and Deng Ai was murdered. The conquest prepared the way for Sima Zhao’s son Sima Yan to found the Jin dynasty in 266."
+countries: [cn]
+sides:
+  - id: wei
+    name: Wei
+    polities: [cao-wei]
+    ink: navy
+    moves: Wei moves
+    success: Wei success
+  - id: shu
+    name: Shu Han
+    polities: [shu-han]
+    ink: green
+    moves: Shu moves
+    success: Shu success
+notes:
+  - The campaign is told in Chen Shou’s Records of the Three Kingdoms, in the biographies of Deng Ai, Zhong Hui and Jiang Wei; Chen Shou himself was a former official of Shu.
+sources:
+  - title: Conquest of Shu by Wei (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Conquest_of_Shu_by_Wei
+  - title: Deng Ai (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Deng_Ai
+  - title: Zhong Hui's Rebellion (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Zhong_Hui%27s_Rebellion
+  - title: "Albert E. Dien and Keith N. Knapp (eds.), The Cambridge History of China, vol. 2: The Six Dynasties, 220–589 (Cambridge University Press, 2019)"
+  - title: "Rafe de Crespigny, A Biographical Dictionary of Later Han to the Three Kingdoms (23–220 AD) (Brill, 2007)"
+steps:
+  - title: Hanzhong and Jiange
+    date: autumn 263
+    when: "263"
+    borders: "263-10"
+    countries: [cn]
+    view:
+      center: [105.8, 32.8]
+      size: [700, 700]
+    body:
+      - "In the eighth month of 263 Zhong Hui marched through the Xie, Luo and Ziwu valleys into Hanzhong. The Shu garrisons had been pulled back into the fortresses of Hancheng and Lecheng, which held out, and Zhong Hui passed them by and took the Yang’an pass. In the west Deng Ai attacked Jiang Wei at Tazhong, and Zhuge Xu tried to cut his retreat at the Yinping bridge, but Jiang Wei slipped past."
+      - "Jiang Wei joined the other Shu commanders at Jiange, the Sword Gate, where the road to Chengdu passes between cliffs. Zhong Hui could not force the pass, his supplies ran short, and he thought of withdrawing."
+    facts:
+      - [Wei armies, "Zhong Hui, Deng Ai and Zhuge Xu"]
+      - [Jiange, "held by Jiang Wei"]
+    markers:
+      - kind: held
+        side: shu
+        name: Jiange
+        date: autumn 263
+        text: Jiang Wei held the Sword Gate against Zhong Hui.
+        lonlat: [105.52, 32.2]
+        lp: l
+      - kind: taken
+        side: wei
+        name: Yang’an pass
+        date: "263"
+        text: Zhong Hui took the pass that guarded the road from Hanzhong to Sichuan.
+        lonlat: [106.25, 33.15]
+    arrows:
+      - side: wei
+        label: Zhong Hui
+        via: [[107.6, 34.2], [107.2, 33.5], [106.3, 33.15], [105.8, 32.6], [105.6, 32.25]]
+      - side: wei
+        label: Deng Ai
+        via: [[104.0, 34.6], [104.3, 34.0], [104.7, 33.3]]
+  - title: Yinping and Chengdu
+    date: winter 263
+    when: "263"
+    borders: "263-12"
+    countries: [cn]
+    view:
+      center: [104.8, 31.8]
+      size: [700, 700]
+    body:
+      - "In the tenth month Deng Ai led his men from Yinping south through the mountains, cutting roads and building bridges; at one cliff he wrapped himself in felt and rolled down. The garrison of Jiangyou surrendered. At Mianzhu Zhuge Zhan, the son of Zhuge Liang, refused to surrender and was killed in battle with his son."
+      - "Chengdu had no army left. Liu Shan, on the advice of Qiao Zhou, surrendered to Deng Ai in the eleventh month and ordered Jiang Wei to yield. In the first month of 264 Zhong Hui, who had sent Deng Ai to the capital in a cage, tried to rebel with Jiang Wei, but his officers rose and killed them both. Liu Shan was taken to Luoyang and lived there as the Duke of Anle."
+    facts:
+      - [Battle of Mianzhu, "263, Zhuge Zhan killed"]
+      - [Surrender of Liu Shan, "eleventh month of 263"]
+      - [Zhong Hui’s rebellion, "first month of 264"]
+    markers:
+      - kind: taken
+        side: wei
+        name: Jiangyou
+        date: tenth month of 263
+        text: The garrison surrendered to Deng Ai as he came out of the mountains.
+        lonlat: [104.75, 31.78]
+      - kind: battle
+        side: wei
+        name: Mianzhu
+        date: "263"
+        text: Deng Ai defeated and killed Zhuge Zhan.
+        lonlat: [104.2, 31.34]
+        lp: l
+      - kind: taken
+        side: wei
+        name: Chengdu
+        date: eleventh month of 263
+        text: Liu Shan surrendered to Deng Ai.
+        lonlat: [104.07, 30.66]
+    arrows:
+      - side: wei
+        label: Deng Ai
+        via: [[104.7, 33.0], [104.6, 32.4], [104.75, 31.8], [104.2, 31.35], [104.1, 30.7]]
+    areas:
+      - style: gained
+        side: wei
+        label: Taken by the Wei
+        atoms: [CN-SC!, CN-SC~jianchang, CN-CQ, CN-SN~hanzhong, CN-YN, CN-GZ]

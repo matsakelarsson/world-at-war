@@ -1,0 +1,118 @@
+id: chen-sheng-wu-guang-uprising
+name: Chen Sheng–Wu Guang uprising
+start: "-209-08"
+end: "-208"
+tier: B
+summary: "The first great rising against the Qin dynasty, also called the Dazexiang uprising. In the seventh month of 209 BCE, a year after the death of the First Emperor, 900 conscripts on their way to the northern frontier were held up by rain at Dazexiang. Late arrival was punishable by death, and their two leaders, Chen Sheng and Wu Guang, killed their officers and rose in revolt. They took the old Chu capital Chen, where Chen Sheng proclaimed himself king of Zhang Chu, “Chu Expanded”, and sent armies in every direction. Risings broke out all over the former kingdoms, and new kings appeared in Zhao, Yan, Qi and Wei. One rebel army under Zhou Wen came within a few miles of the capital Xianyang before the general Zhang Han, with an army of convicts freed from the imperial tombs, drove it back. Wu Guang was killed by his own officers before Xingyang, and late in 209 or early in 208 BCE Chen Sheng was murdered by his charioteer. The rising failed, but the rebellion it set off destroyed the Qin within three years."
+countries: [cn]
+sides:
+  - id: qin
+    name: Qin dynasty
+    polities: [qin]
+    ink: slate
+    moves: Qin moves
+    success: Qin success
+  - id: zc
+    name: Zhang Chu and the other rebel kingdoms
+    polities: [zhang-chu, zhao, yan, qi, western-chu]
+    ink: orange
+    moves: Rebel moves
+    success: Rebel success
+notes:
+  - The map shows the kingdoms that rebel leaders set up in the old lands of Zhao, Yan, Qi and Chu from the autumn of 209 BCE; Chen Sheng’s own kingdom of Zhang Chu is not drawn.
+  - The rising is told by Sima Qian in the Records of the Grand Historian (chapter 48, “The Hereditary House of Chen She”), who gave Chen Sheng the place of a founder of a ruling house. The years follow the Qin calendar, whose year began in the tenth month; Chen Sheng’s death fell in its twelfth month, early in 208 BCE by most reckonings.
+sources:
+  - title: Dazexiang uprising (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Dazexiang_uprising
+  - title: Chen Sheng (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Chen_Sheng
+  - title: "Sima Qian, Records of the Grand Historian: Han Dynasty I, trans. Burton Watson (Columbia University Press, 1993)"
+  - title: "Michael Loewe and Denis Twitchett (eds.), The Cambridge History of China, vol. 1: The Ch’in and Han Empires, 221 B.C.–A.D. 220 (Cambridge University Press, 1986)"
+steps:
+  - title: Dazexiang and Chen
+    date: 209 BCE
+    when: "-209"
+    borders: "-209-08"
+    countries: [cn]
+    view:
+      center: [114.0, 34.0]
+      size: [1300, 900]
+    body:
+      - "Chen Sheng, a farm labourer, and Wu Guang were leaders of 900 conscripts marching to garrison Yuyang in the north-east. At Dazexiang, in the north of today’s Anhui, heavy rain made them late, and under Qin law the penalty was death. “Since we die either way,” Chen Sheng is said to have asked, “why not die for a kingdom?” They hid a cloth reading “Chen Sheng will be king” in a fish, had Wu Guang cry like a fox at night, killed their two officers and rose in the names of the dead Qin prince Fusu and the Chu general Xiang Yan."
+      - "Their army grew as it went and took Chen, the last capital of Chu, where the elders asked Chen Sheng to be king. He took the title king of Zhang Chu and sent his generals out: Wu Guang to Xingyang, Zhou Wen west against the capital, Wu Chen north to Zhao. Across the land, local men killed the Qin magistrates and joined the revolt."
+    facts:
+      - [Rising at Dazexiang, "seventh month of 209 BCE"]
+      - [Kingdom of Zhang Chu, "capital Chen (Huaiyang)"]
+    markers:
+      - kind: event
+        side: zc
+        name: Dazexiang
+        date: 209 BCE
+        text: The 900 conscripts killed their officers and rose here.
+        lonlat: [116.95, 33.62]
+      - kind: taken
+        side: zc
+        name: Chen
+        date: 209 BCE
+        text: The last capital of Chu, where Chen Sheng became king.
+        lonlat: [114.88, 33.73]
+        lp: b
+      - kind: capital
+        side: qin
+        name: Xianyang
+        date: 209 BCE
+        text: The Qin capital.
+        lonlat: [108.71, 34.33]
+    arrows:
+      - side: zc
+        phase: 1
+        via: [[116.95, 33.62], [116.0, 33.7], [115.0, 33.73]]
+      - side: zc
+        phase: 2
+        label: Wu Guang
+        via: [[114.8, 33.9], [114.1, 34.4], [113.5, 34.75]]
+      - side: zc
+        phase: 2
+        label: Zhou Wen
+        via: [[114.7, 33.9], [112.5, 34.6], [110.3, 34.55], [109.3, 34.4]]
+  - title: Zhang Han strikes back
+    date: 209–208 BCE
+    when: "-209"
+    borders: "-208"
+    countries: [cn]
+    view:
+      center: [112.5, 34.3]
+      size: [1200, 700]
+    body:
+      - "Zhou Wen, gathering men as he went, passed the Hangu pass and camped at Xi, a few miles from Xianyang, with an army the sources put at hundreds of thousands. The Second Emperor had no army at hand; on the advice of the minister Zhang Han he freed the convicts working on the First Emperor’s tomb at Mount Li and armed them. Zhang Han drove Zhou Wen back through the passes and destroyed his army; Zhou Wen killed himself."
+      - "Wu Guang had been besieging Xingyang for months. His officer Tian Zang, claiming that he was arrogant and incompetent, killed him and marched against Zhang Han, who defeated and killed him too. Zhang Han then marched on Chen. Chen Sheng fled and was murdered by his charioteer Zhuang Jia, who surrendered to the Qin. One of Chen Sheng’s officers retook Chen, and the rebellion lived on under new leaders, among them Xiang Liang and his nephew Xiang Yu of Chu, and Liu Bang of Pei."
+    facts:
+      - [Zhou Wen’s defeat, "at Xi, then in the passes, 209 BCE"]
+      - [Death of Wu Guang, "killed by Tian Zang"]
+      - [Death of Chen Sheng, "late 209 or early 208 BCE"]
+    markers:
+      - kind: battle
+        side: qin
+        name: Xi
+        date: 209 BCE
+        text: Zhang Han’s convict army defeated Zhou Wen here, near the capital.
+        lonlat: [109.3, 34.4]
+        lp: b
+      - kind: siege
+        side: qin
+        name: Xingyang
+        date: 209–208 BCE
+        text: Wu Guang besieged the city until his officers killed him.
+        lonlat: [113.38, 34.79]
+        lp: t
+      - kind: taken
+        side: qin
+        name: Chen
+        date: early 208 BCE
+        text: Zhang Han took the city; Chen Sheng fled and was murdered.
+        lonlat: [114.88, 33.73]
+        lp: b
+    arrows:
+      - side: qin
+        label: Zhang Han
+        via: [[109.3, 34.4], [110.5, 34.6], [112.0, 34.7], [113.3, 34.8], [114.2, 34.2], [114.8, 33.8]]

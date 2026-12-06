@@ -1,0 +1,339 @@
+id: goguryeo-tang-war
+name: Goguryeo–Tang War
+start: "645"
+end: "668"
+tier: A
+summary: "The wars in which the Tang dynasty, at last with Silla as its ally, destroyed Goguryeo, the kingdom that had defeated the Sui. After Yeon Gaesomun seized power in Pyongyang in 642 and Goguryeo and Baekje pressed Silla, Emperor Taizong led an invasion in person in 645. His armies took Gaimou, Liaodong and Baiyan and routed a Goguryeo relief army at Mount Zhubi, but the fortress of Ansi held out for about three months and the onset of winter forced him to withdraw. Raids followed for years. After the Tang and Silla destroyed Baekje in 660, a Tang army besieged Pyongyang in 661–662 without success. Yeon Gaesomun’s death set his sons against each other; the eldest, Namsaeng, went over to the Tang, and in 667–668 the armies of Li Ji and of Silla took Xincheng, Buyeo and finally Pyongyang, where King Bojang surrendered in the ninth month of 668. The Tang set up the Protectorate General to Pacify the East at Pyongyang, but within a few years the Silla–Tang War drove them out of the peninsula."
+countries: [cn, kp, kr]
+sides:
+  - id: tang
+    name: Tang dynasty
+    polities: [tang]
+    ink: red
+    moves: Tang moves
+    success: Tang success
+  - id: sil
+    name: Silla
+    polities: [silla]
+    ink: purple
+    moves: Silla moves
+    success: Silla success
+  - id: gog
+    name: Goguryeo
+    polities: [goguryeo]
+    ink: teal
+    moves: Goguryeo moves
+    success: Goguryeo success
+notes:
+  - "The Old and New Books of Tang and the Comprehensive Mirror give the Tang side; the Samguk sagi (1145) adds Korean traditions, among them the name Yang Manchun for the commander of Ansi, which the Chinese sources do not give. Numbers of soldiers and captives are those of the official histories."
+  - "Months are those of the Chinese lunar calendar, which ran about one month behind the Western one. The sites of several fortresses, such as Gaimou and Buyeo, are debated."
+  - "Baekje’s fall in 660, an episode of the same struggle, is told in the Tang–Silla conquest of Baekje; the end of Tang rule in Korea in the Silla–Tang War."
+sources:
+  - title: Goguryeo–Tang War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Goguryeo%E2%80%93Tang_War
+  - title: Siege of Ansi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Ansi
+  - title: Yeon Gaesomun (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Yeon_Gaesomun
+  - title: Protectorate General to Pacify the East (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Protectorate_General_to_Pacify_the_East
+  - title: Koguryŏ (Britannica)
+  - title: "David A. Graff, Medieval Chinese Warfare, 300–900 (Routledge, 2002)"
+  - title: "Denis Twitchett (ed.), The Cambridge History of China, vol. 3: Sui and T’ang China, 589–906, part 1 (Cambridge University Press, 1979)"
+  - title: "Ki-baik Lee, A New History of Korea (Harvard University Press, 1984)"
+steps:
+  - title: Yeon Gaesomun and the road to war
+    date: 631–644
+    when: "642"
+    borders: "644"
+    countries: [kp, kr, cn]
+    view:
+      center: [125.2, 39.4]
+      size: [1100, 1100]
+    body:
+      - "After the fall of the Sui, Goguryeo made peace with the new Tang dynasty, exchanged prisoners and sent tribute, but from 631 it built a long line of walls and forts, the Thousand-li Wall, along its frontier from the Songhua plain to the Liaodong coast. In 642 the general Yeon Gaesomun, who had been sent to oversee the work, killed King Yeongnyu and more than a hundred officials at a review of troops in Pyongyang, put the king’s nephew Bojang on the throne and made himself Dae Mangniji, holding all military and civil power."
+      - "The same year Baekje under King Uija took some forty fortresses from Silla, among them Daeya in the west of Gyeongsang. The Silla envoy Kim Chunchu went to Pyongyang to ask for help and was held there; Silla then turned to the Tang. In 643 Taizong’s envoy ordered Goguryeo to stop attacking Silla, and Yeon Gaesomun refused. Taizong, who had served in the Sui wars, resolved to lead a campaign himself, citing the murder of the king and the bones of the Sui soldiers left in Liaodong, and in 644 he gathered troops at Youzhou and ships in Shandong."
+    facts:
+      - [Thousand-li Wall, "built 631–647"]
+      - [Yeon Gaesomun’s coup, "642"]
+      - [Baekje takes Daeya from Silla, "642"]
+    markers:
+      - kind: capital
+        side: gog
+        name: Pyongyang
+        date: "642"
+        text: Yeon Gaesomun killed King Yeongnyu here and seized power.
+        lonlat: [125.75, 39.02]
+      - kind: taken
+        side: none
+        name: Daeya
+        date: "642"
+        text: Silla’s fortress in the west of Gyeongsang (Hapcheon), taken by Baekje.
+        lonlat: [128.16, 35.57]
+      - kind: capital
+        side: sil
+        name: Gyeongju
+        date: "642"
+        text: The Silla capital, from where Kim Chunchu went to ask Goguryeo and then the Tang for help.
+        lonlat: [129.21, 35.84]
+    areas:
+      - style: front
+        side: gog
+        label: Thousand-li Wall (approximate)
+        line: [[124.3, 43.4], [124.1, 42.6], [123.9, 41.9], [123.3, 41.3], [122.6, 40.7], [122.2, 40.2]]
+  - title: "Across the Liao: Gaimou, Liaodong and Baiyan"
+    date: 645, fourth to sixth month
+    when: "645"
+    borders: "645-06"
+    countries: [cn]
+    view:
+      center: [122.9, 40.6]
+      size: [700, 650]
+    body:
+      - "In the spring of 645 Li Ji, with some 60,000 men, crossed the Liao at Tongding, where the Goguryeo did not expect him, and in the fourth month took Gaimou, a fortress east of today’s Shenyang, with more than 20,000 captives. Zhang Liang sailed from Laizhou with more than 40,000 men in 500 ships and took Beisha at the tip of the Liaodong peninsula. Taizong followed with the main army, crossing two hundred li of mud in the Liao marshes on causeways of earth and brushwood."
+      - "Liaodong city, which had defied Emperor Yang three times, was attacked with catapults and rams. In the fifth month a strong south wind fanned a fire set at its south-west tower, the Tang broke in, and the city fell with some 10,000 soldiers and 40,000 people; Taizong renamed it Liaozhou. In the sixth month Baiyan surrendered without a fight."
+    facts:
+      - [Li Ji’s army, "about 60,000"]
+      - [Zhang Liang’s fleet, "500 ships, more than 40,000 men"]
+      - [Liaodong city taken, "fifth month of 645"]
+      - [Baiyan surrenders, "sixth month of 645"]
+    markers:
+      - kind: taken
+        side: tang
+        name: Gaimou
+        date: fourth month of 645
+        text: Taken by Li Ji with more than 20,000 captives. Its site is uncertain; most place it east of today’s Shenyang.
+        lonlat: [123.65, 41.8]
+      - kind: taken
+        side: tang
+        name: Liaodong city
+        date: fifth month of 645
+        text: Stormed after a fire at its south-west tower; renamed Liaozhou.
+        lonlat: [123.17, 41.27]
+        lp: l
+      - kind: taken
+        side: tang
+        name: Baiyan
+        date: sixth month of 645
+        text: The fortress, on the Taizi River east of Liaodong, surrendered without a fight.
+        lonlat: [123.33, 41.4]
+      - kind: taken
+        side: tang
+        name: Beisha
+        date: fifth month of 645
+        text: Taken by Zhang Liang’s fleet.
+        lonlat: [121.95, 39.13]
+        lp: l
+    arrows:
+      - side: tang
+        phase: 1
+        label: Li Ji
+        via: [[121.8, 41.9], [122.5, 41.85], [123.2, 41.85], [123.6, 41.8]]
+      - side: tang
+        phase: 1
+        label: Zhang Liang
+        via: [[120.6, 38.6], [121.3, 38.85], [121.9, 39.07]]
+      - side: tang
+        phase: 2
+        label: Taizong
+        via: [[121.6, 41.45], [122.3, 41.35], [122.9, 41.28], [123.1, 41.27]]
+      - side: tang
+        phase: 2
+        via: [[123.6, 41.75], [123.4, 41.5], [123.22, 41.32]]
+    areas:
+      - style: occupied
+        side: tang
+        label: Taken by the Tang in 645 (approximate)
+        polygon: [[122.95, 41.1], [123.5, 41.05], [123.95, 41.55], [123.95, 41.95], [123.4, 42.0], [122.95, 41.6]]
+  - title: Mount Zhubi and the siege of Ansi
+    date: 645, sixth to ninth month
+    when: "645"
+    borders: "645-08"
+    countries: [cn]
+    view:
+      center: [122.6, 40.95]
+      size: [520, 480]
+    body:
+      - "Taizong moved south against Ansi, which guarded the road down the Liaodong peninsula. Yeon Gaesomun sent a relief army, put at 150,000 men with Mohe horsemen, under Go Yeonsu and Go Hyejin. Taizong drew it out with a small force, sent Li Ji and Zhangsun Wuji round its flanks and fell on it at Mount Zhubi; the young officer Xue Rengui made his name in the fighting. Go Yeonsu and Go Hyejin surrendered with 36,800 men. Taizong sent most of the Goguryeo soldiers home and had some 3,300 Mohe put to death."
+      - "Ansi itself would not fall. For about three months the Tang attacked its walls, and Li Daozong spent sixty days building a great earthen ramp against them; when part of the ramp collapsed onto the wall, the defenders broke out and took it. By the ninth month it was growing cold and food was short, and Taizong ordered a retreat. He is said to have left the commander of Ansi a gift of silk for his loyalty to his king. The army struggled back across the Liao marshes in snow and wind, taking some 70,000 people of Liaodong, Gaimou and Baiyan with it into China. Taizong had taken ten fortresses, but Goguryeo stood."
+    facts:
+      - [Battle of Mount Zhubi, "sixth month of 645, Tang victory"]
+      - [Goguryeo soldiers surrendering, "36,800"]
+      - [Siege of Ansi, "about three months; Tang withdrawal in the ninth month"]
+      - [People moved into China, "about 70,000"]
+    markers:
+      - kind: battle
+        side: tang
+        name: Mount Zhubi
+        date: sixth month of 645
+        text: The Goguryeo relief army was routed here and its commanders surrendered.
+        lonlat: [122.7, 40.86]
+        lp: l
+      - kind: siege
+        side: gog
+        name: Ansi
+        date: sixth to ninth month of 645
+        text: The fortress, near today’s Haicheng, held out for about three months against Taizong’s army.
+        lonlat: [122.82, 40.75]
+      - kind: held
+        side: tang
+        name: Liaodong city
+        date: "645"
+        text: The Tang held it until the retreat in the ninth month.
+        lonlat: [123.17, 41.27]
+    arrows:
+      - side: gog
+        phase: 1
+        label: Go Yeonsu and Go Hyejin
+        via: [[123.7, 40.75], [123.3, 40.82], [122.85, 40.86]]
+      - side: tang
+        phase: 1
+        via: [[123.1, 41.2], [122.95, 41.0], [122.78, 40.9]]
+      - side: tang
+        phase: 2
+        label: Withdrawal
+        via: [[122.75, 40.85], [122.55, 41.15], [122.2, 41.4], [121.7, 41.5]]
+  - title: Raids and the siege of Pyongyang
+    date: 647–662
+    when: "647"
+    borders: "661-09"
+    countries: [kp, cn, kr]
+    view:
+      center: [125.6, 39.4]
+      size: [800, 800]
+    body:
+      - "Taizong now wore Goguryeo down with raids. In 647 and 648 armies crossed the Liao and a fleet under Xue Wanche attacked the fortress of Bakjak near the mouth of the Yalu. Taizong was preparing a great invasion for 649 when he died. His son Gaozong resumed the raids from 655, and in 658–659 his generals fought Goguryeo armies in Liaodong. In 660 the Tang changed their plan: with Silla they destroyed Baekje in a single summer and then turned against Goguryeo from the south."
+      - "In the eighth month of 661 Su Dingfang sailed up the Taedong and besieged Pyongyang, while Qibi Heli’s army, coming overland, was held on the Yalu by Yeon Gaesomun’s son Namsaeng. In the first month of 662 Pang Xiaotai’s army was destroyed on the Sasu River near Pyongyang, and he and his thirteen sons were killed. Kim Yusin of Silla brought grain to Su Dingfang’s camp through the snow, but in the second month of 662 Su Dingfang raised the siege and withdrew."
+    facts:
+      - [Raids, "647, 648 and 655–659"]
+      - [Siege of Pyongyang, "eighth month of 661 to second month of 662"]
+      - [Battle of the Sasu, "first month of 662, Goguryeo victory"]
+    markers:
+      - kind: battle
+        side: tang
+        name: Bakjak
+        date: "648"
+        text: Fortress near the mouth of the Yalu, attacked by Xue Wanche’s fleet.
+        lonlat: [124.5, 40.2]
+        lp: l
+      - kind: battle
+        side: gog
+        name: Yalu River
+        date: "661"
+        text: Yeon Namsaeng held the crossing against Qibi Heli’s army.
+        lonlat: [124.9, 40.4]
+      - kind: siege
+        side: gog
+        name: Pyongyang
+        date: 661–662
+        text: Besieged by Su Dingfang for six months.
+        lonlat: [125.75, 39.02]
+      - kind: battle
+        side: gog
+        name: Sasu River
+        date: first month of 662
+        text: Pang Xiaotai’s army was destroyed here; the site, near Pyongyang, is not known exactly.
+        lonlat: [125.6, 39.15]
+        lp: l
+    arrows:
+      - side: tang
+        phase: 1
+        label: Su Dingfang
+        via: [[122.4, 38.3], [124.2, 38.5], [125.2, 38.72], [125.72, 38.98]]
+      - side: tang
+        phase: 1
+        label: Qibi Heli
+        via: [[123.4, 41.0], [124.3, 40.65], [124.85, 40.45]]
+      - side: sil
+        phase: 2
+        label: Kim Yusin
+        via: [[127.0, 37.55], [126.6, 38.2], [126.1, 38.7], [125.8, 38.97]]
+  - title: The sons of Yeon Gaesomun
+    date: 665–667
+    when: "666"
+    borders: "667"
+    countries: [kp, cn]
+    view:
+      center: [125.0, 40.5]
+      size: [800, 800]
+    body:
+      - "Yeon Gaesomun died in 665 or 666, and his eldest son Namsaeng succeeded him as Mangniji. While Namsaeng toured the provinces, his younger brothers Namgeon and Namsan seized Pyongyang, and Namsaeng fled to the old capital Gungnae. He sent his son Heonseong to the Tang and went over to them with Gungnae and other fortresses; Yeon Gaesomun’s brother Jeongto gave twelve fortresses in the south to Silla."
+      - "Gaozong sent the veteran Li Ji, now over seventy, with a great army. In the ninth month of 667 Li Ji took Xincheng, the key fortress guarding the way from the Liao into the mountains, and sixteen other fortresses surrendered; Xue Rengui beat the Goguryeo armies sent against them. By the end of the year the Tang held most of Liaodong."
+    facts:
+      - [Death of Yeon Gaesomun, "665 or 666"]
+      - [Yeon Namsaeng goes over to the Tang, "666"]
+      - [Xincheng taken, "ninth month of 667"]
+    markers:
+      - kind: taken
+        side: tang
+        name: Xincheng
+        date: ninth month of 667
+        text: The key fortress of northern Liaodong, near today’s Fushun, taken by Li Ji.
+        lonlat: [123.9, 41.88]
+      - kind: event
+        side: tang
+        name: Gungnae
+        date: "666"
+        text: The old capital (Ji’an), where Yeon Namsaeng took refuge before going over to the Tang.
+        lonlat: [126.18, 41.13]
+      - kind: capital
+        side: gog
+        name: Pyongyang
+        date: "666"
+        text: Seized by Namgeon and Namsan, who held it against their brother.
+        lonlat: [125.75, 39.02]
+    arrows:
+      - side: tang
+        phase: 1
+        label: Yeon Namsaeng
+        via: [[125.75, 39.1], [126.0, 39.9], [126.15, 40.6], [126.18, 41.05]]
+      - side: tang
+        phase: 2
+        label: Li Ji
+        via: [[122.6, 41.7], [123.3, 41.85], [123.85, 41.88]]
+  - title: The fall of Pyongyang
+    date: "668"
+    when: "668"
+    borders: "668-12"
+    countries: [kp, cn, kr]
+    view:
+      center: [125.5, 40.3]
+      size: [1000, 1100]
+    body:
+      - "In the second month of 668 Xue Rengui took the fortress of Buyeo in the north, and some forty fortresses of the region surrendered; an attempt by Namgeon to win it back failed. Li Ji crossed the Yalu and advanced on Pyongyang, while a Silla army under Kim Inmun, the brother of King Munmu, marched up from the south and joined him. After a siege of more than a month, King Bojang sent Namsan with ninety-eight officials to surrender in the ninth month of 668. Namgeon held out in the inner city until his commander, the monk Sinseong, opened the gates."
+      - "Bojang was taken to Chang’an and pardoned. The Tang divided Goguryeo into nine area commands, forty-two prefectures and a hundred counties under the Protectorate General to Pacify the East at Pyongyang, held by Xue Rengui with 20,000 men, and in 669 they moved tens of thousands of Goguryeo households into China. But Goguryeo loyalists soon rose again, Silla turned against its ally, and in 676 the protectorate was moved back to Liaodong."
+    facts:
+      - [Buyeo taken, "second month of 668"]
+      - [Surrender of Pyongyang, "ninth month of 668"]
+      - [Tang administration, "9 area commands, 42 prefectures, 100 counties"]
+    markers:
+      - kind: taken
+        side: tang
+        name: Buyeo fortress
+        date: second month of 668
+        text: Taken by Xue Rengui; its site is debated, perhaps near today’s Siping.
+        lonlat: [124.37, 43.17]
+      - kind: taken
+        side: tang
+        name: Pyongyang
+        date: ninth month of 668
+        text: King Bojang surrendered to Li Ji; the Protectorate General to Pacify the East was set up here.
+        lonlat: [125.75, 39.02]
+    arrows:
+      - side: tang
+        phase: 1
+        label: Xue Rengui
+        via: [[123.9, 41.95], [124.1, 42.5], [124.35, 43.1]]
+      - side: tang
+        phase: 2
+        label: Li Ji
+        via: [[123.9, 41.8], [124.4, 40.4], [125.0, 39.8], [125.5, 39.35], [125.72, 39.08]]
+      - side: sil
+        phase: 2
+        label: Kim Inmun
+        via: [[127.0, 37.55], [126.6, 38.2], [126.1, 38.7], [125.8, 38.97]]
+    areas:
+      - style: gained
+        side: tang
+        label: Protectorate General to Pacify the East (core)
+        atoms: [KP-01, KP-02]

@@ -1,0 +1,139 @@
+id: fall-of-the-western-jin
+name: Fall of the Western Jin
+start: "304"
+end: "316-12"
+tier: B
+summary: "The war in which the Han kingdom of the Xiongnu leader Liu Yuan, later called Former Zhao or Han-Zhao, and its allies destroyed the Western Jin dynasty in northern China. In 304, while the Jin princes fought one another, Liu Yuan, a Xiongnu noble who had served the prince Sima Ying, proclaimed himself King of Han in Shanxi, claiming descent from the Han emperors through a princess married to a chanyu. He took the title of emperor in 308. After his death in 310 his son Liu Cong sent his armies, among them the Jie leader Shi Le and the former bandit Wang Mi, against Luoyang. In 311 Shi Le destroyed the main Jin army at Ningping, and in the sixth month Liu Yao and Wang Mi took and sacked Luoyang and captured Emperor Huai, a catastrophe known as the Disaster of Yongjia, after the reign name. A new emperor held out at Chang’an until Liu Yao starved it into surrender in 316. A prince of the Sima family, Sima Rui, founded the Eastern Jin at Jiankang in the south, and for almost three centuries northern and southern China were ruled apart."
+countries: [cn]
+sides:
+  - id: hz
+    name: Han (Han-Zhao) and its allies
+    polities: [han-zhao]
+    ink: brown
+    moves: Han-Zhao moves
+    success: Han-Zhao success
+  - id: jin
+    name: Jin dynasty
+    polities: [jin-dynasty]
+    ink: blue
+    moves: Jin moves
+    success: Jin success
+notes:
+  - The war is told in the Book of Jin, compiled in the 7th century, and in Sima Guang’s Zizhi Tongjian; the Han kingdom took the name Zhao in 319, and historians call it Former Zhao or Han-Zhao. Shi Le, who fought for it in these years, founded the Later Zhao in 319.
+sources:
+  - title: Disaster of Yongjia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Disaster_of_Yongjia
+  - title: Han-Zhao (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Han-Zhao
+  - title: Liu Yuan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Liu_Yuan_(Han-Zhao)
+  - title: Battle of Ningping (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Ningping
+  - title: "Albert E. Dien and Keith N. Knapp (eds.), The Cambridge History of China, vol. 2: The Six Dynasties, 220–589 (Cambridge University Press, 2019)"
+  - title: "David A. Graff, Medieval Chinese Warfare, 300–900 (Routledge, 2002)"
+steps:
+  - title: The King of Han
+    date: 304–310
+    when: "304"
+    borders: "309"
+    countries: [cn]
+    view:
+      center: [112.5, 36.0]
+      size: [900, 800]
+    body:
+      - "Liu Yuan, son of a leader of the Xiongnu settled in Shanxi, had grown up as a hostage in Luoyang and was educated in the Chinese classics. In 304, when his patron Sima Ying was driven from Ye, he went home to Zuoguocheng, gathered the Xiongnu of the five divisions, some 50,000 men, and took the title King of Han, honouring the Han emperors as his ancestors."
+      - "His armies took southern Shanxi, and in 308 he proclaimed himself emperor and in 309 moved his capital to Pingyang. Two attacks on Luoyang in 309 were beaten back. Shi Le, a former slave of the Jie people, and Wang Mi, who had led a bandit rising in Shandong, joined him and ravaged the plains of Hebei and Henan."
+    facts:
+      - [Liu Yuan King of Han, "304"]
+      - [Emperor, "308"]
+      - [Capital, "Pingyang, from 309"]
+    markers:
+      - kind: capital
+        side: hz
+        name: Zuoguocheng
+        date: "304"
+        text: Liu Yuan proclaimed himself King of Han here.
+        lonlat: [111.2, 37.5]
+        lp: l
+      - kind: capital
+        side: hz
+        name: Pingyang
+        date: "309"
+        text: The Han capital from 309, today’s Linfen.
+        lonlat: [111.52, 36.08]
+        lp: l
+      - kind: siege
+        side: jin
+        name: Luoyang
+        date: "309"
+        text: Two Han attacks on the capital were beaten back.
+        lonlat: [112.62, 34.72]
+    arrows:
+      - side: hz
+        via: [[111.5, 36.0], [112.0, 35.4], [112.5, 34.85]]
+  - title: The Disaster of Yongjia
+    date: 311
+    when: "311"
+    borders: "311-08"
+    countries: [cn]
+    view:
+      center: [114.0, 34.5]
+      size: [900, 600]
+    body:
+      - "Sima Yue, the last of the warring princes, had left Luoyang with the main Jin army to fight Shi Le, and died in the third month of 311. His officers set out to carry his coffin to his fief in Shandong, with Wang Yan in command. In the fourth month Shi Le caught them at Ningping and surrounded them with his horsemen; by the Book of Jin more than 100,000 were shot down or trampled, and the princes and officials with the army were killed."
+      - "Liu Yao, Wang Mi and Huyan Yan then closed on Luoyang, where famine reigned. In the sixth month they broke in, burned the palaces and the tombs, killed the heir apparent and some 30,000 people, and took Emperor Huai to Pingyang, where he was made to serve wine at banquets before he was killed in 313. Many officials and families fled south across the Yangtze."
+    facts:
+      - [Battle of Ningping, "fourth month of 311"]
+      - [Sack of Luoyang, "sixth month of 311"]
+      - [Emperor Huai captured, "311; killed 313"]
+    markers:
+      - kind: battle
+        side: hz
+        name: Ningping
+        date: fourth month of 311
+        text: Shi Le destroyed the Jin army escorting Sima Yue’s coffin.
+        lonlat: [115.3, 33.75]
+      - kind: taken
+        side: hz
+        name: Luoyang
+        date: sixth month of 311
+        text: Liu Yao and Wang Mi sacked the capital and captured Emperor Huai.
+        lonlat: [112.62, 34.72]
+    arrows:
+      - side: hz
+        label: Shi Le
+        via: [[114.0, 34.0], [114.7, 33.85], [115.25, 33.77]]
+      - side: hz
+        label: Liu Yao
+        via: [[111.5, 36.0], [112.0, 35.3], [112.6, 34.8]]
+  - title: Chang’an
+    date: 313–316
+    when: "313"
+    borders: "316-12"
+    countries: [cn]
+    view:
+      center: [111.0, 34.5]
+      size: [1000, 600]
+    body:
+      - "In 313 Jin officials in Chang’an made the captured emperor’s nephew Sima Ye emperor. Chang’an was half ruined and had fewer than a hundred households. Liu Yao attacked it again and again, and in 316 besieged it; a peck of rice cost two ounces of gold, and people ate one another."
+      - "In the eleventh month of 316 Emperor Min came out in a cart, with a coffin, and surrendered; he too was taken to Pingyang and killed in 318. In the south Sima Rui, Prince of Langya, who had governed from Jianye since 307, took the title King of Jin in 317 and emperor in 318: the Eastern Jin ruled south of the Huai until 420."
+    facts:
+      - [Surrender of Chang’an, "eleventh month of 316"]
+      - [Eastern Jin, "founded at Jiankang, 317–318"]
+    markers:
+      - kind: siege
+        side: hz
+        name: Chang’an
+        date: "316"
+        text: Liu Yao starved the city into surrender, and Emperor Min yielded.
+        lonlat: [108.95, 34.27]
+      - kind: capital
+        side: jin
+        name: Jiankang
+        date: "317"
+        text: Sima Rui’s capital, the seat of the Eastern Jin.
+        lonlat: [118.78, 32.06]
+    arrows:
+      - side: hz
+        label: Liu Yao
+        via: [[111.5, 36.0], [110.4, 35.0], [109.8, 34.5], [109.1, 34.3]]

@@ -1,0 +1,932 @@
+# China proper, Hainan, Taiwan, Hong Kong and Macau from 3000 BCE to 800
+# (curated range "East Asia and northern Eurasia before 800" in curated.yaml).
+# Inner Mongolia but the Ordos, Xinjiang, Tibet and Qinghai are in
+# inner-asia-before-800.yaml, Liaoning and the north-east in
+# korea-japan-before-800.yaml; from 800 east-asia.yaml takes over.
+#
+# How the map is drawn:
+# - Inside the range keyframes are ignored: every owner comes from these events,
+#   and an atom no event gives an owner is plain land.
+# - Dates follow the Xia–Shang–Zhou Chronology Project for the Shang and the
+#   Western Zhou (the Zhou conquest in 1046 BCE); from 841 BCE they are exact.
+#   No atom has an owner before the Shang (about 1600 BCE): the Neolithic
+#   cultures and Erlitou are known from archaeology only, and the Xia of later
+#   tradition is not attested in writing of its own time.
+# - Atoms are provinces; a province goes to the polity that held most of it,
+#   and changes hands with its main town, so lines are approximate. The
+#   atoms stand for these historical regions: Beijing, Tianjin and northern
+#   Hebei (`CN-HE~yan`) the land of Yan and later Youzhou, with Zhangjiakou
+#   (Shanggu and Dai commanderies) and Chengde (Rehe) to the north; `CN-HE!`
+#   the Hebei plain (Zhao, Zhongshan, Ye and Handan); southern Shanxi Jin's
+#   homeland, Hedong and Shangdang; `CN-SX!` the Fen valley with Taiyuan
+#   (Jinyang); northern Shanxi Dai and Yanmen, with Pingcheng (Datong);
+#   `CN-SN!` Guanzhong, the Wei valley with Chang’an, and the loess land to
+#   its north; north-western Shaanxi the Shang commandery and Xiazhou on the
+#   edge of the Ordos; Hanzhong the upper Han valley; Pingliang and Qingyang
+#   the Beidi and Anding uplands; Tianshui and Longnan the upper Wei; `CN-GS!`
+#   Longxi and Jincheng (Lanzhou); the Hexi Corridor Wuwei, Zhangye and
+#   Jiuquan; Dunhuang and Guazhou the west end of the corridor; `CN-NX!` the
+#   Yinchuan plain (Lingzhou); Guyuan the Xiao pass and Yuanzhou; `CN-SD!`
+#   Shandong with Qi and Lu; Kiautschou and Weihaiwei the east of the
+#   peninsula (Lai); Henan the Central Plain with Luoyang and Kaifeng; north
+#   of the Huai in Jiangsu and Anhui Pengcheng (Xuzhou) and Huaibei; between
+#   the Huai and the Yangtze Guangling (Yangzhou), Shouchun and Hefei;
+#   `CN-JS!` and Shanghai Wu and Jiankang (Nanjing); `CN-AH!` the hills of
+#   southern Anhui (Danyang and Xuancheng); `CN-SC!` the Sichuan basin with
+#   Chengdu (Shu); Chongqing Ba; Jianchang Yuesui (Xichang); western Sichuan
+#   the plateau of the Qiang. Kinmen goes with Quanzhou, Hong Kong and Macau
+#   with Guangdong.
+# - Henan is one atom. It goes to Zheng from 771 BCE and to Han from 375 BCE,
+#   although the Zhou kings kept a domain round Luoyang, Wey, Song, Chen and
+#   Cai held its north and east, Wei ruled its east from Daliang from 361 BCE
+#   and Chu took the south. Lu (in Shandong), Wey, Chen, Cai, Zhongshan (on the
+#   Hebei plain) and the other small polities of the Zhou age are smaller than
+#   an atom and are not drawn. From 1046 to 771 BCE the Zhou realm is drawn as
+#   one polity: the king's domain with the fiefs.
+# - Peoples without a state have no owner: the Rong and Di, the Yi of Shandong
+#   and the Huai, the Baiyue of the south before Qin and Han rule (and the Yue
+#   lords of Zhejiang after the fall of Yue), the Qiang and Xianbei inside the
+#   frontier, the Xi in the hills north of Youzhou (Rehe) from 619, the Qiang
+#   of western Sichuan until the Tibetans, and the peoples of
+#   Taiwan, which has no owner before 800 (the Sui raids on Liuqiu, 607–610,
+#   are left out). Yunnan has no owner between the fall of the Western Jin
+#   and Nanzhao, when the Cuan family ruled its east in the name of the
+#   southern courts; Guizhou none from the fall of the Western Jin until its
+#   chiefs become Tang loose-rein prefectures (about 630), drawn as the
+#   chiefdoms of the south-west. Hainan has an owner only while Chinese
+#   commanderies were kept there (110–46 BCE, and from the Sui, with no owner
+#   618–622). The steppe
+#   frontier (the Ordos, the Yinchuan plain, north-western Shaanxi and northern
+#   Shanxi) has no owner from the end of the Han until the Tuoba and Helian
+#   Xia.
+# - Yunnan is one atom and goes to Dian, Han and Nanzhao as the largest polity
+#   in it; Dian held the lake basin round Kunming. Jianchang (Yuesui) goes with
+#   the Sichuan basin until Nanzhao takes it (756).
+# - Vassals take their overlord's fill: the kingdoms of the Han realm (Wu,
+#   Chu, Changsha and the others), the kings Xiang Yu set up in Henan and on
+#   the middle Yangtze in 206 BCE, Xiao Cha's Liang at Jiangling under Western
+#   Wei and Northern Zhou (555–587), the Hebei governors after the An Lushan
+#   rebellion. The warlords of the end of the Han rule in the emperor's name
+#   and are drawn as Han until 220, except Sun Ce and Sun Quan in Jiangdong
+#   (from about 199) and Liu Bei in Jing and Yi (from 209), drawn as Eastern Wu
+#   and Shu Han under earlier names. Restored kingdoms of 209–202 BCE (Zhao,
+#   Yan, Qi, Wei) are drawn as the Warring States polities they restored.
+# - Short occupations and raids are left out: Wu's capture of Ying (506 BCE),
+#   Wei's conquest of Zhongshan (406–about 380 BCE), Wei Ao in Longxi (23–34),
+#   the Qiang wars of the 2nd century, Zu Ti's campaigns north of the Huai
+#   (313–321), Liu Song's return to Luoyang (430–431), the Hou Jing rebellion
+#   in Jiangnan (548–552), the Khitan rising of 696–697, the Tibetan occupation
+#   of Chang’an (763) and the Tibetan capture of Yanzhou and Xiazhou (786–788).
+#   In the transition from Sui to Tang the regimes that held whole provinces
+#   are drawn; smaller ones (Gao Kaidao, Xu Yuanlang, Zhu Can and others) are
+#   left out.
+# - The Tang losses to Tibet follow the main dates: Longyou 763, western
+#   Sichuan at the end of 763, the Hexi Corridor 764–766, Guazhou 776 and
+#   Shazhou (Dunhuang) 786. Xizhou (Jianchang), which Nanzhao took in 756, is
+#   Tang again from about 789.
+- date: "-3000"
+  note: "No polity holds land in China, Hainan or Taiwan. The farming cultures of the Yellow River and the Yangtze (Yangshao, Dawenkou, Liangzhu, then Longshan) are known from archaeology only. The Xia dynasty of later tradition is not attested in any writing of its time, and the Bronze Age town of Erlitou (about 1900–1500 BCE) is not drawn as a polity."
+  owners:
+    none: [CN-BJ, CN-TJ, CN-HE~yan, CN-HE~chahar, CN-HE~rehe, CN-HE!, CN-SX~south, CN-SX!, CN-SX~datong, CN-SN!, CN-SN~xiazhou, CN-SN~hanzhong, CN-GS~longdong, CN-GS~tianshui, CN-GS!, CN-GS~hexi, CN-GS~dunhuang, CN-NX!, CN-NX~guyuan, CN-NM~ordos, CN-SD!, CN-SD~kiautschou, CN-SD~weihai, CN-HA, CN-JS~huaibei, CN-AH~huaibei, CN-JS~jianghuai, CN-AH~jianghuai, CN-JS!, CN-SH, CN-AH!, CN-ZJ, CN-JX, CN-HB, CN-HN, CN-FJ!, CN-FJ~quanzhou, CN-FJ~fuzhou, TW-KIN, CN-GD!, HKG-5153, HKG-5154, HKG-5155, HKG-5156, HKG-5157, HKG-5158, HKG-5159, HKG-5160, HKG-5161, HKG-5162, HKG-5163, HKG-5164, HKG-5165, HKG-5166, HKG-5167, HKG-5168, HKG-5169, HKG-5170, MO-M, CN-GD~guangzhouwan, CN-GX, CN-HI, CN-SC!, CN-CQ, CN-SC~jianchang, CN-SC~kham, CN-GZ, CN-YN, TW-TNN, TW-KHH, TW-PIF, TW-CYI, TW-CYQ, TW-YUN, TW-CHA, TW-TXG, TW-TPE, TW-TPQ, TW-KEE, TW-TAO, TW-HSZ, TW-HSQ, TW-MIA, TW-ILA, TW-NAN, TW-HUA, TW-TTT, TW-PEN]
+
+# ---- The Shang and the Western Zhou, about 1600–771 BCE
+- date: "c. -1600"
+  note: "About 1600 BCE (the date of the Xia–Shang–Zhou Chronology Project). The Shang rule the middle Yellow River from walled towns at Yanshi and Zhengzhou (the Erligang culture). Outposts such as Panlongcheng on the Yangtze are not drawn."
+  owners:
+    shang: [CN-HA]
+- date: "c. -1300"
+  note: "About 1300 BCE. Pan Geng moves the Shang capital to Yin near Anyang, where the oracle-bone archive of the later kings was found. The late Shang kings rule the plain north of the Yellow River and western Shandong, and wage war on the Qiang, the Fang peoples and the Yi."
+  owners:
+    shang: [CN-HE!, CN-SD!]
+- date: "c. -1100"
+  note: "About the 12th–11th century BCE. By Zhou tradition the Ancient Duke Danfu settles the Zhou, vassals of the Shang, at Zhouyuan below Mount Qi in the Wei valley; King Wen founds a new seat at Feng."
+  owners:
+    zhou: [CN-SN!]
+- date: "-1046"
+  note: "King Wu of Zhou defeats Di Xin, the last Shang king, at Muye (1046 BCE in the Chronology Project) and takes the Shang lands. Wu Geng, the Shang heir, keeps the old capital under the eye of three of King Wu’s brothers."
+  owners:
+    zhou: [CN-HA, CN-HE!, CN-SD!]
+- date: "c. -1040"
+  note: "About 1042–1039 BCE. After the rising of the Three Guards and Wu Geng, the Duke of Zhou conquers the east, and the Zhou kings set up fiefs ruled by their kin and allies: Qi and Lu in Shandong, Wey on the old Shang lands, Yan near modern Beijing (the Liulihe site) and Jin, first called Tang, in southern Shanxi. The fiefs are drawn with the king’s domain as the Zhou realm. In the east of the Shandong peninsula Lai, a polity of the Yi, keeps its land; Qi fights it from its founding."
+  owners:
+    zhou: [CN-BJ, CN-SX~south]
+    lai: [CN-SD~kiautschou, CN-SD~weihai]
+
+# ---- The Spring and Autumn period, 771–453 BCE
+- date: "-771"
+  note: "The Quanrong and the marquis of Shen sack Haojing and kill King You (771 BCE); King Ping moves the court to Luoyang in 770 BCE, and the Zhou kings are left with a small domain round it. The land is held by the lords of the Spring and Autumn period: Zheng, which settles at Xinzheng in Henan, Song round Shangqiu and Pengcheng, Qi in Shandong, Yan in the north and Jin in southern Shanxi; Qin, whose lord is made a feudal prince for escorting King Ping, holds the upper Wei valley. The Wei valley round Haojing and the Hebei plain are left to the Rong and Di."
+  owners:
+    zheng: [CN-HA]
+    song-ancient: [CN-JS~huaibei, CN-AH~huaibei]
+    qi: [CN-SD!]
+    yan: [CN-BJ, CN-TJ]
+    jin: [CN-SX~south]
+    qin: [CN-GS~tianshui]
+    none: [CN-SN!, CN-HE!]
+- date: "c. -750"
+  note: "About 750 BCE. Duke Wen of Qin defeats the Rong and takes the old Zhou homeland in the Wei valley; Qin moves its seat east to Yong in 677 BCE."
+  owners:
+    qin: [CN-SN!]
+- date: "-704"
+  note: "Xiong Tong of Chu takes the title of king (King Wu, 704 BCE). From the middle Han and Yangtze Chu conquers the small polities of the Han valley; King Wen moves the capital to Ying near Jiangling (about 689 BCE)."
+  owners:
+    chu-ancient: [CN-HB]
+- date: "-703"
+  note: "Ba, a kingdom on the upper Yangtze, first appears in the Zuo zhuan in 703 BCE as an ally of Chu. Its kings later reign from Jiangzhou (Chongqing) and Langzhong; the extent of their land is approximate."
+  owners:
+    ba: [CN-CQ]
+- date: "-664"
+  note: "Duke Huan of Qi campaigns against the Shanrong to help Yan (664–663 BCE) and destroys Lingzhi and Guzhu on the Bohai coast; their land goes to Yan."
+  owners:
+    yan: [CN-HE~yan]
+- date: "-601"
+  note: "Chu destroys Shu and Liao (615–601 BCE), small polities between the Huai and the Yangtze, and takes the land round Hefei and Shouchun."
+  owners:
+    chu-ancient: [CN-AH~jianghuai]
+- date: "-585"
+  note: "Shoumeng becomes king of Wu (585 BCE), the first ruler of Wu with dated records; from 584 BCE Wu, trained in chariot warfare by an envoy of Jin, fights Chu. Wu rules the land south of the lower Yangtze from near Suzhou; the hills of southern Anhui are its march with Chu."
+  owners:
+    wu: [CN-JS!, CN-SH, CN-AH!]
+- date: "-567"
+  note: "Qi conquers Lai (567 BCE) and holds the whole Shandong peninsula."
+  owners:
+    qi: [CN-SD~kiautschou, CN-SD~weihai]
+- date: "-541"
+  note: "Jin defeats the Di at Dayuan (Taiyuan) in 541 BCE and takes the Fen valley of central Shanxi; the Zhao family later builds Jinyang there."
+  owners:
+    jin: [CN-SX!]
+- date: "-510"
+  note: "Wu attacks Yunchang, ruler of Yue in the plain round Kuaiji (Shaoxing), in 510 BCE: the first dated record of Yue as a kingdom. His son Goujian succeeds him in 496 BCE."
+  owners:
+    yue: [CN-ZJ]
+- date: "c. -500"
+  note: "About 500 BCE. Jin holds the Hebei plain south of Xianyu, the kingdom of the Di later called Zhongshan; Handan is held by a branch of Jin’s Zhao family."
+  owners:
+    jin: [CN-HE!]
+- date: "-486"
+  note: "Wu, which destroyed Zhoulai (529 BCE) and Xu (512 BCE) on the Huai, digs the Han Gou canal from Hanjiang (Yangzhou) to the Huai (486 BCE) for its march on Qi."
+  owners:
+    wu: [CN-JS~jianghuai]
+- date: "-475"
+  note: "Shu, the kingdom of the Chengdu plain, first appears in the Shiji with a date when it brings gifts to Qin (475 BCE); its Kaiming kings rule until 316 BCE. Earlier kings of Shu are known only from later legend, and the Bronze Age town of Sanxingdui (about 1600–1050 BCE) from archaeology."
+  owners:
+    shu-ancient: [CN-SC!]
+- date: "-473"
+  note: "Goujian of Yue takes Gusu, and Fuchai, the last king of Wu, kills himself (473 BCE). Yue takes the lands of Wu and moves its capital to Langya on the Shandong coast (468 BCE)."
+  owners:
+    yue: [CN-JS!, CN-SH, CN-AH!, CN-JS~jianghuai]
+
+# ---- The Warring States, 453–221 BCE
+- date: "-453"
+  note: "The Zhao, Han and Wei families destroy the Zhi family at Jinyang (453 BCE) and divide Jin between them; the Zhou king recognises them as lords in 403 BCE, and the last lords of Jin keep a small domain until 376 BCE. Zhao holds central Shanxi, Dai in the north (conquered by Zhao Xiangzi in 457 BCE) and the Hebei plain, with Handan as its capital from 386 BCE; Wei holds the south-west of Shanxi, with Anyi. Han’s lands round Pingyang and Yiyang are not drawn until it takes Zheng."
+  owners:
+    zhao: [CN-SX!, CN-SX~datong, CN-HE!]
+    wei: [CN-SX~south]
+- date: "-447"
+  note: "Chu annexes Cai (447 BCE), after Chen (479 BCE), and holds the land north of the Huai in Anhui."
+  owners:
+    chu-ancient: [CN-AH~huaibei]
+- date: "c. -390"
+  note: "About 390 BCE. Under King Dao (401–381 BCE), whose minister Wu Qi reforms Chu’s government and army, Chu conquers the Baiyue to the south and holds Hunan as far as Cangwu and the Gan valley of Jiangxi."
+  owners:
+    chu-ancient: [CN-HN, CN-JX]
+- date: "-375"
+  note: "Han conquers Zheng (375 BCE) and moves its capital to Xinzheng."
+  owners:
+    han: [CN-HA]
+- date: "-328"
+  note: "Wei cedes its Shang commandery, on the loess plateau north of the Luo river, to Qin (328 BCE)."
+  owners:
+    qin: [CN-SN~xiazhou]
+- date: "-316"
+  note: "Qin conquers Shu and Ba (316 BCE); Sima Cuo’s army ends the Kaiming kings. Qin rules Shu through marquises at first and makes it a commandery in 285 BCE."
+  owners:
+    qin: [CN-SC!, CN-CQ]
+- date: "-312"
+  note: "Qin defeats Chu at Danyang (312 BCE) and takes the Hanzhong valley, which becomes Hanzhong commandery."
+  owners:
+    qin: [CN-SN~hanzhong]
+- date: "c. -306"
+  note: "About 306 BCE (older accounts say 334 BCE). Chu defeats Yue and takes the old lands of Wu as far as the Zhe river; the Yue royal house breaks up into lords who rule on the coast of Zhejiang and Fujian."
+  owners:
+    chu-ancient: [CN-JS!, CN-SH, CN-AH!, CN-JS~jianghuai]
+    none: [CN-ZJ]
+- date: "c. -300"
+  note: "About 300 BCE. Yan’s general Qin Kai drives the Donghu back; Yan builds a wall to the north and sets up the commanderies of Shanggu, Yuyang, Youbeiping, Liaoxi and Liaodong."
+  owners:
+    yan: [CN-HE~chahar, CN-HE~rehe]
+- date: "-286"
+  note: "Qi conquers Song (286 BCE). In the same year Wei cedes its old capital Anyi and the Hedong lands to Qin."
+  owners:
+    qi: [CN-JS~huaibei]
+    qin: [CN-SX~south]
+- date: "-284"
+  note: "Yan, Qin, Han, Zhao and Wei invade Qi; Yue Yi of Yan takes Linzi and more than seventy towns (284 BCE), and only Ju and Jimo hold out. Chu, sent to help Qi, takes Huaibei, the old land of Song."
+  owners:
+    yan: [CN-SD!]
+    chu-ancient: [CN-JS~huaibei]
+- date: "-280"
+  note: "Qin sets up Longxi commandery on the upper Wei and Tao rivers (280 BCE)."
+  owners:
+    qin: [CN-GS!]
+- date: "c. -279"
+  note: "About 279 BCE (the date is uncertain). By the Shiji’s account Zhuang Qiao, a general of Chu cut off by Qin’s conquests, makes himself king of Dian. The rich tombs of Shizhaishan show a kingdom round the Dian lake."
+  owners:
+    dian: [CN-YN]
+- date: "-279"
+  note: "Tian Dan breaks out of Jimo (279 BCE) and recovers the land of Qi from Yan."
+  owners:
+    qi: [CN-SD!]
+- date: "-278"
+  note: "Bai Qi of Qin takes Ying, the capital of Chu (278 BCE); Chu moves its court to Chen, and the middle Yangtze becomes Qin’s Nan commandery."
+  owners:
+    qin: [CN-HB]
+- date: "-272"
+  note: "Qin destroys the Yiqu Rong (272 BCE) and sets up Beidi commandery in the uplands of eastern Gansu and southern Ningxia."
+  owners:
+    qin: [CN-GS~longdong, CN-NX~guyuan]
+- date: "-247"
+  note: "Qin takes central Shanxi from Zhao and sets up Taiyuan commandery (247 BCE)."
+  owners:
+    qin: [CN-SX!]
+- date: "-230"
+  note: "Qin conquers Han (230 BCE), whose land becomes Yingchuan commandery. Wei, which lost its lands east of the Yellow River to Qin in 286 BCE, still holds the east of Henan with its capital Daliang (Kaifeng), and the atom is drawn as Wei's until its fall."
+  owners:
+    wei: [CN-HA]
+- date: "-228"
+  note: "Wang Jian of Qin takes Handan and captures King Qian of Zhao (228 BCE); Prince Jia holds out in Dai."
+  owners:
+    qin: [CN-HE!]
+- date: "-226"
+  note: "Qin takes Ji, the capital of Yan (226 BCE); King Xi flees to Liaodong, where he holds out until 222 BCE."
+  owners:
+    qin: [CN-BJ, CN-TJ, CN-HE~yan, CN-HE~chahar, CN-HE~rehe]
+- date: "-225"
+  note: "Wang Ben of Qin floods Daliang by diverting the Yellow River and the Hong Canal, and King Jia of Wei surrenders (225 BCE)."
+  owners:
+    qin: [CN-HA]
+- date: "-223"
+  note: "Wang Jian destroys Chu: Shouchun falls and King Fuchu is captured (223 BCE); Lord Changping dies fighting the same year."
+  owners:
+    qin: [CN-JS~huaibei, CN-AH~huaibei, CN-JS~jianghuai, CN-AH~jianghuai, CN-JS!, CN-SH, CN-AH!, CN-HN, CN-JX]
+- date: "-222"
+  note: "Qin takes Dai, the last land of Zhao, and Liaodong, the last of Yan; Wang Jian subdues the Yue lords south of the Yangtze, whose land becomes Kuaiji commandery (222 BCE)."
+  owners:
+    qin: [CN-SX~datong, CN-ZJ]
+- date: "-221"
+  note: "Qin takes Qi without a battle (221 BCE). King Zheng of Qin, master of all the Warring States, takes the title of First Emperor."
+  owners:
+    qin: [CN-SD!, CN-SD~kiautschou, CN-SD~weihai]
+
+# ---- Qin and the fall of Qin, 221–202 BCE
+- date: "-215"
+  note: "Meng Tian drives the Xiongnu out of the Ordos (215 BCE); Qin settles the land within the bend of the Yellow River and joins the old walls into one long wall."
+  owners:
+    qin: [CN-NM~ordos, CN-NX!]
+- date: "-214"
+  note: "Qin conquers the Baiyue of Lingnan and sets up the commanderies of Nanhai, Guilin and Xiang (214 BCE). Its Minzhong commandery in Fujian is in name only: the Yue lords there keep their land."
+  owners:
+    qin: [CN-GD!, HKG-5153, HKG-5154, HKG-5155, HKG-5156, HKG-5157, HKG-5158, HKG-5159, HKG-5160, HKG-5161, HKG-5162, HKG-5163, HKG-5164, HKG-5165, HKG-5166, HKG-5167, HKG-5168, HKG-5169, HKG-5170, MO-M, CN-GD~guangzhouwan, CN-GX]
+- date: "c. -209"
+  note: "About 209 BCE. As the Qin frontier armies are withdrawn, Modu Chanyu of the Xiongnu takes back the land Meng Tian had taken within the bend of the Yellow River."
+  owners:
+    xiongnu: [CN-NM~ordos, CN-NX!]
+- date: "-209-09"
+  note: "Chen Sheng and Wu Guang’s rising (summer 209 BCE) sets off rebellions across the east. Wu Chen proclaims himself king of Zhao at Handan, his general Han Guang king of Yan at Ji, and Tian Dan restores Qi; Xiang Liang and his nephew Xiang Yu kill the governor of Kuaiji and raise the land south of the Yangtze for Chu."
+  owners:
+    zhao: [CN-HE!]
+    yan: [CN-BJ, CN-TJ, CN-HE~yan, CN-HE~chahar, CN-HE~rehe]
+    qi: [CN-SD!, CN-SD~kiautschou, CN-SD~weihai]
+    western-chu: [CN-JS!, CN-SH, CN-ZJ]
+- date: "-208"
+  note: "Xiang Liang crosses the Yangtze, makes a grandson of the old royal house king of Chu as King Huai (208 BCE) and holds the Huai valley from Xuyi and Pengcheng; he falls at Dingtao later that year, and Xiang Yu takes his place."
+  owners:
+    western-chu: [CN-JS~jianghuai, CN-AH~jianghuai, CN-AH!, CN-JS~huaibei, CN-AH~huaibei]
+- date: "-207-12"
+  note: "December 207 BCE. Ziying, the last ruler of Qin, surrenders to Liu Bang, a general of King Huai of Chu, at Xianyang. Qin's lands are drawn as Chu's until Xiang Yu divides them in the spring; Lingnan, cut off by its commander Zhao Tuo, has no owner until he makes himself king."
+  owners:
+    western-chu: [CN-GS!, CN-GS~longdong, CN-GS~tianshui, CN-NX~guyuan, CN-SC!, CN-CQ, CN-HN, CN-SN!, CN-SN~xiazhou, CN-SN~hanzhong, CN-SX!, CN-SX~datong, CN-SX~south, CN-JX, CN-HA, CN-HB]
+    none: [CN-GD!, CN-GD~guangzhouwan, CN-GX, HKG-5153, HKG-5154, HKG-5155, HKG-5156, HKG-5157, HKG-5158, HKG-5159, HKG-5160, HKG-5161, HKG-5162, HKG-5163, HKG-5164, HKG-5165, HKG-5166, HKG-5167, HKG-5168, HKG-5169, HKG-5170, MO-M]
+- date: "-206-03"
+  note: "In the spring of 206 BCE Xiang Yu burns Xianyang, divides the empire into eighteen kingdoms and takes the title of Hegemon-King of Western Chu, with Pengcheng as his capital. Liu Bang is made king of Han in Hanzhong, Ba and Shu; Guanzhong goes to three surrendered Qin generals, of whom Zhang Han, king of Yong, holds the most, and the three are drawn as Yong; Wei Bao is king of Western Wei in Hedong; Zhao is divided between Zhang Er and Zhao Xie, who moves to Dai. The kings Xiang Yu sets up in Henan and on the middle Yangtze are drawn with Western Chu. In Lingnan Zhao Tuo, Qin’s commandant of Nanhai, closes the passes and rules on his own; he takes the title of king of Nanyue about 204 BCE."
+  owners:
+    han-dynasty: [CN-SN~hanzhong, CN-SC!, CN-CQ]
+    yong: [CN-SN!, CN-SN~xiazhou, CN-GS!, CN-GS~tianshui, CN-GS~longdong, CN-NX~guyuan]
+    western-chu: [CN-HA, CN-HB, CN-HN, CN-JX]
+    wei: [CN-SX~south]
+    zhao: [CN-SX!, CN-SX~datong]
+    nanyue: [CN-GD!, HKG-5153, HKG-5154, HKG-5155, HKG-5156, HKG-5157, HKG-5158, HKG-5159, HKG-5160, HKG-5161, HKG-5162, HKG-5163, HKG-5164, HKG-5165, HKG-5166, HKG-5167, HKG-5168, HKG-5169, HKG-5170, MO-M, CN-GD~guangzhouwan, CN-GX]
+- date: "-206-08"
+  note: "Liu Bang marches out of Hanzhong by way of Chencang (August 206 BCE) and conquers the Three Qins; Zhang Han holds out at Feiqiu until 205 BCE."
+  owners:
+    han-dynasty: [CN-SN!, CN-SN~xiazhou, CN-GS!, CN-GS~tianshui, CN-GS~longdong, CN-NX~guyuan]
+- date: "-205"
+  note: "Liu Bang takes Luoyang and the kingdoms of Henan and Hann (205 BCE). After his defeat at Pengcheng he holds the line of Xingyang and Chenggao against Xiang Yu until 203 BCE."
+  owners:
+    han-dynasty: [CN-HA]
+- date: "-205-09"
+  note: "Han Xin defeats Wei Bao and conquers Western Wei (autumn 205 BCE)."
+  owners:
+    han-dynasty: [CN-SX~south]
+- date: "-204"
+  note: "Han Xin conquers Dai and defeats Zhao at Jingxing (204 BCE). Zang Tu, king of Yan, submits to Liu Bang and keeps his kingdom."
+  owners:
+    han-dynasty: [CN-SX!, CN-SX~datong, CN-HE!]
+- date: "-203"
+  note: "Han Xin takes Qi (203 BCE) and defeats the armies of Qi and Chu on the Wei river; he is made king of Qi."
+  owners:
+    han-dynasty: [CN-SD!, CN-SD~kiautschou, CN-SD~weihai]
+- date: "-202-02"
+  note: "Xiang Yu, surrounded at Gaixia, kills himself by the Wu river (early 202 BCE), and Liu Bang proclaims himself emperor of Han (February 202 BCE). The kingdoms of his allies, Yan among them, and later of his kinsmen lie within the Han realm. Wuzhu, a Yue lord whom Qin had deposed, is made king of Minyue in Fujian."
+  owners:
+    han-dynasty: [CN-JS!, CN-SH, CN-ZJ, CN-JS~jianghuai, CN-AH~jianghuai, CN-AH!, CN-JS~huaibei, CN-AH~huaibei, CN-HB, CN-HN, CN-JX, CN-BJ, CN-TJ, CN-HE~yan, CN-HE~chahar, CN-HE~rehe]
+    minyue: [CN-FJ!, CN-FJ~quanzhou, CN-FJ~fuzhou, TW-KIN]
+
+# ---- The Han, 202 BCE–220
+- date: "c. -176"
+  note: "About 176 BCE. The Xiongnu drive the Yuezhi out of the Hexi Corridor; Modu’s letter to Emperor Wen (176 BCE) boasts of it. The Xiongnu kings of Hunye and Xiutu hold the corridor."
+  owners:
+    xiongnu: [CN-GS~hexi, CN-GS~dunhuang]
+- date: "-127"
+  note: "Wei Qing drives the Xiongnu out of the Ordos (127 BCE); the Han found Shuofang commandery and repair the Qin wall."
+  owners:
+    han-dynasty: [CN-NM~ordos, CN-NX!]
+- date: "-121"
+  note: "Huo Qubing defeats the Xiongnu in the Hexi Corridor, and the Hunye king surrenders with his people (121 BCE). The Han set up the commanderies of Jiuquan, Wuwei and Zhangye (about 111–104 BCE)."
+  owners:
+    han-dynasty: [CN-GS~hexi]
+- date: "c. -111"
+  note: "About 111 BCE (the founding date is disputed). The Han set up Dunhuang commandery at the west end of the corridor and extend the wall to the Yumen pass."
+  owners:
+    han-dynasty: [CN-GS~dunhuang]
+- date: "-111"
+  note: "Han armies take Panyu and end Nanyue (winter 112–111 BCE); its land becomes nine commanderies. In the same year the Han subdue the south-west: Yelang submits, and the commanderies of Zangke (Guizhou) and Yuesui (Xichang) are set up."
+  owners:
+    han-dynasty: [CN-GD!, HKG-5153, HKG-5154, HKG-5155, HKG-5156, HKG-5157, HKG-5158, HKG-5159, HKG-5160, HKG-5161, HKG-5162, HKG-5163, HKG-5164, HKG-5165, HKG-5166, HKG-5167, HKG-5168, HKG-5169, HKG-5170, MO-M, CN-GD~guangzhouwan, CN-GX, CN-GZ, CN-SC~jianchang]
+- date: "-110"
+  note: "Minyue, which rebelled in 111 BCE, is conquered, and many of its people are moved to the land between the Yangtze and the Huai (110 BCE). On Hainan the Han set up the commanderies of Zhuya and Dan’er."
+  owners:
+    han-dynasty: [CN-FJ!, CN-FJ~quanzhou, CN-FJ~fuzhou, TW-KIN, CN-HI]
+- date: "-109"
+  note: "The king of Dian submits to the Han, who set up Yizhou commandery round the Dian lake (109 BCE); the king keeps his title and seal."
+  owners:
+    han-dynasty: [CN-YN]
+- date: "-46"
+  note: "After repeated risings the Han give up Zhuya commandery on Hainan (46 BCE), into which Dan’er had been merged in 82 BCE."
+  owners:
+    none: [CN-HI]
+- date: "25"
+  note: "Gongsun Shu, who seized Chengdu in 23 as the Xin dynasty fell, proclaims himself emperor of Chengjia (25) and holds Sichuan and Hanzhong."
+  owners:
+    chengjia: [CN-SC!, CN-CQ, CN-SC~jianchang, CN-SN~hanzhong]
+- date: "36-12"
+  note: "Wu Han takes Chengdu for Emperor Guangwu of the Eastern Han; Gongsun Shu dies of his wounds (December 36)."
+  owners:
+    han-dynasty: [CN-SC!, CN-CQ, CN-SC~jianchang, CN-SN~hanzhong]
+- date: "c. 199"
+  note: "By 199 Sun Ce, nominally an officer of the Han, has conquered the commanderies south of the lower Yangtze (194–199): Danyang, Wu, Kuaiji and Yuzhang. His brother Sun Quan succeeds him in 200. The other warlords who rule in the Han emperor’s name (Yuan Shao in Hebei, Liu Biao in Jing, Liu Zhang in Yi, Zhang Lu in Hanzhong, Ma Teng and Han Sui in Liang) are drawn as Han; Cao Cao holds the Han court from 196."
+  owners:
+    eastern-wu: [CN-JS!, CN-SH, CN-ZJ, CN-AH!, CN-JX, CN-FJ!, CN-FJ~quanzhou, CN-FJ~fuzhou, TW-KIN]
+- date: "209"
+  note: "After the battle of Red Cliffs (winter 208–209) Liu Bei takes the four commanderies of Jing province south of the Yangtze: Wuling, Changsha, Guiyang and Lingling."
+  owners:
+    shu-han: [CN-HN]
+- date: "210"
+  note: "Sun Quan lends Jiangling, which Zhou Yu took from Cao Cao’s army in 209, to Liu Bei; Cao Cao keeps Xiangyang. In the south Shi Xie, master of Jiao province, submits to Sun Quan, who sends Bu Zhi to govern it (210)."
+  owners:
+    shu-han: [CN-HB]
+    eastern-wu: [CN-GD!, HKG-5153, HKG-5154, HKG-5155, HKG-5156, HKG-5157, HKG-5158, HKG-5159, HKG-5160, HKG-5161, HKG-5162, HKG-5163, HKG-5164, HKG-5165, HKG-5166, HKG-5167, HKG-5168, HKG-5169, HKG-5170, MO-M, CN-GD~guangzhouwan, CN-GX]
+- date: "214-06"
+  note: "Liu Zhang surrenders Chengdu to Liu Bei (early summer 214), who takes over Yi province with the south-west (Nanzhong)."
+  owners:
+    shu-han: [CN-SC!, CN-CQ, CN-SC~jianchang, CN-YN, CN-GZ]
+- date: "215"
+  note: "The Han have lost the steppe frontier to the Southern Xiongnu, the Xianbei and the Qiang since the risings of the 2nd century. Cao Cao abolishes the commanderies of the Ordos and the northern bend (215), and Yanmen’s seat lies south of the Juzhu pass."
+  owners:
+    none: [CN-NM~ordos, CN-NX!, CN-SN~xiazhou, CN-SX~datong]
+- date: "219-06"
+  note: "Liu Bei defeats and kills Cao Cao’s general Xiahou Yuan at Mount Dingjun and takes Hanzhong, which Cao Cao gives up by June 219."
+  owners:
+    shu-han: [CN-SN~hanzhong]
+- date: "219-12"
+  note: "Lü Meng of Wu seizes Jiangling while Guan Yu besieges Fancheng; Guan Yu is captured and killed (January 220), and Wu holds Jing province south of Xiangyang."
+  owners:
+    eastern-wu: [CN-HB, CN-HN]
+
+# ---- The Three Kingdoms and the Western Jin, 220–304
+- date: "220-12"
+  note: "Cao Pi, Cao Cao’s son, receives the abdication of Emperor Xian (December 220) and founds the Wei dynasty: the end of the Han. Liu Bei proclaims himself emperor of Han at Chengdu in 221 (Shu Han), and Sun Quan, king of Wu from 221, breaks with Wei in 222 and becomes emperor in 229."
+  owners:
+    cao-wei: [CN-BJ, CN-TJ, CN-HE~yan, CN-HE~chahar, CN-HE~rehe, CN-HE!, CN-SX~south, CN-SX!, CN-SN!, CN-GS~longdong, CN-GS~tianshui, CN-GS!, CN-GS~hexi, CN-GS~dunhuang, CN-NX~guyuan, CN-SD!, CN-SD~kiautschou, CN-SD~weihai, CN-HA, CN-JS~huaibei, CN-AH~huaibei, CN-JS~jianghuai, CN-AH~jianghuai]
+- date: "263-11"
+  note: "Wei armies under Zhong Hui and Deng Ai invade Shu; Deng Ai crosses the mountains by Yinping, and Liu Shan surrenders Chengdu (late 263)."
+  owners:
+    cao-wei: [CN-SC!, CN-CQ, CN-SC~jianchang, CN-YN, CN-GZ, CN-SN~hanzhong]
+- date: "266-02"
+  note: "Sima Yan, son of Sima Zhao, takes the throne from the last Wei emperor (February 266) and founds the Jin dynasty."
+  owners:
+    jin-dynasty: [CN-BJ, CN-TJ, CN-HE~yan, CN-HE~chahar, CN-HE~rehe, CN-HE!, CN-SX~south, CN-SX!, CN-SN!, CN-GS~longdong, CN-GS~tianshui, CN-GS!, CN-GS~hexi, CN-GS~dunhuang, CN-NX~guyuan, CN-SD!, CN-SD~kiautschou, CN-SD~weihai, CN-HA, CN-JS~huaibei, CN-AH~huaibei, CN-JS~jianghuai, CN-AH~jianghuai, CN-SC!, CN-CQ, CN-SC~jianchang, CN-YN, CN-GZ, CN-SN~hanzhong]
+- date: "280-05"
+  note: "Jin armies descend the Yangtze, and Sun Hao, the last emperor of Wu, surrenders at Jianye (May 280): China is united again."
+  owners:
+    jin-dynasty: [CN-JS!, CN-SH, CN-ZJ, CN-AH!, CN-JX, CN-FJ!, CN-FJ~quanzhou, CN-FJ~fuzhou, TW-KIN, CN-GD!, HKG-5153, HKG-5154, HKG-5155, HKG-5156, HKG-5157, HKG-5158, HKG-5159, HKG-5160, HKG-5161, HKG-5162, HKG-5163, HKG-5164, HKG-5165, HKG-5166, HKG-5167, HKG-5168, HKG-5169, HKG-5170, MO-M, CN-GD~guangzhouwan, CN-GX, CN-HB, CN-HN]
+
+# ---- The Sixteen Kingdoms and the Eastern Jin, 304–439
+- date: "304-11"
+  note: "During the War of the Eight Princes Liu Yuan, a chief of the Southern Xiongnu settled in Shanxi, proclaims himself king of Han at Lishi (autumn 304). In Sichuan Li Xiong, leader of the refugees from Gansu who rose in 301, takes Chengdu and proclaims himself king of Chengdu (304); he becomes emperor of Cheng in 306."
+  owners:
+    han-zhao: [CN-SX!]
+    cheng-han: [CN-SC!]
+- date: "308"
+  note: "Liu Yuan takes the title of emperor (308) and moves his court to Pingyang (309)."
+  owners:
+    han-zhao: [CN-SX~south]
+- date: "310"
+  note: "Liu Kun, the Jin governor of Bing province, gives the Tuoba chief Yilu the land north of the Juzhu pass (310) for his help against Han Zhao. Yilu is made duke and, in 315, prince of Dai; Pingcheng (Datong) is his southern capital."
+  owners:
+    northern-wei: [CN-SX~datong]
+- date: "311-07"
+  note: "Liu Yao and Shi Le take Luoyang and capture Emperor Huai of Jin (July 311): the Disaster of Yongjia."
+  owners:
+    han-zhao: [CN-HA]
+- date: "312"
+  note: "Shi Le, a general of Han Zhao, makes Xiangguo (Xingtai) his base (312) and conquers the Hebei plain."
+  owners:
+    han-zhao: [CN-HE!]
+- date: "314"
+  note: "Shi Le takes Ji and kills Wang Jun, the Jin master of You province (314)."
+  owners:
+    han-zhao: [CN-BJ, CN-TJ, CN-HE~yan, CN-HE~chahar, CN-HE~rehe]
+- date: "c. 314"
+  note: "By about 314 Li Xiong’s Cheng also holds Ba (Chongqing), Yuesui and Hanzhong."
+  owners:
+    cheng-han: [CN-CQ, CN-SC~jianchang, CN-SN~hanzhong]
+- date: "c. 316"
+  note: "After the fall of the Western Jin the courts at Chang’an and Jiankang keep only a nominal hold on Ningzhou and Zangke: the Cuan family and other chiefs rule Yunnan and the Guizhou plateau."
+  owners:
+    none: [CN-YN, CN-GZ]
+- date: "316-12"
+  note: "Liu Yao takes Chang’an, and Emperor Min of Jin surrenders (December 316): the end of the Western Jin in the north. Sima Bao, a Jin prince, holds out at Shanggui (Tianshui) until 320."
+  owners:
+    han-zhao: [CN-SN!, CN-GS~longdong, CN-NX~guyuan]
+- date: "317"
+  note: "Zhang Shi, the Jin governor of Liang province, rules on from Guzang (Wuwei) after the fall of Chang’an; his family, the Former Liang, recognise the Jin court in the south but govern on their own."
+  owners:
+    former-liang: [CN-GS!, CN-GS~hexi, CN-GS~dunhuang]
+- date: "319"
+  note: "Liu Yao moves the court of Han to Chang’an and renames it Zhao (Former Zhao); Shi Le breaks with him and proclaims himself king of Zhao at Xiangguo (319): the Later Zhao holds the Hebei plain, Shanxi and Henan."
+  owners:
+    later-zhao: [CN-HE!, CN-BJ, CN-TJ, CN-HE~yan, CN-HE~chahar, CN-HE~rehe, CN-SX!, CN-SX~south, CN-HA]
+- date: "320"
+  note: "Sima Bao is killed at Shanggui (320), and Former Zhao takes Tianshui."
+  owners:
+    han-zhao: [CN-GS~tianshui]
+- date: "323"
+  note: "Shi Hu takes Guanggu from Cao Ni, the Jin governor of Qing province (323); the Later Zhao holds Shandong and the land north of the Huai."
+  owners:
+    later-zhao: [CN-SD!, CN-SD~kiautschou, CN-SD~weihai, CN-JS~huaibei, CN-AH~huaibei]
+- date: "329-10"
+  note: "Shi Le captures Liu Yao at Luoyang (early 329), and Shi Hu destroys the last of the Former Zhao at Shanggui (autumn 329)."
+  owners:
+    later-zhao: [CN-SN!, CN-GS~longdong, CN-NX~guyuan, CN-GS~tianshui]
+- date: "347-03"
+  note: "Huan Wen of Jin takes Chengdu and ends the Cheng-Han (spring 347)."
+  owners:
+    jin-dynasty: [CN-SC!, CN-CQ, CN-SC~jianchang, CN-SN~hanzhong]
+- date: "350-01"
+  note: "Ran Min, adopted grandson of Shi Hu, kills the Shi family at Ye and proclaims the Wei empire (early 350); the Later Zhao breaks up. Its officers north of the Huai submit to the Jin, and Duan Kan, who seizes Guanggu, takes the title of king of Qi under the Jin; Henan and Shanxi are left to local warlords such as Zhang Ping in Bing province."
+  owners:
+    ran-wei: [CN-HE!]
+    jin-dynasty: [CN-SD!, CN-SD~kiautschou, CN-SD~weihai, CN-JS~huaibei, CN-AH~huaibei]
+    none: [CN-SX!, CN-SX~south, CN-HA]
+- date: "350-03"
+  note: "Murong Jun, king of Yan, crosses into the plain and takes Ji (spring 350), which becomes his capital."
+  owners:
+    former-yan: [CN-BJ, CN-TJ, CN-HE~yan, CN-HE~chahar, CN-HE~rehe]
+- date: "350-11"
+  note: "Fu Jian, son of the Di chief Pu Hong, takes Chang’an (late 350) and proclaims himself heavenly king of Qin in 351: the Former Qin."
+  owners:
+    former-qin: [CN-SN!, CN-GS~longdong, CN-NX~guyuan, CN-GS~tianshui]
+- date: "352-08"
+  note: "Murong Ke defeats and captures Ran Min (May 352), and Ye falls (August 352); Murong Jun proclaims himself emperor."
+  owners:
+    former-yan: [CN-HE!]
+- date: "356"
+  note: "Murong Ke takes Guanggu and ends Duan Kan’s kingdom of Qi (356)."
+  owners:
+    former-yan: [CN-SD!, CN-SD~kiautschou, CN-SD~weihai]
+- date: "356-08"
+  note: "Huan Wen defeats Yao Xiang and retakes Luoyang for the Jin (August 356)."
+  owners:
+    jin-dynasty: [CN-HA]
+- date: "c. 358"
+  note: "Between 357 and 359 Former Yan subdues Zhang Ping and takes central and southern Shanxi."
+  owners:
+    former-yan: [CN-SX!, CN-SX~south]
+- date: "365-03"
+  note: "Former Yan takes Luoyang from the Jin (spring 365)."
+  owners:
+    former-yan: [CN-HA]
+- date: "370-11"
+  note: "Wang Meng of Former Qin takes Jinyang and then Ye, and captures Murong Wei, the last emperor of Former Yan (November 370)."
+  owners:
+    former-qin: [CN-BJ, CN-TJ, CN-HE~yan, CN-HE~chahar, CN-HE~rehe, CN-HE!, CN-SD!, CN-SD~kiautschou, CN-SD~weihai, CN-SX!, CN-SX~south, CN-HA]
+- date: "373"
+  note: "Former Qin takes the Jin provinces of Liang and Yi: Hanzhong and Sichuan (373)."
+  owners:
+    former-qin: [CN-SC!, CN-CQ, CN-SC~jianchang, CN-SN~hanzhong]
+- date: "376-09"
+  note: "Former Qin conquers Former Liang, and Zhang Tianxi surrenders at Guzang (September 376)."
+  owners:
+    former-qin: [CN-GS!, CN-GS~hexi, CN-GS~dunhuang]
+- date: "376-12"
+  note: "Former Qin destroys the Tuoba kingdom of Dai (late 376) and divides its people between the chiefs Liu Kuren and Liu Weichen."
+  owners:
+    former-qin: [CN-SX~datong]
+- date: "379"
+  note: "Former Qin takes Xiangyang and Pengcheng (379) and the land north of the Huai."
+  owners:
+    former-qin: [CN-JS~huaibei, CN-AH~huaibei]
+- date: "384"
+  note: "After its defeat on the Fei River (November 383) the Former Qin breaks up. Xie Xuan’s Jin army recovers the land north of the Huai, Shandong and Henan (384–385); Luoyang is Jin’s again until 399."
+  owners:
+    jin-dynasty: [CN-SD!, CN-SD~kiautschou, CN-SD~weihai, CN-JS~huaibei, CN-AH~huaibei, CN-HA]
+- date: "385"
+  note: "The Jin recover Hanzhong and Sichuan from the Former Qin (385)."
+  owners:
+    jin-dynasty: [CN-SC!, CN-CQ, CN-SC~jianchang, CN-SN~hanzhong]
+- date: "385-08"
+  note: "Murong Chui, a prince of Former Yan who had served Former Qin, proclaimed himself king of Yan in January 384: the Later Yan. Fu Pi gives up Ye (August 385), and Later Yan holds the Hebei plain and Ji; its capital is Zhongshan (Dingzhou) from 386."
+  owners:
+    later-yan: [CN-HE!, CN-BJ, CN-TJ, CN-HE~yan, CN-HE~chahar, CN-HE~rehe]
+- date: "385-09"
+  note: "Qifu Guoren, chief of the Xianbei of Longxi, proclaims himself chanyu at Yongshi (September 385): the Western Qin."
+  owners:
+    western-qin: [CN-GS!]
+- date: "386"
+  note: "Lü Guang, Fu Jian’s general returning from Kucha, took Guzang in 385; in 386 he proclaims himself governor of Liang on his own (king from 389): the Later Liang holds the Hexi Corridor."
+  owners:
+    later-liang: [CN-GS~hexi, CN-GS~dunhuang]
+- date: "386-02"
+  note: "Tuoba Gui, grandson of the last prince of Dai, is proclaimed prince of Dai at Niuchuan (February 386) and renames his kingdom Wei in May: the Northern Wei."
+  owners:
+    northern-wei: [CN-SX~datong]
+- date: "386-05"
+  note: "Yao Chang, the Qiang general who killed the Former Qin emperor Fu Jian (385), enters Chang’an and proclaims himself emperor of Qin (386): the Later Qin. Fu Deng carries on the Former Qin in eastern Gansu until 394."
+  owners:
+    later-qin: [CN-SN!]
+- date: "386-07"
+  note: "The Murong Xianbei who rose in Guanzhong march east and settle at Zhangzi in Shanxi under Murong Yong (386): the Western Yan holds Bing province."
+  owners:
+    western-yan: [CN-SX!, CN-SX~south]
+- date: "394-07"
+  note: "Yao Xing of Later Qin defeats and kills Fu Deng (394); the Former Qin is at an end."
+  owners:
+    later-qin: [CN-GS~longdong, CN-NX~guyuan, CN-GS~tianshui]
+- date: "394-08"
+  note: "Murong Chui takes Zhangzi and destroys the Western Yan (394)."
+  owners:
+    later-yan: [CN-SX!, CN-SX~south]
+- date: "396-09"
+  note: "Tuoba Gui takes Jinyang and Bing province from Later Yan (autumn 396)."
+  owners:
+    northern-wei: [CN-SX!, CN-SX~south]
+- date: "397-10"
+  note: "Zhongshan, the Later Yan capital, falls to Northern Wei (397); the Later Yan court flees to Longcheng in Liaoxi, and Ye is taken early in 398."
+  owners:
+    northern-wei: [CN-HE!, CN-BJ, CN-TJ, CN-HE~yan, CN-HE~chahar, CN-HE~rehe]
+- date: "399"
+  note: "Murong De, who led the Later Yan remnant south from Ye to Huatai (398), takes Guanggu from the Jin and makes it his capital (399): the Southern Yan holds Shandong."
+  owners:
+    southern-yan: [CN-SD!, CN-SD~kiautschou, CN-SD~weihai]
+- date: "399-10"
+  note: "Later Qin takes Luoyang from the Jin (autumn 399)."
+  owners:
+    later-qin: [CN-HA]
+- date: "400-07"
+  note: "Qifu Gangui of Western Qin surrenders to Later Qin (400)."
+  owners:
+    later-qin: [CN-GS!]
+- date: "400-11"
+  note: "Li Gao, governor of Dunhuang, makes himself duke of Liang (400): the Western Liang holds Dunhuang and, from 405, Jiuquan."
+  owners:
+    western-liang: [CN-GS~dunhuang]
+- date: "401-06"
+  note: "Juqu Mengxun overthrows Duan Ye and takes over the Northern Liang at Zhangye (401), which holds most of the Hexi Corridor; Later Liang, left with Guzang, surrenders to Later Qin in 403, and Southern Liang holds Guzang from 406 to 410."
+  owners:
+    northern-liang: [CN-GS~hexi]
+- date: "405"
+  note: "Qiao Zong, a Jin officer, kills the governor of Yi province and makes himself king of Shu at Chengdu (405): the Western Shu."
+  owners:
+    western-shu: [CN-SC!, CN-CQ, CN-SC~jianchang]
+- date: "407-06"
+  note: "Helian Bobo, a Xiongnu chief in Later Qin’s service, breaks away and proclaims himself heavenly king of Great Xia (407); he builds his capital Tongwancheng in 413."
+  owners:
+    helian-xia: [CN-NM~ordos, CN-SN~xiazhou, CN-NX!]
+- date: "409-07"
+  note: "Qifu Gangui escapes from Later Qin and restores the Western Qin (409)."
+  owners:
+    western-qin: [CN-GS!]
+- date: "410-03"
+  note: "Liu Yu of Jin takes Guanggu and ends the Southern Yan (spring 410)."
+  owners:
+    jin-dynasty: [CN-SD!, CN-SD~kiautschou, CN-SD~weihai]
+- date: "413-07"
+  note: "Zhu Lingshi, sent by Liu Yu, takes Chengdu and ends the Western Shu (413)."
+  owners:
+    jin-dynasty: [CN-SC!, CN-CQ, CN-SC~jianchang]
+- date: "416-10"
+  note: "Liu Yu’s northern expedition takes Luoyang (October 416)."
+  owners:
+    jin-dynasty: [CN-HA]
+- date: "417-09"
+  note: "Liu Yu takes Chang’an, and Yao Hong, the last emperor of Later Qin, surrenders (September 417). Helian Bobo takes Later Qin’s lands in eastern Gansu."
+  owners:
+    jin-dynasty: [CN-SN!]
+    helian-xia: [CN-GS~longdong, CN-NX~guyuan, CN-GS~tianshui]
+- date: "418-12"
+  note: "Helian Bobo takes Chang’an from the garrison Liu Yu left behind (late 418)."
+  owners:
+    helian-xia: [CN-SN!]
+- date: "420-07"
+  note: "Liu Yu takes the throne of the Eastern Jin and founds the Song dynasty (July 420), known as the Liu Song."
+  owners:
+    liu-song: [CN-SD!, CN-SD~kiautschou, CN-SD~weihai, CN-HA, CN-JS~huaibei, CN-AH~huaibei, CN-JS~jianghuai, CN-AH~jianghuai, CN-JS!, CN-SH, CN-ZJ, CN-AH!, CN-JX, CN-FJ!, CN-FJ~quanzhou, CN-FJ~fuzhou, TW-KIN, CN-GD!, HKG-5153, HKG-5154, HKG-5155, HKG-5156, HKG-5157, HKG-5158, HKG-5159, HKG-5160, HKG-5161, HKG-5162, HKG-5163, HKG-5164, HKG-5165, HKG-5166, HKG-5167, HKG-5168, HKG-5169, HKG-5170, MO-M, CN-GD~guangzhouwan, CN-GX, CN-HB, CN-HN, CN-SC!, CN-CQ, CN-SC~jianchang, CN-SN~hanzhong]
+- date: "421-03"
+  note: "Juqu Mengxun conquers the Western Liang: Jiuquan falls in 420 and Dunhuang in 421."
+  owners:
+    northern-liang: [CN-GS~dunhuang]
+- date: "423"
+  note: "Northern Wei takes Luoyang and Hulao from the Liu Song (423)."
+  owners:
+    northern-wei: [CN-HA]
+- date: "427-06"
+  note: "Northern Wei takes Chang’an (426) and sacks Tongwancheng (427); Helian Chang flees to Shanggui."
+  owners:
+    northern-wei: [CN-SN!, CN-NM~ordos, CN-SN~xiazhou, CN-NX!]
+- date: "431"
+  note: "Helian Ding of Xia destroys the Western Qin (early 431) but is captured by the Tuyuhun while crossing the Yellow River and handed to Northern Wei, which takes over the lands of Xia and Western Qin (431)."
+  owners:
+    northern-wei: [CN-GS~longdong, CN-NX~guyuan, CN-GS~tianshui, CN-GS!]
+- date: "439-10"
+  note: "Northern Wei takes Guzang and ends the Northern Liang (October 439): the Northern Wei rule all of north China. Juqu princes fall back to Dunhuang and, in 442, to Gaochang."
+  owners:
+    northern-wei: [CN-GS~hexi]
+- date: "442"
+  note: "The Juqu princes Wuhui and Anzhou, who held Dunhuang after the fall of Guzang, leave it for Gaochang (442), and the Northern Wei take it over."
+  owners:
+    northern-wei: [CN-GS~dunhuang]
+
+# ---- The Northern and Southern dynasties, 439–589
+- date: "466"
+  note: "Xue Andu, Liu Song governor of Xu province, goes over to Northern Wei (466), which takes Pengcheng and the land north of the Huai (466–467)."
+  owners:
+    northern-wei: [CN-JS~huaibei, CN-AH~huaibei]
+- date: "469"
+  note: "Northern Wei takes the Liu Song provinces of Qing and Ji, Shandong (469)."
+  owners:
+    northern-wei: [CN-SD!, CN-SD~kiautschou, CN-SD~weihai]
+- date: "479-05"
+  note: "Xiao Daocheng takes the throne of the Liu Song (spring 479) and founds the Southern Qi."
+  owners:
+    southern-qi: [CN-JS~jianghuai, CN-AH~jianghuai, CN-JS!, CN-SH, CN-ZJ, CN-AH!, CN-JX, CN-FJ!, CN-FJ~quanzhou, CN-FJ~fuzhou, TW-KIN, CN-GD!, HKG-5153, HKG-5154, HKG-5155, HKG-5156, HKG-5157, HKG-5158, HKG-5159, HKG-5160, HKG-5161, HKG-5162, HKG-5163, HKG-5164, HKG-5165, HKG-5166, HKG-5167, HKG-5168, HKG-5169, HKG-5170, MO-M, CN-GD~guangzhouwan, CN-GX, CN-HB, CN-HN, CN-SC!, CN-CQ, CN-SC~jianchang, CN-SN~hanzhong]
+- date: "500"
+  note: "Pei Shuye, the Southern Qi governor of Shouchun, goes over to Northern Wei (500)."
+  owners:
+    northern-wei: [CN-AH~jianghuai]
+- date: "502-04"
+  note: "Xiao Yan takes the throne of the Southern Qi (April 502) and founds the Liang dynasty (Emperor Wu)."
+  owners:
+    liang-dynasty: [CN-JS~jianghuai, CN-JS!, CN-SH, CN-ZJ, CN-AH!, CN-JX, CN-FJ!, CN-FJ~quanzhou, CN-FJ~fuzhou, TW-KIN, CN-GD!, HKG-5153, HKG-5154, HKG-5155, HKG-5156, HKG-5157, HKG-5158, HKG-5159, HKG-5160, HKG-5161, HKG-5162, HKG-5163, HKG-5164, HKG-5165, HKG-5166, HKG-5167, HKG-5168, HKG-5169, HKG-5170, MO-M, CN-GD~guangzhouwan, CN-GX, CN-HB, CN-HN, CN-SC!, CN-CQ, CN-SC~jianchang, CN-SN~hanzhong]
+- date: "504"
+  note: "Liang’s officers in Hanzhong surrender it to Northern Wei (504)."
+  owners:
+    northern-wei: [CN-SN~hanzhong]
+- date: "526"
+  note: "Liang retakes Shouchun from Northern Wei (526)."
+  owners:
+    liang-dynasty: [CN-AH~jianghuai]
+- date: "c. 534"
+  note: "About 534, as the Northern Wei breaks up, Liang takes back Hanzhong."
+  owners:
+    liang-dynasty: [CN-SN~hanzhong]
+- date: "534-11"
+  note: "Emperor Xiaowu of Northern Wei flees from Gao Huan to Yuwen Tai at Chang’an (534); Gao Huan sets up another emperor at Ye: the Eastern Wei holds the east."
+  owners:
+    eastern-wei: [CN-HE!, CN-BJ, CN-TJ, CN-HE~yan, CN-HE~chahar, CN-HE~rehe, CN-SX!, CN-SX~south, CN-SX~datong, CN-SD!, CN-SD~kiautschou, CN-SD~weihai, CN-HA, CN-JS~huaibei, CN-AH~huaibei]
+- date: "535-02"
+  note: "Yuwen Tai has Emperor Xiaowu poisoned and enthrones Emperor Wen (early 535): the Western Wei holds Guanzhong and the north-west, and the Northern Wei is at an end."
+  owners:
+    western-wei: [CN-SN!, CN-SN~xiazhou, CN-NM~ordos, CN-NX!, CN-NX~guyuan, CN-GS~longdong, CN-GS~tianshui, CN-GS!, CN-GS~hexi, CN-GS~dunhuang]
+- date: "549"
+  note: "Hou Jing, who went over from Eastern Wei to Liang in 547, sacks Jiankang (549); Eastern Wei takes the land between the Huai and the Yangtze (549–550)."
+  owners:
+    eastern-wei: [CN-JS~jianghuai, CN-AH~jianghuai]
+- date: "550-06"
+  note: "Gao Yang, son of Gao Huan, takes the throne of the Eastern Wei (June 550) and founds the Northern Qi."
+  owners:
+    northern-qi: [CN-HE!, CN-BJ, CN-TJ, CN-HE~yan, CN-HE~chahar, CN-HE~rehe, CN-SX!, CN-SX~south, CN-SX~datong, CN-SD!, CN-SD~kiautschou, CN-SD~weihai, CN-HA, CN-JS~huaibei, CN-AH~huaibei, CN-JS~jianghuai, CN-AH~jianghuai]
+- date: "553-08"
+  note: "Western Wei takes Hanzhong (552) and Chengdu, where Xiao Ji, the Liang prince of Wuling, had proclaimed himself emperor (August 553)."
+  owners:
+    western-wei: [CN-SC!, CN-CQ, CN-SC~jianchang, CN-SN~hanzhong]
+- date: "554-12"
+  note: "Western Wei takes Jiangling and kills Emperor Yuan of Liang (December 554); Xiao Cha rules a small Liang kingdom at Jiangling as its vassal until 587."
+  owners:
+    western-wei: [CN-HB]
+- date: "557-02"
+  note: "Yuwen Jue takes the throne from the last emperor of Western Wei (February 557): the Northern Zhou."
+  owners:
+    northern-zhou: [CN-SN!, CN-SN~xiazhou, CN-NM~ordos, CN-NX!, CN-NX~guyuan, CN-GS~longdong, CN-GS~tianshui, CN-GS!, CN-GS~hexi, CN-GS~dunhuang, CN-SC!, CN-CQ, CN-SC~jianchang, CN-SN~hanzhong, CN-HB]
+- date: "557-11"
+  note: "Chen Baxian takes the throne of Liang at Jiankang (November 557): the Chen dynasty. Wang Lin, who holds the middle Yangtze for a Liang prince under Northern Qi protection, keeps Hunan until 560."
+  owners:
+    chen-dynasty: [CN-JS!, CN-SH, CN-ZJ, CN-AH!, CN-JX, CN-FJ!, CN-FJ~quanzhou, CN-FJ~fuzhou, TW-KIN, CN-GD!, HKG-5153, HKG-5154, HKG-5155, HKG-5156, HKG-5157, HKG-5158, HKG-5159, HKG-5160, HKG-5161, HKG-5162, HKG-5163, HKG-5164, HKG-5165, HKG-5166, HKG-5167, HKG-5168, HKG-5169, HKG-5170, MO-M, CN-GD~guangzhouwan, CN-GX]
+- date: "560-03"
+  note: "Chen defeats Wang Lin on the Yangtze (560), and Hunan comes under Chen."
+  owners:
+    chen-dynasty: [CN-HN]
+- date: "573-11"
+  note: "Wu Mingche’s northern expedition takes the land between the Huai and the Yangtze from Northern Qi; Shouchun falls (late 573)."
+  owners:
+    chen-dynasty: [CN-JS~jianghuai, CN-AH~jianghuai]
+- date: "577-02"
+  note: "Northern Zhou takes Ye and ends the Northern Qi (early 577)."
+  owners:
+    northern-zhou: [CN-HE!, CN-BJ, CN-TJ, CN-HE~yan, CN-HE~chahar, CN-HE~rehe, CN-SX!, CN-SX~south, CN-SX~datong, CN-SD!, CN-SD~kiautschou, CN-SD~weihai, CN-HA, CN-JS~huaibei, CN-AH~huaibei]
+- date: "579"
+  note: "Northern Zhou captures Wu Mingche at Pengcheng (578) and takes the land between the Huai and the Yangtze from Chen (579)."
+  owners:
+    northern-zhou: [CN-JS~jianghuai, CN-AH~jianghuai]
+- date: "581-03"
+  note: "Yang Jian takes the throne of the Northern Zhou (March 581) and founds the Sui dynasty (Emperor Wen)."
+  owners:
+    sui: [CN-SN!, CN-SN~xiazhou, CN-NM~ordos, CN-NX!, CN-NX~guyuan, CN-GS~longdong, CN-GS~tianshui, CN-GS!, CN-GS~hexi, CN-GS~dunhuang, CN-SC!, CN-CQ, CN-SC~jianchang, CN-SN~hanzhong, CN-HB, CN-HE!, CN-BJ, CN-TJ, CN-HE~yan, CN-HE~chahar, CN-HE~rehe, CN-SX!, CN-SX~south, CN-SX~datong, CN-SD!, CN-SD~kiautschou, CN-SD~weihai, CN-HA, CN-JS~huaibei, CN-AH~huaibei, CN-JS~jianghuai, CN-AH~jianghuai]
+- date: "589-02"
+  note: "Sui armies cross the Yangtze and take Jiankang (February 589); Chen Shubao, the last emperor of Chen, is captured. Lingnan submits later in the year, led by Lady Xian of Gaoliang."
+  owners:
+    sui: [CN-JS!, CN-SH, CN-ZJ, CN-AH!, CN-JX, CN-FJ!, CN-FJ~quanzhou, CN-FJ~fuzhou, TW-KIN, CN-GD!, HKG-5153, HKG-5154, HKG-5155, HKG-5156, HKG-5157, HKG-5158, HKG-5159, HKG-5160, HKG-5161, HKG-5162, HKG-5163, HKG-5164, HKG-5165, HKG-5166, HKG-5167, HKG-5168, HKG-5169, HKG-5170, MO-M, CN-GD~guangzhouwan, CN-GX, CN-HN]
+- date: "c. 590"
+  note: "About 590. With Lingnan the Sui take over Hainan, where the people of Dan’er had rallied to Lady Xian, and set up commanderies on the island."
+  owners:
+    sui: [CN-HI]
+
+# ---- From Sui to Tang, 617–628
+- date: "c. 617"
+  note: "About the new year of 617. Lin Shihong, leader of a rising in Poyang, proclaims himself emperor of Chu; at its height his Chu reaches from Jiujiang to Panyu (Guangzhou)."
+  owners:
+    chu-lin-shihong: [CN-JX, CN-GD!, HKG-5153, HKG-5154, HKG-5155, HKG-5156, HKG-5157, HKG-5158, HKG-5159, HKG-5160, HKG-5161, HKG-5162, HKG-5163, HKG-5164, HKG-5165, HKG-5166, HKG-5167, HKG-5168, HKG-5169, HKG-5170, MO-M]
+- date: "617-02"
+  note: "Dou Jiande, a rebel leader on the Hebei plain, proclaims himself prince of Changle (617; prince of Xia from 618) and takes most of the plain. In the same month Liang Shidu kills the secretary-general of Shuofang and proclaims himself emperor of Liang under the protection of the Eastern Turks."
+  owners:
+    xia-dou-jiande: [CN-HE!]
+    liang-shidu: [CN-NM~ordos, CN-SN~xiazhou]
+- date: "617-03"
+  note: "Liu Wuzhou kills the governor of Mayi and, with the backing of the Eastern Turks, who name him Dingyang khagan, holds northern Shanxi (617)."
+  owners:
+    liu-wuzhou: [CN-SX~datong]
+- date: "617-04"
+  note: "Xue Ju seizes Jincheng (Lanzhou) and proclaims himself hegemon-king of Western Qin (617), with Tianshui as his capital; his son Xue Rengao succeeds him in 618."
+  owners:
+    qin-xue-ju: [CN-GS!, CN-GS~tianshui, CN-NX~guyuan]
+- date: "617-07"
+  note: "Li Gui proclaims himself prince of Liang at Wuwei (617) and holds the Hexi Corridor."
+  owners:
+    liang-li-gui: [CN-GS~hexi, CN-GS~dunhuang]
+- date: "617-11"
+  note: "Xiao Xian, a descendant of the Liang emperors, proclaims himself prince of Liang at Baling (Yueyang) in the winter of 617 and emperor in 618, with Jiangling as his capital; his Liang reaches from the Three Gorges to Jiaozhi."
+  owners:
+    liang-xiao-xian: [CN-HB, CN-HN, CN-GX]
+- date: "618-04"
+  note: "Yuwen Huaji has Emperor Yang of Sui killed at Jiangdu (April 618). Shen Faxing, a Sui governor, takes Piling, Danyang and Yuhang (618); he proclaims himself prince of Liang in 619. Fujian, the Leizhou peninsula and Hainan, where the Feng family of Gaoliang rules, have no owner on the map until the Tang take them over."
+  owners:
+    liang-shen-faxing: [CN-JS!, CN-SH, CN-ZJ, CN-AH!]
+    none: [CN-FJ!, CN-FJ~quanzhou, CN-FJ~fuzhou, TW-KIN, CN-GD~guangzhouwan, CN-HI]
+- date: "618-06"
+  note: "Li Yuan, who took Chang’an in December 617 and ruled in the name of a Sui child emperor, takes the throne (June 618): the Tang dynasty (Emperor Gaozu). Sichuan and Hanzhong recognise him."
+  owners:
+    tang: [CN-SN!, CN-GS~longdong, CN-NX!, CN-SX!, CN-SX~south, CN-SN~hanzhong, CN-SC!, CN-CQ, CN-SC~jianchang]
+- date: "618-11"
+  note: "Li Shimin defeats Xue Rengao at Qianshuiyuan and takes Gaozhi (November 618): the Western Qin of the Xue is at an end."
+  owners:
+    tang: [CN-GS!, CN-GS~tianshui, CN-NX~guyuan]
+- date: "c. 619-01"
+  note: "After Li Mi’s own submission (late 618) his former officers east of Luoyang and the rebel leaders of Shandong and Xu province go over to the Tang; Luo Yi, the Sui commander at Youzhou, submits about the new year of 619. The hills north of Youzhou are left to the Xi."
+  owners:
+    tang: [CN-SD!, CN-SD~kiautschou, CN-SD~weihai, CN-JS~huaibei, CN-AH~huaibei, CN-BJ, CN-TJ, CN-HE~yan, CN-HE~chahar]
+    none: [CN-HE~rehe]
+- date: "619-05"
+  note: "Wang Shichong, who defeated Li Mi (October 618) and ruled Luoyang in the name of the Sui prince Yang Tong, deposes him and proclaims himself emperor of Zheng (May 619): the end of the Sui. Du Fuwei, master of the land between the Huai and the Yangtze, goes over to the Tang in the same year. In the Hexi Corridor Li Gui’s officer An Xinggui seizes him and hands Wuwei to the Tang (May 619)."
+  owners:
+    zheng-wang-shichong: [CN-HA]
+    tang: [CN-JS~jianghuai, CN-AH~jianghuai, CN-GS~hexi, CN-GS~dunhuang]
+- date: "619-10"
+  note: "In the autumn of 619 Liu Wuzhou’s general Song Jingang defeats the Tang at Jiexiu; Li Yuanji abandons Taiyuan, and Liu Wuzhou moves his capital there from Mayi."
+  owners:
+    liu-wuzhou: [CN-SX!]
+- date: "c. 620"
+  note: "In 620 Li Zitong, who calls himself emperor of Wu, crosses the Yangtze, takes Jingkou, Piling and Danyang, and drives Shen Faxing to his death; he takes over Shen’s land."
+  owners:
+    wu-li-zitong: [CN-JS!, CN-SH, CN-ZJ, CN-AH!]
+- date: "620-05"
+  note: "Li Shimin defeats Song Jingang and recovers Taiyuan and Mayi; Liu Wuzhou flees to the Eastern Turks (spring 620), who later put him to death."
+  owners:
+    tang: [CN-SX!, CN-SX~datong]
+- date: "621-05"
+  note: "Li Shimin defeats and captures Dou Jiande at Hulao (May 621), and Wang Shichong surrenders Luoyang: the Zheng and the Xia are at an end."
+  owners:
+    tang: [CN-HA, CN-HE!]
+- date: "621-08"
+  note: "Liu Heita, a general of Dou Jiande, rises on the Hebei plain (August 621), takes back most of Xia’s land by early 622 and proclaims himself prince of Handong."
+  owners:
+    xia-dou-jiande: [CN-HE!]
+- date: "621-11"
+  note: "Li Xiaogong and Li Jing besiege Jiangling, and Xiao Xian surrenders (winter 621)."
+  owners:
+    tang: [CN-HB, CN-HN, CN-GX]
+- date: "621-12"
+  note: "Wang Xiongdan, Du Fuwei’s general, defeats Li Zitong, who surrenders (winter 621); the lower Yangtze is the Tang’s."
+  owners:
+    tang: [CN-JS!, CN-SH, CN-ZJ, CN-AH!]
+- date: "c. 622"
+  note: "In 622 Lin Shihong dies and his followers scatter. The Tang take over Jiangxi and Lingnan, where Feng Ang, lord of Gaoliang and Hainan, submits, and Fujian."
+  owners:
+    tang: [CN-JX, CN-GD!, HKG-5153, HKG-5154, HKG-5155, HKG-5156, HKG-5157, HKG-5158, HKG-5159, HKG-5160, HKG-5161, HKG-5162, HKG-5163, HKG-5164, HKG-5165, HKG-5166, HKG-5167, HKG-5168, HKG-5169, HKG-5170, MO-M, CN-GD~guangzhouwan, CN-HI, CN-FJ!, CN-FJ~quanzhou, CN-FJ~fuzhou, TW-KIN]
+- date: "623-01"
+  note: "Li Jiancheng defeats Liu Heita, who is handed over by his own officers and put to death (early 623)."
+  owners:
+    tang: [CN-HE!]
+- date: "623-09"
+  note: "Fu Gongshi, Du Fuwei’s deputy, rises at Danyang and proclaims himself emperor of Song (autumn 623)."
+  owners:
+    song-fu-gongshi: [CN-JS!, CN-SH, CN-ZJ, CN-AH!]
+- date: "624-04"
+  note: "Li Xiaogong takes Danyang; Fu Gongshi is captured and put to death (spring 624)."
+  owners:
+    tang: [CN-JS!, CN-SH, CN-ZJ, CN-AH!]
+- date: "628-06"
+  note: "Liang Shidu, left without help by the Eastern Turks, is killed by his cousin, who surrenders Shuofang to the Tang (June 628)."
+  owners:
+    tang: [CN-NM~ordos, CN-SN~xiazhou]
+
+# ---- The Tang to 800
+- date: "c. 630"
+  note: "About 629–631. The chiefs of the Guizhou plateau, among them Xie Yuanshen of the Dongxie Man, send envoys to the Tang court; their lands become loose-rein prefectures under their own chiefs."
+  owners:
+    southwest-chiefdoms: [CN-GZ]
+- date: "c. 738"
+  note: "About 738. Piluoge, ruler of Mengshe, the southernmost of the six zhao of the Erhai lake, has united them with Tang support, and the Tang make him prince of Yunnan (738): Nanzhao. In the 740s Nanzhao takes eastern Yunnan from the Cuan family."
+  owners:
+    dali: [CN-YN]
+- date: "755-12"
+  note: "An Lushan, military governor of Fanyang, Pinglu and Hedong, rebels at Youzhou (16 December 755) and marches down the Hebei plain."
+  owners:
+    yan-an-lushan: [CN-BJ, CN-TJ, CN-HE~yan, CN-HE~chahar, CN-HE!]
+- date: "756"
+  note: "Nanzhao, allied with Tibet since 754, takes Yuesui (Xizhou) in 756."
+  owners:
+    dali: [CN-SC~jianchang]
+- date: "756-01"
+  note: "An Lushan takes Luoyang (18 January 756) and proclaims himself emperor of Yan (5 February)."
+  owners:
+    yan-an-lushan: [CN-HA]
+- date: "756-07"
+  note: "The Yan army breaks through the Tong pass; Emperor Xuanzong flees to Sichuan, and Chang’an falls (July 756). His son Suzong is proclaimed emperor at Lingwu."
+  owners:
+    yan-an-lushan: [CN-SN!]
+- date: "757-11"
+  note: "Tang and Uyghur armies under Guo Ziyi and Prince Li Chu retake Chang’an and then Luoyang (late 757); An Qingxu, who had murdered his father, flees to Ye."
+  owners:
+    tang: [CN-SN!, CN-HA]
+- date: "759-10"
+  note: "Shi Siming, who killed An Qingxu in April 759, takes Luoyang again (autumn 759)."
+  owners:
+    yan-an-lushan: [CN-HA]
+- date: "762-11"
+  note: "Tang and Uyghur armies retake Luoyang (winter 762)."
+  owners:
+    tang: [CN-HA]
+- date: "763-02"
+  note: "Shi Chaoyi, the last emperor of Yan, kills himself (17 February 763); his generals on the Hebei plain submit and are kept on as Tang military governors."
+  owners:
+    tang: [CN-BJ, CN-TJ, CN-HE~yan, CN-HE~chahar, CN-HE!]
+- date: "763-08"
+  note: "With the Tang armies drawn east by the rebellion, the Tibetan Empire takes the prefectures of Longyou (763): Lanzhou, Qinzhou (Tianshui) and Yuanzhou (Guyuan). In November it holds Chang’an for fifteen days."
+  owners:
+    tibet: [CN-GS!, CN-GS~tianshui, CN-NX~guyuan]
+- date: "764-01"
+  note: "Tibet takes Songzhou, Weizhou and Baozhou on the plateau of western Sichuan (at the end of 763 in the Chinese calendar)."
+  owners:
+    tibet: [CN-SC~kham]
+- date: "766"
+  note: "Tibet takes Ganzhou and Suzhou (766), after Liangzhou (Wuwei, 764): the Hexi Corridor is lost to the Tang."
+  owners:
+    tibet: [CN-GS~hexi]
+- date: "786"
+  note: "Shazhou (Dunhuang) surrenders to Tibet after a long siege (786; some sources give 781 or 787); Guazhou fell in 776."
+  owners:
+    tibet: [CN-GS~dunhuang]
+- date: "c. 789"
+  note: "About 789. Wei Gao, the Tang military governor of Xichuan, defeats the Tibetans, kills their general Qizang Zhezhe and recovers Xizhou."
+  owners:
+    tang: [CN-SC~jianchang]

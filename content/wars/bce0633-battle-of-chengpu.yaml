@@ -1,0 +1,118 @@
+id: battle-of-chengpu
+name: Battle of Chengpu
+start: "-633"
+end: "-632"
+tier: B
+summary: "The war of 633–632 BCE in which Jin, under Duke Wen, defeated Chu and its allies at Chengpu, the first great battle between the states of the Yellow River and the Yangtze. After the death of Duke Huan of Qi, Chu had drawn most of the states of the central plain into its orbit. In the winter of 633 BCE King Cheng of Chu besieged Song, which appealed to Jin. Duke Wen, who had returned from nineteen years of exile in 636 BCE, attacked Wey and Cao, the allies of Chu, to draw the Chu army north, and won Qi and Qin to his side. The Chu commander Ziyu followed him; Duke Wen withdrew three days’ march, keeping a promise he had made to the Chu king in exile, and met him at Chengpu in the fourth month of 632 BCE. Jin broke both Chu wings and Ziyu withdrew with the centre, and later killed himself. At Jiantu the king of Zhou named Duke Wen leader of the states."
+countries: [cn]
+sides:
+  - id: jin
+    name: Jin, Qi, Qin and Song
+    polities: [jin, qi, qin, song-ancient]
+    ink: blue
+    moves: Jin and allied moves
+    success: Jin and allied success
+  - id: chu
+    name: Chu, Chen and Cai
+    polities: [chu-ancient]
+    ink: green
+    moves: Chu and allied moves
+    success: Chu and allied success
+notes:
+  - The war is told in detail in the Zuo zhuan, under the twenty-seventh and twenty-eighth years of Duke Xi of Lu, and in the Guoyu and the Shiji. The months are those of the Zhou calendar, about two months ahead of the seasons; the battle was fought in the spring of 632 BCE. Chengpu is placed near modern Juancheng, in south-western Shandong.
+sources:
+  - title: Battle of Chengpu (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Chengpu
+  - title: Duke Wen of Jin (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Duke_Wen_of_Jin
+  - title: "Stephen Durrant, Wai-yee Li and David Schaberg (trans.), Zuo Tradition / Zuozhuan: Commentary on the “Spring and Autumn Annals” (University of Washington Press, 2016)"
+  - title: "Frank A. Kierman Jr., “Phases and Modes of Combat in Early China”, in Frank A. Kierman Jr. and John K. Fairbank (eds.), Chinese Ways in Warfare (Harvard University Press, 1974)"
+steps:
+  - title: The siege of Song and the march on Cao and Wey
+    date: winter 633 – spring 632 BCE
+    when: "-633"
+    borders: "-633-12"
+    countries: [cn]
+    body:
+      - "In the winter of 633 BCE Chu and its allies besieged Shangqiu, the capital of Song. Song asked Jin for help. Rather than march straight to Song, Duke Wen enlarged his army to three divisions and, early in 632 BCE, attacked Wey and Cao, which followed Chu, hoping to draw the Chu army north. He took Wulu in Wey, and the Wey ruler was driven out by his own people; in the third month Jin stormed Taoqiu, the capital of Cao, and took its ruler."
+      - "Duke Wen also won the help of Qi and Qin by having Song bribe them to plead its case with Chu, while he gave Song lands of Cao and Wey; when Chu refused their pleas, both joined Jin. King Cheng of Chu withdrew, but his commander Ziyu, Cheng Dechen, insisted on fighting."
+    facts:
+      - [Siege of Song, "winter 633 BCE, by Chu, Chen, Cai and others"]
+      - [Taoqiu, "taken by Jin in the third month of 632 BCE"]
+    markers:
+      - kind: siege
+        side: chu
+        name: Shangqiu
+        date: winter 633 BCE
+        text: The capital of Song, besieged by Chu and its allies.
+        lonlat: [115.65, 34.42]
+      - kind: taken
+        side: jin
+        name: Taoqiu
+        date: spring 632 BCE
+        text: The capital of Cao, near modern Dingtao, stormed by Jin.
+        lonlat: [115.57, 35.07]
+      - kind: taken
+        side: jin
+        name: Wulu
+        date: spring 632 BCE
+        text: A town of Wey taken by Jin; placed approximately.
+        lonlat: [115.2, 36.1]
+      - kind: capital
+        side: jin
+        name: Jiang
+        date: 632 BCE
+        text: The capital of Jin, near modern Yicheng in southern Shanxi.
+        lonlat: [111.72, 35.72]
+        lp: l
+    arrows:
+      - side: chu
+        label: Chu and allies
+        phase: 1
+        via: [[113.2, 32.6], [114.2, 33.6], [115.1, 34.2], [115.6, 34.38]]
+      - side: jin
+        label: Duke Wen
+        phase: 2
+        via: [[111.72, 35.72], [113.0, 35.6], [114.4, 35.8], [115.2, 36.05]]
+      - side: jin
+        phase: 3
+        via: [[115.2, 36.0], [115.45, 35.5], [115.57, 35.12]]
+  - title: Chengpu
+    date: spring 632 BCE
+    when: "-632"
+    borders: "-632-06"
+    countries: [cn]
+    body:
+      - "When Ziyu advanced, Duke Wen withdrew his army three days’ march, ninety li, as he had promised King Cheng in his years of exile, and camped on the plain of Chengpu, where the armies of Qi, Qin and Song joined him. On the day jisi of the fourth month the armies met. On the Jin left Xu Chen covered his horses with tiger skins and routed the Chu right wing, made up of the men of Chen and Cai. On the right Hu Mao feigned a retreat, while Luan Zhi’s chariots dragged branches to raise dust, and when the Chu left pursued, it was taken in the flank and destroyed. Ziyu pulled back his centre in good order, but the battle was lost; on the way home he killed himself."
+      - "Duke Wen presented his captives, a hundred teams of armoured horses and a thousand foot soldiers, to King Xiang of Zhou at Jiantu, and the king named him bo, leader of the states. Jin kept that position, with breaks, for most of the next century."
+    facts:
+      - [Battle of Chengpu, "fourth month of 632 BCE; Jin victory"]
+      - [Jin commanders, "Xian Zhen, Hu Mao, Luan Zhi, Xu Chen"]
+      - [Chu commander, "Ziyu (Cheng Dechen)"]
+    markers:
+      - kind: battle
+        side: jin
+        name: Chengpu
+        date: spring 632 BCE
+        text: Jin and its allies defeated Chu, Chen and Cai; placed approximately near modern Juancheng.
+        lonlat: [115.5, 35.55]
+      - kind: event
+        side: jin
+        name: Jiantu
+        date: 632 BCE
+        text: Where Duke Wen presented his captives to the king of Zhou and was named leader of the states; placed approximately.
+        lonlat: [113.9, 35.0]
+        lp: l
+    arrows:
+      - side: jin
+        label: Jin withdraws
+        phase: 1
+        via: [[115.57, 35.12], [115.55, 35.3], [115.5, 35.5]]
+      - side: chu
+        label: Ziyu
+        phase: 1
+        via: [[115.6, 34.45], [115.55, 34.9], [115.5, 35.45]]
+      - side: chu
+        label: Chu retreat
+        phase: 2
+        via: [[115.4, 35.5], [114.8, 34.6], [114.0, 33.6]]

@@ -1,0 +1,110 @@
+id: qin-campaign-against-the-baiyue
+name: Qin campaign against the Baiyue
+start: "c. -221"
+end: "-214"
+tier: B
+summary: "The conquest by the Qin empire of the lands of the Baiyue, the “Hundred Yue” peoples of the far south, in today’s Guangdong, Guangxi and northern Vietnam. Soon after unifying China in 221 BCE, the First Emperor sent five armies, by the sources 500,000 men, south over the Nanling mountains under Tu Sui. The Western Ou and other Yue fought a long guerrilla war from the forests, killed Tu Sui and, by the Huainanzi’s account, several hundred thousand Qin soldiers. To supply the armies the engineer Shi Lu dug the Lingqu canal, which joined the Xiang river of the Yangtze basin to the Li river flowing to the West River. In 214 BCE the Qin completed the conquest and founded the commanderies of Nanhai, Guilin and Xiang, settling convicts and soldiers there. When the Qin fell, the commander of Nanhai, Zhao Tuo, made the south his own kingdom of Nanyue."
+countries: [cn, vn]
+sides:
+  - id: qin
+    name: Qin empire
+    polities: [qin]
+    ink: slate
+    moves: Qin moves
+    success: Qin success
+  - id: yue
+    name: Baiyue
+    polities: [baiyue]
+    ink: green
+    moves: Yue moves
+    success: Yue success
+notes:
+  - "The campaign is told only briefly, in the Records of the Grand Historian and the Huainanzi; the date of its start (between 221 and 218 BCE) and the size of the armies are uncertain. Xiang commandery is placed by some in northern Vietnam and by others in western Guangxi."
+sources:
+  - title: Qin's campaign against the Yue tribes (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Qin%27s_campaign_against_the_Yue_tribes
+  - title: Lingqu (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Lingqu
+  - title: Baiyue (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Baiyue
+  - title: "Michael Loewe and Denis Twitchett (eds.), The Cambridge History of China, vol. 1: The Ch’in and Han Empires, 221 B.C.–A.D. 220 (Cambridge University Press, 1986)"
+  - title: "Erica Fox Brindley, Ancient China and the Yue: Perceptions and Identities on the Southern Frontier, c. 400 BCE–50 CE (Cambridge University Press, 2015)"
+steps:
+  - title: Five armies over the Nanling
+    date: c. 221–215 BCE
+    when: "-221"
+    borders: "-218"
+    countries: [cn]
+    view:
+      center: [113.0, 25.5]
+      size: [1400, 1100]
+    body:
+      - "The Huainanzi says that the First Emperor, coveting the rhinoceros horn, ivory, kingfisher feathers and pearls of Yue, sent Tu Sui with 500,000 men in five armies: one to hold the pass of Tancheng, one the Jiuyi mountains, one Panyu, one the Nanye pass and one to gather at the Yu Gan river. For three years, it says, the soldiers did not loosen their armour."
+      - "The Qin killed Yixusong, lord of the Western Ou, but the Ou took to the forests, chose new leaders and fought at night; in one attack they killed Tu Sui, and the Qin dead were counted in hundreds of thousands. The armies lacked food, for every load had to be carried over the mountains."
+    facts:
+      - [Qin commander, "Tu Sui, killed by the Western Ou"]
+      - [Qin armies, "500,000 men in five columns, by the Huainanzi"]
+    markers:
+      - kind: battle
+        side: yue
+        name: Western Ou
+        date: c. 218–215 BCE
+        text: The Western Ou killed Tu Sui in a night attack; the place is not known.
+        lonlat: [109.5, 24.0]
+      - kind: event
+        side: qin
+        name: Nanling passes
+        date: c. 221 BCE
+        text: The Qin armies crossed the mountains from Hunan and Jiangxi.
+        lonlat: [113.0, 25.4]
+    arrows:
+      - side: qin
+        via: [[111.5, 27.0], [110.8, 25.9], [110.3, 25.0]]
+      - side: qin
+        via: [[113.0, 27.0], [113.0, 25.4], [113.2, 24.0]]
+      - side: qin
+        via: [[115.0, 27.0], [114.4, 25.4], [114.0, 24.3]]
+  - title: The Lingqu canal and the three commanderies
+    date: 214 BCE
+    when: "-214"
+    borders: "-214"
+    countries: [cn, vn]
+    view:
+      center: [111.0, 23.5]
+      size: [1400, 1100]
+    body:
+      - "To feed the armies the Qin engineer Shi Lu built the Lingqu, a canal some 36 km long across the watershed at Xing’an, which joined the Xiang river, flowing north to the Yangtze, to the Li river, flowing south to the West River. Boats could now carry grain and men from central China to the south."
+      - "In 214 BCE the Qin finished the conquest, with Ren Xiao and Zhao Tuo among the commanders, and founded three commanderies: Nanhai, with its seat at Panyu (Guangzhou), Guilin and Xiang. Convicts, merchants and other men of low standing were sent to settle the new lands."
+    facts:
+      - [Lingqu canal, "about 36 km, built by Shi Lu"]
+      - [New commanderies, "Nanhai, Guilin and Xiang, 214 BCE"]
+    markers:
+      - kind: event
+        side: qin
+        name: Lingqu
+        date: 214 BCE
+        text: The canal over the watershed at Xing’an joined the Yangtze and West River systems.
+        lonlat: [110.67, 25.61]
+      - kind: taken
+        side: qin
+        name: Panyu
+        date: 214 BCE
+        text: The seat of Nanhai commandery, today’s Guangzhou.
+        lonlat: [113.26, 23.13]
+      - kind: taken
+        side: qin
+        name: Guilin
+        date: 214 BCE
+        text: The seat of Guilin commandery, probably near today’s Guiping.
+        lonlat: [110.08, 23.39]
+        lp: b
+    arrows:
+      - side: qin
+        via: [[111.6, 26.4], [110.7, 25.6], [110.3, 24.8], [110.1, 23.5]]
+      - side: qin
+        via: [[113.6, 25.0], [113.3, 23.2]]
+    areas:
+      - style: gained
+        side: qin
+        label: Conquered by the Qin
+        atoms: [CN-GD, CN-GX]

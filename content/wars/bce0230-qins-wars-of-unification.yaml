@@ -1,0 +1,355 @@
+id: qins-wars-of-unification
+name: Qin’s wars of unification
+start: "-230"
+end: "-221"
+tier: A
+summary: "The campaigns of 230–221 BCE in which Ying Zheng, king of Qin, conquered the six other Warring States one after another and made himself the First Emperor. Qin, reformed by Shang Yang a century earlier, had already taken Sichuan, the Han valley, Shangdang and the lands around Luoyang. In 230 BCE its army took the capital of Han, the weakest state. In 229–228 BCE, after Zhao’s general Li Mu had been put to death on false charges, Qin took Handan. An attempt on the king’s life by Jing Ke, sent by the crown prince of Yan in 227 BCE, brought war on Yan, whose capital Ji fell in 226 BCE. In 225 BCE Qin flooded Daliang and ended Wei. Chu routed a first Qin army under Li Xin, but Wang Jian, with, the Shiji says, 600,000 men, destroyed the Chu army in 224 BCE and took its capital Shouchun in 223 BCE. In 222 BCE Qin took the last refuges of Yan in Liaodong and of Zhao at Dai, and the south of Chu; in 221 BCE Qi surrendered without a fight. The king took the new title Huangdi, emperor, and divided the land into 36 commanderies."
+countries: [cn]
+sides:
+  - id: qin
+    name: Qin
+    polities: [qin]
+    ink: slate
+    moves: Qin moves
+    success: Qin success
+  - id: six
+    name: Han, Zhao, Yan, Wei, Chu and Qi
+    polities: [han, zhao, yan, wei, chu-ancient, qi]
+    ink: orange
+    moves: Moves of the six states
+    success: Success of the six states
+notes:
+  - The wars are known mainly from the Shiji, in the basic annals of the First Emperor and the biographies of Wang Jian, Li Mu, Jing Ke and others, and from the Zhanguo ce; the Qin bamboo-slip chronicle found at Shuihudi in 1975 records many of the same years. Qin years began in the tenth month, so dates given by month can fall in the previous year of the Western calendar. The Shiji gives two versions of when the Chu general Xiang Yan died, in 224 or 223 BCE.
+  - Some of the sites of the Chu campaign are disputed, among them Qinan, where Wang Jian defeated Xiang Yan; its marker is placed approximately.
+sources:
+  - title: Qin’s wars of unification (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Qin%27s_wars_of_unification
+  - title: Jing Ke (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jing_Ke
+  - title: Qin dynasty (Britannica)
+    url: https://www.britannica.com/topic/Qin-dynasty
+  - title: "Derk Bodde, “The State and Empire of Ch’in”, in Denis Twitchett and Michael Loewe (eds.), The Cambridge History of China, vol. 1 (Cambridge University Press, 1986)"
+  - title: "Mark Edward Lewis, “Warring States Political History”, in Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (Cambridge University Press, 1999)"
+  - title: Sima Qian, Records of the Grand Historian (Shiji), chapters 6, 73, 81 and 86
+steps:
+  - title: The fall of Han
+    date: 230 BCE
+    when: "-230"
+    borders: "-230-12"
+    countries: [cn]
+    body:
+      - "Ying Zheng, king of Qin since 246 BCE, had taken power himself in 238 BCE. With his minister Li Si he set out to swallow the other states one by one, buying their ministers where he could and attacking the nearest first. Han, squeezed between Qin and the plain and already stripped of most of its land, came first: in 230 BCE the Qin governor of the capital region, Teng, took its capital Xinzheng and captured King An."
+      - "The land of Han became the Qin commandery of Yingchuan. A rising of Han loyalists at Xinzheng a few years later was crushed, and King An was put to death."
+    facts:
+      - [Fall of Han, "230 BCE; King An captured"]
+      - [Qin commander, "Teng, governor of the capital region"]
+    markers:
+      - kind: taken
+        side: qin
+        name: Xinzheng
+        date: 230 BCE
+        text: The capital of Han, taken by Qin; King An was captured.
+        lonlat: [113.74, 34.4]
+      - kind: capital
+        side: qin
+        name: Xianyang
+        date: 230 BCE
+        text: The capital of Qin.
+        lonlat: [108.71, 34.33]
+    arrows:
+      - side: qin
+        label: Teng
+        via: [[112.4, 34.7], [113.0, 34.6], [113.7, 34.42]]
+  - title: The fall of Zhao
+    date: 229–228 BCE
+    when: "-229"
+    borders: "-228-12"
+    countries: [cn]
+    body:
+      - "Zhao had been bled at Changping and had lost many towns to Qin since, but its general Li Mu, who had won fame against the Xiongnu on the northern frontier, beat the Qin armies in 233 and 232 BCE. In 229 BCE, with Zhao weakened by an earthquake and a famine, Qin attacked again with three armies under Wang Jian, Qiang Lei and Yang Duanhe. Li Mu held them, until Qin bribed Guo Kai, a favourite of King Qian of Zhao, to accuse him of treason. Li Mu was removed and killed."
+      - "In 228 BCE Wang Jian broke the Zhao army and took Handan, and King Qian was captured. The king of Qin came to Handan himself to have the families who had wronged his mother in her youth there buried alive. Prince Jia of Zhao escaped north to Dai, where he made himself king."
+    facts:
+      - [Death of Li Mu, "229 BCE, on false charges"]
+      - [Fall of Handan, "228 BCE; King Qian captured"]
+      - [Zhao in Dai, "Prince Jia, king at Dai, 228–222 BCE"]
+    markers:
+      - kind: taken
+        side: qin
+        name: Handan
+        date: 228 BCE
+        text: The capital of Zhao, taken by Wang Jian.
+        lonlat: [114.48, 36.6]
+      - kind: event
+        side: six
+        name: Dai
+        date: 228 BCE
+        text: Where Prince Jia of Zhao made himself king; near modern Yu county (Yuxian), Hebei.
+        lonlat: [114.57, 39.85]
+    arrows:
+      - side: qin
+        label: Wang Jian
+        phase: 1
+        via: [[112.6, 37.8], [113.3, 37.9], [114.0, 37.6], [114.4, 36.75]]
+      - side: qin
+        label: Yang Duanhe
+        phase: 1
+        via: [[113.9, 35.3], [114.2, 35.9], [114.45, 36.5]]
+      - side: six
+        label: Prince Jia
+        phase: 2
+        via: [[114.5, 36.7], [114.6, 38.0], [114.6, 39.0], [114.57, 39.8]]
+    areas:
+      - style: gained
+        side: qin
+        label: Zhao, taken by Qin, 228 BCE (approximate)
+        atoms: [CN-HE!]
+  - title: Jing Ke
+    date: 227 BCE
+    when: "-227"
+    borders: "-227-06"
+    countries: [cn]
+    body:
+      - "With Qin armies on its border, Crown Prince Dan of Yan, who had once been a hostage in Qin, sent the swordsman Jing Ke to kill the king of Qin. Jing Ke came to Xianyang as an envoy, bearing the head of Fan Wuji, a Qin general who had fled to Yan, and a map of the Dukang district, which Yan pretended to cede; a poisoned dagger was rolled up inside the map."
+      - "As the king unrolled the map in the audience hall, Jing Ke seized his sleeve and struck. The sleeve tore, the king ran round a pillar, unable at first to draw his long sword, while no guard might come up into the hall armed; at last he drew it and cut Jing Ke down. The failed attempt gave Qin its reason for war on Yan."
+    facts:
+      - [Attempt on the king, "227 BCE, at Xianyang"]
+      - [Sent by, "Crown Prince Dan of Yan"]
+    markers:
+      - kind: event
+        side: six
+        name: Xianyang
+        date: 227 BCE
+        text: Jing Ke tried to stab the king of Qin in his audience hall and was killed.
+        lonlat: [108.71, 34.33]
+      - kind: capital
+        side: six
+        name: Ji
+        date: 227 BCE
+        text: The capital of Yan, at modern Beijing, from which Jing Ke set out.
+        lonlat: [116.35, 39.88]
+    arrows:
+      - side: six
+        label: Jing Ke
+        via: [[116.3, 39.85], [115.5, 39.35], [114.5, 37.5], [112.5, 35.4], [110.3, 34.6], [108.75, 34.35]]
+  - title: Yan
+    date: 227–226 BCE
+    when: "-226"
+    borders: "-226-12"
+    countries: [cn]
+    body:
+      - "In the winter of 227–226 BCE Wang Jian and Xin Sheng defeated the armies of Yan and of Dai on the Yi River, Yan’s southern border, where Jing Ke had taken his leave of the crown prince. In the same winter they took Ji, the Yan capital."
+      - "King Xi of Yan and Crown Prince Dan fled east to Liaodong. Pursued by Li Xin to the Yan River, the king had his son killed and sent his head to Qin, hoping to buy peace; Qin turned elsewhere for four years."
+    facts:
+      - [Battle of the Yi River, "227–226 BCE; Qin victory over Yan and Dai"]
+      - [Fall of Ji, "winter 227–226 BCE"]
+      - [Death of Crown Prince Dan, "killed by order of his father"]
+    markers:
+      - kind: battle
+        side: qin
+        name: Yi River
+        date: 227–226 BCE
+        text: Qin defeated the armies of Yan and Dai near modern Yi county (Yixian), Hebei.
+        lonlat: [115.5, 39.35]
+        lp: l
+      - kind: taken
+        side: qin
+        name: Ji
+        date: 226 BCE
+        text: The capital of Yan, taken by Wang Jian.
+        lonlat: [116.35, 39.88]
+    arrows:
+      - side: qin
+        label: Wang Jian
+        phase: 1
+        via: [[114.6, 37.0], [115.0, 38.2], [115.45, 39.3]]
+      - side: qin
+        phase: 2
+        via: [[115.6, 39.4], [116.0, 39.7], [116.3, 39.85]]
+      - side: six
+        label: King Xi
+        phase: 3
+        via: [[116.5, 39.95], [118.2, 40.0], [119.8, 40.6], [121.4, 41.2], [123.0, 41.3]]
+    areas:
+      - style: gained
+        side: qin
+        label: Yan south of Liaodong, taken by Qin, 226 BCE (approximate)
+        atoms: [CN-BJ, CN-TJ, CN-HE~yan, CN-HE~chahar, CN-HE~rehe]
+  - title: Wei
+    date: 225 BCE
+    when: "-225"
+    borders: "-225-12"
+    countries: [cn]
+    body:
+      - "In 225 BCE Wang Jian’s son Wang Ben besieged Daliang, the capital of Wei, a city protected by rivers, canals and a wide moat. Rather than storm it, he dug channels to turn the Yellow River and the Hong canal against its walls. After three months the walls gave way, and King Jia of Wei surrendered. His land became Qin commanderies."
+    facts:
+      - [Siege of Daliang, "225 BCE, three months; the city flooded"]
+      - [Qin commander, "Wang Ben"]
+    markers:
+      - kind: taken
+        side: qin
+        name: Daliang
+        date: 225 BCE
+        text: The Wei capital, at modern Kaifeng, flooded and taken by Wang Ben.
+        lonlat: [114.35, 34.8]
+    arrows:
+      - side: qin
+        label: Wang Ben
+        via: [[113.7, 34.5], [114.0, 34.7], [114.3, 34.8]]
+  - title: Li Xin’s defeat
+    date: 225 BCE
+    when: "-225"
+    borders: "-225-12"
+    countries: [cn]
+    body:
+      - "The king asked his generals how many men they would need to conquer Chu. The young Li Xin said 200,000; the veteran Wang Jian said 600,000, and when the king called him timid he retired, pleading illness. Li Xin and Meng Tian invaded Chu with 200,000 men and at first did well, taking Pingyu and Qinqiu."
+      - "But behind them Lord Changping, a Chu prince who had served Qin, raised a revolt at Chen, and the Chu general Xiang Yan followed Li Xin’s army for three days and nights without rest. Then he fell on it and routed it, storming two of its camps and killing seven of its commanders. It was Qin’s worst defeat of the wars."
+    facts:
+      - [Qin army, "200,000 under Li Xin and Meng Tian (Shiji)"]
+      - [Chu commander, "Xiang Yan"]
+      - [Outcome, "Qin routed; seven commanders killed"]
+    markers:
+      - kind: taken
+        side: qin
+        name: Pingyu
+        date: 225 BCE
+        text: Taken by Li Xin at the start of the campaign.
+        lonlat: [114.62, 32.96]
+      - kind: taken
+        side: qin
+        name: Qinqiu
+        date: 225 BCE
+        text: Taken by Meng Tian; near modern Linquan.
+        lonlat: [115.26, 33.06]
+        lp: b
+      - kind: event
+        side: six
+        name: Chen
+        date: 225 BCE
+        text: Lord Changping rose against Qin here, behind Li Xin’s army; modern Huaiyang.
+        lonlat: [114.88, 33.73]
+    arrows:
+      - side: qin
+        label: Li Xin
+        phase: 1
+        via: [[113.6, 33.9], [114.2, 33.4], [114.6, 33.0]]
+      - side: six
+        label: Xiang Yan
+        phase: 2
+        via: [[116.2, 32.8], [115.4, 33.0], [114.8, 33.3]]
+  - title: The fall of Chu
+    date: 224–223 BCE
+    when: "-224"
+    borders: "-223-12"
+    countries: [cn]
+    body:
+      - "The king went to Wang Jian’s home to beg his pardon and gave him the 600,000 men he had asked for. Wang Jian marched through Chen to Pingyu and built a fortified camp; for a year he refused every challenge, feeding and resting his men and letting them compete at throwing stones and jumping. When the Chu army at last moved off east, he followed and destroyed it at Qinan, and Xiang Yan was killed."
+      - "In 223 BCE Qin took Shouchun, the last Chu capital, and captured King Fuchu. Lord Changping, made king by the remnant of Chu, was killed in battle the same year, and Chu, the largest of the states, came to an end."
+    facts:
+      - [Qin army, "600,000 under Wang Jian and Meng Wu (Shiji)"]
+      - [Battle of Qinan, "224 BCE; Xiang Yan killed"]
+      - [Fall of Shouchun, "223 BCE; King Fuchu captured"]
+    markers:
+      - kind: battle
+        side: qin
+        name: Qinan
+        date: 224 BCE
+        text: Wang Jian destroyed the Chu army; the site is disputed and the marker placed approximately in northern Anhui.
+        lonlat: [117.0, 33.5]
+      - kind: taken
+        side: qin
+        name: Shouchun
+        date: 223 BCE
+        text: The last capital of Chu, at modern Shou county (Shouxian); King Fuchu was captured.
+        lonlat: [116.78, 32.57]
+    arrows:
+      - side: qin
+        label: Wang Jian
+        phase: 1
+        via: [[113.6, 34.2], [114.4, 33.8], [114.88, 33.7], [114.65, 33.0]]
+      - side: qin
+        phase: 2
+        via: [[114.8, 33.1], [116.0, 33.4], [117.0, 33.5]]
+      - side: qin
+        phase: 3
+        via: [[117.0, 33.4], [116.9, 33.0], [116.8, 32.62]]
+    areas:
+      - style: gained
+        side: qin
+        label: Chu north of the Yangtze, taken by Qin, 223 BCE (approximate)
+        atoms: [CN-AH~huaibei, CN-AH~jianghuai, CN-JS~huaibei, CN-JS~jianghuai]
+  - title: Liaodong, Dai and the south
+    date: 222 BCE
+    when: "-222"
+    borders: "-222-12"
+    countries: [cn]
+    body:
+      - "In 222 BCE Wang Ben marched into Liaodong and captured King Xi, the last king of Yan, and on his way back took Dai and Prince Jia, the last of the house of Zhao. In the same year Wang Jian crossed the Yangtze, subdued the lords of Yue and the lands south of the river, and made them the commandery of Kuaiji."
+    facts:
+      - [Liaodong, "taken by Wang Ben; King Xi of Yan captured"]
+      - [Dai, "taken; Prince Jia captured"]
+      - [Kuaiji commandery, "the lands of Yue, 222 BCE"]
+    markers:
+      - kind: taken
+        side: qin
+        name: Liaodong
+        date: 222 BCE
+        text: The last refuge of the king of Yan; its seat was near modern Liaoyang.
+        lonlat: [123.17, 41.27]
+      - kind: taken
+        side: qin
+        name: Dai
+        date: 222 BCE
+        text: The last refuge of the house of Zhao.
+        lonlat: [114.57, 39.85]
+      - kind: taken
+        side: qin
+        name: Kuaiji
+        date: 222 BCE
+        text: The lands of Yue, south of the Yangtze, made a commandery; modern Suzhou and Shaoxing.
+        lonlat: [120.6, 31.3]
+    arrows:
+      - side: qin
+        label: Wang Ben
+        phase: 1
+        via: [[116.4, 39.9], [118.5, 40.0], [120.5, 40.8], [122.3, 41.2], [123.1, 41.27]]
+      - side: qin
+        phase: 2
+        via: [[122.9, 41.4], [120.0, 41.0], [117.0, 40.3], [114.65, 39.88]]
+      - side: qin
+        label: Wang Jian
+        phase: 1
+        via: [[116.8, 32.5], [118.4, 31.9], [119.8, 31.5], [120.55, 31.3]]
+  - title: Qi and the First Emperor
+    date: 221 BCE
+    when: "-221"
+    borders: "-221-12"
+    countries: [cn]
+    body:
+      - "Qi, which had stood aside for forty years while its neighbours fell, its chancellor Hou Sheng bought by Qin, was the last. In 221 BCE Wang Ben came down from the north, from the old lands of Yan, avoiding the Qi army on the western border, and reached Linzi unopposed. King Jian of Qi surrendered without a fight; he was sent away to Gong and, the story goes, starved to death."
+      - "Ying Zheng now ruled all the lands of the Zhou. He took a new title, Huangdi, “august emperor”, and called himself the First Emperor; he divided the land into 36 commanderies under governors he appointed, abolished the old kingdoms, and set out to make weights, measures, coinage and writing the same everywhere."
+    facts:
+      - [Fall of Qi, "221 BCE, without a battle"]
+      - [New title, "Shi Huangdi, the First Emperor"]
+      - [Commanderies, "36"]
+    markers:
+      - kind: taken
+        side: qin
+        name: Linzi
+        date: 221 BCE
+        text: The capital of Qi, which surrendered to Wang Ben.
+        lonlat: [118.35, 36.85]
+      - kind: capital
+        side: qin
+        name: Xianyang
+        date: 221 BCE
+        text: The capital of the Qin empire.
+        lonlat: [108.71, 34.33]
+    arrows:
+      - side: qin
+        label: Wang Ben
+        via: [[116.4, 39.6], [117.0, 38.6], [117.8, 37.6], [118.3, 36.9]]
+    areas:
+      - style: gained
+        side: qin
+        label: Qi, taken by Qin, 221 BCE (approximate)
+        atoms: [CN-SD]

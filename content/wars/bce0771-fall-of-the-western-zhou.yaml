@@ -1,0 +1,96 @@
+id: fall-of-the-western-zhou
+name: Fall of the Western Zhou
+start: "-771"
+end: "-770"
+tier: B
+summary: "The war that ended the Western Zhou. King You of Zhou set aside his queen, a daughter of the Marquis of Shen, and their son Yijiu in favour of his consort Bao Si and her son. Yijiu fled to Shen, and when the king marched against it, the Marquis of Shen, with the state of Zeng and the Quanrong, defeated the royal army in 771 BCE, killed King You at the foot of Mount Li and sacked the capital Hao. Shen and its allies made Yijiu king, as King Ping, and he moved the court east to Chengzhou, near modern Luoyang, while a rival king was set up by other lords. The Wei River valley, the old Zhou homeland, was lost to the Rong and later won by Qin. The Eastern Zhou kings who followed reigned but no longer ruled, and the Spring and Autumn period began."
+countries: [cn]
+sides:
+  - id: zhou
+    name: King You of Zhou
+    polities: [zhou]
+    ink: red
+    moves: Royal moves
+    success: Royal success
+  - id: shen
+    name: Shen, Zeng and the Quanrong
+    polities: [quanrong]
+    ink: brown
+    moves: Moves of Shen and its allies
+    success: Success of Shen and its allies
+notes:
+  - From 841 BCE Chinese dates are exact. The story that King You lit the beacons to amuse Bao Si until no one answered them comes from the Shiji (the Lüshi chunqiu has drums instead) and is not believed; it projects the beacon system of later times on to the Western Zhou.
+  - The Xinian, a history on bamboo slips of the 4th century BCE in the Tsinghua collection, tells a different story. In it King You attacked Shen, which held out with help from Zeng and the Quanrong; after his death other lords made his brother Yuchen king at Xie (King Hui of Xie), until the Marquis of Jin killed him, and King Ping was only later established at Chengzhou. Historians still disagree on the order and dates of these events.
+sources:
+  - title: King You of Zhou (Wikipedia)
+    url: https://en.wikipedia.org/wiki/King_You_of_Zhou
+  - title: Haojing (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Haojing
+  - title: Quanrong (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Quanrong
+  - title: Zhou dynasty (Britannica)
+    url: https://www.britannica.com/topic/Zhou-dynasty
+  - title: "Li Feng, Landscape and Power in Early China: The Crisis and Fall of the Western Zhou, 1045–771 BC (Cambridge University Press, 2006)"
+  - title: Sima Qian, Records of the Grand Historian (Shiji), chapter 4
+steps:
+  - title: The sack of Hao
+    date: 771 BCE
+    when: "-771"
+    borders: "-772-12"
+    countries: [cn]
+    body:
+      - "King You came to the throne in 781 BCE. In 779 BCE he took Bao Si as his consort, and later made her son Bofu his heir in place of Yijiu, the son of his queen from the Jiang lineage of Shen. Yijiu fled to his mother’s family. The king demanded him back and, when Shen refused, made war on it."
+      - "The Marquis of Shen called on the state of Zeng and on the Quanrong, the “Dog Rong” of the west. In 771 BCE they defeated the royal army; King You and Bofu were killed at the foot of Mount Li, east of the capital, and Bao Si was taken. The allies sacked Hao, and the royal buildings there were destroyed. Archaeologists have found many bronze vessels buried in hoards on the Zhouyuan plain at about this time, hidden by noble families who fled east and never came back for them."
+    facts:
+      - [Death of King You, "771 BCE, at the foot of Mount Li"]
+      - [Allies of Shen, "the state of Zeng and the Quanrong"]
+    markers:
+      - kind: taken
+        side: shen
+        name: Hao
+        date: 771 BCE
+        text: The Zhou royal capital, Zongzhou, sacked by Shen and its allies.
+        lonlat: [108.78, 34.24]
+        lp: b
+      - kind: battle
+        side: shen
+        name: Mount Li
+        date: 771 BCE
+        text: King You and his heir Bofu were killed at the foot of the mountain, near modern Lintong.
+        lonlat: [109.21, 34.37]
+    arrows:
+      - side: shen
+        label: Quanrong
+        via: [[106.4, 35.3], [107.4, 34.8], [108.3, 34.4], [108.75, 34.27]]
+      - side: shen
+        via: [[108.85, 34.27], [109.0, 34.32], [109.18, 34.36]]
+  - title: King Ping moves east
+    date: 770 BCE
+    when: "-770"
+    borders: "-770-06"
+    countries: [cn]
+    body:
+      - "The Marquis of Shen and his allies, among them Duke Wen of Xu, made Yijiu king, as King Ping. With Hao in ruins and the Rong close at hand, he moved the court east to Chengzhou, near modern Luoyang, escorted by the lords of Jin, Zheng, Wey and Qin. In return Duke Xiang of Qin was made a ruling lord and promised the lands west of Mount Qi if he could take them from the Rong, which his successors did in the following decades."
+      - "Other lords set up King You’s brother as a rival king at Xie, and the Zhou had two kings until Marquis Wen of Jin killed him, in 750 BCE according to the Bamboo Annals. The Eastern Zhou kings who followed ruled only a small domain around Luoyang; power passed to the great states of the plain, and the Spring and Autumn period began."
+    facts:
+      - [New king, "King Ping (Yijiu), 770–720 BCE"]
+      - [New capital, "Chengzhou (Luoyi), near Luoyang"]
+      - [Escort, "the lords of Jin, Zheng, Wey and Qin"]
+    markers:
+      - kind: capital
+        side: shen
+        name: Chengzhou
+        date: 770 BCE
+        text: The eastern capital, where King Ping moved the court; the Eastern Zhou kings reigned here until 256 BCE.
+        lonlat: [112.45, 34.62]
+      - kind: event
+        side: none
+        name: Hao
+        date: 770 BCE
+        text: The ruined western capital, abandoned by the court.
+        lonlat: [108.78, 34.24]
+        lp: b
+    arrows:
+      - side: shen
+        label: King Ping
+        via: [[108.85, 34.26], [109.9, 34.5], [111.2, 34.75], [112.4, 34.64]]

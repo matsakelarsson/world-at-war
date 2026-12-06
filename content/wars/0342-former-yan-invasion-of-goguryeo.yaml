@@ -1,0 +1,73 @@
+id: former-yan-invasion-of-goguryeo
+name: Former Yan invasion of Goguryeo
+start: "342"
+end: "343"
+tier: B
+summary: "The campaign in which Murong Huang, Prince of Yan, sacked the Goguryeo capital Hwando in the winter of 342–343. The Murong Xianbei, who ruled Liaoxi and Liaodong from their new capital Longcheng, wanted to secure their rear before turning on their rivals in north China. Murong Huang led 40,000 men along the narrow southern road to Hwando, while 15,000 took the broad northern road where King Gogugwon expected the main attack. The king’s main army under his brother Mu destroyed the northern column, but the king was beaten on the southern road, fled alone, and Hwando was taken. Murong Huang dug up the body of Gogugwon’s father, King Micheon, carried off the king’s mother and queen and 50,000 captives, burned the palace and razed the walls. Gogugwon submitted in 343 to recover his father’s body; his mother was held until 355. In 346 the Former Yan also sacked Buyeo, on the Songhua plain."
+countries: [cn, kp]
+sides:
+  - id: yan
+    name: Former Yan
+    polities: [former-yan]
+    ink: navy
+    moves: Yan moves
+    success: Yan success
+  - id: gog
+    name: Goguryeo
+    polities: [goguryeo]
+    ink: teal
+    moves: Goguryeo moves
+    success: Goguryeo success
+notes:
+  - "The Book of Jin, the Comprehensive Mirror and the Samguk sagi tell the campaign in much the same terms; the plan of the two roads is credited to Murong Han. The campaign began in the eleventh lunar month of 342, around the turn of 343."
+sources:
+  - title: Gogugwon of Goguryeo (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Gogugwon_of_Goguryeo
+  - title: Murong Huang (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Murong_Huang
+  - title: Former Yan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Former_Yan
+  - title: "Mark E. Byington, “Control or Conquer? Koguryŏ’s Relations with States and Peoples in Manchuria”, Journal of Northeast Asian History 4 (2007)"
+  - title: "Ki-baik Lee, A New History of Korea (Harvard University Press, 1984)"
+steps:
+  - title: The two roads to Hwando
+    date: winter 342–343
+    when: "342"
+    borders: "342"
+    countries: [cn]
+    view:
+      center: [123.4, 41.5]
+      size: [900, 600]
+    body:
+      - "Murong Huang had proclaimed himself Prince of Yan in 337 and moved his court to the new city of Longcheng (Chaoyang) in 342. Goguryeo had sheltered his enemies, and before marching against the Later Zhao and the Yuwen tribes he resolved to deal with it. Two roads led to Hwando: a broad northern one and a narrow, difficult southern one. On the advice of his brother Murong Han, Huang himself took 40,000 picked men by the southern road, and sent Wang Yu with 15,000 by the northern road."
+      - "King Gogugwon expected the attack from the north and sent his brother Mu there with 50,000 men, keeping a weaker force to guard the southern road himself. Murong Han and Murong Ba led the Yan vanguard, the king’s army was broken, and Gogugwon fled with a few horsemen; Hwando fell. In the north Mu destroyed Wang Yu’s column, and Murong Huang, unable to pursue the king, took hostages instead: he had the tomb of Gogugwon’s father Micheon opened and took his body, seized the king’s mother and wife and 50,000 people, burned the palace and pulled down the walls of Hwando. The next year Gogugwon sent his brother with tribute and declared himself a vassal, and received his father’s body; his mother came home only in 355."
+    facts:
+      - [Yan armies, "40,000 on the southern road, 15,000 on the northern"]
+      - [Goguryeo army on the northern road, "50,000 under the king’s brother Mu"]
+      - [Captives, "about 50,000"]
+    markers:
+      - kind: capital
+        side: yan
+        name: Longcheng
+        date: "342"
+        text: The new Yan capital, today’s Chaoyang.
+        lonlat: [120.45, 41.57]
+      - kind: taken
+        side: yan
+        name: Hwando
+        date: winter 342–343
+        text: The Goguryeo capital, taken and razed by Murong Huang.
+        lonlat: [126.13, 41.16]
+      - kind: battle
+        side: gog
+        name: Northern road
+        date: winter 342–343
+        text: Wang Yu’s column was destroyed by the king’s brother Mu; where is not known.
+        lonlat: [125.2, 41.95]
+    arrows:
+      - side: yan
+        label: Murong Huang (southern road)
+        via: [[120.45, 41.57], [122.2, 41.2], [123.5, 41.05], [124.8, 41.0], [126.05, 41.15]]
+      - side: yan
+        label: Wang Yu (northern road)
+        via: [[120.45, 41.57], [122.4, 41.85], [123.9, 41.95], [125.1, 41.95]]

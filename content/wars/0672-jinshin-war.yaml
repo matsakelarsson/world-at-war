@@ -1,0 +1,137 @@
+id: jinshin-war
+name: Jinshin War
+start: "672-07"
+end: "672-08"
+tier: B
+summary: "The war of succession that followed the death of Emperor Tenji at the beginning of 672. Tenji had made his son Prince Ōtomo chancellor and heir at his court at Ōtsu on Lake Biwa, and his younger brother Prince Ōama, the expected successor, had renounced the throne and withdrawn as a monk to Yoshino. In the sixth month of 672, hearing that the Ōmi court was gathering men against him, Ōama left Yoshino with a small band, crossed Iga and Ise and seized the Fuwa pass in Mino, cutting the court off from the eastern provinces, whose troops joined him. His main army under Murakuni no Oyori advanced along Lake Biwa and won a string of battles, while Ōtomo no Fukei held the old capital of Asuka in Yamato for him. On the 22nd day of the seventh month the Ōmi army was broken at the Seta bridge, and Ōtomo killed himself the next day. Ōama took the throne at Asuka in 673 as Emperor Tenmu and built a stronger, more centralised monarchy."
+countries: [jp]
+sides:
+  - id: oam
+    name: Prince Ōama
+    polities: []
+    ink: purple
+    moves: Ōama’s moves
+    success: Ōama’s success
+  - id: omi
+    name: Ōmi court (Prince Ōtomo)
+    polities: [japan]
+    ink: navy
+    moves: Ōmi moves
+    success: Ōmi success
+notes:
+  - "The Nihon Shoki gives the war a whole chapter, based in part on diaries of Ōama’s followers; it was compiled under Tenmu’s descendants and tells the war from his side. Whether Ōtomo was enthroned is not certain: he was given the title of Emperor Kōbun only in 1870. Dates are those of the lunar calendar; the war ran from late July to late August 672."
+sources:
+  - title: Jinshin War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jinshin_War
+  - title: Emperor Tenmu (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Emperor_Tenmu
+  - title: Emperor Kōbun (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Emperor_K%C5%8Dbun
+  - title: Jinshin Disturbance (Britannica)
+  - title: "Delmer M. Brown (ed.), The Cambridge History of Japan, vol. 1: Ancient Japan (Cambridge University Press, 1993)"
+  - title: "W. G. Aston (tr.), Nihongi: Chronicles of Japan from the Earliest Times to A.D. 697 (1896), book 28"
+steps:
+  - title: From Yoshino to the Fuwa pass
+    date: sixth month of 672
+    when: "672"
+    borders: "672-07"
+    countries: [jp]
+    view:
+      center: [136.2, 34.9]
+      size: [230, 220]
+    body:
+      - "Tenji died in the twelfth month of 671. At Ōtsu his son Ōtomo, chancellor since that year, governed with the five great ministers who had sworn at the emperor’s bedside to support him. At Yoshino, Ōama heard that the court was calling up men in Mino and Owari, nominally to build Tenji’s tomb, and that guards watched the roads. He sent three trusted men ahead to Mino to raise troops in his own lands there and to close the Fuwa pass."
+      - "On the 24th day of the sixth month Ōama left Yoshino with his wife, the future Empress Jitō, his young sons and some thirty followers, travelled through the night across Uda and Nabari into Iga, and crossed the Suzuka pass into Ise, gathering local chiefs as he went. His sons Takechi and Ōtsu escaped from Ōtsu and joined him. Takechi took command at Fuwa, and Ōama set up his headquarters at Nowa nearby. The court’s messengers to the eastern provinces were stopped at the pass, and the governor of Tsukushi in Kyushu refused to send troops; the men of Mino, Owari and the east came over to Ōama."
+    facts:
+      - [Ōama leaves Yoshino, "24th day of the sixth month of 672"]
+      - [Followers at the start, "about thirty"]
+      - [Headquarters, "Nowa, by the Fuwa pass in Mino"]
+    markers:
+      - kind: event
+        side: oam
+        name: Yoshino
+        date: 24th day of the sixth month
+        text: Ōama had withdrawn here as a monk; he set out from here.
+        lonlat: [135.87, 34.4]
+      - kind: event
+        side: oam
+        name: Suzuka pass
+        date: sixth month of 672
+        text: Ōama crossed from Iga into Ise and had the pass closed behind him.
+        lonlat: [136.36, 34.88]
+        lp: l
+      - kind: held
+        side: oam
+        name: Fuwa pass
+        date: sixth month of 672
+        text: Seized by Ōama’s men, cutting the Ōmi court off from the east; Takechi commanded here.
+        lonlat: [136.47, 35.36]
+      - kind: capital
+        side: omi
+        name: Ōtsu
+        date: "672"
+        text: The capital on Lake Biwa, where Ōtomo held the court.
+        lonlat: [135.86, 35.02]
+        lp: l
+    arrows:
+      - side: oam
+        label: Ōama
+        via: [[135.87, 34.4], [136.0, 34.53], [136.1, 34.63], [136.25, 34.78], [136.36, 34.88], [136.6, 35.05], [136.55, 35.25], [136.48, 35.35]]
+  - title: Seta bridge
+    date: seventh month of 672
+    when: "672"
+    borders: "672-08"
+    countries: [jp]
+    view:
+      center: [136.0, 34.95]
+      size: [230, 230]
+    body:
+      - "Early in the seventh month Ōama sent his main army, tens of thousands strong and marked with red on their clothes, from Fuwa straight for Ōtsu under Murakuni no Oyori, and another army over the mountains into Yamato. An Ōmi force sent against Fuwa broke up when its commanders quarrelled and Prince Yamabe was killed. In Yamato Ōtomo no Fukei had seized the old capital of Asuka for Ōama at the end of the sixth month; he was beaten at Mount Nara and scattered, but rallied with reinforcements from the east and won back the roads into Yamato."
+      - "Oyori’s army beat the Ōmi troops at the Yokogawa in Okinaga, at Mount Tokoyama and at the Yasu River, and on the 22nd day of the seventh month reached the Seta bridge, where the Seta River leaves Lake Biwa. The Ōmi army held the west bank, and the planks in the middle of the bridge had been loosened to throw attackers into the river; the warrior Ōkida no Wakaomi ran across through the arrows, and the Ōmi line broke. Ōtomo fled and the next day strangled himself. His ministers were executed or exiled, and Ōama returned to Asuka, where he was enthroned in the Kiyomihara palace in 673."
+    facts:
+      - [Battles on the way to Ōtsu, "Yokogawa, Tokoyama, Yasu River"]
+      - [Battle of the Seta bridge, "22nd day of the seventh month of 672"]
+      - [Death of Ōtomo, "23rd day of the seventh month of 672"]
+    markers:
+      - kind: battle
+        side: oam
+        name: Seta bridge
+        date: 22nd day of the seventh month
+        text: The last stand of the Ōmi army; Ōkida no Wakaomi led the charge across the bridge.
+        lonlat: [135.91, 34.97]
+        lp: b
+      - kind: battle
+        side: oam
+        name: Yasu River
+        date: seventh month of 672
+        text: Murakuni no Oyori’s army beat the Ōmi troops on the banks of the river.
+        lonlat: [136.03, 35.08]
+      - kind: battle
+        side: omi
+        name: Mount Nara
+        date: early in the seventh month
+        text: Ōtomo no Fukei was beaten here by the Ōmi general Ōno no Hatayasu, but later recovered.
+        lonlat: [135.81, 34.7]
+        lp: l
+      - kind: held
+        side: oam
+        name: Asuka
+        date: end of the sixth month
+        text: The old capital, seized for Ōama by Ōtomo no Fukei. Ōama was enthroned here in 673.
+        lonlat: [135.82, 34.47]
+        lp: l
+      - kind: capital
+        side: omi
+        name: Ōtsu
+        date: "672"
+        text: Taken after the battle of the Seta bridge.
+        lonlat: [135.86, 35.02]
+        lp: l
+    arrows:
+      - side: oam
+        phase: 1
+        label: Murakuni no Oyori
+        via: [[136.47, 35.36], [136.3, 35.3], [136.15, 35.18], [136.03, 35.08], [135.93, 34.98]]
+      - side: oam
+        phase: 1
+        via: [[136.25, 34.75], [136.0, 34.65], [135.85, 34.55]]

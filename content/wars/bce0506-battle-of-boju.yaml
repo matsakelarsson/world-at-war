@@ -1,0 +1,163 @@
+id: battle-of-boju
+name: Battle of Boju
+start: "-506"
+end: "-505"
+tier: B
+summary: "The war of 506–505 BCE in which King Helü of Wu, with the small states of Cai and Tang, invaded Chu, defeated its army at Boju and took its capital Ying. Wu, on the lower Yangtze, had been at war with Chu on and off since 584 BCE, and Wu Zixu, a Chu noble whose father and brother had been put to death by King Ping of Chu, had become Helü’s adviser. In the autumn of 506 BCE the Wu army sailed up the Huai, left its boats and crossed the passes into the Han valley. The Chu commanders quarrelled; the prime minister Nang Wa attacked without waiting for his colleague Shen Yin Shu and was beaten three times, and on the day gengwu of the eleventh month Helü’s brother Fugai routed the Chu army at Boju. After five victories Wu took Ying, and King Zhao of Chu fled to Sui. The next year Qin, moved by the Chu envoy Shen Baoxu, sent chariots, Wu was defeated, Yue attacked Wu from behind, and Fugai went home to make himself king; Helü withdrew, and King Zhao returned."
+countries: [cn]
+sides:
+  - id: wu
+    name: Wu, Cai and Tang
+    polities: [wu]
+    ink: teal
+    moves: Wu moves
+    success: Wu success
+  - id: chu
+    name: Chu and Qin
+    polities: [chu-ancient, qin]
+    ink: green
+    moves: Chu and Qin moves
+    success: Chu and Qin success
+notes:
+  - The war is told in the Zuo zhuan, under the fourth and fifth years of Duke Ding of Lu, and in the Shiji. The Shiji makes Sun Wu, the author to whom The Art of War is ascribed, Helü’s general in this war, but the Zuo zhuan does not mention him. The months are those of the Zhou calendar.
+  - Most of the places of the campaign are known only roughly; Boju is placed near modern Macheng, in eastern Hubei.
+sources:
+  - title: Battle of Boju (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Boju
+  - title: Wu Zixu (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Wu_Zixu
+  - title: "Stephen Durrant, Wai-yee Li and David Schaberg (trans.), Zuo Tradition / Zuozhuan: Commentary on the “Spring and Autumn Annals” (University of Washington Press, 2016)"
+  - title: "Cho-yun Hsu, “The Spring and Autumn Period”, in Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (Cambridge University Press, 1999)"
+  - title: "Ralph D. Sawyer, Ancient Chinese Warfare (Basic Books, 2011)"
+steps:
+  - title: Up the Huai
+    date: autumn 506 BCE
+    when: "-506"
+    borders: "-506-09"
+    countries: [cn]
+    body:
+      - "For years Wu, on Wu Zixu’s advice, had worn Chu down with raids, sending a small force out in turn so that Chu had to call out its whole army each time. In 506 BCE the rulers of Cai and Tang, who had been held prisoner in Chu until they paid bribes to the prime minister Nang Wa, asked Wu for help. Helü led the army himself, with his brother Fugai and Wu Zixu; it sailed up the Huai, left its boats at Huairui and crossed the passes of the Dabie hills to the east bank of the Han."
+      - "The Chu army held the far bank. The minister of war, Shen Yin Shu, proposed to go north, burn the Wu boats and close the passes behind the invaders while Nang Wa held the river, so that Wu could be attacked from front and rear. Nang Wa agreed, but after Shen Yin Shu had left he was told that all the credit would go to his colleague, and he crossed the Han to attack on his own."
+    facts:
+      - [Wu commanders, "King Helü, Fugai, Wu Zixu"]
+      - [Allies of Wu, "Cai and Tang"]
+      - [Chu commanders, "Nang Wa (Zichang) and Shen Yin Shu"]
+    markers:
+      - kind: capital
+        side: wu
+        name: Wu
+        date: 506 BCE
+        text: The capital of Wu, at modern Suzhou.
+        lonlat: [120.6, 31.3]
+      - kind: event
+        side: wu
+        name: Huairui
+        date: autumn 506 BCE
+        text: Where the Wu army left its boats on the Huai; placed approximately.
+        lonlat: [115.6, 32.5]
+      - kind: capital
+        side: chu
+        name: Ying
+        date: 506 BCE
+        text: The capital of Chu, north of modern Jingzhou.
+        lonlat: [112.18, 30.43]
+    arrows:
+      - side: wu
+        label: Helü
+        phase: 1
+        via: [[120.4, 31.5], [119.0, 32.8], [117.4, 32.9], [116.3, 32.6], [115.6, 32.5]]
+      - side: wu
+        phase: 2
+        via: [[115.5, 32.4], [114.8, 31.9], [114.1, 31.4], [113.8, 30.9]]
+  - title: Boju and the fall of Ying
+    date: winter 506 BCE
+    when: "-506"
+    borders: "-506-12"
+    countries: [cn]
+    body:
+      - "Nang Wa fought three battles between the Xiaobie and Dabie mountains and lost them all. On the day gengwu of the eleventh month the armies stood at Boju. Fugai asked leave to attack, and when Helü refused, he attacked anyway with his own 5,000 men; the Chu army, which had no love for Nang Wa, broke. Nang Wa fled to Zheng. Wu caught the Chu army again as it crossed the Qingfa River, attacking when half had crossed, and again at Yongshi, where it ate the meal the Chu soldiers had left. Shen Yin Shu came back and won a fight at Yongshi, but he was wounded three times and had his head cut off by his own officer rather than be taken."
+      - "After five battles Wu took Ying. King Zhao of Chu fled with his sister across the Ju and Yangtze rivers to Yun and then to Sui, which refused to hand him over. Later tradition says that Wu Zixu dug up the body of King Ping and flogged it in revenge for his father."
+    facts:
+      - [Battle of Boju, "day gengwu, eleventh month of 506 BCE; Wu victory"]
+      - [Fall of Ying, "five battles later, 506 BCE"]
+      - [King Zhao of Chu, "fled to Yun and Sui"]
+    markers:
+      - kind: battle
+        side: wu
+        name: Boju
+        date: winter 506 BCE
+        text: Fugai’s attack broke the Chu army; placed approximately near modern Macheng.
+        lonlat: [115.0, 31.18]
+      - kind: battle
+        side: wu
+        name: Qingfa River
+        date: winter 506 BCE
+        text: Wu attacked the Chu army as half of it crossed; placed approximately on the Yun River.
+        lonlat: [113.7, 31.25]
+        lp: b
+      - kind: battle
+        side: wu
+        name: Yongshi
+        date: winter 506 BCE
+        text: Wu beat the Chu army again, and Shen Yin Shu fell; placed approximately near modern Jingshan.
+        lonlat: [113.1, 31.0]
+        lp: l
+      - kind: taken
+        side: wu
+        name: Ying
+        date: winter 506 BCE
+        text: The capital of Chu, taken by Wu.
+        lonlat: [112.18, 30.43]
+      - kind: event
+        side: chu
+        name: Sui
+        date: winter 506 BCE
+        text: The small state that sheltered King Zhao of Chu; modern Suizhou.
+        lonlat: [113.37, 31.69]
+    arrows:
+      - side: wu
+        label: Fugai and Helü
+        via: [[115.0, 31.18], [114.3, 31.2], [113.7, 31.25], [113.1, 31.0], [112.6, 30.7], [112.2, 30.45]]
+      - side: chu
+        label: King Zhao
+        via: [[112.2, 30.5], [112.9, 31.1], [113.37, 31.65]]
+  - title: Qin comes to the rescue
+    date: 505 BCE
+    when: "-505"
+    borders: "-505-10"
+    countries: [cn]
+    body:
+      - "The Chu noble Shen Baoxu went to Qin to beg for help. Duke Ai of Qin refused, and Shen Baoxu stood weeping against the wall of the court for seven days and nights without eating, until the duke recited the ode “Wu yi”, “How can you say you have no clothes”, and sent 500 chariots. In the summer of 505 BCE the Qin army joined the Chu forces at Ji and defeated Fugai at Yi, and Chu won back more battles in the following months."
+      - "Meanwhile Yue attacked Wu from behind, and in the ninth month Fugai went home and proclaimed himself king. Helü returned to defeat him, Fugai fled to Chu, and King Zhao came back to Ying. Wu had shown its power, but it had not held Chu; within a few years its wars turned to Yue."
+    facts:
+      - [Qin relief army, "500 chariots under Zipu and Zihu"]
+      - [Withdrawal of Wu, "505 BCE"]
+    markers:
+      - kind: event
+        side: chu
+        name: Yong
+        date: 505 BCE
+        text: The capital of Qin, near modern Fengxiang, where Shen Baoxu begged for help.
+        lonlat: [107.4, 34.5]
+      - kind: battle
+        side: chu
+        name: Yi
+        date: summer 505 BCE
+        text: Qin and Chu defeated Fugai; placed approximately in the north of Chu.
+        lonlat: [113.0, 32.3]
+        lp: l
+      - kind: capital
+        side: chu
+        name: Ying
+        date: 505 BCE
+        text: King Zhao returned to his capital after the Wu army left.
+        lonlat: [112.18, 30.43]
+    arrows:
+      - side: chu
+        label: Qin chariots
+        phase: 1
+        via: [[107.4, 34.5], [109.2, 34.2], [110.9, 33.5], [112.2, 32.9], [113.0, 32.35]]
+      - side: wu
+        label: Wu withdraws
+        phase: 2
+        via: [[112.4, 30.6], [114.0, 31.3], [116.0, 32.0], [118.5, 31.8], [120.4, 31.35]]

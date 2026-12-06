@@ -1,0 +1,96 @@
+id: battle-of-bi
+name: Battle of Bi
+start: "-597"
+end: "-597"
+tier: B
+summary: "The war of 597 BCE in which King Zhuang of Chu defeated Jin at Bi, on the Yellow River near modern Zhengzhou, and became the leading power among the states. In the spring King Zhuang besieged Xinzheng, the capital of Zheng, an ally of Jin; after more than three months the city fell, and the Earl of Zheng came out stripped to the waist, leading a sheep, to submit. A Jin relief army under Xun Linfu reached the Yellow River too late. Its commanders quarrelled over whether to fight, and the deputy commander Xian Hu crossed the river with his own troops, forcing the rest to follow. Two Jin officers provoked the Chu army; when Jin chariots came out to bring them back, the Chu command took the dust for a general attack and advanced at once, and the Jin army broke and fled to the river, its men fighting for the boats. The victory avenged the defeat of Chengpu."
+countries: [cn]
+sides:
+  - id: chu
+    name: Chu
+    polities: [chu-ancient]
+    ink: green
+    moves: Chu moves
+    success: Chu success
+  - id: jin
+    name: Jin and Zheng
+    polities: [jin, zheng]
+    ink: blue
+    moves: Jin moves
+    success: Jin success
+notes:
+  - The war is told in the Zuo zhuan, under the twelfth year of Duke Xuan of Lu. Zheng, besieged by Chu, was the ally Jin came to save, but it submitted before the battle. The site of Bi is placed north-west of modern Zhengzhou, on the south bank of the Yellow River.
+sources:
+  - title: Battle of Bi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Bi
+  - title: King Zhuang of Chu (Wikipedia)
+    url: https://en.wikipedia.org/wiki/King_Zhuang_of_Chu
+  - title: "Stephen Durrant, Wai-yee Li and David Schaberg (trans.), Zuo Tradition / Zuozhuan: Commentary on the “Spring and Autumn Annals” (University of Washington Press, 2016)"
+  - title: "Frank A. Kierman Jr., “Phases and Modes of Combat in Early China”, in Frank A. Kierman Jr. and John K. Fairbank (eds.), Chinese Ways in Warfare (Harvard University Press, 1974)"
+steps:
+  - title: The siege of Zheng
+    date: spring 597 BCE
+    when: "-597"
+    borders: "-597-03"
+    countries: [cn]
+    body:
+      - "King Zhuang of Chu had taken advantage of a run of deaths among the Jin leaders to campaign in the north. In the spring of 597 BCE he besieged Xinzheng, the capital of Zheng, which had gone over to Jin. The city held out for more than three months and asked for terms only when its walls were breached. Duke Xiang of Zheng met the king stripped to the waist and leading a sheep, the sign of a defeated ruler, and Zheng swore an oath to follow Chu."
+    facts:
+      - [Siege of Xinzheng, "spring 597 BCE, more than three months"]
+      - [Surrender, "Duke Xiang of Zheng submitted to King Zhuang"]
+    markers:
+      - kind: siege
+        side: chu
+        name: Xinzheng
+        date: spring 597 BCE
+        text: The capital of Zheng, taken by Chu after more than three months.
+        lonlat: [113.74, 34.4]
+      - kind: capital
+        side: chu
+        name: Ying
+        date: 597 BCE
+        text: The capital of Chu, north of modern Jingzhou.
+        lonlat: [112.18, 30.43]
+    arrows:
+      - side: chu
+        label: King Zhuang
+        via: [[112.18, 30.5], [112.6, 32.0], [113.2, 33.4], [113.7, 34.35]]
+  - title: Bi
+    date: summer 597 BCE
+    when: "-597"
+    borders: "-597-08"
+    countries: [cn]
+    body:
+      - "The Jin army under Xun Linfu learned at the Yellow River that Zheng had already submitted. Xun Linfu wanted to turn back, but his deputy Xian Hu called that cowardice and crossed the river with his own division, and the rest followed. While envoys still talked of peace, two Jin officers rode out to challenge the Chu army; King Zhuang pursued them himself, and when a Jin force came out to cover them, the Chu minister Sunshu Ao, fearing for the king, ordered the whole army forward."
+      - "The Jin army was taken unprepared and fled to the river. Its divisions fought over the boats, and the Zuo zhuan says that the fingers cut off the hands of men clinging to the gunwales could be scooped up in both hands. Only the upper army withdrew in order. King Zhuang watered his horses at the Yellow River and refused to pile up the Jin dead as a victory mound: the character for “martial”, he said, was made of “stop” and “spear”, and its purpose was to end violence."
+    facts:
+      - [Battle of Bi, "summer 597 BCE; Chu victory"]
+      - [Jin commander, "Xun Linfu"]
+      - [Chu commanders, "King Zhuang, Sunshu Ao, Wu Can"]
+    markers:
+      - kind: battle
+        side: chu
+        name: Bi
+        date: summer 597 BCE
+        text: Chu routed the Jin army on the south bank of the Yellow River; placed approximately.
+        lonlat: [113.5, 34.9]
+      - kind: capital
+        side: jin
+        name: Jiang
+        date: 597 BCE
+        text: The capital of Jin, near modern Yicheng.
+        lonlat: [111.72, 35.72]
+        lp: l
+    arrows:
+      - side: jin
+        label: Xun Linfu
+        phase: 1
+        via: [[111.72, 35.72], [112.6, 35.4], [113.4, 35.05], [113.5, 34.95]]
+      - side: chu
+        label: King Zhuang
+        phase: 1
+        via: [[113.74, 34.45], [113.65, 34.7], [113.52, 34.88]]
+      - side: jin
+        label: Jin flight
+        phase: 2
+        via: [[113.5, 34.95], [113.3, 35.1], [112.9, 35.3]]

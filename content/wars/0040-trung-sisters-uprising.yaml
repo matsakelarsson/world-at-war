@@ -1,0 +1,105 @@
+id: trung-sisters-uprising
+name: Trưng sisters’ uprising
+start: "40"
+end: "43"
+tier: B
+summary: "The rising of the people of the Red River delta against Han rule, led by the sisters Trưng Trắc and Trưng Nhị, daughters of a Lạc lord of Mê Linh. In 40 Trưng Trắc, whose husband Thi Sách had, by later accounts, been put to death by the Han governor Su Ding, rose with her sister; the Lạc lords of Jiaozhi, Jiuzhen, Rinan and Hepu joined them, they took 65 towns, and Su Ding fled. Trưng Trắc ruled as queen from Mê Linh. In 42 Emperor Guangwu sent the veteran general Ma Yuan with some 20,000 men and 2,000 ships along the coast. He defeated the sisters at Lãng Bạc in the spring of 42 and pursued them to Jinxi, where they were captured and killed early in 43; Vietnamese tradition says they drowned themselves in the Hát river. Ma Yuan put down the last resistance in Jiuzhen, replaced the Lạc lords with Han officials and, by later tradition, set up bronze pillars to mark the frontier. The sisters are honoured in Vietnam as national heroines."
+countries: [vn, cn]
+sides:
+  - id: han
+    name: Han dynasty
+    polities: [han-dynasty]
+    ink: red
+    moves: Han moves
+    success: Han success
+  - id: tr
+    name: Trưng sisters and the Lạc lords
+    polities: []
+    ink: green
+    moves: Moves of the Trưng sisters
+    success: Success of the Trưng sisters
+notes:
+  - "The rising is known from the History of the Later Han (the biography of Ma Yuan and the account of the southern peoples) and from Vietnamese chronicles written more than a thousand years later, which add details such as the death of Thi Sách and the sisters’ suicide. Mê Linh and Lãng Bạc are placed approximately."
+sources:
+  - title: Trưng sisters’ rebellion (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tr%C6%B0ng_sisters%27_rebellion
+  - title: Trưng sisters (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tr%C6%B0ng_sisters
+  - title: Ma Yuan (Han dynasty) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ma_Yuan_(Han_dynasty)
+  - title: "Keith Weller Taylor, The Birth of Vietnam (University of California Press, 1983)"
+  - title: "K. W. Taylor, A History of the Vietnamese (Cambridge University Press, 2013)"
+steps:
+  - title: Queen of Mê Linh
+    date: 40–41
+    when: "40"
+    borders: "40"
+    countries: [vn]
+    view:
+      center: [106.0, 20.8]
+      size: [700, 650]
+    body:
+      - "Under the Han the Lạc lords of the Red River delta had kept their lands and their people, but a new generation of Han officials pressed them with taxes and Chinese ways. Trưng Trắc, daughter of the lord of Mê Linh and wife of Thi Sách, lord of Chu Diên, defied the governor of Jiaozhi, Su Ding, and in the second month of 40 rose with her sister Trưng Nhị."
+      - "The Lạc lords joined them from Jiaozhi to Rinan and Hepu, and the History of the Later Han says that 65 towns were taken. Su Ding fled to the north. Trưng Trắc was made queen, with her seat at Mê Linh, and for two years the Han held nothing in the delta."
+    facts:
+      - [Rising, "second month of 40"]
+      - [Towns taken, "65"]
+      - [Han governor, "Su Ding, fled"]
+    markers:
+      - kind: capital
+        side: tr
+        name: Mê Linh
+        date: 40–42
+        text: The seat of Trưng Trắc as queen.
+        lonlat: [105.72, 21.18]
+      - kind: taken
+        side: tr
+        name: Luy Lâu
+        date: "40"
+        text: The seat of the Han governors of Jiaozhi, abandoned by Su Ding.
+        lonlat: [106.03, 21.04]
+        lp: b
+  - title: Ma Yuan
+    date: 42–43
+    when: "42"
+    borders: "43"
+    countries: [vn, cn]
+    view:
+      center: [107.0, 21.0]
+      size: [900, 750]
+    body:
+      - "In 42 Ma Yuan, the “Wave-Calming General”, marched from Hepu along the coast with some 20,000 men, cutting a road through the hills, while a fleet of 2,000 ships followed by sea. In the spring he met the sisters’ army at Lãng Bạc and defeated it, taking, by his report, thousands of heads and more than 10,000 prisoners."
+      - "The sisters fell back to Jinxi, in the hills, where they were taken and beheaded in the first month of 43, and their heads were sent to Luoyang; Vietnamese tradition says they threw themselves into the Hát river. Ma Yuan went on to Jiuzhen, where the last resistance ended later that year, and reorganised the districts under Han magistrates."
+    facts:
+      - [Battle of Lãng Bạc, "spring 42, Han victory"]
+      - [Death of the sisters, "first month of 43"]
+      - [Han army, "about 20,000 men and 2,000 ships"]
+    markers:
+      - kind: battle
+        side: han
+        name: Lãng Bạc
+        date: spring 42
+        text: Ma Yuan defeated the sisters’ army here.
+        lonlat: [106.05, 21.12]
+        lp: r
+      - kind: event
+        side: han
+        name: Jinxi
+        date: early 43
+        text: The sisters were captured and killed here, in the hills west of Mê Linh.
+        lonlat: [105.5, 21.25]
+        lp: l
+      - kind: event
+        side: han
+        name: Hepu
+        date: "42"
+        text: Ma Yuan set out from here along the coast.
+        lonlat: [109.2, 21.66]
+    arrows:
+      - side: han
+        label: Ma Yuan
+        via: [[109.2, 21.66], [108.2, 21.6], [107.3, 21.3], [106.3, 21.1]]
+      - side: han
+        via: [[106.0, 21.1], [105.6, 21.22]]
+      - side: han
+        via: [[106.0, 21.0], [105.85, 20.4], [105.75, 19.9]]

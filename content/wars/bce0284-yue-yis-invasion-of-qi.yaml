@@ -1,0 +1,129 @@
+id: yue-yis-invasion-of-qi
+name: Yue Yi’s invasion of Qi
+start: "-284"
+end: "-279"
+tier: B
+summary: "The war in which Yan, led by its general Yue Yi, nearly destroyed the kingdom of Qi. King Min of Qi had annexed Song in 286 BCE and frightened all his neighbours; King Zhao of Yan, whose state Qi had overrun in 314 BCE, built an alliance against him. In 284 BCE Yue Yi, at the head of the armies of Yan, Qin, Zhao, Han and Wei, routed the Qi army west of the Ji River. The allies went home, but Yue Yi pressed on with the Yan army, took the Qi capital Linzi and its treasures, and in five years took more than seventy cities; only Ju and Jimo held out. King Min fled to Ju, where he was killed by a Chu general sent to help him. In 279 BCE King Zhao of Yan died, and his son, distrusting Yue Yi, replaced him; Yue Yi fled to Zhao. Tian Dan, the commander at Jimo, drove a herd of oxen with burning tails into the Yan camp at night, routed the besiegers and won back all of Qi, but the kingdom never regained its strength."
+countries: [cn]
+sides:
+  - id: yan
+    name: Yan and its allies
+    polities: [yan, qin, zhao, han, wei]
+    ink: teal
+    moves: Yan and allied moves
+    success: Yan and allied success
+  - id: qi
+    name: Qi
+    polities: [qi]
+    ink: orange
+    moves: Qi moves
+    success: Qi success
+notes:
+  - The war is told in the Shiji, in the biographies of Yue Yi and Tian Dan, and in the Zhanguo ce. Jixi, “west of the Ji”, is placed between modern Liaocheng and Jinan; the ancient town of Jimo lay south-east of modern Pingdu, and its marker is placed approximately.
+sources:
+  - title: Yue Yi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Yue_Yi
+  - title: Tian Dan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tian_Dan
+  - title: "Mark Edward Lewis, “Warring States Political History”, in Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (Cambridge University Press, 1999)"
+  - title: Sima Qian, Records of the Grand Historian (Shiji), chapters 80 and 82
+steps:
+  - title: Jixi and the fall of Linzi
+    date: 284 BCE
+    when: "-284"
+    borders: "-285-12"
+    countries: [cn]
+    body:
+      - "King Zhao of Yan had spent nearly thirty years preparing his revenge on Qi, gathering able men at his court; among them was Yue Yi, a descendant of a Wei general who had come from Zhongshan. Yue Yi won over Zhao, Qin, Han and Wei, and in 284 BCE, with the title of chief minister of Yan and command of all the allied armies, he defeated the Qi army west of the Ji River."
+      - "The other armies went home with their plunder, but Yue Yi led the Yan army on alone and took Linzi, the Qi capital, sending its treasures and ritual vessels back to Yan. King Min fled from city to city and ended at Ju, where Nao Chi, a Chu general who had come with an army professing to help him, put him to death."
+    facts:
+      - [Battle of Jixi, "284 BCE; allied victory"]
+      - [Linzi, "taken by Yan, 284 BCE"]
+      - [Death of King Min, "284 BCE, at Ju, killed by Nao Chi of Chu"]
+    markers:
+      - kind: capital
+        side: yan
+        name: Ji
+        date: 284 BCE
+        text: The capital of Yan, at modern Beijing.
+        lonlat: [116.35, 39.88]
+      - kind: battle
+        side: yan
+        name: Jixi
+        date: 284 BCE
+        text: Yue Yi’s allied army routed Qi west of the Ji River; placed approximately.
+        lonlat: [116.3, 36.4]
+        lp: l
+      - kind: taken
+        side: yan
+        name: Linzi
+        date: 284 BCE
+        text: The Qi capital, taken by Yue Yi.
+        lonlat: [118.35, 36.85]
+    arrows:
+      - side: yan
+        label: Yue Yi
+        phase: 1
+        via: [[116.3, 39.8], [116.1, 38.6], [116.2, 37.4], [116.3, 36.5]]
+      - side: yan
+        phase: 2
+        via: [[116.4, 36.4], [117.2, 36.6], [118.3, 36.82]]
+  - title: Ju and Jimo
+    date: 284–279 BCE
+    when: "-283"
+    borders: "-282"
+    countries: [cn]
+    body:
+      - "In five years Yue Yi took more than seventy cities of Qi and made them commanderies and counties of Yan. Only two held out: Ju, in the south, where the Qi people made King Min’s son Fazhang king, as King Xiang, and Jimo, on the east, whose men chose as their commander Tian Dan, a minor member of the royal clan who had brought his family safely out of Anping by binding the axles of his carts with iron. Yue Yi besieged both for years, trying, the Shiji says, to win the people over by mild rule rather than storm the cities."
+    facts:
+      - [Cities taken by Yan, "more than seventy"]
+      - [Cities that held out, "Ju and Jimo"]
+      - [New king of Qi, "King Xiang (Fazhang), at Ju"]
+    markers:
+      - kind: siege
+        side: qi
+        name: Ju
+        date: 284–279 BCE
+        text: Held out against Yan; King Xiang of Qi was proclaimed here.
+        lonlat: [118.83, 35.58]
+      - kind: siege
+        side: qi
+        name: Jimo
+        date: 284–279 BCE
+        text: Held out against Yan under Tian Dan; placed approximately.
+        lonlat: [119.95, 36.6]
+    areas:
+      - style: occupied
+        side: yan
+        label: Qi held by Yan, 284–279 BCE (approximate)
+        atoms: [CN-SD!]
+  - title: Tian Dan’s fire oxen
+    date: 279 BCE
+    when: "-279"
+    borders: "-279-12"
+    countries: [cn]
+    body:
+      - "In 279 BCE King Zhao of Yan died. Tian Dan spread word that Yue Yi was dragging out the sieges to make himself king of Qi, and the new king, Hui, who had never trusted him, sent Qi Jie to take his place; Yue Yi fled to Zhao. Tian Dan then stirred the defenders to fury, it is said by tricking the Yan army into cutting off the noses of its prisoners and digging up the graves outside the walls, and lulled the besiegers with an offer to surrender."
+      - "One night he sent more than a thousand oxen, painted with dragon patterns, with blades tied to their horns and burning reeds to their tails, through gaps in the wall into the Yan camp, followed by 5,000 men, while the people of the town beat drums and bronze vessels. The Yan army broke and Qi Jie was killed. The towns of Qi rose against Yan, and Tian Dan won back all seventy cities and brought King Xiang home to Linzi."
+    facts:
+      - [Yue Yi replaced, "279 BCE, by Qi Jie"]
+      - [Fire oxen, "more than 1,000, followed by 5,000 men"]
+      - [Outcome, "all of Qi recovered; King Xiang returned to Linzi"]
+    markers:
+      - kind: battle
+        side: qi
+        name: Jimo
+        date: 279 BCE
+        text: Tian Dan’s fire oxen broke the Yan army; placed approximately.
+        lonlat: [119.95, 36.6]
+      - kind: taken
+        side: qi
+        name: Linzi
+        date: 279 BCE
+        text: Won back by Tian Dan; King Xiang returned to his capital.
+        lonlat: [118.35, 36.85]
+        lp: l
+    arrows:
+      - side: qi
+        label: Tian Dan
+        via: [[119.9, 36.6], [119.3, 36.75], [118.7, 36.85], [118.4, 36.85]]

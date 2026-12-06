@@ -1,0 +1,96 @@
+id: tang-conquest-of-gaochang
+name: Tang conquest of Gaochang
+start: "640"
+end: "640-09"
+tier: B
+summary: "The Tang conquest of the kingdom of Gaochang in the Turfan oasis, the first step of Tang expansion into the Tarim Basin. Gaochang, a Chinese-speaking kingdom ruled by the Qu family since about 500, had allied itself with the Western Turks; its king Qu Wentai hindered the caravans of the Western Regions and attacked Karasahr. Early in 640 Emperor Taizong sent an army under Hou Junji, with Xue Wanjun and Turkic and Tiele horsemen, across the desert from Hami. Qu Wentai, who had thought the desert would protect him, died as the Tang army approached, and his son Qu Zhisheng surrendered after the Tang took his towns. The Western Turkic force at Kehan Futu (near later Beiting) surrendered too. Against the advice of his ministers, Taizong annexed Gaochang as Xi prefecture, set up the Anxi Protectorate at Jiaohe and made the Beiting region Ting prefecture."
+countries: [cn]
+sides:
+  - id: tng
+    name: Tang dynasty
+    polities: [tang]
+    ink: red
+    moves: Tang moves
+    success: Tang success
+  - id: gao
+    name: Gaochang and the Western Turks
+    polities: [gaochang, western-gokturk-khaganate]
+    ink: green
+    moves: Moves of Gaochang and the Western Turks
+    success: Success of Gaochang and the Western Turks
+notes:
+  - "The campaign is known from the Tang histories and the Zizhi Tongjian. Documents from the Astana tombs at Turfan record life in Gaochang under the Qu kings and under the Tang."
+sources:
+  - title: Tang campaign against Karakhoja (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tang_campaign_against_Karakhoja
+  - title: Gaochang (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Gaochang
+  - title: Hou Junji (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Hou_Junji
+  - title: "Valerie Hansen, The Silk Road: A New History (Oxford University Press, 2012)"
+steps:
+  - title: Across the desert
+    date: "640"
+    when: "640"
+    borders: "639-12"
+    countries: [cn]
+    body:
+      - "Qu Wentai had visited Chang’an in 630, but he later turned to the Western Turks, blocked the merchants who travelled to China through Karasahr and attacked that kingdom with Turkic help. Taizong ordered Hou Junji to march against him."
+      - "Gaochang lay beyond a desert crossing of several hundred kilometres from Hami, and Qu Wentai is said to have believed that no large army could reach him. When he heard that the Tang army had crossed the desert, he fell ill with fear and died. His son Qu Zhisheng succeeded him as the Tang forces arrived."
+    facts:
+      - [Tang commander, "Hou Junji"]
+      - [Base, "Yi prefecture (Hami)"]
+    markers:
+      - kind: capital
+        side: gao
+        name: Gaochang
+        date: "640"
+        text: The capital of the Qu kings in the Turfan oasis.
+        lonlat: [89.53, 42.85]
+      - kind: event
+        side: tng
+        name: Hami
+        date: "640"
+        text: The Tang base from which Hou Junji crossed the desert.
+        lonlat: [93.5, 42.82]
+    arrows:
+      - side: tng
+        label: Hou Junji
+        via: [[93.5, 42.82], [92.0, 42.7], [90.6, 42.8], [89.7, 42.85]]
+  - title: Xi prefecture
+    date: "640"
+    when: "640"
+    borders: "640-09"
+    countries: [cn]
+    body:
+      - "The Tang army took the towns of the kingdom one after another and besieged the capital, and Qu Zhisheng surrendered. The Western Turkic commander at Kehan Futu, north of the Tian Shan, gave up his town without a fight."
+      - "Wei Zheng and other ministers advised Taizong to keep Gaochang as a vassal kingdom, but he annexed it as Xi prefecture, with Ting prefecture to the north, and set up the Anxi Protectorate at Jiaohe to oversee the Western Regions. The Qu family was taken to China. The garrisons and colonists the Tang sent to Turfan were a heavy cost, but the oasis remained the base of Tang power in the west for a century and a half."
+    facts:
+      - [Surrender of Qu Zhisheng, "640"]
+      - [New prefectures, "Xi (Turfan), Ting (Beiting)"]
+      - [Anxi Protectorate, "set up at Jiaohe, 640"]
+    markers:
+      - kind: taken
+        side: tng
+        name: Gaochang
+        date: "640"
+        text: Qu Zhisheng surrendered, and the kingdom became Xi prefecture.
+        lonlat: [89.53, 42.85]
+      - kind: event
+        side: tng
+        name: Jiaohe
+        date: "640"
+        text: The first seat of the Anxi Protectorate.
+        lonlat: [89.06, 42.95]
+        lp: l
+      - kind: taken
+        side: tng
+        name: Kehan Futu
+        date: "640"
+        text: The Western Turkic garrison surrendered; the town became Ting prefecture, later Beiting.
+        lonlat: [89.18, 44.08]
+    areas:
+      - style: gained
+        side: tng
+        label: Taken by the Tang
+        atoms: [CN-XJ~turfan]

@@ -434,7 +434,30 @@ in one go.
   Maitrakas and Sindh); the Cholas, Cheras and Somavamshis get earlier names
   before 800. Kerala, the Maldives, Manipur, Saurashtra and upper Punjab
   change owner at 800, where no source names the 800 owner earlier.*
-- [ ] Wave 21: China, Korea, Japan and the steppe.
+- [x] Wave 21: China, Korea, Japan and the steppe. *Done: 127 wars (11
+  tier A, 59 B, 57 C; 204 steps), from Wu Ding's campaigns to the Tang–Tibetan
+  war of 786, with the Zhou conquest of the Shang, the Wu–Yue wars,
+  Changping, Qin's wars of unification, the Chu–Han contention, the
+  Han–Xiongnu war, Red Cliffs, the Goguryeo–Sui and Goguryeo–Tang wars, the
+  transition from Sui to Tang and the An Lushan rebellion as stories; a
+  curated range "East Asia and northern Eurasia before 800" over 324 atoms
+  (China, Taiwan, Mongolia, Korea, Japan, Kazakhstan and Russia east of
+  Ukraine and Belarus, without the North Caucasus), with 359 border events
+  in four regional files, the first owner the Shang from about 1600 BCE;
+  83 polities, 79 of them holding land, and 28 war actors, 7 of them
+  holding land (the regimes of 617–628 and An Lushan's Yan); 56 peoples and
+  cultures, and the Formosans, Emishi, Ainu, Mohe, Merya, Mordvins and the
+  Yuezhi of Gansu carried back before 800. Wave 19's Zhetysu, Talas and
+  Chach get the Wusun and Kangju. Twelve drafted polities are merged into
+  curated ones (the Zhou, Han, Nanyue, Minyue, Jin, Northern Wei, Sui,
+  Nanzhao, Goguryeo, Baekje, the Rouran and the Tibetan Empire); Silla,
+  Balhae, Japan, the Tang and Volga Bulgaria get earlier names before 800,
+  and ten events in southeast-asia.yaml hand the Red River delta from each
+  Chinese dynasty to the next.
+  Liaodong, Liaoxi, Rehe and the Khitan lands of Inner Mongolia, the
+  Kimek–Kipchak lands of northern Kazakhstan and western Siberia, and the
+  Oghuz lands from the Syr Darya to Mangyshlak change owner at 800, where no source names
+  the 800 owner earlier.*
 - [ ] Wave 22: Africa.
 - [ ] Wave 23: the Americas (Oceania has next to no record before 800 and
   keeps its drafted map).

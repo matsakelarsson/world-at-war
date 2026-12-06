@@ -1,0 +1,109 @@
+id: han-conquest-of-nanyue
+name: Han conquest of Nanyue
+start: "-112"
+end: "-111"
+tier: B
+summary: "The war in which Emperor Wu of Han conquered Nanyue, the kingdom founded in the far south by the Qin commander Zhao Tuo, which held today’s Guangdong, Guangxi and northern Vietnam. In 113 BCE the young king Zhao Xing and his mother, the Chinese-born Queen Dowager Jiu, agreed to make Nanyue an inner part of the Han empire. The old chancellor Lü Jia, who had served three kings, rose in 112 BCE, killed the king, the queen and the Han envoys and set up Zhao Jiande, a son of an earlier king by a Yue wife; a small Han force sent against him was destroyed. In the autumn of 112 BCE the emperor sent five armies south, by land over the Nanling mountains and by the rivers. In the winter of 111 BCE the generals Lu Bode and Yang Pu reached the capital Panyu and burned it; Lü Jia and Zhao Jiande fled by sea and were captured. The Han divided Nanyue into nine commanderies, among them Jiaozhi, Jiuzhen and Rinan in northern and central Vietnam, which remained under Chinese rule for a thousand years."
+countries: [cn, vn]
+sides:
+  - id: han
+    name: Han dynasty
+    polities: [han-dynasty]
+    ink: red
+    moves: Han moves
+    success: Han success
+  - id: ny
+    name: Nanyue
+    polities: [nanyue]
+    ink: teal
+    moves: Nanyue moves
+    success: Nanyue success
+notes:
+  - The war is told in the Records of the Grand Historian (chapter 113, “The Account of Southern Yue”) and the History of the Former Han. The years follow the Han calendar of the time, whose year began in the tenth month; the fall of Panyu came in its tenth month, late in 112 or early in 111 BCE by modern reckoning. The tomb of the second king, Zhao Mo, found in Guangzhou in 1983, shows the wealth of the kingdom.
+sources:
+  - title: Han conquest of Nanyue (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Han_conquest_of_Nanyue
+  - title: Nanyue (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Nanyue
+  - title: "Keith Weller Taylor, The Birth of Vietnam (University of California Press, 1983)"
+  - title: "Sima Qian, Records of the Grand Historian: Han Dynasty II, trans. Burton Watson (Columbia University Press, 1993)"
+steps:
+  - title: Lü Jia’s coup
+    date: 113–112 BCE
+    when: "-113"
+    borders: "-112"
+    countries: [cn, vn]
+    view:
+      center: [111.5, 23.5]
+      size: [1600, 1200]
+    body:
+      - "Zhao Tuo had ruled Nanyue for about seventy years and at times called himself emperor; his successors accepted the Han emperor as overlord but kept their independence. Queen Dowager Jiu, a woman from Handan who had married the third king, and her son Zhao Xing asked the Han envoy Anguo Shaoji, said to have been her lover before her marriage, to have Nanyue made like the inner kingdoms of the empire, with Han officials and laws."
+      - "The chancellor Lü Jia, whose family had married into the royal house, refused to go along. At a banquet the queen tried to have him killed, but he escaped and in 112 BCE rose with the support of the Yue nobles, killed the king, the queen and the Han envoys, and made Zhao Jiande king. Han Qianqiu, sent with 2,000 men, was wiped out near Panyu, and Lü Jia sealed the passes."
+    facts:
+      - [Coup of Lü Jia, "112 BCE"]
+      - [New king, "Zhao Jiande"]
+    markers:
+      - kind: capital
+        side: ny
+        name: Panyu
+        date: 112 BCE
+        text: The capital of Nanyue, today’s Guangzhou.
+        lonlat: [113.26, 23.13]
+      - kind: battle
+        side: ny
+        name: Defeat of Han Qianqiu
+        date: 112 BCE
+        text: The small Han force was destroyed some 40 li from Panyu.
+        lonlat: [113.35, 23.55]
+        lp: r
+  - title: Five armies and the fall of Panyu
+    date: 112–111 BCE
+    when: "-112"
+    borders: "-111"
+    countries: [cn, vn]
+    view:
+      center: [112.5, 24.5]
+      size: [1400, 1200]
+    body:
+      - "Emperor Wu sent five armies, some 100,000 men: Lu Bode, the “Wave-Calming General”, down the Huang (Lian) river from Guiyang; Yang Pu, the “General of the Towered Ships”, from Yuzhang down the Zhen river; two surrendered Yue lords by the Li river or to Cangwu; and a force of the southwestern peoples from Yelang. Yang Pu took the gorges at Xunxia and the Shimen stronghold above Panyu and waited for Lu Bode."
+      - "In the winter they attacked Panyu together. Yang Pu set fire to the city, while Lu Bode received those who surrendered by night. Lü Jia and Zhao Jiande fled by sea and were caught. The kingdom was divided into the commanderies of Nanhai, Cangwu, Yulin, Hepu, Jiaozhi, Jiuzhen and Rinan, with Zhuya and Dan’er on Hainan from 110 BCE; the Âu Lạc lords of the Red River delta submitted."
+    facts:
+      - [Han armies, "five columns, about 100,000 men"]
+      - [Fall of Panyu, "winter 112–111 BCE"]
+      - [New commanderies, "nine"]
+    markers:
+      - kind: taken
+        side: han
+        name: Panyu
+        date: 111 BCE
+        text: Yang Pu burned the city; Lu Bode took its surrender.
+        lonlat: [113.26, 23.13]
+      - kind: battle
+        side: han
+        name: Xunxia
+        date: 112 BCE
+        text: Yang Pu forced the gorges on the Bei river.
+        lonlat: [113.4, 24.2]
+      - kind: taken
+        side: han
+        name: Jiaozhi
+        date: 111 BCE
+        text: The lords of the Red River delta submitted to the Han.
+        lonlat: [105.85, 21.03]
+    arrows:
+      - side: han
+        phase: 1
+        label: Yang Pu
+        via: [[115.9, 28.7], [114.6, 26.0], [114.0, 25.0], [113.5, 24.2]]
+      - side: han
+        phase: 1
+        label: Lu Bode
+        via: [[113.0, 25.8], [112.4, 24.8], [112.95, 24.2], [113.0, 23.7], [113.2, 23.2]]
+      - side: han
+        phase: 2
+        via: [[113.4, 24.1], [113.3, 23.2]]
+    areas:
+      - style: gained
+        side: han
+        label: Conquered by the Han
+        atoms: [CN-GD, CN-GX]

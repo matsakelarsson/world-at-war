@@ -1,0 +1,106 @@
+id: tang-tibetan-war-786
+name: Tang–Tibetan war (786–800)
+start: "786"
+end: "800"
+tier: B
+summary: "The war between Tang China and the Tibetan Empire from the breakdown of the Treaty of Qingshui to the end of the 8th century. When the Tang refused to cede the lands promised for Tibetan help against Zhu Ci, the Tibetan general Shang Jiezan invaded the north-western frontier in 786, took Yanzhou and Xiazhou in the Ordos and raided towards Chang’an. In 787 he offered peace, but at the meeting at Pingliang the Tibetans ambushed the Tang delegation; its leader Hun Jian escaped, and many officials were taken prisoner. The Tibetans then carried off thousands of people from the frontier prefectures. The minister Li Mi answered with a policy of alliances against Tibet: with the Uyghurs, who received a Tang princess in 788 and fought Tibet for Beiting, and with Nanzhao. In 794 the Nanzhao king Yimouxun swore an alliance with a Tang envoy, turned on the Tibetan garrisons in his kingdom and took the iron bridge at Shenchuan, the Tibetan crossing of the upper Yangtze. In Sichuan the governor Wei Gao, with Nanzhao help, raided the Tibetan frontier year after year. The war went on after 800 until the treaty of 821–822."
+countries: [cn]
+sides:
+  - id: tng
+    name: Tang China and, from 794, Nanzhao
+    polities: [tang, dali]
+    ink: red
+    moves: Tang and Nanzhao moves
+    success: Tang or Nanzhao success
+  - id: tib
+    name: Tibetan Empire
+    polities: [tibet]
+    ink: slate
+    moves: Tibetan moves
+    success: Tibetan success
+notes:
+  - "The war is known almost only from the Tang histories and the Zizhi Tongjian. The Pingliang ambush is dated to 8 July 787. The minister Li Mi (李泌) is not the Sui rebel Li Mi (李密) or the general Li Mi (李宓) of the Tianbao War."
+  - Nanzhao, the kingdom of the Erhai lake in Yunnan, is shown with the Dali Kingdom that later ruled the same lands.
+sources:
+  - title: Tang–Tibet relations (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tang%E2%80%93Tibet_relations
+  - title: Nanzhao (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Nanzhao
+  - title: Wei Gao (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Wei_Gao
+  - title: Emperor Dezong of Tang (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Emperor_Dezong_of_Tang
+  - title: "Christopher I. Beckwith, The Tibetan Empire in Central Asia (Princeton University Press, 1987)"
+  - title: "Charles Backus, The Nan-chao Kingdom and T'ang China's Southwestern Frontier (Cambridge University Press, 1981)"
+steps:
+  - title: Pingliang
+    date: 786–787
+    when: "786"
+    borders: "787-06"
+    countries: [cn]
+    body:
+      - "In the autumn of 786 Shang Jiezan led a Tibetan army into the Jing, Long and Bin prefectures, west of Chang’an, and at the end of the year took Yanzhou and Xiazhou on the edge of the Ordos. In 787 he proposed peace and a new treaty, and the Tang sent the general Hun Jian to swear it at Pingliang."
+      - "At the meeting the Tibetans fell on the Tang delegation. Hun Jian escaped on a horse, but many officers and officials were killed or captured. Over the following months the Tibetans raided the frontier prefectures and carried off thousands of their people."
+    facts:
+      - [Yanzhou and Xiazhou taken, "786"]
+      - [Pingliang ambush, "787"]
+      - [Commanders, "Shang Jiezan; Hun Jian"]
+    markers:
+      - kind: taken
+        side: tib
+        name: Yanzhou
+        date: "786"
+        text: The Tibetans took the town on the edge of the Ordos.
+        lonlat: [107.6, 37.6]
+        lp: l
+      - kind: taken
+        side: tib
+        name: Xiazhou
+        date: "786"
+        text: The Tibetans took the town, the old capital of the Helian Xia.
+        lonlat: [108.85, 37.99]
+      - kind: event
+        side: tib
+        name: Pingliang
+        date: "787"
+        text: The Tibetans ambushed the Tang delegation sent to swear peace.
+        lonlat: [106.67, 35.54]
+    arrows:
+      - side: tib
+        label: Shang Jiezan
+        via: [[105.3, 36.5], [106.2, 36.8], [107.1, 37.3], [107.6, 37.55]]
+      - side: tib
+        via: [[107.7, 37.65], [108.3, 37.85], [108.8, 37.97]]
+  - title: Shenchuan
+    date: "794"
+    when: "794"
+    borders: "794-06"
+    countries: [cn]
+    view:
+      center: [100.6, 26.8]
+      size: [700, 700]
+    body:
+      - "Nanzhao had suffered from Tibetan demands for troops and tribute, and in 793 its king Yimouxun sent envoys to Wei Gao in Chengdu. Early in 794 he swore an alliance with the Tang envoy Cui Zuoshi at the foot of Mount Diancang, by Erhai Lake. Then he turned on the Tibetan troops in his kingdom."
+      - "Nanzhao’s army marched north, defeated the Tibetans at Shenchuan and cut the iron bridge by which they crossed the upper Yangtze (the Jinsha), taking sixteen towns and many prisoners. The Tang recognised Yimouxun as king of Nanzhao, and the Tibetans lost their road into Yunnan."
+    facts:
+      - [Oath of Diancang, "early 794"]
+      - [Battle of Shenchuan, "794, Nanzhao victory"]
+      - [Nanzhao king, "Yimouxun (r. 779–808)"]
+    markers:
+      - kind: treaty
+        side: tng
+        name: Mount Diancang
+        date: "794"
+        text: Yimouxun swore an alliance with the Tang envoy Cui Zuoshi.
+        lonlat: [100.1, 25.7]
+        lp: l
+      - kind: battle
+        side: tng
+        name: Shenchuan
+        date: "794"
+        text: Nanzhao defeated the Tibetans and cut the iron bridge over the Jinsha; the site is approximate.
+        lonlat: [99.6, 27.6]
+    arrows:
+      - side: tng
+        label: Yimouxun
+        via: [[100.2, 25.8], [100.2, 26.6], [99.9, 27.2], [99.65, 27.55]]

@@ -1,0 +1,199 @@
+id: campaigns-of-gwanggaeto
+name: Campaigns of Gwanggaeto the Great
+start: "391"
+end: "410"
+tier: B
+summary: "The wars of King Gwanggaeto of Goguryeo (r. 391–412), recorded on the great stele his son Jangsu set up at Gungnae in 414. Goguryeo had been humbled by Baekje in 371, when King Gogugwon was killed at Pyongyang. Gwanggaeto took fortresses north of the Han from Baekje in the early 390s and in 396 led an army and a fleet against its capital, taking 58 fortresses and 700 villages and forcing King Asin to swear himself his subject. When Baekje allied with the Wa of Japan and Wa troops overran Silla, he sent 50,000 men in 400 who drove them out and pursued them into the Gaya lands. In the west he fought the Later Yan of the Murong, who attacked in 400 but failed in 405 and 406 to win back Liaodong, which Goguryeo then held until 668. In 404 he beat a Wa force on the Daifang coast, and in 410 he brought East Buyeo to submission. The stele credits him with 64 fortresses and 1,400 villages."
+countries: [kp, kr, cn, jp]
+sides:
+  - id: gog
+    name: Goguryeo
+    polities: [goguryeo]
+    ink: teal
+    moves: Goguryeo moves
+    success: Goguryeo success
+  - id: sil
+    name: Silla
+    polities: [silla]
+    ink: purple
+    moves: Silla moves
+    success: Silla success
+  - id: bae
+    name: Baekje
+    polities: [baekje]
+    ink: gold
+    moves: Baekje moves
+    success: Baekje success
+  - id: wa
+    name: Wa
+    polities: [japan]
+    ink: blue
+    moves: Wa moves
+    success: Wa success
+  - id: gay
+    name: Gaya kingdoms
+    polities: [gaya-kingdoms]
+    ink: brown
+    moves: Gaya moves
+    success: Gaya success
+  - id: yan
+    name: Later Yan
+    polities: [later-yan]
+    ink: navy
+    moves: Yan moves
+    success: Yan success
+  - id: buy
+    name: East Buyeo
+    polities: [buyeo]
+    ink: olive
+    moves: Buyeo moves
+    success: Buyeo success
+notes:
+  - "The Gwanggaeto stele (414), a 6.39-metre block of stone at Ji’an, is the main source, with the Samguk sagi (1145) and the Chinese histories for the wars with the Later Yan. The stele’s dates run one year ahead of the Samguk sagi’s (391 for 392). Its passage on the Wa for the year 391 is damaged, and Korean and Japanese historians have long disagreed on how to read it; the map does not draw a Wa conquest in Korea."
+  - "Whom Goguryeo fought in 407, when the stele records a great victory by 50,000 men, is not clear: the Later Yan, Baekje or the Wa."
+sources:
+  - title: Gwanggaeto the Great (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Gwanggaeto_the_Great
+  - title: Gwanggaeto Stele (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Gwanggaeto_Stele
+  - title: Kwanggaet’o (Britannica)
+  - title: "Ki-baik Lee, A New History of Korea (Harvard University Press, 1984)"
+  - title: "Jonathan W. Best, A History of the Early Korean Kingdom of Paekche (Harvard University Asia Center, 2006)"
+steps:
+  - title: Baekje submits
+    date: 391–396
+    when: "391"
+    borders: "397"
+    countries: [kp, kr]
+    view:
+      center: [126.6, 38.4]
+      size: [600, 650]
+    body:
+      - "Gwanggaeto came to the throne in 391 at seventeen and took the era name Yeongnak, “eternal rejoicing”. He turned at once on Baekje, which had killed his grandfather Gogugwon in 371 and held the land north of the Han. In 392, says the Samguk sagi, he took ten walled towns from Baekje with 40,000 men, among them Gwanmi, a fortress with cliffs on all sides that fell after twenty days. Baekje’s counter-attacks in 393 and 394 failed. In 395 he also raided the Baili Khitan on the Liao frontier."
+      - "In 396, the stele says, the king led his army in person, and a fleet, against Baekje. He took 58 fortresses and 700 villages, crossed the Han and closed on the Baekje capital. King Asin came out, gave a thousand men and women and a thousand bolts of cloth, and swore to be his subject for ever, handing over a brother and ten ministers as hostages. Goguryeo’s border moved south towards the Han."
+    facts:
+      - [Gwanmi fortress taken, "392 (Samguk sagi)"]
+      - [Campaign of 396, "58 fortresses and 700 villages (stele)"]
+      - [Hostages from Baekje, "the king’s brother and ten ministers"]
+    markers:
+      - kind: capital
+        side: gog
+        name: Gungnae
+        date: "391"
+        text: The Goguryeo capital, today’s Ji’an.
+        lonlat: [126.18, 41.13]
+      - kind: taken
+        side: gog
+        name: Gwanmi
+        date: "392"
+        text: A Baekje fortress with cliffs on all sides, taken after twenty days; perhaps on Gyodong Island or at Odusan near Paju.
+        lonlat: [126.68, 37.77]
+        lp: l
+      - kind: siege
+        side: gog
+        name: Wiryeseong
+        date: "396"
+        text: The Baekje capital in today’s Seoul; King Asin came out and swore to be Gwanggaeto’s subject.
+        lonlat: [127.12, 37.53]
+    arrows:
+      - side: gog
+        label: Gwanggaeto’s fleet (396)
+        via: [[125.3, 38.6], [125.6, 38.1], [126.3, 37.65], [127.0, 37.55]]
+      - side: gog
+        via: [[125.75, 39.0], [126.2, 38.5], [126.7, 37.95], [127.05, 37.6]]
+  - title: Silla, the Wa and the Later Yan
+    date: 399–407
+    when: "400"
+    borders: "405"
+    countries: [kr, cn]
+    view:
+      center: [125.5, 38.6]
+      size: [1400, 1300]
+    body:
+      - "Baekje broke its oath and allied with the Wa. In 399 King Naemul of Silla sent word that the Wa filled his land and his walls, and asked for help. In 400 Gwanggaeto sent 50,000 infantry and cavalry south. They found the Wa in the Silla capital, drove them out and pursued them to the fortress of Jongbal in Imna Gara, among the Gaya kingdoms, which surrendered. Silla became a dependent of Goguryeo; Silseong, a hostage in Goguryeo, came home in 401 and became king in 402. In 404 the Wa landed on the coast of the old Daifang commandery and were cut down."
+      - "In the west Goguryeo faced the Later Yan of the Murong. In 400 Murong Sheng attacked and took the fortresses of Xincheng and Namso. Goguryeo struck back in 402 at Suqun, near the Yan capital Longcheng, and took Liaodong; in 405 the Yan emperor Murong Xi besieged Liaodong city and in 406 the fortress of Mokjeo, and failed both times. Liaodong stayed in Goguryeo hands for more than 250 years."
+    facts:
+      - [Relief of Silla, "400, 50,000 men"]
+      - [Wa defeated on the Daifang coast, "404"]
+      - [Later Yan sieges of Liaodong, "405 and 406, both failed"]
+    markers:
+      - kind: event
+        side: gog
+        name: Silla capital
+        date: "400"
+        text: Gyeongju, cleared of the Wa by Gwanggaeto’s army.
+        lonlat: [129.21, 35.84]
+      - kind: taken
+        side: gog
+        name: Jongbal fortress
+        date: "400"
+        text: In Imna Gara, among the Gaya kingdoms, where the Wa fled; it surrendered. Its site is debated, perhaps near Gimhae.
+        lonlat: [128.88, 35.23]
+        lp: l
+      - kind: battle
+        side: gog
+        name: Daifang coast
+        date: "404"
+        text: A Wa force that landed on the coast of the old Daifang commandery was cut down.
+        lonlat: [125.9, 38.25]
+        lp: l
+      - kind: taken
+        side: yan
+        name: Xincheng
+        date: "400"
+        text: Taken by Murong Sheng of the Later Yan.
+        lonlat: [123.9, 41.88]
+      - kind: held
+        side: gog
+        name: Liaodong city
+        date: "405"
+        text: Besieged by the Later Yan emperor Murong Xi, who failed to take it.
+        lonlat: [123.17, 41.27]
+        lp: l
+      - kind: battle
+        side: gog
+        name: Suqun
+        date: "402"
+        text: A Later Yan fortress in Liaoxi, attacked by Goguryeo; its site is uncertain.
+        lonlat: [121.4, 41.3]
+        lp: l
+    arrows:
+      - side: gog
+        label: 50,000 men (400)
+        via: [[125.75, 39.0], [126.9, 37.7], [128.2, 36.5], [129.1, 35.9], [128.9, 35.3]]
+      - side: yan
+        via: [[120.45, 41.57], [122.3, 41.7], [123.85, 41.88]]
+      - side: gog
+        via: [[123.1, 41.3], [122.2, 41.3], [121.5, 41.3]]
+  - title: East Buyeo and the stele
+    date: 410–414
+    when: "410"
+    borders: "410-12"
+    countries: [cn]
+    view:
+      center: [127.5, 42.6]
+      size: [900, 700]
+    body:
+      - "East Buyeo, a branch of the old kingdom of Buyeo that had paid tribute to Goguryeo, stopped sending it. In 410 Gwanggaeto marched against it, and its capital submitted; the stele lists the towns and chiefs who came over. Goguryeo now ruled from the Liao to the Songhua and from Manchuria to the Han, with Silla as its dependent."
+      - "Gwanggaeto died in 412 at the age of thirty-eight. In 414 his son Jangsu set up a stele of four inscribed faces near his tomb at Gungnae, telling the founding myth of Goguryeo and the king’s campaigns year by year, and listing the households assigned to guard his tomb. Forgotten for centuries, it was found again in the 1880s and has been read and argued over ever since. In 427 Jangsu moved the capital to Pyongyang."
+    facts:
+      - [Campaign against East Buyeo, "410"]
+      - [Death of Gwanggaeto, "412"]
+      - [Stele set up, "414, at Gungnae (Ji’an)"]
+    markers:
+      - kind: event
+        side: gog
+        name: East Buyeo
+        date: "410"
+        text: Its capital submitted to Gwanggaeto; where it lay is debated.
+        lonlat: [129.0, 43.3]
+      - kind: event
+        side: gog
+        name: Gwanggaeto stele
+        date: "414"
+        text: Set up by Jangsu near his father’s tomb at Gungnae.
+        lonlat: [126.19, 41.15]
+    arrows:
+      - side: gog
+        label: Gwanggaeto (410)
+        via: [[126.2, 41.25], [127.3, 42.0], [128.3, 42.85], [128.95, 43.25]]

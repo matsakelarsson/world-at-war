@@ -1,0 +1,112 @@
+id: khitan-rebellion
+name: Khitan rebellion (696–697)
+start: "696-05"
+end: "697-07"
+tier: B
+summary: "The rising of the Khitans of western Manchuria against the Zhou dynasty of Empress Wu Zetian. In 696, in a time of famine, the Khitan chiefs Li Jinzhong and his brother-in-law Sun Wanrong rebelled against the harsh Chinese governor of Yingzhou (today’s Chaoyang), killed him and took the town. Li Jinzhong proclaimed himself qaghan, and the Khitans destroyed a Zhou army at Xiashi Gorge. After Li Jinzhong’s death late in 696 Sun Wanrong led the rising. The Turkic Qapaghan Qaghan offered the empress his help in return for the Turkic households living in China and raided the Khitan homeland, carrying off the leaders’ families. In 697 the Khitans killed the Zhou general Wang Xiaojie at the Eastern Xiashi Gorge and ravaged Hebei. Then the Xi deserted them, the Turks attacked again, and the Khitan army broke up; Sun Wanrong was killed by his own servant while fleeing. The Khitans submitted to the Turks. In the confusion the Goguryeo and Mohe people settled near Yingzhou moved east, where Dae Joyeong founded the kingdom of Balhae in 698."
+countries: [cn]
+sides:
+  - id: tng
+    name: Zhou dynasty of Wu Zetian (Tang)
+    polities: [tang]
+    ink: red
+    moves: Zhou moves
+    success: Zhou success
+  - id: khi
+    name: Khitans
+    polities: [liao]
+    ink: blue
+    moves: Khitan moves
+    success: Khitan success
+  - id: tur
+    name: Second Turkic Khaganate
+    polities: [second-turkic-khaganate]
+    ink: olive
+    moves: Turkic moves
+    success: Turkic success
+notes:
+  - "The rising is known from the Tang histories and the Zizhi Tongjian. The sites of the two battles in the Xiashi Gorge, on the road from Youzhou (Beijing) to Yingzhou, are approximate. Wu Zetian’s Zhou dynasty (690–705) is counted by historians as an interlude within the Tang."
+sources:
+  - title: Li Jinzhong (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Li_Jinzhong
+  - title: Sun Wanrong (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sun_Wanrong
+  - title: Qapaghan Qaghan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Qapaghan_Qaghan
+  - title: Wang Xiaojie (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Wang_Xiaojie
+  - title: "Denis Twitchett and Klaus-Peter Tietze, The Liao, in Herbert Franke and Denis Twitchett (eds.), The Cambridge History of China, volume 6 (Cambridge University Press, 1994)"
+steps:
+  - title: Yingzhou and Xiashi Gorge
+    date: "696"
+    when: "696"
+    borders: "696-09"
+    countries: [cn]
+    body:
+      - "In the summer of 696, after a famine in which the governor of Yingzhou, Zhao Wenhui, refused to help them and treated their chiefs as servants, the Khitan leaders Li Jinzhong and Sun Wanrong rose, killed him and took Yingzhou. Li Jinzhong took the title of Wushang Qaghan. Empress Wu sent an army against them, and in the autumn the Khitans lured it into the Xiashi Gorge and destroyed it, capturing its generals."
+      - "Li Jinzhong died in the winter, and Sun Wanrong took his place. Qapaghan Qaghan of the Turks, who demanded the return of the Turkic households in China and seed and tools for his people, attacked the Khitan base while its warriors were away and carried off the families of both leaders."
+    facts:
+      - [Yingzhou taken, "summer 696"]
+      - [Battle of Xiashi Gorge, "autumn 696, Khitan victory"]
+      - [Death of Li Jinzhong, "late 696"]
+    markers:
+      - kind: taken
+        side: khi
+        name: Yingzhou
+        date: "696"
+        text: The Khitans killed the governor and took the town.
+        lonlat: [120.45, 41.57]
+      - kind: battle
+        side: khi
+        name: Xiashi Gorge
+        date: "696"
+        text: The Khitans destroyed a Zhou army; the site is approximate.
+        lonlat: [119.4, 40.6]
+      - kind: event
+        side: tur
+        name: Khitan homeland
+        date: late 696
+        text: The Turks raided the Khitan camps and carried off the families of Li Jinzhong and Sun Wanrong; the place is approximate.
+        lonlat: [119.5, 43.0]
+    arrows:
+      - side: tng
+        via: [[116.4, 39.9], [117.8, 40.1], [119.3, 40.55]]
+      - side: tur
+        via: [[113.5, 43.5], [116.5, 43.3], [119.3, 43.0]]
+  - title: The Eastern Xiashi Gorge
+    date: "697"
+    when: "697"
+    borders: "697-07"
+    countries: [cn]
+    body:
+      - "In the spring of 697 the empress sent Wang Xiaojie, who had retaken the Tarim Basin in 692, with a large army. At the Eastern Xiashi Gorge the Khitans trapped his vanguard; Wang Xiaojie fell to his death in the fighting, and the army fled. Sun Wanrong’s horsemen ravaged Hebei as far as Jizhou, killing many of its people."
+      - "In the summer the Xi, the neighbours and allies of the Khitans, went over to the Zhou, and the Turks attacked the Khitan rear again. Sun Wanrong’s army broke up, and he was killed by his own servant as he fled. The Khitans and the Xi submitted to Qapaghan Qaghan, and Chinese rule over Yingzhou was restored only in 717."
+    facts:
+      - [Battle of the Eastern Xiashi Gorge, "spring 697, Khitan victory"]
+      - [Wang Xiaojie, "killed 697"]
+      - [Sun Wanrong, "killed summer 697"]
+    markers:
+      - kind: battle
+        side: khi
+        name: Eastern Xiashi Gorge
+        date: "697"
+        text: The Khitans defeated and killed Wang Xiaojie; the site is approximate.
+        lonlat: [119.0, 40.3]
+        lp: l
+      - kind: taken
+        side: khi
+        name: Jizhou
+        date: "697"
+        text: Khitan horsemen took the town and killed many of its people.
+        lonlat: [115.57, 37.57]
+      - kind: event
+        side: tng
+        name: End of the rising
+        date: summer 697
+        text: Deserted by the Xi and attacked by the Turks, Sun Wanrong fled and was killed by his servant; the place is approximate.
+        lonlat: [120.0, 41.2]
+    arrows:
+      - side: khi
+        via: [[119.0, 40.3], [117.6, 39.4], [116.4, 38.5], [115.6, 37.6]]
+      - side: tur
+        via: [[117.0, 42.8], [118.8, 42.0], [119.9, 41.3]]

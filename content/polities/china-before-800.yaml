@@ -1,0 +1,658 @@
+# China proper from about 1600 BCE to 800. Borders in
+# content/borders/events/china-before-800.yaml. Curated entries that take over
+# an automatic polity keep its id and aliases: qin, wu, yue, han-zhao and
+# northern-liang. Others take over automatic polities under a new id and keep
+# their names as aliases: zhou (zhou-dynasty), han-dynasty (han-empire),
+# nanyue (nan-yue), minyue (min-yue), jin-dynasty (jin-empire), northern-wei
+# (toba-wei) and sui (sui-empire). Lu and Zhongshan hold no land on the map.
+# Polities of other files used there: xiongnu and tibet (inner Asia), tang,
+# dali and southwest-chiefdoms (from 800), and zheng-wang-shichong,
+# xia-dou-jiande, qin-xue-ju, liu-wuzhou, liang-shidu, liang-xiao-xian and
+# yan-an-lushan (actors-w21-c.yaml), which hold land on the map here.
+
+# ---- The Shang and the Zhou
+
+- id: shang
+  name: Shang
+  color: "#abe1e2"
+  ink: brown
+  countries: [cn]
+  sources:
+    - title: Shang dynasty (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Shang_dynasty
+    - title: Shang dynasty (Britannica)
+      url: https://www.britannica.com/topic/Shang-dynasty
+    - title: "Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (1999)"
+- id: zhou
+  name: Zhou
+  color: "#ffd0db"
+  ink: olive
+  countries: [cn]
+  aliases: [Zhou dynasty]
+  sources:
+    - title: Zhou dynasty (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Zhou_dynasty
+    - title: Zhou dynasty (Britannica)
+      url: https://www.britannica.com/topic/Zhou-dynasty
+    - title: "Li Feng, Landscape and Power in Early China: The Crisis and Fall of the Western Zhou, 1045–771 BC (2006)"
+- id: lai
+  name: Lai
+  color: "#b5eae2"
+  ink: slate
+  countries: [cn]
+  sources:
+    - title: Lai (state) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Lai_(state)
+    - title: "Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (1999)"
+
+# ---- The Spring and Autumn and Warring States polities
+
+- id: jin
+  name: Jin
+  color: "#e0d2f1"
+  ink: green
+  countries: [cn]
+  sources:
+    - title: Jin (Chinese state) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Jin_(Chinese_state)
+    - title: "Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (1999)"
+- id: qi
+  name: Qi
+  color: "#edd4c4"
+  ink: red
+  countries: [cn]
+  sources:
+    - title: Qi (state) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Qi_(state)
+    - title: "Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (1999)"
+- id: yan
+  name: Yan
+  color: "#dde6c5"
+  ink: navy
+  countries: [cn, kp]
+  sources:
+    - title: Yan (state) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Yan_(state)
+    - title: "Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (1999)"
+- id: zheng
+  name: Zheng
+  color: "#ffcdcd"
+  ink: magenta
+  countries: [cn]
+  sources:
+    - title: Zheng (state) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Zheng_(state)
+    - title: "Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (1999)"
+- id: song-ancient
+  name: Song
+  color: "#c0ddd1"
+  ink: gold
+  countries: [cn]
+  sources:
+    - title: Song (state) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Song_(state)
+    - title: "Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (1999)"
+- id: chu-ancient
+  name: Chu
+  color: "#d0d7f8"
+  ink: teal
+  countries: [cn]
+  sources:
+    - title: Chu (state) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Chu_(state)
+    - title: "Constance A. Cook and John S. Major (eds.), Defining Chu: Image and Reality in Ancient China (1999)"
+- id: wu
+  name: Wu
+  color: "#f8cbdb"
+  ink: purple
+  countries: [cn]
+  aliases: [Wu]
+  sources:
+    - title: Wu (state) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Wu_(state)
+    - title: "Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (1999)"
+- id: yue
+  name: Yue
+  color: "#f2dec1"
+  ink: olive
+  countries: [cn]
+  aliases: [Yue]
+  sources:
+    - title: Yue (state) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Yue_(state)
+    - title: "Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (1999)"
+- id: qin
+  name: Qin dynasty
+  names: [["-221", Qin]]
+  color: "#ace0e9"
+  ink: slate
+  countries: [cn, vn]
+  aliases: [Qin]
+  sources:
+    - title: Qin (state) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Qin_(state)
+    - title: Qin dynasty (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Qin_dynasty
+    - title: Qin dynasty (Britannica)
+      url: https://www.britannica.com/topic/Qin-dynasty
+    - title: "Denis Twitchett and Michael Loewe (eds.), The Cambridge History of China, vol. 1: The Ch'in and Han Empires (1986)"
+- id: lu
+  name: Lu
+  color: "#e6dccd"
+  ink: slate
+  countries: [cn]
+  # Lu held only the south-west of Shandong, round Qufu; on the map its land
+  # goes with Qi, and Lu appears only as a side in wars.
+  sources:
+    - title: Lu (state) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Lu_(state)
+    - title: "Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (1999)"
+- id: zhongshan
+  name: Zhongshan
+  color: "#dfe9e2"
+  ink: teal
+  countries: [cn]
+  # The kingdom of the Di on the Hebei plain, round Lingshou; on the map its
+  # land goes with Jin and Zhao, and Zhongshan appears only as a side in wars.
+  sources:
+    - title: Zhongshan (state) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Zhongshan_(state)
+    - title: "Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (1999)"
+- id: zhao
+  name: Zhao
+  color: "#e3d1ef"
+  ink: orange
+  countries: [cn]
+  sources:
+    - title: Zhao (state) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Zhao_(state)
+    - title: "Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (1999)"
+- id: wei
+  name: Wei
+  color: "#e7e3c1"
+  ink: blue
+  countries: [cn]
+  sources:
+    - title: Wei (state) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Wei_(state)
+    - title: "Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (1999)"
+- id: han
+  name: Han
+  color: "#ffcdcd"
+  ink: brown
+  countries: [cn]
+  sources:
+    - title: Han (state) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Han_(state)
+    - title: "Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (1999)"
+
+# ---- The south-west
+
+- id: shu-ancient
+  name: Shu
+  color: "#f3d9e8"
+  ink: green
+  countries: [cn]
+  sources:
+    - title: Shu (state) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Shu_(state)
+    - title: "Steven F. Sage, Ancient Sichuan and the Unification of China (1992)"
+- id: ba
+  name: Ba
+  color: "#ffd3c4"
+  ink: red
+  countries: [cn]
+  sources:
+    - title: Ba (state) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Ba_(state)
+    - title: "Steven F. Sage, Ancient Sichuan and the Unification of China (1992)"
+- id: dian
+  name: Dian
+  color: "#c2ddce"
+  ink: navy
+  countries: [cn]
+  sources:
+    - title: Dian Kingdom (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Dian_Kingdom
+    - title: "Alice Yao, The Ancient Highlands of Southwest China: From the Bronze Age to the Han Empire (2016)"
+    - title: "Sima Qian, Records of the Grand Historian, ch. 116: The Southwestern Barbarians"
+
+# ---- The fall of Qin and the Han
+
+- id: western-chu
+  name: Western Chu
+  names: [["-206-03", Chu]]
+  color: "#cce6cb"
+  ink: magenta
+  countries: [cn]
+  sources:
+    - title: Western Chu (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Western_Chu
+    - title: Eighteen Kingdoms (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Eighteen_Kingdoms
+    - title: "Denis Twitchett and Michael Loewe (eds.), The Cambridge History of China, vol. 1: The Ch'in and Han Empires (1986)"
+- id: yong
+  name: Yong
+  color: "#b8e3e1"
+  ink: teal
+  countries: [cn]
+  # The kingdom of Zhang Han, the largest of the Three Qins into which Xiang
+  # Yu divided Guanzhong in 206 BCE.
+  sources:
+    - title: Zhang Han (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Zhang_Han
+    - title: Eighteen Kingdoms (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Eighteen_Kingdoms
+    - title: "Denis Twitchett and Michael Loewe (eds.), The Cambridge History of China, vol. 1: The Ch'in and Han Empires (1986)"
+- id: han-dynasty
+  name: Han dynasty
+  names: [["-202-02", Kingdom of Han], ["9", Han dynasty], ["23-10", Xin dynasty]]
+  color: "#ffd0d6"
+  ink: red
+  countries: [cn, vn, kp]
+  aliases: [Han Empire]
+  sources:
+    - title: Han dynasty (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Han_dynasty
+    - title: Xin dynasty (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Xin_dynasty
+    - title: Han dynasty (Britannica)
+      url: https://www.britannica.com/topic/Han-dynasty
+    - title: "Mark Edward Lewis, The Early Chinese Empires: Qin and Han (2007)"
+- id: nanyue
+  name: Nanyue
+  color: "#ace0e9"
+  ink: teal
+  countries: [cn, vn]
+  aliases: [Nan-Yue]
+  sources:
+    - title: Nanyue (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Nanyue
+    - title: "Denis Twitchett and Michael Loewe (eds.), The Cambridge History of China, vol. 1: The Ch'in and Han Empires (1986)"
+- id: minyue
+  name: Minyue
+  color: "#f2dec1"
+  ink: purple
+  countries: [cn]
+  aliases: [Min-Yue]
+  sources:
+    - title: Minyue (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Minyue
+    - title: "Denis Twitchett and Michael Loewe (eds.), The Cambridge History of China, vol. 1: The Ch'in and Han Empires (1986)"
+- id: chengjia
+  name: Chengjia
+  color: "#ace0e9"
+  ink: orange
+  countries: [cn]
+  # Gongsun Shu's empire in Sichuan, 25–36.
+  sources:
+    - title: Chengjia (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Chengjia
+    - title: "Rafe de Crespigny, A Biographical Dictionary of Later Han to the Three Kingdoms (2007)"
+
+# ---- The Three Kingdoms and the Jin
+
+- id: cao-wei
+  name: Wei
+  color: "#d4d6f7"
+  ink: blue
+  countries: [cn, kp]
+  sources:
+    - title: Cao Wei (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Cao_Wei
+    - title: "Rafe de Crespigny, Imperial Warlord: A Biography of Cao Cao, 155–220 AD (2010)"
+- id: shu-han
+  name: Shu Han
+  names: [["221-05", Jing and Yi (Liu Bei)]]
+  color: "#b8e3e1"
+  ink: green
+  countries: [cn]
+  # Liu Bei's lands from 209: southern Jing province, then Yi province from
+  # 214; emperor of Han at Chengdu from 221.
+  sources:
+    - title: Shu Han (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Shu_Han
+    - title: "Rafe de Crespigny, A Biographical Dictionary of Later Han to the Three Kingdoms (2007)"
+- id: eastern-wu
+  name: Eastern Wu
+  names: [["222", Jiangdong (Sun clan)]]
+  color: "#f0dfc0"
+  ink: red
+  countries: [cn, vn]
+  # The lands of Sun Ce and Sun Quan south of the lower Yangtze from about
+  # 199; Sun Quan breaks with Wei in 222 and is emperor of Wu from 229.
+  sources:
+    - title: Eastern Wu (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Eastern_Wu
+    - title: "Rafe de Crespigny, Generals of the South: The Foundation and Early History of the Three Kingdoms State of Wu (1990)"
+- id: jin-dynasty
+  name: Eastern Jin
+  names: [["317-04", Western Jin]]
+  color: "#ffd6c5"
+  ink: olive
+  countries: [cn, vn, kp]
+  aliases: [Jin Empire]
+  sources:
+    - title: Jin dynasty (266–420) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Jin_dynasty_(266%E2%80%93420)
+    - title: "Mark Edward Lewis, China between Empires: The Northern and Southern Dynasties (2009)"
+
+# ---- The Sixteen Kingdoms
+
+- id: han-zhao
+  name: Former Zhao
+  names: [["319", Han]]
+  color: "#bfddd3"
+  ink: magenta
+  countries: [cn]
+  aliases: [Han Zhao]
+  sources:
+    - title: Han-Zhao (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Han-Zhao
+    - title: "Mark Edward Lewis, China between Empires: The Northern and Southern Dynasties (2009)"
+- id: cheng-han
+  name: Cheng-Han
+  names: [["338", Cheng]]
+  color: "#facbd3"
+  ink: gold
+  countries: [cn]
+  sources:
+    - title: Cheng-Han (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Cheng-Han
+    - title: "Terry F. Kleeman, Great Perfection: Religion and Ethnicity in a Chinese Millennial Kingdom (1998)"
+- id: later-zhao
+  name: Later Zhao
+  color: "#dedbff"
+  ink: orange
+  countries: [cn]
+  sources:
+    - title: Later Zhao (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Later_Zhao
+    - title: "Mark Edward Lewis, China between Empires: The Northern and Southern Dynasties (2009)"
+- id: former-liang
+  name: Former Liang
+  color: "#ede1c0"
+  ink: teal
+  countries: [cn]
+  sources:
+    - title: Former Liang (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Former_Liang
+    - title: "Mark Edward Lewis, China between Empires: The Northern and Southern Dynasties (2009)"
+- id: ran-wei
+  name: Ran Wei
+  color: "#bfddd3"
+  ink: brown
+  countries: [cn]
+  sources:
+    - title: Ran Wei (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Ran_Wei
+    - title: "Mark Edward Lewis, China between Empires: The Northern and Southern Dynasties (2009)"
+- id: former-yan
+  name: Former Yan
+  names: [["337-11", Murong Xianbei]]
+  color: "#fed3e8"
+  ink: navy
+  countries: [cn]
+  sources:
+    - title: Former Yan (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Former_Yan
+    - title: "Mark Edward Lewis, China between Empires: The Northern and Southern Dynasties (2009)"
+- id: former-qin
+  name: Former Qin
+  color: "#abe1e2"
+  ink: olive
+  countries: [cn]
+  sources:
+    - title: Former Qin (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Former_Qin
+    - title: "Michael C. Rogers, The Chronicle of Fu Chien: A Case of Exemplar History (1968)"
+- id: later-yan
+  name: Later Yan
+  color: "#ffd0df"
+  ink: blue
+  countries: [cn]
+  sources:
+    - title: Later Yan (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Later_Yan
+    - title: "Mark Edward Lewis, China between Empires: The Northern and Southern Dynasties (2009)"
+- id: western-yan
+  name: Western Yan
+  color: "#c1dec6"
+  ink: purple
+  countries: [cn]
+  sources:
+    - title: Western Yan (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Western_Yan
+    - title: "Mark Edward Lewis, China between Empires: The Northern and Southern Dynasties (2009)"
+- id: western-qin
+  name: Western Qin
+  color: "#cedbbb"
+  ink: green
+  countries: [cn]
+  sources:
+    - title: Western Qin (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Western_Qin
+    - title: "Mark Edward Lewis, China between Empires: The Northern and Southern Dynasties (2009)"
+- id: later-qin
+  name: Later Qin
+  color: "#e4d6f5"
+  ink: red
+  countries: [cn]
+  sources:
+    - title: Later Qin (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Later_Qin
+    - title: "Mark Edward Lewis, China between Empires: The Northern and Southern Dynasties (2009)"
+- id: later-liang
+  name: Later Liang
+  color: "#c2e7d7"
+  ink: brown
+  countries: [cn]
+  sources:
+    - title: Later Liang (Sixteen Kingdoms) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Later_Liang_(Sixteen_Kingdoms)
+    - title: "Mark Edward Lewis, China between Empires: The Northern and Southern Dynasties (2009)"
+- id: southern-liang
+  name: Southern Liang
+  color: "#f2ddc9"
+  ink: teal
+  countries: [cn]
+  sources:
+    - title: Southern Liang (Sixteen Kingdoms) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Southern_Liang_(Sixteen_Kingdoms)
+    - title: "Mark Edward Lewis, China between Empires: The Northern and Southern Dynasties (2009)"
+- id: southern-yan
+  name: Southern Yan
+  color: "#c1dec6"
+  ink: navy
+  countries: [cn]
+  sources:
+    - title: Southern Yan (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Southern_Yan
+    - title: "Mark Edward Lewis, China between Empires: The Northern and Southern Dynasties (2009)"
+- id: western-liang
+  name: Western Liang
+  color: "#dee5cc"
+  ink: gold
+  countries: [cn]
+  sources:
+    - title: Western Liang (Sixteen Kingdoms) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Western_Liang_(Sixteen_Kingdoms)
+    - title: "Mark Edward Lewis, China between Empires: The Northern and Southern Dynasties (2009)"
+- id: northern-liang
+  name: Northern Liang
+  color: "#ace1de"
+  ink: blue
+  countries: [cn]
+  aliases: [Northern Liang]
+  sources:
+    - title: Northern Liang (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Northern_Liang
+    - title: "Mark Edward Lewis, China between Empires: The Northern and Southern Dynasties (2009)"
+- id: western-shu
+  name: Western Shu
+  color: "#ede1c0"
+  ink: olive
+  countries: [cn]
+  # Qiao Zong's kingdom at Chengdu, 405–413.
+  sources:
+    - title: Qiao Zong (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Qiao_Zong
+    - title: "Mark Edward Lewis, China between Empires: The Northern and Southern Dynasties (2009)"
+- id: helian-xia
+  name: Xia
+  color: "#cbe9df"
+  ink: orange
+  countries: [cn]
+  # Helian Bobo's Great Xia, 407–431.
+  sources:
+    - title: Hu Xia (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Hu_Xia
+    - title: "Mark Edward Lewis, China between Empires: The Northern and Southern Dynasties (2009)"
+
+# ---- The Northern and Southern dynasties
+
+- id: northern-wei
+  name: Northern Wei
+  names: [["386-05", Dai]]
+  color: "#e6d2b5"
+  ink: green
+  countries: [cn, mn]
+  aliases: [Toba Wei]
+  sources:
+    - title: Northern Wei (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Northern_Wei
+    - title: Dai (Sixteen Kingdoms) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Dai_(Sixteen_Kingdoms)
+    - title: "Albert E. Dien and Keith N. Knapp (eds.), The Cambridge History of China, vol. 2: The Six Dynasties, 220–589 (2019)"
+- id: eastern-wei
+  name: Eastern Wei
+  color: "#dad5ef"
+  ink: slate
+  countries: [cn]
+  sources:
+    - title: Eastern Wei (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Eastern_Wei
+    - title: "Albert E. Dien and Keith N. Knapp (eds.), The Cambridge History of China, vol. 2: The Six Dynasties, 220–589 (2019)"
+- id: western-wei
+  name: Western Wei
+  color: "#c3e1d7"
+  ink: brown
+  countries: [cn]
+  sources:
+    - title: Western Wei (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Western_Wei
+    - title: "Albert E. Dien and Keith N. Knapp (eds.), The Cambridge History of China, vol. 2: The Six Dynasties, 220–589 (2019)"
+- id: northern-qi
+  name: Northern Qi
+  color: "#ffd7ec"
+  ink: blue
+  countries: [cn]
+  sources:
+    - title: Northern Qi (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Northern_Qi
+    - title: "Albert E. Dien and Keith N. Knapp (eds.), The Cambridge History of China, vol. 2: The Six Dynasties, 220–589 (2019)"
+- id: northern-zhou
+  name: Northern Zhou
+  color: "#e8d1b5"
+  ink: red
+  countries: [cn]
+  sources:
+    - title: Northern Zhou (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Northern_Zhou
+    - title: "Albert E. Dien and Keith N. Knapp (eds.), The Cambridge History of China, vol. 2: The Six Dynasties, 220–589 (2019)"
+- id: liu-song
+  name: Liu Song
+  color: "#e4d6f5"
+  ink: gold
+  countries: [cn, vn]
+  sources:
+    - title: Liu Song dynasty (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Liu_Song_dynasty
+    - title: "Albert E. Dien and Keith N. Knapp (eds.), The Cambridge History of China, vol. 2: The Six Dynasties, 220–589 (2019)"
+- id: southern-qi
+  name: Southern Qi
+  color: "#bfddd3"
+  ink: teal
+  countries: [cn, vn]
+  sources:
+    - title: Southern Qi (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Southern_Qi
+    - title: "Albert E. Dien and Keith N. Knapp (eds.), The Cambridge History of China, vol. 2: The Six Dynasties, 220–589 (2019)"
+- id: liang-dynasty
+  name: Liang
+  color: "#d1dab9"
+  ink: purple
+  countries: [cn, vn]
+  sources:
+    - title: Liang dynasty (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Liang_dynasty
+    - title: "Albert E. Dien and Keith N. Knapp (eds.), The Cambridge History of China, vol. 2: The Six Dynasties, 220–589 (2019)"
+- id: chen-dynasty
+  name: Chen
+  color: "#badfcf"
+  ink: orange
+  countries: [cn, vn]
+  sources:
+    - title: Chen dynasty (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Chen_dynasty
+    - title: "Albert E. Dien and Keith N. Knapp (eds.), The Cambridge History of China, vol. 2: The Six Dynasties, 220–589 (2019)"
+
+# ---- The Sui and the transition to the Tang
+
+- id: sui
+  name: Sui dynasty
+  color: "#ace0e9"
+  ink: navy
+  countries: [cn, vn]
+  aliases: [Sui Empire]
+  sources:
+    - title: Sui dynasty (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Sui_dynasty
+    - title: Sui dynasty (Britannica)
+      url: https://www.britannica.com/topic/Sui-dynasty
+    - title: "Arthur F. Wright, The Sui Dynasty: The Unification of China, A.D. 581–617 (1978)"
+- id: chu-lin-shihong
+  name: Chu (Lin Shihong)
+  color: "#ffd6c5"
+  ink: green
+  countries: [cn]
+  sources:
+    - title: Lin Shihong (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Lin_Shihong
+    - title: "Denis Twitchett (ed.), The Cambridge History of China, vol. 3: Sui and T'ang China, 589–906, part 1 (1979)"
+- id: liang-li-gui
+  name: Liang (Li Gui)
+  color: "#e6d1bd"
+  ink: brown
+  countries: [cn]
+  sources:
+    - title: Li Gui (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Li_Gui
+    - title: "Denis Twitchett (ed.), The Cambridge History of China, vol. 3: Sui and T'ang China, 589–906, part 1 (1979)"
+- id: liang-shen-faxing
+  name: Liang (Shen Faxing)
+  color: "#f6d8e0"
+  ink: slate
+  countries: [cn]
+  sources:
+    - title: Shen Faxing (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Shen_Faxing
+    - title: "Denis Twitchett (ed.), The Cambridge History of China, vol. 3: Sui and T'ang China, 589–906, part 1 (1979)"
+- id: wu-li-zitong
+  name: Wu (Li Zitong)
+  color: "#ffd8de"
+  ink: magenta
+  countries: [cn]
+  sources:
+    - title: Li Zitong (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Li_Zitong
+    - title: "Denis Twitchett (ed.), The Cambridge History of China, vol. 3: Sui and T'ang China, 589–906, part 1 (1979)"
+- id: song-fu-gongshi
+  name: Song (Fu Gongshi)
+  color: "#bfddd3"
+  ink: gold
+  countries: [cn]
+  sources:
+    - title: Fu Gongshi (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Fu_Gongshi
+    - title: "Denis Twitchett (ed.), The Cambridge History of China, vol. 3: Sui and T'ang China, 589–906, part 1 (1979)"

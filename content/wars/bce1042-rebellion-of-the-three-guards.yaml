@@ -1,0 +1,137 @@
+id: rebellion-of-the-three-guards
+name: Rebellion of the Three Guards
+start: "c. -1042"
+end: "c. -1039"
+tier: B
+summary: "The civil war that followed the death of King Wu of Zhou, about 1043 BCE. When his brother Dan, the Duke of Zhou, took power as regent for the young King Cheng, three other brothers whom King Wu had set to watch the conquered Shang lands, the lords of Guan, Cai and Huo, rose against him together with Wu Geng, the son of the last Shang king, and many lords of the east, among them the Dongyi states of Yan and Pugu in Shandong and peoples of the Huai valley. In a campaign of about three years the Duke of Zhou and the Duke of Shao, with King Cheng, destroyed Wu Geng, executed Guanshu and banished Caishu, and then conquered Yan, Pugu and other eastern states. The victory carried Zhou rule to the sea: the old Shang domain went to Kangshu as the state of Wey, a loyal Shang prince was given Song, the sons of the Duke of Zhou and of Lü Shang were set in Lu and Qi, and a second capital, Chengzhou, was built near modern Luoyang."
+countries: [cn]
+sides:
+  - id: zhou
+    name: Zhou court (the Duke of Zhou and King Cheng)
+    polities: [zhou]
+    ink: red
+    moves: Zhou moves
+    success: Zhou success
+  - id: reb
+    name: Wu Geng, the Three Guards and the eastern lords
+    polities: [dongyi, huaiyi]
+    ink: brown
+    moves: Rebel moves
+    success: Rebel success
+notes:
+  - The dates follow the Xia–Shang–Zhou Chronology Project, which puts King Wu’s death in 1043 BCE and the beginning of King Cheng’s reign in 1042 BCE. The war is known from the Book of Documents, the Yi Zhou shu, the Shiji and bronze inscriptions of the early Western Zhou; the later tradition that King Cheng was a child is doubted by many historians.
+  - Where the Three Guards sat is uncertain. The later tradition places Guan near modern Zhengzhou, Cai at Shangcai and Huo in southern Shanxi; others think they were all close to the old Shang capital.
+sources:
+  - title: Rebellion of the Three Guards (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Rebellion_of_the_Three_Guards
+  - title: Duke of Zhou (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Duke_of_Zhou
+  - title: "Edward L. Shaughnessy, “Western Zhou History”, in Michael Loewe and Edward L. Shaughnessy (eds.), The Cambridge History of Ancient China (Cambridge University Press, 1999)"
+  - title: "Li Feng, Landscape and Power in Early China: The Crisis and Fall of the Western Zhou, 1045–771 BC (Cambridge University Press, 2006)"
+steps:
+  - title: The east rises
+    date: c. 1042 BCE
+    when: "-1042"
+    borders: "-1042"
+    countries: [cn]
+    body:
+      - "When King Wu died, the Duke of Zhou took the government in the name of King Cheng. His brothers Guanshu, who was older than the duke and had a better claim to be regent, and Caishu said that he meant to seize the throne. With Huoshu they joined Wu Geng, who still ruled the Shang people from Yin, and the rising spread across the eastern plain. Yan and Pugu, Shang allies among the Dongyi of Shandong, and peoples of the Huai valley joined it; the Zhou held the west and a few loyal lords in the east."
+      - "According to the Book of Documents, the court divined with the turtle, and although the king’s advisers warned that the war would be hard and the people restless, the omens were favourable and the king decided to march."
+    facts:
+      - [Leaders of the rising, "Wu Geng; Guanshu, Caishu and Huoshu"]
+      - [Eastern allies, "Yan, Pugu and other Dongyi states; Huai peoples"]
+    markers:
+      - kind: event
+        side: reb
+        name: Yin
+        date: c. 1042 BCE
+        text: The old Shang capital, held by Wu Geng.
+        lonlat: [114.32, 36.12]
+      - kind: event
+        side: reb
+        name: Guan
+        date: c. 1042 BCE
+        text: The seat of Guanshu, placed by tradition near modern Zhengzhou; approximate.
+        lonlat: [113.65, 34.75]
+        lp: l
+      - kind: event
+        side: reb
+        name: Cai
+        date: c. 1042 BCE
+        text: The seat of Caishu, placed by tradition at Shangcai; approximate.
+        lonlat: [114.26, 33.26]
+      - kind: event
+        side: reb
+        name: Yan
+        date: c. 1042 BCE
+        text: A Dongyi state near modern Qufu, one of the strongest allies of the rebels.
+        lonlat: [116.99, 35.6]
+      - kind: event
+        side: reb
+        name: Pugu
+        date: c. 1042 BCE
+        text: A Dongyi state in northern Shandong, placed approximately near modern Boxing.
+        lonlat: [118.1, 37.1]
+      - kind: capital
+        side: zhou
+        name: Hao
+        date: c. 1042 BCE
+        text: The Zhou royal seat near modern Xi’an.
+        lonlat: [108.78, 34.24]
+        lp: b
+  - title: The eastern campaign
+    date: c. 1041–1039 BCE
+    when: "-1041"
+    borders: "-1039"
+    countries: [cn]
+    body:
+      - "The Zhou needed months to bring their armies out of the Wei valley, but once on the plain they won. In the second year Wu Geng was killed and Yin destroyed; Guanshu was executed, Caishu banished and Huoshu made a commoner. The Duke of Zhou then went on into Shandong and took Pugu, and in the third year, after a campaign against the Huai peoples, the royal army finally took Yan."
+      - "The Duke of Zhou used the victory to remake the realm. The Shang people of Yin were given to Kangshu as the state of Wey, and Weizi Qi, a Shang prince who had stayed loyal, was given Song to keep the Shang sacrifices. The land of Yan went to Lu, under the duke’s son Boqin, and that of Pugu to Qi, under the family of Lü Shang. A new eastern capital, Chengzhou, was built near modern Luoyang, and many of the Shang nobles were moved there."
+    facts:
+      - [Fate of the leaders, "Wu Geng and Guanshu killed, Caishu banished, Huoshu degraded"]
+      - [New states, "Wey, Song, Lu and Qi"]
+      - [Eastern capital, "Chengzhou (Luoyi), near Luoyang"]
+    markers:
+      - kind: taken
+        side: zhou
+        name: Yin
+        date: c. 1041 BCE
+        text: Wu Geng was killed and the Shang capital destroyed.
+        lonlat: [114.32, 36.12]
+      - kind: taken
+        side: zhou
+        name: Pugu
+        date: c. 1040 BCE
+        text: Taken by the Duke of Zhou; its land later went to Qi.
+        lonlat: [118.1, 37.1]
+      - kind: taken
+        side: zhou
+        name: Yan
+        date: c. 1039 BCE
+        text: Taken in the third year of the war; its land became the state of Lu.
+        lonlat: [116.99, 35.6]
+      - kind: event
+        side: zhou
+        name: Chengzhou
+        date: after c. 1039 BCE
+        text: The eastern capital built by the Duke of Zhou near modern Luoyang.
+        lonlat: [112.45, 34.62]
+        lp: b
+      - kind: event
+        side: zhou
+        name: Song
+        date: after c. 1039 BCE
+        text: Given to Weizi Qi, a Shang prince who had stayed loyal; its capital was near modern Shangqiu.
+        lonlat: [115.65, 34.42]
+        lp: b
+    arrows:
+      - side: zhou
+        label: Duke of Zhou
+        phase: 1
+        via: [[108.78, 34.24], [110.5, 34.55], [112.45, 34.65], [113.6, 35.3], [114.25, 36.05]]
+      - side: zhou
+        phase: 2
+        via: [[114.4, 36.0], [115.9, 36.5], [117.2, 36.95], [118.0, 37.08]]
+      - side: zhou
+        phase: 3
+        via: [[117.9, 36.9], [117.6, 36.3], [117.1, 35.7]]

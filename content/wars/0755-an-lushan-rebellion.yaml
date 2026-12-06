@@ -1,0 +1,380 @@
+id: an-lushan-rebellion
+name: An Lushan rebellion
+start: "755-12-16"
+end: "763-02"
+tier: A
+summary: "The rebellion of the Tang general An Lushan and his successors, which devastated northern China for more than seven years and broke the power of the Tang dynasty. An Lushan, a general of Sogdian and Turkic descent who commanded the frontier armies of Fanyang, Pinglu and Hedong, rose at Fanyang (Beijing) in December 755, took Luoyang in about a month and proclaimed himself emperor of Yan. In July 756 his army broke through the Tong Pass; Emperor Xuanzong fled to Sichuan, his favourite Yang Guifei was put to death at Mawei on the way, and the rebels took Chang’an. The crown prince took the throne at Lingwu as Emperor Suzong. While Zhang Xun held Suiyang and barred the rebels from the south, An Lushan was murdered by his son An Qingxu in 757, and Tang armies with Uyghur horsemen retook Chang’an and Luoyang that autumn. An Lushan’s general Shi Siming routed the Tang at Yecheng in 759, killed An Qingxu, took Luoyang again and was himself murdered by his son Shi Chaoyi in 761. With Uyghur help the Tang retook Luoyang in 762, and early in 763 Shi Chaoyi killed himself. The Yan generals who submitted were left as governors in Hebei, where they ruled almost independently; Tibet took the western provinces, and the Tang never recovered their former strength."
+countries: [cn]
+sides:
+  - id: tng
+    name: Tang dynasty
+    polities: [tang]
+    ink: red
+    moves: Tang moves
+    success: Tang success
+  - id: uyg
+    name: Uyghur Khaganate
+    polities: [uyghur-khaganate]
+    ink: green
+    moves: Uyghur moves
+    success: Uyghur success
+  - id: yan
+    name: Yan (An Lushan and Shi Siming)
+    polities: [yan-an-lushan]
+    ink: brown
+    moves: Yan moves
+    success: Yan success
+notes:
+  - "The rebellion is known from the Old and New Books of Tang, the Zizhi Tongjian and a few contemporary accounts. The registered population of the empire fell from about 53 million in 754 to about 17 million in 764; historians think that this reflects the collapse of the registers as much as the deaths in the war and the famines, and the much higher death tolls sometimes quoted are not reliable."
+  - "Besides the Uyghurs, the Tang armies included troops from the Western Regions and, according to the histories, Arab soldiers from the Abbasid Caliphate."
+sources:
+  - title: An Lushan rebellion (Wikipedia)
+    url: https://en.wikipedia.org/wiki/An_Lushan_rebellion
+  - title: An Lushan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/An_Lushan
+  - title: Siege of Suiyang (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Suiyang
+  - title: Battle of Xiangji Temple (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Xiangji_Temple
+  - title: Shi Siming (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Shi_Siming
+  - title: Guo Ziyi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Guo_Ziyi
+  - title: An Lushan Rebellion (Britannica)
+    url: https://www.britannica.com/event/An-Lushan-Rebellion
+  - title: "Denis Twitchett, Hsüan-tsung (reign 712–56), and Charles A. Peterson, Court and province in mid- and late T'ang, in The Cambridge History of China, volume 3 (Cambridge University Press, 1979)"
+  - title: "David A. Graff, Medieval Chinese Warfare, 300–900 (Routledge, 2002)"
+steps:
+  - title: Fanyang
+    date: December 755
+    when: "755"
+    borders: "755-12"
+    countries: [cn]
+    body:
+      - "Under Emperor Xuanzong the Tang guarded their frontiers with great standing armies under military governors (jiedushi). An Lushan, the son of a Sogdian father and a Turkic mother, had risen to command three of them, Fanyang, Pinglu and Hedong, with nearly 200,000 men, and he was a favourite of the emperor and of his consort Yang Guifei. His rivalry with her cousin, the chief minister Yang Guozhong, who accused him of plotting rebellion, drove him to act."
+      - "On 16 December 755 An Lushan rose at Fanyang, claiming to have been ordered to rid the court of Yang Guozhong. His army, with Tongluo, Xi and Khitan horsemen, marched south through Hebei, whose prefects surrendered or fled, and crossed the frozen Yellow River."
+    facts:
+      - [Rising, "16 December 755, at Fanyang"]
+      - [An Lushan’s commands, "Fanyang, Pinglu and Hedong"]
+      - [Pretext, "to remove Yang Guozhong"]
+    markers:
+      - kind: event
+        side: yan
+        name: Fanyang
+        date: 16 December 755
+        text: An Lushan rose here with the frontier armies of the north-east.
+        lonlat: [116.4, 39.9]
+      - kind: capital
+        side: tng
+        name: Chang’an
+        date: "755"
+        text: The Tang capital, where Xuanzong and Yang Guozhong ruled.
+        lonlat: [108.94, 34.26]
+    arrows:
+      - side: yan
+        label: An Lushan
+        via: [[116.4, 39.9], [115.5, 38.6], [114.8, 37.2], [114.5, 35.8]]
+  - title: Luoyang and the Yan dynasty
+    date: January–February 756
+    when: "756"
+    borders: "756-02"
+    countries: [cn]
+    body:
+      - "The rebels took Chenliu and Xingyang and defeated the hastily raised army of Feng Changqing before Luoyang, which fell in January 756. Feng Changqing and his superior Gao Xianzhi, the defeated commander of Talas, fell back to the Tong Pass; Xuanzong had both executed on a eunuch’s report. The veteran general Geshu Han took command at the pass."
+      - "On 5 February 756, at the lunar New Year, An Lushan proclaimed himself emperor of Great Yan in Luoyang."
+    facts:
+      - [Luoyang taken, "January 756"]
+      - [Yan dynasty proclaimed, "5 February 756"]
+      - [Executed Tang generals, "Feng Changqing, Gao Xianzhi"]
+    markers:
+      - kind: taken
+        side: yan
+        name: Luoyang
+        date: January 756
+        text: An Lushan took the eastern capital and proclaimed himself emperor of Yan here.
+        lonlat: [112.45, 34.62]
+      - kind: event
+        side: tng
+        name: Tong Pass
+        date: "756"
+        text: The pass between Luoyang and Chang’an, held by Geshu Han.
+        lonlat: [110.29, 34.6]
+        lp: l
+    arrows:
+      - side: yan
+        via: [[114.5, 35.6], [114.3, 34.8], [113.4, 34.8], [112.6, 34.65]]
+    areas:
+      - style: occupied
+        side: yan
+        label: Held by Yan (approximate)
+        atoms: [CN-BJ, CN-TJ, CN-HE~yan, CN-HE!, CN-HA]
+  - title: Hebei resists
+    date: "756"
+    when: "756"
+    borders: "756-06"
+    countries: [cn]
+    body:
+      - "Behind An Lushan, Hebei rose against him. Yan Zhenqing, the prefect of Pingyuan, and his cousin Yan Gaoqing at Changshan rallied the prefectures; Changshan was retaken by the rebels and Yan Gaoqing was taken to Luoyang and put to death, but Pingyuan held out."
+      - "From Shuofang the Tang generals Guo Ziyi and Li Guangbi came through the Taihang mountains into Hebei and defeated An Lushan’s general Shi Siming at Jiashan in the summer of 756. The rebels’ road between Luoyang and Fanyang was threatened."
+    facts:
+      - [Loyalist leaders, "Yan Zhenqing, Yan Gaoqing"]
+      - [Battle of Jiashan, "summer 756, Tang victory"]
+    markers:
+      - kind: siege
+        side: yan
+        name: Changshan
+        date: "756"
+        text: Yan Gaoqing rose against An Lushan here; the rebels retook the town.
+        lonlat: [114.57, 38.15]
+        lp: l
+      - kind: event
+        side: tng
+        name: Pingyuan
+        date: "756"
+        text: Yan Zhenqing held the prefecture for the Tang.
+        lonlat: [116.57, 37.34]
+      - kind: battle
+        side: tng
+        name: Jiashan
+        date: summer 756
+        text: Guo Ziyi and Li Guangbi defeated Shi Siming; the site is approximate.
+        lonlat: [114.75, 38.4]
+    arrows:
+      - side: tng
+        label: Guo Ziyi and Li Guangbi
+        via: [[112.55, 37.87], [113.5, 38.1], [114.5, 38.3]]
+  - title: Tong Pass and Mawei
+    date: July–August 756
+    when: "756"
+    borders: "756-08"
+    countries: [cn]
+    body:
+      - "Geshu Han wanted to hold the Tong Pass, but Yang Guozhong persuaded the emperor to order him out. On 7 July 756 (some sources say 9 July) the rebels routed his army near Lingbao, and the pass fell. Xuanzong fled from Chang’an towards Sichuan. At Mawei station the escort mutinied, killed Yang Guozhong and forced the emperor to have Yang Guifei strangled."
+      - "The rebels entered Chang’an. Xuanzong went on to Chengdu, while the crown prince turned north to the frontier armies and on 12 August took the throne at Lingwu as Emperor Suzong."
+    facts:
+      - [Battle of Lingbao, "7 or 9 July 756, Yan victory"]
+      - [Mawei incident, "July 756"]
+      - [Suzong enthroned, "12 August 756, at Lingwu"]
+    markers:
+      - kind: battle
+        side: yan
+        name: Lingbao
+        date: 7 or 9 July 756
+        text: Geshu Han’s army was routed, and the Tong Pass fell.
+        lonlat: [110.89, 34.52]
+      - kind: event
+        side: none
+        name: Mawei
+        date: July 756
+        text: The emperor’s escort mutinied and killed Yang Guozhong; Yang Guifei was strangled.
+        lonlat: [108.32, 34.3]
+        lp: l
+      - kind: taken
+        side: yan
+        name: Chang’an
+        date: July 756
+        text: The rebels took the Tang capital.
+        lonlat: [108.94, 34.26]
+      - kind: capital
+        side: tng
+        name: Lingwu
+        date: 12 August 756
+        text: The crown prince took the throne here as Emperor Suzong.
+        lonlat: [106.34, 38.1]
+    arrows:
+      - side: yan
+        via: [[111.3, 34.6], [110.6, 34.55], [109.7, 34.45], [109.0, 34.3]]
+      - side: tng
+        label: Xuanzong
+        via: [[108.94, 34.26], [108.3, 34.3], [107.3, 33.6], [106.0, 32.4], [104.1, 30.7]]
+      - side: tng
+        label: The crown prince
+        via: [[108.3, 34.35], [107.6, 35.5], [106.8, 36.8], [106.35, 38.05]]
+    areas:
+      - style: occupied
+        side: yan
+        label: Held by Yan (approximate)
+        atoms: [CN-BJ, CN-TJ, CN-HE~yan, CN-HE!, CN-HA, CN-SN!]
+  - title: Suiyang
+    date: "757"
+    when: "757"
+    borders: "757-06"
+    countries: [cn]
+    body:
+      - "On 29 January 757 An Lushan, nearly blind and violent with illness, was murdered by his son An Qingxu, who succeeded him."
+      - "The rebels tried to break into the Huai valley and the rich south. At Suiyang Zhang Xun and Xu Yuan, with a few thousand men, held the city from early 757 against far larger armies. When the food ran out, the defenders ate the horses, the birds and the rats and, the histories say, the people of the town. Suiyang fell in November, too late for the rebels: the Yangtze provinces, whose grain and taxes kept the Tang alive, had been saved."
+    facts:
+      - [An Lushan murdered, "29 January 757"]
+      - [Siege of Suiyang, "early 757 to November 757"]
+      - [Defenders, "Zhang Xun, Xu Yuan"]
+    markers:
+      - kind: event
+        side: yan
+        name: Luoyang
+        date: 29 January 757
+        text: An Lushan was murdered here by his son An Qingxu.
+        lonlat: [112.45, 34.62]
+      - kind: siege
+        side: tng
+        name: Suiyang
+        date: "757"
+        text: Zhang Xun and Xu Yuan held the city for most of the year, barring the way to the south.
+        lonlat: [115.65, 34.41]
+    arrows:
+      - side: yan
+        via: [[113.0, 34.7], [114.3, 34.6], [115.5, 34.45]]
+  - title: The capitals retaken
+    date: November–December 757
+    when: "757"
+    borders: "757-12"
+    countries: [cn]
+    body:
+      - "Suzong gathered the frontier armies of the north-west, troops from the Western Regions and an army of Uyghur horsemen sent by the qaghan Bayanchur under his son. Under the nominal command of the emperor’s son Li Chu and of Guo Ziyi, they met the Yan army south of Chang’an at the Xiangji Temple in November 757. The Uyghurs took the rebels in the flank, and the Tang retook the capital the next day."
+      - "The Tang and the Uyghurs then marched east, defeated the Yan army again and retook Luoyang, which the Uyghurs plundered. An Qingxu fled north to Yecheng."
+    facts:
+      - [Battle of Xiangji Temple, "November 757, Tang and Uyghur victory"]
+      - [Chang’an retaken, "November 757"]
+      - [Luoyang retaken, "December 757"]
+    markers:
+      - kind: battle
+        side: tng
+        name: Xiangji Temple
+        date: November 757
+        text: The Tang and the Uyghurs defeated the Yan army south of Chang’an.
+        lonlat: [108.91, 34.15]
+        lp: b
+      - kind: taken
+        side: tng
+        name: Chang’an
+        date: November 757
+        text: The Tang retook their capital.
+        lonlat: [108.94, 34.26]
+      - kind: taken
+        side: tng
+        name: Luoyang
+        date: December 757
+        text: The Tang and the Uyghurs retook the eastern capital, which the Uyghurs plundered.
+        lonlat: [112.45, 34.62]
+    arrows:
+      - side: tng
+        phase: 1
+        label: Guo Ziyi
+        via: [[107.9, 34.4], [108.5, 34.1], [108.9, 34.15]]
+      - side: uyg
+        phase: 1
+        via: [[107.6, 34.5], [108.3, 34.0], [108.8, 34.1]]
+      - side: tng
+        phase: 2
+        via: [[109.2, 34.3], [110.5, 34.55], [111.6, 34.7], [112.4, 34.65]]
+      - side: yan
+        phase: 2
+        label: An Qingxu
+        via: [[112.5, 34.7], [113.5, 35.3], [114.3, 36.0]]
+    areas:
+      - style: gained
+        side: tng
+        label: Retaken by the Tang (approximate)
+        atoms: [CN-SN!, CN-HA]
+  - title: Yecheng
+    date: 758–759
+    when: "759"
+    borders: "759-04"
+    countries: [cn]
+    body:
+      - "Shi Siming, An Lushan’s general at Fanyang, submitted to the Tang early in 758 but rose again within months. Late in 758 nine military governors, among them Guo Ziyi and Li Guangbi, besieged An Qingxu in Yecheng, but Suzong gave them no commander-in-chief and set a eunuch over them."
+      - "In the spring of 759 Shi Siming came south to relieve the city. On 7 April, as the armies met, a great dust storm blew up, and the Tang host broke and fled. Shi Siming had An Qingxu killed, returned to Fanyang and proclaimed himself emperor of Yan."
+    facts:
+      - [Battle of Yecheng, "7 April 759, Yan victory"]
+      - [Tang commanders, "nine military governors, among them Guo Ziyi and Li Guangbi"]
+      - [An Qingxu, "killed by Shi Siming, 759"]
+    markers:
+      - kind: battle
+        side: yan
+        name: Yecheng
+        date: 7 April 759
+        text: Shi Siming routed the Tang armies besieging An Qingxu.
+        lonlat: [114.35, 36.1]
+      - kind: capital
+        side: yan
+        name: Fanyang
+        date: "759"
+        text: Shi Siming proclaimed himself emperor of Yan here.
+        lonlat: [116.4, 39.9]
+    arrows:
+      - side: yan
+        label: Shi Siming
+        via: [[116.4, 39.9], [115.6, 38.5], [114.9, 37.3], [114.4, 36.2]]
+  - title: Shi Siming
+    date: 759–761
+    when: "759"
+    borders: "761-04"
+    countries: [cn]
+    body:
+      - "In the autumn of 759 Shi Siming crossed the Yellow River and took Luoyang again. Li Guangbi held the fortress of Heyang on the river north of the city and blocked his advance towards Chang’an."
+      - "In March 761 Li Guangbi, pressed by the court to attack, was defeated at Mangshan, north of Luoyang. A month later Shi Siming was murdered by his son Shi Chaoyi, who became emperor of Yan, but the rebel generals no longer obeyed him."
+    facts:
+      - [Luoyang taken by Yan, "autumn 759"]
+      - [Battle of Mangshan, "March 761, Yan victory"]
+      - [Shi Siming murdered, "April 761"]
+    markers:
+      - kind: taken
+        side: yan
+        name: Luoyang
+        date: autumn 759
+        text: Shi Siming took the eastern capital again.
+        lonlat: [112.45, 34.62]
+        lp: b
+      - kind: siege
+        side: tng
+        name: Heyang
+        date: 759–761
+        text: Li Guangbi held the fortress on the Yellow River.
+        lonlat: [112.79, 34.91]
+      - kind: battle
+        side: yan
+        name: Mangshan
+        date: March 761
+        text: Li Guangbi was defeated on the hills north of Luoyang.
+        lonlat: [112.55, 34.78]
+        lp: l
+    arrows:
+      - side: yan
+        label: Shi Siming
+        via: [[116.4, 39.9], [115.3, 37.9], [114.3, 35.8], [113.0, 34.9], [112.5, 34.7]]
+    areas:
+      - style: occupied
+        side: yan
+        label: Held by Yan (approximate)
+        atoms: [CN-BJ, CN-TJ, CN-HE~yan, CN-HE!, CN-HA]
+  - title: The end of Yan
+    date: 762–763
+    when: "762"
+    borders: "763-02"
+    countries: [cn]
+    body:
+      - "In 762 Suzong and the retired Xuanzong both died, and Emperor Daizong came to the throne. The Uyghur qaghan Bögü, whom Shi Chaoyi had hoped to win as an ally, was persuaded by his father-in-law, the Tang general Pugu Huai’en, to fight for the Tang. In November 762 the Tang and Uyghur armies retook Luoyang, which the Uyghurs plundered for weeks."
+      - "Shi Chaoyi fled north. His generals went over to the Tang one after another, and his own governor at Fanyang, Li Huaixian, shut the city against him. Early in 763 he hanged himself. To end the war quickly the court left the surrendered Yan generals Tian Chengsi, Li Baochen and Li Huaixian in command of Hebei, where their provinces became almost independent of the Tang."
+    facts:
+      - [Luoyang retaken, "November 762"]
+      - [Shi Chaoyi’s death, "early 763"]
+      - [Hebei provinces, "Weibo, Chengde and Lulong, under former Yan generals"]
+    markers:
+      - kind: taken
+        side: tng
+        name: Luoyang
+        date: November 762
+        text: The Tang and the Uyghurs retook the eastern capital for the last time.
+        lonlat: [112.45, 34.62]
+      - kind: event
+        side: tng
+        name: Fanyang
+        date: early 763
+        text: Li Huaixian shut the city against Shi Chaoyi and submitted to the Tang; Shi Chaoyi killed himself soon after.
+        lonlat: [116.4, 39.9]
+    arrows:
+      - side: uyg
+        label: Bögü Qaghan
+        via: [[110.0, 39.5], [110.5, 37.0], [111.0, 35.2], [112.3, 34.7]]
+      - side: yan
+        label: Shi Chaoyi
+        via: [[112.6, 34.75], [114.0, 35.8], [115.4, 37.6], [116.3, 39.6]]

@@ -1,0 +1,110 @@
+id: northern-wei-liu-song-war-of-450-451
+name: Northern Wei–Liu Song war of 450–451
+start: "450-03"
+end: "451-03"
+tier: B
+summary: "The war between the Northern Wei, who had just united northern China, and the Liu Song dynasty of the south, which ended with the Wei army on the Yangtze opposite the southern capital. In the spring of 450 the Wei emperor Taiwu besieged Xuanhu on the Ru river for 42 days without taking it. In the summer Emperor Wen of Song launched a great northern expedition, the second of his reign; his general Wang Xuanmo besieged Huatai on the Yellow River for months, but fled when Taiwu crossed the river with his army in the tenth month. Taiwu swept south through the Huai valley and reached Guabu on the Yangtze in the twelfth month, opposite Jiankang, where the Song court armed every able man. Short of food, he turned back early in 451, besieged Xuyi on the Huai for a month in vain, and withdrew, carrying off people and burning towns. Both sides were exhausted: the Song lands between the Yangtze and the Huai were laid waste, and Taiwu was murdered by a eunuch in 452."
+countries: [cn]
+sides:
+  - id: wei
+    name: Northern Wei
+    polities: [northern-wei]
+    ink: slate
+    moves: Northern Wei moves
+    success: Northern Wei success
+  - id: song
+    name: Liu Song
+    polities: [liu-song]
+    ink: red
+    moves: Song moves
+    success: Song success
+notes:
+  - The war is told in the Book of Song, the Book of Wei and the Zizhi Tongjian, which differ in their numbers; the Song accounts stress the defence of Xuyi and the Wei accounts the march to the Yangtze.
+sources:
+  - title: Emperor Wen of Liu Song (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Emperor_Wen_of_Liu_Song
+  - title: Emperor Taiwu of Northern Wei (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Emperor_Taiwu_of_Northern_Wei
+  - title: Liu Song dynasty (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Liu_Song_dynasty
+  - title: "Albert E. Dien and Keith N. Knapp (eds.), The Cambridge History of China, vol. 2: The Six Dynasties, 220–589 (Cambridge University Press, 2019)"
+  - title: "David A. Graff, Medieval Chinese Warfare, 300–900 (Routledge, 2002)"
+steps:
+  - title: Xuanhu and Huatai
+    date: 450
+    when: "450"
+    borders: "450-08"
+    countries: [cn]
+    view:
+      center: [115.5, 34.3]
+      size: [900, 800]
+    body:
+      - "In the second month of 450 Taiwu led some 100,000 horsemen south and besieged Xuanhu (Runan); its commander Chen Xian, with fewer than 1,000 men, held out for 42 days until a relief force came, and the Wei withdrew."
+      - "Emperor Wen, who had lost Henan to the Wei twenty years before, now struck north by land and water. In the seventh month Wang Xuanmo took the fleet up the Yellow River and besieged Huatai, the Wei stronghold on the south bank, while other columns advanced in Shandong and from Xiangyang towards the Wei valley. The siege dragged on; Wang Xuanmo, known for his greed, sold cloth to the local people at high prices for pears, and lost their support."
+    facts:
+      - [Siege of Xuanhu, "second–third month of 450, 42 days"]
+      - [Siege of Huatai, "seventh–tenth month of 450"]
+    markers:
+      - kind: siege
+        side: song
+        name: Xuanhu
+        date: spring 450
+        text: Chen Xian held the town for 42 days against Taiwu.
+        lonlat: [114.37, 33.0]
+      - kind: siege
+        side: song
+        name: Huatai
+        date: summer–autumn 450
+        text: Wang Xuanmo besieged the Wei stronghold on the Yellow River for months.
+        lonlat: [114.52, 35.55]
+        lp: l
+    arrows:
+      - side: wei
+        label: Taiwu
+        via: [[113.8, 34.8], [114.1, 33.9], [114.35, 33.1]]
+      - side: song
+        label: Wang Xuanmo
+        via: [[117.2, 34.2], [116.4, 35.0], [115.3, 35.5], [114.6, 35.55]]
+  - title: Guabu and Xuyi
+    date: 450–451
+    when: "450"
+    borders: "451-02"
+    countries: [cn]
+    view:
+      center: [117.0, 33.5]
+      size: [1000, 900]
+    body:
+      - "In the tenth month Taiwu crossed the Yellow River with an army the Song put at a million; Wang Xuanmo fled and lost most of his men. The Wei horsemen passed the walled towns by and rode south through the Huai valley, and in the twelfth month Taiwu reached Guabu on the north bank of the Yangtze, opposite Jiankang. The Song court lined the south bank with soldiers and ships and drafted every man; Taiwu asked for a marriage alliance, and was refused."
+      - "His army short of food and sickening, Taiwu turned back in the first month of 451. He attacked Xuyi on the Huai, defended by Zang Zhi, who answered his demand to surrender with insults; after some thirty days of assaults the Wei gave up. They retreated with tens of thousands of captives, leaving the land between the Yangtze and the Huai ravaged, “so that the swallows returning in spring nested in the trees”."
+    facts:
+      - [Taiwu at Guabu, "twelfth month of 450"]
+      - [Siege of Xuyi, "first–second month of 451"]
+    markers:
+      - kind: event
+        side: wei
+        name: Guabu
+        date: twelfth month of 450
+        text: Taiwu camped on the Yangtze opposite the Song capital.
+        lonlat: [118.75, 32.25]
+        lp: t
+      - kind: siege
+        side: song
+        name: Xuyi
+        date: first–second month of 451
+        text: Zang Zhi held the town against the Wei for about thirty days.
+        lonlat: [118.53, 33.0]
+      - kind: capital
+        side: song
+        name: Jiankang
+        date: "450"
+        text: The Song capital.
+        lonlat: [118.78, 32.06]
+        lp: b
+    arrows:
+      - side: wei
+        phase: 1
+        label: Taiwu
+        via: [[114.6, 35.8], [115.5, 34.6], [116.8, 33.6], [118.0, 32.8], [118.7, 32.3]]
+      - side: wei
+        phase: 2
+        via: [[118.7, 32.35], [118.6, 32.8], [118.5, 33.05]]

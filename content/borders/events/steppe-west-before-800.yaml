@@ -1,0 +1,141 @@
+# Kazakhstan, European Russia, the Urals and western Siberia from 3000 BCE to
+# 800 (part of the curated range "East Asia and northern Eurasia before 800" in
+# curated.yaml). Ukraine and Belarus are in greece-before-800.yaml and
+# danube-north-before-800.yaml, the North Caucasus in caucasus-before-800.yaml,
+# Kyrgyzstan and Uzbekistan in central-asia-before-800.yaml, the Ili valley,
+# the Altai and the rest of Siberia in inner-asia-before-800.yaml. From 800
+# rus-and-russia.yaml and east-asia.yaml take over.
+#
+# How the map is drawn:
+# - Inside the range keyframes are ignored: every owner comes from these events,
+#   and an atom no event gives an owner is plain land.
+# - Most of these lands have no owner before 800. The Bronze Age cultures of
+#   the steppe and the Urals (Yamnaya, Sintashta, Andronovo, Srubnaya), the
+#   Cimmerians, Scythians, Sarmatians and Alans, the Saka and Massagetae, the
+#   Huns before their empire, the Kutrigurs, Utigurs and Sabirs, the Kangars
+#   and Pechenegs, and the Finnic, Ugric and Permic peoples of the forest zone
+#   are peoples without a state. The taiga and tundra of the north, western
+#   Siberia, the Volga–Ural lands and the steppe of central and northern
+#   Kazakhstan have no owner throughout.
+# - Atoms are provinces; a province goes to the polity that held its main land,
+#   so lines are approximate. The historical regions, by atom: Zhetysu
+#   (Semirechye) is the Almaty province and city; the Talas valley with Taraz
+#   is Jambyl; the middle Syr Darya (Isfijab, Otrar) is Turkistan; the lower
+#   Syr Darya is Kyzylorda with Baikonur. Krasnodar without Circassia beyond the Kuban
+#   holds the Taman peninsula, the Kuban delta and the plain north of the
+#   river; the lower Don is Rostov, the Don–Volga steppe Volgograd, the lower
+#   Volga Astrakhan and Kalmykia, the plains north of the Caucasus Stavropol,
+#   the forest steppe of the upper Don and Oskil Voronezh and Belgorod, and
+#   the middle Volga Tatarstan, Chuvashia, Ulyanovsk and Samara.
+# - The Bosporan kingdom held the Taman peninsula with Phanagoria and
+#   Hermonassa, and from the 4th century BCE the Sindi and the Maeotian peoples
+#   of the lower Kuban; Krasnodar is drawn as its own, although the steppe north
+#   of the Kuban was Sarmatian. Gorgippia (Anapa), in Circassia beyond the
+#   Kuban, is too small for that atom. The dates follow greece-before-800.yaml
+#   for Crimea: about 480 BCE, Pontus about 107–63 BCE, the end about 375.
+#   Tanais at the mouth of the Don is too small for Rostov.
+# - The Wusun (Zhetysu, from about 132 BCE) and the Kangju (the Talas valley
+#   and the middle Syr Darya, from Zhang Qian's visit about 128 BCE) are drawn
+#   as polities: Chinese sources name their kings, capitals and officials.
+# - The Hunnic Empire (about 420–454, as in greece-before-800.yaml and
+#   danube-north-before-800.yaml) holds the steppe of the lower Don and Volga,
+#   where the Huns first appear about 370; how far east the rule of its kings
+#   reached is not known.
+# - The Turks: the Western Turkic khaganate holds Zhetysu and the Syr Darya
+#   from about 560, the Turgesh from 703 and the Karluks from 766, on the dates
+#   of central-asia-before-800.yaml for Kyrgyzstan. The Turks under the Tang
+#   protectorate (657–703) keep their own polity there.
+# - Old Great Bulgaria (about 632–670) holds the Kuban and the lower Don; the
+#   Khazars rule the plains north of the Caucasus from about 650, the Bulgar
+#   lands from about 670 and the upper Don, the Volga and the lower Ural River
+#   from about 750, as in greece-before-800.yaml and caucasus-before-800.yaml.
+#   Bulgars settle on the middle Volga in the 8th century and are drawn as
+#   Volga Bulgaria, under Khazar overlordship, from about 750.
+# - Short occupations and raids are left out: the Turks at Bosporus (576), the
+#   Second Turkic Khaganate in Zhetysu after Bolchu (711–716), Zhizhi Chanyu's
+#   fort on the Talas (about 44–36 BCE), Marwan's campaign against the Khazars
+#   (737). The Yueban, a Xiongnu remnant north of the Wusun (2nd–5th century),
+#   are left out, as their lands are not known.
+# - The Oghuz take the lower Syr Darya, Aktobe and Mangyshlak and the Kimek–Kipchak confederation the
+#   Irtysh steppe in the 9th century; their lands have no owner here until
+#   east-asia.yaml and rus-and-russia.yaml give them to the two on 800.
+
+# ---- The Bosporan kingdom, about 480 BCE–375
+- date: "c. -480"
+  note: "About 480 BCE. The Greek cities on both sides of the Cimmerian Bosporus, among them Phanagoria and Hermonassa on the Taman peninsula, unite under the Archaeanactids of Panticapaeum (Diodorus 12.31). Under the Spartocids, who rule from 438 BCE, Leucon I (389–349 BCE) styles himself king of the Sindi, Toreti, Dandarii and Psessi, the peoples of the lower Kuban."
+  owners:
+    bosporan-kingdom: [RU-KDA!]
+
+# ---- The Wusun, the Kangju and the Bosporus, about 132 BCE–270
+- date: "c. -132"
+  note: "About 133–132 BCE. The Wusun under their king (kunmo) Liejiaomi drive the Yuezhi from the Ili valley and take Zhetysu. The Han send them princesses as brides (Xijun about 105 BCE) and ally with them against the Xiongnu; their royal seat, Chigu, lies in a valley by Lake Issyk-Kul."
+  owners:
+    wusun: [KZ-ALA, KAZ-4829]
+- date: "c. -128"
+  note: "About 128 BCE. The Han envoy Zhang Qian visits Kangju, a kingdom of nomads on the middle Syr Darya; the Book of Han gives its king a winter capital, Beitian, and five lesser kings in Sogdiana under him. In 36 BCE a Han army kills the Xiongnu chanyu Zhizhi, the Kangju king's son-in-law, in his fort on the Talas."
+  owners:
+    kangju: [KZ-ZHA, KZ-YUZ]
+- date: "c. -107"
+  note: "About 107 BCE. Mithridates VI of Pontus takes over the Bosporan kingdom, which King Paerisades V had left to him; his general Diophantus puts down the rising of the Scythian Saumacus."
+  owners:
+    pontus: [RU-KDA!]
+- date: "-63"
+  note: "63 BCE. Mithridates VI dies at Panticapaeum after his son Pharnaces rebels. Pompey confirms Pharnaces II as king of the Bosporus and a friend of Rome."
+  owners:
+    bosporan-kingdom: [RU-KDA!]
+- date: "c. 270"
+  note: "About 270. The Kangju, who had kept their own policy towards the Han and their successors, are subdued by the Chionites (Xionites); they are not heard of again as a power, and the name Kang passes to Samarkand."
+  owners:
+    none: [KZ-ZHA, KZ-YUZ]
+
+# ---- The Huns, about 375–454
+- date: "c. 375"
+  note: "About 375. The Huns, who crossed the strait of Kerch in the 370s, defeat the Alans and the Greuthungi; the Bosporan kingdom disappears from the record (its last coins date from the 340s)."
+  owners:
+    none: [RU-KDA!]
+- date: "c. 420"
+  note: "About 420. Under the kings Octar and Ruga the Huns rule one realm from the Hungarian plain to the steppe north of the Black Sea, with the steppe of the lower Don and Volga, where they first appeared about 370; how far east the rule of the kings reached is not known. About 448 Attila makes his eldest son Ellac king of the Akatziri, a Hunnic people of the Pontic steppe."
+  owners:
+    hunnic-empire: [RU-ROS, RU-VGG, RU-KL, RU-AST]
+- date: "c. 440"
+  note: "About 440. The Wusun, harried by the Rouran, withdraw from Zhetysu into the mountains towards the Pamirs; a Northern Wei envoy visits them in 436, the last time Chinese sources mention them."
+  owners:
+    none: [KZ-ALA, KAZ-4829]
+- date: "454"
+  note: "Attila dies (453) and his sons are defeated by the Gepids and their allies at the Nedao (454). The Hunnic Empire breaks up, and the steppe is left to Hunnic and Bulgar peoples without a state."
+  owners:
+    none: [RU-ROS, RU-VGG, RU-KL, RU-AST]
+
+# ---- The Turks, about 560–800
+- date: "c. 560"
+  note: "About 560. Istämi, yabghu of the western wing of the Turkic khaganate, destroys the Hephthalites with the Sasanian king Khosrow I. The Turks hold Zhetysu, the Talas valley and the middle Syr Darya; their khagans keep court at Suyab and at Ming-bulak, the Thousand Springs, north of the Tian Shan."
+  owners:
+    western-gokturk-khaganate: [KZ-ALA, KAZ-4829, KZ-ZHA, KZ-YUZ]
+- date: "c. 632"
+  note: "About 632. Kubrat, khan of the Onogur Bulgars, throws off Avar rule and founds Old Great Bulgaria on the steppe between the Kuban and the Dnieper, an ally of Heraclius; Phanagoria on the Taman peninsula is named as its seat."
+  owners:
+    old-great-bulgaria: [RU-KDA!, RU-ROS]
+- date: "c. 650"
+  note: "About 650. As the Western Turkic khaganate breaks up, the Khazar khagans rule the lower Volga and the plains north of the Caucasus, with their seat at Balanjar in Dagestan."
+  owners:
+    khazars: [RU-AST, RU-KL, RU-STA]
+- date: "c. 670"
+  note: "About 670. The Khazars defeat Kubrat's son Batbayan and take the Bulgar lands from the Kuban and the Taman peninsula to the Don and beyond; Old Great Bulgaria ends, and Asparukh leads his Bulgars west to the Danube. In 704 the exiled emperor Justinian II lives at Phanagoria under Khazar protection."
+  owners:
+    khazars: [RU-KDA!, RU-ROS, RU-VGG]
+- date: "703"
+  note: "Wuzhile, khagan of the Turgesh since 699, takes Suyab and rules from Chach to Turfan."
+  owners:
+    turgesh: [KZ-ALA, KAZ-4829, KZ-ZHA, KZ-YUZ]
+- date: "c. 750"
+  note: "About 750. The Khazar khagans move their seat to Atil in the Volga delta. They build stone hill forts on the Don and the Oskil (the Saltovo-Mayaki culture, from the mid-8th century), and their rule reaches up the Volga and east to the lower Ural River."
+  owners:
+    khazars: [RU-VOR, RU-BEL, RU-SAR, KZ-ATY]
+- date: "c. 750"
+  note: "In the 8th century Bulgars from the south settle on the middle Volga and the lower Kama, among the Finnic peoples of the forest steppe, under the overlordship of the Khazars; the kingdom of Volga Bulgaria with its capital at Bolghar grows out of their settlement in the 9th century. The map draws them as it does from 800, as the Volga Bulgars under their own chiefs."
+  owners:
+    volga-bulgars: [RU-TA, RU-ULY, RU-SAM, RU-CU]
+- date: "766"
+  note: "The Karluks take Zhetysu and the Talas valley and end the Turgesh khaganate."
+  owners:
+    karluks: [KZ-ALA, KAZ-4829, KZ-ZHA, KZ-YUZ]

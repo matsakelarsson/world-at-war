@@ -1,0 +1,125 @@
+id: goguryeo-wei-war
+name: Goguryeo–Wei War
+start: "244"
+end: "245"
+tier: B
+summary: "The invasions of Goguryeo by the Cao Wei dynasty in 244 and 245. Wei and Goguryeo had together destroyed the Gongsun of Liaodong in 238, but in 242 King Dongcheon raided Xi’anping at the mouth of the Yalu. In 244 Guanqiu Jian, inspector of You province, marched from Xuantu with 10,000 men, defeated Dongcheon’s 20,000 at Liangkou on the Hun River and took and sacked the Goguryeo capital Hwando. In 245 his general Wang Qi pursued the king across the Yalu to the Okjeo of the Hamhung plain and on to the north, while the governors of Lelang and Daifang took the submission of the Ye of the east coast. Dongcheon escaped, and Korean tradition remembers the men who saved him, but Goguryeo lost its tributaries on the east coast and had to rebuild. The expedition brought back the first detailed Chinese reports on the peoples of Manchuria and Korea, preserved in the Records of the Three Kingdoms."
+countries: [cn, kp]
+sides:
+  - id: wei
+    name: Cao Wei
+    polities: [cao-wei]
+    ink: red
+    moves: Wei moves
+    success: Wei success
+  - id: gog
+    name: Goguryeo
+    polities: [goguryeo]
+    ink: teal
+    moves: Goguryeo moves
+    success: Goguryeo success
+notes:
+  - "The near-contemporary biography of Guanqiu Jian in the Records of the Three Kingdoms gives the Wei side. The Samguk sagi (1145) adds two early Goguryeo victories before Liangkou and the stories of Milu and Yuyu, which have no parallel in the Chinese records; it dates the second campaign to 246. A fragment of the stele Guanqiu Jian set up on his way home was found near Ji’an in 1905–1906."
+sources:
+  - title: Goguryeo–Wei War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Goguryeo%E2%80%93Wei_War
+  - title: Guanqiu Jian (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Guanqiu_Jian
+  - title: Dongcheon of Goguryeo (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Dongcheon_of_Goguryeo
+  - title: "Mark E. Byington, “Control or Conquer? Koguryŏ’s Relations with States and Peoples in Manchuria”, Journal of Northeast Asian History 4 (2007)"
+  - title: "Gina L. Barnes, State Formation in Korea: Historical and Archaeological Perspectives (Curzon, 2001)"
+steps:
+  - title: Liangkou and the sack of Hwando
+    date: "244"
+    when: "244"
+    borders: "244"
+    countries: [cn]
+    view:
+      center: [125.0, 41.2]
+      size: [650, 520]
+    body:
+      - "Goguryeo had helped Wei against the Gongsun in 238, but Wei now held Liaodong and the commanderies of Korea, hemming Goguryeo in. In 242 King Dongcheon sent troops to plunder Xi’anping, near today’s Dandong, which gave access to the sea and cut the land route between Liaodong and Lelang. In 244 Guanqiu Jian led 10,000 infantry and cavalry from the seat of Xuantu near today’s Shenyang up the Suzi valley and over the watershed into the valley of the Hun River."
+      - "Dongcheon came out of his capital Hwando with 20,000 men and met him at Liangkou, where the Fu’er River joins the Hun. The Samguk sagi says the king won twice and then charged with 5,000 armoured horsemen against Guanqiu Jian, who formed his men in a square and routed him, killing 18,000; the Chinese account speaks only of repeated Goguryeo defeats. The king fled, and Wei troops left their horses at the pass of Chengxian, climbed to Hwando and sacked it, killing and capturing thousands. Guanqiu Jian spared the tomb and family of Deukrae, a minister who had starved himself to death in protest against the war."
+    facts:
+      - [Raid on Xi’anping, "242"]
+      - [Battle of Liangkou, "244, Wei victory"]
+      - [Hwando taken, "244"]
+    markers:
+      - kind: event
+        side: gog
+        name: Xi’anping
+        date: "242"
+        text: The Wei district at the mouth of the Yalu, raided by Goguryeo.
+        lonlat: [124.38, 40.12]
+        lp: l
+      - kind: battle
+        side: wei
+        name: Liangkou
+        date: "244"
+        text: Where the Fu’er River joins the Hun, near today’s Tonghua; Dongcheon was defeated here.
+        lonlat: [125.75, 41.55]
+      - kind: taken
+        side: wei
+        name: Hwando
+        date: "244"
+        text: The Goguryeo mountain capital near today’s Ji’an, sacked by Guanqiu Jian.
+        lonlat: [126.13, 41.16]
+      - kind: event
+        side: wei
+        name: Xuantu
+        date: "244"
+        text: The seat of Xuantu commandery, from where Guanqiu Jian set out.
+        lonlat: [123.75, 41.85]
+        lp: l
+    arrows:
+      - side: wei
+        label: Guanqiu Jian
+        via: [[123.75, 41.85], [124.7, 41.7], [125.4, 41.65], [125.75, 41.55], [126.1, 41.2]]
+      - side: gog
+        label: Dongcheon
+        via: [[126.13, 41.16], [125.95, 41.4], [125.8, 41.52]]
+  - title: The pursuit to Okjeo
+    date: "245"
+    when: "245"
+    borders: "245"
+    countries: [kp, cn]
+    view:
+      center: [127.4, 41.0]
+      size: [900, 900]
+    body:
+      - "Guanqiu Jian went home in the summer of 245, setting up a stele recording his victory on the way, and sent Wang Qi, governor of Xuantu, after the king. Dongcheon had fled across the Yalu to the Okjeo of the Hamhung plain on the east coast, and Wang Qi followed him through the mountains, defeated the Okjeo and pursued the king north to Northern Okjeo, around today’s Yanji, more than a thousand li beyond. At the same time the governors of Lelang and Daifang marched down the east coast and received the submission of the Ye, whose leading chief was later made king of the Ye of Bunai by Wei."
+      - "The Samguk sagi tells of two men who saved the king: Milu, who held a narrow pass with a few soldiers while Dongcheon escaped, and Yuyu, who came to the Wei commander’s camp as if to surrender, stabbed him with a knife hidden among the dishes and died there, so that the leaderless Wei force could be driven off. Dongcheon returned to a ruined Hwando and in 247 built a walled town called Pyongyang, whose site is debated, and moved his court there. Goguryeo had lost the tribute of the Okjeo and the Ye, and it took decades to recover."
+    facts:
+      - [Wang Qi’s pursuit, "245"]
+      - [Okjeo defeated, "3,000 killed or captured"]
+      - [New Goguryeo capital, "247"]
+    markers:
+      - kind: event
+        side: wei
+        name: Okjeo
+        date: "245"
+        text: The Okjeo of the Hamhung plain, with whom the king took refuge, were defeated by Wang Qi.
+        lonlat: [127.53, 39.92]
+      - kind: event
+        side: wei
+        name: Northern Okjeo
+        date: "245"
+        text: Wang Qi’s pursuit reached the north-east, around today’s Yanji, before he turned back.
+        lonlat: [129.5, 42.9]
+      - kind: event
+        side: wei
+        name: Guanqiu Jian’s stele
+        date: "245"
+        text: A fragment of his victory stele was found near Ji’an in 1905–1906.
+        lonlat: [126.0, 41.3]
+        lp: l
+    arrows:
+      - side: gog
+        phase: 1
+        label: Dongcheon
+        via: [[126.13, 41.16], [126.6, 40.9], [127.2, 40.4], [127.5, 39.95]]
+      - side: wei
+        phase: 2
+        label: Wang Qi
+        via: [[126.1, 41.2], [126.6, 41.0], [127.25, 40.45], [127.6, 40.0], [128.8, 41.0], [129.5, 42.85]]

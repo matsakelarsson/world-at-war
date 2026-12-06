@@ -1,0 +1,87 @@
+id: tang-campaign-against-the-tuyuhun
+name: Tang campaign against the Tuyuhun
+start: "634"
+end: "635-12"
+tier: B
+summary: "The campaign in which the Tang dynasty defeated the Tuyuhun kingdom of the Qinghai region and made it a vassal. The old Tuyuhun qaghan Murong Fuyun, who had recovered his kingdom after the fall of the Sui, raided the Tang frontier prefectures and detained a Tang envoy. At the end of 634 Emperor Taizong sent an army under Li Jing, with Hou Junji, Li Daozong and the Tiele chief Qibi Heli. The Tuyuhun burned the grass and retreated into the high plateau. In 635 the Tang armies divided: Li Jing pursued them west past Qinghai Lake, while Hou Junji and Li Daozong marched south-west through barren highlands as far as the sources of the Yellow River, defeating the Tuyuhun in a series of battles. Fuyun fled into the desert and was killed by his own followers. The Tang put his son Murong Shun, who had been a hostage in China, on the throne, and when he was murdered later in the year they installed his young son Nuohebo. The Tuyuhun remained Tang vassals until Tibet conquered them in 663."
+countries: [cn]
+sides:
+  - id: tng
+    name: Tang dynasty
+    polities: [tang]
+    ink: red
+    moves: Tang moves
+    success: Tang success
+  - id: tuy
+    name: Tuyuhun
+    polities: [tuyuhun]
+    ink: teal
+    moves: Tuyuhun moves
+    success: Tuyuhun success
+notes:
+  - "The campaign is known from the Tang histories and the Zizhi Tongjian; the routes and the places of the battles in the high plateau are identified only approximately."
+sources:
+  - title: Tuyuhun (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tuyuhun
+  - title: Murong Fuyun (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Murong_Fuyun
+  - title: Li Jing (Tang dynasty) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Li_Jing_(Tang_dynasty)
+  - title: Hou Junji (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Hou_Junji
+  - title: "David A. Graff, Medieval Chinese Warfare, 300–900 (Routledge, 2002)"
+steps:
+  - title: Li Jing’s campaign
+    date: 634–635
+    when: "635"
+    borders: "635-03"
+    countries: [cn]
+    body:
+      - "Murong Fuyun had ruled the Tuyuhun since 597. Driven out by the Sui in 609, he had won back his lands when the Sui collapsed, and in the 630s his raids on Liangzhou and Shanzhou and his treatment of Tang envoys led Taizong to send an army against him. Li Jing, the victor over the Eastern Turks, was given command, with Hou Junji, Li Daozong, Li Daliang and the Tiele chief Qibi Heli among his officers."
+      - "In the spring of 635 Li Daozong defeated the Tuyuhun near Qinghai Lake. The Tuyuhun burned the grass to starve the Tang horses, but Li Jing pressed on. He took the main force west towards the Qaidam, while Hou Junji and Li Daozong took the southern route across country without water or grass, where, the histories say, the men ate ice and the horses ate snow, until they reached the Xingsu Sea at the sources of the Yellow River."
+    facts:
+      - [Tang commander, "Li Jing"]
+      - [Battles, "near Qinghai Lake, then on the plateau, spring and summer 635"]
+    markers:
+      - kind: capital
+        side: tuy
+        name: Fuqi
+        date: "635"
+        text: The Tuyuhun capital west of Qinghai Lake; the location is approximate.
+        lonlat: [99.6, 36.7]
+        lp: l
+      - kind: event
+        side: tng
+        name: Xingsu Sea
+        date: "635"
+        text: Hou Junji and Li Daozong pursued the Tuyuhun to the lakes at the sources of the Yellow River.
+        lonlat: [98.1, 34.9]
+        lp: l
+    arrows:
+      - side: tng
+        phase: 1
+        label: Li Jing
+        via: [[103.83, 36.06], [101.8, 36.6], [100.6, 37.0], [99.0, 37.2], [97.0, 37.4]]
+      - side: tng
+        phase: 2
+        label: Hou Junji and Li Daozong
+        via: [[100.6, 36.6], [99.9, 35.8], [99.0, 35.2], [98.2, 34.95]]
+  - title: Murong Shun and Nuohebo
+    date: "635"
+    when: "635"
+    borders: "635-12"
+    countries: [cn]
+    body:
+      - "Murong Fuyun fled into the desert with a few followers and was killed by them, or took his own life. His son Murong Shun, who had lived for years as a hostage in China, killed the minister who led the war party and submitted to the Tang, and Taizong made him qaghan. He had little support among his people, who saw him as a stranger raised in China, and he was murdered at the end of the year."
+      - "A Tang army under Hou Junji put down the unrest and installed Shun’s young son Nuohebo, who in 640 married a Tang princess. The kingdom kept its own rulers as a Tang vassal, between China and the rising power of Tibet."
+    facts:
+      - [Death of Murong Fuyun, "635"]
+      - [Tang vassal kings, "Murong Shun (635), Nuohebo (from 635)"]
+    markers:
+      - kind: event
+        side: tng
+        name: Fuqi
+        date: "635"
+        text: Murong Shun, and after him Nuohebo, ruled here as Tang vassals.
+        lonlat: [99.6, 36.7]
+        lp: l
