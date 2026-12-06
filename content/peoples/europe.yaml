@@ -2,8 +2,9 @@
 # marks (CONTENT_GUIDE.md, "What counts as a border"). Their land is `none`
 # in the events and the drafted keyframes until a state took it. Ranges
 # before 800 carry on from the heat marks of europe-ancient.yaml (the Balts
-# give way to the Baltic peoples about 650); where they rest on archaeology,
-# the sources name the culture's article.
+# give way to the Baltic peoples about 650; the Götar, the small lands of
+# Småland and the Gutar, named from about 150 and 551, run on past 800);
+# where they rest on archaeology, the sources name the culture's article.
 
 - id: east-slavs
   name: East Slavic tribes
@@ -197,6 +198,55 @@
   until: "1150"
   countries: [ru]
   color: "#bae4c1"
+
+- id: gotar
+  name: Götar
+  note: "The Götar (Geats) lived in Västergötland, Dalsland and Östergötland, around the lakes Vänern and Vättern. Ptolemy (about 150) names them the Goutai, Jordanes (551) the Gautigoths and the Ostrogothae, Procopius the Gautoi, and the Old English Beowulf the Geats. Their lands had things and laws of their own, and a Thing of all Geats met near Skara, but beyond the kings of the poem Beowulf no source before 1000 tells of a king who ruled them all. About 1000 Olof Skötkonung is the first king known to have ruled both the Svear and the Götar, and the map shows their land in his kingdom from then on; the union was not complete until the 1200s."
+  sources:
+    - {title: "Geats (Wikipedia)", url: "https://en.wikipedia.org/wiki/Geats"}
+    - {title: "Consolidation of Sweden (Wikipedia)", url: "https://en.wikipedia.org/wiki/Consolidation_of_Sweden"}
+    - {title: "Olof Skötkonung (Wikipedia)", url: "https://en.wikipedia.org/wiki/Olof_Sk%C3%B6tkonung"}
+    - {title: "Jordanes, Getica, 3"}
+  ranges:
+    - from: "c. 150"
+      shape: [[11.72, 59.04], [12.13, 58.3], [11.87, 57.61], [12.3, 57.62], [12.44, 57.31], [12.67, 57.35], [13.12, 57.16], [13.68, 57.57], [13.75, 57.85], [14.21, 57.92], [14.43, 58.22], [14.6, 58.11], [14.99, 58.15], [15.15, 57.74], [15.44, 57.71], [15.67, 57.86], [15.98, 57.82], [16.04, 58.08], [16.44, 58.13], [16.69, 57.99], [16.66, 58.15], [16.82, 58.21], [16.6, 58.45], [16.94, 58.49], [16.79, 58.61], [16.29, 58.62], [16.78, 58.63], [15.85, 59.01], [14.81, 58.65], [14.49, 58.74], [14.23, 59.04], [13.61, 59.05], [13.42, 58.92], [13.45, 58.76], [13.29, 58.74], [12.93, 58.82], [12.7, 59.17], [11.81, 59.25], [11.75, 59.09]]
+  until: "c. 1000"
+  countries: [se]
+  color: "#e8d6a7"
+
+- id: smaland-folklands
+  name: Småland folklands
+  note: "Småland was a dozen small lands, among them Värend, Finnveden, Njudung, Tjust and Möre, each with its own thing and law. Jordanes (551) names two of their peoples, the Theustes of Tjust and the Finnaithae of Finnveden. Wulfstan, who sailed the Baltic in the late 800s, counts Möre and Öland among the lands that belong to the Svear, and the map shows them Swedish from about 890. The other small lands are drawn in the kingdom of Olof Skötkonung from about 1000, though they kept their own laws into the 1300s."
+  sources:
+    - {title: "Småland (Wikipedia)", url: "https://en.wikipedia.org/wiki/Sm%C3%A5land"}
+    - {title: "Scandza (Wikipedia)", url: "https://en.wikipedia.org/wiki/Scandza"}
+    - {title: "Wulfstan of Hedeby (Wikipedia)", url: "https://en.wikipedia.org/wiki/Wulfstan_of_Hedeby"}
+    - {title: "The Voyages of Ohthere and Wulfstan, in Bright's Anglo-Saxon Reader (Wikisource)", url: "https://en.wikisource.org/wiki/Bright's_Anglo-Saxon_Reader/The_Voyages_of_Ohthere_and_Wulfstan"}
+  ranges:
+    - from: "551"
+      shape:
+        - [[13.09, 57.11], [13.69, 56.98], [13.32, 56.83], [13.5, 56.42], [14.09, 56.54], [14.87, 56.38], [15.55, 56.51], [16.07, 56.34], [16.38, 56.68], [16.55, 57.11], [16.47, 57.28], [16.69, 57.47], [16.54, 57.57], [16.7, 57.72], [16.46, 57.89], [16.59, 57.94], [16.49, 57.98], [16.77, 57.92], [16.57, 58.1], [16.3, 58.12], [16.04, 58.08], [15.98, 57.82], [15.2, 57.72], [14.99, 58.15], [14.6, 58.11], [14.43, 58.22], [14.21, 57.92], [13.75, 57.85], [13.68, 57.57], [13.12, 57.16]]
+        - [[16.39, 56.46], [16.45, 56.22], [16.53, 56.36], [16.61, 56.5], [16.7, 56.64], [16.78, 56.78], [16.94, 57.07], [17.1, 57.35], [16.93, 57.15], [16.75, 56.95], [16.58, 56.75], [16.4, 56.54]]
+    - from: "c. 890" # Möre and Öland in the kingdom of the Svear
+      shape: [[13.09, 57.11], [13.69, 56.98], [13.32, 56.83], [13.5, 56.42], [14.09, 56.54], [14.87, 56.38], [15.34, 56.47], [15.53, 56.9], [16.1, 57.0], [16.44, 56.87], [16.55, 57.11], [16.47, 57.28], [16.69, 57.47], [16.54, 57.57], [16.71, 57.69], [16.46, 57.89], [16.59, 57.94], [16.52, 58.0], [16.77, 57.92], [16.57, 58.1], [16.3, 58.12], [16.04, 58.08], [15.98, 57.82], [15.2, 57.72], [14.99, 58.15], [14.6, 58.11], [14.43, 58.22], [14.21, 57.92], [13.75, 57.85], [13.68, 57.57], [13.12, 57.16]]
+  until: "c. 1000"
+  countries: [se]
+  color: "#e8cbf6"
+
+- id: gutar
+  name: Gutar
+  note: "The Gutar (Gotlanders) farmed Gotland and grew rich on Baltic trade; their picture stones begin in the 400s, and the island holds more Viking Age silver than anywhere else in Scandinavia. Jordanes's Vagoths (551) are probably they. Their assembly, the Gutnalthing, governed the island. The Guta saga tells that they made a treaty with the king of the Svear and paid him a yearly tribute of sixty marks of silver; when is not known, but Wulfstan, in the late 800s, counts Gotland among the lands that belong to the Svear, and the map shows it in their kingdom from about 890. The Gutar went on governing themselves until Valdemar IV of Denmark took the island in 1361."
+  sources:
+    - {title: "Gutasaga (Wikipedia)", url: "https://en.wikipedia.org/wiki/Gutasaga"}
+    - {title: "Christine Peel (ed.), Guta saga: The History of the Gotlanders (1999)", url: "https://discovery.ucl.ac.uk/id/eprint/10103042/1/An_edition_of_Guta_saga_with_i.pdf"}
+    - {title: "Scandza (Wikipedia)", url: "https://en.wikipedia.org/wiki/Scandza"}
+    - {title: "Wulfstan of Hedeby (Wikipedia)", url: "https://en.wikipedia.org/wiki/Wulfstan_of_Hedeby"}
+  ranges:
+    - from: "551"
+      shape: [[19.4, 57.45], [19.34, 57.68], [19.15, 57.87], [18.88, 58.0], [18.55, 58.05], [18.22, 58.0], [17.95, 57.87], [17.76, 57.68], [17.7, 57.45], [17.76, 57.22], [17.95, 57.03], [18.22, 56.9], [18.55, 56.85], [18.88, 56.9], [19.15, 57.03], [19.34, 57.22]]   # the island and its waters: a ring the size of the island alone blurs away
+  until: "1360"   # Sweden at War's border state "1360" draws Gotland Danish (Valdemar took it in July 1361)
+  countries: [se]
+  color: "#ffc7ca"
 
 - id: finns
   name: Finns and Tavastians

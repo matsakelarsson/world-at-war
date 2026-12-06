@@ -6,7 +6,9 @@
 # states. Greece, Albania, North Macedonia, Bulgaria and Moldova are in
 # greece-before-800.yaml, Italy in italy-maghreb-before-800.yaml, France and
 # the Low Countries in west-before-800.yaml. From 800 the regional files take
-# over (balkans.yaml) and, for the German lands and the north, keyframe 0800.
+# over (balkans.yaml) and, for the German lands and the north, keyframe 0800;
+# the kingdom of the Svear and the Swedish lands it took before 1240 are
+# curated from 800 in sweden.yaml.
 #
 # How the map is drawn:
 # - Inside the range keyframes are ignored: every owner comes from these events,
@@ -22,12 +24,15 @@
 #   allow: the Norwegian petty kingdoms from about 700, when the first records
 #   begin and archaeology shows their seats; the kingdom of the Danes from
 #   Ongendus (about 710) over Jutland, Funen and Schleswig, and over Zealand
-#   from the Kanhave canal (726). No source before 800 tells of the Svear
-#   kingdom's land (Rimbert's Life of Ansgar, the first, describes Birka about
-#   830), and Tacitus's king of the Suiones is not enough to draw a border, so
-#   Sweden first holds land in 800, as do the Danes east of the Sound and in
-#   Viken. Until then that land has no owner and is covered by the heat marks
-#   of peoples/europe-ancient.yaml.
+#   from the Kanhave canal (726); and the kingdom of the Svear around Lake
+#   Mälaren from about 750, when Birka was founded beside the royal estate at
+#   Hovgården (Rimbert's Life of Ansgar shows its king ruling Birka through a
+#   prefect about 830; Tacitus's king of the Suiones alone is not enough to
+#   draw a border). The Danes east of the Sound, in Scania and Halland, first
+#   hold land in 800; until then that land has no owner and is covered by
+#   the Danes' heat mark in peoples/europe-ancient.yaml. Viken (Østfold,
+#   Vestfold) is part of the Norwegian petty kingdoms from about 700, and
+#   Bohuslän has no owner and no heat mark before 800.
 # - Atoms are counties, cantons, Länder and municipalities; an atom changes
 #   hands with its main town, so lines are approximate. Rome's provinces are all
 #   one polity (roman-empire); a province is drawn from the year Rome conquered
@@ -383,6 +388,10 @@
   note: "The Kanhave canal is dug across Samsø (tree-ring date 726), so that a fleet can sail out on either side of the island and command the waters between Jutland, Funen and Zealand; in the 730s the Danevirke across the neck of Jutland is rebuilt with an oak palisade (737). Works on this scale point to a king who could call out labour from a wide area. Zealand, where the great halls of Lejre stood from about 550, is drawn in his kingdom from here; Bornholm, which still had a king of its own about 890, is not."
   owners:
     denmark: [DK-84!, DK-85]
+- date: "c. 750"
+  note: "About 750. Birka is founded on Björkö in Lake Mälaren, beside the royal estate at Hovgården on Adelsö; its oldest house dates from the mid-700s. The kings of the Svear, whose seat at Gamla Uppsala had grown from the late 500s into a great estate with royal mounds and halls, now hold the trade of the Mälaren valley; Rimbert's Life of Ansgar shows a king of the Svear ruling Birka through a prefect about 830. The kingdom is drawn over Uppland, Västmanland, Södermanland and Närke, the lands of the Svear; how far it reached is not recorded."
+  owners:
+    sweden: [SE-C, SE-AB, SE-U, SE-D, SE-T]
 
 # ---- Charlemagne
 - date: "774"

@@ -493,6 +493,7 @@ they ever border, keeping curated colours.
 
   | Range | Atoms | Events in |
   | --- | --- | --- |
+  | 800–1240 | Uppland, Södermanland, Västmanland, Närke, Västergötland, Dalsland, Östergötland, Småland, Öland and Gotland | `sweden.yaml` (the kingdom of the Svear from about 750 is in `danube-north-before-800.yaml`) |
   | 1240–1815 | Sweden at War's map (Nordic, Baltic, Polish and Russian lands; in Germany only Swedish Pomerania, Bremen-Verden and Schleswig-Holstein) | `sweden-at-war.yaml`, `sapmi.yaml` |
   | 1240–today | Germany, Austria, the Czech lands, Switzerland, Liechtenstein, South Tyrol and Trentino (from 1815 also Swedish Pomerania and Bremen-Verden) | `german-lands.yaml` |
   | 1815–today | Sweden, Norway, Denmark | `denmark.yaml` |
@@ -737,6 +738,21 @@ they ever border, keeping curated colours.
   Volkhov (800–862), the Faroes (about 825–1035), Iceland (874–930) and
   Greenland (about 985 until the settlements were gone, about 1450). The
   label "Vikings" over Scandinavia runs from 793 to 1066.
+- **Scandinavia before 1240.** The peoples are drawn one by one, as the
+  sources name them, never as one Scandinavian mark: the Svear (from
+  Tacitus, 98), the Götar (Ptolemy, about 150), the Danes (about 500), and
+  the Gutar, the small lands of Småland and the peoples of Norway that
+  Jordanes lists and scholars can place (551). Land no source names a people
+  for has no heat mark.
+  The kingdoms: Norway's petty kingdoms (about 700), Denmark (about 710,
+  Zealand 726, Scania, Halland and Blekinge 800) and the kingdom of the Svear
+  around Lake Mälaren (about 750, Birka). Möre and Öland (`SE-H!`, split from
+  the rest of Kalmar, `SE-H~north`) and Gotland are drawn in it from about
+  890 (Wulfstan), Västergötland, Dalsland, Östergötland and the rest of
+  Småland from about 1000, when Olof Skötkonung ruled both the Svear and the
+  Götar; from then on it is Sweden (`events/sweden.yaml`). The Gutar keep
+  their heat mark over the fill: they governed themselves, paying tribute,
+  until Valdemar IV took Gotland (drawn Danish from 1360).
 - **Iran, Iraq, Afghanistan and Central Asia.** The Abbasids in 800, then the
   Tahirids (821), Saffarids (861), Samanids (873), Alids of Tabaristan,
   Ziyarids, Buyids (934–1062), Ghaznavids (962) and Karakhanids (999); the
