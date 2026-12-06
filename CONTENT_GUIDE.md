@@ -844,8 +844,9 @@ they ever border, keeping curated colours.
   (`KP-08~yonghung`, the old Hwaju).
 - **Southeast Asia** (`southeast-asia.yaml`). The Tai have a heat mark
   that follows their move south from the borderlands of Guangxi (about 700)
-  to the Mekong, the Shan plateau, the Yom and Nan valleys and Assam, until
-  their own states took the land (Lan Xang, 1353). Burma: `pyu` and `ramanya`
+  to the Mekong, the Shan plateau and the Nan and upper Yom valleys, until
+  their own states took the land (Lan Xang, 1353); their stages also reach
+  Sukhothai and Assam. Burma: `pyu` and `ramanya`
   (the Mon), `pagan` (849, Lower Burma 1057), and after 1287 `pinya`
   (Myinsaing until 1313), `sagaing`, `ava` (1364), `hanthawaddy` (the Mon
   kingdom of Lower Burma, again 1740–1757), `prome` (1482–1542), `toungoo`
@@ -983,8 +984,8 @@ they ever border, keeping curated colours.
   Tuareg, Reguibat, Tubu, Beja, Zaghawa and Kababish, until a colony
   occupies the main post of the region or a treaty with a state fixes its
   border (Egypt–Sudan 1899, Tunisia–Tripolitania 1910, Egypt–Libya 1925).
-  The Banu Hilal and Banu Sulaym have a heat mark from their move west
-  (1050) on the steppe no dynasty held, in Cyrenaica until 1640.
+  The Banu Hilal and Banu Sulaym have a heat mark from 1051, after their
+  move west (1050), on the steppe no dynasty held, in Cyrenaica until 1640.
   Italian Libya is the coast from 1912, falls back to Tripoli, Homs, Zuwara
   and the Cyrenaican coast in 1915 (the Senussi hold Ajdabiya), and grows
   again from 1922 to Kufra in 1931. Spain holds only Villa Cisneros and the
@@ -1001,10 +1002,11 @@ they ever border, keeping curated colours.
   the stations, district by district, and the lines the colonial powers
   agreed between themselves are dashed (`treaty-lines/africa.yaml`) until
   both sides held up to them. Stateless peoples are `none`, with heat marks;
-  those that migrated draw each dated stage (`moves`): the Oromo by the
-  gadaa periods of Bahrey (1554–1594), the Luo up the Nile to Nyanza, the
-  Ngoni from Zululand across the Zambezi to Lake Malawi and Songea
-  (1819–1848).
+  those that migrated draw each dated stage (`moves`), among them the Oromo
+  by the gadaa periods Bahrey recorded (1554–1594), the Luo up the Nile to
+  Nyanza (about 1450–1800), the Ngoni from Zululand across the Zambezi to
+  Lake Malawi and, after their split in 1848, to Mzimba, Songea and Chipata
+  (1819 to about 1870), and the Maasai, Fang, Chokwe, Yao and Somali.
   Central Africa: the Congo Free State holds the stations along the Congo
   (`CD-*~river`) from 1885, Lusambo from 1890, the Équateur and the Kwango
   from 1893, Maniema (the Swahili-Arab `congo-arabs`, about 1870–1893) and
