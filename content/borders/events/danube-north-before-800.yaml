@@ -18,11 +18,16 @@
 #   the Balts, the Finnic peoples and the Sámi have no owner; the peoples are
 #   heat marks in peoples/europe-ancient.yaml. The file's first owner is
 #   Histria on the Black Sea (about 630 BCE).
-# - The north stays plain land: no source before 800 names a kingdom there that
-#   held land, except the Danes under Sigfred, named in the Frankish annals
-#   from 777 and drawn over Jutland and Funen. Tacitus's king of the Suiones, the Danish
-#   king Ongendus (about 710) and the Danevirke (737) are not enough to draw a
-#   border.
+# - The north leads into the map of 800 (keyframe 0800) where the sources
+#   allow: the Norwegian petty kingdoms from about 700, when the first records
+#   begin and archaeology shows their seats; the kingdom of the Danes from
+#   Ongendus (about 710) over Jutland, Funen and Schleswig, and over Zealand
+#   from the Kanhave canal (726). No source before 800 tells of the Svear
+#   kingdom's land (Rimbert's Life of Ansgar, the first, describes Birka about
+#   830), and Tacitus's king of the Suiones is not enough to draw a border, so
+#   Sweden first holds land in 800, as do the Danes east of the Sound and in
+#   Viken. Until then that land has no owner and is covered by the heat marks
+#   of peoples/europe-ancient.yaml.
 # - Atoms are counties, cantons, Länder and municipalities; an atom changes
 #   hands with its main town, so lines are approximate. Rome's provinces are all
 #   one polity (roman-empire); a province is drawn from the year Rome conquered
@@ -365,16 +370,29 @@
   owners:
     bulgaria: [RO-CT, RO-TL]
 
+# ---- The north
+- date: "c. 700"
+  note: "About 700. When the first written records of Scandinavia begin, in the 700s, Norway is divided among small kingdoms and chiefdoms, the petty kingdoms; the archaeologist Bergljot Solberg reckons at least twenty. Their kings are known only from sagas written down in the 1100s and 1200s, but their seats show in the ground: the sea kings’ manor at Avaldsnes on the Karmsund, with the Storhaug ship burial of about 700, the mounds of Borre in Vestfold and the rich graves by the mouth of the Glomma. Hålogaland in the north is left out."
+  owners:
+    norse-petty-kingdoms: [NO-01, NO-02, NO-03, NO-04, NO-05, NO-06, NO-07, NO-08, NO-09, NO-10, NO-11, NO-12, NO-14, NO-15, NO-16, NO-17]
+- date: "c. 710"
+  note: "About 710. The missionary Willibrord visits Ongendus, king of the Danes, the first Danish king named in a written source (Alcuin’s Life of Willibrord); the market at Ribe, on the west coast of Jutland, has been laid out a few years before. The kingdom is drawn over Jutland, Funen and Schleswig; how far it reached is not recorded."
+  owners:
+    denmark: [DK-81, DK-82, DK-83, DE-SH~schleswig]
+- date: "726"
+  note: "The Kanhave canal is dug across Samsø (tree-ring date 726), so that a fleet can sail out on either side of the island and command the waters between Jutland, Funen and Zealand; in the 730s the Danevirke across the neck of Jutland is rebuilt with an oak palisade (737). Works on this scale point to a king who could call out labour from a wide area. Zealand, where the great halls of Lejre stood from about 550, is drawn in his kingdom from here; Bornholm, which still had a king of its own about 890, is not."
+  owners:
+    denmark: [DK-84!, DK-85]
+
 # ---- Charlemagne
 - date: "774"
   note: "Charlemagne conquers the Lombard kingdom; its Alpine valleys and Friuli come under Frankish rule."
   owners:
     frankish-kingdom: [CH-TI, SI-001, SI-004, SI-006, SI-007, SI-044, SI-046, SI-049, SI-053, SI-075, SI-084, SI-111, SI-128, SI-183]
 - date: "777"
-  note: "At the assembly of Paderborn, after the Frankish campaigns from 772, the Saxon nobles of Westphalia, Engria and Eastphalia submit to Charlemagne; Widukind flees to Sigfred, king of the Danes, who is named in the Frankish annals from this year; his kingdom is drawn over Jutland, Funen and Schleswig."
+  note: "At the assembly of Paderborn, after the Frankish campaigns from 772, the Saxon nobles of Westphalia, Engria and Eastphalia submit to Charlemagne; Widukind flees to Sigfred, king of the Danes, who is named in the Frankish annals from this year."
   owners:
     frankish-kingdom: [DE-NW!, DE-NW~mark, DE-NW~lippe, DE-NW~mr, DE-NI~oger!, DE-NI!, DE-NI~bs, DE-ST!, DE-ST~anhalt]
-    denmark: [DK-81, DK-82, DK-83, DE-SH~schleswig]
 - date: "785"
   note: "Widukind submits and is baptised at Attigny. Frankish rule reaches the lower Weser and the Elbe; the Frisians east of the Lauwers are subdued in the same year. Nordalbingia north of the Elbe follows only in 804."
   owners:
