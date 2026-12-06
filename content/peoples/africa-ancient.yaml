@@ -89,6 +89,8 @@
     - from: "c. 350"
       shape: [[31.0, 14.4], [30.4, 15.6], [30.8, 16.8], [31.8, 17.8], [32.8, 18.4], [33.8, 18.0], [34.2, 17.0], [34.0, 15.6], [33.6, 14.4], [32.6, 13.8], [31.6, 13.8]]
   until: "c. 568"
+  moves:
+    - {from: "c. 300", until: "c. 350", path: [[30.8, 15.6], [31.8, 16.4], [32.8, 17.2], [33.8, 17.6]]}
   countries: [sd]
   color: "#a9e6d9"
 
@@ -137,6 +139,8 @@
     - from: "c. -1300"
       shape: [[35.8, 1.2], [36.6, 1.2], [37.4, 0.4], [37.6, -0.8], [37.4, -2.0], [36.8, -3.2], [36.4, -4.4], [35.4, -4.4], [34.6, -3.6], [34.8, -2.4], [35.6, -2.0], [36.2, -1.2], [36.0, 0.2]]
   until: "c. 700"
+  moves:
+    - {from: "c. -1500", until: "c. -1300", path: [[36.0, 2.0], [36.2, 0.6], [36.0, -0.8], [35.8, -2.2]]}
   countries: [ke, tz, et]
   color: "#fdcbb5"
 
@@ -155,7 +159,7 @@
 
 - id: urewe-culture
   name: Urewe culture
-  note: The Urewe culture, the earliest iron-working farmers of the Great Lakes, is known from its dimple-based pottery and its iron-smelting furnaces, the earliest in the Kagera region west of Lake Victoria from about the 5th century BCE. By the turn of the era it had spread around the lake, from Rwanda, Burundi and Kivu to Uganda and Nyanza, among farmers who probably spoke Bantu languages. From the 6th century CE later pottery styles replaced it in most of the region.
+  note: The Urewe culture, the earliest iron-working farmers of the Great Lakes, is known from its dimple-based pottery and its iron-smelting furnaces, the earliest in the Kagera region west of Lake Victoria from about the 5th century BCE. Its farmers probably spoke Bantu languages and came from the west, along the northern edge of the rain forest or through it; the route is debated. By the turn of the era it had spread around the lake, from Rwanda, Burundi and Kivu to Uganda and Nyanza. From the 6th century CE later pottery styles replaced it in most of the region.
   sources:
     - {title: "Urewe (Wikipedia)", url: "https://en.wikipedia.org/wiki/Urewe"}
     - {title: "Bantu expansion (Wikipedia)", url: "https://en.wikipedia.org/wiki/Bantu_expansion"}
@@ -166,6 +170,9 @@
     - from: "c. 1"
       shape: [[28.8, -1.4], [29.0, -0.4], [29.8, 0.4], [31.0, 0.8], [32.4, 1.0], [33.6, 0.8], [34.4, 0.4], [34.8, -0.4], [34.4, -1.0], [33.4, -0.4], [32.4, -0.2], [31.8, -0.6], [31.8, -1.8], [31.6, -2.8], [30.8, -3.6], [29.8, -4.2], [29.0, -3.4], [28.8, -2.4]]
   until: "c. 600"
+  moves:
+    - {from: "c. -1000", until: "c. -500", path: [[25.4, 0.6], [26.8, 0.0], [28.0, -0.8], [29.0, -1.6], [30.2, -1.8]]}
+    - {from: "c. -500", until: "c. 1", path: [[31.2, -1.2], [31.6, 0.2], [32.8, 0.6], [34.2, 0.0]]}
   countries: [tz, rw, bi, ug, ke, cd]
   color: "#e8cbf6"
 
@@ -180,6 +187,8 @@
     - from: "c. 100"
       shape: [[37.4, -3.2], [38.4, -3.0], [39.4, -3.4], [39.8, -4.2], [39.4, -5.0], [39.0, -6.0], [38.8, -7.0], [38.0, -7.0], [37.6, -6.0], [37.4, -5.0], [37.2, -4.0]]
   until: "c. 600"
+  moves:
+    - {from: "c. 1", until: "c. 100", path: [[34.6, -0.8], [35.2, -1.6], [36.2, -2.6], [37.4, -3.3], [38.4, -3.9]]}
   countries: [ke, tz]
   color: "#c5e2b7"
 
@@ -215,10 +224,11 @@
 
 - id: bantu-speaking-farmers
   name: Bantu-speaking farmers
-  note: Linguists place the homeland of the Bantu languages in the highlands between Cameroon and Nigeria and date the start of their spread to 4,000 to 5,000 years ago. Farmers who spoke them reached central Cameroon about 1500 BCE and, moving through the rain forest along its rivers, reached its southern edge and central Angola by about 500 BCE. They lived in villages with pottery, yams and oil palms, and later iron. The eastern stream that reached the Great Lakes is drawn as the Urewe culture and the cultures after it. The farmers of the forest lived in villages and districts without states, and the heat mark ends in 800.
+  note: Linguists place the homeland of the Bantu languages in the highlands between Cameroon and Nigeria and date the start of their spread to 4,000 to 5,000 years ago. Farmers who spoke them reached central Cameroon about 1500 BCE and, moving through the rain forest along its rivers, reached its southern edge and central Angola by about 500 BCE; the routes, drawn here broadly as one along the coast and one up the Sangha and along the Congo, are still debated. They lived in villages with pottery, yams and oil palms, and later iron. The eastern stream that reached the Great Lakes is drawn as the Urewe culture and the cultures after it. The farmers of the forest lived in villages and districts without states, and the heat mark ends in 800.
   sources:
     - {title: "Bantu expansion (Wikipedia)", url: "https://en.wikipedia.org/wiki/Bantu_expansion"}
     - {title: "Jan Vansina, Paths in the Rainforests: Toward a History of Political Tradition in Equatorial Africa (1990)"}
+    - {title: "Rebecca Grollemund et al., Bantu expansion shows that habitat alters the route and pace of human dispersals, PNAS 112 (2015)", url: "https://doi.org/10.1073/pnas.1503793112"}
   ranges:
     - from: "c. -2000"
       shape: [[9.4, 5.2], [9.6, 6.2], [10.2, 6.9], [11.0, 7.0], [11.6, 6.6], [11.6, 5.8], [11.0, 5.2], [10.4, 4.8], [9.8, 4.8], [9.4, 4.9]]
@@ -227,6 +237,10 @@
     - from: "c. -500"
       shape: [[9.0, 4.4], [9.6, 6.4], [11.4, 7.0], [13.4, 5.6], [16.0, 4.4], [18.6, 4.2], [21.0, 4.0], [23.4, 3.6], [25.6, 2.4], [26.6, 0.6], [26.4, -2.0], [25.0, -3.8], [23.0, -5.0], [20.6, -6.4], [18.4, -8.6], [16.6, -11.2], [15.0, -12.8], [13.6, -12.4], [13.2, -10.4], [12.6, -8.2], [12.0, -6.2], [11.4, -4.6], [10.0, -3.0], [9.2, -1.4], [9.2, 0.6], [9.6, 2.4]]
   until: "800"
+  moves:
+    - {from: "c. -2000", until: "c. -1500", path: [[10.4, 6.0], [11.0, 5.2], [11.6, 4.4], [12.4, 3.9]]}
+    - {from: "c. -1500", until: "c. -500", path: [[11.6, 3.0], [11.2, 1.6], [10.8, -0.4], [11.8, -2.8], [12.8, -4.6], [13.4, -6.2], [13.8, -8.6], [15.0, -11.6]]}
+    - {from: "c. -1500", until: "c. -500", path: [[13.0, 3.2], [15.4, 2.6], [16.4, 0.8], [17.6, -1.0], [19.4, -0.6], [22.0, 0.4], [25.0, 0.6]]}
   countries: [cm, ng, gq, ga, cg, cf, cd, ao]
   color: "#c5e2b7"
 
@@ -240,6 +254,8 @@
     - from: "c. 300"
       shape: [[32.6, -9.6], [33.6, -9.4], [34.6, -10.0], [35.2, -11.4], [35.6, -13.0], [35.8, -14.6], [35.4, -16.2], [34.6, -16.6], [33.8, -15.6], [33.0, -14.6], [32.2, -13.6], [32.0, -12.0], [32.2, -10.6]]
   until: "800"
+  moves:
+    - {from: "c. 200", until: "c. 300", path: [[31.6, -3.8], [32.4, -5.6], [33.0, -7.4], [33.6, -9.0], [34.0, -10.4]]}
   countries: [mw, zm, mz]
   color: "#fdcbb5"
 
@@ -267,6 +283,8 @@
     - from: "c. 200"
       shape: [[35.6, -23.4], [35.2, -24.6], [33.8, -25.4], [33.0, -25.8], [32.8, -26.8], [32.5, -28.0], [32.0, -29.2], [31.2, -30.0], [30.6, -29.8], [31.2, -28.6], [31.8, -27.4], [32.0, -26.2], [32.4, -25.2], [33.4, -24.4], [34.4, -23.6], [35.0, -23.2]]
   until: "c. 500"
+  moves:
+    - {from: "c. 100", until: "c. 200", path: [[39.0, -6.6], [39.4, -8.6], [40.2, -10.6], [40.6, -13.0], [40.0, -15.6], [37.6, -17.6], [35.6, -20.4], [35.4, -22.8]]}
   countries: [mz, za, sz]
   color: "#fdcbb5"
 
@@ -285,6 +303,9 @@
         - [[27.6, -23.0], [28.6, -22.4], [30.0, -22.4], [31.2, -22.6], [31.6, -23.6], [31.4, -24.8], [30.6, -25.6], [29.4, -25.8], [28.2, -25.4], [27.4, -24.6], [27.2, -23.8]]
         - [[29.8, -27.6], [30.4, -27.3], [31.0, -27.2], [31.6, -27.3], [32.0, -27.6], [31.8, -28.6], [31.2, -29.6], [30.4, -30.2], [29.8, -29.6], [29.4, -28.6]]
   until: "800"
+  moves:
+    - {from: "c. 400", until: "c. 500", path: [[26.6, -17.0], [27.0, -18.8], [27.6, -20.6], [28.4, -22.0], [29.2, -22.8]]}
+    - {from: "c. 600", until: "c. 650", path: [[31.0, -24.6], [31.6, -25.6], [31.6, -26.6], [31.0, -27.6]]}
   countries: [za]
   color: "#fdcbb5"
 
@@ -303,6 +324,8 @@
         - [[21.6, -18.4], [23.0, -18.0], [24.6, -18.2], [25.8, -19.2], [27.0, -19.4], [28.4, -19.4], [29.6, -19.8], [29.8, -20.8], [29.2, -21.6], [27.8, -21.8], [26.2, -21.6], [25.4, -21.4], [23.8, -21.6], [22.4, -21.0], [21.6, -20.2], [21.2, -19.2]]
         - [[17.0, -28.6], [17.8, -29.0], [18.4, -30.4], [18.8, -31.6], [19.2, -32.8], [19.6, -33.8], [19.0, -34.4], [18.4, -34.2], [18.0, -33.2], [17.8, -32.0], [17.4, -30.8], [16.8, -29.6]]
   until: "800"
+  moves:
+    - {from: "c. 200", until: "c. 500", path: [[23.0, -20.6], [22.2, -23.4], [20.8, -26.4], [19.8, -28.6], [18.8, -31.0], [18.6, -33.4]]}
   countries: [bw, zw, na, za]
   color: "#c5e2b7"
 

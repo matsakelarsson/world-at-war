@@ -3,6 +3,34 @@
 # date. A heat mark ends when the people lost control of its land: conquest,
 # the end of armed resistance, or submission to a colonial administration.
 
+# ---- North Africa
+
+- id: banu-hilal
+  note: The Banu Hilal and the Banu Sulaym, Arab Bedouin tribes camping in Upper Egypt, were sent west by the Fatimid caliph in 1050 against the Zirids, who had broken with Cairo. The Sulaym stayed in Cyrenaica; the Hilal went on through Tripolitania, routed the Zirid army at Haydaran in April 1052 and, after the sack of Kairouan in 1057, held the steppe of inland Ifriqiya, where they pressed on west into the high plains of the Hammadids. The Almohads took Ifriqiya in 1160 and in 1187–1188 moved Hilali tribes to the Atlantic plains of Morocco. The Bedouin of Cyrenaica, who trace their descent to the Sulaym, held the plateau until the Ottoman pashas of Tripoli took Barqa in 1640.
+  sources:
+    - {title: "Banu Hilal (Wikipedia)", url: "https://en.wikipedia.org/wiki/Banu_Hilal"}
+    - {title: "Banu Sulaym (Wikipedia)", url: "https://en.wikipedia.org/wiki/Banu_Sulaym"}
+    - {title: "Hilalian invasion of Ifriqiya (Wikipedia)", url: "https://en.wikipedia.org/wiki/Hilalian_invasion_of_Ifriqiya"}
+    - {title: "Jamil M. Abun-Nasr, A History of the Maghrib in the Islamic Period (1987)"}
+    - {title: "E. E. Evans-Pritchard, The Sanusi of Cyrenaica (1949)"}
+  ranges:
+    - from: "1051"
+      shape: [[19.6, 30.4], [20.4, 30.2], [21.6, 30.4], [22.8, 30.8], [23.6, 31.4], [23.4, 32.2], [22.6, 32.8], [21.6, 32.9], [20.6, 32.6], [20.0, 32.0], [19.6, 31.2], [18.6, 30.8], [17.4, 30.6], [16.8, 30.8], [17.6, 30.2], [18.6, 30.0]]
+    - from: "1057-11"
+      shape:
+        - [[19.6, 30.4], [20.4, 30.2], [21.6, 30.4], [22.8, 30.8], [23.6, 31.4], [23.4, 32.2], [22.6, 32.8], [21.6, 32.9], [20.6, 32.6], [20.0, 32.0], [19.6, 31.2], [18.6, 30.8], [17.4, 30.6], [16.8, 30.8], [17.6, 30.2], [18.6, 30.0]]
+        - [[8.4, 35.4], [8.8, 36.0], [9.6, 35.9], [10.1, 35.6], [9.6, 35.0], [9.4, 34.4], [9.6, 33.9], [10.0, 33.3], [10.4, 32.8], [11.4, 32.2], [12.4, 31.9], [13.4, 31.9], [14.4, 31.8], [15.0, 31.3], [14.6, 30.6], [13.4, 30.6], [12.0, 30.9], [10.8, 31.4], [9.8, 32.2], [9.2, 33.2], [8.4, 34.0], [8.0, 34.8]]
+    - from: "1160-01-22"
+      shape: [[19.6, 30.4], [20.4, 30.2], [21.6, 30.4], [22.8, 30.8], [23.6, 31.4], [23.4, 32.2], [22.6, 32.8], [21.6, 32.9], [20.6, 32.6], [20.0, 32.0], [19.6, 31.2], [18.6, 30.8], [17.4, 30.6], [16.8, 30.8], [17.6, 30.2], [18.6, 30.0]]
+  until: "1640"
+  moves:
+    - {from: "1050", until: "1051", path: [[31.0, 27.2], [30.2, 29.6], [28.6, 30.8], [26.4, 31.4], [24.2, 31.9], [22.4, 32.4]]}
+    - {from: "1051", until: "1052-04-14", path: [[20.4, 31.4], [18.6, 30.6], [16.6, 31.0], [14.8, 31.6], [12.6, 32.2], [11.0, 33.0], [10.1, 33.8]]}
+    - {from: "1057-11", until: "1090", path: [[9.6, 35.4], [8.2, 35.5], [6.8, 35.6], [5.6, 35.7], [4.8, 35.7]]}
+    - {from: "1187", until: "1188", path: [[9.0, 35.2], [6.4, 35.8], [3.4, 35.6], [0.6, 35.1], [-1.8, 34.6], [-3.6, 34.2], [-5.0, 34.0], [-6.4, 33.6]]}
+  countries: [ly, tn, dz, eg, ma]
+  color: "#fdcbb5"
+
 # ---- The Sahara
 
 - id: tuareg
@@ -26,7 +54,7 @@
     - {title: "Tony Hodges, Western Sahara: The Roots of a Desert War (1983)"}
   ranges:
     - from: "1700"
-      shape: [[-13.0, 21.5], [-10.0, 21.0], [-6.0, 22.5], [-4.8, 25.0], [-6.0, 27.6], [-8.7, 28.2], [-11.5, 27.5], [-12.5, 26.0], [-13.5, 24.0]]
+      shape: [[-13.0, 21.5], [-10.0, 21.0], [-8.0, 21.75], [-6.0, 22.5], [-4.8, 25.0], [-6.0, 27.6], [-8.7, 28.2], [-11.5, 27.5], [-12.5, 26.0], [-13.5, 24.0]]
   until: "1934-03"
   countries: [eh, mr, dz, ma]
   color: "#aae1f8"
@@ -38,7 +66,7 @@
     - {title: "Jean Chapelle, Nomades noirs du Sahara (1957)"}
   ranges:
     - from: "800"
-      shape: [[13.0, 18.5], [16.0, 17.0], [19.5, 16.0], [23.0, 16.5], [23.5, 19.5], [21.0, 22.0], [17.5, 23.2], [14.5, 22.5], [12.8, 20.5]]
+      shape: [[13.0, 18.5], [16.0, 17.0], [19.5, 16.0], [23.0, 16.5], [23.5, 19.5], [21.0, 22.0], [19.25, 22.6], [17.5, 23.2], [14.5, 22.5], [12.8, 20.5]]
   until: "1930"
   countries: [td, ne, ly]
   color: "#fdcbb5"
@@ -65,7 +93,7 @@
     - {title: "R. S. O’Fahey, The Darfur Sultanate: A History (2008)"}
   ranges:
     - from: "1300"
-      shape: [[21.8, 14.8], [24.5, 14.9], [25.8, 16.2], [24.8, 17.6], [22.6, 17.2], [21.6, 16.0]]
+      shape: [[21.8, 14.8], [23.15, 14.85], [24.5, 14.9], [25.15, 15.55], [25.8, 16.2], [25.3, 16.9], [24.8, 17.6], [23.7, 17.4], [22.6, 17.2], [21.6, 16.0]]
   until: "1916-05-23"
   countries: [sd, td]
   color: "#fdcbb5"
@@ -77,7 +105,7 @@
     - {title: "Talal Asad, The Kababish Arabs (1970)"}
   ranges:
     - from: "1700"
-      shape: [[27.4, 14.9], [30.4, 15.1], [31.0, 16.5], [30.0, 18.0], [28.0, 18.5], [27.0, 16.5]]
+      shape: [[27.4, 14.9], [28.9, 15.0], [30.4, 15.1], [31.0, 16.5], [30.5, 17.25], [30.0, 18.0], [29.0, 18.25], [28.0, 18.5], [27.5, 17.5], [27.0, 16.5]]
   until: "1899-01-19"
   countries: [sd]
   color: "#aae1f8"
@@ -92,10 +120,13 @@
     - {title: "Christopher Chamberlin, The Migration of the Fang into Central Gabon during the Nineteenth Century (1978)"}
   ranges:
     - from: "1800"
-      shape: [[10.2, 3.2], [12.8, 3.3], [13.4, 2.2], [13.4, 1.0], [12.6, 0.6], [11.8, 1.2], [10.8, 1.6], [10.0, 2.2]]
+      shape: [[10.2, 3.2], [10.85, 3.23], [11.5, 3.25], [12.8, 3.3], [13.4, 2.2], [13.4, 1.0], [12.6, 0.6], [11.8, 1.2], [10.8, 1.6], [10.0, 2.2]]
     - from: "1850"
-      shape: [[9.6, 3.2], [12.5, 3.3], [13.3, 2.0], [13.5, 0.0], [12.0, -0.8], [10.5, -0.5], [9.5, 0.6], [9.4, 1.8]]
+      shape: [[9.6, 3.2], [11.05, 3.25], [12.5, 3.3], [13.3, 2.0], [13.4, 1.0], [13.5, 0.0], [12.0, -0.8], [10.5, -0.5], [9.5, 0.6], [9.4, 1.8]]
   until: "1910"
+  moves:
+    - {from: "1800", until: "1850", path: [[12.2, 2.8], [11.4, 1.9], [10.6, 1.0], [9.8, 0.4]]}
+    - {from: "1800", until: "1850", path: [[12.4, 1.8], [11.8, 0.8], [11.2, 0.0], [10.6, -0.5]]}
   countries: [ga, cm, gq]
   color: "#aae1f8"
 
@@ -107,7 +138,7 @@
     - {title: "Robert Harms, The End of Red Rubber: A Reassessment (1975)"}
   ranges:
     - from: "1500"
-      shape: [[18.5, 0.5], [21.5, 1.0], [24.0, -0.5], [24.5, -2.5], [22.5, -3.6], [19.5, -3.0], [18.2, -1.5]]
+      shape: [[18.5, 0.5], [20.0, 0.75], [21.5, 1.0], [22.75, 0.25], [24.0, -0.5], [24.5, -2.5], [22.5, -3.6], [21.0, -3.3], [19.5, -3.0], [18.2, -1.5]]
   until: "1893"
   countries: [cd]
   color: "#aae1f8"
@@ -119,7 +150,7 @@
     - {title: "Dennis D. Cordell, Dar al-Kuti and the Last Years of the Trans-Saharan Slave Trade (1985)"}
   ranges:
     - from: "1800"
-      shape: [[19.0, 5.0], [22.5, 5.2], [23.5, 6.5], [22.5, 8.5], [20.5, 8.6], [19.0, 7.2]]
+      shape: [[19.0, 5.0], [20.75, 5.1], [22.5, 5.2], [23.5, 6.5], [23.0, 7.5], [22.5, 8.5], [20.5, 8.6], [19.75, 7.9], [19.0, 7.2], [19.0, 6.1]]
   until: "1899"
   countries: [cf]
   color: "#aae1f8"
@@ -131,7 +162,7 @@
     - {title: "Thomas O’Toole, The Central African Republic: The Continent’s Hidden Heart (1986)"}
   ranges:
     - from: "1800"
-      shape: [[13.6, 3.8], [16.2, 4.0], [16.8, 5.5], [16.3, 7.0], [14.5, 7.3], [13.6, 6.0]]
+      shape: [[13.6, 3.8], [14.9, 3.9], [16.2, 4.0], [16.5, 4.75], [16.8, 5.5], [16.3, 7.0], [15.4, 7.15], [14.5, 7.3], [13.6, 6.0], [13.6, 4.9]]
   until: "1931"
   countries: [cf, cm]
   color: "#fdcbb5"
@@ -140,14 +171,20 @@
 
 - id: maasai
   name: Maasai
-  note: The Maasai, cattle herders organised in sections and age sets under ritual leaders (laibon), held the grasslands of the Rift Valley from Laikipia to the Maasai steppe. Cattle plague and smallpox in the 1890s weakened them, and the British moved the Kenyan Maasai into reserves by the agreements of 1904 and 1911.
+  note: The Maasai, cattle herders organised in sections and age sets under ritual leaders (laibon), held the grasslands of the Rift Valley from Laikipia to the Maasai steppe. By their own traditions they came from the plains west of Lake Turkana and moved south along the Rift from about the 1500s, reaching central Tanzania in the 1700s. Cattle plague and smallpox in the 1890s weakened them, and the British moved the Kenyan Maasai into reserves by the agreements of 1904 and 1911.
   sources:
     - {title: "Richard Waller, The Maasai and the British 1895–1905 (1976)"}
     - {title: "Lotte Hughes, Moving the Maasai: A Colonial Misadventure (2006)"}
+    - {title: "Thomas Spear and Richard Waller (eds.), Being Maasai: Ethnicity and Identity in East Africa (1993)"}
+    - {title: "Maasai people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Maasai_people"}
   ranges:
+    - from: "c. 1500"
+      shape: [[34.8, 2.6], [35.3, 2.4], [35.8, 2.6], [36.0, 3.1], [35.9, 3.6], [35.8, 4.1], [35.4, 4.4], [35.0, 4.3], [34.7, 3.9], [34.6, 3.4], [34.6, 3.0]]
     - from: "1700"
-      shape: [[35.4, 0.3], [36.9, 0.6], [37.4, -1.0], [37.9, -3.0], [37.6, -5.0], [36.5, -6.0], [35.6, -5.0], [35.0, -3.2], [35.2, -1.5]]
+      shape: [[35.4, 0.3], [36.9, 0.6], [37.4, -1.0], [37.65, -2.0], [37.9, -3.0], [37.6, -5.0], [36.5, -6.0], [35.6, -5.0], [35.0, -3.2], [35.2, -1.5]]
   until: "1911"
+  moves:
+    - {from: "c. 1500", until: "1700", path: [[35.6, 3.2], [35.6, 2.0], [35.8, 1.0], [36.1, 0.2], [36.3, -0.8], [36.5, -2.4], [36.7, -4.2]]}
   countries: [ke, tz]
   color: "#fdcbb5"
 
@@ -158,7 +195,7 @@
     - {title: "A. T. Matson, Nandi Resistance to British Rule 1890–1906 (1972)"}
   ranges:
     - from: "1800"
-      shape: [[34.8, 0.0], [35.4, 0.0], [35.5, 0.5], [35.3, 0.8], [34.9, 0.7]]
+      shape: [[34.8, 0.0], [35.1, 0.0], [35.4, 0.0], [35.45, 0.25], [35.5, 0.5], [35.4, 0.65], [35.3, 0.8], [35.1, 0.75], [34.9, 0.7], [34.85, 0.35]]
   until: "1905-10"
   countries: [ke]
   color: "#aae1f8"
@@ -170,7 +207,7 @@
     - {title: "Godfrey Muriuki, A History of the Kikuyu 1500–1900 (1974)"}
   ranges:
     - from: "1600"
-      shape: [[36.6, -1.3], [37.2, -1.3], [37.4, -0.6], [37.2, 0.1], [36.8, 0.0], [36.6, -0.6]]
+      shape: [[36.6, -1.3], [37.2, -1.3], [37.3, -0.95], [37.4, -0.6], [37.3, -0.25], [37.2, 0.1], [36.8, 0.0], [36.7, -0.3], [36.6, -0.6], [36.6, -0.95]]
   until: "1904"
   countries: [ke]
   color: "#c5e2b7"
@@ -182,10 +219,40 @@
     - {title: "John Lamphear, The Scattering Time: Turkana Responses to Colonial Rule (1992)"}
   ranges:
     - from: "1800"
-      shape: [[34.2, 2.0], [35.8, 1.8], [36.3, 3.0], [36.0, 4.6], [35.0, 4.8], [34.2, 3.8]]
+      shape: [[34.2, 2.0], [35.0, 1.9], [35.8, 1.8], [36.05, 2.4], [36.3, 3.0], [36.15, 3.8], [36.0, 4.6], [35.0, 4.8], [34.2, 3.8], [34.2, 2.9]]
   until: "1920-07-23"
   countries: [ke]
   color: "#e8cbf6"
+
+- id: luo
+  name: Luo
+  note: The Luo, herders, farmers and fishers, trace their origin to the Bahr el Ghazal in South Sudan. From about the 1400s groups moved south along the Nile to Pubungu (Pakwach) in northern Uganda, where they parted. The Acholi and Alur took the land north and west of the Nile; others went east by Lake Kyoga and Budama into Nyanza, where the first settlers reached Ramogi hill in the early 1500s, and in the 1700s the Joluo crossed the Winam Gulf into South Nyanza. They lived in clans and small chiefdoms, without a state. Nyanza came under the Uganda Protectorate in 1896, Acholi under British posts by 1911.
+  sources:
+    - {title: "Luo peoples (Wikipedia)", url: "https://en.wikipedia.org/wiki/Luo_peoples"}
+    - {title: "Bethwell A. Ogot, History of the Southern Luo: Migration and Settlement 1500–1900 (1967)"}
+    - {title: "Ronald R. Atkinson, The Roots of Ethnicity: The Origins of the Acholi of Uganda before 1800 (1994)"}
+  ranges:
+    - from: "c. 1450"
+      shape: [[28.4, 7.0], [28.8, 7.8], [29.4, 8.4], [30.2, 8.6], [30.8, 8.2], [31.0, 7.4], [30.7, 6.6], [30.2, 6.0], [29.4, 5.9], [28.8, 6.3]]
+    - from: "c. 1500"
+      shape: [[31.0, 2.4], [31.6, 2.6], [32.2, 2.6], [32.8, 2.7], [33.4, 2.9], [33.5, 3.4], [33.2, 3.8], [32.6, 3.9], [32.0, 3.7], [31.6, 3.5], [31.3, 3.1], [31.0, 2.8]]
+    - from: "c. 1550"
+      shape:
+        - [[31.0, 2.4], [31.6, 2.6], [32.2, 2.6], [32.8, 2.7], [33.4, 2.9], [33.5, 3.4], [33.2, 3.8], [32.6, 3.9], [32.0, 3.7], [31.6, 3.5], [31.3, 3.1], [31.0, 2.8]]
+        - [[33.9, -0.1], [34.2, 0.3], [34.4, 0.6], [34.8, 0.5], [35.0, 0.2], [34.9, -0.1], [34.6, -0.1], [34.3, -0.2], [34.1, -0.3], [33.9, -0.3]]
+    - from: "c. 1800"
+      shape:
+        - [[31.0, 2.4], [31.6, 2.6], [32.2, 2.6], [32.8, 2.7], [33.4, 2.9], [33.5, 3.4], [33.2, 3.8], [32.6, 3.9], [32.0, 3.7], [31.6, 3.5], [31.3, 3.1], [31.0, 2.8]]
+        - [[33.9, -0.1], [34.2, 0.3], [34.4, 0.6], [34.8, 0.5], [35.0, 0.2], [34.9, -0.4], [34.7, -0.8], [34.5, -1.1], [34.2, -1.0], [34.1, -0.6], [33.9, -0.3]]
+    - from: "1896-06-30"
+      shape: [[31.0, 2.4], [31.6, 2.6], [32.2, 2.6], [32.8, 2.7], [33.4, 2.9], [33.5, 3.4], [33.2, 3.8], [32.6, 3.9], [32.0, 3.7], [31.6, 3.5], [31.3, 3.1], [31.0, 2.8]]
+  until: "1911"
+  moves:
+    - {from: "c. 1450", until: "c. 1500", path: [[29.8, 7.0], [30.6, 6.0], [31.4, 5.0], [31.7, 3.8], [31.4, 2.5]]}
+    - {from: "c. 1500", until: "c. 1550", path: [[31.6, 2.5], [32.4, 2.0], [33.4, 1.6], [34.0, 0.9], [34.2, 0.2]]}
+    - {from: "c. 1750", until: "c. 1800", path: [[34.6, 0.0], [34.8, -0.2], [34.7, -0.5], [34.4, -0.8]]}
+  countries: [ss, ug, ke]
+  color: "#c7d6ff"
 
 - id: karamojong
   name: Karamojong
@@ -194,7 +261,7 @@
     - {title: "John Lamphear, The Scattering Time: Turkana Responses to Colonial Rule (1992)"}
   ranges:
     - from: "1800"
-      shape: [[33.7, 1.7], [34.9, 1.6], [34.6, 3.0], [34.2, 3.9], [33.6, 3.6], [33.4, 2.6]]
+      shape: [[33.7, 1.7], [34.3, 1.65], [34.9, 1.6], [34.75, 2.3], [34.6, 3.0], [34.4, 3.45], [34.2, 3.9], [33.6, 3.6], [33.5, 3.1], [33.4, 2.6]]
   until: "1921"
   countries: [ug]
   color: "#fdc6d6"
@@ -206,7 +273,7 @@
     - {title: "John Tosh, Clan Leaders and Colonial Chiefs in Lango (1978)"}
   ranges:
     - from: "1700"
-      shape: [[32.4, 1.8], [33.6, 1.7], [33.7, 2.5], [33.1, 2.9], [32.4, 2.6]]
+      shape: [[32.4, 1.8], [33.0, 1.75], [33.6, 1.7], [33.65, 2.1], [33.7, 2.5], [33.4, 2.7], [33.1, 2.9], [32.75, 2.75], [32.4, 2.6], [32.4, 2.2]]
   until: "1911"
   countries: [ug]
   color: "#e8d6a7"
@@ -220,7 +287,7 @@
     - {title: "Jan-Bart Gewald, Herero Heroes: A Socio-Political History of the Herero of Namibia 1890–1923 (1999)"}
   ranges:
     - from: "1800"
-      shape: [[14.4, -19.0], [16.4, -19.3], [18.4, -20.0], [19.6, -21.3], [19.3, -22.8], [17.6, -23.2], [16.2, -22.6], [15.0, -21.5], [13.8, -19.8]]
+      shape: [[14.4, -19.0], [16.4, -19.3], [17.4, -19.65], [18.4, -20.0], [19.6, -21.3], [19.3, -22.8], [17.6, -23.2], [16.2, -22.6], [15.0, -21.5], [13.8, -19.8]]
   until: "1904-08-11"
   countries: [na]
   color: "#aae1f8"
@@ -233,7 +300,7 @@
     - {title: "Jan-Bart Gewald, Herero Heroes (1999)"}
   ranges:
     - from: "1800"
-      shape: [[16.0, -24.0], [17.6, -23.6], [19.4, -24.2], [19.8, -26.4], [19.4, -28.2], [17.6, -28.6], [16.3, -27.8], [15.8, -26.0]]
+      shape: [[16.0, -24.0], [17.6, -23.6], [19.4, -24.2], [19.6, -25.3], [19.8, -26.4], [19.4, -28.2], [17.6, -28.6], [16.3, -27.8], [15.8, -26.0], [15.9, -25.0]]
   until: "1907-03-31"
   countries: [na]
   color: "#c5e2b7"
@@ -245,10 +312,71 @@
     - {title: "Alan Barnard, Hunters and Herders of Southern Africa (1992)"}
   ranges:
     - from: "1600"
-      shape: [[19.6, -19.6], [21.6, -19.4], [23.6, -20.6], [25.0, -22.0], [24.6, -24.0], [22.6, -25.6], [20.6, -25.4], [19.6, -23.6], [19.2, -21.4]]
+      shape: [[19.6, -19.6], [21.6, -19.4], [23.6, -20.6], [25.0, -22.0], [24.6, -24.0], [23.6, -24.8], [22.6, -25.6], [20.6, -25.4], [19.6, -23.6], [19.2, -21.4]]
   until: "1899"
   countries: [bw, na]
   color: "#fdcbb5"
+
+- id: ngoni
+  name: Ngoni
+  note: The Ngoni were the followers of Zwangendaba, a commander of Zwide’s Ndwandwe, who fled north after Shaka defeated the Ndwandwe in 1819 and lived near Delagoa Bay until Soshangane drove them on. They ravaged the Zimbabwe plateau in 1833–1835, crossed the Zambezi near Zumbo in November 1835 and went north between the Luangwa and Lake Malawi to the Fipa plateau, which they reached around 1840, gathering captives into their age regiments on the way. After Zwangendaba died at Mapupo in 1848 they split. Mbelwa led the largest group to Mzimba, Mpezeni went by Bemba country to the hills of Chipata, and the Gwangara took Songea. The Maseko Ngoni, who had crossed the Zambezi near Sena and settled at Songea, fell back south around the lake to the Kirk Range. The British defeated the Maseko in 1896 and Mpezeni in 1898, the Germans founded Songea in 1897, and Mbelwa’s Ngoni accepted British rule in 1904.
+  sources:
+    - {title: "Ngoni people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Ngoni_people"}
+    - {title: "Zwangendaba (Britannica)", url: "https://www.britannica.com/biography/Zwangendaba"}
+    - {title: "J. D. Omer-Cooper, The Zulu Aftermath: A Nineteenth-Century Revolution in Bantu Africa (1966)"}
+    - {title: "Thomas Spear, Zwangendaba’s Ngoni 1821–1890: A Political and Social History of a Migration (1972)"}
+  ranges:
+    - from: "1821"
+      shape: [[32.0, -26.0], [31.98, -25.6], [32.0, -25.2], [32.15, -24.95], [32.5, -24.85], [32.9, -24.9], [33.1, -25.1], [32.95, -25.35], [32.75, -25.6], [32.55, -25.85], [32.3, -26.05]]
+    - from: "1833"
+      shape: [[30.6, -16.1], [31.0, -15.9], [31.5, -16.0], [31.9, -16.2], [32.2, -16.5], [32.1, -16.9], [31.7, -17.1], [31.2, -17.2], [30.8, -17.1], [30.5, -16.8], [30.4, -16.4]]
+    - from: "1836"
+      shape: [[30.8, -13.9], [31.2, -13.5], [31.7, -13.3], [32.2, -13.4], [32.5, -13.7], [32.4, -14.1], [32.0, -14.3], [31.5, -14.4], [31.0, -14.4], [30.7, -14.2]]
+    - from: "c. 1840"
+      shape: [[31.0, -7.4], [31.6, -7.2], [32.2, -7.5], [32.5, -8.0], [32.4, -8.5], [32.0, -8.8], [31.5, -8.8], [31.1, -8.6], [30.8, -8.1], [30.8, -7.7]]
+    - from: "c. 1845"
+      shape:
+        - [[31.0, -7.4], [31.6, -7.2], [32.2, -7.5], [32.5, -8.0], [32.4, -8.5], [32.0, -8.8], [31.5, -8.8], [31.1, -8.6], [30.8, -8.1], [30.8, -7.7]]
+        - [[34.9, -10.4], [35.4, -10.0], [36.0, -10.1], [36.5, -10.5], [36.5, -11.0], [36.1, -11.3], [35.6, -11.4], [35.1, -11.2], [34.9, -10.8], [34.8, -10.6]]
+    - from: "c. 1855"
+      shape:
+        - [[33.2, -12.2], [33.3, -11.6], [33.5, -11.0], [33.9, -10.9], [34.2, -11.3], [34.2, -11.8], [34.0, -12.3], [33.8, -12.5], [33.5, -12.5], [33.3, -12.4]]
+        - [[34.9, -10.4], [35.4, -10.0], [36.0, -10.1], [36.5, -10.5], [36.5, -11.0], [36.1, -11.3], [35.6, -11.4], [35.1, -11.2], [34.9, -10.8], [34.8, -10.6]]
+    - from: "c. 1867"
+      shape:
+        - [[33.2, -12.2], [33.3, -11.6], [33.5, -11.0], [33.9, -10.9], [34.2, -11.3], [34.2, -11.8], [34.0, -12.3], [33.8, -12.5], [33.5, -12.5], [33.3, -12.4]]
+        - [[34.9, -10.4], [35.4, -10.0], [36.0, -10.1], [36.5, -10.5], [36.5, -11.0], [36.1, -11.3], [35.6, -11.4], [35.1, -11.2], [34.9, -10.8], [34.8, -10.6]]
+        - [[34.3, -14.0], [34.6, -13.9], [34.8, -14.0], [34.9, -14.4], [34.9, -14.9], [34.8, -15.2], [34.6, -15.1], [34.5, -14.8], [34.4, -14.5], [34.3, -14.2]]
+    - from: "c. 1870"
+      shape:
+        - [[33.2, -12.2], [33.3, -11.6], [33.5, -11.0], [33.9, -10.9], [34.2, -11.3], [34.2, -11.8], [34.0, -12.3], [33.8, -12.5], [33.5, -12.5], [33.3, -12.4]]
+        - [[34.9, -10.4], [35.4, -10.0], [36.0, -10.1], [36.5, -10.5], [36.5, -11.0], [36.1, -11.3], [35.6, -11.4], [35.1, -11.2], [34.9, -10.8], [34.8, -10.6]]
+        - [[34.3, -14.0], [34.6, -13.9], [34.8, -14.0], [34.9, -14.4], [34.9, -14.9], [34.8, -15.2], [34.6, -15.1], [34.5, -14.8], [34.4, -14.5], [34.3, -14.2]]
+        - [[32.0, -13.0], [32.4, -12.7], [32.9, -12.8], [33.1, -13.1], [33.0, -13.5], [32.7, -13.8], [32.4, -13.9], [32.1, -13.8], [31.9, -13.6], [31.9, -13.3]]
+    - from: "1896-10"
+      shape:
+        - [[33.2, -12.2], [33.3, -11.6], [33.5, -11.0], [33.9, -10.9], [34.2, -11.3], [34.2, -11.8], [34.0, -12.3], [33.8, -12.5], [33.5, -12.5], [33.3, -12.4]]
+        - [[34.9, -10.4], [35.4, -10.0], [36.0, -10.1], [36.5, -10.5], [36.5, -11.0], [36.1, -11.3], [35.6, -11.4], [35.1, -11.2], [34.9, -10.8], [34.8, -10.6]]
+        - [[32.0, -13.0], [32.4, -12.7], [32.9, -12.8], [33.1, -13.1], [33.0, -13.5], [32.7, -13.8], [32.4, -13.9], [32.1, -13.8], [31.9, -13.6], [31.9, -13.3]]
+    - from: "1897-06"
+      shape:
+        - [[33.2, -12.2], [33.3, -11.6], [33.5, -11.0], [33.9, -10.9], [34.2, -11.3], [34.2, -11.8], [34.0, -12.3], [33.8, -12.5], [33.5, -12.5], [33.3, -12.4]]
+        - [[32.0, -13.0], [32.4, -12.7], [32.9, -12.8], [33.1, -13.1], [33.0, -13.5], [32.7, -13.8], [32.4, -13.9], [32.1, -13.8], [31.9, -13.6], [31.9, -13.3]]
+    - from: "1898-01"
+      shape: [[33.2, -12.2], [33.3, -11.6], [33.5, -11.0], [33.9, -10.9], [34.2, -11.3], [34.2, -11.8], [34.0, -12.3], [33.8, -12.5], [33.5, -12.5], [33.3, -12.4]]
+  until: "1904"
+  moves:
+    - {from: "1819", until: "1821", path: [[31.7, -27.7], [31.9, -27.0], [32.1, -26.4], [32.4, -25.6]]}
+    - {from: "1831", until: "1833", path: [[32.5, -25.2], [32.3, -24.0], [32.4, -22.6], [32.6, -21.0], [32.7, -19.5], [32.2, -17.8], [31.6, -16.9]]}
+    - {from: "1835-11-20", until: "1836", path: [[31.3, -16.6], [30.8, -16.0], [30.5, -15.6], [30.9, -15.1], [31.6, -14.4]]}
+    - {from: "c. 1839", until: "c. 1840", path: [[32.0, -14.2], [32.8, -13.2], [33.3, -12.2], [33.6, -11.2], [33.3, -10.2], [32.6, -9.2], [31.8, -8.1]]}
+    - {from: "c. 1839", until: "c. 1845", path: [[35.0, -17.4], [35.2, -16.1], [35.4, -15.2], [35.8, -14.0], [36.0, -12.4], [35.7, -10.9]]}
+    - {from: "1848", until: "c. 1855", path: [[31.8, -8.2], [32.6, -9.0], [33.4, -10.2], [33.8, -11.3], [33.7, -11.8]]}
+    - {from: "1848", until: "c. 1855", path: [[31.8, -8.2], [33.0, -8.6], [34.4, -8.9], [35.2, -9.8], [35.6, -10.5]]}
+    - {from: "1848", until: "c. 1870", path: [[31.6, -8.4], [31.2, -9.4], [31.0, -10.8], [31.0, -12.4], [31.6, -13.3], [32.5, -13.6]]}
+    - {from: "c. 1860", until: "c. 1867", path: [[35.6, -10.9], [35.6, -12.0], [35.4, -13.2], [35.2, -14.1], [34.7, -14.4]]}
+  countries: [za, mz, zw, zm, mw, tz]
+  color: "#e8cbf6"
 
 - id: chokwe
   name: Chokwe
@@ -257,22 +385,35 @@
     - {title: "Joseph C. Miller, Cokwe Expansion 1850–1900 (1969)"}
   ranges:
     - from: "1800"
-      shape: [[18.4, -11.0], [20.0, -10.8], [21.0, -11.6], [20.8, -12.8], [19.2, -13.0], [18.2, -12.2]]
+      shape: [[18.4, -11.0], [19.2, -10.9], [20.0, -10.8], [20.5, -11.2], [21.0, -11.6], [20.8, -12.8], [20.0, -12.9], [19.2, -13.0], [18.7, -12.6], [18.2, -12.2]]
     - from: "1870"
-      shape: [[18.2, -7.6], [20.4, -7.4], [21.8, -8.6], [22.4, -10.6], [21.6, -12.6], [19.4, -13.2], [18.0, -12.0], [17.8, -9.6]]
+      shape: [[18.2, -7.6], [20.4, -7.4], [21.8, -8.6], [22.4, -10.6], [21.6, -12.6], [20.5, -12.9], [19.4, -13.2], [18.0, -12.0], [17.9, -10.8], [17.8, -9.6]]
   until: "1921"
+  moves:
+    - {from: "1850", until: "1870", path: [[19.6, -12.0], [19.9, -10.2], [20.3, -8.6], [20.6, -7.7]]}
+    - {from: "1850", until: "1870", path: [[20.4, -11.8], [21.2, -10.8], [21.8, -9.6]]}
   countries: [ao, cd]
   color: "#fdcbb5"
 
 - id: yao
   name: Yao
-  note: The Yao of the land between the Rovuma and Lake Malawi, traders in ivory and slaves to the coast, lived under chiefs such as Mataka and Makanjira, who grew powerful in the 1800s without forming one state. The British, the Germans and the Portuguese conquered them between 1891 and 1912.
+  note: The Yao of the land between the Rovuma and Lake Malawi, traders in ivory and slaves to the coast, lived under chiefs such as Mataka and Makanjira, who grew powerful in the 1800s without forming one state. In the 1850s and 1860s Yao chiefs moved south-west around the end of the lake into the Shire Highlands. The British, the Germans and the Portuguese conquered them between 1891 and 1912.
   sources:
     - {title: "Edward A. Alpers, Ivory and Slaves in East Central Africa (1975)"}
   ranges:
     - from: "1800"
-      shape: [[35.2, -11.6], [36.8, -11.2], [37.8, -12.0], [37.6, -13.6], [36.4, -14.6], [35.2, -14.4], [34.8, -13.0]]
+      shape: [[35.2, -11.6], [36.0, -11.4], [36.8, -11.2], [37.8, -12.0], [37.7, -12.8], [37.6, -13.6], [37.0, -14.1], [36.4, -14.6], [35.2, -14.4], [34.8, -13.0]]
+    - from: "1865"
+      shape: [[35.2, -11.6], [36.0, -11.4], [36.8, -11.2], [37.8, -12.0], [37.7, -12.8], [37.6, -13.6], [37.0, -14.1], [36.4, -14.6], [35.9, -15.0], [35.7, -15.6], [35.3, -15.9], [34.9, -15.6], [35.0, -14.9], [35.0, -14.2], [34.8, -13.0]]
+    - from: "1891-05-14"
+      shape: [[35.2, -11.6], [36.0, -11.4], [36.8, -11.2], [37.8, -12.0], [37.7, -12.8], [37.6, -13.6], [37.0, -14.1], [36.4, -14.6], [35.8, -15.0], [35.4, -15.2], [35.0, -14.9], [35.0, -14.2], [34.8, -13.0]]
+    - from: "1895-12"
+      shape: [[35.2, -11.6], [36.0, -11.4], [36.8, -11.2], [37.8, -12.0], [37.7, -12.8], [37.6, -13.6], [37.0, -14.1], [36.4, -14.6], [35.2, -14.4], [34.8, -13.0]]
+    - from: "1897-06"
+      shape: [[35.3, -11.8], [36.0, -11.7], [36.8, -11.6], [37.8, -12.0], [37.7, -12.8], [37.6, -13.6], [37.0, -14.1], [36.4, -14.6], [35.2, -14.4], [34.8, -13.0]]
   until: "1912"
+  moves:
+    - {from: "1855", until: "1865", path: [[36.4, -12.8], [35.7, -13.7], [35.3, -14.5], [35.3, -15.3]]}
   countries: [mz, mw, tz]
   color: "#fdcbb5"
 
@@ -283,7 +424,7 @@
     - {title: "Malyn Newitt, A History of Mozambique (1995)"}
   ranges:
     - from: "1700"
-      shape: [[37.4, -13.4], [39.6, -13.2], [40.4, -14.4], [39.8, -16.0], [38.4, -16.6], [37.2, -15.8], [36.8, -14.4]]
+      shape: [[37.4, -13.4], [38.5, -13.3], [39.6, -13.2], [40.4, -14.4], [40.1, -15.2], [39.8, -16.0], [39.1, -16.3], [38.4, -16.6], [37.2, -15.8], [36.8, -14.4]]
   until: "1913"
   countries: [mz]
   color: "#aae1f8"
@@ -295,7 +436,7 @@
     - {title: "Malyn Newitt, A History of Mozambique (1995)"}
   ranges:
     - from: "1700"
-      shape: [[38.6, -10.6], [40.0, -10.4], [40.2, -11.6], [39.6, -12.2], [38.6, -11.9]]
+      shape: [[38.6, -10.6], [39.3, -10.5], [40.0, -10.4], [40.1, -11.0], [40.2, -11.6], [39.9, -11.9], [39.6, -12.2], [39.1, -12.05], [38.6, -11.9], [38.6, -11.25]]
   until: "1920"
   countries: [mz, tz]
   color: "#c5e2b7"
@@ -307,7 +448,7 @@
     - {title: "Andrew Roberts, A History of Zambia (1976)"}
   ranges:
     - from: "1700"
-      shape: [[25.6, -17.0], [27.2, -16.4], [28.6, -15.6], [28.4, -15.0], [26.8, -14.8], [25.6, -15.4], [25.2, -16.2]]
+      shape: [[25.6, -17.0], [26.4, -16.7], [27.2, -16.4], [27.9, -16.0], [28.6, -15.6], [28.4, -15.0], [27.6, -14.9], [26.8, -14.8], [25.6, -15.4], [25.2, -16.2]]
   until: "1901"
   countries: [zm]
   color: "#aae1f8"
@@ -321,7 +462,7 @@
     - {title: "Elizabeth Isichei, A History of the Igbo People (1976)"}
   ranges:
     - from: "1600"
-      shape: [[6.6, 6.9], [7.6, 7.0], [8.1, 6.2], [7.9, 5.2], [7.3, 4.9], [6.6, 5.2], [6.4, 6.1]]
+      shape: [[6.6, 6.9], [7.1, 6.95], [7.6, 7.0], [7.85, 6.6], [8.1, 6.2], [8.0, 5.7], [7.9, 5.2], [7.3, 4.9], [6.6, 5.2], [6.4, 6.1]]
   until: "1918"
   countries: [ng]
   color: "#fdcbb5"
@@ -333,7 +474,7 @@
     - {title: "Paul Bohannan and Laura Bohannan, The Tiv of Central Nigeria (1953)"}
   ranges:
     - from: "1700"
-      shape: [[8.4, 7.9], [9.6, 7.9], [9.9, 7.2], [9.4, 6.7], [8.6, 6.8], [8.2, 7.3]]
+      shape: [[8.4, 7.9], [9.0, 7.9], [9.6, 7.9], [9.75, 7.55], [9.9, 7.2], [9.65, 6.95], [9.4, 6.7], [9.0, 6.75], [8.6, 6.8], [8.2, 7.3]]
   until: "1906"
   countries: [ng]
   color: "#aae1f8"
@@ -345,7 +486,7 @@
     - {title: "Timothy C. Weiskel, French Colonial Rule and the Baule Peoples 1889–1911 (1980)"}
   ranges:
     - from: "1750"
-      shape: [[-5.6, 8.2], [-4.6, 8.3], [-4.2, 7.4], [-4.3, 6.5], [-5.0, 6.2], [-5.6, 6.6], [-5.8, 7.4]]
+      shape: [[-5.6, 8.2], [-5.1, 8.25], [-4.6, 8.3], [-4.4, 7.85], [-4.2, 7.4], [-4.25, 6.95], [-4.3, 6.5], [-5.0, 6.2], [-5.6, 6.6], [-5.8, 7.4]]
   until: "1911"
   countries: [ci]
   color: "#aae1f8"
@@ -357,7 +498,7 @@
     - {title: "Timothy C. Weiskel, French Colonial Rule and the Baule Peoples (1980)"}
   ranges:
     - from: "1700"
-      shape: [[-8.4, 7.8], [-6.0, 7.8], [-5.6, 6.6], [-6.0, 5.6], [-7.2, 5.4], [-8.2, 5.9], [-8.6, 6.9]]
+      shape: [[-8.4, 7.8], [-7.2, 7.8], [-6.0, 7.8], [-5.8, 7.2], [-5.6, 6.6], [-6.0, 5.6], [-6.6, 5.5], [-7.2, 5.4], [-8.2, 5.9], [-8.6, 6.9]]
   until: "1915"
   countries: [ci]
   color: "#fdcbb5"
@@ -369,7 +510,7 @@
     - {title: "Madeleine Père, Les Lobi: tradition et changement (1988)"}
   ranges:
     - from: "1800"
-      shape: [[-3.6, 10.9], [-2.7, 10.9], [-2.6, 9.9], [-3.0, 9.5], [-3.7, 9.7]]
+      shape: [[-3.6, 10.9], [-3.15, 10.9], [-2.7, 10.9], [-2.65, 10.4], [-2.6, 9.9], [-3.0, 9.5], [-3.35, 9.6], [-3.7, 9.7], [-3.67, 10.0], [-3.65, 10.3]]
   until: "1920"
   countries: [bf, ci, gh]
   color: "#c5e2b7"
@@ -381,7 +522,7 @@
     - {title: "Yekutiel Gershoni, Black Colonialism: The Americo-Liberian Scramble for the Hinterland (1985)"}
   ranges:
     - from: "1700"
-      shape: [[-10.2, 7.9], [-9.0, 8.1], [-8.6, 7.4], [-9.2, 6.7], [-10.0, 6.6], [-10.5, 7.2]]
+      shape: [[-10.2, 7.9], [-9.6, 8.0], [-9.0, 8.1], [-8.8, 7.75], [-8.6, 7.4], [-8.9, 7.05], [-9.2, 6.7], [-9.6, 6.65], [-10.0, 6.6], [-10.5, 7.2]]
   until: "1920"
   countries: [lr, gn]
   color: "#c5e2b7"
@@ -393,7 +534,7 @@
     - {title: "Yekutiel Gershoni, Black Colonialism (1985)"}
   ranges:
     - from: "1700"
-      shape: [[-10.3, 8.9], [-9.2, 8.9], [-9.0, 8.2], [-9.6, 7.8], [-10.3, 8.0], [-10.5, 8.5]]
+      shape: [[-10.3, 8.9], [-9.75, 8.9], [-9.2, 8.9], [-9.1, 8.55], [-9.0, 8.2], [-9.3, 8.0], [-9.6, 7.8], [-9.95, 7.9], [-10.3, 8.0], [-10.5, 8.5]]
   until: "1920"
   countries: [lr, gn]
   color: "#c7d6ff"
@@ -402,27 +543,46 @@
 
 - id: oromo-people
   name: Oromo
-  note: The Oromo, herders and farmers, moved north from the southern highlands in the 1500s and took over much of the Ethiopian plateau, living under the gadaa system of age-sets and elected leaders, without a single ruler. In the 1800s some formed kingdoms, among them Jimma and the other Gibe states; Menelik of Shewa conquered most of their lands between 1870 and 1900.
+  note: The Oromo, herders and farmers, moved north from the southern highlands in the 1500s and took over much of the Ethiopian plateau. The monk Bahrey dated their advance by the eight-year gadaa periods from 1522 on. They were in Bale and Dawaro by the 1540s, in Fatagar and the Harar plateau in the 1560s, and in Shewa, Damot and the edges of Amhara and Gojjam by the 1590s. They lived under the gadaa system of age-sets and elected leaders, without a single ruler. In the 1800s some formed kingdoms, among them Jimma and the other Gibe states; Menelik of Shewa conquered most of their lands between 1870 and 1900.
   sources:
     - {title: "Mohammed Hassen, The Oromo of Ethiopia: A History 1570–1860 (1990)"}
     - {title: "Harold G. Marcus, A History of Ethiopia (1994)"}
+    - {title: "Bahrey, History of the Galla (1593), in C. F. Beckingham and G. W. B. Huntingford, Some Records of Ethiopia 1593–1646 (1954)"}
+    - {title: "Oromo migrations (Wikipedia)", url: "https://en.wikipedia.org/wiki/Oromo_migrations"}
   ranges:
     - from: "1550"
-      shape: [[37.0, 4.0], [39.0, 4.0], [40.6, 5.2], [40.8, 7.0], [39.6, 7.8], [38.2, 7.6], [37.0, 6.4], [36.6, 5.0]]
+      shape: [[37.0, 4.0], [38.0, 4.0], [39.0, 4.0], [39.8, 4.6], [40.6, 5.2], [40.8, 7.0], [39.6, 7.8], [38.2, 7.6], [37.0, 6.4], [36.6, 5.0]]
+    - from: "1570"
+      shape: [[37.0, 4.0], [38.6, 3.8], [39.8, 4.6], [40.6, 5.2], [40.8, 6.6], [41.4, 7.6], [41.8, 8.4], [41.2, 8.9], [40.6, 9.0], [39.6, 8.9], [38.8, 8.6], [38.4, 8.0], [37.6, 7.2], [37.0, 6.4], [36.6, 5.0]]
     - from: "1600"
       shape: [[34.8, 8.8], [35.6, 10.2], [37.4, 10.6], [39.6, 10.6], [40.6, 9.8], [42.2, 9.4], [42.0, 8.2], [40.6, 6.8], [40.4, 5.0], [38.6, 3.6], [36.8, 4.2], [36.4, 6.4], [35.2, 7.6]]
   until: "1900"
+  moves:
+    - {from: "1554", until: "1570", path: [[39.4, 6.4], [39.8, 7.2], [40.0, 8.0], [39.4, 8.7]]}
+    - {from: "1562", until: "1578", path: [[40.4, 7.4], [41.2, 8.3], [42.0, 9.1]]}
+    - {from: "1570", until: "1594", path: [[38.8, 7.6], [38.6, 8.6], [37.8, 9.2], [36.8, 9.4], [35.8, 9.2]]}
+    - {from: "1578", until: "1594", path: [[40.0, 8.9], [39.9, 9.8], [39.7, 10.6]]}
   countries: [et, ke]
   color: "#b0e6cd"
 
 - id: somali-clans
   name: Somali clans
-  note: The Somali herders of the Haud, the Ogaden and the plateau of the north lived in clans and lineages under elders and councils, with sultans in some clans. Ethiopia claimed the Ogaden from 1897, and the British ruled the interior of Somaliland only after the fall of the Dervish state in 1920.
+  note: The Somali herders of the Haud, the Ogaden and the plateau of the north lived in clans and lineages under elders and councils, with sultans in some clans. From the 1840s Darod clans of the Ogaden crossed the Juba and drove the Oromo of the south towards the Tana, until Britain set up the Northern Frontier District in 1909. Ethiopia claimed the Ogaden from 1897, and the British ruled the interior of Somaliland only after the fall of the Dervish state in 1920.
   sources:
     - {title: "I. M. Lewis, A Modern History of the Somali (2002)"}
+    - {title: "E. R. Turton, Bantu, Galla and Somali Migrations in the Horn of Africa: A Reassessment of the Juba/Tana Area, Journal of African History 16 (1975)"}
+    - {title: "Jubaland (Wikipedia)", url: "https://en.wikipedia.org/wiki/Jubaland"}
   ranges:
     - from: "1700"
       shape: [[42.6, 9.4], [44.4, 8.6], [46.4, 8.6], [48.6, 9.6], [48.8, 10.8], [47.4, 10.9], [46.8, 8.2], [45.6, 6.8], [44.2, 5.4], [43.0, 6.4], [42.4, 8.0]]
+    - from: "c. 1890"
+      shape:
+        - [[42.6, 9.4], [44.4, 8.6], [46.4, 8.6], [48.6, 9.6], [48.8, 10.8], [47.4, 10.9], [46.8, 8.2], [45.6, 6.8], [44.2, 5.4], [43.0, 6.4], [42.4, 8.0]]
+        - [[39.9, -0.4], [40.3, 0.6], [40.0, 1.6], [40.6, 2.6], [41.4, 3.6], [41.9, 3.9], [42.2, 3.2], [42.3, 2.4], [42.5, 1.4], [42.6, 0.4], [42.2, -0.4], [41.6, -0.9], [41.0, -1.4], [40.4, -1.4], [40.0, -1.0]]
+    - from: "1909"
+      shape: [[42.6, 9.4], [44.4, 8.6], [46.4, 8.6], [48.6, 9.6], [48.8, 10.8], [47.4, 10.9], [46.8, 8.2], [45.6, 6.8], [44.2, 5.4], [43.0, 6.4], [42.4, 8.0]]
   until: "1920-02"
+  moves:
+    - {from: "c. 1840", until: "c. 1890", path: [[43.6, 5.2], [42.8, 4.0], [42.3, 2.6], [41.4, 1.0], [40.6, -0.2], [40.1, -0.6]]}
   countries: [so, et]
   color: "#f8c7e1"
