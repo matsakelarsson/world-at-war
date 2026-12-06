@@ -80,9 +80,10 @@ async function buildPolities(store) {
 
 // ---------------------------------------------------------------- peoples
 // Peoples without a state, drawn as heat marks (CONTENT_GUIDE.md, "Peoples").
-// Each range's shape holds from its date until the next range, or `until`.
-// A people may share its id with a polity that never holds land (a war side),
-// and then takes its name and colour unless it gives its own.
+// Each range's shape holds from its date until the next range, or `until`;
+// each move is drawn from its `from` until its `until`. A people may share
+// its id with a polity that never holds land (a war side), and then takes
+// its name and colour unless it gives its own.
 async function buildPeoples(pol) {
   const list = [];
   const seen = new Set();
@@ -119,12 +120,24 @@ async function buildPeoples(pol) {
         ranges.push({ k, rings: out });
       });
       ranges.forEach((r, i) => { r.e = i + 1 < ranges.length ? ranges[i + 1].k : until; });
+      // Migrations: the way the people went, shown while it was under way.
+      const moves = [];
+      (p.moves || []).forEach((m, i) => {
+        const at = `${where}: move ${i + 1}`;
+        const k = dateKey(m.from), e = dateKey(m.until);
+        if (!k || !e || e <= k) { err(`${at}: needs a from and a later until`); return; }
+        if (!Array.isArray(m.path) || m.path.length < 2) { err(`${at}: a path needs at least two points`); return; }
+        if (!m.path.every((c) => validLonLat(c, at))) return;
+        if (moves.length && k < moves[moves.length - 1].k) err(`${at}: from ${m.from} is before the move before`);
+        moves.push({ k, e, path: m.path.map(([lon, lat]) => [r2(lon), r2(lat)]) });
+      });
       for (const s of p.sources || []) if (s.url) validLink(s.url, where);
       list.push({
         id: p.id, name: String(name).trim(), color: String(color).toLowerCase(), countries: p.countries || polity?.countries || [],
         ...(p.note ? { note: p.note.trim() } : {}),
         ...(p.sources?.length ? { sources: p.sources.map((s) => ({ title: s.title, ...(s.url ? { url: s.url } : {}) })) } : {}),
         ranges: ranges.filter((r) => r.rings).map(({ k, e, rings }) => ({ k, e, rings })),
+        ...(moves.length ? { moves } : {}),
       });
     }
   }

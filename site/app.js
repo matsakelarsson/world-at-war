@@ -12,6 +12,7 @@ import { localizeMap, localizeWar, translateText } from './localized-content.js'
 import { bucketOf } from './buckets.js';
 import { addYears, keyOfYear, yearOfKey, yearsBetween } from './dates.js';
 import { commanderSteps, countrySteps, trailAt, trailPoints } from './lenses.js';
+import { trailMarks } from './trail-marks.js';
 import { yearScale, sliderTicks } from './year-scale.js';
 import { YearDial } from './year-dial.js';
 import { BorderTimeline } from './border-timeline.js';
@@ -322,6 +323,7 @@ const gOv = el('g', { 'aria-hidden': 'true' }, areasSvg);
 const gLbl = el('g', { class: 'lbl', 'aria-hidden': 'true' }, svg);
 const gPLbl = el('g', null, gLbl);
 const gCaps = el('g', { role: 'group', 'aria-label': t('capitals') }, svg);
+const gMoves = el('g', { 'aria-hidden': 'true' }, svg);
 const gTrail = el('g', { 'aria-hidden': 'true' }, svg);
 const gArrows = el('g', { 'aria-hidden': 'true', 'pointer-events': 'none' }, svg);
 const gMarkers = el('g', null, svg);
@@ -762,6 +764,7 @@ function showMap(next, deferLabels = false) {
     globe.setTreatyLines(next.lines.map((l) => ({ lines: l.vec, cap: l.cap, light: l.light, dark: l.dark })));
     wrap.querySelector('.treaty-key').hidden = !next.lines.length;
   }
+  if (c.moves) showMoves(next.moves);
   if (c.water) globe.setWater(next.water);
   if (c.marshes) globe.setMarshes(next.marshes.map((m) => ({ kind: m.kind, rings: m.vec, cap: m.cap })));
   if (c.fills) globe.setOwners(next.owners, next.focus, !first && !reduceMotion);
@@ -848,14 +851,23 @@ function openPeople(hit, x, y, lines = []) {
   showPopover(peopleAnchor, html);
 }
 
+// ---------- Migrations under way ----------
+// Each as chevrons in its people's ink, along the way it went (CONTENT_GUIDE.md, "Peoples").
+let moveItems = [];
+function showMoves(list) {
+  gMoves.textContent = '';
+  moveItems = list.map(({ p, m }) => ({ el: el('path', { class: 'move', style: `stroke:var(--pp${p.i})` }, gMoves), line: arcLine(m.path), gap: 15 }));
+  if (pj) drawStepGeometry();
+}
+
 // ---------- A commander's trail ----------
-let trailLines = [], trailStops = [], trailShown = null;
+let trailLegs = [], trailStops = [], trailShown = null;
 function clearTrail() {
-  gTrail.textContent = ''; trailLines = []; trailStops = []; trailShown = null;
+  gTrail.textContent = ''; trailLegs = []; trailStops = []; trailShown = null;
 }
 /**
- * Draw the first `shown` stops of a commander's trail, those from `from` on
- * (and the way to them) as the current leg.
+ * Draw the first `shown` stops of a commander's trail; the legs to those
+ * from `from` on stand out.
  */
 function showTrail(commander, shown, from) {
   const key = `${commander.id} ${shown} ${from}`;
@@ -863,10 +875,12 @@ function showTrail(commander, shown, from) {
   clearTrail();
   trailShown = key;
   const trail = commander.trail;
-  const line = (a, b, cls) => { if (b > a) trailLines.push({ el: el('path', { class: cls }, gTrail), line: arcLine(trailPoints(trail, a, b)) }); };
+  // One path per leg, stop to stop; the legs to the stops the step adds stand out.
   const legStart = Math.max(0, from - 1);
-  line(0, Math.min(legStart, shown - 1), 'trail');
-  line(legStart, shown - 1, 'trail leg');
+  for (let j = 1; j < shown; j++) {
+    const cur = j > legStart;
+    trailLegs.push({ el: el('path', { class: cur ? 'trail leg' : 'trail' }, gTrail), line: arcLine(trailPoints(trail, j - 1, j)), gap: cur ? 9 : 12 });
+  }
   for (let j = 0; j < shown; j++) {
     if (!trail[j].n) continue;
     const g = el('g', { class: j >= from ? 'trail-stop leg' : 'trail-stop' }, gTrail);
@@ -886,7 +900,14 @@ function clearStepLayers() {
 /** Re-project the step's areas, fronts and arrows for the current view. */
 function drawStepGeometry() {
   if (!pj) return;
-  for (const t of trailLines) t.el.setAttribute('d', linesPath(pj, [t.line]));
+  if (moveItems.length) {
+    const marks = trailMarks(moveItems.map((t) => ({ pieces: screenLines(pj, [t.line]), gap: t.gap })), pj, 3, false);
+    moveItems.forEach((t, i) => t.el.setAttribute('d', marks[i]));
+  }
+  if (trailLegs.length) {
+    const marks = trailMarks(trailLegs.map((t) => ({ pieces: screenLines(pj, [t.line]), gap: t.gap })), pj);
+    trailLegs.forEach((t, i) => t.el.setAttribute('d', marks[i]));
+  }
   for (const a of stepAreas) a.el.setAttribute('d', ringsPath(pj, a.rings));
   for (const f of stepFronts) f.el.setAttribute('d', linesPath(pj, f.lines));
   for (const a of arrowItems) {

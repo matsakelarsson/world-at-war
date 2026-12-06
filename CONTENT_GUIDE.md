@@ -215,11 +215,11 @@ trail:                       # where they went, in date order
   reader points at it; a stop without one is drawn as part of the line only.
   The way to a stop runs along great circles through its `via` points: use
   them to keep the way at sea off the land, or for a journey without stops of
-  its own. A step shows the stops dated up to its border date, and the stops it adds
-  since the step before it as the current leg; the commander's last step shows
-  the whole trail. When a step's border date is earlier than the events it
-  tells (it shows the map before a battle, say), give it a `trail_until` date
-  so that its leg reaches the end of the step.
+  its own. A step shows the stops dated up to its border date, and the legs to
+  the stops it adds since the step before it stand out; the commander's last
+  step shows the whole trail. When a step's border date is earlier than the
+  events it tells (it shows the map before a battle, say), give it a
+  `trail_until` date so that its legs reach the end of the step.
 
 ## Polities: `content/polities.yaml`
 
@@ -281,6 +281,10 @@ whatever fills the land below it.
     - from: "1750"
       shape: […]
   until: "1875-06-02"                  # optional: the heat mark ends here
+  moves:                               # optional: migrations, one stage each
+    - from: "1700"                     # the stage drawn from here…
+      until: "1730"                    # …until here, as chevrons along the way
+      path: [[-106.0, 41.5], [-103.0, 38.5], [-100.5, 35.5]]   # [lon, lat], the way they went
 ```
 
 - Ids must be unique across polities and peoples.
@@ -298,6 +302,14 @@ whatever fills the land below it.
   ceded its land (the Innu) has no `until`. Say in the note what ended it.
   Before 800 a heat mark also ends when the people merged into a kingdom
   or the sources stop naming it (the Amorites, the Gutians).
+- A migration is a list of `moves`, one per stage the sources date (the
+  Visigoths: across the Danube in 376, into Greece in 395, into Italy in 401,
+  to Aquitaine in 418). The map draws a stage as chevrons in the people's ink
+  from its `from` until its `until`, so it shows only while it is under way;
+  a stage of a few months gets the year it happened. Give the ranges a shape
+  for each stop, so that the heat mark moves with them: a range from the
+  `until` of each stage. Draw the path along the way the sources describe
+  (rivers, passes, coasts), not straight across.
 - `node tools/draft-peoples.mjs <name> <box> [years…]` writes drafts from the
   historical-basemaps snapshots to `content/peoples/drafts/`. Their shapes
   are coarse and sometimes in the wrong place (it puts the Comanche of 1500 in

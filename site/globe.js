@@ -923,6 +923,7 @@ export class Globe {
     const dpr = this.dpr, color = this.colors.marsh, key = `${kind}|${color}|${dpr}`;
     let tile = this.marshTiles.get(key);
     if (tile) return tile;
+    // Faint on purpose: a hint of wet ground under the borders, the name says what it is.
     const [w, h] = kind === 'marsh' ? [22, 16] : [8, 8];
     const c = this.createCanvas();
     c.width = Math.round(w * dpr); c.height = Math.round(h * dpr);
@@ -931,7 +932,7 @@ export class Globe {
     g.strokeStyle = g.fillStyle = color;
     g.lineWidth = 1; g.lineCap = 'round';
     if (kind === 'marsh') {
-      g.globalAlpha = 0.8;
+      g.globalAlpha = 0.28;
       g.beginPath();
       for (const [x, y] of [[5.5, 5], [16.5, 13]]) {
         g.moveTo(x - 4, y); g.lineTo(x + 4, y);
@@ -941,7 +942,7 @@ export class Globe {
       }
       g.stroke();
     } else {
-      g.globalAlpha = 0.6;
+      g.globalAlpha = 0.22;
       g.beginPath();
       for (const [x, y] of [[2, 2], [6, 6]]) { g.moveTo(x + 0.8, y); g.arc(x, y, 0.8, 0, 2 * Math.PI); }
       g.fill();

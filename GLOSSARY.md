@@ -46,7 +46,7 @@ Every **Atom**'s **Owner** on every date, worked out from the **Keyframes**, **B
 _Avoid_: history, state (as names for it)
 
 **Map at a date**:
-Everything the map shows for a **Border date**, a **Name date** and a **Focus**: each **Atom**'s **Owner**, the capitals, the polity names, the **People** heat marks, the treaty lines, the dated labels and the dated lakes (reservoirs from their dam, historic shores until they shrank) with the rivers they drowned, the canals from their opening, and the **Marshes** of the date. The same dates always give the same map.
+Everything the map shows for a **Border date**, a **Name date** and a **Focus**: each **Atom**'s **Owner**, the capitals, the polity names, the **People** heat marks and **Migrations** under way, the treaty lines, the dated labels and the dated lakes (reservoirs from their dam, historic shores until they shrank) with the rivers they drowned, the canals from their opening, and the **Marshes** of the date. The same dates always give the same map.
 
 **Marsh**:
 Wet ground drawn with a texture over the land: a marsh, fen or swamp (reeds), or a river delta (fine dots), each in its period, until it was drained.
@@ -58,6 +58,10 @@ The polities on the sides of the war being shown; the map fades every other **Ow
 **People**:
 A group without a state in the sense of the **State test**, drawn as a heat mark over the land it controlled.
 _Avoid_: tribe (as the general term)
+
+**Migration**:
+A **People**'s move from one land to another, in stages; each stage is drawn as chevrons in the people's ink along the way it went, while it is under way, and the heat mark moves with it.
+_Avoid_: wandering, trek (as the general term)
 
 ## Wars
 
@@ -97,7 +101,7 @@ A person whose campaigns a reader can follow across wars, such as a general, an 
 _Avoid_: hero, leader, person (in code)
 
 **Trail**:
-The places a **Commander** went, in date order. A step of their **Lens** shows the trail up to the step's **Border date** (or its `trail_until` date), the stops it adds drawn as the current leg; their last step shows all of it.
+The places a **Commander** went, in date order. A step of their **Lens** shows the trail up to the step's **Border date** (or its `trail_until` date), the legs to the stops it adds standing out; their last step shows all of it. A leg is the way from one stop to the next, drawn as a row of chevrons pointing the way they went, set off to its right so that a leg back along the same way runs beside it; a leg the same way along an earlier one moves out a lane.
 _Avoid_: path, track, route (as names for it)
 
 ## Translations

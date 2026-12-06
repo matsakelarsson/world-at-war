@@ -21,7 +21,8 @@ const small = { k: '1550-00-00', e: null, cap: [0, 0, 1, 0.1] };
 const data = {
   borders, polities, capitalTimeline,
   labels: [{ from: null, until: '1600-00-00' }, { from: '1600-00-00', until: null }],
-  peoples: [{ id: 'small', ranges: [small] }, { id: 'big', ranges: [big] }],
+  // The big people moves from 1610 to 1620.
+  peoples: [{ id: 'small', ranges: [small] }, { id: 'big', ranges: [big], moves: [{ k: '1610-00-00', e: '1620-00-00' }] }],
   lines: [{ id: 'line', periods: [['1600-00-00', '1680-00-00']] }],
   // A reservoir from 1515, and the river it drowned.
   water: [{ periods: [['1515-00-00', null]] }, { periods: [[null, '1515-00-00']] }],
@@ -53,7 +54,7 @@ test('the seats come in timeline order, whatever date was shown before', () => {
   assert.deepEqual(mapAt(data, { key: '1400-00-00' }).seats, []);
 });
 
-test('labels, peoples, treaty lines, dated water and marshes are shown in their periods, large peoples first', () => {
+test('labels, peoples, migrations, treaty lines, dated water and marshes are shown in their periods, large peoples first', () => {
   const at = (key) => mapAt(data, { key });
   assert.deepEqual(at('1599-12-31').labels, [true, false]);
   assert.deepEqual(at('1600-00-00').labels, [false, true]);
@@ -65,16 +66,20 @@ test('labels, peoples, treaty lines, dated water and marshes are shown in their 
   assert.deepEqual(at('1515-00-00').water, [true, false]);
   assert.deepEqual(at('1504-12-31').marshes, data.marshes);
   assert.deepEqual(at('1505-00-00').marshes, []);
+  assert.deepEqual(at('1609-12-31').moves, []);
+  assert.deepEqual(at('1610-00-00').moves.map(({ p }) => p.id), ['big']);
+  assert.deepEqual(at('1620-00-00').moves, [], 'the move has ended');
 });
 
 test('mapChanges lists only what differs', () => {
-  const none = { borders: false, fills: false, seats: false, labels: false, names: false, peoples: false, lines: false, water: false, marshes: false };
+  const none = { borders: false, fills: false, seats: false, labels: false, names: false, peoples: false, moves: false, lines: false, water: false, marshes: false };
   const a = mapAt(data, { key: '1520-00-00' });
   assert.deepEqual(mapChanges(a, mapAt(data, { key: '1530-00-00' }), polities), none);
   assert.deepEqual(mapChanges(a, mapAt(data, { key: '1520-00-00', focus: new Set([0]) }), polities), { ...none, fills: true });
   assert.deepEqual(mapChanges(a, mapAt(data, { key: '1560-00-00' }), polities), { ...none, peoples: true });
   assert.deepEqual(mapChanges(mapAt(data, { key: '1510-00-00' }), mapAt(data, { key: '1520-00-00' }), polities), { ...none, water: true });
   assert.deepEqual(mapChanges(mapAt(data, { key: '1500-00-00' }), mapAt(data, { key: '1510-00-00' }), polities), { ...none, marshes: true });
+  assert.deepEqual(mapChanges(mapAt(data, { key: '1605-00-00' }), mapAt(data, { key: '1615-00-00' }), polities), { ...none, moves: true });
   assert.deepEqual(mapChanges(a, mapAt(data, { key: '1520-00-00', nameKey: '1620-00-00' }), polities), { ...none, names: true });
   assert.deepEqual(mapChanges(mapAt(data, { key: '1690-00-00' }), mapAt(data, { key: '1700-00-00' }), polities), { ...none, borders: true, fills: true });
   assert.deepEqual(mapChanges(mapAt(data, { key: '1599-00-00' }), mapAt(data, { key: '1600-00-00' }), polities), { ...none, labels: true, lines: true, names: true });
@@ -83,6 +88,6 @@ test('mapChanges lists only what differs', () => {
 test('with nothing shown yet, everything there is to draw is a change', () => {
   // In 1400 the second label (from 1600) and the reservoir are hidden, and the marsh is shown, which are changes from the start.
   assert.deepEqual(mapChanges(null, mapAt(data, { key: '1400-00-00' }), polities),
-    { borders: true, fills: true, names: true, seats: false, labels: true, peoples: false, lines: false, water: true, marshes: true });
+    { borders: true, fills: true, names: true, seats: false, labels: true, peoples: false, moves: false, lines: false, water: true, marshes: true });
   assert.equal(mapChanges(null, mapAt(data, { key: '1600-00-00' }), polities).marshes, false, 'no marsh to draw');
 });

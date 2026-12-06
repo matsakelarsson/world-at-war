@@ -12,7 +12,8 @@
 //   polities,         [{ name, names: [[until, name], …] }], by owner number
 //   capitalTimeline,  [{ key, added: [seat…], removed: [seat…] }] (data/labels.json)
 //   labels,           [{ from, until }]: the map labels, each shown in its period
-//   peoples,          [{ ranges: [{ k, e, cap }] }]: cap as globe.js capOf gives it
+//   peoples,          [{ ranges: [{ k, e, cap }], moves: [{ k, e }] }]: cap as
+//                     globe.js capOf gives it; moves are migrations under way
 //   lines,            [{ periods: [[from, until], …] }]: colonial treaty lines
 //   water,            [{ periods: [[from, until], …] }]: dated lakes, and the
 //                     rivers that reservoirs drowned (data/labels.json)
@@ -56,6 +57,8 @@ export function mapAt(data, { key, nameKey = key, focus = null }) {
   }
   // Large areas first, so that a small people inside a larger one stays on top.
   peoples.sort((a, b) => b.r.cap[3] - a.r.cap[3]);
+  const moves = [];
+  for (const p of data.peoples) for (const m of p.moves || []) if (inPeriod(key, m.k, m.e)) moves.push({ p, m });
   return {
     key, nameKey, focus,
     focusKey: focus ? [...focus].sort((a, b) => a - b).join(',') : '',
@@ -63,6 +66,7 @@ export function mapAt(data, { key, nameKey = key, focus = null }) {
     capitalPeriod: period, seats: [...seats],
     labels: data.labels.map((l) => inPeriod(key, l.from, l.until)),
     peoples,
+    moves,
     lines: data.lines.filter((l) => l.periods.some(([from, until]) => inPeriod(key, from, until))),
     water: data.water.map((w) => w.periods.some(([from, until]) => inPeriod(key, from, until))),
     marshes: data.marshes.filter((m) => inPeriod(key, m.from, m.until)),
@@ -74,7 +78,8 @@ const sameList = (a, b, same = (x, y) => x === y) => a.length === b.length && a.
 /**
  * What differs between the map shown (`before`, null when nothing is shown
  * yet) and the next one: { borders, fills, seats, labels, names, peoples,
- * lines, water, marshes }. `borders`: the owners changed; `fills`: the owners or the focus.
+ * moves, lines, water, marshes }. `borders`: the owners changed; `fills`: the
+ * owners or the focus.
  */
 export function mapChanges(before, after, polities) {
   if (!before) {
@@ -83,6 +88,7 @@ export function mapChanges(before, after, polities) {
       seats: after.capitalPeriod !== -1,
       labels: after.labels.some((on) => !on),
       peoples: after.peoples.length > 0,
+      moves: after.moves.length > 0,
       lines: after.lines.length > 0,
       water: after.water.some((on) => !on),
       marshes: after.marshes.length > 0,
@@ -96,6 +102,7 @@ export function mapChanges(before, after, polities) {
     labels: !sameList(before.labels, after.labels),
     names: before.nameKey !== after.nameKey && polities.some((p) => p.names?.length && polityName(p, before.nameKey) !== polityName(p, after.nameKey)),
     peoples: !sameList(before.peoples, after.peoples, (x, y) => x.r === y.r),
+    moves: !sameList(before.moves, after.moves, (x, y) => x.m === y.m),
     lines: !sameList(before.lines, after.lines),
     water: !sameList(before.water, after.water),
     marshes: !sameList(before.marshes, after.marshes),
