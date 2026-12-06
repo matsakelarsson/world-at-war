@@ -1,0 +1,101 @@
+# South America with the Falklands and South Georgia (without Rapa Nui,
+# CL-VS~rapanui) from 3000 BCE to 800 (curated range "The Americas before 800"
+# in curated.yaml). Mexico and Central America are in
+# mesoamerica-before-800.yaml, North America and the Caribbean in
+# north-america-before-800.yaml; from 800 latin-america-north.yaml and
+# latin-america-south.yaml take over. Polities that start here are in
+# content/polities/south-america-before-800.yaml.
+#
+# How the map is drawn:
+# - Inside the range keyframes are ignored: every owner comes from these events,
+#   and an atom no event gives an owner is plain land.
+# - Everything here is known from archaeology only. Dates are the calibrated
+#   radiocarbon ranges of the standard works (Jeffrey Quilter, The Ancient
+#   Central Andes (2014); Michael E. Moseley, The Incas and Their Ancestors
+#   (2nd ed. 2001)) and are approximate: the Moche from about 100 to about
+#   750, Tiwanaku from about 500 and Wari from about 600.
+# - No atom has an owner before the Moche. Peoples and cultures without a
+#   state have no owner: the builders of Caral and the other towns of the
+#   Norte Chico, the Cupisnique and Chavín cultures, Paracas and Nazca on the
+#   south coast, Gallinazo (Virú) and Vicús on the north coast, Recuay in the
+#   highlands of Áncash, the Lima culture of the central coast (about 100–650),
+#   Pukará in the northern Titicaca basin; Valdivia, Chorrera and the later
+#   cultures of coastal Ecuador; San Agustín and Tierradentro in Colombia; the
+#   peoples of the Amazon and Orinoco basins (Marajoara on Marajó), the
+#   Tupi–Guarani, and the peoples of the Chaco, the Pampas, Chile and
+#   Patagonia. The Muisca and the Chachapoya get their land in 800 in
+#   latin-america-north.yaml and latin-america-south.yaml. The Falklands and
+#   South Georgia are uninhabited.
+# - Atoms are departments; a department goes to the polity that held most of
+#   it, or to the only polity in it, so lines are approximate. The atoms stand
+#   for these historical regions: La Libertad (PE-LAL) the Moche, Chicama,
+#   Virú and Chao valleys with the Huacas de Moche, the Jequetepeque valley
+#   and the highlands of Huamachuco; Lambayeque (PE-LAM) the valleys of
+#   Lambayeque, La Leche and Zaña with Sipán and Pampa Grande; Ayacucho the
+#   basin of Huari; Cusco the valley of Cusco and the Lucre basin with
+#   Pikillacta; Lima (PE-LIM, PER-587) and Callao the central coast with
+#   Pachacamac; Ica the valleys of Ica and Nazca; La Paz (BO-L) the southern
+#   Titicaca basin with Tiwanaku; Puno the northern basin; Oruro the altiplano
+#   south of the lake; Cochabamba (BO-C) its valleys; Moquegua the middle
+#   Moquegua valley.
+# - The Moche are drawn as two polities, as archaeologists part them: Southern
+#   Moche (moche) in La Libertad, and Northern Moche (northern-moche), the
+#   valley polities of Lambayeque. The Jequetepeque valley, which belonged to
+#   the northern sphere, is in La Libertad and goes with Southern Moche. The
+#   Santa and Nepeña valleys that Southern Moche ruled from about 400 are the
+#   coastal edge of Áncash, whose highlands were Recuay land: Áncash has no
+#   owner. The Moche
+#   of the upper Piura valley (Loma Negra) held a small part of Piura, which
+#   has no owner.
+# - Wari's provincial centres in land it is not given here are left out:
+#   Viracochapampa near Huamachuco (in Moche La Libertad), Honcopampa in
+#   Áncash and Cerro Baúl in the upper Moquegua valley, inside the Tiwanaku
+#   atom from 750. Tiwanaku's colonies in the Azapa valley (Arica) and its
+#   influence at San Pedro de Atacama are left out too. Whether Wari ruled the
+#   coast or drew it in by trade and alliance, and how directly Tiwanaku ruled
+#   its colonies, is debated; both are drawn as they are in 800.
+- date: "-3000"
+  note: "No polity holds land in South America. On the Peruvian coast, in the Supe valley and the other valleys of the Norte Chico, the builders of Caral and its neighbours begin to raise platform mounds and sunken plazas; in coastal Ecuador the villages of the Valdivia culture make pottery. Both are known from archaeology only."
+  owners:
+    none: [AR-A, AR-B, AR-C, AR-D, AR-E, AR-F, AR-G, AR-H, AR-J, AR-K, AR-L, AR-M, AR-N, AR-P, AR-Q, AR-R, AR-S, AR-T, AR-U, AR-V, AR-W, AR-X, AR-Y, AR-Z, BO-B, BO-C, BO-H, BO-L, BO-N, BO-O, BO-P, BO-S, BO-T, BR-AC, BR-AL, BR-AM, BR-AP, BR-BA, BR-CE, BR-DF, BR-ES, BR-GO, BR-MA, BR-MG, BR-MS, BR-MT, BR-PA, BR-PB, BR-PE, BR-PI, BR-PR, BR-RJ, BR-RN, BR-RO, BR-RR, BR-RS, BR-SC, BR-SE, BR-SP, BR-TO, CL-AI, CL-AN, CL-AP, CL-AR, CL-AT, CL-BI, CL-CO, CL-LI, CL-LL, CL-LR, CL-MA, CL-ML, CL-NB, CL-RM, CL-TA, CO-AMA, CO-ANT, CO-ARA, CO-ATL, CO-BOL, CO-BOY, CO-CAL, CO-CAQ, CO-CAS, CO-CAU, CO-CES, CO-CHO, CO-COR, CO-CUN, CO-GUA, CO-GUV, CO-HUI, CO-LAG, CO-MAG, CO-MET, CO-NAR, CO-NSA, CO-PUT, CO-QUI, CO-RIS, CO-SAN, CO-SAP, CO-SUC, CO-TOL, CO-VAC, CO-VAU, CO-VID, COL-1398, "COL+99?", EC-A, EC-B, EC-C, EC-D, EC-E, EC-F, EC-G, EC-H, EC-I, EC-L, EC-M, EC-N, EC-O, EC-P, EC-R, EC-S, EC-SD, EC-SE, EC-T, EC-U, EC-W, EC-X, EC-Y, EC-Z, FLK-5152, GY-BA, GY-CU, GY-DE, GY-EB, GY-ES, GY-MA, GY-PM, GY-PT, GY-UD, GY-UT, PE-AMA, PE-ANC, PE-APU, PE-ARE, PE-AYA, PE-CAJ, PE-CAL, PE-CUS, PE-HUC, PE-HUV, PE-ICA, PE-JUN, PE-LAL, PE-LAM, PE-LIM, PE-LOR, PE-MDD, PE-MOQ, PE-PAS, PE-PIU, PE-PUN, PE-SAM, PE-TAC, PE-TUM, PE-UCA, PER-587, PY-1, PY-10, PY-11, PY-12, PY-13, PY-14, PY-15, PY-16, PY-19, PY-2, PY-3, PY-4, PY-5, PY-6, PY-7, PY-8, PY-9, PY-ASU, "SGS+00?", SR-BR, SR-CM, SR-CR, SR-MA, SR-NI, SR-PM, SR-PR, SR-SA, SR-SI, SR-WA, UY-AR, UY-CA, UY-CL, UY-CO, UY-DU, UY-FD, UY-FS, UY-LA, UY-MA, UY-MO, UY-PA, UY-RN, UY-RO, UY-RV, UY-SA, UY-SJ, UY-SO, UY-TA, UY-TT, VE-A, VE-B, VE-C, VE-D, VE-E, VE-F, VE-G, VE-H, VE-I, VE-J, VE-K, VE-L, VE-M, VE-N, VE-O, VE-P, VE-R, VE-S, VE-T, VE-U, VE-V, VE-W, VE-X, VE-Y, VE-Z, "VEN+99?", CL-VS!]
+
+# ---- The Moche, about 100–750
+- date: "c. 100"
+  note: "About 100 the Moche (Mochica) culture takes shape on the north coast of Peru. Archaeologists part it into two spheres, each probably a separate political entity. Southern Moche, in the Chicama and Moche valleys, has its capital at the Huacas de Moche (the Huaca del Sol and the Huaca de la Luna); in the Middle Moche phase, about 400, it extends its rule south over the Virú, Chao, Santa and Nepeña valleys. Northern Moche, in the Lambayeque and Jequetepeque valleys and the upper Piura, is made up of valley polities whose lords were buried in rich tombs, among them the 3rd-century Lord of Sipán. Both are known from archaeology and from the scenes painted on Moche pottery."
+  owners:
+    moche: [PE-LAL]
+    northern-moche: [PE-LAM]
+
+# ---- Tiwanaku and Wari, about 500–800
+- date: "c. 500"
+  note: "About 500 Tiwanaku, south of Lake Titicaca, grows into a city round its temple platforms, the Akapana and the Kalasasaya, fed by raised fields on the lake plain: the centre of a polity that rules the southern Titicaca basin. Its rule is known from archaeology only."
+  owners:
+    tiwanaku: [BO-L]
+- date: "c. 600"
+  note: "About 600 Huari, in the Ayacucho basin, grows into a large walled city, the capital of the Wari polity, with the nearby centre of Conchopata. Its expansion over the highlands in the 7th century is traced through its planned provincial centres and its pottery."
+  owners:
+    wari: [PE-AYA]
+- date: "c. 600"
+  note: "About 600 Tiwanaku’s population grows quickly and its rule spreads round Lake Titicaca and over the altiplano to the south. Tiwanaku settlers and pottery reach the valleys of Cochabamba, whose maize lands are tied to the altiplano; how directly Tiwanaku ruled them is debated."
+  owners:
+    tiwanaku: [PE-PUN, BO-O, BO-C]
+- date: "c. 650"
+  note: "About 650 Wari builds Pikillacta in the Lucre basin south-east of Cusco, a planned and walled centre whose fortified passes and canals hold the valley. Wari rule spreads over the highlands between Cusco and Ayacucho and north to the Mantaro valley, and Wari pottery and buildings appear on the central coast at Pachacamac as the Lima culture comes to its end. Whether Wari conquered the coast or drew it in by trade and alliance is debated."
+  owners:
+    wari: [PE-HUV, PE-APU, PE-CUS, PE-JUN, PE-LIM, PER-587, PE-CAL]
+- date: "c. 700"
+  note: "About 700 Wari’s reach extends to the south coast: Wari sites and offerings appear in the Nazca valleys of Ica, in the last phase of the Nazca culture, and in the valleys of Arequipa."
+  owners:
+    wari: [PE-ICA, PE-ARE]
+- date: "c. 700"
+  note: "About 700, or not long after, Pampa Grande in Lambayeque, the largest town of the Late Moche period (from about 600) and the seat of Northern Moche, is burned and abandoned; no polity rules Lambayeque until the rise of Sicán."
+  owners:
+    none: [PE-LAM]
+- date: "c. 750"
+  note: "Tiwanaku colonists have farmed the middle Moquegua valley since about 600; from about 750 their settlements at Chen Chen and the Omo sites grow into the largest of its colonies. Upstream, on the mesa of Cerro Baúl, Wari has kept a centre since about 600, so that settlements of the two polities stand in the same valley."
+  owners:
+    tiwanaku: [PE-MOQ]
+- date: "c. 750"
+  note: "By about 750 Southern Moche, too, has broken up, after two centuries of change that began with severe floods and drought in the late 6th century. Late Moche pottery is still made in the Jequetepeque valley, at San José de Moro, but no polity rules the north coast until about 900."
+  owners:
+    none: [PE-LAL]

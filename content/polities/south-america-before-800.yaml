@@ -1,0 +1,34 @@
+# South America from about 100 to 800. Borders in
+# content/borders/events/south-america-before-800.yaml. The curated moche takes
+# over the automatic polity of that id and keeps its alias; the drafted Huari
+# Empire corresponds to the wari of content/polities/latin-america.yaml (not
+# merged; its keyframes are ignored inside the curated ranges). Polities of other
+# files used there as they are: wari and tiwanaku (from 800).
+
+# ---- The Moche
+
+- id: moche
+  name: Southern Moche
+  color: "#f5d3c1"
+  ink: orange
+  countries: [pe]
+  aliases: [Moche]
+  sources:
+    - title: Moche culture (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Moche_culture
+    - title: "Jeffrey Quilter, The Ancient Central Andes (2014)"
+    - title: "Luis Jaime Castillo and Christopher B. Donnan, “Los mochica del norte y los mochica del sur”, in Vicús (1994)"
+    - title: "Michael E. Moseley, The Incas and Their Ancestors (2nd ed. 2001)"
+# The valley polities of Lambayeque (Sipán, later Pampa Grande), drawn as one
+# fill.
+- id: northern-moche
+  name: Northern Moche
+  color: "#d3dbff"
+  ink: brown
+  countries: [pe]
+  sources:
+    - title: Moche culture (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Moche_culture
+    - title: "Luis Jaime Castillo and Christopher B. Donnan, “Los mochica del norte y los mochica del sur”, in Vicús (1994)"
+    - title: "Izumi Shimada, Pampa Grande and the Mochica Culture (1994)"
+    - title: "Jeffrey Quilter, The Ancient Central Andes (2014)"

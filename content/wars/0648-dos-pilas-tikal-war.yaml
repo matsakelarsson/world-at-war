@@ -1,0 +1,272 @@
+id: dos-pilas-tikal-war
+name: Dos Pilas–Tikal war
+start: "648"
+end: "679-05-03"
+tier: A
+summary: "The war between two branches of the royal house of Tikal, fought within the great rivalry of Tikal and Kaanul, the Snake kingdom. B’alaj Chan K’awiil, a son of a Tikal king, had been set up at Dos Pilas in the Petexbatún region as Tikal’s representative, but in 648 he defeated a force of Tikal, and after a Kaanul attack in 650 he went over to Kaanul’s king Yuknoom Ch’een II and claimed the emblem of Mutul, Tikal’s kingdom, for himself. In 657 Kaanul drove his brother Nuun Ujol Chaak from Tikal for a time. In 672 Nuun Ujol Chaak took Dos Pilas and sent B’alaj Chan K’awiil into five years of exile; Kaanul restored him in 677, and on 3 May 679 B’alaj Chan K’awiil, with Kaanul’s support, won a crushing victory over Tikal that his hieroglyphic stairway celebrates with “piled skulls” and “pooled blood”. Dos Pilas became a strong kingdom of the Pasión region, while Tikal’s recovery under Nuun Ujol Chaak’s son Jasaw Chan K’awiil I led to its victory over Kaanul in 695."
+countries: [gt, mx]
+sides:
+  - id: dp
+    name: Dos Pilas
+    polities: [dos-pilas]
+    ink: purple
+    moves: Dos Pilas moves
+    success: Dos Pilas success
+  - id: kan
+    name: Kaanul (the Snake kingdom)
+    polities: [calakmul]
+    ink: red
+    moves: Kaanul moves
+    success: Kaanul success
+  - id: tik
+    name: Tikal (Mutul)
+    polities: [tikal]
+    ink: blue
+    moves: Tikal moves
+    success: Tikal success
+notes:
+  - "The war is known mostly from the two hieroglyphic stairways of Dos Pilas, which tell it from B’alaj Chan K’awiil’s side; new steps of the second were found in 2001, and were published by Federico Fahsen and others. Several of the places named, among them Sakha’al, Chaahk Naah, Hiix Witz and Puluul, have not been identified with certainty. Both kings used the same emblem glyph, that of Mutul, which long made the story hard to read."
+  - "Western dates are converted from the Long Count with the GMT correlation (584285) into the Gregorian calendar."
+sources:
+  - title: Dos Pilas (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Dos_Pilas
+  - title: B’alaj Chan K’awiil (Wikipedia)
+    url: https://en.wikipedia.org/wiki/B%27alaj_Chan_K%27awiil
+  - title: Nuun Ujol Chaak (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Nuun_Ujol_Chaak
+  - title: Yuknoom Ch’een II (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Yuknoom_Ch%27een_II
+  - title: Tikal (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tikal
+  - title: "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008)"
+  - title: "Arthur A. Demarest, The Petexbatun Regional Archaeological Project: A Multidisciplinary Study of the Maya Collapse (Vanderbilt University Press, 2006)"
+  - title: "Simon Martin, Ancient Maya Politics: A Political Anthropology of the Classic Period 150–900 CE (Cambridge University Press, 2020)"
+steps:
+  - title: A prince of Tikal at Dos Pilas
+    date: 625–650
+    when: "648"
+    borders: "648"
+    countries: [gt]
+    view:
+      center: [-90.0, 17.0]
+      size: [480, 520]
+    body:
+      - "B’alaj Chan K’awiil was born on 9.9.12.11.2, 18 October 625, a son of the Tikal king K’inich Muwaan Jol II. As a young man he was sent to Dos Pilas, 110 km south-west of Tikal on an escarpment above the Petexbatún lake, to govern the Pasión river country for Tikal: the river carried the trade between the highlands and the Petén, and Tikal’s hold on it was threatened by Kaanul and its allies."
+      - "In 648, according to the Dos Pilas stairway, B’alaj Chan K’awiil defeated a force of Tikal led by a lord named Lam Naah K’awiil at a place called Sakha’al. It was the first sign of a break with Tikal’s king, his brother or half-brother Nuun Ujol Chaak."
+    facts:
+      - [Birth of B’alaj Chan K’awiil, "9.9.12.11.2, 18 October 625"]
+      - [King of Tikal, Nuun Ujol Chaak]
+      - [King of Kaanul, "Yuknoom Ch’een II (636–686)"]
+    markers:
+      - kind: capital
+        side: dp
+        name: Dos Pilas
+        date: "648"
+        text: Seat of B’alaj Chan K’awiil above the Petexbatún lake.
+        lonlat: [-90.3, 16.45]
+        lp: l
+      - kind: capital
+        side: tik
+        name: Tikal
+        date: "648"
+        text: Seat of Nuun Ujol Chaak.
+        lonlat: [-89.62, 17.22]
+      - kind: capital
+        side: kan
+        name: Calakmul
+        date: "648"
+        text: Seat of the Kaanul kings since the 630s.
+        lonlat: [-89.81, 18.11]
+    areas:
+      - style: outline
+        side: tik
+        label: Central Petén, held by Tikal
+        atoms: [GT-PE~itza]
+      - style: outline
+        side: kan
+        label: Southern Campeche, held by Kaanul
+        atoms: [MX-CAM~selva]
+  - title: Kaanul wins over Dos Pilas
+    date: 650–657
+    when: "657"
+    borders: "657"
+    countries: [gt, mx]
+    view:
+      center: [-89.95, 17.3]
+      size: [520, 560]
+    body:
+      - "On 9.10.18.2.19, 23 December 650, Kaanul attacked Dos Pilas, and B’alaj Chan K’awiil fled. He soon returned, but now as a vassal of Yuknoom Ch’een II, the most powerful king of his time, who had moved the seat of the Snake kingdom from Dzibanche to Calakmul. From then on B’alaj Chan K’awiil fought for Kaanul against his own family, and he went on calling himself holy lord of Mutul, the title of the kings of Tikal."
+      - "In 657 Yuknoom Ch’een II invaded the lands of Tikal, and Nuun Ujol Chaak was driven from his city. He returned later, perhaps for a time as Kaanul’s subordinate."
+    facts:
+      - [Kaanul attacks Dos Pilas, "9.10.18.2.19, 23 December 650"]
+      - [Kaanul invades Tikal, "657"]
+    markers:
+      - kind: taken
+        side: kan
+        name: Dos Pilas
+        date: 23 December 650
+        text: Attacked by Kaanul; B’alaj Chan K’awiil fled and returned as Kaanul’s vassal.
+        lonlat: [-90.3, 16.45]
+        lp: l
+      - kind: taken
+        side: kan
+        name: Tikal
+        date: "657"
+        text: Invaded by Yuknoom Ch’een II; Nuun Ujol Chaak fled.
+        lonlat: [-89.62, 17.22]
+      - kind: capital
+        side: kan
+        name: Calakmul
+        date: "657"
+        text: Seat of Yuknoom Ch’een II.
+        lonlat: [-89.81, 18.11]
+    arrows:
+      - side: kan
+        phase: 1
+        label: Kaanul, 650 (route not recorded)
+        via: [[-89.85, 18.05], [-90.05, 17.6], [-90.2, 17.0], [-90.28, 16.5]]
+      - side: kan
+        phase: 2
+        label: Yuknoom Ch’een II, 657
+        via: [[-89.8, 18.05], [-89.75, 17.7], [-89.65, 17.27]]
+  - title: Tikal takes Dos Pilas
+    date: 672–673
+    when: "672-12-11"
+    borders: "672-12-11"
+    countries: [gt]
+    view:
+      center: [-89.95, 16.85]
+      size: [380, 380]
+    body:
+      - "On 9.12.0.8.3, 11 December 672, Nuun Ujol Chaak struck back: his army took Dos Pilas, and B’alaj Chan K’awiil fled to a place called Chaahk Naah. When Tikal invaded again in June 673, he went on to Hiix Witz, a small kingdom west of the Pasión. His exile lasted five years."
+    facts:
+      - [Tikal takes Dos Pilas, "9.12.0.8.3, 11 December 672"]
+      - [Exile of B’alaj Chan K’awiil, "672–677"]
+    markers:
+      - kind: taken
+        side: tik
+        name: Dos Pilas
+        date: 11 December 672
+        text: Taken by the army of Nuun Ujol Chaak.
+        lonlat: [-90.3, 16.45]
+        lp: l
+      - kind: capital
+        side: tik
+        name: Tikal
+        date: "672"
+        text: Seat of Nuun Ujol Chaak.
+        lonlat: [-89.62, 17.22]
+    arrows:
+      - side: tik
+        label: Nuun Ujol Chaak
+        via: [[-89.65, 17.18], [-89.85, 16.9], [-90.1, 16.62], [-90.27, 16.48]]
+  - title: Kaanul restores B’alaj Chan K’awiil
+    date: December 677
+    when: "677-12-23"
+    borders: "677-12-23"
+    countries: [gt]
+    view:
+      center: [-89.95, 16.85]
+      size: [380, 380]
+    body:
+      - "Kaanul came to his aid. On 9.12.5.9.14, 16 December 677, a star war, a decisive war, was waged against a place called Puluul, which was burned; the stairway records it as a success of Kaanul’s king against Tikal. Seven days later, on 9.12.5.10.1, 23 December 677, B’alaj Chan K’awiil was back at Dos Pilas."
+    facts:
+      - [Burning of Puluul, "9.12.5.9.14, 16 December 677"]
+      - [B’alaj Chan K’awiil returns to Dos Pilas, "9.12.5.10.1, 23 December 677"]
+    markers:
+      - kind: held
+        side: dp
+        name: Dos Pilas
+        date: 23 December 677
+        text: B’alaj Chan K’awiil returned after five years of exile.
+        lonlat: [-90.3, 16.45]
+        lp: l
+      - kind: capital
+        side: tik
+        name: Tikal
+        date: "677"
+        text: Seat of Nuun Ujol Chaak.
+        lonlat: [-89.62, 17.22]
+    arrows:
+      - side: dp
+        label: B’alaj Chan K’awiil
+        via: [[-90.7, 16.75], [-90.55, 16.6], [-90.4, 16.5], [-90.31, 16.46]]
+  - title: The battle of 679
+    date: 3 May 679
+    when: "679-05-03"
+    borders: "679-05-03"
+    countries: [gt]
+    view:
+      center: [-89.95, 16.85]
+      size: [380, 380]
+    body:
+      - "On 9.12.6.16.17, 3 May 679, B’alaj Chan K’awiil, with the backing of Kaanul, met and defeated the army of Nuun Ujol Chaak. The stairway at Dos Pilas boasts that the blood of the people of Mutul was pooled and their skulls were piled into mountains. Where the battle was fought is not certain; some read the text to mean that Dos Pilas’ army entered Tikal itself."
+      - "Nuun Ujol Chaak is not mentioned again. B’alaj Chan K’awiil, now the undisputed lord of the Petexbatún, recorded his victories on his stairways."
+    facts:
+      - [Battle, "9.12.6.16.17, 3 May 679, victory of Dos Pilas"]
+      - [Defeated king, Nuun Ujol Chaak of Tikal]
+    markers:
+      - kind: battle
+        side: dp
+        name: Defeat of Nuun Ujol Chaak
+        date: 3 May 679
+        text: Dos Pilas, with Kaanul’s backing, defeated Tikal; the place of the battle is not certain, marker approximate.
+        lonlat: [-89.9, 16.95]
+      - kind: capital
+        side: tik
+        name: Tikal
+        date: "679"
+        text: Seat of Nuun Ujol Chaak.
+        lonlat: [-89.62, 17.22]
+      - kind: capital
+        side: dp
+        name: Dos Pilas
+        date: "679"
+        text: Seat of B’alaj Chan K’awiil.
+        lonlat: [-90.3, 16.45]
+        lp: l
+    arrows:
+      - side: dp
+        label: B’alaj Chan K’awiil
+        via: [[-90.27, 16.48], [-90.15, 16.65], [-90.0, 16.85], [-89.92, 16.93]]
+  - title: After the victory
+    date: 679–686
+    when: "682"
+    borders: "679-05-03"
+    countries: [gt, mx]
+    view:
+      center: [-89.75, 17.3]
+      size: [520, 560]
+    body:
+      - "In 682 B’alaj Chan K’awiil travelled to Calakmul to dance in ceremonies with his overlord, and the same year he sent his daughter, Lady Six Sky, to Naranjo to restore its royal line under Kaanul’s protection. In 686 he attended the accession of Yuknoom Ch’een II’s successor, Yuknoom Yich’aak K’ahk’, at Calakmul. He died in the 690s, and his heirs ruled the Petexbatún from Dos Pilas until 761, and from Aguateca until about 810."
+      - "At Tikal, Nuun Ujol Chaak’s son Jasaw Chan K’awiil I took the throne on 9.12.9.17.16, 6 May 682. In 692 he raised Tikal’s first dated monument in more than a century, and three years later, in 695, he defeated Kaanul itself."
+    facts:
+      - [Lady Six Sky arrives at Naranjo, "682"]
+      - [Accession of Jasaw Chan K’awiil I at Tikal, "9.12.9.17.16, 6 May 682"]
+      - [Accession of Yuknoom Yich’aak K’ahk’ at Calakmul, "686"]
+    markers:
+      - kind: event
+        side: dp
+        name: Calakmul
+        date: "682"
+        text: B’alaj Chan K’awiil danced here with his overlord, and in 686 attended the accession of Yuknoom Yich’aak K’ahk’.
+        lonlat: [-89.81, 18.11]
+      - kind: event
+        side: dp
+        name: Naranjo
+        date: "682"
+        text: Lady Six Sky, daughter of B’alaj Chan K’awiil, arrived to restore the dynasty.
+        lonlat: [-89.26, 17.13]
+      - kind: capital
+        side: tik
+        name: Tikal
+        date: "682"
+        text: Jasaw Chan K’awiil I became king.
+        lonlat: [-89.62, 17.22]
+      - kind: capital
+        side: dp
+        name: Dos Pilas
+        date: "682"
+        text: Seat of B’alaj Chan K’awiil.
+        lonlat: [-90.3, 16.45]
+        lp: l

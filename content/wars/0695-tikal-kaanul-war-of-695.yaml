@@ -1,0 +1,103 @@
+id: tikal-kaanul-war-of-695
+name: Tikal–Kaanul war of 695
+start: "695-08-08"
+end: "695-08-21"
+tier: B
+summary: "The war in which Tikal, under Jasaw Chan K’awiil I, defeated Kaanul, the Snake kingdom of Calakmul, and its king Yuknoom Yich’aak K’ahk’ on 8 August 695, turning the balance of power in the Maya lowlands after more than a century of Kaanul dominance. The inscriptions of Tikal’s Temple I say that Yich’aak K’ahk’s “flint and shield”, his army, were brought down, and its carved wooden lintels show Jasaw Chan K’awiil enthroned on a great palanquin taken from the enemy. Thirteen days later he celebrated the victory at Tikal. Kaanul never recovered its former reach, while Tikal rose again to be the leading power of the central lowlands."
+countries: [gt, mx]
+sides:
+  - id: tik
+    name: Tikal (Mutul)
+    polities: [tikal]
+    ink: blue
+    moves: Tikal moves
+    success: Tikal success
+  - id: kan
+    name: Kaanul (the Snake kingdom)
+    polities: [calakmul]
+    ink: red
+    moves: Kaanul moves
+    success: Kaanul success
+notes:
+  - "The war is known from Tikal’s side: Lintels 2 and 3 of Temple I, Jasaw Chan K’awiil’s funerary temple, and other monuments of his reign. Where the battle was fought is not recorded. Calakmul’s inscriptions of this time are badly eroded."
+  - "Western dates are converted from the Long Count with the GMT correlation (584285) into the Gregorian calendar."
+sources:
+  - title: Jasaw Chan K’awiil I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jasaw_Chan_K%27awiil_I
+  - title: Yuknoom Yich’aak K’ahk’ (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Yuknoom_Yich%27aak_K%27ahk%27
+  - title: Tikal Temple I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tikal_Temple_I
+  - title: Calakmul (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Calakmul
+  - title: "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008)"
+  - title: "Robert J. Sharer and Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006)"
+steps:
+  - title: The fall of Yich’aak K’ahk’s army
+    date: 8 August 695
+    when: "695-08-08"
+    borders: "695-08-08"
+    countries: [gt, mx]
+    view:
+      center: [-89.72, 17.65]
+      size: [300, 320]
+    body:
+      - "Jasaw Chan K’awiil I, a son of Nuun Ujol Chaak, became king of Tikal in 682, three years after his father’s defeat by Dos Pilas, and in 692 he raised Tikal’s first dated monument in more than a century. Kaanul had a new king too: Yuknoom Yich’aak K’ahk’, “Claw of Fire”, who took the throne at Calakmul in 686 and was a seasoned warrior."
+      - "On 9.13.3.7.18, 8 August 695, Tikal’s inscriptions say, Jasaw Chan K’awiil brought down the “flint and shield” of Yich’aak K’ahk’, the Maya phrase for the defeat of an army. Among the captives was a vassal lord of Kaanul, and Tikal took a great palanquin carrying the effigy of a protector god, which Jasaw Chan K’awiil later had carved on the lintels of Temple I."
+    facts:
+      - [Tikal’s victory, "9.13.3.7.18, 8 August 695"]
+      - [King of Tikal, "Jasaw Chan K’awiil I (682–734)"]
+      - [King of Kaanul, "Yuknoom Yich’aak K’ahk’ (from 686)"]
+    markers:
+      - kind: capital
+        side: tik
+        name: Tikal
+        date: 8 August 695
+        text: Seat of Jasaw Chan K’awiil I.
+        lonlat: [-89.62, 17.22]
+      - kind: capital
+        side: kan
+        name: Calakmul
+        date: 8 August 695
+        text: Seat of Yuknoom Yich’aak K’ahk’.
+        lonlat: [-89.81, 18.11]
+      - kind: battle
+        side: tik
+        name: Defeat of Kaanul’s army
+        date: 8 August 695
+        text: The place of the battle is not recorded; marker approximate.
+        lonlat: [-89.7, 17.65]
+    arrows:
+      - side: tik
+        label: Jasaw Chan K’awiil I
+        via: [[-89.63, 17.27], [-89.66, 17.45], [-89.7, 17.62]]
+      - side: kan
+        label: Yich’aak K’ahk’
+        via: [[-89.8, 18.06], [-89.76, 17.85], [-89.71, 17.68]]
+  - title: Tikal’s return
+    date: 21 August 695 and after
+    when: "695-08-21"
+    borders: "695-08-21"
+    countries: [gt, mx]
+    view:
+      center: [-89.72, 17.65]
+      size: [300, 320]
+    body:
+      - "On 9.13.3.8.11, 21 August 695, thirteen days after the battle, Jasaw Chan K’awiil celebrated the victory at Tikal, displaying the captured palanquin. Yich’aak K’ahk’ is little heard of afterwards, and Kaanul never again ruled so wide a network of kingdoms; its later kings were still a power, but rivals now went their own way."
+      - "Tikal, freed from the encirclement that had held it since 562, rebuilt its great temples. Jasaw Chan K’awiil was buried in 734 beneath Temple I, which faces the Great Plaza, and his son Yik’in Chan K’awiil went on to defeat Kaanul’s allies El Perú and Naranjo in 743–744."
+    facts:
+      - [Celebration at Tikal, "9.13.3.8.11, 21 August 695"]
+      - [Burial of Jasaw Chan K’awiil I, "734, beneath Temple I"]
+    markers:
+      - kind: event
+        side: tik
+        name: Tikal
+        date: 21 August 695
+        text: Jasaw Chan K’awiil celebrated his victory; the captured palanquin is shown on the lintels of Temple I.
+        lonlat: [-89.62, 17.22]
+      - kind: capital
+        side: kan
+        name: Calakmul
+        date: "695"
+        text: Kaanul’s seat, whose power declined after the defeat.
+        lonlat: [-89.81, 18.11]

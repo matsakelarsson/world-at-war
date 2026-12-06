@@ -1,0 +1,127 @@
+id: palenque-tonina-wars
+name: Palenque–Toniná wars
+start: "687"
+end: "711-08-30"
+tier: B
+summary: "The wars between Palenque, the kingdom of Baakal on the edge of the Chiapas hills, and Toniná, its neighbour 65 km to the south in the Ocosingo valley, at the turn of the 8th century. About 687 Palenque’s king K’inich Kan B’alam II defeated Toniná and probably captured its ruler. Under K’inich B’aaknal Chaak, Toniná struck back with a series of victories in the 690s, displaying captive lords of Palenque on its monuments and ballcourt. On 30 August 711 Toniná captured the Palenque king K’inich K’an Joy Chitam II himself; Toniná Monument 122 shows him bound and stripped of his finery. His fate is not known, and Palenque did not regain its former power."
+countries: [mx]
+sides:
+  - id: pal
+    name: Palenque (Baakal)
+    polities: [palenque]
+    ink: navy
+    moves: Palenque moves
+    success: Palenque success
+  - id: ton
+    name: Toniná (Po’)
+    polities: [tonina]
+    ink: brown
+    moves: Toniná moves
+    success: Toniná success
+notes:
+  - "Both sides recorded the wars: Palenque on the panels of the Group of the Cross and the Temple XVII tablet, Toniná on its many sculptures of bound captives. Toniná’s monuments are often broken and moved, and their sequence and dates are partly uncertain."
+  - "Western dates are converted from the Long Count with the GMT correlation (584285) into the Gregorian calendar."
+sources:
+  - title: Toniná (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tonin%C3%A1
+  - title: K’inich Kan Bahlam II (Wikipedia)
+    url: https://en.wikipedia.org/wiki/K%27inich_Kan_Bahlam_II
+  - title: K’inich K’an Joy Chitam II (Wikipedia)
+    url: https://en.wikipedia.org/wiki/K%27inich_K%27an_Joy_Chitam_II
+  - title: Palenque (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Palenque
+  - title: "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008)"
+  - title: "Robert J. Sharer and Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006)"
+steps:
+  - title: Kan B’alam’s victory
+    date: about 687
+    when: "687"
+    borders: "687-09"
+    countries: [mx]
+    view:
+      center: [-92.0, 17.2]
+      size: [200, 200]
+    body:
+      - "K’inich Kan B’alam II succeeded his father K’inich Janaab Pakal at Palenque in 684 and built the Group of the Cross. About September 687 his forces defeated Toniná, and the tablet of Temple XVII at Palenque seems to record the capture of its ruler, probably for sacrifice."
+    facts:
+      - [King of Palenque, "K’inich Kan B’alam II (684–702)"]
+      - [Victory over Toniná, "about September 687"]
+    markers:
+      - kind: capital
+        side: pal
+        name: Palenque
+        date: "687"
+        text: Seat of K’inich Kan B’alam II.
+        lonlat: [-92.05, 17.48]
+      - kind: battle
+        side: pal
+        name: Toniná
+        date: about September 687
+        text: Defeated by Palenque; its ruler was probably captured.
+        lonlat: [-92.01, 16.9]
+    arrows:
+      - side: pal
+        label: K’inich Kan B’alam II
+        via: [[-92.04, 17.44], [-92.1, 17.25], [-92.06, 17.05], [-92.02, 16.94]]
+  - title: B’aaknal Chaak’s revenge
+    date: 688–699
+    when: "692"
+    borders: "692"
+    countries: [mx]
+    view:
+      center: [-92.0, 17.2]
+      size: [200, 200]
+    body:
+      - "Toniná’s next king, K’inich B’aaknal Chaak, who took the throne in 688, turned the tide. In the 690s he won several victories over Palenque, and his sculptors carved its captured lords: Monument 27 shows a noble of Palenque named K’awiil Mo’ lying bound on his back, a stairway step to be walked on."
+      - "In 699 he dedicated Ballcourt 1, celebrating three victories over Palenque; its markers bore the figures of six captured vassals of the Palenque king. Toniná, a hilltop city of terraces and temples, had become the strongest power in the Chiapas highlands."
+    facts:
+      - [King of Toniná, "K’inich B’aaknal Chaak (from 688)"]
+      - [Ballcourt 1 dedicated, "699, for three victories over Palenque"]
+    markers:
+      - kind: capital
+        side: ton
+        name: Toniná
+        date: 688–699
+        text: Seat of K’inich B’aaknal Chaak; Monument 27 and Ballcourt 1 show captives from Palenque.
+        lonlat: [-92.01, 16.9]
+      - kind: battle
+        side: ton
+        name: Palenque
+        date: 690s
+        text: Lords of Palenque were captured in Toniná’s wars; the places of the battles are not recorded.
+        lonlat: [-92.05, 17.48]
+    arrows:
+      - side: ton
+        label: K’inich B’aaknal Chaak
+        via: [[-92.0, 16.94], [-91.96, 17.12], [-91.98, 17.32], [-92.03, 17.45]]
+  - title: The capture of K’an Joy Chitam
+    date: 30 August 711
+    when: "711-08-30"
+    borders: "711-08-30"
+    countries: [mx]
+    view:
+      center: [-92.0, 17.2]
+      size: [200, 200]
+    body:
+      - "K’inich K’an Joy Chitam II, a younger son of Pakal, became king of Palenque in 702 at the age of 57 and enlarged its palace. On 9.13.19.13.3, 30 August 711, he was captured by Toniná, then ruled by K’inich B’aaknal Chaak’s successor, known as Ruler 4. Toniná Monument 122, a low relief panel, shows him bound and stripped of his jewels, with a caption naming him."
+      - "What became of him is not known; captured kings were usually sacrificed, but some scholars read later Palenque texts as showing him alive. Palenque had no new king until K’inich Ahkal Mo’ Nahb III took the throne in 721. Toniná defeated Palenque again in the 760s."
+    facts:
+      - [Capture of K’inich K’an Joy Chitam II, "9.13.19.13.3, 30 August 711"]
+      - [Next king of Palenque, "K’inich Ahkal Mo’ Nahb III, 721"]
+    markers:
+      - kind: taken
+        side: ton
+        name: Palenque
+        date: 30 August 711
+        text: Its king K’inich K’an Joy Chitam II was captured by Toniná.
+        lonlat: [-92.05, 17.48]
+      - kind: capital
+        side: ton
+        name: Toniná
+        date: "711"
+        text: Monument 122 shows the captive king of Palenque.
+        lonlat: [-92.01, 16.9]
+    arrows:
+      - side: ton
+        label: Toniná
+        via: [[-92.0, 16.94], [-91.96, 17.12], [-91.98, 17.32], [-92.03, 17.45]]

@@ -1,0 +1,141 @@
+id: caracol-tikal-war
+name: Caracol–Tikal war
+start: "556-04-11"
+end: "562-05-01"
+tier: B
+summary: "The war in which Caracol, a former ally of Tikal, went over to Kaanul, the Snake kingdom, and defeated Tikal in 562. In 553 Yajaw Te’ K’inich II became king of Caracol under the authority of Wak Chan K’awiil of Tikal, but in 556 Tikal waged an “axe” war against Caracol, a sign that the alliance had broken. On 1 May 562 a “star war”, the Maya term for a decisive war, was fought against Tikal and Wak Chan K’awiil, recorded on Caracol’s Altar 21. Wak Chan K’awiil is not heard of again and may have been sacrificed. Who led the attack is not certain: the name on the altar is eroded, and many now think that Kaanul, which had won over Caracol, was the victor. Tikal raised no dated monuments for more than a century afterwards, while Caracol grew into one of the largest cities of the lowlands."
+countries: [bz, gt, mx]
+sides:
+  - id: car
+    name: Caracol
+    polities: [caracol]
+    ink: gold
+    moves: Caracol moves
+    success: Caracol success
+  - id: kan
+    name: Kaanul (the Snake kingdom)
+    polities: [calakmul]
+    ink: red
+    moves: Kaanul moves
+    success: Kaanul success
+  - id: tik
+    name: Tikal (Mutul)
+    polities: [tikal]
+    ink: blue
+    moves: Tikal moves
+    success: Tikal success
+notes:
+  - "The war is known almost only from Caracol’s Altar 21, carved about 633 under Yajaw Te’ K’inich’s son K’an II, and from the long silence of Tikal that followed. Arlen and Diane Chase, who found the altar in 1986, read the star war as Caracol’s own victory; Simon Martin and Nikolai Grube argue that the eroded agent was probably the Kaanul king, perhaps the ruler known as Sky Witness, with Caracol as his ally."
+  - "Western dates are converted from the Long Count with the GMT correlation (584285) into the Gregorian calendar."
+sources:
+  - title: Caracol (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Caracol
+  - title: Wak Chan K’awiil (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Wak_Chan_K%27awiil
+  - title: Tikal (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tikal
+  - title: Dzibanche (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Dzibanche
+  - title: "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008)"
+  - title: "Arlen F. Chase and Diane Z. Chase, Investigations at the Classic Maya City of Caracol, Belize: 1985–1987 (Pre-Columbian Art Research Institute, 1987)"
+    url: https://www.caracol.org/
+  - title: "Simon Martin, Ancient Maya Politics: A Political Anthropology of the Classic Period 150–900 CE (Cambridge University Press, 2020)"
+steps:
+  - title: Tikal’s ally turns
+    date: 553–556
+    when: "556-04-11"
+    borders: "556-04-11"
+    countries: [bz, gt]
+    view:
+      center: [-89.4, 17.4]
+      size: [420, 380]
+    body:
+      - "In the middle of the 6th century Tikal had recovered from a troubled period, and its king Wak Chan K’awiil, who took the throne in 537, was the leading power of the central Petén. Kaanul, the Snake kingdom, then seated at Dzibanche in the north, was building a network of allies around Tikal: in 546 a Kaanul king oversaw the accession of a new ruler at Naranjo."
+      - "On 9.5.19.1.2, 18 April 553, Yajaw Te’ K’inich II became king of Caracol, and Altar 21 says that this was done under the authority of Wak Chan K’awiil, a sign that Caracol was then in Tikal’s camp. Three years later, on 9.6.2.1.11, 11 April 556, the altar records a ch’ak, an “axe” event, carried out by Tikal against Caracol, perhaps the execution of a Caracol noble. The alliance had broken, and Caracol turned to Kaanul."
+    facts:
+      - [Yajaw Te’ K’inich II becomes king, "9.5.19.1.2, 18 April 553"]
+      - [Tikal’s axe war against Caracol, "9.6.2.1.11, 11 April 556"]
+    markers:
+      - kind: capital
+        side: tik
+        name: Tikal
+        date: "556"
+        text: Seat of Wak Chan K’awiil, king from 537.
+        lonlat: [-89.62, 17.22]
+      - kind: battle
+        side: tik
+        name: Caracol
+        date: 11 April 556
+        text: Altar 21 records an “axe” event by Tikal against Caracol.
+        lonlat: [-89.12, 16.76]
+      - kind: capital
+        side: kan
+        name: Dzibanche
+        date: "556"
+        text: Seat of the Kaanul kings in the 6th century.
+        lonlat: [-88.76, 18.64]
+  - title: The star war of 562
+    date: 1 May 562
+    when: "562-05-01"
+    borders: "562-05-01"
+    countries: [bz, gt, mx]
+    view:
+      center: [-89.3, 17.6]
+      size: [460, 420]
+    body:
+      - "On 9.6.8.4.2, 1 May 562, Altar 21 records a “star war” against Tikal, the term for the wars that decided the fate of kingdoms, in which Wak Chan K’awiil was defeated. He is not mentioned again, and he may have been captured and sacrificed. The altar names the victor in a passage that is now eroded: it was long read as Yajaw Te’ K’inich of Caracol, but the strongest power behind the war was Kaanul, which had already drawn Naranjo and Caracol into its orbit."
+    facts:
+      - [Star war against Tikal, "9.6.8.4.2, 1 May 562"]
+      - [Defeated king, Wak Chan K’awiil of Tikal]
+    markers:
+      - kind: battle
+        side: car
+        name: Tikal
+        date: 1 May 562
+        text: The star war against Tikal recorded on Caracol’s Altar 21; Wak Chan K’awiil was defeated.
+        lonlat: [-89.62, 17.22]
+      - kind: capital
+        side: car
+        name: Caracol
+        date: "562"
+        text: Seat of Yajaw Te’ K’inich II, where Altar 21 records the war.
+        lonlat: [-89.12, 16.76]
+      - kind: capital
+        side: kan
+        name: Dzibanche
+        date: "562"
+        text: Seat of the Kaanul kings, the likely leaders of the coalition against Tikal.
+        lonlat: [-88.76, 18.64]
+    arrows:
+      - side: car
+        label: Caracol
+        via: [[-89.12, 16.8], [-89.3, 16.95], [-89.5, 17.1], [-89.6, 17.19]]
+      - side: kan
+        label: Kaanul (route not recorded)
+        via: [[-88.8, 18.6], [-89.1, 18.2], [-89.4, 17.7], [-89.58, 17.27]]
+  - title: Tikal’s long silence
+    date: 562–692
+    when: "562-06"
+    borders: "562-06"
+    countries: [bz, gt]
+    view:
+      center: [-89.4, 17.4]
+      size: [420, 380]
+    body:
+      - "After 562 Tikal raised no dated monument until 692, a gap that scholars call the Tikal hiatus, and some of its earlier monuments were broken. The city was not abandoned, and its kings went on ruling and being buried in its North Acropolis, but it had lost its allies and its standing."
+      - "Caracol, by contrast, flourished. Under Yajaw Te’ K’inich’s sons Knot Ajaw and K’an II it grew into a city of perhaps 100,000 people spread over its terraced hills, and it fought Naranjo as Kaanul’s ally in the 620s and 630s."
+    facts:
+      - [Tikal hiatus, "562–692, no dated monuments"]
+    markers:
+      - kind: capital
+        side: car
+        name: Caracol
+        date: after 562
+        text: A large city under K’an II, who reigned 618–658.
+        lonlat: [-89.12, 16.76]
+      - kind: capital
+        side: tik
+        name: Tikal
+        date: after 562
+        text: No dated monuments for more than a century.
+        lonlat: [-89.62, 17.22]

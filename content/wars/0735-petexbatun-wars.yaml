@@ -1,0 +1,147 @@
+id: petexbatun-wars
+name: Petexbatún wars
+start: "735-12-03"
+end: "c. 810"
+tier: B
+summary: "The wars in which the kingdom of Dos Pilas first rose to dominate the Pasión river and then broke apart, the earliest of the regional collapses of the Classic Maya. In 735 Dos Pilas’ Ruler 3 captured Yich’aak B’alam, king of Ceibal, and made the largest city of the Pasión his vassal; the dynasty now ruled from twin capitals, Dos Pilas and Aguateca. But in 761 its king K’awiil Chan K’inich was defeated by Tamarindito and other former subjects and fled, and Dos Pilas was abandoned to squatters who walled its plazas with makeshift defences. The kings held out at Aguateca, a cliff-top town ringed with walls, until about 810, when it was attacked and burned, and its people fled leaving their belongings behind. Archaeologists of the Petexbatún and Aguateca projects have read the fortifications and the burned houses as evidence of endemic war."
+countries: [gt]
+sides:
+  - id: dp
+    name: Dos Pilas and Aguateca
+    polities: [dos-pilas]
+    ink: purple
+    moves: Dos Pilas moves
+    success: Dos Pilas success
+  - id: cei
+    name: Ceibal
+    polities: [ceibal]
+    ink: green
+    moves: Ceibal moves
+    success: Ceibal success
+  - id: tam
+    name: Tamarindito and other enemies of Dos Pilas
+    polities: []
+    ink: orange
+    moves: Moves of the enemies of Dos Pilas
+    success: Success of the enemies of Dos Pilas
+notes:
+  - "The wars of 735 and 761 are known from inscriptions, among them Aguateca Stela 2 and Tamarindito Hieroglyphic Stairway 2; the later wars, and the fall of Aguateca about 810, are inferred from archaeology: the defensive walls built at Dos Pilas, Aguateca and other sites of the region, and the burned and suddenly abandoned houses of Aguateca. Who attacked Aguateca is not known. Arthur Demarest, who led the Vanderbilt Petexbatún project, saw endemic warfare as the main cause of the region’s collapse; others give more weight to drought and to the loss of trade."
+  - "Western dates are converted from the Long Count with the GMT correlation (584285) into the Gregorian calendar."
+sources:
+  - title: Dos Pilas (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Dos_Pilas
+  - title: Aguateca (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Aguateca
+  - title: Seibal (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Seibal
+  - title: Tamarindito (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tamarindito
+  - title: K’awiil Chan K’inich (Wikipedia)
+    url: https://en.wikipedia.org/wiki/K%27awiil_Chan_K%27inich
+  - title: "Arthur A. Demarest, The Petexbatun Regional Archaeological Project: A Multidisciplinary Study of the Maya Collapse (Vanderbilt University Press, 2006)"
+  - title: "Takeshi Inomata, The Last Day of a Fortified Classic Maya Center: Archaeological Investigations at Aguateca, Guatemala, Ancient Mesoamerica 8 (1997)"
+  - title: "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008)"
+steps:
+  - title: Dos Pilas takes Ceibal
+    date: 3 December 735
+    when: "735-12-03"
+    borders: "735-12-03"
+    countries: [gt]
+    view:
+      center: [-90.2, 16.45]
+      size: [110, 100]
+    body:
+      - "After the wars of B’alaj Chan K’awiil, Dos Pilas was the strongest kingdom of the Pasión. Its second king, Itzamnaaj K’awiil, ruled from 698 to 726, and his successor, known as Ruler 3, pressed down the river. On 9.15.4.6.4, 3 December 735, Ruler 3 captured Yich’aak B’alam, the king of Ceibal, the old and large city on the Pasión to the east. Aguateca Stela 2 shows the Dos Pilas king standing over his bound captive."
+      - "Yich’aak B’alam was not killed at once: he went on as a subject king, and Ceibal raised no monuments of its own for many years. Dos Pilas now controlled the Pasión river trade, and Aguateca, on a cliff above the Petexbatún lake, became the second seat of the dynasty."
+    facts:
+      - [Capture of Yich’aak B’alam of Ceibal, "9.15.4.6.4, 3 December 735"]
+      - [King of Dos Pilas, "Ruler 3 (727–741)"]
+    markers:
+      - kind: taken
+        side: dp
+        name: Ceibal
+        date: 3 December 735
+        text: Its king Yich’aak B’alam was captured by the king of Dos Pilas.
+        lonlat: [-90.06, 16.51]
+      - kind: capital
+        side: dp
+        name: Dos Pilas
+        date: "735"
+        text: Seat of Ruler 3.
+        lonlat: [-90.3, 16.45]
+        lp: l
+      - kind: capital
+        side: dp
+        name: Aguateca
+        date: "735"
+        text: The second seat of the dynasty, above the Petexbatún lake.
+        lonlat: [-90.19, 16.41]
+        lp: b
+    arrows:
+      - side: dp
+        label: Ruler 3
+        via: [[-90.28, 16.46], [-90.2, 16.49], [-90.12, 16.51], [-90.08, 16.51]]
+  - title: The fall of Dos Pilas
+    date: 761
+    when: "761"
+    borders: "761"
+    countries: [gt]
+    view:
+      center: [-90.2, 16.45]
+      size: [110, 100]
+    body:
+      - "K’awiil Chan K’inich, who became king in 741, ruled the widest lands of the dynasty. But in 761, as Tamarindito’s Hieroglyphic Stairway 2 records, he was defeated by Tamarindito, a small centre on the hills east of Dos Pilas, and other former subjects, and he fled; he is not heard of again."
+      - "Dos Pilas was abandoned as a royal seat. Those who stayed tore stones from its palaces and temples to build two rings of walls, topped by wooden palisades, across the main plaza, and lived inside them in crowded huts. The region broke up into small warring kingdoms, among them Tamarindito, Aguateca and Ceibal, and walls and ditches were built around towns and farmland throughout the Petexbatún."
+    facts:
+      - [Defeat of K’awiil Chan K’inich, "761"]
+      - [Recorded on, Tamarindito Hieroglyphic Stairway 2]
+    markers:
+      - kind: taken
+        side: tam
+        name: Dos Pilas
+        date: "761"
+        text: Abandoned as a royal seat after the defeat of K’awiil Chan K’inich; walls were built across its plaza.
+        lonlat: [-90.3, 16.45]
+        lp: l
+      - kind: event
+        side: tam
+        name: Tamarindito
+        date: "761"
+        text: Its hieroglyphic stairway records the defeat and flight of K’awiil Chan K’inich; marker approximate.
+        lonlat: [-90.2, 16.47]
+        lp: t
+      - kind: held
+        side: dp
+        name: Aguateca
+        date: "761"
+        text: The kings of the dynasty held out here.
+        lonlat: [-90.19, 16.41]
+        lp: b
+  - title: The burning of Aguateca
+    date: about 810
+    when: "c. 810"
+    borders: "799"
+    countries: [gt]
+    view:
+      center: [-90.2, 16.45]
+      size: [110, 100]
+    body:
+      - "Aguateca stood on a cliff over a deep chasm, and its kings, the last of the line, surrounded the town and its fields with long stone walls. Its last well-known king, Tan Te’ K’inich, ruled in the late 8th century."
+      - "About 810 the enemy broke in. The royal palace and the houses of the nobles at the centre were burned, and their owners fled or were taken, leaving behind their pots, tools, ornaments and even the masks and carvings of the court where they lay; the excavations led by Takeshi Inomata found them in place under the collapsed burned roofs. Aguateca was never lived in again. Ceibal, which had regained its independence, flourished for a few more decades under new rulers before it too was abandoned."
+    facts:
+      - [Fall of Aguateca, "about 810, from archaeology"]
+      - [Last well-known king, Tan Te’ K’inich]
+    markers:
+      - kind: taken
+        side: tam
+        name: Aguateca
+        date: about 810
+        text: Attacked, burned and abandoned; the attackers are unknown.
+        lonlat: [-90.19, 16.41]
+        lp: b
+      - kind: capital
+        side: cei
+        name: Ceibal
+        date: about 810
+        text: Independent again, it outlived Aguateca by several decades.
+        lonlat: [-90.06, 16.51]

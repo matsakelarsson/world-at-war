@@ -56,6 +56,10 @@ matters:
 - **China**: the dates of the Xia–Shang–Zhou Chronology Project for the Shang
   and Western Zhou (the Zhou conquest in 1046 BCE); from 841 BCE the dates
   are exact.
+- **The Maya**: Long Count dates turned into Western dates with the GMT
+  correlation 584285, in the proleptic Gregorian calendar (the dates most
+  often quoted; sources that use 584283 or the Julian calendar give dates a
+  few days earlier).
 - **Elsewhere**: the dates the main reference work for the region uses.
 
 ## Content tiers
@@ -464,6 +468,9 @@ they ever border, keeping curated colours.
   | 3000 BCE–800 | Kazakhstan, European Russia, the Urals and western Siberia | `steppe-west-before-800.yaml` |
   | 3000 BCE–800 | Sudan, South Sudan, Eritrea, Ethiopia, Djibouti, Somalia and Somaliland | `nubia-horn-before-800.yaml` |
   | 3000 BCE–800 | West, Central, East and Southern Africa with Mauritania, Mali, Niger, Burkina Faso and Chad, Madagascar and the Atlantic and Indian Ocean islands (not overseas France) | `africa-south-before-800.yaml` |
+  | 3000 BCE–800 | Mexico and Central America | `mesoamerica-before-800.yaml` |
+  | 3000 BCE–800 | South America with the Falklands and South Georgia (not Rapa Nui or French Guiana) | `south-america-before-800.yaml` |
+  | 3000 BCE–800 | The United States without Hawaii, Canada, St Pierre and Miquelon, Bermuda, the Bahamas and the Caribbean (not Guadeloupe, Martinique, Bonaire, Sint Eustatius or Saba) | `north-america-before-800.yaml` |
   | 800–today | Syria, Lebanon, Israel, Palestine, Jordan, Egypt | `levant.yaml` |
   | 800–today | Iran (without Azerbaijan before 1801), Iraq, Afghanistan, Uzbekistan, Turkmenistan, Tajikistan, Kyrgyzstan | `iran-central-asia.yaml` (`russia.yaml` for 1991) |
   | 1801–today | Iranian Azerbaijan (East and West Azerbaijan, Ardabil) | `iran-central-asia.yaml` |

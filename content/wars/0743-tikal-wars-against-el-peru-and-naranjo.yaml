@@ -1,0 +1,104 @@
+id: tikal-wars-against-el-peru-and-naranjo
+name: Tikal’s wars against El Perú and Naranjo
+start: "743-08-01"
+end: "744-02-08"
+tier: B
+summary: "Two victories of Tikal under Yik’in Chan K’awiil over the old allies of Kaanul, the Snake kingdom, which broke the ring of enemies around Tikal. On 1 August 743 Tikal won a “star war”, a decisive war, against El Perú (Waka’), the kingdom on the San Pedro Mártir river west of Tikal that had long been Kaanul’s ally, and carried off the effigy of its patron god. On 8 February 744 it defeated Naranjo to the east and captured its king, Yax Mayuy Chan Chaak, probably to be sacrificed. Yik’in Chan K’awiil recorded both wars on the carved wooden lintels of Temple IV, the tallest building of Tikal, which show him enthroned on great palanquins taken from the defeated cities. Tikal remained the leading power of the central lowlands until the collapse of the 9th century."
+countries: [gt]
+sides:
+  - id: tik
+    name: Tikal (Mutul)
+    polities: [tikal]
+    ink: blue
+    moves: Tikal moves
+    success: Tikal success
+  - id: wak
+    name: El Perú (Waka’)
+    polities: [el-peru]
+    ink: orange
+    moves: El Perú moves
+    success: El Perú success
+  - id: nar
+    name: Naranjo (Saal)
+    polities: [naranjo]
+    ink: teal
+    moves: Naranjo moves
+    success: Naranjo success
+notes:
+  - "The wars are known from Tikal’s side, from Lintels 2 and 3 of Temple IV. The palanquins they show carried the giant effigies of the patron gods of the defeated cities, which the Maya took into battle; their capture was a sign of total victory."
+  - "Western dates are converted from the Long Count with the GMT correlation (584285) into the Gregorian calendar."
+sources:
+  - title: Yik’in Chan K’awiil (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Yik%27in_Chan_K%27awiil
+  - title: Tikal Temple IV (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tikal_Temple_IV
+  - title: El Perú (Wikipedia)
+    url: https://en.wikipedia.org/wiki/El_Per%C3%BA_(Maya_site)
+  - title: Naranjo (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Naranjo
+  - title: "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008)"
+  - title: "Simon Martin, In Line of the Founder: A View of Dynastic Politics at Tikal, in J. A. Sabloff (ed.), Tikal: Dynasties, Foreigners, and Affairs of State (School of American Research Press, 2003)"
+steps:
+  - title: The war against El Perú
+    date: 1 August 743
+    when: "743-08-01"
+    borders: "743-08-01"
+    countries: [gt]
+    view:
+      center: [-89.85, 17.25]
+      size: [260, 200]
+    body:
+      - "Yik’in Chan K’awiil, the son of Jasaw Chan K’awiil I, became king of Tikal in 734. Kaanul was no longer the power it had been, but its old allies still hemmed Tikal in: El Perú, the city called Waka’ on the river route to the west, whose kings had married princesses of Kaanul, and Naranjo to the east."
+      - "On 9.15.12.2.2, 1 August 743, Tikal won a star war against Waka’. Lintel 3 of Temple IV, the king’s great pyramid, records the victory and shows Yik’in Chan K’awiil enthroned on the palanquin captured from the enemy, beneath the great figure of its patron god. El Perú became subject to Tikal."
+    facts:
+      - [Star war against El Perú, "9.15.12.2.2, 1 August 743"]
+      - [King of Tikal, "Yik’in Chan K’awiil (from 734)"]
+    markers:
+      - kind: battle
+        side: tik
+        name: El Perú (Waka’)
+        date: 1 August 743
+        text: Defeated by Tikal; the effigy of its patron god was carried off to Tikal.
+        lonlat: [-90.38, 17.28]
+        lp: l
+      - kind: capital
+        side: tik
+        name: Tikal
+        date: "743"
+        text: Seat of Yik’in Chan K’awiil.
+        lonlat: [-89.62, 17.22]
+    arrows:
+      - side: tik
+        label: Yik’in Chan K’awiil
+        via: [[-89.66, 17.22], [-89.9, 17.24], [-90.15, 17.27], [-90.34, 17.28]]
+  - title: The capture of Yax Mayuy Chan Chaak
+    date: 8 February 744
+    when: "744-02-08"
+    borders: "744-02-08"
+    countries: [gt]
+    view:
+      center: [-89.85, 17.25]
+      size: [260, 200]
+    body:
+      - "Six months later, on 9.15.12.11.13, 8 February 744, Tikal won a star war against Naranjo, and its king, Yax Mayuy Chan Chaak, was captured, most likely to be sacrificed. Lintel 2 of Temple IV shows the palanquin taken from Naranjo, with the figure of its patron god."
+      - "With these two victories Tikal had broken the alliances that Kaanul had built around it two centuries before. Naranjo recovered under new kings later in the century, and Tikal remained the greatest city of the central lowlands until the collapse of the 9th century."
+    facts:
+      - [Star war against Naranjo, "9.15.12.11.13, 8 February 744"]
+      - [Captured king, Yax Mayuy Chan Chaak of Naranjo]
+    markers:
+      - kind: battle
+        side: tik
+        name: Naranjo
+        date: 8 February 744
+        text: Defeated by Tikal; its king Yax Mayuy Chan Chaak was captured.
+        lonlat: [-89.26, 17.13]
+      - kind: capital
+        side: tik
+        name: Tikal
+        date: "744"
+        text: Seat of Yik’in Chan K’awiil, who recorded both victories on Temple IV.
+        lonlat: [-89.62, 17.22]
+    arrows:
+      - side: tik
+        label: Yik’in Chan K’awiil
+        via: [[-89.58, 17.21], [-89.45, 17.18], [-89.33, 17.15], [-89.28, 17.14]]

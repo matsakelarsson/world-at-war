@@ -1,0 +1,102 @@
+id: caracol-naranjo-war
+name: Caracol–Naranjo war
+start: "626-05-28"
+end: "680"
+tier: B
+summary: "The wars between Caracol and its neighbour Naranjo, 40 km to the north, in the 7th century. Both had been in the orbit of Kaanul, the Snake kingdom, but in the 620s Naranjo seems to have broken away. Caracol, under K’an II, attacked Naranjo’s army twice in 626 and a neighbouring place, Tzam, in 627, and on 27 December 631, with Kaanul, won a “star war”, a decisive victory, over it; another followed in 636. K’an II recorded the victories and Kaanul’s history on a hieroglyphic stairway. Half a century later Naranjo struck back: in 680 its king K’ahk’ Xiiw Chan Chaak won a star war against Caracol. But Caracol’s king returned within months, Naranjo’s ruling line faltered, and in 682 Kaanul’s ally at Dos Pilas sent his daughter, Lady Six Sky, to refound it."
+countries: [bz, gt]
+sides:
+  - id: car
+    name: Caracol
+    polities: [caracol]
+    ink: gold
+    moves: Caracol moves
+    success: Caracol success
+  - id: kan
+    name: Kaanul (the Snake kingdom)
+    polities: [calakmul]
+    ink: red
+    moves: Kaanul moves
+    success: Kaanul success
+  - id: nar
+    name: Naranjo (Saal)
+    polities: [naranjo]
+    ink: teal
+    moves: Naranjo moves
+    success: Naranjo success
+notes:
+  - "The wars are known from Caracol’s monuments, above all the hieroglyphic stairway whose blocks were found, most of them at Naranjo, in a jumbled order. Some epigraphers think the stairway was first set up at Caracol and carried off by Naranjo as a trophy after its victory of 680; others think it was put up at Naranjo by the victors of 631. The war of 680 is known from stucco texts of Structure B16 at Caracol itself, which record that Caracol’s king K’ahk’ Ujol K’inich II fled and returned months later."
+  - "Western dates are converted from the Long Count with the GMT correlation (584285) into the Gregorian calendar."
+sources:
+  - title: Caracol (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Caracol
+  - title: Naranjo (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Naranjo
+  - title: "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008)"
+  - title: "Arlen F. Chase and Diane Z. Chase, Caracol Archaeological Project"
+    url: https://www.caracol.org/
+  - title: "Simon Martin, Ancient Maya Politics: A Political Anthropology of the Classic Period 150–900 CE (Cambridge University Press, 2020)"
+steps:
+  - title: K’an II against Naranjo
+    date: 626–636
+    when: "631-12-27"
+    borders: "631-12-27"
+    countries: [bz, gt]
+    view:
+      center: [-89.25, 16.95]
+      size: [220, 200]
+    body:
+      - "K’an II, who became king of Caracol in 618, was a son of Yajaw Te’ K’inich II and Lady Batz’ Ek’, and Caracol was then an ally of Kaanul. Naranjo, the kingdom of Saal on the hills north of Caracol, had also once accepted Kaanul’s overlordship, but in the 620s it appears as an enemy."
+      - "Caracol’s Stela 3 records attacks on Naranjo’s army on 9.9.13.4.4, 28 May 626, and again in August 626, and on 9.9.14.3.5, 4 May 627, an attack on Tzam, a place nearby. On 9.9.18.16.3, 27 December 631, Caracol and Kaanul won a star war against Naranjo. A further star war followed on 9.10.3.2.12, 4 March 636. Naranjo was again subject to Kaanul, and K’an II commemorated his victories on a long hieroglyphic stairway."
+    facts:
+      - [Attacks, "28 May and August 626 (Naranjo), 4 May 627 (Tzam)"]
+      - [Star war against Naranjo, "9.9.18.16.3, 27 December 631"]
+      - [Second star war, "9.10.3.2.12, 4 March 636"]
+    markers:
+      - kind: capital
+        side: car
+        name: Caracol
+        date: 626–636
+        text: Seat of K’an II (618–658).
+        lonlat: [-89.12, 16.76]
+      - kind: battle
+        side: car
+        name: Naranjo
+        date: 27 December 631
+        text: Caracol and Kaanul won a star war against Naranjo.
+        lonlat: [-89.26, 17.13]
+    arrows:
+      - side: car
+        label: K’an II
+        via: [[-89.12, 16.8], [-89.18, 16.92], [-89.24, 17.04], [-89.26, 17.11]]
+  - title: Naranjo strikes back
+    date: 680
+    when: "680-03-02"
+    borders: "680-04"
+    countries: [bz, gt]
+    view:
+      center: [-89.25, 16.95]
+      size: [220, 200]
+    body:
+      - "After 636 Naranjo was quiet for more than forty years. On 9.12.7.14.1, 2 March 680, its king K’ahk’ Xiiw Chan Chaak won a star war against Caracol, a reversal of the defeats of the 620s and 630s. Caracol itself was then in a weak period: its kings raised few monuments between 680 and 800."
+      - "The victory did not last. K’ahk’ Xiiw Chan Chaak disappears from the record soon afterwards, perhaps removed by a Caracol counter-attack, and Naranjo’s dynasty lapsed. In 682 B’alaj Chan K’awiil of Dos Pilas, an ally of Kaanul, sent his daughter Lady Six Sky to Naranjo to restore its royal line."
+    facts:
+      - [Naranjo’s star war against Caracol, "9.12.7.14.1, 680"]
+      - [Arrival of Lady Six Sky at Naranjo, "682"]
+    markers:
+      - kind: battle
+        side: nar
+        name: Caracol
+        date: "680"
+        text: Naranjo won a star war against Caracol.
+        lonlat: [-89.12, 16.76]
+      - kind: capital
+        side: nar
+        name: Naranjo
+        date: "680"
+        text: Seat of K’ahk’ Xiiw Chan Chaak.
+        lonlat: [-89.26, 17.13]
+    arrows:
+      - side: nar
+        label: Naranjo
+        via: [[-89.26, 17.1], [-89.22, 16.98], [-89.16, 16.86], [-89.13, 16.79]]

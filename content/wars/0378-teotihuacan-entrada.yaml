@@ -1,0 +1,141 @@
+id: teotihuacan-entrada
+name: Siyaj K’ak’ and the Teotihuacan entrada
+start: "378-01-08"
+end: "379-09-13"
+tier: B
+summary: "The arrival at Tikal in January 378 of Siyaj K’ak’, a warlord linked to Teotihuacan, which overthrew the old dynasty of Tikal and remade the politics of the Maya lowlands. Inscriptions record that Siyaj K’ak’ passed El Perú (Waka’) eight days before he reached Tikal, and that the Tikal king Chak Tok Ich’aak I died on the day of his arrival. The same day is recorded at Uaxactun, whose dynasty also seems to have ended. Siyaj K’ak’ is named afterwards as overlord at Tikal and at other sites of the central Petén, and in 379 Yax Nuun Ayiin I, a son of a ruler called Spearthrower Owl, perhaps a king of Teotihuacan, was installed as king of Tikal while still a boy. Whether the entrada was a conquest from Teotihuacan or a coup by a party allied to it is debated."
+countries: [gt, mx]
+sides:
+  - id: teo
+    name: Siyaj K’ak’ and Teotihuacan
+    polities: [teotihuacan]
+    ink: magenta
+    moves: Moves of Siyaj K’ak’
+    success: Success of Siyaj K’ak’
+  - id: tik
+    name: Tikal (Mutul)
+    polities: [tikal]
+    ink: blue
+    moves: Tikal moves
+    success: Tikal success
+notes:
+  - "The events are known from inscriptions written after them under the new dynasty, above all Tikal Stela 31 (dedicated in 445), the Marcador of Tikal, El Perú Stela 15 and a stela of Uaxactun, and from the Teotihuacan-style art, pottery and burials of the period. Whether Siyaj K’ak’ came from Teotihuacan itself, about 1,000 km away, and who Spearthrower Owl was are still debated."
+  - "Western dates are converted from the Long Count with the GMT correlation (584285) into the Gregorian calendar."
+sources:
+  - title: Siyaj K’ak’ (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siyaj_K%27ak%27
+  - title: Tikal (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tikal
+  - title: Chak Tok Ich’aak I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Chak_Tok_Ich%27aak_I
+  - title: Spearthrower Owl (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Spearthrower_Owl
+  - title: Yax Nuun Ahiin I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Yax_Nuun_Ahiin_I
+  - title: "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008)"
+  - title: "David Stuart, “The Arrival of Strangers”: Teotihuacan and Tollan in Classic Maya History, in D. Carrasco, L. Jones and S. Sessions (eds.), Mesoamerica’s Classic Heritage (University Press of Colorado, 2000)"
+  - title: "Robert J. Sharer and Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006)"
+steps:
+  - title: From the west
+    date: 8 January 378
+    when: "378-01-08"
+    borders: "378-01-08"
+    countries: [gt, mx]
+    view:
+      center: [-93.0, 18.4]
+      size: [1400, 900]
+    body:
+      - "In the 4th century Teotihuacan, in the Valley of Mexico, was the largest city of the Americas, and its traders, its green obsidian and its art had long reached the Maya lowlands. At Tikal, the Mutul kingdom of the central Petén, Chak Tok Ich’aak I had ruled since about 360."
+      - "El Perú Stela 15 records that on 8.17.1.4.4, 8 January 378, Siyaj K’ak’ arrived at Waka’, the city now called El Perú, on the San Pedro Mártir river west of Tikal. The river was a natural route into the Petén from the Gulf lowlands and the west, and his arrival there suggests that he came that way."
+    facts:
+      - [Arrival at El Perú, "8.17.1.4.4, 8 January 378"]
+      - [King of Tikal, "Chak Tok Ich’aak I (c. 360–378)"]
+    markers:
+      - kind: capital
+        side: teo
+        name: Teotihuacan
+        date: "378"
+        text: The great city of the Valley of Mexico, whose influence reached the Maya lowlands.
+        lonlat: [-98.84, 19.69]
+      - kind: event
+        side: teo
+        name: El Perú (Waka’)
+        date: 8 January 378
+        text: Stela 15 records the arrival of Siyaj K’ak’ here, eight days before he reached Tikal.
+        lonlat: [-90.38, 17.28]
+        lp: l
+      - kind: capital
+        side: tik
+        name: Tikal
+        date: "378"
+        text: Seat of Chak Tok Ich’aak I.
+        lonlat: [-89.62, 17.22]
+    arrows:
+      - side: teo
+        label: Siyaj K’ak’ (route not recorded)
+        via: [[-92.6, 18.2], [-91.6, 17.7], [-90.9, 17.4], [-90.42, 17.29]]
+  - title: The arrival at Tikal
+    date: 16 January 378
+    when: "378-01-16"
+    borders: "378-01-16"
+    countries: [gt]
+    view:
+      center: [-89.95, 17.35]
+      size: [260, 200]
+    body:
+      - "On 8.17.1.4.12, 16 January 378, Siyaj K’ak’ “arrived” at Tikal, and on the same day Chak Tok Ich’aak I “entered the water”, a Maya expression for death. Tikal’s later inscriptions do not say how the king died, but the monuments of his line were broken and buried in the following years, and it is usually read as a violent overthrow."
+      - "At Uaxactun, about 20 km north of Tikal, a stela with the same date shows a warrior in Teotihuacan dress holding a spear-thrower, and the city’s earlier line of rulers disappears from the record. Siyaj K’ak’ is later named as overlord by the rulers of Río Azul, Bejucal and other sites of the central Petén."
+    facts:
+      - [Arrival at Tikal, "8.17.1.4.12, 16 January 378"]
+      - [Death of Chak Tok Ich’aak I, "the same day"]
+    markers:
+      - kind: taken
+        side: teo
+        name: Tikal
+        date: 16 January 378
+        text: Siyaj K’ak’ arrived, and Chak Tok Ich’aak I died the same day.
+        lonlat: [-89.62, 17.22]
+      - kind: taken
+        side: teo
+        name: Uaxactun
+        date: January 378
+        text: A stela here bears the same date; the city’s earlier line of rulers disappears from the record.
+        lonlat: [-89.63, 17.39]
+      - kind: event
+        side: teo
+        name: El Perú (Waka’)
+        date: 8 January 378
+        text: Siyaj K’ak’ passed here eight days earlier.
+        lonlat: [-90.38, 17.28]
+        lp: l
+    arrows:
+      - side: teo
+        label: Siyaj K’ak’
+        via: [[-90.36, 17.28], [-90.1, 17.26], [-89.85, 17.24], [-89.65, 17.23]]
+  - title: A new king for Tikal
+    date: 379
+    when: "379-09-13"
+    borders: "379-09-13"
+    countries: [gt, mx]
+    view:
+      center: [-90.2, 17.6]
+      size: [800, 600]
+    body:
+      - "On 8.17.2.16.17, 13 September 379, Yax Nuun Ayiin I was installed as king of Tikal under the authority of Siyaj K’ak’. He was a boy, and he was not of the old dynasty: Tikal Stela 31 and the Marcador name his father as a ruler called Spearthrower Owl (Jatz’o’m Kuy), who had taken office in 374 at a place not yet identified, and whom many scholars take to be a king of Teotihuacan."
+      - "Under Yax Nuun Ayiin I, who wore Teotihuacan dress on his monuments, and his son Siyaj Chan K’awiil II, Tikal became the leading power of the central lowlands. New dynasties tracing their authority to the same events appear at Copán and elsewhere in the next half-century. Whether all this was an invasion from central Mexico, an alliance, or the work of a local party using the prestige of Teotihuacan is still argued."
+    facts:
+      - [Accession of Yax Nuun Ayiin I, "8.17.2.16.17, 13 September 379"]
+      - [His father, "Spearthrower Owl, who took office in 374"]
+    markers:
+      - kind: capital
+        side: teo
+        name: Tikal
+        date: 13 September 379
+        text: Yax Nuun Ayiin I was installed as king under the authority of Siyaj K’ak’.
+        lonlat: [-89.62, 17.22]
+      - kind: capital
+        side: none
+        name: Teotihuacan
+        date: "379"
+        text: Perhaps the seat of Spearthrower Owl, the father of the new king.
+        lonlat: [-98.84, 19.69]

@@ -1,0 +1,185 @@
+# Mexico and Central America (Guatemala, Belize, El Salvador, Honduras,
+# Nicaragua, Costa Rica and Panama) from 3000 BCE to 800 (curated range "The
+# Americas before 800" in curated.yaml). The rest of the Americas is in
+# south-america-before-800.yaml and north-america-before-800.yaml; from 800
+# north-america.yaml and latin-america-north.yaml take over. Polities that
+# start here are in content/polities/mesoamerica-before-800.yaml.
+#
+# How the map is drawn:
+# - Inside the range keyframes are ignored: every owner comes from these events,
+#   and an atom no event gives an owner is plain land.
+# - Nearly all of it is known from archaeology only. Dates before the Classic
+#   Maya inscriptions are the calibrated radiocarbon ranges of the standard
+#   works, written "c."; extents rest on surveys and excavations. Maya Long
+#   Count dates are turned into Western dates with the GMT correlation
+#   (584285) in the proleptic Gregorian calendar; a month or day is given
+#   only where the inscription gives it.
+# - Atoms are Mexican states and the departments and districts of Central
+#   America; an atom goes to the polity that held most of it, or to the only
+#   polity in it, so lines are approximate. The atoms stand for these
+#   historical regions: the State of Mexico (`MX-MEX`) the north-east of the
+#   Basin of Mexico with Teotihuacan, and the Toluca valley; Mexico City
+#   (`MX-DIF`) the south of the basin with Cuicuilco; Morelos Xochicalco's
+#   land; Tlaxcala Cacaxtla and Xochitécatl; `MX-OAX!` the Valley of Oaxaca with
+#   Monte Albán, the Cañada de Cuicatlán and the valleys of Ejutla and Sola;
+#   `MX-OAX~mixteca` the Mixteca with Huamelulpan, Yucuita and Monte Negro;
+#   Guatemala department (`GT-GU`) the Valley of Guatemala with Kaminaljuyu;
+#   `GT-PE~itza`, central Petén, the land of Tikal with Yaxha, Motul de San
+#   José and El Zotz; `GT-PE!` the rest of Petén: the Mirador Basin (El
+#   Mirador, Nakbe, El Tintal), north-eastern Petén (Uaxactun, Río Azul,
+#   Holmul, Naranjo), the north-west (El Perú, La Corona, Piedras Negras, and
+#   Yaxchilan on the Usumacinta, which falls in this atom) and the Pasión
+#   (Dos Pilas, Aguateca, Seibal, Cancuen); `MX-CAM~selva` the forest of
+#   southern Campeche with Calakmul, Uxul and Becán; `MX-ROO~selva` southern
+#   Quintana Roo with Dzibanche and Kohunlich; `MX-ROO!` the north of
+#   Quintana Roo with Cobá; Cayo (`BZ-CY`) the Vaca Plateau with Caracol and
+#   the Belize valley; Copán department (`HN-CP`) the Copán valley; Izabal
+#   (`GT-IZ`) the lower Motagua with Quiriguá. Chiapas (`MX-CHP!`) holds
+#   Palenque, Toniná and Bonampak; Tabasco Comalcalco, Tortuguero, Pomoná and
+#   Moral-Reforma.
+# - The Classic Maya: a kingdom gets its own polity for an atom it dominates
+#   (Tikal, Kaanul (the Snake kingdom, at Dzibanche and then Calakmul),
+#   Caracol, Copán, Quiriguá, Cobá). An atom shared by several kingdoms, none
+#   dominant, goes to maya-city-states, as at 800: the rest of Petén (with
+#   Naranjo, El Perú, Piedras Negras, Yaxchilan, Dos Pilas, Seibal and
+#   Machaquila), Chiapas and Tabasco (Palenque, Toniná, Bonampak, Tortuguero
+#   and Comalcalco), northern Campeche (Edzná), Yucatán (Oxkintok, Izamal,
+#   Dzibilchaltun, Ek Balam, Uxmal) and the rest of Belize (Lamanai, Altun Ha,
+#   Pusilha, Nim Li Punit). Lesser kingdoms under an overlord take its fill:
+#   Quiriguá under Copán until 738. Wars, captures and overlordships that left
+#   each kingdom on its throne (the Teotihuacan entrada at Tikal in 378, the
+#   wars of Tikal and Kaanul, Caracol's victories over Tikal and Naranjo,
+#   Toniná's wars with Palenque, Dos Pilas and the Petexbatún) do not move the
+#   map.
+# - The Late Preclassic: El Mirador, which some archaeologists see as the
+#   capital of the earliest state of the lowlands, holds the rest of Petén
+#   from about 300 BCE to about 150; Kaminaljuyu holds the Valley of
+#   Guatemala from about 400 BCE to about 200. The other Late Preclassic
+#   centres of the lowlands (Cerros, Lamanai, Edzná, Komchen, Yaxuna, San
+#   Bartolo) and of the Pacific slope (Takalik Abaj, Izapa in Soconusco,
+#   Chalchuapa in El Salvador) have no owner: their kings are known from a
+#   few monuments, their land is not. Lowland atoms other than Tikal's have
+#   no owner between the fall of El Mirador and the Early Classic (about
+#   250); Chiapas and Tabasco have none until the founding of Palenque's
+#   dynasty (431). The Early Classic revival of Kaminaljuyu under Teotihuacan
+#   influence (the Esperanza phase) is left out, as its standing is unknown.
+# - Central Mexico: Teotihuacan holds its own valley, then the south of the
+#   basin and southern Hidalgo, which it held directly, not the lands it
+#   influenced (Matacapan on the Gulf coast, its ties to Kaminaljuyu and the
+#   Maya). Classic Cholula, Cantona in eastern Puebla and the frontier towns of
+#   the north (La Quemada, Alta Vista) have no owner, nor does El Tajín, whose
+#   height comes after 800. Of the Epiclassic centres Xochicalco and Cacaxtla
+#   are drawn.
+# - Oaxaca: Monte Albán holds the Valley of Oaxaca from its founding (about
+#   500 BCE); archaeologists differ on when the valley became a state (Joyce
+#   Marcus and Kent Flannery date it to Monte Albán II, about 100 BCE–200).
+#   From about 750 the valley is divided among the Zapotec kingdoms (Lambityeco,
+#   Zaachila, Cuilapan, Mitla). The Mixteca goes to the mixtec-kingdoms from the
+#   urban centres of the Ramos phase (about 300 BCE); the map of 800 joins it to
+#   the Zapotec kingdoms.
+# - Peoples and cultures without a state have no owner: the Olmec and
+#   Epi-Olmec of the Gulf coast, the Preclassic villages of the Maya before
+#   their kingdoms, the Chupícuaro and the shaft-tomb and Teuchitlán cultures
+#   of West Mexico, the farmers and foragers of northern Mexico and Baja
+#   California, the Lenca and the other peoples of Honduras and El Salvador,
+#   the highland Maya of Guatemala after Kaminaljuyu, the Pacific coast and
+#   Soconusco, and the chiefdoms of Nicaragua, Costa Rica and Panama.
+- date: "-3000"
+  note: "No polity holds land in Mexico or Central America. Its peoples hunt, fish and gather, and grow maize, squash and beans in small plots; maize was domesticated millennia earlier in the Balsas valley of south-western Mexico, but settled farming villages become common only after about 2000 BCE. They are known from archaeology only."
+  owners:
+    none: [MX-DIF, MX-MEX, MX-HID, MX-MOR, MX-PUE, MX-TLA, MX-VER, MX-GRO, MX-OAX~mixteca, MX-OAX, MX-MIC, MX-COL, MX-JAL, MX-NAY, MX-SIN, MX-QUE, MX-GUA, MX-ZAC, MX-AGU, MX-SLP, MX-DUR, MX-CHH, MX-COA, MX-NLE, MX-SON, MX-TAM, MX-BCS, MX-BCN, MX-CHP, MX-TAB, MX-CAM, MX-YUC, "MEX+99?", MX-ROO, BZ-BZ, BZ-CY, BZ-CZL, BZ-OW, BZ-SC, BZ-TOL, CR-A, CR-C, CR-G, CR-H, CR-L, CR-P, CR-SJ, GT-AV, GT-BV, GT-CM, GT-CQ, GT-ES, GT-GU, GT-HU, GT-IZ, GT-JA, GT-JU, GT-PE, GT-PR, GT-QC, GT-QZ, GT-RE, GT-SA, GT-SM, GT-SO, GT-SR, GT-SU, GT-TO, GT-ZA, HN-AT, HN-CH, HN-CL, HN-CM, HN-CP, HN-CR, HN-EP, HN-FM, HN-GD, HN-IB, HN-IN, HN-LE, HN-LP, HN-OC, HN-OL, HN-SB, HN-VA, HN-YO, NI-AN, NI-AS, NI-BO, NI-CA, NI-CI, NI-CO, NI-ES, NI-GR, NI-JI, NI-LE, NI-MD, NI-MN, NI-MS, NI-MT, NI-NS, NI-RI, NI-SJ, PA-1, PA-2, PA-3, PA-4, PA-5, PA-6, PA-7, PA-8, PA-9, PA-EM, PA-KY, PA-NB, SV-AH, SV-CA, SV-CH, SV-CU, SV-LI, SV-MO, SV-PA, SV-SA, SV-SM, SV-SO, SV-SS, SV-SV, SV-UN, SV-US]
+
+# ---- The Preclassic, about 500 BCE to 250
+- date: "c. -500"
+  note: "About 500 BCE. Zapotec communities of the Valley of Oaxaca found Monte Albán on a hilltop that had no earlier settlement, at the meeting of the valley's three arms; by about 300 BCE some 5,000 people live there. The carved stones of the Danzantes, slain or captive men, line one of its first buildings. Archaeologists differ on how soon the new capital ruled the whole valley. The atom also holds the Cañada de Cuicatlán and the Sola valley, conquered about 300 BCE, and Tilcajete, which held out until the 1st century BCE."
+  owners:
+    monte-alban: [MX-OAX!]
+- date: "c. -400"
+  note: "About 400 BCE. Kaminaljuyu, in the Valley of Guatemala, grows into the largest town of the southern Maya area, with water-control works, platform mounds and carved monuments of rulers; it trades the obsidian of El Chayal. Its height (the Miraflores period) is dated about 400–100 BCE, or about 100 BCE–100 by a recent revision of the radiocarbon dates."
+  owners:
+    kaminaljuyu: [GT-GU]
+- date: "c. -300"
+  note: "About 300 BCE. El Mirador, in the north of Petén, grows into the largest city of the Maya lowlands, with the La Danta and El Tigre pyramids, and causeways that link it to Nakbe and El Tintal. Richard Hansen sees the Mirador Basin as the earliest well-defined state of Mesoamerica; the extent of its rule beyond the basin is not known."
+  owners:
+    el-mirador: [GT-PE!]
+- date: "c. -300"
+  note: "About 300 BCE, the start of the Ramos phase. In the Mixteca Alta of western Oaxaca the first towns grow into urban centres, among them Monte Negro, Cerro Jazmín, Yucuita and Huamelulpan, each probably the seat of a small kingdom."
+  owners:
+    mixtec-kingdoms: [MX-OAX~mixteca]
+- date: "c. -100"
+  note: "About 100 BCE. Teotihuacan, in a side valley in the north-east of the Basin of Mexico, begins to grow fast, as people of the basin move into the city; by the 1st century it has some 60,000 to 80,000 inhabitants, and the Pyramid of the Sun is rising."
+  owners:
+    teotihuacan: [MX-MEX]
+- date: "c. 90"
+  note: "About 90 (the date of Martin and Grube). Yax Ehb Xook founds the dynasty of Tikal, whose later kings count their succession from him."
+  owners:
+    tikal: [GT-PE~itza]
+- date: "c. 100"
+  note: "By about 100 Cuicuilco, the rival of Teotihuacan in the south of the Basin of Mexico, has declined, hit by volcanic eruptions (the dating of the eruption of Xitle, which buried it, is debated). Teotihuacan holds the whole basin, where most of the people now live in the city."
+  owners:
+    teotihuacan: [MX-DIF]
+- date: "c. 150"
+  note: "By about 150 El Mirador and nearly all the other great centres of the Mirador Basin are abandoned, in the decline at the end of the Preclassic. Tikal and some smaller towns of Petén go on; no polity is drawn in the rest of Petén until the Classic kingdoms."
+  owners:
+    none: [GT-PE!]
+- date: "c. 200"
+  note: "About 200, the start of the Tlamimilolpa phase. Teotihuacan towns spread into southern Hidalgo, round Tula (Chingú) and to the obsidian of the Sierra de las Navajas near Pachuca, whose trade the city controls."
+  owners:
+    teotihuacan: [MX-HID]
+- date: "c. 200"
+  note: "About 200, at the end of the Preclassic, Kaminaljuyu declines: its water works fall out of use, and the city sees a major change of traditions, possibly of people. No polity is drawn in the Valley of Guatemala afterwards."
+  owners:
+    none: [GT-GU]
+
+# ---- The Classic Maya, about 250 to 800
+- date: "c. 250"
+  note: "About 250, the start of the Early Classic. Kings rule from many towns of the Maya lowlands, in Petén, Belize, Campeche, Quintana Roo and Yucatán, and raise carved stelae with Long Count dates, the earliest at Tikal in 292. No one kingdom dominates most of these lands; they are drawn as the Maya city-states."
+  owners:
+    maya-city-states: [GT-PE!, BZ-BZ, BZ-CY, BZ-CZL, BZ-OW, BZ-SC, BZ-TOL, MX-CAM, MX-ROO, MX-YUC, "MEX+99?"]
+- date: "c. 331"
+  note: "Caracol's dynasty counts from Te' K'ab Chaak, whom later texts place in 331. The city, on the Vaca Plateau of western Belize, rules the plateau and its terraced fields; after Tikal’s defeat in 562, in which it probably fought on the side of Kaanul, and the victory over Naranjo that it shared with Kaanul (631), it grows into one of the largest Maya cities."
+  owners:
+    caracol: [BZ-CY]
+- date: "427-02"
+  note: "K'inich Yax K'uk' Mo' takes office in September 426 at a place called Wiinte' Naah, linked with Teotihuacan, and arrives at Copán in February 427, as Altar Q (776) tells. He founds the dynasty that rules Copán until the 9th century; at Quiriguá, on the lower Motagua, a king is installed under his oversight, and Quiriguá stays a vassal of Copán."
+  owners:
+    copan: [HN-CP, GT-IZ]
+- date: "431-03"
+  note: "In March 431 K'uk' Bahlam I founds the dynasty of B'aakal, later seated at Palenque, the first of the kingdoms of Chiapas and Tabasco known from inscriptions; Toniná, Bonampak and, later, Tortuguero and Comalcalco follow. No one kingdom dominates Chiapas or Tabasco; they are drawn as the Maya city-states."
+  owners:
+    maya-city-states: [MX-CHP!, MX-TAB]
+- date: "c. 495"
+  note: "About 495, the date of the earliest emblem glyph of Kaanul, the Snake kingdom, at Dzibanche in southern Quintana Roo. In the 6th century its kings (Tuun K'ab Hix, Sky Witness) build a web of alliances and overlordships across the lowlands, against Tikal."
+  owners:
+    calakmul: [MX-ROO~selva!]
+- date: "c. 600"
+  note: "About 600. Cobá, between lakes in the north of Quintana Roo, is the largest city of the north-east of the peninsula and dominates the land round it; most of its dated inscriptions are of the 7th century, and its longest causeway runs about 100 km west to Yaxuna."
+  owners:
+    coba: [MX-ROO!]
+- date: "636-05"
+  note: "Yuknoom Ch'een II takes the throne in May 636, by which time the kings of Kaanul rule from Calakmul in southern Campeche, the seat until then of the Bat kingdom; under him Kaanul is the strongest power of the lowlands. A branch of the dynasty stays at Dzibanche, which is drawn with the Maya city-states from now."
+  owners:
+    calakmul: [MX-CAM~selva]
+    maya-city-states: [MX-ROO~selva!]
+- date: "738-05-03"
+  note: "On 3 May 738 K'ak' Tiliw Chan Yopaat of Quiriguá has his captured overlord, Uaxaclajuun Ub'aah K'awiil of Copán, beheaded. Quiriguá is independent from then on and builds its great stelae."
+  owners:
+    quirigua: [GT-IZ]
+
+# ---- Central Mexico and Oaxaca, about 550 to 800
+- date: "c. 550"
+  note: "About 550 the temples and palaces along the Avenue of the Dead in Teotihuacan are sacked and burned, probably in an uprising rather than an invasion, in a time of drought and falling population. The city stays inhabited but no longer rules the basin; no polity is drawn in the Basin of Mexico or Hidalgo afterwards."
+  owners:
+    none: [MX-MEX, MX-DIF, MX-HID]
+- date: "c. 650"
+  note: "About 650. Xochicalco, a fortified city on terraced hills in western Morelos, grows to some 10,000–15,000 people after the decline of Teotihuacan; it trades over long distances, and its Temple of the Feathered Serpent carries reliefs of lords and the names of places."
+  owners:
+    xochicalco: [MX-MOR]
+- date: "c. 650"
+  note: "About 650. Cacaxtla, a fortified hilltop palace in southern Tlaxcala with the nearby ceremonial centre of Xochitécatl, becomes the leading power of the Puebla–Tlaxcala valley after the decline of Cholula; later tradition calls its people the Olmeca-Xicalanca. Its painted murals show a battle between two armies."
+  owners:
+    cacaxtla: [MX-TLA]
+- date: "c. 750"
+  note: "By about 750 Monte Albán has lost its hold over the Valley of Oaxaca, and the city is slowly abandoned. The valley is divided among dozens of smaller Zapotec polities, among them Lambityeco, Zaachila, Cuilapan and Mitla."
+  owners:
+    zapotec-kingdoms: [MX-OAX!]

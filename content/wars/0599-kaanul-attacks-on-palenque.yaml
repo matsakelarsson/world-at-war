@@ -1,0 +1,99 @@
+id: kaanul-attacks-on-palenque
+name: Kaanul’s attacks on Palenque
+start: "599-04-23"
+end: "611-04-07"
+tier: B
+summary: "Two attacks by Kaanul, the Snake kingdom, on Palenque (Lakamha’), the seat of the kingdom of Baakal in the western lowlands, recorded in Palenque’s own inscriptions. On 23 April 599, under the queen Yohl Ik’nal, Palenque was sacked by the forces of the Kaanul king Uneh Chan, “Scroll Serpent”, then seated at Dzibanche some 370 km to the north-east; the texts say that Palenque’s gods were “thrown down”. On 7 April 611 Kaanul struck again, under her son Ajen Yohl Mat, and this time the Kaanul king perhaps came in person. Ajen Yohl Mat died the next year, and after a troubled interval the twelve-year-old K’inich Janaab Pakal became king in 615. Palenque remained an enemy of Kaanul and its allies for a century."
+countries: [mx]
+sides:
+  - id: kan
+    name: Kaanul (the Snake kingdom)
+    polities: [calakmul]
+    ink: red
+    moves: Kaanul moves
+    success: Kaanul success
+  - id: pal
+    name: Palenque (Baakal)
+    polities: [palenque]
+    ink: navy
+    moves: Palenque moves
+    success: Palenque success
+notes:
+  - "Both attacks are known from texts carved later at Palenque, above all the long inscription in the Temple of the Inscriptions, finished under K’inich Kan B’alam II after 683, and the hieroglyphic stairway of House C of the Palace. Kaanul’s own monuments of this period do not survive. The Kaanul king of 611 is not named clearly, and may have been Uneh Chan again."
+  - "Western dates are converted from the Long Count with the GMT correlation (584285) into the Gregorian calendar."
+sources:
+  - title: Palenque (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Palenque
+  - title: Yohl Ik’nal (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Yohl_Ik%27nal
+  - title: Ajen Yohl Mat (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ajen_Yohl_Mat
+  - title: Calakmul (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Calakmul
+  - title: "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008)"
+  - title: "Robert J. Sharer and Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006)"
+steps:
+  - title: The sack of 599
+    date: 23 April 599
+    when: "599-04-23"
+    borders: "599-04-23"
+    countries: [mx]
+    view:
+      center: [-90.4, 18.1]
+      size: [600, 420]
+    body:
+      - "Palenque, which called itself Lakamha’, “Big Water”, after the streams that run through it, was the seat of the kings of Baakal, on the edge of the Chiapas hills above the plain of Tabasco. In 583 Yohl Ik’nal became its ruler, one of the few Maya women known to have reigned in their own right."
+      - "On 9.8.5.13.8, 23 April 599, Lakamha’ was attacked and sacked by the forces of Uneh Chan, the king of Kaanul, then seated at Dzibanche in the far south of Quintana Roo. The Temple of the Inscriptions says that the city’s patron gods were “thrown down”, and the rituals owed to them were not performed. Yohl Ik’nal survived and reigned until her death in 604."
+    facts:
+      - [Sack of Palenque, "9.8.5.13.8, 23 April 599"]
+      - [Ruler of Palenque, "Yohl Ik’nal (583–604)"]
+      - [King of Kaanul, Uneh Chan (“Scroll Serpent”)]
+    markers:
+      - kind: taken
+        side: kan
+        name: Palenque (Lakamha’)
+        date: 23 April 599
+        text: Sacked by the forces of Kaanul; its gods were “thrown down”.
+        lonlat: [-92.05, 17.48]
+      - kind: capital
+        side: kan
+        name: Dzibanche
+        date: "599"
+        text: Seat of the Kaanul king Uneh Chan.
+        lonlat: [-88.76, 18.64]
+    arrows:
+      - side: kan
+        label: Kaanul (route not recorded)
+        via: [[-88.9, 18.55], [-89.8, 18.3], [-90.8, 18.0], [-91.6, 17.7], [-92.0, 17.52]]
+  - title: The second attack
+    date: 7 April 611
+    when: "611-04-07"
+    borders: "611-04-07"
+    countries: [mx]
+    view:
+      center: [-90.4, 18.1]
+      size: [600, 420]
+    body:
+      - "Yohl Ik’nal was succeeded by her son Ajen Yohl Mat in 605. On 9.8.17.15.14, 7 April 611, Kaanul attacked Palenque again; the Kaanul king, who is not named clearly, perhaps led the attack himself. Ajen Yohl Mat died the next year, in 612."
+      - "On 9.9.2.4.8, 29 July 615, K’inich Janaab Pakal, then twelve years old, became king; his mother Sak K’uk’, through whom he claimed the throne, may have ruled in the years before. During his long reign, to 683, Palenque recovered and fought the allies of Kaanul in the west."
+    facts:
+      - [Second attack, "9.8.17.15.14, 7 April 611"]
+      - [Ruler of Palenque, "Ajen Yohl Mat (605–612)"]
+      - [Accession of K’inich Janaab Pakal, "9.9.2.4.8, 29 July 615"]
+    markers:
+      - kind: taken
+        side: kan
+        name: Palenque (Lakamha’)
+        date: 7 April 611
+        text: Attacked again by Kaanul, perhaps led by its king in person.
+        lonlat: [-92.05, 17.48]
+      - kind: capital
+        side: kan
+        name: Dzibanche
+        date: "611"
+        text: Seat of the Kaanul kings.
+        lonlat: [-88.76, 18.64]
+    arrows:
+      - side: kan
+        label: Kaanul (route not recorded)
+        via: [[-88.9, 18.55], [-89.8, 18.3], [-90.8, 18.0], [-91.6, 17.7], [-92.0, 17.52]]

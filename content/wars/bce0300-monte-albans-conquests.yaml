@@ -1,0 +1,121 @@
+id: monte-albans-conquests
+name: Monte Albán’s conquests
+start: "c. -300"
+end: "c. 200"
+tier: B
+summary: "The expansion of Monte Albán, the Zapotec capital of the Valley of Oaxaca, beyond its valley between about 300 BCE and 200 CE, the first known conquests of Mesoamerica, made by what many archaeologists see as one of its first states. From about 300 BCE its armies moved into the Cañada de Cuicatlán, two days’ walk to the north, where they burned villages on the river plain, moved the people to the hills, built a fortress at Quiotepec and set up a skull rack at La Coyotera with the skulls of 61 of the defeated. Similar intrusions are found in the Sola valley to the south-west and perhaps on the Pacific coast. In the main plaza of Monte Albán its rulers raised Building J, whose more than 40 carved slabs each name a place, many with an upside-down head beneath: the conquest slabs, read as a list of the provinces that Monte Albán claimed. Within the valley the town of Tilcajete held out until the 1st century BCE. Areas to the east and south resisted for a considerable time."
+countries: [mx]
+sides:
+  - id: ma
+    name: Monte Albán
+    polities: [monte-alban]
+    ink: orange
+    moves: Zapotec moves
+    success: Zapotec success
+  - id: loc
+    name: Peoples of the Cañada and the neighbouring regions
+    polities: []
+    ink: slate
+    moves: Local moves
+    success: Local success
+notes:
+  - "Monte Albán’s conquests are known from archaeology and from the place names of Building J, which are glyphs, not a written account: Joyce Marcus read them as a list of conquests, and survey and excavation in the Cañada de Cuicatlán by Charles Spencer and Elsa Redmond found the best-documented case of a Zapotec conquest; Andrew Balkansky’s survey of the Sola valley found another. Their radiocarbon dates put the invasion of the Cañada at about 300 BCE, the start of the Late Monte Albán I phase (300–100 BCE). Only some of the places on the slabs have been identified, and how far Monte Albán ruled the other regions it claimed, rather than trading or allying with them, is debated. On the lower Río Verde, on the coast, Arthur Joyce found no clear sign of a Zapotec conquest."
+  - Phases follow the Monte Albán chronology of the excavators (Late I, 300–100 BCE; II, 100 BCE–200 CE); all dates are approximate.
+sources:
+  - title: Monte Albán (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Monte_Alb%C3%A1n
+  - title: Zapotec civilization (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Zapotec_civilization
+  - title: "Charles S. Spencer, War and early state formation in Oaxaca, Mexico, PNAS 100 (2003)"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC208728
+  - title: "Kent V. Flannery and Joyce Marcus, The origin of war: New 14C dates from ancient Mexico, PNAS 100 (2003)"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC208841
+  - title: "Elsa M. Redmond, A Fuego y Sangre: Early Zapotec Imperialism in the Cuicatlán Cañada, Oaxaca (University of Michigan Museum of Anthropology, 1983)"
+  - title: "Joyce Marcus and Kent V. Flannery, Zapotec Civilization: How Urban Society Evolved in Mexico’s Oaxaca Valley (Thames & Hudson, 1996)"
+  - title: "Arthur A. Joyce, Mixtecs, Zapotecs, and Chatinos: Ancient Peoples of Southern Mexico (Wiley-Blackwell, 2010)"
+steps:
+  - title: Into the Cañada
+    date: about 300–100 BCE
+    when: "-300"
+    borders: "-250"
+    countries: [mx]
+    body:
+      - "About 500 BCE people from San José Mogote and the other villages of the Etla arm of the Valley of Oaxaca moved onto a mountain in the middle of the valley and founded Monte Albán, which grew into a city of thousands with defensive walls and set up in its plaza more than 300 carved stones of slain captives, the Danzantes. By the Late Monte Albán I phase, from about 300 BCE, it ruled the northern and central valley through a hierarchy of towns, and its armies went beyond it."
+      - "The first known conquest was the Cañada de Cuicatlán, a hot, irrigated canyon two days’ walk to the north on the road to the Tehuacán valley. The Zapotec forces met little resistance: they burned the villages on the river plain and moved the people to new settlements on the piedmont, where they could be watched. Similar Zapotec intrusions are found in the Sola valley to the south-west."
+    facts:
+      - [Invasion of the Cañada, "about 300 BCE (radiocarbon)"]
+    markers:
+      - kind: capital
+        side: ma
+        name: Monte Albán
+        date: from about 500 BCE
+        text: The Zapotec capital on its mountain in the middle of the Valley of Oaxaca.
+        lonlat: [-96.768, 17.044]
+        lp: l
+      - kind: event
+        side: none
+        name: San José Mogote
+        date: before about 500 BCE
+        text: The old chief village of the Etla arm, whose people moved to Monte Albán.
+        lonlat: [-96.82, 17.18]
+        lp: l
+      - kind: taken
+        side: ma
+        name: Cañada de Cuicatlán
+        date: about 300 BCE
+        text: Villages on the river plain were burned and their people moved to the piedmont.
+        lonlat: [-96.96, 17.80]
+      - kind: event
+        side: ma
+        name: Sola valley
+        date: about 300–100 BCE
+        text: Another region with signs of a Zapotec intrusion.
+        lonlat: [-96.98, 16.52]
+        lp: l
+    arrows:
+      - side: ma
+        phase: 1
+        label: To the Cañada
+        via: [[-96.77, 17.06], [-96.83, 17.25], [-96.92, 17.50], [-96.96, 17.76]]
+      - side: ma
+        phase: 1
+        label: To Sola
+        via: [[-96.78, 17.02], [-96.86, 16.80], [-96.95, 16.58]]
+  - title: The conquest slabs
+    date: about 100 BCE – 200 CE
+    when: "-100"
+    borders: "100"
+    countries: [mx]
+    body:
+      - "In the Monte Albán II phase the Zapotec held the Cañada with a fortress at Quiotepec, near its northern gateway, and at La Coyotera displayed the skulls of 61 of the vanquished on a wooden skull rack, a yàgabetoo in Zapotec. In the Valley of Oaxaca itself the last town to resist, El Palenque near San Martín Tilcajete, was burned in the 1st century BCE."
+      - "In the main plaza of Monte Albán the rulers raised Building J, an arrow-shaped building set askew to the others. On more than 40 slabs in its walls are place names, a hill sign with the glyph of the place, many with an upside-down head beneath, which Joyce Marcus read as places conquered or claimed as provinces. The Cañada is thought to be among them; most remain unidentified."
+    facts:
+      - [Skulls on the rack at La Coyotera, "61"]
+      - [Place names on Building J, "more than 40"]
+    markers:
+      - kind: capital
+        side: ma
+        name: Monte Albán
+        date: 100 BCE – 200 CE
+        text: Building J, with its slabs of conquered places, stands in the middle of the main plaza.
+        lonlat: [-96.768, 17.044]
+        lp: l
+      - kind: held
+        side: ma
+        name: Quiotepec
+        date: about 1st century
+        text: A Zapotec fortress near the northern gateway of the Cañada.
+        lonlat: [-97.00, 17.90]
+      - kind: held
+        side: ma
+        name: La Coyotera
+        date: about 1st century BCE – 1st century CE
+        text: A settlement of the conquered Cañada where a rack held the skulls of 61 of the vanquished.
+        lonlat: [-96.95, 17.78]
+        lp: l
+      - kind: taken
+        side: ma
+        name: El Palenque (Tilcajete)
+        date: 1st century BCE
+        text: The last town of the valley to resist Monte Albán, burned and abandoned.
+        lonlat: [-96.69, 16.86]

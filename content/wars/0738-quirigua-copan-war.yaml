@@ -1,0 +1,92 @@
+id: quirigua-copan-war
+name: Quiriguá–Copán war
+start: "738-05-03"
+end: "738-05-03"
+tier: B
+summary: "The revolt in which Quiriguá, a small kingdom on the lower Motagua river, threw off the overlordship of Copán and captured and beheaded Copán’s king Uaxaclajuun Ub’aah K’awiil, the builder of its Great Plaza, in 738. K’ak’ Tiliw Chan Yopaat of Quiriguá had been installed by Uaxaclajuun Ub’aah K’awiil himself at the start of 725, but in 736 he received a visit from Wamaw K’awiil, the king of Kaanul, which suggests that the distant Snake kingdom backed him. Uaxaclajuun Ub’aah K’awiil was captured, and on 9.15.6.14.6, 3 May 738, Quiriguá’s inscriptions say, he was beheaded. Copán did not take revenge, and Quiriguá, now independent, raised the tallest stelae of the Maya world."
+countries: [gt, hn]
+sides:
+  - id: qui
+    name: Quiriguá
+    polities: [quirigua]
+    ink: slate
+    moves: Quiriguá moves
+    success: Quiriguá success
+  - id: cop
+    name: Copán
+    polities: [copan]
+    ink: teal
+    moves: Copán moves
+    success: Copán success
+notes:
+  - "The capture is recorded on several of Quiriguá’s monuments, among them Stelae J and E, which tell it from Quiriguá’s side; Copán’s own hieroglyphic stairway mentions the king’s death. How a small kingdom took the king of a far larger one is unknown: he may have been taken in a raid while away from Copán, perhaps to seize captives of his own."
+  - "Western dates are converted from the Long Count with the GMT correlation (584285) into the Gregorian calendar."
+sources:
+  - title: Quiriguá (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Quirigu%C3%A1
+  - title: Uaxaclajuun Ub’aah K’awiil (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Uaxaclajuun_Ub%27aah_K%27awiil
+  - title: K’ak’ Tiliw Chan Yopaat (Wikipedia)
+    url: https://en.wikipedia.org/wiki/K%27ak%27_Tiliw_Chan_Yopaat
+  - title: Copán (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Cop%C3%A1n
+  - title: Archaeological Park and Ruins of Quirigua (UNESCO World Heritage Centre)
+    url: https://whc.unesco.org/en/list/149
+  - title: "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008)"
+  - title: "Robert J. Sharer and Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006)"
+steps:
+  - title: Copán’s vassal
+    date: 725–736
+    when: "725-01-02"
+    borders: "736"
+    countries: [gt, hn]
+    view:
+      center: [-89.1, 15.05]
+      size: [160, 160]
+    body:
+      - "Copán, in a fertile valley of western Honduras, was the great kingdom of the south-eastern Maya lands, and Quiriguá, about 50 km to the north on the Motagua river, the trade route for jade and obsidian from the highlands to the Caribbean, had been ruled by a line of kings subordinate to it since the 5th century. Uaxaclajuun Ub’aah K’awiil, king of Copán from 695, filled its Great Plaza with sculptured stelae."
+      - "On 9.14.13.4.17, 2 January 725, K’ak’ Tiliw Chan Yopaat became king of Quiriguá, and his inscriptions say that this was done under the authority of Uaxaclajuun Ub’aah K’awiil. In 736, however, he was visited by Wamaw K’awiil, the king of Kaanul, more than 300 km away, a sign that he had found a powerful new patron."
+    facts:
+      - [Accession of K’ak’ Tiliw Chan Yopaat, "9.14.13.4.17, 2 January 725"]
+      - [King of Copán, "Uaxaclajuun Ub’aah K’awiil (695–738)"]
+      - [Visit of Wamaw K’awiil of Kaanul, "736"]
+    markers:
+      - kind: capital
+        side: cop
+        name: Copán
+        date: 725–736
+        text: Seat of Uaxaclajuun Ub’aah K’awiil.
+        lonlat: [-89.14, 14.84]
+      - kind: capital
+        side: qui
+        name: Quiriguá
+        date: 725–736
+        text: Seat of K’ak’ Tiliw Chan Yopaat.
+        lonlat: [-89.04, 15.27]
+  - title: The beheading of Uaxaclajuun Ub’aah K’awiil
+    date: 3 May 738
+    when: "738-05-03"
+    borders: "738-05-03"
+    countries: [gt, hn]
+    view:
+      center: [-89.1, 15.05]
+      size: [160, 160]
+    body:
+      - "K’ak’ Tiliw Chan Yopaat captured Uaxaclajuun Ub’aah K’awiil, and on 9.15.6.14.6, 3 May 738, according to Quiriguá’s monuments, he was beheaded. Copán was not sacked, and its next king, K’ak’ Joplaj Chan K’awiil, took the throne some weeks later, but its prestige had suffered, and for some years it raised few monuments."
+      - "K’ak’ Tiliw Chan Yopaat, now his own master, rebuilt his capital on the model of Copán and raised a series of huge sandstone stelae; Stela E, dedicated in 771, is about 10 m long. Copán answered with propaganda rather than war: in 755 its king K’ak’ Yipyaj Chan K’awiil finished the Hieroglyphic Stairway, the longest Maya inscription, celebrating its dynasty."
+    facts:
+      - [Beheading, "9.15.6.14.6, 3 May 738"]
+      - [Quiriguá Stela E, "771, about 10 m long"]
+    markers:
+      - kind: event
+        side: qui
+        name: Quiriguá
+        date: 3 May 738
+        text: Uaxaclajuun Ub’aah K’awiil of Copán was beheaded, according to Quiriguá’s monuments.
+        lonlat: [-89.04, 15.27]
+      - kind: capital
+        side: cop
+        name: Copán
+        date: "738"
+        text: K’ak’ Joplaj Chan K’awiil became king after the death of Uaxaclajuun Ub’aah K’awiil.
+        lonlat: [-89.14, 14.84]

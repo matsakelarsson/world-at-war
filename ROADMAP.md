@@ -472,8 +472,25 @@ in one go.
   and Gao change owner at 800, where their first written record is later.
   The Nubian Nile is two atoms, so the Middle Kingdom forts and the union of
   Nobadia and Makuria are told in notes, not drawn.*
-- [ ] Wave 23: the Americas (Oceania has next to no record before 800 and
-  keeps its drafted map).
+- [x] Wave 23: the Americas (Oceania has next to no record before 800 and
+  keeps its drafted map). *Done: 29 wars (1 tier A, 12 B, 16 C; 34 steps),
+  from the Cerro Sechín carvings to the destruction of Cancuén, with the
+  Dos Pilas–Tikal war as a story; a curated range "The Americas before 800"
+  over 699 atoms (North America without Hawaii, the Caribbean, Central and
+  South America, not Rapa Nui, Guadeloupe, Martinique, French Guiana or the
+  Dutch islands of Bonaire, Sint Eustatius and Saba), with
+  34 border events in three regional files: Monte Albán, the Mixtec
+  kingdoms, Teotihuacan, El Mirador, Kaminaljuyu, Tikal, Kaanul, Caracol,
+  Copán, Quiriguá, Cobá, Xochicalco and Cacaxtla in Mesoamerica, Moche,
+  Wari and Tiwanaku in the Andes; North America and the Caribbean have no
+  owner before 800. 14 polities that hold land and 10 Maya kingdoms as war
+  actors; 67 peoples and cultures, and six peoples of North America carried
+  back. Maya dates use the GMT correlation 584285 in the Gregorian
+  calendar. The drafted Zapotec and the two drafted Maya fills are merged
+  into `monte-alban` and `maya-city-states`. At 800 the Maya kingdoms join
+  the Maya city-states, Xochicalco and Cacaxtla end and the Mixteca passes
+  to the Zapotec kingdoms, as the map of 800 has them; the Muisca and the
+  Chachapoya start at 800.*
 - [ ] Words that say "800": the subtitle, README, GLOSSARY and the curated
   ranges in CONTENT_GUIDE.md, as the content arrives.
 

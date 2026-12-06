@@ -1,0 +1,113 @@
+id: wari-expansion
+name: Wari expansion
+start: "c. 600"
+end: "c. 800"
+tier: B
+summary: "The spread of the Wari polity from its capital, Huari, in the Ayacucho basin over much of the Peruvian highlands and parts of the coast between about 600 and 800, the first expansion in the Andes that many archaeologists call imperial. Wari built planned, walled centres in the lands it took: Jincamocco in the Carhuarazo valley, where a local village was partly destroyed to make room for it, Pikillacta near Cusco, with walls and fortified passes, Viracochapampa near Huamachuco in the north and Cerro Baúl in the Moquegua valley in the south, beside the colonies of Tiwanaku. Its pottery and buildings appear on the central coast at Pachacamac and in the valleys of Nazca. How much of this was conquest is debated. Wari art shows warriors with shields and staffs, and at Conchopata, near the capital, trophy heads were kept, some of them of people from outside the Ayacucho valley, and about a quarter of the adults buried there had head wounds; Katharina Schreiber reads the expansion as conquest and direct rule over the lands round its centres, while others stress trade, religion and alliance with local lords."
+countries: [pe]
+sides:
+  - id: wa
+    name: Wari
+    polities: [wari]
+    ink: brown
+    moves: Wari expansion
+    success: Wari centre
+  - id: loc
+    name: Peoples and lords of the Andes
+    polities: []
+    ink: slate
+notes:
+  - "The expansion is known from archaeology only: the Wari left no writing, and no war is recorded. That Wari took land by force is inferred from its walled centres built over or beside local villages, from the moving of local people, and from the trophy heads and injuries found at Conchopata and studied by Tiffiny Tung. Dates rest on radiocarbon and on Dorothy Menzel’s pottery phases of the Middle Horizon and are approximate."
+sources:
+  - title: Wari culture (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Wari_culture
+  - title: Pikillaqta (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Pikillaqta
+  - title: Cerro Baúl (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Cerro_Ba%C3%BAl
+  - title: "Katharina J. Schreiber, Wari Imperialism in Middle Horizon Peru (University of Michigan Museum of Anthropology, 1992)"
+    url: https://press.umich.edu/Books/W/Wari-Imperialism-in-Middle-Horizon-Peru
+  - title: "Tiffiny A. Tung, Violence, Ritual, and the Wari Empire: A Social Bioarchaeology of Imperialism in the Ancient Andes (University Press of Florida, 2012)"
+  - title: "Jeffrey Quilter, The Ancient Central Andes (Routledge, 2014)"
+  - title: "Michael E. Moseley, The Incas and Their Ancestors (2nd ed., Thames & Hudson, 2001)"
+steps:
+  - title: Out of Ayacucho
+    date: about 600–700
+    when: "650"
+    borders: "660"
+    countries: [pe]
+    body:
+      - "About 600 Huari, on a plateau north of today’s Ayacucho, grew into a large city of walled compounds. Its rulers soon reached beyond the basin. In the Carhuarazo valley to the south, Schreiber found that local villages had been abandoned, one of them partly destroyed to make room for the Wari centre of Jincamocco, set on a road, and that the people of the valley were resettled in a new pattern, perhaps to grow maize for Wari. About 650 Wari built Pikillacta in the Lucre basin south-east of Cusco, a walled grid of hundreds of rooms whose walls and fortified passes held the entrances to the valley."
+      - "Near the capital, at Conchopata, the potters painted warriors and the Wari kept trophy heads, drilled to be hung by a cord; isotope studies show that some of them came from people born outside the Ayacucho valley. Tung reads them as captives taken in raids and wars beyond the frontier. Far to the south, on the mesa of Cerro Baúl in the Moquegua valley, Wari had kept a centre since about 600, high above the farmland where Tiwanaku colonists also settled from about 600; no sign of fighting between the two has been found there."
+    markers:
+      - kind: capital
+        side: wa
+        name: Huari
+        date: from about 600
+        text: The Wari capital, a city of walled compounds in the Ayacucho basin.
+        lonlat: [-74.199, -13.061]
+      - kind: event
+        side: wa
+        name: Conchopata
+        date: 7th–8th centuries
+        text: A Wari centre near the capital, where trophy heads and painted warriors were found.
+        lonlat: [-74.21, -13.15]
+        lp: l
+      - kind: held
+        side: wa
+        name: Pikillacta
+        date: about 650
+        text: A planned and walled Wari centre south-east of Cusco, with fortified passes.
+        lonlat: [-71.715, -13.617]
+      - kind: held
+        side: wa
+        name: Cerro Baúl
+        date: from about 600
+        text: A Wari centre on a mesa in the Moquegua valley, near Tiwanaku’s colonies.
+        lonlat: [-70.859, -17.112]
+    arrows:
+      - side: wa
+        phase: 1
+        label: To Cusco
+        via: [[-74.1, -13.1], [-73.4, -13.5], [-72.6, -13.6], [-71.8, -13.62]]
+      - side: wa
+        phase: 1
+        label: To Moquegua
+        via: [[-74.1, -13.2], [-73.2, -14.6], [-72.0, -16.0], [-70.95, -17.0]]
+  - title: To the coast and the north
+    date: about 700–800
+    when: "700"
+    borders: "760"
+    countries: [pe]
+    body:
+      - "From the 7th century Wari pottery and buildings appear on the central coast at Pachacamac, whose shrine kept much of its independence, and later in the valleys of Nazca and Arequipa, as the Lima and Nazca cultures came to their end. In the north Wari began a great walled centre at Viracochapampa near Huamachuco, which its excavators found was never finished, and Wari-style objects reached the north coast after the Moche polities had broken up."
+      - "Whether the lands between these centres were ruled by Wari or only touched by its trade and religion is the core of the debate. By about 800 Wari held most of the highlands from Cusco to the Mantaro valley and parts of the coast; it would break up about 1000, in a time of long drought."
+    markers:
+      - kind: capital
+        side: wa
+        name: Huari
+        date: about 700–800
+        text: The Wari capital.
+        lonlat: [-74.199, -13.061]
+      - kind: event
+        side: none
+        name: Pachacamac
+        date: 7th–8th centuries
+        text: The great shrine of the central coast, where Wari pottery and buildings appear; it seems to have stayed largely autonomous.
+        lonlat: [-76.90, -12.26]
+        lp: l
+      - kind: held
+        side: wa
+        name: Viracochapampa
+        date: 7th–8th centuries
+        text: A walled Wari centre near Huamachuco, never finished.
+        lonlat: [-78.047, -7.788]
+    arrows:
+      - side: wa
+        phase: 1
+        label: To the north
+        via: [[-74.25, -13.0], [-75.2, -12.0], [-76.6, -9.9], [-77.95, -7.9]]
+      - side: wa
+        phase: 1
+        label: To the coast
+        via: [[-74.3, -13.1], [-75.3, -12.7], [-76.8, -12.3]]

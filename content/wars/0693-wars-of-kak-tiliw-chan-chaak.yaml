@@ -1,0 +1,113 @@
+id: wars-of-kak-tiliw-chan-chaak
+name: Wars of Lady Six Sky and K’ak’ Tiliw Chan Chaak
+start: "693"
+end: "726"
+tier: B
+summary: "The campaigns by which Naranjo, refounded in 682 by Lady Six Sky, a princess of Dos Pilas, became the leading kingdom of the eastern Petén again. In 693 her son K’ak’ Tiliw Chan Chaak was made king at the age of five, with Kaanul, the Snake kingdom, as overlord; Lady Six Sky, who probably held power for him, raised monuments showing herself standing on captives. Within weeks of his accession Naranjo attacked its neighbours, and by 698 its inscriptions count at least eight wars: Tuubal and K’inichil Kab were attacked, Ucanal was attacked twice in 693 and lost its lord, captured in 695, and Naranjo’s texts also claim victories over Yaxha and Tikal. Later wars followed, against Yaxha in 710 and Komkom in 726. Naranjo held its neighbours in check until Tikal defeated it in 744."
+countries: [gt, bz]
+sides:
+  - id: nar
+    name: Naranjo (Saal)
+    polities: [naranjo]
+    ink: teal
+    moves: Naranjo moves
+    success: Naranjo success
+  - id: uca
+    name: Ucanal
+    polities: [ucanal]
+    ink: brown
+    moves: Ucanal moves
+    success: Ucanal success
+  - id: tik
+    name: Tikal (Mutul)
+    polities: [tikal]
+    ink: blue
+    moves: Tikal moves
+    success: Tikal success
+  - id: oth
+    name: Tuubal, K’inichil Kab and other kingdoms
+    polities: []
+    ink: slate
+notes:
+  - "The wars are known from Naranjo’s stelae, above all Stelae 22, 23, 24 and 29, which tell them from Naranjo’s side. Most of the places attacked, among them Tuubal, K’inichil Kab and Komkom, have not been located, and the markers for them are not shown. How far Lady Six Sky ruled in her own right is debated; she bore no king’s title, but her monuments show her in a king’s role."
+  - "The war against Yaxha of 710 is told in Naranjo–Yaxha wars."
+  - "Western dates are converted from the Long Count with the GMT correlation (584285) into the Gregorian calendar."
+sources:
+  - title: Lady Six Sky (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Lady_Six_Sky
+  - title: K’ak’ Tiliw Chan Chaak (Wikipedia)
+    url: https://en.wikipedia.org/wiki/K%27ak%27_Tiliw_Chan_Chaak
+  - title: Naranjo (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Naranjo
+  - title: Ucanal (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ucanal
+  - title: "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008)"
+  - title: "Robert J. Sharer and Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006)"
+steps:
+  - title: A child king and his mother
+    date: 682–698
+    when: "693-05-31"
+    borders: "693-05-31"
+    countries: [gt, bz]
+    view:
+      center: [-89.35, 17.0]
+      size: [200, 200]
+    body:
+      - "On 9.12.10.5.12, 30 August 682, Lady Six Sky, a daughter of B’alaj Chan K’awiil of Dos Pilas, arrived at Naranjo, whose ruling line had faltered after its wars with Caracol. Her son K’ak’ Tiliw Chan Chaak was born on 9.12.15.13.7, 6 January 688, and on 9.13.1.3.19, 31 May 693, at the age of five, he became king, with Kaanul as Naranjo’s overlord."
+      - "Within weeks Naranjo went to war. Its stelae record attacks on Tuubal and K’inichil Kab and two attacks on Ucanal, on the Mopan river to the south, in September and December 693; in February 695 the lord of Ucanal was captured, and he was held at Naranjo for years. By 698 the stelae count at least eight wars, and they also claim a victory over Tikal. Lady Six Sky had herself shown on Stela 24 standing on a bound captive from K’inichil Kab."
+    facts:
+      - [Arrival of Lady Six Sky, "9.12.10.5.12, 30 August 682"]
+      - [Accession of K’ak’ Tiliw Chan Chaak, "9.13.1.3.19, 31 May 693, aged five"]
+      - [Capture of the lord of Ucanal, "February 695"]
+    markers:
+      - kind: capital
+        side: nar
+        name: Naranjo
+        date: "693"
+        text: Seat of K’ak’ Tiliw Chan Chaak and his mother Lady Six Sky.
+        lonlat: [-89.26, 17.13]
+      - kind: taken
+        side: nar
+        name: Ucanal
+        date: 693–695
+        text: Attacked twice in 693; its lord was captured in February 695.
+        lonlat: [-89.35, 16.87]
+      - kind: capital
+        side: tik
+        name: Tikal
+        date: "695"
+        text: Naranjo’s texts claim a victory over Tikal.
+        lonlat: [-89.62, 17.22]
+    arrows:
+      - side: nar
+        label: Naranjo
+        via: [[-89.27, 17.09], [-89.31, 16.98], [-89.34, 16.89]]
+  - title: Naranjo’s ascendancy
+    date: 698–726
+    when: "726-04"
+    borders: "726-04"
+    countries: [gt, bz]
+    view:
+      center: [-89.35, 17.0]
+      size: [200, 200]
+    body:
+      - "K’ak’ Tiliw Chan Chaak, grown to manhood, fought on. In 710 Naranjo attacked Yaxha, its neighbour on the lakes to the west. In April 726 Stela 18 records a victorious war of Lady Six Sky against Komkom, a kingdom probably in the Belize valley to the east. Naranjo now dominated the lands between Tikal and Caracol."
+      - "K’ak’ Tiliw Chan Chaak died about 728, and Lady Six Sky in 741. Three years later, in 744, Tikal defeated Naranjo and captured its king Yax Mayuy Chan Chaak."
+    facts:
+      - [War against Yaxha, "710"]
+      - [War against Komkom, "April 726"]
+      - [Death of K’ak’ Tiliw Chan Chaak, "about 728"]
+    markers:
+      - kind: capital
+        side: nar
+        name: Naranjo
+        date: 698–726
+        text: Seat of K’ak’ Tiliw Chan Chaak.
+        lonlat: [-89.26, 17.13]
+      - kind: battle
+        side: nar
+        name: Yaxha
+        date: "710"
+        text: Attacked by Naranjo.
+        lonlat: [-89.4, 17.07]
+        lp: l
