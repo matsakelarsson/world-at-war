@@ -1,0 +1,140 @@
+id: ezanas-campaign-against-the-noba-and-kush
+name: Ezana’s campaign against the Noba and Kush
+start: "c. 350"
+end: "c. 350"
+tier: B
+summary: "The Aksumite campaign that marks the end of the kingdom of Kush. By the 4th century Meroë, long weakened by the loss of its trade, had lost much of its power, and Nubian-speaking Noba had settled in the Nile valley. About 350 the Christian king Ezana of Aksum, after the Noba had attacked peoples under his protection and mistreated his envoys, marched west to the Takkaze (the Atbara), routed the Noba at the ford of Kemalke and pursued them for twenty-three days. His army burned their towns of masonry and of straw, drowned many in the Seda, the Nile, and fought the Kasu, the Kushites, at the confluence of the two rivers, where Ezana set up a throne. Columns went up the Nile against the towns of Alwa and Daro and down it to the land of the Red Noba. Ezana’s inscription counts 629 prisoners, 1,387 prisoners and dead together, and 10,560 cattle and 51,050 sheep taken. Aksum did not rule the Nile valley for long; the kingdoms of Nobadia, Makuria and Alwa later grew up in the lands of Kush."
+countries: [sd, et, er]
+sides:
+  - id: aks
+    name: Aksum
+    polities: [aksum]
+    ink: purple
+    moves: Aksumite moves
+    success: Aksumite success
+  - id: kush
+    name: Kasu (Kush)
+    polities: [kush]
+    ink: brown
+    moves: Kushite moves
+    success: Kushite success
+  - id: noba
+    name: Noba
+    polities: [noba]
+    ink: olive
+    moves: Noba moves
+    success: Noba success
+notes:
+  - "The campaign is told in a Ge‘ez inscription of Ezana at Aksum (RIE 189), written after his conversion; its date, about 350, rests on his reign. Fragments of Aksumite inscriptions found at Meroë record an earlier or the same campaign by an Aksumite king, perhaps Ezana or his father Ousanas. Whether Aksum destroyed a still-standing kingdom of Kush, or fought the Noba in a land where Kushite royal power had already collapsed, is debated, as is where many of the places named lay (see Hatke)."
+sources:
+  - title: Ezana Stone (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ezana_Stone
+  - title: Ezana of Axum (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ezana_of_Axum
+  - title: Meroë (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mero%C3%AB
+  - title: Kingdom of Kush (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kingdom_of_Kush
+  - title: "George Hatke, Aksum and Nubia: Warfare, Commerce, and Political Fictions in Ancient Northeast Africa (New York University Press, 2013)"
+    url: https://dlib.nyu.edu/awdl/isaw/hatke2013-aksum-and-nubia/
+  - title: "Stuart Munro-Hay, Aksum: An African Civilisation of Late Antiquity (Edinburgh University Press, 1991)"
+  - title: "László Török, The Kingdom of Kush: Handbook of the Napatan-Meroitic Civilization (Brill, 1997)"
+steps:
+  - title: Meroë in decline
+    date: about 300–350
+    when: "330"
+    borders: "340"
+    countries: [sd, et]
+    view:
+      center: [35.6, 16.4]
+      size: [1150, 900]
+    body:
+      - "In the 3rd century Kush lost much of the trade with Roman Egypt that had made its kings rich, and its last royal pyramids at Meroë were small and poor. Nubian-speaking peoples, whom the Aksumites called Noba, moved into the Nile valley from the west and south, and on the northern frontier the Blemmyes and the Nobatae, settled there by Diocletian, held the land below the Second Cataract."
+      - "Aksum, meanwhile, had become the leading power of the Horn and of the Red Sea trade. Ezana, king from about 330, adopted Christianity about 340 under the influence of Frumentius. A Greek inscription found at Meroë, of a king of the Aksumites and Himyarites, perhaps Ezana or his father Ousanas, records an Aksumite campaign there, and in some reading an Aksumite overlordship over Kush."
+    markers:
+      - kind: capital
+        side: kush
+        name: Meroë
+        date: about 330
+        text: The royal seat of Kush; fragments of Aksumite inscriptions were found here.
+        lonlat: [33.75, 16.94]
+        lp: l
+      - kind: capital
+        side: aks
+        name: Aksum
+        date: about 330
+        text: The capital of Ezana’s kingdom, where his inscriptions stand.
+        lonlat: [38.72, 14.13]
+  - title: On the Takkaze and the Seda
+    date: about 350
+    when: "350"
+    borders: "349-12"
+    countries: [sd, et, er]
+    view:
+      center: [35.4, 16.4]
+      size: [1200, 950]
+    body:
+      - "The Noba, Ezana says, had boasted that the Aksumites would not cross the Takkaze, had attacked the Mangurto, Hasa and Barya, peoples under his protection, and had plundered and mistreated his envoys. He marched west to the Takkaze, the river that becomes the Atbara, routed the Noba at the ford of Kemalke and followed them for twenty-three days, killing and capturing, burning their towns of masonry and of straw and taking their grain, metal and cotton. Many drowned in the Seda, the Nile."
+      - "At the confluence of the Seda and the Takkaze he fought the Kasu, the Kushites, and took them prisoner. From there he sent columns up the Nile against the towns of Alwa and Daro, the first a name later borne by the kingdom of Alwa, and down it to the towns of the Red Noba. At the confluence he set up a throne and gave thanks to the Lord of Heaven for his victory."
+    facts:
+      - [Prisoners, "629"]
+      - [Prisoners and dead, "1,387"]
+      - [Cattle and sheep taken, "10,560 cattle, 51,050 sheep"]
+    markers:
+      - kind: event
+        side: aks
+        name: Confluence of the Seda and Takkaze
+        date: about 350
+        text: Here Ezana fought the Kasu and set up his throne. The confluence is usually taken to be that of the Nile and the Atbara.
+        lonlat: [33.98, 17.68]
+      - kind: event
+        side: none
+        name: Meroë
+        date: about 350
+        text: The Kushite royal seat. Ezana’s inscription does not name it; its town declined in these years.
+        lonlat: [33.75, 16.94]
+        lp: l
+    arrows:
+      - side: aks
+        phase: 1
+        label: Ezana
+        via: [[38.6, 14.2], [37.4, 14.3], [36.4, 15.0], [35.6, 16.1], [34.7, 17.1], [34.05, 17.62]]
+      - side: aks
+        phase: 2
+        label: Towards Alwa and Daro
+        via: [[33.95, 17.6], [33.7, 16.9], [33.3, 16.3], [32.8, 15.7]]
+      - side: aks
+        phase: 2
+        label: Towards the Red Noba
+        via: [[33.97, 17.75], [33.75, 18.4], [33.2, 18.95], [32.5, 19.1]]
+  - title: After Kush
+    date: about 350–550
+    when: "350-06"
+    borders: "350-06"
+    countries: [sd]
+    view:
+      center: [32.6, 18.2]
+      size: [1300, 1300]
+    body:
+      - "No Kushite king is known after the middle of the 4th century, and the Meroitic script fell out of use. Ezana’s campaign did not lead to lasting Aksumite rule on the Nile: nothing is known of Aksumite governors or tribute there."
+      - "In the former lands of Kush the people of the Nile valley, among them the Noba, formed new kingdoms. Nobadia grew up in Lower Nubia from about 400, with its capital at Faras; Makuria, with its capital at Dongola, around the great bend of the Nile; and Alwa, with its capital at Soba, on the Blue Nile near today’s Khartoum. All three became Christian in the 6th century."
+    markers:
+      - kind: capital
+        side: none
+        name: Faras
+        date: from about 400
+        text: Pachoras, the capital of Nobadia.
+        lonlat: [31.48, 22.17]
+      - kind: capital
+        side: none
+        name: Dongola
+        date: 6th century
+        text: The capital of Makuria.
+        lonlat: [30.74, 18.22]
+        lp: l
+      - kind: capital
+        side: none
+        name: Soba
+        date: 6th century
+        text: The capital of Alwa.
+        lonlat: [32.67, 15.53]

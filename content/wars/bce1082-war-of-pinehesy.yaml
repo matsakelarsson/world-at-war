@@ -1,0 +1,102 @@
+id: war-of-pinehesy
+name: War of Pinehesy
+start: "c. -1082"
+end: "c. -1072"
+tier: B
+summary: "The conflict at the end of the New Kingdom between Pinehesy (Panehesy), viceroy of Kush, and the High Priests of Amun at Thebes, which cost Egypt its rule over Nubia. Under the weak Ramesses XI, Thebes suffered famine, tomb robberies and unrest, and Pinehesy came north with his Nubian troops. Shortly before the king’s 19th year, about 1081 BCE, he moved against the High Priest of Amun, Amenhotep, and removed him from office for a time; he was then driven out of the Thebaid and is called an enemy in the records of the “Repeating of Births”, the new era proclaimed in that year, in which the generals Herihor and then Piankh ruled Thebes as High Priests. About 1072 BCE Piankh led an army into Nubia to “go to” Pinehesy, as the Late Ramesside Letters put it; what came of it is unknown. Pinehesy kept Lower Nubia until his death and was buried at Aniba, and Egyptian rule over Upper Nubia ended."
+countries: [eg, sd]
+sides:
+  - id: eg
+    name: Egypt (Ramesses XI and the High Priests of Amun)
+    polities: [ancient-egypt]
+    ink: gold
+    moves: Theban moves
+    success: Theban success
+  - id: pi
+    name: Pinehesy, viceroy of Kush
+    polities: [pinehesy]
+    ink: red
+    moves: Moves of Pinehesy
+    success: Success of Pinehesy
+notes:
+  - Dates follow Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000), with Ramesses XI 1099–1069 BCE; the “Repeating of Births” began in his 19th year (about 1081 BCE), and Piankh’s campaign falls in its 10th year (about 1072 BCE). The action against the High Priest Amenhotep was once dated early in the reign; most scholars now place it shortly before the new era, and the order of Herihor and Piankh is debated.
+  - The sources are few and damaged papyri (the tomb-robbery trials, the Turin Taxation Papyrus, the Late Ramesside Letters) and inscriptions of Amenhotep at Karnak. They do not say whether Pinehesy acted for the king or against him, nor whether Piankh fought him or negotiated; the letters suggest that Piankh distrusted the king.
+sources:
+  - title: Pinehesy (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Pinehesy
+  - title: Ramesses XI (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ramesses_XI
+  - title: "John Taylor, The Third Intermediate Period, in Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000)"
+  - title: "Kenneth A. Kitchen, The Third Intermediate Period in Egypt (1100–650 BC), 2nd ed. (Aris & Phillips, 1986)"
+steps:
+  - title: The viceroy at Thebes
+    date: c. 1082–1080 BCE
+    when: "-1082"
+    borders: "-1082"
+    countries: [eg]
+    body:
+      - In the last decades of the 20th Dynasty the king lived in the north, at Pi-Ramesses, and Thebes was hit by bad harvests, high grain prices, Libyan raiders and the plundering of the royal tombs. Pinehesy, attested as viceroy of Kush in the king’s 17th year, when he received a royal letter ordering him to supply a shrine. He seems to have had authority in Thebes as well.
+      - Then he acted against the High Priest of Amun, Amenhotep, who was put out of office for some months; the records of the tomb-robbery trials refer back to this “suppression” of the High Priest. Pinehesy was driven out of the Thebaid, and when the king proclaimed the “Repeating of Births” in his 19th year, Pinehesy was named as an enemy. The general Herihor (on the usual view) took over as High Priest and viceroy of Kush, ruling Upper Egypt for the king.
+    facts:
+      - [King, "Ramesses XI (1099–1069 BCE)"]
+      - [High Priest removed, "Amenhotep, for a time"]
+      - [New era, "the Repeating of Births, year 19 (about 1081 BCE)"]
+    markers:
+      - kind: event
+        side: pi
+        name: Thebes
+        date: about 1082 BCE
+        text: Pinehesy moved against the High Priest of Amun, Amenhotep, and was then driven out of the Thebaid.
+        lonlat: [32.65, 25.7]
+        lp: l
+      - kind: capital
+        side: eg
+        name: Pi-Ramesses
+        date: about 1082 BCE
+        text: The royal residence of Ramesses XI in the eastern Delta.
+        lonlat: [31.83, 30.8]
+        lp: l
+    arrows:
+      - side: pi
+        label: Pinehesy
+        phase: 1
+        via: [[32.0, 22.65], [32.8, 23.5], [32.9, 24.4], [32.7, 25.6]]
+      - side: pi
+        phase: 2
+        via: [[32.75, 25.5], [32.95, 24.6], [32.85, 23.6], [32.1, 22.75]]
+  - title: Piankh goes south
+    date: c. 1072 BCE
+    when: "-1072"
+    borders: "-1072"
+    countries: [eg, sd]
+    body:
+      - "Pinehesy held Lower Nubia and its fortresses for more than a decade. In the 10th year of the new era Piankh, who had followed Herihor as High Priest of Amun and viceroy of Kush, led an army south. His letters to Thebes, written from Nubia, say that he is going to “go to” Pinehesy, ask the scribe of the royal tomb Djehutymose to join him, and order supplies sent; whether he meant to fight Pinehesy or to bargain with him is not known, and one letter scorns the king: “As for Pharaoh, how shall he reach this land?”"
+      - Pinehesy seems to have died in Nubia of old age, still holding Lower Nubia; a tomb bearing his name was found at Aniba. Egypt’s rule over Upper Nubia, held for four centuries, ended in these years. The title of viceroy of Kush lived on at Thebes, but no king ruling from Egypt held Lower Nubia again until the Kushite pharaohs of the 25th Dynasty, three centuries later, when a Nubian kingdom, Kush of Napata, conquered Egypt.
+    facts:
+      - [Theban commander, "Piankh, High Priest of Amun"]
+      - [Campaign, "year 10 of the Repeating of Births, about 1072 BCE"]
+      - [Pinehesy, "kept Lower Nubia; buried at Aniba"]
+    markers:
+      - kind: held
+        side: pi
+        name: Aniba
+        date: about 1072 BCE
+        text: The seat of Egyptian rule in Lower Nubia, where Pinehesy was buried.
+        lonlat: [32.0, 22.66]
+        lp: l
+      - kind: capital
+        side: eg
+        name: Thebes
+        date: about 1072 BCE
+        text: Seat of the High Priests of Amun, who ruled Upper Egypt in the king’s name.
+        lonlat: [32.65, 25.7]
+        lp: l
+    arrows:
+      - side: eg
+        label: Piankh
+        via: [[32.65, 25.65], [32.9, 24.6], [32.85, 23.5], [32.3, 22.8]]
+    areas:
+      - style: occupied
+        side: pi
+        label: Lower Nubia, held by Pinehesy (approximate)
+        polygon: [[32.85, 24.0], [33.0, 23.9], [33.1, 23.3], [33.1, 22.95], [32.8, 22.85], [32.45, 22.55], [32.1, 22.6], [31.85, 22.3], [31.5, 22.05], [31.3, 22.2], [31.5, 22.35], [31.7, 22.7], [32.2, 22.85], [32.45, 22.8], [32.7, 23.3], [32.6, 23.6], [32.7, 23.95]]

@@ -1,0 +1,110 @@
+id: psamtik-iis-nubian-campaign
+name: Psamtik II’s Nubian campaign
+start: "c. -593"
+end: "c. -592"
+tier: B
+summary: "The invasion of Kush by the army of the Egyptian king Psamtik II of the 26th Dynasty in his 3rd year, 593 BCE, seventy years after the Kushite kings had been driven out of Egypt. An army of Egyptians and foreign mercenaries, Greeks, Carians and Phoenicians, sailed and marched up the Nile from Elephantine; Greek soldiers scratched their names on the colossi of Abu Simbel on the way. Stelae of Psamtik II from Karnak, Tanis and Shellal say that the army fought at Pnubs, near Kerma, and that the Kushites were routed. The Egyptians probably reached Napata, where, as at Dokki Gel near Kerma, the statues of the Kushite kings, from Taharqa to the reigning king Aspelta, were smashed and buried. Psamtik did not stay; his army withdrew to Elephantine, and in Egypt the names of the Kushite pharaohs of the 25th Dynasty were hacked from their monuments."
+countries: [eg, sd]
+sides:
+  - id: eg
+    name: Egypt
+    polities: [ancient-egypt]
+    ink: gold
+    moves: Egyptian moves
+    success: Egyptian success
+  - id: ku
+    name: Kush
+    polities: [kush]
+    ink: brown
+    moves: Kushite moves
+    success: Kushite success
+notes:
+  - Dates follow Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000), with Psamtik II 595–589 BCE; his 3rd year is 593 BCE, though many works date the campaign to 592. The Karnak stela is dated to the tenth day of the second month of the summer season of that year.
+  - How far the army went is debated. The stelae name Pnubs; the broken statues found by George Reisner at Gebel Barkal in 1916 and by Charles Bonnet at Dokki Gel in 2003 are usually linked with this campaign. The view that it made the Kushite kings move their seat to Meroë is no longer generally held; they were still buried near Napata, at Nuri, for three centuries.
+sources:
+  - title: Psamtik II (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Psamtik_II
+  - title: Aspelta (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Aspelta
+  - title: "Alan B. Lloyd, The Late Period, in Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000)"
+  - title: "László Török, The Kingdom of Kush: Handbook of the Napatan-Meroitic Civilization (Brill, 1997)"
+  - title: "Charles Bonnet and Dominique Valbelle, The Nubian Pharaohs: Black Kings on the Nile (American University in Cairo Press, 2006)"
+steps:
+  - title: The march to Pnubs
+    date: 593 BCE
+    when: "-593"
+    borders: "-593"
+    countries: [eg, sd]
+    body:
+      - "Since Psamtik I reunited Egypt in 656 BCE, the frontier with Kush had run at Elephantine, where the Saite kings kept a garrison. In Kush the descendants of Taharqa still called themselves kings of Upper and Lower Egypt. Psamtik II, early in his short reign, sent a great army south. A Greek inscription on the leg of one of the colossi of Ramesses II at Abu Simbel says: “When King Psammetichus came to Elephantine, those who sailed with Psammetichus son of Theocles wrote this; they came beyond Kerkis as far as the river allowed. Potasimto led the foreign-speakers and Amasis the Egyptians.”"
+      - Psamtik II’s stelae say that the army reached Pnubs, the town at Kerma, and that the Kushites, who had risen against him, were defeated as soon as battle began, so that the soldiers waded in blood. The Egyptians probably went on to Napata, the religious capital of Kush at Gebel Barkal, where the temples were sacked. Statues of the Kushite kings Taharqa, Tanutamun, Senkamanisken, Anlamani and Aspelta, smashed and buried in pits at Gebel Barkal and Dokki Gel, are usually taken as the work of this army.
+    facts:
+      - [Egyptian king, "Psamtik II (595–589 BCE)"]
+      - [Kushite king, Aspelta]
+      - [Battle, "at Pnubs (Kerma), Egyptian victory"]
+      - [Army, "Egyptians under Amasis; Greeks, Carians and Phoenicians under Potasimto"]
+    markers:
+      - kind: event
+        side: eg
+        name: Abu Simbel
+        date: 593 BCE
+        text: Greek, Carian and Phoenician soldiers of the expedition left their names on the colossi of Ramesses II.
+        lonlat: [31.63, 22.34]
+        lp: l
+      - kind: battle
+        side: eg
+        name: Pnubs
+        date: 593 BCE
+        text: The Kushite army was defeated near the town at Kerma; statues of the Kushite kings were smashed at Dokki Gel.
+        lonlat: [30.41, 19.6]
+        lp: l
+      - kind: taken
+        side: eg
+        name: Napata
+        date: 593 BCE
+        text: The religious capital of Kush, probably sacked; statues of its kings were broken and buried at Gebel Barkal.
+        lonlat: [31.83, 18.53]
+        lp: l
+      - kind: event
+        side: eg
+        name: Elephantine
+        date: 593 BCE
+        text: The southern border fortress of Saite Egypt, where the army gathered.
+        lonlat: [32.89, 24.09]
+    arrows:
+      - side: eg
+        label: Psamtik II’s army
+        phase: 1
+        via: [[32.89, 24.05], [32.6, 23.1], [31.8, 22.4], [31.2, 21.8], [30.6, 20.8], [30.45, 19.8]]
+      - side: eg
+        phase: 2
+        via: [[30.5, 19.5], [30.6, 19.0], [31.2, 18.5], [31.75, 18.5]]
+  - title: Withdrawal and erasure
+    date: 593–592 BCE
+    when: "-593"
+    borders: "-592"
+    countries: [eg, sd]
+    body:
+      - "Psamtik II did not try to hold Kush. His army returned to Elephantine, which stayed Egypt’s southern border under the Saites and the Persians, guarded by garrisons in which Jewish and Aramaean soldiers later served. In Egypt the king had the names and the royal emblems of the Kushite pharaohs hacked out of their statues and reliefs, and the double uraeus, the sign of the Kushite kings, cut down to one."
+      - Aspelta went on ruling Kush, which held the Nile from the Second Cataract to Meroë. Its kings were buried at Nuri, near Napata, for three more centuries, while Meroë, upstream, grew in importance; Kush did not threaten Egypt again for nearly four centuries, and Egypt did not invade Kush again until Cambyses’ failed expedition seventy years later.
+    facts:
+      - [Southern border, "Elephantine"]
+      - [In Egypt, "the names of the 25th Dynasty kings erased"]
+    markers:
+      - kind: capital
+        side: ku
+        name: Napata
+        date: 592 BCE
+        text: Aspelta continued to rule Kush; its kings were buried at Nuri nearby.
+        lonlat: [31.83, 18.53]
+        lp: l
+      - kind: event
+        side: ku
+        name: Meroë
+        date: 592 BCE
+        text: A royal residence of Kush, growing in importance.
+        lonlat: [33.75, 16.94]
+        lp: l
+    arrows:
+      - side: eg
+        via: [[30.5, 19.8], [30.7, 20.9], [31.3, 21.9], [32.2, 22.7], [32.85, 23.9]]

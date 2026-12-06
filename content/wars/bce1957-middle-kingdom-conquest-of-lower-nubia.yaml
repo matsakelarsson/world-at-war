@@ -1,0 +1,103 @@
+id: middle-kingdom-conquest-of-lower-nubia
+name: Middle Kingdom conquest of Lower Nubia
+start: "c. -1957"
+end: "c. -1940"
+tier: B
+summary: "The campaigns in which the first kings of the 12th Dynasty conquered Lower Nubia, the land of Wawat between the First and Second Cataracts. An inscription at Korosko records that in the 29th year of Amenemhat I, about 1957 BCE, an army came “to overthrow Wawat”. His son Senusret I sent further expeditions, the greatest in his 18th year, about 1940 BCE, commemorated on a stela set up at Buhen by his general Mentuhotep, and brought the land as far as the Second Cataract under Egyptian rule. Egypt secured it with brick fortresses along the river, at Ikkur, Quban, Aniba, Buhen and Kor, guarding the routes to the gold of the Eastern Desert and watching Kush, the kingdom of Kerma, to the south, which Egyptian texts name for the first time in these years."
+countries: [eg, sd]
+sides:
+  - id: eg
+    name: Egypt
+    polities: [ancient-egypt]
+    ink: gold
+    moves: Egyptian moves
+    success: Egyptian success
+  - id: ww
+    name: Wawat
+    polities: [wawat]
+    ink: olive
+    moves: Nubian moves
+    success: Nubian success
+notes:
+  - Dates follow Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000), with Amenemhat I 1985–1956 and Senusret I 1956–1911 BCE. Whether the two kings ruled together for some years is debated, and the years of the campaigns shift by up to ten years with the answer; the dates here are approximate.
+  - The fortresses of Lower Nubia were excavated before Lake Nasser flooded them in the 1960s; most now lie under the lake.
+sources:
+  - title: Senusret I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Senusret_I
+  - title: Buhen (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Buhen
+  - title: Amenemhat I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Amenemhat_I
+  - title: "Gae Callender, The Middle Kingdom Renaissance, in Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000)"
+  - title: "William Y. Adams, Nubia: Corridor to Africa (Princeton University Press, 1977)"
+steps:
+  - title: Amenemhat I overthrows Wawat
+    date: c. 1957 BCE
+    when: "-1957"
+    borders: "-1957"
+    countries: [eg, sd]
+    body:
+      - Since the late Old Kingdom, Lower Nubia had been the land of the C-Group, cattle herders whose chiefs ruled small lands along the river, and in the troubled First Intermediate Period Egypt had lost its hold on the routes to the south. Amenemhat I, a vizier who had made himself king and moved the capital north to Itjtawy, turned to the south late in his reign.
+      - "A rock inscription at Korosko, where a desert road across the great bend of the Nile left the river, records that in his 29th year an Egyptian force came “to overthrow Wawat”. The inscription gives no details; the campaigns that followed were aimed at the routes to the gold of the Eastern Desert and to Kush beyond."
+    facts:
+      - [King, "Amenemhat I (1985–1956 BCE)"]
+      - [Korosko inscription, "year 29, about 1957 BCE"]
+    markers:
+      - kind: event
+        side: eg
+        name: Korosko
+        date: about 1957 BCE
+        text: A rock inscription of Amenemhat I’s 29th year records the campaign against Wawat; the site is now under Lake Nasser.
+        lonlat: [32.33, 22.6]
+        lp: l
+      - kind: event
+        side: eg
+        name: Elephantine
+        date: about 1957 BCE
+        text: The island town at the First Cataract, Egypt’s southern border post.
+        lonlat: [32.89, 24.09]
+    arrows:
+      - side: eg
+        via: [[32.89, 24.05], [32.85, 23.6], [32.7, 23.1], [32.38, 22.65]]
+  - title: Senusret I to the Second Cataract
+    date: c. 1940 BCE
+    when: "-1940"
+    borders: "-1940"
+    countries: [eg, sd]
+    body:
+      - Senusret I sent expeditions into Nubia in his 10th and 18th years. The general Mentuhotep set up a stela at Buhen for the second, showing the god Montu leading bound captives to the king; their name rings list places of the land of Kush. Amenemhat, governor of the Oryx nome at Beni Hasan, wrote in his tomb that he went south with the king as an overseer of troops and came back with no loss.
+      - "Egypt now held the river to the Second Cataract and built fortresses along it, with thick brick walls, towers and ditches: Ikkur and Quban at the mouths of the gold-bearing wadis, Aniba, and Buhen at the foot of the cataract. Wawat became a province run from these forts, and its people paid tribute and served as soldiers. Beyond the cataract, Kush, the kingdom centred on Kerma, was the rival the forts were built to watch."
+    facts:
+      - [King, "Senusret I (1956–1911 BCE)"]
+      - [Buhen stela, "year 18, about 1940 BCE"]
+      - [New frontier, "the Second Cataract"]
+    markers:
+      - kind: taken
+        side: eg
+        name: Buhen
+        date: about 1940 BCE
+        text: Fortress at the foot of the Second Cataract, where the general Mentuhotep set up a victory stela in Senusret I’s 18th year.
+        lonlat: [31.29, 21.91]
+        lp: l
+      - kind: held
+        side: eg
+        name: Quban
+        date: about 1940 BCE
+        text: Fortress at the mouth of the Wadi Allaqi, the road to the gold mines of the Eastern Desert.
+        lonlat: [32.77, 23.15]
+      - kind: held
+        side: eg
+        name: Aniba
+        date: about 1940 BCE
+        text: Fortress and later the seat of Egyptian rule in Lower Nubia.
+        lonlat: [32.0, 22.66]
+        lp: l
+    arrows:
+      - side: eg
+        label: Senusret I
+        via: [[32.89, 24.05], [32.8, 23.3], [32.3, 22.6], [31.8, 22.3], [31.35, 21.95]]
+    areas:
+      - style: gained
+        side: eg
+        label: Lower Nubia under Egyptian rule (approximate)
+        polygon: [[32.85, 24.0], [33.0, 23.9], [33.1, 23.3], [33.1, 22.95], [32.8, 22.85], [32.45, 22.55], [32.1, 22.6], [31.85, 22.3], [31.5, 22.05], [31.3, 22.2], [31.5, 22.35], [31.7, 22.7], [32.2, 22.85], [32.45, 22.8], [32.7, 23.3], [32.6, 23.6], [32.7, 23.95]]

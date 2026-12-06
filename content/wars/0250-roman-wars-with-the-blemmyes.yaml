@@ -1,0 +1,109 @@
+id: roman-wars-with-the-blemmyes
+name: Roman wars with the Blemmyes
+start: "c. 250"
+end: "298"
+tier: B
+summary: "The raids of the Blemmyes, the herders of the Eastern Desert, on Roman Upper Egypt in the crisis of the 3rd century, and the settlement that ended them. From the middle of the century, while the empire was torn by civil wars and invasions, the Blemmyes raided the Thebaid. About 279–280 they held Coptos and Ptolemais on the Nile until the generals of the emperor Probus drove them out and sent captives to Rome. In 298, after crushing the revolt of Domitius Domitianus in Alexandria, Diocletian came up the Nile to the frontier. Finding that the Dodekaschoinos south of the First Cataract cost more to defend than it yielded, he withdrew the frontier to Philae, settled the Nobatae from the Western Desert in the Nile valley beyond it, and paid both the Nobatae and the Blemmyes a yearly sum in gold to keep the peace."
+countries: [eg]
+sides:
+  - id: rom
+    name: Roman Empire
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: ble
+    name: Blemmyes
+    polities: [blemmyes]
+    ink: orange
+    moves: Blemmyan moves
+    success: Blemmyan success
+notes:
+  - "The raids are known from Zosimus, from the Historia Augusta, a late and often unreliable collection of imperial lives, and from papyri; the dates of the earlier raids are uncertain. Diocletian’s settlement is told by Procopius (Wars 1.19), writing two centuries later. Lower Nubia from Aswan to Wadi Halfa is drawn as one area on the map, which stays Roman throughout."
+sources:
+  - title: Blemmyes (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Blemmyes
+  - title: Triakontaschoinos (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Triakontaschoinos
+  - title: Blemmyes (Encyclopaedia Britannica)
+    url: https://www.britannica.com/topic/Blemmyes
+  - title: "Jitse H. F. Dijkstra, Philae and the End of Ancient Egyptian Religion (Peeters, 2008)"
+  - title: "Tormod Eide, Tomas Hägg, Richard Holton Pierce and László Török (eds), Fontes Historiae Nubiorum, vol. 3 (University of Bergen, 1998)"
+steps:
+  - title: Coptos and Ptolemais
+    date: 279–280
+    when: "279"
+    borders: "279-06"
+    countries: [eg]
+    view:
+      center: [32.2, 26.0]
+      size: [700, 650]
+    body:
+      - "In the decades of civil war after 235 the garrison of Upper Egypt was weakened, and Roman sources record raids of the Blemmyes on the Thebaid from about the middle of the century. The Historia Augusta says that they took the side of the Palmyrenes when Zenobia held Egypt in 270–272, which cannot be checked."
+      - "About 279 the Blemmyes, with the help of their neighbours, took the Nile cities of Coptos and Ptolemais, at the ends of the desert roads to the Red Sea. The generals of the emperor Probus defeated them and took the cities back, and the captives sent to Rome were shown there as a curiosity. The raids did not stop for long."
+    facts:
+      - [Coptos and Ptolemais retaken, "about 279–280"]
+    markers:
+      - kind: taken
+        side: rom
+        name: Coptos
+        date: about 279–280
+        text: The Nile city at the head of the desert roads to the Red Sea, held by the Blemmyes until Probus’s generals retook it.
+        lonlat: [32.81, 26.0]
+      - kind: taken
+        side: rom
+        name: Ptolemais
+        date: about 279–280
+        text: Ptolemais Hermiou, the Greek city of Upper Egypt, retaken from the Blemmyes.
+        lonlat: [31.8, 26.48]
+        lp: l
+    arrows:
+      - side: ble
+        phase: 1
+        label: Blemmyes
+        via: [[34.6, 24.6], [33.9, 25.2], [33.3, 25.7], [32.9, 25.95]]
+      - side: rom
+        phase: 2
+        label: Probus’s generals
+        via: [[31.2, 29.6], [30.9, 28.4], [31.1, 27.3], [31.6, 26.6], [32.6, 26.05]]
+  - title: Diocletian’s withdrawal to Philae
+    date: 297–298
+    when: "298"
+    borders: "298-06"
+    countries: [eg]
+    view:
+      center: [32.0, 24.6]
+      size: [650, 650]
+    body:
+      - "In 297 Domitius Domitianus and his corrector Achilleus rose against the tetrarchy in Alexandria. Diocletian came to Egypt himself, took Alexandria after a siege of about eight months, and in 298 went up the Nile to the southern frontier, which then ran at Hiera Sykaminos, some 120 km south of the First Cataract."
+      - "According to Procopius, Diocletian found that the land south of Elephantine yielded little tax and cost much to defend against the raids of the Blemmyes. He pulled the garrisons back to Philae and Syene, invited the Nobatae, who lived around the oasis of Kharga in the Western Desert, to settle in the valley he had given up, and agreed to pay them and the Blemmyes a yearly sum in gold on condition that they no longer raid Roman land. On Philae he built a fort and shrines where the Nobatae and Blemmyes could worship beside the Romans. The payments were still made in Justinian’s time."
+    facts:
+      - [New frontier, "Philae and Syene, 298"]
+      - [Old frontier, "Hiera Sykaminos (Maharraqa)"]
+    markers:
+      - kind: event
+        side: rom
+        name: Philae
+        date: "298"
+        text: The island of the temple of Isis, the new end of Roman Egypt, where Diocletian built a fort.
+        lonlat: [32.88, 24.02]
+        lp: r
+      - kind: event
+        side: none
+        name: Hiera Sykaminos
+        date: "298"
+        text: The old Roman frontier post at the south end of the Dodekaschoinos (Maharraqa), given up in 298.
+        lonlat: [32.68, 23.06]
+        lp: l
+      - kind: event
+        side: none
+        name: Kharga Oasis
+        date: "298"
+        text: The Great Oasis, from whose surroundings, Procopius says, the Nobatae were invited to settle on the Nile.
+        lonlat: [30.55, 25.45]
+        lp: l
+    areas:
+      - style: lost
+        side: rom
+        label: The Dodekaschoinos, given up by Rome in 298 (approximate)
+        polygon: [[32.83, 24.0], [32.97, 23.95], [32.95, 23.6], [32.85, 23.25], [32.75, 23.0], [32.6, 23.05], [32.7, 23.4], [32.8, 23.75]]

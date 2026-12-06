@@ -1,0 +1,141 @@
+id: arab-nubian-wars
+name: Arab–Nubian wars
+start: "642"
+end: "652"
+tier: B
+summary: "The two Arab invasions of Nubia after the conquest of Egypt, which failed against the Christian kingdom of Makuria and ended in the Baqt, the treaty that governed relations between Egypt and Nubia for some six centuries. In 642 ‘Amr ibn al-‘As sent Uqba ibn Nafi south from Egypt. The Nubian archers wounded so many of the Arabs in the eyes that they were remembered as the “pupil-smiters”, and the Arabs withdrew without a treaty; later writers call the fighting the first battle of Dongola. In 651–652 ‘Abd Allah ibn Sa‘d ibn Abi Sarh, the governor of Egypt, marched on the Makurian capital Dongola with about 5,000 men and besieged it, battering the town with a catapult that damaged its church. The siege cost the Arabs dearly and the city did not fall, and ‘Abd Allah and the Makurian king, Qalidurut in the Arabic sources, made peace. By the Baqt Nubia was to send 360 slaves a year to Egypt and receive wheat, lentils and cloth in return; each side gave the other’s people safe passage, but neither was to settle in the other’s land, fugitives were to be returned, and the Nubians were to look after a mosque for Muslim visitors at Dongola."
+countries: [sd, eg]
+sides:
+  - id: ara
+    name: Rashidun Caliphate
+    polities: [rashidun]
+    ink: green
+    moves: Arab moves
+    success: Arab success
+  - id: mak
+    name: Makuria
+    polities: [makuria]
+    ink: purple
+    moves: Makurian moves
+    success: Makurian success
+notes:
+  - "The wars are known from Arabic historians writing two centuries and more later: al-Baladhuri and Ibn ‘Abd al-Hakam in the 9th century, al-Kufi in the 10th and al-Maqrizi in the 15th. The earlier writers say that ‘Abd Allah could not defeat the Nubians; later ones tell the siege as an Arab victory after which the king came out to ask for peace. The dates are given as 641 or 642 for the first invasion and AH 31 (651–652) for the second. No copy of the Baqt survives from the 7th century, and its versions differ; it may first have been an oral agreement."
+  - "Makuria had probably already annexed Nobadia, the kingdom of Lower Nubia, since the Arabic sources name only one Nubian king; the date of the union is not known."
+sources:
+  - title: Baqt (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Baqt
+  - title: Second battle of Dongola (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Second_battle_of_Dongola
+  - title: Makuria (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Makuria
+  - title: Nubia (Encyclopaedia Britannica)
+    url: https://www.britannica.com/place/Nubia
+  - title: "Derek A. Welsby, The Medieval Kingdoms of Nubia: Pagans, Christians and Muslims along the Middle Nile (British Museum Press, 2002)"
+  - title: "Jay Spaulding, Medieval Christian Nubia and the Islamic World: A Reconsideration of the Baqt Treaty, International Journal of African Historical Studies 28 (1995)"
+steps:
+  - title: The pupil-smiters
+    date: 641–642
+    when: "642"
+    borders: "642-06"
+    countries: [sd, eg]
+    view:
+      center: [31.6, 21.2]
+      size: [1000, 1200]
+    body:
+      - "Three Christian kingdoms held the Nile above Egypt: Nobadia in Lower Nubia, with its capital at Faras, converted in 543; Makuria around Dongola, converted about 568; and Alwa, with its capital at Soba, converted about 580. By the middle of the 7th century Makuria had probably taken over Nobadia and ruled the valley from near Aswan to beyond the Fourth Cataract. In November 641 the Byzantine authorities agreed to give up Alexandria, and the Arabs under ‘Amr ibn al-‘As held Egypt as far as Aswan."
+      - "In 641 or 642 ‘Amr sent his kinsman Uqba ibn Nafi with a force of horsemen into Nubia. The Nubians met them with archery so accurate that, al-Baladhuri was told, many of the Arabs lost an eye, and they called the Nubians “the pupil-smiters”. The Nubians avoided close combat and the Arabs could neither bring them to battle nor take their towns. ‘Amr called the expedition back and made no treaty, and raids across the frontier went on."
+    facts:
+      - [Arab commander, Uqba ibn Nafi]
+      - [Outcome, "Arab withdrawal, no treaty"]
+    markers:
+      - kind: capital
+        side: ara
+        name: Fustat
+        date: "641"
+        text: The Arab camp-city founded beside the fortress of Babylon, the seat of the governors of Egypt.
+        lonlat: [31.23, 30.0]
+      - kind: held
+        side: ara
+        name: Aswan
+        date: "641"
+        text: Syene at the First Cataract, the southern end of Arab Egypt and the base for the invasions.
+        lonlat: [32.9, 24.09]
+      - kind: battle
+        side: mak
+        name: First battle of Dongola
+        date: "642"
+        text: Later writers place the fighting at Dongola; the early sources do not say where the Nubian archers met the Arabs.
+        lonlat: [30.74, 18.22]
+        lp: l
+      - kind: event
+        side: mak
+        name: Faras
+        date: "642"
+        text: Pachoras, the old capital of Nobadia.
+        lonlat: [31.48, 22.17]
+      - kind: capital
+        side: none
+        name: Soba
+        date: "642"
+        text: The capital of Alwa, the southernmost of the Nubian kingdoms, which the Arab armies did not reach.
+        lonlat: [32.67, 15.53]
+    arrows:
+      - side: ara
+        phase: 1
+        label: Uqba ibn Nafi
+        via: [[32.9, 24.0], [32.3, 22.9], [31.4, 21.9], [30.8, 20.6], [30.5, 19.4], [30.68, 18.35]]
+  - title: The siege of Dongola
+    date: 651–652
+    when: "652"
+    borders: "652-03"
+    countries: [sd]
+    view:
+      center: [31.3, 20.4]
+      size: [800, 900]
+    body:
+      - "In AH 31 (651–652) ‘Abd Allah ibn Sa‘d ibn Abi Sarh, who had succeeded ‘Amr as governor of Egypt, led about 5,000 men up the Nile to Dongola, the Makurian capital, which was protected by thick walls of mud brick faced with stone. He set up a catapult, a weapon the Nubians had not met before, and its stones fell on the town and damaged its church; a church of the mid-7th century found damaged outside the walls of Old Dongola may be the one the sources mean."
+      - "The Nubian archers again made the Arabs pay dearly, and the city held. The 9th-century historian Ibn ‘Abd al-Hakam says that ‘Abd Allah made peace because he was unable to defeat them, and al-Kufi that the Muslims never suffered such losses as in Nubia; al-Maqrizi, much later, says that the king Qalidurut came out to ask for peace."
+    facts:
+      - [Arab army, "about 5,000 men with a catapult"]
+      - [Outcome, "Siege raised; peace agreed"]
+    markers:
+      - kind: siege
+        side: mak
+        name: Dongola
+        date: 651–652
+        text: The Makurian capital, besieged and bombarded by ‘Abd Allah ibn Sa‘d’s army, which could not take it.
+        lonlat: [30.74, 18.22]
+        lp: l
+    arrows:
+      - side: ara
+        phase: 1
+        label: ‘Abd Allah ibn Sa‘d
+        via: [[32.9, 24.0], [32.3, 22.9], [31.4, 21.9], [30.8, 20.6], [30.5, 19.4], [30.68, 18.35]]
+  - title: The Baqt
+    date: "652"
+    when: "652"
+    borders: "652-12"
+    countries: [sd, eg]
+    view:
+      center: [31.6, 21.2]
+      size: [1000, 1200]
+    body:
+      - "‘Abd Allah and Qalidurut agreed the peace that the Arabic sources call the baqt, perhaps from the Greek pakton, “pact”. It was not a treaty of submission but an exchange: the Nubians were to send 360 slaves a year, men and women, none old or very young, and some versions add 40 more for the governor and his officials; Egypt was to send wheat, lentils, cloth and, in some versions, horses and wine. Each side gave the other’s people safe passage in its land, but neither was to settle there; runaway slaves and fugitives were to be returned; neither side was bound to defend the other against third parties; and the Nubians were to keep a mosque at Dongola for Muslim visitors."
+      - "Nubia was thus left unconquered. The Baqt was renewed and renegotiated over the centuries, with interruptions, and lasted in some form until the 14th century."
+    facts:
+      - [Slaves sent by Nubia, "360 a year (some versions add 40)"]
+      - [Goods sent by Egypt, "wheat, lentils, cloth"]
+    markers:
+      - kind: treaty
+        side: none
+        name: Baqt
+        date: "652"
+        text: The pact agreed at Dongola between ‘Abd Allah ibn Sa‘d and the Makurian king.
+        lonlat: [30.74, 18.22]
+        lp: l
+      - kind: held
+        side: ara
+        name: Aswan
+        date: "652"
+        text: The southern frontier of Arab Egypt.
+        lonlat: [32.9, 24.09]

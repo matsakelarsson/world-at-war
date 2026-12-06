@@ -1,0 +1,112 @@
+# Sudan, South Sudan, Eritrea, Ethiopia, Djibouti, Somalia and Somaliland from
+# 3000 BCE to 800 (curated range "Africa before 800" in curated.yaml). The rest
+# of Africa south of Egypt and the Maghreb is in africa-south-before-800.yaml;
+# Egypt, with Aswan and Lower Nubia down to Wadi Halfa (EG-ASN), is in the
+# near-east-*.yaml files; from 800 north-africa-horn.yaml takes over. Polities
+# that start here are in content/polities/africa-before-800.yaml.
+#
+# How the map is drawn:
+# - Inside the range keyframes are ignored: every owner comes from these events,
+#   and an atom no event gives an owner is plain land.
+# - Egyptian dates follow Ian Shaw (ed.), The Oxford History of Ancient Egypt
+#   (2000), as the near-east files do. Nubian and Ethiopian dates before the
+#   Christian era rest mostly on archaeology and Egyptian or Greek sources, and
+#   are approximate.
+# - Atoms are modern provinces and districts; a district goes to the polity that
+#   held most of it, or to the only polity in it, so lines are approximate.
+#   The Nubian Nile is two atoms: `SD-NO~nile`, the valley from Wadi Halfa to
+#   Merowe (the Second Cataract with Buhen and Semna, the Third Cataract with
+#   Kerma, the Dongola reach and Napata), and `SD-NR~nile`, the valley from
+#   Merowe to Shendi (Kurgus, Abu Hamad and Meroë). `SD-NR!` stands for the
+#   Butana, the steppe east of the Nile between the Atbara and the Blue Nile
+#   with the Meroitic temples of Naqa; `SD-NO!` is desert. In the highlands
+#   Tigray (`ET-TI`, with Aksum and Yeha), Debub (`ER-MA`, with Matara and
+#   Qohaito), Maekel (`ER-AN`, Asmara) and Northern Red Sea (`ER-DU`, with
+#   Adulis) are the land of D'mt and Aksum; Amhara (`ET-AM!`) is the land of
+#   Semien and the Agaw that Aksum took in the 3rd century.
+# - Egypt's Middle Kingdom forts of the Second Cataract (Buhen to Semna, built
+#   under Senusret I and Senusret III, about 1965–1850 BCE) stand at the
+#   northern end of `SD-NO~nile`, which stays with Kerma as the polity that held
+#   most of it; Lower Nubia, where the other forts stand, is in Egypt's atom.
+#   Kurgus, where Thutmose I and Thutmose III set their boundary inscriptions,
+#   lies beyond the land Egypt is given here (to Napata).
+# - Lower Nubia (Wawat, the Dodecaschoenus, Nobadia’s heartland round Faras and
+#   Qasr Ibrim) is in EG-ASN and follows Egypt in the near-east files, also
+#   while Kerma held it in the Second Intermediate Period. Rome holds
+#   no land south of it: Petronius's campaign to Napata (24–22 BCE) and Primis
+#   (Qasr Ibrim) are in that atom or are war steps.
+# - Peoples and cultures without a state have no owner: the A-Group and C-Group
+#   and the Pan-Grave people (Medjay) of Nubia, the Blemmyes and Beja of the
+#   Eastern Desert and the Red Sea hills, the Noba after the fall of Kush, the
+#   pre-Aksumite highland cultures after D'mt, the herders of the plains of
+#   the Sudan and South Sudan, and the peoples of the Horn and of the Somali
+#   coast, whose market towns the Periplus describes. Punt, which Egypt reached
+#   by sea, is not located with certainty and is not drawn.
+# - Raids and short occupations are left out: Sneferu's raid into Nubia, the
+#   sack of Napata by Psamtik II's army (593 BCE), Petronius's campaign, the
+#   Aksumite expedition against Meroë, Ezana's campaigns against the Beja and
+#   the Arab campaigns against Makuria (642 and 652) and the Beja.
+- date: "-3000"
+  note: "No polity holds land in the Sudan or the Horn. The last of the A-Group culture of Lower Nubia trades with Egypt; the pre-Kerma culture of the Nile above the Second Cataract and the herders and farmers of the plains and highlands are known from archaeology only."
+  owners:
+    none: [SD-NO, SD-NR, SD-KH, SD-GZ, SD-SI, SD-NW, SD-NB, SD-GD, SD-KA, SD-RS, SD-KN, SD-KS, SD-DN, SD-DW, SD-DS, SD-DE, SDN-5857, SS-NU, SS-EC, SS-EE, SS-EW, SS-BN, SS-BW, SS-WR, SS-LK, SS-JG, SS-UY, ER-DU, ER-AN, ER-MA, ER-SK, ER-GB, ER-DK, ET-TI, ET-AM!, ET-AM~shewa, ET-OR~shewa, ET-AA, ET-OR!, ET-OR~hararghe, ET-OR~borena, ET-HA, ET-DD, ET-AF!, ET-AF~south, ET-SO, ET-SN!, ET-SN~kaffa, ET-BE, ET-GA, DJ-OB, DJ-TA, DJ-DJ, DJ-AR, DJ-AS, DJ-DI, SO-BR, SO-NU, SO-MU, SO-GA, SO-BN, SO-SH, SO-SD, SO-HI, SO-BY, SO-BK, SO-GE, SO-JH, SO-JD, "SOL+00?"]
+
+# ---- Kerma and Egypt, about 2500–1070 BCE
+- date: "c. -2500"
+  note: "About 2500 BCE, the start of Kerma Ancien in Charles Bonnet’s phases. A town grows at Kerma above the Third Cataract, the seat of rulers whose realm on the Nile is known from archaeology; from the Middle Kingdom Egyptian texts call it Kush. Classic Kerma (about 1750–1500 BCE) rules the valley upstream to the Fourth Cataract; in Egypt’s Second Intermediate Period it holds Lower Nubia and raids Upper Egypt."
+  owners:
+    kerma: [SD-NO~nile]
+- date: "c. -1503"
+  note: "About 1503 BCE. In his second year Thutmose I (1504–1492 BCE in Shaw’s dates) defeats the ruler of Kush, ends the kingdom of Kerma and carves his inscription at Kurgus, upstream of the Fourth Cataract. Egypt rules Upper Nubia through the King’s Son of Kush (the viceroy) as far as Napata, which Thutmose III founds as a fortified town at Gebel Barkal; a rising in Kush under Thutmose II is put down."
+  owners:
+    ancient-egypt: [SD-NO~nile]
+- date: "c. -1070"
+  note: "About 1070 BCE. At the end of the New Kingdom (the 20th Dynasty ends in 1069 BCE in Shaw’s dates) the viceroy Pinehesy, driven from Thebes, holds Nubia against the Theban high priests, and Egyptian rule in Upper Nubia ends. No polity is attested on the Nubian Nile for the next three centuries; the first chiefs buried at el-Kurru, near Napata, date from the 9th century BCE."
+  owners:
+    none: [SD-NO~nile]
+
+# ---- Kush, about 785 BCE to 350
+- date: "c. -785"
+  note: "About 785 BCE. Alara, the first king of Kush known by name, rules from Napata, with the royal cemetery at el-Kurru; his successor Kashta extends Kush into Upper Egypt. Kush holds the Nile from the Second Cataract upstream to Meroë, which later becomes the royal seat (some historians date the move to Aspelta, after the sack of Napata by Psamtik II in 593 BCE); the extent of the early kingdom upstream is uncertain."
+  owners:
+    kush: [SD-NO~nile, SD-NR~nile]
+- date: "c. -270"
+  note: "About 270 BCE. Under Arkamani I (Ergamenes in the Greek sources) the royal burials move from Napata to Meroë, the start of the Meroitic period. The kings build in the Butana, the steppe east of the Nile between the Atbara and the Blue Nile, where the temples of Musawwarat es-Sufra and Naqa stand. Meroitic remains further south, at Soba and on the Blue Nile, are not drawn."
+  owners:
+    kush: [SD-NR!]
+- date: "c. 350"
+  note: "About 350. Meroë has declined since the 3rd century, and the Noba, speakers of a Nubian language, have settled in the Island of Meroë. Ezana of Aksum marches down the Atbara to its confluence with the Nile and fights the Noba and the Kushites there, as his inscription at Aksum tells; Kush is not heard of again. The large tumuli at el-Hobagi near Meroë and at el-Zuma and Tanqasi near Napata are the graves of rulers known from archaeology only."
+  owners:
+    none: [SD-NO~nile, SD-NR~nile, SD-NR!]
+
+# ---- The Christian kingdoms of Nubia, about 450–800
+- date: "c. 450"
+  note: "About 450. Silko, the first known king of the Nobadae, records at Kalabsha his victories over the Blemmyes. Nobadia rules Lower Nubia from Faras (Pachoras) and has taken in the land between the Second and Third Cataracts; the Nile from Wadi Halfa to Merowe goes to it as the only polity named there, so the atom is drawn larger than the land it held. Lower Nubia itself is in Egypt’s atom."
+  owners:
+    nobatia: [SD-NO~nile]
+- date: "c. 568"
+  note: "About 568. John of Biclar records that the Makuritae have received the Christian faith. Makuria, with its capital at Dongola, rules the Nile from the Third Cataract upstream past Napata, most of the valley from Wadi Halfa to Merowe. Nobadia keeps Lower Nubia and the Batn el-Hajar until Makuria annexes it in the 7th century, probably in the 620s or 630s and before the Arab invasions; the date is not known."
+  owners:
+    makuria: [SD-NO~nile]
+- date: "c. 569"
+  note: "About 569. Alodia (Alwa), whose capital is Soba near the confluence of the Blue and White Nile, is first named in 569; the missionary Longinus reaches it in 580. Its northern province, al-Abwab, reaches about to Abu Hamad. How far south it ruled is not known (its southernmost known sites are near Sennar); the Gezira and the lands of the White and Blue Nile and of Gedaref are drawn with it, as in 800."
+  owners:
+    alwa: [SD-NR~nile, SD-KH, SD-GZ, SD-SI, SD-NW, SD-NB, SD-GD]
+
+# ---- D'mt and Aksum, about 980 BCE to 800
+- date: "c. -980"
+  note: "About 980 BCE, the conventional start. D’mt, whose rulers call themselves king (mlk) and mukarrib in inscriptions written in a South Arabian script, rules the highlands from the edge of the plateau in Akkele Guzay to the Tekeze, with the great temple of Yeha, perhaps its capital, and Matara in southern Eritrea. Few inscriptions survive; most are dated to the 8th–6th centuries BCE, and the kingdom’s extent is uncertain."
+  owners:
+    dmt: [ET-TI, ER-MA]
+- date: "c. -400"
+  note: "About 400 BCE. D’mt is no longer attested; the monumental buildings of Yeha are abandoned, and the plateau is divided among smaller successor polities that are not known by name."
+  owners:
+    none: [ET-TI, ER-MA]
+- date: "c. 50"
+  note: "About the middle of the 1st century. The Periplus of the Erythraean Sea (written about 40–70) describes Aksum as a metropolis eight days inland from the port of Adulis, and names Zoskales as the king of the land from the coast to the highlands. The Kingdom of Aksum rules Tigray and the Eritrean highlands with Adulis."
+  owners:
+    aksum: [ET-TI, ER-MA, ER-AN, ER-DU]
+- date: "c. 250"
+  note: "About the 3rd century (between about 200 and 270). An Aksumite king whose name is lost records on the Monumentum Adulitanum, copied by Cosmas Indicopleustes, that he subdued the peoples round his kingdom, among them the Agaw (Athagaus) and the people of Semien, who live across the Nile in inaccessible, snowbound mountains. Aksum holds the highlands west to Semien and south into Lasta; the Amhara atom is drawn larger than that, as it is from 800. His campaigns against the Beja and across the Red Sea are not drawn."
+  owners:
+    aksum: [ET-AM!]

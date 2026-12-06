@@ -1,0 +1,81 @@
+id: kushite-invasion-of-upper-egypt
+name: Kushite invasion of Upper Egypt
+start: "c. -1575"
+end: "c. -1550"
+tier: B
+summary: "The invasion of Upper Egypt by Kush, the kingdom of Kerma, at the height of its power in the Second Intermediate Period, when the Hyksos ruled northern Egypt and a small Theban kingdom held the south. Kerma had taken over Lower Nubia and the old Egyptian fortresses as far as Elephantine after Egypt withdrew about 1650 BCE. An inscription in the tomb of Sobeknakht, governor of Elkab, found in 2003, tells how Kush, with the people of Punt and the Medjay, came down upon Egypt, and how Sobeknakht raised an army, struck back and gave thanks to the goddess Nekhbet for the victory. Egyptian objects carried off from tombs and temples, among them statues of Middle Kingdom kings and officials, were found buried in the royal tombs at Kerma. A generation later the Theban kings Kamose and Ahmose took the war back into Nubia."
+countries: [eg, sd]
+sides:
+  - id: ku
+    name: Kush (Kerma) and its allies
+    polities: [kerma]
+    ink: brown
+    moves: Kushite moves
+    success: Kushite success
+  - id: eg
+    name: Theban kingdom
+    polities: [ancient-egypt]
+    ink: gold
+    moves: Theban moves
+    success: Theban success
+notes:
+  - The date of the invasion is uncertain; W. Vivian Davies, who published the inscription, places it in the 17th Dynasty, between about 1575 and 1550 BCE (some put Sobeknakht in the 16th Dynasty, which would make the invasion earlier). The text is damaged and names no king of either side. Dates otherwise follow Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000).
+  - The Kushite hold on Lower Nubia, from about 1650 BCE, is shown as an area.
+sources:
+  - title: Sobeknakht II (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sobeknakht_II
+  - title: Kerma culture (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kerma_culture
+  - title: "W. Vivian Davies, “Kush in Egypt: a new historical inscription”, Sudan & Nubia 7 (2003)"
+  - title: "Janine Bourriau, The Second Intermediate Period, in Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000)"
+  - title: "David O’Connor, Ancient Nubia: Egypt’s Rival in Africa (University of Pennsylvania Museum, 1993)"
+steps:
+  - title: Kush strikes north
+    date: c. 1575–1550 BCE
+    when: "-1575"
+    borders: "-1575"
+    countries: [eg, sd]
+    body:
+      - When the Middle Kingdom broke up, Egypt gave up the fortresses of Lower Nubia. Their garrison families stayed and served the new master; stelae at Buhen show Egyptian officials there working for the “ruler of Kush”. Kerma, the capital, grew into a great town around its mud-brick temple, the Western Deffufa, and its kings were buried under huge mounds with hundreds of sacrificed retainers. Kush now held the Nile from the First Cataract to the Fourth, and the Theban kings of Upper Egypt were caught between it and the Hyksos in the north.
+      - "The tomb of Sobeknakht at Elkab, about 115 kilometres north of Elephantine, records a great attack: Kush came down the river with its allies, among them the people of Punt and the Medjay of the Eastern Desert. Sobeknakht says he strengthened the town’s defences, gathered an army and struck back, and he thanks Nekhbet, the goddess of Elkab, for the victory. Egyptian statues, stelae and vessels taken in raids like this were found in the tumuli of the Kerma kings, carried there as trophies."
+    facts:
+      - [Source, "the tomb inscription of Sobeknakht, governor of Elkab"]
+      - [Allies of Kush, "Punt and the Medjay, among others"]
+      - [Date, "between about 1575 and 1550 BCE (Davies)"]
+    markers:
+      - kind: battle
+        side: eg
+        name: Elkab
+        date: about 1575–1550 BCE
+        text: Sobeknakht, governor of Elkab, raised an army and drove the invaders back.
+        lonlat: [32.8, 25.12]
+      - kind: capital
+        side: eg
+        name: Thebes
+        date: about 1575–1550 BCE
+        text: Seat of the Theban kings of the 17th Dynasty.
+        lonlat: [32.65, 25.7]
+        lp: l
+      - kind: held
+        side: ku
+        name: Buhen
+        date: about 1575–1550 BCE
+        text: The old Egyptian fortress, held for the ruler of Kush.
+        lonlat: [31.29, 21.91]
+        lp: l
+      - kind: capital
+        side: ku
+        name: Kerma
+        date: about 1575–1550 BCE
+        text: Capital of Kush, where Egyptian statues taken as trophies were buried in the royal tumuli.
+        lonlat: [30.41, 19.6]
+        lp: l
+    arrows:
+      - side: ku
+        label: Kush and its allies
+        via: [[31.0, 21.6], [31.8, 22.3], [32.7, 23.3], [32.9, 24.2], [32.85, 25.0]]
+    areas:
+      - style: occupied
+        side: ku
+        label: Lower Nubia, held by Kush (approximate)
+        polygon: [[32.85, 24.0], [33.0, 23.9], [33.1, 23.3], [33.1, 22.95], [32.8, 22.85], [32.45, 22.55], [32.1, 22.6], [31.85, 22.3], [31.5, 22.05], [31.3, 22.2], [31.5, 22.35], [31.7, 22.7], [32.2, 22.85], [32.45, 22.8], [32.7, 23.3], [32.6, 23.6], [32.7, 23.95]]

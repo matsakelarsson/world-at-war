@@ -1,0 +1,133 @@
+id: nubian-campaigns-of-senusret-iii
+name: Nubian campaigns of Senusret III
+start: "c. -1863"
+end: "c. -1852"
+tier: B
+summary: "The campaigns of the Egyptian king Senusret III against Kush, the kingdom of Kerma, which moved Egypt’s border south of the Second Cataract to Semna. In his 8th year, about 1863 BCE, he had a canal cleared through the First Cataract for his fleet and set up a stela at Semna forbidding any Nubian to pass north by land or by boat, except to trade at the fortress of Iken (Mirgissa) or on an embassy. Further campaigns followed in his 10th, 16th and 19th years. A second stela at Semna, of his 16th year, declares “I have made my boundary further south than my fathers” and scorns the Nubians as cowards. The chain of fortresses through the cataract, Semna, Kumma, Uronarti, Shalfak, Askut and Mirgissa, made the Batn el-Hajar the most heavily guarded frontier of the age. The campaign of his 19th year turned back when the river fell, and Kerma remained the strongest power of the middle Nile; Senusret III was later worshipped in Nubia as a god."
+countries: [eg, sd]
+sides:
+  - id: eg
+    name: Egypt
+    polities: [ancient-egypt]
+    ink: gold
+    moves: Egyptian moves
+    success: Egyptian success
+  - id: ku
+    name: Kush (Kerma)
+    polities: [kerma]
+    ink: brown
+    moves: Kushite moves
+    success: Kushite success
+notes:
+  - Dates follow Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000), with Senusret III 1870–1831 BCE (year 8 about 1863, year 16 about 1855, year 19 about 1852); other chronologies date his reign up to ten years earlier, and some give him only 19 years.
+  - The main sources are the two boundary stelae from Semna (both in Berlin) and the copy from Uronarti (in Khartoum), the canal inscriptions on Sehel island the inscription of year 19 at Uronarti and the stela of the official Sasatet from Abydos, which mention the campaign of year 19. The fortresses lie under Lake Nasser or were moved before it filled; Semna’s temples were moved to the National Museum in Khartoum.
+sources:
+  - title: Senusret III (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Senusret_III
+  - title: Semna (Nubia) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Semna_(Nubia)
+  - title: "Gae Callender, The Middle Kingdom Renaissance, in Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000)"
+  - title: "Miriam Lichtheim, Ancient Egyptian Literature, vol. 1: The Old and Middle Kingdoms (University of California Press, 1973), “The Boundary Stela of Sesostris III”"
+  - title: "David O’Connor, Ancient Nubia: Egypt’s Rival in Africa (University of Pennsylvania Museum, 1993)"
+steps:
+  - title: The canal and the first Semna stela
+    date: c. 1863 BCE
+    when: "-1863"
+    borders: "-1863"
+    countries: [eg, sd]
+    body:
+      - Since Senusret I, Egypt had held Lower Nubia up to the Second Cataract. Beyond it lay Kush, a kingdom centred on Kerma, above the Third Cataract, whose rulers commanded the trade of the middle Nile and the Sudanese plains. Senusret III, who reorganised the Egyptian state, set out to push the border deeper into the rocky Batn el-Hajar, the “Belly of Stones” above the cataract.
+      - In his 8th year he had a canal through the granite of the First Cataract cleared and named “Beautiful are the ways of Khakaure” so that warships could pass, and campaigned against Kush. At Semna, where the Nile runs through a narrow gorge, he set up a stela forbidding any Nubian to pass north by land or by boat, with his herds, except to trade at Iken or on an embassy. A string of fortresses on both banks and on the islands enforced it, and despatches from a generation later, found at Thebes (the Semna Dispatches), report on the patrols and on the groups of Medjay seen in the desert.
+    facts:
+      - [Canal, "cleared through the First Cataract, year 8"]
+      - [First Semna stela, "year 8, about 1863 BCE"]
+      - [Trading post, "Iken (Mirgissa)"]
+    markers:
+      - kind: event
+        side: eg
+        name: Sehel
+        date: about 1863 BCE
+        text: Inscriptions on this island in the First Cataract record the canal cleared for Senusret III’s fleet.
+        lonlat: [32.87, 24.06]
+      - kind: held
+        side: eg
+        name: Semna
+        date: about 1863 BCE
+        text: Fortress at the narrows above the Second Cataract; the first boundary stela forbade Nubians to pass north.
+        lonlat: [30.95, 21.5]
+        lp: l
+      - kind: event
+        side: eg
+        name: Iken (Mirgissa)
+        date: about 1863 BCE
+        text: The great fortress where Nubian traders were allowed to bring their goods.
+        lonlat: [31.15, 21.81]
+      - kind: capital
+        side: ku
+        name: Kerma
+        date: about 1863 BCE
+        text: Seat of the rulers of Kush.
+        lonlat: [30.41, 19.6]
+        lp: l
+    arrows:
+      - side: eg
+        label: Senusret III
+        via: [[32.89, 24.1], [32.6, 23.2], [31.9, 22.3], [31.3, 21.9], [30.98, 21.52]]
+  - title: The boundary of year 16
+    date: c. 1855 BCE
+    when: "-1855"
+    borders: "-1855"
+    countries: [eg, sd]
+    body:
+      - "After another campaign in his 10th year, Senusret III fought in Kush again in his 16th year and set up a second stela at Semna, with a copy at Uronarti. It is one of the most famous texts of the Middle Kingdom: “I have made my boundary further south than my fathers, I have added to what was bequeathed me.” The king describes the Nubians as cowards who flee when attacked, says he has carried off their women, killed their cattle and burned their grain, and calls any son of his who does not hold this border no son of his. A statue of the king was set up at the border so that his successors would fight for it."
+      - The fortresses around the cataract, Buhen, Mirgissa, Askut, Shalfak, Uronarti, Semna and Kumma, were within signalling distance of each other; their granaries, built far larger than their garrisons needed, show that they also supplied the campaigns into Kush.
+    facts:
+      - [Second Semna stela, "year 16, about 1855 BCE"]
+      - [Border, "Semna and Kumma, above the Second Cataract"]
+    markers:
+      - kind: held
+        side: eg
+        name: Semna and Kumma
+        date: about 1855 BCE
+        text: Twin fortresses on either side of the gorge, the southern border of Middle Kingdom Egypt.
+        lonlat: [30.95, 21.5]
+        lp: l
+      - kind: held
+        side: eg
+        name: Uronarti
+        date: about 1855 BCE
+        text: Island fortress just north of Semna, where a copy of the boundary stela stood.
+        lonlat: [30.99, 21.53]
+      - kind: held
+        side: eg
+        name: Buhen
+        date: about 1855 BCE
+        text: The largest of the fortresses at the foot of the Second Cataract.
+        lonlat: [31.29, 21.91]
+    areas:
+      - style: gained
+        side: eg
+        label: Egyptian fortresses of the Second Cataract (approximate)
+        polygon: [[31.4, 21.95], [31.25, 21.6], [31.05, 21.45], [30.9, 21.45], [30.85, 21.6], [31.05, 21.8], [31.2, 22.0]]
+  - title: The campaign of year 19
+    date: c. 1852 BCE
+    when: "-1852"
+    borders: "-1852"
+    countries: [eg, sd]
+    body:
+      - "In his 19th year Senusret III went south once more, against Kush. The stela of Sasatet, an official buried at Abydos, mentions the campaign. It went less well than the earlier ones: the river was low, and the army seems to have withdrawn from Kush before reaching its goal."
+      - Egypt did not reach Kerma. The kingdom of Kush grew in the following centuries, while the forts of the Second Cataract, held through the 13th Dynasty, became more and more the homes of settled garrison families. Senusret III himself was worshipped as a god in Nubia; Thutmose III rebuilt his temples at Semna and Kumma four centuries later.
+    facts:
+      - [Last campaign, "year 19, about 1852 BCE"]
+      - [Outcome, "border held at Semna; Kerma not reached"]
+    markers:
+      - kind: event
+        side: ku
+        name: Batn el-Hajar
+        date: about 1852 BCE
+        text: The rocky reach above Semna, where the campaign of year 19 turned back; placed approximately.
+        lonlat: [30.7, 21.0]
+        lp: l
+    arrows:
+      - side: eg
+        via: [[30.95, 21.45], [30.75, 21.15], [30.55, 20.8]]

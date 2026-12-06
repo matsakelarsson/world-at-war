@@ -458,7 +458,20 @@ in one go.
   Kimek–Kipchak lands of northern Kazakhstan and western Siberia, and the
   Oghuz lands from the Syr Darya to Mangyshlak change owner at 800, where no source names
   the 800 owner earlier.*
-- [ ] Wave 22: Africa.
+- [x] Wave 22: Africa. *Done: 31 wars (1 tier A, 8 B, 22 C; 25 steps), from
+  the Early Dynastic raids into Nubia to the Makurian invasion of Egypt
+  (c. 748), with the New Kingdom conquest of Kush as a story; a curated range
+  "Africa before 800" over 825 atoms (Africa south of Egypt and the Maghreb,
+  with Madagascar and the islands, not overseas France), with 16 border
+  events in two regional files: Kerma, Egypt to Napata, Kush, D'mt, Aksum,
+  Nobadia, Makuria and Alwa on the Nile and in the Horn, and Ghana from
+  about 790, its first written record; the rest of Africa has no owner
+  before 800. 3 polities that hold land and 5 war actors; 27 peoples and
+  cultures, and the Beja carried back to about 350. The drafted Empire of
+  Ghana and Damot (D'mt) are merged into `ghana-empire` and `dmt`. Kanem
+  and Gao change owner at 800, where their first written record is later.
+  The Nubian Nile is two atoms, so the Middle Kingdom forts and the union of
+  Nobadia and Makuria are told in notes, not drawn.*
 - [ ] Wave 23: the Americas (Oceania has next to no record before 800 and
   keeps its drafted map).
 - [ ] Words that say "800": the subtitle, README, GLOSSARY and the curated

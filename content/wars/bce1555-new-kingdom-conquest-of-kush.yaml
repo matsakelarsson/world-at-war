@@ -1,0 +1,310 @@
+id: new-kingdom-conquest-of-kush
+name: New Kingdom conquest of Kush
+start: "c. -1555"
+end: "c. -1430"
+tier: A
+summary: "The wars in which the kings of Thebes and of the early 18th Dynasty destroyed Kush, the kingdom of Kerma, and made Nubia an Egyptian province as far as the Fourth Cataract. Kamose, at war with the Hyksos, fought the Kushites, Apepi’s would-be allies, in Lower Nubia about 1553 BCE. Ahmose I and Amenhotep I won back Lower Nubia and reached the island of Sai, and set a “King’s Son of Kush” over the south. Thutmose I, in his second year, about 1503 BCE, defeated the army of Kush, killed its ruler with his own hand, according to a soldier who was there, and sailed upstream past Kerma to Kurgus, above the Fourth Cataract, where he carved his boundary inscription. Kerma never recovered, but Kush rose again under Thutmose II, and Hatshepsut and Thutmose III fought there too, until Thutmose III founded Napata at Gebel Barkal as the southern seat of Egyptian rule. For four centuries the viceroys of Kush governed Nubia and sent its gold to Egypt."
+countries: [eg, sd]
+sides:
+  - id: eg
+    name: Egypt
+    polities: [ancient-egypt]
+    ink: gold
+    moves: Egyptian moves
+    success: Egyptian success
+  - id: ku
+    name: Kush (Kerma)
+    polities: [kerma]
+    ink: brown
+    moves: Kushite moves
+    success: Kushite success
+notes:
+  - Dates follow Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000), with Kamose 1555–1550, Ahmose I 1550–1525, Amenhotep I 1525–1504, Thutmose I 1504–1492, Thutmose II 1492–1479 and Thutmose III 1479–1425 BCE; the campaigns of Kamose, Ahmose and Amenhotep I are not dated by regnal year, and their years here are approximate.
+  - The main sources are the tomb biographies of two soldiers from Elkab, Ahmose son of Ebana and Ahmose Pen-Nekhbet, the inscriptions of Thutmose I at Tombos and Kurgus, the Aswan stela of Thutmose II, and the Gebel Barkal stela and the Sehel canal inscription of Thutmose III. Excavations at Kerma and Dokki Gel by Charles Bonnet have shown an Egyptian town and temple built beside the ruined Kushite capital.
+  - Thutmose I’s campaign to the Euphrates, in the same years, is told in Campaigns of Thutmose I.
+sources:
+  - title: Kerma culture (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kerma_culture
+  - title: Thutmose I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Thutmose_I
+  - title: Kamose (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kamose
+  - title: Thutmose II (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Thutmose_II
+  - title: Viceroy of Kush (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Viceroy_of_Kush
+  - title: "Betsy M. Bryan, The 18th Dynasty before the Amarna Period, in Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000)"
+  - title: "Miriam Lichtheim, Ancient Egyptian Literature, vol. 2: The New Kingdom (University of California Press, 1976), “The Autobiography of Ahmose son of Abana”"
+  - title: "David O’Connor, Ancient Nubia: Egypt’s Rival in Africa (University of Pennsylvania Museum, 1993)"
+  - title: "Charles Bonnet and Dominique Valbelle, The Nubian Pharaohs: Black Kings on the Nile (American University in Cairo Press, 2006)"
+steps:
+  - title: Kamose and the Kushites
+    date: c. 1555–1550 BCE
+    when: "-1553"
+    borders: "-1553"
+    countries: [eg, sd]
+    body:
+      - "In the middle of the 16th century BCE the Theban kings held Upper Egypt between two powers: the Hyksos kings at Avaris in the north and Kush, the kingdom of Kerma, which held Lower Nubia and the old Egyptian fortresses up to Elephantine. Kamose, on his stelae at Karnak, complains of sitting “united with an Asiatic and a Nubian, each in possession of his slice of Egypt”. When he marched north against the Hyksos in his third year, his men caught a messenger on the desert road with a letter from the Hyksos king Apepi asking the ruler of Kush to attack Thebes from the south."
+      - "Kamose had already fought the Kushites before his third year, and fought them again later: rock inscriptions at Arminna and Toshka, deep in Lower Nubia, name him and Ahmose side by side as joint kings. A damaged stela of his 3rd year was found at Buhen, the fortress the Kushites had burned when they took it a century earlier."
+    facts:
+      - [Theban king, "Kamose (1555–1550 BCE)"]
+      - [Intercepted letter, "from Apepi to the ruler of Kush"]
+    markers:
+      - kind: capital
+        side: eg
+        name: Thebes
+        date: about 1553 BCE
+        text: Seat of Kamose, between the Hyksos in the north and Kush in the south.
+        lonlat: [32.65, 25.7]
+        lp: l
+      - kind: event
+        side: eg
+        name: Toshka and Arminna
+        date: about 1553 BCE
+        text: Rock inscriptions name Kamose and Ahmose side by side.
+        lonlat: [31.88, 22.45]
+      - kind: siege
+        side: none
+        name: Buhen
+        date: about 1553 BCE
+        text: The fortress at the Second Cataract, fought over between Thebes and Kush; a stela of Kamose was erased and the fort burned.
+        lonlat: [31.29, 21.91]
+        lp: l
+      - kind: capital
+        side: ku
+        name: Kerma
+        date: about 1553 BCE
+        text: Capital of Kush.
+        lonlat: [30.41, 19.6]
+        lp: l
+    arrows:
+      - side: eg
+        label: Kamose
+        via: [[32.65, 25.65], [32.9, 24.6], [32.8, 23.4], [32.2, 22.7], [31.4, 22.0]]
+    areas:
+      - style: occupied
+        side: ku
+        label: Lower Nubia, held by Kush (approximate)
+        polygon: [[32.85, 24.0], [33.0, 23.9], [33.1, 23.3], [33.1, 22.95], [32.8, 22.85], [32.45, 22.55], [32.1, 22.6], [31.85, 22.3], [31.5, 22.05], [31.3, 22.2], [31.5, 22.35], [31.7, 22.7], [32.2, 22.85], [32.45, 22.8], [32.7, 23.3], [32.6, 23.6], [32.7, 23.95]]
+  - title: Ahmose wins back Lower Nubia
+    date: c. 1528 BCE
+    when: "-1528"
+    borders: "-1528"
+    countries: [eg, sd]
+    body:
+      - "After taking Avaris and Sharuhen, Ahmose I turned south. Ahmose son of Ebana, a soldier of Elkab who served in the royal fleet, tells how the king sailed to Khent-hen-nefer “to destroy the Nubian bowmen” and made a great slaughter among them. Then a Nubian named Aata came north and was defeated and captured at a place called Tent-taa, and a rebel Egyptian named Teti-an, who had gathered malcontents, was killed with his troops."
+      - Ahmose made Buhen the seat of Egyptian rule in Lower Nubia again and put an officer there, Turi, as its commander. A statue of the king found on the island of Sai, above the Second Cataract, suggests that his forces reached the old Kushite stronghold there.
+    facts:
+      - [King, "Ahmose I (1550–1525 BCE)"]
+      - [Rebels defeated, "Aata and Teti-an"]
+      - [Seat of Egyptian rule, Buhen]
+    markers:
+      - kind: taken
+        side: eg
+        name: Buhen
+        date: about 1528 BCE
+        text: Retaken and made the seat of Egyptian rule in Lower Nubia.
+        lonlat: [31.29, 21.91]
+        lp: l
+      - kind: battle
+        side: eg
+        name: Khent-hen-nefer
+        date: about 1528 BCE
+        text: The land south of the Second Cataract where Ahmose defeated the Nubian bowmen; placed approximately.
+        lonlat: [30.85, 21.15]
+        lp: l
+      - kind: taken
+        side: eg
+        name: Sai
+        date: about 1528 BCE
+        text: Island stronghold of Kush; a statue of Ahmose was found there.
+        lonlat: [30.33, 20.7]
+        lp: l
+    arrows:
+      - side: eg
+        label: Ahmose I
+        via: [[32.89, 24.05], [32.7, 23.1], [31.9, 22.3], [31.25, 21.85], [30.85, 21.25], [30.4, 20.75]]
+    areas:
+      - style: gained
+        side: eg
+        label: Lower Nubia, won back by Egypt (approximate)
+        polygon: [[32.85, 24.0], [33.0, 23.9], [33.1, 23.3], [33.1, 22.95], [32.8, 22.85], [32.45, 22.55], [32.1, 22.6], [31.85, 22.3], [31.5, 22.05], [31.3, 22.2], [31.5, 22.35], [31.7, 22.7], [32.2, 22.85], [32.45, 22.8], [32.7, 23.3], [32.6, 23.6], [32.7, 23.95]]
+  - title: Amenhotep I and the first viceroy
+    date: c. 1520 BCE
+    when: "-1520"
+    borders: "-1520"
+    countries: [eg, sd]
+    body:
+      - Ahmose’s son Amenhotep I led another army into Kush. Ahmose son of Ebana says he carried the king upstream to widen the borders of Egypt and that the king captured the Nubian chief in the middle of his army; Ahmose Pen-Nekhbet, another soldier of Elkab, also fought in Kush under this king. Amenhotep I built a temple on Sai, the first sign of Egyptian settlement that far south.
+      - Turi, the commander of Buhen, became the king’s viceroy over Nubia, with the title “King’s Son”; his father Ahmose Si-Tayit may already have held the office under Ahmose I. The title later became “King’s Son of Kush”. Upper Nubia, from the Third Cataract upstream, was still ruled from Kerma.
+    facts:
+      - [King, "Amenhotep I (1525–1504 BCE)"]
+      - [Viceroy, "Turi (his father Ahmose Si-Tayit may have been the first)"]
+    markers:
+      - kind: event
+        side: eg
+        name: Sai
+        date: about 1520 BCE
+        text: Amenhotep I built a temple on the island, the southern outpost of Egypt.
+        lonlat: [30.33, 20.7]
+        lp: l
+      - kind: event
+        side: eg
+        name: Buhen
+        date: about 1520 BCE
+        text: Seat of Turi, an early viceroy of Kush.
+        lonlat: [31.29, 21.91]
+        lp: l
+      - kind: capital
+        side: ku
+        name: Kerma
+        date: about 1520 BCE
+        text: Capital of Kush, still independent.
+        lonlat: [30.41, 19.6]
+        lp: l
+    arrows:
+      - side: eg
+        label: Amenhotep I
+        via: [[31.3, 21.9], [30.9, 21.3], [30.45, 20.8]]
+  - title: Thutmose I defeats Kush
+    date: c. 1503 BCE
+    when: "-1503"
+    borders: "-1505"
+    countries: [eg, sd]
+    body:
+      - Thutmose I, who succeeded Amenhotep I, led his army into Kush in his second year. Ahmose son of Ebana, now an old soldier, served in the king’s fleet as it was brought up through the cataracts. In the battle, he says, the king himself shot the first arrow into the breast of the Nubian ruler and killed him; the Kushite army was routed and many prisoners were taken.
+      - On the rocks at Tombos, just north of Kerma, the king carved an inscription of his second year boasting that the Nubians lay slaughtered and that none of them escaped. He built a fortress nearby. The capital of Kush was sacked, and the town at Kerma, with its great temple, the Western Deffufa, was abandoned as the seat of a kingdom.
+    facts:
+      - [King, "Thutmose I (1504–1492 BCE)"]
+      - [Tombos inscription, "year 2, about 1503 BCE"]
+      - [Ruler of Kush, "killed in battle by the king, according to Ahmose son of Ebana"]
+    markers:
+      - kind: battle
+        side: eg
+        name: Battle near Kerma
+        date: about 1503 BCE
+        text: Thutmose I defeated the army of Kush; its ruler was killed. The place is not recorded; marker approximate.
+        lonlat: [30.5, 19.85]
+        lp: l
+      - kind: event
+        side: eg
+        name: Tombos
+        date: about 1503 BCE
+        text: Victory inscription of Thutmose I’s second year and an Egyptian fortress.
+        lonlat: [30.38, 19.71]
+        lp: r
+      - kind: taken
+        side: eg
+        name: Kerma
+        date: about 1503 BCE
+        text: The capital of Kush, sacked by the Egyptians.
+        lonlat: [30.41, 19.6]
+        lp: l
+    arrows:
+      - side: eg
+        label: Thutmose I
+        via: [[31.3, 21.9], [30.9, 21.3], [30.4, 20.7], [30.4, 20.2], [30.48, 19.8]]
+  - title: To Kurgus
+    date: c. 1502 BCE
+    when: "-1502"
+    borders: "-1498"
+    countries: [eg, sd]
+    body:
+      - Thutmose I sailed on upstream, past the Fourth Cataract and around the great bend of the Nile, to Kurgus, between the Fourth and Fifth Cataracts, farther south than any Egyptian king had been. On a hill of white quartz there, Hagr el-Merwa, he carved his name and a boundary inscription; his grandson Thutmose III later added his own beside it.
+      - "On the way back, Ahmose son of Ebana says, the body of the Kushite ruler hung head down from the prow of the king’s ship as it sailed to Karnak. Egypt now ruled the Nile from Elephantine to the Fourth Cataract, and Kurgus marked the limit of its reach. In time the land was divided into Wawat in the north and Kush in the south, governed by the viceroy, with temple towns built for Egyptian gods and Nubian chiefs’ sons brought up at the Egyptian court."
+    facts:
+      - [Boundary inscription, "Kurgus (Hagr el-Merwa)"]
+      - [Egyptian Nubia, "from Elephantine to the Fourth Cataract; boundary inscription at Kurgus"]
+    markers:
+      - kind: event
+        side: eg
+        name: Kurgus
+        date: about 1502 BCE
+        text: Boundary inscription of Thutmose I, the southern limit of Egyptian campaigns.
+        lonlat: [33.51, 19.17]
+      - kind: capital
+        side: eg
+        name: Thebes
+        date: about 1502 BCE
+        text: The king returned to Karnak with the body of the Kushite ruler hung from his ship’s prow.
+        lonlat: [32.65, 25.7]
+        lp: l
+    arrows:
+      - side: eg
+        label: Thutmose I
+        via: [[30.5, 19.6], [31.2, 18.7], [31.9, 18.5], [32.6, 18.8], [33.4, 19.1]]
+    areas:
+      - style: gained
+        side: eg
+        label: Kush, conquered by Egypt
+        atoms: [SD-NO~nile]
+  - title: Thutmose II and the revolt of Kush
+    date: c. 1492 BCE
+    when: "-1492"
+    borders: "-1492"
+    countries: [eg, sd]
+    body:
+      - "At the accession of Thutmose II, Kush rose again. A stela on the road between Aswan and Philae, dated to his first year, says that news came that Kush had rebelled, led by two sons of the former ruler, and that the Nubians meant to carry off the cattle of the fortresses Thutmose I had built. The young king sent an army, which crushed the revolt; the stela says no male was left alive except one of the chief’s children, who was brought to Egypt as a captive."
+      - Under Hatshepsut, inscriptions show that Egyptian armies fought in Nubia again, and Thutmose III campaigned there several times. Resistance in Upper Nubia lasted for decades after the fall of Kerma.
+    facts:
+      - [King, "Thutmose II (1492–1479 BCE)"]
+      - [Aswan stela, "year 1, about 1492 BCE"]
+    markers:
+      - kind: event
+        side: eg
+        name: Aswan–Philae road
+        date: about 1492 BCE
+        text: Stela of Thutmose II’s first year recording the crushing of the Kushite revolt.
+        lonlat: [32.89, 24.05]
+      - kind: battle
+        side: eg
+        name: Kush
+        date: about 1492 BCE
+        text: The rebels, led by two sons of the former ruler of Kush, were defeated; place unknown, marker approximate.
+        lonlat: [30.5, 19.7]
+        lp: l
+    arrows:
+      - side: eg
+        label: Army of Thutmose II
+        via: [[32.89, 24.05], [32.6, 23.1], [31.9, 22.3], [31.2, 21.7], [30.6, 20.8], [30.5, 19.85]]
+  - title: Napata, the southern seat
+    date: c. 1433–1430 BCE
+    when: "-1433"
+    borders: "-1430"
+    countries: [eg, sd]
+    body:
+      - "Thutmose III completed the conquest. By his 47th year, about 1433 BCE, Egypt held the reach of the Fourth Cataract, where the king founded a town at the foot of Gebel Barkal, the “Pure Mountain”, whose pinnacle the Egyptians took for a sacred cobra. There he set up a great granite stela recounting his victories in Asia, and Napata became the southern seat of Egyptian rule and a centre of the cult of Amun. Near Kerma an Egyptian town grew up at Dokki Gel."
+      - "In his 50th year, about 1430 BCE, an inscription at Sehel records that the canal through the First Cataract was cleared again as the king returned “from overthrowing Kush”. The viceroys of Kush now governed Nubia as far as Napata, collecting gold, ivory, ebony and cattle, and the conquered land stayed Egyptian until the end of the New Kingdom."
+    facts:
+      - [King, "Thutmose III (1479–1425 BCE)"]
+      - [Gebel Barkal stela, "year 47, about 1433 BCE"]
+      - [Southern seat, "Napata, at Gebel Barkal"]
+    markers:
+      - kind: capital
+        side: eg
+        name: Napata
+        date: about 1433 BCE
+        text: Town founded by Thutmose III at Gebel Barkal, the southern seat of Egyptian rule.
+        lonlat: [31.83, 18.53]
+        lp: l
+      - kind: event
+        side: eg
+        name: Sehel
+        date: about 1430 BCE
+        text: Inscription of Thutmose III’s 50th year on the canal cleared as he returned from Kush.
+        lonlat: [32.87, 24.06]
+      - kind: event
+        side: eg
+        name: Kurgus
+        date: about 1433 BCE
+        text: Thutmose III added his inscription beside his grandfather’s.
+        lonlat: [33.51, 19.17]
+    areas:
+      - style: outline
+        side: eg
+        label: Upper Nubia under the viceroy of Kush
+        atoms: [SD-NO~nile]
+      - style: outline
+        side: eg
+        label: Lower Nubia (Wawat), under the viceroy of Kush (approximate)
+        polygon: [[32.85, 24.0], [33.0, 23.9], [33.1, 23.3], [33.1, 22.95], [32.8, 22.85], [32.45, 22.55], [32.1, 22.6], [31.85, 22.3], [31.5, 22.05], [31.3, 22.2], [31.5, 22.35], [31.7, 22.7], [32.2, 22.85], [32.45, 22.8], [32.7, 23.3], [32.6, 23.6], [32.7, 23.95]]
