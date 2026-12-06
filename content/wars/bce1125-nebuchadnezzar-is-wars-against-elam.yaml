@@ -1,0 +1,76 @@
+id: nebuchadnezzar-is-wars-against-elam
+name: Nebuchadnezzar I’s wars against Elam
+start: "c. -1125"
+end: "c. -1104"
+tier: B
+summary: "The wars of Nebuchadnezzar I, king of Babylon of the Second Dynasty of Isin, against Elam, which a generation earlier had overthrown the Kassite kings and, as Babylonian tradition held, carried off the statue of Marduk. A first invasion failed when plague broke out in his army. In a later campaign he set out from Der at the height of summer and defeated the Elamite king Hutelutush-Inshushinak on the banks of the Ulai river near Susa, a victory recorded on a boundary stone granted to one of his chariot commanders, the Kassite chief Shitti-Marduk. Babylonian texts say he brought Marduk back to Babylon; some scholars think the return was later embellished in literature. Elam fell into a long eclipse: its written sources are almost silent for the next three centuries."
+countries: [iq, ir]
+sides:
+  - id: bab
+    name: Babylonia (Second Dynasty of Isin)
+    polities: [babylonia]
+    ink: blue
+    moves: Babylonian moves
+    success: Babylonian success
+  - id: elam
+    name: Elam
+    polities: [elam]
+    ink: purple
+    moves: Elamite moves
+    success: Elamite success
+notes:
+  - Nebuchadnezzar I is dated about 1125–1104 BCE in the older reckoning and about 1121–1100 BCE in a revised one. Neither the number of his campaigns against Elam nor their years are known; the victory on the Ulai is not dated.
+  - No source tells of a sack of Susa in this war.
+sources:
+  - title: Nebuchadnezzar I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Nebuchadnezzar_I
+  - title: Hutelutush-Inshushinak (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Hutelutush-Inshushinak
+  - title: "Leonard W. King, Babylonian Boundary-Stones and Memorial-Tablets in the British Museum (1912), no. 6: the kudurru of Shitti-Marduk"
+  - title: "Daniel T. Potts, The Archaeology of Elam (2nd ed., 2016), chapter 7"
+  - title: "Amélie Kuhrt, The Ancient Near East c. 3000–330 BC, vol. 1 (1995), chapter 7"
+steps:
+  - title: The battle on the Ulai
+    date: c. 1125–1104 BCE
+    when: "-1110"
+    borders: "-1110"
+    countries: [iq, ir]
+    body:
+      - Nebuchadnezzar I came to the throne of Babylon about 1125 BCE. A later literary text tells how he first invaded Elam and had to turn back when plague struck his army, barely escaping with his life. He tried again with a surprise attack, marching from Der, the frontier fortress east of the Tigris, in the month of Du’uzu, the hottest of the year, when, his boundary stone says, the axes burned like fire and the roads scorched like flame.
+      - On the banks of the Ulai, the river of Susa, the armies met. The Elamite king Hutelutush-Inshushinak was routed and fled, and the dust of the battle, the text says, darkened the day. The chariots of Shitti-Marduk, a Kassite chief from the land of Bit-Karziabku, had led the attack, and the king freed his villages from taxes in reward. Another text says Nebuchadnezzar brought back the statues of Marduk and of the goddess Il-aliya. Babylon celebrated him for centuries as the king who brought Marduk home.
+    facts:
+      - [Elamite king, Hutelutush-Inshushinak]
+      - [Battle, "on the Ulai river, Babylonian victory"]
+      - [Record, "the boundary stone (kudurru) of Shitti-Marduk"]
+    markers:
+      - kind: event
+        side: bab
+        name: Der
+        date: about 1110 BCE
+        text: The frontier town east of the Tigris from which Nebuchadnezzar set out in the heat of summer.
+        lonlat: [45.95, 33.12]
+      - kind: battle
+        side: bab
+        name: Battle on the Ulai
+        date: about 1110 BCE
+        text: Hutelutush-Inshushinak was routed on the banks of the Ulai, near Susa; the exact place is not known.
+        lonlat: [48.35, 32.35]
+        lp: t
+      - kind: capital
+        side: elam
+        name: Susa
+        date: about 1110 BCE
+        text: The capital of Elam, where the monuments and, by tradition, the statue of Marduk taken from Babylonia had been kept.
+        lonlat: [48.26, 32.19]
+        lp: b
+      - kind: capital
+        side: bab
+        name: Babylon
+        date: about 1110 BCE
+        text: Nebuchadnezzar’s capital, to which, the texts say, he brought the statue of Marduk back.
+        lonlat: [44.42, 32.54]
+        lp: l
+    arrows:
+      - side: bab
+        label: Nebuchadnezzar I
+        via: [[45.95, 33.12], [46.9, 32.8], [47.8, 32.5], [48.25, 32.35]]

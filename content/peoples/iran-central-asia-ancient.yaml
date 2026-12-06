@@ -1,0 +1,224 @@
+# Peoples without a state in Iran, Central Asia and the Caucasus, 3000 BCE–800
+# (CONTENT_GUIDE.md, "Peoples" and "What counts as a border"). Inside the
+# curated range "Iran, Central Asia and the Caucasus before 800" their land
+# has no owner until a polity took it; the kingdoms, city-states and empires
+# are polities, and the peoples around them are drawn here as heat marks. Shapes are rough on purpose: where a people lived and herded at each
+# date, not every place it raided.
+#
+# A heat mark starts no earlier than the first written accounts of its people:
+# Assyrian annals for the Zagros, Achaemenid inscriptions and Greek writers
+# for Central Asia, Chinese histories for the Yuezhi, Greek, Roman and
+# Byzantine writers for the Caucasus. Peoples known only from archaeology,
+# and the kings of Iranian tradition, are left out. A heat mark ends when the
+# people lost its land, merged into a kingdom or empire, or submitted to one;
+# where the sources only stop naming a people, the note says that instead.
+# Every heat mark in this file ends by 800, where the medieval files take
+# over, even where the note tells how the people fared later (the
+# Daylamites, the Zichs).
+#
+# The Lullubi, Gutians, Kassites, Cimmerians and Scythians of the Zagros and
+# the Caucasus are in near-east.yaml, the Sarmatians and Huns in
+# europe-ancient.yaml. `medes`, `cadusians`, `massagetae`, `sakas` and
+# `yuezhi` share their ids with war sides (content/polities/actors-w19-a.yaml)
+# and their names.
+
+# ---- The Zagros and the Iranian plateau
+
+- id: medes
+  name: Medes
+  note: The Medes, an Iranian-speaking people, first appear in the annals of Shalmaneser III of Assyria in 834 BCE as the Amadai. Assyrian texts of the next two centuries show them in the central Zagros and around Hamadan, divided among many “city lords”, and reaching east as far as Mount Bikni, probably Damavand. Tiglath-Pileser III and Sargon II made the western part into Assyrian provinces and took tribute from the chiefs beyond. Herodotus tells of a Median kingdom founded by Deioces; most historians now date the united kingdom to Cyaxares (c. 625–585 BCE), who led the Medes against Assyria.
+  sources:
+    - {title: "Medes (Wikipedia)", url: "https://en.wikipedia.org/wiki/Medes"}
+    - {title: "Ancient Iran (Encyclopaedia Britannica)", url: "https://www.britannica.com/place/ancient-Iran"}
+    - {title: "Amélie Kuhrt, The Ancient Near East c. 3000–330 BC (1995)"}
+  ranges:
+    - from: "c. -835"
+      shape: [[47, 34.6], [47.4, 35.4], [48.2, 35.9], [49.2, 36.2], [50.2, 36.1], [51.2, 35.9], [52, 35.7], [51.8, 35.1], [50.8, 34.6], [49.8, 34.1], [48.8, 33.8], [47.8, 33.9]]
+  until: "c. -625"
+  countries: [ir]
+  color: "#c5e2b7"
+
+- id: persians
+  name: Persians
+  note: The Persians, an Iranian-speaking people, had settled in Fars, the highland of the old Elamite city of Anshan, by the 600s BCE. Assyrian texts of the 800s BCE name a land Parsua in the central Zagros; whether its people were the later Persians is debated. In 691 BCE men of Parsumash fought beside Elam against Sennacherib at Halule. After Ashurbanipal sacked Susa in 646 BCE, Kurash (Cyrus), king of Parsumash, often taken to be Cyrus I, sent his son to Nineveh as a hostage. The Cyrus Cylinder names Cyrus II’s forebears Teispes, Cyrus and Cambyses as kings of Anshan; Cyrus II overthrew the Medes in 550 BCE.
+  sources:
+    - {title: "Persians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Persians"}
+    - {title: "Persis (Wikipedia)", url: "https://en.wikipedia.org/wiki/Persis"}
+    - {title: "Amélie Kuhrt, The Ancient Near East c. 3000–330 BC (1995)"}
+    - {title: "Pierre Briant, From Cyrus to Alexander: A History of the Persian Empire (2002)"}
+  ranges:
+    - from: "c. -700"
+      shape: [[51.4, 30.4], [52.2, 30.9], [52.7, 30.85], [53.2, 30.8], [53.9, 30.2], [54, 29.4], [53.4, 28.8], [52.4, 28.8], [51.6, 29.3], [51.2, 29.9]]
+  until: "-646"
+  countries: [ir]
+  color: "#e8cbf6"
+
+- id: uxians
+  name: Uxians
+  note: The Uxians (Uxii) lived in the mountains between Susa and Persis, on the road to Persepolis. Greek writers say the Persian kings paid them for passage through their land. In 331 BCE Alexander defeated those of the mountains at the Uxian defile and laid a yearly tribute of horses, pack animals and sheep on them; they later threw off Macedonian control. Strabo, writing about the start of the Common Era from older accounts, is the last to name them among the mountain peoples of the Zagros.
+  sources:
+    - {title: "Uxians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Uxians"}
+    - {title: "Arrian, Anabasis of Alexander, book 3, 17"}
+    - {title: "Ali Bahadori, Achaemenid Empire, Tribal Confederations of Southwestern Persia and Seven Families, Iranian Studies 50 (2017)"}
+  ranges:
+    - from: "c. -400"
+      shape: [[49.2, 31.9], [49.9, 32.2], [50.25, 32], [50.6, 31.8], [50.9, 31.45], [51.2, 31.1], [51, 30.5], [50.4, 30.3], [49.7, 30.6], [49.2, 31.2]]
+  until: "c. 1"
+  countries: [ir]
+  color: "#aae1f8"
+
+- id: cossaeans
+  name: Cossaeans
+  note: The Cossaeans (Kossaioi, Cossaei) lived in the mountains of Luristan, between Susiana and Media; they were probably descendants of the Kassites. Greek writers say the Persian kings gave them gifts on the road between Babylon and Ecbatana. Alexander campaigned against them in the winter of 324–323 BCE; Antigonus, who refused to pay for passage in 317 BCE, lost many men on the march. Strabo tells that they sent 13,000 archers to help the Elymaeans against Babylon and Susa; after him the sources no longer name them.
+  sources:
+    - {title: "Cossaeans (Wikipedia)", url: "https://en.wikipedia.org/wiki/Cossaeans"}
+    - {title: "Diodorus Siculus, Library of History, book 17, 111, and book 19, 19"}
+    - {title: "Strabo, Geography, book 11, 13, and book 16, 1, 18"}
+  ranges:
+    - from: "c. -400"
+      shape: [[47.6, 33.8], [47.95, 34], [48.3, 34.2], [48.7, 34.15], [49.1, 34.1], [49.6, 33.5], [49.5, 32.9], [48.8, 32.7], [48.1, 32.9], [47.7, 33.3]]
+  until: "c. 1"
+  countries: [ir]
+  color: "#fdcbb5"
+
+# ---- The Caspian highlands
+
+- id: cadusians
+  name: Cadusians
+  note: The Cadusians (Cadusii) lived in the mountains between Media and the south-west shore of the Caspian, in Talysh and western Gilan. They rose against the Persian kings from the end of the reign of Darius II; Artaxerxes II’s campaign against them, about 380 BCE, ended in a retreat that his general Tiribazus had to negotiate, and Artaxerxes III fought them again in the 350s. Greek and Roman geographers still name them about the start of the Common Era; after that they fade from the record.
+  sources:
+    - {title: "Cadusii (Wikipedia)", url: "https://en.wikipedia.org/wiki/Cadusii"}
+    - {title: "Rüdiger Schmitt, Cadusii (Encyclopaedia Iranica)", url: "https://www.iranicaonline.org/articles/cadusii-lat/"}
+    - {title: "Plutarch, Life of Artaxerxes, 24"}
+  ranges:
+    - from: "c. -405"
+      shape: [[48, 38.6], [48.6, 39], [49, 38.6], [49.3, 37.9], [49.7, 37.4], [49.5, 36.9], [48.9, 36.8], [48.4, 37.2], [48.2, 37.55], [48, 37.9]]
+  until: "c. 1"
+  countries: [ir, az]
+  color: "#aae1f8"
+
+- id: daylamites
+  name: Daylamites
+  note: The Daylamites lived in the highlands of Daylam in the Alborz, between Gilan and Tabaristan. They served the Sasanian kings as infantry; Procopius, in the 550s, writes that they lived in the middle of Persian lands but had never been subject to the Persian king, and always marched with the Persians as hired soldiers. After the fall of the Sasanians they held their mountains against the Arabs under their own chiefs; al-Mansur’s campaign of 759–760 brought back plunder and captives but not the land. Most of them were not yet Muslims in 800; Alid refugees began to convert them under Harun al-Rashid.
+  sources:
+    - {title: "Daylamites (Wikipedia)", url: "https://en.wikipedia.org/wiki/Daylamites"}
+    - {title: "Wilferd Madelung and Wolfgang Felix, Deylamites (Encyclopaedia Iranica)"}
+    - {title: "Procopius, History of the Wars, book 8, 14"}
+  ranges:
+    - from: "c. 500"
+      shape: [[49.3, 36.5], [49.55, 36.75], [49.8, 37], [50.4, 37], [50.7, 36.85], [51, 36.7], [50.9, 36.3], [50.3, 36.1], [49.7, 36.1], [49.3, 36.2]]
+  until: "800"
+  countries: [ir]
+  color: "#fdcbb5"
+
+# ---- Central Asia
+
+- id: massagetae
+  name: Massagetae
+  note: The Massagetae were Iranian-speaking nomads of the lowlands east of the Caspian and south-east of the Aral Sea, between the Amu Darya and the Syr Darya and around Chorasmia. Herodotus tells how Cyrus II attacked them in 530 BCE and was killed by the army of their queen, Tomyris. They joined the Sogdian and Bactrian rising of Spitamenes against Alexander, and gave him up after his defeat. By the 200s BCE the Dahae had taken their place; later writers use the name for other steppe peoples, the Huns and Turks among them.
+  sources:
+    - {title: "Massagetae (Wikipedia)", url: "https://en.wikipedia.org/wiki/Massagetae"}
+    - {title: "Massagetae (Encyclopaedia Britannica)", url: "https://www.britannica.com/topic/Massagetai"}
+    - {title: "Herodotus, Histories, book 1, 201–216"}
+  ranges:
+    - from: "c. -550"
+      shape: [[56.8, 42.6], [58, 43.8], [59.6, 44.2], [61.6, 44], [63.6, 43.4], [65.2, 42.4], [65, 41.2], [63.6, 40.4], [61.8, 40.2], [60, 40.6], [58.4, 41.2], [57.2, 41.8]]
+  until: "c. -200"
+  countries: [uz, tm, kz]
+  color: "#aae1f8"
+
+- id: dahae
+  name: Dahae
+  note: The Dahae were Iranian-speaking nomads of the Karakum, first named in Xerxes I’s inscriptions beside the Saka. They fought for Darius III at Gaugamela in 331 BCE. In the 200s BCE they moved to the south-east shore of the Caspian, north of Hyrcania, which was later called Dihistan after them; one of their tribes, the Parni, under Arsaces, took Parthia about 238 BCE and founded the Parthian kingdom. The Dahae who stayed in the steppe served the Parthian kings as horsemen; Tacitus names them in the wars of Gotarzes II about 47–49 CE, and after that they fade from the record.
+  sources:
+    - {title: "Dahae (Wikipedia)", url: "https://en.wikipedia.org/wiki/Dahae"}
+    - {title: "François de Blois and Willem Vogelsang, Dahae (Encyclopaedia Iranica)", url: "https://www.iranicaonline.org/articles/dahae"}
+    - {title: "Tacitus, Annals, book 11, 8–10"}
+  ranges:
+    - from: "c. -480"
+      shape: [[55.6, 39.6], [56.5, 39.9], [57.4, 40.2], [58.4, 40.1], [59.4, 40], [61, 39.2], [61, 38.4], [59.6, 38.3], [58, 38.6], [56.4, 38.8]]
+    - from: "c. -250"
+      shape: [[53.2, 39.6], [54.6, 40.2], [55.4, 40.05], [56.2, 39.9], [57.4, 39.2], [57, 38.4], [55.8, 38], [54.4, 37.5], [53.8, 38], [53.4, 38.8]]
+  until: "c. 50"
+  countries: [tm, ir]
+  color: "#c5e2b7"
+
+- id: sakas
+  name: Sakas
+  note: Saka was the Persian name for the Iranian-speaking nomads of Central Asia. Darius I’s inscriptions name the Saka who drink haoma, perhaps of Ferghana and the mountains around it, and the pointed-hat Saka beyond the Syr Darya, whose leader Skunkha he defeated about 519 BCE; both sent tribute and troops to the Persian kings. When the Yuezhi took the Ili valley in the 160s BCE, the Chinese histories say, the Saka king fled south over the mountains, and in the 130s and 120s BCE Saka groups overran Bactria and invaded Parthia, where King Phraates II fell fighting them. Saka chiefs then settled in Drangiana, which took its name from them (Sakastan, Sistan), and the Parthian king Mithridates II brought them under his rule; other Saka kings ruled in north-western India.
+  sources:
+    - {title: "Saka (Wikipedia)", url: "https://en.wikipedia.org/wiki/Saka"}
+    - {title: "Saka (Encyclopaedia Britannica)", url: "https://www.britannica.com/topic/Saka"}
+    - {title: "Rüdiger Schmitt, Sacae (Encyclopaedia Iranica)"}
+  ranges:
+    - from: "c. -520"
+      shape: [[61, 46], [63.6, 45.6], [66, 44.8], [68.6, 43.6], [71, 43.2], [74, 43.8], [77, 44.4], [79.6, 44.2], [80, 42.8], [78.4, 41.8], [76, 40.6], [75.2, 38.6], [74.6, 37.2], [73, 37], [71.6, 37.6], [71.2, 38.8], [70.6, 40], [68.6, 40.8], [66.6, 41.8], [64.6, 43], [62.4, 44], [60.8, 45]]
+    - from: "c. -160"
+      shape: [[61, 46], [63.6, 45.6], [66, 44.8], [68.6, 43.6], [70.6, 42.8], [72.2, 41.8], [73.8, 40.6], [74.8, 39.4], [75.2, 38.2], [74.6, 37.2], [73, 37], [71.6, 37.6], [71.2, 38.8], [70.6, 40], [68.6, 40.8], [66.6, 41.8], [64.6, 43], [62.4, 44], [60.8, 45]]
+    - from: "c. -130"
+      shape: [[60.6, 31.8], [61.6, 32.3], [62.8, 32], [63.3, 31.6], [63.8, 31.2], [63.4, 30.2], [62.2, 29.8], [61.6, 30], [61, 30.2], [60.8, 31]]
+  until: "c. -100"
+  countries: [kz, kg, uz, tj, af, ir]
+  color: "#fdcbb5"
+
+- id: yuezhi
+  name: Yuezhi
+  note: The Yuezhi were nomads of the Gansu corridor. After the Xiongnu defeated them, between about 176 and 162 BCE, the greater part of them moved west to the Ili valley and drove out the Saka; about 132 BCE the Wusun drove them on to the Amu Darya. The Han envoy Zhang Qian, who reached them about 128 BCE, found them north of the river, with the Bactrians to the south paying them tribute. They then took Bactria itself and divided it among five chiefs (xihou, yabghu). About 30 CE Kujula Kadphises, chief of the Kushans, one of the five, brought the others under his rule and founded the Kushan Empire.
+  sources:
+    - {title: "Yuezhi (Wikipedia)", url: "https://en.wikipedia.org/wiki/Yuezhi"}
+    - {title: "Craig G. R. Benjamin, The Yuezhi: Origin, Migration and the Conquest of Northern Bactria (2007)"}
+    - {title: "Sima Qian, Records of the Grand Historian, chapter 123, tr. Burton Watson (1993)"}
+  ranges:
+    - from: "c. -160"
+      shape: [[74.6, 43.4], [76.4, 44.2], [77.4, 44.4], [78.4, 44.6], [80.4, 44.2], [80.6, 43.2], [79, 42.4], [77.6, 42], [76, 42.2], [74.8, 42.6]]
+    - from: "c. -132"
+      shape: [[66.4, 37.3], [67, 38.3], [68, 38.9], [68.7, 38.9], [69.4, 38.9], [70.2, 38.3], [69.8, 37.5], [69.1, 37.3], [68.4, 37.1], [67.2, 37]]
+    - from: "c. -100"
+      shape: [[65.2, 37], [66.4, 38], [67.6, 38.9], [69.4, 39], [70.8, 38.4], [71.2, 37.4], [70.6, 36.4], [69.4, 35.7], [68, 35.6], [66.6, 36], [65.4, 36.4]]
+  until: "c. 30"
+  countries: [kz, kg, uz, tj, af]
+  color: "#aae1f8"
+
+# ---- The Caucasus
+
+- id: zygii
+  name: Zygii
+  note: The Zygii, whom later Greek writers call Zichs, lived on the north-east coast of the Black Sea and the slopes of the western Caucasus above it, from about Gagra towards the Kuban. Strabo describes them, with their neighbours the Achaei and Heniochi, as pirates who raided ships and coasts in light boats holding about twenty-five men. Procopius, in the 550s, writes that the Roman emperor had once appointed their king but that they no longer heeded Rome. Their land is later called Zichia, and the Circassians are usually held to descend from them.
+  sources:
+    - {title: "Zygii (Wikipedia)", url: "https://en.wikipedia.org/wiki/Zygii"}
+    - {title: "Strabo, Geography, book 11, 2, 12–14 (LacusCurtius)", url: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/11B*.html"}
+    - {title: "Procopius, History of the Wars, book 8, 4"}
+  ranges:
+    - from: "c. -20"
+      shape: [[37.8, 44.8], [38.6, 45], [39.1, 44.85], [39.6, 44.7], [40.4, 44.2], [40.7, 43.6], [40.3, 43.2], [39.6, 43.5], [38.8, 44], [38, 44.4]]
+  until: "800"
+  countries: [ru, ge]
+  color: "#bae4c1"
+
+- id: caucasus-alans
+  name: Alans
+  note: The Alans were Sarmatian horse nomads (see the Sarmatians). When the Huns overran the steppe about 370, many fled west with the Goths, and those who stayed held the foothills of the central Caucasus, from the upper Kuban to the Terek, under their own chiefs. In the 500s they were mostly allies of Byzantium against Persia, and in 558 their chief Sarosius passed the first Avar envoys on to Justinian. From the 650s the Khazars took the plains below them, and in the Arab–Khazar wars of the 700s Arab armies marched through the Alans’ land. Their kingdom, Alania, is on the map from 800.
+  sources:
+    - {title: "Alans (Wikipedia)", url: "https://en.wikipedia.org/wiki/Alans"}
+    - {title: "Alans (Encyclopaedia Iranica)"}
+    - {title: "Agustí Alemany, Sources on the Alans: A Critical Compilation (2000)"}
+  ranges:
+    - from: "c. 370"
+      shape: [[41, 44], [41.6, 44.4], [42.8, 44.5], [44, 44.2], [45.2, 43.8], [45.9, 43.4], [45.6, 42.9], [44.6, 42.7], [43.6, 43], [42.6, 43.2], [41.6, 43.4], [41, 43.7]]
+  until: "800"
+  countries: [ru]
+  color: "#d2d2ff"
+
+- id: sabirs
+  name: Sabirs
+  note: The Sabirs were nomads, probably Turkic-speaking, who came west into the steppe north of the Caucasus in the 460s and by about 500 held the plains north of Derbent. They raided across the Caucasus into Armenia and the Persian provinces, in 504 and again in 515, and from the 520s served Byzantium and Persia in turn as hired troops, at Petra in 551 among other places. The arrival of the Avars and then the Turks broke up their union; Menander last names them in the Byzantine campaign in Caucasian Albania in the late 570s, and their remnants passed into the Khazar and Bulgar peoples.
+  sources:
+    - {title: "Sabir people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Sabir_people"}
+    - {title: "Peter B. Golden, An Introduction to the History of the Turkic Peoples (1992)"}
+    - {title: "Geoffrey Greatrex and Samuel N. C. Lieu, The Roman Eastern Frontier and the Persian Wars, part 2, AD 363–630 (2002)"}
+  ranges:
+    - from: "c. 500"
+      shape: [[44.4, 44.4], [44.8, 45.4], [45.6, 45.5], [46.4, 45.6], [47.4, 45], [47.6, 44], [47.6, 43.2], [47, 42.8], [46.2, 43.2], [45.2, 43.6]]
+  until: "c. 580"
+  countries: [ru]
+  color: "#dddba9"

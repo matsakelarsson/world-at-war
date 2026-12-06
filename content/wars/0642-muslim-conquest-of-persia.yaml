@@ -1,0 +1,277 @@
+id: muslim-conquest-of-persia
+name: Muslim conquest of Persia
+start: "642"
+end: "652"
+tier: A
+summary: The conquest of the Iranian plateau by the armies of the Rashidun Caliphate, which ended the Sasanian Empire. After losing Iraq and Khuzestan, the Sasanian king Yazdegerd III gathered a last great army, which the Arabs destroyed at Nahavand in the Zagros in 642. Arab columns from the garrison cities of Kufa and Basra then took Hamadan, Isfahan and Rayy, made treaties with the governors of Azerbaijan and the princes of the Caspian lands, and fought for Fars from the Gulf coast until Istakhr fell in about 650. Yazdegerd fled from province to province, and in 651 he was killed near Merv, while the governor of Basra, Abd Allah ibn Amir, took Kerman, Sistan and Khurasan. The conquest left the princes of the Caspian mountains and the lands beyond the Oxus outside Arab rule, and revolts against the conquerors went on for years.
+countries: [ir, tm, af, az]
+sides:
+  - id: rsh
+    name: Rashidun Caliphate
+    polities: [rashidun]
+    ink: green
+    moves: Muslim moves
+    success: Muslim success
+  - id: sas
+    name: Sasanian Empire
+    polities: [sasanian-empire]
+    ink: orange
+    moves: Sasanian moves
+    success: Sasanian success
+notes:
+  - The Arabic accounts, collected by al-Baladhuri and al-Tabari, often disagree about the order and dates of the campaigns; many towns surrendered, rebelled and were taken again, and different traditions name different conquerors. Nahavand is dated 642 by most historians, 641 by some. The dates here follow Morony and Kennedy and are approximate.
+sources:
+  - title: Muslim conquest of Persia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Muslim_conquest_of_Persia
+  - title: Battle of Nahavand (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Nahavand
+  - title: Yazdegerd III (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Yazdegerd_III
+  - title: Muslim conquest of Khorasan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Muslim_conquest_of_Khorasan
+  - title: "Michael G. Morony, “ʿArab ii. Arab conquest of Iran”, Encyclopaedia Iranica, vol. II (1986)"
+  - title: "Hugh Kennedy, The Great Arab Conquests (Weidenfeld & Nicolson, 2007)"
+  - title: "Parvaneh Pourshariati, Decline and Fall of the Sasanian Empire (I. B. Tauris, 2008)"
+steps:
+  - title: Nahavand, the “victory of victories”
+    date: "642"
+    when: "642"
+    borders: "641"
+    countries: [ir, iq]
+    body:
+      - "Since the fall of Ctesiphon in 637 Yazdegerd III had held court in the Iranian highlands, and the Arabs had taken Khuzestan from Basra. In 642 the king gathered troops from all the provinces still loyal to him under the general Mardanshah, perhaps the largest army the empire could still raise, at Nahavand south of Hamadan. The caliph Umar sent the armies of Kufa and Basra against it under al-Nu’man ibn Muqarrin."
+      - "The Persians held a fortified position, and the Arabs, by tradition, drew them out with a feigned retreat. In the battle that followed al-Nu’man was killed, but the Persian army was routed and Mardanshah fell. Hudhayfa ibn al-Yaman took command and the Arabs took Nahavand. Arab tradition calls the battle the “victory of victories”: the Sasanians never again put a large army in the field."
+    facts:
+      - [Battle of Nahavand, "642 (some date it 641), Arab victory"]
+      - [Commanders, "al-Nu’man ibn Muqarrin, then Hudhayfa ibn al-Yaman; Mardanshah"]
+      - [Sasanian king, "Yazdegerd III (632–651)"]
+    markers:
+      - kind: battle
+        side: rsh
+        name: Battle of Nahavand
+        date: "642"
+        text: The last great Sasanian army was destroyed; both commanders were killed.
+        lonlat: [48.37, 34.19]
+      - kind: event
+        side: rsh
+        name: Kufa
+        date: "642"
+        text: The garrison city that sent most of the army to Nahavand.
+        lonlat: [44.4, 32.03]
+        lp: l
+      - kind: event
+        side: rsh
+        name: Basra
+        date: "642"
+        text: The garrison city at the head of the Gulf, base for the conquest of southern Iran.
+        lonlat: [47.8, 30.5]
+        lp: l
+    arrows:
+      - side: rsh
+        label: Al-Nu’man ibn Muqarrin
+        via: [[44.45, 32.1], [45.2, 33.4], [45.86, 34.46], [47.1, 34.35], [48.3, 34.2]]
+      - side: rsh
+        via: [[47.8, 30.6], [48.7, 31.8], [48.45, 33.3], [48.37, 34.1]]
+      - side: sas
+        label: Mardanshah
+        via: [[48.5, 34.8], [48.4, 34.3]]
+  - title: Hamadan, Isfahan and Rayy
+    date: 642–644
+    when: "642"
+    borders: "644-10"
+    countries: [ir]
+    body:
+      - "After Nahavand the Arab armies spread out over the Jibal, the mountain lands of Media. Hamadan surrendered, rebelled and was taken again. Isfahan, the heart of the plateau, surrendered after a siege on terms negotiated by its governor, and Qom and Kashan followed. Nu’aym ibn Muqarrin, brother of the fallen commander, defeated the Persians before Rayy, near today’s Tehran, and its people agreed to pay tribute."
+      - "The conquerors did not occupy the land. As in Iraq, the towns made treaties that left their notables in place in return for tribute, and the Arab soldiers stayed in their garrison cities and marched out each year. By the death of Umar in November 644 the road from Iraq to Khurasan was in Arab hands."
+    facts:
+      - [Isfahan surrendered, "c. 643"]
+      - [Rayy taken, "c. 643–644"]
+      - [Death of Umar, "November 644"]
+    markers:
+      - kind: taken
+        side: rsh
+        name: Hamadan
+        date: c. 642–643
+        text: The old Median capital Ecbatana surrendered after Nahavand, rebelled and was retaken.
+        lonlat: [48.51, 34.8]
+        lp: l
+      - kind: taken
+        side: rsh
+        name: Isfahan
+        date: c. 643
+        text: The city surrendered on terms after a siege; its governor made a treaty for the whole district.
+        lonlat: [51.67, 32.65]
+      - kind: taken
+        side: rsh
+        name: Qom and Kashan
+        date: c. 643
+        text: The towns between Isfahan and Rayy submitted.
+        lonlat: [51.1, 34.3]
+      - kind: battle
+        side: rsh
+        name: Rayy
+        date: c. 643–644
+        text: Nu’aym ibn Muqarrin defeated the Persians outside the city, which then made peace and paid tribute.
+        lonlat: [51.43, 35.59]
+    arrows:
+      - side: rsh
+        phase: 1
+        via: [[48.4, 34.25], [48.5, 34.75]]
+      - side: rsh
+        phase: 2
+        label: Isfahan
+        via: [[48.5, 34.2], [49.7, 33.6], [51.0, 33.0], [51.6, 32.7]]
+      - side: rsh
+        phase: 2
+        label: Nu’aym ibn Muqarrin
+        via: [[48.6, 34.85], [49.9, 35.3], [51.35, 35.55]]
+    areas:
+      - style: gained
+        side: rsh
+        label: Taken by the caliphate, 642–644 (approximate)
+        atoms: [IR-24, IR-04, IR-22, IR-26, IR-07]
+  - title: Azerbaijan and the Caspian lands
+    date: 643–644
+    when: "643"
+    borders: "644-10"
+    countries: [ir, az]
+    body:
+      - "From Hamadan and Rayy Arab columns went north-west into Azerbaijan, the province of the great fire temple of Adur Gushnasp. Its governor, of the house of Farrokh Hormizd, made a treaty with the Arabs after a defeat, agreeing to pay tribute while keeping the fire temples. Further north the Arabs reached the coast of the Caspian, and in the following years their raids went into Arran and up to the pass of Derbent, the starting point of their wars with the Khazars."
+      - "The princes of the Caspian lands behind the Alborz, in Gilan, Daylam and Tabaristan, and the Turkish rulers of Gurgan made treaties with the conquerors, paying tribute or nothing at all. Their forested mountains stayed outside Arab rule for more than a century."
+    facts:
+      - [Treaty with Azerbaijan, "c. 643–644"]
+      - [Caspian princes, "tributary treaties; Tabaristan independent until 760"]
+    markers:
+      - kind: treaty
+        side: rsh
+        name: Azerbaijan
+        date: c. 643–644
+        text: The province submitted on terms after a battle; the treaty is said to have protected its fire temples.
+        lonlat: [47.0, 37.5]
+      - kind: taken
+        side: rsh
+        name: Ardabil
+        date: c. 644
+        text: The seat of the governors of Azerbaijan surrendered.
+        lonlat: [48.29, 38.25]
+      - kind: treaty
+        side: none
+        name: Tabaristan
+        date: c. 644
+        text: The ispahbad of Tabaristan made peace with the Arabs and kept his land.
+        lonlat: [52.35, 36.47]
+    arrows:
+      - side: rsh
+        via: [[48.5, 34.9], [48.4, 36.0], [48.0, 37.3], [48.25, 38.2]]
+  - title: The struggle for Fars
+    date: 643–650
+    when: "643"
+    borders: "649"
+    countries: [ir]
+    body:
+      - "Fars, the homeland of the Sasanian dynasty, was attacked from two sides: by sea from Bahrayn and overland from Basra. Uthman ibn Abi al-As set up a fortified base at Tawwaj near the coast, and in about 643 his forces defeated and killed the governor of Fars, Shahrag. Bishapur made a treaty, rebelled and was taken again, and the Arabs pushed up the valleys into the highlands."
+      - "Istakhr, near the ruins of Persepolis and the old seat of the dynasty, surrendered in about 648 but rose again and killed its Arab garrison. Abd Allah ibn Amir, the new governor of Basra, came with a large army in about 650, stormed Istakhr after heavy fighting and killed many of its defenders; Gur and Darabgird fell soon after. Yazdegerd, who had come to Fars, fled east to Kerman."
+    facts:
+      - [Arab base, "Tawwaj, c. 640–643"]
+      - [Istakhr stormed, "c. 650"]
+      - [Arab commanders, "Uthman ibn Abi al-As; Abd Allah ibn Amir"]
+    markers:
+      - kind: event
+        side: rsh
+        name: Tawwaj
+        date: c. 640–643
+        text: The Arab camp in Fars, near the coast; the site is approximate.
+        lonlat: [51.3, 29.5]
+        lp: l
+      - kind: taken
+        side: rsh
+        name: Bishapur
+        date: c. 643–646
+        text: The city founded by Shapur I made a treaty, rebelled and was retaken.
+        lonlat: [51.57, 29.78]
+        lp: l
+      - kind: siege
+        side: rsh
+        name: Istakhr
+        date: c. 650
+        text: The Sasanian royal city rebelled after its first surrender and was stormed by Abd Allah ibn Amir.
+        lonlat: [52.9, 29.98]
+      - kind: taken
+        side: rsh
+        name: Darabgird
+        date: c. 650
+        text: The town where Ardashir I had begun his rise fell to the Arabs.
+        lonlat: [54.55, 28.75]
+    arrows:
+      - side: rsh
+        phase: 1
+        via: [[50.6, 28.9], [51.1, 29.4], [51.5, 29.75]]
+      - side: rsh
+        phase: 2
+        label: Abd Allah ibn Amir
+        via: [[47.8, 30.6], [49.6, 30.6], [51.5, 30.1], [52.85, 29.95]]
+      - side: sas
+        phase: 2
+        label: Yazdegerd III
+        via: [[52.9, 30.0], [55.0, 30.0], [57.0, 30.25]]
+  - title: Kerman, Sistan and Khurasan
+    date: 650–652
+    when: "650"
+    borders: "652"
+    countries: [ir, tm, af]
+    body:
+      - "In 650 and 651 Abd Allah ibn Amir sent columns into Kerman, whose towns submitted, and across the desert into Sistan, where Rabi’ ibn Ziyad besieged Zarang until its governor agreed to pay a heavy tribute. Ibn Amir himself led the main army through the desert by Tabas into Khurasan. Nishapur and Tus made terms, and the governor of Merv, the marzban Mahoe Suri, offered his submission."
+      - "Yazdegerd had come to Merv hoping to raise a new army, but quarrelled with Mahoe Suri, who called in the Hephthalite lord of Badghis against him. In 651 the last Sasanian king fled and was murdered, by tradition by a miller in whose mill he had hidden near Merv. His son Peroz escaped to the Chinese court. The Arabs settled a garrison at Merv, and in 652 al-Ahnaf ibn Qays took Marw al-Rudh and reached Balkh, at the edge of the land the Sasanians had held."
+    facts:
+      - [Death of Yazdegerd III, "651, near Merv"]
+      - [Zarang surrendered, "652"]
+      - [Arab commanders, "Abd Allah ibn Amir, Rabi’ ibn Ziyad, al-Ahnaf ibn Qays"]
+    markers:
+      - kind: taken
+        side: rsh
+        name: Kerman
+        date: c. 650
+        text: The province submitted to an army from Fars.
+        lonlat: [57.08, 30.28]
+      - kind: siege
+        side: rsh
+        name: Zarang
+        date: "651"
+        text: The capital of Sistan surrendered after a siege, paying a tribute of a million dirhams.
+        lonlat: [61.86, 30.96]
+      - kind: taken
+        side: rsh
+        name: Nishapur
+        date: "651"
+        text: The capital of the province of Abarshahr surrendered on terms.
+        lonlat: [58.8, 36.21]
+        lp: l
+      - kind: event
+        side: none
+        name: Death of Yazdegerd III
+        date: "651"
+        text: The last Sasanian king was murdered near Merv after its governor turned against him.
+        lonlat: [61.84, 37.6]
+      - kind: taken
+        side: rsh
+        name: Balkh
+        date: "652"
+        text: Al-Ahnaf ibn Qays reached Balkh, which agreed to pay tribute.
+        lonlat: [66.9, 36.76]
+    arrows:
+      - side: rsh
+        phase: 1
+        label: Abd Allah ibn Amir
+        via: [[57.1, 30.4], [56.9, 33.6], [58.7, 36.1], [61.8, 37.55]]
+      - side: rsh
+        phase: 1
+        label: Rabi’ ibn Ziyad
+        via: [[57.2, 30.3], [59.5, 30.4], [61.8, 30.95]]
+      - side: rsh
+        phase: 2
+        label: Al-Ahnaf ibn Qays
+        via: [[61.9, 37.5], [63.2, 35.7], [65.0, 36.3], [66.85, 36.75]]
+      - side: sas
+        phase: 1
+        label: Yazdegerd III
+        via: [[57.1, 30.3], [59.2, 33.0], [60.5, 35.8], [61.8, 37.55]]

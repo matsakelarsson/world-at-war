@@ -1,0 +1,81 @@
+id: perso-turkic-war-of-588-589
+name: Perso-Turkic war of 588–589
+start: "588"
+end: "589"
+tier: B
+summary: The war in which the Sasanian general Bahram Chobin threw back an invasion of eastern Iran by the Western Turks and their Hephthalite subjects. Since about 560 the Oxus had divided Persia from the Turks, but in 588 an army under Bagha Qaghan crossed the river, routed the Persian troops in Balkh and took Balkh, Talaqan, Badghis and Herat. King Hormizd IV gave the command and the governorship of Khurasan to Bahram Chobin, of the Parthian house of Mihran, who gathered 12,000 picked men at Nishapur. In eastern Khurasan he defeated the Turks, and Bagha Qaghan was killed, in the Shahnameh by an arrow from Bahram himself. In 589 Bahram retook Herat and Balkh with the khagan’s treasure, crossed the Oxus, defeated the Turks again and captured the khagan’s son. For a short time Persia was overlord of Sogdian cities as far as Samarkand and Chach. Bahram’s fame and his quarrel with the king led to the civil war of 589–591.
+countries: [af, tm, ir, uz]
+sides:
+  - id: sas
+    name: Sasanian Empire
+    polities: [sasanian-empire]
+    ink: orange
+    moves: Sasanian moves
+    success: Sasanian success
+  - id: trk
+    name: Western Turks and Hephthalites
+    polities: [western-gokturk-khaganate, hephthalites]
+    ink: brown
+    moves: Turkish moves
+    success: Turkish success
+notes:
+  - The war is told in the Armenian history ascribed to Sebeos, by the Byzantine historian Theophylact Simocatta and in later Arabic and Persian works, above all Firdawsi’s Shahnameh, which tells it as a romance of Bahram and the Turkish king Sawa; the place of the first battle is not known, and the figures are not reliable.
+sources:
+  - title: Perso-Turkic war of 588–589 (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Perso-Turkic_war_of_588%E2%80%93589
+  - title: Bahram Chobin (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Bahram_Chobin
+  - title: "A. Shapur Shahbazi, “Bahrām VI Čōbīn”, Encyclopaedia Iranica, vol. III (1988)"
+  - title: "Parvaneh Pourshariati, Decline and Fall of the Sasanian Empire (I. B. Tauris, 2008)"
+steps:
+  - title: Bahram Chobin and the Turks
+    date: 588–589
+    when: "588"
+    borders: "588"
+    countries: [af, tm, ir, uz]
+    body:
+      - "In 588 the Western Turks under Bagha Qaghan, with their Hephthalite subjects, crossed the Oxus, defeated the Persian troops in Balkh and took the towns of Tokharistan and Herat. Bahram Chobin marched from Nishapur with an army of cavalry, Daylamite infantry and elephants and met the much larger Turkish army in eastern Khurasan. While the elephants and cavalry broke the Turkish wings and centre, Bahram with a picked band attacked the khagan’s own position, and Bagha Qaghan was killed; his son was besieged in a fortress and surrendered."
+      - "In 589 Bahram retook Herat and Balkh, where he captured the Turkish treasure and the khagan’s golden throne, crossed the Oxus and defeated the Turks again, reaching Baykand near Bukhara. Hormizd IV struck coins in Chach and Samarkand. But the king, jealous of his general, sent him women’s clothes after a later setback against the Romans in the Caucasus, and Bahram rebelled."
+    facts:
+      - [Battle in eastern Khurasan, "588, Sasanian victory"]
+      - [Bagha Qaghan, "killed in the battle"]
+      - [Herat and Balkh retaken, "589"]
+    markers:
+      - kind: taken
+        side: trk
+        name: Balkh
+        date: "588"
+        text: The Turks routed the Persian garrison and took the city; Bahram retook it in 589.
+        lonlat: [66.9, 36.76]
+      - kind: battle
+        side: sas
+        name: Bahram defeats the Turks
+        date: "588"
+        text: Bahram Chobin’s army defeated the Turks and their khagan was killed; the site, in eastern Khurasan, is not known.
+        lonlat: [62.0, 35.3]
+      - kind: taken
+        side: sas
+        name: Herat
+        date: "589"
+        text: Bahram retook the city from the Turks.
+        lonlat: [62.2, 34.35]
+        lp: l
+      - kind: event
+        side: sas
+        name: Baykand
+        date: "589"
+        text: Bahram crossed the Oxus and advanced to the town near Bukhara.
+        lonlat: [63.95, 39.75]
+        lp: l
+    arrows:
+      - side: trk
+        phase: 1
+        label: Bagha Qaghan
+        via: [[67.3, 37.5], [66.9, 36.8], [64.5, 35.8], [62.4, 34.5]]
+      - side: sas
+        phase: 2
+        label: Bahram Chobin
+        via: [[58.8, 36.2], [60.7, 35.6], [62.0, 35.3]]
+      - side: sas
+        phase: 3
+        via: [[62.2, 34.4], [64.5, 35.7], [66.8, 36.75], [65.5, 38.2], [64.0, 39.6]]

@@ -1,0 +1,296 @@
+# Afghanistan, Uzbekistan, Turkmenistan, Tajikistan and Kyrgyzstan from 3000 BCE
+# to 800 (curated range "Iran, Central Asia and the Caucasus before 800" in
+# curated.yaml). Iran is in iran-before-800.yaml and the Caucasus in
+# caucasus-before-800.yaml; from 800 iran-central-asia.yaml takes over.
+#
+# How the map is drawn:
+# - Inside the range keyframes are ignored: every owner comes from these events,
+#   and an atom no event gives an owner is plain land.
+# - Before the Achaemenid conquest (about 545 BCE) no atom has an owner. The
+#   Bronze Age towns of Bactria and Margiana (the Oxus civilisation, about
+#   2250–1700 BCE) and the Iron Age settlements after them are known from
+#   archaeology only: no source names a state that held land there. The
+#   Bactrian and Chorasmian kingdoms of Greek and Iranian tradition before
+#   Cyrus are left out.
+# - Atoms are provinces; a province changes hands with its main town, so lines
+#   are approximate. The deserts (the Karakum outside Merv and the Amu Darya
+#   valley, the desert of Nimruz south of Sistan, the Ustyurt plateau) have no
+#   owner, nor have the mountains of Ghor, Nuristan and the Pamirs. Badakhshan
+#   has an owner only under the Tokhara Yabghus, who held out there.
+# - The ancient provinces, by atom: Bactria (Tokharistan) is Balkh, Jowzjan,
+#   Faryab, Sar-e Pol, Samangan, Kunduz, Baghlan and Takhar south of the Oxus,
+#   and Surxondaryo, Khatlon, Dushanbe and the Hissar and Rasht valleys north of
+#   it (Chaganian and Khuttal); Bamyan goes with it from the Kushans on.
+#   Sogdiana is Samarqand, Qashqadaryo, Bukhara and Navoiy; Ustrushana is
+#   Khujand (Sughd) and Jizzakh. Margiana is the Merv oasis with the Amu Darya
+#   valley (Amul). Aria is Herat and Badghis; Drangiana (Sakastan) is Sistan
+#   and Farah; Arachosia is Kandahar, Helmand, Zabul, Uruzgan and Ghazni; the
+#   Paropamisadae (Kabulistan) are Kabul, Kapisa, Parwan, Wardak, Logar,
+#   Nangarhar and Laghman. Chorasmia is Xorazm, Daşoguz and Karakalpakstan
+#   without the Ustyurt; Parthia is Ahal (Nisa) and Hyrcania the Balkan
+#   province (Dehistan). Ferghana is the Fergana, Andijan and Namangan
+#   provinces with Osh, Jalal-Abad and Batken; Chach is Tashkent and Sirdaryo;
+#   Zhetysu is the Chuy, Talas, Issyk-Kul and Naryn provinces.
+# - Nomads without a state have no owner: the Saka and Massagetae, the Yuezhi
+#   between the fall of Greek Bactria and the Kushans, the Kangju and Wusun of
+#   the northern steppe, and the Saka of Drangiana before the Parthians. The
+#   Sogdian towns are drawn as sogdian-city-states from the loss of Greek
+#   Sogdiana until the Arab conquest, under the overlordship of the Kangju,
+#   Kidarites and Turks, except under the Hephthalites (509–about 560), who
+#   took the land. Ustrushana is drawn with them. Ferghana (`dayuan`) is drawn
+#   as one kingdom from Zhang Qian's visit (about 128 BCE) until the Abbasids.
+# - Small vassals take their overlord's fill: the Saka kings of Arachosia under
+#   the Parthians, the Hephthalite princes of Chaganian and Khuttal under the
+#   Turks, the Sogdian princes, Khwarazm and Ustrushana after the Arab
+#   conquest. Kushanshahr, the realm of the Sasanian princes who ruled the
+#   Kushan lands as Kushanshahs, is drawn as a polity of its own.
+# - Drangiana has no owner from about 140 BCE, as Seleucid rule there is not
+#   attested after Antiochus III's eastern expedition (208–205 BCE), until the
+#   Parthians (about 100 BCE). Kabulistan has none between the Mauryas and
+#   Demetrius of Bactria, and between the last Indo-Greek kings (about 70 BCE)
+#   and Gondophares.
+# - Short occupations and raids are left out: Alexander's war with Spitamenes
+#   (329–327 BCE), the Hephthalites in Merv, the first Arab occupations of
+#   Balkh and Tokharistan (652–705), the Arab capture of Kabul (664–665),
+#   Qutayba's conquest of Chach and Ferghana (713–715), Musa ibn Khazim in
+#   Termez (689–704), the Turgesh and Sogdian risings against the Umayyads
+#   (720–739) and al-Muqanna’s revolt (776–783). The Tang protectorates after
+#   657 were not ruled from China, except the fort of Suyab.
+# - The Arab conquests follow the main dates: Merv 651, Sistan 652, Balkh 705,
+#   Bukhara 709, Lower Tokharistan 710, Samarkand and Khwarazm 712, Dehistan
+#   716, the Abbasids 748–750 and Talas 751, after which the princes of Chach,
+#   Ferghana and Ustrushana pay tribute to the Abbasids under their own rulers
+#   until the conquests of al-Ma’mun (819–822).
+
+# ---- The Achaemenids, about 545–330 BCE
+- date: "c. -545"
+  note: "Between about 546 and 540 BCE. After taking Lydia, Cyrus the Great of Persia conquers the east: Parthia and Hyrcania, Aria, Drangiana, Arachosia, the Paropamisadae, Bactria with Margiana, Sogdiana up to the Jaxartes, where he founds Cyropolis, and Chorasmia. These lands are satrapies of the Persian Empire in the inscription of Darius I at Behistun (about 520 BCE). The Saka and Massagetae of the steppe stay outside the empire; Cyrus dies fighting the Massagetae in 530 BCE."
+  owners:
+    achaemenid-empire: [TM-A, TM-B, AF-HER, AF-BDG, AF-FRA, AF-NIM~sistan, AF-KAN, AF-HEL, AF-ZAB, AF-URU, AF-GHA, AF-KAB, AF-KAP, AF-PAR, AFG-1772, AF-WAR, AF-LOG, AF-NAN, AF-LAG, AF-BAL, AF-JOW, AF-FYB, AF-SAR, AF-SAM, AF-KDZ, AF-BGL, AF-TAK, UZ-SU, TJ-KT, TJ-DU, TJK-368, TM-M~merv, TM-L~amu, UZ-SA, UZ-QA, UZ-BU, UZ-NW, TJ-SU, UZ-JI, UZ-XO, TM-D, UZ-QR!]
+- date: "c. -400"
+  note: "About 400 BCE. Chorasmia on the lower Oxus is no longer under Persian rule; by 328 BCE it has its own king, Pharasmanes, who offers Alexander an alliance."
+  owners:
+    kwarezm: [UZ-XO, TM-D, UZ-QR!]
+
+# ---- Alexander and his successors, 330–250 BCE
+- date: "-330-07"
+  note: "Darius III is killed in July 330 BCE. Alexander takes Parthia and Hyrcania, then Aria, where the satrap Satibarzanes submits and soon rebels. In the autumn he reaches Phrada in Drangiana, whose satrap Barsaentes flees to India, and he marches through Arachosia in the winter of 330–329 BCE. Bessus, satrap of Bactria, proclaims himself king as Artaxerxes V and holds Bactria and Sogdiana."
+  owners:
+    macedon: [TM-A, TM-B, AF-HER, AF-BDG, AF-FRA, AF-NIM~sistan, AF-KAN, AF-HEL, AF-ZAB, AF-URU, AF-GHA]
+- date: "-329"
+  note: "Spring 329 BCE. Alexander crosses the Hindu Kush, founding Alexandria in the Caucasus in the Paropamisadae, and takes Bactria; Bessus flees across the Oxus and is handed over. Alexander reaches the Jaxartes and founds Alexandria Eschate (Khujand). The Sogdian and Bactrian rising under Spitamenes lasts until 327 BCE."
+  owners:
+    macedon: [AF-KAB, AF-KAP, AF-PAR, AFG-1772, AF-WAR, AF-LOG, AF-NAN, AF-LAG, AF-BAL, AF-JOW, AF-FYB, AF-SAR, AF-SAM, AF-KDZ, AF-BGL, AF-TAK, UZ-SU, TJ-KT, TJ-DU, TJK-368, TM-M~merv, TM-L~amu, UZ-SA, UZ-QA, UZ-BU, UZ-NW, TJ-SU, UZ-JI]
+- date: "-316"
+  note: "After the defeat of Eumenes (316 BCE) Antigonus the One-Eyed is master of Asia. He leaves the satraps of the far east in place: Stasanor in Bactria and Sogdiana, Sibyrtius in Arachosia, Oxyartes in the Paropamisadae."
+  owners:
+    kingdom-of-antigonus: [TM-A, TM-B, AF-HER, AF-BDG, AF-FRA, AF-NIM~sistan, AF-KAN, AF-HEL, AF-ZAB, AF-URU, AF-GHA, AF-KAB, AF-KAP, AF-PAR, AFG-1772, AF-WAR, AF-LOG, AF-NAN, AF-LAG, AF-BAL, AF-JOW, AF-FYB, AF-SAR, AF-SAM, AF-KDZ, AF-BGL, AF-TAK, UZ-SU, TJ-KT, TJ-DU, TJK-368, TM-M~merv, TM-L~amu, UZ-SA, UZ-QA, UZ-BU, UZ-NW, TJ-SU, UZ-JI]
+- date: "c. -308"
+  note: "About 308 BCE. Seleucus I, master of Babylonia and Media, marches into the upper satrapies (about 308–305 BCE) and brings Parthia, Aria, Bactria, Sogdiana and the lands of the Hindu Kush under his rule."
+  owners:
+    seleucid-kingdom: [TM-A, TM-B, AF-HER, AF-BDG, AF-FRA, AF-NIM~sistan, AF-KAN, AF-HEL, AF-ZAB, AF-URU, AF-GHA, AF-KAB, AF-KAP, AF-PAR, AFG-1772, AF-WAR, AF-LOG, AF-NAN, AF-LAG, AF-BAL, AF-JOW, AF-FYB, AF-SAR, AF-SAM, AF-KDZ, AF-BGL, AF-TAK, UZ-SU, TJ-KT, TJ-DU, TJK-368, TM-M~merv, TM-L~amu, UZ-SA, UZ-QA, UZ-BU, UZ-NW, TJ-SU, UZ-JI]
+- date: "c. -303"
+  note: "About 303 BCE. After a war with Chandragupta Maurya (305–303 BCE), Seleucus gives him the Paropamisadae and Arachosia in exchange for 500 war elephants. Ashoka’s edicts at Kandahar and in Laghman, in Greek and Aramaic, show Maurya rule there."
+  owners:
+    mauryan-empire: [AF-KAB, AF-KAP, AF-PAR, AFG-1772, AF-WAR, AF-LOG, AF-NAN, AF-LAG, AF-KAN, AF-HEL, AF-ZAB, AF-URU, AF-GHA]
+
+# ---- Greek Bactria and the Parthians, 250–130 BCE
+- date: "c. -250"
+  note: "About 250 BCE (dates between 256 and 246 BCE are given). Diodotus, the Seleucid satrap of Bactria, makes himself king: the Greco-Bactrian kingdom holds Bactria, Sogdiana and Margiana. Aria, which the Greco-Bactrian kings held until the Parthians took it (163–155 BCE), is drawn with them from the start; when they took it is not known."
+  owners:
+    bactria: [AF-BAL, AF-JOW, AF-FYB, AF-SAR, AF-SAM, AF-KDZ, AF-BGL, AF-TAK, UZ-SU, TJ-KT, TJ-DU, TJK-368, TM-M~merv, TM-L~amu, UZ-SA, UZ-QA, UZ-BU, UZ-NW, TJ-SU, UZ-JI, AF-HER, AF-BDG]
+- date: "c. -238"
+  note: "About 238 BCE (some date it earlier; the Arsacid era counts from 247 BCE). The Parni under Arsaces I take Parthia from Andragoras, its rebel Seleucid satrap, and then Hyrcania: the beginning of the Parthian kingdom, with Nisa as an early royal seat."
+  owners:
+    parthian-empire: [TM-A, TM-B]
+- date: "c. -232"
+  note: "After the death of Ashoka (about 232 BCE) the Mauryas lose the north-west. In 206 BCE Antiochus III renews his friendship with Sophagasenus, an Indian king south of the Hindu Kush, whose lands are not known."
+  owners:
+    none: [AF-KAB, AF-KAP, AF-PAR, AFG-1772, AF-WAR, AF-LOG, AF-NAN, AF-LAG, AF-KAN, AF-HEL, AF-ZAB, AF-URU, AF-GHA]
+- date: "c. -185"
+  note: "Between about 190 and 180 BCE. Demetrius I of Bactria, son of Euthydemus, crosses the Hindu Kush and takes the Kabul valley and Arachosia, where his coins are found."
+  owners:
+    bactria: [AF-KAB, AF-KAP, AF-PAR, AFG-1772, AF-WAR, AF-LOG, AF-NAN, AF-LAG, AF-KAN, AF-HEL, AF-ZAB, AF-URU, AF-GHA]
+- date: "c. -170"
+  note: "About 171 BCE. Eucratides I seizes the throne of Bactria. Kings of the house of Euthydemus keep the lands south of the Hindu Kush: the Indo-Greek kingdom, which under Menander (about 155–130 BCE) reaches far into India."
+  owners:
+    indo-greek-kingdom: [AF-KAB, AF-KAP, AF-PAR, AFG-1772, AF-WAR, AF-LOG, AF-NAN, AF-LAG, AF-KAN, AF-HEL, AF-ZAB, AF-URU, AF-GHA]
+- date: "c. -160"
+  note: "Between 163 and 155 BCE. Mithridates I of Parthia defeats Eucratides and takes Aria, Margiana and western Bactria from him."
+  owners:
+    parthian-empire: [AF-HER, AF-BDG, TM-M~merv, TM-L~amu, AF-FYB]
+- date: "c. -145"
+  note: "About 145 BCE. Nomads overrun Sogdiana, and Ai-Khanoum on the Oxus is burnt and never rebuilt. The Sogdian towns (Samarkand, Bukhara, Kesh, Nakhshab) are ruled by their own lords, later under the overlordship of the Kangju of the northern steppe."
+  owners:
+    sogdian-city-states: [UZ-SA, UZ-QA, UZ-BU, UZ-NW, TJ-SU, UZ-JI]
+- date: "c. -140"
+  note: "About 140 BCE. No Seleucid rule in Drangiana is attested after Antiochus III, who went home from his expedition to Bactria (208–206 BCE) by Arachosia, Drangiana and Carmania; who held it after the Seleucids is not known. The Saka settle it from about 130 BCE."
+  owners:
+    none: [AF-FRA, AF-NIM~sistan]
+- date: "c. -130"
+  note: "About 130 BCE. The Yuezhi, driven west by the Xiongnu, cross the Oxus and take Bactria; the last Greco-Bactrian king, Heliocles, withdraws south of the Hindu Kush. When the Chinese envoy Zhang Qian visits in about 128 BCE, the Yuezhi king lives north of the Oxus and Daxia (Bactria) has no king of its own, only the lords of its towns."
+  owners:
+    none: [AF-BAL, AF-JOW, AF-SAR, AF-SAM, AF-KDZ, AF-BGL, AF-TAK, UZ-SU, TJ-KT, TJ-DU, TJK-368]
+- date: "c. -128"
+  note: "About 128 BCE. Zhang Qian describes Dayuan (Ferghana), a kingdom of farmers with some seventy walled towns, ruled by a king from Guishan. In the war of 104–101 BCE the Han besiege its capital and install a king friendly to them."
+  owners:
+    dayuan: [UZ-FA, UZ-AN, UZ-NG, KG-O, KG-J, KG-B]
+
+# ---- Parthians, Saka and Kushans, 100 BCE–230
+- date: "c. -100"
+  note: "About 100 BCE (the date is not known exactly). Mithridates II of Parthia (about 124–88 BCE) defeats the Saka who had settled in Drangiana, now Sakastan, and the house of Suren holds it for the Parthian king. Arachosia passes from the Indo-Greek kings to Saka kings under Parthian overlordship; it is Parthian when Isidore of Charax describes it about the turn of the era, and when the Indo-Greeks lost it is not known."
+  owners:
+    parthian-empire: [AF-FRA, AF-NIM~sistan, AF-KAN, AF-HEL, AF-ZAB, AF-URU, AF-GHA]
+- date: "c. -70"
+  note: "About 70 BCE. The Indo-Greek kings lose the lands of the Hindu Kush; Hermaeus is the last known to strike coins there. Who ruled the Kabul valley until Gondophares is not known."
+  owners:
+    none: [AF-KAB, AF-KAP, AF-PAR, AFG-1772, AF-WAR, AF-LOG, AF-NAN, AF-LAG]
+- date: "c. 20"
+  note: "About 19–20. Gondophares, governor of Sakastan, breaks with the Parthian king: his Indo-Parthian kingdom holds Sakastan, Arachosia and the Kabul valley and reaches into the Punjab."
+  owners:
+    suren-kingdom: [AF-FRA, AF-NIM~sistan, AF-KAN, AF-HEL, AF-ZAB, AF-URU, AF-GHA, AF-KAB, AF-KAP, AF-PAR, AFG-1772, AF-WAR, AF-LOG, AF-NAN, AF-LAG]
+- date: "c. 30"
+  note: "About 30 (the dates proposed range widely). Kujula Kadphises, one of the five yabghus of the Yuezhi in Bactria, defeats the others and unites Bactria under his rule, taking its western part (Faryab) from the Parthians: the Kushan Empire."
+  owners:
+    kushan-empire: [AF-BAL, AF-JOW, AF-FYB, AF-SAR, AF-SAM, AF-KDZ, AF-BGL, AF-TAK, AF-BAM, UZ-SU, TJ-KT, TJ-DU, TJK-368]
+- date: "c. 50"
+  note: "About the middle of the 1st century. Kujula Kadphises takes the Kabul valley from the Indo-Parthians; under his successors Vima Kadphises and Kanishka (2nd century) the Kushans rule from Bactria to the Ganges. The Indo-Parthian kings keep Sakastan and Arachosia."
+  owners:
+    kushan-empire: [AF-KAB, AF-KAP, AF-PAR, AFG-1772, AF-WAR, AF-LOG, AF-NAN, AF-LAG]
+
+# ---- The Sasanians and the Huns, 230–560
+- date: "c. 230"
+  note: "About 230. Ardashir I, who overthrew the Parthians in 224, turns east and takes Merv and the Parthian east; the Indo-Parthian kings of Sakastan and Turan submit to him. The Sasanians take Bactria and the Kabul valley from the Kushans and set Sasanian princes over them as Kushanshahs, kings of the Kushans, with Balkh as their capital. Shapur I’s inscription (about 262) claims Kushanshahr up to Peshawar, Kash, Sogdiana and Chach."
+  owners:
+    sasanian-empire: [TM-M~merv, TM-L~amu, TM-A, TM-B, AF-HER, AF-BDG, AF-FRA, AF-NIM~sistan, AF-KAN, AF-HEL, AF-ZAB, AF-URU, AF-GHA]
+    kushanshahr: [AF-BAL, AF-JOW, AF-FYB, AF-SAR, AF-SAM, AF-KDZ, AF-BGL, AF-TAK, AF-BAM, UZ-SU, TJ-KT, TJ-DU, TJK-368, AF-KAB, AF-KAP, AF-PAR, AFG-1772, AF-WAR, AF-LOG, AF-NAN, AF-LAG]
+- date: "c. 365"
+  note: "About 360–370. The Kidarites, Huns under their king Kidara, take Bactria from the Kushanshahs; the Sasanians keep Merv. The Kidarites force later Sasanian kings to pay them tribute."
+  owners:
+    kidarites: [AF-BAL, AF-JOW, AF-FYB, AF-SAR, AF-SAM, AF-KDZ, AF-BGL, AF-TAK, AF-BAM, UZ-SU, TJ-KT, TJ-DU, TJK-368]
+- date: "c. 385"
+  note: "About 380–388. The Alchon Huns take Kabulistan and Kapisa from the Kushanshahs, the Sasanian princes of Kabulistan; Kapisa is one of their capitals."
+  owners:
+    alchon-huns: [AF-KAB, AF-KAP, AF-PAR, AFG-1772, AF-WAR, AF-LOG, AF-NAN, AF-LAG]
+- date: "c. 450"
+  note: "About 450. The Hephthalites defeat the Kidarites and take Bactria; the Kidarites hold on in Gandhara. From 474 the Sasanian king Peroz fights three wars with the Hephthalites and pays them tribute."
+  owners:
+    hephthalites: [AF-BAL, AF-JOW, AF-FYB, AF-SAR, AF-SAM, AF-KDZ, AF-BGL, AF-TAK, AF-BAM, UZ-SU, TJ-KT, TJ-DU, TJK-368]
+- date: "c. 484"
+  note: "About 484. Peroz is defeated and killed by the Hephthalites near Herat. South of the Hindu Kush the Nezak shahs rule from Kapisa and Ghazni over Kabulistan and Zabulistan; the Alchon kings move on to Gandhara and India and later merge with them."
+  owners:
+    nezak-huns: [AF-KAB, AF-KAP, AF-PAR, AFG-1772, AF-WAR, AF-LOG, AF-NAN, AF-LAG, AF-GHA, AF-ZAB, AF-URU]
+- date: "509"
+  note: "The Hephthalites take Sogdiana; Samarkand sends its last embassy to China in 509."
+  owners:
+    hephthalites: [UZ-SA, UZ-QA, UZ-BU, UZ-NW, TJ-SU, UZ-JI]
+
+# ---- The Turks and the Sasanians, 560–651
+- date: "c. 560"
+  note: "About 560. The Turks of the khagan Istämi and the Sasanian king Khosrow I destroy the Hephthalites. The Turks take the lands north of the Oxus: Zhetysu, Chach, and the Hephthalite princes of Chaganian and Khuttal, while the Sogdian kings rule as their vassals. Tokharistan south of the Oxus comes under the Sasanians."
+  owners:
+    western-gokturk-khaganate: [KG-C, KG-GB, KG-T, KG-Y, KG-N, UZ-TK, UZ-TO, UZ-SI, UZ-SU, TJ-KT, TJ-DU, TJK-368]
+    sogdian-city-states: [UZ-SA, UZ-QA, UZ-BU, UZ-NW, TJ-SU, UZ-JI]
+    sasanian-empire: [AF-BAL, AF-JOW, AF-FYB, AF-SAR, AF-SAM, AF-KDZ, AF-BGL, AF-TAK, AF-BAM]
+- date: "625"
+  note: "Tong Yabghu, khagan of the Western Turks, conquers Tokharistan and makes the Hephthalite princes submit; his son Tardush Shad rules it from Kunduz as the first Yabghu of Tokharistan, on both sides of the Oxus and in Badakhshan."
+  owners:
+    tokhara-yabghus: [AF-BAL, AF-JOW, AF-FYB, AF-SAR, AF-SAM, AF-KDZ, AF-BGL, AF-TAK, AF-BAM, AF-BDS, UZ-SU, TJ-KT, TJ-DU, TJK-368]
+
+# ---- The Arab conquest, 651–750
+- date: "651"
+  note: "Yazdegerd III, the last Sasanian king, is killed near Merv. Abd Allah ibn Amir takes Merv, Nisa and Abiward for the caliphate of Medina, and Herat agrees to pay tribute: the caliphate reaches the Oxus. Dehistan, north of Gorgan, is not taken; in 716 a Turkish lord, Sul, rules it."
+  owners:
+    rashidun: [TM-M~merv, TM-L~amu, TM-A, AF-HER, AF-BDG]
+    none: [TM-B, AF-KAN, AF-HEL]
+- date: "652"
+  note: "Rabi ibn Ziyad al-Harithi takes Zaranj, the capital of Sistan, for the caliphate."
+  owners:
+    rashidun: [AF-FRA, AF-NIM~sistan]
+- date: "c. 654"
+  note: "About 653–654. Abd al-Rahman ibn Samura takes Bost on the Helmand and raids Zamindawar."
+  owners:
+    rashidun: [AF-HEL]
+- date: "661"
+  note: "Mu’awiya is caliph after the murder of Ali: the lands of the caliphate pass to the Umayyads."
+  owners:
+    umayyad-caliphate: [TM-M~merv, TM-L~amu, TM-A, AF-HER, AF-BDG, AF-FRA, AF-NIM~sistan, AF-HEL]
+- date: "c. 665"
+  note: "About 665. Ibn Samura takes al-Rukhkhaj (Kandahar) and, after a long siege, Kabul (664–665), which soon rebels. Barha Tegin overthrows the last Nezak shah and founds the Turk Shahi dynasty, which drives the Arabs back towards Arachosia and rules from Kapisa and Kabul to Gandhara."
+  owners:
+    umayyad-caliphate: [AF-KAN]
+    kabul-shahis: [AF-KAB, AF-KAP, AF-PAR, AFG-1772, AF-WAR, AF-LOG, AF-NAN, AF-LAG, AF-KNR, AF-GHA, AF-ZAB, AF-URU]
+- date: "679"
+  note: "The Tang, who destroyed the Western Turkic khaganate in 657 and rule its tribes through khagans of their own choosing, build a fort at Suyab in the Chuy valley, one of the Four Garrisons of Anxi."
+  owners:
+    tang: [KG-C, KG-GB]
+- date: "c. 680"
+  note: "Between 680 and 683. Rutbil, elder brother of the Turk Shahi king, breaks away and rules Zabulistan from Ghazni and Zamindawar: the Zunbils. They take Kandahar, and hold the Arabs off for nearly two centuries."
+  owners:
+    zunbils: [AF-GHA, AF-ZAB, AF-URU, AFG-1753, AF-PIA, AF-PKA, AF-KHO, AF-KAN]
+- date: "684"
+  note: "After the death of Yazid I, Abd Allah ibn Khazim, master of Merv, holds Khurasan for the rival caliph Abd Allah ibn al-Zubayr; Sistan too recognises Ibn al-Zubayr."
+  owners:
+    zubayrids: [TM-M~merv, TM-L~amu, TM-A, AF-HER, AF-BDG, AF-FRA, AF-NIM~sistan, AF-HEL]
+- date: "c. 692"
+  note: "About 691–692. Abd al-Malik, master of Iraq since 691, wins over Khurasan and Sistan; Ibn Khazim refuses to submit and is killed."
+  owners:
+    umayyad-caliphate: [TM-M~merv, TM-L~amu, TM-A, AF-HER, AF-BDG, AF-FRA, AF-NIM~sistan, AF-HEL]
+- date: "703"
+  note: "Wuzhile, khagan of the Turgesh since 699, takes Suyab and rules from Chach to Turfan."
+  owners:
+    turgesh: [KG-C, KG-GB, KG-T, KG-Y, KG-N, UZ-TK, UZ-TO, UZ-SI]
+- date: "705"
+  note: "Qutayba ibn Muslim, the new governor of Khurasan, recovers Balkh and the plain around it; the prince of Chaganian, north of the Oxus, submits to him."
+  owners:
+    umayyad-caliphate: [AF-BAL, AF-JOW, AF-FYB, AF-SAR, AF-SAM, UZ-SU]
+- date: "709"
+  note: "Qutayba storms Bukhara, after taking Paykand (706) and fighting for three years against the Sogdians and their Turkish allies."
+  owners:
+    umayyad-caliphate: [UZ-BU, UZ-NW]
+- date: "710"
+  note: "Spring 710. Qutayba’s brother puts down the revolt of Nezak Tarkhan of Badghis in Lower Tokharistan; Nezak is executed and the Yabghu of Tokharistan is sent to Damascus as a hostage. The Yabghus keep Badakhshan."
+  owners:
+    umayyad-caliphate: [AF-KDZ, AF-BGL, AF-TAK]
+- date: "712"
+  note: "Qutayba helps the shah of Khwarazm against his rebel brother and makes Khwarazm subject to the caliphate; its shahs rule on under the governors of Khurasan."
+  owners:
+    umayyad-caliphate: [UZ-XO, TM-D, UZ-QR!]
+- date: "712"
+  note: "Qutayba takes Samarkand, after Kesh and Nasaf (710–711); its king Ghurak stays on as a vassal under an Arab garrison."
+  owners:
+    umayyad-caliphate: [UZ-SA, UZ-QA]
+- date: "716"
+  note: "Yazid ibn al-Muhallab, governor of Khurasan, conquers Dehistan and Gorgan (716–717)."
+  owners:
+    umayyad-caliphate: [TM-B]
+- date: "739"
+  note: "After the murder of Suluk (737 or 738) the Turgesh fall into civil war between their Black and Yellow factions; the king of Chach rules on his own (not shown as a state)."
+  owners:
+    none: [UZ-TK, UZ-TO, UZ-SI]
+- date: "740"
+  note: "Nasr ibn Sayyar, governor of Khurasan since 738, recovers Sogdiana; Ustrushana submits to him without a fight."
+  owners:
+    umayyad-caliphate: [TJ-SU, UZ-JI]
+
+# ---- The Abbasids, 750–800
+- date: "748"
+  note: "Abu Muslim, who raised the black banners of the Abbasids near Merv in June 747, takes Merv (February 748) and Nishapur; Qahtaba ibn Shabib defeats the Umayyad army at Gorgan (August 748)."
+  owners:
+    abbasid: [TM-M~merv, TM-L~amu, TM-A, TM-B, AF-HER, AF-BDG]
+- date: "750"
+  note: "The Abbasids defeat the last Umayyad caliph, Marwan II, on the Great Zab (January 750) and take over Sistan, Tokharistan and Transoxiana."
+  owners:
+    abbasid: [AF-FRA, AF-NIM~sistan, AF-HEL, AF-BAL, AF-JOW, AF-FYB, AF-SAR, AF-SAM, AF-KDZ, AF-BGL, AF-TAK, UZ-SU, UZ-BU, UZ-NW, UZ-SA, UZ-QA, UZ-XO, TM-D, UZ-QR!, TJ-SU, UZ-JI]
+- date: "751-07"
+  note: "July 751. Ziyad ibn Salih’s Abbasid army defeats the Tang under Gao Xianzhi on the Talas river. The princes of Chach and Ferghana pay tribute to the Abbasids under their own rulers until al-Ma’mun’s conquests (819–822); Khuttal comes under direct Abbasid rule (750–751)."
+  owners:
+    abbasid: [UZ-TK, UZ-TO, UZ-SI, UZ-FA, UZ-AN, UZ-NG, KG-O, KG-J, KG-B, TJ-KT, TJ-DU, TJK-368]
+- date: "758"
+  note: "The last known envoy of the Yabghus of Tokharistan, ruling in Badakhshan, reaches the Chinese court; nothing more is heard of them."
+  owners:
+    none: [AF-BDS, AF-BAM]
+- date: "766"
+  note: "The Karluks take Zhetysu and end the Turgesh khaganate."
+  owners:
+    karluks: [KG-C, KG-GB, KG-T, KG-Y, KG-N]

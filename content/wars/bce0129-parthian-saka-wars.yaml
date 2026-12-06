@@ -1,0 +1,87 @@
+id: parthian-saka-wars
+name: Parthian–Saka wars
+start: "c. -129"
+end: "c. -115"
+tier: B
+summary: "The wars in which nomad peoples from Central Asia, the Sakas and the Tochari or Yuezhi, invaded the eastern lands of the Parthian Empire and killed two Parthian kings. Phraates II had hired Saka warriors against Antiochus VII; they came too late, were refused their pay and plundered Parthia, and about 127 BCE Phraates was killed fighting them when the Greek prisoners in his army went over to them. His successor Artabanus I died about 124 of a wound in the arm received fighting the Tochari. The next king, Mithridates II, drove the invaders back, held Margiana and Aria, and let the Sakas settle in Drangiana, which took its later name from them, Sakastan, the modern Sistan. The eastern frontier was secure again, and Mithridates II went on to make Parthia a great power in the west."
+countries: [ir, af, tm]
+sides:
+  - id: par
+    name: Parthian Empire
+    polities: [parthian-empire]
+    ink: green
+    moves: Parthian moves
+    success: Parthian success
+  - id: nom
+    name: Sakas and Tochari
+    polities: [sakas, yuezhi]
+    ink: brown
+    moves: Nomad moves
+    success: Nomad success
+notes:
+  - Justin (42.1–2) is the only narrative; the dates of the kings’ deaths come from coins and Babylonian documents and are approximate. Whether the Tochari who killed Artabanus were the Yuezhi of the Chinese sources is debated.
+sources:
+  - title: Phraates II (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Phraates_II
+  - title: Artabanus I of Parthia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Artabanus_I_of_Parthia
+  - title: Mithridates II (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mithridates_II
+  - title: Sakastan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sakastan
+  - title: "Klaus Schippmann, Arsacids ii. The Arsacid Dynasty (Encyclopaedia Iranica)"
+    url: https://www.iranicaonline.org/articles/arsacids-ii/
+steps:
+  - title: Two kings killed
+    date: c. 129–124 BCE
+    when: "-129"
+    borders: "-127"
+    countries: [ir, tm]
+    body:
+      - To fight Antiochus VII, Phraates II had called on Saka warriors from the steppe. They arrived after the battle was won, and when the king refused to pay them or to use them against another enemy they plundered his lands. Phraates marched against them with an army that included Greek soldiers captured from Antiochus, whom he had treated harshly. In the battle, about 127 BCE, the Greeks went over to the enemy, and Phraates was killed.
+      - His uncle Artabanus I took the throne and fought on in the east. About 124 he was wounded in the arm in a war against the Tochari and died of it.
+    facts:
+      - [Death of Phraates II, "about 127 BCE"]
+      - [Death of Artabanus I, "about 124 BCE, fighting the Tochari"]
+    markers:
+      - kind: capital
+        side: par
+        name: Hecatompylos
+        date: about 127 BCE
+        text: One of the Parthian royal cities; where the battles were fought is not known.
+        lonlat: [54.35, 36.13]
+        lp: b
+      - kind: capital
+        side: par
+        name: Nisa
+        date: about 127 BCE
+        text: The old royal fortress of the Arsacids, Mithradatkert.
+        lonlat: [58.20, 37.95]
+    arrows:
+      - side: nom
+        label: Sakas
+        via: [[60.5, 39.5], [59.5, 38.4], [57.5, 37.2], [55.0, 36.4]]
+  - title: Mithridates II and Sakastan
+    date: c. 124–115 BCE
+    when: "-124"
+    borders: "-115"
+    countries: [ir, af, tm]
+    body:
+      - Mithridates II, son of Artabanus, “avenged the wrongs done to his ancestors”, as Justin puts it, and defeated the nomads. Parthian rule was restored in Margiana around Merv and in Aria around Herat, where his coins circulated.
+      - Some of the Sakas settled in Drangiana and Arachosia, around the lower Helmand, under Parthian overlordship. The land became known after them as Sakastan, a name that survives as Sistan. Within a few decades Saka and Parthian lords from there would carve out kingdoms in the Indus valley.
+    facts:
+      - [Mithridates II, "about 124–91 BCE"]
+      - [Sakastan, "Drangiana, settled by the Sakas"]
+    markers:
+      - kind: held
+        side: par
+        name: Merv
+        date: about 120 BCE
+        text: Margiana was held by the Parthians against the nomads.
+        lonlat: [61.83, 37.66]
+      - kind: event
+        side: nom
+        name: Sakastan
+        date: about 115 BCE
+        text: The Sakas settled around the lower Helmand under Parthian overlordship; the land became Sakastan, modern Sistan.
+        lonlat: [61.6, 31.0]

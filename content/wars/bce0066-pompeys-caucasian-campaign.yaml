@@ -1,0 +1,105 @@
+id: pompeys-caucasian-campaign
+name: Pompey’s Caucasian campaign
+start: "-66-12"
+end: "-65"
+tier: B
+summary: "The campaign in which Pompey, after the surrender of Tigranes of Armenia, fought the kingdoms of Caucasian Iberia and Albania while pursuing Mithridates VI of Pontus, who had fled north round the Black Sea. In December 66 BCE the Albanians under King Oroeses attacked the Roman winter camps on the Kura and were driven back. In the spring of 65 Pompey invaded Iberia, took the fortress of Harmozica at the gate of the Caucasus, defeated King Artoces and took his children as hostages. He went down the Phasis valley to Colchis and the Black Sea, then turned back against the Albanians, who had risen again, crossed the Kura and the waterless steppe and defeated them on the Abas river, where, Plutarch says, he killed the king’s brother Cosis with his own hand. He turned back three days’ march from the Caspian, and Iberia and Albania became client kingdoms of Rome."
+countries: [ge, az, am]
+sides:
+  - id: rom
+    name: Roman Republic
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: ibe
+    name: Iberia
+    polities: [georgia]
+    ink: purple
+    moves: Iberian moves
+    success: Iberian success
+  - id: alb
+    name: Caucasian Albania
+    polities: [caucasian-albania]
+    ink: teal
+    moves: Albanian moves
+    success: Albanian success
+notes:
+  - The campaign is known from Plutarch (Pompey 34–36), Cassius Dio (37.1–5), Appian and Strabo, who differ in detail. The rivers Pelorus and Abas cannot be identified with certainty; the Abas is often taken for the Alazani. Their figures for the Albanian army, 60,000 foot and 12,000 horse, are probably too high.
+sources:
+  - title: Pompey’s Georgian campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Pompey%27s_Georgian_campaign
+  - title: Third Mithridatic War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Third_Mithridatic_War
+  - title: "Plutarch, Life of Pompey, chapters 34–36"
+  - title: "Robin Seager, Pompey the Great: A Political Biography (2nd ed., Blackwell, 2002)"
+  - title: "Donald Rayfield, Edge of Empires: A History of Georgia (Reaktion, 2012)"
+steps:
+  - title: The Albanian attack and the invasion of Iberia
+    date: December 66 – spring 65 BCE
+    when: "-66"
+    borders: "-66-12"
+    countries: [az, ge, am]
+    body:
+      - After Tigranes submitted, Pompey followed Mithridates north and wintered in three camps near the Kura. At the Saturnalia in December 66 BCE the Albanian king Oroeses crossed the river with a large army and attacked all three at once; the Romans beat them off, and Pompey made a truce.
+      - In the spring of 65 he marched against Artoces of Iberia, who was said to be preparing to attack him. He took the strongholds guarding the narrow valley at Harmozica, by the royal city of Mtskheta. Artoces fled across the Kura and burned the bridge, then gave battle on the Pelorus and was defeated. He sent his children to Pompey as hostages and made peace.
+    facts:
+      - [Albanian attack, "December 66 BCE, repulsed"]
+      - [Harmozica taken, "spring 65 BCE"]
+      - [King of Iberia, Artoces]
+    markers:
+      - kind: battle
+        side: rom
+        name: Winter camps on the Kura
+        date: December 66 BCE
+        text: The Albanians attacked the Roman camps at the Saturnalia and were driven back; the marker is placed approximately.
+        lonlat: [45.9, 40.9]
+      - kind: taken
+        side: rom
+        name: Harmozica
+        date: spring 65 BCE
+        text: The fortress of Armazi by Mtskheta, guarding the way into the Caucasus, taken by Pompey.
+        lonlat: [44.70, 41.84]
+        lp: l
+    arrows:
+      - side: alb
+        label: Oroeses
+        phase: 1
+        via: [[47.2, 41.2], [46.6, 41.0], [46.0, 40.9]]
+      - side: rom
+        label: Pompey
+        phase: 2
+        via: [[45.6, 40.9], [45.1, 41.4], [44.75, 41.8]]
+  - title: Colchis and the Abas
+    date: summer 65 BCE
+    when: "-65"
+    borders: "-65-08"
+    countries: [ge, az]
+    body:
+      - From Iberia Pompey marched down the valley of the Phasis to Colchis and the Black Sea coast, where his fleet under Servilius was blockading Mithridates. He gave up the idea of following Mithridates along the coast, through the lands of hostile tribes, to the Crimea. When news came that the Albanians had risen again, he turned east.
+      - He crossed the Kura with his cavalry upstream to break the current, and marched across a dry steppe carrying 10,000 skins of water. On the Abas river he met the Albanian army under Cosis, the king’s brother, and defeated it; Plutarch says Pompey himself killed Cosis with his spear. He went on towards the Caspian but turned back, the story went, three days short of it, because of the many poisonous snakes. Oroeses made peace, and Iberia and Albania became friends and allies of Rome.
+    facts:
+      - [Battle of the Abas, "summer 65 BCE, Roman victory"]
+      - [Albanian commander, "Cosis, brother of King Oroeses"]
+    markers:
+      - kind: event
+        side: rom
+        name: Phasis
+        date: summer 65 BCE
+        text: Pompey reached the Black Sea at the mouth of the Phasis, where his fleet lay.
+        lonlat: [41.67, 42.15]
+        lp: l
+      - kind: battle
+        side: rom
+        name: Battle of the Abas
+        date: summer 65 BCE
+        text: Pompey routed the Albanian army; the Abas is often identified with the Alazani, and the marker is placed approximately.
+        lonlat: [46.4, 41.3]
+    arrows:
+      - side: rom
+        label: Pompey
+        phase: 1
+        via: [[44.6, 41.9], [43.5, 42.1], [42.6, 42.2], [41.75, 42.15]]
+      - side: rom
+        phase: 2
+        via: [[42.6, 42.1], [44.0, 41.8], [45.3, 41.5], [46.3, 41.3]]

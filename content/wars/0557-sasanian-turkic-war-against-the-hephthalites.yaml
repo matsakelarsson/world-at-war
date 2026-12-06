@@ -1,0 +1,65 @@
+id: sasanian-turkic-war-against-the-hephthalites
+name: Sasanian–Turkic war against the Hephthalites
+start: "c. 557"
+end: "c. 563"
+tier: B
+summary: The war in which the Sasanian king Khosrow I and the Turks of the new Turkic Khaganate destroyed the Hephthalite Empire, which had ruled Central Asia and taken tribute from Persia for seventy years. Khosrow allied with Istämi, the Turkic ruler of the west, and sealed the alliance by marriage. The Turks attacked the Hephthalites from the north and, by Firdawsi’s account, defeated their king Ghadfar in a great battle near Bukhara, called Gol-Zarriun; Khosrow advanced from the south-west and took the lands up to the Oxus, Tokharistan and the region of Balkh among them. The Turks took the land north of the river. The Hephthalites survived only as small principalities under one overlord or the other, and the two victors soon fell out over the silk trade and the Oxus frontier.
+countries: [uz, tj, tm, af]
+sides:
+  - id: all
+    name: Sasanian Empire and the Turks
+    polities: [sasanian-empire, western-gokturk-khaganate]
+    ink: orange
+    moves: Persian and Turkish moves
+    success: Persian or Turkish success
+  - id: hep
+    name: Hephthalites
+    polities: [hephthalites]
+    ink: brown
+    moves: Hephthalite moves
+    success: Hephthalite success
+notes:
+  - The war is dated differently in the sources, from 557 to 563; the battle of Gol-Zarriun is known only from Firdawsi’s Shahnameh and later Persian works, and its place and date are uncertain. Byzantine writers (Menander Protector) describe the Turkish side.
+sources:
+  - title: Battle of Gol-Zarriun (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Gol-Zarriun
+  - title: Khosrow I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Khosrow_I
+  - title: Hephthalites (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Hephthalites
+  - title: Hephthalite (Britannica)
+    url: https://www.britannica.com/topic/Hephthalite
+  - title: "Khodadad Rezakhani, ReOrienting the Sasanians: East Iran in Late Antiquity (Edinburgh University Press, 2017)"
+steps:
+  - title: The end of the Hephthalite Empire
+    date: c. 557–563
+    when: "557"
+    borders: "c. 563"
+    countries: [uz, tj, tm, af]
+    body:
+      - "After the Eternal Peace with Rome in 532 and the war of the 540s, Khosrow I turned east to avenge his grandfather Peroz. The Turks, who had overthrown the Rouran in Mongolia in 552, were advancing west under Istämi, and Khosrow made an alliance with him."
+      - "The Turks crossed the Syr Darya and by tradition defeated the Hephthalite king Ghadfar in a battle near Bukhara that lasted several days. Khosrow’s armies moved in from the south-west, and the Hephthalites broke up. The Turks made Faghanish, the Hephthalite ruler of Chaghaniyan, king of the Hephthalites, but Khosrow obliged him to seek his approval at Ctesiphon; Khosrow took Tokharistan and the lands south of the Oxus, and the river became the frontier between Persia and the Turks."
+    facts:
+      - [Allies, "Khosrow I and Istämi"]
+      - [Battle of Gol-Zarriun, "c. 557–563, near Bukhara"]
+      - [New frontier, "the Oxus"]
+    markers:
+      - kind: battle
+        side: all
+        name: Battle of Gol-Zarriun
+        date: c. 557–563
+        text: The Turks defeated the Hephthalite king Ghadfar near Bukhara, by Persian tradition; the site is uncertain.
+        lonlat: [64.6, 39.9]
+      - kind: taken
+        side: all
+        name: Balkh
+        date: c. 560
+        text: The Persians took Tokharistan and the lands south of the Oxus.
+        lonlat: [66.9, 36.76]
+    arrows:
+      - side: all
+        label: Turks
+        via: [[69.3, 42.4], [67.5, 41.0], [65.5, 40.2], [64.7, 39.95]]
+      - side: all
+        label: Khosrow I
+        via: [[58.8, 36.2], [61.8, 37.5], [64.4, 37.0], [66.8, 36.8]]

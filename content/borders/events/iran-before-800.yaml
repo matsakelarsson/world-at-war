@@ -1,0 +1,299 @@
+# Iran from 3000 BCE to 800 (curated range "Iran, Central Asia and the Caucasus
+# before 800" in curated.yaml): the atoms of Iran (IR-, IRN-). Afghanistan and
+# Central Asia are in central-asia-before-800.yaml, the Caucasus in
+# caucasus-before-800.yaml, Iraq and Turkey in the near-east-*.yaml files; from
+# 800 iran-central-asia.yaml and caucasus.yaml take over. Polities that start
+# here are in content/polities/iran-before-800.yaml.
+#
+# How the map is drawn:
+# - Inside the range keyframes are ignored: every owner comes from these events,
+#   and an atom no event gives an owner is plain land. The first event, in
+#   3000 BCE, gives every atom of Iran its owner or none.
+# - Dates follow the middle chronology for Mesopotamia, as in the near-east
+#   files, and their dates for events shared with Iraq and Turkey (Cyrus,
+#   Alexander, the Parthians, the Sasanians, Nahavand, the Abbasids). Before
+#   about 900 BCE most dates are approximate ("c.").
+# - Atoms are modern provinces; a province changes hands with its main ancient
+#   town, so lines are approximate. Khuzestan (IR-10) is Susa's land, Fars
+#   (IR-14) Anshan's and later Persepolis's, Hamadan (IR-24) Ecbatana's. The
+#   Dasht-e Kavir (IR-04~kavir, IR-12~kavir) has no owner; the Lut has no atom
+#   of its own and goes with Kerman, South Khorasan and Sistan.
+# - Elam is drawn in Susa, and in Anshan and the hills between them when its
+#   kings held them: in the Proto-Elamite period (to about 2700 BCE) and from
+#   about 2100 to 1100 BCE. In 1100–646 BCE, when the sources are few, it keeps
+#   Susa and the hills of Kohgiluyeh; Anshan is Persian from 646 BCE.
+# - The state test is applied strictly: the Gutians, Lullubi and Kassites of the
+#   Zagros, the Medes and Persians before their kingdoms, the city lords of the
+#   Median lands under Assyria, the Cadusii and the Gelae of the Caspian hills,
+#   and the Saka of Drangiana have no owner. Gilan (IR-19) has no owner until
+#   the Dabuyids (651). Marhashi (Parahshum), a kingdom east of Elam in the
+#   3rd millennium BCE, is left out because its place is disputed (Kerman,
+#   eastern Fars or Baluchistan), as is Shimashki in the highlands north of
+#   Anshan, which the map shows as part of Elam.
+# - Vassal kingdoms with a land of their own keep their own polity (Mannea and
+#   Ellipi under Assyria, Atropatene, Persis and Elymais under the Seleucids and
+#   Parthians). The house of Suren in Sakastan takes the Parthian fill until
+#   Gondophares makes it an independent kingdom (about 20, `suren-kingdom`).
+#   Assyrian provinces and the satrapies of the empires take the empire's fill.
+# - One atom, one owner: Urartu holds West Azerbaijan from about 800 BCE,
+#   although Mannea kept the south of it around Bukan for much of the time; the
+#   Bavandids, Qarinvandids and Masmughans of Damavand, mountain dynasties in
+#   Tabaristan and on Damavand after 651, have no atom (Mazandaran goes with the
+#   Dabuyids, Tehran with Ray).
+# - Short occupations and revolts are left out: the raids of Sargon and Rimush
+#   into Elam, the Kassite and Elamite wars of the 13th–12th centuries BCE, the
+#   revolts against Darius I (522–521 BCE), Molon's revolt in Media (222–220
+#   BCE), Antiochus VII in Media (130–129 BCE), the revolt of Hyrcania under
+#   Vologases I, the Hephthalite and Turkish raids into Khorasan, Bahram
+#   Chobin's reign (590–591), the revolt of Fars (649–650), the Kharijites in
+#   Fars and Kerman, and the risings in Khurasan and Tabaristan after 750.
+# - The last event before 800 is the Abbasid conquest of Tabaristan (760). On
+#   800 the owners are those of the 800 events in iran-central-asia.yaml and
+#   caucasus.yaml (Iranian Azerbaijan).
+
+# ---- Elam and the first empires of Mesopotamia, 3000–1100 BCE
+- date: "-3000"
+  note: "About 3000 BCE, in the Proto-Elamite period (about 3100–2700 BCE). Susa in the lowlands of Khuzestan and Anshan (Tal-i Malyan) in Fars are the centres of one literate culture with a script of its own. Its tablets also turn up at Tepe Sialk, Tepe Yahya and Shahr-i Sokhta, trading towns of the plateau that the map does not give it. The towns of Sistan and of the Halil Rud (Jiroft) are not known as states, and the peoples of the Zagros and the north have none."
+  owners:
+    elam: [IR-10, IR-14, IR-18]
+    none: [IR-01, IR-02, IR-03, IR-04, IR-05, IR-06, IR-07, IR-08, IR-11, IR-12, IR-13, IR-15, IR-16, IR-17, IR-19, IR-20, IR-21, IR-22, IR-23, IR-24, IR-25, IR-26, IR-27, IR-28, IR-29, IR-30, IR-31, IRN-5490]
+- date: "c. -2700"
+  note: "About 2700 BCE. The Proto-Elamite script goes out of use, and Anshan is all but deserted until about 2200 BCE. Susa stays the seat of Elamite rulers; the kings of Kish and Lagash claim victories over Elam."
+  owners:
+    none: [IR-14, IR-18]
+- date: "c. -2250"
+  note: "About 2250 BCE. Under Naram-Sin of Akkad (c. 2254–2218 BCE) Susa is ruled by Akkadian governors and writes in Akkadian. Sargon and his sons had raided Elam, Awan and Marhashi and taken tribute; Naram-Sin makes a treaty with Hita, king of Awan, whose land in the highlands cannot be placed."
+  owners:
+    akkad: [IR-10]
+- date: "c. -2193"
+  note: "About 2193 BCE. As the Akkadian Empire falls apart after Shar-kali-sharri's death, Susa is ruled by its own governors again; the last of them, Puzur-Inshushinak, takes the title king of Awan."
+  owners:
+    elam: [IR-10]
+- date: "c. -2100"
+  note: "About 2100 BCE. Puzur-Inshushinak's inscriptions record wars in the Zagros and the submission of the king of Shimashki. Anshan has grown again since about 2200 BCE (the Kaftari period at Tal-i Malyan), and its rulers appear beside those of Susa and Shimashki in the texts of Ur."
+  owners:
+    elam: [IR-14, IR-18]
+- date: "c. -2090"
+  note: "About 2090 BCE. Ur-Nammu of Ur (2112–2095 BCE) drives Puzur-Inshushinak out of Mesopotamia, and under Shulgi (2094–2047 BCE) Susa is a province of Ur with a governor, with the lowland towns of Khuzestan. Anshan, Shimashki and Marhashi in the highlands stay outside Ur's provinces, tied to it by royal marriages and by wars (Shulgi's 34th year is named for the destruction of Anshan)."
+  owners:
+    ur: [IR-10]
+- date: "c. -2025"
+  note: "About 2025 BCE. Early in Ibbi-Sin's reign (2028–2004 BCE) Susa stops sending dues to Ur and passes to the kings of Shimashki, who sack Ur about 2004 BCE. Their successors, the sukkalmahs (about 1970–1500 BCE), rule Susa and Anshan as one kingdom."
+  owners:
+    elam: [IR-10]
+- date: "c. -1350"
+  note: "About 1350 BCE. In the Middle Elamite period the kings of Anshan and Susa also rule the Gulf coast at Liyan (Bushehr), where Humban-numena builds a temple; Untash-Napirisha builds the ziggurat of Chogha Zanbil (about 1340–1300 BCE)."
+  owners:
+    elam: [IR-06]
+- date: "c. -1100"
+  note: "About 1100 BCE. Nebuchadnezzar I of Babylon (1125–1104 BCE) defeats Hutelutush-Inshushinak and sacks Susa. Elam then almost drops out of the written record for three centuries. Anshan, where Hutelutush-Inshushinak still built, and Liyan are abandoned soon after, and Fars and the coast have no owner on the map; Elamite kings appear again at Susa in the 8th century BCE."
+  owners:
+    none: [IR-14, IR-06]
+
+# ---- Mannea, Urartu, Assyria and Media, 828–550 BCE
+- date: "c. -828"
+  note: "About 828 BCE. Shalmaneser III of Assyria names the land of the Mannaeans and its king Udaki, whose royal city Izirtu lies near Saqqez. Mannea holds the land south of Lake Urmia."
+  owners:
+    mannea: [IR-16, IR-02]
+- date: "c. -800"
+  note: "About 800 BCE. Ishpuini and Menua of Urartu build forts west and south of Lake Urmia: the Kelishin stele (about 800 BCE) stands on the pass to Musasir, and a stele of Menua near Miandoab. Hasanlu in the Solduz valley is destroyed about 800 BCE, probably by Urartu. Mannea keeps its land around Izirtu."
+  owners:
+    urartu: [IR-02]
+- date: "-744"
+  note: "744 BCE. Tiglath-Pileser III campaigns in the central Zagros and makes Parsua and Bit-Hamban, on the road from Babylonia to the Median lands, Assyrian provinces; Sargon II adds Harhar (renamed Kar-Sharrukin) and Kishesim in 716 BCE. The Median city lords farther east pay tribute."
+  owners:
+    assyria: [IR-17]
+- date: "c. -740"
+  note: "About 740 BCE. Ellipi, a kingdom in the hills of Luristan between Media, Elam and Babylonia, is ruled by Talta (Dalta), who pays tribute to Assyria. Sennacherib sacks its capital Marubishti in 702 BCE; Ellipi is last heard of in the 7th century BCE."
+  owners:
+    ellipi: [IR-20]
+- date: "c. -700"
+  note: "About 700 BCE. Argishti II of Urartu leaves inscriptions at Razliq and Nashteban near Sarab, east of Lake Urmia. Mannea, under Ullusunu a client of Assyria since 716 BCE, grows in the 7th century BCE and is at its height under Ahsheri (about 675 to the 650s BCE)."
+  owners:
+    urartu: [IR-01]
+- date: "c. -670"
+  note: "About 670 BCE. Kashtaritu, lord of Kar-Kashshi, leads Medes, Mannaeans and Cimmerians against Esarhaddon (about 672–669 BCE). The Assyrian provinces in the Zagros are not heard of afterwards; their land has no owner on the map until Media."
+  owners:
+    none: [IR-17]
+- date: "-646"
+  note: "646 BCE. Ashurbanipal of Assyria sacks Susa (647 or 646 BCE) but does not annex Elam: Elamite kings rule at Susa and in the hills until the Persian conquest. Kurash of Parsumash, probably Cyrus I, sends tribute and his son as a hostage to Nineveh. The kings of Anshan whom Cyrus the Great names as his forebears (Teispes, Cyrus I, Cambyses I) rule Fars."
+  owners:
+    achaemenid-empire: [IR-14]
+- date: "c. -625"
+  note: "About 625 BCE. Cyaxares (about 625–585 BCE) unites the Medes, with Ecbatana (Hamadan) as their capital, and rules the central Zagros and the road to Ray; Ellipi's land is Median. Herodotus's earlier Median kings (Deioces, Phraortes) and his years of Scythian rule are not drawn: Assyrian texts know only many Median city lords before Cyaxares."
+  owners:
+    media: [IR-24, IR-17, IR-22, IR-26, IR-07, IRN-5490, IR-28, IR-04!, IR-20]
+- date: "c. -611"
+  note: "About 611 BCE. After the Mannaeans and Assyrians are defeated at Qablinu (616 BCE), the Medes take Mannea (dates given range from 615 to 609 BCE)."
+  owners:
+    media: [IR-16]
+- date: "c. -590"
+  note: "About 590 BCE. The Medes take Van and end the kingdom of Urartu (some historians think it survived until Cyrus); the lands around Lake Urmia are Median."
+  owners:
+    media: [IR-01, IR-02, IR-03, IR-11]
+
+# ---- The Persian Empire, 550–330 BCE
+- date: "-550"
+  note: "550 BCE. Cyrus the Great, king of Anshan, overthrows Astyages, king of the Medes, and takes over his lands."
+  owners:
+    achaemenid-empire: [IR-24, IR-17, IR-22, IR-26, IR-07, IRN-5490, IR-28, IR-04!, IR-20, IR-16, IR-01, IR-02, IR-03, IR-11, IR-06, IR-08]
+- date: "c. -545"
+  note: "About 545 BCE. In campaigns of about 545–540 BCE, which the sources hardly describe, Cyrus wins the east: Hyrcania, Parthia, Aria, Drangiana and Carmania. Darius I's inscription at Bisotun (520 BCE) lists Parthia, Aria and Drangiana among his provinces, with Maka on the Gulf of Oman; Hyrcania appears in its account of the Parthian revolt, Carmania in his building inscription at Susa."
+  owners:
+    achaemenid-empire: [IR-30, IR-31, IR-12!, IR-27, IR-21, IR-29, IR-13, IR-15, IR-23, IR-25]
+- date: "c. -540"
+  note: "About 540 BCE. Cyrus takes Susa and the last Elamite kingdom; Susa becomes one of the capitals of the Persian kings."
+  owners:
+    achaemenid-empire: [IR-10, IR-18, IR-05]
+- date: "-331-12"
+  note: "December 331 BCE. After Gaugamela, Susa surrenders to Alexander of Macedon."
+  owners:
+    macedon: [IR-10, IR-05]
+- date: "-330-01"
+  note: "January 330 BCE. Alexander defeats the Uxians and forces the Persian Gates, and takes Persepolis and Pasargadae."
+  owners:
+    macedon: [IR-14, IR-18, IR-06, IR-08, IR-25]
+- date: "-330-07"
+  note: "July 330 BCE. Alexander takes Ecbatana; Darius III flees east and is killed by Bessus and his companions near Hecatompylos. Alexander goes on through Parthia and Hyrcania and subdues the Mardi; the satrap of Carmania submits. In the autumn he reaches Phrada in Drangiana, whose satrap Barsaentes flees to India. The Cadusii of the Caspian hills stay outside his rule."
+  owners:
+    macedon: [IR-24, IR-17, IR-22, IR-26, IR-07, IRN-5490, IR-28, IR-04!, IR-20, IR-16, IR-01, IR-02, IR-03, IR-11, IR-30, IR-31, IR-12!, IR-27, IR-21, IR-29, IR-15, IR-23, IR-13]
+
+# ---- Alexander's successors and the Seleucids, 323–148 BCE
+- date: "-323"
+  note: "323 BCE. After Alexander's death Atropates, satrap of Media, keeps the north of Media as his own kingdom, Media Atropatene, with its capital at Ganzak near Lake Urmia; Peithon receives the rest of Media."
+  owners:
+    atropatene: [IR-01, IR-02, IR-03, IR-11]
+- date: "-316"
+  note: "316 BCE. Antigonus the One-Eyed defeats Eumenes at Gabiene, executes Peithon and removes Peucestas from Persis: he is master of Iran, with satraps of his choosing in the east."
+  owners:
+    kingdom-of-antigonus: [IR-10, IR-05, IR-14, IR-18, IR-06, IR-08, IR-25, IR-24, IR-17, IR-22, IR-26, IR-07, IRN-5490, IR-28, IR-04!, IR-20, IR-16, IR-30, IR-31, IR-12!, IR-27, IR-21, IR-29, IR-15, IR-23, IR-13]
+- date: "-311"
+  note: "311 BCE. Seleucus, back in Babylon since 312 BCE, defeats Nicanor, Antigonus's general in Media, and takes Media and Susiana."
+  owners:
+    seleucid-kingdom: [IR-10, IR-05, IR-08, IR-24, IR-17, IR-22, IR-26, IR-07, IRN-5490, IR-28, IR-04!, IR-20, IR-16]
+- date: "c. -308"
+  note: "About 308 BCE. With the Babylonian War over, Seleucus brings the upper satrapies under his rule: Persis, Carmania, Parthia, Hyrcania, Aria and Drangiana."
+  owners:
+    seleucid-kingdom: [IR-14, IR-18, IR-06, IR-25, IR-30, IR-31, IR-12!, IR-27, IR-21, IR-29, IR-15, IR-23, IR-13]
+- date: "c. -238"
+  note: "About 238 BCE. Arsaces I, leader of the Parni, takes Parthia from Andragoras, its satrap, who had broken away from the Seleucids, and then Hyrcania (some date the conquest earlier; the Arsacid era counts from 247 BCE). Hecatompylos is the first Parthian capital. Antiochus III's eastern campaign (210–209 BCE) makes Arsaces II a Seleucid vassal but leaves him his kingdom."
+  owners:
+    parthian-empire: [IR-30, IR-31, IR-12!, IR-27, IR-29]
+- date: "c. -176"
+  note: "About 176 BCE. Phraates I of Parthia (about 176–171 BCE) subdues the Mardi and carries Parthian rule past the Caspian Gates."
+  owners:
+    parthian-empire: [IR-21]
+- date: "c. -150"
+  note: "About 150 BCE. The dynasts of Persis, who had ruled for the Seleucids as frataraka and minted their own coins, make themselves independent; their successors take the title king."
+  owners:
+    persis: [IR-14, IR-06, IR-18, IR-25]
+
+# ---- The Parthian Empire, 148 BCE–224
+- date: "c. -148"
+  note: "About 148 BCE (148 or 147). Mithridates I of Parthia conquers Media and takes Ecbatana."
+  owners:
+    parthian-empire: [IR-24, IR-17, IR-22, IR-26, IR-07, IRN-5490, IR-28, IR-04!, IR-20, IR-16]
+- date: "c. -147"
+  note: "About 147 BCE. Kamnaskires I makes Elymais, the hill country of Khuzestan with Massabatice and Corbiane, a kingdom independent of the Seleucids."
+  owners:
+    elymais: [IR-10, IR-05, IR-08]
+- date: "c. -140"
+  note: "About 140 BCE. After taking Babylonia (141 BCE), Mithridates I occupies Susa and puts Elymais under direct Parthian rule (140/139 BCE); the kings of Persis become his vassals, and Carmania is Parthian. Who held Drangiana after the Seleucids is not known; the Saka settle it from about 130 BCE."
+  owners:
+    parthian-empire: [IR-10, IR-05, IR-08, IR-15, IR-23]
+    none: [IR-13]
+- date: "c. -100"
+  note: "About 100 BCE (the date is not known exactly). Mithridates II (about 124–88 BCE) defeats the Saka who had settled in Drangiana, now Sakastan, which is held for the Parthian king by the house of Suren."
+  owners:
+    parthian-empire: [IR-13]
+- date: "c. -82"
+  note: "About 82 BCE. The kings of Elymais rule their land again, as vassals of the Parthian kings, until the Sasanians."
+  owners:
+    elymais: [IR-10, IR-05, IR-08]
+- date: "c. 20"
+  note: "About 19–20. Gondophares, ruler of Sakastan, makes himself an independent king; his Indo-Parthian kingdom spreads from Sistan to Arachosia and Gandhara."
+  owners:
+    suren-kingdom: [IR-13]
+
+# ---- The Sasanian Empire, 222–636
+- date: "c. 222"
+  note: "About 222. Ardashir, son of Papak and king in Persis since 211/212, takes Kerman, the shores of Persis, Isfahan and Khuzestan, where he ends the kingdom of Elymais (221/222)."
+  owners:
+    sasanian-empire: [IR-14, IR-06, IR-18, IR-25, IR-15, IR-23, IR-04!, IR-10, IR-05, IR-08]
+- date: "224-04-28"
+  note: "28 April 224. Ardashir defeats and kills the Parthian king Artabanus IV at Hormozdgan and takes Media."
+  owners:
+    sasanian-empire: [IR-24, IR-17, IR-22, IR-26, IR-07, IRN-5490, IR-28, IR-20, IR-16]
+- date: "226"
+  note: "226. Ardashir takes Ctesiphon and is crowned king of kings; Media Atropatene submits and becomes a Sasanian province."
+  owners:
+    sasanian-empire: [IR-01, IR-02, IR-03, IR-11]
+- date: "c. 230"
+  note: "About 230. Ardashir turns east. Tabaristan, Gorgan, Abarshahr (Nishapur) and Sakastan accept his rule, some under their own shahs, as Shapur I's inscription at the Ka'ba-ye Zartosht later lists them."
+  owners:
+    sasanian-empire: [IR-30, IR-31, IR-12!, IR-27, IR-21, IR-29, IR-13]
+
+# ---- The Arab conquest and the caliphates, 636–800
+- date: "c. 641"
+  note: "About 641–642. The Arabs of Basra take Tustar (Shushtar) after a long siege, capturing the Persian commander Hormuzan, and Susa and Jundishapur; the Arabic sources disagree on the order and the years. Khuzestan and the hills of Masabadhan are lost to the Sasanians."
+  owners:
+    rashidun: [IR-10, IR-05]
+- date: "642"
+  note: "642. The Arabs defeat the last great Sasanian army at Nahavand and take Hamadan, the central Zagros and Kermanshah."
+  owners:
+    rashidun: [IR-24, IR-17, IR-20, IR-22, IR-16]
+- date: "c. 643"
+  note: "About 643. Isfahan is taken after a siege of some months; Ray, Qom and Qazvin fall (Ray is taken again after a revolt in 651), and Azerbaijan surrenders under the caliph Umar (d. 644). From Basra the Arabs take Tawwaj and Bishapur on the coast of Fars and subdue Kerman (taken again in 650)."
+  owners:
+    rashidun: [IR-04!, IR-08, IR-26, IR-07, IRN-5490, IR-28, IR-01, IR-02, IR-03, IR-11, IR-06, IR-18, IR-15, IR-23]
+- date: "648"
+  note: "648. Istakhr, the city of the Sasanian kings in Fars, surrenders to the Arabs; it rises in 649/650 and is sacked."
+  owners:
+    rashidun: [IR-14, IR-25]
+- date: "651"
+  note: "651. Yazdegerd III, the last Sasanian king, is killed near Merv: the Sasanian Empire ends. Abd Allah ibn Amir's armies take Qumis, Nishapur and the rest of Khorasan, and Gorgan makes a treaty and pays tribute. Tabaristan and Gilan hold out under Gil Gavbara and his son Dabuya, the Dabuyids, with smaller dynasties in the mountains (the Bavandids, the Qarinvandids, the Masmughans of Damavand)."
+  owners:
+    rashidun: [IR-30, IR-31, IR-29, IR-12!, IR-27]
+    dabuyids: [IR-21, IR-19]
+- date: "652"
+  note: "652. Rabi ibn Ziyad takes Zaranj, the capital of Sistan, for the caliphate."
+  owners:
+    rashidun: [IR-13]
+- date: "661"
+  note: "661. Mu'awiya is caliph after Ali's murder; the caliphate's lands in Iran pass to the Umayyads."
+  owners:
+    umayyad-caliphate: [IR-01, IR-02, IR-03, IR-04!, IR-05, IR-06, IR-07, IR-08, IR-10, IR-11, IR-12!, IR-13, IR-14, IR-15, IR-16, IR-17, IR-18, IR-20, IR-22, IR-23, IR-24, IR-25, IR-26, IR-27, IR-28, IR-29, IR-30, IR-31, IRN-5490]
+- date: "684"
+  note: "684. After the death of Yazid I, Iraq recognises Abd Allah ibn al-Zubayr as caliph, and the lands in Iran governed from Basra and Kufa go with it; Abd Allah ibn Khazim holds Khorasan for him. The Kharijites of the Azariqa raid Khuzestan, Fars and Kerman until 699."
+  owners:
+    zubayrids: [IR-01, IR-02, IR-03, IR-04!, IR-05, IR-06, IR-07, IR-08, IR-10, IR-11, IR-12!, IR-13, IR-14, IR-15, IR-16, IR-17, IR-18, IR-20, IR-22, IR-23, IR-24, IR-25, IR-26, IR-27, IR-28, IR-29, IR-30, IR-31, IRN-5490]
+- date: "691"
+  note: "691. Abd al-Malik defeats Mus'ab ibn al-Zubayr at Maskin and takes Iraq; western and southern Iran return to the Umayyads."
+  owners:
+    umayyad-caliphate: [IR-01, IR-02, IR-03, IR-04!, IR-05, IR-06, IR-07, IR-08, IR-10, IR-11, IR-14, IR-15, IR-16, IR-17, IR-18, IR-20, IR-22, IR-23, IR-24, IR-25, IR-26, IR-28, IRN-5490]
+- date: "c. 692"
+  note: "About 691–692. Abd al-Malik wins over Khorasan and Sistan; Abd Allah ibn Khazim refuses to submit and is killed. Gorgan has stopped paying tribute and stays under its own Turkish rulers."
+  owners:
+    umayyad-caliphate: [IR-12!, IR-13, IR-29, IR-30, IR-31]
+    none: [IR-27]
+- date: "717"
+  note: "716–717. Yazid ibn al-Muhallab, governor of Khorasan, takes Gorgan from its Turkish ruler Sul and founds the town of Gorgan; his invasion of Tabaristan fails, but the Dabuyids pay tribute afterwards."
+  owners:
+    umayyad-caliphate: [IR-27]
+- date: "748"
+  note: "748. Abu Muslim, who raised the black banners of the Abbasids near Merv in June 747, takes Nishapur; his general Qahtaba ibn Shabib defeats the Umayyad army at Gorgan (August 748)."
+  owners:
+    abbasid: [IR-30, IR-31, IR-29, IR-12!, IR-27]
+- date: "749"
+  note: "749. Qahtaba takes Ray, defeats the Umayyads near Isfahan and takes Nahavand after a siege; the Abbasid army enters Kufa in September."
+  owners:
+    abbasid: [IR-07, IRN-5490, IR-28, IR-24, IR-17, IR-20, IR-22, IR-26, IR-04!, IR-16, IR-11]
+- date: "750"
+  note: "750. The Abbasids defeat Marwan II on the Great Zab (January 750); the Umayyad governors in Khuzestan, Fars, Kerman, Sistan and Azerbaijan are replaced."
+  owners:
+    abbasid: [IR-01, IR-02, IR-03, IR-05, IR-06, IR-08, IR-10, IR-13, IR-14, IR-15, IR-18, IR-23, IR-25]
+- date: "760"
+  note: "760. An Abbasid army sent by al-Mansur takes Tabaristan (759–760); the last Dabuyid, Khurshid, flees to Gilan and dies in 761, and the Masmughans of Damavand are ended too. The Bavandids and Qarinvandids stay in the mountains as tributaries. Gilan and Daylam keep their own rulers; the Justanid kings of Daylam appear by 791."
+  owners:
+    abbasid: [IR-21]
+    gilan: [IR-19]

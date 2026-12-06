@@ -1,0 +1,93 @@
+id: peroz-is-wars-with-the-hephthalites
+name: Peroz I’s wars with the Hephthalites
+start: "474"
+end: "484"
+tier: B
+summary: The three campaigns in which the Sasanian king Peroz I tried to stop the rise of the Hephthalites, a Hunnic people who had replaced the Kidarites north of the Hindu Kush and helped Peroz himself to the throne in 459. In 474 Peroz attacked them and was ambushed and captured near the border of Gurgan; the Eastern Roman emperor Zeno helped to ransom him. A second campaign, in the late 470s or early 480s, ended in another defeat and capture, and Peroz had to leave his son Kavad as a hostage until the ransom was paid. In 484 he marched again with a great army, by Herat to Balkh, and was killed with several of his sons when the Hephthalite king Khushnavaz, or Akhshunwar, ambushed his army; Procopius tells that the Persians rode into a hidden trench. The Hephthalites took Merv and Herat and raided deep into Iran, and for about two generations Persia paid them tribute and its kings depended on their favour.
+countries: [ir, af, tm]
+sides:
+  - id: sas
+    name: Sasanian Empire
+    polities: [sasanian-empire]
+    ink: orange
+    moves: Sasanian moves
+    success: Sasanian success
+  - id: hep
+    name: Hephthalites
+    polities: [hephthalites]
+    ink: brown
+    moves: Hephthalite moves
+    success: Hephthalite success
+notes:
+  - The wars are told by Procopius, by Joshua the Stylite and by the Armenian Ghazar Parpetsi, and in later Arabic and Persian histories. Their accounts differ on the number and order of Peroz’s campaigns; the dates are approximate.
+sources:
+  - title: Peroz I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Peroz_I
+  - title: Hephthalite–Sasanian War of 484 (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Hephthalite%E2%80%93Sasanian_War_of_484
+  - title: Hephthalites (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Hephthalites
+  - title: Hephthalite (Britannica)
+    url: https://www.britannica.com/topic/Hephthalite
+  - title: Procopius, History of the Wars, book I, chapters 3–4
+  - title: "Khodadad Rezakhani, ReOrienting the Sasanians: East Iran in Late Antiquity (Edinburgh University Press, 2017)"
+steps:
+  - title: Two defeats and a hostage
+    date: 474–482
+    when: "474"
+    borders: "474"
+    countries: [ir, tm, af]
+    body:
+      - "Peroz had won the throne in 459 with Hephthalite help and in about 466, again with Hephthalite allies, defeated the Kidarites and took Balkh. The Hephthalites then became the power in Tokharistan themselves, and in 474 Peroz attacked them. He was ambushed and taken prisoner near the border of Gurgan. Procopius tells that the Hephthalite king made him prostrate himself, and that Peroz did so at sunrise, so that he could claim to be bowing to the sun."
+      - "Released for a ransom that the emperor Zeno helped to pay, Peroz tried again in the late 470s or early 480s and was again defeated and captured. He promised thirty mule loads of silver coins and could pay only twenty, and left his young son Kavad with the Hephthalites until a poll tax raised in Iran paid off the rest."
+    facts:
+      - [Peroz captured, "474, near Gurgan"]
+      - [Second defeat, "late 470s or early 480s"]
+      - [Kavad hostage, "c. 482–484"]
+    markers:
+      - kind: battle
+        side: hep
+        name: Peroz captured
+        date: "474"
+        text: Peroz was ambushed and taken prisoner near the border of Gurgan; the place is approximate.
+        lonlat: [56.0, 37.6]
+    arrows:
+      - side: sas
+        label: Peroz I
+        via: [[54.0, 36.6], [55.2, 37.1], [56.0, 37.55]]
+  - title: The death of Peroz
+    date: "484"
+    when: "484"
+    borders: "485"
+    countries: [af, tm, ir]
+    body:
+      - "In 484 Peroz, against the advice of his nobles, led a great army east, by Herat to Balkh, and refused the envoys of the Hephthalite king Khushnavaz. The Hephthalites ambushed the Persians; Procopius says they lured them into a long hidden trench. Peroz was killed with four of his sons and brothers, his body was never found, and his daughter and treasure were captured."
+      - "The Hephthalites took Merv, Herat and much of Khurasan and raided the empire for two years. The nobles put Peroz’s brother Balash on the throne, who made peace with the rebels in Armenia; Kavad, Peroz’s son, came to the throne in 488 and, when overthrown in 496, won it back two years later with a Hephthalite army. Persia paid the Hephthalites tribute until the reign of Khosrow I."
+    facts:
+      - [Death of Peroz, "484, near Balkh"]
+      - [Hephthalite king, "Khushnavaz (Akhshunwar)"]
+      - [Losses, "Merv, Herat and eastern Khurasan"]
+    markers:
+      - kind: battle
+        side: hep
+        name: Death of Peroz
+        date: "484"
+        text: Peroz and his army were destroyed in an ambush near Balkh; the site is approximate.
+        lonlat: [66.4, 36.5]
+      - kind: taken
+        side: hep
+        name: Merv
+        date: "484"
+        text: The Hephthalites took Merv and other cities of Khurasan after the battle.
+        lonlat: [61.84, 37.6]
+      - kind: taken
+        side: hep
+        name: Herat
+        date: "484"
+        text: Herat fell to the Hephthalites after Peroz’s defeat.
+        lonlat: [62.2, 34.35]
+        lp: l
+    arrows:
+      - side: sas
+        label: Peroz I
+        via: [[58.8, 36.2], [61.0, 35.2], [62.2, 34.4], [64.5, 35.6], [66.3, 36.45]]

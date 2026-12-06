@@ -1,0 +1,104 @@
+id: urartian-conquests-in-transcaucasia
+name: Urartian conquests in Transcaucasia
+start: "c. -786"
+end: "c. -743"
+tier: B
+summary: "The campaigns in which the kings of Urartu, the kingdom of Lake Van, carried their rule north across the Araxes into the plain of Ararat and the lands around Lake Sevan. Argishti I (about 786–764 BCE) fought the lands of Etiuni, Diauehi and Mana year after year, as his annals carved on the rock of Van record, and in 782 BCE built the fortress of Erebuni on a hill above the plain, settling it with 6,600 captives from the west; a few years later he founded Argishtihinili near Armavir as the seat of the new province. His son Sarduri II (about 764–735 BCE) campaigned further north and north-west, against Eriahi in the Shirak plain and Qulha towards the Black Sea, until Tiglath-Pileser III of Assyria defeated him in 743. The Ararat plain stayed Urartian for more than a century; Rusa I later set up an inscription on the shore of Lake Sevan listing the lands he had conquered around it."
+countries: [am, tr, ge, ir]
+sides:
+  - id: ura
+    name: Urartu
+    polities: [urartu]
+    ink: red
+    moves: Urartian moves
+    success: Urartian success
+  - id: tc
+    name: Lands of Transcaucasia (Etiuni, Diauehi, Eriahi, Qulha)
+    polities: []
+    ink: brown
+    moves: Moves of the northern lands
+    success: Success of the northern lands
+notes:
+  - The war is known almost only from Urartian royal inscriptions, written in Urartian with the Assyrian cuneiform script. Where Etiuni, Qulha and several other lands lay is debated; Diauehi is usually placed on the upper Çoruh and Araxes, Eriahi around Gyumri.
+sources:
+  - title: Argishti I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Argishti_I
+  - title: Erebuni Fortress (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Erebuni_Fortress
+  - title: Sarduri II (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sarduri_II
+  - title: Urartu (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Urartu
+  - title: "Paul Zimansky, Ecology and Empire: The Structure of the Urartian State (1985)"
+steps:
+  - title: Erebuni and the plain of Ararat
+    date: c. 786–776 BCE
+    when: "-782"
+    borders: "-780"
+    countries: [am, tr]
+    body:
+      - Urartu had grown up around Lake Van in the 9th century BCE. Its kings Ishpuini and Menua extended it south towards Lake Urmia and north to the Araxes. Menua’s son Argishti I took the war across the river. His annals, cut into the rock of the citadel of Van, record campaigns almost every year against Diauehi, a strong kingdom to the north-west, against Etiuni and other lands to the north, and against Mana (Mannea) to the south-east, with tens of thousands of captives and cattle carried off.
+      - In 782 BCE he built a fortress on the hill of Arin Berd above the Ararat plain. Its foundation inscription says he named it Erebuni “for the might of the land of Biainili and to terrify the enemy”, and settled it with 6,600 prisoners from Hate and Supani in the west. About 776 he founded Argishtihinili further west, near Armavir, with canals that watered the plain. The name Erebuni survives in that of Yerevan.
+    facts:
+      - [Erebuni founded, "782 BCE"]
+      - [Argishtihinili founded, "about 776 BCE"]
+      - [Settlers of Erebuni, "6,600 captives from Hate and Supani"]
+    markers:
+      - kind: capital
+        side: ura
+        name: Tushpa
+        date: about 786 BCE
+        text: The Urartian capital on the rock of Van, where Argishti’s annals are carved.
+        lonlat: [43.33, 38.50]
+      - kind: event
+        side: ura
+        name: Erebuni
+        date: 782 BCE
+        text: The fortress Argishti I built above the Ararat plain; its inscription survives in Yerevan.
+        lonlat: [44.53, 40.14]
+      - kind: event
+        side: ura
+        name: Argishtihinili
+        date: about 776 BCE
+        text: Argishti’s new city near Armavir, seat of the Urartian province in the plain.
+        lonlat: [43.94, 40.10]
+        lp: l
+    arrows:
+      - side: ura
+        label: Argishti I
+        via: [[43.4, 38.6], [43.7, 39.2], [44.1, 39.7], [44.45, 40.05]]
+  - title: Sarduri II in the north
+    date: c. 764–743 BCE
+    when: "-760"
+    borders: "-750"
+    countries: [am, ge, tr]
+    body:
+      - Sarduri II led Urartu at the height of its power. His annals record campaigns from the Ararat plain north-west into Eriahi, the Shirak plain around Gyumri, and against Qulha, a land towards the Black Sea that many scholars connect with later Colchis, and further wars against Etiuni and Mana. In the west he drew the kingdoms of northern Syria into alliance against Assyria.
+      - That alliance brought his defeat. In 743 BCE Tiglath-Pileser III beat Sarduri in Kummuh, and in 735 marched to the walls of Tushpa. The conquests in the north survived the blow. Under Rusa I an inscription on the shore of Lake Sevan listed the lands of the lake he had subdued, and in the 7th century Rusa II built a new provincial seat, Teishebaini, on the hill of Karmir Blur near Erebuni.
+    facts:
+      - [Sarduri II, "about 764–735 BCE"]
+      - [Defeat by Assyria, "743 BCE, in Kummuh"]
+    markers:
+      - kind: event
+        side: ura
+        name: Eriahi
+        date: about 760–750 BCE
+        text: The land around Gyumri in the Shirak plain, conquered by Sarduri II; the marker is placed at Gyumri.
+        lonlat: [43.85, 40.79]
+        lp: l
+      - kind: event
+        side: ura
+        name: Lake Sevan
+        date: about 730 BCE
+        text: Rusa I set up an inscription on the lake’s southern shore listing the lands around it that he had conquered.
+        lonlat: [45.25, 40.18]
+      - kind: capital
+        side: ura
+        name: Tushpa
+        date: about 760 BCE
+        text: The Urartian capital.
+        lonlat: [43.33, 38.50]
+    arrows:
+      - side: ura
+        label: Sarduri II
+        via: [[44.4, 40.15], [44.1, 40.5], [43.85, 40.75]]

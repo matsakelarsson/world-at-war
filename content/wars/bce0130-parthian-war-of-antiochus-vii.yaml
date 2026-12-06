@@ -1,0 +1,96 @@
+id: parthian-war-of-antiochus-vii
+name: Parthian war of Antiochus VII
+start: "-130"
+end: "-129"
+tier: B
+summary: "The last attempt of the Seleucid kings to win back the east from the Parthians. In 130 BCE Antiochus VII Sidetes, who had restored his kingdom in Syria and forced Judea back to obedience, marched east with a large army, with the Judean ruler John Hyrcanus among his allies. He beat the Parthian general Indates on the Great Zab, retook Babylonia and won two more battles, and wintered in Media with his troops billeted on its towns. The Parthian king Phraates II released his prisoner Demetrius II to stir up trouble in Syria. In the spring of 129 the towns rose against the billeted soldiers, Phraates attacked, and Antiochus was killed in battle. His army was destroyed, and the Seleucids never again ruled east of the Euphrates."
+countries: [iq, ir]
+sides:
+  - id: sel
+    name: Seleucid Kingdom and Judea
+    polities: [seleucid-kingdom, hasmonean]
+    ink: orange
+    moves: Seleucid moves
+    success: Seleucid success
+  - id: par
+    name: Parthian Empire
+    polities: [parthian-empire]
+    ink: green
+    moves: Parthian moves
+    success: Parthian success
+notes:
+  - The war is known from Justin (38.10, 39.1), Diodorus, Josephus (Antiquities 13.249–253) and a few Babylonian documents. The figures for Antiochus’s army, 80,000 soldiers followed by 300,000 cooks, servants and others in Justin, are exaggerated. Where he was killed is not known.
+sources:
+  - title: Antiochus VII Sidetes (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Antiochus_VII_Sidetes
+  - title: Phraates II (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Phraates_II
+  - title: "Klaus Schippmann, Arsacids ii. The Arsacid Dynasty (Encyclopaedia Iranica)"
+    url: https://www.iranicaonline.org/articles/arsacids-ii/
+  - title: "Josephus, Antiquities of the Jews, book 13, chapter 8"
+steps:
+  - title: Antiochus VII retakes Babylonia
+    date: 130 BCE
+    when: "-130"
+    borders: "-130-09"
+    countries: [iq, ir]
+    body:
+      - Antiochus VII, brother of the captive Demetrius II, had made himself king in Syria in 138 BCE and besieged Jerusalem from 134. In 130 he set out against Parthia with a large army, its soldiers famous for their silver-nailed boots and the luxury of their camp. John Hyrcanus of Judea marched with him. On the Great Zab, the Lycus of the Greeks, Antiochus defeated the Parthian general Indates and set up a trophy; he waited two days there so that the Jews could keep a festival.
+      - He went on to retake Babylonia and Seleucia, won two more battles and, as winter came, marched into Media. Many of the peoples of the east, Justin says, went over to him, and Phraates II offered terms. Antiochus demanded the release of his brother, the return of all the lands outside Parthia proper and tribute, and the talks failed.
+    facts:
+      - [Battle on the Great Zab, "130 BCE, Seleucid victory"]
+      - [Parthian king, Phraates II]
+      - [Ally, John Hyrcanus I of Judea]
+    markers:
+      - kind: battle
+        side: sel
+        name: Battle of the Lycus
+        date: 130 BCE
+        text: Antiochus defeated the Parthian general Indates on the Great Zab; the marker is placed approximately.
+        lonlat: [43.6, 36.0]
+      - kind: taken
+        side: sel
+        name: Seleucia on the Tigris
+        date: 130 BCE
+        text: Retaken by Antiochus with the rest of Babylonia.
+        lonlat: [44.52, 33.10]
+        lp: l
+      - kind: event
+        side: sel
+        name: Ecbatana
+        date: winter 130–129 BCE
+        text: Antiochus wintered in Media, his soldiers quartered on its towns.
+        lonlat: [48.52, 34.80]
+    arrows:
+      - side: sel
+        label: Antiochus VII
+        phase: 1
+        via: [[38.0, 36.6], [40.5, 36.6], [42.5, 36.3], [43.55, 36.05]]
+      - side: sel
+        phase: 2
+        via: [[43.6, 35.9], [44.2, 34.4], [44.5, 33.2]]
+      - side: sel
+        phase: 3
+        via: [[44.6, 33.2], [46.0, 33.9], [47.4, 34.4], [48.4, 34.75]]
+  - title: The death of Antiochus
+    date: spring 129 BCE
+    when: "-129"
+    borders: "-129"
+    countries: [ir, iq]
+    body:
+      - Phraates released Demetrius II, hoping he would seize the throne in Syria and call his brother home. In the spring of 129 the towns of Media, oppressed by the soldiers billeted on them, rose and killed many in their quarters. When Antiochus hurried to help one of his garrisons with the troops he had at hand, Phraates attacked him. Antiochus was killed, fighting bravely, the sources say, and his army was destroyed or captured.
+      - Phraates sent his body home in a silver coffin and married one of his daughters. Demetrius regained the throne in Syria, but the Seleucid kingdom was reduced to Syria and Cilicia. Phraates himself died soon after, fighting the Saka nomads he had hired against Antiochus.
+    facts:
+      - [Death of Antiochus VII, "129 BCE, in Media"]
+      - [Demetrius II restored, "129 BCE, in Syria"]
+    markers:
+      - kind: battle
+        side: par
+        name: Death of Antiochus VII
+        date: 129 BCE
+        text: Antiochus was killed when Phraates attacked him in Media; the place is not known and the marker is placed approximately.
+        lonlat: [48.0, 34.5]
+    arrows:
+      - side: par
+        label: Phraates II
+        via: [[51.4, 35.6], [50.0, 35.1], [48.3, 34.6]]

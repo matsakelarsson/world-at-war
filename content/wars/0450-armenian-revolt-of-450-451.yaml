@@ -1,0 +1,87 @@
+id: armenian-revolt-of-450-451
+name: Armenian revolt of 450–451
+start: "450"
+end: "451"
+tier: B
+summary: The rising of the Christian Armenian nobility against the Sasanian king Yazdegerd II, who tried to force Zoroastrianism on Persian Armenia. Since the end of the Arsacid kingdom in 428 Armenia had been ruled by a Persian governor, but its princes and church kept their own ways. In 449 the leading nobles were summoned to Ctesiphon and made to renounce Christianity; back home in 450 they rose under the commander Vardan Mamikonian, drove out the Zoroastrian priests, took the fortresses and carried the war into Caucasian Albania. Help asked from the Eastern Roman emperor Marcian did not come, and part of the nobility, led by the governor Vasak Siwni, went over to the Persians. On 26 May 451 a much larger Persian army with war elephants defeated the Armenians on the plain of Avarayr, and Vardan was killed with eight of his commanders. The rebels kept up the fight in the mountains, and in the end Persia gave up the attempt to convert Armenia. The Armenian Church honours Vardan and his companions as saints.
+countries: [am, ir, az, tr]
+sides:
+  - id: arm
+    name: Armenian rebels
+    polities: [armenian-nakharars]
+    ink: blue
+    moves: Armenian moves
+    success: Armenian success
+  - id: sas
+    name: Sasanian Empire
+    polities: [sasanian-empire]
+    ink: orange
+    moves: Sasanian moves
+    success: Sasanian success
+notes:
+  - The revolt is told by two Armenian historians, Elishe, whose History of Vardan and the Armenian War is a work of religious celebration, and Ghazar Parpetsi, writing about 500. Their figures, 66,000 Armenians against a Persian army three times larger, are not reliable.
+sources:
+  - title: Battle of Avarayr (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Avarayr
+  - title: Vardan Mamikonian (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Vardan_Mamikonian
+  - title: Yazdegerd II (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Yazdegerd_II
+  - title: "Elishē, History of Vardan and the Armenian War, translated by Robert W. Thomson (Harvard University Press, 1982)"
+  - title: "Nina Garsoïan, “The Marzpanate (428–652)”, in Richard G. Hovannisian (ed.), The Armenian People from Ancient to Modern Times, vol. 1 (St. Martin’s Press, 1997)"
+steps:
+  - title: The rising
+    date: 449–450
+    when: "450"
+    borders: "450-06"
+    countries: [am, az, ir]
+    body:
+      - "Yazdegerd II and his chief minister Mihr-Narseh wanted the Christians of the empire’s northern provinces to accept the state religion. In 449 the leading Armenian, Iberian and Albanian nobles were called to Ctesiphon and, under threat, renounced their faith. When they returned in 450 with Zoroastrian priests to build fire temples, the Armenians rose. The nobles, the clergy and the people rallied to the sparapet, the commander of Armenia, Vardan Mamikonian; even the Persian-appointed governor Vasak Siwni joined at first."
+      - "The rebels killed or drove out the priests, took the Persian strongholds and sent an army into Caucasian Albania, where Vardan defeated the Persian forces and destroyed fire temples. They sent envoys to Constantinople, but the new emperor Marcian, at peace with Persia, refused to help."
+    facts:
+      - [Nobles renounce Christianity at Ctesiphon, "449"]
+      - [Rising in Armenia, "450"]
+      - [Armenian leader, "Vardan Mamikonian, sparapet"]
+    markers:
+      - kind: event
+        side: arm
+        name: Dvin
+        date: "450"
+        text: The rising began in Persian Armenia when the nobles returned from Ctesiphon with Zoroastrian priests.
+        lonlat: [44.57, 40.0]
+        lp: l
+      - kind: battle
+        side: arm
+        name: Albania
+        date: "450"
+        text: Vardan defeated the Persian forces in Caucasian Albania; the place of the battle is approximate.
+        lonlat: [47.0, 40.9]
+    arrows:
+      - side: arm
+        label: Vardan Mamikonian
+        via: [[44.6, 40.05], [45.5, 40.6], [46.9, 40.9]]
+  - title: Avarayr
+    date: 26 May 451
+    when: "451-05"
+    borders: "451-06"
+    countries: [am, ir]
+    body:
+      - "In 451 a Persian army, with elephants and the heavy cavalry of the guard, marched into Armenia. Vasak Siwni and several other nobles went over to the Persians. The two armies met on the plain of Avarayr in Vaspurakan on 26 May 451. Vardan’s men had some early success, but Vardan was killed with eight of his leading commanders, and the Armenian army broke."
+      - "The survivors took to the mountains and fortresses and kept up a guerrilla war. Leading clergy and nobles were taken to Persia, imprisoned and some put to death. But the war had cost the Persians dearly, and Yazdegerd, at war with the Kidarites in the east, dismissed Vasak and left the Armenians to their faith. The struggle was taken up again by Vardan’s nephew Vahan Mamikonian in 481."
+    facts:
+      - [Battle of Avarayr, "26 May 451, Persian victory"]
+      - [Armenian dead, "Vardan Mamikonian and eight commanders"]
+      - [Outcome, "Persia gave up forcing Zoroastrianism on Armenia"]
+    markers:
+      - kind: battle
+        side: sas
+        name: Battle of Avarayr
+        date: 26 May 451
+        text: The Persians defeated the Armenian army and killed Vardan; the plain lies near today’s Churs in north-western Iran.
+        lonlat: [44.95, 38.95]
+    arrows:
+      - side: sas
+        via: [[46.3, 38.1], [45.5, 38.6], [45.0, 38.92]]
+      - side: arm
+        label: Vardan Mamikonian
+        via: [[44.6, 40.0], [44.8, 39.5], [44.95, 39.0]]

@@ -1,0 +1,105 @@
+id: arab-invasion-of-armenia
+name: Arab invasion of Armenia
+start: "640"
+end: "655"
+tier: B
+summary: The campaigns in which the armies of the Rashidun Caliphate brought Armenia under Arab overlordship. Arab raids from Upper Mesopotamia and Azerbaijan reached Armenia from 640, and in 642 an Arab army sacked Dvin, the old capital of Persian Armenia, carrying off many thousands of captives. The prince Theodore Rshtuni, commander of the Armenians and recognised by Byzantium as ruler of the country, beat back a later invasion. When the Byzantine–Arab truce ran out in 653, Theodore made his own peace with Mu’awiya, governor of Syria, accepting Arab rule on mild terms. The emperor Constans II came to Armenia with an army and wintered at Dvin, but when he left in 654 the Arabs returned; Habib ibn Maslama took Theodosiopolis and Dvin and reached Tiflis, and Theodore was recognised as prince of Armenia under the caliph. Arab authority lapsed during the civil war of 656–661, but in 661 the Armenian princes submitted again to Mu’awiya, now caliph, and paid tribute.
+countries: [am, tr, ge, az]
+sides:
+  - id: rsh
+    name: Rashidun Caliphate
+    polities: [rashidun]
+    ink: green
+    moves: Arab moves
+    success: Arab success
+  - id: arm
+    name: Armenian princes and the Byzantine Empire
+    polities: [armenian-nakharars, byzantium]
+    ink: blue
+    moves: Armenian and Byzantine moves
+    success: Armenian or Byzantine success
+notes:
+  - The Arabic sources (above all al-Baladhuri) and the Armenian ones (the history ascribed to Sebeos, written soon after, and Łewond) disagree about the dates and order of the campaigns; the Arabic accounts merge them into one campaign of Habib ibn Maslama in 645–646. The dates here follow the Armenian sources, which modern historians generally prefer.
+sources:
+  - title: Arab invasion of Armenia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Arab_invasion_of_Armenia
+  - title: Theodore Rshtuni (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Theodore_Rshtuni
+  - title: Habib ibn Maslama al-Fihri (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Habib_ibn_Maslama_al-Fihri
+  - title: "Nina Garsoïan, “The Arab Invasions and the Rise of the Bagratuni (640–884)”, in Richard G. Hovannisian (ed.), The Armenian People from Ancient to Modern Times, vol. 1 (St. Martin’s Press, 1997)"
+  - title: "Robert W. Thomson (trans.), The Armenian History Attributed to Sebeos (Liverpool University Press, 1999)"
+steps:
+  - title: The sack of Dvin
+    date: 640–643
+    when: "640"
+    borders: "642"
+    countries: [am, tr]
+    body:
+      - "The first Arab raid into Armenia, led by Iyad ibn Ghanm from Upper Mesopotamia, is dated 639 or 640 and reached as far as Bitlis. In 642 an Arab army came over the mountains into the plain of Ayrarat and sacked Dvin, the seat of the Persian governors and the Armenian church; the history ascribed to Sebeos says it carried off 35,000 captives."
+      - "In 643 the Arabs invaded again from Azerbaijan, but Theodore Rshtuni, lord of the Rshtunik’ on Lake Van and commander of the Armenians, defeated them and drove them out. The emperor Constans II recognised him as prince of Armenia."
+    facts:
+      - [Dvin sacked, "642"]
+      - [Arab defeat, "643, by Theodore Rshtuni"]
+      - [Armenian leader, "Theodore Rshtuni"]
+    markers:
+      - kind: taken
+        side: rsh
+        name: Dvin
+        date: "642"
+        text: The Arabs sacked the city and took thousands of captives.
+        lonlat: [44.57, 40.0]
+      - kind: battle
+        side: arm
+        name: Theodore Rshtuni’s victory
+        date: "643"
+        text: The Armenians beat back an Arab invasion from Azerbaijan; the site is not known, and the marker is placed in Ayrarat.
+        lonlat: [44.0, 39.75]
+        lp: l
+    arrows:
+      - side: rsh
+        phase: 1
+        via: [[42.1, 38.4], [43.2, 39.2], [44.5, 39.95]]
+      - side: rsh
+        phase: 2
+        via: [[46.3, 38.2], [45.3, 39.2], [44.2, 39.75]]
+  - title: Theodore Rshtuni goes over to the caliphate
+    date: 653–655
+    when: "653"
+    borders: "655"
+    countries: [am, tr, ge]
+    body:
+      - "When the truce between Byzantium and the Arabs ran out in 653, Theodore Rshtuni made a treaty with Mu’awiya, the governor of Syria: Armenia would accept Arab overlordship, keep its own princes and church, provide 15,000 horsemen and receive Arab help against attack. Constans II marched into Armenia with a large army, the local princes rallied to him, and he wintered at Dvin."
+      - "After the emperor left in the spring of 654, an Arab army came north. With its help Theodore drove out the Byzantine garrisons and was recognised as prince of Armenia, Iberia and parts of Albania. Habib ibn Maslama took Theodosiopolis, which the Arabs called Qaliqala, in 655, and an Arab force reached Tiflis. Theodore was taken to Damascus, where he died, and his rival Hamazasp Mamikonian was made prince in his place."
+    facts:
+      - [Treaty with Mu’awiya, "653"]
+      - [Constans II at Dvin, "winter 653–654"]
+      - [Theodosiopolis taken, "655"]
+    markers:
+      - kind: treaty
+        side: rsh
+        name: Theodore’s treaty
+        date: "653"
+        text: Theodore Rshtuni accepted Arab overlordship on terms that left Armenia its princes and church; the marker is at Dvin.
+        lonlat: [44.57, 40.0]
+      - kind: taken
+        side: rsh
+        name: Theodosiopolis
+        date: "655"
+        text: Habib ibn Maslama took the main Byzantine fortress of Armenia, today’s Erzurum.
+        lonlat: [41.27, 39.9]
+      - kind: taken
+        side: rsh
+        name: Tiflis
+        date: c. 655
+        text: The city in Iberia came to terms with the Arabs.
+        lonlat: [44.8, 41.7]
+    arrows:
+      - side: arm
+        phase: 1
+        label: Constans II
+        via: [[39.5, 39.8], [41.3, 39.9], [43.0, 40.1], [44.5, 40.0]]
+      - side: rsh
+        phase: 2
+        label: Habib ibn Maslama
+        via: [[40.2, 38.3], [40.8, 39.2], [41.25, 39.85], [43.0, 40.4], [44.75, 41.65]]

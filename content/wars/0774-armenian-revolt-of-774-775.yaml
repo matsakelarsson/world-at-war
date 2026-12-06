@@ -1,0 +1,66 @@
+id: armenian-revolt-of-774-775
+name: Armenian revolt of 774–775
+start: "774"
+end: "775-04"
+tier: B
+summary: The great rising of the Armenian princes against Abbasid rule, which ended in their defeat at Bagrevand. The caliph al-Mansur had stopped the payments the Umayyads made to the Armenian nobles, raised the taxes and treated the Christian population harshly. In 774 Artavazd Mamikonian killed an Arab tax collector and rose; Mushegh Mamikonian took the lead, and most of the princely houses, even the Bagratunis, who had long sided with the Arabs, joined, while the Artsrunis and the princes of Siwnik stood aside. The rebels destroyed an Arab force but failed to take Karin (Theodosiopolis), and the governor al-Hasan ibn Qahtaba could not put them down. The caliph sent an army of 30,000 Khurasanis under Amir ibn Isma’il, which on 25 April 775 crushed the Armenians on the plain of Bagrevand; Mushegh Mamikonian, Smbat Bagratuni and many other nobles were killed. The Mamikonians and several other houses never recovered, many Armenians emigrated to the Byzantine Empire, and the Bagratunis and Artsrunis became the leading families of Armenia.
+countries: [am, tr]
+sides:
+  - id: arm
+    name: Armenian princes
+    polities: [armenian-nakharars]
+    ink: blue
+    moves: Armenian moves
+    success: Armenian success
+  - id: abb
+    name: Abbasid Caliphate
+    polities: [abbasid]
+    ink: green
+    moves: Abbasid moves
+    success: Abbasid success
+notes:
+  - The revolt is told by the Armenian historian Łewond, a contemporary, and briefly in Arabic sources; Łewond’s and later Armenian accounts differ on who began it.
+sources:
+  - title: Battle of Bagrevand (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Bagrevand
+  - title: Mushegh VI Mamikonian (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mushegh_VI_Mamikonian
+  - title: Smbat VII Bagratuni (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Smbat_VII_Bagratuni
+  - title: "Aram Ter-Ghewondyan, The Arab Emirates in Bagratid Armenia (Calouste Gulbenkian Foundation, 1976)"
+  - title: "Mark Whittow, The Making of Orthodox Byzantium, 600–1025 (Macmillan, 1996)"
+steps:
+  - title: Bagrevand
+    date: 774–775
+    when: "774"
+    borders: "775-04"
+    countries: [am, tr]
+    body:
+      - "The rising began in 774 when Artavazd Mamikonian killed an Arab tax collector and seized the money. Mushegh Mamikonian raised the rest of the country, the Bagratunis joined, and the rebels defeated an Arab force sent against them. In the winter they besieged Karin, today’s Erzurum, but could not take it before the caliph’s army arrived."
+      - "Al-Mansur sent some 30,000 men from Khurasan under Amir ibn Isma’il. The Armenians, 5,000 strong by Łewond’s account, met them on the plain of Bagrevand on 25 April 775 and were destroyed. Mushegh Mamikonian, Smbat Bagratuni and many princes of other houses were killed. The revolt was put down with great harshness, and many families fled to the Byzantine Empire."
+    facts:
+      - [Rising begins, "774"]
+      - [Siege of Karin, "winter 774–775, failed"]
+      - [Battle of Bagrevand, "25 April 775, Abbasid victory"]
+    markers:
+      - kind: siege
+        side: abb
+        name: Siege of Karin
+        date: 774–775
+        text: The rebels besieged the Arab garrison of Theodosiopolis through the winter without taking it.
+        lonlat: [41.27, 39.9]
+      - kind: battle
+        side: abb
+        name: Battle of Bagrevand
+        date: 25 April 775
+        text: The caliph’s Khurasani army destroyed the Armenian rebels and killed their leaders; the site is approximate.
+        lonlat: [42.65, 39.8]
+    arrows:
+      - side: arm
+        phase: 1
+        label: Mushegh Mamikonian
+        via: [[43.8, 40.6], [42.8, 40.2], [41.4, 39.95]]
+      - side: abb
+        phase: 2
+        label: Amir ibn Isma’il
+        via: [[44.6, 38.0], [43.6, 39.0], [42.75, 39.75]]

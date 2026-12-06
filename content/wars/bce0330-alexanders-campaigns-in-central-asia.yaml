@@ -1,0 +1,292 @@
+id: alexanders-campaigns-in-central-asia
+name: Alexander’s campaigns in eastern Iran and Central Asia
+start: "-330-07"
+end: "-327"
+tier: A
+summary: "The three years in which Alexander of Macedon, after the death of Darius III, conquered the eastern satrapies of the Persian Empire: Hyrcania, Aria, Drangiana, Arachosia, Bactria and Sogdiana. Bessus, satrap of Bactria and one of Darius’s murderers, took the royal title as Artaxerxes V, and Satibarzanes of Aria rose behind Alexander’s back. Alexander crossed the Hindu Kush in the spring of 329 BCE, took Bactra and crossed the Oxus, and Bessus was handed over by his own allies. On the Jaxartes he founded Alexandria Eschate, “the Furthest”, but Sogdiana rose under Spitamenes, who destroyed a Macedonian force on the Polytimetus and raided Bactria with Massagetae horsemen for more than a year, until he was beaten at Gabai and killed by his allies. The hardest fighting of Alexander’s career ended in 327 BCE with the storming of the Sogdian Rock and the Rock of Chorienes and his marriage to Roxane, daughter of the Bactrian noble Oxyartes; he left a large garrison in Bactria and marched to India."
+countries: [ir, af, tm, uz, tj]
+sides:
+  - id: mac
+    name: Macedon
+    polities: [macedon]
+    ink: blue
+    moves: Macedonian moves
+    success: Macedonian success
+  - id: per
+    name: Bessus (Artaxerxes V) and the eastern satraps
+    polities: [achaemenid-empire]
+    ink: red
+    moves: Moves of Bessus and Satibarzanes
+    success: Success of Bessus and Satibarzanes
+  - id: sog
+    name: Sogdians and Bactrians under Spitamenes
+    polities: []
+    ink: orange
+    moves: Sogdian moves
+    success: Sogdian success
+  - id: nom
+    name: Sakas and Massagetae
+    polities: [sakas, massagetae]
+    ink: brown
+    moves: Nomad moves
+    success: Nomad success
+notes:
+  - The sources are the same as for the rest of Alexander’s reign, above all Arrian (Anabasis, books 3–4) and Quintus Curtius (books 6–8). They disagree on the order of events in Sogdiana, and many places they name, among them Gabai, the Sogdian Rock and the Rock of Chorienes, cannot be located with confidence.
+sources:
+  - title: Wars of Alexander the Great (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Wars_of_Alexander_the_Great
+  - title: Bessus (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Bessus
+  - title: Spitamenes (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Spitamenes
+  - title: Siege of Cyropolis (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Cyropolis
+  - title: Battle of Jaxartes (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Jaxartes
+  - title: Siege of the Sogdian Rock (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_the_Sogdian_Rock
+  - title: Alexander the Great (Encyclopaedia Iranica)
+    url: https://www.iranicaonline.org/articles/alexander-the-great-356-23-bc/
+  - title: "Frank L. Holt, Into the Land of Bones: Alexander the Great in Afghanistan (University of California Press, 2005)"
+  - title: "A. B. Bosworth, Conquest and Empire: The Reign of Alexander the Great (Cambridge University Press, 1988)"
+  - title: Arrian, Anabasis of Alexander, books 3–4
+steps:
+  - title: Hyrcania, Aria and Drangiana
+    date: July–autumn 330 BCE
+    when: "-330"
+    borders: "-330-08"
+    countries: [ir, af]
+    body:
+      - In July 330 BCE, as Alexander closed in on him near Hecatompylos, Darius III was stabbed and left to die by his own nobles, led by Bessus, satrap of Bactria. Alexander sent the body to Persepolis for royal burial and went on as the avenger of the Persian king. He crossed the Elburz into Hyrcania, where at Zadracarta Darius’s Greek mercenaries and several Persian nobles surrendered to him. News came that Bessus had put on the upright tiara in Bactria and called himself Artaxerxes, King of Kings.
+      - On the road to Bactria Satibarzanes, satrap of Aria, submitted and was left in office, but as soon as Alexander had passed he killed the Macedonian escort and called the Arians to arms. Alexander turned back with a flying column, covered the distance to Artacoana in two days, and Satibarzanes fled. A new city, Alexandria in Aria, probably at Herat, was founded to hold the province. In Drangiana, at Phrada, Alexander uncovered or alleged a plot against himself. His cavalry commander Philotas was tried and executed, and Philotas’s father Parmenion was killed on Alexander’s orders at Ecbatana.
+    facts:
+      - [Death of Darius III, "July 330 BCE, near Hecatompylos"]
+      - [Bessus, "proclaimed himself King Artaxerxes V in Bactria"]
+      - [Execution of Philotas, "autumn 330 BCE, at Phrada"]
+    markers:
+      - kind: event
+        side: per
+        name: Hecatompylos
+        date: July 330 BCE
+        text: Darius III was killed by Bessus and his fellow conspirators on the road east near here.
+        lonlat: [54.35, 36.13]
+        lp: b
+      - kind: event
+        side: mac
+        name: Zadracarta
+        date: summer 330 BCE
+        text: The chief town of Hyrcania, where Alexander rested and received the surrender of Darius’s Greek mercenaries; placed near modern Gorgan.
+        lonlat: [54.43, 36.84]
+      - kind: taken
+        side: mac
+        name: Artacoana
+        date: autumn 330 BCE
+        text: The Arian capital, reached by Alexander in two days of forced marches when Satibarzanes revolted; Alexandria in Aria (Herat) was founded nearby.
+        lonlat: [62.20, 34.35]
+      - kind: event
+        side: mac
+        name: Phrada
+        date: autumn 330 BCE
+        text: The Drangian capital (Farah), where Philotas was tried and executed; Alexander renamed the town Prophthasia, “Anticipation”.
+        lonlat: [62.11, 32.37]
+    arrows:
+      - side: mac
+        label: Alexander
+        phase: 1
+        via: [[54.35, 36.13], [54.5, 36.7], [56.5, 37.1], [58.6, 36.6], [60.5, 35.6]]
+      - side: mac
+        phase: 2
+        via: [[60.5, 35.6], [61.4, 35.0], [62.1, 34.4]]
+      - side: mac
+        phase: 3
+        via: [[62.2, 34.3], [61.9, 33.4], [62.1, 32.45]]
+  - title: Over the Hindu Kush
+    date: winter 330 – spring 329 BCE
+    when: "-329"
+    borders: "-330-12"
+    countries: [af]
+    body:
+      - From Drangiana Alexander went up the Helmand valley and into Arachosia, where a garrison town, perhaps the origin of Kandahar, held the road. In midwinter he crossed into the Paropamisadae, the land around Kabul, and founded Alexandria in the Caucasus near Begram, at the foot of the Hindu Kush, which the Greeks took for part of the Caucasus. Meanwhile Satibarzanes came back to Aria with 2,000 horsemen from Bessus; Alexander’s officer Erigyius killed him in single combat, and the revolt collapsed.
+      - In the spring of 329 the army crossed the Hindu Kush, probably by the Khawak pass, in deep snow and short of food; Bessus had laid waste the land beyond. Rather than fight, Bessus fled north across the Oxus with his Sogdian allies, and Aornos and Bactra fell to Alexander without resistance. He made the old Persian noble Artabazus satrap of Bactria.
+    facts:
+      - [Alexandria in the Caucasus, "founded winter 330–329 BCE, near Begram"]
+      - [Death of Satibarzanes, "killed by Erigyius in single combat"]
+      - [Crossing of the Hindu Kush, "spring 329 BCE"]
+    markers:
+      - kind: event
+        side: mac
+        name: Alexandria in Arachosia
+        date: winter 330–329 BCE
+        text: A garrison town on the road through Arachosia, usually placed at Old Kandahar.
+        lonlat: [65.71, 31.61]
+      - kind: event
+        side: mac
+        name: Alexandria in the Caucasus
+        date: winter 330–329 BCE
+        text: Founded at the foot of the Hindu Kush, probably at Begram, north of Kabul.
+        lonlat: [69.27, 35.00]
+        lp: l
+      - kind: event
+        side: mac
+        name: Khawak pass
+        date: spring 329 BCE
+        text: The probable route of the army across the Hindu Kush, made in snow and hunger.
+        lonlat: [69.82, 35.66]
+      - kind: taken
+        side: mac
+        name: Bactra
+        date: spring 329 BCE
+        text: The capital of Bactria, abandoned by Bessus and taken without a fight.
+        lonlat: [66.90, 36.76]
+    arrows:
+      - side: mac
+        label: Alexander
+        phase: 1
+        via: [[62.1, 32.4], [64.3, 31.4], [65.7, 31.6]]
+      - side: mac
+        phase: 2
+        via: [[65.7, 31.65], [67.2, 32.9], [68.4, 34.0], [69.2, 34.9]]
+      - side: mac
+        phase: 3
+        via: [[69.3, 35.05], [69.8, 35.6], [69.0, 36.3], [67.6, 36.7], [66.95, 36.76]]
+      - side: per
+        label: Bessus
+        phase: 3
+        via: [[66.9, 36.8], [66.6, 37.3], [66.5, 38.1]]
+  - title: Bessus, Maracanda and the Jaxartes
+    date: summer–autumn 329 BCE
+    when: "-329"
+    borders: "-329-06"
+    countries: [uz, tj]
+    body:
+      - Alexander crossed the Oxus on rafts of hides stuffed with straw. Bessus’s allies, the Sogdian lord Spitamenes and Dataphernes, gave him up, and Ptolemy brought him in. Alexander had him flogged and sent to Bactra, where his nose and ears were cut off in the Persian manner, and later to Ecbatana to be executed. Alexander took Maracanda (Samarkand) and went on to the Jaxartes, the Syr Darya, the northern edge of the Persian Empire, where he began building Alexandria Eschate, “the Furthest”, at Khujand.
+      - Then Sogdiana rose. The garrisons of seven towns along the river were killed. Alexander took them back one by one, Cyropolis, the strongest, by entering through a dry river bed; he was hit by a stone there. Across the Jaxartes Saka horsemen gathered to mock him, and he crossed under the cover of his catapults and defeated them. Meanwhile Spitamenes besieged the citadel of Maracanda, and a relief force sent against him was surrounded on the Polytimetus (the Zeravshan) and destroyed, with more than 2,000 dead. Alexander hurried back; Spitamenes withdrew into the desert, and Alexander laid waste the valley. He spent the winter at Bactra.
+    facts:
+      - [Bessus handed over, "summer 329 BCE"]
+      - [Alexandria Eschate, "founded 329 BCE, at Khujand"]
+      - [Defeat on the Polytimetus, "autumn 329 BCE, over 2,000 Macedonians killed"]
+    markers:
+      - kind: event
+        side: mac
+        name: Crossing of the Oxus
+        date: summer 329 BCE
+        text: The army crossed on rafts of stuffed hides in five days; the place is not known and the marker is placed approximately.
+        lonlat: [66.6, 37.3]
+      - kind: taken
+        side: mac
+        name: Maracanda
+        date: summer 329 BCE
+        text: The Sogdian capital (Samarkand); its citadel was later besieged by Spitamenes.
+        lonlat: [66.98, 39.67]
+      - kind: siege
+        side: mac
+        name: Cyropolis
+        date: autumn 329 BCE
+        text: The strongest of the rebel towns, founded by Cyrus; Alexander’s men entered by a dry stream bed under the wall. Usually placed at Istaravshan.
+        lonlat: [69.00, 39.91]
+        lp: b
+      - kind: battle
+        side: mac
+        name: Battle of the Jaxartes
+        date: autumn 329 BCE
+        text: Alexander crossed the river under catapult cover and routed the Saka horsemen.
+        lonlat: [69.70, 40.36]
+      - kind: event
+        side: mac
+        name: Alexandria Eschate
+        date: 329 BCE
+        text: “Alexandria the Furthest”, built on the Jaxartes at Khujand.
+        lonlat: [69.62, 40.28]
+        lp: l
+      - kind: battle
+        side: sog
+        name: Battle of the Polytimetus
+        date: autumn 329 BCE
+        text: Spitamenes surrounded and destroyed a Macedonian relief force on the Zeravshan; the marker is placed approximately, west of Samarkand.
+        lonlat: [66.4, 39.75]
+        lp: l
+    arrows:
+      - side: mac
+        label: Alexander
+        phase: 1
+        via: [[66.9, 36.8], [66.6, 37.3], [66.7, 38.3], [66.9, 39.6]]
+      - side: mac
+        phase: 2
+        via: [[67.0, 39.7], [68.0, 39.9], [69.0, 40.1], [69.6, 40.3]]
+      - side: sog
+        label: Spitamenes
+        phase: 3
+        via: [[65.5, 39.9], [66.2, 39.75], [66.9, 39.67]]
+    areas:
+      - style: contested
+        side: sog
+        label: Revolt of Sogdiana, 329 BCE (approximate)
+        atoms: [UZ-SA, UZ-JI, UZ-QA, UZ-NW, TJ-SU]
+  - title: Spitamenes
+    date: 328 BCE
+    when: "-328"
+    borders: "-328-06"
+    countries: [uz, tj, af]
+    body:
+      - In the spring of 328 Alexander divided his army into columns that swept through Sogdiana, taking strongholds and planting garrisons and new towns. Spitamenes, now allied with Massagetae horsemen from the desert, struck behind him into Bactria, surprised a fort near Bactra and carried off its herds, until Craterus caught the raiders on the edge of the desert.
+      - In the autumn, at a banquet at Maracanda, Alexander killed Cleitus, the officer who had saved his life at the Granicus, after a drunken quarrel over the king’s Persian manners. In the winter Coenus defeated Spitamenes at Gabai, on the border of Sogdiana and the Massagetae. Spitamenes’ Bactrian and Sogdian followers deserted him, and the Massagetae, Arrian says, cut off his head and sent it to Alexander to buy peace. Alexander spent the rest of the winter at Nautaca.
+    facts:
+      - [Death of Cleitus, "autumn 328 BCE, at Maracanda"]
+      - [Battle of Gabai, "winter 328 BCE, Macedonian victory"]
+      - [Death of Spitamenes, "killed by the Massagetae, winter 328–327 BCE"]
+    markers:
+      - kind: event
+        side: mac
+        name: Maracanda
+        date: autumn 328 BCE
+        text: Alexander killed Cleitus here at a banquet.
+        lonlat: [66.98, 39.67]
+      - kind: held
+        side: mac
+        name: Bactra
+        date: 328 BCE
+        text: Spitamenes and the Massagetae raided the country around the city.
+        lonlat: [66.90, 36.76]
+      - kind: event
+        side: mac
+        name: Nautaca
+        date: winter 328–327 BCE
+        text: Alexander’s winter quarters, probably near Shahrisabz; the marker is placed approximately.
+        lonlat: [66.83, 39.05]
+    arrows:
+      - side: nom
+        label: Spitamenes and the Massagetae
+        via: [[64.8, 38.6], [65.6, 37.6], [66.6, 36.9]]
+      - side: mac
+        label: Craterus
+        via: [[66.9, 36.75], [66.0, 37.0], [65.3, 37.4]]
+  - title: The rocks and Roxane
+    date: spring 327 BCE
+    when: "-327"
+    borders: "-327-04"
+    countries: [uz, tj, af]
+    body:
+      - The last Sogdian nobles held out on mountain strongholds. On the Sogdian Rock, where Oxyartes had placed his family, the defenders told Alexander he would need soldiers with wings. Some 300 volunteers climbed the cliff at night with iron tent pegs and ropes, and the garrison surrendered at the sight of them on the summit. Among the captives was Oxyartes’ daughter Roxane, whom Alexander married. The Rock of Chorienes in Paraetacene, surrounded by a deep ravine, surrendered after the Macedonians bridged it and Oxyartes persuaded its lord to give in.
+      - Back in Bactra Alexander tried to make his Macedonians prostrate themselves before him in the Persian way, and the historian Callisthenes, who refused, was arrested after a plot among the royal pages. Alexander left Amyntas in Bactria with 10,000 foot and 3,500 horse, many of them Greek settlers in the new towns, and in the early summer of 327 crossed the Hindu Kush again to invade India. Bactria and Sogdiana stayed under Macedonian rule, though the settlers rose to go home in 325 and again after his death.
+    facts:
+      - [Sogdian Rock, "spring 327 BCE, taken by 300 climbers"]
+      - [Marriage to Roxane, "327 BCE"]
+      - [Garrison left in Bactria, "10,000 foot and 3,500 horse under Amyntas"]
+    markers:
+      - kind: capital
+        side: mac
+        name: Bactra
+        date: spring 327 BCE
+        text: Where Callisthenes was arrested after the pages’ plot.
+        lonlat: [66.90, 36.76]
+      - kind: event
+        side: mac
+        name: Alexandria in the Caucasus
+        date: early summer 327 BCE
+        text: Alexander recrossed the Hindu Kush here on his way to India.
+        lonlat: [69.27, 35.00]
+        lp: l
+    arrows:
+      - side: mac
+        label: To India
+        via: [[66.95, 36.76], [68.2, 36.5], [69.4, 35.7], [69.3, 35.05], [70.4, 34.5]]

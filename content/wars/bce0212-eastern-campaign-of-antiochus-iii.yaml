@@ -1,0 +1,212 @@
+id: eastern-campaign-of-antiochus-iii
+name: Eastern campaign of Antiochus III
+start: "-212"
+end: "-205"
+tier: A
+summary: "The seven-year expedition, the “anabasis”, in which the Seleucid king Antiochus III marched through the upper satrapies to the Hindu Kush and back, restoring his authority over the kingdoms that had broken away in the east. In 212 BCE he forced Xerxes of Sophene, in the Armenian highlands, to pay tribute. In 210 he took the temple treasure of Ecbatana to pay for the war, and in 209 crossed the desert to Hecatompylos and the Elburz into Hyrcania; Arsaces II of Parthia became his ally. In 208 he defeated Euthydemus of Bactria on the Arius river and besieged him in Bactra for two years, until a treaty recognised Euthydemus as king in return for elephants and supplies. Antiochus then crossed the Hindu Kush, renewed his friendship with the Indian king Sophagasenus, came home through Arachosia and Carmania, and in 205 sailed down the Gulf to Gerrha, which bought its freedom with silver and incense. He returned with the title “the Great”, though the eastern kings stayed in power as his vassals."
+countries: [tr, ir, tm, af, pk, sa, bh]
+sides:
+  - id: sel
+    name: Seleucid Kingdom
+    polities: [seleucid-kingdom]
+    ink: orange
+    moves: Seleucid moves
+    success: Seleucid success
+  - id: sop
+    name: Sophene
+    polities: []
+    ink: purple
+    moves: Moves of Sophene
+    success: Success of Sophene
+  - id: par
+    name: Parthia
+    polities: [parthian-empire]
+    ink: green
+    moves: Parthian moves
+    success: Parthian success
+  - id: bac
+    name: Greco-Bactrian Kingdom
+    polities: [bactria]
+    ink: blue
+    moves: Bactrian moves
+    success: Bactrian success
+notes:
+  - The main source is Polybius (8.23, 10.27–31, 10.48–49, 11.34, 13.9), whose account of the eastern years survives only in fragments; Justin adds a few lines. Gerrha, the trading city of eastern Arabia, has not been located with certainty, nor have Tambrax and Sirynx in Hyrcania.
+sources:
+  - title: Antiochus III the Great (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Antiochus_III_the_Great
+  - title: Battle of the Arius (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Arius
+  - title: Euthydemus I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Euthydemus_I
+  - title: Antiochus III the Great (Britannica)
+    url: https://www.britannica.com/biography/Antiochus-III-the-Great
+  - title: "John D. Grainger, The Seleukid Empire of Antiochus III (223–187 BC) (Pen and Sword, 2015)"
+  - title: "Frank L. Holt, Thundering Zeus: The Making of Hellenistic Bactria (University of California Press, 1999)"
+  - title: "Polybius, Histories, books 8, 10, 11 and 13"
+steps:
+  - title: Sophene
+    date: 212 BCE
+    when: "-212"
+    borders: "-212"
+    countries: [tr, am]
+    body:
+      - Antiochus III had put down the revolt of Molon, lost the Fourth Syrian War to Egypt at Raphia and in 213 BCE ended the rebellion of his cousin Achaeus in Asia Minor. In 212 he turned to the east, where the Seleucid hold had weakened for half a century. His first target was Xerxes, king of Sophene, the Armenian land between the upper Euphrates and the Tigris, whose father had stopped paying tribute.
+      - Antiochus besieged Xerxes in his royal city, Arsamosata. Xerxes came to terms. He paid 300 talents with 1,000 horses and 1,000 mules, kept his kingdom and married Antiochus’s sister Antiochis. In Greater Armenia, to the east, the king’s generals Artaxias and Zariadres ruled as Seleucid governors.
+    facts:
+      - [Siege of Arsamosata, "212 BCE"]
+      - [Tribute of Sophene, "300 talents, 1,000 horses, 1,000 mules"]
+    markers:
+      - kind: siege
+        side: sel
+        name: Arsamosata
+        date: 212 BCE
+        text: The royal city of Sophene, besieged by Antiochus until Xerxes submitted; placed approximately, east of Elazığ.
+        lonlat: [39.6, 38.7]
+      - kind: capital
+        side: sel
+        name: Antioch
+        date: 212 BCE
+        text: The Seleucid royal city in Syria.
+        lonlat: [36.16, 36.20]
+    arrows:
+      - side: sel
+        label: Antiochus III
+        via: [[36.2, 36.3], [37.5, 37.2], [38.6, 38.0], [39.5, 38.65]]
+  - title: Ecbatana, Parthia and Hyrcania
+    date: 210–209 BCE
+    when: "-210"
+    borders: "-210"
+    countries: [ir, tm]
+    body:
+      - In 210 BCE Antiochus was in Media. At Ecbatana he stripped the temple of Aene, which still kept its gilded columns and silver roof tiles, and struck nearly 4,000 talents of coin to pay for the war. In 209 he marched east against Arsaces II of Parthia, who filled in the underground water channels on the desert road. Antiochus sent cavalry ahead to protect them, crossed the desert and took Hecatompylos, the Parthian royal city.
+      - From there he crossed Mount Labus, the eastern Elburz, into Hyrcania, fighting his way through narrow passes held by Parthian troops and hill peoples, and took the towns of Tambrax and Sirynx; Sirynx fell after a siege when its defenders massacred the Greek townspeople and tried to break out. Justin says Arsaces fought bravely and was in the end received as an ally. Parthia kept its king and its land, as a Seleucid ally.
+    facts:
+      - [Temple treasure of Ecbatana, "nearly 4,000 talents (Polybius)"]
+      - [Hecatompylos taken, "209 BCE"]
+      - [Parthian king, Arsaces II]
+    markers:
+      - kind: event
+        side: sel
+        name: Ecbatana
+        date: 210 BCE
+        text: Antiochus took the treasure of the temple of Aene to pay for the expedition.
+        lonlat: [48.52, 34.80]
+      - kind: taken
+        side: sel
+        name: Hecatompylos
+        date: 209 BCE
+        text: The Parthian royal city, taken after the march across the desert.
+        lonlat: [54.35, 36.13]
+        lp: b
+      - kind: event
+        side: sel
+        name: Mount Labus
+        date: 209 BCE
+        text: The army fought its way over the pass into Hyrcania; the route is approximate.
+        lonlat: [54.6, 36.6]
+    arrows:
+      - side: sel
+        label: Antiochus III
+        phase: 1
+        via: [[48.5, 34.8], [51.4, 35.6], [53.3, 35.6], [54.3, 36.1]]
+      - side: sel
+        phase: 2
+        via: [[54.4, 36.2], [54.6, 36.6], [54.5, 37.0]]
+  - title: The battle of the Arius
+    date: 208 BCE
+    when: "-208"
+    borders: "-208"
+    countries: [af, tm]
+    body:
+      - Euthydemus, a Greek from Magnesia, had overthrown the descendants of Diodotus, the governor who had made Bactria a kingdom, and ruled from Bactra over Bactria, Sogdiana and probably Margiana and Aria. When Antiochus marched into Aria, Euthydemus sent 10,000 horsemen to hold the crossings of the Arius, the Hari Rud.
+      - Antiochus reached the river by forced marches, crossed at night and attacked at dawn with his cavalry and guard, while the Bactrian horse came on in waves. He led the charges himself, had a horse killed under him and lost several teeth from a blow in the mouth. The Bactrians broke, and Euthydemus withdrew to Bactra.
+    facts:
+      - [Battle of the Arius, "208 BCE, Seleucid victory"]
+      - [Bactrian cavalry, "10,000 (Polybius)"]
+    markers:
+      - kind: battle
+        side: sel
+        name: Battle of the Arius
+        date: 208 BCE
+        text: Antiochus crossed the Hari Rud and broke the Bactrian cavalry; the crossing was probably downstream of Herat, and the marker is placed approximately.
+        lonlat: [61.4, 35.0]
+      - kind: capital
+        side: bac
+        name: Bactra
+        date: 208 BCE
+        text: The capital of Euthydemus.
+        lonlat: [66.90, 36.76]
+    arrows:
+      - side: sel
+        label: Antiochus III
+        via: [[56.5, 36.5], [58.6, 36.3], [60.4, 35.6], [61.3, 35.05]]
+      - side: bac
+        label: Euthydemus
+        via: [[61.5, 35.1], [63.5, 35.9], [65.3, 36.5], [66.8, 36.75]]
+  - title: The siege of Bactra and the peace
+    date: 208–206 BCE
+    when: "-208"
+    borders: "-206"
+    countries: [af]
+    body:
+      - Antiochus laid siege to Bactra, one of the strongest cities of the east, for two years. In the end Euthydemus sent his friend Teleas to argue that he was no rebel, since he had seized power by overthrowing the rebels, and that the nomads gathering on the northern frontier would overrun both of them if they went on fighting.
+      - Antiochus agreed, and received Euthydemus’s son Demetrius, whom he promised one of his daughters in marriage. Euthydemus kept the title of king and gave the Seleucid army supplies and his elephants. Under Demetrius the Greco-Bactrian kingdom would soon cross the Hindu Kush into India.
+    facts:
+      - [Siege of Bactra, "208–206 BCE"]
+      - [Peace, "Euthydemus recognised as king, elephants given"]
+    markers:
+      - kind: siege
+        side: bac
+        name: Bactra
+        date: 208–206 BCE
+        text: Held by Euthydemus through a two-year siege, ended by a treaty that left him king.
+        lonlat: [66.90, 36.76]
+    areas:
+      - style: outline
+        side: bac
+        label: Greco-Bactrian Kingdom, recognised in 206 BCE (approximate)
+        atoms: [AF-BAL, AF-JOW, AF-SAM, AF-KDZ, AF-TAK, AF-BGL, AF-FYB, AF-SAR, UZ-SU, TJ-KT]
+  - title: India, Carmania and Gerrha
+    date: 206–205 BCE
+    when: "-206"
+    borders: "-205"
+    countries: [af, pk, ir, sa, bh]
+    body:
+      - Antiochus crossed the Hindu Kush and came down into the Kabul valley, where he renewed his friendship with Sophagasenus, king of the Indians, and took more elephants, bringing his herd to about 150. He left Androsthenes of Cyzicus to collect the money Sophagasenus had promised and marched home through Arachosia and Drangiana, wintering in Carmania.
+      - In 205 BCE he sailed down the Gulf against Gerrha, the rich trading city of eastern Arabia. The Gerrhaeans asked him not to take from them what the gods had given, perpetual peace and freedom; he agreed for 500 talents of silver, 1,000 talents of frankincense and 200 talents of the scented oil called stacte, and visited the island of Tylos (Bahrain). He returned to Seleucia in 204 as Antiochus the Great.
+    facts:
+      - [Elephants, "about 150 after the meeting with Sophagasenus"]
+      - [Price of Gerrha’s freedom, "500 talents of silver, 1,000 of frankincense, 200 of stacte"]
+      - [Title, "Megas, “the Great”"]
+    markers:
+      - kind: event
+        side: sel
+        name: Kabul valley
+        date: 206 BCE
+        text: Antiochus renewed his friendship with the Indian king Sophagasenus; where they met is not known.
+        lonlat: [69.17, 34.53]
+      - kind: event
+        side: sel
+        name: Carmania
+        date: winter 206–205 BCE
+        text: The army wintered here on its way back; the marker is placed near Kerman.
+        lonlat: [57.08, 30.28]
+      - kind: event
+        side: sel
+        name: Tylos
+        date: 205 BCE
+        text: Antiochus visited the island (Bahrain) after Gerrha had bought its freedom; Gerrha itself lay on the Arabian coast opposite.
+        lonlat: [50.55, 26.07]
+        lp: l
+    arrows:
+      - side: sel
+        label: Antiochus III
+        phase: 1
+        via: [[66.9, 36.7], [68.6, 35.9], [69.2, 34.6]]
+      - side: sel
+        phase: 2
+        via: [[69.1, 34.4], [67.5, 32.6], [65.7, 31.6], [62.2, 31.0], [59.5, 30.0], [57.1, 30.3]]
+      - side: sel
+        phase: 3
+        via: [[56.3, 27.2], [53.5, 26.8], [51.0, 26.3]]

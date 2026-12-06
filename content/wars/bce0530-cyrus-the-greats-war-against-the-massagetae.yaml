@@ -1,0 +1,59 @@
+id: cyrus-the-greats-war-against-the-massagetae
+name: Cyrus the Great’s war against the Massagetae
+start: "-530"
+end: "-530"
+tier: B
+summary: "The last war of Cyrus II, founder of the Achaemenid Empire, against the Massagetae, nomads east of the Caspian Sea, in which he was killed. Herodotus, who says he chose the most believable of many stories, tells that Cyrus first sought to marry their widowed queen Tomyris and, when she refused, bridged the river that bounded her land. He left a camp full of wine for the Massagetae to take; a third of their army under Spargapises, the queen’s son, fell on it, feasted and was cut down or captured in its sleep, and Spargapises killed himself in captivity. In the battle that followed, the fiercest Herodotus knew of between non-Greeks, the Persian army was destroyed and Cyrus died; Tomyris, he says, plunged the king’s head into a skin filled with blood. Other Greek writers tell of a death in battle with other peoples or in bed. Cyrus was buried at Pasargadae, and his son Cambyses II succeeded him in 530 BCE."
+countries: [tm, uz, kz, ir]
+sides:
+  - id: per
+    name: Achaemenid Empire
+    polities: [achaemenid-empire]
+    ink: teal
+    moves: Persian moves
+    success: Persian success
+  - id: mas
+    name: Massagetae
+    polities: [massagetae]
+    ink: brown
+    moves: Massagetan moves
+    success: Massagetan success
+notes:
+  - Herodotus (Histories 1.201–216) is the main account. Ctesias says Cyrus died of a wound received fighting the Derbices, and Xenophon’s Cyropaedia that he died peacefully at home. The river Herodotus calls the Araxes has been taken for the Amu Darya, the Syr Darya and others; where the Massagetae lived and where the battle was fought are not known.
+  - Babylonian business documents show that Cambyses was recognised as king by the end of August 530 BCE.
+sources:
+  - title: Tomyris (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tomyris
+  - title: Massagetae (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Massagetae
+  - title: Tomb of Cyrus (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tomb_of_Cyrus
+  - title: "Muhammad A. Dandamayev, Cyrus iii. Cyrus II the Great (Encyclopaedia Iranica)"
+    url: https://www.iranicaonline.org/articles/cyrus-iii/
+  - title: "Herodotus, Histories, book 1, chapters 201–216"
+steps:
+  - title: The death of Cyrus
+    date: 530 BCE
+    when: "-530"
+    borders: "-530"
+    countries: [tm, uz, ir]
+    body:
+      - Cyrus had conquered Media, Lydia, Babylonia and the east. In 530 BCE he turned against the Massagetae, who lived on the plains beyond a great river east of the Caspian. Herodotus says Tomyris, their queen, warned him to rule his own people and leave hers alone, and offered to fight on either bank. Cyrus crossed, left his weakest troops in a camp stocked with wine and withdrew. The Massagetae who took the camp were overpowered while they lay drunk, and the queen’s son Spargapises was captured and killed himself.
+      - Tomyris then gathered her whole army. The battle, Herodotus says, was long and fought at close quarters, until most of the Persians lay dead, Cyrus among them. Whatever the truth of the story, Cyrus died in 530, probably on the north-eastern frontier, and was buried in the stone tomb that still stands at Pasargadae.
+    facts:
+      - [Death of Cyrus, "530 BCE"]
+      - [Queen of the Massagetae, "Tomyris (Herodotus)"]
+      - [Successor, Cambyses II]
+    markers:
+      - kind: battle
+        side: mas
+        name: Land of the Massagetae
+        date: 530 BCE
+        text: Where the battle was fought is not known; the marker is placed near the lower Amu Darya, one of the places proposed for the Massagetae of Herodotus.
+        lonlat: [60.5, 41.5]
+      - kind: event
+        side: per
+        name: Pasargadae
+        date: 530 BCE
+        text: Cyrus’s royal city in Fars, where his tomb still stands.
+        lonlat: [53.17, 30.20]

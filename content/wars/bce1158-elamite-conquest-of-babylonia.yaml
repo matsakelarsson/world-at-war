@@ -1,0 +1,105 @@
+id: elamite-conquest-of-babylonia
+name: Elamite conquest of Babylonia
+start: "c. -1158"
+end: "c. -1155"
+tier: B
+summary: "The war in which Elam ended the Kassite dynasty of Babylon, which had ruled Babylonia for more than four centuries. Shutruk-Nakhunte, king of Elam, who was related by marriage to the Kassite royal house, invaded Babylonia about 1158 BCE, deposed King Zababa-shuma-iddina after a reign of a year and took the cities of the north. He carried off to Susa many of the land’s great monuments, among them the victory stele of Naram-Sin of Akkad and, probably, the stele of Hammurabi’s laws, and dedicated them to the Elamite god Inshushinak. His son Kutir-Nahhunte fought on against the last Kassite king, Enlil-nadin-ahi, who held out for about three years before he was taken to Elam. Later Babylonian tradition held that the Elamites also carried off the statue of Marduk from Babylon. The Second Dynasty of Isin took up the struggle, and Nebuchadnezzar I struck back at Elam a generation later."
+countries: [iq, ir]
+sides:
+  - id: elam
+    name: Elam
+    polities: [elam]
+    ink: purple
+    moves: Elamite moves
+    success: Elamite success
+  - id: bab
+    name: Kassite Babylonia
+    polities: [babylonia]
+    ink: blue
+    moves: Babylonian moves
+    success: Babylonian success
+notes:
+  - Dates follow the middle chronology and are approximate. The war is known from Shutruk-Nakhunte’s inscriptions on the monuments he took, from later Babylonian chronicles and literary texts, and from a letter of an Elamite king, probably Shutruk-Nakhunte, claiming the throne of Babylon by descent from a Kassite princess.
+  - The monuments were found at Susa by the French excavations of 1898–1902 and are now in the Louvre.
+sources:
+  - title: Shutruk-Nakhunte (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Shutruk-Nakhunte
+  - title: Enlil-nadin-ahi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Enlil-nadin-ahi
+  - title: Victory Stele of Naram-Sin (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Victory_Stele_of_Naram-Sin
+  - title: "Daniel T. Potts, The Archaeology of Elam (2nd ed., 2016), chapter 7"
+  - title: "Amélie Kuhrt, The Ancient Near East c. 3000–330 BC, vol. 1 (1995), chapter 7"
+steps:
+  - title: Shutruk-Nakhunte in Babylonia
+    date: c. 1158 BCE
+    when: "-1158"
+    borders: "-1158"
+    countries: [iq, ir]
+    body:
+      - Shutruk-Nakhunte came to the throne of Elam about 1184 BCE and ruled from Susa over the lowlands of Khuzestan and the highlands of Anshan. When Zababa-shuma-iddina became king in Babylon, Shutruk-Nakhunte, who may have been married to a daughter of the earlier Kassite king Meli-Shipak II, claimed the throne himself. About 1158 he marched into Babylonia, deposed Zababa-shuma-iddina and took the towns of the north, among them Sippar, Eshnunna, Akkad and Dur-Kurigalzu.
+      - He took the monuments of their temples home as booty. On the stele of Naram-Sin, set up a thousand years earlier, he added an inscription saying that he had carried it off from Sippar and brought it to Elam for his god Inshushinak. The stele of Hammurabi’s laws, with part of its text erased, and statues of the Akkadian king Manishtushu ended up at Susa too, probably in the same campaign.
+    facts:
+      - [Invasion, "about 1158 BCE"]
+      - [King deposed, Zababa-shuma-iddina]
+      - [Booty, "the stele of Naram-Sin, probably the stele of Hammurabi"]
+    markers:
+      - kind: capital
+        side: elam
+        name: Susa
+        date: about 1158 BCE
+        text: Shutruk-Nakhunte’s capital, where he set up the monuments taken from Babylonia in the temple of Inshushinak.
+        lonlat: [48.26, 32.19]
+      - kind: taken
+        side: elam
+        name: Sippar
+        date: about 1158 BCE
+        text: The stele of Naram-Sin was taken from here, Shutruk-Nakhunte’s inscription says.
+        lonlat: [44.25, 33.06]
+        lp: l
+      - kind: taken
+        side: elam
+        name: Eshnunna
+        date: about 1158 BCE
+        text: Statues and monuments from the city were carried to Susa.
+        lonlat: [44.73, 33.48]
+      - kind: capital
+        side: bab
+        name: Babylon
+        date: about 1158 BCE
+        text: The Kassite capital.
+        lonlat: [44.42, 32.54]
+        lp: l
+    arrows:
+      - side: elam
+        label: Shutruk-Nakhunte
+        via: [[48.2, 32.3], [46.8, 33.0], [45.4, 33.4], [44.4, 33.1]]
+  - title: The end of the Kassite dynasty
+    date: c. 1157–1155 BCE
+    when: "-1157"
+    borders: "-1155"
+    countries: [iq]
+    body:
+      - Shutruk-Nakhunte went home and left the war to his son Kutir-Nahhunte. In Babylon Enlil-nadin-ahi, the last Kassite king, held out for about three years. Then Kutir-Nahhunte defeated him and took him to Elam, about 1155 BCE, ending the dynasty that had ruled Babylonia since the 16th century.
+      - Babylonian texts written centuries later remember Kutir-Nahhunte as a destroyer of temples who carried the statue of Marduk away to Elam. Elam did not hold Babylonia for long. A new line of kings from Isin, the Second Dynasty of Isin, took over the country, and its greatest king, Nebuchadnezzar I, made war on Elam to bring Marduk home.
+    facts:
+      - [Last Kassite king, "Enlil-nadin-ahi (about 1157–1155 BCE)"]
+      - [Elamite commander, Kutir-Nahhunte]
+    markers:
+      - kind: taken
+        side: elam
+        name: Babylon
+        date: about 1155 BCE
+        text: Enlil-nadin-ahi was defeated and taken to Elam; later tradition says the statue of Marduk was carried off as well.
+        lonlat: [44.42, 32.54]
+        lp: l
+      - kind: event
+        side: bab
+        name: Isin
+        date: about 1155 BCE
+        text: The Second Dynasty of Isin took over Babylonia after the fall of the Kassites.
+        lonlat: [45.27, 31.88]
+    arrows:
+      - side: elam
+        label: Kutir-Nahhunte
+        via: [[48.0, 32.2], [46.5, 32.6], [44.6, 32.6]]

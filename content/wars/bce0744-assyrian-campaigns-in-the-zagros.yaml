@@ -1,0 +1,144 @@
+id: assyrian-campaigns-in-the-zagros
+name: Assyrian campaigns in the Zagros
+start: "-744"
+end: "-672"
+tier: B
+summary: "The wars in which the kings of the Neo-Assyrian Empire carried their rule into the central Zagros, against the Median chiefdoms and the kingdoms of Mannea and Ellipi. Tiglath-Pileser III campaigned there in 744 BCE, made provinces of Parsua and Bit-Hamban and in 737 marched against the Medes as far as Mount Bikni, taking tribute from their chiefs. Sargon II fought over Mannea with Urartu, which backed rebels against the Mannean kings he supported; in 716 he annexed Harhar and Kishesim as provinces, renaming Harhar Kar-Sharrukin, and in 715 deported a Mannean governor named Daiukku. Esarhaddon fought the “distant Medes” on the edge of the salt desert, and in 672 bound the Median city lords by oath to support his heir Ashurbanipal. Assyria never ruled the Medes fully, and within half a century they took part in its destruction."
+countries: [ir, iq]
+sides:
+  - id: as
+    name: Assyria
+    polities: [assyria]
+    ink: red
+    moves: Assyrian moves
+    success: Assyrian success
+  - id: med
+    name: Median chiefdoms
+    polities: [medes]
+    ink: olive
+    moves: Median moves
+    success: Median success
+  - id: man
+    name: Mannea
+    polities: [mannea]
+    ink: teal
+    moves: Mannean moves
+    success: Mannean success
+notes:
+  - The wars are known from the annals and letters of the Assyrian kings, who claimed victory every year. The places they name are hard to locate. Mount Bikni is identified by some with Damavand and by others with Alvand near Hamadan, and the site of Harhar is unknown. Whether Daiukku is the Deioces whom Herodotus calls the first king of the Medes is debated.
+sources:
+  - title: Tiglath-Pileser III (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tiglath-Pileser_III
+  - title: Sargon II (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sargon_II
+  - title: Mannaeans (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mannaeans
+  - title: The Succession Treaties of Esarhaddon (Oracc, Nimrud project)
+    url: https://oracc.museum.upenn.edu/nimrud/livesofobjects/successiontreaties/
+  - title: "D. J. Wiseman, “The Vassal-Treaties of Esarhaddon”, Iraq 20 (1958)"
+  - title: "Muhammad A. Dandamayev and Ilya Gershevitch, Media (Encyclopaedia Iranica)"
+    url: https://www.iranicaonline.org/articles/media/
+  - title: "Amélie Kuhrt, The Ancient Near East c. 3000–330 BC, vol. 2 (1995), chapter 13"
+steps:
+  - title: Tiglath-Pileser III and the Medes
+    date: 744 and 737 BCE
+    when: "-744"
+    borders: "-744"
+    countries: [ir, iq]
+    body:
+      - The Assyrians had raided the central Zagros since the 9th century; Shalmaneser III first named the Medes, the Amadai, in 834 BCE. Tiglath-Pileser III went further. In 744, his second year, he marched into Namri, Bit-Sangibuti, Bit-Hamban and Parsua, the valleys along the road from the Diyala to Hamadan, deported their people and made Parsua and Bit-Hamban Assyrian provinces.
+      - In 737 he campaigned again, this time against the Medes themselves, and claimed to have reached Mount Bikni, at the edge of their land. The many small Median “city lords” paid tribute in horses, cattle and lapis lazuli, but no Median king appears in his records.
+    facts:
+      - [Provinces made, "Parsua and Bit-Hamban, 744 BCE"]
+      - [Campaign to Mount Bikni, "737 BCE"]
+    markers:
+      - kind: event
+        side: as
+        name: Parsua
+        date: 744 BCE
+        text: A land in the valleys of the Zagros, probably around Kermanshah, made an Assyrian province; the marker is placed approximately.
+        lonlat: [47.0, 34.4]
+      - kind: event
+        side: as
+        name: Mount Bikni
+        date: 737 BCE
+        text: The furthest point Tiglath-Pileser claimed to reach among the Medes. It may be Alvand, where the marker is placed, or Damavand.
+        lonlat: [48.47, 34.66]
+      - kind: capital
+        side: as
+        name: Kalhu
+        date: 744 BCE
+        text: The Assyrian royal city (Nimrud).
+        lonlat: [43.33, 36.10]
+    arrows:
+      - side: as
+        label: Tiglath-Pileser III
+        via: [[44.6, 34.4], [45.6, 34.4], [46.6, 34.4], [48.2, 34.7]]
+  - title: Sargon II, Mannea and Harhar
+    date: 716–713 BCE
+    when: "-716"
+    borders: "-715"
+    countries: [ir]
+    body:
+      - Mannea, the kingdom south of Lake Urmia, was Assyria’s ally against Urartu. In 716 BCE the Mannean king Aza was killed by rebels whom Rusa I of Urartu supported, and his brother Ullusunu, who took the throne, went over to Urartu. Sargon II marched in, punished the rebel lords, and accepted Ullusunu’s submission, leaving him on the throne. Returning in 715, he deported Daiukku, a Mannean governor who had sided with Urartu, with his family to Hamath in Syria.
+      - On the same campaigns Sargon annexed Kishesim and Harhar, towns on the road to Media, rebuilt Harhar as an Assyrian provincial seat and called it Kar-Sharrukin, “Fort Sargon”. In 714 his eighth campaign began with a parade of loyalty in Mannea before he turned against Urartu. In 713 he took tribute from Ellipi and from dozens of Median city lords.
+    facts:
+      - [Kar-Sharrukin, "Harhar renamed and made a province, 716 BCE"]
+      - [Daiukku deported, "715 BCE"]
+    markers:
+      - kind: event
+        side: as
+        name: Mannea
+        date: 716–715 BCE
+        text: Sargon forced Ullusunu, who had gone over to Urartu after the killing of his brother, to submit, and left him on the throne. The marker is placed near Qalaichi, the probable Mannean capital Izirtu.
+        lonlat: [46.18, 36.55]
+      - kind: taken
+        side: as
+        name: Harhar (Kar-Sharrukin)
+        date: 716 BCE
+        text: Taken and made an Assyrian province; its site is unknown and the marker is placed approximately, on the road to Media.
+        lonlat: [47.8, 34.6]
+        lp: b
+    arrows:
+      - side: as
+        label: Sargon II
+        phase: 1
+        via: [[44.5, 35.6], [45.5, 36.0], [46.1, 36.4]]
+      - side: as
+        phase: 2
+        via: [[46.1, 36.3], [46.9, 35.4], [47.7, 34.7]]
+  - title: Esarhaddon and the Median city lords
+    date: 676–672 BCE
+    when: "-676"
+    borders: "-672"
+    countries: [ir]
+    body:
+      - Esarhaddon sent his armies against the “distant Medes” who lived near the salt desert, at the foot of Mount Bikni, and carried off their chiefs. Other city lords came to Nineveh to ask for help against their rivals and accepted Assyrian overseers.
+      - In 672 BCE Esarhaddon made the Median rulers swear to support his son Ashurbanipal as heir. Copies of these oaths, one for each ruler, were found at Nimrud, and another at Tell Tayinat in Turkey; Medes also served as guards at his court. A few years later, Assyrian prayers to the sun god asked whether Kashtaritu, a chief allied with Mannaeans and Cimmerians, would take Assyrian towns; some historians identify him with Phraortes, whom Herodotus names as the second king of the Medes.
+    facts:
+      - [Succession treaties, "672 BCE, with Median city lords"]
+      - [Found at, "Nimrud (Kalhu) and Tell Tayinat"]
+    markers:
+      - kind: treaty
+        side: as
+        name: Kalhu
+        date: 672 BCE
+        text: The tablets of the oaths sworn by Median rulers to support Ashurbanipal were found in the temple of Nabu here.
+        lonlat: [43.33, 36.10]
+      - kind: capital
+        side: as
+        name: Nineveh
+        date: 672 BCE
+        text: Esarhaddon’s capital.
+        lonlat: [43.15, 36.36]
+        lp: l
+      - kind: event
+        side: med
+        name: Distant Medes
+        date: about 676 BCE
+        text: Esarhaddon campaigned against Medes living near the salt desert; the marker is placed approximately, on the edge of the Dasht-e Kavir.
+        lonlat: [51.8, 35.0]
+    arrows:
+      - side: as
+        label: Esarhaddon’s army
+        via: [[44.6, 34.4], [46.6, 34.4], [48.5, 34.8], [50.5, 35.1], [51.6, 35.05]]

@@ -1,0 +1,126 @@
+id: ardashir-is-war-against-the-parthians
+name: Ardashir I’s war against the Parthians
+start: "c. 220"
+end: "227"
+tier: B
+summary: The war in which Ardashir, a prince of Pars in south-western Iran, overthrew the Parthian Arsacid dynasty and founded the Sasanian Empire. The Parthian Empire was split between the brothers Artabanus IV and Vologases VI when Ardashir, who had made himself king of Pars after the death of his father Papak and his brother Shapur, began to take the lands around it, Kerman, Isfahan and Khuzestan, and the Gulf kingdom of Characene. Artabanus marched against him and was defeated and killed on the plain of Hormozdgan on 28 April 224. Ardashir took the title King of Kings of Iran, and in the following years the great Parthian noble houses submitted to him, Vologases was driven out of Mesopotamia and Ardashir entered Ctesiphon, probably in 226. An attack on Hatra failed, but by the end of the decade Ardashir ruled most of what the Parthians had held, from Mesopotamia to Merv and Sistan.
+countries: [ir, iq]
+sides:
+  - id: sas
+    name: Ardashir I
+    polities: [sasanian-empire, persis]
+    ink: orange
+    moves: Ardashir’s moves
+    success: Ardashir’s success
+  - id: par
+    name: Parthian Empire
+    polities: [parthian-empire]
+    ink: purple
+    moves: Parthian moves
+    success: Parthian success
+notes:
+  - The rise of Ardashir is told mainly by al-Tabari, from Sasanian traditions, and in the Middle Persian romance Kar-Namag i Ardashir, which mixes history and legend. The date of Hormozdgan is fixed by an inscription of Shapur I at Bishapur; the order of Ardashir’s earlier conquests and the year he took Ctesiphon (226 or 227) are uncertain.
+sources:
+  - title: Ardashir I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ardashir_I
+  - title: Battle of Hormozdgan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Hormozdgan
+  - title: Artabanus IV of Parthia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Artabanus_IV_of_Parthia
+  - title: Ardashir I (Britannica)
+    url: https://www.britannica.com/biography/Ardashir-I
+  - title: "Touraj Daryaee, Sasanian Persia: The Rise and Fall of an Empire (I. B. Tauris, 2009)"
+steps:
+  - title: From Pars to Hormozdgan
+    date: c. 220–224
+    when: "220"
+    borders: "223"
+    countries: [ir, iq]
+    body:
+      - "Ardashir had made himself master of Pars in the years after 212, in a struggle with the local kings at Istakhr and with his own brother Shapur, and built his capital at Ardashir-Khwarrah, today’s Firuzabad. The Parthian king Artabanus IV, still fighting his brother Vologases VI for the throne, paid little attention at first. Ardashir took Kerman and set one of his sons over it, defeated and killed the governor of Isfahan, took Susa in Khuzestan and conquered Characene at the head of the Gulf."
+      - "Artabanus then marched against him. The two armies met on the plain of Hormozdgan, probably near Ram-Hormoz in Khuzestan, on 28 April 224. Ardashir’s cavalry won, and Artabanus was killed. Rock reliefs at Firuzabad show Ardashir unhorsing the Parthian king and his son Shapur killing the Parthian chief minister."
+    facts:
+      - [Battle of Hormozdgan, "28 April 224, Persian victory"]
+      - [Artabanus IV, "killed in the battle"]
+      - [Ardashir’s capital, "Ardashir-Khwarrah (Firuzabad)"]
+    markers:
+      - kind: capital
+        side: sas
+        name: Ardashir-Khwarrah
+        date: before 224
+        text: The round city Ardashir built in Pars before his victory, today’s Firuzabad.
+        lonlat: [52.54, 28.84]
+        lp: l
+      - kind: taken
+        side: sas
+        name: Kerman
+        date: before 224
+        text: Ardashir took the province and made one of his sons its king.
+        lonlat: [57.08, 30.28]
+      - kind: taken
+        side: sas
+        name: Isfahan
+        date: before 224
+        text: Ardashir defeated and killed its governor, Shadh-Shapur.
+        lonlat: [51.67, 32.65]
+      - kind: taken
+        side: sas
+        name: Characene
+        date: before 224
+        text: The Gulf kingdom at the mouth of the Tigris fell to Ardashir.
+        lonlat: [47.6, 30.95]
+        lp: l
+      - kind: battle
+        side: sas
+        name: Battle of Hormozdgan
+        date: 28 April 224
+        text: Artabanus IV was defeated and killed; the site is uncertain and the marker is placed near Ram-Hormoz.
+        lonlat: [49.6, 31.27]
+    arrows:
+      - side: sas
+        phase: 1
+        via: [[52.6, 28.9], [55.0, 29.6], [57.0, 30.2]]
+      - side: sas
+        phase: 1
+        via: [[52.8, 29.9], [52.2, 31.3], [51.7, 32.6]]
+      - side: sas
+        phase: 2
+        via: [[52.7, 29.9], [50.9, 30.6], [49.65, 31.25]]
+      - side: par
+        phase: 2
+        label: Artabanus IV
+        via: [[48.5, 34.8], [48.6, 33.0], [49.5, 31.4]]
+  - title: King of Kings
+    date: 224–227
+    when: "224-04"
+    borders: "227"
+    countries: [ir, iq]
+    body:
+      - "After Hormozdgan Ardashir called himself King of Kings of Iran. Media and the north submitted, and the great Parthian noble houses, the Suren, Karen and others, accepted him as their overlord and kept their lands. Vologases VI was driven out of Mesopotamia, and Ardashir entered Ctesiphon, probably in 226, where he may have been crowned."
+      - "In 226 or 227 he attacked Hatra, the walled caravan city of northern Mesopotamia, and failed. He then turned east, where the kings of Merv, Abarshahr (Nishapur) and Sistan and the rulers of Turan and Makran submitted. The war with Rome over the Mesopotamian frontier followed in the 230s."
+    facts:
+      - [Ctesiphon taken, "226 (some date it 227)"]
+      - [Siege of Hatra, "226–227, failed"]
+      - [Title, "King of Kings of Iran (shahanshah)"]
+    markers:
+      - kind: taken
+        side: sas
+        name: Ctesiphon
+        date: c. 226
+        text: Ardashir took the Parthian winter capital on the Tigris.
+        lonlat: [44.58, 33.09]
+        lp: l
+      - kind: held
+        side: none
+        name: Hatra
+        date: 226–227
+        text: The fortified city held out against Ardashir; it fell only in 240.
+        lonlat: [42.72, 35.59]
+        lp: l
+    arrows:
+      - side: sas
+        phase: 1
+        via: [[48.3, 32.2], [46.5, 32.6], [44.7, 33.1]]
+      - side: sas
+        phase: 2
+        via: [[44.6, 33.2], [43.6, 34.6], [42.8, 35.5]]

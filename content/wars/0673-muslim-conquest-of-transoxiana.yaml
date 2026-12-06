@@ -1,0 +1,242 @@
+id: muslim-conquest-of-transoxiana
+name: Muslim conquest of Transoxiana
+start: "673"
+end: "715"
+tier: A
+summary: The Arab conquest of the lands beyond the Oxus (Amu Darya), the rich oasis kingdoms of Sogdia, Khwarazm and Tokharistan. From Merv, the Umayyad governors of Khurasan raided across the river from 673, forcing Bukhara and Samarkand to pay tribute, but the civil wars of the caliphate and feuds among the Arab tribes of Khurasan held back any lasting conquest for thirty years, while the rebel Musa ibn Abd Allah ibn Khazim ruled Termez on his own. In 705 the governor of Iraq, al-Hajjaj ibn Yusuf, appointed Qutayba ibn Muslim to Khurasan. In ten years of yearly campaigns Qutayba took Balkh and Lower Tokharistan, conquered Bukhara after four hard seasons, crushed the revolt of Nezak Tarkhan, intervened in Khwarazm and took Samarkand in 712, and led his armies to Shash and Ferghana on the Syr Darya. When the new caliph Sulayman turned against al-Hajjaj’s men, Qutayba rebelled and was killed by his own troops in 715. The native princes remained in place as tributaries, and the conquest was contested for another generation in the wars with the Türgesh.
+countries: [uz, tj, tm, af, kg]
+sides:
+  - id: uma
+    name: Umayyad Caliphate
+    polities: [umayyad-caliphate]
+    ink: green
+    moves: Arab moves
+    success: Arab success
+  - id: trx
+    name: Princes of Sogdia, Khwarazm and Tokharistan
+    polities: [sogdian-city-states, kwarezm, tokhara-yabghus]
+    ink: teal
+    moves: Sogdian and Tokharian moves
+    success: Sogdian or Tokharian success
+  - id: trk
+    name: Turks
+    polities: []
+    ink: brown
+    moves: Turkish moves
+    success: Turkish success
+notes:
+  - The campaigns are known mainly from al-Tabari, who drew on the Khurasani historian al-Mada’ini; Chinese annals record the embassies the Sogdian princes sent to the Tang court asking for help. The chronology of Qutayba’s campaigns follows H. A. R. Gibb.
+sources:
+  - title: Muslim conquest of Transoxiana (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Muslim_conquest_of_Transoxiana
+  - title: Qutayba ibn Muslim (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Qutayba_ibn_Muslim
+  - title: Siege of Samarkand (712) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Samarkand_(712)
+  - title: Abd Allah ibn Khazim al-Sulami (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Abd_Allah_ibn_Khazim_al-Sulami
+  - title: "H. A. R. Gibb, The Arab Conquests in Central Asia (Royal Asiatic Society, 1923)"
+  - title: "Hugh Kennedy, The Great Arab Conquests (Weidenfeld & Nicolson, 2007)"
+  - title: "C. E. Bosworth, “Qutayba b. Muslim”, Encyclopaedia of Islam, 2nd ed., vol. V (Brill, 1986)"
+steps:
+  - title: Raids across the Oxus
+    date: 673–683
+    when: "673"
+    borders: "674"
+    countries: [uz, tm]
+    body:
+      - "After the conquest of Persia the Arabs held Merv and Khurasan up to the Oxus, and in 671 the governor of Iraq, Ziyad ibn Abi Sufyan, settled some 50,000 Arab warriors with their families in Merv and the towns around it. In 673 his son Ubayd Allah ibn Ziyad crossed the river, took Paykand and Ramitan and defeated the army of Bukhara, which was ruled by a queen, known to the Arabs as the Khatun, for her young son. She bought peace with tribute."
+      - "In 676 Sa’id ibn Uthman, a son of the third caliph, led an army to Samarkand and returned with hostages from the Sogdian nobility, and in 681 Salm ibn Ziyad wintered beyond the river for the first time and raided Khwarazm. But these were raids for booty and tribute: the Arabs built no garrisons, and the Sogdian kings stopped paying as soon as the armies had gone."
+    facts:
+      - [First crossing in force, "673, Ubayd Allah ibn Ziyad"]
+      - [Samarkand raided, "676, Sa’id ibn Uthman"]
+      - [Arab settlers in Khurasan, "c. 50,000 warriors from 671"]
+    markers:
+      - kind: event
+        side: uma
+        name: Merv
+        date: "671"
+        text: The capital of Khurasan, where Ziyad settled Arab warriors from Basra and Kufa.
+        lonlat: [61.84, 37.6]
+      - kind: taken
+        side: uma
+        name: Paykand
+        date: "673"
+        text: The merchant town south-west of Bukhara was taken in the first great raid across the Oxus.
+        lonlat: [63.95, 39.75]
+        lp: l
+      - kind: battle
+        side: uma
+        name: Bukhara
+        date: "673"
+        text: The army of the queen of Bukhara was defeated, and she agreed to pay tribute.
+        lonlat: [64.42, 39.77]
+      - kind: event
+        side: uma
+        name: Samarkand
+        date: "676"
+        text: Sa’id ibn Uthman forced the city to give hostages.
+        lonlat: [66.97, 39.65]
+    arrows:
+      - side: uma
+        phase: 1
+        label: Ubayd Allah ibn Ziyad
+        via: [[61.85, 37.65], [62.9, 38.6], [63.6, 39.1], [63.95, 39.7], [64.35, 39.75]]
+      - side: uma
+        phase: 2
+        label: Sa’id ibn Uthman
+        via: [[64.5, 39.75], [65.7, 39.7], [66.9, 39.65]]
+  - title: Musa ibn Khazim at Termez
+    date: 683–704
+    when: "683"
+    borders: "700"
+    countries: [uz, tm, af, tj]
+    body:
+      - "The death of the caliph Yazid I in 683 and the civil war that followed broke the Arab hold on Khurasan. The Arab tribes there fought each other, and Abd Allah ibn Khazim of the Sulaym ruled the province on his own until he was killed in 691. His son Musa, with a band of followers, seized the fortress of Termez on the Oxus in about 689 and held it for fifteen years against the local princes and the Turks, at times with their help."
+      - "The Umayyads won the civil war in 692, and their new governors tried again. Al-Muhallab ibn Abi Sufra besieged Kish in Sogdia for two years from about 699 without taking it. In 704 Uthman ibn Mas’ud, sent from Merv, allied with the princes of the region, defeated and killed Musa and took Termez."
+    facts:
+      - [Second civil war, "683–692"]
+      - [Musa holds Termez, "c. 689–704"]
+      - [Siege of Kish, "c. 699–701, al-Muhallab"]
+    markers:
+      - kind: held
+        side: none
+        name: Termez
+        date: c. 689–704
+        text: Musa ibn Abd Allah ibn Khazim held the fortress on the Oxus as his own principality until he was killed in 704.
+        lonlat: [67.28, 37.22]
+      - kind: siege
+        side: trx
+        name: Kish
+        date: c. 699–701
+        text: Al-Muhallab besieged the Sogdian city for two years and withdrew after a peace for tribute.
+        lonlat: [66.83, 39.06]
+  - title: Qutayba takes Balkh and Bukhara
+    date: 705–710
+    when: "705"
+    borders: "710"
+    countries: [uz, tm, af]
+    body:
+      - "Qutayba ibn Muslim, a commander from Basra trusted by al-Hajjaj, arrived in Merv in 705 and took Balkh and Lower Tokharistan that spring; the Hephthalite prince Nezak Tarkhan of Badghis submitted and joined his army. In 706 he crossed the Oxus and took Paykand, which revolted as soon as he left and was taken again with great slaughter. In 707 and 708 the Sogdians of Bukhara and their allies, with Turkish help, held him off in heavy fighting."
+      - "In 709 a direct attack on Bukhara, following a plan sent by al-Hajjaj, caught the Sogdian alliance by surprise, and the city fell. Qutayba set up the young prince Tughshada as ruler and quartered Arabs in the town. Nezak then fled from the Arab camp and raised Tokharistan in revolt with the Yabghu, its nominal overlord. Qutayba crushed the revolt in 710; Nezak surrendered on a promise of safety and was executed."
+    facts:
+      - [Balkh retaken, "spring 705"]
+      - [Bukhara taken, "709"]
+      - [Revolt of Nezak Tarkhan, "709–710"]
+    markers:
+      - kind: taken
+        side: uma
+        name: Balkh
+        date: "705"
+        text: Qutayba’s first campaign brought Lower Tokharistan back under tribute.
+        lonlat: [66.9, 36.76]
+      - kind: taken
+        side: uma
+        name: Paykand
+        date: "706"
+        text: Taken, lost to a revolt and stormed again; its rich merchants were killed or enslaved.
+        lonlat: [63.95, 39.75]
+        lp: l
+      - kind: taken
+        side: uma
+        name: Bukhara
+        date: "709"
+        text: The city fell after four years of fighting; Tughshada was made its ruler under Arab control.
+        lonlat: [64.42, 39.77]
+      - kind: battle
+        side: uma
+        name: Revolt of Nezak
+        date: 709–710
+        text: The Hephthalite prince of Badghis raised Tokharistan against the Arabs and was defeated and executed.
+        lonlat: [63.13, 34.98]
+    arrows:
+      - side: uma
+        phase: 1
+        label: Qutayba ibn Muslim
+        via: [[61.9, 37.55], [64.0, 36.9], [66.8, 36.75]]
+      - side: uma
+        phase: 2
+        via: [[61.9, 37.7], [63.6, 39.1], [63.95, 39.7]]
+      - side: uma
+        phase: 3
+        via: [[63.6, 39.15], [64.0, 39.5], [64.4, 39.75]]
+      - side: trx
+        phase: 3
+        label: Nezak Tarkhan
+        via: [[64.4, 39.7], [64.0, 38.0], [63.4, 36.3], [63.15, 35.05]]
+  - title: Khwarazm and Samarkand
+    date: 711–712
+    when: "712"
+    borders: "712-12"
+    countries: [uz, tm]
+    body:
+      - "In 712 the Khwarazmshah asked Qutayba for help against his rebellious brother Khurrazad. Qutayba marched down the Oxus, defeated and executed the rebels, and imposed a heavy tribute on Khwarazm, which was left under its shah with an Arab governor beside him."
+      - "From Khwarazm Qutayba turned without warning on Samarkand, the greatest city of Sogdia, whose king Ghurak had replaced the ruler friendly to the Arabs. The Sogdians called on the Turks and the princes of Shash and Ferghana for help, but the relieving army was ambushed and defeated, and after a siege of about a month Ghurak surrendered. Samarkand paid a huge tribute and received an Arab garrison; Qutayba had the idols of its temples burned and a mosque built in the citadel."
+    facts:
+      - [Khwarazm, "712, Arab intervention and tribute"]
+      - [Siege of Samarkand, "712, Arab victory"]
+      - [King of Samarkand, "Ghurak (c. 710–738)"]
+    markers:
+      - kind: taken
+        side: uma
+        name: Khwarazm
+        date: "712"
+        text: Qutayba defeated the shah’s brother Khurrazad and made Khwarazm pay a heavy tribute.
+        lonlat: [60.75, 41.7]
+      - kind: siege
+        side: uma
+        name: Siege of Samarkand
+        date: "712"
+        text: After a relieving army of Sogdians and Turks was ambushed, Ghurak surrendered the city.
+        lonlat: [66.97, 39.65]
+    arrows:
+      - side: uma
+        phase: 1
+        label: Qutayba ibn Muslim
+        via: [[63.6, 39.1], [62.0, 40.6], [60.8, 41.6]]
+      - side: uma
+        phase: 2
+        via: [[60.9, 41.5], [63.0, 40.7], [65.5, 40.0], [66.9, 39.7]]
+      - side: trk
+        phase: 2
+        label: Relief army
+        via: [[69.2, 41.2], [68.0, 40.3], [67.1, 39.8]]
+  - title: Shash, Ferghana and the death of Qutayba
+    date: 713–715
+    when: "713"
+    borders: "715-12"
+    countries: [uz, tj, kg]
+    body:
+      - "With Bukhara and Samarkand held, Qutayba led levies from the Sogdian cities themselves to the Syr Darya. In 713 and 714 his armies raided Shash, today’s Tashkent, and Khujand, and reached Isfijab on the edge of the steppe; in 715 he entered Ferghana and set up a new king there. The Sogdian kings meanwhile sent embassies to the Tang court asking for help that did not come."
+      - "Al-Hajjaj died in 714 and the caliph al-Walid in February 715. His brother Sulayman, who hated al-Hajjaj’s governors, became caliph, and Qutayba, fearing for his life, tried to lead his army in revolt. The Arab tribes of Khurasan refused to follow him, and he was killed by his own soldiers in Ferghana in 715. His conquests survived, but the Sogdians soon looked to the Türgesh for help against Arab rule."
+    facts:
+      - [Raids on Shash, "713–714"]
+      - [Ferghana, "715"]
+      - [Death of Qutayba, "715, killed by his troops"]
+    markers:
+      - kind: taken
+        side: uma
+        name: Shash
+        date: 713–714
+        text: Arab armies raided the oasis of today’s Tashkent.
+        lonlat: [69.28, 41.31]
+      - kind: event
+        side: uma
+        name: Khujand
+        date: "713"
+        text: The town on the Syr Darya at the gate of Ferghana.
+        lonlat: [69.62, 40.28]
+        lp: l
+      - kind: event
+        side: none
+        name: Death of Qutayba
+        date: "715"
+        text: Qutayba rose against the new caliph Sulayman and was killed by his soldiers in Ferghana.
+        lonlat: [71.55, 41.25]
+    arrows:
+      - side: uma
+        phase: 1
+        via: [[67.0, 39.75], [68.0, 40.3], [69.2, 41.25]]
+      - side: uma
+        phase: 2
+        via: [[67.0, 39.7], [68.6, 40.0], [69.6, 40.3], [71.0, 40.8], [71.5, 41.2]]

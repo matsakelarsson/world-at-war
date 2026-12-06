@@ -1,0 +1,98 @@
+id: seleucid-mauryan-war
+name: Seleucid–Mauryan war
+start: "c. -305"
+end: "c. -303"
+tier: B
+summary: "The war between Seleucus I, who had won back Babylonia and the eastern satrapies of Alexander’s empire, and Chandragupta Maurya, founder of the Mauryan Empire in northern India. After the Babylonian War with Antigonus, Seleucus marched east, reasserted his rule over Bactria and crossed the Indus, where Chandragupta had taken over the lands Alexander had conquered. Almost nothing is known of the fighting. The two kings made peace about 303 BCE: Seleucus gave up Arachosia, Gedrosia and the Paropamisadae, the lands around Kandahar, the Makran coast and Kabul, and received 500 war elephants, and a marriage alliance was agreed. Seleucus took the elephants west, where they helped to win the battle of Ipsus in 301 BCE, and sent the Greek writer Megasthenes as his envoy to the Mauryan court at Pataliputra."
+countries: [af, pk, ir, in]
+sides:
+  - id: sel
+    name: Seleucid Kingdom
+    polities: [seleucid-kingdom]
+    ink: orange
+    moves: Seleucid moves
+    success: Seleucid success
+  - id: mau
+    name: Mauryan Empire
+    polities: [mauryan-empire]
+    ink: green
+    moves: Mauryan moves
+    success: Mauryan success
+notes:
+  - The war is known from a few lines in Appian (Syriaca 55), Justin (15.4), Strabo (15.2.9) and Plutarch. Whether there was a real war or only an armed meeting is debated, and so is how much land changed hands; some historians add Aria, around Herat, to the lands ceded. The dates are approximate.
+  - Mauryan rule in Arachosia is confirmed by the Greek and Aramaic inscription of Chandragupta’s grandson Ashoka found at Kandahar.
+sources:
+  - title: Seleucid–Mauryan war (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Seleucid%E2%80%93Mauryan_war
+  - title: Seleucus I Nicator (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Seleucus_I_Nicator
+  - title: Kandahar Bilingual Rock Inscription (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kandahar_Bilingual_Rock_Inscription
+  - title: Seleucus I Nicator (Britannica)
+    url: https://www.britannica.com/biography/Seleucus-I-Nicator
+  - title: "John D. Grainger, Seleukos Nikator: Constructing a Hellenistic Kingdom (Routledge, 1990)"
+steps:
+  - title: Seleucus in the east
+    date: c. 308–305 BCE
+    when: "-307"
+    borders: "-306"
+    countries: [ir, af]
+    body:
+      - Seleucus had returned to Babylon in 312 BCE and held it against Antigonus the One-Eyed until about 309. He then turned east to the “upper satrapies” of Media, Persis, Aria and Bactria, whose governors had ruled almost on their own since Alexander’s death. Justin says he subdued Bactria; in 305 he took the title of king, like the other successors of Alexander.
+      - Beyond the Hindu Kush the Macedonian hold had already gone. Chandragupta Maurya, who had overthrown the Nanda kings of Magadha, had taken the Punjab and the Indus valley from Alexander’s garrisons and satraps. Seleucus crossed the Indus to win them back.
+    facts:
+      - [Seleucus takes the royal title, "305 BCE"]
+      - [Mauryan king, "Chandragupta (about 321–297 BCE)"]
+    markers:
+      - kind: capital
+        side: sel
+        name: Babylon
+        date: about 308 BCE
+        text: Seleucus’s base until he founded Seleucia on the Tigris.
+        lonlat: [44.42, 32.54]
+      - kind: event
+        side: sel
+        name: Bactra
+        date: about 307–306 BCE
+        text: Justin says Seleucus subdued Bactria before he crossed into India.
+        lonlat: [66.90, 36.76]
+    arrows:
+      - side: sel
+        label: Seleucus
+        via: [[44.5, 32.6], [48.5, 34.8], [54.3, 36.1], [59.6, 36.3], [62.2, 34.4], [66.8, 36.7]]
+  - title: The treaty with Chandragupta
+    date: c. 305–303 BCE
+    when: "-303"
+    borders: "-303"
+    countries: [af, pk, ir]
+    body:
+      - What happened on the Indus is unknown. Appian says only that Seleucus crossed the river and fought Chandragupta, “until they came to an understanding and a marriage alliance”. By the treaty, about 303 BCE, Seleucus gave up Arachosia, Gedrosia and the Paropamisadae, that is the lands of Kandahar, Baluchistan and Kabul, and received 500 elephants with their drivers.
+      - Seleucus needed his army in the west, where the coalition against Antigonus was forming; his elephants helped to decide the battle of Ipsus in 301. Relations with the Mauryas stayed friendly. Megasthenes lived for a time at Pataliputra and wrote the first Greek description of India, and half a century later Ashoka set up an inscription in Greek and Aramaic at Kandahar.
+    facts:
+      - [Lands ceded, "Arachosia, Gedrosia, the Paropamisadae"]
+      - [Price, "500 war elephants"]
+      - [Envoy, "Megasthenes, to Pataliputra"]
+    markers:
+      - kind: treaty
+        side: mau
+        name: Arachosia
+        date: about 303 BCE
+        text: The province of Kandahar passed to the Mauryas, whose rule there is confirmed by Ashoka’s Greek and Aramaic inscription.
+        lonlat: [65.71, 31.61]
+      - kind: event
+        side: mau
+        name: Paropamisadae
+        date: about 303 BCE
+        text: The land around Kabul and Begram (Alexandria in the Caucasus), ceded to Chandragupta.
+        lonlat: [69.27, 35.00]
+      - kind: event
+        side: mau
+        name: Taxila
+        date: about 303 BCE
+        text: The main Mauryan city of the north-west.
+        lonlat: [72.83, 33.75]
+    areas:
+      - style: lost
+        side: sel
+        label: Ceded by Seleucus, about 303 BCE (approximate)
+        atoms: [AF-KAB, AF-KAP, AF-PAR, AFG-1772, AF-WAR, AF-LOG, AF-NAN, AF-LAG, AF-KAN, AF-HEL, AF-ZAB, AF-URU, AF-GHA]

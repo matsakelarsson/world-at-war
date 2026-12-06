@@ -1,0 +1,229 @@
+id: second-arab-khazar-war
+name: Second Arab–Khazar War
+start: "722"
+end: "737"
+tier: A
+summary: The main war between the Umayyad Caliphate and the Khazar Khaganate for the Caucasus. After years of raids across the mountains, a Khazar army invaded Armenia in the winter of 721–722 and destroyed the local Arab army. The Umayyad general al-Jarrah ibn Abdallah answered by taking Derbent and storming the Khazar town of Balanjar, and in 724 he took Tiflis. But the nomadic Khazars were not beaten by the loss of towns. In 730 they invaded again, destroyed al-Jarrah’s army at Ardabil and raided as far as Mosul, before Sa’id al-Harashi drove them back. The caliph’s brother Maslama ibn Abd al-Malik then retook Derbent and made it a great Arab fortress, and in 737 Marwan ibn Muhammad, the future caliph Marwan II, led the largest army ever sent against the Khazars across the Caucasus to the Volga, where the khagan agreed to accept Islam. The submission did not last, but the war ended with Derbent as the northern frontier of the caliphate and the northern Caucasus left to the Khazars.
+countries: [az, am, ge, ru, ir]
+sides:
+  - id: uma
+    name: Umayyad Caliphate
+    polities: [umayyad-caliphate]
+    ink: green
+    moves: Arab moves
+    success: Arab success
+  - id: khz
+    name: Khazar Khaganate
+    polities: [khazars]
+    ink: olive
+    moves: Khazar moves
+    success: Khazar success
+notes:
+  - The war is known from Arabic historians (Khalifa ibn Khayyat, al-Baladhuri, al-Ya’qubi, al-Tabari and Ibn A’tham al-Kufi) and from the Armenian chronicler Łewond; there are no Khazar accounts. The accounts of Maslama’s campaigns of 728 and 731 and of Marwan’s campaign of 737 are partly embellished and may be conflated, and the numbers given for the armies are not reliable. The sites of Balanjar and Samandar are not known for certain.
+sources:
+  - title: Arab–Khazar wars (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Arab%E2%80%93Khazar_wars
+  - title: Battle of Balanjar (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Balanjar
+  - title: Battle of Marj Ardabil (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Marj_Ardabil
+  - title: Al-Jarrah ibn Abdallah (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Al-Jarrah_ibn_Abdallah
+  - title: Marwan II (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Marwan_II
+  - title: "D. M. Dunlop, The History of the Jewish Khazars (Princeton University Press, 1954)"
+  - title: "Khalid Yahya Blankinship, The End of the Jihad State: The Reign of Hisham ibn Abd al-Malik and the Collapse of the Umayyads (State University of New York Press, 1994)"
+steps:
+  - title: Marj al-Hijara and Balanjar
+    date: 722–723
+    when: "722"
+    borders: "722-09"
+    countries: [am, az, ru]
+    body:
+      - "In the winter of 721–722 some 30,000 Khazars crossed the Caucasus into Armenia and in February and March 722 destroyed the mostly Syrian army of the governor, Mi’laq ibn Saffar al-Bahrani, at Marj al-Hijara, the “Rocky Meadow”. The caliph Yazid II sent al-Jarrah ibn Abdallah al-Hakami with 25,000 Syrian troops."
+      - "Al-Jarrah drove the Khazars out, passed Derbent, defeated a Khazar army beyond it and marched on Balanjar, the southern Khazar capital. Its defenders ringed the town with wagons, but the Arabs broke through and stormed it on 21 August 722, and the people of Balanjar fled north. The strongly fortified town of Wabandar submitted for tribute before al-Jarrah withdrew south of the Caucasus to winter."
+    facts:
+      - [Battle of Marj al-Hijara, "February–March 722, Khazar victory"]
+      - [Balanjar stormed, "21 August 722"]
+      - [Arab commander, "al-Jarrah ibn Abdallah al-Hakami"]
+    markers:
+      - kind: battle
+        side: khz
+        name: Marj al-Hijara
+        date: "722"
+        text: The Khazars destroyed the Arab army of Armenia; the site is not known, and the marker is placed in Armenia.
+        lonlat: [44.5, 40.2]
+      - kind: taken
+        side: uma
+        name: Derbent
+        date: "722"
+        text: Al-Jarrah passed the fortress of the Caspian Gates on his way north.
+        lonlat: [48.29, 42.06]
+      - kind: taken
+        side: uma
+        name: Balanjar
+        date: 21 August 722
+        text: The Arabs broke through the ring of wagons and stormed the town; its site, north of Derbent, is not known.
+        lonlat: [47.2, 43.0]
+    arrows:
+      - side: khz
+        phase: 1
+        via: [[47.3, 43.2], [48.1, 42.1], [47.4, 40.9], [45.5, 40.4], [44.6, 40.25]]
+      - side: uma
+        phase: 2
+        label: Al-Jarrah
+        via: [[47.1, 40.4], [48.0, 41.4], [48.3, 42.1], [47.3, 42.95]]
+  - title: Tiflis and the Darial
+    date: 724–729
+    when: "724"
+    borders: "728"
+    countries: [ge, az, am, ru]
+    body:
+      - "The Khazars raided south again, but in February 724 al-Jarrah defeated them in a battle of several days between the Kura and the Araxes. He then took Tiflis and brought Iberia and the Alans of the central Caucasus under Arab overlordship. In 725 the caliph Hisham gave the command to his half-brother Maslama ibn Abd al-Malik."
+      - "Maslama crossed the Darial Pass in 727 and in 728 fought in Khazar territory, by Arab accounts for thirty or forty days in mud and rain, before defeating the khagan in September. The victory brought no lasting gain, and by 729 the Arabs had lost the north-east of Transcaucasia and were again defending Azerbaijan."
+    facts:
+      - [Battle on the Kura and Araxes, "February 724, Arab victory"]
+      - [Tiflis taken, "724"]
+      - [Maslama’s campaign, "727–728"]
+    markers:
+      - kind: battle
+        side: uma
+        name: Kura and Araxes
+        date: February 724
+        text: Al-Jarrah defeated a Khazar army in a battle of several days between the two rivers; the site is approximate.
+        lonlat: [47.6, 39.9]
+      - kind: taken
+        side: uma
+        name: Tiflis
+        date: "724"
+        text: Al-Jarrah took the city and Iberia accepted Arab overlordship.
+        lonlat: [44.8, 41.7]
+      - kind: event
+        side: uma
+        name: Darial Pass
+        date: 727–728
+        text: The central pass of the Caucasus, through which Maslama invaded Khazar lands.
+        lonlat: [44.63, 42.75]
+    arrows:
+      - side: uma
+        phase: 1
+        label: Al-Jarrah
+        via: [[47.6, 39.95], [46.5, 40.8], [44.9, 41.65]]
+      - side: uma
+        phase: 2
+        label: Maslama
+        via: [[44.8, 41.75], [44.65, 42.6], [44.7, 43.3], [45.5, 43.8]]
+  - title: Ardabil
+    date: 730–731
+    when: "730"
+    borders: "730-12"
+    countries: [ir, az, am]
+    body:
+      - "In 730 a great Khazar army under Barjik, a son of the khagan, invaded through Arran and Azerbaijan. Al-Jarrah, back in command, fell back to Ardabil, the capital of Azerbaijan, where some 30,000 Muslim settlers and their families lived. On 7–9 December 730 his army was all but wiped out in a three-day battle outside the town; al-Jarrah was killed and Ardabil was sacked. Khazar detachments raided south as far as the neighbourhood of Mosul, deeper into the caliphate than any invader before them."
+      - "The veteran general Sa’id ibn Amr al-Harashi was sent ahead with what troops he could gather. The Khazars had scattered to plunder, and Sa’id defeated their bands one by one, relieved besieged Warthan and Akhlat, freed prisoners and drove the rest north over the mountains."
+    facts:
+      - [Battle of Ardabil, "7–9 December 730, Khazar victory"]
+      - [Al-Jarrah killed, "December 730"]
+      - [Khazar counter-attack beaten, "731, Sa’id al-Harashi"]
+    markers:
+      - kind: battle
+        side: khz
+        name: Battle of Ardabil
+        date: 7–9 December 730
+        text: The Arab army of the Caucasus was destroyed and its commander killed; the town was sacked.
+        lonlat: [48.29, 38.25]
+      - kind: event
+        side: khz
+        name: Mosul
+        date: "731"
+        text: Khazar raiders reached the region of Mosul in northern Iraq.
+        lonlat: [43.13, 36.34]
+        lp: l
+      - kind: battle
+        side: uma
+        name: Sa’id al-Harashi’s victories
+        date: "731"
+        text: Sa’id defeated the scattered Khazar bands near Bajarwan in Mughan and freed many prisoners; the site is approximate.
+        lonlat: [48.4, 39.4]
+    arrows:
+      - side: khz
+        phase: 1
+        label: Barjik
+        via: [[48.2, 42.0], [47.6, 40.9], [47.3, 40.3], [48.2, 38.35]]
+      - side: khz
+        phase: 2
+        via: [[48.1, 38.1], [46.0, 37.5], [44.0, 36.9], [43.25, 36.4]]
+      - side: uma
+        phase: 2
+        label: Sa’id al-Harashi
+        via: [[42.5, 38.7], [45.0, 38.9], [47.3, 39.4], [48.35, 39.4]]
+  - title: Maslama fortifies Derbent
+    date: 731–732
+    when: "731"
+    borders: "732"
+    countries: [az, ru]
+    body:
+      - "Maslama returned to the Caucasus with a large army in 731, brought the princes of Albania back to Muslim allegiance and found Derbent held by a Khazar garrison of a thousand men. He marched north, took Balanjar and Samandar, and turned back by forced marches when the khagan’s main army approached. In a battle near Derbent his elite troops reached the khagan’s tent and wounded him, and the Khazars withdrew."
+      - "Maslama drove the Khazar garrison out of Derbent, reportedly by poisoning its water, and rebuilt the town as a great fortress garrisoned by 24,000 soldiers, most of them from Syria, in quarters by their home districts. In March 732 Hisham replaced him with Marwan ibn Muhammad, who campaigned north of Derbent that summer."
+    facts:
+      - [Derbent retaken and garrisoned, "731–732"]
+      - [Garrison of Derbent, "24,000 soldiers, mostly Syrian"]
+      - [New commander, "Marwan ibn Muhammad, March 732"]
+    markers:
+      - kind: taken
+        side: uma
+        name: Derbent
+        date: "731"
+        text: Maslama took the fortress back from the Khazars and settled a large Syrian garrison in it.
+        lonlat: [48.29, 42.06]
+      - kind: battle
+        side: uma
+        name: Battle near Derbent
+        date: "731"
+        text: The khagan was wounded in an attack on his tent, and the Khazars withdrew; the site is approximate.
+        lonlat: [48.0, 42.4]
+        lp: l
+    arrows:
+      - side: uma
+        phase: 1
+        label: Maslama
+        via: [[47.1, 40.4], [47.9, 41.3], [48.3, 42.05], [47.6, 42.8], [47.0, 43.5]]
+      - side: uma
+        phase: 2
+        via: [[47.0, 43.45], [47.7, 42.7], [48.2, 42.15]]
+  - title: Marwan’s campaign to the Volga
+    date: "737"
+    when: "737"
+    borders: "737-12"
+    countries: [ru, az, ge]
+    body:
+      - "After a few quiet years Marwan, governor of Armenia and Azerbaijan again from about 735, prepared a decisive blow. In 737, with an army that some sources put at 120,000, he sent one column under the governor of Derbent along the Caspian coast and led the main army through the Darial Pass himself. The two met at Samandar, and Marwan marched on towards the Khazar capital on the lower Volga."
+      - "The Khazars avoided battle. Marwan followed the khagan up the west bank of the Volga, took thousands of captives among the Khazars’ subjects, and sent a force across the river that defeated a Khazar army. The khagan then asked for peace and agreed to accept Islam, and Marwan returned with many captives, whom he resettled in the eastern Caucasus. The submission ended when the Arab army left, but the great raids stopped: the caliphate kept the southern Caucasus with Derbent as its northern bastion, and the Khazars the steppes and the north."
+    facts:
+      - [Marwan’s expedition, "737"]
+      - [Khagan’s submission, "737, short-lived"]
+      - [Frontier after the war, "Derbent"]
+    markers:
+      - kind: event
+        side: uma
+        name: Samandar
+        date: "737"
+        text: The two Arab armies joined at the Khazar town; its site is not known for certain.
+        lonlat: [47.0, 43.9]
+      - kind: treaty
+        side: uma
+        name: Khagan’s submission
+        date: "737"
+        text: On the Volga the khagan asked for peace and promised to accept Islam; the place is approximate.
+        lonlat: [46.5, 47.5]
+    arrows:
+      - side: uma
+        phase: 1
+        label: Marwan
+        via: [[44.8, 41.75], [44.65, 42.6], [45.3, 43.4], [46.9, 43.85]]
+      - side: uma
+        phase: 1
+        via: [[48.3, 42.05], [47.5, 43.0], [47.0, 43.8]]
+      - side: uma
+        phase: 2
+        via: [[47.0, 44.0], [46.8, 45.5], [46.6, 47.4]]

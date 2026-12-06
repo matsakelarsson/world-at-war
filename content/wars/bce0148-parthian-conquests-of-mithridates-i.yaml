@@ -1,0 +1,133 @@
+id: parthian-conquests-of-mithridates-i
+name: Parthian conquests of Mithridates I
+start: "c. -148"
+end: "-138"
+tier: B
+summary: "The wars in which Mithridates I made Parthia, a small kingdom in north-eastern Iran, into an empire, taking the Iranian plateau and Mesopotamia from the Seleucids. Early in his reign he took two border provinces from Eucratides of Bactria. About 148 BCE he conquered Media, the heart of the Seleucid east, and in 141 he took Seleucia on the Tigris and was recognised as king in Babylon; Elymais and Persis came under Parthian rule or overlordship in the same years. The Seleucid king Demetrius II marched east in 139 with help from the Elymaeans, the Persians and the Bactrians, won some battles, and was captured in 138; Mithridates kept him in Hyrcania and gave him a daughter in marriage. From then on the Parthians, not the Seleucids, ruled Iran and Babylonia, and the Seleucids’ attempt to win them back under Antiochus VII failed in 129."
+countries: [ir, iq, af, tm]
+sides:
+  - id: par
+    name: Parthian Empire
+    polities: [parthian-empire]
+    ink: green
+    moves: Parthian moves
+    success: Parthian success
+  - id: sel
+    name: Seleucid Kingdom
+    polities: [seleucid-kingdom]
+    ink: orange
+    moves: Seleucid moves
+    success: Seleucid success
+  - id: ely
+    name: Elymais
+    polities: [elymais]
+    ink: purple
+    moves: Elymaean moves
+    success: Elymaean success
+notes:
+  - The conquests are known from Strabo, Justin, Diodorus, 1 Maccabees and the Babylonian astronomical diaries, which date the Parthian entry into Babylonia to the summer of 141 BCE. The date of the conquest of Media is approximate; some historians place it a few years earlier.
+sources:
+  - title: Mithridates I of Parthia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mithridates_I_of_Parthia
+  - title: Demetrius II Nicator (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Demetrius_II_Nicator
+  - title: "Klaus Schippmann, Arsacids ii. The Arsacid Dynasty (Encyclopaedia Iranica)"
+    url: https://www.iranicaonline.org/articles/arsacids-ii/
+  - title: Mithradates I (Britannica)
+    url: https://www.britannica.com/biography/Mithradates-I
+  - title: "Nikolaus Leo Overtoom, Reign of Arrows: The Rise of the Parthian Empire in the Hellenistic Middle East (Oxford University Press, 2020)"
+steps:
+  - title: Media
+    date: c. 148–147 BCE
+    when: "-148"
+    borders: "-147"
+    countries: [ir]
+    body:
+      - Mithridates I became king of Parthia about 171 BCE, when his kingdom held little more than Parthia and Hyrcania. Strabo says he took two provinces, Aspionus and Turiva, from Eucratides of Bactria, probably on the borders of Margiana and Aria. In the west the Seleucids were weakened by the revolt of Timarchus in Media and by the quarrels between Demetrius I and the pretender Alexander Balas.
+      - About 148 BCE Mithridates invaded Media and, after hard fighting, took it with its capital Ecbatana, and left a governor named Bagasis there. The Zagros now became the Parthian frontier, and the road to Babylonia lay open.
+    facts:
+      - [Conquest of Media, "about 148–147 BCE"]
+      - [Governor of Media, Bagasis]
+    markers:
+      - kind: taken
+        side: par
+        name: Ecbatana
+        date: about 148 BCE
+        text: The capital of Media, taken by Mithridates I.
+        lonlat: [48.52, 34.80]
+      - kind: capital
+        side: par
+        name: Hecatompylos
+        date: about 148 BCE
+        text: One of the Parthian royal cities.
+        lonlat: [54.35, 36.13]
+        lp: b
+    arrows:
+      - side: par
+        label: Mithridates I
+        via: [[54.3, 36.1], [52.5, 35.6], [50.6, 35.2], [48.7, 34.8]]
+  - title: Seleucia and Babylon
+    date: 141 BCE
+    when: "-141"
+    borders: "-141-08"
+    countries: [iq, ir]
+    body:
+      - In 141 BCE Mithridates came down from the Zagros and took Seleucia on the Tigris, the greatest Greek city of the east. By July the Babylonian scribes were dating their documents by the years of “Arshaka, king”. Hyspaosines, the Seleucid governor of the head of the Gulf, made himself ruler of Characene. The Elymaeans of Khuzestan, who had raided Babylonia, were driven back, and Mithridates later sacked their temples, carrying off, Strabo says, 10,000 talents.
+      - Mithridates himself soon left for Hyrcania, where nomads threatened his eastern lands, leaving his generals to hold the west.
+    facts:
+      - [Seleucia taken, "141 BCE"]
+      - [Parthian rule recognised in Babylon, "by July 141 BCE"]
+    markers:
+      - kind: taken
+        side: par
+        name: Seleucia on the Tigris
+        date: 141 BCE
+        text: The Seleucid capital of the east, taken by Mithridates I.
+        lonlat: [44.52, 33.10]
+        lp: l
+      - kind: taken
+        side: par
+        name: Babylon
+        date: 141 BCE
+        text: The city recognised the Parthian king in the summer of 141 BCE.
+        lonlat: [44.42, 32.54]
+        lp: l
+      - kind: event
+        side: ely
+        name: Susa
+        date: about 140 BCE
+        text: The Elymaean kings, enemies of the Parthians, ruled the plain of Khuzestan.
+        lonlat: [48.26, 32.19]
+    arrows:
+      - side: par
+        label: Mithridates I
+        via: [[48.5, 34.8], [46.9, 34.3], [45.4, 33.6], [44.6, 33.15]]
+  - title: The capture of Demetrius II
+    date: 139–138 BCE
+    when: "-139"
+    borders: "-138"
+    countries: [iq, ir]
+    body:
+      - The Seleucid king Demetrius II marched east in 139 BCE to win back his lost provinces. The Greeks of Mesopotamia welcomed him, and Justin says the Elymaeans, the Persians and the Bactrians sent help. After some successes he was led into a trap by a Parthian general, his army was destroyed and he was captured in 138.
+      - Mithridates paraded him through the cities that had gone over to him, then treated him as a king, sent him to Hyrcania and married him to his daughter Rhodogune. He kept him as a pawn to use against the Seleucids, and Demetrius stayed in Parthia for ten years, twice trying to escape.
+    facts:
+      - [Demetrius II captured, "138 BCE"]
+      - [Wife given to Demetrius, Rhodogune]
+    markers:
+      - kind: event
+        side: par
+        name: Hyrcania
+        date: from 138 BCE
+        text: Demetrius II was held here as an honoured prisoner; the marker is placed near Gorgan.
+        lonlat: [54.43, 36.84]
+      - kind: capital
+        side: par
+        name: Seleucia on the Tigris
+        date: 138 BCE
+        text: Held by the Parthians against Demetrius’s campaign.
+        lonlat: [44.52, 33.10]
+        lp: l
+    arrows:
+      - side: sel
+        label: Demetrius II
+        via: [[38.8, 36.4], [41.0, 35.6], [43.0, 34.5], [44.4, 33.3]]

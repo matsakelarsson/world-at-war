@@ -1,0 +1,274 @@
+# The Caucasus from 3000 BCE to 800: Georgia, Armenia, Azerbaijan and the
+# northern Caucasus (Dagestan with Derbent, Chechnya, Ingushetia, North Ossetia,
+# Kabardino-Balkaria, Karachay-Cherkessia, Adygea), in the curated range "Iran,
+# Central Asia and the Caucasus before 800" (curated.yaml). Iran and Central Asia
+# are in iran-before-800.yaml and central-asia-before-800.yaml; Turkey, with Kars,
+# Ardahan, Artvin and Iğdır, is in the Near East files (near-east-iron-age.yaml,
+# near-east-classical.yaml), whose dates this file follows for Urartu, Armenia,
+# Rome, Persia and the caliphates. From 800 caucasus.yaml takes over.
+#
+# How the map is drawn:
+# - Inside the range keyframes are ignored: every owner comes from these events,
+#   and an atom no event gives an owner is plain land. The file starts with no
+#   owner anywhere: the Kura–Araxes, Trialeti and later cultures of the Bronze
+#   Age had no state that passes the state test.
+# - Atoms are modern provinces and districts. A district changes hands with the
+#   land around its main ancient town, so lines are approximate. The districts
+#   are taken in groups that follow the historical provinces: the Ararat plain
+#   (Yerevan, Ararat, Armavir, Aragatsotn, Kotayk), Shirak, Gegharkunik (Lake
+#   Sevan), Vayots Dzor, Syunik (with Lachin, Qubadli and Zangilan), Nakhchivan,
+#   Gugark (Lori, Tavush, Qazax and Agstafa), Artsakh (Kalbajar, Shusha, Khankendi,
+#   Khojaly, Khojavend, Agdam, Fuzuli, Jabrayil), Utik (Ganja and the right bank
+#   of the Kura down to Beylagan), Caspiane or Paytakaran (the Mughan plain, with
+#   the Talysh mountains and the Lankaran coast until 705), Albania north of the Kura, the Caspian coast from Baku to
+#   the Samur, Kartli (Mtskheta-Mtianeti, Shida and Kvemo Kartli, Tbilisi,
+#   Samtskhe–Javakheti), Kakheti, and Colchis (Imereti, Samegrelo, Guria,
+#   Adjara, Racha-Lechkhumi).
+# - Peoples without a state have no owner: the Cimmerians and Scythians, the
+#   Sarmatians and Alans of the northern plains and mountains, the Dagestani
+#   peoples, the Huns and Sabirs, the Bulgars of the Kuban, and the Abasgi,
+#   Apsilae and Sanigae of the Abkhazian coast before their principality.
+#   Etiuni and Diauehi, the tribal unions north of Urartu, are left out too.
+#   The Bosporan kingdom held no atom of this file. The Alans are given no
+#   owner before 800: Alania appears as a polity only in caucasus.yaml.
+# - Vassal kingdoms keep their own polity: Iberia, Albania, Colchis and Lazica
+#   under Persia, Rome or the caliphs; Armenia under Rome or Persia (as in the
+#   Near East files). Armenia under the caliphs is shown as the caliphate, as in
+#   near-east-classical.yaml, though its princes kept wide autonomy. The Kingdom
+#   of Iberia and the Principality of Iberia that followed it are one polity,
+#   `georgia`; the Abasgian principality and the Kingdom of Abkhazia are
+#   `abkhazian-kingdom`.
+# - Achaemenid rule in the Kura valley rests on the Persian palaces at
+#   Qarajamirli (Shamkir), Gumbati (Kakheti) and Sary Tepe (Qazax).
+# - Strabo (11.14.5) says that Artaxias took Caspiane, Phaunitis (Syunik) and
+#   Basoropeda from the Medes and Gogarene from the Iberians: before about 188
+#   BCE these are drawn with Media Atropatene and Iberia.
+# - Short occupations are left out: Pharnaces II in Colchis (48–47 BCE), the
+#   Alan raids of the 2nd century, the Persian garrisons in Lazica during the
+#   Lazic War (541–562), the Turkic and Khazar occupation of Albania (627–630),
+#   the return of Armenia to Byzantine overlordship in the first civil war
+#   (657–661), and the Khazar raids of 683–685, 762–764 and 799. Pompey's
+#   campaign in Iberia and Albania (65 BCE) moved no border there.
+# - Derbent (Dagestan's Derbent district) has its own owner from the Sasanian
+#   walls on; the rest of Dagestan follows the northern plains.
+# - The last events are the Kingdom of Abkhazia (about 778) and the Principality
+#   of Kakheti (about 786). On 800 the first event of caucasus.yaml gives every
+#   atom an owner or none.
+
+# ---- The Bronze Age and Urartu, 3000–590 BCE
+- date: "-3000"
+  note: "About 3000 BCE. The Kura–Araxes culture spreads over the southern Caucasus; neither it nor the Bronze Age cultures after it (Trialeti, Lchashen, Colchian, Koban) left a state."
+  owners:
+    "none": [GE-, AM-, AZ-, AZE-, RU-DA, RU-CE, RU-IN, RU-SE, RU-KB, RU-KC, RU-AD]
+- date: "c. -780"
+  note: "About 780 BCE. Argishti I of Urartu conquers the Ararat plain and lands north to Lake Sevan; he founds the fortresses of Erebuni (782 BCE) and Argishtikhinili, near Armavir (776 BCE)."
+  owners:
+    urartu: [AM-ER, AM-AR, AM-AV, AM-AG, AM-KT, AM-SH, AM-GR]
+- date: "c. -590"
+  note: "About 590 BCE. The Medes end the kingdom of Urartu and take its lands (some historians think it survived until Cyrus)."
+  owners:
+    media: [AM-ER, AM-AR, AM-AV, AM-AG, AM-KT, AM-SH, AM-GR]
+
+# ---- Persia and the kingdoms of the Caucasus, 550–188 BCE
+- date: "-550"
+  note: "550 BCE. Cyrus the Great of Persia overthrows Astyages, king of the Medes, and takes over his lands; Armenia becomes a Persian satrapy, with Erebuni as a seat of government."
+  owners:
+    achaemenid-empire: [AM-ER, AM-AR, AM-AV, AM-AG, AM-KT, AM-SH, AM-GR]
+- date: "c. -550"
+  note: "About 550 BCE (the 6th century BCE). A kingdom of the Colchians rules the plain of the Phasis (Rioni), with Vani as a main town; Greek colonies stand at Phasis and Dioscurias. Herodotus says the Colchians were not a satrapy but sent the Persian king a hundred boys and a hundred girls every five years."
+  owners:
+    colchis: [GE-IM, GE-SZ, GE-GU, GE-AJ, GE-RL]
+- date: "c. -520"
+  note: "About 520 BCE, under Darius I. Persian rule reaches the Kura valley and, as Herodotus says, the Caucasus mountains: Persian palaces stand at Qarajamirli near Shamkir, Gumbati in Kakheti and Sary Tepe near Qazax."
+  owners:
+    achaemenid-empire: [AZ-NX, AZ-BAB, AZ-CUL, AZ-ORD, AZ-SAD, AZ-SAH, AZ-SAR, AZ-KAN, AM-VD, AM-SU, AZ-LAN, AZ-QBI, AZ-ZAN, AZ-KAL, AZ-SUS, AZ-XA, AZ-XCI, AZ-XVD, AZ-AGM, AZ-FUZ, AZ-CAB, AZ-TOV, AZ-SKR, AZ-SMX, AZ-GA, AZ-GYG, AZ-DAS, AZ-GAD, AZ-GOR, AZ-TAR, AZ-BAR, AZ-AGC, AZ-BEY, AM-LO, AM-TV, AZ-QAZ, AZ-AGA, GE-KA]
+- date: "-330-07"
+  note: "Darius III is killed in July 330 BCE. The Orontid satraps of Armenia rule as kings of their own; the Persian officials leave the Kura valley."
+  owners:
+    ancient-armenia: [AM-ER, AM-AR, AM-AV, AM-AG, AM-KT, AM-SH, AM-GR]
+    "none": [AZ-NX, AZ-BAB, AZ-CUL, AZ-ORD, AZ-SAD, AZ-SAH, AZ-SAR, AZ-KAN, AM-VD, AM-SU, AZ-LAN, AZ-QBI, AZ-ZAN, AZ-KAL, AZ-SUS, AZ-XA, AZ-XCI, AZ-XVD, AZ-AGM, AZ-FUZ, AZ-CAB, AZ-TOV, AZ-SKR, AZ-SMX, AZ-GA, AZ-GYG, AZ-DAS, AZ-GAD, AZ-GOR, AZ-TAR, AZ-BAR, AZ-AGC, AZ-BEY, AM-LO, AM-TV, AZ-QAZ, AZ-AGA, GE-KA]
+- date: "-323"
+  note: "After Alexander’s death (323 BCE) Atropates, satrap of Media, keeps its north-west as his own kingdom, Media Atropatene. Strabo counts Caspiane, Phaunitis (Syunik) and Basoropeda among its lands until Armenia took them."
+  owners:
+    atropatene: [AZ-NX, AZ-BAB, AZ-CUL, AZ-ORD, AZ-SAD, AZ-SAH, AZ-SAR, AZ-KAN, AM-VD, AM-SU, AZ-LAN, AZ-QBI, AZ-ZAN, AZ-SAB, AZ-SAT, AZ-IMI, AZ-BIL, AZ-SAL, AZ-NEF, AZ-SR, AZ-CAL, AZ-LA, AZ-LER, AZ-AST, AZ-MAS, AZ-YAR, AZE-5562]
+- date: "c. -302"
+  note: "About 302 BCE (the traditional date). Pharnavaz I, first king of Iberia in the Georgian chronicles, rules Kartli from Mtskheta; Strabo names Gogarene, south of the Kura, as Iberian land."
+  owners:
+    georgia: [GE-MM, GE-SK, GE-TB, GE-KK, GE-SJ, GE-KA, AM-LO, AM-TV, AZ-QAZ, AZ-AGA]
+- date: "-188"
+  note: "Treaty of Apamea. In Armenia the Seleucid governor Artaxias makes himself king. He takes Caspiane, Phaunitis (Syunik) and Basoropeda from Media Atropatene and Gogarene from the Iberians; Artsakh and Utik, between Lake Sevan and the Kura, are Armenian provinces."
+  owners:
+    ancient-armenia: [AZ-NX, AZ-BAB, AZ-CUL, AZ-ORD, AZ-SAD, AZ-SAH, AZ-SAR, AZ-KAN, AM-VD, AM-SU, AZ-LAN, AZ-QBI, AZ-ZAN, AZ-SAB, AZ-SAT, AZ-IMI, AZ-BIL, AZ-SAL, AZ-NEF, AZ-SR, AZ-CAL, AM-LO, AM-TV, AZ-QAZ, AZ-AGA, AZ-KAL, AZ-SUS, AZ-XA, AZ-XCI, AZ-XVD, AZ-AGM, AZ-FUZ, AZ-CAB, AZ-TOV, AZ-SKR, AZ-SMX, AZ-GA, AZ-GYG, AZ-DAS, AZ-GAD, AZ-GOR, AZ-TAR, AZ-BAR, AZ-AGC, AZ-BEY, AZ-LA, AZ-LER, AZ-AST, AZ-MAS, AZ-YAR, AZE-5562]
+
+# ---- Pontus, Rome and Parthia, 107 BCE–226
+- date: "c. -107"
+  note: "About 107 BCE (the date is uncertain; it was before 83 BCE, when he put down a rising there). Mithridates VI of Pontus takes Colchis and the coast to Dioscurias and rules it through governors."
+  owners:
+    pontus: [GE-IM, GE-SZ, GE-GU, GE-AJ, GE-RL, GE-AB]
+- date: "c. -100"
+  note: "About 100 BCE (the 2nd or 1st century BCE). The Albanian tribes north of the Kura, once ruled by a king each, are united under one king (Strabo); Kabalaka (Qabala) is their capital."
+  owners:
+    caucasian-albania: [AZ-QAB, AZ-SA, AZE-5564, AZ-OGU, AZ-QAX, AZ-ZAQ, AZ-BAL, AZ-AGS, AZ-YEV, AZE-5566, AZ-MI, AZ-GOY, AZ-UCA, AZ-ZAR, AZ-KUR, AZ-ISM, AZ-AGU, AZ-SMI, AZ-QOB, AZ-HAC, AZ-ABS, AZ-BA, AZ-SM, AZ-XIZ, AZ-SIY, AZ-SBN, AZ-QBA, AZ-QUS, AZ-XAC]
+- date: "-65"
+  note: "Pompey, pursuing Mithridates, defeats the Iberians under Artoces and the Albanians under Oroezes, who keep their kingdoms as friends of Rome, and occupies Colchis, where he meets his fleet at Phasis."
+  owners:
+    roman-empire: [GE-IM, GE-SZ, GE-GU, GE-AJ, GE-RL, GE-AB]
+- date: "-63"
+  note: "Pompey makes Aristarchus dynast of Colchis (63–47 BCE) under Roman protection."
+  owners:
+    colchis: [GE-IM, GE-SZ, GE-GU, GE-AJ, GE-RL, GE-AB]
+- date: "c. -30"
+  note: "About 30 BCE (the year is not recorded). Polemon I, king of Pontus from 36 BCE, conquers Colchis; after his death (8 BCE) his widow Pythodoris rules Pontus and Colchis."
+  owners:
+    pontus: [GE-IM, GE-SZ, GE-GU, GE-AJ, GE-RL, GE-AB]
+- date: "c. 62"
+  note: "About 62 (some give 63 or 64). Nero makes Polemon II give up his kingdom; Colchis becomes Roman, with garrisons at Apsaros, Phasis, Sebastopolis (Dioscurias) and Pityus."
+  owners:
+    roman-empire: [GE-IM, GE-SZ, GE-GU, GE-AJ, GE-RL, GE-AB]
+- date: "114"
+  note: "Trajan deposes the king of Armenia and makes it a Roman province."
+  owners:
+    roman-empire: [AM-ER, AM-AR, AM-AV, AM-AG, AM-KT, AM-SH, AM-GR, AZ-NX, AZ-BAB, AZ-CUL, AZ-ORD, AZ-SAD, AZ-SAH, AZ-SAR, AZ-KAN, AM-VD, AM-SU, AZ-LAN, AZ-QBI, AZ-ZAN, AZ-SAB, AZ-SAT, AZ-IMI, AZ-BIL, AZ-SAL, AZ-NEF, AZ-SR, AZ-CAL, AM-LO, AM-TV, AZ-QAZ, AZ-AGA, AZ-KAL, AZ-SUS, AZ-XA, AZ-XCI, AZ-XVD, AZ-AGM, AZ-FUZ, AZ-CAB, AZ-TOV, AZ-SKR, AZ-SMX, AZ-GA, AZ-GYG, AZ-DAS, AZ-GAD, AZ-GOR, AZ-TAR, AZ-BAR, AZ-AGC, AZ-BEY, AZ-LA, AZ-LER, AZ-AST, AZ-MAS, AZ-YAR, AZE-5562]
+- date: "117"
+  note: "Hadrian gives up Trajan’s conquests east of the Euphrates; Armenia has its own king again."
+  owners:
+    ancient-armenia: [AM-ER, AM-AR, AM-AV, AM-AG, AM-KT, AM-SH, AM-GR, AZ-NX, AZ-BAB, AZ-CUL, AZ-ORD, AZ-SAD, AZ-SAH, AZ-SAR, AZ-KAN, AM-VD, AM-SU, AZ-LAN, AZ-QBI, AZ-ZAN, AZ-SAB, AZ-SAT, AZ-IMI, AZ-BIL, AZ-SAL, AZ-NEF, AZ-SR, AZ-CAL, AM-LO, AM-TV, AZ-QAZ, AZ-AGA, AZ-KAL, AZ-SUS, AZ-XA, AZ-XCI, AZ-XVD, AZ-AGM, AZ-FUZ, AZ-CAB, AZ-TOV, AZ-SKR, AZ-SMX, AZ-GA, AZ-GYG, AZ-DAS, AZ-GAD, AZ-GOR, AZ-TAR, AZ-BAR, AZ-AGC, AZ-BEY, AZ-LA, AZ-LER, AZ-AST, AZ-MAS, AZ-YAR, AZE-5562]
+- date: "c. 131"
+  note: "About 131. Arrian, inspecting the Black Sea forts for Hadrian, finds the Lazi around the Phasis ruled by King Malassas, who holds his kingdom from the emperor; Rome keeps its forts at Apsaros and Sebastopolis, and the Apsilae, Abasgi and Sanigae of the coast have chiefs of their own."
+  owners:
+    lazica: [GE-SZ, GE-IM, GE-GU, GE-RL]
+
+# ---- The Sasanians, 226–628
+- date: "252"
+  note: "Shapur I takes Armenia and sets his son Hormizd-Ardashir over it. Iberia and Albania pay him tribute but keep their kings."
+  owners:
+    sasanian-empire: [AM-ER, AM-AR, AM-AV, AM-AG, AM-KT, AM-SH, AM-GR, AZ-NX, AZ-BAB, AZ-CUL, AZ-ORD, AZ-SAD, AZ-SAH, AZ-SAR, AZ-KAN, AM-VD, AM-SU, AZ-LAN, AZ-QBI, AZ-ZAN, AZ-SAB, AZ-SAT, AZ-IMI, AZ-BIL, AZ-SAL, AZ-NEF, AZ-SR, AZ-CAL, AM-LO, AM-TV, AZ-QAZ, AZ-AGA, AZ-KAL, AZ-SUS, AZ-XA, AZ-XCI, AZ-XVD, AZ-AGM, AZ-FUZ, AZ-CAB, AZ-TOV, AZ-SKR, AZ-SMX, AZ-GA, AZ-GYG, AZ-DAS, AZ-GAD, AZ-GOR, AZ-TAR, AZ-BAR, AZ-AGC, AZ-BEY, AZ-LA, AZ-LER, AZ-AST, AZ-MAS, AZ-YAR, AZE-5562]
+- date: "c. 298"
+  note: "Peace of Nisibis (298 or 299). Tiridates III rules Armenia as a Roman ally, and Mirian III of Iberia is recognised as a Roman vassal."
+  owners:
+    ancient-armenia: [AM-ER, AM-AR, AM-AV, AM-AG, AM-KT, AM-SH, AM-GR, AZ-NX, AZ-BAB, AZ-CUL, AZ-ORD, AZ-SAD, AZ-SAH, AZ-SAR, AZ-KAN, AM-VD, AM-SU, AZ-LAN, AZ-QBI, AZ-ZAN, AZ-SAB, AZ-SAT, AZ-IMI, AZ-BIL, AZ-SAL, AZ-NEF, AZ-SR, AZ-CAL, AM-LO, AM-TV, AZ-QAZ, AZ-AGA, AZ-KAL, AZ-SUS, AZ-XA, AZ-XCI, AZ-XVD, AZ-AGM, AZ-FUZ, AZ-CAB, AZ-TOV, AZ-SKR, AZ-SMX, AZ-GA, AZ-GYG, AZ-DAS, AZ-GAD, AZ-GOR, AZ-TAR, AZ-BAR, AZ-AGC, AZ-BEY, AZ-LA, AZ-LER, AZ-AST, AZ-MAS, AZ-YAR, AZE-5562]
+- date: "c. 387"
+  note: "About 387. Rome and Persia divide Armenia, and the Arsacid kings keep the larger east under Persian protection. Persia gives Artsakh, Utik and Caspiane, the right bank of the Kura, to Albania, and Gugark to Iberia."
+  owners:
+    caucasian-albania: [AZ-KAL, AZ-SUS, AZ-XA, AZ-XCI, AZ-XVD, AZ-AGM, AZ-FUZ, AZ-CAB, AZ-TOV, AZ-SKR, AZ-SMX, AZ-GA, AZ-GYG, AZ-DAS, AZ-GAD, AZ-GOR, AZ-TAR, AZ-BAR, AZ-AGC, AZ-BEY, AZ-SAB, AZ-SAT, AZ-IMI, AZ-BIL, AZ-SAL, AZ-NEF, AZ-SR, AZ-CAL, AZ-LA, AZ-LER, AZ-AST, AZ-MAS, AZ-YAR, AZE-5562]
+    georgia: [AM-LO, AM-TV, AZ-QAZ, AZ-AGA]
+- date: "395-01-17"
+  note: "Theodosius I dies and the empire is divided between his sons; the forts of the Colchian coast belong to the East."
+  owners:
+    byzantium: [GE-AJ, GE-AB]
+- date: "428"
+  note: "The Persian king deposes Artaxias IV, the last Arsacid king of Armenia; Persian Armenia is ruled by a governor (marzban) from Dvin."
+  owners:
+    sasanian-empire: [AM-ER, AM-AR, AM-AV, AM-AG, AM-KT, AM-SH, AM-GR, AZ-NX, AZ-BAB, AZ-CUL, AZ-ORD, AZ-SAD, AZ-SAH, AZ-SAR, AZ-KAN, AM-VD, AM-SU, AZ-LAN, AZ-QBI, AZ-ZAN]
+- date: "c. 450"
+  note: "About 450. Yazdegerd II (438–457) builds the first wall across the pass at Derbent, and a Persian marzban sits in the fortress. Kavad I and Khosrow I later rebuild it in stone."
+  owners:
+    sasanian-empire: [RU-DA~derbent]
+- date: "c. 462"
+  note: "About 462. Peroz I puts down the rising of Vache II of Albania and abolishes the Albanian monarchy."
+  owners:
+    sasanian-empire: [AZ-QAB, AZ-SA, AZE-5564, AZ-OGU, AZ-QAX, AZ-ZAQ, AZ-BAL, AZ-AGS, AZ-YEV, AZE-5566, AZ-MI, AZ-GOY, AZ-UCA, AZ-ZAR, AZ-KUR, AZ-ISM, AZ-AGU, AZ-SMI, AZ-QOB, AZ-HAC, AZ-ABS, AZ-BA, AZ-SM, AZ-XIZ, AZ-SIY, AZ-SBN, AZ-QBA, AZ-QUS, AZ-XAC, AZ-KAL, AZ-SUS, AZ-XA, AZ-XCI, AZ-XVD, AZ-AGM, AZ-FUZ, AZ-CAB, AZ-TOV, AZ-SKR, AZ-SMX, AZ-GA, AZ-GYG, AZ-DAS, AZ-GAD, AZ-GOR, AZ-TAR, AZ-BAR, AZ-AGC, AZ-BEY, AZ-SAB, AZ-SAT, AZ-IMI, AZ-BIL, AZ-SAL, AZ-NEF, AZ-SR, AZ-CAL, AZ-LA, AZ-LER, AZ-AST, AZ-MAS, AZ-YAR, AZE-5562]
+- date: "c. 485"
+  note: "About 485. Balash restores the Albanian monarchy under Vachagan III."
+  owners:
+    caucasian-albania: [AZ-QAB, AZ-SA, AZE-5564, AZ-OGU, AZ-QAX, AZ-ZAQ, AZ-BAL, AZ-AGS, AZ-YEV, AZE-5566, AZ-MI, AZ-GOY, AZ-UCA, AZ-ZAR, AZ-KUR, AZ-ISM, AZ-AGU, AZ-SMI, AZ-QOB, AZ-HAC, AZ-ABS, AZ-BA, AZ-SM, AZ-XIZ, AZ-SIY, AZ-SBN, AZ-QBA, AZ-QUS, AZ-XAC, AZ-KAL, AZ-SUS, AZ-XA, AZ-XCI, AZ-XVD, AZ-AGM, AZ-FUZ, AZ-CAB, AZ-TOV, AZ-SKR, AZ-SMX, AZ-GA, AZ-GYG, AZ-DAS, AZ-GAD, AZ-GOR, AZ-TAR, AZ-BAR, AZ-AGC, AZ-BEY, AZ-SAB, AZ-SAT, AZ-IMI, AZ-BIL, AZ-SAL, AZ-NEF, AZ-SR, AZ-CAL, AZ-LA, AZ-LER, AZ-AST, AZ-MAS, AZ-YAR, AZE-5562]
+- date: "c. 510"
+  note: "About 510. Vachagan III, the last king of Albania, dies; the Persians rule Albania through governors."
+  owners:
+    sasanian-empire: [AZ-QAB, AZ-SA, AZE-5564, AZ-OGU, AZ-QAX, AZ-ZAQ, AZ-BAL, AZ-AGS, AZ-YEV, AZE-5566, AZ-MI, AZ-GOY, AZ-UCA, AZ-ZAR, AZ-KUR, AZ-ISM, AZ-AGU, AZ-SMI, AZ-QOB, AZ-HAC, AZ-ABS, AZ-BA, AZ-SM, AZ-XIZ, AZ-SIY, AZ-SBN, AZ-QBA, AZ-QUS, AZ-XAC, AZ-KAL, AZ-SUS, AZ-XA, AZ-XCI, AZ-XVD, AZ-AGM, AZ-FUZ, AZ-CAB, AZ-TOV, AZ-SKR, AZ-SMX, AZ-GA, AZ-GYG, AZ-DAS, AZ-GAD, AZ-GOR, AZ-TAR, AZ-BAR, AZ-AGC, AZ-BEY, AZ-SAB, AZ-SAT, AZ-IMI, AZ-BIL, AZ-SAL, AZ-NEF, AZ-SR, AZ-CAL, AZ-LA, AZ-LER, AZ-AST, AZ-MAS, AZ-YAR, AZE-5562]
+- date: "c. 510"
+  note: "About 510. The Abasgi of the Abkhazian coast are ruled by archons under Byzantine protection; Anos is the first known."
+  owners:
+    abkhazian-kingdom: [GE-AB]
+- date: "c. 580"
+  note: "About 580. After the death of Bakur III Hormizd IV abolishes the Iberian monarchy; Iberia is ruled by a Persian marzban."
+  owners:
+    sasanian-empire: [GE-MM, GE-SK, GE-TB, GE-KK, GE-SJ, GE-KA, AM-LO, AM-TV, AZ-QAZ, AZ-AGA]
+- date: "c. 588"
+  note: "About 588. The emperor Maurice sends Guaram I to Iberia as presiding prince (not king), with the Byzantine title of curopalates."
+  owners:
+    georgia: [GE-MM, GE-SK, GE-SJ, GE-KK, AM-LO]
+- date: "591"
+  note: "Khosrow II, restored to his throne with Byzantine help, gives Byzantium most of Persian Armenia, with Yerevan, Ani and Bagaran; Dvin stays Persian. Iberia is divided at Tbilisi, which stays Persian, while Mtskheta, Dmanisi and Lori go to the Byzantine side."
+  owners:
+    byzantium: [AM-ER, AM-SH, AM-AG, AM-AV]
+- date: "c. 607"
+  note: "About 607. Stephen I of Iberia, who has gone over to Persia, rules the whole of Iberia from Tbilisi."
+  owners:
+    georgia: [GE-TB, GE-KA, AM-TV, AZ-QAZ, AZ-AGA]
+- date: "c. 609"
+  note: "About 609. In the war that follows the murder of the emperor Maurice, the Persians take Byzantine Armenia."
+  owners:
+    sasanian-empire: [AM-ER, AM-SH, AM-AG, AM-AV]
+
+# ---- The end of Persia and the Arab conquest, 628–705
+- date: "628"
+  note: "Varaz Grigor of the Mihranid family becomes prince of Albania; under his son Javanshir (636–680) the Mihranids rule Albania from Partav and Gardman, first under Persia, later as tributaries of the caliphs."
+  owners:
+    caucasian-albania: [AZ-QAB, AZ-SA, AZE-5564, AZ-OGU, AZ-QAX, AZ-ZAQ, AZ-BAL, AZ-AGS, AZ-YEV, AZE-5566, AZ-MI, AZ-GOY, AZ-UCA, AZ-ZAR, AZ-KUR, AZ-ISM, AZ-AGU, AZ-SMI, AZ-QOB, AZ-HAC, AZ-ABS, AZ-BA, AZ-SM, AZ-XIZ, AZ-SIY, AZ-SBN, AZ-QBA, AZ-QUS, AZ-XAC, AZ-KAL, AZ-SUS, AZ-XA, AZ-XCI, AZ-XVD, AZ-AGM, AZ-FUZ, AZ-CAB, AZ-TOV, AZ-SKR, AZ-SMX, AZ-GA, AZ-GYG, AZ-DAS, AZ-GAD, AZ-GOR, AZ-TAR, AZ-BAR, AZ-AGC, AZ-BEY, AZ-SAB, AZ-SAT, AZ-IMI, AZ-BIL, AZ-SAL, AZ-NEF, AZ-SR, AZ-CAL, AZ-LA, AZ-LER, AZ-AST, AZ-MAS, AZ-YAR, AZE-5562]
+- date: "629-07"
+  note: "Heraclius and the Persian general Shahrbaraz agree on the Persian withdrawal; the border of 591 is restored."
+  owners:
+    byzantium: [AM-ER, AM-SH, AM-AG, AM-AV]
+- date: "641"
+  note: "With Persia falling to the Arabs, Theodore Rshtuni, prince of Armenia, rules the former Persian Armenia around Dvin; in 641 Constans II makes him commander-in-chief of Armenia."
+  owners:
+    byzantium: [AM-AR, AM-KT, AM-GR, AM-VD, AM-SU, AZ-LAN, AZ-QBI, AZ-ZAN, AZ-NX, AZ-BAB, AZ-CUL, AZ-ORD, AZ-SAD, AZ-SAH, AZ-SAR, AZ-KAN]
+- date: "c. 642"
+  note: "642 or 643. An Arab army takes Derbent (Bab al-Abwab) from its Persian garrison and raids beyond it into the land of the Khazars."
+  owners:
+    rashidun: [RU-DA~derbent]
+- date: "c. 650"
+  note: "About 650. As the Western Turkic khaganate breaks up, the Khazar khagans rule the plains north of the Caucasus; the Huns of Dagestan, with their capital at Varachan, are their vassals."
+  owners:
+    khazars: [RU-DA!, RU-CE]
+- date: "652"
+  note: "The Khazars destroy an Arab army at Balanjar. The Arabs fall back south of the mountains, and for sixty years Derbent changes hands between them, the Huns and the Khazars."
+  owners:
+    "none": [RU-DA~derbent]
+- date: "653"
+  note: "Theodore Rshtuni, prince of Armenia, submits to Mu‘awiya: Armenia pays tribute to the caliphate under its own princes."
+  owners:
+    rashidun: [AM-ER, AM-AR, AM-AV, AM-AG, AM-KT, AM-SH, AM-GR, AZ-NX, AZ-BAB, AZ-CUL, AZ-ORD, AZ-SAD, AZ-SAH, AZ-SAR, AZ-KAN, AM-VD, AM-SU, AZ-LAN, AZ-QBI, AZ-ZAN]
+- date: "661"
+  note: "The caliph ‘Ali is murdered; Mu‘awiya is caliph and founds the Umayyad dynasty. The Armenian princes, who had gone back to Byzantium in the civil war, submit to him again."
+  owners:
+    umayyad-caliphate: [AM-ER, AM-AR, AM-AV, AM-AG, AM-KT, AM-SH, AM-GR, AZ-NX, AZ-BAB, AZ-CUL, AZ-ORD, AZ-SAD, AZ-SAH, AZ-SAR, AZ-KAN, AM-VD, AM-SU, AZ-LAN, AZ-QBI, AZ-ZAN]
+- date: "c. 670"
+  note: "About 670. The Khazars defeat the Bulgars of the Kuban steppe, and the land between the Kuban and the mountains comes under the khagan."
+  owners:
+    khazars: [RU-AD]
+- date: "705"
+  note: "After crushing the Armenian rising of 703, Muhammad ibn Marwan puts Armenia, Albania and Iberia under one Arab governor at Dvin, the province of Arminiya; Albania (Arran) and the Talysh coast are ruled directly by the caliphate."
+  owners:
+    umayyad-caliphate: [AZ-QAB, AZ-SA, AZE-5564, AZ-OGU, AZ-QAX, AZ-ZAQ, AZ-BAL, AZ-AGS, AZ-YEV, AZE-5566, AZ-MI, AZ-GOY, AZ-UCA, AZ-ZAR, AZ-KUR, AZ-ISM, AZ-AGU, AZ-SMI, AZ-QOB, AZ-HAC, AZ-ABS, AZ-BA, AZ-SM, AZ-XIZ, AZ-SIY, AZ-SBN, AZ-QBA, AZ-QUS, AZ-XAC, AZ-KAL, AZ-SUS, AZ-XA, AZ-XCI, AZ-XVD, AZ-AGM, AZ-FUZ, AZ-CAB, AZ-TOV, AZ-SKR, AZ-SMX, AZ-GA, AZ-GYG, AZ-DAS, AZ-GAD, AZ-GOR, AZ-TAR, AZ-BAR, AZ-AGC, AZ-BEY, AZ-SAB, AZ-SAT, AZ-IMI, AZ-BIL, AZ-SAL, AZ-NEF, AZ-SR, AZ-CAL, AZ-LA, AZE-5562, AZ-LER, AZ-AST, AZ-MAS, AZ-YAR]
+
+# ---- The Arab–Khazar wars and the Abbasids, 705–800
+- date: "714"
+  note: "Maslama ibn Abd al-Malik takes Derbent (713 or 714) from the Huns who hold it for the Khazars."
+  owners:
+    umayyad-caliphate: [RU-DA~derbent]
+- date: "730"
+  note: "The Khazars invade Arran and Azerbaijan and destroy the army of al-Jarrah near Ardabil (December 730); they put a garrison in Derbent."
+  owners:
+    khazars: [RU-DA~derbent]
+- date: "731"
+  note: "Maslama takes Derbent back from its Khazar garrison and settles 24,000 Syrian soldiers there. After Marwan ibn Muhammad’s campaign to the Volga (737) Derbent is the northern frontier of the caliphate."
+  owners:
+    umayyad-caliphate: [RU-DA~derbent]
+- date: "736"
+  note: "Marwan ibn Muhammad takes Tbilisi and installs an Arab emir there; the Iberian princes withdraw west, and Gugark is ruled from Dvin."
+  owners:
+    umayyad-caliphate: [GE-TB, GE-KK, AM-LO, AM-TV, AZ-QAZ, AZ-AGA]
+- date: "750"
+  note: "The Abbasids defeat Marwan II on the Great Zab and take over the lands of the Umayyads: Arminiya, Arran, Tbilisi and Derbent."
+  owners:
+    abbasid: [AM-ER, AM-AR, AM-AV, AM-AG, AM-KT, AM-SH, AM-GR, AZ-NX, AZ-BAB, AZ-CUL, AZ-ORD, AZ-SAD, AZ-SAH, AZ-SAR, AZ-KAN, AM-VD, AM-SU, AZ-LAN, AZ-QBI, AZ-ZAN, AZ-QAB, AZ-SA, AZE-5564, AZ-OGU, AZ-QAX, AZ-ZAQ, AZ-BAL, AZ-AGS, AZ-YEV, AZE-5566, AZ-MI, AZ-GOY, AZ-UCA, AZ-ZAR, AZ-KUR, AZ-ISM, AZ-AGU, AZ-SMI, AZ-QOB, AZ-HAC, AZ-ABS, AZ-BA, AZ-SM, AZ-XIZ, AZ-SIY, AZ-SBN, AZ-QBA, AZ-QUS, AZ-XAC, AZ-KAL, AZ-SUS, AZ-XA, AZ-XCI, AZ-XVD, AZ-AGM, AZ-FUZ, AZ-CAB, AZ-TOV, AZ-SKR, AZ-SMX, AZ-GA, AZ-GYG, AZ-DAS, AZ-GAD, AZ-GOR, AZ-TAR, AZ-BAR, AZ-AGC, AZ-BEY, AZ-SAB, AZ-SAT, AZ-IMI, AZ-BIL, AZ-SAL, AZ-NEF, AZ-SR, AZ-CAL, AZ-LA, AZE-5562, AZ-LER, AZ-AST, AZ-MAS, AZ-YAR, GE-TB, GE-KK, AM-LO, AM-TV, AZ-QAZ, AZ-AGA, RU-DA~derbent]
+- date: "c. 778"
+  note: "About 778. Leon II, archon of Abasgia, who has inherited Lazica, makes himself independent of Byzantium with Khazar help, takes the title King of the Abkhazians and moves his capital to Kutaisi. Lazica’s last patrician, Sergius, had gone over to the Arabs in 697."
+  owners:
+    abkhazian-kingdom: [GE-IM, GE-SZ, GE-GU, GE-AJ, GE-RL]
+- date: "c. 786"
+  note: "About 786. Grigol, the chorbishop, separates Kakheti from the Principality of Iberia."
+  owners:
+    kakheti: [GE-KA]

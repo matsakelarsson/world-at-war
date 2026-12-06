@@ -1,0 +1,89 @@
+id: fall-of-the-greco-bactrian-kingdom
+name: Fall of the Greco-Bactrian kingdom
+start: "c. -145"
+end: "c. -128"
+tier: B
+summary: "The end of Greek rule north of the Hindu Kush, overrun by nomads from the steppe. Eucratides I, the greatest of the later Greco-Bactrian kings, was murdered by his son about 145 BCE on his way back from India. In the same years the Greek city at Ai-Khanoum on the Amu Darya was sacked and abandoned, and Strabo names four peoples from beyond the Syr Darya, the Asii, Pasiani, Tochari and Sacarauli, who took Bactria from the Greeks. Behind them came the Yuezhi, driven west from the borders of China by the Xiongnu and the Wusun. When the Chinese envoy Zhang Qian reached them about 128 BCE, the Yuezhi lived north of the Amu Darya and ruled Daxia, as the Chinese called Bactria, a land of walled towns with no great king. The Greek kings held on south of the Hindu Kush, and the Yuezhi chiefdoms were later united into the Kushan Empire."
+countries: [af, uz, tj]
+sides:
+  - id: bac
+    name: Greco-Bactrian Kingdom
+    polities: [bactria]
+    ink: blue
+    moves: Bactrian moves
+    success: Bactrian success
+  - id: nom
+    name: Sakas and Yuezhi
+    polities: [sakas, yuezhi]
+    ink: brown
+    moves: Nomad moves
+    success: Nomad success
+notes:
+  - The sources are a sentence of Strabo (11.8.2), Justin, the report of Zhang Qian in Sima Qian’s Records of the Grand Historian (chapter 123), the coins and the excavations at Ai-Khanoum. The order of the invasions, the peoples involved and the dates are debated, and so is whether Ai-Khanoum fell to Sakas or Yuezhi.
+sources:
+  - title: Greco-Bactrian Kingdom (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Greco-Bactrian_Kingdom
+  - title: Ai-Khanoum (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ai-Khanoum
+  - title: Zhang Qian (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Zhang_Qian
+  - title: Yuezhi (Britannica)
+    url: https://www.britannica.com/topic/Yuezhi
+  - title: "Frank L. Holt, Lost World of the Golden King: In Search of Ancient Afghanistan (University of California Press, 2012)"
+steps:
+  - title: The fall of Ai-Khanoum
+    date: c. 145 BCE
+    when: "-145"
+    borders: "-145"
+    countries: [af, tj, uz]
+    body:
+      - Eucratides I had seized the Bactrian throne about 171 BCE, fought the Indo-Greek kings south of the Hindu Kush and lost two provinces to Mithridates I of Parthia. Justin says that on his way back from India, about 145 BCE, he was murdered by his son and co-ruler, who drove his chariot through his father’s blood and left the body unburied.
+      - At about the same time the city at Ai-Khanoum, at the meeting of the Amu Darya and the Kokcha, was sacked. Its palace treasury was looted and burned, and the excavators found that the Greek city was never rebuilt; squatters camped in its ruins. Strabo says the Bactrian kingdom was taken from the Greeks by the Asii, Pasiani, Tochari and Sacarauli, who came from beyond the Jaxartes.
+    facts:
+      - [Death of Eucratides I, "about 145 BCE"]
+      - [Ai-Khanoum abandoned, "about 145 BCE"]
+    markers:
+      - kind: taken
+        side: nom
+        name: Ai-Khanoum
+        date: about 145 BCE
+        text: The Greek city on the Amu Darya was sacked and abandoned; excavated by French archaeologists from 1964 to 1978.
+        lonlat: [69.42, 37.17]
+      - kind: capital
+        side: bac
+        name: Bactra
+        date: about 145 BCE
+        text: The capital of the Greco-Bactrian kings.
+        lonlat: [66.90, 36.76]
+    arrows:
+      - side: nom
+        label: Nomads from beyond the Jaxartes
+        via: [[69.0, 41.0], [69.3, 39.8], [69.4, 38.4], [69.42, 37.3]]
+  - title: The Yuezhi in Bactria
+    date: c. 135–128 BCE
+    when: "-130"
+    borders: "-128"
+    countries: [af, uz, tj]
+    body:
+      - The Yuezhi had lived in Gansu until the Xiongnu crushed them in the 170s and 160s BCE. They moved west to the Ili valley, driving out the Saka there, and were driven on by the Wusun into Sogdiana and the land north of the Amu Darya. The last Greek king to rule in Bactria, Heliocles I, lost what was left of it about 130 BCE.
+      - Zhang Qian, sent by the Han emperor Wu to win the Yuezhi as allies against the Xiongnu, reached them about 128 BCE. He found their king’s court north of the Gui river (the Amu Darya) and Daxia south of it, a land of walled cities under petty chiefs, with a great market at its capital Lanshi, subject to the Yuezhi. The Yuezhi had no wish to go back east to fight.
+    facts:
+      - [Last Greek king in Bactria, "Heliocles I (about 145–130 BCE)"]
+      - [Zhang Qian with the Yuezhi, "about 128 BCE"]
+    markers:
+      - kind: event
+        side: nom
+        name: Lanshi
+        date: about 128 BCE
+        text: The capital of Daxia (Bactria) in Zhang Qian’s report, usually identified with Bactra.
+        lonlat: [66.90, 36.76]
+      - kind: event
+        side: nom
+        name: Yuezhi court
+        date: about 128 BCE
+        text: Zhang Qian found the Yuezhi king north of the Amu Darya; the marker is placed approximately.
+        lonlat: [67.3, 38.0]
+    arrows:
+      - side: nom
+        label: Yuezhi
+        via: [[78.0, 43.6], [74.5, 42.0], [71.0, 40.6], [68.5, 39.4], [67.4, 38.1]]

@@ -1,0 +1,105 @@
+id: revolt-of-molon
+name: Revolt of Molon
+start: "-222"
+end: "-220"
+tier: B
+summary: "The rising of Molon, the Seleucid governor of Media, and his brother Alexander, governor of Persis, against the young king Antiochus III and his chief minister Hermeias. Molon beat the generals sent against him, crossed the Tigris and took Seleucia, the royal city of the east, and overran Babylonia, Susiana and Mesopotamia. In 220 BCE Antiochus led the royal army over the Tigris himself; in the battle in Apolloniatis Molon’s left wing went over to the king, and Molon killed himself. His body was impaled on the road over the Zagros. Antiochus then marched into Atropatene and forced its old king Artabazanes, who had kept his kingdom independent, to accept a treaty on his terms. The revolt delayed Antiochus’s war with Egypt, and his later anabasis to the east followed the road it had opened."
+countries: [ir, iq]
+sides:
+  - id: sel
+    name: Antiochus III
+    polities: [seleucid-kingdom]
+    ink: orange
+    moves: Seleucid moves
+    success: Seleucid success
+  - id: reb
+    name: Molon and Alexander
+    polities: []
+    ink: purple
+    moves: Rebel moves
+    success: Rebel success
+  - id: atr
+    name: Atropatene
+    polities: [atropatene]
+    ink: teal
+    moves: Moves of Atropatene
+    success: Success of Atropatene
+notes:
+  - The war is known only from Polybius (5.40–55), who wrote about seventy years later and blamed Hermeias for it. Apollonia, which gave its name to the district where the battle was fought, has not been located; it lay east of the Tigris, below the Zagros.
+sources:
+  - title: Molon (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Molon
+  - title: Antiochus III the Great (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Antiochus_III_the_Great
+  - title: Azerbaijan iii. Pre-Islamic History (Encyclopaedia Iranica)
+    url: https://www.iranicaonline.org/articles/azerbaijan-iii/
+  - title: "Polybius, Histories, book 5, chapters 40–55"
+  - title: "John D. Grainger, The Seleukid Empire of Antiochus III (223–187 BC) (Pen and Sword, 2015)"
+steps:
+  - title: Molon takes Seleucia
+    date: 222–221 BCE
+    when: "-222"
+    borders: "-221"
+    countries: [ir, iq]
+    body:
+      - Antiochus III came to the throne in 223 BCE, aged about twenty. The next year Molon, whom Antiochus’s father had made governor of Media, rose with his brother Alexander of Persis. Media gave him a strong army, rich in horses and grain. The generals Xenon and Theodotus did not dare to face him, and he came down from the Zagros to the Tigris.
+      - In 221 he crossed the river and took Seleucia, from which the generals had fled. He went on to take Babylonia and Susiana, except the citadel of Susa, and the Euphrates valley as far as Dura and Europus. Antiochus, who had gone to make war on Egypt in Syria, turned back.
+    facts:
+      - [Rebel leaders, "Molon, governor of Media, and his brother Alexander, governor of Persis"]
+      - [Seleucia taken, "221 BCE"]
+    markers:
+      - kind: capital
+        side: reb
+        name: Ecbatana
+        date: 222 BCE
+        text: The capital of Media, Molon’s base.
+        lonlat: [48.52, 34.80]
+      - kind: taken
+        side: reb
+        name: Seleucia on the Tigris
+        date: 221 BCE
+        text: The royal city of the Seleucid east, taken by Molon after the king’s generals abandoned it.
+        lonlat: [44.52, 33.10]
+        lp: l
+      - kind: held
+        side: sel
+        name: Susa
+        date: 221 BCE
+        text: Molon took Susiana but not the citadel of Susa.
+        lonlat: [48.26, 32.19]
+    arrows:
+      - side: reb
+        label: Molon
+        via: [[48.5, 34.8], [47.0, 34.4], [45.6, 33.9], [44.6, 33.15]]
+  - title: Antiochus against Molon and Artabazanes
+    date: 220 BCE
+    when: "-220"
+    borders: "-220"
+    countries: [ir, iq]
+    body:
+      - Antiochus wintered in northern Mesopotamia, crossed the Tigris in the spring of 220 and marched down the eastern side of the river to cut Molon off from Media. They met in Apolloniatis. When the king himself appeared, Molon’s left wing went over to him, and Molon, seeing the battle lost, killed himself. His brother Neolaus fled to Persis, killed Molon’s mother and children, persuaded his other brother Alexander to take his own life and then killed himself. Antiochus had the body impaled in the most conspicuous place in Media, on the pass over the Zagros.
+      - He then marched north against Artabazanes, the aged king of Atropatene, which had kept its own kings since Alexander’s time. Overawed, Artabazanes accepted a treaty on Antiochus’s terms. Back in Syria Antiochus had Hermeias murdered.
+    facts:
+      - [Battle in Apolloniatis, "220 BCE, royal victory"]
+      - [King of Atropatene, Artabazanes]
+    markers:
+      - kind: battle
+        side: sel
+        name: Battle in Apolloniatis
+        date: 220 BCE
+        text: Molon’s army broke when its left wing went over to the king. The site is not known; the marker is placed approximately, east of the Tigris.
+        lonlat: [45.4, 34.0]
+      - kind: treaty
+        side: sel
+        name: Atropatene
+        date: 220 BCE
+        text: Artabazanes, king of Atropatene, made a treaty on Antiochus’s terms; the marker is placed in the middle of his kingdom, south of Lake Urmia.
+        lonlat: [46.8, 36.9]
+    arrows:
+      - side: sel
+        label: Antiochus III
+        phase: 1
+        via: [[43.3, 36.5], [44.3, 35.6], [45.1, 34.5], [45.35, 34.1]]
+      - side: sel
+        phase: 2
+        via: [[45.5, 34.2], [46.6, 35.4], [46.8, 36.7]]

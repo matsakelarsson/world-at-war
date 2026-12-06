@@ -1,0 +1,105 @@
+id: han-dayuan-war
+name: Han–Dayuan war
+start: "-104"
+end: "-101"
+tier: B
+summary: "The war, also called the War of the Heavenly Horses, in which Emperor Wu of Han sent armies across the Tarim Basin against Dayuan, the kingdom of the Ferghana valley, to win its famous horses. Dayuan had refused to sell the horses, and the Han envoys were killed. In 104 BCE Li Guangli led an army of about 26,000 west; it lost most of its men to hunger in the desert oases, was beaten at Yucheng on Dayuan’s eastern border and limped back to Dunhuang. In 102 BCE he set out again with about 60,000 men and great herds of oxen, donkeys and camels, massacred the people of Luntai in the Tarim, and laid siege to the Dayuan capital, Ershi, cutting off its water. The nobles of Dayuan killed their king Wugua and offered the Han their horses; Li Guangli took about 3,000, set up a new king and returned in 101 with about 10,000 men. The war carried Han power to the edge of Sogdiana, and the oasis states of the Tarim sent hostages to the Han court."
+countries: [kg, uz, tj, cn]
+sides:
+  - id: han
+    name: Han Empire
+    polities: [han-empire]
+    ink: red
+    moves: Han moves
+    success: Han success
+  - id: dy
+    name: Dayuan (Ferghana)
+    polities: [dayuan]
+    ink: teal
+    moves: Dayuan moves
+    success: Dayuan success
+notes:
+  - The war is described by Sima Qian in the Records of the Grand Historian (chapter 123), written within a few years of it, and in the History of the Former Han. The site of Ershi is debated; it is often placed at Khujand, others look for it in the eastern Ferghana valley, near Marhamat or Kasan.
+sources:
+  - title: War of the Heavenly Horses (Wikipedia)
+    url: https://en.wikipedia.org/wiki/War_of_the_Heavenly_Horses
+  - title: Dayuan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Dayuan
+  - title: Li Guangli (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Li_Guangli
+  - title: "Sima Qian, Records of the Grand Historian, chapter 123 (The Account of Dayuan), trans. Burton Watson (1993)"
+  - title: "Michael Loewe and Denis Twitchett (eds.), The Cambridge History of China, vol. 1: The Ch’in and Han Empires (1986)"
+steps:
+  - title: The first expedition
+    date: 104–102 BCE
+    when: "-104"
+    borders: "-104"
+    countries: [cn, kg]
+    body:
+      - Emperor Wu prized the “heavenly horses” of Dayuan, the kingdom of some seventy walled towns in the Ferghana valley that his envoy Zhang Qian had visited. When the king refused to sell them, the Han envoys, who had insulted him, were attacked and killed on the way home. In the autumn of 104 BCE Wu sent Li Guangli, the brother of his favourite consort, west with about 6,000 horsemen and 20,000 foot soldiers.
+      - The small states of the Tarim shut their gates, and the army had to fight for food at every oasis. Only a few thousand men, starving, reached Yucheng on the border of Dayuan, where they were beaten. Li Guangli turned back, and two years after setting out returned to Dunhuang with a fraction of his army. The emperor forbade him to enter the Jade Gate.
+    facts:
+      - [First army, "about 6,000 cavalry and 20,000 infantry"]
+      - [Defeat at Yucheng, "104–103 BCE"]
+    markers:
+      - kind: battle
+        side: dy
+        name: Yucheng
+        date: 104–103 BCE
+        text: The town on Dayuan’s eastern border, usually placed at Uzgen, where the starving Han army was beaten.
+        lonlat: [73.30, 40.77]
+      - kind: event
+        side: han
+        name: Dunhuang
+        date: 104–102 BCE
+        text: The Han frontier post from which the army set out and to which it returned.
+        lonlat: [94.66, 40.14]
+      - kind: capital
+        side: dy
+        name: Ershi
+        date: 104 BCE
+        text: The capital of Dayuan, here placed at Khujand; its site is debated.
+        lonlat: [69.62, 40.28]
+    arrows:
+      - side: han
+        label: Li Guangli
+        phase: 1
+        via: [[94.6, 40.2], [89.0, 42.5], [84.3, 41.8], [79.9, 41.2], [76.0, 39.5], [73.4, 40.7]]
+      - side: han
+        phase: 2
+        via: [[73.2, 40.9], [77.0, 41.0], [84.0, 41.6], [89.5, 42.4], [94.4, 40.3]]
+  - title: The siege of Ershi
+    date: 102–101 BCE
+    when: "-102"
+    borders: "-101"
+    countries: [kg, uz, tj, cn]
+    body:
+      - In the autumn of 102 BCE Li Guangli set out again with about 60,000 soldiers, many of them convicts, 30,000 horses, 100,000 oxen and 20,000 donkeys and camels, and engineers to divert water. This time the oasis states fed the army, except Luntai, which was stormed and its people massacred. About half of the army reached Ershi. The Han engineers turned aside the river that supplied the city, and after a siege of some forty days the outer wall was breached.
+      - The nobles of Dayuan killed their king Wugua and sent his head to Li Guangli, offering him all the horses he wanted if he would go. He accepted, chose about 3,000 horses, made a noble named Meicai king and marched home. A detachment took Yucheng, whose king fled to Kangju and was handed over and killed. Li Guangli came back in 101 BCE with about 10,000 men and 1,000 horses fit for service.
+    facts:
+      - [Second army, "about 60,000 men"]
+      - [King killed, "Wugua, by his own nobles"]
+      - [Horses taken, "about 3,000"]
+    markers:
+      - kind: taken
+        side: han
+        name: Luntai
+        date: 102 BCE
+        text: The only oasis state that resisted the second expedition; it was stormed and its people killed.
+        lonlat: [84.25, 41.78]
+      - kind: siege
+        side: han
+        name: Ershi
+        date: 101 BCE
+        text: The Han cut off the city’s water and breached its outer wall; the nobles killed King Wugua and gave up the horses. Here placed at Khujand; its site is debated.
+        lonlat: [69.62, 40.28]
+      - kind: taken
+        side: han
+        name: Yucheng
+        date: 101 BCE
+        text: Taken by a Han detachment; its king fled to Kangju and was handed over.
+        lonlat: [73.30, 40.77]
+    arrows:
+      - side: han
+        label: Li Guangli
+        via: [[94.6, 40.2], [89.0, 42.5], [84.3, 41.8], [79.9, 41.2], [76.0, 39.5], [73.3, 40.6], [71.5, 40.5], [69.8, 40.3]]

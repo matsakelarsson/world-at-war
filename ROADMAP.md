@@ -404,7 +404,20 @@ in one go.
   Septimania, Ifriqiya and Libya. Wessex and Dál Riata are `england` and
   `scotland` under their early names; the Saxon wars' Frankish side holds
   land before 800.*
-- [ ] Wave 19: Iran and Central Asia.
+- [x] Wave 19: Iran and Central Asia. *Done: 60 wars (6 tier A, 24 B, 30
+  C; 72 steps), from the Ur III wars in the Zagros to the Khazar invasion of
+  799; a curated range "Iran, Central Asia and the Caucasus before 800" over
+  Iran, Afghanistan, the five Central Asian republics, Georgia, Armenia,
+  Azerbaijan and the northern Caucasus, with 161 border events in three
+  regional files; 25 polities (24 that hold land) and 7 war actors; 13
+  peoples, with the Lullubi, Scythians and Sarmatians carried into the
+  region. The regional files replace the interim caliphate events in
+  events/world.yaml, which keeps them only for Balochistan until Wave 20. Iberia (Kartli) is `georgia`
+  under its early name, the Abasgian principality `abkhazian-kingdom`, the
+  kings of Anshan `achaemenid-empire` before 550 BCE; the drafted kingdoms
+  of Kapisa and Zunbil are merged into `kabul-shahis` and `zunbils`. Left
+  for Wave 21: keyframe 700 calls Tang China "Sui Empire", so the Tang side
+  of the battle of Talas holds no land.*
 - [ ] Wave 20: South Asia.
 - [ ] Wave 21: China, Korea, Japan and the steppe.
 - [ ] Wave 22: Africa.

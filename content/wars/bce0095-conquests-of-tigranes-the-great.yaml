@@ -1,0 +1,114 @@
+id: conquests-of-tigranes-the-great
+name: Conquests of Tigranes the Great
+start: "c. -95"
+end: "-83"
+tier: B
+summary: "The wars in which Tigranes II made the kingdom of Armenia, for a few decades, the greatest power of western Asia. A hostage at the Parthian court, he was released about 95 BCE in return for “seventy valleys” of Armenia. He annexed Sophene, allied himself with Mithridates VI of Pontus by marriage and invaded Cappadocia with him. After the death of Mithridates II of Parthia he took back the seventy valleys, overran Gordyene and Adiabene, ravaged the country around Nineveh and Arbela, made Atropatene and the other kingdoms of the north his vassals and burned a Parthian palace near Ecbatana. He took Upper Mesopotamia, and in 83 BCE the Syrians, tired of the Seleucid civil wars, accepted him as their king. He took the title King of Kings and founded a new capital, Tigranocerta. His empire collapsed when he took the side of Mithridates against Rome, in the Third Mithridatic War."
+countries: [am, tr, az, ir, iq, sy, lb]
+sides:
+  - id: arm
+    name: Armenia
+    polities: [ancient-armenia]
+    ink: orange
+    moves: Armenian moves
+    success: Armenian success
+  - id: par
+    name: Parthian Empire
+    polities: [parthian-empire]
+    ink: green
+    moves: Parthian moves
+    success: Parthian success
+  - id: sel
+    name: Seleucid Kingdom
+    polities: [seleucid-kingdom]
+    ink: red
+    moves: Seleucid moves
+    success: Seleucid success
+notes:
+  - The sources are Strabo, Plutarch’s Lives of Lucullus and Pompey, Appian, Justin and Isidore of Charax. Their dates for Tigranes’ wars are vague, and the order of his conquests is reconstructed.
+sources:
+  - title: Tigranes the Great (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tigranes_the_Great
+  - title: Tigranes II the Great (Britannica)
+    url: https://www.britannica.com/biography/Tigranes-II-the-Great
+  - title: "Marie-Louise Chaumont, Armenia and Iran ii. The Pre-Islamic Period (Encyclopaedia Iranica)"
+    url: https://www.iranicaonline.org/articles/armenia-ii/
+  - title: "Richard G. Hovannisian (ed.), The Armenian People from Ancient to Modern Times, vol. 1 (1997)"
+steps:
+  - title: Sophene and the Parthian lands
+    date: c. 95–85 BCE
+    when: "-95"
+    borders: "-86"
+    countries: [am, tr, az, ir, iq]
+    body:
+      - Tigranes, of the Artaxiad dynasty, had been given to the Parthians as a hostage. About 95 BCE Mithridates II of Parthia let him go home to take the throne, in return for seventy valleys on Armenia’s south-eastern border. Tigranes at once annexed Sophene, the Armenian kingdom on the upper Euphrates, married Cleopatra, daughter of Mithridates VI of Pontus, and with his father-in-law drove the king of Cappadocia out, until a Roman army under Sulla put him back in 92.
+      - When Mithridates II died, Parthia fell into dynastic quarrels. Tigranes took back the seventy valleys and invaded the Parthian lands. The kings of Gordyene, Adiabene and Atropatene became his vassals, his armies plundered the country around Nineveh and Arbela, and, Isidore of Charax says, he destroyed a Parthian royal palace at Adrapana near Ecbatana. Upper Mesopotamia with Nisibis passed to Armenia.
+    facts:
+      - [Release of Tigranes, "about 95 BCE, for seventy valleys"]
+      - [Sophene annexed, "about 94 BCE"]
+      - [Vassals, "Gordyene, Adiabene, Atropatene"]
+    markers:
+      - kind: capital
+        side: arm
+        name: Artaxata
+        date: about 95 BCE
+        text: The Armenian royal city on the Araxes.
+        lonlat: [44.55, 39.88]
+      - kind: taken
+        side: arm
+        name: Sophene
+        date: about 94 BCE
+        text: The Armenian kingdom of the upper Euphrates, annexed by Tigranes; the marker is placed approximately, at its royal city Arsamosata.
+        lonlat: [39.6, 38.7]
+      - kind: taken
+        side: arm
+        name: Nisibis
+        date: about 85 BCE
+        text: The chief city of Upper Mesopotamia, taken from the Parthians.
+        lonlat: [41.22, 37.07]
+      - kind: event
+        side: arm
+        name: Atropatene
+        date: about 85 BCE
+        text: Its king became Tigranes’ vassal; the marker is placed approximately, south of Lake Urmia.
+        lonlat: [46.8, 36.9]
+    arrows:
+      - side: arm
+        label: Tigranes
+        phase: 1
+        via: [[44.5, 39.85], [42.5, 39.2], [40.5, 38.8], [39.7, 38.7]]
+      - side: arm
+        phase: 2
+        via: [[44.5, 39.8], [44.9, 38.6], [46.2, 37.4], [47.6, 36.0], [48.3, 35.0]]
+      - side: arm
+        phase: 2
+        via: [[43.4, 38.6], [42.4, 37.8], [41.3, 37.15]]
+  - title: King of Syria
+    date: 83 BCE
+    when: "-83"
+    borders: "-83"
+    countries: [sy, lb, tr, am]
+    body:
+      - The last Seleucids were fighting each other for the scraps of their kingdom. In 83 BCE, Justin says, the Syrians, worn out by the wars, invited Tigranes to be their king, and he took over Syria, Phoenicia and the plain of Cilicia almost without fighting. He ruled them through a governor, Magadates, for fourteen years.
+      - Tigranes now called himself King of Kings, and four vassal kings, it was said, ran beside his horse. He built a new capital, Tigranocerta, in the upper Tigris valley, and filled it with people deported from Cappadocia, Cilicia and Mesopotamia. In 69 BCE the Roman general Lucullus took it, and in 66 Tigranes submitted to Pompey and kept only Armenia.
+    facts:
+      - [Accepted as king in Syria, "83 BCE"]
+      - [New capital, Tigranocerta]
+      - [Title, King of Kings]
+    markers:
+      - kind: taken
+        side: arm
+        name: Antioch
+        date: 83 BCE
+        text: The Seleucid capital accepted Tigranes as king.
+        lonlat: [36.16, 36.20]
+      - kind: capital
+        side: arm
+        name: Artaxata
+        date: 83 BCE
+        text: The old Armenian royal city.
+        lonlat: [44.55, 39.88]
+    arrows:
+      - side: arm
+        label: Tigranes
+        via: [[41.2, 37.1], [39.5, 36.9], [37.8, 36.6], [36.3, 36.25]]

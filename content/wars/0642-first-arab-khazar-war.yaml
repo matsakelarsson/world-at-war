@@ -1,0 +1,65 @@
+id: first-arab-khazar-war
+name: First Arab–Khazar War
+start: "642"
+end: "652"
+tier: B
+summary: The first clashes between the Rashidun Caliphate and the Khazars, a Turkic people who were becoming the leading power of the steppes north of the Caucasus. After conquering Azerbaijan, Arab armies took Derbent, the Sasanian fortress of the Caspian Gates, in 642 or 643 and raided north along the Caspian coast into the lands of the Khazars and the North Caucasian Huns. In 652, against the caliph Uthman’s orders for caution, Abd al-Rahman ibn Rabi’a, or by other accounts his brother Salman, led a large army against the Khazar town of Balanjar. The Khazars, reinforced, destroyed the Arab army before the town and killed its commander, and the survivors fled south. The Arabs did not cross the Caucasus again in force for half a century, though the Khazars and the Huns raided Armenia, Iberia and Albania in the 660s and 680s.
+countries: [ru, az]
+sides:
+  - id: rsh
+    name: Rashidun Caliphate
+    polities: [rashidun]
+    ink: green
+    moves: Arab moves
+    success: Arab success
+  - id: khz
+    name: Khazars
+    polities: [khazars]
+    ink: olive
+    moves: Khazar moves
+    success: Khazar success
+notes:
+  - The war is told only in Arabic sources (al-Baladhuri, al-Tabari, al-Ya’qubi), which disagree about its commanders and dates; the location of Balanjar is not known.
+sources:
+  - title: Arab–Khazar wars (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Arab%E2%80%93Khazar_wars
+  - title: Battle of Balanjar (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Balanjar
+  - title: Abd al-Rahman ibn Rabi'a (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Abd_al-Rahman_ibn_Rabi%27a
+  - title: "D. M. Dunlop, The History of the Jewish Khazars (Princeton University Press, 1954)"
+  - title: "Peter B. Golden, Khazar Studies (Akadémiai Kiadó, 1980)"
+steps:
+  - title: Derbent and Balanjar
+    date: 642–652
+    when: "642"
+    borders: "652"
+    countries: [ru, az]
+    body:
+      - "The first Arab attack on Derbent is dated 642, under Suraqa ibn Amr, with Abd al-Rahman ibn Rabi’a leading his vanguard; the Persian commander of the fortress, by tradition, came to terms and joined the Arabs. From Derbent the Arabs raided north into the plains of today’s Dagestan."
+      - "In 652 Abd al-Rahman, or his brother Salman, marched on Balanjar, a Khazar town north of Derbent. The Khazars, joined by troops from the steppe, attacked the besiegers and destroyed the Arab army; its commander fell, and tradition says the Khazars kept his body as a relic that brought rain. The survivors fled to Derbent or to Gilan."
+    facts:
+      - [Derbent taken, "642 or 643"]
+      - [Battle of Balanjar, "652, Khazar victory"]
+      - [Arab commander, "Abd al-Rahman ibn Rabi’a (killed)"]
+    markers:
+      - kind: taken
+        side: rsh
+        name: Derbent
+        date: 642–643
+        text: The fortress of the Caspian Gates passed from the Persians to the Arabs.
+        lonlat: [48.29, 42.06]
+      - kind: battle
+        side: khz
+        name: Battle of Balanjar
+        date: "652"
+        text: The Khazars destroyed the Arab army besieging the town; its site, north of Derbent, is not known.
+        lonlat: [47.2, 43.0]
+    arrows:
+      - side: rsh
+        phase: 1
+        via: [[48.3, 38.3], [48.8, 40.0], [48.6, 41.3], [48.3, 42.0]]
+      - side: rsh
+        phase: 2
+        label: Abd al-Rahman ibn Rabi’a
+        via: [[48.25, 42.15], [47.7, 42.6], [47.25, 42.95]]

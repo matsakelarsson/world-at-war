@@ -1,0 +1,228 @@
+id: umayyad-turgesh-wars
+name: Umayyad–Türgesh wars
+start: "720"
+end: "741"
+tier: A
+summary: The wars in which the Türgesh, a Turkic khaganate of the steppes north of the Syr Darya, and the Sogdian princes they supported fought the Umayyad Caliphate for Transoxiana. In 719 the princes of Sogdia asked the Tang court and the Türgesh for help against Arab rule, and from 720 Türgesh armies and Sogdian revolts drove the Arabs back. Governors of Khurasan answered with massacres, as at Khujand in 722, but in 724 an Arab army was harried to the Syr Darya in the “Day of Thirst”, and after a revolt in 728 the Arabs lost almost all of Transoxiana. The relief of Samarkand at the Battle of the Defile in 731 cost the Arabs their best troops. The tide turned when Asad ibn Abdallah al-Qasri surprised the khagan Suluk at Kharistan in 737; Suluk was murdered soon afterwards and the Türgesh khaganate fell apart in civil war. By 741 the governor Nasr ibn Sayyar had restored Arab rule up to the Syr Darya, partly by making peace with the Sogdians.
+countries: [uz, tj, tm, af, kg]
+sides:
+  - id: uma
+    name: Umayyad Caliphate
+    polities: [umayyad-caliphate]
+    ink: green
+    moves: Arab moves
+    success: Arab success
+  - id: tur
+    name: Türgesh and Sogdians
+    polities: [turgesh, sogdian-city-states]
+    ink: brown
+    moves: Türgesh and Sogdian moves
+    success: Türgesh or Sogdian success
+notes:
+  - The war is told in detail by al-Tabari, who drew on al-Mada’ini; Chinese sources and the Sogdian documents found on Mount Mugh add some details. The numbers of soldiers and losses in the Arabic accounts are not reliable.
+sources:
+  - title: Türgesh (Wikipedia)
+    url: https://en.wikipedia.org/wiki/T%C3%BCrgesh
+  - title: Day of Thirst (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Day_of_Thirst
+  - title: Siege of Kamarja (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Kamarja
+  - title: Battle of the Defile (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Defile
+  - title: Battle of Kharistan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Kharistan
+  - title: Divashtich (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Divashtich
+  - title: "H. A. R. Gibb, The Arab Conquests in Central Asia (Royal Asiatic Society, 1923)"
+  - title: "Khalid Yahya Blankinship, The End of the Jihad State: The Reign of Hisham ibn Abd al-Malik and the Collapse of the Umayyads (State University of New York Press, 1994)"
+steps:
+  - title: The Sogdian revolt and Khujand
+    date: 720–722
+    when: "720"
+    borders: "722-12"
+    countries: [uz, tj]
+    body:
+      - "The Arab conquests of Qutayba ibn Muslim had left the Sogdian kings in place as tributaries, and the heavy taxes and the treatment of converts made Arab rule hated. In 720 a Türgesh army under the general Kül-chor crossed the Syr Darya, and much of Sogdia rose. The governor Sa’id ibn Abd al-Aziz, mocked as “Khudhayna”, the little lady, campaigned without much success."
+      - "His successor Sa’id al-Harashi struck hard in 722. Many Sogdians left their homes to seek refuge in Ferghana; at Khujand, where they had been promised safety, the Arabs killed thousands of men. Divashtich, the lord of Panjakent, who had claimed the throne of Samarkand, held out in a castle on Mount Mugh in the upper Zarafshan valley until he surrendered and was crucified. His archive, found in the ruins in 1933, is the main source in Sogdian for these years."
+    facts:
+      - [Türgesh invasion, "720"]
+      - [Massacre at Khujand, "722"]
+      - [Divashtich executed, "722"]
+    markers:
+      - kind: taken
+        side: uma
+        name: Khujand
+        date: "722"
+        text: Sogdian refugees who had surrendered on terms were massacred by Sa’id al-Harashi’s army.
+        lonlat: [69.62, 40.28]
+      - kind: siege
+        side: uma
+        name: Mount Mugh
+        date: "722"
+        text: Divashtich of Panjakent held out in his castle until he surrendered; he was executed.
+        lonlat: [68.2, 39.35]
+      - kind: event
+        side: tur
+        name: Panjakent
+        date: 720–722
+        text: The Sogdian town whose lord Divashtich led the revolt in the upper Zarafshan.
+        lonlat: [67.61, 39.49]
+        lp: l
+    arrows:
+      - side: tur
+        phase: 1
+        label: Kül-chor
+        via: [[70.0, 42.3], [69.4, 41.4], [68.4, 40.4], [67.2, 39.8]]
+      - side: uma
+        phase: 2
+        label: Sa’id al-Harashi
+        via: [[66.95, 39.7], [68.3, 40.0], [69.55, 40.25]]
+  - title: The Day of Thirst
+    date: "724"
+    when: "724"
+    borders: "724-10"
+    countries: [uz, tj, kg]
+    body:
+      - "In 724 the governor Muslim ibn Sa’id al-Kilabi led an army into the Ferghana valley. When the Türgesh khagan Suluk came against him with his horsemen, the Arabs began a hasty retreat towards the Syr Darya."
+      - "For more than a week the Türgesh harried the column, which was short of water. At the river the Arabs found their way barred by the troops of Shash and Ferghana and the Sogdian rebels; they broke through and reached Khujand, but they lost most of their baggage and many men. The Arabs called it the “Day of Thirst”. Arab rule over much of Transoxiana collapsed, and the land was contested for the next fifteen years."
+    facts:
+      - [Day of Thirst, "724, Türgesh victory"]
+      - [Arab commander, "Muslim ibn Sa’id al-Kilabi"]
+      - [Türgesh khagan, "Suluk (c. 716–738)"]
+    markers:
+      - kind: battle
+        side: tur
+        name: Day of Thirst
+        date: "724"
+        text: The retreating Arab army fought its way across the Syr Darya to Khujand with heavy losses; the site is approximate.
+        lonlat: [69.9, 40.45]
+    arrows:
+      - side: uma
+        label: Muslim ibn Sa’id
+        via: [[71.6, 40.6], [70.8, 40.5], [70.0, 40.4], [69.65, 40.3]]
+      - side: tur
+        label: Suluk
+        via: [[71.5, 41.8], [71.4, 41.0], [70.4, 40.6]]
+  - title: Revolt and the siege of Kamarja
+    date: 728–729
+    when: "728"
+    borders: "729-12"
+    countries: [uz]
+    body:
+      - "In 728 the governor Ashras ibn Abdallah al-Sulami promised that Sogdians who became Muslims would no longer pay the poll tax, and when many converted he went back on his word. Most of Sogdia rose, and the Türgesh came again. Ashras’s army, advancing on Bukhara in 729, was cut off from water by the Türgesh near Baykand and broke through only after hard fighting, to lay siege to Bukhara, which had joined the rebels."
+      - "That year the khagan himself besieged the small Arab fortress of Kamarja near Samarkand, one of the last Arab strongholds in Sogdia, with a great army that included Sogdians and men of Ferghana and Shash. After 58 days the defenders were allowed to withdraw to Dabusiyya. By the end of 729 the Arabs held little in Sogdia beyond Samarkand and Dabusiyya."
+    facts:
+      - [Revolt of Sogdia, "728"]
+      - [Siege of Kamarja, "729, 58 days"]
+      - [Arab governor, "Ashras ibn Abdallah al-Sulami"]
+    markers:
+      - kind: battle
+        side: tur
+        name: Baykand
+        date: "729"
+        text: The Türgesh cut Ashras’s army off from water; it fought its way through and besieged Bukhara.
+        lonlat: [63.95, 39.75]
+        lp: l
+      - kind: held
+        side: uma
+        name: Siege of Kamarja
+        date: "729"
+        text: The Arab garrison held out against the khagan for 58 days and then withdrew to Dabusiyya on terms; the site, near Samarkand, is approximate.
+        lonlat: [66.55, 39.8]
+    arrows:
+      - side: uma
+        label: Ashras
+        via: [[63.6, 39.1], [63.9, 39.65], [64.4, 39.77]]
+      - side: tur
+        label: Suluk
+        via: [[69.0, 41.0], [67.6, 40.3], [66.65, 39.85]]
+  - title: The Battle of the Defile
+    date: July 731
+    when: "731-07"
+    borders: "731-07"
+    countries: [uz]
+    body:
+      - "In 731 the Türgesh besieged Samarkand, and its commander Sawra ibn al-Hurr called for help. The new governor Junayd ibn Abd al-Rahman al-Murri marched from Kish with about 28,000 men by the shortest road, over the Takhtakaracha pass. In the pass the Türgesh attacked, and for three days the Arabs fought their way forward with heavy losses."
+      - "Junayd ordered Sawra to attack the Türgesh from the rear; Sawra’s 12,000 men were caught on the plain and almost all killed. Junayd reached Samarkand and relieved it, but his army had lost its best men. The caliph Hisham had to send 20,000 soldiers from Iraq to Khurasan, and Arab expansion in Central Asia stopped for a decade."
+    facts:
+      - [Battle of the Defile, "July 731, costly Arab victory"]
+      - [Arab commanders, "Junayd ibn Abd al-Rahman; Sawra ibn al-Hurr (killed)"]
+      - [Reinforcements from Iraq, "20,000 men"]
+    markers:
+      - kind: battle
+        side: uma
+        name: Battle of the Defile
+        date: July 731
+        text: The Arab relief army fought its way through the Takhtakaracha pass in three days of fighting.
+        lonlat: [66.95, 39.32]
+      - kind: battle
+        side: tur
+        name: Destruction of Sawra’s army
+        date: July 731
+        text: The garrison troops sent out from Samarkand were almost annihilated; the site is approximate.
+        lonlat: [67.1, 39.5]
+      - kind: held
+        side: uma
+        name: Samarkand
+        date: "731"
+        text: The besieged city was relieved by Junayd.
+        lonlat: [66.97, 39.65]
+        lp: l
+    arrows:
+      - side: uma
+        label: Junayd
+        via: [[66.83, 39.06], [66.9, 39.3], [66.97, 39.6]]
+      - side: uma
+        label: Sawra ibn al-Hurr
+        via: [[67.0, 39.66], [67.15, 39.55]]
+  - title: Kharistan and the fall of the Türgesh
+    date: 737–741
+    when: "737"
+    borders: "741"
+    countries: [af, uz, tj]
+    body:
+      - "After the rebellion of al-Harith ibn Surayj in Khurasan in 734–736, the veteran governor Asad ibn Abdallah al-Qasri moved his seat to Balkh. In 737 he invaded Khuttal, north of the Oxus, but Suluk came to its aid; Asad lost his baggage train on 30 September and withdrew. In winter, while the Arab troops had gone home, Suluk and al-Harith, now his ally, invaded Lower Tokharistan. In December 737 Asad, with 7,000 men, surprised the khagan near Kharistan in Juzjan, while his army was spread out plundering, and routed him."
+      - "Early in 738 Suluk was murdered by Kül-chor, and the Türgesh khaganate broke up in civil war. The new governor Nasr ibn Sayyar campaigned to the Syr Darya in 740–741 and won back Sogdia by letting the refugees return on fair terms and taxing converts no longer. Arab rule up to the Syr Darya was not seriously challenged again until the fall of the Umayyads."
+    facts:
+      - [Battle of Kharistan, "December 737, Arab victory"]
+      - [Suluk murdered, "early 738"]
+      - [Nasr ibn Sayyar governor, "738–748"]
+    markers:
+      - kind: battle
+        side: tur
+        name: Battle of the Baggage
+        date: 30 September 737
+        text: The Türgesh captured the baggage train of Asad’s army on its retreat from Khuttal; the site is approximate.
+        lonlat: [68.9, 37.3]
+      - kind: battle
+        side: uma
+        name: Battle of Kharistan
+        date: December 737
+        text: Asad surprised and routed the khagan Suluk and al-Harith ibn Surayj; the site is approximate.
+        lonlat: [65.7, 36.6]
+        lp: l
+      - kind: event
+        side: uma
+        name: Balkh
+        date: "736"
+        text: Asad moved the seat of the governor of Khurasan here, nearer the front.
+        lonlat: [66.9, 36.76]
+      - kind: taken
+        side: uma
+        name: Shash
+        date: 740–741
+        text: Nasr ibn Sayyar campaigned to the Syr Darya and the ruler of Shash submitted.
+        lonlat: [69.28, 41.31]
+    arrows:
+      - side: tur
+        phase: 1
+        label: Suluk
+        via: [[68.9, 37.6], [67.8, 37.0], [66.6, 36.8], [65.8, 36.6]]
+      - side: uma
+        phase: 1
+        label: Asad
+        via: [[66.9, 36.7], [66.3, 36.6], [65.8, 36.58]]
+      - side: uma
+        phase: 2
+        label: Nasr ibn Sayyar
+        via: [[66.95, 39.7], [68.2, 40.4], [69.2, 41.25]]

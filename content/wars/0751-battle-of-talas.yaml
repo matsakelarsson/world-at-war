@@ -1,0 +1,74 @@
+id: battle-of-talas
+name: Battle of Talas
+start: "751"
+end: "751-07"
+tier: B
+summary: The only battle between the armies of the Abbasid Caliphate and Tang China, fought on the Talas River in July 751. In 750 the Tang general Gao Xianzhi, governor of the Tang protectorate of the Western Regions, attacked the kingdom of Shash (today’s Tashkent), sacked it and sent its king to the Tang capital, where he was executed. The king’s son turned to the Arabs, and Abu Muslim, governor of Khurasan for the new Abbasid dynasty, sent troops under Ziyad ibn Salih. Gao Xianzhi advanced across the Tian Shan with Tang soldiers and Karluk Turks and met the Arabs near Talas. After several days of fighting the Karluks went over to the Arabs or attacked the Tang from the rear, and the Tang army was destroyed; Gao escaped with a few thousand men. The battle did not end Tang power in Central Asia at once, but after the An Lushan rebellion of 755 the Tang withdrew from the west, and the lands up to the Syr Darya stayed in the Muslim world.
+countries: [kg, kz, uz]
+sides:
+  - id: abb
+    name: Abbasid Caliphate and the Karluks
+    polities: [abbasid, karluks]
+    ink: green
+    moves: Abbasid moves
+    success: Abbasid success
+  - id: tng
+    name: Tang dynasty
+    polities: [tang]
+    ink: red
+    moves: Tang moves
+    success: Tang success
+notes:
+  - The battle is described briefly in the Chinese histories and in later Arabic works (Ibn al-Athir, al-Dhahabi); al-Tabari does not mention it. The site, near Taraz on the border of today’s Kazakhstan and Kyrgyzstan, is not known exactly. The numbers vary widely; Chinese sources give 30,000 men for Gao Xianzhi’s army, two thirds of them Karluks. The story that Chinese prisoners taken at Talas brought papermaking to Samarkand is told by later Arabic writers and is doubted by modern historians.
+sources:
+  - title: Battle of Talas (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Talas
+  - title: Gao Xianzhi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Gao_Xianzhi
+  - title: "Christopher I. Beckwith, The Tibetan Empire in Central Asia (Princeton University Press, 1987)"
+steps:
+  - title: Shash and the Talas River
+    date: 750–751
+    when: "751"
+    borders: "751-06"
+    countries: [kg, kz, uz]
+    body:
+      - "In 750 Gao Xianzhi, the Tang governor of the Anxi protectorate, marched against Shash on the Syr Darya, accused its king of failing in his duties as a vassal and sacked the city. The king was taken to Chang’an and executed. His son fled and asked the Arabs of Samarkand for help, and Abu Muslim, who had just brought the Abbasids to power, sent reinforcements to Ziyad ibn Salih, the commander in Samarkand."
+      - "Gao Xianzhi crossed the mountains with Tang troops and Karluk Turks and met the Arab army near Talas in July 751. The battle lasted several days. Then the Karluks turned against the Tang, attacking them from the rear, and the Tang army broke; only a few thousand men escaped with Gao, saved by his lieutenant Li Siye, and many were taken prisoner. Among them was Du Huan, whose account of his years in the caliphate survives in part."
+    facts:
+      - [Tang sack of Shash, "750"]
+      - [Battle of Talas, "July 751, Abbasid victory"]
+      - [Commanders, "Ziyad ibn Salih; Gao Xianzhi"]
+    markers:
+      - kind: taken
+        side: tng
+        name: Shash
+        date: "750"
+        text: Gao Xianzhi sacked the city, and its king was executed in the Tang capital.
+        lonlat: [69.28, 41.31]
+      - kind: battle
+        side: abb
+        name: Battle of Talas
+        date: July 751
+        text: The Tang army was destroyed when its Karluk allies went over to the Arabs; the site is approximate.
+        lonlat: [71.4, 42.9]
+      - kind: event
+        side: abb
+        name: Samarkand
+        date: "751"
+        text: The Arab base in Sogdia, from which Ziyad ibn Salih marched.
+        lonlat: [66.97, 39.65]
+        lp: l
+    arrows:
+      - side: tng
+        phase: 1
+        label: Gao Xianzhi, 750
+        via: [[76.0, 42.0], [73.5, 41.6], [70.8, 41.4], [69.4, 41.3]]
+      - side: abb
+        phase: 2
+        label: Ziyad ibn Salih
+        via: [[67.0, 39.7], [68.5, 40.6], [69.4, 41.5], [70.6, 42.4], [71.3, 42.85]]
+      - side: tng
+        phase: 2
+        label: Gao Xianzhi, 751
+        via: [[76.5, 42.4], [74.5, 42.8], [72.5, 42.9], [71.5, 42.9]]
