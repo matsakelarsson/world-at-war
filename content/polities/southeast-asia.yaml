@@ -95,6 +95,11 @@
   color: "#f0d1ce"
   ink: blue
   countries: [th, mm, kh, my]
+- id: langkasuka
+  name: "Langkasuka"
+  color: "#b4e9e6"
+  ink: olive
+  countries: [th, my]
 - id: tambralinga
   name: "Tambralinga"
   color: "#c2e7d7"
@@ -159,6 +164,12 @@
   color: "#efd1cc"
   ink: orange
   countries: [vn]
+- id: funan
+  name: "Funan"
+  color: "#ead1e0"
+  ink: purple
+  countries: [kh, vn]
+  aliases: [Funan]
 - id: champa
   name: "Champa"
   color: "#fdcfdc"
@@ -279,6 +290,7 @@
   countries: [id, my, th]
 - id: melayu
   name: "Melayu (Dharmasraya)"
+  names: [["686-02-28", "Melayu"]]   # the kingdom of Jambi that Yijing visited in 671
   color: "#c4dccc"
   ink: olive
   countries: [id]
@@ -324,6 +336,16 @@
   countries: [id]
 
 # ---- Java, Bali and the Lesser Sunda Islands
+- id: tarumanagara
+  name: "Tarumanagara"
+  color: "#d3dbff"
+  ink: green
+  countries: [id]
+- id: kalingga
+  name: "Kalingga (Heling)"
+  color: "#f0d9bd"
+  ink: navy
+  countries: [id]
 - id: medang
   name: "Mataram (Medang)"
   color: "#b4e9e6"
@@ -475,11 +497,6 @@
   countries: [id, pg]
 
 # ---- The Philippines
-- id: barangay-polities
-  name: "Barangay polities"
-  color: "#ebcfe8"
-  ink: olive
-  countries: [ph]
 - id: sulu
   name: "Sulu"
   color: "#dfdcff"

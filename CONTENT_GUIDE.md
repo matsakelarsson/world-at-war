@@ -528,6 +528,7 @@ they ever border, keeping curated colours.
   | 3000 BCE–800 | China proper, Hainan, Hong Kong, Macau and Taiwan | `china-before-800.yaml` |
   | 3000 BCE–800 | Mongolia, Inner Mongolia but the Ordos, Xinjiang, Tibet, Qinghai and southern and eastern Siberia | `inner-asia-before-800.yaml` |
   | 3000 BCE–800 | Korea, Manchuria with Liaoning, Japan and the Russian Far East | `korea-japan-before-800.yaml` |
+  | 3000 BCE–800 | Myanmar, Thailand, Laos, Cambodia, Vietnam, Malaysia, Singapore, Brunei, Indonesia, the Philippines and Timor-Leste | `southeast-asia-before-800.yaml` |
   | 3000 BCE–800 | Kazakhstan, European Russia, the Urals and western Siberia | `steppe-west-before-800.yaml` |
   | 3000 BCE–800 | Sudan, South Sudan, Eritrea, Ethiopia, Djibouti, Somalia and Somaliland | `nubia-horn-before-800.yaml` |
   | 3000 BCE–800 | West, Central, East and Southern Africa with Mauritania, Mali, Niger, Burkina Faso and Chad, Madagascar and the Atlantic and Indian Ocean islands (not overseas France) | `africa-south-before-800.yaml` |
@@ -561,9 +562,7 @@ they ever border, keeping curated colours.
   opens with a few events before 1240 (907, 948, 962, 976, 983) that correct
   the drafts until the next keyframe, and `france-low-countries.yaml` does the
   same before 1066 (Verdun 843, Brittany 851, the kingdoms of Burgundy 879/888,
-  Ribemont 880, Lotharingia in the Empire 962, Burgundy in the Empire 1033). `southeast-asia.yaml`
-  opens with ten events before 800 (111 BCE to 622) that hand the Red River delta
-  from each Chinese dynasty to the next until the next keyframe.
+  Ribemont 880, Lotharingia in the Empire 962, Burgundy in the Empire 1033).
 - **What the base map shows.** The base map follows the borders states
   recognised at the time, by treaty or in practice. Military occupation,
   breakaway regions and front lines are drawn as areas in a war's steps,
@@ -813,8 +812,9 @@ they ever border, keeping curated colours.
   Andamanese have heat marks (`peoples/south-asia.yaml`). The groupings of
   hill rajas and Gond kingdoms stay polities: each raja ruled his valley. Sri Lanka: Anuradhapura
   and its successors (`sinhala`, from 1412 Kotte), Jaffna, Kandy (1469), the
-  Portuguese, the Dutch (1656/58) and the British (1795/1815). Remainders of
-  split provinces are written with `!` (`IN-MP!` is Gondwana, `IN-UP!` Awadh,
+  Portuguese, the Dutch (1656/58) and the British (1795/1815). The Maldives
+  are `none` until 851, when Sulayman's account first records a ruler there.
+  Remainders of split provinces are written with `!` (`IN-MP!` is Gondwana, `IN-UP!` Awadh,
   `IN-MH!` Desh, `IN-KA!` Mysore, `IN-KL!` Travancore, `IN-RJ!` Dhundhar).
 - **East Asia and Siberia.** In 800 Tang China has lost the north-west to the
   Tibetan Empire; the Uyghur Khaganate rules Mongolia, Balhae Manchuria and
@@ -865,6 +865,20 @@ they ever border, keeping curated colours.
   northern Sakhalin). Remainders: `JP-01!` is Hokkaido without the Matsumae
   tip, `JP-47!` Okinawa Island, `KP-08!` South Hamgyong north of Yonghung
   (`KP-08~yonghung`, the old Hwaju).
+- **Southeast Asia before 800** (`southeast-asia-before-800.yaml`). A polity
+  holds land from the first source that shows it there, and the owners of
+  799 carry on into `southeast-asia.yaml`: the Pyu city-states (Beikthano
+  about 180 BCE, Halin about 70, Sri Ksetra about 300), Nanyue (179 BCE) and
+  the Chinese dynasties in the Red River delta, Funan (about 50) until Chenla
+  (`cambodia`, about 550) subdues it (about 627), Langkasuka near Pattani
+  (about 100), Linyi (`champa`, 192; Rinan 248, the south 757), Waithali in
+  Arakan (about 370), Tarumanagara (about 450 to about 690), Dvaravati (about
+  600), Kalingga (about 640), Hariphunchai (by the chronicles, about 663),
+  Melayu (671), Srivijaya (682; Jambi and Bangka 686, the Strait about 690,
+  the isthmus 775) and Mataram (`medang`, 732). Later sources move other
+  polities off 800: the Mon kingdom of Lower Burma (`ramanya`) starts about
+  825, East Java joins Mataram in 902, Bali's kings start in 914, Sunda in 932
+  and the Timorese kingdoms in 1522 (Pigafetta).
 - **Southeast Asia** (`southeast-asia.yaml`). The Tai have a heat mark
   that follows their move south from the borderlands of Guangxi (about 700)
   to the Mekong, the Shan plateau and the Nan and upper Yom valleys, until
@@ -875,7 +889,7 @@ they ever border, keeping curated colours.
   kingdom of Lower Burma, again 1740–1757), `prome` (1482–1542), `toungoo`
   (1510–1752), `konbaung` (1752), `shan-states` (in Kachin State only the
   valleys of Mogaung and Bhamo, `MM-11~valley`, with heat marks for the
-  Kachin and the Chin in the hills) and `karenni`; `arakan`
+  Kachin and, from about 1400, the Chin in the hills) and `karenni`; `arakan`
   until 1785. British Burma comes in three steps (1826, 1852, 1886) as
   `british-india`, then `british-burma` (1937) and `myanmar` (1948).
   Thailand: `dvaravati`, `haripunchai`, `lavo`, `sukhothai`, `lan-na`
@@ -924,11 +938,15 @@ they ever border, keeping curated colours.
   The VOC and the Dutch East Indies (`dutch-east-indies`)
   take the islands piece by piece from 1605 to 1911, with British Java in
   1811–1816; `indonesia` from 1949-12-27, `netherlands-new-guinea` and
-  `untea` (1962–1963). Timor: `portuguese-timor` (1702), Indonesia
-  (1976–1999), `untaet`, `timor-leste` (2002). Philippines:
-  `barangay-polities` (the lowland chiefdoms; the Cordillera and the
-  Bukidnon uplands are `none`, with heat marks for the Igorot and the
-  Lumad), `sulu` (until 1904), `maguindanao` (until 1861),
+  `untea` (1962–1963). Timor: `timorese-kingdoms` (1522, when Pigafetta
+  records its kings), `portuguese-timor` (1702), Indonesia (1976–1999),
+  `untaet`, `timor-leste` (2002). Philippines: the barangays and towns,
+  each under its own datu, fail the state test, so the islands are `none`
+  until a sultanate or Spain takes them, with heat marks for the Tagalogs
+  (from the Laguna Copperplate Inscription of 900 until Spanish Manila,
+  1571), the Visayans (from Magellan's arrival in 1521 until 1574), the
+  Igorot and the Lumad; `barangay-polities` is a war side only. Then
+  `sulu` (until 1904), `maguindanao` (until 1861),
   `lanao` (until 1895), `spanish-east-indies` (1565–1899), the United States
   and `philippines` (1946). Remainders: `MM-02!` is Pegu and Tharrawaddy,
   `MM-03!` Magway north of Thayet, `MM-05!` Mergui and Tenasserim, `MM-13!`
