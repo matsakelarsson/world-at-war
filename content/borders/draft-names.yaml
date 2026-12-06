@@ -1,0 +1,239 @@
+# How tools/draft-keyframes.mjs and tools/draft-peoples.mjs read
+# historical-basemaps names in drafts before 800 (CONTENT_GUIDE.md,
+# "Polities"); from 800 on the names are read as they are. Each name is
+# matched exactly.
+#
+# `none`: names that fail the state test (CONTENT_GUIDE.md, "What counts as a
+# border"): peoples, archaeological cultures and ways of life. Their land is
+# drafted with no owner; peoples can be drawn as heat marks (content/peoples/).
+#
+# `as`: names drafted as another polity: a polity id, or the name of the
+# automatic polity to draft them as (before 800, an automatic polity whose id
+# a curated polity already has gets "-ancient" after it). This joins historical-basemaps' variant
+# names for one polity, and keeps a name away from an alias that belongs to a
+# later polity ("Egypt" is modern Egypt's alias, whose names start with the
+# Egypt Eyalet).
+none:
+  - "?"
+  - Aboriginal Tasmanians
+  - Aboriginal tribes
+  - Adena Culture
+  - Afanasevo
+  - Ainu
+  - Akatziri
+  - Alamans
+  - Alans
+  - Amazon hunter-gatherers
+  - Anatolian tribes
+  - Andean hunter-gatherers
+  - Andronovo
+  - Anglo-Saxons
+  - Arabian pastoral nomads
+  - Arabs
+  - Arameans
+  - Archaic Amerindian hunter-gatherers
+  - Arctic marine mammal hunters
+  - Armorica
+  - Australian aboriginal hunter-gatherers
+  - Austro-Asiatic rice cultures
+  - Austronesians
+  - Balts
+  - Bantu
+  - Basques
+  - Beaker
+  - Bell-shaped burials culture
+  - Berbers
+  - Blemmyes
+  - Boii
+  - Brushed Pottery culture
+  - Burmese
+  - Caloosahatchee culture
+  - Caribbean hunter-gatherers
+  - Catacomb culture
+  - Caucasian Alans
+  - Celtiberians
+  - Celts
+  - Chavin
+  - Chernoles culture
+  - Chinchoros
+  - Chinchorro culture
+  - Chorrera
+  - Cimerians
+  - Copena
+  - Couture Complex
+  - Curonians
+  - Cycladic
+  - Czechs
+  - Dacians
+  - Dakapeng culture
+  - Danes
+  - Dapenkeng culture
+  - Desert hunter-gatherers
+  - Donghu tribes
+  - Dorset
+  - Dravidians
+  - Dumonii
+  - East Getaes
+  - Eastern Masurian culture
+  - Eastern North American hunter-gatherers
+  - El Paraiso
+  - Ethiopian highland farmers
+  - Ethiopian Highland Peoples
+  - Finno-Ugric taiga hunter-gatherers
+  - Fourche Maline Culture
+  - Frisians
+  - Gandhara grave culture
+  - Geats
+  - Germanic tribes
+  - Glades Culture
+  - Goodall Focus
+  - Goths
+  - Guanches
+  - Guta
+  - Hainan
+  - Hallstatt culture
+  - Hejaz
+  - Heruli
+  - Hopewell Culture
+  - Huns
+  - Hunters-gatherers
+  - Hövsgöl Nuur
+  - Illyrians
+  - Indus valley civilization
+  - Iranian pastoralists
+  - Iron Age chieftainships
+  - Iron Age megalith cultures
+  - Jōmon
+  - Karasuk culture
+  - Karluks
+  - Khoisan
+  - Koreans
+  - Kryvichs
+  - Kurykans
+  - La Tène culture
+  - Lake Segozerskoye
+  - Lake Vygozero
+  - Late Jomon culture
+  - Laurel complex
+  - Lusatian culture
+  - Magyars
+  - Maize farmers
+  - Malays
+  - Manioc farmers
+  - Marksville Culture
+  - Mauri
+  - Mesoamerican hunter-gatherers and maïze farmers
+  - Mill Creek Culture
+  - Miller
+  - Milograd culture
+  - Mon-Khmer
+  - Moravians
+  - N. European Bronze Age cultures
+  - Namazga
+  - Nazca
+  - Norsemen
+  - Norte Chico
+  - North American Pacific foraging, hunting and fishing peoples
+  - Olmec
+  - Oxus
+  - Paleo-Inuit
+  - Paleo-Koreans
+  - Paleo-Siberian hunter-gatherers
+  - Pampas cultures
+  - Papuan
+  - Papuan neolithic farmers
+  - Paracas
+  - Patagonian shellfish and marine mammal hunters
+  - Plain bison hunters
+  - Plain-Pottery culture
+  - Plateau fichers and hunter gatherers
+  - Point Peninsula
+  - Polanes
+  - Pomeranian culture
+  - Porter
+  - Poverty point culture
+  - Proto-Altaic pastoralists
+  - Proto-Scythian culture
+  - Proto-Slavs
+  - Proto-Thai cultures
+  - Proto-Tibetan cultures
+  - Saami
+  - Sabines
+  - Sabini
+  - Sabirs
+  - Saces
+  - Saharan Nomadic Tribes
+  - Saharan pastoral nomads
+  - Sambian-Nothangian culture
+  - Samnites
+  - Samoyèdes
+  - Sarmates
+  - Saugeen Complex
+  - Savanna hunter-gatherers
+  - Saxons
+  - Scythians
+  - Semites
+  - Severians
+  - Shellfish gatherers
+  - Sinic
+  - Sintashta
+  - Skirii
+  - Slavs
+  - Subarctic forest hunter-gatherers
+  - Swedes
+  - Swift Creek Culture
+  - Sámi
+  - Tasmanian hunter-gatherers
+  - Thai
+  - Tibetans
+  - Tibeto-Burmanese
+  - Tungus
+  - Turcik tribes
+  - Urnfield cultures
+  - Uyghurs
+  - Valdivia
+  - Vazimba
+  - Vedic Aryans
+  - Veracruz civilization
+  - Wankarani
+  - West African cereal farmers
+  - West Getaes
+  - Western Masurian culture
+  - Yamnaya culture
+  - Yayoi
+  - Yuezhi
+  - Únětice
+as:
+  Alwa: alwa
+  Axum: aksum
+  Barghawata: barghawata
+  Bosporian Kingdom: Bosporan Kingdom
+  Bulgars: Old Great Bulgaria
+  Carthaginian Empire: Carthage
+  Champa: champa
+  Cheras: cheras
+  Chola: cholas
+  city-states: Syrian city-states
+  Danube Bulgars: bulgaria
+  Dvaravati: dvaravati
+  Eastern Roman Empire: byzantium
+  Egypt: Ancient Egypt
+  Franks: Frankish Kingdom
+  Han: Han Empire
+  Italy: Roman Republic
+  Jin: Jin Empire
+  Kalinga: Kingdom of Kalinga
+  Kushites: Kush
+  Lavo: lavo
+  Meroe: Kush
+  Pallavas: pallavas
+  Pandyas: pandyas
+  Parthia: Parthian Empire
+  Persia: Sasanian Empire
+  Rome (Constantinus): Roman Empire
+  Rome (Diocletianus): Roman Empire
+  Rome (Galerius): Roman Empire
+  Rome (Maximian): Roman Empire
+  Rome: Roman Republic
+  Visigoths: Visigothic Kingdom
+  Zhoa: Zhou dynasty

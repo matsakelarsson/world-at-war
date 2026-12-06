@@ -4,7 +4,7 @@
 //   const store = await openContent();          // content/ (or $WAW_CONTENT)
 //   store.atoms, store.atom(id), store.ref('DK-84!')
 //   await store.polities(), store.keyframes(), store.events(),
-//   await store.curatedRanges(), store.reviewed(), store.writeKeyframe(kf)
+//   await store.curatedRanges(), store.reviewed(), store.draftNames(), store.writeKeyframe(kf)
 //
 // Atom references mean the same thing wherever they appear: in keyframes,
 // border events, curated ranges, war steps and colonial treaty lines.
@@ -17,6 +17,22 @@ import { CONTENT, readJSON, readYAML, listFiles, exists } from './lib.mjs';
 import { dateKey } from '../site/dates.js';
 
 /** The file name of a year's keyframe: 800 -> "0800.json", -480 (480 BCE) -> "bce0480.json". */
+/** Drafts before this year read content/borders/draft-names.yaml; later ones do not. */
+export const DRAFT_NAMES_UNTIL = 800;
+
+/**
+ * How a draft reads a historical-basemaps name in a year, by
+ * content/borders/draft-names.yaml (`names` from store.draftNames()):
+ * { none: true } for a name with no owner (the state test), { as } for a name
+ * drafted as another polity (an id or a name), else { name } unchanged.
+ */
+export function draftName(names, name, year) {
+  if (year >= DRAFT_NAMES_UNTIL) return { name };
+  if (names.none.has(name)) return { none: true };
+  if (names.as.has(name)) return { as: String(names.as.get(name)) };
+  return { name };
+}
+
 export const keyframeFile = (year) => (year < 0 ? `bce${String(-year).padStart(4, '0')}.json` : `${String(year).padStart(4, '0')}.json`);
 
 /** A keyframe as written to disk: one polity per line keeps diffs readable. */
@@ -158,6 +174,11 @@ export async function openContent(dir = CONTENT) {
 
   const curatedRanges = () => once('curated', () => yaml('borders/curated.yaml'));
   const reviewed = () => once('reviewed', () => yaml('borders/reviewed.yaml'));
+  /** How drafts read historical-basemaps names: { none: Set of names, as: Map name -> polity id or name }. */
+  const draftNames = () => once('draftNames', async () => {
+    const file = (await exists(join(dir, 'borders/draft-names.yaml'))) ? (await readYAML(join(dir, 'borders/draft-names.yaml'))) || {} : {};
+    return { none: new Set((file.none || []).map(String)), as: new Map(Object.entries(file.as || {})) };
+  });
 
-  return { dir, atoms, atom: (id) => byId.get(id), ref, assignments, polities, keyframes, keyframe, writeKeyframe, events, curatedRanges, reviewed };
+  return { dir, atoms, atom: (id) => byId.get(id), ref, assignments, polities, keyframes, keyframe, writeKeyframe, events, curatedRanges, reviewed, draftNames };
 }

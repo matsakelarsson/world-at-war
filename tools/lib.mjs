@@ -34,3 +34,6 @@ export function hashColor(s) {
 export async function writeText(p, s) { await writeFile(p, s); }
 /** A short hash of a colonial treaty line's `lines` spec (tools/treaty-lines.mjs). */
 export const linesHash = (lines) => createHash('sha1').update(JSON.stringify(lines)).digest('hex').slice(0, 12);
+
+/** The historical-basemaps file for a year (.cache/hb/): "world_bc323.geojson" for 323 BCE, "world_1648.geojson". */
+export const hbFile = (year) => `world_${year < 0 ? 'bc' + -year : year}.geojson`;

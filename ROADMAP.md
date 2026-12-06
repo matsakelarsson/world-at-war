@@ -364,11 +364,21 @@ in one go.
   keyframes or the reviewed list) and sorts like the plain date; a war's
   approximate ends are marked in the catalogue (`ca`) and shown as "c."
   (French "v.", Swedish "ca") in the lists and in step and marker dates.*
-- [ ] **Batch 20: drafted borders before 800.** Keyframes drafted from the
+- [x] **Batch 20: drafted borders before 800.** Keyframes drafted from the
   historical-basemaps maps for 3000, 2000, 1500, 1000, 700, 500, 400, 323, 300,
   200, 100 and 1 BCE and 100–700, with automatic polities for names that have
   no curated polity yet. The first load stays within its budget. Coastlines
-  stay modern.
+  stay modern. *Done: 19 keyframes; `content/borders/draft-names.yaml` drafts
+  about 190 peoples, cultures and ways of life with no owner (the state test)
+  and joins variant names; 150 automatic polities; curated ranges that start
+  in 800 take over from the drafts then, so every owner from 800 on is
+  unchanged. Medieval region labels start in 800. First load 0.70 MB gzip.
+  Left for the waves: historical-basemaps repeats the Near East and East Asia
+  in 1500, 1000 and 700 BCE (only the Hittites after their fall, David and
+  Solomon in 1500 BCE and Assyria in 700 BCE are hand-corrected); groups
+  drafted as one fill (Greek city-states, Zhou states, Hindu kingdoms,
+  minor states, Sixteen Kingdoms, Maya chiefdoms and states); early dated
+  names (Chola Empire, Japan).*
 - [ ] Wave 17: the Near East, Egypt and the eastern Mediterranean, 3000 BCE–800:
   Sumer and Akkad to the Abbasids; curated borders, peoples and wars.
 - [ ] Wave 18: Greece, Rome and the rest of Europe.

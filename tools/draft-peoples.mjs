@@ -16,8 +16,8 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import mapshaper from 'mapshaper';
 import YAML from 'yaml';
-import { ROOT, CONTENT, slug, hashColor } from './lib.mjs';
-import { openContent } from './content-store.mjs';
+import { ROOT, CONTENT, slug, hashColor, hbFile } from './lib.mjs';
+import { openContent, draftName } from './content-store.mjs';
 import { contentTimeline } from './border-resolution.mjs';
 
 const [name, boxArg, ...yearArgs] = process.argv.slice(2);
@@ -32,13 +32,21 @@ const store = await openContent();
 const { byId, alias } = await store.polities();
 const { timeline } = await contentTimeline({ store });
 const onMap = new Set([...timeline.holders()].map((o) => timeline.polity(o).id));
+const names = await store.draftNames();
 const polityOf = (n) => alias.get(n) || (byId.has(slug(n)) ? slug(n) : null);
-const isState = (n) => { const id = polityOf(n); return id && !byId.get(id).auto && onMap.has(id); };
+// Names that draft-names.yaml says fail the state test are peoples, and names
+// it drafts as a polity are states, as in tools/draft-keyframes.mjs.
+const isState = (n, year) => {
+  const rule = draftName(names, n, year);
+  if (rule.none) return false;
+  if (rule.as) return true;
+  const id = polityOf(n); return id && !byId.get(id).auto && onMap.has(id);
+};
 
 const peoples = new Map();
 for (const year of years) {
-  const hb = JSON.parse(await readFile(join(ROOT, `.cache/hb/world_${year}.geojson`), 'utf8'));
-  const features = hb.features.filter((f) => f.geometry && f.properties.NAME && !isState(f.properties.NAME));
+  const hb = JSON.parse(await readFile(join(ROOT, '.cache/hb', hbFile(year)), 'utf8'));
+  const features = hb.features.filter((f) => f.geometry && f.properties.NAME && !isState(f.properties.NAME, year));
   const input = { type: 'FeatureCollection', features: features.map((f) => ({ type: 'Feature', properties: { NAME: f.properties.NAME }, geometry: f.geometry })) };
   const out = await mapshaper.applyCommands('-i in.json -explode -filter-slivers min-area=200km2 -simplify interval=20000 keep-shapes -o format=geojson precision=0.01 out.json', { 'in.json': JSON.stringify(input) });
   const shapes = new Map();
@@ -58,7 +66,7 @@ for (const year of years) {
     const thin = kept.map((r) => r.slice(0, -1).filter((_, i) => i % step === 0)).filter((r) => r.length >= 3);
     if (!thin.length) continue;
     const pid = polityOf(n), id = pid && !onMap.has(pid) ? pid : slug(n);
-    const p = peoples.get(id) || peoples.set(id, { id, name: pid ? byId.get(pid).name : n, color: pid ? byId.get(pid).color : hashColor(id), countries: [], note: '', sources: [{ title: `historical-basemaps world_${year}`, url: 'https://github.com/aourednik/historical-basemaps' }], ranges: [] }).get(id);
+    const p = peoples.get(id) || peoples.set(id, { id, name: pid ? byId.get(pid).name : n, color: pid ? byId.get(pid).color : hashColor(id), countries: [], note: '', sources: [{ title: `historical-basemaps ${hbFile(year).replace('.geojson', '')}`, url: 'https://github.com/aourednik/historical-basemaps' }], ranges: [] }).get(id);
     p.ranges.push({ from: year < 0 ? String(year) : String(year).padStart(4, '0'), shape: thin.length === 1 ? thin[0] : thin });
   }
 }

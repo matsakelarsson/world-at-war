@@ -3,8 +3,10 @@
 //
 // For every snapshot year, each atom's interior point is placed inside the
 // smallest historical-basemaps polygon that contains it, and that polygon's
-// NAME is mapped to a polity through the aliases in content/polities.yaml.
-// Unknown names become auto polities in content/polities.auto.yaml.
+// NAME is mapped to a polity: content/borders/draft-names.yaml first (names
+// with no owner by the state test, and names drafted as another polity), then
+// the aliases in content/polities.yaml. Unknown names become auto polities in
+// content/polities.auto.yaml.
 //
 // Existing keyframe files are NOT overwritten: only atoms missing from a file
 // are filled in, so hand corrections survive. Use --force to redraft a year.
@@ -13,8 +15,8 @@
 import { writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import YAML from 'yaml';
-import { ROOT, CONTENT, readJSON, slug, hashColor } from './lib.mjs';
-import { openContent, keyframeFile } from './content-store.mjs';
+import { ROOT, CONTENT, readJSON, slug, hashColor, hbFile } from './lib.mjs';
+import { openContent, keyframeFile, draftName } from './content-store.mjs';
 import { HB_YEARS } from './fetch-data.mjs';
 
 const args = process.argv.slice(2);
@@ -82,13 +84,23 @@ async function main() {
   const autoPath = join(CONTENT, 'polities.auto.yaml');
   const autoById = new Map(autoList.map((p) => [p.id, p]));
   const unmapped = new Map();
+  const names = await store.draftNames();
 
   const resolve = (name, year) => {
     if (UNCLAIMED.has(name) || !String(name).trim()) return null;
     name = String(name).trim();
+    const rule = draftName(names, name, year);
+    if (rule.none) return null;
+    if (rule.as) {
+      if (byId.has(rule.as)) return rule.as;
+      // A target written like an id must be a polity: a typo would make a new one.
+      if (/^[a-z0-9-]+$/.test(rule.as)) throw new Error(`content/borders/draft-names.yaml: ${name}: no polity ${rule.as}`);
+      name = rule.as;
+    }
     if (alias.has(name)) return alias.get(name);
     let id = slug(name);
-    if (byId.has(id) && !(byId.get(id).aliases || []).includes(name)) id = id + '-' + year;
+    // A curated polity has this id already: one id for all years before 800, one per year after.
+    if (byId.has(id) && !(byId.get(id).aliases || []).includes(name)) id = id + '-' + (year < 800 ? 'ancient' : year);
     if (!autoById.has(id)) autoById.set(id, { id, name, color: hashColor(id), aliases: [name] });
     alias.set(name, id);
     unmapped.set(name, (unmapped.get(name) || []).concat(year));
@@ -105,7 +117,7 @@ async function main() {
     if (existing) for (const [p, list] of Object.entries(existing.owners)) for (const a of list) assign[a] = p;
 
     let polys = null;
-    if (!job.today) polys = prepare(await readJSON(join(ROOT, `.cache/hb/world_${job.year}.geojson`)));
+    if (!job.today) polys = prepare(await readJSON(join(ROOT, '.cache/hb', hbFile(job.year))));
     let added = 0;
     // Parents before their split-off children (children of children last).
     const depth = (a) => a.id.split('~').length;
@@ -125,7 +137,7 @@ async function main() {
     }
     const kf = {
       date: existing?.date ?? (job.today ? TODAY.date : String(job.year)),   // keep hand-set dates (1945 → Potsdam)
-      source: existing?.source || (job.today ? TODAY.note : `historical-basemaps world_${job.year} (automatic draft, needs checking)`),
+      source: existing?.source || (job.today ? TODAY.note : `historical-basemaps ${hbFile(job.year).replace('.geojson', '')} (automatic draft, needs checking)`),
       owners: groupOwners(assign),
     };
     await store.writeKeyframe({ file, ...kf });

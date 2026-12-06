@@ -150,7 +150,7 @@ first render. To change the atoms, for example after adding a split:
 ```sh
 npm run fetch-data   # Natural Earth + historical-basemaps into .cache/ (about 100 MB)
 npm run geo          # rebuild atoms from Natural Earth and the splits
-npm run draft        # fill keyframe gaps for new atoms (never overwrites existing assignments)
+npm run draft        # fill keyframe gaps for new atoms (never overwrites existing assignments; names as in content/borders/draft-names.yaml)
 ```
 
 ### Tools

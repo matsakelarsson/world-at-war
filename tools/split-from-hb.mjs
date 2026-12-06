@@ -16,7 +16,7 @@ import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
 import polygonClipping from 'polygon-clipping';
 import { projectRaw } from './projection.mjs';
-import { ROOT } from './lib.mjs';
+import { ROOT, hbFile } from './lib.mjs';
 
 const MIN_PART = 150, MIN_WIDTH = 4, MIN_SIDE = 300;
 const [fileArg, year, names, suffix, label, ...targets] = process.argv.slice(2);
@@ -77,7 +77,7 @@ for (const f of files) {
 
 // A path to a .geojson file (features with a NAME property) can stand in for the year, for hand-drawn cuts.
 const handFile = /\.geojson$/.test(year);
-const hb = await readJSON(handFile ? year : join(ROOT, `.cache/hb/world_${year}.geojson`));
+const hb = await readJSON(handFile ? year : join(ROOT, '.cache/hb', hbFile(year)));
 const wanted = new Set(names.split('|'));
 const hbPolys = hb.features.filter((f) => f.geometry && wanted.has(f.properties.NAME)).flatMap((f) => toMulti(f.geometry));
 if (!hbPolys.length) { console.error(`no historical-basemaps ${year} feature named ${[...wanted].join(' or ')}`); process.exit(1); }

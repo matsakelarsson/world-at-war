@@ -3,6 +3,7 @@
 import { mkdir, stat, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { hbFile } from './lib.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CACHE = join(ROOT, '.cache');
@@ -13,7 +14,9 @@ const CACHE = join(ROOT, '.cache');
 const NE = 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/';
 const HB = 'https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/';
 
-export const HB_YEARS = [800, 900, 1000, 1100, 1200, 1279, 1300, 1400, 1492, 1500, 1530, 1600, 1650,
+// Years before 1 are negative; historical-basemaps calls them bc3000 … bc1.
+export const HB_YEARS = [-3000, -2000, -1500, -1000, -700, -500, -400, -323, -300, -200, -100, -1,
+  100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1279, 1300, 1400, 1492, 1500, 1530, 1600, 1650,
   1700, 1715, 1783, 1800, 1815, 1880, 1900, 1914, 1920, 1930, 1938, 1945, 1960, 1994, 2000, 2010];
 
 const files = [
@@ -22,7 +25,7 @@ const files = [
   ['ne/lakes.geojson', NE + 'ne_10m_lakes.geojson'],
   ['ne/rivers.geojson', NE + 'ne_10m_rivers_lake_centerlines.geojson'],
   ['ne/land.geojson', NE + 'ne_10m_land.geojson'],
-  ...HB_YEARS.map((y) => [`hb/world_${y}.geojson`, `${HB}world_${y}.geojson`]),
+  ...HB_YEARS.map((y) => [`hb/${hbFile(y)}`, HB + hbFile(y)]),
 ];
 
 async function exists(p) { try { return (await stat(p)).size > 0; } catch { return false; } }

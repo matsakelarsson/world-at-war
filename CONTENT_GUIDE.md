@@ -197,6 +197,19 @@ A polity is anything that owns land on the map.
   historical-basemaps names without a curated polity. To curate one, move it to
   `polities.yaml` and fix it. A curated polity that takes over all of an auto
   polity's aliases replaces it everywhere.
+- `content/borders/draft-names.yaml` says how `npm run draft` (and
+  `tools/draft-peoples.mjs`) read some historical-basemaps names before 800,
+  before looking at aliases; from 800 on the names are read as they are. Names under `none`
+  fail the state test (peoples, archaeological cultures, ways of life such as
+  "Plain bison hunters"): their land is drafted with no owner. Names under
+  `as` are drafted as another polity: a polity id, or the name of an
+  automatic polity. This joins variant names ("Rome", "Italy" and "Roman
+  Republic") and keeps a name from an alias of a later polity ("Egypt" would
+  give modern Egypt, "Persia" Iran). Before 800, an automatic polity whose id
+  a curated polity has already gets `-ancient` after it, for every year alike.
+  A curated polity that continues across 800 is named under `as` by its id
+  (`Champa: champa`), so that it stays one polity. A target written like an id
+  that is no polity stops the draft.
 - One continuous state is one polity with dated `names`, not several. To merge
   polities, add the aliases to the one you keep, then run
   `node tools/rename-polity.mjs <old> <kept>`.
@@ -369,7 +382,8 @@ date, from two sources merged by date:
 
 1. **Keyframes**, `content/borders/keyframes/<year>.json` (`bce0480.json` for
    480 BCE; the build sorts them by date), drafted from
-   historical-basemaps snapshots (and Natural Earth for today). They are drafts:
+   historical-basemaps snapshots (and Natural Earth for today), from 3000 BCE
+   on. Coastlines stay modern. They are drafts:
    correct them with `node tools/set-owner.mjs <years> <polity> <atoms…>`
    (atom references; a country prefix is written out atom by atom).
 2. **Events**, `content/borders/events/*.yaml`: dated changes, usually treaties.
@@ -401,7 +415,13 @@ they ever border, keeping curated colours.
 - `content/borders/curated.yaml` lists date ranges in which keyframes are
   ignored for some atoms, so that hand-made borders are not overridden by
   drafts. Inside a curated range **every** change must be an event; nothing
-  else will move the border. Curated so far:
+  else will move the border. A range that starts on a keyframe's date (800,
+  1815) takes over from the drafts there: an atom whose owner came from a
+  keyframe loses it, unless an event on that date gives it one, so a draft
+  before 800 does not run on into a range that starts in 800. Owners given by
+  earlier events carry on. To carry a border across, give it an event on the
+  range's first date, or start the range earlier. A range that starts between
+  keyframes keeps the drafted owner until its first event. Curated so far:
 
   | Range | Atoms | Events in |
   | --- | --- | --- |
@@ -1266,6 +1286,11 @@ labels:
     from: "1658"            # optional date range
     until: "1720"
 ```
+
+A region name coined in the Middle Ages or later (Scania, Livonia, Manchuria,
+Punjab) has `from: "800"` at the latest, so that it does not show in
+antiquity; physical names (the Alps, the Sahara) and old geographic names
+(Mesopotamia, Nubia, Anatolia) have no `from`.
 
 ## Capitals and geographic references
 

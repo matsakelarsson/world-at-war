@@ -83,10 +83,25 @@ export async function resolveBorders(store, { polities, order, allFlips = false 
   const lastKf = new Int16Array(N).fill(-1); // owner per the latest keyframe, ignoring curated ranges
   const timeline = [];
   const history = Array.from({ length: N }, () => []);
-  for (const e of entries) {
+  // A curated range that starts on a keyframe's date takes over from the
+  // drafts there: an owner an earlier keyframe gave its atoms ends then, and
+  // only events give them one (drafts before 800 do not run on into the
+  // curated ranges that start in 800). Ranges starting between keyframes
+  // keep the drafted owner until their first event. The owner ends in the
+  // last entry of that date, so an event on the same date is not undone.
+  const drafted = new Uint8Array(N); // the atom's owner came from a keyframe
+  const keyframeKeys = new Set(entries.filter((e) => e.kind === 'keyframe').map((e) => e.key));
+  const starts = curated.filter((c) => keyframeKeys.has(c.from)).sort((a, b) => (a.from < b.from ? -1 : a.from > b.from ? 1 : 0));
+  let started = 0;
+  for (const [n, e] of entries.entries()) {
     const next = state.slice();
     if (e.kind === 'keyframe') for (const [i, p] of e.raw || e.set) lastKf[i] = p;
-    for (const [i, p] of e.set) next[i] = p === 'kf' ? lastKf[i] : p;
+    if (entries[n + 1]?.key !== e.key) {
+      for (; started < starts.length && starts[started].from <= e.key; started++) {
+        for (const i of starts[started].set) if (drafted[i] && !e.set.has(i)) { next[i] = -1; drafted[i] = 0; }
+      }
+    }
+    for (const [i, p] of e.set) { next[i] = p === 'kf' ? lastKf[i] : p; drafted[i] = e.kind === 'keyframe' ? 1 : 0; }
     const changes = [];
     for (let i = 0; i < N; i++) if (next[i] !== state[i]) { changes.push(i, next[i]); history[i].push({ key: e.key, p: next[i], kind: e.kind }); }
     timeline.push({ d: e.date, k: e.key, s: e.src, c: changes });
