@@ -140,6 +140,9 @@
     - from: "c. -250"
       shape: [[53.2, 39.6], [54.6, 40.2], [55.4, 40.05], [56.2, 39.9], [57.4, 39.2], [57, 38.4], [55.8, 38], [54.4, 37.5], [53.8, 38], [53.4, 38.8]]
   until: "c. 50"
+  moves:
+    - {from: "c. -280", until: "c. -250", path: [[59.0, 39.6], [58.0, 39.6], [57.0, 39.4], [55.6, 39.0]]}
+    - {from: "c. -245", until: "c. -238", path: [[55.4, 38.8], [56.4, 38.4], [57.4, 37.9], [58.2, 37.2]]}
   countries: [tm, ir]
   color: "#c5e2b7"
 
@@ -158,6 +161,9 @@
     - from: "c. -130"
       shape: [[60.6, 31.8], [61.6, 32.3], [62.8, 32], [63.3, 31.6], [63.8, 31.2], [63.4, 30.2], [62.2, 29.8], [61.6, 30], [61, 30.2], [60.8, 31]]
   until: "c. -100"
+  moves:
+    - {from: "c. -160", until: "c. -140", path: [[78.0, 43.0], [77.0, 41.2], [76.0, 39.5], [75.2, 37.8], [74.4, 36.6], [73.4, 35.6], [72.4, 34.4]]}
+    - {from: "c. -140", until: "c. -130", path: [[68.0, 40.4], [67.2, 38.0], [66.0, 36.6], [64.0, 35.0], [62.2, 34.2], [62.0, 32.4], [61.8, 31.2]]}
   countries: [kz, kg, uz, tj, af, ir]
   color: "#fdcbb5"
 
@@ -172,12 +178,18 @@
     - from: "c. -220"
       shape: [[94.0, 39.6], [95.6, 40.6], [97.6, 40.4], [99.6, 39.8], [101.6, 38.8], [103.4, 37.8], [103.0, 36.8], [101.4, 37.6], [99.4, 38.4], [97.4, 39.2], [95.4, 39.4]]
     - from: "c. -176"
+      shape: "-"
+    - from: "c. -162"
       shape: [[74.6, 43.4], [76.4, 44.2], [77.4, 44.4], [78.4, 44.6], [80.4, 44.2], [80.6, 43.2], [79, 42.4], [77.6, 42], [76, 42.2], [74.8, 42.6]]
     - from: "c. -132"
       shape: [[66.4, 37.3], [67, 38.3], [68, 38.9], [68.7, 38.9], [69.4, 38.9], [70.2, 38.3], [69.8, 37.5], [69.1, 37.3], [68.4, 37.1], [67.2, 37]]
     - from: "c. -100"
       shape: [[65.2, 37], [66.4, 38], [67.6, 38.9], [69.4, 39], [70.8, 38.4], [71.2, 37.4], [70.6, 36.4], [69.4, 35.7], [68, 35.6], [66.6, 36], [65.4, 36.4]]
   until: "c. 30"
+  moves:
+    - {from: "c. -176", until: "c. -162", path: [[97.0, 40.0], [95.0, 41.4], [93.4, 42.8], [91.0, 43.2], [88.6, 43.8], [86.0, 44.3], [83.4, 44.4], [81.0, 43.9]]}
+    - {from: "c. -133", until: "c. -132", path: [[78.4, 43.2], [76.4, 42.4], [74.8, 41.4], [72.6, 40.6], [69.6, 40.2], [67.4, 39.6], [67.8, 38.6]]}
+    - {from: "c. -120", until: "c. -100", path: [[68.2, 37.8], [68.4, 37.2], [68.6, 36.6]]}
   countries: [kz, kg, uz, tj, af]
   color: "#aae1f8"
 
@@ -213,7 +225,7 @@
 
 - id: sabirs
   name: Sabirs
-  note: The Sabirs were nomads, probably Turkic-speaking, who came west into the steppe north of the Caucasus in the 460s and by about 500 held the plains north of Derbent. They raided across the Caucasus into Armenia and the Persian provinces, in 504 and again in 515, and from the 520s served Byzantium and Persia in turn as hired troops, at Petra in 551 among other places. The arrival of the Avars and then the Turks broke up their union; Menander last names them in the Byzantine campaign in Caucasian Albania in the late 570s, and their remnants passed into the Khazar and Bulgar peoples.
+  note: The Sabirs were nomads, probably Turkic-speaking and perhaps from western Siberia, who came west into the steppe north of the Caucasus in the 460s, driving the Saragurs and Onogurs before them, as Priscus tells, and by about 500 held the plains north of Derbent. They raided across the Caucasus into Armenia and the Persian provinces, in 504 and again in 515, and from the 520s served Byzantium and Persia in turn as hired troops, at Petra in 551 among other places. The arrival of the Avars and then the Turks broke up their union; Menander last names them in the Byzantine campaign in Caucasian Albania in the late 570s, and their remnants passed into the Khazar and Bulgar peoples.
   sources:
     - {title: "Sabir people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Sabir_people"}
     - {title: "Peter B. Golden, An Introduction to the History of the Turkic Peoples (1992)"}
@@ -222,5 +234,7 @@
     - from: "c. 500"
       shape: [[44.4, 44.4], [44.8, 45.4], [45.6, 45.5], [46.4, 45.6], [47.4, 45], [47.6, 44], [47.6, 43.2], [47, 42.8], [46.2, 43.2], [45.2, 43.6]]
   until: "c. 580"
+  moves:
+    - {from: "c. 460", until: "c. 500", path: [[66.0, 55.0], [62.0, 53.0], [57.0, 51.0], [52.0, 49.0], [48.6, 47.0], [46.6, 45.0]]}
   countries: [ru]
   color: "#dddba9"

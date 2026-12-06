@@ -7,8 +7,9 @@
 # approximate. A heat mark ends when the people lost its land, merged into a
 # kingdom or empire, or submitted to one; the note says which. Where the
 # sources only stop naming a people, the note says that instead.
-# `gutians`, `magan`, `cimmerians` and `qedar` share their ids with war sides
-# (content/polities/actors-w17-a.yaml and actors-w17-b.yaml) and their names.
+# `gutians`, `magan`, `cimmerians`, `qedar` and `sea-peoples` share their ids
+# with war sides (content/polities/actors-w17-a.yaml and actors-w17-b.yaml)
+# and their names.
 
 # ---- Mesopotamia, Syria and the Zagros, Bronze Age
 
@@ -25,8 +26,10 @@
     - from: "c. -2100"
       shape: [[36.8, 35.4], [38.0, 36.0], [39.6, 36.0], [41.0, 35.6], [42.4, 35.2], [43.8, 35.0], [44.8, 34.6], [44.6, 34.0], [43.4, 33.8], [42.0, 33.8], [40.6, 33.4], [39.0, 33.0], [37.6, 33.2], [36.8, 34.2]]
     - from: "c. -1900"
-      shape: [[38.2, 35.6], [39.2, 36.4], [40.6, 36.8], [41.6, 36.4], [41.8, 35.4], [41.2, 34.4], [40.2, 34.0], [39.0, 34.2], [38.0, 34.8]]
+      shape: [[38.2, 35.6], [39.2, 36.4], [39.9, 36.6], [40.6, 36.8], [41.6, 36.4], [41.8, 35.4], [41.2, 34.4], [40.2, 34.0], [39.0, 34.2], [38.0, 34.8]]
   until: "c. -1600"
+  moves:
+    - {from: "c. -2200", until: "c. -2100", path: [[39.5, 35.2], [40.4, 34.8], [40.9, 34.4], [42.0, 34.1], [43.4, 33.6], [44.4, 33.5]]}
   countries: [sy, iq]
   color: "#aae1f8"
 
@@ -39,7 +42,7 @@
     - {title: "Marc Van De Mieroop, A History of the Ancient Near East, ca. 3000–323 BC, 3rd ed. (2016)"}
   ranges:
     - from: "c. -2250"
-      shape: [[45.8, 36.4], [46.8, 36.6], [47.6, 35.8], [47.8, 34.8], [47.2, 34.2], [46.4, 34.6], [46.2, 35.6]]
+      shape: [[45.8, 36.4], [46.3, 36.5], [46.8, 36.6], [47.2, 36.2], [47.6, 35.8], [47.7, 35.3], [47.8, 34.8], [47.2, 34.2], [46.4, 34.6], [46.2, 35.6]]
   until: "c. -2000"
   countries: [iq, ir]
   color: "#c5e2b7"
@@ -54,7 +57,7 @@
     - {title: "Marc Van De Mieroop, A History of the Ancient Near East, ca. 3000–323 BC, 3rd ed. (2016)"}
   ranges:
     - from: "c. -2300"
-      shape: [[45.0, 35.8], [45.6, 36.2], [46.2, 35.8], [46.4, 35.0], [46.0, 34.4], [45.4, 34.4], [45.0, 34.9]]
+      shape: [[45.0, 35.8], [45.3, 36.0], [45.6, 36.2], [46.2, 35.8], [46.3, 35.4], [46.4, 35.0], [46.0, 34.4], [45.4, 34.4], [45.0, 34.9], [45.0, 35.35]]
     - from: "c. -1000"
       shape: [[45.0, 35.0], [45.1, 35.8], [45.6, 36.5], [46.1, 36.8], [46.6, 36.5], [46.7, 35.8], [46.5, 35.2], [46.1, 34.7], [45.6, 34.5], [45.2, 34.6]]
   until: "c. -880"
@@ -70,7 +73,7 @@
     - {title: "Paul-Alain Beaulieu, A History of Babylon, 2200 BC – AD 75 (2018)"}
   ranges:
     - from: "c. -1750"
-      shape: [[45.4, 34.6], [46.4, 34.8], [47.6, 34.2], [48.2, 33.4], [47.6, 32.8], [46.4, 32.8], [45.6, 33.4]]
+      shape: [[45.4, 34.6], [46.4, 34.8], [47.0, 34.5], [47.6, 34.2], [48.2, 33.4], [47.6, 32.8], [47.0, 32.8], [46.4, 32.8], [45.6, 33.4], [45.5, 34.0]]
   until: "c. -1595"
   countries: [ir, iq]
   color: "#aae1f8"
@@ -83,7 +86,7 @@
     - {title: "Paul-Alain Beaulieu, A History of Babylon, 2200 BC – AD 75 (2018)"}
   ranges:
     - from: "c. -1800"
-      shape: [[36.8, 34.4], [38.0, 35.2], [39.6, 35.0], [40.8, 34.4], [41.6, 33.4], [40.6, 32.4], [39.0, 32.0], [37.6, 32.4], [36.8, 33.4]]
+      shape: [[36.8, 34.4], [38.0, 35.2], [39.6, 35.0], [40.8, 34.4], [41.6, 33.4], [40.6, 32.4], [39.8, 32.2], [39.0, 32.0], [37.6, 32.4], [36.8, 33.4]]
   until: "c. -1000"
   countries: [sy, jo, iq]
   color: "#fdcbb5"
@@ -96,7 +99,7 @@
     - {title: "Daniel T. Potts, The Arabian Gulf in Antiquity, vol. 1 (1990)"}
   ranges:
     - from: "c. -2300"
-      shape: [[55.6, 25.8], [56.4, 26.2], [57.2, 24.6], [58.8, 23.6], [59.6, 22.4], [58.6, 21.8], [57.0, 22.6], [55.8, 23.8], [55.4, 24.8]]
+      shape: [[55.6, 25.8], [56.4, 26.2], [57.2, 24.6], [58.0, 24.1], [58.8, 23.6], [59.6, 22.4], [58.6, 21.8], [57.0, 22.6], [55.8, 23.8], [55.4, 24.8]]
   until: "c. -1800"
   countries: [om, ae]
   color: "#fdcbb5"
@@ -111,7 +114,7 @@
     - {title: "Trevor Bryce, The Kingdom of the Hittites, new ed. (2005)"}
   ranges:
     - from: "c. -1450"
-      shape: [[33.4, 41.8], [35.0, 42.0], [36.4, 41.6], [37.8, 41.2], [38.4, 40.6], [37.0, 40.2], [35.4, 40.4], [34.0, 40.6], [33.2, 41.2]]
+      shape: [[33.4, 41.8], [34.2, 41.9], [35.0, 42.0], [36.4, 41.6], [37.8, 41.2], [38.4, 40.6], [37.0, 40.2], [35.4, 40.4], [34.0, 40.6], [33.2, 41.2]]
   until: "c. -1100"
   countries: [tr]
   color: "#e8cbf6"
@@ -124,30 +127,33 @@
     - {title: "Paul E. Zimansky, Ecology and Empire: The Structure of the Urartian State (1985)"}
   ranges:
     - from: "c. -1300"
-      shape: [[40.6, 39.4], [42.0, 39.8], [43.6, 39.6], [44.4, 38.8], [44.2, 37.8], [43.0, 37.4], [41.6, 37.8], [40.6, 38.4]]
+      shape: [[40.6, 39.4], [41.3, 39.6], [42.0, 39.8], [42.8, 39.7], [43.6, 39.6], [44.4, 38.8], [44.2, 37.8], [43.0, 37.4], [41.6, 37.8], [40.6, 38.4]]
   until: "c. -850"
   countries: [tr]
   color: "#c5e2b7"
 
 - id: cimmerians
   name: Cimmerians
-  note: The Cimmerians, horse nomads from the steppes north of the Black Sea, appear south of the Caucasus about 714 BCE, when they defeated Urartu. They then moved into Anatolia, overran Phrygia and, in the 640s BCE, killed Gyges of Lydia and took Sardis except its citadel. Alyattes of Lydia drove them out of Asia around 600 BCE.
+  note: The Cimmerians, horse nomads from the steppes north of the Black Sea, appear south of the Caucasus about 714 BCE, when they defeated Urartu; Herodotus says they came along the coast of the Black Sea. They then moved into Anatolia, overran Phrygia and, in the 640s BCE, killed Gyges of Lydia and took Sardis except its citadel. Alyattes of Lydia drove them out of Asia around 600 BCE.
   sources:
     - {title: "Cimmerians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Cimmerians"}
     - {title: "Askold I. Ivantchik, Cimmerians (Encyclopaedia Iranica)", url: "https://www.iranicaonline.org/articles/cimmerians-nomadic-people/"}
     - {title: "Herodotus, Histories, book 1, 15–16"}
   ranges:
     - from: "c. -714"
-      shape: [[42.0, 41.6], [43.4, 42.0], [44.8, 41.6], [45.4, 40.8], [44.6, 40.2], [43.2, 40.4], [42.2, 40.8]]
+      shape: [[42.0, 41.6], [42.7, 41.8], [43.4, 42.0], [44.1, 41.8], [44.8, 41.6], [45.4, 40.8], [44.6, 40.2], [43.9, 40.3], [43.2, 40.4], [42.2, 40.8]]
     - from: "c. -695"
-      shape: [[33.6, 41.4], [35.2, 42.0], [36.8, 41.4], [37.6, 40.4], [37.2, 39.2], [35.6, 38.6], [34.0, 39.0], [33.2, 40.0]]
+      shape: [[33.6, 41.4], [34.4, 41.7], [35.2, 42.0], [36.8, 41.4], [37.6, 40.4], [37.2, 39.2], [36.4, 38.9], [35.6, 38.6], [34.0, 39.0], [33.2, 40.0]]
   until: "c. -600"
+  moves:
+    - {from: "c. -720", until: "c. -714", path: [[38.6, 45.2], [38.2, 44.6], [39.4, 43.8], [40.6, 43.0], [41.6, 42.1], [42.8, 41.6]]}
+    - {from: "c. -705", until: "c. -695", path: [[42.4, 41.0], [41.0, 40.8], [39.6, 40.4], [38.0, 40.2], [36.4, 40.4], [35.4, 40.6]]}
   countries: [tr, ge, am]
   color: "#fdcbb5"
 
 - id: scythians
   name: Scythians
-  note: The Scythians were Iranian-speaking horse nomads of the steppe north of the Black Sea, where their culture appears in the 700s BCE; in the 600s BCE they also held the Kuban and the plains north of the Caucasus, where their chiefs were buried in the rich mounds of Kelermes. In the 600s BCE groups of them came south of the Caucasus and settled around Lake Urmia, beside the Mannaeans; Assyrian texts name their leaders Ishpakaia and Bartatua, the second an ally of Esarhaddon. Herodotus tells of twenty-eight years of Scythian rule over the Medes, ended when Cyaxares had their leaders killed at a banquet and drove them out, around 600 BCE. North of the Black Sea the Royal Scythians led the other peoples from the Danube to the Don; they wore down the invasion of Darius I about 513 BCE, and their king Ateas was killed fighting Philip II of Macedon in 339 BCE. From the 200s BCE the Sarmatians pushed them back into Crimea and the lower Dnieper, where Scythian kings ruled from Neapolis until the Goths overran them in the 200s CE.
+  note: The Scythians were Iranian-speaking horse nomads of the steppe north of the Black Sea, where their culture appears in the 700s BCE; Herodotus has them come from the east across the Araxes, driven by the Massagetae, which many scholars take for the Volga, and their homeland in Central Asia is debated; in the 600s BCE they also held the Kuban and the plains north of the Caucasus, where their chiefs were buried in the rich mounds of Kelermes. In the 600s BCE groups of them came south of the Caucasus, by Herodotus along the Caspian shore, and settled around Lake Urmia, beside the Mannaeans; Assyrian texts name their leaders Ishpakaia and Bartatua, the second an ally of Esarhaddon. Herodotus tells of twenty-eight years of Scythian rule over the Medes, ended when Cyaxares had their leaders killed at a banquet and drove them out, around 600 BCE. North of the Black Sea the Royal Scythians led the other peoples from the Danube to the Don; they wore down the invasion of Darius I about 513 BCE, and their king Ateas was killed fighting Philip II of Macedon in 339 BCE. From the 200s BCE the Sarmatians pushed them back into Crimea and the lower Dnieper, where Scythian kings ruled from Neapolis until the Goths overran them in the 200s CE.
   sources:
     - {title: "Scythians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Scythians"}
     - {title: "Scythian (Encyclopaedia Britannica)", url: "https://www.britannica.com/topic/Scythian"}
@@ -159,12 +165,16 @@
     - from: "c. -680"
       shape:
         - [[28.5, 46.0], [29.0, 47.5], [30.5, 48.8], [32.5, 50.0], [35.0, 50.5], [38.0, 50.2], [40.0, 49.0], [41.5, 47.5], [42.6, 46.4], [43.6, 45.0], [43.0, 44.3], [41.6, 44.4], [40.2, 44.4], [39.0, 44.8], [38.0, 45.2], [37.0, 45.4], [36.5, 45.4], [35.5, 45.1], [34.4, 44.8], [33.5, 44.6], [32.6, 45.4], [33.6, 46.1], [32.0, 46.5], [30.6, 46.4]]
-        - [[44.4, 39.6], [45.8, 39.6], [47.4, 38.8], [47.8, 37.6], [47.0, 36.6], [46.0, 36.4], [45.0, 37.0], [44.4, 38.2]]
+        - [[44.4, 39.6], [45.1, 39.6], [45.8, 39.6], [46.6, 39.2], [47.4, 38.8], [47.8, 37.6], [47.0, 36.6], [46.0, 36.4], [45.0, 37.0], [44.4, 38.2]]
     - from: "c. -600"
       shape: [[28.4, 45.6], [28.0, 46.6], [28.6, 47.8], [30.0, 48.8], [32.5, 50.2], [35.0, 50.6], [38.0, 50.2], [39.8, 49.0], [40.4, 47.5], [39.4, 47.2], [38.2, 46.9], [36.5, 46.4], [35.2, 45.4], [36.4, 45.4], [35.5, 45.1], [34.4, 44.8], [33.5, 44.6], [32.6, 45.4], [33.6, 46.1], [32.0, 46.5], [30.6, 46.4], [29.6, 45.3]]
     - from: "c. -250"
       shape: [[32.4, 46.4], [33.6, 47.3], [35.0, 47.4], [35.2, 46.5], [34.8, 45.6], [35.3, 45.2], [34.4, 44.8], [33.5, 44.6], [32.6, 45.4], [33.6, 46.1], [32.0, 46.5]]
   until: "c. 260"
+  moves:
+    - {from: "c. -750", until: "c. -700", path: [[47.6, 47.8], [46.0, 47.6], [44.0, 47.4], [42.0, 47.4], [40.0, 47.6]]}
+    - {from: "c. -700", until: "c. -680", path: [[44.6, 44.6], [46.6, 43.2], [47.6, 42.6], [48.3, 42.0], [49.0, 40.8], [48.4, 39.4], [47.0, 38.4]]}
+    - {from: "c. -615", until: "c. -600", path: [[46.6, 38.2], [48.4, 39.6], [49.0, 40.8], [48.3, 42.0], [47.0, 43.2], [45.0, 44.6]]}
   countries: [ua, ru, md, ro, ir, az, tr]
   color: "#fdcbb5"
 
@@ -176,7 +186,7 @@
     - {title: "Xenophon, Anabasis, books 3–4 (Perseus Digital Library)", url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0202"}
   ranges:
     - from: "c. -500"
-      shape: [[41.6, 38.0], [42.8, 38.0], [43.8, 37.6], [43.8, 37.0], [42.8, 36.9], [41.8, 37.2]]
+      shape: [[41.6, 38.0], [42.2, 38.0], [42.8, 38.0], [43.3, 37.8], [43.8, 37.6], [43.8, 37.0], [43.3, 36.95], [42.8, 36.9], [42.3, 37.05], [41.8, 37.2]]
   until: "c. -100"
   countries: [tr, iq]
   color: "#fdcbb5"
@@ -190,11 +200,11 @@
     - {title: "Noel Lenski, Assimilation and Revolt in the Territory of Isauria, from the 1st Century BC to the 6th Century AD, Journal of the Economic and Social History of the Orient 42 (1999)"}
   ranges:
     - from: "c. -300"
-      shape: [[31.6, 37.6], [32.6, 37.6], [33.4, 37.2], [33.6, 36.6], [32.8, 36.4], [32.0, 36.8], [31.4, 37.2]]
+      shape: [[31.6, 37.6], [32.1, 37.6], [32.6, 37.6], [33.0, 37.4], [33.4, 37.2], [33.6, 36.6], [32.8, 36.4], [32.4, 36.6], [32.0, 36.8], [31.4, 37.2]]
     - from: "-75"
       shape: "-"
     - from: "c. 260"
-      shape: [[31.4, 37.6], [32.8, 37.7], [33.8, 37.2], [34.2, 36.6], [33.6, 36.1], [32.4, 36.1], [31.6, 36.5], [31.0, 37.0]]
+      shape: [[31.4, 37.6], [32.1, 37.65], [32.8, 37.7], [33.8, 37.2], [34.2, 36.6], [33.6, 36.1], [33.0, 36.1], [32.4, 36.1], [31.6, 36.5], [31.0, 37.0]]
   until: "497"
   countries: [tr]
   color: "#a9e6d9"
@@ -210,14 +220,37 @@
     - {title: "Edward Lipiński, The Aramaeans: Their Ancient History, Culture, Religion (2000)"}
   ranges:
     - from: "c. -1200"
-      shape: [[38.0, 34.6], [38.8, 35.8], [39.8, 36.6], [41.0, 36.8], [41.6, 36.0], [41.2, 34.8], [40.2, 34.0], [39.0, 33.8]]
+      shape: [[38.0, 34.6], [38.4, 35.2], [38.8, 35.8], [39.3, 36.2], [39.8, 36.6], [41.0, 36.8], [41.6, 36.0], [41.2, 34.8], [40.2, 34.0], [39.0, 33.8]]
     - from: "c. -1050"
       shape: [[37.2, 35.2], [38.0, 36.6], [39.6, 37.2], [41.4, 37.2], [42.6, 36.4], [42.6, 35.0], [43.4, 34.0], [44.0, 33.0], [43.0, 32.4], [41.4, 33.2], [39.6, 33.4], [38.0, 33.8]]
     - from: "c. -900"
-      shape: [[45.2, 33.4], [46.2, 33.2], [47.0, 32.6], [47.8, 31.8], [48.0, 31.0], [47.4, 30.8], [46.8, 31.4], [46.0, 32.2], [45.2, 32.6]]
+      shape: [[45.2, 33.4], [46.2, 33.2], [47.0, 32.6], [47.8, 31.8], [48.0, 31.0], [47.4, 30.8], [46.8, 31.4], [46.4, 31.8], [46.0, 32.2], [45.2, 32.6]]
   until: "-710"
+  moves:
+    - {from: "c. -1150", until: "c. -1050", path: [[39.8, 35.0], [40.4, 35.6], [40.9, 36.2], [41.6, 36.7]]}
+    - {from: "c. -1150", until: "c. -1050", path: [[38.8, 35.0], [38.2, 35.6], [37.6, 36.0], [37.2, 36.4]]}
+    - {from: "c. -1000", until: "c. -900", path: [[41.8, 34.2], [43.0, 33.6], [44.4, 32.9], [45.6, 32.4], [46.8, 31.6]]}
   countries: [sy, iq, tr]
   color: "#aae1f8"
+
+- id: sea-peoples
+  note: The Sea Peoples is the modern name for the seafaring groups that Egyptian texts name as attackers of Egypt at the end of the Bronze Age, the Sherden, Shekelesh, Lukka, Teresh and Ekwesh under Merneptah in 1208 BCE, and the Peleset, Tjeker, Shekelesh, Denyen and Weshesh under Ramesses III. Where most of them came from is debated, the Aegean, western Anatolia and the islands of the central Mediterranean among the guesses; the heat mark stands on the Lukka lands of Lycia and Pamphylia, which Hittite texts place there as never fully subject. About 1185 BCE raiders from the sea sacked Ugarit and the coast of Cyprus; in his year 8, about 1177 BCE, Ramesses III fought their land army in Djahy and their fleet at the mouths of the Nile. The Peleset settled the southern coast of Canaan as the Philistines about 1175 BCE.
+  sources:
+    - {title: "Sea Peoples (Wikipedia)", url: "https://en.wikipedia.org/wiki/Sea_Peoples"}
+    - {title: "Lukka (Wikipedia)", url: "https://en.wikipedia.org/wiki/Lukka"}
+    - {title: "Eric H. Cline, 1177 B.C.: The Year Civilization Collapsed (2014)"}
+    - {title: "Assaf Yasur-Landau, The Philistines and Aegean Migration at the End of the Late Bronze Age (2010)"}
+    - {title: "Trevor Bryce, The Kingdom of the Hittites, new ed. (2005)"}
+  ranges:
+    - from: "c. -1208"
+      shape: [[28.4, 36.8], [28.8, 37.3], [29.6, 37.4], [30.4, 37.4], [31.2, 37.3], [32.0, 37.0], [32.2, 36.6], [31.4, 36.7], [30.6, 36.6], [30.2, 36.2], [29.4, 36.2], [28.8, 36.4]]
+  until: "c. -1175"
+  moves:
+    - {from: "c. -1190", until: "c. -1185", path: [[30.4, 36.2], [31.6, 36.5], [33.2, 36.0], [34.4, 35.6], [35.6, 35.6]]}
+    - {from: "c. -1185", until: "c. -1177", path: [[35.7, 35.4], [35.8, 34.6], [35.4, 33.6], [34.9, 32.6], [34.4, 31.6], [33.4, 31.2], [32.2, 31.4], [31.2, 31.6]]}
+    - {from: "c. -1177", until: "c. -1175", path: [[31.8, 31.4], [33.0, 31.2], [34.1, 31.3], [34.6, 31.7]]}
+  countries: [tr, cy, sy, lb, il, ps, eg]
+  color: "#c5e2b7"
 
 - id: chaldeans
   name: Chaldeans
@@ -243,7 +276,7 @@
     - {title: "Donald B. Redford, Egypt, Canaan, and Israel in Ancient Times (1992)"}
   ranges:
     - from: "c. -2600"
-      shape: [[32.6, 30.6], [33.8, 31.0], [34.8, 31.2], [35.2, 30.4], [34.8, 29.4], [34.4, 28.2], [33.6, 27.8], [33.0, 28.8], [32.6, 29.8]]
+      shape: [[32.6, 30.6], [33.8, 31.0], [34.8, 31.2], [35.2, 30.4], [34.8, 29.4], [34.6, 28.8], [34.4, 28.2], [33.6, 27.8], [33.0, 28.8], [32.6, 29.8]]
   until: "c. -1550"
   countries: [eg, il]
   color: "#c5e2b7"
@@ -257,7 +290,7 @@
     - {title: "Donald B. Redford, Egypt, Canaan, and Israel in Ancient Times (1992)"}
   ranges:
     - from: "c. -1500"
-      shape: [[34.2, 31.2], [35.2, 31.4], [36.0, 31.2], [36.4, 30.4], [35.8, 29.6], [35.0, 29.4], [34.4, 29.8], [33.8, 30.4]]
+      shape: [[34.2, 31.2], [34.7, 31.3], [35.2, 31.4], [36.0, 31.2], [36.4, 30.4], [36.1, 30.0], [35.8, 29.6], [35.0, 29.4], [34.4, 29.8], [33.8, 30.4]]
   until: "c. -1150"
   countries: [il, jo, eg]
   color: "#c5e2b7"
@@ -270,7 +303,7 @@
     - {title: "Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000)"}
   ranges:
     - from: "c. -3000"
-      shape: [[25.0, 31.6], [27.0, 31.4], [29.0, 31.0], [30.2, 30.8], [30.4, 30.0], [29.4, 29.4], [27.6, 29.4], [25.6, 29.8], [24.8, 30.6]]
+      shape: [[25.0, 31.6], [27.0, 31.4], [29.0, 31.0], [30.2, 30.8], [30.4, 30.0], [29.4, 29.4], [27.6, 29.4], [26.6, 29.6], [25.6, 29.8], [24.8, 30.6]]
   until: "c. -1250"
   countries: [eg, ly]
   color: "#e8cbf6"
@@ -312,7 +345,7 @@
     - {title: "Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000)"}
   ranges:
     - from: "c. -2300"
-      shape: [[32.6, 24.0], [34.0, 24.2], [35.4, 23.0], [36.2, 21.6], [35.6, 20.4], [34.2, 20.2], [33.0, 21.0], [32.4, 22.4]]
+      shape: [[32.6, 24.0], [34.0, 24.2], [34.7, 23.6], [35.4, 23.0], [36.2, 21.6], [35.6, 20.4], [34.2, 20.2], [33.0, 21.0], [32.4, 22.4], [32.5, 23.2]]
   until: "c. -1500"
   countries: [eg, sd]
   color: "#fdcbb5"
@@ -326,11 +359,11 @@
     - {title: "Jitse H. F. Dijkstra, Philae and the End of Ancient Egyptian Religion (2008)"}
   ranges:
     - from: "c. -300"
-      shape: [[32.8, 24.4], [34.0, 24.6], [35.2, 23.6], [36.4, 22.0], [37.2, 20.4], [36.4, 19.6], [35.0, 20.2], [33.8, 21.4], [33.0, 22.6]]
+      shape: [[32.8, 24.4], [34.0, 24.6], [35.2, 23.6], [35.8, 22.8], [36.4, 22.0], [37.2, 20.4], [36.4, 19.6], [35.0, 20.2], [33.8, 21.4], [33.0, 22.6]]
     - from: "298"
       shape: [[32.4, 24.0], [33.0, 24.2], [34.0, 24.6], [35.2, 23.6], [36.4, 22.0], [37.2, 20.4], [36.4, 19.6], [35.0, 20.2], [33.8, 21.4], [32.8, 22.0], [32.2, 22.6], [32.0, 23.4]]
     - from: "c. 500"
-      shape: [[32.8, 24.4], [34.0, 24.6], [35.2, 23.6], [36.4, 22.0], [37.2, 20.4], [36.4, 19.6], [35.0, 20.2], [33.8, 21.4], [33.0, 22.6]]
+      shape: [[32.8, 24.4], [34.0, 24.6], [35.2, 23.6], [35.8, 22.8], [36.4, 22.0], [37.2, 20.4], [36.4, 19.6], [35.0, 20.2], [33.8, 21.4], [33.0, 22.6]]
   until: "800"
   countries: [eg, sd]
   color: "#e8cbf6"
@@ -346,7 +379,7 @@
     - {title: "Jan Retsö, The Arabs in Antiquity: Their History from the Assyrians to the Umayyads (2003)"}
   ranges:
     - from: "c. -740"
-      shape: [[36.6, 32.6], [38.0, 33.0], [39.6, 32.6], [40.6, 31.6], [40.4, 30.2], [39.4, 29.4], [38.2, 29.6], [37.2, 30.4], [36.6, 31.4]]
+      shape: [[36.6, 32.6], [38.0, 33.0], [38.8, 32.8], [39.6, 32.6], [40.6, 31.6], [40.4, 30.2], [39.4, 29.4], [38.2, 29.6], [37.2, 30.4], [36.6, 31.4]]
     - from: "c. -500"
       shape: [[33.6, 31.0], [35.0, 31.4], [36.6, 32.4], [38.4, 32.6], [40.0, 31.8], [40.6, 30.4], [39.4, 29.0], [37.0, 28.6], [35.0, 29.2], [33.8, 29.8]]
   until: "c. -300"
@@ -362,7 +395,7 @@
     - {title: "Jan Retsö, The Arabs in Antiquity: Their History from the Assyrians to the Umayyads (2003)"}
   ranges:
     - from: "c. -715"
-      shape: [[35.4, 29.4], [36.6, 29.6], [38.0, 29.0], [38.8, 27.6], [38.6, 26.4], [37.6, 25.8], [36.8, 26.6], [35.8, 27.6], [35.2, 28.4]]
+      shape: [[35.4, 29.4], [36.6, 29.6], [38.0, 29.0], [38.4, 28.3], [38.8, 27.6], [38.6, 26.4], [37.6, 25.8], [36.8, 26.6], [35.8, 27.6], [35.2, 28.4]]
   until: "c. 450"
   countries: [sa, jo]
   color: "#c5e2b7"
@@ -375,7 +408,7 @@
     - {title: "Jan Retsö, The Arabs in Antiquity: Their History from the Assyrians to the Umayyads (2003)"}
   ranges:
     - from: "c. -100"
-      shape: [[37.6, 35.6], [39.4, 36.4], [41.0, 36.2], [42.2, 35.2], [42.2, 34.0], [41.2, 33.2], [39.6, 33.4], [38.2, 34.2]]
+      shape: [[37.6, 35.6], [38.5, 36.0], [39.4, 36.4], [40.2, 36.3], [41.0, 36.2], [42.2, 35.2], [42.2, 34.0], [41.2, 33.2], [39.6, 33.4], [38.2, 34.2]]
   until: "c. 200"
   countries: [sy, iq]
   color: "#fdcbb5"
@@ -388,9 +421,11 @@
     - {title: "Irfan Shahîd, Byzantium and the Arabs in the Fourth Century (1984)"}
     - {title: "Greg Fisher, Between Empires: Arabs, Romans, and Sasanians in Late Antiquity (2011)"}
   ranges:
-    - from: "c. 200"
+    - from: "c. 250"
       shape: [[36.8, 34.6], [38.6, 35.2], [40.4, 34.8], [42.0, 33.6], [43.6, 32.4], [43.8, 31.4], [42.4, 31.2], [40.4, 32.0], [38.4, 32.6], [37.0, 33.4]]
   until: "c. 500"
+  moves:
+    - {from: "c. 200", until: "c. 250", path: [[49.4, 25.6], [48.6, 27.4], [47.8, 28.8], [46.6, 30.2], [45.2, 31.4], [44.3, 32.0]]}
   countries: [sy, iq, jo]
   color: "#e8cbf6"
 
@@ -402,7 +437,7 @@
     - {title: "Greg Fisher, Between Empires: Arabs, Romans, and Sasanians in Late Antiquity (2011)"}
   ranges:
     - from: "c. 300"
-      shape: [[42.6, 27.0], [44.6, 27.4], [46.4, 26.2], [46.8, 24.6], [46.0, 23.2], [44.2, 22.6], [42.4, 23.2], [41.4, 24.6], [41.6, 26.0]]
+      shape: [[42.6, 27.0], [44.6, 27.4], [45.5, 26.8], [46.4, 26.2], [46.8, 24.6], [46.0, 23.2], [44.2, 22.6], [42.4, 23.2], [41.4, 24.6], [41.6, 26.0]]
   until: "c. 500"
   countries: [sa]
   color: "#e8cbf6"
@@ -415,7 +450,7 @@
     - {title: "Greg Fisher, Between Empires: Arabs, Romans, and Sasanians in Late Antiquity (2011)"}
   ranges:
     - from: "c. 300"
-      shape: [[40.6, 28.4], [42.0, 28.6], [43.0, 27.8], [42.8, 26.8], [41.6, 26.6], [40.4, 27.2]]
+      shape: [[40.6, 28.4], [41.3, 28.5], [42.0, 28.6], [42.5, 28.2], [43.0, 27.8], [42.8, 26.8], [41.6, 26.6], [41.0, 26.9], [40.4, 27.2], [40.5, 27.8]]
   until: "632"
   countries: [sa]
   color: "#aae1f8"
@@ -428,7 +463,7 @@
     - {title: "Ridda wars (Encyclopaedia Britannica)", url: "https://www.britannica.com/event/Riddah"}
   ranges:
     - from: "c. 500"
-      shape: [[42.0, 26.6], [43.4, 26.8], [44.2, 26.0], [43.6, 25.2], [42.2, 25.2], [41.6, 25.8]]
+      shape: [[42.0, 26.6], [42.7, 26.7], [43.4, 26.8], [43.8, 26.4], [44.2, 26.0], [43.9, 25.6], [43.6, 25.2], [42.9, 25.2], [42.2, 25.2], [41.6, 25.8]]
   until: "632"
   countries: [sa]
   color: "#e8cbf6"
@@ -441,7 +476,7 @@
     - {title: "Ridda wars (Encyclopaedia Britannica)", url: "https://www.britannica.com/event/Riddah"}
   ranges:
     - from: "c. 500"
-      shape: [[38.8, 26.6], [40.2, 26.6], [41.4, 25.8], [41.2, 24.6], [40.0, 24.2], [39.0, 24.8], [38.6, 25.8]]
+      shape: [[38.8, 26.6], [39.5, 26.6], [40.2, 26.6], [40.8, 26.2], [41.4, 25.8], [41.2, 24.6], [40.6, 24.4], [40.0, 24.2], [39.0, 24.8], [38.6, 25.8]]
   until: "632"
   countries: [sa]
   color: "#c5e2b7"
@@ -455,7 +490,7 @@
     - {title: "W. Montgomery Watt, Muhammad at Medina (1956)"}
   ranges:
     - from: "c. 500"
-      shape: [[40.6, 22.2], [42.0, 22.6], [43.0, 21.8], [42.6, 20.8], [41.4, 20.6], [40.6, 21.2]]
+      shape: [[40.6, 22.2], [41.3, 22.4], [42.0, 22.6], [42.5, 22.2], [43.0, 21.8], [42.8, 21.3], [42.6, 20.8], [42.0, 20.7], [41.4, 20.6], [40.6, 21.2]]
   until: "630"
   countries: [sa]
   color: "#aae1f8"
@@ -468,7 +503,7 @@
     - {title: "Ridda wars (Encyclopaedia Britannica)", url: "https://www.britannica.com/event/Riddah"}
   ranges:
     - from: "c. 500"
-      shape: [[45.4, 29.0], [47.4, 29.2], [48.0, 28.0], [48.0, 26.6], [47.0, 25.6], [45.8, 25.6], [45.0, 26.6], [44.8, 27.8]]
+      shape: [[45.4, 29.0], [46.4, 29.1], [47.4, 29.2], [48.0, 28.0], [48.0, 26.6], [47.5, 26.1], [47.0, 25.6], [45.8, 25.6], [45.0, 26.6], [44.8, 27.8]]
   until: "632"
   countries: [sa, kw]
   color: "#c5e2b7"
@@ -482,8 +517,8 @@
   ranges:
     - from: "c. 500"
       shape:
-        - [[45.6, 25.0], [47.0, 25.2], [47.6, 24.2], [47.2, 23.2], [46.0, 23.0], [45.2, 23.8]]
-        - [[43.6, 31.4], [45.0, 31.6], [46.4, 31.0], [47.2, 30.2], [46.4, 29.6], [45.0, 30.2], [43.8, 30.8]]
+        - [[45.6, 25.0], [46.3, 25.1], [47.0, 25.2], [47.3, 24.7], [47.6, 24.2], [47.2, 23.2], [46.6, 23.1], [46.0, 23.0], [45.2, 23.8], [45.4, 24.4]]
+        - [[43.6, 31.4], [44.3, 31.5], [45.0, 31.6], [45.7, 31.3], [46.4, 31.0], [47.2, 30.2], [46.4, 29.6], [45.7, 29.9], [45.0, 30.2], [43.8, 30.8]]
   until: "633"
   countries: [sa, iq]
   color: "#fdcbb5"
@@ -495,9 +530,11 @@
     - {title: "Banu Taghlib (Wikipedia)", url: "https://en.wikipedia.org/wiki/Banu_Taghlib"}
     - {title: "Greg Fisher, Between Empires: Arabs, Romans, and Sasanians in Late Antiquity (2011)"}
   ranges:
-    - from: "c. 500"
-      shape: [[39.6, 36.4], [41.0, 36.8], [42.4, 36.4], [43.2, 35.6], [42.6, 34.6], [41.4, 34.4], [40.2, 35.0], [39.4, 35.6]]
+    - from: "c. 525"
+      shape: [[39.6, 36.4], [40.3, 36.6], [41.0, 36.8], [41.7, 36.6], [42.4, 36.4], [43.2, 35.6], [42.6, 34.6], [41.4, 34.4], [40.2, 35.0], [39.4, 35.6]]
   until: "640"
+  moves:
+    - {from: "c. 500", until: "c. 525", path: [[46.4, 25.6], [45.4, 28.0], [44.4, 30.4], [43.4, 32.4], [42.4, 34.0], [41.6, 35.4]]}
   countries: [iq, sy]
   color: "#aae1f8"
 
@@ -509,7 +546,7 @@
     - {title: "Greg Fisher, Between Empires: Arabs, Romans, and Sasanians in Late Antiquity (2011)"}
   ranges:
     - from: "c. 400"
-      shape: [[37.4, 33.6], [38.8, 34.2], [40.2, 33.6], [40.6, 32.0], [40.6, 30.4], [39.6, 29.4], [38.6, 29.6], [37.6, 30.8], [37.0, 32.2]]
+      shape: [[37.4, 33.6], [38.8, 34.2], [40.2, 33.6], [40.4, 32.8], [40.6, 32.0], [40.6, 30.4], [39.6, 29.4], [38.6, 29.6], [37.6, 30.8], [37.0, 32.2]]
   until: "633"
   countries: [sa, sy, jo, iq]
   color: "#fdcbb5"
@@ -522,7 +559,7 @@
     - {title: "Irfan Shahîd, Byzantium and the Arabs in the Sixth Century (1995–2010)"}
   ranges:
     - from: "c. 500"
-      shape: [[34.4, 31.0], [35.2, 31.2], [36.2, 30.8], [36.6, 29.8], [36.0, 28.8], [35.0, 28.6], [34.4, 29.4], [34.0, 30.2]]
+      shape: [[34.4, 31.0], [35.2, 31.2], [35.7, 31.0], [36.2, 30.8], [36.6, 29.8], [36.3, 29.3], [36.0, 28.8], [35.0, 28.6], [34.4, 29.4], [34.0, 30.2]]
   until: "636"
   countries: [jo, il, eg, sa]
   color: "#c7d6ff"

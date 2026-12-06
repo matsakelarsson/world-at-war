@@ -3,13 +3,21 @@
 
 - id: turkmen
   name: Turkmen
-  note: The Turkmen tribes, among them the Tekke, the Yomut, the Salor and the Sariq, herded and farmed on the edges of the Karakum, from the Caspian shore to the Merv oasis and the Amu Darya. They lived under their elders and khans, raided Persia and the caravans, and paid tribute to Khiva, Bukhara or Persia only when forced to, until the Russian conquest of Geok Tepe (1881) and Merv (1884).
+  note: The Turkmen tribes, among them the Tekke, the Yomut, the Salor and the Sariq, herded and farmed on the edges of the Karakum, from the Caspian shore to the Merv oasis and the Amu Darya. They lived under their elders and khans, raided Persia and the caravans, and paid tribute to Khiva, Bukhara or Persia only when forced to. The Tekke moved east from the Akhal oases to the Tejen in the 1830s and took the Merv oasis from Khiva in 1856. Their independence lasted until the Russian conquest of Geok Tepe (1881) and Merv (1884).
   sources:
     - {title: "Adrienne Lynn Edgar, Tribal Nation: The Making of Soviet Turkmenistan (2004)"}
     - {title: "Yuri Bregel, An Historical Atlas of Central Asia (2003)"}
+    - {title: "Mehmet Saray, The Turkmens in the Age of Imperialism (1989)"}
   ranges:
     - from: "1600"
+      shape: [[53.2, 39.6], [55.4, 41.0], [58.0, 41.0], [60.6, 40.4], [62.8, 38.8], [61.6, 38.2], [60.4, 37.8], [59.6, 37.4], [58.4, 37.4], [56.0, 37.8], [53.8, 37.6]]
+    - from: "1840"
+      shape: [[53.2, 39.6], [55.4, 41.0], [58.0, 41.0], [60.6, 40.4], [62.8, 38.8], [61.6, 38.2], [61.0, 37.6], [60.8, 36.8], [60.2, 36.6], [59.6, 37.2], [58.4, 37.4], [56.0, 37.8], [53.8, 37.6]]
+    - from: "1856"
       shape: [[53.2, 39.6], [55.4, 41.0], [58.0, 41.0], [60.6, 40.4], [62.8, 38.8], [62.6, 36.6], [61.0, 36.4], [58.4, 37.4], [56.0, 37.8], [53.8, 37.6]]
   until: "1884-03"
+  moves:
+    - {from: "1834", until: "1840", path: [[58.4, 38.0], [59.4, 37.6], [60.4, 37.3]]}
+    - {from: "1855", until: "1856", path: [[60.4, 37.3], [61.0, 37.4], [61.8, 37.6]]}
   countries: [tm]
   color: "#fdcbb5"
