@@ -1,0 +1,58 @@
+# Norse settlers of the Viking Age on land no polity held, drawn as a heat
+# mark (CONTENT_GUIDE.md, "Peoples"), from 793 to 1066 at most. Where a
+# polity held the land (the Danelaw, Dublin, the Isles, Orkney under Norway,
+# Normandy inside West Francia, Rus' from 862), the polity's fill shows it
+# instead. Each range:
+# - Ladoga and the Volkhov, 800–862: Scandinavian settlement at Ladoga from
+#   about 753 (tree rings), the Gorodishche by Lake Ilmen from about 850;
+#   Rus' rule from the call to Rurik (862, rus-and-russia.yaml). Staraya
+#   Ladoga and Rurikovo Gorodischche (Wikipedia); Franklin and Shepard.
+# - The Faroes, about 825–1035: Dicuil (about 825) says Northmen had driven
+#   out the Irish hermits; Norse farms of the ninth century; Norwegian
+#   crown 1035 (denmark.yaml). History of the Faroe Islands (Wikipedia).
+# - Iceland, 874–930: Ingólfr Arnarson's settlement (874, by tradition) to
+#   the first Althing (930, denmark.yaml). Settlement of Iceland (Wikipedia).
+# - Greenland, about 985–1066: Erik the Red's settlement, fourteen or fifteen
+#   winters before Iceland became Christian (Íslendingabók); the Eastern and
+#   Western Settlements. Erik the Red, Eastern Settlement (Wikipedia).
+
+- id: norse-settlers
+  name: Norse settlers
+  note: "Scandinavians of the Viking Age who settled lands no state ruled: the traders of Ladoga on the Volkhov from the 750s, before the Rus’ princes ruled there (862); the Faroes, which Norse farmers took over in the ninth century, until the Norwegian crown (1035); Iceland, settled from 874 by tradition, until the Althing founded the Commonwealth (930); and from about 985 the south-west coast of Greenland. Where Norse rulers held land as kings or earls, at Dublin, York, in the Isles and Orkney, or in Normandy, the map shows their realm instead. The mark ends in 1066, the usual end of the Viking Age; the Greenland settlements lasted until the fifteenth century."
+  countries: [ru, fo, is, gl]
+  sources:
+    - {title: "Simon Franklin and Jonathan Shepard, The Emergence of Rus, 750–1200 (1996)"}
+    - {title: "Staraya Ladoga (Wikipedia)", url: "https://en.wikipedia.org/wiki/Staraya_Ladoga"}
+    - {title: "Rurikovo Gorodischche (Wikipedia)", url: "https://en.wikipedia.org/wiki/Rurikovo_Gorodischche"}
+    - {title: "History of the Faroe Islands (Wikipedia)", url: "https://en.wikipedia.org/wiki/History_of_the_Faroe_Islands"}
+    - {title: "Settlement of Iceland (Wikipedia)", url: "https://en.wikipedia.org/wiki/Settlement_of_Iceland"}
+    - {title: "Erik the Red (Wikipedia)", url: "https://en.wikipedia.org/wiki/Erik_the_Red"}
+    - {title: "Eastern Settlement (Wikipedia)", url: "https://en.wikipedia.org/wiki/Eastern_Settlement"}
+    - {title: "Ari Þorgilsson, Íslendingabók (about 1125)"}
+  ranges:
+    - from: "800" # Ladoga
+      shape: [[31.5, 60.45], [32.3, 60.6], [33.1, 60.45], [33.6, 60.1], [33.4, 59.6], [32.8, 59.25], [32.1, 59.2], [31.4, 59.35], [30.9, 59.7], [31.0, 60.2]]
+    - from: "c. 825" # and the Faroes
+      shape:
+        - [[31.5, 60.45], [32.3, 60.6], [33.1, 60.45], [33.6, 60.1], [33.4, 59.6], [32.8, 59.25], [32.1, 59.2], [31.4, 59.35], [30.9, 59.7], [31.0, 60.2]]
+        - [[-7.2, 62.75], [-6.2, 62.7], [-5.6, 62.35], [-5.7, 61.85], [-6.2, 61.2], [-6.8, 60.95], [-7.5, 61.2], [-7.9, 61.7], [-8.3, 62.15], [-7.9, 62.6]]
+    - from: "c. 850" # the Volkhov up to the Gorodishche
+      shape:
+        - [[31.5, 60.45], [32.3, 60.6], [33.1, 60.45], [33.6, 60.1], [33.3, 59.5], [32.7, 58.9], [32.2, 58.3], [31.6, 58.05], [30.8, 58.15], [30.5, 58.6], [30.9, 59.2], [30.9, 59.7], [31.0, 60.2]]
+        - [[-7.2, 62.75], [-6.2, 62.7], [-5.6, 62.35], [-5.7, 61.85], [-6.2, 61.2], [-6.8, 60.95], [-7.5, 61.2], [-7.9, 61.7], [-8.3, 62.15], [-7.9, 62.6]]
+    - from: "862" # Rus' rule on the Volkhov
+      shape: [[-7.2, 62.75], [-6.2, 62.7], [-5.6, 62.35], [-5.7, 61.85], [-6.2, 61.2], [-6.8, 60.95], [-7.5, 61.2], [-7.9, 61.7], [-8.3, 62.15], [-7.9, 62.6]]
+    - from: "874" # Iceland
+      shape:
+        - [[-7.2, 62.75], [-6.2, 62.7], [-5.6, 62.35], [-5.7, 61.85], [-6.2, 61.2], [-6.8, 60.95], [-7.5, 61.2], [-7.9, 61.7], [-8.3, 62.15], [-7.9, 62.6]]
+        - [[-24.0, 65.5], [-22.5, 66.4], [-20.0, 66.1], [-16.5, 66.5], [-14.6, 65.6], [-13.6, 65.0], [-14.6, 64.3], [-16.5, 63.8], [-18.8, 63.4], [-21.0, 63.8], [-22.7, 63.8], [-22.0, 64.4], [-23.9, 64.8]]
+    - from: "930" # the Icelandic Commonwealth
+      shape: [[-7.2, 62.75], [-6.2, 62.7], [-5.6, 62.35], [-5.7, 61.85], [-6.2, 61.2], [-6.8, 60.95], [-7.5, 61.2], [-7.9, 61.7], [-8.3, 62.15], [-7.9, 62.6]]
+    - from: "c. 985" # Greenland
+      shape:
+        - [[-7.2, 62.75], [-6.2, 62.7], [-5.6, 62.35], [-5.7, 61.85], [-6.2, 61.2], [-6.8, 60.95], [-7.5, 61.2], [-7.9, 61.7], [-8.3, 62.15], [-7.9, 62.6]]
+        - [[-49.0, 60.3], [-47.0, 59.5], [-44.5, 59.6], [-43.0, 60.3], [-44.0, 61.3], [-46.5, 62.3], [-48.6, 63.7], [-49.8, 65.0], [-51.5, 65.3], [-53.2, 64.5], [-51.8, 63.0], [-50.2, 61.5]]
+    - from: "1035" # the Faroes under the Norwegian crown
+      shape: [[-49.0, 60.3], [-47.0, 59.5], [-44.5, 59.6], [-43.0, 60.3], [-44.0, 61.3], [-46.5, 62.3], [-48.6, 63.7], [-49.8, 65.0], [-51.5, 65.3], [-53.2, 64.5], [-51.8, 63.0], [-50.2, 61.5]]
+  until: "1066"
+  color: "#bbdaff"

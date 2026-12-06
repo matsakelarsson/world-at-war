@@ -1,0 +1,138 @@
+id: battle-of-clontarf
+name: Battle of Clontarf
+start: "1013"
+end: "1014-04-23"
+tier: B
+summary: The war between Brian Boru, high king of Ireland, and the rebel kingdoms of Leinster and Dublin, which ended on Good Friday, 23 April 1014, in a battle at Clontarf, north of Dublin. Máel Mórda of Leinster and Sigtrygg Silkbeard of Dublin called in Norse allies, among them Earl Sigurd of Orkney and Brodir of Man. Brian’s army won, but Brian, his son Murchad and his grandson were killed, as were Máel Mórda, Sigurd and Brodir. Dublin remained a Norse town under Irish overlords, and the battle was later remembered as the end of Viking power in Ireland.
+countries: [ie, gb]
+sides:
+  - id: brian
+    name: Brian Boru
+    polities: [irish-lordships]
+    ink: brown
+    moves: Moves of Brian’s army
+    success: Success of Brian’s army
+  - id: dub
+    name: Leinster, Dublin and the Norse
+    polities: [dublin, isles]
+    ink: magenta
+    moves: Leinster and Norse moves
+    success: Leinster and Norse success
+notes:
+  - "The battle is described briefly in the Annals of Ulster and at length in the Cogad Gáedel re Gallaib, written about a century later to glorify Brian’s descendants, and in the Icelandic Njáls saga. The Cogad turns it into a war of the Irish against the foreigners; in fact Irishmen of Leinster fought on the Norse side, and Máel Sechnaill of Mide, Brian’s rival, may have held back."
+  - The map shows all the Irish kingdoms, Leinster among them, as one polity; the kingdom of Leinster is outlined. Orkney, whose earl fought for Dublin, is shown under the Norwegian crown.
+sources:
+  - title: Battle of Clontarf (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Clontarf
+  - title: Brian Boru (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Brian_Boru
+  - title: Sigtrygg Silkbeard (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sigtrygg_Silkbeard
+  - title: Sigurd the Stout (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sigurd_the_Stout
+  - title: The Annals of Ulster, 431–1201, translated by Seán Mac Airt and Gearóid Mac Niocaill (CELT)
+    url: https://celt.ucc.ie/published/T100001A/
+  - title: Seán Duffy, Brian Boru and the Battle of Clontarf (2013)
+steps:
+  - title: Leinster and Dublin rise against Brian
+    date: 1012–1013
+    when: "1013"
+    borders: "1013-09"
+    countries: [ie]
+    body:
+      - Brian Boru of Munster had made himself high king of Ireland in 1002, after forcing the submission of Máel Sechnaill of Mide. Leinster and Dublin, beaten by Brian at Glenmama in 999, rose against him in 1012–1013 under King Máel Mórda of Leinster and his nephew Sigtrygg Silkbeard, the Norse king of Dublin. They raided Mide; when Máel Sechnaill struck back into Fine Gall, the Dubliners’ land north of the city, they defeated him near Howth, and his son Flann was killed. A Dublin fleet that sailed to Munster was beaten at Cork.
+      - Brian and his son Murchad answered by ravaging Leinster. In September 1013 Brian camped outside Dublin and besieged it until the end of the year, but could not take it and went home for want of supplies. Over the winter Sigtrygg and Máel Mórda sent for help overseas, to Earl Sigurd of Orkney and to the Vikings of Man and the isles.
+    facts:
+      - [Revolt, "1012–1013, Leinster and Dublin against Brian"]
+      - [Siege of Dublin, "September to the end of 1013, without success"]
+    markers:
+      - kind: battle
+        side: dub
+        name: Howth
+        date: "1013"
+        text: Máel Sechnaill, raiding Fine Gall north of Dublin, was defeated near Howth by the Dubliners and Leinstermen; his son Flann was killed.
+        lonlat: [-6.07, 53.38]
+        lp: r
+      - kind: battle
+        side: brian
+        name: Cork
+        date: "1013"
+        text: A Dublin fleet that sailed round to raid Munster was defeated at Cork.
+        lonlat: [-8.47, 51.90]
+      - kind: siege
+        name: Dublin
+        date: September – December 1013
+        text: Brian’s army camped outside the Norse town until the end of the year and then withdrew.
+        lonlat: [-6.27, 53.34]
+        lp: l
+      - kind: capital
+        side: brian
+        name: Kincora
+        date: "1013"
+        text: Brian’s royal seat at Killaloe on the Shannon.
+        lonlat: [-8.44, 52.81]
+    arrows:
+      - side: brian
+        label: Brian and Murchad
+        via: [[-8.4, 52.8], [-7.4, 53.0], [-6.7, 53.2], [-6.33, 53.33]]
+    areas:
+      - style: outline
+        side: dub
+        label: Kingdom of Leinster
+        atoms: [IE-KE, IE-WW, IE-CW, IE-WX]
+  - title: Good Friday at Clontarf
+    date: 23 April 1014
+    when: "1014-04-23"
+    borders: "1014-04-23"
+    countries: [ie, gb]
+    body:
+      - In Holy Week 1014 the fleets of Sigurd of Orkney and Brodir of Man came into Dublin Bay. On Good Friday, 23 April, they and the men of Leinster and Dublin met Brian’s army on the shore at Clontarf, north of the Liffey; Sigtrygg stayed behind to hold the town. The battle went on from morning to evening and ended in a rout of the Leinstermen and the Norse, many of whom drowned as they fled to their ships.
+      - Brian, then in his seventies, did not fight. He was killed in his tent, by later accounts at the hands of Brodir as he fled. Murchad and his son Tairdelbach also fell, and on the other side Máel Mórda, Sigurd and Brodir; the annals put the dead in thousands. Máel Sechnaill became high king again, Brian’s sons fought over Munster, and Sigtrygg ruled Dublin until 1036. Dublin stayed a Norse town, trading and fighting under Irish overlords, until the Normans came in 1170.
+    facts:
+      - [Battle of Clontarf, "23 April 1014 (Good Friday), victory of Brian’s army"]
+      - [Killed, "Brian, Murchad, Máel Mórda of Leinster, Sigurd of Orkney, Brodir"]
+    markers:
+      - kind: battle
+        side: brian
+        name: Battle of Clontarf
+        date: 23 April 1014
+        text: Brian’s army defeated the Leinstermen and their Norse allies on the shore of Dublin Bay.
+        lonlat: [-6.20, 53.365]
+      - kind: held
+        side: dub
+        name: Dublin
+        date: 23 April 1014
+        text: Sigtrygg Silkbeard watched the battle from the walls with his garrison; the town was not taken.
+        lonlat: [-6.27, 53.34]
+        lp: l
+      - kind: event
+        side: dub
+        name: Orkney
+        date: "1014"
+        text: Earl Sigurd the Stout sailed from Orkney with his men and fell in the battle.
+        lonlat: [-3.1, 59.0]
+      - kind: event
+        side: dub
+        name: Man
+        date: "1014"
+        text: Brodir, a Viking leader whom the saga accounts place on Man, brought a fleet; later accounts make him Brian’s killer.
+        lonlat: [-4.5, 54.23]
+    arrows:
+      - side: dub
+        label: Sigurd of Orkney
+        phase: 1
+        via: [[-3.1, 58.9], [-5.0, 58.85], [-6.4, 58.7], [-7.7, 57.9], [-7.9, 57.0], [-7.3, 56.2], [-6.5, 55.6], [-5.9, 54.8], [-5.9, 53.8], [-6.12, 53.37]]
+      - side: dub
+        label: Brodir
+        phase: 1
+        via: [[-4.6, 54.2], [-5.4, 53.8], [-6.1, 53.38]]
+      - side: brian
+        label: Brian’s army
+        phase: 2
+        via: [[-6.32, 53.34], [-6.27, 53.37], [-6.21, 53.37]]
+        label_at: [-7.2, 53.0]
+    areas:
+      - style: outline
+        side: dub
+        label: Kingdom of Leinster
+        atoms: [IE-KE, IE-WW, IE-CW, IE-WX]
