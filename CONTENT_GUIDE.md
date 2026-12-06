@@ -703,42 +703,42 @@ they ever border, keeping curated colours.
   Ottoman from 1516–1517; Muhammad Ali's Egypt from 1805 (with Syria
   1833–1840); the mandates of 1920; the territories Israel occupied in 1967
   are war-step areas, and Palestine is shown from the 1988 declaration.
-- **Rus' and the steppe.** The forest peoples before the Rus' and the
-  nomads of the steppe have no state and are `none`, with heat marks
-  (`peoples/europe.yaml`): the East Slavs one by one, from the date a
-  source first names each (the Volhynians about 845; the Slovenes of Lake
-  Ilmen, the Krivichs, Polans, Severians and Vyatichi 859; the White Croats
-  907; the Dregovichs about 950) until Rus' took its land (862–993), the
-  Veps, the Merya and Muroma, the Mari and Mordvins (to 1552), the Komi (to
-  1472) and the Bashkirs (to 1557); on the steppe the Pechenegs (from the
-  Urals to the Danube, 895–1061) and the Cumans and Kipchaks (1050–1239).
-  The Khazars, the Magyars of Etelköz (830–895), the Oghuz east of the Volga
-  and Volga Bulgaria are states. Kievan Rus' grows from Novgorod (862) and
-  Kiev (882) to the Vyatichi (965), Rostov and Murom (988) and Volhynia
-  (993); Polotsk has its own princes from 1001, and the principalities of the
-  break-up start in 1132. Three cuts in Siberia (`RU-IRK~north`,
-  `RU-KYA~minusinsk`, `RU-KHA~amur`) follow no survey line and are drawn
-  irregular.
+- **Rus' and the steppe.** The forest peoples before the Rus' and the nomads
+  of the steppe have no state and are `none`, with heat marks
+  (`peoples/europe.yaml`): the East Slavs one by one, from the date a source
+  first names each (the Volhynians about 845; the Slovenes of Lake Ilmen, the
+  Krivichs, Polans, Severians and Vyatichi 859; the White Croats 907; the
+  Dregovichs about 950) until Rus' took its land (862–993), the Veps, the
+  Merya and Muroma, the Mari and Mordvins (to 1552), the Komi (about
+  1113–1472) and the Bashkirs (about 850–1557); on the steppe the Pechenegs
+  (on the Syr Darya from about 750, between the Ural and the Volga from about
+  780, from the Don to the Danube 895–1061) and the Cumans and Kipchaks
+  (1050–1239). The Khazars, the Magyars of Etelköz (830–895), the Oghuz east
+  of the Volga and Volga Bulgaria are states. Kievan Rus' grows from Novgorod
+  (862) and Kiev (882) to the Vyatichi (965), Rostov and Murom (988) and
+  Volhynia (993); Polotsk has its own princes from 1001, and the
+  principalities of the break-up start in 1132. Three cuts in Siberia
+  (`RU-IRK~north`, `RU-KYA~minusinsk`, `RU-KHA~amur`) follow no survey line
+  and are drawn irregular.
 - **The Baltic, the Slavs of the west and Sápmi.** The West Slavs are drawn
-  one by one, from the date a source first names each (the Bohemians 805,
-  the Moravians 822, and from the Bavarian Geographer, about 845, the
-  Silesians, Vistulans, Lendians, Goplans and Wolinians), until Great
-  Moravia, Bohemia, Poland or Rus' took their land (833–999); the
-  Pomeranians from 1100, when the drafts stop drawing Pomerania Polish, to
-  1121. Land no source names a people for has no heat mark. The Polabian
-  Slavs (to 1167), the Old Prussians and Yotvingians (to 1283), the
-  Lithuanians before Mindaugas (to 1236), the Curonians, Semigallians,
-  Latgalians and Livonians, the Estonians (to 1227), the Votes and
-  Izhorians, the Finns and Tavastians (to 1249) and the Karelians (to 1278)
-  are `none` with heat marks until a state took their land. The Sámi have a
-  heat mark until the Treaty of Strömstad (1751), and in the east until
-  Sør-Varanger was divided (1826). The Swedish and Norwegian coasts follow the
-  Sweden at War border states, but the inland Lapp marks (`SE-BD~lappmark`,
-  `SE-AC~lappmark`, `FI-10~lappmark`) and inner Finnmark (`NO-20~vidda`) stay
-  `none` until Karl IX's churches and markets (1606); inner Finnmark is
-  Swedish until 1751, and Sør-Varanger (`NO-20~varanger`), shared by Norway
-  and Russia, is `none` until 1826 (`events/sapmi.yaml`,
-  `held-land/europe.yaml`, `99m-europe.geojson`).
+  one by one, from the date a source first names each (the Bohemians 805, the
+  Moravians 822, and from the Bavarian Geographer, about 845, the Silesians,
+  Vistulans, Lendians, Goplans and Wolinians), until Great Moravia, Bohemia,
+  Poland or Rus' took their land (833–999); the Pomeranians from 1100, when
+  the drafts stop drawing Pomerania Polish, to 1121. Land no source names a
+  people for has no heat mark. The Polabian Slavs (to 1167), the Old Prussians
+  and Yotvingians (to 1283), the Lithuanians before Mindaugas (to 1236), the
+  Curonians, Semigallians, Latgalians, the Livonians (about 1113–1206), the
+  Estonians (to 1227), the Votes and Izhorians (1069–1150), the Finns and
+  Tavastians (to 1249) and the Karelians (to 1278) are `none` with heat marks
+  until a state took their land. The Sámi have a heat mark until the Treaty of
+  Strömstad (1751), and in the east until Sør-Varanger was divided (1826). The
+  Swedish and Norwegian coasts follow the Sweden at War border states, but the
+  inland Lapp marks (`SE-BD~lappmark`, `SE-AC~lappmark`, `FI-10~lappmark`) and
+  inner Finnmark (`NO-20~vidda`) stay `none` until Karl IX's churches and
+  markets (1606); inner Finnmark is Swedish until 1751, and Sør-Varanger
+  (`NO-20~varanger`), shared by Norway and Russia, is `none` until 1826
+  (`events/sapmi.yaml`, `held-land/europe.yaml`, `99m-europe.geojson`).
 - **The Caucasus.** Abbasid Arminiya in 800, with Kakheti (about 786) and
   Hereti (about 787) on their own, then the emirates of Tbilisi
   (833), Shirvan (861) and Derbent (869), Bagratid Armenia (885) with Tashir
@@ -773,7 +773,7 @@ they ever border, keeping curated colours.
   York, Dublin, the Isles, Orkney under the Norwegian crown, Normandy inside
   West Francia, the Rus' from 862. Norse settlement on land no polity held has
   a heat mark, the Norse settlers (`peoples/norse.yaml`): Ladoga and the
-  Volkhov (800–862), the Faroes (about 825–1035), Iceland (874–930) and
+  Volkhov (753–862), the Faroes (about 825–1035), Iceland (874–930) and
   Greenland (about 985 until the settlements were gone, about 1450). The
   label "Vikings" over Scandinavia runs from 793 to 1066.
 - **Scandinavia before 1240.** The peoples are drawn one by one, as the
