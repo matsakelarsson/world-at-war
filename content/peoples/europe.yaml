@@ -8,27 +8,262 @@
 # The Chechens and Ingush start in the 7th century, when the Armenian
 # Geography first names them, and the Circassians in 969, taking over from
 # the Zygii of iran-central-asia-ancient.yaml.
+# The Slavs of Bohemia, Poland and the lands of Rus' are drawn one by one,
+# each from the date a source first names it, never as one Slavic mark; land
+# no source names a people for has no heat mark.
 
-- id: east-slavs
-  name: East Slavic tribes
-  note: The East Slavic tribes, among them the Polans, Drevlians, Severians, Krivichs, Dregovichs, Radimichs, Vyatichs and the Slovenes of Lake Ilmen, lived in the forests between the Bug and the upper Volga under their own princes and elders, some paying tribute to the Khazars. The Rus princes of Novgorod and Kiev brought them under their rule from the 880s; the Vyatichs held out longest.
+# ---- The East Slavs: the Primary Chronicle names most of them first under
+# 859; each heat mark ends when the Rus' princes took its land
+# (events/rus-and-russia.yaml: 862, 882, 965, 980, 993). The Drevlians and
+# Radimichs, first named under 883 and 885, have no heat mark: their land is
+# drawn in Rus' from 882. Nor have the Ulichs and Tivertsi (885), who lived
+# between the Bug, the Dniester and the Danube, on steppe the Magyars of
+# Etelköz and then the Pechenegs held, and in the Moldavian lands drawn
+# with the Danube (events/balkans.yaml).
+
+- id: ilmen-slovenes
+  name: Slovenes of Lake Ilmen
+  note: The Slovenes lived around Lake Ilmen and on the Volkhov, where they built Novgorod. The Primary Chronicle names them under 859 among the peoples who paid tribute to the Varangians from over the sea; in 862 they and their neighbours called in Rurik, who ruled them from Novgorod.
   sources:
-    - {title: "Simon Franklin and Jonathan Shepard, The Emergence of Rus, 750–1200 (1996)"}
-    - {title: "Paul Robert Magocsi, A History of Ukraine (2010)"}
-    - {title: "Культура новгородских сопок (Russian Wikipedia)", url: "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0_%D0%BD%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B8%D1%85_%D1%81%D0%BE%D0%BF%D0%BE%D0%BA"}
-    - {title: "Staraya Ladoga (Wikipedia)", url: "https://en.wikipedia.org/wiki/Staraya_Ladoga"}
+    - {title: "The Tale of Bygone Years, text and Russian translation by O. V. Tvorogov, Biblioteka literatury Drevnei Rusi, vol. 1 (azbyka.ru)", url: "https://azbyka.ru/otechnik/Istorija_Tserkvi/biblioteka-literatury-drevnej-rusi-tom-1/2"}
+    - {title: "Ilmen Slavs (Wikipedia)", url: "https://en.wikipedia.org/wiki/Ilmen_Slavs"}
   ranges:
-    - from: "c. 650"
-      shape: [[23.5, 52.0], [24.5, 50.5], [26.0, 49.0], [28.5, 48.5], [31.0, 49.0], [33.5, 50.5], [35.5, 52.0], [35.5, 53.8], [33.6, 54.6], [32.0, 55.0], [30.0, 55.0], [28.2, 55.4], [27.4, 54.2], [26.0, 53.4], [24.4, 53.0]]
-    - from: "c. 750"
-      shape: [[23.5, 52], [24.5, 50.5], [26, 49], [28.5, 48.5], [31, 49], [33.5, 50.5], [35.5, 52], [36.5, 54], [37.5, 56], [35, 57.5], [33, 58.8], [31, 59], [29, 57.8], [28, 56], [26, 54.5], [24, 53.5]]
-    - from: "800"
-      shape: [[23.5, 52.0], [24.5, 50.5], [26.0, 49.0], [28.5, 48.5], [31.0, 49.0], [33.5, 50.5], [35.5, 52.0], [36.5, 54.0], [37.5, 56.0], [35.0, 57.5], [33.0, 58.8], [31.0, 59.0], [29.0, 57.8], [28.0, 56.0], [26.0, 54.5], [24.0, 53.5]]
-    - from: "0882"
-      shape: [[33.0, 53.0], [37.5, 53.0], [38.0, 55.0], [36.5, 55.8], [34.5, 55.0]]
-  until: "0981"
-  countries: [ru, ua, by]
+    - from: "859"
+      shape: [[31, 56.97], [30.64, 56.98], [30.77, 57.26], [30.44, 57.37], [30.53, 57.89], [29.95, 57.94], [29.66, 58.24], [30.17, 58.53], [30.16, 58.76], [31.31, 58.98], [31.56, 59.37], [32.65, 59.12], [32.96, 59.42], [33.52, 59.37], [36.24, 58.59], [34.71, 58.09], [33.72, 58.16], [33.3, 57.43]]
+  until: "862"
+  countries: [ru]
+  color: "#a5e6e5"
+
+- id: krivichs
+  name: Krivichs
+  note: The Krivichs lived on the upper Volga, the Dvina and the Dnieper, with Smolensk as their town, and at Izborsk and Polotsk, whose people the Primary Chronicle also calls the Polochane. It names them under 859 among the tributaries of the Varangians and in 862 among the peoples who called in Rurik. Izborsk was ruled by the Rus' from 862 and Smolensk from 882, when Oleg took it on his way to Kiev; Polotsk, under its own prince Rogvolod in the 970s, fell to Vladimir in 980.
+  sources:
+    - {title: "The Tale of Bygone Years, text and Russian translation by O. V. Tvorogov, Biblioteka literatury Drevnei Rusi, vol. 1 (azbyka.ru)", url: "https://azbyka.ru/otechnik/Istorija_Tserkvi/biblioteka-literatury-drevnej-rusi-tom-1/2"}
+    - {title: "Krivichs (Wikipedia)", url: "https://en.wikipedia.org/wiki/Krivichs"}
+  ranges:
+    - from: "859"
+      shape: [[31, 56.97], [33.3, 57.43], [33.72, 58.16], [34.71, 58.09], [37.06, 58.86], [37.65, 58.45], [37.39, 57.83], [38.31, 57.28], [38.26, 56.77], [35.46, 56.45], [35.28, 55.11], [34.37, 54.42], [33.73, 54.56], [32.85, 53.43], [31.21, 54.45], [29.41, 54.23], [29.49, 54.58], [26.17, 54.99], [26.8, 55.27], [26.44, 55.34], [26.64, 55.69], [28.17, 56.16], [27.86, 56.85], [28.25, 57.25], [27.51, 57.43], [28.25, 57.6], [27.48, 58.27], [27.7, 58.98], [29.97, 58.44], [29.68, 58.08], [30.53, 57.89], [30.44, 57.37]]
+    - from: "862" # Izborsk and the land of Pskov ruled by the Rus'
+      shape: [[35.17, 55.95], [35.28, 55.11], [34.37, 54.42], [33.73, 54.56], [32.85, 53.43], [31.79, 53.79], [31.21, 54.45], [29.41, 54.23], [29.49, 54.58], [26.17, 54.99], [26.8, 55.27], [26.44, 55.34], [26.64, 55.69], [28.11, 56.16], [29.38, 55.95], [29.46, 55.69], [31.47, 55.73], [31.49, 56.3], [30.78, 56.77], [31, 56.97], [33.3, 57.43], [33.72, 58.16], [34.71, 58.09], [37.06, 58.86], [37.63, 58.49], [37.39, 57.83], [38.3, 57.34], [38.26, 56.77], [37.66, 56.94], [37.06, 56.52], [35.5, 56.46]]
+    - from: "882" # Smolensk and the upper Volga ruled from Kiev; Polotsk is left
+      shape: [[27.4, 55.8], [28.11, 56.16], [29.38, 55.95], [29.46, 55.69], [30.47, 55.79], [30.91, 55.58], [30.79, 55.29], [31.01, 55.04], [30.77, 54.79], [31.17, 54.62], [31.18, 54.45], [29.41, 54.23], [29.49, 54.58], [27.92, 54.61], [27.24, 55], [26.17, 54.99], [26.8, 55.27], [26.44, 55.34], [26.59, 55.67]]
+  until: "980"
+  countries: [ru, by]
   color: "#fdcbb5"
+
+- id: polans
+  name: Polans
+  note: The Polans lived on the middle Dnieper around Kiev, which, the Primary Chronicle says, the brothers Kyi, Shchek and Khoryv founded. Under 859 it names them among the peoples who paid tribute to the Khazars. In 882 Oleg of Novgorod took Kiev and made it his capital.
+  sources:
+    - {title: "The Tale of Bygone Years, text and Russian translation by O. V. Tvorogov, Biblioteka literatury Drevnei Rusi, vol. 1 (azbyka.ru)", url: "https://azbyka.ru/otechnik/Istorija_Tserkvi/biblioteka-literatury-drevnej-rusi-tom-1/2"}
+    - {title: "Polans (eastern) (Wikipedia)", url: "https://en.wikipedia.org/wiki/Polans_(eastern)"}
+  ranges:
+    - from: "859"
+      shape: [[30.55, 51.24], [30.51, 51.02], [30.74, 50.76], [31.08, 50.77], [31.33, 50.51], [31.85, 50.62], [32.14, 50.35], [31.71, 49.85], [31.21, 49.85], [30.91, 49.35], [29.78, 49.17], [29.5, 49.37], [29.44, 49.79], [29.73, 49.93], [29.74, 50.12], [29.44, 50.46], [29.59, 50.71], [29.27, 51.24], [29.62, 51.49], [30.15, 51.48]]
+  until: "882"
+  countries: [ua]
+  color: "#d2d2ff"
+
+- id: severians
+  name: Severians
+  note: The Severians lived on the Desna, the Seim and the Sula, around Chernihiv. The Primary Chronicle names them under 859 among the tributaries of the Khazars. Oleg, who took Kiev in 882, subdued them and made them pay tribute to him instead.
+  sources:
+    - {title: "The Tale of Bygone Years, text and Russian translation by O. V. Tvorogov, Biblioteka literatury Drevnei Rusi, vol. 1 (azbyka.ru)", url: "https://azbyka.ru/otechnik/Istorija_Tserkvi/biblioteka-literatury-drevnej-rusi-tom-1/2"}
+    - {title: "Severians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Severians"}
+  ranges:
+    - from: "859"
+      shape: [[34.9, 52.35], [36.36, 52.37], [37.35, 51.94], [38.3, 51.96], [38.5, 51.73], [38.15, 51.64], [38.29, 51.29], [37.38, 51.39], [35.28, 50.96], [35.69, 50.34], [34.84, 50], [35.47, 49.5], [34.43, 49.07], [34.24, 48.75], [32.79, 49.26], [32.02, 50.55], [31.28, 50.52], [30.51, 51.02], [30.51, 51.6], [30.92, 52.06], [31.76, 52.1], [31.56, 52.79], [31.25, 53.01], [31.38, 53.18], [32.27, 53.12], [33.35, 53.98], [34.2, 53.89], [34.5, 53.43], [35.1, 53.31], [35.31, 53.07], [34.8, 52.87], [35.09, 52.7]]
+  until: "882" # the Rus' hold their land from 882 (events/rus-and-russia.yaml)
+  countries: [ua, ru]
+  color: "#fdc6d6"
+
+- id: vyatichi
+  name: Vyatichi
+  note: The Vyatichi lived on the upper Oka and the Moskva. The Primary Chronicle names them under 859 among the tributaries of the Khazars. Sviatoslav of Kiev came upon them in 964 and subdued them by 966; they rose again, and Vladimir defeated them in 981 and 982.
+  sources:
+    - {title: "The Tale of Bygone Years, text and Russian translation by O. V. Tvorogov, Biblioteka literatury Drevnei Rusi, vol. 1 (azbyka.ru)", url: "https://azbyka.ru/otechnik/Istorija_Tserkvi/biblioteka-literatury-drevnej-rusi-tom-1/2"}
+    - {title: "Vyatichi (Wikipedia)", url: "https://en.wikipedia.org/wiki/Vyatichi"}
+  ranges:
+    - from: "859"
+      shape: [[34.9, 52.35], [35.09, 52.7], [34.8, 52.87], [35.31, 53.07], [35.1, 53.31], [34.5, 53.43], [34.2, 53.89], [33.42, 54.05], [33.73, 54.56], [34.37, 54.42], [34.47, 54.69], [35.28, 55.11], [35.4, 55.62], [35.17, 55.95], [35.46, 56.45], [37.06, 56.52], [37.74, 56.95], [38.37, 56.7], [38.61, 55.96], [39.82, 55.83], [40.18, 55.46], [39.72, 55.13], [39.81, 55], [38.82, 54.6], [38.67, 54.18], [39.16, 53.39], [39.74, 53.59], [40.12, 53.4], [39.95, 52.65], [40.68, 52.29], [40.5, 51.95], [38.7, 52.1], [37.89, 51.88], [36.36, 52.37]]
+  until: "965"
+  countries: [ru]
+  color: "#e8d6a7"
+
+- id: dregovichs
+  name: Dregovichs
+  note: The Dregovichs lived between the Pripyat and the Dvina, with princes of their own at Turov. Constantine VII names them (Drougoubitai) in the middle of the tenth century. Their land became part of Rus' in the tenth century; Vladimir held it after he took Polotsk in 980.
+  sources:
+    - {title: "Dregovichs (Wikipedia)", url: "https://en.wikipedia.org/wiki/Dregovichs"}
+    - {title: "The Tale of Bygone Years, text and Russian translation by O. V. Tvorogov, Biblioteka literatury Drevnei Rusi, vol. 1 (azbyka.ru)", url: "https://azbyka.ru/otechnik/Istorija_Tserkvi/biblioteka-literatury-drevnej-rusi-tom-1/2"}
+  ranges:
+    - from: "c. 950"
+      shape: [[27.27, 52.36], [27.04, 52.58], [27.19, 52.65], [26.44, 52.83], [26.52, 53.06], [26.27, 53.18], [26.55, 53.48], [26.22, 53.83], [26.43, 54], [26.08, 54.13], [26.68, 54.58], [26.37, 54.98], [27.24, 55], [27.92, 54.61], [29.49, 54.58], [29.43, 53.73], [28.09, 53.29], [28.51, 53.15], [28.29, 52.77], [28.41, 52.52]]
+  until: "980"
+  countries: [by]
+  color: "#c7d6ff"
+
+- id: volhynians
+  name: Volhynians
+  note: The Primary Chronicle tells that the Dulebes lived on the Bug, where the Buzhans and later the Volhynians lived. The Bavarian Geographer, a list of the peoples east of the Franks written in the ninth century, counts 231 strongholds of the Busani, and Dulebes went with Oleg against Constantinople in 907. Vladimir of Kiev took the Cherven towns in 981 and ruled all Volhynia by 993.
+  sources:
+    - {title: "The Tale of Bygone Years, text and Russian translation by O. V. Tvorogov, Biblioteka literatury Drevnei Rusi, vol. 1 (azbyka.ru)", url: "https://azbyka.ru/otechnik/Istorija_Tserkvi/biblioteka-literatury-drevnej-rusi-tom-1/2"}
+    - {title: "Volhynians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Volhynians"}
+    - {title: "Bavarian Geographer (Wikipedia)", url: "https://en.wikipedia.org/wiki/Bavarian_Geographer"}
+  ranges:
+    - from: "c. 845"
+      shape: [[27.51, 51.62], [27.7, 51.57], [27.2, 50.99], [27.19, 50.54], [26.81, 50.5], [26.23, 50.15], [26.06, 50.26], [25.47, 50.16], [25.37, 50.01], [25.2, 50.09], [25.18, 50.29], [24.5, 50.41], [24.5, 50.55], [24.11, 50.63], [23.97, 50.82], [24.13, 50.87], [23.64, 51.31], [23.59, 51.61], [23.98, 51.59], [24.39, 51.88], [25.18, 51.95]]
+  until: "993"
+  countries: [ua]
+  color: "#a5e4ef"
+
+- id: white-croats
+  name: White Croats
+  note: The Croats of the Primary Chronicle, which also calls them the White Croats, lived on the upper Dniester and in the foothills of the Carpathians. They went with Oleg against Constantinople in 907. Vladimir of Kiev made war on them in 992–993, and their land was part of Rus' from then on.
+  sources:
+    - {title: "The Tale of Bygone Years, text and Russian translation by O. V. Tvorogov, Biblioteka literatury Drevnei Rusi, vol. 1 (azbyka.ru)", url: "https://azbyka.ru/otechnik/Istorija_Tserkvi/biblioteka-literatury-drevnej-rusi-tom-1/2"}
+    - {title: "White Croats (Wikipedia)", url: "https://en.wikipedia.org/wiki/White_Croats"}
+  ranges:
+    - from: "907"
+      shape: [[24.11, 50.63], [24.5, 50.55], [24.5, 50.41], [25.18, 50.29], [25.2, 50.09], [25.37, 50.01], [25.47, 50.16], [26.23, 50.25], [26.19, 48.9], [26.38, 48.52], [25.64, 48.68], [25.58, 48.39], [24.99, 48.1], [24.88, 47.72], [24.57, 47.94], [24.64, 48.05], [24.5, 48.27], [24.14, 48.37], [24.14, 48.53], [23.94, 48.47], [22.89, 48.94], [22.71, 49.17], [22.67, 49.57], [23.68, 50.37], [23.98, 50.4]]
+  until: "993"
+  countries: [ua]
+  color: "#e8d6a7"
+
+# ---- The West Slavs of Bohemia, Moravia and Poland, each from the date a
+# source first names it: the Frankish annals for the Bohemians (805) and the
+# Moravians (822), the Bavarian Geographer (about 845, between the 830s and
+# the 870s) for the rest. Each heat mark ends when Great Moravia or Bohemia
+# (events/czech-lands.yaml, and the 907 event in events/german-lands.yaml),
+# Poland or Rus' took its land. Bohemian rule over Silesia and Kraków from
+# the 950s is not drawn: the Polish lands follow the drafts, which have no
+# owner there until 1000, so those heat marks run on until Poland took the
+# land. The Polans of Greater Poland and the Masovians are first named as
+# subjects of the Polish dukes and have no heat mark.
+
+- id: bohemians
+  name: Bohemians
+  note: The Slavs of Bohemia, the Beheimi of the Frankish annals, lived under several dukes. Charlemagne's army crossed their land in 791, and in 805 his son Charles campaigned there and killed their chief Lecho. In 845 fourteen Bohemian dukes submitted to Louis the German and were baptised, and the Bavarian Geographer counts 15 strongholds of the Beheimare. From about 880 the Přemyslid Bořivoj I ruled Prague and central Bohemia, and by 907 the Přemyslid dukes ruled all Bohemia.
+  sources:
+    - {title: "Bohemians (tribe) (Wikipedia)", url: "https://en.wikipedia.org/wiki/Bohemians_(tribe)"}
+    - {title: "Duchy of Bohemia (Wikipedia)", url: "https://en.wikipedia.org/wiki/Duchy_of_Bohemia"}
+  ranges:
+    - from: "805"
+      shape: [[15.52, 50.78], [16.42, 50.59], [16.2, 50.41], [16.66, 50.09], [16.87, 50.19], [16.73, 49.99], [16.84, 49.68], [16.39, 49.6], [16.23, 49.09], [15.54, 48.9], [14.98, 49.01], [14.95, 48.78], [14.66, 48.58], [14.04, 48.6], [12.76, 49.34], [12.38, 49.74], [12.52, 49.9], [12.08, 50.24], [12.17, 50.3], [12.28, 50.16], [12.51, 50.39], [12.96, 50.41], [14.35, 50.88], [14.29, 51.04], [14.7, 50.82], [15.07, 51]]
+    - from: "880" # Prague and central Bohemia in Bořivoj's duchy: the inner ring is a hole
+      shape:
+        - [[15.52, 50.78], [16.42, 50.59], [16.2, 50.41], [16.66, 50.09], [16.87, 50.19], [16.73, 49.99], [16.84, 49.68], [16.39, 49.6], [16.23, 49.09], [15.54, 48.9], [14.98, 49.01], [14.95, 48.78], [14.66, 48.58], [14.04, 48.6], [12.76, 49.34], [12.38, 49.74], [12.52, 49.9], [12.08, 50.24], [12.17, 50.3], [12.28, 50.16], [12.51, 50.39], [12.96, 50.41], [14.35, 50.88], [14.29, 51.04], [14.7, 50.82], [15.07, 51]]
+        - [[14.47, 50.49], [14.35, 50.35], [13.41, 50.09], [13.81, 49.92], [13.69, 49.68], [13.75, 49.49], [14.92, 49.54], [15.44, 49.8], [15.51, 49.95], [15.36, 50.02], [15.35, 50.28], [15.12, 50.34], [15.08, 50.58]]
+  until: "907-07-04"
+  countries: [cz]
+  color: "#fdc6d6"
+
+- id: moravians
+  name: Moravians
+  note: The Moravians, the Maravani of the Frankish annals and the Marharii of the Bavarian Geographer, lived in the valley of the Morava under their own princes. They are first named in 822, when their envoys came to the emperor Louis the Pious at Frankfurt. In the early 830s their prince Mojmír I took Nitra and founded Great Moravia.
+  sources:
+    - {title: "Great Moravia (Wikipedia)", url: "https://en.wikipedia.org/wiki/Great_Moravia"}
+    - {title: "Moravia (Wikipedia)", url: "https://en.wikipedia.org/wiki/Moravia"}
+  ranges:
+    - from: "822"
+      shape: [[16.87, 50.19], [17.01, 50.22], [16.89, 50.43], [17.32, 50.32], [17.4, 50.21], [17.23, 50.14], [17.13, 49.85], [17.79, 49.61], [18.02, 49.6], [18.33, 49.92], [18.55, 49.49], [17.86, 48.92], [17.17, 48.86], [16.94, 48.6], [16.64, 48.78], [16.09, 48.74], [15.54, 48.9], [16.23, 49.09], [16.39, 49.6], [16.79, 49.61], [16.73, 49.99]]
+  until: "833"
+  countries: [cz]
+  color: "#e8d6a7"
+
+- id: silesians
+  name: Silesians
+  note: "The Bavarian Geographer, a list of the peoples east of the Franks written in the ninth century, names five peoples in Silesia: the Sleenzane around Mount Ślęża, with 15 strongholds, the Dadosesani and the Opolini, with 20 each, the Golensizi and the Lupiglaa. They lived under their own leaders. Boleslaus I of Bohemia conquered Silesia, and from about 990, after a war between Mieszko I of Poland and Boleslaus II, it was part of Poland."
+  sources:
+    - {title: "Silesians (tribe) (Wikipedia)", url: "https://en.wikipedia.org/wiki/Silesians_(tribe)"}
+    - {title: "Bavarian Geographer (Wikipedia)", url: "https://en.wikipedia.org/wiki/Bavarian_Geographer"}
+    - {title: "Duchy of Bohemia (Wikipedia)", url: "https://en.wikipedia.org/wiki/Duchy_of_Bohemia"}
+    - {title: "Mieszko I (Wikipedia)", url: "https://en.wikipedia.org/wiki/Mieszko_I"}
+  ranges:
+    - from: "c. 845"
+      shape: [[15.29, 51.47], [15.61, 51.48], [15.95, 51.77], [17.56, 51.54], [17.85, 51.07], [18.66, 51], [18.51, 50.74], [18.75, 50.05], [17.84, 49.97], [17.58, 50.15], [17.73, 50.29], [16.89, 50.43], [17.01, 50.22], [16.66, 50.09], [16.2, 50.41], [16.33, 50.64], [15.35, 50.78], [15.07, 51], [14.81, 50.86], [14.95, 51.4]]
+  until: "990"
+  countries: [pl]
+  color: "#e8cbf6"
+
+- id: vistulans
+  name: Vistulans
+  note: The Vistulans lived on the upper Vistula, from the Carpathian foothills to the sources of the Pilica and the Warta, probably with Kraków as their centre. The Bavarian Geographer names them, and the Life of Methodius tells of a very powerful pagan prince on the Vistula whom Svatopluk of Moravia forced to be baptised. Boleslaus I of Bohemia probably took their land in the 950s. Poland took Kraków from Bohemia at a date the sources do not agree on, between about 986 and 999, the year Cosmas of Prague gives.
+  sources:
+    - {title: "Vistulans (Wikipedia)", url: "https://en.wikipedia.org/wiki/Vistulans"}
+    - {title: "Bavarian Geographer (Wikipedia)", url: "https://en.wikipedia.org/wiki/Bavarian_Geographer"}
+    - {title: "Lendians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Lendians"}
+    - {title: "Mieszko I (Wikipedia)", url: "https://en.wikipedia.org/wiki/Mieszko_I"}
+  ranges:
+    - from: "c. 845"
+      shape: [[18.77, 50.18], [18.65, 50.64], [18.51, 50.74], [18.66, 51], [19.35, 50.97], [19.85, 50.79], [19.74, 50.7], [19.95, 50.58], [19.83, 50.51], [20.29, 50.4], [20.5, 50.18], [21.3, 50.41], [21.23, 49.95], [21.35, 49.86], [21.23, 49.79], [21.43, 49.7], [21.51, 49.42], [21.05, 49.41], [20.9, 49.29], [20.69, 49.4], [20.33, 49.39], [20.07, 49.18], [19.76, 49.19], [19.77, 49.39], [19.63, 49.4], [19.45, 49.6], [19.07, 49.41], [19.15, 50.24]]
+    - from: "900" # the drafted map of 900 draws Great Moravia around Kraków until 907
+      shape:
+        - [[19.96, 50.48], [19.96, 50.44], [19.84, 50.39], [19.5, 50.36], [19.4, 50.26], [18.77, 50.18], [18.65, 50.64], [18.51, 50.74], [18.61, 50.82], [18.6, 50.89], [18.71, 51.01], [18.91, 51.04], [19.11, 50.97], [19.35, 50.97], [19.51, 50.84], [19.85, 50.79], [19.74, 50.7], [19.95, 50.58], [19.83, 50.51]]
+        - [[19.32, 50.24], [19.54, 50.22], [19.77, 50.19], [19.68, 50.07], [19.6, 49.95], [19.43, 50.01], [19.27, 50.08], [19.34, 50.13], [19.4, 50.17], [19.36, 50.21]]
+    - from: "907-07-04"
+      shape: [[18.77, 50.18], [18.65, 50.64], [18.51, 50.74], [18.66, 51], [19.35, 50.97], [19.85, 50.79], [19.74, 50.7], [19.95, 50.58], [19.83, 50.51], [20.29, 50.4], [20.5, 50.18], [21.3, 50.41], [21.23, 49.95], [21.35, 49.86], [21.23, 49.79], [21.43, 49.7], [21.51, 49.42], [21.05, 49.41], [20.9, 49.29], [20.69, 49.4], [20.33, 49.39], [20.07, 49.18], [19.76, 49.19], [19.77, 49.39], [19.63, 49.4], [19.45, 49.6], [19.07, 49.41], [19.15, 50.24]]
+  until: "999"
+  countries: [pl]
+  color: "#fdcbb5"
+
+- id: lendians
+  name: Lendians
+  note: The Lendians lived in eastern Lesser Poland, around the later Cherven towns; how far their land reached is disputed. The Bavarian Geographer counts 98 strongholds of the Lendizi, and Constantine VII, in the middle of the tenth century, names the Lenzaninoi as tributaries of Kiev. In 981 Vladimir of Kiev marched on the Lyakhs and took Przemyśl, Cherven and their other towns.
+  sources:
+    - {title: "Lendians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Lendians"}
+    - {title: "Bavarian Geographer (Wikipedia)", url: "https://en.wikipedia.org/wiki/Bavarian_Geographer"}
+    - {title: "The Tale of Bygone Years, text and Russian translation by O. V. Tvorogov, Biblioteka literatury Drevnei Rusi, vol. 1 (azbyka.ru)", url: "https://azbyka.ru/otechnik/Istorija_Tserkvi/biblioteka-literatury-drevnej-rusi-tom-1/2"}
+  ranges:
+    - from: "c. 845"
+      shape: [[23.61, 51.52], [23.7, 51.4], [23.64, 51.31], [24.13, 50.87], [23.97, 50.82], [24.11, 50.54], [23.98, 50.4], [23.68, 50.37], [22.67, 49.57], [22.71, 49.17], [22.86, 48.99], [21.51, 49.42], [21.43, 49.7], [21.23, 49.79], [21.35, 49.86], [21.23, 49.95], [21.22, 50.24], [21.3, 50.41], [21.84, 50.74], [21.77, 51.15], [21.86, 51.48], [21.65, 51.6], [21.9, 51.68], [21.84, 51.96], [22.9, 52.1], [23.18, 52.29], [23.64, 52.08], [23.54, 51.61]]
+    - from: "900" # the drafted map of 900 draws Great Moravia south of the Lublin land until 907
+      shape: [[23.61, 51.52], [23.7, 51.4], [23.64, 51.31], [24.13, 50.87], [23.97, 50.82], [24.11, 50.54], [23.66, 50.33], [23.39, 50.43], [22.86, 50.32], [22.56, 50.37], [22.61, 50.57], [22.22, 50.66], [22.26, 50.76], [21.84, 50.83], [21.77, 51.15], [21.86, 51.48], [21.65, 51.6], [21.9, 51.68], [21.84, 51.96], [22.9, 52.1], [23.09, 52.29], [23.64, 52.08], [23.54, 51.61]]
+    - from: "907-07-04"
+      shape: [[23.61, 51.52], [23.7, 51.4], [23.64, 51.31], [24.13, 50.87], [23.97, 50.82], [24.11, 50.54], [23.98, 50.4], [23.68, 50.37], [22.67, 49.57], [22.71, 49.17], [22.86, 48.99], [21.51, 49.42], [21.43, 49.7], [21.23, 49.79], [21.35, 49.86], [21.23, 49.95], [21.22, 50.24], [21.3, 50.41], [21.84, 50.74], [21.77, 51.15], [21.86, 51.48], [21.65, 51.6], [21.9, 51.68], [21.84, 51.96], [22.9, 52.1], [23.18, 52.29], [23.64, 52.08], [23.54, 51.61]]
+  until: "981"
+  countries: [pl]
+  color: "#fdc6d6"
+
+- id: goplans
+  name: Goplans
+  note: The Goplans lived in Kuyavia around Lake Gopło, probably with Kruszwica as their seat. The Bavarian Geographer names them (Glopeani) and credits them with 400 or more strongholds. In the tenth century the Polans of Gniezno absorbed them, and Mieszko I, who succeeded his father about 960, inherited their land.
+  sources:
+    - {title: "Goplans (Wikipedia)", url: "https://en.wikipedia.org/wiki/Goplans"}
+    - {title: "Bavarian Geographer (Wikipedia)", url: "https://en.wikipedia.org/wiki/Bavarian_Geographer"}
+    - {title: "Mieszko I (Wikipedia)", url: "https://en.wikipedia.org/wiki/Mieszko_I"}
+  ranges:
+    - from: "c. 845"
+      shape: [[17.9, 52.95], [18.3, 53.05], [18.75, 52.98], [19.2, 52.85], [19.45, 52.6], [19.3, 52.35], [18.9, 52.3], [18.5, 52.4], [18.1, 52.45], [17.8, 52.6], [17.75, 52.8]]
+  until: "c. 960"
+  countries: [pl]
+  color: "#c5e2b7"
+
+- id: wolinians
+  name: Wolinians
+  note: The Wolinians lived at the mouth of the Oder, around the trading town of Wolin. The Bavarian Geographer counts 70 strongholds of the Uelunzani. On 21 September 967 Mieszko I of Poland defeated them and Wichmann the Younger, who led them, and took control of the mouth of the Oder.
+  sources:
+    - {title: "Bavarian Geographer (Wikipedia)", url: "https://en.wikipedia.org/wiki/Bavarian_Geographer"}
+    - {title: "Mieszko I (Wikipedia)", url: "https://en.wikipedia.org/wiki/Mieszko_I"}
+    - {title: "Pomeranians (Slavic tribe) (Wikipedia)", url: "https://en.wikipedia.org/wiki/Pomeranians_(Slavic_tribe)"}
+  ranges:
+    - from: "c. 845"
+      shape: [[14.9, 53.39], [14.38, 53.16], [14.44, 53.25], [14.3, 53.51], [14.26, 53.7], [14.51, 53.67], [14.58, 53.61], [14.62, 53.64], [14.54, 53.7], [14.62, 53.77], [14.55, 53.86], [14.28, 53.83], [14.2, 53.88], [14.21, 53.94], [14.44, 53.93], [14.75, 54.03], [14.8, 53.85], [15, 53.7], [15.05, 53.5]]
+  until: "967-09-21"
+  countries: [pl]
+  color: "#f1d2a8"
+
+- id: pomeranians
+  name: Pomeranians
+  note: The Pomeranians lived on the Baltic coast as far east as the Vistula; a duke of Pomorie is named in 997. Mieszko I held their land from 967, but his son Bolesław I lost it in 1005, and the Pomeranians kept their independence until Bolesław III of Poland subdued them in 1121.
+  sources:
+    - {title: "Pomeranians (Slavic tribe) (Wikipedia)", url: "https://en.wikipedia.org/wiki/Pomeranians_(Slavic_tribe)"}
+  ranges:
+    - from: "1100" # the drafted maps draw Pomerania in Poland from 1000 until 1100
+      shape: [[14.21, 53.94], [16.18, 54.26], [16.57, 54.56], [17.89, 54.82], [18.32, 54.84], [18.75, 54.69], [18.81, 54.64], [18.41, 54.73], [18.58, 54.45], [18.72, 54.38], [19.76, 54.43], [19.27, 54.28], [18.89, 53.93], [18.77, 53.62], [19.13, 53.56], [17.92, 53.7], [15.95, 52.79], [16.03, 53.1], [15.36, 52.95], [15.25, 52.85], [14.93, 52.84], [14.61, 52.6], [14.12, 52.85], [14.44, 53.25], [14.26, 53.7], [14.62, 53.64], [14.54, 53.7], [14.62, 53.77], [14.55, 53.86], [14.28, 53.83]]
+  until: "1121"
+  countries: [pl]
+  color: "#aae1f8"
 
 - id: polabian-slavs
   name: Polabian Slavs
@@ -49,25 +284,6 @@
   countries: [de]
   color: "#a9e6d9"
 
-- id: west-slavs
-  name: West Slavic tribes
-  note: The West Slavic tribes of the lands of Poland, Bohemia and Moravia, among them the Polans, Vistulans, Masovians, Silesians, Pomeranians and Czechs, lived under their own princes before the Moravian, Bohemian and Polish states united them. Mieszko I of Poland and his son took Silesia and Lesser Poland by about 990; the pagan Pomeranians were subdued by Bolesław III (1121).
-  sources:
-    - {title: "Florin Curta, Eastern Europe in the Middle Ages (500–1300) (2019)"}
-    - {title: "Norman Davies, God's Playground: A History of Poland, vol. 1 (1981)"}
-  ranges:
-    - from: "c. 650"
-      shape: [[14.6, 54.2], [18.5, 54.8], [19.4, 54.3], [21.0, 53.3], [22.8, 53.0], [23.6, 52.0], [23.0, 50.5], [22.5, 49.3], [19.0, 49.3], [17.0, 48.8], [13.0, 48.8], [12.3, 50.2], [14.3, 50.8], [15.0, 51.2], [14.6, 52.3]]
-    - from: "800"
-      shape: [[14.6, 54.2], [18.5, 54.8], [21.5, 54.3], [23.5, 52.5], [23.0, 50.5], [22.5, 49.3], [19.0, 49.3], [17.0, 48.8], [13.0, 48.8], [12.3, 50.2], [14.3, 50.8], [15.0, 51.2], [14.6, 52.3]]
-    - from: "0880"
-      shape: [[14.6, 54.2], [18.5, 54.8], [21.5, 54.3], [23.5, 52.5], [23.0, 50.5], [22.5, 49.3], [19.0, 49.3], [18.0, 50.0], [16.3, 50.4], [15.0, 51.2], [14.6, 52.3]]
-    - from: "0990"
-      shape: [[14.6, 54.2], [18.5, 54.8], [18.8, 54.2], [17.5, 53.6], [15.5, 53.3], [14.4, 53.4]]
-  until: "1121"
-  countries: [pl, cz]
-  color: "#fdc6d6"
-
 - id: old-prussians
   note: The Old Prussians, a Baltic people, lived between the lower Vistula and the Neman in some ten lands under their own nobles, with no ruler over them all. The Teutonic Order conquered them in 1230–1283.
   sources:
@@ -78,8 +294,6 @@
   ranges:
     - from: "c. 650"
       shape: [[18.9, 54.4], [19.25, 54.425], [19.6, 54.45], [20.4, 54.825], [21.2, 55.2], [22.6, 54.6], [22.5, 53.6], [21, 53.3], [19.4, 53.4], [19, 53.9]]
-    - from: "800"
-      shape: [[18.9, 54.4], [19.6, 54.45], [21.2, 55.2], [22.6, 54.6], [22.5, 53.6], [21.0, 53.3], [19.4, 53.4], [19.0, 53.9]]
   until: "1283"
   countries: [pl, ru, lt]
   color: "#c7d6ff"
@@ -94,8 +308,6 @@
   ranges:
     - from: "c. 650"
       shape: [[22.3, 54.4], [23.05, 54.45], [23.8, 54.5], [24.05, 54.05], [24.3, 53.6], [23.9, 53.25], [23.5, 52.9], [22.95, 53.05], [22.4, 53.2], [22.35, 53.8]]
-    - from: "800"
-      shape: [[22.3, 54.4], [23.8, 54.5], [24.3, 53.6], [23.5, 52.9], [22.4, 53.2]]
   until: "1283"
   countries: [pl, lt, by]
   color: "#e8cbf6"
@@ -110,13 +322,14 @@
   ranges:
     - from: "c. 650"
       shape: [[21.1, 55.3], [21.8, 55.8], [22.5, 56.3], [23.5, 56.25], [24.5, 56.2], [26.5, 55.6], [26.2, 54.5], [24.5, 54], [23.5, 54.6], [22.5, 55]]
-    - from: "800"
-      shape: [[21.1, 55.3], [22.5, 56.3], [24.5, 56.2], [26.5, 55.6], [26.2, 54.5], [24.5, 54.0], [23.5, 54.6], [22.5, 55.0]]
   until: "1236"
   countries: [lt]
   color: "#e8d6a7"
 
 - id: kurs
+  # The range of 800, a larger shape reaching northern Courland with no source
+  # for it, is gone: the north of Courland has no heat mark until a source
+  # places a people there.
   name: Curonians
   note: The Curonians, a Baltic people of the coast of Courland, were seafarers and raiders under their own chiefs. The Livonian Order conquered them by 1267.
   sources:
@@ -126,8 +339,6 @@
   ranges:
     - from: "c. 650"
       shape: [[21, 55.9], [21, 56.3], [21.05, 56.7], [21.2, 57], [21.6, 57.05], [22, 57], [22.3, 56.7], [22.4, 56.4], [22, 56.1], [21.5, 55.95]]
-    - from: "800"
-      shape: [[21.0, 56.0], [21.5, 57.6], [22.6, 57.7], [23.0, 57.0], [22.6, 56.4], [21.8, 56.0]]
   until: "1267"
   countries: [lv, lt]
   color: "#a9e6d9"
@@ -141,8 +352,6 @@
   ranges:
     - from: "c. 650"
       shape: [[22.9, 56.7], [23.55, 56.8], [24.2, 56.9], [24.6, 56.65], [25, 56.4], [24.7, 56.25], [24.4, 56.1], [23.7, 56.15], [23, 56.2], [22.95, 56.45]]
-    - from: "800"
-      shape: [[22.9, 56.7], [24.2, 56.9], [25.0, 56.4], [24.4, 56.1], [23.0, 56.2]]
   until: "1290"
   countries: [lv, lt]
   color: "#ffc7ca"
@@ -157,16 +366,18 @@
   ranges:
     - from: "c. 650"
       shape: [[25, 56.4], [25.25, 56.85], [25.5, 57.3], [26.25, 57.45], [27, 57.6], [27.6, 57.2], [28.2, 56.8], [28, 55.9], [26.5, 55.7], [25.3, 56]]
-    - from: "800"
-      shape: [[25.0, 56.4], [25.5, 57.3], [27.0, 57.6], [28.2, 56.8], [28.0, 55.9], [26.5, 55.7], [25.3, 56.0]]
   until: "1214"
   countries: [lv]
   color: "#aae1f8"
 
 - id: livonians
+  # From 800 for want of a better date: the first source to name them, the
+  # Primary Chronicle (about 1113), lists them undated among the peoples who
+  # paid tribute to Rus', and no source at hand dates their settlement.
   name: Livonians
   note: The Livonians, a Finnic people of the Gulf of Riga, were the first to be conquered by the German crusaders who founded Riga (1201); their last resistance was broken in 1206.
   sources:
+    - {title: "The Tale of Bygone Years, text and Russian translation by O. V. Tvorogov, Biblioteka literatury Drevnei Rusi, vol. 1 (azbyka.ru)", url: "https://azbyka.ru/otechnik/Istorija_Tserkvi/biblioteka-literatury-drevnej-rusi-tom-1/2"}
     - {title: "Eric Christiansen, The Northern Crusades (1997)"}
   ranges:
     - from: "800"
@@ -184,8 +395,6 @@
   ranges:
     - from: "c. 500"
       shape: [[21.8, 58.3], [23.5, 59.3], [25.5, 59.6], [28.0, 59.4], [27.6, 58.0], [26.4, 57.7], [25.0, 57.9], [23.6, 58.3], [22.2, 58.1]]
-    - from: "800"
-      shape: [[21.8, 58.3], [23.5, 59.3], [25.5, 59.6], [28.0, 59.4], [27.6, 58.0], [26.0, 57.6], [24.4, 57.9], [23.4, 58.2], [22.0, 58.0]]
   until: "1227"
   countries: [ee]
   color: "#e8cbf6"

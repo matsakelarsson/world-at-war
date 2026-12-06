@@ -496,7 +496,10 @@ they ever border, keeping curated colours.
   | 800–1240 | Uppland, Södermanland, Västmanland, Närke, Västergötland, Dalsland, Östergötland, Småland, Öland and Gotland | `sweden.yaml` (the kingdom of the Svear from about 750 is in `danube-north-before-800.yaml`) |
   | 1240–1815 | Sweden at War's map (Nordic, Baltic, Polish and Russian lands; in Germany only Swedish Pomerania, Bremen-Verden and Schleswig-Holstein) | `sweden-at-war.yaml`, `sapmi.yaml` |
   | 1240–today | Germany, Austria, the Czech lands, Switzerland, Liechtenstein, South Tyrol and Trentino (from 1815 also Swedish Pomerania and Bremen-Verden) | `german-lands.yaml` |
+  | 800–1100 | The Czech lands: Bohemia, Moravia and Czech Silesia | `czech-lands.yaml` (907 in `german-lands.yaml`) |
   | 1815–today | Sweden, Norway, Denmark | `denmark.yaml` |
+  | 800–900 | Scania, Halland, Bohuslän and Viken (Østfold, Oslo, Vestfold) | `east-of-the-sound.yaml` (Viken's petty kingdoms from about 700 are in `danube-north-before-800.yaml`) |
+  | 800–1240 | Blekinge and Bornholm | `east-of-the-sound.yaml` (Blekinge in the kingdom of the Svear from about 890 is in `sweden.yaml`) |
   | 800–today | Iceland, the Faroes, Greenland, Svalbard, Jan Mayen | `denmark.yaml` |
   | 1815–1945 | Schleswig-Holstein | `denmark.yaml` |
   | 1772–today | Poland, Lithuania, Latvia, Estonia, Belarus, Kaliningrad, right-bank Ukraine | `poland-lithuania.yaml` |
@@ -560,9 +563,11 @@ they ever border, keeping curated colours.
   the 1914 and 1938 keyframes by `tools/migrate/libya-keyframes.mjs`), and `iberia.yaml` ends with three North African
   events (1031, 1069, 1147) that correct the drafts until the next keyframe. `german-lands.yaml` also
   opens with a few events before 1240 (907, 948, 962, 976, 983) that correct
-  the drafts until the next keyframe, and `france-low-countries.yaml` does the
-  same before 1066 (Verdun 843, Brittany 851, the kingdoms of Burgundy 879/888,
-  Ribemont 880, Lotharingia in the Empire 962, Burgundy in the Empire 1033).
+  the drafts until the next keyframe (in the Czech lands, curated from 800
+  to 1100, the 907 event holds until the next event), and
+  `france-low-countries.yaml` does the same before 1066 (Verdun 843, Brittany
+  851, the kingdoms of Burgundy 879/888, Ribemont 880, Lotharingia in the
+  Empire 962, Burgundy in the Empire 1033).
 - **What the base map shows.** The base map follows the borders states
   recognised at the time, by treaty or in practice. Military occupation,
   breakaway regions and front lines are drawn as areas in a war's steps,
@@ -655,20 +660,36 @@ they ever border, keeping curated colours.
   are separate (the Two Sicilies from 1816). Naples, Sicily, Sardinia and Milan
   keep their own polities under Aragonese, Spanish or Austrian rule.
 - **The Balkans and Hungary.** Bulgaria, Byzantium, the Franks and the Avars
-  in 800; Great Moravia (833) and the Magyars (895–907); Samuel's Bulgaria and
-  Basil II's conquest (1018). Croatia is its own kingdom in union with Hungary
-  (1102–1527); the Second Bulgarian Empire (1185), Nemanjić Serbia, Bosnia
-  (1180), Zeta and the Albanian principalities (1355) follow. The Latin states
-  of 1204 are separate (Latin Empire, Thessalonica, Achaea, Athens, the
-  Archipelago, Epirus). Ottoman vassals (Wallachia, Moldavia, Transylvania,
-  Ragusa, Serbia from 1817, Bulgaria 1878–1908, Eastern Rumelia, the Cretan
-  State) are shown as their own states. After Mohács (1526) the line between
-  Habsburg Royal Hungary, Zápolya's kingdom (later Transylvania) and Ottoman
-  Hungary moves with each fortress that fell; the Great Turkish War changes the
-  map at Karlowitz (1699), the Balkan Wars at the treaties of 1913, and
-  Kosovo is shown from its declaration of independence (2008-02-17). The
-  Second World War is in the war files, except the Vienna Awards and the
-  Treaty of Craiova. Fiume (Rijeka) is too small to be an atom; use a marker.
+  in 800; nothing changes hands on that date. The Slavs of the interior
+  (Macedonia, Kosovo, the Morava valley, inland Albania, Epirus and Duklja)
+  have no owner until Bulgaria takes the western Danube plain and Wallachia
+  (about 805), Serdica's hinterland (809), Macedonia (about 850) and inland
+  Albania (904), Byzantium Epirus (theme of Nicopolis, about 899) and Duklja
+  has a prince of its own (about 1000). Serbia is drawn from Višeslav (about
+  780, with Bosnia and Hum from about 842, Travunia about 847), Croatia from
+  Frankish overlordship in northern Dalmatia (803); the Byzantine towns and
+  islands of Dalmatia are Croatian from 1069. Great Moravia (833) and the
+  Magyars (895–907); Samuel's Bulgaria and Basil II's conquest (1018). Croatia
+  is its own kingdom in union with Hungary (1102–1527); the Second Bulgarian
+  Empire (1185), Nemanjić Serbia, Bosnia (1180), Zeta and the Albanian
+  principalities (1355) follow. The Latin states of 1204 are separate (Latin
+  Empire, Thessalonica, Achaea, Athens, the Archipelago, Epirus). Ottoman
+  vassals (Wallachia, Moldavia, Transylvania, Ragusa, Serbia from 1817,
+  Bulgaria 1878–1908, Eastern Rumelia, the Cretan State) are shown as their
+  own states. After Mohács (1526) the line between Habsburg Royal Hungary,
+  Zápolya's kingdom (later Transylvania) and Ottoman Hungary moves with each
+  fortress that fell; the Great Turkish War changes the map at Karlowitz
+  (1699), the Balkan Wars at the treaties of 1913, and Kosovo is shown from
+  its declaration of independence (2008-02-17). The Second World War is in the
+  war files, except the Vienna Awards and the Treaty of Craiova. Fiume
+  (Rijeka) is too small to be an atom; use a marker.
+- **The Czech lands before 1100.** No owner in 800; the Bohemians (805) and
+  the Moravians (822) have heat marks. Great Moravia holds Moravia from 833
+  (its overlordship over Bohemia, 890–895, is not a fill), the Přemyslids
+  Prague and central Bohemia from 880 and all Bohemia from 907, when the
+  Magyars take Moravia. Boleslaus I takes Moravia after the Lechfeld
+  (955-08-10); Poland holds it 999–1019, and keeps the land around Cieszyn
+  (`CZ-MO~pl1938`). From 1100 the drafts take over.
 - **Anatolia and the Levant.** The Abbasid frontier (thughur) and the
   Byzantine reconquest (934–1045); Artvin and Ardahan with Ashot I's Iberia
   from about 813; Rum, the Danishmendids and the crusader
@@ -684,22 +705,31 @@ they ever border, keeping curated colours.
   are war-step areas, and Palestine is shown from the 1988 declaration.
 - **Rus' and the steppe.** The forest peoples before the Rus' and the
   nomads of the steppe have no state and are `none`, with heat marks
-  (`peoples/europe.yaml`): the East Slavic tribes (to 981), the Veps, the
-  Merya and Muroma, the Mari and Mordvins (to 1552), the Komi (to 1472) and
-  the Bashkirs (to 1557); on the steppe the Pechenegs (from the Urals to the
-  Danube, 895–1061) and the Cumans and Kipchaks (1050–1239). The Khazars,
-  the Magyars of Etelköz (830–895), the Oghuz east of the Volga and Volga
-  Bulgaria are states. Kievan Rus' grows from Novgorod (862)
-  and Kiev (882) to the Vyatichi (965), Rostov and Murom (988) and Volhynia
+  (`peoples/europe.yaml`): the East Slavs one by one, from the date a
+  source first names each (the Volhynians about 845; the Slovenes of Lake
+  Ilmen, the Krivichs, Polans, Severians and Vyatichi 859; the White Croats
+  907; the Dregovichs about 950) until Rus' took its land (862–993), the
+  Veps, the Merya and Muroma, the Mari and Mordvins (to 1552), the Komi (to
+  1472) and the Bashkirs (to 1557); on the steppe the Pechenegs (from the
+  Urals to the Danube, 895–1061) and the Cumans and Kipchaks (1050–1239).
+  The Khazars, the Magyars of Etelköz (830–895), the Oghuz east of the Volga
+  and Volga Bulgaria are states. Kievan Rus' grows from Novgorod (862) and
+  Kiev (882) to the Vyatichi (965), Rostov and Murom (988) and Volhynia
   (993); Polotsk has its own princes from 1001, and the principalities of the
   break-up start in 1132. Three cuts in Siberia (`RU-IRK~north`,
   `RU-KYA~minusinsk`, `RU-KHA~amur`) follow no survey line and are drawn
   irregular.
-- **The Baltic, the Slavs of the west and Sápmi.** The Polabian Slavs (to
-  1167), the West Slavic tribes (to 1121), the Old Prussians and Yotvingians
-  (to 1283), the Lithuanians before Mindaugas (to 1236), the Curonians,
-  Semigallians, Latgalians and Livonians, the Estonians (to 1227), the Votes
-  and Izhorians, the Finns and Tavastians (to 1249) and the Karelians (to 1278)
+- **The Baltic, the Slavs of the west and Sápmi.** The West Slavs are drawn
+  one by one, from the date a source first names each (the Bohemians 805,
+  the Moravians 822, and from the Bavarian Geographer, about 845, the
+  Silesians, Vistulans, Lendians, Goplans and Wolinians), until Great
+  Moravia, Bohemia, Poland or Rus' took their land (833–999); the
+  Pomeranians from 1100, when the drafts stop drawing Pomerania Polish, to
+  1121. Land no source names a people for has no heat mark. The Polabian
+  Slavs (to 1167), the Old Prussians and Yotvingians (to 1283), the
+  Lithuanians before Mindaugas (to 1236), the Curonians, Semigallians,
+  Latgalians and Livonians, the Estonians (to 1227), the Votes and
+  Izhorians, the Finns and Tavastians (to 1249) and the Karelians (to 1278)
   are `none` with heat marks until a state took their land. The Sámi have a
   heat mark until the Treaty of Strömstad (1751), and in the east until
   Sør-Varanger was divided (1826). The Swedish and Norwegian coasts follow the
@@ -752,15 +782,18 @@ they ever border, keeping curated colours.
   the Gutar, the small lands of Småland and the peoples of Norway that
   Jordanes lists and scholars can place (551). Land no source names a people
   for has no heat mark.
-  The kingdoms: Norway's petty kingdoms (about 700), Denmark (about 710,
-  Zealand 726, Scania, Halland and Blekinge 800) and the kingdom of the Svear
-  around Lake Mälaren (about 750, Birka). Möre and Öland (`SE-H!`, split from
-  the rest of Kalmar, `SE-H~north`) and Gotland are drawn in it from about
-  890 (Wulfstan), Västergötland, Dalsland, Östergötland and the rest of
-  Småland from about 1000, when Olof Skötkonung ruled both the Svear and the
-  Götar; from then on it is Sweden (`events/sweden.yaml`). The Gutar keep
-  their heat mark over the fill: they governed themselves, paying tribute,
-  until Valdemar IV took Gotland (drawn Danish from 1360).
+  The kingdoms: Norway's petty kingdoms (about 700, Viken included, until
+  Harald Fairhair's Norway in 900), Denmark (about 710, Zealand 726, Scania
+  and Halland about 890, as Ohthere and Wulfstan describe them, Bornholm, a
+  kingdom of its own in Wulfstan's day, about 1080, Blekinge about 1200;
+  `events/east-of-the-sound.yaml`) and the kingdom of the Svear around Lake
+  Mälaren (about 750, Birka). Möre and Öland (`SE-H!`, split from the rest of
+  Kalmar, `SE-H~north`), Gotland and Blekinge are drawn in it from about 890
+  (Wulfstan), Västergötland, Dalsland, Östergötland and the rest of Småland
+  from about 1000, when Olof Skötkonung ruled both the Svear and the Götar;
+  from then on it is Sweden (`events/sweden.yaml`). The Gutar keep their heat
+  mark over the fill: they governed themselves, paying tribute, until Valdemar
+  IV took Gotland (drawn Danish from 1360).
 - **Iran, Iraq, Afghanistan and Central Asia.** The Abbasids in 800, then the
   Tahirids (821), Saffarids (861), Samanids (873), Alids of Tabaristan,
   Ziyarids, Buyids (934–1062), Ghaznavids (962) and Karakhanids (999); the
