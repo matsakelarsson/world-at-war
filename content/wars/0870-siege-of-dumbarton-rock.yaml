@@ -1,0 +1,82 @@
+id: siege-of-dumbarton-rock
+name: Siege of Dumbarton Rock
+start: "870"
+end: "871"
+tier: B
+summary: The siege and sack of Al Clut, the fortress of the Britons of the Clyde on Dumbarton Rock, by the Viking kings of Dublin, Amlaíb and Ímar, in 870. After four months the defenders’ well ran dry and the fortress fell. In 871 the two kings brought a fleet of 200 ships back to Dublin, laden with captive Angles, Britons and Picts. The kingdom of the Clyde Britons survived, with its centre moved upriver to Govan, and became known as Strathclyde.
+countries: [gb, ie]
+sides:
+  - id: vik
+    name: Vikings of Dublin
+    polities: [dublin]
+    ink: red
+    moves: Viking moves
+    success: Viking success
+  - id: brit
+    name: Britons of Al Clut
+    polities: [strathclyde]
+    ink: orange
+    moves: British moves
+    success: British success
+notes:
+  - The siege is recorded in the Annals of Ulster for 870 and the return to Dublin for 871; Welsh annals also note the destruction of Al Clut. A four-month siege was without parallel in Viking warfare in the British Isles.
+sources:
+  - title: Siege of Dumbarton Rock (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Dumbarton_Rock
+  - title: Kingdom of Strathclyde (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kingdom_of_Strathclyde
+  - title: Amlaíb Conung (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Amla%C3%ADb_Conung
+  - title: The Annals of Ulster, 431–1201, translated by Seán Mac Airt and Gearóid Mac Niocaill (CELT)
+    url: https://celt.ucc.ie/published/T100001A/
+  - title: Alex Woolf, From Pictland to Alba, 789–1070 (2007)
+steps:
+  - title: The fall of Al Clut
+    date: 866–871
+    when: "870"
+    borders: "870-12"
+    countries: [gb, ie]
+    body:
+      - The kings of Dublin raided northern Britain more than once. In 866, the Annals of Ulster say, Amlaíb and Auisle went with the foreigners of Ireland and Britain to Fortriu, plundered the whole Pictish country and took hostages. In 870 Amlaíb and Ímar laid siege to Al Clut, the rock of the Clyde, the royal fortress of the Britons on a volcanic plug above the river. After four months the well inside the fortress ran dry, and the Vikings destroyed and plundered it.
+      - In 871 Amlaíb and Ímar came back to Dublin from Alba with 200 ships, bringing with them a great prey of Angles, Britons and Picts in captivity, very likely to be sold as slaves. King Arthgal of the Britons was killed in 872, at the prompting, the annals say, of Constantine, king of the Picts. His son Rhun married Constantine’s sister, the kings of the Britons moved their seat upriver to Govan, and their kingdom took its later name from the valley of the Clyde.
+    facts:
+      - [Siege, "four months in 870, until the well ran dry"]
+      - [Return to Dublin, "871, with 200 ships and captives"]
+      - [Leaders, "Amlaíb and Ímar, kings of the Norsemen"]
+    markers:
+      - kind: taken
+        side: vik
+        name: Dumbarton Rock
+        date: "870"
+        text: Al Clut, the rock of the Clyde, held by the Britons since Roman times. The Vikings took it after a four-month siege.
+        lonlat: [-4.56, 55.94]
+      - kind: event
+        side: vik
+        name: Fortriu
+        date: "866"
+        text: Amlaíb and Auisle plundered the Pictish country and took hostages; the annals do not say where in Fortriu.
+        lonlat: [-3.6, 57.45]
+      - kind: capital
+        side: vik
+        name: Dublin
+        date: "871"
+        text: Amlaíb and Ímar came back with 200 ships and their captives from Britain.
+        lonlat: [-6.27, 53.34]
+      - kind: event
+        side: brit
+        name: Govan
+        date: After 870
+        text: Upriver from the ruined fortress, Govan with its church and royal burial ground became the centre of the kingdom of Strathclyde.
+        lonlat: [-4.31, 55.86]
+        lp: b
+    arrows:
+      - side: vik
+        label: Amlaíb and Ímar, 870
+        phase: 1
+        via: [[-6.0, 53.45], [-5.5, 54.3], [-5.15, 55.0], [-5.0, 55.5], [-4.85, 55.85], [-4.6, 55.93]]
+        label_at: [-4.3, 55.0]
+      - side: vik
+        label: Back to Dublin, 871
+        phase: 2
+        via: [[-4.75, 55.9], [-5.1, 55.55], [-5.35, 55.1], [-5.75, 54.6], [-6.12, 53.5]]
+        label_at: [-6.9, 54.7]

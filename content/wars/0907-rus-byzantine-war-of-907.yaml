@@ -1,0 +1,71 @@
+id: rus-byzantine-war-of-907
+name: Rus’–Byzantine War of 907
+start: "907"
+end: "911-09-02"
+tier: B
+summary: A campaign against Constantinople by Prince Oleg of Kiev, known only from the Rus’ Primary Chronicle. It tells that Oleg came with some 2,000 boats, ravaged the suburbs and forced the emperors to pay tribute and grant the Rus’ trading rights; it was followed in 911 by a written treaty between Oleg and the Emperor Leo VI, whose text the chronicle preserves. Byzantine sources say nothing of the war, but most historians accept that a campaign took place, because the treaties are genuine.
+countries: [ua, ru, tr]
+sides:
+  - id: rus
+    name: Rus’
+    polities: [kievan-rus]
+    ink: brown
+    moves: Rus’ moves
+    success: Rus’ success
+  - id: byz
+    name: Byzantine Empire
+    polities: [byzantium]
+    ink: purple
+    moves: Byzantine moves
+    success: Byzantine success
+notes:
+  - "The Primary Chronicle, compiled in Kiev about 1113, is the only account of the campaign, and its year may be wrong; some historians place it in 904, when the Byzantine fleet was busy with the Arab raider Leo of Tripoli. Its picture of Oleg putting his boats on wheels and nailing his shield to the gate of Constantinople reads like legend."
+  - "The treaty of 911 is dated in the chronicle to 2 September of the year 6420 from the creation of the world. Its Rus’ envoys have Norse names, such as Karl, Farlaf and Vermund."
+sources:
+  - title: Rus’–Byzantine War (907) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Rus%27%E2%80%93Byzantine_War_(907)
+  - title: Rus’–Byzantine Treaty (907) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Rus%27%E2%80%93Byzantine_Treaty_(907)
+  - title: Rus’–Byzantine Treaty (911) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Rus%27%E2%80%93Byzantine_Treaty_(911)
+  - title: Oleg of Novgorod (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Oleg_of_Novgorod
+  - title: The Russian Primary Chronicle, Laurentian text, translated by Samuel H. Cross and Olgerd P. Sherbowitz-Wetzor (1953)
+  - title: Simon Franklin and Jonathan Shepard, The Emergence of Rus, 750–1200 (1996)
+steps:
+  - title: Oleg at the gates of Constantinople
+    date: 907–911
+    when: "907"
+    borders: "911"
+    countries: [ua, ru, tr]
+    body:
+      - The chronicle says that in 907 Oleg left Igor in Kiev and went against the Greeks with Varangians, Slovenes, Chud, Krivichs, Merya, Polians, Severians, Drevlians, Radimichs, Croats, Dulebs and Tivertsy, by horse and in some 2,000 boats. The Greeks closed the harbour of Constantinople with a chain, and the Rus’ ravaged the land outside the walls, burned churches and killed many. Oleg then had his boats set on wheels and sailed them over land towards the city with a following wind, and the frightened Greeks asked for peace. He hung his shield on the gate as a sign of victory.
+      - The emperors Leo and Alexander agreed to pay twelve grivnas for each oarlock, that is for each rower, of his boats, and further sums for the towns of Rus’, and to feed Rus’ merchants who came to the city for six months. Oleg swore by Perun and by Volos, the god of cattle. In 911 he sent envoys to Constantinople, who made a written treaty with Leo VI on prisoners, crimes between Rus’ and Greeks, shipwreck and inheritance; it is the oldest written agreement of the Rus’ that survives.
+    facts:
+      - [Rus’ fleet, "about 2,000 boats, by the chronicle"]
+      - [Tribute, "12 grivnas for each oarlock"]
+      - [Treaty, "2 September 911, with Leo VI"]
+    markers:
+      - kind: event
+        side: rus
+        name: Constantinople
+        date: 907 (tradition)
+        text: In the chronicle’s story the Rus’ ravaged the suburbs while the Greeks held the walls and the chained harbour, and Oleg hung his shield on the city gate.
+        lonlat: [28.98, 41.01]
+      - kind: treaty
+        name: Treaty of 911
+        date: 2 September 911
+        text: Oleg’s envoys swore to a treaty with Emperor Leo VI and were shown the treasures and relics of the city before they went home.
+        lonlat: [28.98, 41.01]
+        lp: l
+      - kind: capital
+        side: rus
+        name: Kiev
+        date: "907"
+        text: Oleg set out from Kiev, leaving Igor behind, and came back with gold, silks, fruit and wine.
+        lonlat: [30.52, 50.45]
+    arrows:
+      - side: rus
+        label: Oleg’s fleet
+        phase: 1
+        via: [[30.6, 50.3], [32.0, 49.5], [33.4, 49.1], [35.0, 48.4], [34.4, 47.6], [32.6, 46.6], [31.4, 46.3], [30.6, 44.8], [29.6, 42.5], [29.05, 41.15]]

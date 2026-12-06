@@ -1,0 +1,337 @@
+id: viking-raids-on-britain-and-ireland
+name: Viking raids on Britain and Ireland
+start: "793-06-08"
+end: "865"
+tier: A
+summary: Seventy years of Scandinavian raids on the British Isles, from the sack of the monastery of Lindisfarne in 793 to the arrival of the Great Heathen Army in 865. Small fleets first struck the island monasteries of Northumbria, the Hebrides and Ireland; from the 830s larger fleets sailed up the Irish rivers, defeated the Picts and the West Saxons, and began to winter in fortified camps. The longphort at Dublin, founded in 841, became the Viking kingdom of Dublin in 853, and in the 850s the raiders wintered in England for the first time.
+countries: [gb, ie]
+sides:
+  - id: vik
+    name: Vikings
+    polities: [dublin]
+    ink: red
+    moves: Viking moves
+    success: Viking success
+  - id: eng
+    name: Anglo-Saxon kingdoms
+    polities: [england, northumbria, mercia, east-anglia]
+    ink: navy
+    moves: Anglo-Saxon moves
+    success: Anglo-Saxon success
+  - id: pict
+    name: Picts and Dál Riata
+    polities: [picts, scotland]
+    ink: purple
+    moves: Pictish moves
+    success: Pictish success
+  - id: irl
+    name: Irish kings
+    polities: [irish-lordships]
+    ink: brown
+    moves: Irish moves
+    success: Irish success
+notes:
+  - "The raids are known from the monks and clerics who suffered them: in England the Anglo-Saxon Chronicle, in Ireland the Annals of Ulster and the other Irish annals. They rarely say where the raiders came from. Those of the first decades were probably Norwegians, who reached Britain and Ireland by way of Shetland and Orkney; the Danes appear in England from the 830s."
+  - The Anglo-Saxon Chronicle runs about three years behind for the 830s (its 832 is 835, its 835 is 838); the dates here are the corrected ones. Its 793 entry gives the date of the Lindisfarne raid as 8 January, which is almost certainly a copying error for 8 June.
+  - "Rechru, the first place in Ireland the annals say was raided, may be Lambay off Dublin or Rathlin off Antrim. The Irish annals call the raiders gennti (heathens) or Gaill (foreigners), and from the late 840s tell apart the Finngaill (fair foreigners) and the Dubgaill (dark foreigners), probably newcomers and those already settled."
+  - "Turgesius (Turgéis), whose capture and drowning in 845 the annals record, was turned by later writers, above all the twelfth-century Cogad Gáedel re Gallaib, into a Viking king of all Ireland; the annals say nothing of that."
+sources:
+  - title: Lindisfarne (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Lindisfarne
+  - title: Viking expansion (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Viking_expansion
+  - title: History of Ireland (795–1169) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/History_of_Ireland_(795%E2%80%931169)
+  - title: Longphort (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Longphort
+  - title: Iona Abbey (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Iona_Abbey
+  - title: Battle of Hingston Down (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Hingston_Down
+  - title: Battle of Aclea (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Aclea
+  - title: Eóganan mac Óengusa (Wikipedia)
+    url: https://en.wikipedia.org/wiki/E%C3%B3ganan_mac_%C3%93engusa
+  - title: Turgesius (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Turgesius
+  - title: Kingdom of Dublin (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kingdom_of_Dublin
+  - title: The Annals of Ulster, 431–1201, translated by Seán Mac Airt and Gearóid Mac Niocaill (CELT)
+    url: https://celt.ucc.ie/published/T100001A/
+  - title: The Anglo-Saxon Chronicle (Giles translation)
+    url: https://en.wikisource.org/wiki/The_Anglo-Saxon_Chronicle_(Giles)
+  - title: Donnchadh Ó Corráin, Ireland before the Normans (1972)
+  - title: Alex Woolf, From Pictland to Alba, 789–1070 (2007)
+steps:
+  - title: Lindisfarne and the island monasteries
+    date: 793–807
+    when: "793-06-08"
+    borders: "800"
+    countries: [gb, ie]
+    body:
+      - The first raid the Anglo-Saxon Chronicle records came in about 789, when three ships landed at Portland in Dorset and their crews killed the king’s reeve who rode out to meet them. On 8 June 793 heathen raiders fell on the monastery of Lindisfarne, the holy island of Northumbria, killed monks, took others as slaves and carried off the church’s treasures. Alcuin of York, at Charlemagne’s court, wrote that Britain had never before seen such terror from a pagan people. In 794 raiders plundered Ecgfrith’s monastery at the mouth of the Don, probably Jarrow, but their leader was killed and storms wrecked their ships.
+      - In 795 the raids reached the west. The Annals of Ulster record the burning of Rechru by the heathens and the plundering of Skye, and Iona, the mother house of the monks of Columba, was attacked the same year. Iona was burned in 802, and in 806 sixty-eight of its community were killed. The abbot began a new monastery at Kells in Ireland in 807, and the relics of Columba were later shared between Kells and Dunkeld.
+    facts:
+      - [Lindisfarne, "8 June 793"]
+      - [First raid in Ireland, "795, Rechru (Lambay or Rathlin)"]
+      - [Iona, "raided 795, burned 802, 68 monks killed 806"]
+    markers:
+      - kind: taken
+        side: vik
+        name: Lindisfarne
+        date: 8 June 793
+        text: The monastery of Aidan and Cuthbert on its tidal island. The raid shocked western Christendom; the monks stayed, but left the island for good in 875.
+        lonlat: [-1.80, 55.67]
+      - kind: taken
+        side: vik
+        name: Jarrow
+        date: "794"
+        text: The Chronicle says the raiders plundered Ecgfrith’s monastery at Donemuthan, usually taken to be Jarrow. Their leader was killed, and some of their ships were wrecked by a storm and their crews killed on shore.
+        lonlat: [-1.47, 54.98]
+        lp: b
+      - kind: taken
+        side: vik
+        name: Rechru
+        date: "795"
+        text: The first raid on Ireland the annals record. Rechru may be Lambay, off the coast north of Dublin, or Rathlin, off Antrim; Lambay is shown here.
+        lonlat: [-6.02, 53.49]
+      - kind: taken
+        side: vik
+        name: Skye
+        date: "795"
+        text: The Annals of Ulster say Skye was overwhelmed and laid waste in the same year as Rechru.
+        lonlat: [-6.2, 57.3]
+        lp: l
+      - kind: taken
+        side: vik
+        name: Iona
+        date: 795, 802 and 806
+        text: Columba’s monastery, the head of a family of houses in Scotland and Ireland, was raided in 795, burned in 802, and in 806 sixty-eight monks were killed.
+        lonlat: [-6.39, 56.33]
+        lp: l
+      - kind: event
+        name: Kells
+        date: 807–814
+        text: Abbot Cellach of Iona built a new monastery inland at Kells, safer from the sea, where the Book of Kells was later kept.
+        lonlat: [-6.88, 53.73]
+    arrows:
+      - side: vik
+        label: From western Norway
+        phase: 1
+        via: [[4.8, 60.4], [-0.5, 59.6], [-2.4, 58.0], [-1.5, 56.4], [-1.75, 55.72]]
+      - side: vik
+        phase: 2
+        via: [[-2.9, 59.0], [-5.6, 58.7], [-6.5, 57.6], [-6.6, 56.6], [-6.45, 56.36]]
+      - side: vik
+        phase: 3
+        via: [[-6.5, 56.25], [-6.3, 55.4], [-5.7, 54.4], [-5.95, 53.52]]
+  - title: Sheppey, Hingston Down and the defeat of the Picts
+    date: 835–839
+    when: "835"
+    borders: "839-12"
+    countries: [gb]
+    body:
+      - After a lull of almost thirty years in England, the raids resumed in 835, when heathen men ravaged the Isle of Sheppey in the Thames estuary. In 836 Egbert of Wessex fought the crews of some thirty-five ships at Carhampton on the Somerset coast and was beaten. In 838 a great fleet came to the Cornish, the West Welsh of the Chronicle, who joined it against Wessex; Egbert met them at Hingston Down, near the Tamar, and put both the Cornish and the Danes to flight. After the battle Cornwall came under West Saxon rule.
+      - In 839 a Viking army won a great battle against the men of Fortriu, the heart of the Pictish kingdom. The Annals of Ulster say that Eóganan son of Óengus, king of the Picts, his brother Bran, Áed son of Boanta and others almost without number fell. The Pictish royal line never recovered; within a few years Kenneth MacAlpin of Dál Riata had made himself king of the Picts, and the two kingdoms grew together into Alba.
+    facts:
+      - [Sheppey, "835, the first raid in England for a generation"]
+      - [Battle of Carhampton, "836, Viking victory"]
+      - [Battle of Hingston Down, "838, West Saxon victory over the Cornish and Danes"]
+      - [Battle in Fortriu, "839, King Eóganan of the Picts killed"]
+    markers:
+      - kind: taken
+        side: vik
+        name: Sheppey
+        date: "835"
+        text: The island in the Thames estuary, with its nunnery at Minster, was the first place in England raided since the 790s, and later a winter camp.
+        lonlat: [0.85, 51.40]
+      - kind: battle
+        side: vik
+        name: Battle of Carhampton
+        date: "836"
+        text: Egbert of Wessex was defeated by the crews of 35 ships (25 in some copies of the Chronicle); two bishops and two ealdormen were killed.
+        lonlat: [-3.42, 51.17]
+      - kind: battle
+        side: eng
+        name: Battle of Hingston Down
+        date: "838"
+        text: Egbert defeated the Cornish and their Danish allies, probably on Hingston Down in Cornwall, north-east of Callington, though other places in Devon have been proposed.
+        lonlat: [-4.25, 50.52]
+        lp: l
+      - kind: battle
+        side: vik
+        name: Battle in Fortriu
+        date: "839"
+        text: The heathens defeated the men of Fortriu and killed King Eóganan, his brother and many nobles. The annals do not say where; Fortriu probably lay around the Moray Firth.
+        lonlat: [-3.6, 57.45]
+    arrows:
+      - side: vik
+        label: Fleet to Cornwall, 838
+        via: [[-3.0, 49.6], [-4.4, 50.2], [-4.22, 50.4]]
+  - title: Fleets on the Irish rivers and the first longphorts
+    date: 832–845
+    when: "832"
+    borders: "845"
+    countries: [ie, gb]
+    body:
+      - From the 820s raids came every year in Ireland, and they moved inland. In 832 Armagh, the church of Patrick, was plundered three times in one month. In 837 a fleet of sixty ships appeared on the Boyne and another of sixty on the Liffey, and they plundered the plains of Brega. In 839 a fleet sailed onto Lough Neagh and raided the country around it, and in 840–841 the heathens stayed on the lough through the winter, the first time the annals say they wintered in Ireland.
+      - In 841 they built fortified ship camps, which the annals call longphorts, at Linn Duachaill (Annagassan) and at Duiblinn, the black pool where the Poddle met the Liffey. From these bases they raided far into the midlands, and they took part in the wars of the Irish kings as allies and enemies. The Irish kings fought back. In 845 Máel Sechnaill, king of Mide, captured the Viking leader Turgéis and drowned him in Lough Owel.
+    facts:
+      - [Armagh, "plundered three times in one month, 832"]
+      - [Fleets of 837, "sixty ships each on the Boyne and the Liffey"]
+      - [First wintering, "Lough Neagh, 840–841"]
+      - [First longphorts, "Linn Duachaill and Dublin, 841"]
+    markers:
+      - kind: taken
+        side: vik
+        name: Armagh
+        date: "832"
+        text: The chief church of Ireland was plundered three times in a month; it was raided again and again in the following decades.
+        lonlat: [-6.65, 54.35]
+      - kind: held
+        side: vik
+        name: Lough Neagh
+        date: 839–841
+        text: A fleet came, probably up the Bann, onto the largest lake in Ireland, raided the churches and peoples around it, and stayed through the winter of 840–841.
+        lonlat: [-6.42, 54.62]
+        lp: l
+      - kind: held
+        side: vik
+        name: Linn Duachaill
+        date: From 841
+        text: A longphort at today’s Annagassan in County Louth, where the Glyde and the Dee reach the sea.
+        lonlat: [-6.34, 53.88]
+      - kind: held
+        side: vik
+        name: Dublin
+        date: From 841
+        text: The longphort at Duiblinn, on the south bank of the Liffey, became the largest Viking town in Ireland.
+        lonlat: [-6.27, 53.34]
+      - kind: event
+        side: irl
+        name: Lough Owel
+        date: "845"
+        text: Máel Sechnaill of Mide drowned the captured Viking leader Turgéis in this lake in today’s County Westmeath.
+        lonlat: [-7.39, 53.57]
+        lp: l
+    arrows:
+      - side: vik
+        label: Boyne fleet, 837
+        phase: 1
+        via: [[-5.7, 53.9], [-6.25, 53.73], [-6.6, 53.68]]
+      - side: vik
+        label: Liffey fleet, 837
+        phase: 1
+        via: [[-5.7, 53.3], [-6.15, 53.34], [-6.45, 53.36]]
+      - side: vik
+        phase: 2
+        via: [[-6.5, 55.4], [-6.66, 55.1], [-6.55, 54.8], [-6.45, 54.68]]
+  - title: The dark foreigners and the kingdom of Dublin
+    date: 848–853
+    when: "848"
+    borders: "853"
+    countries: [ie]
+    body:
+      - In 848 the Irish won a string of victories. Máel Sechnaill beat a Viking army at Forrach, Ólchobar of Munster and Lorcán of Leinster beat another at Sciath Nechtain, where a jarl the annals call Tomrair fell, and the annalists counted hundreds of dead. Then new fleets came. In 849 a fleet of 140 ships of the household of the king of the foreigners came to take control of the foreigners already in Ireland. In 851 the dark foreigners came to Dublin, made a great slaughter of the fair foreigners and plundered their camp; in 852 they won a three-day battle against them at Snám Aignech, in Carlingford Lough.
+      - In 853 Amlaíb, son of the king of Laithlind, came to Ireland. The annals say that the foreigners of Ireland submitted to him and that he took tribute from the Irish. With Ímar, and for a time Auisle, he made Dublin the centre of a kingdom that raided and fought across Ireland and northern Britain; their descendants, the Uí Ímair, ruled Dublin, and at times York, for generations.
+    facts:
+      - [Irish victories, "848, at Forrach and Sciath Nechtain"]
+      - [Dark foreigners take Dublin, "851"]
+      - [Battle of Snám Aignech, "852, Carlingford Lough"]
+      - [Kingdom of Dublin, "853, under Amlaíb"]
+    markers:
+      - kind: taken
+        side: vik
+        name: Dublin
+        date: "851"
+        text: The newcomers, whom the annals call the Dubgaill (dark foreigners), stormed the longphort of the Finngaill (fair foreigners) and plundered it.
+        lonlat: [-6.27, 53.34]
+      - kind: naval
+        side: vik
+        name: Snám Aignech
+        date: "852"
+        text: The Dubgaill fought the Finngaill for three days and nights in Carlingford Lough and won; the Finngaill left their ships.
+        lonlat: [-6.17, 54.05]
+    areas:
+      - style: gained
+        side: vik
+        label: Kingdom of Dublin, 853
+        atoms: [IE-D, IRL-5573, IRL-5574, IRL-5576]
+  - title: Wintering in England
+    date: 850–865
+    when: "850"
+    borders: "865"
+    countries: [gb]
+    body:
+      - In 850 or 851 a heathen army wintered in England for the first time, on the Isle of Thanet. In 851 about 350 ships came into the mouth of the Thames; their crews stormed Canterbury and London and put King Beorhtwulf of Mercia and his army to flight, then crossed the Thames into Surrey. King Æthelwulf of Wessex and his son Æthelbald met them at Aclea and, the Chronicle says, made the greatest slaughter of a heathen army ever heard of. The same year Æthelstan of Kent and Ealhhere fought a fleet at sea off Sandwich, took nine ships and put the rest to flight.
+      - The raiders kept coming. In 855 they wintered on Sheppey, and in 860 a great fleet stormed Winchester, the chief town of Wessex, before the men of Hampshire and Berkshire drove it off. In 865 a heathen army settled on Thanet and made peace with the men of Kent for money, but before it was paid it stole away by night and ravaged eastern Kent. Later that year a much larger force landed in East Anglia; the Chronicle calls it the great heathen army, and it came not to raid but to conquer.
+    facts:
+      - [First wintering in England, "Thanet, 850–851"]
+      - [Battle of Aclea, "851, West Saxon victory"]
+      - [Sea battle off Sandwich, "851, nine ships taken"]
+      - [Winchester stormed, "860"]
+    link: { href: "#/war/great-heathen-army", text: The Great Heathen Army }
+    markers:
+      - kind: held
+        side: vik
+        name: Thanet
+        date: 850–851 and 865
+        text: The island at the north-east tip of Kent, then cut off by the Wantsum Channel, where the heathens first spent a winter in England.
+        lonlat: [1.33, 51.36]
+        lp: r
+      - kind: taken
+        side: vik
+        name: Canterbury
+        date: "851"
+        text: The seat of the archbishop was stormed by the crews of the great fleet.
+        lonlat: [1.08, 51.28]
+        lp: b
+      - kind: taken
+        side: vik
+        name: London
+        date: "851"
+        text: The Mercian trading town of Lundenwic was stormed, and Beorhtwulf of Mercia, who came to its aid, was put to flight.
+        lonlat: [-0.10, 51.51]
+        lp: t
+      - kind: battle
+        side: eng
+        name: Battle of Aclea
+        date: "851"
+        text: Æthelwulf and Æthelbald of Wessex destroyed the army that had stormed London. Aclea was in Surrey, but where is not known; Ockley has been suggested.
+        lonlat: [-0.36, 51.15]
+      - kind: naval
+        side: eng
+        name: Off Sandwich
+        date: "851"
+        text: Æthelstan, king of Kent under his father Æthelwulf, and Ealhhere fought a Viking fleet at sea and took nine ships.
+        lonlat: [1.40, 51.27]
+      - kind: held
+        side: vik
+        name: Sheppey
+        date: 855–856
+        text: The heathens spent the winter on the island for the first time.
+        lonlat: [0.85, 51.40]
+        lp: t
+      - kind: taken
+        side: vik
+        name: Winchester
+        date: "860"
+        text: A great fleet stormed the town; on its way back to the ships its army was beaten by the ealdormen of Hampshire and Berkshire.
+        lonlat: [-1.31, 51.06]
+    arrows:
+      - side: vik
+        label: Great fleet, 851
+        phase: 1
+        via: [[1.6, 51.55], [1.0, 51.48], [0.4, 51.47], [-0.05, 51.5]]
+        label_at: [0.6, 51.62]
+      - side: vik
+        phase: 1
+        via: [[1.4, 51.42], [1.2, 51.33], [1.1, 51.29]]
+      - side: vik
+        phase: 2
+        via: [[-0.1, 51.48], [-0.25, 51.3], [-0.34, 51.17]]
+      - side: eng
+        label: Æthelwulf
+        phase: 2
+        via: [[-1.3, 51.05], [-0.9, 51.1], [-0.4, 51.14]]
+        label_at: [-0.85, 50.98]

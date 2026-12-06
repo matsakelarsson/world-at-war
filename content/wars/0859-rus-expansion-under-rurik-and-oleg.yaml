@@ -1,0 +1,154 @@
+id: rus-expansion-under-rurik-and-oleg
+name: Rus’ expansion under Rurik and Oleg
+start: "859"
+end: "885"
+tier: B
+summary: The rise of Scandinavian princes, the Rus’ or Varangians, over the East Slavs and the Finnic peoples of the forest belt, as the Primary Chronicle tells it. Scandinavians had traded at Ladoga on the Volkhov since the mid-eighth century. According to the chronicle, the northern peoples drove out the Varangians who took tribute from them, then in 862 called in Rurik and his brothers to rule them. Rurik’s kinsman Oleg took Smolensk and Kiev in 882, killing its Varangian lords Askold and Dir, and by 885 had made the Drevlians, Severians and Radimichs pay tribute to Kiev instead of the Khazars.
+countries: [ru, ua, by]
+sides:
+  - id: rus
+    name: Rus’
+    polities: [kievan-rus]
+    ink: brown
+    moves: Rus’ moves
+    success: Rus’ success
+  - id: slav
+    name: East Slavs and Finnic peoples
+    polities: []
+    ink: green
+    moves: Slavic moves
+    success: Slavic success
+notes:
+  - "The story is told only by the Primary Chronicle (the Tale of Bygone Years), compiled in Kiev about 1113, two and a half centuries later. Its dates before the 940s were worked out by its compilers and are not reliable, and the call to Rurik is a dynastic tradition of the princes of Kiev, not a record. Archaeology confirms Scandinavians at Ladoga from the 750s and at the Gorodishche by Novgorod from the mid-ninth century, and Frankish annals mention envoys of the Rhos, who were Swedes, at the court of Louis the Pious in 839."
+  - The copies of the chronicle disagree on where Rurik first settled; the Hypatian Codex says Ladoga, the Laurentian Codex Novgorod.
+sources:
+  - title: Rurik (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Rurik
+  - title: Oleg of Novgorod (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Oleg_of_Novgorod
+  - title: Askold and Dir (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Askold_and_Dir
+  - title: Staraya Ladoga (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Staraya_Ladoga
+  - title: Rurikovo Gorodischche (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Rurikovo_Gorodischche
+  - title: Primary Chronicle (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Primary_Chronicle
+  - title: The Russian Primary Chronicle, Laurentian text, translated by Samuel H. Cross and Olgerd P. Sherbowitz-Wetzor (1953)
+  - title: Simon Franklin and Jonathan Shepard, The Emergence of Rus, 750–1200 (1996)
+steps:
+  - title: Ladoga and the call to Rurik
+    date: c. 753–862
+    when: "862"
+    borders: "862"
+    countries: [ru]
+    body:
+      - Ladoga, on the Volkhov a few kilometres above Lake Ladoga, was founded about 753, the date of its oldest timbers, and Scandinavian finds there go back to its first years. From it traders followed the rivers south and east to the Volga, where they bought silver from the Muslim world with furs and slaves. By the mid-ninth century they had a stronghold at the Gorodishche, where the Volkhov leaves Lake Ilmen, and the Greeks and the Franks knew them as the Rhos, the Rus’.
+      - The Primary Chronicle says that in 859 Varangians from over the sea took tribute from the Chud, the Slovenes, the Merya, the Ves and the Krivichs. In 862 these peoples drove them out, then fell to fighting among themselves, and sent over the sea to the Varangian Rus’ asking them to come and rule. Three brothers came, Rurik to Ladoga or Novgorod, Sineus to Beloozero and Truvor to Izborsk; when the younger two died Rurik ruled alone. The chronicle adds that two of his men, Askold and Dir, went south and made themselves lords of Kiev.
+    facts:
+      - [Ladoga founded, "about 753 (tree rings)"]
+      - [Call to the Varangians, "862, by the chronicle’s reckoning"]
+      - [Rurik’s brothers, "Sineus at Beloozero, Truvor at Izborsk (tradition)"]
+    markers:
+      - kind: event
+        side: rus
+        name: Ladoga
+        date: From about 753
+        text: The trading town the Norse called Aldeigjuborg, the oldest Scandinavian settlement on the route from the Baltic to the Volga. The Hypatian Codex makes it Rurik’s first seat.
+        lonlat: [32.30, 60.00]
+      - kind: capital
+        side: rus
+        name: Novgorod
+        date: From 862 (tradition)
+        text: The Rus’ stronghold of the ninth century was at the Gorodishche, two kilometres south of the later city, where the Volkhov leaves Lake Ilmen.
+        lonlat: [31.30, 58.49]
+      - kind: event
+        side: rus
+        name: Beloozero
+        date: 862 (tradition)
+        text: The chronicle sends Rurik’s brother Sineus to rule the Ves at the White Lake.
+        lonlat: [37.79, 60.03]
+      - kind: event
+        side: rus
+        name: Izborsk
+        date: 862 (tradition)
+        text: The chronicle sends Rurik’s brother Truvor to the Krivichs at Izborsk, near later Pskov.
+        lonlat: [27.86, 57.71]
+        lp: l
+      - kind: event
+        side: rus
+        name: Kiev
+        date: 860s (tradition)
+        text: The chronicle says Askold and Dir, two of Rurik’s men, took Kiev from the Khazars’ tributaries, the Polians, on their way to Constantinople.
+        lonlat: [30.52, 50.45]
+    arrows:
+      - side: rus
+        label: From over the sea
+        phase: 1
+        via: [[18.5, 59.4], [23.0, 59.8], [28.5, 60.0], [30.3, 59.93], [31.0, 59.95], [31.5, 60.2], [32.3, 60.02]]
+      - side: rus
+        phase: 2
+        via: [[32.3, 59.95], [31.9, 59.3], [31.4, 58.7], [31.3, 58.5]]
+  - title: Oleg takes Kiev
+    date: 882–885
+    when: "882"
+    borders: "885"
+    countries: [ru, ua, by]
+    body:
+      - The chronicle says that Rurik died in 879 and left his young son Igor in the care of his kinsman Oleg. In 882 Oleg set out with Varangians, Chud, Slovenes, Merya and Krivichs, took Smolensk and put his own men there, then took Lyubech on the Dnieper. At Kiev he hid his warriors in the boats, lured Askold and Dir out by claiming to be a merchant, and had them killed. He made Kiev his seat, saying, in the chronicle’s words, that it would be the mother of the cities of Rus’.
+      - From Kiev Oleg brought the East Slavs under tribute one after another. In 883 he made war on the Drevlians and took a black marten from each house. In 884 he defeated the Severians, laid a light tribute on them and forbade them to pay the Khazars; in 885 he sent to the Radimichs, who also paid the Khazars, and they paid him instead. The tribute of the forest peoples, collected on the princes’ winter rounds and taken down the Dnieper to Constantinople, became the wealth of the Rus’ state.
+    facts:
+      - [Kiev taken, "882, Askold and Dir killed"]
+      - [Tribute imposed, "Drevlians 883, Severians 884, Radimichs 885"]
+    markers:
+      - kind: taken
+        side: rus
+        name: Smolensk
+        date: "882"
+        text: Oleg took the town of the Krivichs on the upper Dnieper and left his own men there. The great Rus’ trading camp of the tenth century was at Gnezdovo nearby.
+        lonlat: [32.04, 54.78]
+      - kind: taken
+        side: rus
+        name: Lyubech
+        date: "882"
+        text: A town on the Dnieper above Kiev, taken by Oleg on his way south.
+        lonlat: [30.65, 51.70]
+        lp: l
+      - kind: taken
+        side: rus
+        name: Kiev
+        date: "882"
+        text: Oleg had Askold and Dir killed and made Kiev his capital. Their graves were still pointed out in Kiev when the chronicle was written.
+        lonlat: [30.52, 50.45]
+      - kind: event
+        side: rus
+        name: Drevlians
+        date: "883"
+        text: The forest people west of Kiev, whose chief town was Iskorosten, were made to pay a black marten from each house.
+        lonlat: [28.64, 50.95]
+        lp: l
+      - kind: event
+        side: rus
+        name: Severians
+        date: "884"
+        text: The people of the Desna, around Chernigov, who had paid tribute to the Khazars, were defeated and made to pay Kiev.
+        lonlat: [31.29, 51.49]
+      - kind: event
+        side: rus
+        name: Radimichs
+        date: "885"
+        text: The people of the Sozh paid the Khazars a shilling each. Oleg told them to pay him instead, and they did.
+        lonlat: [31.0, 52.6]
+    arrows:
+      - side: rus
+        label: Oleg, 882
+        phase: 1
+        via: [[31.3, 58.4], [31.6, 56.6], [31.9, 54.85]]
+      - side: rus
+        phase: 2
+        via: [[31.9, 54.7], [30.8, 53.2], [30.65, 51.8], [30.55, 50.55]]
+    areas:
+      - style: gained
+        side: rus
+        label: Gained by Oleg, 882–885
+        atoms: [RU-SMO, RU-TVE, UA-30, UA-32, UA-71, UA-18, UA-74, UA-59, UA-53, RU-BRY, RU-KRS, BY-HO, BY-MA]

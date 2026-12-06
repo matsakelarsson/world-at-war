@@ -722,6 +722,13 @@ they ever border, keeping curated colours.
   Desmond count as Irish) until the Tudor conquest (1556–1603); the
   Commonwealth union 1653/54–1660; Great Britain 1707; the United Kingdom 1801;
   the Irish Free State 1922.
+- **The Viking Age.** Norse rulers who held land are polities: the Danelaw and
+  York, Dublin, the Isles, Orkney under the Norwegian crown, Normandy inside
+  West Francia, the Rus' from 862. Norse settlement on land no polity held has
+  a heat mark, the Norse settlers (`peoples/norse.yaml`): Ladoga and the
+  Volkhov (800–862), the Faroes (about 825–1035), Iceland (874–930) and
+  Greenland (from about 985). It ends in 1066 with the label "Vikings" over
+  Scandinavia (from 793).
 - **Iran, Iraq, Afghanistan and Central Asia.** The Abbasids in 800, then the
   Tahirids (821), Saffarids (861), Samanids (873), Alids of Tabaristan,
   Ziyarids, Buyids (934–1062), Ghaznavids (962) and Karakhanids (999); the
