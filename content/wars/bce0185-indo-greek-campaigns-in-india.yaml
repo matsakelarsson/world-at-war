@@ -1,0 +1,131 @@
+id: indo-greek-campaigns-in-india
+name: Indo-Greek campaigns in India
+start: "c. -185"
+end: "c. -130"
+tier: B
+summary: "The wars in which the Greek kings of Bactria and their successors, the Indo-Greek kings, conquered the north-west of the Indian subcontinent after the fall of the Maurya Empire and raided deep into the Ganges valley. About 185 BCE, as the last Maurya king was killed by his general Pushyamitra Shunga, Demetrius I of Bactria crossed the Hindu Kush and took the Kabul valley, Arachosia and Gandhara with Taxila; his successors, cut off from Bactria by the usurper Eucratides, ruled these lands as a separate Indo-Greek kingdom. The Indian text known as the Yuga Purana tells that the Yavanas, the Greeks, took Saketa, Panchala and Mathura and reached the mud walls of Pataliputra, but did not stay because of a war among themselves, and Kalidasa’s play Malavikagnimitra has Pushyamitra’s grandson Vasumitra defeat Yavana horsemen on the Sindhu river. Under Menander I (about 155–130 BCE), the King Milinda of the Buddhist dialogue, the kingdom reached its greatest extent, from the Kabul river to the Punjab and beyond, with its capital at Sagala; Strabo says that the Greeks conquered more peoples in India than Alexander had. The kingdom split among rival kings after Menander’s death and was taken by the Sakas in the next century."
+countries: [af, pk, in]
+sides:
+  - id: gre
+    name: Greco-Bactrian and Indo-Greek kings
+    polities: [bactria, indo-greek-kingdom]
+    ink: blue
+    moves: Greek moves
+    success: Greek success
+  - id: shu
+    name: Shunga Empire and other Indian rulers
+    polities: [shunga-empire]
+    ink: red
+    moves: Indian moves
+    success: Indian success
+notes:
+  - The Indo-Greek kings are known mainly from their coins; the literary sources (Strabo, Justin, the Milindapanha, the Yuga Purana, the Malavikagnimitra and Patanjali’s grammar, which speaks of Yavanas besieging Saketa and Madhyamika) are brief and hard to date. Whether the advance to Pataliputra came under Demetrius about 180 BCE or under Menander some thirty years later is debated, and Menander’s dates are approximate.
+sources:
+  - title: Indo-Greek Kingdom (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Indo-Greek_Kingdom
+  - title: Demetrius I of Bactria (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Demetrius_I_of_Bactria
+  - title: Menander I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Menander_I
+  - title: Yuga Purana (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Yuga_Purana
+  - title: Menander (Livius)
+    url: https://www.livius.org/articles/person/menander
+  - title: "A. K. Narain, The Indo-Greeks (Clarendon Press, 1957)"
+  - title: "Upinder Singh, A History of Ancient and Early Medieval India: From the Stone Age to the 12th Century (Pearson Longman, 2008)"
+steps:
+  - title: Demetrius beyond the Hindu Kush
+    date: c. 185–175 BCE
+    when: "-185"
+    borders: "-180"
+    countries: [af, pk]
+    body:
+      - After Ashoka’s death the Maurya hold on the north-west weakened, and about 185 BCE the last Maurya king, Brihadratha, was killed by his commander Pushyamitra, who founded the Shunga dynasty in Pataliputra and Vidisha. In the same years Demetrius I, son of Euthydemus of Bactria, crossed the Hindu Kush. His coins, which show him wearing an elephant scalp, and those of his successors Pantaleon, Agathocles and Apollodotus I, with Indian scripts and symbols, show the Greeks in the Kabul valley, Arachosia, Gandhara and Taxila.
+      - About 171 BCE Eucratides seized the throne of Bactria and fought the kings of the house of Euthydemus, who kept the lands south of the mountains. From then on two Greek kingdoms existed side by side, and the southern one, the Indo-Greek kingdom, turned towards India.
+    facts:
+      - [Fall of the Mauryas, "about 185 BCE"]
+      - [Greek kings south of the Hindu Kush, "Demetrius I, Pantaleon, Agathocles, Apollodotus I"]
+    markers:
+      - kind: taken
+        side: gre
+        name: Taxila
+        date: c. 180 BCE
+        text: The chief city of Gandhara, where the Greeks founded a new town at Sirkap.
+        lonlat: [72.83, 33.75]
+      - kind: capital
+        side: shu
+        name: Pataliputra
+        date: c. 185 BCE
+        text: The capital of Pushyamitra Shunga, who overthrew the last Maurya.
+        lonlat: [85.14, 25.61]
+    arrows:
+      - side: gre
+        label: Demetrius I
+        via: [[66.9, 36.76], [68.5, 36.0], [69.3, 35.0], [70.4, 34.4], [71.7, 34.1], [72.8, 33.75]]
+  - title: The Yavanas on the Ganges
+    date: mid-2nd century BCE
+    when: "-160"
+    borders: "-150"
+    countries: [in, pk]
+    body:
+      - The Yuga Purana, an astrological text written in the form of a prophecy, tells that “the wicked and valiant Yavanas”, after taking Saketa, the land of Panchala and Mathura, will reach Kusumadhvaja, Pataliputra, and its mud walls, and that all the provinces will be in confusion; but the Yavanas, “mad with fighting”, will not stay in the Middle Country, because of a cruel war among themselves in their own land. The grammarian Patanjali gives as examples of recent events “the Yavana besieged Saketa” and “the Yavana besieged Madhyamika”, near Chittor.
+      - In Kalidasa’s play Malavikagnimitra, Pushyamitra’s grandson Vasumitra, escorting the horse of his grandfather’s horse sacrifice, defeats Yavana horsemen on the south bank of the Sindhu. The Greeks did not hold the Ganges valley, but Menander’s coins are found as far east as Mathura.
+    facts:
+      - [Cities named in the Yuga Purana, "Saketa, Panchala, Mathura and Pataliputra"]
+      - [Battle on the Sindhu, "Vasumitra defeats Yavana horsemen (Malavikagnimitra)"]
+    markers:
+      - kind: siege
+        side: gre
+        name: Saketa
+        date: mid-2nd century BCE
+        text: Besieged by the Yavanas, according to Patanjali and the Yuga Purana; the city near Ayodhya.
+        lonlat: [82.2, 26.8]
+      - kind: taken
+        side: gre
+        name: Mathura
+        date: mid-2nd century BCE
+        text: Taken by the Yavanas in the Yuga Purana; Indo-Greek coins are found here.
+        lonlat: [77.67, 27.49]
+        lp: l
+      - kind: siege
+        side: shu
+        name: Pataliputra
+        date: mid-2nd century BCE
+        text: The Yavanas reached its mud walls but withdrew, says the Yuga Purana.
+        lonlat: [85.14, 25.61]
+      - kind: battle
+        side: shu
+        name: Battle on the Sindhu
+        date: mid-2nd century BCE
+        text: Vasumitra defeated Yavana horsemen on the Sindhu, perhaps the Kali Sindh of Malwa; the place is not known, and the marker is placed approximately.
+        lonlat: [76.4, 24.9]
+        lp: b
+    arrows:
+      - side: gre
+        label: Yavanas
+        via: [[74.5, 32.5], [76.3, 30.4], [77.6, 27.6], [80.0, 27.3], [82.2, 26.8], [84.9, 25.65]]
+  - title: Menander
+    date: c. 155–130 BCE
+    when: "-155"
+    borders: "-140"
+    countries: [af, pk, in]
+    body:
+      - Menander I, whose capital was Sagala (Sialkot), ruled from the Kabul river and the Swat valley to the Punjab and beyond; Strabo, quoting Apollodorus of Artemita, says that he conquered more peoples than Alexander, if he really crossed the Hypanis, the Beas, and that the Greeks also took the coast of Sindh and Saurashtra. His silver coins were still in use at Barygaza (Bharuch) in the 1st century CE. The Buddhist Milindapanha makes him a king who questioned the monk Nagasena and became a Buddhist.
+      - Plutarch says that Menander died in camp on a campaign, about 130 BCE, and that the cities of his kingdom quarrelled over his ashes and shared them. After him his widow Agathocleia ruled for their son Strato, and rival Indo-Greek kings divided the kingdom; the Shungas and the Greeks exchanged envoys, as the pillar of Heliodorus, envoy of King Antialcidas at Vidisha, records.
+    facts:
+      - [Capital, "Sagala (Sialkot)"]
+      - [Death of Menander, "about 130 BCE, in camp (Plutarch)"]
+    markers:
+      - kind: capital
+        side: gre
+        name: Sagala
+        date: c. 155–130 BCE
+        text: Menander’s capital, modern Sialkot, described in the Milindapanha.
+        lonlat: [74.53, 32.49]
+      - kind: event
+        side: gre
+        name: Bajaur
+        date: c. 150 BCE
+        text: A relic casket from Bajaur bears the only inscription dated in Menander’s reign.
+        lonlat: [71.5, 34.8]
+        lp: l

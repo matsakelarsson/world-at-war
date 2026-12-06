@@ -1,0 +1,91 @@
+id: kalinga-war
+name: Kalinga War
+start: "c. -262"
+end: "c. -261"
+tier: B
+summary: "The war in which Ashoka, the third Maurya emperor, conquered Kalinga, the kingdom on the east coast of India in what is now Odisha, the last large land between the Maurya provinces of the north and the Deccan to hold out. It is known almost only from Ashoka’s own words. In his thirteenth rock edict he says that eight years after his consecration he conquered the Kalingas, that 150,000 people were carried away, 100,000 killed and many times that number died, and that the suffering filled him with remorse and turned him to the dhamma, the moral law he then preached throughout his empire. He renounced conquest by arms and declared that the only true conquest was conquest by dhamma. In Kalinga itself, at Dhauli near Tosali and at Jaugada, he left two special edicts telling his officers to treat the people as his own children. The war was the last Maurya conquest; Ashoka ruled in peace for some thirty more years."
+countries: [in]
+sides:
+  - id: mau
+    name: Maurya Empire under Ashoka
+    polities: [mauryan-empire]
+    ink: green
+    moves: Mauryan moves
+    success: Mauryan success
+  - id: kal
+    name: Kalinga
+    polities: [kalinga]
+    ink: navy
+    moves: Kalingan moves
+    success: Kalingan success
+notes:
+  - The edict gives the war only in Ashoka’s eighth regnal year, usually reckoned as about 261 BCE; the dates of Ashoka’s reign are themselves approximate. Where the fighting took place is not recorded; the tradition that it was fought at Dhauli, on the Daya river, rests on the edict found there.
+sources:
+  - title: Kalinga War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kalinga_War
+  - title: Ashoka (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ashoka
+  - title: Major Rock Edicts (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Major_Rock_Edicts
+  - title: "Romila Thapar, Aśoka and the Decline of the Mauryas (Oxford University Press, 1961)"
+  - title: "Ashoka, Rock Edict XIII and the Separate Rock Edicts of Dhauli and Jaugada"
+steps:
+  - title: The conquest of Kalinga
+    date: c. 262–261 BCE
+    when: "-262"
+    borders: "-262"
+    countries: [in]
+    body:
+      - Kalinga may have been under the Nandas, but it was an independent kingdom when Chandragupta Maurya took their empire; the Greek envoy Megasthenes credits its king with 60,000 foot, 1,000 horse and 700 elephants. Lying between the Maurya heartland on the Ganges and the provinces of the Deccan, it held the coast road to the south and the ports of the Bay of Bengal.
+      - Eight years after his consecration, about 261 BCE, Ashoka invaded. Nothing is known of the campaign beyond the numbers in his edict, 100,000 killed and 150,000 carried away, with many more dead of the war’s consequences, figures that would have been a large part of the land’s people.
+    facts:
+      - [Army of Kalinga, "60,000 foot, 1,000 horse and 700 elephants (Megasthenes, through Pliny)"]
+      - [Losses, "100,000 killed and 150,000 deported (Rock Edict XIII)"]
+    markers:
+      - kind: capital
+        side: mau
+        name: Pataliputra
+        date: c. 262 BCE
+        text: The Maurya capital.
+        lonlat: [85.14, 25.61]
+      - kind: battle
+        side: mau
+        name: Kalinga
+        date: c. 261 BCE
+        text: The conquest of Kalinga; the place of the fighting is not recorded, and the marker is placed at Dhauli, where tradition puts it.
+        lonlat: [85.84, 20.19]
+    arrows:
+      - side: mau
+        label: Ashoka
+        via: [[85.14, 25.55], [85.3, 24.0], [85.6, 22.4], [85.8, 20.4]]
+  - title: Remorse and dhamma
+    date: from c. 261 BCE
+    when: "-261"
+    borders: "-261"
+    countries: [in]
+    body:
+      - Kalinga became a Maurya province, governed from Tosali by a prince of the royal house, with a second centre at Samapa. In his thirteenth rock edict, cut across the empire but left out in Kalinga itself, Ashoka recorded his “deep remorse” for the killing and deportation of the Kalingas, and said that even a hundredth or a thousandth part of that suffering now weighed on him. He promised that he would forgive what could be forgiven, but warned the forest peoples within his realm that he still had power.
+      - At Dhauli and Jaugada two separate edicts instead told the officers of Tosali and Samapa that “all men are my children” and that they must govern justly. Ashoka devoted the rest of his reign to the dhamma, sent envoys as far as the Hellenistic kings of the west, and fought no more wars of conquest.
+    facts:
+      - [Province, "governed from Tosali, with Samapa (Jaugada)"]
+      - [Separate edicts, "at Dhauli and Jaugada"]
+    markers:
+      - kind: event
+        side: mau
+        name: Dhauli
+        date: c. 260 BCE
+        text: The rock edicts near Tosali, addressed to the officers of the city.
+        lonlat: [85.84, 20.19]
+        lp: l
+      - kind: event
+        side: mau
+        name: Jaugada
+        date: c. 260 BCE
+        text: The rock edicts addressed to the officers of Samapa.
+        lonlat: [84.81, 19.53]
+        lp: l
+    areas:
+      - style: gained
+        side: mau
+        label: Kalinga, conquered by Ashoka
+        atoms: [IN-OR]

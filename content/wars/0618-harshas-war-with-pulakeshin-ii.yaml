@@ -1,0 +1,72 @@
+id: harshas-war-with-pulakeshin-ii
+name: Harsha’s war with Pulakeshin II
+start: "618"
+end: "619"
+tier: B
+summary: "The war in which Harsha, ruler of northern India from Kannauj, tried to extend his power into the Deccan and was stopped on the Narmada by the Chalukya king Pulakeshin II of Vatapi. Pulakeshin had made the kings of Lata, Malwa and the Gurjaras of western India his vassals, and his growing power met Harsha’s on the river that divides the north from the Deccan. In the winter of 618–619 Harsha led his army, with many elephants, against him and was defeated. Pulakeshin’s Aihole inscription says that Harsha’s joy (harsha) melted away with fear as his elephants fell in battle; the Chinese pilgrim Xuanzang, Harsha’s admirer, confirms that Harsha could not subdue the Chalukya. Pulakeshin took the title Parameshvara, “supreme lord”, and the Narmada remained the boundary between the two empires."
+countries: [in]
+sides:
+  - id: har
+    name: Harsha’s empire
+    polities: [pushyabhutis]
+    ink: blue
+    moves: Harsha’s moves
+    success: Harsha’s success
+  - id: cha
+    name: Chalukyas of Vatapi
+    polities: [chalukyas]
+    ink: red
+    moves: Chalukya moves
+    success: Chalukya success
+notes:
+  - "The date was long given as about 630–634, from the Aihole inscription of 634–635, which describes the victory. A copper-plate grant of Pulakeshin dated 4 April 619, published in 2017, already mentions it, so the battle is now dated to the winter of 618–619. Where on the Narmada it was fought is not known."
+sources:
+  - title: Battle of Narmada (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Narmada
+  - title: Pulakeshin II (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Pulakeshin_II
+  - title: Harsha (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Harsha
+  - title: "Shreenand L. Bapat and Pradeep S. Sohoni, “The Bijapur-Mumbai copperplate grant of Cālukya ruler Pulakeśin II, dated April 04, 619 CE”, Annals of the Bhandarkar Oriental Research Institute XCIII (2017), pp. 205–209"
+steps:
+  - title: The battle on the Narmada
+    date: Winter 618–619
+    when: "618"
+    borders: "618"
+    countries: [in]
+    view:
+      center: [77.5, 21.5]
+      size: [1400, 1300]
+    body:
+      - "By 618 Harsha had brought most of northern India under his rule or overlordship and turned to the west and south, where the Maitrakas of Valabhi and the smaller kingdoms of Gujarat and Malwa lay between him and the Deccan. Pulakeshin II had reached the same lands from the south: his Aihole inscription says that the Latas, Malavas and Gurjaras became his vassals, subdued by his power."
+      - "Harsha marched against him with a great army. Pulakeshin guarded the passes of the Vindhyas near the Narmada and defeated him in battle; the inscription describes Harsha’s elephants falling and his joy melting away. Harsha withdrew. Pulakeshin took the title Parameshvara, “supreme lord”, and the Narmada stayed the border; Harsha made no further attempt on the Deccan."
+    facts:
+      - [Battle of the Narmada, "winter 618–619, Chalukya victory"]
+      - [Sources, "Aihole inscription (634–635); Bijapur grant (619); Xuanzang"]
+      - [Result, "the Narmada remained the boundary"]
+    markers:
+      - kind: battle
+        side: cha
+        name: Battle of the Narmada
+        date: Winter 618–619
+        text: Pulakeshin II defeated Harsha’s army; the battlefield on the river is not known.
+        lonlat: [76.5, 22.2]
+      - kind: capital
+        side: har
+        name: Kannauj
+        date: "618"
+        text: Harsha’s capital.
+        lonlat: [79.92, 27.05]
+      - kind: capital
+        side: cha
+        name: Vatapi
+        date: "618"
+        text: Badami, Pulakeshin’s capital.
+        lonlat: [75.68, 15.92]
+    arrows:
+      - side: har
+        label: Harsha
+        via: [[79.9, 26.95], [78.6, 25.2], [77.4, 23.6], [76.6, 22.35]]
+      - side: cha
+        label: Pulakeshin II
+        via: [[75.75, 16.0], [75.9, 18.5], [76.2, 20.6], [76.45, 22.05]]

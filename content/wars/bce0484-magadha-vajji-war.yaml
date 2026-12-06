@@ -1,0 +1,92 @@
+id: magadha-vajji-war
+name: Magadha–Vajji war
+start: "c. -484"
+end: "c. -468"
+tier: B
+summary: "The long war in which Ajatashatru, king of Magadha, destroyed the Vajjika League, the confederacy of clans north of the Ganges led by the Licchavis of Vaishali, and annexed its lands to Magadha. The Buddhist and Jain traditions give different causes: a quarrel over a river port and its goods, a necklace and an elephant carried off to Vaishali by Ajatashatru’s half-brothers, and the Licchavis’ support for a rival to his throne. Ajatashatru built a fort at Pataligrama on the Ganges, the beginning of the city of Pataliputra, and sent his minister Vassakara to sow discord among the Vajji leaders, whose strength lay in their unity. The Jain texts tell of a war of many years against Chetaka, head of the League, in which Ajatashatru used two new engines, a great catapult and a chariot fitted with swinging maces. In the end Vaishali fell, and the lands of the Licchavis and Videhas became part of Magadha, which now held both banks of the Ganges and was the strongest kingdom of northern India."
+countries: [in, np]
+sides:
+  - id: mag
+    name: Magadha under Ajatashatru
+    polities: [magadha]
+    ink: blue
+    moves: Magadhan moves
+    success: Magadhan success
+  - id: vaj
+    name: Vajjika League (Licchavis, Videhas and allies)
+    polities: [vajji]
+    ink: orange
+    moves: Vajji moves
+    success: Vajji success
+notes:
+  - The war is known from Buddhist texts (the Mahaparinibbana Sutta and its commentary) and Jain texts (the Bhagavati Sutra and the Nirayavalika), both written down centuries later and full of legend. The dates here follow the older chronology, with the death of the Buddha in about 483 BCE; many historians place the Buddha, Ajatashatru and the war some eighty years later.
+sources:
+  - title: Magadha–Vajji war (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Magadha%E2%80%93Vajji_war
+  - title: Ajatashatru (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ajatashatru
+  - title: Vajjika League (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Vajjika_League
+  - title: "A. L. Basham, Ajātasattu’s War with the Licchavis, Proceedings of the Indian History Congress 14 (1951)"
+  - title: "Upinder Singh, A History of Ancient and Early Medieval India: From the Stone Age to the 12th Century (Pearson Longman, 2008)"
+steps:
+  - title: The fort at Pataligrama
+    date: c. 484 BCE
+    when: "-484"
+    borders: "-484"
+    countries: [in]
+    body:
+      - Magadha, the kingdom of the southern Ganges plain around Rajagriha, had grown under Bimbisara, who took Anga to the east. His son Ajatashatru, who seized the throne about 492 BCE, faced across the river the Vajjika League, a confederacy of clans governed by assemblies of their chiefs, with the Licchavis of Vaishali at its head. Its leader Chetaka was, in the Jain tradition, Ajatashatru’s own grandfather.
+      - The Mahaparinibbana Sutta tells that Ajatashatru sent his chief minister Vassakara to ask the Buddha whether he could defeat the Vajjis. The Buddha answered that they would not decline as long as they met often in assembly and acted in concord. On his last journey north the Buddha passed Pataligrama, where Vassakara and his colleague were building a fort on the Ganges against the Vajjis, and foretold that it would become a great city.
+    facts:
+      - [King of Magadha, "Ajatashatru (about 492–460 BCE in the older chronology)"]
+      - [Head of the Vajjika League, Chetaka of Vaishali]
+    markers:
+      - kind: capital
+        side: mag
+        name: Rajagriha
+        date: c. 484 BCE
+        text: The capital of Magadha, ringed by hills and walls.
+        lonlat: [85.42, 25.03]
+      - kind: event
+        side: mag
+        name: Pataligrama
+        date: c. 484 BCE
+        text: The fort built on the Ganges against the Vajjis, later Pataliputra (Patna).
+        lonlat: [85.14, 25.61]
+        lp: l
+      - kind: capital
+        side: vaj
+        name: Vaishali
+        date: c. 484 BCE
+        text: The chief city of the Licchavis and of the Vajjika League.
+        lonlat: [85.13, 25.99]
+  - title: The fall of Vaishali
+    date: c. 484–468 BCE
+    when: "-475"
+    borders: "-468"
+    countries: [in, np]
+    body:
+      - The war lasted many years. The Jain texts tell of great battles against Chetaka and his allies, the Mallas and the Licchavis with the kings of Kashi and Kosala, in which Ajatashatru’s half-brothers were killed. They credit his victory to two engines, the mahashilakantaka, which hurled stones, and the rathamusala, a chariot with swinging maces that drove through the enemy ranks. The Buddhist commentary says that Vassakara, pretending to have been banished, went over to the Vajjis and set their leaders against one another until they no longer met in assembly.
+      - Vaishali fell, by force or by betrayal, about 468 BCE. The Licchavi, Videha and other Vajji lands north of the Ganges were annexed to Magadha, though the Licchavis kept their name and returned to power centuries later. With Anga, Kashi and the Vajji lands, Magadha held the middle Ganges, and its later kings made Pataliputra their capital.
+    facts:
+      - [Engines of war, "mahashilakantaka (catapult) and rathamusala (mace chariot), in the Jain account"]
+      - [Vaishali taken, "about 468 BCE in the older chronology"]
+    markers:
+      - kind: taken
+        side: mag
+        name: Vaishali
+        date: c. 468 BCE
+        text: Taken by Ajatashatru after a long siege; the Vajji lands were annexed to Magadha.
+        lonlat: [85.13, 25.99]
+      - kind: held
+        side: mag
+        name: Pataligrama
+        date: c. 484–468 BCE
+        text: The Magadhan base on the Ganges facing the Vajji country.
+        lonlat: [85.14, 25.61]
+        lp: l
+    arrows:
+      - side: mag
+        label: Ajatashatru
+        via: [[85.42, 25.03], [85.25, 25.35], [85.14, 25.6], [85.13, 25.95]]

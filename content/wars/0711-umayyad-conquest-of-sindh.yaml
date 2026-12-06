@@ -1,0 +1,242 @@
+id: umayyad-conquest-of-sindh
+name: Umayyad conquest of Sindh
+start: "711"
+end: "715"
+tier: A
+summary: "The conquest of the lower Indus valley by the Umayyad Caliphate, which made Sindh the first land of South Asia under Muslim rule. Arab expeditions had raided the coasts of India since the 630s and taken Makran, but two attacks on the port of Debal failed in about 708–710. Al-Hajjaj ibn Yusuf, governor of Iraq and the east, then sent his young kinsman Muhammad ibn al-Qasim with a Syrian army of about 6,000 horsemen, camel riders and siege engines sent by sea. The pretext was the seizure near Debal of a ship carrying Muslim women from Sri Lanka, and the refusal of Dahir, the Brahman king of Sindh, to hand back them or the pirates. Debal was stormed. The army advanced up the Indus by Nerun and Sehwan, whose people largely submitted, crossed the river and in 712 defeated and killed Dahir. Brahmanabad fell after a long siege, then the capital Aror and, in 713, Multan. Most towns surrendered on terms and kept their religion on payment of tribute. Ibn al-Qasim was recalled in 714 or 715 and died in disgrace in Iraq, and Dahir’s son Jaisiah briefly won back Brahmanabad; but Sindh and Multan stayed a province of the caliphate."
+countries: [pk, in]
+sides:
+  - id: umy
+    name: Umayyad Caliphate
+    polities: [umayyad-caliphate]
+    ink: green
+    moves: Umayyad moves
+    success: Umayyad success
+  - id: sin
+    name: Kingdom of Sindh
+    polities: [sindh]
+    ink: orange
+    moves: Sindhi moves
+    success: Sindhi success
+notes:
+  - "The conquest is told by al-Baladhuri in the 9th century and, at length, by the Chach Nama, a Persian work of the 13th century that claims to translate an older Arabic history; its details and speeches are often legendary. The dates are uncertain: Debal fell in late 711 or 712, and Dahir was killed in 712, in June by the Chach Nama’s date."
+  - "The Chach Nama tells that Muhammad ibn al-Qasim was executed on the word of Dahir’s captive daughters; most historians think he fell with the party of al-Hajjaj after the death of the caliph al-Walid I in 715."
+sources:
+  - title: Arab conquest of Sindh (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Arab_conquest_of_Sindh
+  - title: Muhammad ibn al-Qasim (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Muhammad_ibn_al-Qasim
+  - title: Dahir of Aror (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Dahir_of_Aror
+  - title: Siege of Debal (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Debal
+  - title: "André Wink, Al-Hind: The Making of the Indo-Islamic World, vol. 1 (Brill, 1990)"
+  - title: "Yohanan Friedmann, “Muḥammad b. al-Ḳāsim”, Encyclopaedia of Islam, 2nd edition"
+  - title: "Al-Baladhuri, Futuh al-Buldan, translated by F. C. Murgotten as The Origins of the Islamic State, part II (Columbia University, 1924)"
+steps:
+  - title: Debal
+    date: 711–712
+    when: "711"
+    borders: "711"
+    countries: [pk]
+    view:
+      center: [65.5, 26.5]
+      size: [1300, 900]
+    body:
+      - "Since the Arab conquest of Persia the caliphate had held Makran, the coast of today’s Balochistan, as its frontier with al-Hind. Pirates from the ports of Sindh and Kutch, among them the Meds of Debal, preyed on shipping in the Arabian Sea, and when they seized a ship carrying Muslim women from Sri Lanka, al-Hajjaj demanded their return from Dahir, king of Sindh. Dahir replied that he had no power over the pirates. Two expeditions sent against Debal were defeated, and their commanders, Ubayd Allah and Budayl, were killed."
+      - "Al-Hajjaj then prepared a large army under Muhammad ibn al-Qasim, a young man of his own tribe, the Thaqif. It marched from Shiraz through Makran, taking Armabil (Las Bela) on the way, while catapults and supplies went by sea to the mouth of the Indus. At Debal the army set up its siege engines; after a breach was made the city was stormed, its great temple destroyed and many of its people killed. A mosque was built and a garrison left behind."
+    facts:
+      - [Commander, "Muhammad ibn al-Qasim al-Thaqafi"]
+      - [Army, "about 6,000 Syrian cavalry, camel riders and a baggage train; siege engines by sea"]
+      - [Debal stormed, "late 711 or 712"]
+    markers:
+      - kind: siege
+        side: umy
+        name: Debal
+        date: 711–712
+        text: The port at the mouth of the Indus was stormed after its walls were breached by catapults.
+        lonlat: [67.52, 24.75]
+      - kind: taken
+        side: umy
+        name: Armabil
+        date: "711"
+        text: The town of Las Bela, on the road through Makran, was taken.
+        lonlat: [66.31, 26.23]
+        lp: l
+      - kind: capital
+        side: sin
+        name: Aror
+        date: "711"
+        text: The capital of Dahir’s kingdom.
+        lonlat: [68.95, 27.65]
+    arrows:
+      - side: umy
+        phase: 1
+        label: Muhammad ibn al-Qasim
+        via: [[60.5, 26.0], [62.5, 26.3], [64.2, 26.6], [66.3, 26.2], [67.4, 24.85]]
+      - side: umy
+        phase: 1
+        label: Siege engines by sea
+        via: [[63.0, 24.8], [65.5, 24.4], [67.4, 24.7]]
+    areas:
+      - style: gained
+        side: umy
+        label: Makran, held by the caliphate
+        atoms: [PK-BA!]
+  - title: Up the Indus to Dahir’s death
+    date: "712"
+    when: "712"
+    borders: "712-06"
+    countries: [pk]
+    view:
+      center: [68.3, 26.0]
+      size: [700, 650]
+    body:
+      - "From Debal the army marched up the west bank of the Indus. Nerun, near today’s Hyderabad, opened its gates; its Buddhist governor had already made terms. Sehwan was held briefly by a kinsman of Dahir and then abandoned, and the Buddhist communities of the region and many of the Jats submitted. Reinforced by horsemen from al-Hajjaj, Ibn al-Qasim waited for weeks on the river, then crossed to the east bank with boats provided by a chief who had deserted Dahir."
+      - "Dahir met him with his elephants near a place the sources call Rawar. In the battle, in 712, Dahir was killed, struck by an arrow according to the tradition, and his army broke. His widow defended the fort of Rawar and, when it fell, burned herself with the other women, while his son Jaisiah withdrew to Brahmanabad."
+    facts:
+      - [Nerun and Sehwan, "submitted, 712"]
+      - [Death of Dahir, "712, at Rawar"]
+      - [Dahir’s son, "Jaisiah (Jai Singh)"]
+    markers:
+      - kind: taken
+        side: umy
+        name: Nerun
+        date: "712"
+        text: The town near today’s Hyderabad submitted on terms.
+        lonlat: [68.37, 25.39]
+        lp: l
+      - kind: taken
+        side: umy
+        name: Sehwan
+        date: "712"
+        text: The town was abandoned by its defenders after a short siege.
+        lonlat: [67.86, 26.42]
+        lp: l
+      - kind: battle
+        side: umy
+        name: Death of Dahir
+        date: "712"
+        text: Dahir was killed and his army defeated east of the Indus; the place, called Rawar, is not certainly known.
+        lonlat: [68.6, 25.6]
+    arrows:
+      - side: umy
+        phase: 1
+        via: [[67.55, 24.85], [68.0, 25.1], [68.3, 25.35]]
+      - side: umy
+        phase: 2
+        via: [[68.3, 25.45], [67.9, 26.35]]
+      - side: umy
+        phase: 3
+        label: Crossing of the Indus
+        via: [[68.0, 26.3], [68.3, 25.8], [68.55, 25.62]]
+    areas:
+      - style: gained
+        side: umy
+        label: Taken by the Umayyads, 711–712 (approximate)
+        polygon: [[67.2, 24.6], [68.6, 24.3], [68.8, 25.2], [68.5, 26.6], [67.6, 26.7], [67.3, 25.6]]
+  - title: Brahmanabad and Aror
+    date: 712–713
+    when: "712"
+    borders: "712-12"
+    countries: [pk]
+    view:
+      center: [68.6, 26.7]
+      size: [700, 700]
+    body:
+      - "Jaisiah fortified Brahmanabad, the chief city of the lower Indus, and harassed the Arab supply lines, but went north when the siege began. After six months, according to the Chach Nama, some of its citizens made a secret agreement with the besiegers and the city fell. Ibn al-Qasim confirmed the Brahman officials of the old kingdom in their posts and allowed the temples to stand on payment of tribute; the people of Sindh were treated as “protected” subjects."
+      - "The army then subdued the towns of central Sindh and marched on Aror, the capital, near today’s Rohri, which surrendered after a short resistance."
+    facts:
+      - [Brahmanabad, "fell after a siege of some months, 712–713"]
+      - [Aror, "surrendered, 713"]
+      - [Settlement, "towns kept their temples on payment of tribute"]
+    markers:
+      - kind: siege
+        side: umy
+        name: Brahmanabad
+        date: 712–713
+        text: The chief city of the lower Indus fell after a long siege.
+        lonlat: [68.75, 25.88]
+      - kind: taken
+        side: umy
+        name: Aror
+        date: "713"
+        text: The capital of Sindh surrendered after a short resistance.
+        lonlat: [68.95, 27.65]
+    arrows:
+      - side: umy
+        phase: 1
+        via: [[68.6, 25.65], [68.72, 25.82]]
+      - side: umy
+        phase: 2
+        label: Muhammad ibn al-Qasim
+        via: [[68.8, 25.95], [68.6, 26.7], [68.9, 27.55]]
+      - side: sin
+        phase: 1
+        label: Jaisiah
+        via: [[68.8, 25.95], [69.4, 26.8], [70.0, 27.5]]
+  - title: Multan
+    date: "713"
+    when: "713"
+    borders: "713"
+    countries: [pk, in]
+    view:
+      center: [70.0, 28.8]
+      size: [800, 850]
+    body:
+      - "From Aror Ibn al-Qasim went up the Indus into the land of Multan. Iskalandah, perhaps Uch, resisted and was stormed. Multan, with its famous temple of the sun god, held out for about two months until, the sources say, a deserter showed the besiegers the channel that brought the city its water. Its treasure was so large that it repaid al-Hajjaj twice what the expedition had cost; the temple was spared and became a source of revenue."
+      - "Ibn al-Qasim wrote to the kings of al-Hind calling on them to submit, sent a force against al-Baylaman (Bhinmal) and is said to have reached the frontier of Kashmir in the north. Sindh, with southern Punjab and Makran, became a province of the caliphate."
+    facts:
+      - [Multan taken, "713, after a siege of about two months"]
+      - [Province, "Sind, with Multan and Makran"]
+    markers:
+      - kind: siege
+        side: umy
+        name: Multan
+        date: "713"
+        text: The city surrendered after about two months; its sun temple was spared.
+        lonlat: [71.47, 30.2]
+      - kind: taken
+        side: umy
+        name: Iskalandah
+        date: "713"
+        text: A town on the way to Multan, perhaps Uch, was stormed.
+        lonlat: [71.08, 29.24]
+        lp: l
+    arrows:
+      - side: umy
+        label: Muhammad ibn al-Qasim
+        via: [[69.0, 27.7], [70.0, 28.5], [71.05, 29.2], [71.4, 30.1]]
+    areas:
+      - style: gained
+        side: umy
+        label: Sindh and Multan, taken by the Umayyads
+        atoms: [PK-SD, PK-PB~multan, PK-PB~bahawalpur]
+  - title: Recall and aftermath
+    date: 714–715
+    when: "714"
+    borders: "714"
+    countries: [pk]
+    view:
+      center: [68.5, 27.0]
+      size: [1100, 1100]
+    body:
+      - "Al-Hajjaj died in 714 and the caliph al-Walid I early in 715. The new caliph, Sulayman, an enemy of al-Hajjaj and his family, recalled Ibn al-Qasim, who was taken to Iraq in chains and died under torture in the prison of Wasit. He was about twenty years old."
+      - "With the conqueror gone, Dahir’s son Jaisiah returned to Brahmanabad, and other local rulers took back their lands. The governors who followed held the main towns, and under the caliph Umar II several Sindhi princes, Jaisiah among them, accepted Islam and kept their lands. According to al-Baladhuri, Junayd ibn Abd al-Rahman, governor from 723, fought and killed Jaisiah and restored Arab rule over the whole province, from which the Umayyads then campaigned into India."
+    facts:
+      - [Death of al-Hajjaj, "714"]
+      - [Ibn al-Qasim recalled, "715; died in prison at Wasit"]
+      - [Jaisiah, "returned to Brahmanabad; killed by Junayd after 723"]
+    markers:
+      - kind: event
+        side: sin
+        name: Brahmanabad
+        date: c. 715
+        text: Dahir’s son Jaisiah returned after Ibn al-Qasim’s recall.
+        lonlat: [68.75, 25.88]
+      - kind: event
+        side: umy
+        name: Multan
+        date: "714"
+        text: The northern limit of the conquest.
+        lonlat: [71.47, 30.2]

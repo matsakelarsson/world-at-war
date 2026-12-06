@@ -1,0 +1,284 @@
+# The Ganges plain, central and eastern India, Bangladesh, Nepal, Bhutan and
+# the north-east from 3000 BCE to 800 (curated range "South Asia before 800" in
+# curated.yaml). Pakistan, the Punjab, Rajasthan, Gujarat and Kashmir are in
+# south-asia-northwest-before-800.yaml, the Deccan, the south and Sri Lanka in
+# south-asia-south-before-800.yaml; from 800 south-asia.yaml takes over.
+#
+# How the map is drawn:
+# - Inside the range keyframes are ignored: every owner comes from these events,
+#   and an atom no event gives an owner is plain land.
+# - Before about 600 BCE no atom has an owner. The Chalcolithic and Iron Age
+#   cultures of the Ganges plain are known from archaeology only, and the
+#   kingdoms of the Vedic texts, the epics and the Puranic king lists before
+#   Bimbisara give no dated land a ruler held. The first owners are the
+#   mahajanapadas of the Buddhist and Jain texts that fill a whole atom.
+# - Dates before Ashoka follow the traditional ("long") chronology of the
+#   reference works (Bimbisara from about 544 BCE, the Buddha's death about
+#   483 BCE); many historians now put the Buddha and the Haryanka kings some
+#   eighty years later. Dates to about 300 are approximate.
+# - Atoms are provinces; a province changes hands with its main town, so lines
+#   are approximate. The atoms stand for these historical regions: Doab and
+#   Agra (`IN-UP~doab`) the land between the Ganges and the Yamuna, with
+#   Mathura, Kannauj and Kaushambi; Rohilkhand northern Panchala, with
+#   Ahichchhatra; `IN-UP!` Awadh, the old Kosala, with Ayodhya (Saketa) and
+#   Shravasti; Benares Kashi; Gorakhpur the land of the Mallas, with
+#   Kushinagar; Bihar Magadha, Anga and the Vajji lands north of the Ganges in
+#   one atom; Lumbini (`NP-LU`) the Shakya land round Kapilavastu; Janakpur
+#   (`NP-JA`) Mithila in the Tarai. In Madhya Pradesh Malwa is western Avanti
+#   with Ujjain and Mandsaur, Bhopal eastern Malwa (Akara) with Vidisha, Nimar
+#   southern Avanti (Anupa) with Mahishmati on the Narmada, Gwalior the land of
+#   Padmavati, the Madhya Pradesh part of Bundelkhand Dasharna with Eran,
+#   Baghelkhand the land of Bharhut and Bandhogarh, and `IN-MP!` Dahala round
+#   Jabalpur (Tripuri). Bengal: `IN-WB!` Radha and the Ganges delta with
+#   Tamralipti and Karnasuvarna, Rajshahi (`BD-E`) Pundravardhana (Varendra)
+#   with Mahasthan, Rangpur its north, Dhaka, Khulna and Barisal Vanga.
+# - Forest and hill country has no owner unless a polity held it: the Chota
+#   Nagpur plateau (Jharkhand) until the Palas, Chhattisgarh before the
+#   Panduvamshi kings of Dakshina Kosala (the Sharabhapuriyas, about 475–590,
+#   Gupta vassals at first, are left out), the hills of Nepal outside the Kathmandu valley, Sikkim, the hills
+#   of the north-east (Meghalaya, Tripura, Manipur, Mizoram, Nagaland,
+#   Arunachal) and south-eastern Bengal (`BD-B`), where the small kingdoms of
+#   Samatata and Harikela are not shown as polities.
+# - Bihar is one atom. It goes to Magadha from Bimbisara on, although the Vajji
+#   league held the land north of the Ganges until about 468 BCE; the league
+#   is drawn in Mithila (`NP-JA`), the part of its land outside Bihar.
+# - Small vassals take their overlord's fill: the Shakyas under Kosala, the
+#   Uchchakalpa and Parivrajaka maharajas under the Guptas, the Ayudha kings of
+#   Kannauj under the Palas. Frontier kingdoms that paid tribute keep their own
+#   polity (Kamarupa under Samudragupta).
+# - Short occupations and raids are left out: Menander's raid on Pataliputra
+#   (about 150 BCE), Kharavela's raids on Magadha (1st century BCE), the Huna
+#   raids in the Ganges plain, Shashanka's seizure of Kannauj (606), Harsha's
+#   conquest of Kongoda (643), the expedition of Wang Xuance (648–649),
+#   Bhaskaravarman of Kamarupa in Karnasuvarna after Shashanka, Lalitaditya of
+#   Kashmir's wars with Yashovarman (about 740), and the battles of Vatsaraja,
+#   Dharmapala and the Rashtrakuta Dhruva in the Doab (about 783–790).
+
+- date: "-3000"
+  note: "No polity holds land between the Himalaya and the Narmada, in Bengal or in the north-east. The farming cultures of the Ganges plain and the hills are known from archaeology only."
+  owners:
+    none: [IN-UT!, IN-UT~kumaon, IN-UP~doab, IN-UP~rohilkhand, IN-UP!, IN-UP~benares, IN-UP~gorakhpur, IN-UP~bundelkhand, IN-MP~bundelkhand, IN-MP~gwalior, IN-MP~malwa, IN-MP~nimar, IN-MP~bhopal, IN-MP~baghelkhand, IN-MP!, IN-CT, IN-BR, IN-JH, IN-OR, IN-WB!, IN-WB~north, IN-SK, BD-E, BD-F, BD-C, BD-A, BD-D, BD-B!, BD-B~chittagong, BD-G, IN-AS!, IN-AS~kamrup, IN-ML, IN-TR, IN-MN, IN-MZ, IN-NL, IN-AR, NP-BA, NP-NA, NP-JA, NP-SA, NP-KO, NP-ME, NP-GA, NP-LU, NP-DH, NP-RA, NP-BH, NP-KA, NP-SE, NP-MA, BT-11, BT-12, BT-13, BT-14, BT-15, BT-21, BT-22, BT-23, BT-24, BT-GA, BT-31, BT-32, BT-33, BT-34, BT-41, BT-42, BT-43, BT-44, BT-45, BT-TY]
+
+# ---- The mahajanapadas and Magadha, about 600–321 BCE
+- date: "c. -600"
+  note: "About 600 BCE. The Buddhist and Jain texts name sixteen great realms (mahajanapadas) in northern India. Kosala, ruled from Shravasti, holds Awadh and has annexed Kashi (Benares); the Shakya republic of Kapilavastu is its vassal. Avanti rules Malwa from Ujjain and Mahishmati, Panchala the land of Ahichchhatra, the Malla republic the land of Kushinagar and Pava, and the Vajji league of Vaishali the land north of the Ganges with Mithila. Vatsa, Shurasena and Chedi, whose lands are smaller than the atoms, are not shown; Kuru lay in the north-west."
+  owners:
+    kosala: [IN-UP!, IN-UP~benares, NP-LU]
+    avanti: [IN-MP~malwa, IN-MP~nimar]
+    panchala: [IN-UP~rohilkhand]
+    mallas: [IN-UP~gorakhpur]
+    vajji: [NP-JA]
+- date: "c. -544"
+  note: "About 544 BCE. Bimbisara of the Haryanka dynasty becomes king of Magadha, with his capital at Rajagriha; he annexes Anga and its capital Champa to the east."
+  owners:
+    magadha: [IN-BR]
+- date: "c. -468"
+  note: "About 468 BCE. Ajatashatru of Magadha (about 492–460 BCE) ends a long war (from about 484 BCE) with the Vajji league and takes its land north of the Ganges; he fortifies Pataligrama, later Pataliputra. In the same reign Magadha defeats Kosala, which has destroyed the Shakyas, and absorbs it with Kashi, and the Malla republic falls to Magadha; when Kosala and the Mallas were annexed is not known exactly."
+  owners:
+    magadha: [NP-JA, IN-UP!, IN-UP~benares, NP-LU, IN-UP~gorakhpur]
+- date: "c. -400"
+  note: "About 400 BCE. Shishunaga, founder of the dynasty that replaced the Haryankas in Magadha (about 413 BCE), ends the Pradyota dynasty of Avanti and annexes Malwa."
+  owners:
+    magadha: [IN-MP~malwa, IN-MP~nimar]
+- date: "c. -345"
+  note: "About 345 BCE. Mahapadma Nanda overthrows the Shishunagas and conquers the remaining kingdoms of the Ganges plain, Panchala among them. Greek writers describe the Nanda king as ruler of the Prasii and the Gangaridai of the delta, and the Hathigumpha inscription of Kharavela says a Nanda king dug a canal in Kalinga."
+  owners:
+    magadha: [IN-UP~doab, IN-UP~rohilkhand, IN-UP~bundelkhand, IN-MP~bundelkhand, IN-WB!, IN-OR]
+
+# ---- The Mauryas, 321–185 BCE
+- date: "c. -321"
+  note: "About 321 BCE. Chandragupta Maurya, with his minister Chanakya, overthrows Dhana Nanda and takes Pataliputra and the Nanda lands. Kalinga is a kingdom of its own: Megasthenes (about 300 BCE) describes the Calingae with their royal city and a large army."
+  owners:
+    mauryan-empire: [IN-BR, NP-JA, IN-UP!, IN-UP~benares, NP-LU, IN-UP~gorakhpur, IN-MP~malwa, IN-MP~nimar, IN-UP~doab, IN-UP~rohilkhand, IN-UP~bundelkhand, IN-MP~bundelkhand, IN-WB!]
+    kalinga: [IN-OR]
+- date: "c. -300"
+  note: "About 300 BCE. Maurya rule reaches the rest of central India and northern Bengal; when each part was added under Chandragupta and Bindusara is not known. Ashoka, who governed Ujjain for his father, later sets up edicts at Rupnath, Panguraria and Gujarra and a stupa at Sanchi near Vidisha, and the Mahasthan inscription in Bengal is of Maurya times."
+  owners:
+    mauryan-empire: [IN-MP~gwalior, IN-MP~bhopal, IN-MP~baghelkhand, IN-MP!, BD-E]
+- date: "c. -261"
+  note: "About 261 BCE. Ashoka conquers Kalinga; his thirteenth rock edict tells of the slaughter and his remorse. Edicts at Dhauli and Jaugada are addressed to the officers of Tosali and Samapa."
+  owners:
+    mauryan-empire: [IN-OR]
+
+# ---- The Shungas, the Kanvas and Kalinga, 185–28 BCE
+- date: "c. -185"
+  note: "About 185 BCE. Pushyamitra Shunga, commander of the army, kills the last Maurya king, Brihadratha, and rules from Pataliputra and Vidisha, where his son Agnimitra is viceroy. The Bharhut gateway is dated in the reign of the Shungas. Malwa, Bengal, the Tarai and Kalinga are not known to have been under the Shungas."
+  owners:
+    shunga-empire: [IN-BR, NP-JA, IN-UP!, IN-UP~benares, IN-UP~gorakhpur, IN-UP~doab, IN-UP~rohilkhand, IN-UP~bundelkhand, IN-MP~bundelkhand, IN-MP~gwalior, IN-MP~bhopal, IN-MP~baghelkhand]
+    none: [IN-MP~malwa, IN-MP~nimar, IN-MP!, IN-WB!, BD-E, NP-LU, IN-OR]
+- date: "c. -170"
+  note: "About 170 BCE (the dates of the dynasty are disputed). Kalinga is again a kingdom under the Mahameghavahana kings, ruling from Tosali; when Maurya rule there ended is not known. Its third king, Kharavela, leads campaigns into Magadha and the Deccan, as his Hathigumpha inscription records; he is dated from the 2nd century BCE to the second half of the 1st, and most historians now prefer the later date."
+  owners:
+    kalinga: [IN-OR]
+- date: "c. -100"
+  note: "About 100 BCE. The Shunga kingdom is reduced to Magadha and Vidisha, where the Greek envoy Heliodorus raises his pillar for king Bhagabhadra. Ahichchhatra is ruled by its own kings, the Mitras of Panchala, known from their coins; the cities of Ayodhya, Kaushambi and Mathura have kings of their own, whose lands are not known."
+  owners:
+    panchala: [IN-UP~rohilkhand]
+    none: [IN-UP!, IN-UP~benares, IN-UP~gorakhpur, IN-UP~doab, IN-UP~bundelkhand, IN-MP~bundelkhand, IN-MP~gwalior, IN-MP~baghelkhand]
+- date: "c. -60"
+  note: "About 60 BCE. Saka satraps take Mathura; the Northern Satraps, among them Rajuvula and Sodasa (about the turn of the era), rule the land round it."
+  owners:
+    indo-scythians: [IN-UP~doab]
+- date: "c. -28"
+  note: "About 28 BCE. The last Kanva king, Susharman, who ruled Magadha after the Kanvas replaced the Shungas (about 73 BCE), is overthrown; according to the Puranas by the Satavahanas. Who ruled Magadha after him is not known."
+  owners:
+    none: [IN-BR, NP-JA, IN-MP~bhopal]
+
+# ---- The Kushans and the Western Satraps, 90–320
+- date: "c. 90"
+  note: "About 90–100. The Kushans under Vima Takto and his son Vima Kadphises take Mathura, which becomes the Kushans' second capital in India."
+  owners:
+    kushan-empire: [IN-UP~doab]
+- date: "c. 127"
+  note: "About 127. Kanishka becomes king of the Kushans. His Rabatak inscription names Saketa, Kaushambi and Pataliputra among the cities under his rule, and Kushan inscriptions of his reign stand at Sarnath."
+  owners:
+    kushan-empire: [IN-UP!, IN-UP~benares, IN-BR]
+- date: "c. 130"
+  note: "About 130. The Western Satrap Chastana rules from Ujjain (Ptolemy's Ozene). His grandson Rudradaman's Junagadh inscription (about 150) lists Akara and Avanti (eastern and western Malwa) and Anupa (Nimar) among his lands, after his wars with the Satavahanas."
+  owners:
+    western-satraps: [IN-MP~malwa, IN-MP~nimar, IN-MP~bhopal]
+- date: "c. 210"
+  note: "About 210. The Naga kings rule from Padmavati (Pawaya, near Gwalior); Bhima Naga is the first known by his coins."
+  owners:
+    nagas-of-padmavati: [IN-MP~gwalior]
+- date: "c. 230"
+  note: "About 230. After Vasudeva I the Kushans lose the Ganges plain. A branch of the Nagas rules at Mathura; Awadh, Kashi and Magadha are divided among local rulers whose lands are not known."
+  owners:
+    nagas-of-padmavati: [IN-UP~doab]
+    none: [IN-UP!, IN-UP~benares, IN-BR]
+
+# ---- The Guptas, 320–550
+- date: "c. 320"
+  note: "About 320, the start of the Gupta era (319–320). Chandragupta I, married to the Licchavi princess Kumaradevi, takes the title of great king of kings; the Puranas give the Guptas Magadha, Saketa and Prayaga along the Ganges."
+  owners:
+    gupta-empire: [IN-BR, NP-JA, IN-UP!, IN-UP~benares]
+- date: "c. 350"
+  note: "About 350. Samudragupta (about 335–375) uproots the kings of Aryavarta, according to his Allahabad pillar inscription, among them Nagasena of Padmavati, Ganapati Naga of Mathura and Achyuta of Ahichchhatra, and his inscription at Eran records his rule there. The forest kings become his servants, and Samatata, Davaka, Kamarupa and Nepala on the frontier pay him tribute. In Kamarupa Pushyavarman founds the Varman dynasty. Kalinga is ruled by local kings after the Mahameghavahanas; Samudragupta's southern campaign takes its kings captive and releases them."
+  owners:
+    gupta-empire: [IN-UP~doab, IN-UP~rohilkhand, IN-MP~gwalior, IN-UP~bundelkhand, IN-MP~bundelkhand, IN-UP~gorakhpur, IN-WB!, BD-E, BD-F]
+    kamarupa: [IN-AS~kamrup]
+    none: [IN-OR]
+- date: "c. 400"
+  note: "About 400 (the dates proposed range from 388 to 409). Chandragupta II conquers the Western Satraps; his inscriptions of 401–402 stand in the Udayagiri caves near Vidisha. The maharajas of Uchchakalpa and the Parivrajakas in Baghelkhand and Dahala rule as Gupta feudatories."
+  owners:
+    gupta-empire: [IN-MP~malwa, IN-MP~nimar, IN-MP~bhopal, IN-MP~baghelkhand, IN-MP!]
+- date: "c. 400"
+  note: "About 400. The Licchavi kings rule the Kathmandu valley."
+  owners:
+    nepal-valley: [NP-BA]
+- date: "c. 450"
+  note: "About 450. Kamarupa absorbs Davaka in the Kopili valley and rules the Brahmaputra valley."
+  owners:
+    kamarupa: [IN-AS!]
+- date: "464"
+  note: "Manadeva I of Nepal records on the pillar of Changu Narayan (464) his campaigns to the east and west of the valley, as far as the Gandaki."
+  owners:
+    nepal-valley: [NP-NA]
+- date: "c. 510"
+  note: "About 510. The Alchon Huns under Toramana take Malwa and Eran, where the Gupta general Goparaja fell in 510; Toramana's boar inscription at Eran is dated in his first year, and an inscription of his son Mihirakula stands at Gwalior."
+  owners:
+    alchon-huns: [IN-MP~malwa, IN-MP~bhopal, IN-MP~gwalior, IN-MP~bundelkhand]
+    none: [IN-MP~nimar]
+- date: "c. 520"
+  note: "About 520. Bhutivarman of Kamarupa grants land in Sylhet; the grant is renewed by Bhaskaravarman in the Nidhanpur copper plates."
+  owners:
+    kamarupa: [BD-G]
+- date: "c. 525"
+  note: "About 525. The Guptas lose southern and western Bengal. Kings of Vanga, Gopachandra, Dharmaditya and Samacharadeva, grant land in Faridpur and Burdwan under their own titles."
+  owners:
+    vanga: [BD-C, BD-D, BD-A, IN-WB!]
+- date: "c. 528"
+  note: "About 528. Yashodharman of the Aulikara dynasty of Dashapura (Mandsaur) defeats Mihirakula, as his Sondani pillar records, and rules Malwa; the Huns withdraw to the north-west."
+  owners:
+    aulikaras: [IN-MP~malwa, IN-MP~bhopal, IN-MP~gwalior, IN-MP~bundelkhand]
+- date: "c. 545"
+  note: "About 545. The Aulikara power ends with Yashodharman. Who ruled Malwa until the Kalachuris is not known; some historians place the Later Guptas there."
+  owners:
+    none: [IN-MP~malwa, IN-MP~bhopal, IN-MP~gwalior, IN-MP~bundelkhand]
+- date: "c. 550"
+  note: "About 550. The Gupta Empire ends after Vishnugupta. The Maukharis of Kannauj, under Ishanavarman (about 550–574), rule the Doab and Awadh; the Later Guptas rule Magadha. The Kalachuris rule from Mahishmati on the Narmada."
+  owners:
+    maukharis: [IN-UP~doab, IN-UP~rohilkhand, IN-UP!, IN-UP~benares]
+    later-guptas: [IN-BR, NP-JA]
+    kalachuris-of-mahishmati: [IN-MP~nimar]
+    none: [IN-UP~gorakhpur, IN-UP~bundelkhand, IN-MP~baghelkhand, IN-MP!, BD-E, BD-F]
+
+# ---- Harsha, Shashanka and the kingdoms after them, 550–750
+- date: "c. 597"
+  note: "About 597. The Kalachuri king Shankaragana takes Ujjain."
+  owners:
+    kalachuris-of-mahishmati: [IN-MP~malwa]
+- date: "c. 600"
+  note: "About 600. Shashanka, king of Gauda, rules from Karnasuvarna; by the end of his reign his kingdom reaches from Vanga to Utkala and Kongoda, where the Shailodbhava king Madhavaraja grants land as his vassal (619). He also holds Magadha, where his seal matrix was found at Rohtasgarh."
+  owners:
+    gauda: [IN-WB!, BD-E, BD-F, BD-C, BD-D, BD-A, IN-OR, IN-BR]
+- date: "606"
+  note: "The Maukhari king Grahavarman is killed by Devagupta of Malwa (605), and Rajyavardhana of Thanesar, who marched against Devagupta, by Shashanka. Rajyavardhana's brother Harsha becomes king in 606 and takes Kannauj, his new capital."
+  owners:
+    pushyabhutis: [IN-UP~doab, IN-UP~rohilkhand, IN-UP!, IN-UP~benares]
+- date: "c. 608"
+  note: "About 608. The Kalachuri king Buddharaja takes Vidisha."
+  owners:
+    kalachuris-of-mahishmati: [IN-MP~bhopal]
+- date: "c. 620"
+  note: "About 620. The Panduvamshi kings, who claim descent from the moon (Somavamsha), rule Dakshina Kosala from Shripura (Sirpur)."
+  owners:
+    somavamshis: [IN-CT]
+- date: "c. 625"
+  note: "About 625. The Kalachuris of Mahishmati end after defeats by the Chalukyas, who hold the Narmada as their border with Harsha. Who ruled Malwa after them is not known; the Chinese pilgrim Xuanzang (about 640) describes Ujjain and Malwa as kingdoms of their own."
+  owners:
+    chalukyas: [IN-MP~nimar]
+    none: [IN-MP~malwa, IN-MP~bhopal]
+- date: "c. 637"
+  note: "About 637. Shashanka has died. His kingdom breaks up: Bhaskaravarman of Kamarupa issues a grant from Karnasuvarna, and Bengal is divided among local kings until the Palas. The Shailodbhavas rule Kongoda on their own, and Harsha takes Magadha: in 641 he sends an embassy to the Tang court as king of Magadha."
+  owners:
+    none: [IN-WB!, BD-E, BD-F, BD-C, BD-D, BD-A]
+    shailodbhavas: [IN-OR]
+    pushyabhutis: [IN-BR]
+- date: "647"
+  note: "Harsha dies without an heir, and his empire breaks up. Magadha goes back to the Later Guptas: Madhavagupta, Harsha's ally, and his son Adityasena, who later rules it as great king of kings."
+  owners:
+    none: [IN-UP~doab, IN-UP~rohilkhand, IN-UP!, IN-UP~benares]
+    later-guptas: [IN-BR]
+- date: "c. 650"
+  note: "About 650. The Tibetan Empire of Songtsen Gampo (died 649) and his successors reaches the valleys of Bhutan; tradition credits him with the temples of Kyichu in Paro and Jambay in Bumthang. How far Tibetan rule reached is not known."
+  owners:
+    tibet: [BT-11, BT-12, BT-13, BT-14, BT-15, BT-21, BT-22, BT-23, BT-24, BT-GA, BT-31, BT-32, BT-33, BT-34, BT-41, BT-42, BT-43, BT-44, BT-45, BT-TY]
+- date: "c. 675"
+  note: "About 675. Vamaraja founds the kingdom of the Kalachuris of Tripuri, near Jabalpur, in Dahala."
+  owners:
+    kalachuris: [IN-MP!, IN-MP~baghelkhand]
+- date: "c. 700"
+  note: "About 700 (the early dates are uncertain). The Katyuri kings rule Kumaon and Garhwal from Joshimath."
+  owners:
+    kumaon: [IN-UT!, IN-UT~kumaon]
+- date: "c. 725"
+  note: "About 725. Yashovarman rules Kannauj; the poem Gaudavaho celebrates his wars. About 740 he is defeated by Lalitaditya of Kashmir. After him the Ayudha kings rule Kannauj (from about 770)."
+  owners:
+    kannauj: [IN-UP~doab, IN-UP~rohilkhand, IN-UP!]
+- date: "c. 730"
+  note: "About 730. Nagabhata I founds the power of the Gurjara-Pratiharas in Avanti and, according to the Gwalior inscription of his descendant Mihira Bhoja, drives back the Arabs (about 738)."
+  owners:
+    pratiharas: [IN-MP~malwa]
+- date: "c. 736"
+  note: "About 736, the start of the Bhauma era as K. C. Panigrahi dates it (D. C. Sircar puts it in 831). Kshemankara founds the Bhauma-Kara kingdom of Tosali, with its capital at Guhadevapataka near Jajpur, which by the last quarter of the 8th century has taken over Kongoda from the Shailodbhavas."
+  owners:
+    bhauma-karas: [IN-OR]
+- date: "c. 750"
+  note: "About 750. After decades of disorder, which the Pala inscriptions call matsyanyaya (the law of the fishes), the chiefs of Bengal choose Gopala as king. He rules Varendra and Vanga and conquers Samatata, and probably Magadha, where the Later Guptas have been defeated by Yashovarman (about 750); the Chota Nagpur plateau is drawn with Magadha."
+  owners:
+    palas: [IN-WB!, IN-WB~north, BD-E, BD-F, BD-C, BD-D, BD-A, IN-BR, NP-JA, IN-JH]
+
+# ---- The struggle for Kannauj, 750–800
+- date: "753"
+  note: "Dantidurga overthrows the Chalukyas of Badami and founds the Rashtrakuta Empire, which holds the Narmada valley."
+  owners:
+    rashtrakutas: [IN-MP~nimar]
+- date: "c. 780"
+  note: "About 780. Vatsaraja of the Gurjara-Pratiharas extends his rule over eastern Malwa, Gwalior and Bundelkhand; the Jain Harivamsha of 783 names him king of Avanti, beside Indrayudha in the north."
+  owners:
+    pratiharas: [IN-MP~bhopal, IN-MP~gwalior, IN-MP~bundelkhand, IN-UP~bundelkhand]
+- date: "c. 791"
+  note: "About 791. After defeats by Vatsaraja and the Rashtrakuta Dhruva, the Pala king Dharmapala (about 770–810) deposes Indrayudha of Kannauj and installs Chakrayudha, who rules as his vassal; at his court at Kannauj the kings of the north acknowledge Dharmapala as overlord."
+  owners:
+    palas: [IN-UP~doab, IN-UP~rohilkhand, IN-UP!, IN-UP~benares, IN-UP~gorakhpur]

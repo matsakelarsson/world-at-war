@@ -1,0 +1,237 @@
+# The Deccan, south India, Sri Lanka and the Maldives from 3000 BCE to 800
+# (curated range "South Asia before 800" in curated.yaml): Maharashtra, Goa,
+# Telangana, Andhra Pradesh, Karnataka, Tamil Nadu, Puducherry, Kerala,
+# Lakshadweep, the Andaman and Nicobar Islands, the Maldives and Sri Lanka. The
+# north-west is in south-asia-northwest-before-800.yaml and the Ganges, the
+# east and the Himalaya in south-asia-north-east-before-800.yaml; from 800
+# south-asia.yaml takes over.
+#
+# How the map is drawn:
+# - Inside the range keyframes are ignored: every owner comes from these events,
+#   and an atom no event gives an owner is plain land.
+# - Before the Mauryas (about 300 BCE) no atom in the Deccan or the south has an
+#   owner. The Neolithic ash-mound cultures of the Deccan and the Iron Age
+#   megalith builders of the south are known from archaeology only, and Assaka
+#   (Ashmaka) on the Godavari, the one mahajanapada of the Buddhist lists in the
+#   Deccan, has no known extent. Before Pandukabhaya (about 437 BCE) Sri Lanka
+#   has no owner: the chronicles' story of Vijaya is traditional.
+# - Early Indian dates are uncertain, and those of the Satavahanas, the Western
+#   Satraps and the first kingdoms of the Deccan most of all. The events follow
+#   the short chronology of the Satavahanas (Simuka about 100 BCE, Gautamiputra
+#   Satakarni about 106–130) and the Mahavamsa's dates for Sri Lanka as
+#   usually given (Pandukabhaya about 437–367 BCE, Devanampiya Tissa about
+#   307–267 BCE, Dutugamunu about 161–137 BCE); Geiger's correction puts the
+#   kings before Dutugamunu some sixty years later, and Dutugamunu himself
+#   about 101–77 BCE. Nearly every date is "about".
+# - The regions, by atom: the Desh (Pune, Nashik, Satara, Kolhapur, Solapur and
+#   Ahmednagar) is IN-MH!; the Konkan coast (Aparanta in the north) is
+#   IN-MH~konkan; Khandesh is the Tapti valley; Vidarbha is Berar and Nagpur;
+#   Marathwada holds Pratishthana (Paithan), Ajanta and Ellora. Coastal Andhra
+#   (Vengi, Amaravati and the lower Krishna) is IN-AP!; Rayalaseema is the
+#   upland to the west. In Karnataka, Bijapur and Dharwad holds Vatapi (Badami),
+#   Aihole and Halasi; Gulbarga and Raichur holds Sannati; Kanara holds Banavasi;
+#   southern Karnataka (IN-KA!) is Gangavadi, with Talakad and Kolar. In Tamil
+#   Nadu, Thanjavur is the Kaveri delta (the Chola country, with Puhar), the
+#   north is Tondaimandalam with Kanchipuram, Kongu is the west, and the rest
+#   (IN-TN!) is the Pandya country with Madurai, and also Uraiyur (Tiruchirappalli),
+#   the inland Chola seat. In Kerala, Malabar and Cochin are the Chera coast
+#   with Muziris; the south (IN-KL!) is the land of the Ay chiefs.
+# - Atoms are whole provinces, so lines are approximate: a province goes to the
+#   polity that held its main towns. Small vassals take their overlord's fill or
+#   none: the Chutus of Banavasi, the Konkan Mauryas, the Bhojas of Goa, the
+#   Banas, the Renati Cholas, the Nolambas, the Ay chiefs and the Muttaraiyars
+#   are not drawn as polities. Raids and short occupations are left out:
+#   Kharavela's raid on Pithunda, Samudragupta's southern campaign (about 350),
+#   in which he captured and released the kings of the south, Harishena's
+#   claimed conquests, the Chalukya occupations of Kanchipuram (about 674 and
+#   740) and the Pallava and Pandya expeditions to Sri Lanka.
+# - Tondaimandalam, Kongu, southern Kerala, the hills of Sri Lanka outside the
+#   kingdoms, Lakshadweep, the Andaman and Nicobar Islands and the Maldives
+#   have no owner until a polity held them. In the Maldives the first kings
+#   attested in writing are later than 800.
+
+- date: "-3000"
+  note: "About 3000 BCE. Farming villages begin to appear in the Deccan, and over the next millennium the Neolithic herders of northern Karnataka and Andhra leave the ash mounds of Utnur and Kupgal; neither they nor the Iron Age megalith builders of the south after them are known as states. Sri Lanka, the islands and the south have no owner."
+  owners:
+    none: [IN-MH, IN-GA, IN-TG, IN-AP, IN-KA, IN-TN, IN-PY, IN-KL, IN-LD, IN-AN, MV-, MDV-5234, LK-]
+
+# ---- The Mauryas and the first kingdoms of the south, about 437–100 BCE
+- date: "c. -437"
+  note: "About 437 BCE, by the chronicles' dates (about 377 BCE in Geiger's correction). Pandukabhaya makes Anuradhapura the capital of a kingdom in the dry plains of the north of Sri Lanka (Rajarata); the town was already large. The Mahavamsa's account of his reign is partly legendary."
+  owners:
+    sinhala: [LK-71, LK-72, LK-61, LK-62, LK-43, LK-44]
+- date: "c. -300"
+  note: "About 300 BCE. The Mauryas of Magadha rule the Deccan: whether Chandragupta or his son Bindusara (about 297–273 BCE) conquered it is not known. Ashoka's edicts, from about 260 BCE, are cut at Sopara on the Konkan coast, at Erragudi in Rayalaseema, at Maski, Sannati, Nittur and Udegolam in northern Karnataka and at Brahmagiri and Siddapura on the edge of Gangavadi, and a pillar of his stood at Amaravati. South of the empire Megasthenes knows a Pandya kingdom, and Ashoka's second edict names the Cholas, the Pandyas, the Satiyaputras and the Keralaputras (Cheras) as independent neighbours, with Tamraparni (Sri Lanka); the thirteenth names the Cholas and the Pandyas. The Pandyas rule from Madurai, the Cholas the Kaveri delta and Uraiyur, the Cheras the Kerala coast; where the Satiyaputras ruled is not known."
+  owners:
+    mauryan-empire: [IN-MH~konkan, IN-MH!, IN-MH~khandesh, IN-MH~berar, IN-MH~nagpur, IN-MH~marathwada, IN-TG, IN-AP!, IN-AP~rayalaseema, IN-KA~bijapur, IN-KA~gulbarga, IN-KA~bellary, IN-KA!]
+    pandyas: [IN-TN!]
+    cholas: [IN-TN~thanjavur]
+    cheras: [IN-KL~malabar, IN-KL~cochin]
+- date: "c. -307"
+  note: "About 307 BCE, by the chronicles' dates. Devanampiya Tissa, king of Anuradhapura, holds the north of the island. The chronicles make him a friend of Ashoka, which fits Geiger's correction (about 247–207 BCE) better than their own dates; the Buddhist mission of Mahinda arrives in his reign, and Sanghamitta lands at Jambukola on the Jaffna peninsula."
+  owners:
+    sinhala: [LK-41, LK-42, LK-45]
+- date: "c. -232"
+  note: "After the death of Ashoka (about 232 BCE) Maurya rule in the Deccan is no longer attested. Who ruled the Deccan until the Satavahanas is not known; the Puranas' long chronology, which puts the first Satavahanas here, is not borne out by coins or inscriptions."
+  owners:
+    none: [IN-MH~konkan, IN-MH!, IN-MH~khandesh, IN-MH~berar, IN-MH~nagpur, IN-MH~marathwada, IN-TG, IN-AP!, IN-AP~rayalaseema, IN-KA~bijapur, IN-KA~gulbarga, IN-KA~bellary, IN-KA!]
+- date: "c. -290"
+  note: "About 290 BCE. In the reign of Devanampiya Tissa his brother Mahanaga goes south and founds the kingdom of Ruhuna, with its capital at Mahagama (Tissamaharama). Ruhuna holds the south of the island and much of Uva under its own kings, Kavantissa the last of them."
+  owners:
+    ruhuna: [LK-31, LK-32, LK-33, LK-81, LK-82]
+- date: "c. -161"
+  note: "About 161 BCE. Dutugamunu, son of Kavantissa of Ruhuna, defeats and kills Elara, a Tamil prince from the Chola country who had ruled Anuradhapura for some forty years, and the chronicles make him king of the whole island. Anuradhapura stays the chief city of one kingdom until the 11th century (apart from Kashyapa I’s years at Sigiriya, 477–495), also under the five Tamil kings who held it about 103–89 BCE, under the Pandya kings of about 429–455 and in the civil wars of the 7th century."
+  owners:
+    sinhala: [LK-]
+
+# ---- The Satavahanas and the Western Satraps, about 100 BCE–225
+- date: "c. -100"
+  note: "About 100 BCE (dates from the 3rd to the 1st century BCE are given). Simuka founds the Satavahana kingdom. His coins are found at Kotilingala in Telangana, and an inscription of his 16th year at Kanaganahalli by Sannati; Pratishthana (Paithan) on the Godavari becomes the Satavahanas' western capital."
+  owners:
+    satavahanas: [IN-TG, IN-KA~gulbarga, IN-MH~marathwada, IN-MH!]
+- date: "c. -70"
+  note: "About 70 BCE. Satakarni I, whose queen Naganika's inscription is cut at the Naneghat pass above the Konkan, extends Satavahana rule over Vidarbha, the Narmada valley and western Malwa and performs the horse sacrifice. Khandesh and the Konkan below the pass are drawn with him."
+  owners:
+    satavahanas: [IN-MH~konkan, IN-MH~khandesh, IN-MH~berar, IN-MH~nagpur]
+- date: "c. 110"
+  note: "Early in the 2nd century (the date is disputed). The Kshaharata Western Satraps Bhumaka and Nahapana take the north-western Deccan from the Satavahanas; inscriptions of Nahapana's son-in-law Ushavadata are cut in the caves of Nashik, Karle and Junnar."
+  owners:
+    western-satraps: [IN-MH!, IN-MH~konkan, IN-MH~khandesh]
+- date: "c. 124"
+  note: "About 124, in the 18th year of his reign. Gautamiputra Satakarni defeats Nahapana and restrikes his coins (the Jogaltembhi hoard); his mother's inscription at Nashik calls him the destroyer of the Sakas, Yavanas and Pahlavas. Some scholars date him half a century earlier."
+  owners:
+    satavahanas: [IN-MH!, IN-MH~konkan, IN-MH~khandesh]
+- date: "c. 130"
+  note: "About 130. Under Vasishthiputra Pulumavi the Satavahanas rule the lower Krishna, where his inscriptions are at Amaravati, and add the Bellary country; northern Karnataka with Vadgaon-Madhavpur and the Rayalaseema uplands are theirs."
+  owners:
+    satavahanas: [IN-AP!, IN-AP~rayalaseema, IN-KA~bellary, IN-KA~bijapur]
+- date: "c. 150"
+  note: "About 150. Rudradaman I of the Western Satraps twice defeats Satakarni, lord of the Deccan, and takes back Aparanta, the northern Konkan, as his Junagadh inscription of 150 records; the Satavahanas keep Nashik and Pune."
+  owners:
+    western-satraps: [IN-MH~konkan]
+- date: "c. 175"
+  note: "About 175. Yajna Sri Satakarni (about 170–199) wins back the Konkan, where his inscription is at Kanheri, and issues silver coins like the Satraps'."
+  owners:
+    satavahanas: [IN-MH~konkan]
+- date: "c. 225"
+  note: "About 225. With Pulumavi IV the main Satavahana line ends, and the kingdom breaks up. The Andhra Ikshvakus rule the lower Krishna from Vijayapuri (Nagarjunakonda); the Chutus hold Banavasi and a Satavahana branch lingers in the north, both too little known to draw. Who held the rest of the Deccan for the next decades is not known."
+  owners:
+    ikshvakus: [IN-AP!]
+    none: [IN-MH~konkan, IN-MH!, IN-MH~khandesh, IN-MH~berar, IN-MH~nagpur, IN-MH~marathwada, IN-TG, IN-AP~rayalaseema, IN-KA~bijapur, IN-KA~gulbarga, IN-KA~bellary]
+
+# ---- The successor kingdoms, the Kalabhras and the rise of the Chalukyas, about 250–550
+- date: "c. 250"
+  note: "About 250. Ishvarasena, an Abhira king, rules the north-western Deccan from Nashik, where his inscription is dated in his ninth year; the era of 248–249 may be his. The Abhira kingdom holds Nashik, Khandesh and the Konkan."
+  owners:
+    abhira-kingdom: [IN-MH!, IN-MH~khandesh, IN-MH~konkan]
+- date: "c. 275"
+  note: "About 275. Pravarasena I, son of the founder Vindhyashakti, rules Vidarbha and takes the title of emperor: the Vakataka kingdom. In the south the Pallavas, whose first charters are in Prakrit, rule Tondaimandalam from Kanchipuram."
+  owners:
+    vakataka: [IN-MH~berar, IN-MH~nagpur]
+    pallavas: [IN-TN~north, IN-PY]
+- date: "c. 300"
+  note: "By about 300. The Kalabhras overthrow the kings of the Tamil country; their earliest inscription, of king Chendan Kurran at Pulankurichi, is dated about 270, and Buddhist texts name a Kalabhra king, Achyuta Vikranta, ruling from Kaveripattinam and Uraiyur. The Chola, Pandya and Chera kingdoms of the Sangam age end; little is known of the Kalabhras' rule, and the Chera coast has no known ruler after them."
+  owners:
+    kalabhras: [IN-TN~thanjavur, IN-TN!]
+    none: [IN-KL~malabar, IN-KL~cochin]
+- date: "c. 335"
+  note: "About 335. Sarvasena, a son of Pravarasena I, founds the Vakataka branch of Vatsagulma (Washim), which rules between the Sahyadri and the Godavari and later patronises the caves of Ajanta."
+  owners:
+    vakataka: [IN-MH~marathwada]
+- date: "c. 340"
+  note: "About 340. The Ikshvaku kingdom ends; the Pallavas take its lands south of the Krishna. The Salankayanas rule Vengi between the Godavari and the Krishna: their king Hastivarman is among the kings Samudragupta captured and released about 350. Coastal Andhra is drawn with Vengi."
+  owners:
+    salankayanas: [IN-AP!]
+- date: "c. 345"
+  note: "About 345. Mayurasharma, a Brahmin who rebelled against the Pallavas, founds the Kadamba kingdom at Banavasi; the Talagunda inscription tells his story."
+  owners:
+    kadambas: [IN-KA~kanara]
+- date: "c. 350"
+  note: "About 350. The Western Gangas rule Gangavadi, southern Karnataka, from Kolar and later from Talakad on the Kaveri."
+  owners:
+    western-gangas: [IN-KA!]
+- date: "c. 370"
+  note: "About 370. Abhira rule in Khandesh gives way to petty rulers, who are not drawn as polities."
+  owners:
+    none: [IN-MH~khandesh]
+- date: "c. 415"
+  note: "About 415. The Traikutakas, named after Trikuta in Aparanta, take the place of the Abhiras in the northern Konkan and the Desh; their first known king is Indradatta, and they date by the era of 248–249."
+  owners:
+    traikutakas: [IN-MH~konkan, IN-MH!]
+- date: "c. 420"
+  note: "About 420. Madhava Varma I founds the Vishnukundina kingdom at Indrapalanagara in Telangana."
+  owners:
+    vishnukundinas: [IN-TG]
+- date: "c. 435"
+  note: "About 435. Under Kakusthavarma the Kadambas are at their height, and Kakusthavarma issues grants from Palasika (Halasi) in the north of their kingdom."
+  owners:
+    kadambas: [IN-KA~bijapur]
+- date: "c. 440"
+  note: "About 440 (some say the late 5th century). The Vishnukundinas take coastal Andhra from the Salankayanas; their capitals are later Amarapura (Amaravati) and Denduluru near Vengi."
+  owners:
+    vishnukundinas: [IN-AP!]
+- date: "c. 510"
+  note: "About 510. After Harishena (about 475–500), who claimed Avanti, Kosala, Kalinga, Andhra, Lata, Trikuta and Kuntala, the Vakataka kingdom ends under two unnamed successors. Who held Vidarbha and Marathwada in the next decades is not known; a Kadamba record of 519 claims a victory there."
+  owners:
+    none: [IN-MH~berar, IN-MH~nagpur, IN-MH~marathwada]
+- date: "543"
+  note: "Pulakeshin I, until then a vassal of the Kadambas, fortifies Vatapi (Badami) and performs the horse sacrifice: the beginning of the Chalukya kingdom. His Badami cliff inscription is dated Saka 465 (543)."
+  owners:
+    chalukyas: [IN-KA~bijapur]
+- date: "c. 550"
+  note: "About 550. The Kalachuris of Mahishmati on the Narmada, under Krishnaraja, whose silver coins circulate across the western Deccan, rule Vidarbha, Khandesh, Nashik and the northern Konkan with Elephanta; the Traikutakas, whose last known king is Vikramasena, have ended."
+  owners:
+    kalachuris-of-mahishmati: [IN-MH~berar, IN-MH~nagpur, IN-MH~khandesh, IN-MH!, IN-MH~konkan]
+
+# ---- The Chalukyas of Badami, the Pallavas and the Pandyas, about 575–800
+- date: "c. 575"
+  note: "About 575. Kirtivarman I of the Chalukyas (566–597) defeats the Kadambas, the Nalas and the Mauryas of the Konkan and takes Banavasi; the Kadamba kingdom ends. In the Tamil country the Kalabhras are overthrown: the Pallava Simhavishnu takes the Chola country up to the Kaveri, and the Pandya Kadungon restores his dynasty's rule at Madurai."
+  owners:
+    chalukyas: [IN-KA~kanara, IN-KA~gulbarga, IN-KA~bellary]
+    pallavas: [IN-TN~thanjavur]
+    pandyas: [IN-TN!]
+- date: "c. 600"
+  note: "About 600. Mangalesha of the Chalukyas (597–609) conquers Revatidvipa (Redi or Goa) on the coast south of the Konkan and defeats the Kalachuri king Buddharaja, who keeps his kingdom."
+  owners:
+    chalukyas: [IN-GA]
+- date: "c. 612"
+  note: "About 612. Pulakeshin II (610–642), after winning the throne from his uncle Mangalesha, takes Puri, the island capital of the Konkan Mauryas, with a fleet, as his Aihole inscription of 634 records."
+  owners:
+    chalukyas: [IN-MH~konkan]
+- date: "c. 616"
+  note: "About 616. Pulakeshin II and his brother Kubja Vishnuvardhana take Vengi and Pishtapura from the Vishnukundinas, with Telangana and the Rayalaseema uplands; the Vishnukundina king Madhava Varma IV dies in 621 fighting to win them back."
+  owners:
+    chalukyas: [IN-AP!, IN-TG, IN-AP~rayalaseema]
+- date: "624"
+  note: "Pulakeshin II makes his brother Vishnuvardhana ruler of Vengi: the beginning of the Eastern Chalukyas, who soon rule coastal Andhra as kings in their own right."
+  owners:
+    eastern-chalukyas: [IN-AP!]
+- date: "c. 625"
+  note: "About 625. The Kalachuris of Mahishmati end; their last known king is Buddharaja. Pulakeshin II, lord of the three Maharashtras in the Aihole inscription, rules Nashik, Khandesh, Berar and Marathwada. Who held the Nagpur country is not known."
+  owners:
+    chalukyas: [IN-MH!, IN-MH~khandesh, IN-MH~berar, IN-MH~marathwada]
+    none: [IN-MH~nagpur]
+- date: "642"
+  note: "The Pallava Narasimhavarman I defeats and kills Pulakeshin II and takes Vatapi, which the Pallavas hold for some twelve years; the Chalukya kingdom is divided among his sons."
+  owners:
+    pallavas: [IN-KA~bijapur]
+- date: "655"
+  note: "Vikramaditya I, son of Pulakeshin II, drives the Pallavas out of Vatapi and restores the Chalukya kingdom."
+  owners:
+    chalukyas: [IN-KA~bijapur]
+- date: "753"
+  note: "Dantidurga, a Rashtrakuta vassal of the Chalukyas based at Ellora, defeats Kirtivarman II and takes the northern half of the Chalukya kingdom: the beginning of the Rashtrakuta Empire."
+  owners:
+    rashtrakutas: [IN-MH~khandesh, IN-MH~berar, IN-MH~nagpur, IN-MH~marathwada, IN-MH!, IN-MH~konkan]
+- date: "c. 757"
+  note: "About 757. Krishna I, Dantidurga's uncle and successor, defeats Kirtivarman II for good and takes the rest of the Chalukya kingdom, with its vassals in Telangana and Rayalaseema; the Chalukyas of Badami end."
+  owners:
+    rashtrakutas: [IN-GA, IN-TG, IN-KA~bijapur, IN-KA~gulbarga, IN-KA~bellary, IN-KA~kanara, IN-AP~rayalaseema]
+- date: "c. 770"
+  note: "About 770. The Pandya king Jatila Parantaka Nedunjadaiyan (about 765–815) conquers Kongu, as his grants record."
+  owners:
+    pandyas: [IN-TN~kongu]
+- date: "c. 788"
+  note: "About 788. The Rashtrakuta Dhruva defeats and imprisons the Western Ganga king Shivamara II and annexes Gangavadi, which his son Stambha governs; the Ganga kings later rule there again as Rashtrakuta vassals."
+  owners:
+    rashtrakutas: [IN-KA!]

@@ -1,0 +1,310 @@
+id: huna-invasions-of-india
+name: Huna invasions of India
+start: "c. 455"
+end: "c. 530"
+tier: A
+summary: "The invasions of northern India by the Hunas, the Hunnic peoples who had taken Bactria and Gandhara from the Kushan and Sasanian lords of the north-west. Soon after his accession in about 455 the Gupta emperor Skandagupta drove back a Huna army, probably of the Kidarites, and his inscriptions celebrate the victory. A generation later the Alchon Huns, who had come south of the Hindu Kush in the late 4th century, took Gandhara and the Punjab, and around 500 their king Toramana advanced into the Ganges plain and central India, weakened by Gupta succession quarrels. His inscriptions are found at Eran in Malwa and Sanjeli in Gujarat, and his seals at Kaushambi. The Aulikara king Prakashadharman of Dashapura defeated him in about 515. His son Mihirakula, ruling from Sakala (Sialkot), held the Punjab and for a time Gwalior, until the Aulikara Yashodharman, perhaps with the Gupta king Narasimhagupta, defeated him in about 528. Mihirakula withdrew to Kashmir and Gandhara. The invasions hastened the break-up of the Gupta Empire into regional kingdoms."
+countries: [in, pk]
+sides:
+  - id: gup
+    name: Gupta Empire
+    polities: [gupta-empire]
+    ink: orange
+    moves: Gupta moves
+    success: Gupta success
+  - id: aul
+    name: Aulikaras of Dashapura
+    polities: [aulikaras]
+    ink: gold
+    moves: Aulikara moves
+    success: Aulikara success
+  - id: hun
+    name: Hunas
+    polities: [kidarites, alchon-huns]
+    ink: brown
+    moves: Huna moves
+    success: Huna success
+notes:
+  - "The Huna kings are known from a few inscriptions and coins, from the Chinese pilgrims Song Yun (about 520) and Xuanzang (about 630) and from the 12th-century Kashmiri chronicle Rajatarangini; the later accounts mix legend with history. Which Hunas Skandagupta fought is uncertain (most historians think of the Kidarites), and the dates of Toramana and Mihirakula are approximate."
+  - "Xuanzang tells that Mihirakula was defeated and captured by Baladitya, king of Magadha, often identified with the Gupta Narasimhagupta; the inscriptions credit Yashodharman. How the two accounts relate, and whether the two kings fought together, is debated."
+sources:
+  - title: Alchon Huns (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Alchon_Huns
+  - title: Huna people (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Huna_people
+  - title: Skandagupta (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Skandagupta
+  - title: Toramana (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Toramana
+  - title: Mihirakula (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mihirakula
+  - title: Yashodharman (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Yashodharman
+  - title: Battle of Sondani (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Sondani
+  - title: "Hans T. Bakker, The Alkhan: A Hunnic People in South Asia (Barkhuis, 2020)"
+  - title: "Upinder Singh, A History of Ancient and Early Medieval India (Pearson, 2008)"
+steps:
+  - title: Skandagupta and the Hunas
+    date: c. 455–458
+    when: "455"
+    borders: "455"
+    countries: [in, pk]
+    view:
+      center: [76.5, 28.0]
+      size: [2400, 1700]
+    body:
+      - "The last years of Kumaragupta I were troubled. His son Skandagupta, who came to the throne in about 455, says in his Bhitari pillar inscription that he restored “the fallen fortunes of his family”, spending a night on the bare ground before defeating enemies whom many read as the Pushyamitras, a people of the Narmada region. The same inscription says that he met the Hunas in battle and that the earth shook with his arms."
+      - "The Hunas had crossed the Hindu Kush and advanced as far as the Indus. They were probably the Kidarites, who ruled Gandhara after losing Bactria. The Junagadh rock inscription in Saurashtra, dated 457–458, celebrates Skandagupta’s victory over foreigners, mlechchhas, which may be this war. For a generation the Gupta frontier held."
+    facts:
+      - [Skandagupta, "r. c. 455–467"]
+      - [Inscriptions, "Bhitari pillar; Junagadh rock (457–458)"]
+      - [Opponents, "probably Kidarites"]
+    markers:
+      - kind: event
+        side: gup
+        name: Bhitari
+        date: c. 455–467
+        text: Skandagupta’s pillar inscription here records his victory over the Hunas.
+        lonlat: [83.17, 25.56]
+      - kind: event
+        side: gup
+        name: Junagadh
+        date: 457–458
+        text: Skandagupta’s inscription on the rock of Ashoka and Rudradaman praises his victory over foreigners.
+        lonlat: [70.46, 21.52]
+      - kind: battle
+        side: gup
+        name: Huna invasion repulsed
+        date: c. 455–460
+        text: The Hunas advanced as far as the Indus; where they were fought is not known.
+        lonlat: [72.5, 31.0]
+        lp: l
+    arrows:
+      - side: hun
+        phase: 1
+        via: [[71.6, 34.0], [72.4, 32.8], [72.6, 31.3]]
+      - side: gup
+        phase: 2
+        label: Skandagupta
+        via: [[81.8, 25.4], [79.0, 27.0], [75.5, 29.5], [73.0, 31.0]]
+  - title: The Alchons in the Punjab
+    date: c. 480–500
+    when: "480"
+    borders: "495"
+    countries: [pk, in]
+    view:
+      center: [72.5, 32.5]
+      size: [1100, 900]
+    body:
+      - "After Skandagupta’s death in about 467 the Gupta succession passed among his half-brother’s descendants, and their hold on the west weakened. North of the Hindu Kush the Hephthalites had replaced the Kidarites. South of it the Alchon Huns, who had ruled Kabulistan since the late 4th century and struck coins with the face of their king Khingila, moved into Gandhara and the Punjab, putting an end to the Kidarite rulers there."
+      - "Their king Toramana is named, with the Indian title of “king of kings” and his own Huna titles, in an inscription at Kura in the Salt Range recording the gift of a Buddhist monastery. The Punjab became the base of Alchon power in India, with its capital at Sakala, today’s Sialkot."
+    facts:
+      - [Alchon kings, "Khingila, then Toramana (c. 493–515)"]
+      - [Inscription, "Kura, Salt Range"]
+      - [Capital in India, "Sakala (Sialkot)"]
+    markers:
+      - kind: taken
+        side: hun
+        name: Gandhara
+        date: late 5th century
+        text: The Alchons took Gandhara from the last Kidarite rulers, who still sent an embassy to China in 477.
+        lonlat: [71.9, 34.1]
+      - kind: event
+        side: hun
+        name: Kura
+        date: c. 495–500
+        text: An inscription of the reign of Toramana records the gift of a Buddhist monastery.
+        lonlat: [72.9, 32.65]
+        lp: l
+      - kind: capital
+        side: hun
+        name: Sakala
+        date: c. 500
+        text: Sialkot, the Alchon capital in the Punjab.
+        lonlat: [74.53, 32.49]
+    arrows:
+      - side: hun
+        label: Alchon Huns
+        via: [[69.2, 34.55], [70.6, 34.2], [71.9, 34.05], [73.0, 33.3], [74.4, 32.55]]
+    areas:
+      - style: gained
+        side: hun
+        label: Taken by the Alchons (approximate)
+        atoms: [PK-KP, PK-IS, PK-PB!]
+  - title: Toramana in Malwa
+    date: c. 497–510
+    when: "500"
+    borders: "510"
+    countries: [in]
+    view:
+      center: [77.5, 25.5]
+      size: [1600, 1300]
+    body:
+      - "Around 500 Toramana led his army deep into India. His seals, one with the words “king of the Hunas”, were found at Kaushambi on the Yamuna, which may have been sacked in about 497–500. In eastern Malwa, at Eran, a colossal stone boar carved for Vishnu bears an inscription dated in the first year of “the king of kings Toramana”: the local ruler Dhanyavishnu, whose brother had served the Guptas, now acknowledged the Huna king."
+      - "A copper-plate grant from Sanjeli in eastern Gujarat, dated about 502–503, shows Toramana’s rule reaching into western India. For a few years the Alchons were overlords of much of the land between the Indus and the Yamuna and of Malwa."
+    facts:
+      - [Eran boar inscription, "first regnal year of Toramana"]
+      - [Sanjeli grant, "c. 502–503"]
+      - [Kaushambi, "seals of Toramana; perhaps sacked c. 497–500"]
+    markers:
+      - kind: taken
+        side: hun
+        name: Eran
+        date: c. 500–505
+        text: The boar of Vishnu here bears an inscription of Toramana’s first year.
+        lonlat: [78.2, 24.09]
+      - kind: taken
+        side: hun
+        name: Kaushambi
+        date: c. 497–500
+        text: Toramana’s seals were found here; the city was probably sacked.
+        lonlat: [81.38, 25.34]
+      - kind: event
+        side: hun
+        name: Sanjeli
+        date: c. 502–503
+        text: A copper-plate grant of the reign of Toramana.
+        lonlat: [74.03, 22.98]
+        lp: l
+    arrows:
+      - side: hun
+        phase: 1
+        label: Toramana
+        via: [[74.4, 32.4], [76.0, 30.0], [77.5, 27.5], [78.2, 24.2]]
+      - side: hun
+        phase: 2
+        via: [[77.6, 27.4], [79.5, 26.2], [81.3, 25.4]]
+      - side: hun
+        phase: 2
+        via: [[78.1, 24.0], [76.0, 23.4], [74.1, 23.0]]
+    areas:
+      - style: occupied
+        side: hun
+        label: Under Toramana (approximate)
+        atoms: [IN-PB, IN-HR, IN-DL, IN-RJ!, IN-MP~malwa, IN-MP~bhopal, IN-MP~gwalior]
+  - title: Eran and Dashapura
+    date: 510–515
+    when: "510"
+    borders: "515"
+    countries: [in]
+    view:
+      center: [76.8, 24.0]
+      size: [900, 700]
+    body:
+      - "In 510 a “great and famous battle” was fought at Eran. A memorial pillar records that Goparaja, a chief who had come there with the Gupta king Bhanugupta, was killed fighting and that his wife followed him onto the funeral pyre, the earliest dated record of the practice. The enemy is not named, but the battle is generally linked with the Huna invasion."
+      - "Toramana’s decisive defeat came further west. An inscription found at Risthal in 1983 tells that Prakashadharman, the Aulikara king of Dashapura (Mandsaur), defeated Toramana in about 515 and took the women of his harem. Toramana died soon after, and his son Mihirakula succeeded him. Where Dashapura’s lands ran is not known, and the map keeps Malwa Hunnic until about 528."
+    facts:
+      - [Battle of Eran, "510; Goparaja killed"]
+      - [Risthal inscription, "Prakashadharman defeats Toramana, c. 515"]
+      - [Death of Toramana, "c. 515"]
+    markers:
+      - kind: battle
+        side: none
+        name: Eran
+        date: "510"
+        text: Goparaja was killed in a great battle here, fighting with the Gupta king Bhanugupta.
+        lonlat: [78.2, 24.09]
+      - kind: battle
+        side: aul
+        name: Defeat of Toramana
+        date: c. 515
+        text: Prakashadharman of Dashapura defeated Toramana, according to the Risthal inscription; the battlefield is not known.
+        lonlat: [75.35, 24.0]
+        lp: b
+      - kind: capital
+        side: aul
+        name: Dashapura
+        date: c. 515
+        text: Mandsaur, the Aulikara capital.
+        lonlat: [75.07, 24.07]
+        lp: l
+    arrows:
+      - side: aul
+        label: Prakashadharman
+        via: [[75.1, 24.1], [75.3, 24.0]]
+      - side: gup
+        label: Bhanugupta
+        via: [[79.5, 24.6], [78.3, 24.1]]
+  - title: Mihirakula
+    date: c. 515–528
+    when: "520"
+    borders: "520"
+    countries: [pk, in]
+    view:
+      center: [75.0, 29.5]
+      size: [1700, 1500]
+    body:
+      - "Mihirakula ruled from Sakala over the Punjab and Gandhara. The Chinese monk Song Yun, who reached the north-west in about 520, describes a Huna king there with a great army and war elephants, at war with the king of Kashmir, and who “believed in no religion”; the Alexandrian traveller Cosmas Indicopleustes heard of a White Hun king of India called Gollas. Buddhist writers remember Mihirakula as a destroyer of monasteries, though the evidence of such persecution is disputed."
+      - "His rule reached into central India: an inscription in a sun temple at Gwalior is dated in his fifteenth year. The Gupta kings in the east and the Aulikaras of Malwa remained his rivals."
+    facts:
+      - [Mihirakula, "r. c. 515–542"]
+      - [Gwalior inscription, "15th regnal year"]
+      - [Visitors, "Song Yun (c. 520); Cosmas Indicopleustes"]
+    markers:
+      - kind: capital
+        side: hun
+        name: Sakala
+        date: c. 515–528
+        text: Mihirakula’s capital, according to Xuanzang.
+        lonlat: [74.53, 32.49]
+      - kind: event
+        side: hun
+        name: Gwalior
+        date: c. 520s
+        text: An inscription in a sun temple is dated in the fifteenth year of Mihirakula.
+        lonlat: [78.18, 26.22]
+      - kind: event
+        side: hun
+        name: Gandhara
+        date: c. 520
+        text: Song Yun met the Huna king here, at war with Kashmir.
+        lonlat: [71.9, 34.1]
+        lp: l
+  - title: Sondani
+    date: c. 528
+    when: "528"
+    borders: "530"
+    countries: [in, pk]
+    view:
+      center: [77.0, 28.5]
+      size: [1900, 1700]
+    body:
+      - "Prakashadharman’s successor Yashodharman of Dashapura defeated Mihirakula in about 528. His victory pillars at Sondani, near Mandsaur, boast that Mihirakula paid homage at his feet, “his forehead pained by being bent low by the strength of his arm”. Xuanzang tells a version in which Baladitya, king of Magadha, perhaps the Gupta Narasimhagupta, defeated and captured Mihirakula and spared his life at his mother’s request."
+      - "Mihirakula lost the plains. According to Xuanzang he went to Kashmir, where he seized the throne and then Gandhara; the Rajatarangini also places him among the kings of Kashmir. Yashodharman claimed lands from the Brahmaputra to the western ocean, but his power did not outlast him, and the Guptas were left with Magadha. Northern India passed to regional dynasties: the Maukharis, the Later Guptas, the Maitrakas and others."
+    facts:
+      - [Battle of Sondani, "c. 528, Aulikara victory"]
+      - [Victor, "Yashodharman of Dashapura, perhaps with Narasimhagupta"]
+      - [Mihirakula afterwards, "in Kashmir and Gandhara until c. 542"]
+    markers:
+      - kind: battle
+        side: aul
+        name: Sondani
+        date: c. 528
+        text: Yashodharman’s victory pillars record that Mihirakula bowed before him.
+        lonlat: [75.12, 24.06]
+        lp: b
+      - kind: event
+        side: gup
+        name: Magadha
+        date: c. 528
+        text: Xuanzang says Baladitya of Magadha defeated and captured Mihirakula.
+        lonlat: [85.14, 25.6]
+      - kind: event
+        side: hun
+        name: Kashmir
+        date: after c. 528
+        text: Mihirakula withdrew here and, says Xuanzang, seized the throne.
+        lonlat: [74.8, 34.08]
+    arrows:
+      - side: aul
+        label: Yashodharman
+        via: [[75.1, 24.1], [75.6, 26.5], [76.5, 29.0]]
+      - side: hun
+        label: Mihirakula
+        via: [[74.5, 32.5], [74.6, 33.3], [74.8, 34.0]]
+    areas:
+      - style: lost
+        side: hun
+        label: Lost by the Hunas (approximate)
+        atoms: [IN-PB, IN-HR, IN-DL, IN-RJ!, IN-MP~malwa, IN-MP~gwalior]

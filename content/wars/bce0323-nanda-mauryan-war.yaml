@@ -1,0 +1,78 @@
+id: nanda-mauryan-war
+name: Nanda–Mauryan War
+start: "c. -323"
+end: "c. -321"
+tier: B
+summary: "The war in which Chandragupta Maurya, guided by the Brahmin Chanakya (Kautilya), overthrew Dhana Nanda, the last king of the Nanda dynasty of Magadha, and founded the Maurya Empire. The Nandas ruled the whole Ganges plain from Pataliputra and were famous for their wealth and their great army, which Greek writers put at 200,000 foot, 20,000 horse, 2,000 chariots and 3,000 or more elephants, but were hated for their low birth and their taxes. Chandragupta, a young man of obscure origin who, Plutarch says, had seen Alexander in the Punjab, raised an army among the peoples of the north-west, where Macedonian rule was collapsing after Alexander’s death. The Buddhist and Jain traditions say that his first attack on the heart of Magadha failed and that he then took the frontier lands first. About 321 BCE he took Pataliputra; Dhana Nanda was killed or driven out. Within a few years Chandragupta also held the Punjab and the Indus, whose last Macedonian commanders left by 316 BCE, and ruled an empire from the Indus to Bengal."
+countries: [in, pk]
+sides:
+  - id: mau
+    name: Chandragupta Maurya
+    polities: [mauryan-empire]
+    ink: green
+    moves: Mauryan moves
+    success: Mauryan success
+  - id: nan
+    name: Nanda Empire (Magadha)
+    polities: [magadha]
+    ink: purple
+    moves: Nanda moves
+    success: Nanda success
+notes:
+  - Almost nothing is known of the war itself. The Greek and Latin writers (Plutarch, Justin) say that Chandragupta freed India from the Macedonians and then made himself king; the Indian accounts, the drama Mudrarakshasa, the Puranas, and Buddhist and Jain works, were written centuries later and give Chanakya the leading part. Whether Chandragupta took the Punjab before or after Magadha is debated, and all dates are approximate.
+sources:
+  - title: Nanda–Mauryan War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Nanda%E2%80%93Mauryan_War
+  - title: Chandragupta Maurya (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Chandragupta_Maurya
+  - title: Nanda Empire (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Nanda_Empire
+  - title: "Romila Thapar, Early India: From the Origins to AD 1300 (Allen Lane, 2002)"
+  - title: "Plutarch, Life of Alexander, 62; Justin, Epitome of Pompeius Trogus, 15.4"
+steps:
+  - title: The rising in the north-west
+    date: c. 323–322 BCE
+    when: "-323"
+    borders: "-322"
+    countries: [pk, in]
+    body:
+      - When Alexander left India in 325 BCE he left the Punjab and the Indus in the hands of satraps, Macedonian garrisons and the vassal kings Porus and Ambhi. His satrap Philip was murdered by mercenaries that year, and after Alexander died in Babylon in June 323 BCE the Indian provinces were all but abandoned by the generals who fought over his empire. Justin says that Sandrocottus, as the Greeks called Chandragupta, raised the Indians against the Macedonian governors and killed them.
+      - According to the Indian tradition, Chandragupta was raised by Chanakya, a Brahmin of Taxila who had been insulted at the Nanda court and swore to destroy the dynasty. The Buddhist and Jain stories tell how their first strike at the centre of Magadha failed, and how Chandragupta, like a child who burns its fingers on the middle of a hot cake, then took the frontier lands and their peoples first. His army included men of the north-western peoples and, the Mudrarakshasa says, Greek, Saka and Kamboja soldiers.
+    facts:
+      - [Death of Alexander, "June 323 BCE"]
+      - [Leaders, "Chandragupta Maurya and Chanakya (Kautilya)"]
+    markers:
+      - kind: event
+        side: mau
+        name: Taxila
+        date: c. 323 BCE
+        text: The city of the north-west where, in the Indian tradition, Chanakya taught; the Punjab was Chandragupta’s first base.
+        lonlat: [72.83, 33.75]
+      - kind: capital
+        side: nan
+        name: Pataliputra
+        date: c. 323 BCE
+        text: The capital of the Nanda kings on the Ganges.
+        lonlat: [85.14, 25.61]
+  - title: Pataliputra
+    date: c. 321 BCE
+    when: "-321"
+    borders: "-321"
+    countries: [in]
+    body:
+      - About 321 BCE Chandragupta and Chanakya advanced on Magadha and took Pataliputra. The Buddhist Milindapanha names a Nanda general, Bhaddasala, who was defeated; the Puranas say that Chanakya uprooted the Nandas and anointed Chandragupta king. The last Nanda king, Dhana Nanda, was killed or allowed to leave with what he could carry, as the later stories differ.
+      - Chandragupta took over the whole Nanda empire, from the Ganges delta to Malwa. In the next years he took the Indus lands, where Eudemus and Peithon, the last Macedonian commanders, left with their troops in 317–316 BCE, and later Gujarat and the Deccan. When Seleucus I crossed the Indus about 305 BCE, he met the army of a great empire.
+    facts:
+      - [Pataliputra taken, "about 321 BCE"]
+      - [Last Nanda king, Dhana Nanda]
+    markers:
+      - kind: taken
+        side: mau
+        name: Pataliputra
+        date: c. 321 BCE
+        text: Taken by Chandragupta; it became the capital of the Maurya Empire.
+        lonlat: [85.14, 25.61]
+    arrows:
+      - side: mau
+        label: Chandragupta
+        via: [[75.5, 30.5], [77.5, 29.3], [80.3, 27.0], [83.0, 25.8], [85.0, 25.6]]

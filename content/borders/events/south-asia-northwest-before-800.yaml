@@ -1,0 +1,378 @@
+# Pakistan, Kashmir and Ladakh, Himachal Pradesh, the Punjab, Haryana, Delhi,
+# Rajasthan and Gujarat from 3000 BCE to 800 (curated range "South Asia before
+# 800" in curated.yaml). The Ganges, Bengal and the north-east are in
+# south-asia-north-east-before-800.yaml, the Deccan, the south and Sri Lanka in
+# south-asia-south-before-800.yaml; from 800 south-asia.yaml takes over.
+# Polities that start here are in content/polities/south-asia-northwest-before-800.yaml.
+#
+# How the map is drawn:
+# - Inside the range keyframes are ignored: every owner comes from these events,
+#   and an atom no event gives an owner is plain land. The first event, in
+#   3000 BCE, gives every atom here no owner.
+# - The Indus (Harappan) civilisation (about 2600–1900 BCE) is known from
+#   archaeology only: its script is not read and no source names a state, so
+#   no atom has an owner before the mahajanapadas, the "great realms" of the
+#   Buddhist and Jain texts (about 600 BCE). The kingdoms of the Vedic texts
+#   and the epics are left out.
+# - Dates before about 300 BCE are approximate, and the dates of the Indo-Greek,
+#   Saka, Indo-Parthian and Kushan kings are disputed; the map follows the
+#   mainstream dates (Kanishka's accession about 127) and the dates of
+#   central-asia-before-800.yaml for conquests that span Afghanistan.
+# - Atoms are provinces; a province changes hands with its main town, so lines
+#   are approximate. The ancient regions, by atom: Gandhara is Khyber
+#   Pakhtunkhwa (the Peshawar valley, Swat and Hazara); Taxila and the upper
+#   Punjab (Sagala, Lahore) are PK-PB! with Islamabad; Multan (the Malli) and
+#   Bahawalpur go together; Sindh is Sindhu-Sauvira, the lower Indus with the
+#   delta (Patalene); Quetta and Pishin (PK-BA~north) go with Arachosia; the
+#   rest of Balochistan (PK-BA!) is Gedrosia, Makran and Turan. Kashmir is the
+#   valley (IN-JK!) with Azad Kashmir (Punch and Rajapuri). In Rajasthan, Marwar
+#   is the land of Bhinmal and Mandor, IN-RJ! the land of Bairat and Sambhar;
+#   in Gujarat, IN-GJ! is the mainland (Anarta and Lata, with Bharuch).
+# - No owner throughout: the tribal hills west of the Indus (PK-TA), the Chagai
+#   desert (PK-BA~chagai). The Thar (Jaisalmer, Bikaner) and Kutch have an owner
+#   only when a polity is known to have held them: Kutch under the Western
+#   Satraps and the Guptas, the desert under the Pratiharas. Ladakh and Aksai
+#   Chin have none until the Tibetan Empire, Gilgit and Baltistan none until
+#   the Patola Shahis.
+# - Republics (gana-sanghas) ruled by an assembly over a land of their own pass
+#   the state test: the Yaudheyas (Haryana) and the Malavas (around Jaipur) are
+#   drawn while their coins and inscriptions show them independent. Smaller
+#   ones (the Arjunayanas, Audumbaras, Shibis) and the kingdoms of Porus and
+#   of the Peshawar valley chiefs in Alexander's time are not shown, nor are
+#   the Takka and Jalandhara kingdoms that Xuanzang describes in the 630s.
+# - Small vassals take their overlord's fill: Taxiles and Porus under
+#   Alexander, the Saka kings of Turan (the Paratarajas), the Gurjaras of Lata
+#   under the Chalukyas, the Chapas and Saindhavas of Saurashtra. The Maitrakas
+#   keep their own polity under Harsha.
+# - Short occupations and raids are left out: the Indo-Greek recovery of
+#   Gandhara under Apollodotus II and Hippostratus, the raids of Menander to
+#   the Ganges, Rudradaman's war with the Yaudheyas, the revolt of Jai Singh in
+#   Sindh (about 715–723), the Arab raids into Gujarat and Rajasthan
+#   (about 725–738), Lalitaditya of Kashmir's campaigns (about 724–760) and the
+#   Tang army in Gilgit (747 to about 751).
+
+- date: "-3000"
+  note: "About 3000 BCE. Farming villages of the Early Harappan cultures spread over the Indus plain, Balochistan and Gujarat; from about 2600 BCE they grow into the cities of the Indus civilisation (Harappa, Mohenjo-daro, Ganweriwala, Rakhigarhi, Dholavira, Lothal), known from archaeology only. No source names a state there, and none is shown."
+  owners:
+    none: [PK-SD, PK-PB~multan, PK-PB~bahawalpur, PK-PB!, PK-IS, PK-KP, PK-TA, PK-BA!, PK-BA~north, PK-BA~chagai, PK-GB, PK-JK, IN-JK!, IN-JK~jammu, IN-LA, KAS+00?, IN-HP, IN-PB, IN-CH, IN-HR, IN-DL, IN-RJ~bikaner, IN-RJ~jaisalmer, IN-RJ~marwar, IN-RJ~mewar, IN-RJ~hadoti, IN-RJ!, IN-GJ!, IN-GJ~kutch, IN-GJ~saurashtra, IN-DH]
+
+# ---- The mahajanapadas and the Persians, about 600–330 BCE
+- date: "c. -600"
+  note: "About 600 BCE. The Buddhist and Jain texts list sixteen mahajanapadas, great realms of northern India. Two lie here: Gandhara, with its capital at Taxila and King Pukkusati in the Buddhist texts, holds the Peshawar valley and the land across the Indus; Kuru, by now a smaller kingdom than in the Vedic texts, holds the land around Indraprastha between the Yamuna and the Sutlej."
+  owners:
+    gandhara: [PK-KP, PK-PB!, PK-IS]
+    kuru: [IN-HR, IN-DL]
+- date: "c. -545"
+  note: "About 545 BCE. In campaigns of about 545–540 BCE Cyrus the Great wins the east of Iran; Arachosia and Maka (Makran, on the Gulf of Oman) are satrapies of the Persian Empire in the inscription of Darius I at Behistun (about 520 BCE)."
+  owners:
+    achaemenid-empire: [PK-BA~north, PK-BA!]
+- date: "c. -518"
+  note: "About 518 BCE. Gandhara is a Persian province by the Behistun inscription (about 520 BCE), and may have been taken by Cyrus; Darius I adds Hindush, the land of the Indus, named in his inscriptions from about 515 BCE. Where Hindush lay is disputed (the lower Indus, or the Punjab with Taxila); the map gives the Persians the Indus valley down to Multan and the delta. Darius sends Scylax of Caryanda down the Indus to the sea."
+  owners:
+    achaemenid-empire: [PK-KP, PK-PB!, PK-IS, PK-PB~multan, PK-PB~bahawalpur, PK-SD]
+- date: "c. -380"
+  note: "About 380 BCE. Persian rule over the Indus lands weakens; Indian troops still fight for Darius III at Gaugamela (331 BCE). When Alexander arrives (327 BCE), Taxila has its own king, Ambhi (Taxiles), whose kingdom is drawn as Gandhara; the Peshawar valley and Sindh are divided among local rulers and peoples, and Porus rules east of the Jhelum (not shown as states)."
+  owners:
+    gandhara: [PK-PB!, PK-IS]
+    none: [PK-KP, PK-PB~multan, PK-PB~bahawalpur, PK-SD]
+- date: "c. -345"
+  note: "About 345 BCE. Mahapadma Nanda of Magadha builds an empire over the Ganges plain; the Puranas count the Kurus among the old ruling houses he ended. How far west Nanda rule reached is not known."
+  owners:
+    magadha: [IN-HR, IN-DL]
+
+# ---- Alexander and the Mauryas, 330–185 BCE
+- date: "-330-07"
+  note: "July 330 BCE. With the death of Darius III his eastern satrapies are drawn as Alexander's, as in Afghanistan; he passes through Arachosia in the winter of 330–329 BCE, after its satrap Barsaentes has fled to India. Gedrosia (Makran) goes with them; Alexander crosses it only in 325 BCE."
+  owners:
+    macedon: [PK-BA~north, PK-BA!]
+- date: "-326-05"
+  note: "May 326 BCE. Alexander, who crossed the Hindu Kush in 327 BCE and in the winter of 327–326 BCE fought his way through the Kunar and Swat valleys and took the rock of Aornos (while Hephaestion took Peucelaotis on the Kabul river), has received the submission of Taxiles; at the Hydaspes (Jhelum) he defeats Porus, whom he leaves as king under Macedonian rule."
+  owners:
+    macedon: [PK-KP, PK-PB!, PK-IS]
+- date: "-325-02"
+  note: "Early 325 BCE. Sailing down the Jhelum and the Chenab, Alexander has stormed the towns of the Malli around Multan in the winter of 326–325 BCE, and was nearly killed in one of them."
+  owners:
+    macedon: [PK-PB~multan, PK-PB~bahawalpur]
+- date: "-325-07"
+  note: "July 325 BCE. Going down the Indus, Alexander has subdued the kings of Sindh (Musicanus, Oxycanus, Sambus) and reaches Patala in the delta. Peithon is made satrap of the lower Indus. In the autumn Alexander marches back through the desert of Gedrosia."
+  owners:
+    macedon: [PK-SD]
+- date: "c. -321"
+  note: "About 321 BCE. Chandragupta Maurya overthrows the last Nanda king and takes Magadha and its empire: the Maurya Empire."
+  owners:
+    mauryan-empire: [IN-HR, IN-DL]
+- date: "c. -317"
+  note: "About 317 BCE. The last Macedonian commanders leave the Indus: Eudemus takes his troops and elephants west to Eumenes, and Peithon, son of Agenor, withdraws west in 316 BCE. Chandragupta takes the Punjab, Gandhara and Sindh."
+  owners:
+    mauryan-empire: [PK-KP, PK-PB!, PK-IS, PK-PB~multan, PK-PB~bahawalpur, PK-SD, IN-PB, IN-CH]
+- date: "-316"
+  note: "After the defeat of Eumenes (316 BCE) Antigonus the One-Eyed is master of Asia; he leaves Sibyrtius in his satrapy of Arachosia and Gedrosia."
+  owners:
+    kingdom-of-antigonus: [PK-BA~north, PK-BA!]
+- date: "c. -308"
+  note: "About 308 BCE. Seleucus I brings the upper satrapies under his rule (about 308–305 BCE)."
+  owners:
+    seleucid-kingdom: [PK-BA~north, PK-BA!]
+- date: "c. -303"
+  note: "About 303 BCE. After a war with Chandragupta (305–303 BCE), Seleucus gives him Arachosia, Gedrosia and the Paropamisadae in exchange for 500 war elephants."
+  owners:
+    mauryan-empire: [PK-BA~north, PK-BA!]
+- date: "c. -300"
+  note: "About 300 BCE. By the end of Chandragupta's reign (about 297 BCE) the Mauryas rule the west: his governor Pushyagupta builds the Sudarshana lake at Girnar in Saurashtra, as Rudradaman's inscription there recalls, and Ashoka later sets up his edicts at Girnar, at Bairat near Jaipur and at Sopara on the Konkan coast. The Thar and Kutch are not held."
+  owners:
+    mauryan-empire: [IN-GJ!, IN-GJ~saurashtra, IN-DH, IN-RJ!, IN-RJ~mewar, IN-RJ~hadoti]
+- date: "c. -232"
+  note: "After the death of Ashoka (about 232 BCE) the Mauryas lose the lands beyond the Indus valley; who held Arachosia and Gedrosia afterwards is not known."
+  owners:
+    none: [PK-BA~north, PK-BA!]
+- date: "c. -185"
+  note: "About 185 BCE. Pushyamitra Shunga kills the last Maurya king, Brihadratha. The Shungas keep the Ganges plain and Malwa; the Maurya lands in the Punjab, Sindh, Haryana, Rajasthan and Gujarat are lost, and who ruled them in the next decades is not known."
+  owners:
+    none: [PK-PB~multan, PK-PB~bahawalpur, PK-SD, IN-PB, IN-CH, IN-HR, IN-DL, IN-GJ!, IN-GJ~saurashtra, IN-DH, IN-RJ!, IN-RJ~mewar, IN-RJ~hadoti]
+- date: "c. -185"
+  note: "Between about 190 and 180 BCE. Demetrius I of Bactria crosses the Hindu Kush and takes Arachosia, the Kabul valley and Gandhara with Taxila."
+  owners:
+    bactria: [PK-KP, PK-PB!, PK-IS, PK-BA~north]
+
+# ---- Indo-Greeks, Sakas and Parthians, 185 BCE–50
+- date: "c. -170"
+  note: "About 171 BCE. Eucratides I seizes the throne of Bactria; kings of the house of Euthydemus keep the lands south of the Hindu Kush: the Indo-Greek kingdom."
+  owners:
+    indo-greek-kingdom: [PK-KP, PK-PB!, PK-IS, PK-BA~north]
+- date: "c. -155"
+  note: "About 155 BCE. Menander I (about 155–130 BCE), the King Milinda of the Buddhist dialogue, rules from Sagala (Sialkot) over the Punjab up to the Beas and beyond; Strabo, after Apollodorus, says the Greeks also took Patalene, the Indus delta. His raids down the Ganges to Mathura and Pataliputra did not hold."
+  owners:
+    indo-greek-kingdom: [IN-PB, IN-CH, PK-PB~multan, PK-PB~bahawalpur, PK-SD]
+- date: "c. -150"
+  note: "About 150 BCE. In the hills between the Sutlej and the Yamuna the Kuninda kings strike coins of their own; most bear the name of Amoghabhuti (about 150–100 BCE)."
+  owners:
+    kunindas: [IN-HP]
+- date: "c. -150"
+  note: "About 150 BCE. The Malavas, a republic ruled by an assembly and usually linked with the Malli whom Alexander fought, strike coins inscribed “victory of the Malavas” at Malavanagara (Nagar, near Tonk)."
+  owners:
+    malavas: [IN-RJ!]
+- date: "c. -100"
+  note: "About 100 BCE. The Yaudheyas, a republic of the old Kuru land with its centre at Rohtak, win their freedom from the Indo-Greeks; their coins proclaim the “victory of the Yaudheyas”."
+  owners:
+    yaudheyas: [IN-HR, IN-DL]
+- date: "c. -100"
+  note: "About 100 BCE (the date is not known exactly). Arachosia passes from the Indo-Greek kings to Saka kings under Parthian overlordship."
+  owners:
+    parthian-empire: [PK-BA~north]
+- date: "c. -85"
+  note: "About 85 BCE. Maues, a Saka king who has come up the Indus, takes Gandhara and Taxila from the Indo-Greeks (the Taxila copper plate is dated in his reign). The Saka kings rule the Indus valley from Taxila to the delta; Indo-Greek kings hold on in the eastern Punjab."
+  owners:
+    indo-scythians: [PK-KP, PK-PB!, PK-IS, PK-PB~multan, PK-PB~bahawalpur, PK-SD]
+- date: "c. 10"
+  note: "About 10. Rajuvula, the Saka satrap of Mathura, ends the last Indo-Greek kingdom, that of Strato II in the eastern Punjab."
+  owners:
+    indo-scythians: [IN-PB, IN-CH]
+- date: "c. 20"
+  note: "About 19–20. Gondophares breaks with the Parthian king and takes over the Saka kingdom: his Indo-Parthian kingdom rules from Sakastan and Arachosia to Gandhara and Taxila (the Takht-i-Bahi inscription is dated in his reign) and down the Indus. The Periplus of the Erythraean Sea (about 60) still finds Parthian princes at Minnagara in Sindh."
+  owners:
+    suren-kingdom: [PK-BA~north, PK-KP, PK-PB!, PK-IS, PK-PB~multan, PK-PB~bahawalpur, PK-SD]
+
+# ---- The Kushans and the Western Satraps, 50–230
+- date: "c. 50"
+  note: "About the middle of the 1st century. Kujula Kadphises, founder of the Kushan Empire, takes the Kabul valley, Gandhara and Taxila from the Indo-Parthians."
+  owners:
+    kushan-empire: [PK-KP, PK-PB!, PK-IS]
+- date: "c. 90"
+  note: "About 90. Vima Takto and Vima Kadphises carry Kushan rule into India, over the eastern Punjab and Haryana to Mathura; the Yaudheya coins stop. The dates of the Kushan kings are disputed."
+  owners:
+    kushan-empire: [IN-PB, IN-CH, IN-HR, IN-DL]
+- date: "c. 110"
+  note: "Early in the 2nd century (the date is disputed). The Kshaharata satraps Bhumaka and Nahapana, Saka rulers of Gujarat, hold Barygaza (Bharuch) and Saurashtra, and take Malwa and the north-western Deccan from the Satavahanas. The Periplus of the Erythraean Sea names a king Nambanus at Barygaza, often taken to be Nahapana, which would put him half a century or more earlier."
+  owners:
+    western-satraps: [IN-GJ!, IN-GJ~saurashtra, IN-DH]
+- date: "c. 127"
+  note: "About 127. Kanishka succeeds; his empire reaches the middle Ganges and the lower Indus, where an inscription of his year 11 stands at Sui Vihar near Bahawalpur. Buddhist tradition places his council in Kashmir, and Kalhana's chronicle of Kashmir names him with Huvishka among its kings."
+  owners:
+    kushan-empire: [IN-JK!, PK-JK, PK-PB~multan, PK-PB~bahawalpur, PK-SD]
+- date: "c. 130"
+  note: "About 130. Chastana and his grandson Rudradaman, Western Satraps of Ujjain, rule Kutch: their inscriptions at Andhau are dated in year 52 of the Saka era."
+  owners:
+    western-satraps: [IN-GJ~kutch]
+- date: "c. 150"
+  note: "About 150. Rudradaman's inscription at Junagadh lists his lands: Anarta and Surashtra, Kutch, Maru (Marwar), Sindhu-Sauvira (Sindh with Multan), Aparanta and Malwa. He boasts of defeating the Yaudheyas and of twice defeating the Satavahana king."
+  owners:
+    western-satraps: [PK-SD, PK-PB~multan, PK-PB~bahawalpur, IN-RJ~marwar]
+- date: "c. 180"
+  note: "About 180. The Yaudheyas, with the Kunindas and the Arjunayanas, drive the Kushans out of the eastern Punjab; their new coins replace the Kharosthi script with Brahmi."
+  owners:
+    yaudheyas: [IN-HR, IN-DL, IN-PB, IN-CH]
+
+# ---- Sasanians, Guptas and Huns, 230–560
+- date: "c. 230"
+  note: "About 230. Ardashir I turns east: the kings of Turan and Makran submit to him, and Sasanian princes rule the Kushan lands of the Kabul valley and Gandhara as Kushanshahs. His grandson Narseh is king of “Hind, Sakastan and Turan up to the edge of the sea” (in Shapur I’s inscription at the Ka‘ba-ye Zartosht), which takes in the lower Indus. Kushan kings keep Taxila, the Punjab and Kashmir."
+  owners:
+    kushanshahr: [PK-KP]
+    sasanian-empire: [PK-BA~north, PK-BA!, PK-SD, PK-PB~multan, PK-PB~bahawalpur]
+- date: "c. 300"
+  note: "About 300. No Sasanian rule in Hind is attested after Narseh became king of kings (293); who ruled Sindh and Multan until the Rai dynasty is not known."
+  owners:
+    none: [PK-SD, PK-PB~multan, PK-PB~bahawalpur]
+- date: "c. 300"
+  note: "About 300. The Kuninda coins end, and the Kuninda kingdom is not heard of again."
+  owners:
+    none: [IN-HP]
+- date: "c. 400"
+  note: "About 400. The Yaudheyas and the Malavas, who paid tribute to Samudragupta (about 335–375), are not heard of as states after the 4th century; their lands are in the Gupta Empire."
+  owners:
+    gupta-empire: [IN-HR, IN-DL, IN-PB, IN-CH, IN-RJ!]
+- date: "c. 400"
+  note: "Between about 390 and 410. The Kidarites, Huns who have taken Bactria, conquer Gandhara and replace the last Kushan kings in Taxila, the Punjab and Kashmir."
+  owners:
+    kidarites: [PK-KP, PK-PB!, PK-IS, IN-JK!, PK-JK]
+- date: "c. 400"
+  note: "Between about 395 and 415. Chandragupta II defeats Rudrasimha III, the last of the Western Satraps, and takes Gujarat, Saurashtra and Malwa; Gupta silver coins of the Satrap type follow."
+  owners:
+    gupta-empire: [IN-GJ!, IN-GJ~saurashtra, IN-GJ~kutch, IN-DH, IN-RJ~marwar, IN-RJ~mewar, IN-RJ~hadoti]
+- date: "c. 415"
+  note: "About 415. The Traikutakas of Aparanta, the northern Konkan, take the coast south of Bharuch."
+  owners:
+    traikutakas: [IN-DH]
+- date: "c. 475"
+  note: "About 475. After Skandagupta (died about 467) the Guptas lose the west. Bhatarka, Gupta general in Saurashtra, founds the Maitraka dynasty at Valabhi; the first Maitrakas call themselves only senapati (general)."
+  owners:
+    maitrakas: [IN-GJ~saurashtra]
+    none: [IN-GJ!, IN-GJ~kutch]
+- date: "c. 489"
+  note: "About 489, by the Chachnama, a 13th-century Persian history and the only source for it. The Rai dynasty rules Sindh from Aror, with governors at Brahmanabad, Sehwan and Multan. No inscription or coin of the Rais is known for certain, and some historians doubt the account."
+  owners:
+    sindh: [PK-SD, PK-PB~multan, PK-PB~bahawalpur]
+- date: "c. 490"
+  note: "Late 5th century. The Alchon Huns, who have ruled Kabulistan since about 385, take Gandhara, Taxila and Kashmir from the Kidarites; the Kidarites still sent an embassy to China from Gandhara in 477."
+  owners:
+    alchon-huns: [PK-KP, PK-PB!, PK-IS, IN-JK!, PK-JK]
+- date: "c. 500"
+  note: "About 500. The Alchon king Toramana invades the Gupta Empire; his inscriptions are found at Kura in the Salt Range and at Eran in Malwa. The Gupta lands of the Punjab and Haryana fall to him, and Gupta rule in Rajasthan ends; who held Marwar, Mewar and Hadoti next is not known."
+  owners:
+    alchon-huns: [IN-PB, IN-CH, IN-HR, IN-DL, IN-RJ!]
+    none: [IN-RJ~marwar, IN-RJ~mewar, IN-RJ~hadoti]
+- date: "c. 530"
+  note: "About 530. Toramana's son Mihirakula is defeated by Yashodharman of Mandsaur (about 528) and by the Gupta king Narasimhagupta, and falls back from India to his capital Sagala and to Kashmir."
+  owners:
+    none: [IN-PB, IN-CH, IN-HR, IN-DL, IN-RJ!]
+- date: "c. 550"
+  note: "About 550. The Kalachuris of Mahishmati on the Narmada, under Krishnaraja, rule the coast south of Bharuch and the Gujarat mainland; grants of Shankaragana and Buddharaja are found there, the last at Sarsavni near Kheda (610)."
+  owners:
+    kalachuris-of-mahishmati: [IN-GJ!, IN-DH]
+- date: "c. 550"
+  note: "Mid-6th century. The Patola Shahis rule Gilgit (Little Palola), and at times Baltistan (Great Palola); Somana is the first king known."
+  owners:
+    patola-shahis: [PK-GB]
+
+# ---- Regional kingdoms, 560–711
+- date: "c. 560"
+  note: "About 560. After Mihirakula (died in the 540s) the Alchon kingdom breaks up. Kashmir has kings of its own, among them Pravarasena II, known from his coins, who founds Pravarapura (Srinagar); Taxila and the Punjab pass to local rulers (not shown as states)."
+  owners:
+    kashmir: [IN-JK!, PK-JK]
+    none: [PK-PB!, PK-IS]
+- date: "c. 580"
+  note: "About 580. Prabhakaravardhana makes the Pushyabhutis of Thanesar a great power; he takes the title of maharajadhiraja and fights the Hunas."
+  owners:
+    pushyabhutis: [IN-HR, IN-DL]
+- date: "c. 600"
+  note: "About 600. The Alchon remnant in Gandhara merges with the Nezak shahs of Kapisa; when Xuanzang passes in 630, Gandhara has no king of its own and is ruled from Kapisa."
+  owners:
+    nezak-huns: [PK-KP]
+- date: "606"
+  note: "Harsha succeeds his brother at Thanesar and soon rules from Kannauj over most of northern India; the kings of Jalandhara and the eastern Punjab are his subordinates."
+  owners:
+    pushyabhutis: [IN-PB, IN-CH]
+- date: "c. 612"
+  note: "About 612. Pulakeshin II of Badami takes the Konkan and makes the Latas, Malavas and Gurjaras submit (Aihole inscription, 634); the coast south of Bharuch is ruled for the Chalukyas, later by a Chalukya branch at Navsari."
+  owners:
+    chalukyas: [IN-DH]
+- date: "c. 620"
+  note: "About 620. The Maitrakas of Valabhi rule the mainland of northern Gujarat, around Kheda; the Kalachuris lose it, and the Gurjaras of Bharuch hold Lata to the south under the Chalukyas."
+  owners:
+    maitrakas: [IN-GJ!]
+- date: "c. 625"
+  note: "About 625. Durlabhavardhana founds the Karkota dynasty of Kashmir. When Xuanzang visits (631), Taxila, Simhapura in the Salt Range, Urasa (Hazara), Punch and Rajapuri are subject to Kashmir."
+  owners:
+    kashmir: [PK-PB!, PK-IS]
+- date: "c. 628"
+  note: "About 628. Brahmagupta writes his astronomy at Bhillamala (Bhinmal) under King Vyaghramukha of the Chapa dynasty. Xuanzang calls the Gurjara kingdom of Bhinmal the second largest of western India."
+  owners:
+    gurjaras-of-bhinmal: [IN-RJ~marwar]
+- date: "c. 635"
+  note: "About 635. Xuanzang describes the hill kingdom of Kuluta (Kullu); the hills of Himachal and Jammu are divided among small rajas, each ruling his valley, such as Brahmapura (Chamba), where Meru Varman's inscriptions date from about 700."
+  owners:
+    punjab-hill-states: [IN-HP, IN-JK~jammu]
+- date: "644"
+  note: "The Arabs of Basra, having taken Kerman, defeat the king of Sindh's army at Rasil and take Makran; the caliph Umar forbids them to go further. The map gives the caliphate the whole province, though Turan and Kikan (around Kalat) resist Arab raids for decades."
+  owners:
+    rashidun: [PK-BA!]
+- date: "c. 646"
+  note: "About 646. The Guhilas rule in Mewar, around Nagda and Ahar: the Samoli inscription (646) names King Shiladitya, and the Nagda inscription (661) King Aparajita."
+  owners:
+    mewar: [IN-RJ~mewar]
+- date: "647"
+  note: "Harsha dies without an heir, and his empire breaks up; the eastern Punjab and Haryana are divided among local rulers (not shown as states)."
+  owners:
+    none: [IN-HR, IN-DL, IN-PB, IN-CH]
+- date: "651"
+  note: "Yazdegerd III, the last Sasanian king, is killed near Merv. Arachosia, with Pishin and the Quetta valley, falls to local rulers until the Zunbils."
+  owners:
+    none: [PK-BA~north]
+- date: "661"
+  note: "Mu’awiya is caliph after the murder of Ali: Makran passes to the Umayyads."
+  owners:
+    umayyad-caliphate: [PK-BA!]
+- date: "c. 665"
+  note: "About 665. Barha Tegin overthrows the last Nezak shah and founds the Turk Shahi dynasty, which rules from Kapisa and Kabul to Gandhara."
+  owners:
+    kabul-shahis: [PK-KP]
+- date: "c. 680"
+  note: "Between 680 and 683. Rutbil, elder brother of the Turk Shahi king, breaks away and rules Zabulistan and Arachosia: the Zunbils."
+  owners:
+    zunbils: [PK-BA~north]
+
+# ---- The Arabs in Sindh and the Rajput kingdoms, 711–800
+- date: "712-07"
+  note: "July 712. Muhammad ibn al-Qasim, sent by al-Hajjaj, takes the port of Debal (711) and goes up the Indus; Dahir, son of Chach, is killed at Rawar (June 712), and Brahmanabad and Aror fall. Sindh becomes an Umayyad province."
+  owners:
+    umayyad-caliphate: [PK-SD]
+- date: "713"
+  note: "Muhammad ibn al-Qasim takes Multan after a long siege."
+  owners:
+    umayyad-caliphate: [PK-PB~multan, PK-PB~bahawalpur]
+- date: "c. 727"
+  note: "About 727. The Korean monk Hyecho finds the lands of Ladakh under Tibetan rule; the Tibetan Empire, which took Zhangzhung in the 640s–660s, rules the western Himalaya."
+  owners:
+    tibet: [IN-LA, KAS+00?]
+- date: "c. 730"
+  note: "About 730. After the Arab governor of Sindh, al-Junayd, sacks Bhinmal (about 723–726), Nagabhata I founds the Pratihara kingdom at Jalore near Bhinmal; about 738 he and his allies throw back the Arabs, and he extends his rule to Mandor and Ujjain."
+  owners:
+    pratiharas: [IN-RJ~marwar]
+- date: "c. 736"
+  note: "About 736, by bardic tradition, Anangapala of the Tomaras founds Dhillika (Delhi). The Tomaras of Delhi rule the land between the Yamuna and the Sutlej; inscriptions show them later as vassals of the Pratiharas."
+  owners:
+    tomaras: [IN-DL, IN-HR]
+- date: "737"
+  note: "The Tibetans take Gilgit (737–738), and its Patola Shahi king pays homage to the Tibetan emperor; Baltistan is already under Tibet."
+  owners:
+    tibet: [PK-GB]
+- date: "750"
+  note: "The Abbasids defeat the last Umayyad caliph, Marwan II, on the Great Zab (January 750) and take over Sindh, Multan and Makran."
+  owners:
+    abbasid: [PK-SD, PK-PB~multan, PK-PB~bahawalpur, PK-BA!]
+- date: "c. 750"
+  note: "About 750. The Chahamanas (Chauhans) rule the land around the Sambhar lake (Shakambhari); their early kings are known only from later genealogies, and Durlabharaja I serves the Pratihara king Vatsaraja about 780."
+  owners:
+    chahamanas: [IN-RJ!]
+- date: "753"
+  note: "Dantidurga, who has taken Lata and Malwa as a Chalukya vassal, overthrows the Chalukyas of Badami: the Rashtrakuta Empire holds the coast south of Bharuch."
+  owners:
+    rashtrakutas: [IN-DH]
+- date: "c. 776"
+  note: "About 776. Shiladitya VI is the last known Maitraka king; Valabhi, weakened by Arab raids from the sea, falls, and how is not known. The Rashtrakutas of Lata take over the Gujarat mainland; in Saurashtra the Saindhavas and the Chapas of Wadhwan rule small kingdoms (not shown as states)."
+  owners:
+    rashtrakutas: [IN-GJ!]
+    none: [IN-GJ~saurashtra]
+- date: "c. 780"
+  note: "About 780. The Pratihara king Vatsaraja (about 775–800) brings much of Rajasthan under his rule, from the desert to Hadoti; the Jain Harivamsha (783) names him king of the west. He then fights the Palas for Kannauj."
+  owners:
+    pratiharas: [IN-RJ~jaisalmer, IN-RJ~bikaner, IN-RJ~hadoti]

@@ -455,6 +455,9 @@ they ever border, keeping curated colours.
   | 3000 BCE–800 | Iran | `iran-before-800.yaml` |
   | 3000 BCE–800 | Afghanistan, Uzbekistan, Turkmenistan, Tajikistan and Kyrgyzstan | `central-asia-before-800.yaml` |
   | 3000 BCE–800 | Georgia, Armenia, Azerbaijan and the northern Caucasus (Dagestan, Chechnya, Ingushetia, North Ossetia, Kabardino-Balkaria, Karachay-Cherkessia, Adygea) | `caucasus-before-800.yaml` |
+  | 3000 BCE–800 | Pakistan, Kashmir and Ladakh, Himachal Pradesh, Punjab, Haryana, Delhi, Rajasthan and Gujarat | `south-asia-northwest-before-800.yaml` |
+  | 3000 BCE–800 | The Ganges plain, Madhya Pradesh, Chhattisgarh, Odisha, Bengal and Bangladesh, the north-east, Nepal and Bhutan | `south-asia-north-east-before-800.yaml` |
+  | 3000 BCE–800 | The Deccan and south India, the Andaman and Nicobar Islands, Lakshadweep, the Maldives and Sri Lanka | `south-asia-south-before-800.yaml` |
   | 800–today | Syria, Lebanon, Israel, Palestine, Jordan, Egypt | `levant.yaml` |
   | 800–today | Iran (without Azerbaijan before 1801), Iraq, Afghanistan, Uzbekistan, Turkmenistan, Tajikistan, Kyrgyzstan | `iran-central-asia.yaml` (`russia.yaml` for 1991) |
   | 1801–today | Iranian Azerbaijan (East and West Azerbaijan, Ardabil) | `iran-central-asia.yaml` |

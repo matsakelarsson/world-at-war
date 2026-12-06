@@ -1,0 +1,103 @@
+id: kushan-conquests-in-northern-india
+name: Kushan conquests in northern India
+start: "c. 90"
+end: "c. 130"
+tier: B
+summary: "The wars in which the Kushan kings, masters of Bactria and the Kabul valley under Kujula Kadphises, carried their empire across the Punjab into the Ganges valley. Kujula’s son Vima Takto and grandson Vima Kadphises took the eastern Punjab and Mathura from the Saka satraps and ended the coinage of the Yaudheya republic; at Mat near Mathura the Kushans built a shrine with statues of their kings. Vima Kadphises’ son Kanishka, who came to the throne about 127, ruled from Peshawar and Mathura, and his Rabatak inscription, found in Afghanistan in 1993, claims that in his first year his rule was proclaimed in the cities of India, naming Ujjain, Saketa, Kaushambi and Pataliputra as far as Champa. Inscriptions of his reign stand at Sarnath near Varanasi and at Sui Vihar near Bahawalpur, in the southern Punjab. Under Kanishka and his successors Huvishka and Vasudeva the Kushan Empire reached from the Amu Darya to the middle Ganges, until it lost its Indian lands in the 3rd century."
+countries: [pk, in]
+sides:
+  - id: kus
+    name: Kushan Empire
+    polities: [kushan-empire]
+    ink: orange
+    moves: Kushan moves
+    success: Kushan success
+  - id: ind
+    name: Saka satraps of Mathura, the Yaudheyas and other Indian rulers
+    polities: [indo-scythians, yaudheyas]
+    ink: teal
+    moves: Indian moves
+    success: Indian success
+notes:
+  - The conquests are known from coins and inscriptions, above all the Rabatak inscription, not from any narrative. The dates of the Kushan kings are disputed by decades; this account follows Harry Falk, who places the start of Kanishka’s era in 127. Earlier scholars put Kanishka’s accession in 78, the start of the Shaka era, and some later. How much of the Ganges valley the Kushans ruled directly, and how much through local rulers, is not known.
+sources:
+  - title: Kushan Empire (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kushan_Empire
+  - title: Vima Kadphises (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Vima_Kadphises
+  - title: Kanishka (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kanishka
+  - title: Rabatak inscription (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Rabatak_inscription
+  - title: "Nicholas Sims-Williams and Joe Cribb, A new Bactrian inscription of Kanishka the Great, Silk Road Art and Archaeology 4 (1995–1996)"
+  - title: "Harry Falk, The yuga of Sphujiddhvaja and the era of the Kuṣāṇas, Silk Road Art and Archaeology 7 (2001)"
+steps:
+  - title: Mathura
+    date: c. 90–127
+    when: "90"
+    borders: "100"
+    countries: [pk, in]
+    body:
+      - By the end of the 1st century the Kushans held Bactria, the Kabul valley and Gandhara. Vima Takto, whose coins call him only “King of Kings, Great Saviour”, and his son Vima Kadphises, the first Kushan king to strike gold, pushed east across the Punjab. The Saka satraps of Mathura, heirs of Rajuvula and Sodasa, disappear, and the coins of the Yaudheyas, the warrior republic of Haryana, stop for about a century.
+      - Mathura became the Kushans’ second capital. At Mat, a few kilometres north of the city, they built a shrine of the royal house, where a seated statue of a king named Vima, probably Vima Takto, and a statue of Kanishka have been found.
+    facts:
+      - [Kings, "Vima Takto (about 90–113) and Vima Kadphises (about 113–127), in Falk’s dating"]
+      - [Second capital, Mathura]
+    markers:
+      - kind: capital
+        side: kus
+        name: Purushapura
+        date: c. 100
+        text: Peshawar, in Gandhara, later Kanishka’s capital.
+        lonlat: [71.58, 34.01]
+      - kind: taken
+        side: kus
+        name: Mathura
+        date: c. 90–113
+        text: Taken from the Saka satraps; the Kushan shrine at Mat lies just north of the city.
+        lonlat: [77.67, 27.49]
+    arrows:
+      - side: kus
+        label: Vima Takto and Vima Kadphises
+        via: [[71.6, 34.0], [73.0, 33.4], [75.0, 31.5], [76.6, 29.6], [77.6, 27.6]]
+  - title: Kanishka
+    date: c. 127–130
+    when: "127"
+    borders: "130"
+    countries: [in, pk]
+    body:
+      - Kanishka, son of Vima Kadphises, began his era about 127. The Rabatak inscription, written in Bactrian, says that in the year one his rule was proclaimed “to India, to the whole realm of the kshatriyas”, and names among his cities Ujjain, Saketa, Kaushambi and Pataliputra, as far as Champa; how far it records conquest and how far submission is not clear. A Buddhist image at Sarnath, near Varanasi, is dated in his third year, and an inscription of his eleventh year stands at Sui Vihar near Bahawalpur.
+      - Kanishka ruled from Purushapura, where he built a great stupa, and Buddhist tradition remembers him as the patron of a council in Kashmir. His successors held the Ganges valley until the middle of the 3rd century.
+    facts:
+      - [Accession of Kanishka, "about 127 (Falk)"]
+      - [Cities in the Rabatak inscription, "Ujjain, Saketa, Kaushambi, Pataliputra, Champa"]
+    markers:
+      - kind: capital
+        side: kus
+        name: Purushapura
+        date: c. 127
+        text: Kanishka’s capital, where his great stupa stood.
+        lonlat: [71.58, 34.01]
+      - kind: taken
+        side: kus
+        name: Kaushambi
+        date: c. 127
+        text: Named in the Rabatak inscription among Kanishka’s cities.
+        lonlat: [81.39, 25.34]
+        lp: b
+      - kind: event
+        side: kus
+        name: Sarnath
+        date: c. 130
+        text: A Bodhisattva statue here is dated in the third year of Kanishka.
+        lonlat: [83.02, 25.38]
+      - kind: taken
+        side: kus
+        name: Pataliputra
+        date: c. 127
+        text: Named in the Rabatak inscription among Kanishka’s cities.
+        lonlat: [85.14, 25.61]
+    arrows:
+      - side: kus
+        label: Kanishka
+        via: [[77.7, 27.5], [79.5, 26.9], [81.4, 25.4], [83.0, 25.4], [85.0, 25.6]]

@@ -418,7 +418,22 @@ in one go.
   of Kapisa and Zunbil are merged into `kabul-shahis` and `zunbils`. Left
   for Wave 21: keyframe 700 calls Tang China "Sui Empire", so the Tang side
   of the battle of Talas holds no land.*
-- [ ] Wave 20: South Asia.
+- [x] Wave 20: South Asia. *Done: 36 wars (5 tier A, 12 B, 19 C; 57
+  steps), from the battle of the ten kings (as the Rigveda tells it) to the
+  Rashtrakuta overthrow of the Chalukyas, with Alexander's Indian campaign,
+  Samudragupta's campaigns, the Huna invasions, the Chalukya–Pallava wars
+  and the Umayyad conquest of Sindh as stories; a curated range "South Asia
+  before 800" over the atoms of the range from 800, with 167 border events
+  in three regional files, the first owners the kingdoms of about 600 BCE;
+  43 polities, all holding land, and 1 war actor; 5 peoples (the Indus
+  civilisation, the Vedic tribes, the Abhiras, the forest peoples of central
+  India and the Vedda), and the Andamanese carried back to 3000 BCE.
+  events/world.yaml is empty again. Eleven drafted polities are merged into
+  curated ones (the Satavahanas, Vishnukundinas, Sinhala kingdom, Kashmir,
+  Panchala, Harsha's empire, Gauda, Kalinga, the Western Satraps, the
+  Maitrakas and Sindh); the Cholas, Cheras and Somavamshis get earlier names
+  before 800. Kerala, the Maldives, Manipur, Saurashtra and upper Punjab
+  change owner at 800, where no source names the 800 owner earlier.*
 - [ ] Wave 21: China, Korea, Japan and the steppe.
 - [ ] Wave 22: Africa.
 - [ ] Wave 23: the Americas (Oceania has next to no record before 800 and

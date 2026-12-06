@@ -1,0 +1,243 @@
+id: chalukya-pallava-wars
+name: Chalukya–Pallava wars
+start: "c. 616"
+end: "c. 753"
+tier: A
+summary: "The century and more of wars between the Chalukyas of Vatapi (Badami), masters of the western Deccan, and the Pallavas of Kanchipuram in the Tamil country. Pulakeshin II annexed the Andhra coast around Vengi in about 616, where his brother founded the line of the Eastern Chalukyas, and pushed to the walls of Kanchi, where Mahendravarman I fought him at Pullalur. When Pulakeshin invaded again, Mahendravarman’s son Narasimhavarman I defeated him near Kanchi, then sent an army under his general Paranjoti that took Vatapi in 642; Pulakeshin died, and the Pallavas held the city for twelve years. Pulakeshin’s son Vikramaditya I restored the kingdom, took Kanchi around 670 and marched to the Kaveri, but was beaten at Peruvalanallur in about 674. Two generations later Vikramaditya II, in alliance with the Western Gangas, took advantage of a Pallava succession crisis and occupied Kanchi three times, sparing the city and its temples. The wars ended when the Rashtrakuta Dantidurga, who helped the Pallava Nandivarman II, overthrew the Chalukyas in 753."
+countries: [in]
+sides:
+  - id: cha
+    name: Chalukyas of Vatapi
+    polities: [chalukyas]
+    ink: red
+    moves: Chalukya moves
+    success: Chalukya success
+  - id: pal
+    name: Pallavas of Kanchi
+    polities: [pallavas]
+    ink: blue
+    moves: Pallava moves
+    success: Pallava success
+notes:
+  - "The wars are known from the inscriptions of both dynasties, above all Pulakeshin II’s Aihole inscription of 634–635 and the copper-plate grants of the Pallavas (Kuram, Kasakudi, Velurpalaiyam). Each side records its own victories and passes over its defeats, so the outcome of several battles, Pullalur among them, is disputed. Most dates are approximate."
+sources:
+  - title: Pulakeshin II (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Pulakeshin_II
+  - title: Battle of Pullalur (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Pullalur
+  - title: Battle of Vatapi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Vatapi
+  - title: Narasimhavarman I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Narasimhavarman_I
+  - title: Vikramaditya I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Vikramaditya_I
+  - title: Vikramaditya II (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Vikramaditya_II
+  - title: "K. A. Nilakanta Sastri, A History of South India (Oxford University Press, 4th edition, 1975)"
+  - title: "Durga Prasad Dikshit, Political History of the Chālukyas of Badami (Abhinav, 1980)"
+steps:
+  - title: Vengi and Pullalur
+    date: c. 616–624
+    when: "616"
+    borders: "615"
+    countries: [in]
+    view:
+      center: [79.5, 15.5]
+      size: [1100, 1000]
+    body:
+      - "Pulakeshin II, who had won the Chalukya throne from his uncle Mangalesha in about 610, spent his first years subduing the neighbours of his kingdom. Turning east, he conquered the Vishnukundina lands on the Andhra coast, the country of Vengi between the Godavari and Krishna deltas, in about 616, with his brother Kubja Vishnuvardhana. Then he marched south against the Pallavas, the Vishnukundinas’ allies, and drove the Pallava king Mahendravarman I back to his capital."
+      - "At Pullalur, a few miles north of Kanchi, the two armies met. Pulakeshin’s Aihole inscription says that he made the Pallava take refuge behind the walls of Kanchipuram; the Pallava grants say that Mahendravarman destroyed his chief enemies at Pullalur. Kanchi did not fall, but the northern provinces were lost. Pulakeshin made his brother ruler of Vengi, and his descendants, the Eastern Chalukyas, ruled it on their own from about 624."
+    facts:
+      - [Conquest of Vengi, "c. 616"]
+      - [Battle of Pullalur, "c. 618–619; claimed by both sides"]
+      - [Eastern Chalukyas, "Kubja Vishnuvardhana at Vengi, from c. 624"]
+    markers:
+      - kind: capital
+        side: cha
+        name: Vatapi
+        date: c. 616
+        text: Badami, the Chalukya capital.
+        lonlat: [75.68, 15.92]
+      - kind: taken
+        side: cha
+        name: Vengi
+        date: c. 616
+        text: Pulakeshin took the Andhra coast from the Vishnukundinas and gave it to his brother.
+        lonlat: [81.1, 16.82]
+      - kind: battle
+        side: none
+        name: Pullalur
+        date: c. 618–619
+        text: Mahendravarman I met Pulakeshin II north of Kanchi; both sides claimed the victory.
+        lonlat: [79.73, 12.97]
+        lp: l
+      - kind: capital
+        side: pal
+        name: Kanchipuram
+        date: c. 618
+        text: The Pallava capital held out.
+        lonlat: [79.7, 12.83]
+        lp: b
+    arrows:
+      - side: cha
+        phase: 1
+        label: Pulakeshin II
+        via: [[75.75, 15.95], [77.8, 16.5], [79.8, 16.7], [81.0, 16.8]]
+      - side: cha
+        phase: 2
+        via: [[81.0, 16.7], [80.3, 15.0], [79.9, 13.8], [79.75, 13.05]]
+    areas:
+      - style: gained
+        side: cha
+        label: Taken by the Chalukyas (approximate)
+        atoms: [IN-AP!]
+  - title: Narasimhavarman strikes back
+    date: c. 640–642
+    when: "640"
+    borders: "641"
+    countries: [in]
+    view:
+      center: [78.3, 14.2]
+      size: [900, 800]
+    body:
+      - "Mahendravarman’s son Narasimhavarman I, who came to the throne in about 630, rebuilt the Pallava army. When Pulakeshin invaded again, first defeating the Banas, vassals of the Pallavas, Narasimhavarman met him close to Kanchi and beat him in three battles, at Pariyala, Suramara and Manimangala. The Pallava king boasted that he saw the back of his enemy as he fled."
+      - "The Pallava army then took the offensive and pursued the Chalukyas back into their own country. Among Narasimhavarman’s commanders, according to the Sri Lankan chronicles, was the exiled Sinhalese prince Manavamma."
+    facts:
+      - [Pallava victories, "Pariyala, Suramara, Manimangala"]
+      - [Pallava king, "Narasimhavarman I (c. 630–668)"]
+    markers:
+      - kind: battle
+        side: pal
+        name: Manimangala
+        date: c. 641–642
+        text: Narasimhavarman I defeated Pulakeshin II east of Kanchi.
+        lonlat: [80.04, 12.92]
+      - kind: capital
+        side: pal
+        name: Kanchipuram
+        date: c. 641
+        text: The Pallava capital.
+        lonlat: [79.7, 12.83]
+        lp: l
+    arrows:
+      - side: cha
+        phase: 1
+        label: Pulakeshin II
+        via: [[75.75, 15.9], [77.5, 14.2], [79.0, 13.2], [79.95, 12.95]]
+      - side: pal
+        phase: 2
+        via: [[79.75, 12.85], [78.5, 13.6], [77.2, 14.7]]
+  - title: The fall of Vatapi
+    date: "642"
+    when: "642"
+    borders: "643"
+    countries: [in]
+    view:
+      center: [77.6, 14.4]
+      size: [800, 800]
+    body:
+      - "In 642 a Pallava army under the general Paranjoti marched on Vatapi. Pulakeshin met it outside his capital and was defeated, and is presumed to have been killed. The Pallavas took and plundered the city, and Narasimhavarman took the title Vatapikonda, “taker of Vatapi”, and had his victory carved on a temple there. Paranjoti, later venerated as one of the Shaiva saints, is said to have brought back an image of Ganesha, the Vatapi Ganapati."
+      - "The Pallavas held Vatapi for twelve years, until about 654. The Chalukya kingdom broke up among Pulakeshin’s sons and the Pallava occupiers."
+    facts:
+      - [Battle of Vatapi, "642, Pallava victory"]
+      - [Death of Pulakeshin II, "642, probably in the battle"]
+      - [Pallava occupation of Vatapi, "642–654"]
+    markers:
+      - kind: taken
+        side: pal
+        name: Vatapi
+        date: "642"
+        text: The Pallava general Paranjoti took the Chalukya capital; Pulakeshin II died.
+        lonlat: [75.68, 15.92]
+    arrows:
+      - side: pal
+        label: Paranjoti
+        via: [[79.7, 12.85], [78.4, 13.6], [76.9, 14.8], [75.75, 15.85]]
+    areas:
+      - style: occupied
+        side: pal
+        label: Pallava occupation (approximate)
+        atoms: [IN-KA~bijapur]
+  - title: Vikramaditya I takes Kanchi
+    date: c. 655–674
+    when: "670"
+    borders: "670"
+    countries: [in]
+    view:
+      center: [77.8, 13.0]
+      size: [1000, 1000]
+    body:
+      - "Pulakeshin’s son Vikramaditya I, with the help of his maternal grandfather, the Western Ganga king, drove the Pallavas from Vatapi and reunited the kingdom by about 655. He then carried the war south. Around 670 he defeated the Pallava king Parameshvaravarman I and took Kanchi, and in 674 he was encamped at Uragapura (Uraiyur) on the Kaveri."
+      - "Parameshvaravarman, allied with the Pandyas, fought back. At Peruvalanallur near Tiruchirappalli the Pallavas defeated the Chalukya army in about 674, and Vikramaditya withdrew. Each side again claimed victory; the frontier returned to roughly where it had been."
+    facts:
+      - [Vatapi recovered, "c. 655"]
+      - [Kanchi taken, "c. 670"]
+      - [Battle of Peruvalanallur, "c. 674, Pallava victory"]
+    markers:
+      - kind: taken
+        side: cha
+        name: Kanchipuram
+        date: c. 670
+        text: Vikramaditya I took the Pallava capital.
+        lonlat: [79.7, 12.83]
+      - kind: event
+        side: cha
+        name: Uragapura
+        date: April 674
+        text: Vikramaditya I was encamped here, on the Kaveri.
+        lonlat: [78.68, 10.82]
+        lp: l
+      - kind: battle
+        side: pal
+        name: Peruvalanallur
+        date: c. 674
+        text: Parameshvaravarman I defeated the Chalukyas near Tiruchirappalli.
+        lonlat: [78.85, 10.95]
+        lp: r
+    arrows:
+      - side: cha
+        phase: 1
+        label: Vikramaditya I
+        via: [[75.75, 15.85], [77.5, 13.8], [79.0, 13.0], [79.65, 12.85]]
+      - side: cha
+        phase: 2
+        via: [[79.6, 12.75], [79.2, 11.8], [78.7, 10.9]]
+      - side: pal
+        phase: 2
+        label: Parameshvaravarman I
+        via: [[79.7, 12.6], [79.3, 11.6], [78.9, 11.0]]
+  - title: Vikramaditya II in Kanchi
+    date: c. 731–750
+    when: "731"
+    borders: "742"
+    countries: [in]
+    view:
+      center: [78.0, 13.3]
+      size: [900, 900]
+    body:
+      - "In about 731 the Pallava king Parameshvaravarman II was killed fighting the Western Gangas, and the Pallava ministers chose as king a boy of twelve from a collateral line, Nandivarman II. A rival claimant, Chitramaya, found allies among the Pandyas, and the Chalukyas took their chance. Vikramaditya II, who as crown prince had already forced Parameshvaravarman to buy peace, invaded with the Ganga king Sripurusha, routed Nandivarman and entered Kanchi in about 741–742, capturing the Pallava war drums."
+      - "His inscriptions stress that he entered Kanchi “without destroying it”, returned the treasure of its temples and made gifts to the Kailasanatha temple; a Kannada inscription there records his visit. He occupied the city three times, the last under his son Kirtivarman II. But Chalukya power was spent: the Rashtrakuta Dantidurga, who married his daughter to Nandivarman, helped the Pallava recover Kanchi, and in 753 overthrew the Chalukyas themselves."
+    facts:
+      - [Pallava succession crisis, "c. 731; Nandivarman II against Chitramaya"]
+      - [Kanchi occupied, "three times, c. 730–750"]
+      - [End of the Chalukyas of Vatapi, "753, overthrown by Dantidurga"]
+    markers:
+      - kind: taken
+        side: cha
+        name: Kanchipuram
+        date: c. 741–742
+        text: Vikramaditya II entered the city without destroying it and gave gifts to its temples.
+        lonlat: [79.7, 12.83]
+      - kind: capital
+        side: cha
+        name: Vatapi
+        date: c. 742
+        text: The Chalukya capital.
+        lonlat: [75.68, 15.92]
+    arrows:
+      - side: cha
+        label: Vikramaditya II
+        via: [[75.75, 15.85], [77.0, 13.8], [78.6, 13.1], [79.65, 12.85]]
+      - side: pal
+        label: Nandivarman II
+        via: [[79.75, 12.75], [79.4, 11.9]]

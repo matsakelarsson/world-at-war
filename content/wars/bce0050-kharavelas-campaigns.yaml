@@ -1,0 +1,121 @@
+id: kharavelas-campaigns
+name: Kharavela’s campaigns
+start: "c. -50"
+end: "c. -40"
+tier: B
+summary: "The campaigns of Kharavela, king of Kalinga (Odisha) of the Mahameghavahana dynasty, known from his own inscription in the Hathigumpha (“elephant cave”) on Udayagiri hill near Bhubaneswar. Written year by year for the first thirteen years of his reign, it says that in his second year he sent an army to the west regardless of Satakarni, the Satavahana king, and in his fourth made the Rathikas and Bhojakas of the Deccan bow at his feet. In his eighth year he stormed the hill fort of Gorathagiri and harried Rajagriha, and a Yavana (Greek) king retreated to Mathura at the news. In his eleventh year he destroyed Pithunda, a city in the south, and broke up a league of Tamil countries; in his twelfth he struck terror into the kings of the north, made Brihaspatimitra, king of Magadha, bow at his feet, and brought home an image of a Jina that a Nanda king had carried off from Kalinga, while the Pandya king sent him pearls and jewels. Kharavela was a patron of the Jains, and the caves of Udayagiri and Khandagiri were cut for their monks. Nothing in the inscription can be checked against other sources, and it says nothing of lands annexed."
+countries: [in]
+sides:
+  - id: kal
+    name: Kalinga under Kharavela
+    polities: [kalinga]
+    ink: navy
+    moves: Kalingan moves
+    success: Kalingan success
+  - id: sat
+    name: Satavahanas and the Rathikas and Bhojakas
+    polities: [satavahanas]
+    ink: orange
+    moves: Satavahana moves
+    success: Satavahana success
+  - id: mag
+    name: Magadha and the kings of the north
+    polities: []
+    ink: red
+    moves: Northern moves
+    success: Northern success
+  - id: tam
+    name: League of the Tamil countries
+    polities: [pandyas]
+    ink: teal
+    moves: Tamil moves
+    success: Tamil success
+notes:
+  - The Hathigumpha inscription is undated, damaged and read in different ways; Kharavela has been placed anywhere from the early 2nd century BCE to the early 1st century CE. Most historians now date him to the second half of the 1st century BCE on the evidence of the script, and the years here follow that dating. Some readings, among them the name Demetrius for the Yavana king and the identification of Brihaspatimitra with Pushyamitra Shunga, are no longer accepted by most scholars.
+sources:
+  - title: Kharavela (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kharavela
+  - title: Hathigumpha inscription (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Hathigumpha_inscription
+  - title: Mahameghavahana dynasty (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mahameghavahana_dynasty
+  - title: "Upinder Singh, A History of Ancient and Early Medieval India: From the Stone Age to the 12th Century (Pearson Longman, 2008)"
+  - title: "K. P. Jayaswal and R. D. Banerji, The Hathigumpha Inscription of Kharavela, Epigraphia Indica 20 (1929–1930)"
+steps:
+  - title: To the west and the Deccan
+    date: years 2–4 of Kharavela’s reign
+    when: "-49"
+    borders: "-49"
+    countries: [in]
+    body:
+      - Kharavela was crowned at 24, after a youth spent learning writing, coinage, accounts and law. In his first year he repaired the walls and gates of his capital, Kalinganagara, damaged by a storm. In his second year, the inscription says, he sent a great army of horse, elephants, foot and chariots to the west, “without caring for Satakarni”, which reached the Kanhabemna river and threatened a city whose name is read as Asika or Musika.
+      - In his fourth year the Rathikas and Bhojakas, chiefs of the northern Deccan in what is now Maharashtra, were made to bow at his feet, giving up their umbrellas and golden vessels. Whether he fought the Satavahanas or only marched past them is not clear.
+    facts:
+      - [Capital, "Kalinganagara, probably Sisupalgarh near Bhubaneswar"]
+      - [Year 2, "army sent west, regardless of Satakarni"]
+      - [Year 4, "the Rathikas and Bhojakas submit"]
+    markers:
+      - kind: capital
+        side: kal
+        name: Kalinganagara
+        date: c. 50 BCE
+        text: Kharavela’s capital, usually identified with the walled city of Sisupalgarh near Bhubaneswar.
+        lonlat: [85.86, 20.23]
+      - kind: event
+        side: kal
+        name: Rathikas and Bhojakas
+        date: year 4 of Kharavela
+        text: Chiefs of the northern Deccan who, the inscription says, bowed at Kharavela’s feet; the marker is placed approximately in Vidarbha.
+        lonlat: [77.5, 20.6]
+        lp: b
+    arrows:
+      - side: kal
+        label: Kalingan army
+        via: [[85.7, 20.3], [83.5, 20.4], [81.0, 20.6], [78.0, 20.6]]
+  - title: Magadha and the Tamil countries
+    date: years 8–12 of Kharavela’s reign
+    when: "-43"
+    borders: "-42"
+    countries: [in]
+    body:
+      - In his eighth year Kharavela marched north, stormed Gorathagiri, a hill fort in the Barabar hills, and harried Rajagriha; at the news, the inscription says, a Yavana king withdrew to Mathura. In his eleventh year he turned south, had the city of Pithunda, founded by former kings, ploughed with asses, and broke up a league of the Tamil countries that, the inscription says, was more than a century old.
+      - In his twelfth year he alarmed the kings of the north and made Brihaspatimitra, king of Magadha, bow at his feet. He brought back to Kalinga the image of a Jina that a Nanda king had taken, and carried off the treasures of Anga and Magadha. The Pandya king sent him horses, elephants, jewels and pearls. In his thirteenth year he gave gifts to the Jain monks of the Kumari hill, Udayagiri, where the inscription is cut.
+    facts:
+      - [Year 8, "Gorathagiri stormed, Rajagriha harried"]
+      - [Year 11, "Pithunda destroyed; the Tamil league broken"]
+      - [Year 12, "Brihaspatimitra of Magadha submits"]
+    markers:
+      - kind: taken
+        side: kal
+        name: Gorathagiri
+        date: year 8 of Kharavela
+        text: A hill fort in the Barabar hills north of Gaya, stormed by Kharavela.
+        lonlat: [85.06, 25.0]
+        lp: l
+      - kind: siege
+        side: kal
+        name: Rajagriha
+        date: year 8 of Kharavela
+        text: The old Magadhan capital, harried by Kharavela’s army.
+        lonlat: [85.42, 25.03]
+      - kind: taken
+        side: kal
+        name: Pithunda
+        date: year 11 of Kharavela
+        text: A city on the east coast, Ptolemy’s Pitundra, destroyed by Kharavela; its site is not known, and the marker is placed approximately near the mouths of the Krishna.
+        lonlat: [81.1, 16.3]
+      - kind: event
+        side: kal
+        name: Udayagiri
+        date: year 13 of Kharavela
+        text: The Hathigumpha cave, where Kharavela’s inscription is cut.
+        lonlat: [85.78, 20.26]
+        lp: l
+    arrows:
+      - side: kal
+        label: Kharavela
+        phase: 1
+        via: [[85.8, 20.4], [86.0, 22.0], [85.6, 23.6], [85.2, 24.9]]
+      - side: kal
+        phase: 2
+        via: [[85.6, 20.1], [84.0, 18.7], [82.4, 17.3], [81.2, 16.4]]

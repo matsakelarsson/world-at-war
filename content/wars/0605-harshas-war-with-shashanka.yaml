@@ -1,0 +1,139 @@
+id: harshas-war-with-shashanka
+name: Harsha’s war with Shashanka
+start: "605"
+end: "c. 637"
+tier: B
+summary: "The long rivalry between Harsha of Thanesar and Kannauj and Shashanka, king of Gauda in Bengal. In about 605 Devagupta, king of Malwa, killed the Maukhari king Grahavarman of Kannauj, husband of Harsha’s sister Rajyashri, and imprisoned her. Harsha’s elder brother Rajyavardhana, king of Thanesar, defeated Devagupta but was killed by Shashanka, Devagupta’s ally, in 606; Harsha’s court poet Bana says by treachery. Harsha, made king at sixteen, swore to rid the earth of the king of Gauda, made an alliance with Bhaskaravarman of Kamarupa on Shashanka’s eastern flank, rescued his sister in the Vindhya forests and took over the Maukhari kingdom, ruling from Kannauj. Shashanka withdrew to Bengal, but there is no evidence that Harsha defeated him: he kept Gauda, with Magadha and Odisha, until his death, probably in the 630s. Only then was his kingdom divided, Harsha taking Magadha and the coast of Odisha, Bhaskaravarman the Gauda capital Karnasuvarna."
+countries: [in, bd]
+sides:
+  - id: har
+    name: Harsha and Bhaskaravarman
+    polities: [pushyabhutis, kamarupa]
+    ink: blue
+    moves: Moves of Harsha and his allies
+    success: Success of Harsha and his allies
+  - id: gau
+    name: Gauda and Malwa
+    polities: [gauda]
+    ink: red
+    moves: Moves of Shashanka and his allies
+    success: Success of Shashanka and his allies
+notes:
+  - "The war is told almost only from Harsha’s side, by Bana’s Harshacharita, a court romance that breaks off before its end, and by the Chinese pilgrim Xuanzang, who visited Harsha in the 630s and calls Shashanka a persecutor of Buddhism. Shashanka is known from his coins, his vassals’ grants and Bhaskaravarman’s Nidhanpur plates. The year of his death is uncertain: he was alive in 619, and his kingdom had passed to others by Xuanzang’s visit in about 637–638."
+sources:
+  - title: Shashanka (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Shashanka
+  - title: Harsha (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Harsha
+  - title: Bhaskaravarman (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Bhaskaravarman
+  - title: Kingdom of Gauda (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kingdom_of_Gauda
+  - title: "Bana, Harshacharita, translated by E. B. Cowell and F. W. Thomas (Royal Asiatic Society, 1897)"
+  - title: "R. C. Majumdar (ed.), The History of Bengal, vol. I (University of Dacca, 1943)"
+steps:
+  - title: Kannauj, 605–606
+    date: 605–606
+    when: "605"
+    borders: "605"
+    countries: [in]
+    view:
+      center: [81.5, 26.0]
+      size: [1600, 1000]
+    body:
+      - "When the king of Thanesar, Prabhakaravardhana, died in 605, Devagupta of Malwa attacked Kannauj, killed its Maukhari king Grahavarman and threw his widow Rajyashri, Prabhakaravardhana’s daughter, into prison. Rajyavardhana, the new king of Thanesar, marched with ten thousand horsemen, defeated the Malwa army and killed Devagupta. But on the way to Kannauj he met Shashanka of Gauda, Devagupta’s ally, and was killed in his camp; Bana says that Shashanka lured him with false promises."
+      - "Harsha, sixteen years old, became king in 606. He swore to rid the earth of the Gauda king, accepted an alliance offered by Bhaskaravarman of Kamarupa, who had his own quarrel with Shashanka, and marched east. Rajyashri had escaped into the Vindhya forests, and Harsha found her there as she was about to throw herself into a fire. Shashanka left Kannauj, and Harsha took over the Maukhari kingdom and made Kannauj his capital."
+    facts:
+      - [Death of Grahavarman, "c. 605, by Devagupta of Malwa"]
+      - [Death of Rajyavardhana, "606, at the hands of Shashanka"]
+      - [Harsha’s accession, "606"]
+    markers:
+      - kind: capital
+        side: har
+        name: Thanesar
+        date: "606"
+        text: Harsha’s family seat.
+        lonlat: [76.82, 29.97]
+        lp: l
+      - kind: event
+        side: gau
+        name: Kannauj
+        date: c. 605
+        text: Devagupta of Malwa killed the Maukhari king Grahavarman and took the city.
+        lonlat: [79.92, 27.05]
+      - kind: event
+        side: gau
+        name: Death of Rajyavardhana
+        date: "606"
+        text: Rajyavardhana was killed in Shashanka’s camp; the place is not known.
+        lonlat: [80.6, 26.6]
+        lp: b
+      - kind: capital
+        side: gau
+        name: Karnasuvarna
+        date: "606"
+        text: Shashanka’s capital in Bengal.
+        lonlat: [88.18, 24.02]
+    arrows:
+      - side: har
+        phase: 1
+        label: Rajyavardhana
+        via: [[76.85, 29.9], [78.4, 28.4], [79.8, 27.2]]
+      - side: gau
+        phase: 1
+        label: Shashanka
+        via: [[88.1, 24.0], [85.5, 25.0], [82.8, 25.8], [80.2, 26.9]]
+      - side: har
+        phase: 2
+        label: Harsha
+        via: [[76.85, 29.9], [78.6, 28.3], [80.0, 27.1], [81.5, 25.0]]
+  - title: The partition of Gauda
+    date: c. 619–643
+    when: "637"
+    borders: "637"
+    countries: [in, bd]
+    view:
+      center: [87.0, 23.8]
+      size: [1100, 1000]
+    body:
+      - "Shashanka kept his kingdom. In 619 a vassal in Ganjam, on the coast of Odisha, still dated his grant by Shashanka’s reign, and Gauda, Magadha and Odisha stayed under him for perhaps another fifteen years. Harsha made war elsewhere, against the Maitrakas of Valabhi and, unsuccessfully, against Pulakeshin II of the Deccan."
+      - "After Shashanka’s death his son Manava ruled for only eight months, and his enemies divided the kingdom. Harsha took Magadha, where Xuanzang found him patron of the Buddhist monastery of Nalanda, and in about 643 campaigned in Kongoda, on the Odisha coast. Bhaskaravarman issued a grant from his victorious camp at Karnasuvarna, the Gauda capital."
+    facts:
+      - [Shashanka still ruling, "619 (Ganjam grant)"]
+      - [Death of Shashanka, "between 619 and c. 637"]
+      - [Harsha in Kongoda, "c. 643"]
+    markers:
+      - kind: taken
+        side: har
+        name: Karnasuvarna
+        date: after c. 637
+        text: Bhaskaravarman of Kamarupa issued a grant from his camp here.
+        lonlat: [88.18, 24.02]
+      - kind: event
+        side: har
+        name: Nalanda
+        date: c. 637
+        text: Xuanzang studied here under Harsha’s patronage.
+        lonlat: [85.44, 25.13]
+        lp: l
+      - kind: taken
+        side: har
+        name: Kongoda
+        date: c. 643
+        text: Harsha campaigned on the coast of Odisha.
+        lonlat: [85.0, 19.4]
+        lp: l
+    arrows:
+      - side: har
+        phase: 1
+        label: Bhaskaravarman
+        via: [[91.7, 26.2], [90.0, 25.4], [88.3, 24.1]]
+      - side: har
+        phase: 2
+        label: Harsha
+        via: [[85.4, 25.1], [86.3, 22.5], [85.1, 19.5]]
+    areas:
+      - style: gained
+        side: har
+        label: Taken by Harsha (approximate)
+        atoms: [IN-BR]

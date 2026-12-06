@@ -1,0 +1,109 @@
+id: chandragupta-iis-conquest-of-the-western-satraps
+name: Chandragupta II’s conquest of the Western Satraps
+start: "c. 397"
+end: "c. 409"
+tier: B
+summary: "The war in which the Gupta emperor Chandragupta II ended the rule of the Western Satraps (Western Kshatrapas), the Shaka dynasty that had ruled Gujarat and western Malwa from Ujjain for more than three centuries. A later Sanskrit play, the Devichandraguptam, tells that his elder brother Ramagupta, besieged by a Shaka king, agreed to give up his queen, and that Chandragupta went to the enemy camp disguised as the queen and killed the Shaka. Whatever its truth, the inscriptions show Chandragupta campaigning in central India with his ministers and generals: at Udayagiri near Vidisha, where his minister Virasena came “with the king who sought to conquer the whole world”, and at Sanchi. The last silver coins of the Satraps, of Rudrasimha III, date from 388 or 397, and Chandragupta’s own silver coins in their style, struck for the conquered lands, from about 409. Malwa, Gujarat and Saurashtra were added to the empire, which now reached the Arabian Sea, and Ujjain became a second Gupta capital. The later legends of King Vikramaditya, conqueror of the Shakas, may preserve the memory of this war."
+countries: [in]
+sides:
+  - id: gup
+    name: Gupta Empire
+    polities: [gupta-empire]
+    ink: orange
+    moves: Gupta moves
+    success: Gupta success
+  - id: sat
+    name: Western Satraps
+    polities: [western-satraps]
+    ink: purple
+    moves: Satrap moves
+    success: Satrap success
+notes:
+  - "No inscription describes the war itself. Its date is inferred from the coins: the last dated coin of Rudrasimha III (Shaka year 310 or 319, that is 388 or 397) and the first Gupta silver coins of the western type (about 409). The historicity of Ramagupta and of the story in the Devichandraguptam is disputed."
+sources:
+  - title: Chandragupta II (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Chandragupta_II
+  - title: Western Satraps (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Western_Satraps
+  - title: "Ashvini Agrawal, Rise and Fall of the Imperial Guptas (Motilal Banarsidass, 1989)"
+steps:
+  - title: Udayagiri
+    date: c. 397–402
+    when: "397"
+    borders: "396"
+    countries: [in]
+    view:
+      center: [75.5, 23.0]
+      size: [1100, 900]
+    body:
+      - "Chandragupta II had allied his family with the Vakatakas of the Deccan, the southern neighbours of the Satraps, by marrying his daughter Prabhavatigupta to the Vakataka king Rudrasena II; after Rudrasena’s death in about 390 she ruled as regent, and the Gupta court had a strong voice there. From the east the Guptas already held Eran, and the Sanakanika chiefs near Vidisha served them as vassals."
+      - "Inscriptions in the caves of Udayagiri, near Vidisha, show Chandragupta in the region with his court: one of a feudatory dated 401–402, another of his minister of war and peace, Virasena, a native of Pataliputra, who came there with the king “who sought to conquer the whole world”. From Vidisha the road led west to Ujjain, the Satraps’ capital."
+    facts:
+      - [Vakataka alliance, "Prabhavatigupta, regent c. 390–410"]
+      - [Udayagiri inscriptions, "401–402 and undated"]
+      - [Last Satrap king, "Rudrasimha III"]
+    markers:
+      - kind: event
+        side: gup
+        name: Udayagiri
+        date: c. 401–402
+        text: Cave inscriptions record Chandragupta’s presence with his minister Virasena.
+        lonlat: [77.77, 23.54]
+      - kind: capital
+        side: sat
+        name: Ujjain
+        date: c. 397
+        text: The capital of the Western Satraps.
+        lonlat: [75.78, 23.18]
+        lp: l
+    arrows:
+      - side: gup
+        label: Chandragupta II
+        via: [[81.0, 25.0], [79.2, 24.4], [77.8, 23.6]]
+  - title: Ujjain and Saurashtra
+    date: c. 405–409
+    when: "405"
+    borders: "409"
+    countries: [in]
+    view:
+      center: [73.5, 22.8]
+      size: [1200, 900]
+    body:
+      - "The Gupta army took Ujjain and then the Satraps’ lands in Gujarat and Saurashtra, ending the dynasty of the Western Kshatrapas. A Sanchi inscription of 412–413 honours Amrakardava, an officer “who won fame in many battles serving Chandragupta”."
+      - "For the conquered west Chandragupta struck silver coins on the Satraps’ model, with the royal bust and a corrupted Greek legend, but with the Garuda bird of the Guptas in place of the Satraps’ hill symbol; the first are dated about 409. Ujjain became a second capital of the empire, perhaps under a Gupta prince as viceroy, and the Gupta Empire reached the Arabian Sea."
+    facts:
+      - [End of the Western Satraps, "c. 405–409"]
+      - [Sanchi inscription, "412–413, of Amrakardava"]
+      - [Gupta silver coinage, "from c. 409"]
+    markers:
+      - kind: taken
+        side: gup
+        name: Ujjain
+        date: c. 405–409
+        text: The Satraps’ capital became a second Gupta capital.
+        lonlat: [75.78, 23.18]
+      - kind: taken
+        side: gup
+        name: Saurashtra
+        date: c. 409
+        text: The peninsula, long the heart of Satrap rule, passed to the Guptas.
+        lonlat: [70.8, 21.9]
+        lp: l
+      - kind: event
+        side: gup
+        name: Sanchi
+        date: 412–413
+        text: An inscription of the officer Amrakardava, who fought in Chandragupta’s battles.
+        lonlat: [77.74, 23.48]
+    arrows:
+      - side: gup
+        phase: 1
+        via: [[77.7, 23.5], [76.6, 23.4], [75.85, 23.2]]
+      - side: gup
+        phase: 2
+        via: [[75.7, 23.1], [74.0, 22.8], [72.6, 22.4], [71.0, 21.9]]
+    areas:
+      - style: gained
+        side: gup
+        label: Taken from the Western Satraps (approximate)
+        atoms: [IN-MP~malwa, IN-GJ!, IN-GJ~saurashtra]

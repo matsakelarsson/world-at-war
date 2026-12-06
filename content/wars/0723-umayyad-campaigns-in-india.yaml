@@ -1,0 +1,174 @@
+id: umayyad-campaigns-in-india
+name: Umayyad campaigns in India
+start: "723"
+end: "740"
+tier: B
+summary: "The campaigns that the Umayyad governors of Sindh led east of the Indus into Rajasthan, Gujarat and Malwa. Junayd ibn Abd al-Rahman al-Murri, governor from 723, restored Arab rule in Sindh and sent armies against al-Kiraj, Marmad (Marwar), al-Baylaman (Bhinmal), Jurz (the Gurjara country), Ujjain, Malwa and the coast of Kutch, Saurashtra and Broach, aiming, it seems, at a new province. Under his successor Tamim ibn Zayd al-Utbi (726–731) these gains were lost. Al-Hakam ibn Awana, governor from 731, founded the garrison towns of al-Mahfuza and al-Mansura in Sindh and tried again, but Indian inscriptions record a series of defeats: the Gurjara prince Jayabhata IV of Broach beat an Arab army before Valabhi, and the Chalukya governor Avanijanashraya Pulakeshin defeated another at Navsari in about 739. Nagabhata I, founder of the Gurjara-Pratihara dynasty, is praised for repelling a powerful Muslim army, and later tradition credits Bappa Rawal of Mewar with driving the Arabs from Chittor. Al-Hakam was killed in 740, and the Arabs held nothing east of Sindh."
+countries: [in, pk]
+sides:
+  - id: umy
+    name: Umayyad Caliphate
+    polities: [umayyad-caliphate]
+    ink: green
+    moves: Umayyad moves
+    success: Umayyad success
+  - id: ind
+    name: Indian kingdoms
+    polities: [chalukyas, maitrakas, pratiharas, gurjaras-of-bhinmal]
+    ink: orange
+    moves: Indian moves
+    success: Indian success
+notes:
+  - "Al-Baladhuri lists Junayd’s targets but gives few details, and later Arab writers are silent about the defeats, which are known from Indian inscriptions: the Navsari grant of Avanijanashraya Pulakeshin (739), a grant of Jayabhata IV (736) and the Gwalior inscription of the Pratihara Mihira Bhoja (9th century). Modern accounts sometimes speak of a single “Battle of Rajasthan” in about 738; the sources describe separate actions, whose dates and places are uncertain. The part of Bappa Rawal rests on later bardic tradition."
+sources:
+  - title: Umayyad campaigns in India (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Umayyad_campaigns_in_India
+  - title: Junayd ibn Abd ar-Rahman al-Murri (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Junayd_ibn_Abd_ar-Rahman_al-Murri
+  - title: Nagabhata I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Nagabhata_I
+  - title: Vikramaditya II (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Vikramaditya_II
+  - title: "Khalid Yahya Blankinship, The End of the Jihad State: The Reign of Hisham ibn ʿAbd al-Malik and the Collapse of the Umayyads (SUNY Press, 1994)"
+  - title: "André Wink, Al-Hind: The Making of the Indo-Islamic World, vol. 1 (Brill, 1990)"
+steps:
+  - title: Junayd’s raids
+    date: 723–726
+    when: "723"
+    borders: "723"
+    countries: [pk, in]
+    view:
+      center: [72.5, 24.8]
+      size: [1400, 1200]
+    body:
+      - "The caliphs Yazid II and Hisham renewed the wars of expansion on every frontier. In Sindh, Junayd ibn Abd al-Rahman al-Murri defeated Jaisiah, the son of Dahir, and then sent his armies east, on the grounds that these lands had paid tribute to Muhammad ibn al-Qasim. Al-Baladhuri names their targets: al-Kiraj, perhaps the Kangra valley; Marmad, the desert of Marwar and Jaisalmer; al-Baylaman, Bhinmal, seat of the Gurjaras; Jurz, the Gurjara country; Uzayn, Ujjain, whose lands were raided; and al-Malibah, Malwa. Another force went south along the coast to Kutch, Saurashtra and Broach."
+      - "The old kingdoms of the region suffered: the Gurjaras of Bhinmal and the Mori kings of Chittor among them. Historians disagree whether Junayd meant to found a new province or only to raid, but his armies did not stay, and no Arab garrison is known east of Sindh."
+    facts:
+      - [Governor, "Junayd ibn Abd al-Rahman al-Murri (723–726)"]
+      - [Targets named, "al-Kiraj, Marmad, al-Baylaman, Jurz, Uzayn, al-Malibah, Kutch, Saurashtra, Broach"]
+    markers:
+      - kind: event
+        side: umy
+        name: Bhinmal
+        date: c. 725
+        text: Al-Baylaman, seat of the Gurjara kings, was attacked.
+        lonlat: [72.27, 25.0]
+        lp: l
+      - kind: event
+        side: umy
+        name: Ujjain
+        date: c. 725
+        text: Uzayn’s lands were raided, but the city was not taken.
+        lonlat: [75.78, 23.18]
+      - kind: event
+        side: umy
+        name: Broach
+        date: c. 725
+        text: Barus, the port of Bharuch, was attacked from the sea and the coast.
+        lonlat: [72.98, 21.7]
+        lp: l
+      - kind: capital
+        side: umy
+        name: Brahmanabad
+        date: "723"
+        text: The seat of Arab government in Sindh.
+        lonlat: [68.75, 25.88]
+        lp: l
+    arrows:
+      - side: umy
+        phase: 1
+        label: Junayd’s armies
+        via: [[68.9, 25.9], [70.5, 25.6], [72.2, 25.05]]
+      - side: umy
+        phase: 2
+        via: [[72.3, 24.9], [74.0, 24.2], [75.7, 23.25]]
+      - side: umy
+        phase: 2
+        via: [[69.0, 24.5], [70.0, 23.0], [71.0, 22.0], [72.9, 21.75]]
+  - title: Al-Hakam and Navsari
+    date: 731–740
+    when: "731"
+    borders: "739"
+    countries: [in, pk]
+    view:
+      center: [72.5, 23.3]
+      size: [1200, 1100]
+    body:
+      - "Under Tamim ibn Zayd the Syrian and Yemeni troops left their posts, and Junayd’s gains were lost. Al-Hakam ibn Awana al-Kalbi, sent in 731, restored order in Sindh, built the fortified towns of al-Mahfuza and al-Mansura, and campaigned again in Gujarat and Rajasthan. This time the Indian kings fought back. Jayabhata IV, the Gurjara ruler of Broach, records in 736 that he went to the help of his overlord, the king of Valabhi, and crushed an Arab army."
+      - "The Arabs then overran Jayabhata’s own land and advanced to Navsari, south of the Tapti, on the border of the Chalukya kingdom. There Avanijanashraya Pulakeshin, the Chalukya governor of Lata, defeated them; his grant of 739 says the Tajikas had attacked the kings of Kutch, Sindh, Saurashtra, the Chavotakas, the Mauryas and the Gurjaras before he destroyed them. The Chalukya king Vikramaditya II rewarded him with the title “refuge of the people of the earth”."
+    facts:
+      - [Governor, "al-Hakam ibn Awana al-Kalbi (731–740)"]
+      - [Garrison towns, "al-Mahfuza and al-Mansura"]
+      - [Battle of Navsari, "c. 739, Chalukya victory"]
+    markers:
+      - kind: battle
+        side: ind
+        name: Valabhi
+        date: c. 735
+        text: Jayabhata IV of Broach defeated an Arab army that attacked his overlord, the king of Valabhi.
+        lonlat: [71.88, 21.89]
+        lp: l
+      - kind: battle
+        side: ind
+        name: Navsari
+        date: c. 739
+        text: The Chalukya governor Avanijanashraya Pulakeshin destroyed an Arab army.
+        lonlat: [72.92, 20.95]
+      - kind: event
+        side: umy
+        name: Al-Mansura
+        date: c. 735
+        text: The garrison town founded by al-Hakam’s lieutenant near Brahmanabad.
+        lonlat: [68.75, 25.88]
+        lp: l
+    arrows:
+      - side: umy
+        phase: 1
+        via: [[69.0, 24.8], [70.4, 22.9], [71.75, 21.95]]
+      - side: umy
+        phase: 2
+        label: Al-Hakam’s army
+        via: [[71.9, 21.9], [72.9, 21.75], [72.95, 21.05]]
+      - side: ind
+        phase: 2
+        label: Avanijanashraya Pulakeshin
+        via: [[73.4, 20.3], [73.0, 20.85]]
+  - title: Nagabhata and the end of the campaigns
+    date: c. 738–740
+    when: "738"
+    borders: "740"
+    countries: [in]
+    view:
+      center: [74.0, 24.8]
+      size: [1100, 900]
+    body:
+      - "In Rajasthan and Malwa the Arab raids helped raise a new power. Nagabhata I, the first king of the Gurjara-Pratihara dynasty, whose house came from the region of Jalore and Bhinmal and spread to Ujjain, is praised in the Gwalior inscription of his descendant Mihira Bhoja for crushing the great army of a powerful Muslim king. A Jain tradition remembers a king Nahada, probably Nagabhata, who defeated a Muslim ruler; and the bards of Mewar later credited Bappa Rawal, the legendary founder of the Guhila kingdom of Mewar, with driving the Arabs from Chittor."
+      - "Al-Hakam asked the caliph for reinforcements in 737, and only 3,000 men were sent. In 740 he was killed fighting the Meds of Saurashtra. After him the governors of Sindh only raided the ports of Kathiawar, and the new Indian kingdoms, the Pratiharas above all, held the frontier."
+    facts:
+      - [Nagabhata I, "r. c. 730–760, founder of the Pratihara dynasty"]
+      - [Death of al-Hakam, "740"]
+    markers:
+      - kind: battle
+        side: ind
+        name: Nagabhata I
+        date: c. 738
+        text: Nagabhata is praised for defeating a great Arab army; the place is not known.
+        lonlat: [75.0, 24.6]
+      - kind: event
+        side: ind
+        name: Chittor
+        date: c. 738
+        text: Later tradition says that Bappa Rawal drove the Arabs from Chittor.
+        lonlat: [74.63, 24.89]
+        lp: l
+      - kind: event
+        side: umy
+        name: Death of al-Hakam
+        date: "740"
+        text: The governor of Sindh was killed fighting in Saurashtra; the place is approximate.
+        lonlat: [70.0, 22.4]
+        lp: l
+    arrows:
+      - side: ind
+        label: Nagabhata I
+        via: [[75.75, 23.25], [75.3, 24.0], [75.0, 24.5]]

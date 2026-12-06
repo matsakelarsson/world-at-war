@@ -1,0 +1,100 @@
+id: dutugamunus-war-with-elara
+name: Dutugamunu’s war with Elara
+start: "c. -162"
+end: "c. -161"
+tier: B
+summary: "The war in which Dutugamunu (Dutthagamani), king of Ruhuna in the south of Sri Lanka, overthrew Elara, a Tamil prince from the Chola country who had ruled the kingdom of Anuradhapura in the north for over forty years, and made himself king of the whole island. It is told at length in the Mahavamsa, the Pali chronicle of the Buddhist monks of Anuradhapura, written some 600 years later, which makes Dutugamunu its hero and his war a campaign for the Buddhist faith, yet praises Elara as a just king. Dutugamunu first secured his throne against his brother Tissa, then crossed the Mahaweli river and took one stronghold after another from Elara’s commanders, 32 in all, the chronicle says. The fortress of Vijitapura fell after a siege of four months, and at the gates of Anuradhapura Dutugamunu killed the old king in single combat, both riding elephants. He had Elara cremated with honour and a monument raised where he fell. Dutugamunu ruled the island from Anuradhapura and built its great stupas, among them the Ruwanwelisaya."
+countries: [lk]
+sides:
+  - id: ruh
+    name: Ruhuna under Dutugamunu
+    polities: [ruhuna]
+    ink: gold
+    moves: Moves of Dutugamunu
+    success: Success of Dutugamunu
+  - id: ela
+    name: Elara, king at Anuradhapura
+    polities: [sinhala]
+    ink: red
+    moves: Moves of Elara
+    success: Success of Elara
+notes:
+  - The account comes from the Mahavamsa (chapters 22–25) and the Dipavamsa, written by Buddhist monks centuries later, and is full of legend; inscriptions confirm some of its kings. The dates follow the chronicles’ chronology as usually given (Elara 205–161 BCE, Dutugamunu 161–137 BCE); Wilhelm Geiger’s corrected chronology places Dutugamunu some sixty years later, in 101–77 BCE.
+sources:
+  - title: Dutugamunu the Great (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Dutugamunu_the_Great
+  - title: Ellalan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ellalan
+  - title: Battle of Vijithapura (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Vijithapura
+  - title: "Wilhelm Geiger (tr.), The Mahāvaṃsa or the Great Chronicle of Ceylon (Pali Text Society, 1912), chapters 22–25"
+  - title: "K. M. de Silva, A History of Sri Lanka (C. Hurst, 1981)"
+steps:
+  - title: Ruhuna and the crossing of the Mahaweli
+    date: c. 162 BCE
+    when: "-162"
+    borders: "-162"
+    countries: [lk]
+    body:
+      - About 205 BCE Elara, “a Damila of noble descent from the Chola country”, had killed King Asela and taken Anuradhapura. He ruled the north for 44 years, and the chronicle says he judged friend and foe alike, even having his own son put to death for killing a calf. In the south the kings of Ruhuna, descended from a brother of Devanampiya Tissa, ruled from Mahagama; Kavantissa built up his army and his granaries but refused to cross the Mahaweli, saying that the land on his side of the river was enough.
+      - His son Gamani, called Duttha, “the wicked”, for mocking his father’s caution, had first to beat his brother Tissa, who seized the royal elephant Kandula and their mother. Then, with his ten champions and his elephant, and with a relic of the Buddha in his spear, Dutugamunu crossed the Mahaweli and took the strongholds of Elara’s commanders one by one.
+    facts:
+      - [Elara takes Anuradhapura, "about 205 BCE, in the chronicles’ dates"]
+      - [Capital of Ruhuna, "Mahagama (Tissamaharama)"]
+      - [Strongholds taken, "32, according to the Mahavamsa"]
+    markers:
+      - kind: capital
+        side: ruh
+        name: Mahagama
+        date: c. 162 BCE
+        text: The capital of Ruhuna, at Tissamaharama.
+        lonlat: [81.29, 6.28]
+      - kind: capital
+        side: ela
+        name: Anuradhapura
+        date: c. 162 BCE
+        text: The royal city of the north, held by Elara.
+        lonlat: [80.40, 8.35]
+      - kind: event
+        side: ruh
+        name: Crossing of the Mahaweli
+        date: c. 162 BCE
+        text: Dutugamunu crossed the river into Elara’s lands, probably near Mahiyangana.
+        lonlat: [81.0, 7.32]
+    arrows:
+      - side: ruh
+        label: Dutugamunu
+        via: [[81.29, 6.3], [81.15, 6.9], [81.0, 7.32], [80.9, 7.7]]
+  - title: Vijitapura and Anuradhapura
+    date: c. 161 BCE
+    when: "-161"
+    borders: "-161"
+    countries: [lk]
+    body:
+      - The fortress of Vijitapura held out for four months; the chronicle says its defenders poured molten pitch on the elephant Kandula, and that the champions broke in through the gates. At Anuradhapura Elara came out to fight. Dutugamunu proclaimed that none but himself should kill the king, and at the south gate of the city he brought Elara down with a dart, the two old enemies riding elephants. Elara’s nephew Bhalluka came from India with an army after his death and was defeated in turn.
+      - Dutugamunu had Elara cremated where he fell and set up a monument there, before which, the Mahavamsa says, the kings of Lanka still silenced their music in its own day. He ruled the island from Anuradhapura for 24 years and built the Mirisavetiya, the Lovamahapaya and the Ruwanwelisaya; the chronicle says he grieved over the thousands killed in his war.
+    facts:
+      - [Siege of Vijitapura, "four months"]
+      - [Death of Elara, "killed by Dutugamunu at Anuradhapura, about 161 BCE"]
+    markers:
+      - kind: siege
+        side: ruh
+        name: Vijitapura
+        date: c. 161 BCE
+        text: Elara’s strongest fortress, taken after four months; its site is not known, and the marker is placed approximately.
+        lonlat: [80.75, 7.95]
+      - kind: battle
+        side: ruh
+        name: Anuradhapura
+        date: c. 161 BCE
+        text: Dutugamunu killed Elara in single combat at the south gate of the city.
+        lonlat: [80.40, 8.35]
+        lp: l
+    arrows:
+      - side: ruh
+        label: Dutugamunu
+        phase: 1
+        via: [[80.9, 7.7], [80.8, 7.85], [80.75, 7.93]]
+      - side: ruh
+        phase: 2
+        via: [[80.75, 7.95], [80.6, 8.15], [80.42, 8.33]]

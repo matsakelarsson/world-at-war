@@ -1,0 +1,106 @@
+# Peoples without a state in South Asia, 3000 BCE–800 (CONTENT_GUIDE.md,
+# "Peoples" and "What counts as a border"). Inside the curated range "South
+# Asia before 800" their land has no owner until a polity took it; the
+# mahajanapadas, the empires and the kingdoms are polities, and the peoples
+# around them are drawn here as heat marks. Shapes are rough on purpose: where
+# a people lived at each date, not every place it reached.
+#
+# A heat mark starts no earlier than the first written accounts of its people,
+# with three exceptions: the Indus civilisation, known from archaeology alone,
+# and the Vedda and the Andamanese, whose descent from the first inhabitants of
+# their islands is shown by archaeology (the Vedda) and genetics (the
+# Andamanese). The Vedic tribes are placed where the Vedic texts place them;
+# the kings of epic and Puranic tradition are left out. A heat mark ends when
+# the people lost its land, merged into a kingdom or submitted to one; the note
+# says which. Every heat mark in this file ends by 800, the end of the curated
+# range, even where the people lived on (the Vedda, the forest peoples of
+# central India). The Andamanese continue past 800 under the same id, and their
+# earlier range is in south-asia.yaml. The Sakas are in
+# iran-central-asia-ancient.yaml.
+
+# ---- The Indus and the Ganges, Bronze and Iron Age
+
+- id: indus-civilisation
+  name: Indus civilisation
+  note: The Indus civilisation, also called the Harappan civilisation after Harappa, is known from archaeology alone; its script has not been deciphered, and no text names its people or its rulers. In its mature phase, about 2600 to 1900 BCE, it spread over the Indus plain, the Ghaggar-Hakra river system, Gujarat and the Makran coast, with more than a thousand known settlements and planned cities at Mohenjo-daro, Harappa, Ganweriwala, Dholavira and Rakhigarhi, which shared weights, seals and brick sizes. Whether it was one state, several or none is unknown. After about 1900 BCE the cities were abandoned or shrank, and the Late Harappan settlements were smaller, regional and lay further east and south.
+  sources:
+    - {title: "Indus Valley Civilisation (Wikipedia)", url: "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"}
+    - {title: "Indus civilization (Encyclopaedia Britannica)", url: "https://www.britannica.com/topic/Indus-civilization"}
+    - {title: "Gregory L. Possehl, The Indus Civilization: A Contemporary Perspective (2002)"}
+    - {title: "Jonathan Mark Kenoyer, Ancient Cities of the Indus Valley Civilization (1998)"}
+  ranges:
+    - from: "c. -2600"
+      shape: [[61.6, 25.1], [62.2, 25.8], [64.0, 26.0], [66.0, 26.6], [67.2, 28.4], [67.6, 29.8], [69.6, 30.6], [71.2, 32.6], [72.6, 33.4], [74.8, 33.0], [76.6, 31.2], [77.7, 29.4], [77.6, 28.8], [76.2, 28.6], [74.4, 28.8], [72.6, 27.8], [71.0, 26.4], [70.6, 25.0], [71.6, 24.6], [72.8, 23.6], [73.0, 22.0], [72.6, 21.4], [71.2, 20.9], [69.0, 22.3], [68.4, 23.4], [67.4, 24.0], [66.6, 24.9], [65.4, 25.3], [63.6, 25.2]]
+  until: "c. -1900"
+  countries: [pk, in]
+  color: "#aae1f8"
+
+- id: vedic-tribes
+  name: Vedic tribes
+  note: The Rigveda, composed in an early form of Sanskrit probably between about 1500 and 1200 BCE, names many tribes (jana), among them the Bharatas, Purus, Yadus, Turvashas, Anus and Druhyus, each led by a chief (rajan) with tribal assemblies, herding cattle and fighting one another; it tells of a battle of ten kings on the Parushni (Ravi), won by Sudas of the Bharatas. Its rivers place them in the Greater Punjab, from the Kabul and Swat rivers to the Sarasvati and the Yamuna. In the later Vedic texts, about 1200 to 600 BCE, the centre lies in Kurukshetra and the Ganges–Yamuna doab, the land of the Kurus and Panchalas, and the Shatapatha Brahmana tells how the Vedic fire was carried east across the Sadanira, probably the Gandak, to Videha. Some historians see the Kuru realm as the first state in South Asia; the map gives owners only from the kingdoms and republics of about 600 BCE, the mahajanapadas. All these dates are approximate and disputed.
+  sources:
+    - {title: "Vedic period (Wikipedia)", url: "https://en.wikipedia.org/wiki/Vedic_period"}
+    - {title: "Vedic religion (Encyclopaedia Britannica)", url: "https://www.britannica.com/topic/Vedic-religion"}
+    - {title: "Michael Witzel, Early Sanskritization: Origins and Development of the Kuru State, Electronic Journal of Vedic Studies 1 (1995)"}
+    - {title: "Upinder Singh, A History of Ancient and Early Medieval India (2008)"}
+  ranges:
+    - from: "c. -1500"
+      shape: [[69.2, 34.6], [70.6, 35.0], [72.2, 35.4], [73.6, 34.6], [75.2, 33.0], [76.6, 32.2], [77.6, 30.8], [77.6, 29.6], [76.6, 29.2], [75.2, 29.6], [73.8, 30.0], [72.4, 30.2], [71.0, 30.6], [70.4, 31.6], [69.6, 32.6], [69.0, 33.6]]
+    - from: "c. -1200"
+      shape: [[71.0, 33.8], [72.6, 34.4], [74.0, 33.6], [75.6, 32.6], [77.0, 31.4], [78.2, 30.2], [79.6, 28.8], [80.4, 27.6], [80.0, 26.6], [78.6, 27.0], [77.4, 27.6], [76.0, 28.4], [74.4, 29.2], [72.8, 29.8], [71.4, 30.6], [70.8, 32.2]]
+    - from: "c. -800"
+      shape: [[71.0, 33.8], [72.6, 34.4], [74.0, 33.6], [75.6, 32.6], [77.0, 31.4], [78.2, 30.2], [80.0, 29.0], [82.0, 27.8], [84.0, 27.4], [85.4, 27.0], [86.4, 26.6], [86.2, 25.7], [84.4, 25.6], [82.6, 25.2], [81.0, 25.4], [79.6, 26.2], [78.0, 27.0], [76.6, 27.8], [74.6, 29.0], [72.8, 29.8], [71.4, 30.6], [70.8, 32.2]]
+  until: "c. -600"
+  countries: [af, pk, in, np]
+  color: "#fdcbb5"
+
+# ---- Western and central India
+
+- id: abhiras
+  name: Abhiras
+  note: The Abhiras were a people of western India, whom the Mahabharata places by the sea and on the Sarasvati. The Periplus of the Erythraean Sea, of the 1st century, calls the land inland of Syrastrene (Saurashtra), next to the Scythians of the lower Indus, Abiria, and Ptolemy, about 150, also names it. Abhira commanders served the Western Satraps, and in the 200s kings of Abhira descent, Ishvarasena among them, ruled the northern Deccan from Nashik. The Allahabad pillar inscription of Samudragupta, about 350, lists the Abhiras among the peoples of the western frontier, in Rajasthan and Malwa, who paid him tribute and came to do him homage.
+  sources:
+    - {title: "Abhira people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Abhira_people"}
+    - {title: "The Periplus of the Erythraean Sea, 41, tr. Wilfred H. Schoff (1912)"}
+    - {title: "Upinder Singh, A History of Ancient and Early Medieval India (2008)"}
+  ranges:
+    - from: "c. 50"
+      shape: [[69.6, 24.2], [70.4, 25.0], [71.2, 25.8], [72.2, 26.2], [73.2, 25.6], [73.6, 24.6], [73.2, 23.6], [72.2, 23.2], [71.0, 23.4], [70.0, 23.6]]
+  until: "c. 350"
+  countries: [in]
+  color: "#fdcbb5"
+
+- id: central-india-forest-peoples
+  name: Forest peoples of central India
+  note: The forests and hills of central India, from the Vindhyas and the Chota Nagpur plateau to the Dandakaranya, were home to peoples whom Sanskrit texts call Pulindas, Shabaras and other names, living by hunting, gathering and farming in clearings. Ashoka’s thirteenth rock edict, issued after the Kalinga war of about 261 BCE, speaks of the forest peoples (atavi) in his domains and warns them that he has the power to punish them. Samudragupta’s Allahabad pillar inscription, about 350, boasts that he made all the forest kings (atavika-raja) his servants, and the Parivrajaka maharaja Hastin (about 475–517) ruled Dahala together with eighteen forest kingdoms, probably in the Vindhyas. Their chiefs paid tribute to the empires around them but kept their own rule in the forests.
+  sources:
+    - {title: "Edicts of Ashoka (Wikipedia)", url: "https://en.wikipedia.org/wiki/Edicts_of_Ashoka"}
+    - {title: "Allahabad Pillar (Wikipedia)", url: "https://en.wikipedia.org/wiki/Allahabad_Pillar"}
+    - {title: "Parivrajaka dynasty (Wikipedia)", url: "https://en.wikipedia.org/wiki/Parivrajaka_dynasty"}
+    - {title: "Upinder Singh, A History of Ancient and Early Medieval India (2008)"}
+  ranges:
+    - from: "c. -260"
+      shape:
+        - [[78.8, 24.4], [80.2, 24.9], [81.8, 24.8], [83.4, 24.5], [84.8, 24.3], [86.0, 24.1], [86.9, 23.5], [86.6, 22.6], [85.4, 22.3], [84.2, 22.6], [83.0, 22.9], [81.8, 22.9], [80.6, 22.6], [79.6, 23.2], [78.8, 23.7]]
+        - [[80.4, 19.9], [81.2, 20.4], [82.2, 20.4], [83.2, 20.2], [84.2, 20.3], [84.6, 19.6], [84.0, 18.9], [83.2, 18.4], [82.2, 17.9], [81.2, 17.9], [80.5, 18.4], [80.2, 19.2]]
+  until: "800"
+  countries: [in]
+  color: "#fdcbb5"
+
+# ---- Sri Lanka
+
+- id: vedda
+  name: Vedda
+  note: The Vedda are hunter-gatherers of the forests of Sri Lanka; groups ancestral to them were probably the island’s first inhabitants, and they are linked with its Mesolithic stone-tool cultures. Iron-using farmers settled the dry north of the island from the early first millennium BCE, and the kingdom of Anuradhapura rose there; the Vedda kept to the forests of the east and south-east and the hills of Sabaragamuwa, where place names still recall them. The chronicles tell that the Pulindas, usually taken to be the Vedda, descend from Vijaya and the yakkhini Kuveni; the tale is traditional.
+  sources:
+    - {title: "Vedda (Wikipedia)", url: "https://en.wikipedia.org/wiki/Vedda"}
+    - {title: "Vedda (Encyclopaedia Britannica)", url: "https://www.britannica.com/topic/Vedda"}
+    - {title: "S. U. Deraniyagala, The Prehistory of Sri Lanka: An Ecological Perspective (1992)"}
+  ranges:
+    - from: "-3000"
+      shape: [[79.9, 9.8], [80.3, 9.8], [80.9, 9.0], [81.3, 8.4], [81.8, 7.6], [81.9, 6.9], [81.5, 6.3], [80.6, 5.9], [80.1, 6.1], [79.8, 6.9], [79.8, 7.8], [79.9, 8.6]]
+    - from: "c. -440"
+      shape: [[80.4, 7.6], [80.9, 8.2], [81.3, 8.3], [81.7, 7.6], [81.8, 7.0], [81.6, 6.5], [81.0, 6.3], [80.5, 6.4], [80.2, 6.7], [80.2, 7.2]]
+  until: "800"
+  countries: [lk]
+  color: "#fdcbb5"

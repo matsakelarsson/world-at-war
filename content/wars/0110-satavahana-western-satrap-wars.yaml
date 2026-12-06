@@ -1,0 +1,144 @@
+id: satavahana-western-satrap-wars
+name: Satavahana–Western Satrap wars
+start: "c. 110"
+end: "c. 150"
+tier: B
+summary: "The wars between the Satavahana kings of the Deccan and the Western Satraps (Kshatrapas), Saka rulers of Gujarat and Malwa, for western India and its ports. Early in the 2nd century the Kshaharata satraps Bhumaka and Nahapana took Malwa and the north-western Deccan with Nashik, Pune and the Konkan coast from the Satavahanas, and Nahapana’s son-in-law Ushavadata governed them. About 124 Gautamiputra Satakarni won it all back: he defeated Nahapana, restruck thousands of his silver coins, found in a hoard at Jogalthambi near Nashik, and was praised by his mother’s inscription at Nashik as the destroyer of the Shakas, Yavanas and Pahlavas, who rooted out the Kshaharata family. A new line of satraps, the Kardamakas of Chastana, rose at Ujjain, and Chastana’s grandson Rudradaman won back Malwa, Gujarat and the northern Konkan; his inscription on the rock at Junagadh, of about 150, says that he twice defeated Satakarni, lord of the Deccan, but did not destroy him because they were closely related. Rudradaman’s daughter had married a Satavahana prince, Vasishthiputra Satakarni. The Satavahanas kept Nashik and Pune, and the frontier between the two dynasties ran south of the Narmada for the rest of the century."
+countries: [in]
+sides:
+  - id: sat
+    name: Satavahanas
+    polities: [satavahanas]
+    ink: orange
+    moves: Satavahana moves
+    success: Satavahana success
+  - id: ksh
+    name: Western Satraps
+    polities: [western-satraps]
+    ink: purple
+    moves: Moves of the Western Satraps
+    success: Success of the Western Satraps
+notes:
+  - The wars are known from inscriptions (at Nashik, Karle, Junnar, Kanheri and Junagadh) and coins, not from a narrative. Their dates are disputed. Nahapana’s inscriptions are dated in years 41–46 of an era that many scholars take as the Shaka era of 78, putting him about 119–124 and Gautamiputra’s victory about 124–125, the dates used here; others place Nahapana and Gautamiputra in the later 1st century. Which Satakarni Rudradaman defeated is not certain.
+sources:
+  - title: Gautamiputra Satakarni (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Gautamiputra_Satakarni
+  - title: Nahapana (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Nahapana
+  - title: Rudradaman I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Rudradaman_I
+  - title: Junagadh rock inscription of Rudradaman (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Junagadh_rock_inscription_of_Rudradaman
+  - title: Western Satraps (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Western_Satraps
+  - title: "F. Kielhorn, Junagadh Rock Inscription of Rudradaman: the year 72, Epigraphia Indica 8 (1905–1906)"
+  - title: "Upinder Singh, A History of Ancient and Early Medieval India: From the Stone Age to the 12th Century (Pearson Longman, 2008)"
+steps:
+  - title: Nahapana
+    date: c. 110–124
+    when: "110"
+    borders: "115"
+    countries: [in]
+    body:
+      - The Kshaharatas were Saka satraps who ruled Saurashtra and Gujarat with the port of Barygaza (Bharuch), whose king the Periplus of the Erythraean Sea calls Nambanus. Under Nahapana they pushed into Malwa and the northern Deccan, the heart of the Satavahana kingdom. His son-in-law Ushavadata, a Saka with an Indian name, governed the conquered land and recorded his gifts to Buddhist monks and Brahmins in the caves of Nashik, Karle and Junnar; one inscription tells how he marched north at Nahapana’s order to rescue the Uttamabhadras from the Malavas.
+      - The Satavahanas, who had ruled the Godavari valley from Pratishthana (Paithan), were pushed back to the east of their kingdom.
+    facts:
+      - [Kshaharata satraps, "Bhumaka and Nahapana"]
+      - [Governor of the Deccan, "Ushavadata, Nahapana’s son-in-law"]
+    markers:
+      - kind: capital
+        side: ksh
+        name: Barygaza
+        date: c. 115
+        text: Bharuch, the great port of the Kshaharatas.
+        lonlat: [72.98, 21.71]
+        lp: l
+      - kind: taken
+        side: ksh
+        name: Nashik
+        date: c. 115
+        text: Held by the Kshaharatas; Ushavadata’s inscriptions are cut in the Pandavleni caves here.
+        lonlat: [73.79, 20.0]
+        lp: l
+      - kind: capital
+        side: sat
+        name: Pratishthana
+        date: c. 115
+        text: Paithan on the Godavari, the old Satavahana capital.
+        lonlat: [75.38, 19.48]
+    arrows:
+      - side: ksh
+        label: Nahapana
+        via: [[72.98, 21.7], [73.5, 21.0], [73.8, 20.1]]
+  - title: Gautamiputra Satakarni
+    date: c. 124–125
+    when: "124"
+    borders: "125"
+    countries: [in]
+    body:
+      - In the 18th year of his reign Gautamiputra Satakarni defeated Nahapana and took back the north-western Deccan. In a hoard of over 13,000 of Nahapana’s silver coins found at Jogalthambi near Nashik, about two thirds had been restruck with Gautamiputra’s name and symbols. He granted land at Nashik to the monks in the year of his victory.
+      - The inscription that his mother Gautami Balashri had cut at Nashik in the 19th year of his son Pulumavi calls him the king who crushed the pride of the kshatriyas, destroyed the Shakas, Yavanas and Pahlavas and rooted out the Kshaharata family, and lists his lands from Saurashtra, Aparanta and Malwa to Vidarbha. Whether he really held Malwa and Saurashtra is doubted.
+    facts:
+      - [Victory over Nahapana, "about 124, in Gautamiputra’s 18th year"]
+      - [Jogalthambi hoard, "over 13,000 coins of Nahapana, many restruck by Gautamiputra"]
+    markers:
+      - kind: battle
+        side: sat
+        name: Defeat of Nahapana
+        date: c. 124
+        text: Gautamiputra defeated Nahapana and recovered the north-western Deccan; where the battle was fought is not known, and the marker is placed near the Jogalthambi hoard.
+        lonlat: [74.0, 19.85]
+      - kind: event
+        side: sat
+        name: Nashik
+        date: c. 124
+        text: Gautamiputra’s grants and his mother’s inscription are cut in the caves here.
+        lonlat: [73.79, 20.0]
+        lp: l
+    arrows:
+      - side: sat
+        label: Gautamiputra Satakarni
+        via: [[75.38, 19.48], [74.8, 19.7], [74.2, 19.85]]
+  - title: Rudradaman
+    date: c. 130–150
+    when: "130"
+    borders: "150"
+    countries: [in, pk]
+    body:
+      - A new line of Western Satraps, founded by Chastana, ruled from Ujjain; their inscriptions at Andhau in Kutch are dated in the year 52 of the Shaka era, about 130, in the joint rule of Chastana and his grandson Rudradaman. Rudradaman, the greatest of the line, won back Malwa, Gujarat, the Narmada valley and the northern Konkan, and ruled Sindh and the desert of Marwar.
+      - His long Sanskrit inscription at Junagadh, cut beside Ashoka’s edicts in about 150 when he repaired the dam of the Sudarshana lake, says that he twice defeated Satakarni, lord of Dakshinapatha, in fair fight, but spared him because of their close relationship, and that he rooted out the Yaudheyas, proud of their name of heroes among the kshatriyas. A cistern at Kanheri was given by the queen of Vasishthiputra Satakarni, daughter of a great satrap whose name is read as Rudra(daman).
+    facts:
+      - [Junagadh inscription, "year 72 (about 150)"]
+      - [Satakarni, "twice defeated by Rudradaman and spared"]
+      - [Marriage alliance, "Rudradaman’s daughter married Vasishthiputra Satakarni"]
+    markers:
+      - kind: capital
+        side: ksh
+        name: Ujjain
+        date: c. 130–150
+        text: The capital of Chastana and Rudradaman.
+        lonlat: [75.78, 23.18]
+      - kind: event
+        side: ksh
+        name: Junagadh
+        date: c. 150
+        text: Rudradaman’s inscription on the rock of Girnar, which records his victories over Satakarni and the Yaudheyas.
+        lonlat: [70.49, 21.52]
+      - kind: battle
+        side: ksh
+        name: Defeats of Satakarni
+        date: c. 130–150
+        text: Rudradaman twice defeated the Satavahana king; the battles are not located, and the marker is placed approximately in the northern Konkan, which the Satraps won back.
+        lonlat: [73.1, 19.6]
+        lp: l
+      - kind: event
+        side: sat
+        name: Kanheri
+        date: c. 150
+        text: The inscription of Vasishthiputra Satakarni’s queen, daughter of the great satrap Rudra(daman).
+        lonlat: [72.91, 19.21]
+        lp: b
+    arrows:
+      - side: ksh
+        label: Rudradaman
+        via: [[75.78, 23.18], [74.6, 22.0], [73.6, 20.8], [73.1, 19.7]]

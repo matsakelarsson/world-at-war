@@ -1,0 +1,458 @@
+id: alexanders-indian-campaign
+name: Alexander’s Indian campaign
+start: "-327-05"
+end: "-325-09"
+tier: A
+summary: "The two years in which Alexander of Macedon, after conquering the Persian Empire and Central Asia, invaded the north-west of the Indian subcontinent, the lands of the Indus that had once been Persian provinces. In the winter of 327–326 BCE he fought his way through the hill peoples of the Kunar and Swat valleys, storming Massaga and the mountain fortress of Aornos, while another column went down the Kabul river to bridge the Indus. Ambhi, king of Taxila, joined him, and in the spring of 326 he defeated Porus, king of the land beyond the Jhelum, in a hard-fought battle on the Hydaspes, and then made him his ally. He pressed on across the rivers of the Punjab to the Hyphasis, the Beas, where his exhausted army refused to go further. Turning back, he sailed down the Jhelum and the Indus with a great fleet, fighting the Malli, among whom he was nearly killed, and the kingdoms of Sindh, until he reached Patala, at the head of the Indus delta, and the sea beyond. In the autumn of 325 he left India by the deserts of Gedrosia, leaving satraps and the vassal kings Porus and Ambhi in the Indus lands, which within a few years passed to Chandragupta Maurya."
+countries: [af, pk, in]
+sides:
+  - id: mac
+    name: Macedon and Taxila
+    polities: [macedon, gandhara]
+    ink: blue
+    moves: Macedonian moves
+    success: Macedonian success
+  - id: hil
+    name: Peoples of the Kunar and Swat valleys (Aspasians, Assacenians and others)
+    polities: []
+    ink: brown
+    moves: Moves of the hill peoples
+    success: Success of the hill peoples
+  - id: por
+    name: Porus
+    polities: []
+    ink: red
+    moves: Moves of Porus
+    success: Success of Porus
+  - id: pun
+    name: Peoples of the Punjab (Cathaeans, Malli, Oxydracae and others)
+    polities: []
+    ink: orange
+    moves: Punjabi moves
+    success: Punjabi success
+  - id: sin
+    name: Kingdoms of the lower Indus (Musicanus, Sambus and others)
+    polities: []
+    ink: purple
+    moves: Moves of the lower Indus kingdoms
+    success: Success of the lower Indus kingdoms
+notes:
+  - The campaign is known from Arrian (Anabasis, books 4–6, and Indica), Quintus Curtius (books 8–9), Diodorus (book 17), Plutarch and Justin, who drew on lost accounts by men who were there, among them Ptolemy, Aristobulus, Nearchus and Onesicritus. No Indian source mentions Alexander. Many of the places they name, Massaga, Aornos, the battlefield of the Hydaspes, Sangala and the town of the Malli where Alexander was wounded among them, cannot be located with certainty, and their markers are placed approximately.
+  - The date of the battle of the Hydaspes, in the Athenian month Mounichion (spring) of 326 BCE in Arrian, is often given as May 326 BCE; some historians put it in July.
+sources:
+  - title: Indian campaign of Alexander the Great (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Indian_campaign_of_Alexander_the_Great
+  - title: Aornos (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Aornos
+  - title: Battle of the Hydaspes (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Hydaspes
+  - title: Mallian campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mallian_campaign
+  - title: Porus (Livius)
+    url: https://www.livius.org/articles/person/porus
+  - title: Taxila (Livius)
+    url: https://www.livius.org/articles/place/taxila
+  - title: "A. B. Bosworth, Conquest and Empire: The Reign of Alexander the Great (Cambridge University Press, 1988)"
+  - title: "A. B. Bosworth, Alexander and the East: The Tragedy of Triumph (Oxford University Press, 1996)"
+  - title: Arrian, Anabasis of Alexander, books 4–6
+steps:
+  - title: Down the Kabul river
+    date: summer–autumn 327 BCE
+    when: "-327"
+    borders: "-327-09"
+    countries: [af, pk]
+    body:
+      - In the early summer of 327 BCE Alexander recrossed the Hindu Kush from Bactria to Alexandria in the Caucasus with perhaps 30,000 to 50,000 fighting men. The lands beyond, along the Kabul river and the Indus, had been Persian provinces under Cyrus and Darius, but by now they were held by local princes and peoples. One of them, Ambhi, whom the Greeks called Taxiles after his city of Taxila, had already sent envoys to Alexander in Sogdiana and promised his help against his neighbours.
+      - At Nicaea on the Kabul river Alexander divided his army. Hephaestion and Perdiccas, with half the troops and the baggage, went down the Kabul valley towards the Indus, with orders to bridge it; on the way they took Peucelaotis, the city of the chief Astes, who was killed after a siege of thirty days. Alexander himself, with the lighter troops, turned north into the hills to subdue the peoples who might threaten the road.
+    facts:
+      - [Army, "perhaps 30,000–50,000 combatants, with many camp followers"]
+      - [Ally, "Ambhi (Taxiles), king of Taxila"]
+      - [Peucelaotis, "taken by Hephaestion after a 30-day siege"]
+    markers:
+      - kind: event
+        side: mac
+        name: Alexandria in the Caucasus
+        date: early summer 327 BCE
+        text: Alexander’s base south of the Hindu Kush, near Begram.
+        lonlat: [69.27, 35.00]
+        lp: l
+      - kind: event
+        side: mac
+        name: Nicaea
+        date: 327 BCE
+        text: The town on the Kabul river where Alexander divided his army; probably near Jalalabad, and placed approximately.
+        lonlat: [70.45, 34.43]
+        lp: b
+      - kind: taken
+        side: mac
+        name: Peucelaotis
+        date: autumn 327 BCE
+        text: Pushkalavati, near Charsadda, the city of Astes, taken by Hephaestion after thirty days.
+        lonlat: [71.74, 34.17]
+        lp: b
+    arrows:
+      - side: mac
+        label: Alexander
+        phase: 1
+        via: [[69.27, 35.0], [69.9, 34.6], [70.45, 34.43]]
+      - side: mac
+        label: Hephaestion and Perdiccas
+        phase: 2
+        via: [[70.45, 34.4], [71.1, 34.1], [71.7, 34.15], [72.4, 34.03]]
+      - side: mac
+        label: Alexander
+        phase: 2
+        via: [[70.5, 34.5], [71.0, 34.8], [71.4, 34.9]]
+  - title: Massaga and Aornos
+    date: winter 327 – spring 326 BCE
+    when: "-327"
+    borders: "-326-03"
+    countries: [pk]
+    body:
+      - In the valleys of the Kunar, the Panjkora and the Swat Alexander fought the Aspasians, Guraeans and Assacenians, who held out in walled towns. He was wounded by an arrow in the shoulder at the first town and took tens of thousands of cattle. Massaga, the chief city of the Assacenians, held out for several days, and Alexander was wounded again; after the chief was killed the town surrendered. Arrian says that the Indian mercenaries in the garrison agreed to join Alexander, then tried to slip away by night, and were surrounded and killed. The Greek writers say that the chief’s mother or widow, Cleophis, made her peace with Alexander. Bazira and Ora fell soon after.
+      - Many of the people fled to Aornos, a mountain fortress above the Indus that, the Greeks said, even Heracles had failed to take; it is usually placed at Pir Sar. Alexander had a ravine filled with timber and earth so that his engines could reach the summit. The defenders tried to escape by night and many were killed. Alexander then joined Hephaestion, who had bridged the Indus near Ohind.
+    facts:
+      - [Massaga, "taken after several days; Alexander wounded in the ankle"]
+      - [Aornos, "taken about April 326 BCE"]
+    markers:
+      - kind: siege
+        side: mac
+        name: Massaga
+        date: winter 327–326 BCE
+        text: The chief city of the Assacenians, in the lower Swat or Dir valleys; the marker is placed approximately.
+        lonlat: [72.0, 34.68]
+        lp: l
+      - kind: taken
+        side: mac
+        name: Bazira and Ora
+        date: winter 327–326 BCE
+        text: Assacenian towns, usually placed at Barikot and Udegram in the Swat valley.
+        lonlat: [72.25, 34.72]
+      - kind: siege
+        side: mac
+        name: Aornos
+        date: April 326 BCE
+        text: A mountain fortress above the Indus, usually placed at Pir Sar (placed approximately); the defenders fled by night after Alexander’s men built a ramp across the ravine.
+        lonlat: [72.68, 34.83]
+      - kind: event
+        side: mac
+        name: Crossing of the Indus
+        date: spring 326 BCE
+        text: Hephaestion bridged the river with boats, probably at Ohind (Hund).
+        lonlat: [72.43, 34.03]
+        lp: b
+    arrows:
+      - side: mac
+        label: Alexander
+        phase: 1
+        via: [[71.2, 34.9], [71.6, 34.75], [72.0, 34.68], [72.25, 34.72]]
+      - side: mac
+        phase: 2
+        via: [[72.3, 34.7], [72.55, 34.8], [72.66, 34.82]]
+      - side: mac
+        phase: 3
+        via: [[72.65, 34.75], [72.55, 34.4], [72.43, 34.05]]
+    areas:
+      - style: contested
+        side: hil
+        label: Lands of the hill peoples, 327–326 BCE (approximate)
+        atoms: [PK-KP]
+  - title: Taxila
+    date: spring 326 BCE
+    when: "-326"
+    borders: "-326-04"
+    countries: [pk]
+    body:
+      - After sacrifices and games at the Indus Alexander crossed into the land of Taxila, where Ambhi met him with gifts, troops and elephants and was confirmed as king. Taxila, between the Indus and the Jhelum, was a rich city and a seat of learning; the Greeks were struck by its ascetics, one of whom, Calanus, joined the army and followed Alexander to Persia.
+      - The kings beyond were less willing. Abisares, ruler of the hill country towards Kashmir, sent envoys but kept his army in reserve, and Porus, whose kingdom lay between the Jhelum and the Chenab, refused to submit and waited for Alexander at the Hydaspes with his army and his elephants.
+    facts:
+      - [King of Taxila, "Ambhi, called Taxiles by the Greeks"]
+      - [Calanus, "an Indian ascetic who went with Alexander to Persia"]
+    markers:
+      - kind: event
+        side: mac
+        name: Taxila
+        date: spring 326 BCE
+        text: The city of Ambhi, who welcomed Alexander and joined him with 5,000 men.
+        lonlat: [72.83, 33.75]
+      - kind: event
+        side: por
+        name: Kingdom of Porus
+        date: spring 326 BCE
+        text: The land between the Hydaspes (Jhelum) and the Acesines (Chenab); the marker is placed approximately.
+        lonlat: [73.5, 32.3]
+        lp: b
+    arrows:
+      - side: mac
+        label: Alexander
+        via: [[72.43, 34.03], [72.6, 33.85], [72.83, 33.75]]
+  - title: The battle of the Hydaspes
+    date: spring 326 BCE
+    when: "-326"
+    borders: "-326-05"
+    countries: [pk]
+    body:
+      - Porus held the far bank of the Hydaspes, swollen by the melting snows, with an army that Arrian puts at some 30,000 foot, 4,000 horse, 300 chariots and 200 elephants. For days Alexander marched troops up and down the near bank and lit camp fires to wear out the watchers. Then, leaving Craterus opposite Porus, he took a picked force some 25 kilometres upstream and crossed by night under a thunderstorm, using a wooded island as cover.
+      - Porus sent his son with chariots, who was killed, and then turned his army to face Alexander. The Macedonian cavalry broke the Indian horse on the wings, and the phalanx fought the elephants, which in the end turned back and trampled their own lines. Craterus crossed and joined the attack. Porus, a giant of a man on an elephant, fought on wounded until he was taken. Asked how he wished to be treated, he answered “like a king”, and Alexander gave him back his kingdom and added more land to it. He founded two cities on the battlefield, Nicaea, “Victory”, and Bucephala, named after his horse Bucephalus, which died there.
+    facts:
+      - [Battle of the Hydaspes, "326 BCE, probably May; Macedonian victory"]
+      - [Army of Porus, "about 30,000 foot, 4,000 horse, 300 chariots, 200 elephants (Arrian)"]
+      - [Cities founded, Nicaea and Bucephala]
+    markers:
+      - kind: battle
+        side: mac
+        name: Battle of the Hydaspes
+        date: spring 326 BCE
+        text: Alexander crossed the Jhelum upstream of Porus’s camp and defeated him. Usually placed near Jalalpur; others put it further downstream, near Bhera.
+        lonlat: [73.45, 32.65]
+      - kind: event
+        side: mac
+        name: Nicaea and Bucephala
+        date: 326 BCE
+        text: Cities founded on the two banks of the river after the battle; their sites are not known, and the marker is placed approximately.
+        lonlat: [73.73, 32.94]
+        lp: t
+    arrows:
+      - side: mac
+        label: Alexander
+        phase: 1
+        via: [[72.83, 33.75], [73.3, 33.3], [73.55, 32.95]]
+      - side: mac
+        phase: 2
+        via: [[73.55, 32.95], [73.7, 32.85], [73.6, 32.7], [73.47, 32.66]]
+      - side: por
+        label: Porus
+        phase: 2
+        via: [[73.3, 32.4], [73.38, 32.55], [73.45, 32.63]]
+  - title: Across the rivers of the Punjab
+    date: summer 326 BCE
+    when: "-326"
+    borders: "-326-07"
+    countries: [pk, in]
+    body:
+      - After thirty days of rest and games Alexander marched east, now with Porus as his ally. The Glausae, a people with thirty-seven towns in the hills, submitted and were given to Porus, and Abisares sent his brother with gifts and elephants. In the monsoon rains the army crossed the Acesines (Chenab), where many were swept away, and the Hydraotes (Ravi).
+      - Beyond the Ravi the Cathaeans and their neighbours, free peoples without kings, stood at Sangala behind a triple ring of wagons. Alexander stormed the wagon laager and the town with the help of Porus and his elephants; Arrian says 17,000 Indians were killed. Sangala was razed and its land given to the peoples who had submitted.
+    facts:
+      - [Rivers crossed, "the Acesines (Chenab) and the Hydraotes (Ravi)"]
+      - [Sangala, "stormed and razed, 326 BCE"]
+    markers:
+      - kind: event
+        side: mac
+        name: Crossing of the Acesines
+        date: summer 326 BCE
+        text: The army crossed the flooded Chenab, losing many men to the current; the place is not known and the marker is placed approximately.
+        lonlat: [74.0, 32.45]
+        lp: l
+      - kind: taken
+        side: mac
+        name: Sangala
+        date: summer 326 BCE
+        text: The town of the Cathaeans, stormed with the help of Porus; it may have lain between the Ravi and the Beas, and the marker is placed approximately.
+        lonlat: [74.6, 31.9]
+    arrows:
+      - side: mac
+        label: Alexander and Porus
+        phase: 1
+        via: [[73.47, 32.66], [73.8, 32.55], [74.0, 32.45], [74.3, 32.2]]
+      - side: mac
+        phase: 2
+        via: [[74.3, 32.2], [74.45, 32.05], [74.6, 31.92]]
+  - title: The Hyphasis
+    date: summer 326 BCE
+    when: "-326"
+    borders: "-326-08"
+    countries: [in, pk]
+    body:
+      - At the Hyphasis, the Beas, Alexander heard of the great kingdom beyond, the land of the Nandas on the Ganges, said to field 200,000 foot and thousands of elephants. He wished to go on to the end of the world, but his men, who had marched for eight years and fought in seventy days of rain, would not follow. Coenus spoke for them in the council, and after sulking in his tent for three days Alexander announced that the omens were against crossing.
+      - On the bank of the river the army built twelve great altars to the gods as a memorial of its farthest point. Alexander then marched back to the Hydaspes and gave Porus all the land he had won between the Jhelum and the Beas.
+    facts:
+      - [Farthest point, "the Hyphasis (Beas), summer 326 BCE"]
+      - [Spokesman of the army, Coenus]
+      - [Memorial, twelve altars on the river bank]
+    markers:
+      - kind: event
+        side: mac
+        name: Altars on the Hyphasis
+        date: summer 326 BCE
+        text: The twelve altars that marked the farthest point of Alexander’s march; their site has never been found, and the marker is placed approximately.
+        lonlat: [75.1, 31.5]
+    arrows:
+      - side: mac
+        label: Alexander
+        phase: 1
+        via: [[74.6, 31.92], [74.85, 31.7], [75.08, 31.52]]
+      - side: mac
+        label: Return to the Hydaspes
+        phase: 2
+        via: [[75.0, 31.6], [74.6, 32.1], [74.0, 32.55], [73.5, 32.75]]
+    areas:
+      - style: gained
+        side: mac
+        label: Kingdom of Porus enlarged by Alexander, 326 BCE (approximate)
+        polygon: [[73.0, 32.9], [73.8, 33.0], [74.6, 32.6], [75.4, 31.9], [75.2, 31.1], [74.4, 30.9], [73.3, 31.4], [72.6, 32.1]]
+  - title: Down the Hydaspes
+    date: November 326 BCE
+    when: "-326"
+    borders: "-326-11"
+    countries: [pk]
+    body:
+      - On the Hydaspes Alexander had a fleet of some 800 to 2,000 vessels built and gathered, including war galleys, horse transports and river boats, under the command of Nearchus. Coenus died there, of illness. In November 326 BCE the fleet set off downstream, with Craterus and Hephaestion marching along the two banks with the army and the elephants. Porus was left as king of the lands between the Jhelum and the Beas, and Ambhi as king of Taxila; Philip was satrap of the lands west of the Indus.
+      - At the meeting of the Jhelum and the Chenab the rapids wrecked several ships. Ahead lay the lands of the Malli and the Oxydracae, free peoples who had refused to submit.
+    facts:
+      - [Admiral, Nearchus]
+      - [Fleet, "800 (Arrian, Indica) to nearly 2,000 vessels (Arrian, Anabasis, after Ptolemy)"]
+      - [Departure, "November 326 BCE"]
+    markers:
+      - kind: event
+        side: mac
+        name: Fleet on the Hydaspes
+        date: November 326 BCE
+        text: Where the fleet was built and launched, near Nicaea and Bucephala.
+        lonlat: [73.6, 32.8]
+      - kind: event
+        side: mac
+        name: Meeting of the Jhelum and Chenab
+        date: late 326 BCE
+        text: Several ships were wrecked in the rapids at the confluence.
+        lonlat: [72.15, 31.15]
+        lp: l
+    arrows:
+      - side: mac
+        label: Nearchus and the fleet
+        via: [[73.6, 32.8], [73.0, 32.3], [72.6, 31.8], [72.15, 31.15]]
+  - title: The Mallian campaign
+    date: November 326 – February 325 BCE
+    when: "-326"
+    borders: "-325-01"
+    countries: [pk]
+    body:
+      - The Malli and the Oxydracae, though old enemies, agreed to join forces against Alexander. To stop them he made a forced march across the waterless country between the Chenab and the Ravi and fell on the Malli by surprise, taking their towns one by one; thousands were killed. At one walled town he climbed a ladder to the top of the wall and jumped down inside with only three companions. An arrow pierced his chest, and he was saved by Peucestas, who covered him with the sacred shield from Troy, until the Macedonians broke in and killed everyone they found.
+      - The army thought him dead. When he recovered enough to be carried down the river and show himself, the soldiers wept. The Malli and the Oxydracae surrendered and sent hostages and gifts. The town of the wounding is often placed at Multan.
+    facts:
+      - [Alexander wounded, "an arrow in the chest, at a town of the Malli, winter 326–325 BCE"]
+      - [Saved by, "Peucestas, with the shield from Troy"]
+    markers:
+      - kind: siege
+        side: mac
+        name: Town of the Malli
+        date: winter 326–325 BCE
+        text: The town where Alexander was badly wounded; often identified with Multan, and placed there approximately.
+        lonlat: [71.47, 30.20]
+      - kind: taken
+        side: mac
+        name: Mallian towns
+        date: winter 326–325 BCE
+        text: Taken by surprise after a march across the desert between the Chenab and the Ravi; the marker is placed approximately.
+        lonlat: [72.1, 30.75]
+        lp: t
+    arrows:
+      - side: mac
+        label: Alexander
+        phase: 1
+        via: [[72.15, 31.15], [72.3, 30.9], [72.1, 30.7], [71.8, 30.45]]
+      - side: mac
+        phase: 2
+        via: [[71.8, 30.45], [71.6, 30.3], [71.48, 30.22]]
+      - side: mac
+        label: The fleet
+        phase: 2
+        via: [[72.15, 31.15], [71.9, 30.6], [71.4, 29.7], [71.0, 29.05]]
+    areas:
+      - style: contested
+        side: pun
+        label: Lands of the Malli, 326–325 BCE (approximate)
+        atoms: [PK-PB~multan]
+  - title: The lower Indus
+    date: spring–summer 325 BCE
+    when: "-325"
+    borders: "-325-06"
+    countries: [pk]
+    body:
+      - At the meeting of the Punjab rivers with the Indus Alexander founded a city and made Philip satrap of the land down to there. Further south lay Sindh, with kings and Brahmin advisers who resisted. Musicanus, whose rich kingdom lay around Alor, submitted and then rose again; he was captured by Peithon and hanged with the Brahmins who had urged him on. Sambus, the hill king of Sindimana, fled, and his towns were taken. Thousands are said to have been killed.
+      - In July 325 BCE the fleet reached Patala, at the head of the delta, whose people had fled; Alexander had a harbour and docks built there and sailed down both arms of the river to the open sea, where his men saw tides for the first time. Peithon was left as satrap of the lower Indus.
+    facts:
+      - [Musicanus, "captured and executed after rising again"]
+      - [Patala reached, "July 325 BCE"]
+      - [Satraps, "Philip (upper Indus), Peithon (lower Indus)"]
+    markers:
+      - kind: event
+        side: mac
+        name: Alexandria on the Indus
+        date: 325 BCE
+        text: A city founded at the meeting of the Punjab rivers with the Indus; its site is not known, and the marker is placed approximately.
+        lonlat: [70.9, 28.95]
+      - kind: taken
+        side: mac
+        name: Kingdom of Musicanus
+        date: 325 BCE
+        text: The rich kingdom around Alor, near Rohri; Musicanus submitted, rose again and was executed.
+        lonlat: [68.95, 27.65]
+      - kind: taken
+        side: mac
+        name: Sindimana
+        date: 325 BCE
+        text: The city of Sambus, usually placed at Sehwan; it opened its gates while Sambus fled.
+        lonlat: [67.87, 26.42]
+        lp: l
+      - kind: event
+        side: mac
+        name: Patala
+        date: July 325 BCE
+        text: The city at the head of the Indus delta, abandoned by its people; Alexander built a harbour here. The site is not known, and the marker is placed approximately.
+        lonlat: [68.4, 25.4]
+    arrows:
+      - side: mac
+        label: Alexander
+        phase: 1
+        via: [[71.0, 29.05], [70.2, 28.5], [69.4, 28.0], [68.95, 27.7]]
+      - side: mac
+        phase: 2
+        via: [[68.95, 27.65], [68.3, 27.1], [67.9, 26.5]]
+      - side: mac
+        phase: 3
+        via: [[67.95, 26.4], [68.3, 25.9], [68.4, 25.45], [67.9, 24.5]]
+  - title: Leaving India
+    date: August–September 325 BCE
+    when: "-325"
+    borders: "-325-09"
+    countries: [pk]
+    body:
+      - Alexander had already sent Craterus with the elephants, the veterans and the heavy baggage back west through Arachosia and Drangiana. Late in the summer of 325 BCE he set out himself with the rest of the army along the coast into Gedrosia, the Makran, to dig wells and lay stores for the fleet, but the march through the desert in the heat cost a large part of his army and its followers. Nearchus waited for the monsoon to turn and sailed from the mouth of the Indus in the autumn, exploring the coast to the Persian Gulf.
+      - Alexander left the Indus lands in the hands of satraps and of the kings Porus and Ambhi, with Macedonian garrisons. His hold did not last. Philip was murdered by his mercenaries in 325, and after Alexander’s death in 323 Eudemus, his commander in the Punjab, killed Porus. By 316 BCE the last Macedonian commanders had gone west, and the lands they left were taken by Chandragupta Maurya.
+    facts:
+      - [Craterus, "led the elephants and veterans home through Arachosia"]
+      - [March through Gedrosia, "autumn 325 BCE, with heavy losses"]
+      - [Nearchus, "sailed from the Indus to the Persian Gulf"]
+    markers:
+      - kind: event
+        side: mac
+        name: Mouth of the Indus
+        date: autumn 325 BCE
+        text: Nearchus sailed from here with the fleet to explore the coast to the Persian Gulf.
+        lonlat: [67.3, 24.6]
+        lp: l
+      - kind: event
+        side: mac
+        name: Gedrosia
+        date: autumn 325 BCE
+        text: The desert coast of the Makran, where Alexander’s army suffered terribly from heat and thirst.
+        lonlat: [64.5, 25.8]
+        lp: b
+    arrows:
+      - side: mac
+        label: Craterus
+        phase: 1
+        via: [[68.9, 27.6], [67.9, 28.6], [67.3, 29.6], [66.6, 30.6], [65.7, 31.6]]
+      - side: mac
+        label: Alexander
+        phase: 2
+        via: [[68.4, 25.4], [67.6, 25.3], [66.5, 25.9], [65.3, 25.8], [64.0, 25.7]]
+      - side: mac
+        label: Nearchus
+        phase: 3
+        via: [[67.3, 24.6], [66.5, 24.9], [65.2, 25.2], [63.8, 25.2]]
+    areas:
+      - style: gained
+        side: mac
+        label: Macedonian satrapies and vassal kingdoms, 325 BCE (approximate)
+        atoms: [PK-KP, PK-TA, PK-IS, PK-PB!, PK-PB~multan, PK-PB~bahawalpur, PK-SD]

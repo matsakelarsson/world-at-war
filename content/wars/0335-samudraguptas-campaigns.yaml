@@ -1,0 +1,291 @@
+id: samudraguptas-campaigns
+name: Samudragupta’s campaigns
+start: "c. 335"
+end: "c. 375"
+tier: A
+summary: "The wars in which Samudragupta, the second Gupta emperor, turned his father’s kingdom on the middle Ganges into the leading power of northern India. They are known almost only from the Allahabad Pillar inscription, a eulogy composed by his minister Harishena, which lists the kings he defeated in roughly geographical order. In the Ganges plain and central India, Aryavarta, he “uprooted” nine kings, among them the Naga rulers of Mathura and Padmavati and Achyuta of Ahichchhatra, and took their lands; the Shaka ruler of Eran and Vidisha also gave way to him. A long expedition south, through the forest country of central India and down the east coast, reached Kanchipuram, where the Pallava Vishnugopa was among the twelve southern kings he captured and released as tributaries. The kings of the forest tracts were made his servants, and the frontier kingdoms of Samatata, Davaka, Kamarupa, Nepala and Kartripura and the republics of the Punjab and Rajasthan, the Malavas, Yaudheyas and Arjunayanas among them, paid tribute. Samudragupta celebrated with a horse sacrifice (ashvamedha). His directly ruled empire reached from the Ravi to Bengal and from the Himalayan foothills to the Vindhyas."
+countries: [in, np, bd]
+sides:
+  - id: gup
+    name: Gupta Empire
+    polities: [gupta-empire]
+    ink: orange
+    moves: Gupta moves
+    success: Gupta success
+  - id: arya
+    name: Kings of Aryavarta
+    polities: [nagas-of-padmavati, panchala]
+    ink: brown
+    moves: Moves of the kings of the north
+    success: Northern success
+  - id: dak
+    name: Kings of the south (Dakshinapatha)
+    polities: [pallavas, salankayanas]
+    ink: teal
+    moves: Moves of the southern kings
+    success: Southern success
+notes:
+  - "Samudragupta’s dates are uncertain: modern estimates of his reign run from about 319–320 to about 350 for its start and to about 375–380 for its end (Basham gives c. 335–376, Altekar c. 330–370, Goyal c. 350–375). The dates here are approximate. The order of the campaigns is not known; the inscription groups the kings by region, and the steps follow its grouping."
+  - "The Allahabad Pillar inscription is a court eulogy, and its claims, especially about the southern kings and the distant rulers who “pleased” the emperor, are treated with caution by historians. Several of the kings and places it names cannot be identified with certainty; the marker positions for them are approximate."
+sources:
+  - title: Samudragupta (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Samudragupta
+  - title: Allahabad Pillar (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Allahabad_Pillar
+  - title: Gupta Empire (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Gupta_Empire
+  - title: "Ashvini Agrawal, Rise and Fall of the Imperial Guptas (Motilal Banarsidass, 1989)"
+  - title: "Upinder Singh, A History of Ancient and Early Medieval India (Pearson, 2008)"
+steps:
+  - title: The kings of Aryavarta
+    date: c. 335–350
+    when: "335"
+    borders: "334"
+    countries: [in]
+    body:
+      - "Samudragupta was the son of Chandragupta I and of the Licchavi princess Kumaradevi, and was chosen by his father as heir before the assembled court, to the dismay, the inscription says, of others “of equal birth”. He inherited a kingdom in Magadha and the middle Ganges plain, with its capital at Pataliputra. West and south of it lay a patchwork of kingdoms: the Naga dynasties of Mathura and Padmavati, Achyuta at Ahichchhatra, the Magha kings of Kaushambi and others the inscription only names."
+      - "The inscription says that he “uprooted” Achyuta, Nagasena and a third king, probably Ganapatinaga, and later, among the nine kings of Aryavarta, Rudradeva, Matila, Nagadatta, Chandravarman, Balavarman and others. Unlike the southern kings, these are not said to have been reinstated, and their lands seem to have been annexed. His army also captured a prince of the Kota family, perhaps in the Punjab, while Samudragupta, in the poet’s words, amused himself at Pushpapura, Pataliputra."
+    facts:
+      - [Source, "Allahabad Pillar inscription, by Harishena"]
+      - [Kings uprooted in Aryavarta, "nine named, others unnamed"]
+      - [Capital, Pataliputra]
+    markers:
+      - kind: capital
+        side: gup
+        name: Pataliputra
+        date: c. 335
+        text: The Gupta capital, called Pushpapura in the inscription.
+        lonlat: [85.14, 25.6]
+      - kind: taken
+        side: gup
+        name: Mathura
+        date: c. 335–350
+        text: Seat of a Naga dynasty, probably that of Ganapatinaga, whose coins are found here in hundreds.
+        lonlat: [77.67, 27.49]
+        lp: l
+      - kind: taken
+        side: gup
+        name: Padmavati
+        date: c. 335–350
+        text: Seat of the Naga king Nagasena, near Gwalior.
+        lonlat: [78.23, 25.65]
+        lp: l
+      - kind: taken
+        side: gup
+        name: Ahichchhatra
+        date: c. 335–350
+        text: Seat of Achyuta, whose coins are found here.
+        lonlat: [79.13, 28.37]
+      - kind: taken
+        side: gup
+        name: Kaushambi
+        date: c. 335–350
+        text: Seat of the Magha kings; one of the defeated kings may have ruled here.
+        lonlat: [81.38, 25.34]
+        lp: b
+    arrows:
+      - side: gup
+        phase: 1
+        via: [[85.0, 25.6], [83.0, 25.4], [81.5, 25.4]]
+      - side: gup
+        phase: 2
+        label: Against the Nagas
+        via: [[81.4, 25.5], [80.0, 26.4], [78.3, 27.3], [77.75, 27.45]]
+      - side: gup
+        phase: 2
+        via: [[81.3, 25.4], [79.8, 25.5], [78.3, 25.65]]
+      - side: gup
+        phase: 2
+        via: [[80.4, 26.3], [79.6, 27.5], [79.15, 28.3]]
+    areas:
+      - style: gained
+        side: gup
+        label: Lands of the kings of Aryavarta, annexed (approximate)
+        atoms: [IN-UP~doab, IN-UP~rohilkhand, IN-MP~gwalior]
+  - title: The southern expedition
+    date: c. 350
+    when: "350"
+    borders: "350"
+    countries: [in]
+    view:
+      center: [81.5, 18.5]
+      size: [1700, 1900]
+    body:
+      - "The inscription then names twelve kings of Dakshinapatha, the south, whom Samudragupta captured and released. Most can be placed along a route through the forests of central India to the east coast and down it: Mahendra of Kosala, Dakshina Kosala in today’s Chhattisgarh; Vyaghraraja of Mahakantara, the “great wilderness”; Mahendragiri of Pishtapura (Pithapuram); Svamidatta of Kottura and Damana of Erandapalla in Kalinga; Hastivarman of Vengi, the Salankayana king near the Krishna delta; and, furthest south, Vishnugopa of Kanchi, the Pallava ruler."
+      - "These kings were not dethroned. The inscription says they were favoured after their capture, and most historians take this as their return as tributaries, the conduct ancient Indian political writers expected of a “righteous conqueror”. Some scholars have doubted that the army got as far as Kanchi and read the release as a cover for a retreat, but there is no other evidence either way."
+    facts:
+      - [Southern kings captured and released, twelve]
+      - [Furthest point named, "Kanchi (Kanchipuram), Pallava kingdom"]
+      - [Pallava king, Vishnugopa]
+    markers:
+      - kind: event
+        side: gup
+        name: Kosala
+        date: c. 350
+        text: Mahendra of Kosala (Dakshina Kosala) was captured and released.
+        lonlat: [82.18, 21.35]
+      - kind: event
+        side: gup
+        name: Mahakantara
+        date: c. 350
+        text: Vyaghraraja of the “great wilderness”, perhaps the Bastar forests, was captured and released.
+        lonlat: [81.9, 19.3]
+        lp: l
+      - kind: event
+        side: gup
+        name: Pishtapura
+        date: c. 350
+        text: Mahendragiri of Pishtapura (Pithapuram) was captured and released.
+        lonlat: [82.25, 17.12]
+      - kind: event
+        side: gup
+        name: Vengi
+        date: c. 350
+        text: Hastivarman, the Salankayana king of Vengi, was captured and released.
+        lonlat: [81.1, 16.82]
+        lp: l
+      - kind: event
+        side: gup
+        name: Kanchi
+        date: c. 350
+        text: The Pallava king Vishnugopa was captured and released; the furthest point the inscription names.
+        lonlat: [79.7, 12.83]
+    arrows:
+      - side: gup
+        label: Samudragupta
+        via: [[85.0, 25.4], [83.6, 23.4], [82.2, 21.4], [81.9, 19.4], [82.3, 17.3], [81.1, 16.7], [80.2, 14.6], [79.75, 12.95]]
+    areas:
+      - style: pledged
+        side: gup
+        label: Kings made tributary (approximate)
+        atoms: [IN-CT, IN-AP!]
+  - title: The forest kings and Eran
+    date: c. 350–370
+    when: "350"
+    borders: "370"
+    countries: [in]
+    body:
+      - "The kings of the forest tracts, the atavika rajyas of central India, were, says the inscription, reduced to servitude. The later Parivrajaka rulers of the area counted their ancestral land among eighteen forest kingdoms. In eastern Malwa, the Shaka ruler Shridharavarman, known from inscriptions at Sanchi and Eran, disappears, and at Eran a fragmentary inscription of Samudragupta records a temple of Vishnu set up “to increase his fame”: Eran had passed under direct Gupta rule."
+      - "With the lands of the defeated kings of Aryavarta, the Gupta Empire now ruled directly from the upper Ganges and the Yamuna to Bengal, and south to Eran and the Vindhyas."
+    facts:
+      - [Eran inscription, "fragmentary; records a Vishnu temple at Airikina"]
+      - [Shaka ruler of Eran and Vidisha, Shridharavarman]
+    markers:
+      - kind: taken
+        side: gup
+        name: Eran
+        date: c. 350–370
+        text: Samudragupta’s inscription here shows Gupta rule after the Shaka ruler Shridharavarman.
+        lonlat: [78.2, 24.09]
+      - kind: event
+        side: gup
+        name: Forest kingdoms
+        date: c. 350–370
+        text: The kings of the central Indian forests were made subject; the area is approximate.
+        lonlat: [81.0, 23.6]
+    arrows:
+      - side: gup
+        via: [[81.3, 25.3], [79.8, 24.6], [78.3, 24.15]]
+    areas:
+      - style: gained
+        side: gup
+        label: Gupta rule in central India (approximate)
+        atoms: [IN-MP~bundelkhand, IN-UP~bundelkhand]
+  - title: Tribute from the frontier
+    date: c. 350–375
+    when: "360"
+    borders: "370"
+    countries: [in, np, bd]
+    view:
+      center: [83.0, 27.0]
+      size: [2600, 1500]
+    body:
+      - "Beyond the lands he ruled, the inscription lists frontier kingdoms that paid tribute, obeyed orders and came to do homage: Samatata in south-eastern Bengal, Davaka and Kamarupa in Assam, Nepala and Kartripura, probably in Kumaon or Garhwal. So did the republics and peoples of the west: the Malavas, then centred at Nagar in Rajasthan, the Arjunayanas between Delhi, Jaipur and Agra, the Yaudheyas between the Sutlej and the Yamuna, the Madrakas between the Ravi and the Chenab, the Abhiras and several smaller peoples."
+      - "Historians see this as a feudatory relationship rather than conquest: the frontier rulers kept their lands, and the republics, though weakened, survived. Most of them disappear from the record within a century or two."
+    facts:
+      - [Frontier kingdoms, "Samatata, Davaka, Kamarupa, Nepala, Kartripura"]
+      - [Republics and peoples, "Malavas, Arjunayanas, Yaudheyas, Madrakas, Abhiras, Prarjunas, Sanakanikas, Kakas, Kharaparikas"]
+    markers:
+      - kind: event
+        side: gup
+        name: Samatata
+        date: c. 350–375
+        text: The kingdom of south-eastern Bengal paid tribute.
+        lonlat: [91.0, 23.4]
+      - kind: event
+        side: gup
+        name: Kamarupa
+        date: c. 350–375
+        text: The kingdom of the Brahmaputra valley paid tribute.
+        lonlat: [91.75, 26.18]
+      - kind: event
+        side: gup
+        name: Nepala
+        date: c. 350–375
+        text: The kingdom of the Kathmandu valley paid tribute.
+        lonlat: [85.32, 27.7]
+      - kind: event
+        side: gup
+        name: Kartripura
+        date: c. 350–375
+        text: A frontier kingdom, probably in today’s Uttarakhand; the place is approximate.
+        lonlat: [79.6, 29.8]
+      - kind: event
+        side: gup
+        name: Yaudheyas
+        date: c. 350–375
+        text: The republic between the Sutlej and the Yamuna paid tribute.
+        lonlat: [76.4, 29.9]
+        lp: l
+      - kind: event
+        side: gup
+        name: Malavas
+        date: c. 350–375
+        text: The republic centred at Nagar, in Rajasthan, paid tribute.
+        lonlat: [75.9, 25.95]
+        lp: l
+      - kind: event
+        side: gup
+        name: Madrakas
+        date: c. 350–375
+        text: The people between the Ravi and the Chenab paid tribute.
+        lonlat: [74.5, 32.4]
+        lp: l
+    areas:
+      - style: pledged
+        side: gup
+        label: Tributary kingdoms and republics (approximate)
+        atoms: [BD-C, BD-B!, IN-AS~kamrup, NP-BA, NP-NA, IN-UT~kumaon, IN-HR, IN-PB, IN-RJ!]
+  - title: The horse sacrifice
+    date: c. 375
+    when: "370"
+    borders: "375"
+    countries: [in]
+    body:
+      - "Samudragupta celebrated his victories with an ashvamedha, the ancient horse sacrifice that proclaimed a king’s supremacy; his gold coins show the sacrificial horse before a post, with a legend saying that the king, having protected the earth, wins heaven. The inscription adds that more distant rulers sought his favour: the “Daivaputra-Shahi-Shahanushahi”, probably the late Kushan kings of the north-west, perhaps with the Sasanian king of kings; the Shaka-Murundas, perhaps the Western Satraps; and the king of Simhala, Sri Lanka, whose embassy asked leave to build a monastery for Sinhalese pilgrims at Bodh Gaya."
+      - "These were relations of diplomacy, not conquest. When Samudragupta died, around 375, his empire was the largest in India since the Mauryas, and his son Chandragupta II went on to conquer the Western Satraps."
+    facts:
+      - [Ashvamedha, "commemorated on gold coins"]
+      - [Embassy from Sri Lanka, "King Meghavarna, for a monastery at Bodh Gaya"]
+      - [Successor, "Chandragupta II (after a possible brief reign of Ramagupta)"]
+    markers:
+      - kind: event
+        side: gup
+        name: Prayaga
+        date: c. 375
+        text: The Ashokan pillar here was inscribed with Harishena’s eulogy of Samudragupta.
+        lonlat: [81.85, 25.43]
+        lp: b
+      - kind: capital
+        side: gup
+        name: Pataliputra
+        date: c. 375
+        text: The capital of the Gupta Empire.
+        lonlat: [85.14, 25.6]
+      - kind: event
+        side: none
+        name: Bodh Gaya
+        date: c. 375
+        text: The Sinhalese king Meghavarna was allowed to build a monastery here for pilgrims from his kingdom.
+        lonlat: [84.99, 24.7]
+        lp: b
