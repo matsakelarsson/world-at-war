@@ -1,0 +1,74 @@
+# The frontier on the Elbe and the Saale from 800, where the drafted keyframes
+# give the Franks and their successors land they did not hold: curated ranges
+# "Nordalbingia and the Slavs on the Baltic before 1240" (with the land around
+# Brüssow and Gartz, `DE-BB~pomAll`) and "The Sorbian lands before 1000" in
+# curated.yaml. Before 800 these atoms are in
+# danube-north-before-800.yaml.
+#
+# How the map is drawn:
+# - In 800 the Franks hold Saxony to the Elbe and Thuringia to the Saale. Beyond
+#   them the land has no owner, and the peoples the sources name have heat marks
+#   (peoples/europe-ancient.yaml, peoples/europe.yaml): the Nordalbingian Saxons
+#   north of the Elbe until 804, the Obotrites (from 789), the Wilzi (789) and
+#   then the Lutici (983), the Hevelli (about 850), the Rani of Rügen (955) and
+#   the Sorbs between the Saale and the Elbe and in Lusatia (about 631); before
+#   789 one Polabian Slavs mark covers the north. The princes of the Obotrites
+#   and the assembly of the Lutici ruled leagues of peoples, not states, and are
+#   not drawn as polities.
+# - Holstein is split along the Limes Saxoniae (about 810), in
+#   splits/99n-saxon-frontier.geojson: `DE-SH~holstein!` is Nordalbingia, the
+#   land of the Saxons, `DE-SH~holstein~wagria` the land of the Wagri east of
+#   the line, which with Polabia (`DE-SH!`, Lauenburg and Lübeck) stays Slav
+#   until 1143. `DE-SH!` also holds Fehmarn and the north coast of Wagria, and two
+#   pieces north of the Eider left over by the earlier splits (western
+#   Eiderstedt, the eastern Dänischer Wohld), which follow it. The same file
+#   splits off `DE-SN~pr1815~olaus`, the Upper Lusatian piece of the Prussian
+#   part of Saxony, which goes with Lusatia in 963.
+# - Events in other files that also move these atoms: the Treaty of Verdun
+#   (843, france-low-countries.yaml), the empire of Otto I (962,
+#   german-lands.yaml) and the Danish rule north of the Elbe (1201–1227) and on
+#   Rügen (from 1168, denmark.yaml). From 1000 the Sorbian lands, and from 1240
+#   the rest, follow the drafted keyframes, german-lands.yaml and Sweden at
+#   War's map again.
+# - Brandenburg (`DE-BB!`) is not in a curated range: the drafts leave it
+#   without an owner, german-lands.yaml has the bishopric of 948 and the rising
+#   of 983, and the event of 1157 here gives it to the Empire before keyframe
+#   1200 does.
+
+# ---- Nordalbingia, Wagria and Polabia
+- date: "c. 810"
+  note: "About 810. After the Danish king Godfred has attacked the Obotrites (808), Charlemagne has a fortress built north of the Elbe at Esesfeld on the Stör, near Itzehoe, and Count Egbert and the Saxon counts occupy it about the middle of March (the Royal Frankish Annals tell it under 809). Nordalbingia, whose Saxons Charlemagne had deported in 804 and whose land he had given to the Obotrites, is Frankish from here; in 811 twelve Frankish and twelve Danish magnates make peace on the Eider (the Treaty of Heiligen). The Limes Saxoniae, a strip of forest and bog from the Elbe near Boizenburg along the Bille to the mouth of the Schwentine at the Kiel fjord, divides the Saxons from the Obotrites of Wagria and Polabia."
+  owners:
+    carolingian: [DE-SH~holstein!, DE-HH]
+- date: "1143"
+  note: "After Henry of Badewide's campaigns against the Slavs of Wagria (Plön falls in 1139), Henry the Lion settles the feud between Henry and Count Adolf II of Holstein: Adolf receives Wagria, with Segeberg, and builds Lübeck (1143 or 1144), bringing in settlers from Holstein, Stormarn, Westphalia and Holland; Henry of Badewide receives Polabia, with Ratzeburg."
+  owners:
+    hre: [DE-SH~holstein~wagria, DE-SH!]
+
+# ---- Brandenburg, Mecklenburg and Western Pomerania
+- date: "c. 1128"
+  note: "About 1128. Wartislaw I, duke of the Pomeranians, has subdued the eastern lands of the Lutici west of the Oder, on the Peene, the Tollense and the Uecker, and their nobles accept baptism. Hither Pomerania, with Anklam, Wolgast, Usedom and Pasewalk, and the land around Brüssow and Gartz are drawn in his duchy from here; Demmin and Gützkow lie in the atom of Rügen and Stralsund, which stays without an owner until 1168."
+  owners:
+    pomerania: [DE-MV~pomS, DE-BB~pomAll]
+- date: "1157-06-11"
+  note: "Albert the Bear takes Brandenburg back from Jaxa of Köpenick, who had seized it after the death of the Hevellian prince Pribislav-Henry (1150), and on 3 October styles himself margrave of Brandenburg. The land of the Hevelli and the Northern March lost in 983 is drawn in the Empire from here, with Berlin, which the atom of Brandenburg surrounds."
+  owners:
+    hre: [DE-BB!, DE-BE]
+- date: "1167"
+  note: "Henry the Lion, who had conquered the Obotrites in 1160 (their prince Niklot fell in the campaign), restores Niklot's son Pribislav as prince of Mecklenburg, Kessin and Rostock under his overlordship. Mecklenburg is drawn in the Empire from here; the County of Schwerin stays under Saxon control."
+  owners:
+    hre: [DE-MV!]
+- date: "1181"
+  note: "At his camp before Lübeck, Frederick Barbarossa invests Bogislaw I with his duchy as a fief of the Empire. Hither Pomerania and the land around Brüssow and Gartz are drawn in the Empire from here, as on the map of 1240; from 1185 to 1227 its dukes are vassals of Denmark as well."
+  owners:
+    hre: [DE-MV~pomS, DE-BB~pomAll]
+
+# ---- The Sorbian lands
+- date: "929"
+  note: "Early in 929 King Henry I besieges Gana, the stronghold of the Daleminzi on the middle Elbe, takes it after twenty days and has a fortress built on the hill of Meissen; the Sorbs between the Saale and the Elbe become his tributaries. Their land is drawn in East Francia from here (the atom of Halle and Merseburg also takes in Wittenberg, north of the Elbe). Henry also makes the Milceni of Upper Lusatia and the Lusici of Lower Lusatia tributary in 932, but they rise again; their land is drawn in the march from 963."
+  owners:
+    east-francia: [DE-SN!, DE-SN~pr1815!, DE-TH~sax, DE-ST~sax]
+- date: "963"
+  note: "The margrave Gero subdues Lusatia, which Widukind says was brought to the last degree of servitude; by this year Upper and Lower Lusatia are provinces of his march, which reaches the Bober."
+  owners:
+    hre: [DE-SN~olaus, DE-SN~pr1815~olaus, DE-BB~sax]

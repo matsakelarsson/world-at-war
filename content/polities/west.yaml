@@ -29,9 +29,17 @@
   aliases: [Essex]
 - id: cornwall
   name: Kingdom of Cornwall
-  color: "#e6dcf0"
+  names: [["710", Dumnonia]]
+  color: "#ede1c0"
   ink: purple
   countries: [gb]
+  aliases: [Dumnonia]
+  # The British kingdom of the south-west from about 500 (Dumnonia), Cornwall
+  # alone once Devon fell to Wessex (710), until Hingston Down (838).
+  sources:
+    - title: Dumnonia (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Dumnonia
+    - title: "T. M. Charles-Edwards, Wales and the Britons 350–1064 (Oxford University Press, 2013)"
 - id: wales
   name: Principality of Wales
   names: [["1267-09-29", Welsh kingdoms]]
@@ -65,10 +73,24 @@
 # ---------- France ----------
 - id: brittany
   name: Duchy of Brittany
+  names: [["845-11-22", Breton kingdoms], ["851-08-22", Duchy of Brittany], ["939-08-01", Kingdom of Brittany]]
   color: "#e3e8c8"
   ink: olive
   countries: [fr]
   aliases: [Britany, Brittany]
+  # The Breton kingdoms of western Armorica (Domnonée, Cornouaille, Bro Waroch)
+  # from about 555, drawn as one; Frankish overlordship after Count Guy's
+  # campaign of 799 stayed nominal. Nominoe's victory at Ballon (845) made
+  # Brittany one independent realm; Erispoe, Salomon and Alan the Great were
+  # kings from Jengland (851) to 907, and Alan II ruled a duchy from Trans (939).
+  sources:
+    - title: History of Brittany (Wikipedia)
+      url: https://en.wikipedia.org/wiki/History_of_Brittany
+    - title: Battle of Ballon (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Battle_of_Ballon
+    - title: Kingdom of Brittany (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kingdom_of_Brittany
+    - title: "Julia M. H. Smith, Province and Empire: Brittany and the Carolingians (Cambridge University Press, 1992)"
 - id: burgundy
   name: Burgundian State
   names: [["1384-01-30", Duchy of Burgundy]]

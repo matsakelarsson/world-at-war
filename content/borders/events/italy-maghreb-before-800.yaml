@@ -52,11 +52,13 @@
 # - Italy after 568: the Lombard kingdom (lombards), the duchies of Spoleto and
 #   Benevento, Byzantium (the Exarchate of Ravenna, the duchy of Rome, Naples,
 #   Calabria, the heel, the islands); the Papal States from 756; Charlemagne's
-#   Frankish kingdom (frankish-kingdom) from 774. The last events before 800 are the
+#   Frankish Kingdom from 774 (carolingian, the polity it stays after the imperial
+#   coronation of 800, so the fill runs on). The last events before 800 are the
 #   Idrisids at Tlemcen (about 789) and the Franks in Istria (about 788). No closing
-#   event is needed on 800: the 800 events of italy.yaml and north-africa-horn.yaml
-#   take over. In the Maghreb they keep the owners of 799: Ifriqiya, Tripolitania and
-#   eastern Algeria stay with the Abbasid governor until the Aghlabids (9 July 800,
+#   event is needed on 800: the 800 events of italy.yaml and north-africa-horn.yaml and
+#   keyframe 0800 give every atom of these countries the owner these events
+#   give it in 799. In the Maghreb, Ifriqiya, Tripolitania and eastern Algeria
+#   stay with the Abbasid governor until the Aghlabids (9 July 800,
 #   north-africa-horn.yaml).
 
 # ---- Phoenicians, Greeks and Etruscans, 750–509 BCE
@@ -555,7 +557,7 @@
 - date: "553"
   note: "Narses defeats Totila at Busta Gallorum (552) and Teia at Mons Lactarius (October 552 or 553); Byzantium retakes Rome, the south, Sardinia and Corsica. Goths and their Frankish allies still hold towns north of the Po."
   owners:
-    byzantium: [IT-AP, IT-AQ, IT-AR, IT-AV, IT-BA, IT-BN, IT-BO, IT-BR, IT-BT, IT-CB, IT-CE, IT-CH, IT-CS, IT-CZ, IT-FC, IT-FE, IT-FG, IT-FI, IT-FM, IT-FR, IT-GE, IT-GO, IT-GR, IT-IM, IT-IS, IT-LI, IT-LT, IT-LU, IT-MC, IT-MO, IT-MS, IT-MT, IT-NA, IT-PC, IT-PD, IT-PE, IT-PG, IT-PI, IT-PN, IT-PO, IT-PR, IT-PT, IT-PU, IT-PZ, IT-RC, IT-RE, IT-RI, IT-RM, IT-RN, IT-RO, IT-SA, IT-SI, IT-SP, IT-SV, IT-TA, IT-TE, IT-TR, IT-TS, IT-UD, IT-VE, IT-VT, IT-VV, SM-, FR-2A, FR-2B, IT-CA, IT-CI, IT-VS, IT-OR, IT-SS, IT-OT, IT-NU, IT-OG]
+    byzantium: [IT-AP, IT-AQ, IT-AR, IT-AV, IT-BA, IT-BN, IT-BO, IT-BR, IT-BT, IT-CB, IT-CE, IT-CH, IT-CS, IT-CZ, IT-KR, IT-FC, IT-FE, IT-FG, IT-FI, IT-FM, IT-FR, IT-GE, IT-GO, IT-GR, IT-IM, IT-IS, IT-LI, IT-LT, IT-LU, IT-MC, IT-MO, IT-MS, IT-MT, IT-NA, IT-PC, IT-PD, IT-PE, IT-PG, IT-PI, IT-PN, IT-PO, IT-PR, IT-PT, IT-PU, IT-PZ, IT-RC, IT-RE, IT-RI, IT-RM, IT-RN, IT-RO, IT-SA, IT-SI, IT-SP, IT-SV, IT-TA, IT-TE, IT-TR, IT-TS, IT-UD, IT-VE, IT-VT, IT-VV, SM-, FR-2A, FR-2B, IT-CA, IT-CI, IT-VS, IT-OR, IT-SS, IT-OT, IT-NU, IT-OG]
 - date: "554-08-13"
   note: "Narses defeats the Franks and Alemanni at Casilinum (554), and Justinian’s Pragmatic Sanction (13 August 554) restores imperial government in Italy. Only Verona and Brescia hold out."
   owners:
@@ -583,7 +585,7 @@
 - date: "c. 575"
   note: "About 575. After failed raids into Gaul, the Lombard dukes cede the valleys of Aosta and Susa to the Franks."
   owners:
-    frankish-kingdom: [IT-AO]
+    carolingian: [IT-AO]
 - date: "c. 576"
   note: "About 576. The Lombard duke Faroald founds the Duchy of Spoleto in the central Apennines, between Byzantine Rome and Ravenna."
   owners:
@@ -742,12 +744,12 @@
 - date: "774-06"
   note: "Charlemagne takes Pavia (June 774) after a siege of nine months and makes himself king of the Lombards; Corsica passes to him. He confirms the papal claims to Bologna and Ferrara. Arechis II of Benevento takes the title of prince and stays independent."
   owners:
-    frankish-kingdom: [IT-UD, IT-PN, IT-GO, IT-VI, IT-VR, IT-BL, IT-TN, IT-BZ, IT-MI, IT-MB, IT-VA, IT-CO, IT-LC, IT-SO, IT-BG, IT-BS, IT-LO, IT-NO, IT-VC, IT-BI, IT-VB, IT-TO, IT-AT, IT-AL, IT-CN, IT-TV, IT-PV, IT-PC, IT-PR, IT-RE, IT-MO, IT-LU, IT-PT, IT-PO, IT-FI, IT-SI, IT-AR, IT-GR, IT-PI, IT-LI, IT-PD, IT-CR, IT-MN, IT-GE, IT-SV, IT-IM, IT-SP, IT-MS, IT-RO, FR-2A, FR-2B]
+    carolingian: [IT-UD, IT-PN, IT-GO, IT-VI, IT-VR, IT-BL, IT-TN, IT-BZ, IT-MI, IT-MB, IT-VA, IT-CO, IT-LC, IT-SO, IT-BG, IT-BS, IT-LO, IT-NO, IT-VC, IT-BI, IT-VB, IT-TO, IT-AT, IT-AL, IT-CN, IT-TV, IT-PV, IT-PC, IT-PR, IT-RE, IT-MO, IT-LU, IT-PT, IT-PO, IT-FI, IT-SI, IT-AR, IT-GR, IT-PI, IT-LI, IT-PD, IT-CR, IT-MN, IT-GE, IT-SV, IT-IM, IT-SP, IT-MS, IT-RO, FR-2A, FR-2B]
     papal-states: [IT-BO, IT-FE]
 - date: "776"
   note: "Duke Hildeprand of Spoleto, who had placed himself under the pope in 774, submits to Charlemagne."
   owners:
-    frankish-kingdom: [IT-AQ, IT-TE, IT-PE, IT-CH, IT-RI~cittaducale, IT-MC, IT-FM, IT-AP]
+    carolingian: [IT-AQ, IT-TE, IT-PE, IT-CH, IT-RI~cittaducale, IT-MC, IT-FM, IT-AP]
 - date: "777"
   note: "Abd al-Rahman ibn Rustam, who founded Tahert about 761, is elected imam (777): the Ibadi Rustamid imamate rules the central Maghreb and is recognised in the Jebel Nafusa."
   owners:
@@ -759,7 +761,7 @@
 - date: "c. 788"
   note: "About 788. The Franks take Istria and Trieste from Byzantium."
   owners:
-    frankish-kingdom: [IT-TS]
+    carolingian: [IT-TS]
 - date: "788"
   note: "Idris ibn Abdallah, a descendant of Ali who escaped the Abbasids after the battle of Fakhkh (786), is received by the Awraba at Volubilis (Walila) and proclaimed imam (788–789)."
   owners:

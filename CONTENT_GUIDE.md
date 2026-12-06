@@ -494,6 +494,9 @@ they ever border, keeping curated colours.
   | Range | Atoms | Events in |
   | --- | --- | --- |
   | 800–1240 | Uppland, Södermanland, Västmanland, Närke, Västergötland, Dalsland, Östergötland, Småland, Öland and Gotland | `sweden.yaml` (the kingdom of the Svear from about 750 is in `danube-north-before-800.yaml`) |
+  | 800–1240 | Holstein (with Wagria, `DE-SH~holstein~wagria`), Lauenburg and Lübeck, Hamburg, Mecklenburg-Western Pomerania, the land around Brüssow and Gartz (`DE-BB~pomAll`) | `elbe-frontier.yaml` (also `france-low-countries.yaml` for 843, `german-lands.yaml` for 962, `denmark.yaml` for Rügen and 1201–1227) |
+  | 800–1000 | Saxony with Upper Lusatia, and the Saxon parts of Saxony-Anhalt, Thuringia and Brandenburg (with Lower Lusatia) | `elbe-frontier.yaml` (also `german-lands.yaml` for 962) |
+  | 800–900 | Lower Austria, Vienna, Burgenland and Styria | the owners of `danube-north-before-800.yaml` run on; `france-low-countries.yaml` for 843 |
   | 1240–1815 | Sweden at War's map (Nordic, Baltic, Polish and Russian lands; in Germany only Swedish Pomerania, Bremen-Verden and Schleswig-Holstein) | `sweden-at-war.yaml`, `sapmi.yaml` |
   | 1240–today | Germany, Austria, the Czech lands, Switzerland, Liechtenstein, South Tyrol and Trentino (from 1815 also Swedish Pomerania and Bremen-Verden) | `german-lands.yaml` |
   | 800–1100 | The Czech lands: Bohemia, Moravia and Czech Silesia | `czech-lands.yaml` (907 in `german-lands.yaml`) |
@@ -567,7 +570,9 @@ they ever border, keeping curated colours.
   to 1100, the 907 event holds until the next event), and
   `france-low-countries.yaml` does the same before 1066 (Verdun 843, Brittany
   851, the kingdoms of Burgundy 879/888, Ribemont 880, Lotharingia in the
-  Empire 962, Burgundy in the Empire 1033).
+  Empire 962, Burgundy in the Empire 1033); where Verdun and the events of 962
+  move atoms of the curated ranges on the Elbe and in eastern Austria, they
+  hold there until the next event.
 - **What the base map shows.** The base map follows the borders states
   recognised at the time, by treaty or in practice. Military occupation,
   breakaway regions and front lines are drawn as areas in a war's steps,
@@ -623,6 +628,21 @@ they ever border, keeping curated colours.
   dynasts inside a Roman or Persian province), take their overlord's fill;
   the larger client kingdoms (Armenia, Commagene, Judea, Nabataea) keep
   their own polity.
+- **The Franks and the Elbe.** The Frankish Kingdom is `carolingian` from
+  Clovis on, named Frankish Kingdom until the imperial coronation
+  (800-12-25), so its fill runs on across 800; at Verdun (843) West and East
+  Francia split off, and Lothair's middle kingdom stays `carolingian`. In 800
+  the Franks hold Saxony to the Elbe and
+  Thuringia to the Saale, and Nordalbingia (`DE-SH~holstein!`) from about
+  810. Beyond, the land is `none`, with heat marks for the peoples the
+  sources name: the Obotrites (789–1167), the Wilzi (789–983) and the Lutici
+  (983–1167), the Hevelli (about 850–1157), the Rani (955–1168) and the
+  Sorbs (about 631–963); before 789 one Polabian Slavs mark covers the
+  unnamed north. The Sorbian lands are East Frankish from 929, and Lusatia
+  is in the Empire from 963; Hither Pomerania is Pomeranian from about 1128 (in the Empire from 1181); Wagria and Polabia
+  (`DE-SH~holstein~wagria`, `DE-SH!`) pass to the Empire in 1143, Brandenburg
+  in 1157 and Mecklenburg in 1167. The splits are in
+  `splits/99n-saxon-frontier.geojson`.
 - **The Holy Roman Empire.** Until 1500 the Empire is one polity (`hre`), with
   Bohemia, Habsburg Austria (from 1282) and the Swiss Confederacy (from 1291)
   separate. From the Diet of Augsburg (1500-07-02) the larger territorial
@@ -634,7 +654,8 @@ they ever border, keeping curated colours.
 - **France** is one kingdom: the great fiefs (Normandy, Aquitaine, Champagne…)
   are not shown, except the lands of the English crown (Normandy 1066–1144, the
   Angevin lands 1154–1204/24, Gascony to 1453, the Brétigny lands 1360–1372,
-  Lancastrian France 1419–1450, Calais 1347–1558), Brittany (to 1532), Flanders
+  Lancastrian France 1419–1450, Calais 1347–1558), Brittany (to 1532; before
+  845 the Breton kingdoms, drawn as `brittany` under that name), Flanders
   (to 1384), Toulouse (to 1229/1271) and the Valois Burgundian state
   (1363–1477). Imperial and foreign lands are separate until they joined France.
 - **Iberia.** Córdoba (emirate, caliphate 929, taifa 1031); Asturias/León,
@@ -725,8 +746,9 @@ they ever border, keeping curated colours.
   Silesians, Vistulans, Lendians, Goplans and Wolinians), until Great
   Moravia, Bohemia, Poland or Rus' took their land (833–999); the
   Pomeranians from 1100, when the drafts stop drawing Pomerania Polish, to
-  1121. Land no source names a people for has no heat mark. The Polabian
-  Slavs (to 1167), the Old Prussians and Yotvingians (to 1283), the
+  1121. The Slavs between the Elbe and the Oder are in "The Franks and the
+  Elbe". Land no source names a people for has no heat mark. The Old
+  Prussians and Yotvingians (to 1283), the
   Lithuanians before Mindaugas (to 1236), the Curonians, Semigallians,
   Latgalians and Livonians, the Estonians (to 1227), the Votes and
   Izhorians, the Finns and Tavastians (to 1249) and the Karelians (to 1278)
@@ -761,7 +783,8 @@ they ever border, keeping curated colours.
   beyond the Kuban (`RU-KDA~transkuban`) is `none` until the Treaty of
   Adrianople (1829), when Russia's claim to it is agreed with the Ottomans;
   the Crimean Khanate and then Russia (1783) hold only the right bank.
-- **The British Isles.** The Anglo-Saxon kingdoms and the Danelaw until England
+- **The British Isles.** Dumnonia is `cornwall`, named Dumnonia until 710.
+  The Anglo-Saxon kingdoms and the Danelaw until England
   (927/954; Mercian client kingdoms are shown as Mercia); Wales until 1283, with
   the Marcher lordships under the English crown from 1070/1093; Pictland, Dál
   Riata and Strathclyde becoming Alba/Scotland; Viking Dublin; the Lordship of
