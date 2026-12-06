@@ -1,6 +1,6 @@
 # World at War
 
-An interactive map of the world's wars from about 800 to today: who held which land on any date, and what each war changed.
+An interactive map of the world's wars from 3000 BCE to today: who held which land on any date, and what each war changed.
 
 ## Land and ownership
 

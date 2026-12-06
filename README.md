@@ -1,8 +1,8 @@
 # World at War
 
-An interactive map of the world's wars from about 800 to today. Move through the
-years to watch borders change, open a war to follow it step by step, or pick a
-country to read all of its wars in order.
+An interactive map of the world's wars from 3000 BCE to today. Move through
+the years to watch borders change, open a war to follow it step by step, or
+pick a country to read all of its wars in order.
 
 Live site: https://matsakelarsson.github.io/world-at-war/
 

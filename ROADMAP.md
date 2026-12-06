@@ -1,6 +1,6 @@
 # Roadmap: the whole world, free on GitHub Pages
 
-The site is going to cover the wars of the whole world, from about 800 to today,
+The site is going to cover the wars of the whole world, from 3000 BCE to today,
 and stay free for everyone on GitHub Pages. This file is the plan. Each batch is
 built, tested, checked in a browser, committed and pushed (every push to `main`
 deploys), and ticked off here.
@@ -491,11 +491,17 @@ in one go.
   the Maya city-states, Xochicalco and Cacaxtla end and the Mixteca passes
   to the Zapotec kingdoms, as the map of 800 has them; the Muisca and the
   Chachapoya start at 800.*
-- [ ] Words that say "800": the subtitle, README, GLOSSARY and the curated
-  ranges in CONTENT_GUIDE.md, as the content arrives.
+- [x] Words that say "800": the subtitle, README, GLOSSARY and the curated
+  ranges in CONTENT_GUIDE.md, as the content arrives. *Done: the English
+  subtitle and description, README, GLOSSARY, CONTRIBUTING and package.json
+  say 3000 BCE, and the curated ranges table got its 3000 BCE–800 ranges
+  wave by wave; the French and Swedish subtitle and description wait for
+  the translations.*
 
 ## Later
 
+- [ ] Phase 4 in French and Swedish: the wars, polities, peoples and border
+  notes from 3000 BCE to 800, and the subtitle and description, in one go.
 - [x] Step bodies of the new waves in French and Swedish. *Done 2026-12-03:
   every war's texts (bodies, facts, markers, legend labels) are now in
   French and Swedish, translated by agents in 32 batches per language with

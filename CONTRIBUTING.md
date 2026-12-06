@@ -1,6 +1,6 @@
 # Contributing to World at War
 
-Thank you for helping. The map covers 1,200 years of disputed history, so the
+Thank you for helping. The map covers 5,000 years of disputed history, so the
 main rule is simple: **bring a source.**
 
 ## Reporting an error
