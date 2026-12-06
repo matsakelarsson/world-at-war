@@ -963,8 +963,10 @@ they ever border, keeping curated colours.
   (1976). `libya-it` (1912), then `british-military-administration` and
   `french-fezzan` (1947) and `libya` (Cyrenaica 1949, the kingdom 1951).
   Sahel: `ghana-empire`, `sosso` (about 1203), `mali-empire` (about
-  1235–1670), `songhai` (Gao, the empire from 1464, Dendi after 1591),
-  `pashalik-timbuktu` (1591), `kanem-bornu` (Bornu after 1380), `bulala`,
+  1235–1670), `songhai` (Gao from about 872, when al-Ya‘qubi first
+  describes it as a kingdom, the empire from 1464, Dendi after 1591),
+  `pashalik-timbuktu` (1591), `kanem-bornu` (Kanem from al-Ya‘qubi, about
+  872, between Lake Chad and the Bahr el Ghazal; Bornu after 1380), `bulala`,
   `baguirmi` (1522), `wadai` (1635), `rabih` (1893–1900), `agadez`,
   `damagaram`, `mossi-states`, `liptako`, `bamana-empire` (1712), `kaarta`
   (1753), `massina` (1818), `toucouleur-empire` (1855), `kenedougou`,
@@ -1024,8 +1026,17 @@ they ever border, keeping curated colours.
   colony only as the colony governs it: its fill grows from the coast and
   the stations, district by district, and the lines the colonial powers
   agreed between themselves are dashed (`treaty-lines/africa.yaml`) until
-  both sides held up to them. Stateless peoples are `none`, with heat marks;
-  those that migrated draw each dated stage (`moves`), among them the Oromo
+  both sides held up to them. Stateless peoples are `none`, with heat marks.
+  The archaeological cultures of `peoples/africa-ancient.yaml` carry on past
+  800 to the end their sources give, or until a polity took their land: the
+  Tana tradition to about 900, the first settlers of Madagascar, the early
+  Khoe herders and Gokomere and Ziwa to about 1000, Kalundu to the end of the
+  Early Iron Age in KwaZulu-Natal (about 1030) and to Mapungubwe (1075),
+  Nkope to about 1200, the Bura culture to about 1300, the Senegambian stone
+  circles to Mali (1250) and on the Saloum side to about 1430, Djenné-Djenno
+  to Mali (1325) and the Sao to Mandara (about 1500) and Baguirmi (1522); the
+  Bantu-speaking farmers of the forest end with the expansion, about 500.
+  Peoples that migrated draw each dated stage (`moves`), among them the Oromo
   by the gadaa periods Bahrey recorded (1554–1594), the Luo up the Nile to
   Nyanza (about 1450–1800), the Ngoni from Zululand across the Zambezi to
   Lake Malawi and, after their split in 1848, to Mzimba, Songea and Chipata
@@ -1128,13 +1139,20 @@ they ever border, keeping curated colours.
   `NG-OG~ijebu` and `BJ-AQ~whydah`. Neukamerun (1911–1920) is
   approximated by `CF-SE`, `CF-HS`, `CG-13` and `GA-9`.
 - **North America and the Caribbean** (`north-america.yaml`; Hawaii is in
-  `oceania.yaml`, Chiapas in `latin-america-north.yaml`). Mesoamerican states are on the map: `maya-city-states`,
-  `chichen-itza` (about 900–1220), `mayapan` (to 1441), `maya-provinces`,
-  `toltec-state` (Tula, about 950–1150), `zapotec-kingdoms`,
-  `mixtec-kingdoms`, `tepanec` (about 1370–1428), `aztec-empire`
+  `oceania.yaml`, Chiapas in `latin-america-north.yaml`). Mesoamerican
+  states are on the map: `maya-city-states`, the Classic kingdoms of 799
+  until their collapse (`calakmul` about 900, `coba` about 1000),
+  `xochicalco` and `cacaxtla` (to about 900), `chichen-itza` (about
+  900–1220), `mayapan` (to 1441), `maya-provinces`, `toltec-state` (Tula,
+  about 950–1150), `zapotec-kingdoms`, `mixtec-kingdoms` (in the Mixteca
+  from about 300 BCE), `tepanec` (about 1370–1428), `aztec-empire`
   (1428–1521), `tarascan-state` and `tlaxcala`. The Native nations north of
   Mexico fail the state test; they are heat marks in
-  `content/peoples/north-america.yaml` and appear in the wars as areas.
+  `content/peoples/north-america.yaml` and appear in the wars as areas. The
+  cultures of `peoples/americas-ancient.yaml` carry on past 800 to their
+  sourced ends: Old Bering Sea to about 900, Weeden Island to about 1000,
+  Laurel to about 1050, Effigy Mounds and Coles Creek to about 1200,
+  Chalchihuites to about 1250, and the Ostionoid to the Taíno (1000).
   The Spanish north follows the [border rules](#what-counts-as-a-border):
   until Adams–Onís (1821-02-22) New Spain holds only the land in
   `content/borders/held-land/north-america.yaml`, cut into atoms in
@@ -1228,11 +1246,20 @@ they ever border, keeping curated colours.
   America, Chiapas, Colombia, Venezuela, the Guianas and Ecuador;
   `latin-america-south.yaml` for the rest). Pre-Columbian states that held
   territory are shown: `wari` and `tiwanaku` (to about 1000), `sican`,
-  `chimu`, `chincha`, `chachapoyas`, `aymara-kingdoms`, `inca-empire` (the
-  Kingdom of Cusco before 1438, then its stages of expansion), `muisca`,
-  `kiche`, `kaqchikel`, `tzutujil`, `itza` (to 1697), `cuzcatlan` and, in the
+  `chimu`, `chincha`, `aymara-kingdoms`, `inca-empire` (the
+  Kingdom of Cusco before 1438, then its stages of expansion), `muisca`
+  (from about 1450, the first zipa and zaque the chroniclers name), the
+  Classic Maya kingdoms of 799 until their collapse (`quirigua` about 810,
+  `copan` about 830, `tikal` and `caracol` about 900, the rest of Petén and
+  Belize as `maya-city-states`), `kiche`, `kaqchikel`, `tzutujil`, `itza`
+  (to 1697), `cuzcatlan` and, in the
   Caste War, `chan-santa-cruz` (1850–1901); peoples without a state are
-  `none` and have heat marks (`content/peoples/latin-america.yaml`). Spanish
+  `none` and have heat marks (`content/peoples/latin-america.yaml`), among
+  them the Chachapoya (about 550–1475), whose towns were never united, and
+  the Muisca chiefdoms (about 800–1450) between the Herrera period and the
+  confederation. The cultures of `peoples/americas-ancient.yaml` carry on
+  past 800 to their sourced ends (Greater Nicoya and Gran Coclé to the
+  conquest, the Zenú to 1535, Marajoara and Casarabe to about 1400). Spanish
   and Portuguese rule starts with the conquest or the first lasting town of a
   province, and covers only the land held: where that is much smaller than
   the atom, the atom is split along the towns, missions, forts, ranches and
@@ -1285,8 +1312,9 @@ they ever border, keeping curated colours.
   `~squatting` and so on in `held-land/oceania.yaml`, 1788–1893), and each
   colony is its own polity until `australia` (1901), which fills the whole
   continent. Fourteen Aboriginal nations or groups of nations have heat
-  marks (`peoples/oceania.yaml`), each until the frontier reached it; the
-  Western Desert peoples until 1984. Lines between two colonies are drawn
+  marks (`peoples/oceania.yaml`) from 3000 BCE, where the map begins, each
+  until the frontier reached it; the Western Desert peoples until 1984.
+  Lines between two colonies are drawn
   where both held the land up to them. New Zealand is filled from the
   Treaty of Waitangi (1840), with a heat mark for the Māori that shrinks
   with the sales and confiscations until 1885. The Polynesian settlers of

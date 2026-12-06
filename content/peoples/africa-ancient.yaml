@@ -17,12 +17,13 @@
 # known, and the notes say so. A heat mark starts no earlier than its people's
 # first written account, or a culture's earliest dates; it ends when the
 # people merged into a kingdom, the culture gave way to another, or the
-# sources stop naming the people, and the note says which. Every heat mark in
-# this file ends by 800, where the medieval files take over, even where the
-# people or culture lived on (the Sao, Djenné-Djenno, the Bura culture).
+# sources stop naming the people, and the note says which. A people or culture
+# that lived on after 800 keeps its heat mark until its own end, or until a
+# polity took its land (the Sao until about 1500, Djenné-Djenno until Mali
+# ruled the delta in 1325, the Bura culture until about 1300).
 #
 # The Medjay (with the Pan-Grave culture) and the Blemmyes of the Eastern
-# Desert are in near-east.yaml; the Blemmyes give way in 800 to the Beja of
+# Desert are in near-east.yaml; the Blemmyes give way about 872 to the Beja of
 # africa.yaml, whose range from about 350 (the Bega of Ezana's inscriptions,
 # in the southern Red Sea Hills) is in that file too. The Garamantes of the
 # Fezzan are a polity (content/polities/europe-italy-maghreb.yaml), and the
@@ -208,7 +209,7 @@
 
 - id: tana-tradition
   name: Tana tradition
-  note: From about the 6th and 7th centuries farming and fishing villages with a common pottery, the Tana tradition (also called Triangular Incised Ware), spread along the coast from the Lamu archipelago to northern Mozambique, among them Shanga in the Lamu islands and Unguja Ukuu on Zanzibar. Their Bantu-speaking people traded with ships from the Persian Gulf, whose pottery is found in their villages, and are seen as the forerunners of the Swahili towns.
+  note: From about the 6th and 7th centuries farming and fishing villages with a common pottery, the Tana tradition (also called Triangular Incised Ware), spread along the coast from the Lamu archipelago to northern Mozambique, among them Shanga in the Lamu islands and Unguja Ukuu on Zanzibar. Their Bantu-speaking people traded with ships from the Persian Gulf, whose pottery is found in their villages, and are seen as the forerunners of the Swahili towns. The tradition is dated from about 600 to 900; the Swahili city-states that followed it are drawn from about 1100.
   sources:
     - {title: "Tana ware (Wikipedia)", url: "https://en.wikipedia.org/wiki/Tana_ware"}
     - {title: "Jeffrey Fleisher and Stephanie Wynne-Jones, Ceramics and the Early Swahili: Deconstructing the Early Tana Tradition, African Archaeological Review 28 (2011)"}
@@ -216,7 +217,7 @@
   ranges:
     - from: "c. 600"
       shape: [[41.4, -2.0], [40.4, -3.0], [39.9, -4.0], [39.4, -4.8], [39.6, -6.2], [39.8, -7.6], [39.9, -9.0], [40.2, -10.4], [40.8, -11.8], [40.4, -12.2], [39.6, -11.0], [39.2, -9.6], [38.9, -8.0], [38.6, -6.4], [38.8, -4.8], [39.4, -3.6], [40.2, -2.2]]
-  until: "800"
+  until: "c. 900"
   countries: [ke, tz, mz]
   color: "#c5e2b7"
 
@@ -224,7 +225,7 @@
 
 - id: bantu-speaking-farmers
   name: Bantu-speaking farmers
-  note: Linguists place the homeland of the Bantu languages in the highlands between Cameroon and Nigeria and date the start of their spread to 4,000 to 5,000 years ago. Farmers who spoke them reached central Cameroon about 1500 BCE and, moving through the rain forest along its rivers, reached its southern edge and central Angola by about 500 BCE; the routes, drawn here broadly as one along the coast and one up the Sangha and along the Congo, are still debated. They lived in villages with pottery, yams and oil palms, and later iron. The eastern stream that reached the Great Lakes is drawn as the Urewe culture and the cultures after it. The farmers of the forest lived in villages and districts without states, and the heat mark ends in 800.
+  note: Linguists place the homeland of the Bantu languages in the highlands between Cameroon and Nigeria and date the start of their spread to 4,000 to 5,000 years ago. Farmers who spoke them reached central Cameroon about 1500 BCE and, moving through the rain forest along its rivers, reached its southern edge and central Angola by about 500 BCE; the routes, drawn here broadly as one along the coast and one up the Sangha and along the Congo, are still debated. They lived in villages with pottery, yams and oil palms, and later iron. The eastern stream that reached the Great Lakes is drawn as the Urewe culture and the cultures after it. The farmers of the forest lived in villages and districts without states. The heat mark follows the expansion, which is dated to about 4000 BCE to 500 CE, and ends with it; the peoples of the forest are not named in any record until the 15th century.
   sources:
     - {title: "Bantu expansion (Wikipedia)", url: "https://en.wikipedia.org/wiki/Bantu_expansion"}
     - {title: "Jan Vansina, Paths in the Rainforests: Toward a History of Political Tradition in Equatorial Africa (1990)"}
@@ -236,7 +237,7 @@
       shape: [[8.8, 4.6], [9.4, 6.2], [10.2, 7.0], [11.4, 7.0], [12.4, 6.4], [13.2, 5.4], [13.4, 4.2], [12.8, 3.2], [11.6, 2.6], [10.4, 2.4], [9.8, 3.0], [9.4, 3.8]]
     - from: "c. -500"
       shape: [[9.0, 4.4], [9.6, 6.4], [11.4, 7.0], [13.4, 5.6], [16.0, 4.4], [18.6, 4.2], [21.0, 4.0], [23.4, 3.6], [25.6, 2.4], [26.6, 0.6], [26.4, -2.0], [25.0, -3.8], [23.0, -5.0], [20.6, -6.4], [18.4, -8.6], [16.6, -11.2], [15.0, -12.8], [13.6, -12.4], [13.2, -10.4], [12.6, -8.2], [12.0, -6.2], [11.4, -4.6], [10.0, -3.0], [9.2, -1.4], [9.2, 0.6], [9.6, 2.4]]
-  until: "800"
+  until: "c. 500"
   moves:
     - {from: "c. -2000", until: "c. -1500", path: [[10.4, 6.0], [11.0, 5.2], [11.6, 4.4], [12.4, 3.9]]}
     - {from: "c. -1500", until: "c. -500", path: [[11.6, 3.0], [11.2, 1.6], [10.8, -0.4], [11.8, -2.8], [12.8, -4.6], [13.4, -6.2], [13.8, -8.6], [15.0, -11.6]]}
@@ -246,14 +247,15 @@
 
 - id: nkope-ware
   name: Nkope ware
-  note: Nkope ware, named after a site at the southern end of Lake Malawi, between Monkey Bay and Mangochi, marks the first iron-working farmers of Malawi, eastern Zambia and the neighbouring parts of Mozambique, from about the 3rd century CE. They came by a route from southern Tanzania and went on south into Zimbabwe and, by about 400, the Limpopo valley.
+  note: Nkope ware, named after a site at the southern end of Lake Malawi, between Monkey Bay and Mangochi, marks the first iron-working farmers of Malawi, eastern Zambia and the neighbouring parts of Mozambique, from about the 3rd century CE. They came by a route from southern Tanzania and went on south into Zimbabwe and, by about 400, the Limpopo valley. Later waves of Bantu-speaking settlers, from the 13th century to the 15th, displaced or absorbed them; the Maravi kingdoms rose in the late 15th century.
   sources:
     - {title: "Urewe (Wikipedia)", url: "https://en.wikipedia.org/wiki/Urewe"}
     - {title: "David W. Phillipson, African Archaeology, 3rd ed. (2005)"}
+    - {title: "History of Malawi (Wikipedia)", url: "https://en.wikipedia.org/wiki/History_of_Malawi"}
   ranges:
     - from: "c. 300"
       shape: [[32.6, -9.6], [33.6, -9.4], [34.6, -10.0], [35.2, -11.4], [35.6, -13.0], [35.8, -14.6], [35.4, -16.2], [34.6, -16.6], [33.8, -15.6], [33.0, -14.6], [32.2, -13.6], [32.0, -12.0], [32.2, -10.6]]
-  until: "800"
+  until: "c. 1200"
   moves:
     - {from: "c. 200", until: "c. 300", path: [[31.6, -3.8], [32.4, -5.6], [33.0, -7.4], [33.6, -9.0], [34.0, -10.4]]}
   countries: [mw, zm, mz]
@@ -261,14 +263,15 @@
 
 - id: gokomere-and-ziwa
   name: Gokomere and Ziwa
-  note: The Gokomere ware of the central Zimbabwean plateau, named after a site near Masvingo, and the Ziwa ware of the eastern highlands around Nyanga mark the first iron-working farmers of Zimbabwe, who kept cattle, sheep and goats and grew sorghum and millet in villages, from about the 4th century CE.
+  note: The Gokomere ware of the central Zimbabwean plateau, named after a site near Masvingo, and the Ziwa ware of the eastern highlands around Nyanga mark the first iron-working farmers of Zimbabwe, who kept cattle, sheep and goats and grew sorghum and millet in villages, from about the 4th century CE. The Zhizo, a later phase of the Gokomere tradition, settled the Shashe–Limpopo valley in the 10th century, and from the 10th century the Leopard’s Kopje and Gumanye wares took the place of the Gokomere, Ziwa and Zhizo traditions.
   sources:
     - {title: "Gokomere (Wikipedia)", url: "https://en.wikipedia.org/wiki/Gokomere"}
     - {title: "Thomas N. Huffman, Handbook to the Iron Age: The Archaeology of Pre-Colonial Farming Societies in Southern Africa (2007)"}
+    - {title: "History of Zimbabwe (Wikipedia)", url: "https://en.wikipedia.org/wiki/History_of_Zimbabwe"}
   ranges:
     - from: "c. 300"
       shape: [[29.0, -17.4], [30.6, -16.8], [32.0, -17.2], [33.0, -18.0], [32.9, -19.4], [32.4, -20.6], [31.4, -21.0], [30.2, -21.0], [29.2, -20.4], [28.6, -19.4], [28.6, -18.4]]
-  until: "800"
+  until: "c. 1000"
   countries: [zw]
   color: "#aae1f8"
 
@@ -290,11 +293,12 @@
 
 - id: kalundu-tradition
   name: Kalundu tradition
-  note: The Kalundu tradition, named after a mound in southern Zambia, is the archaeologists’ name for farmers who came from the west and settled in the Limpopo and Mpumalanga lowveld and highveld edge from about 500 CE, among them the makers of the Lydenburg Heads, and from about 650 the valleys of KwaZulu-Natal. They kept cattle, built villages around cattle pens and worked iron and copper.
+  note: The Kalundu tradition, named after a mound in southern Zambia, is the archaeologists’ name for farmers who came from the west and settled in the Limpopo and Mpumalanga lowveld and highveld edge from about 500 CE, among them the makers of the Lydenburg Heads, and from about 650 the valleys of KwaZulu-Natal. They kept cattle, built villages around cattle pens and worked iron and copper. In KwaZulu-Natal their pottery is divided into the Msuluzi (650–780), Ndondondwane (780–910) and Ntshekane (910–1030) phases, the last of the Early Iron Age there, and the heat mark leaves KwaZulu-Natal about 1030; in the north it ends when Mapungubwe, the first state of the region, rose in the Limpopo valley about 1075.
   sources:
     - {title: "Lydenburg heads (Wikipedia)", url: "https://en.wikipedia.org/wiki/Lydenburg_heads"}
     - {title: "Thomas N. Huffman, Handbook to the Iron Age: The Archaeology of Pre-Colonial Farming Societies in Southern Africa (2007)"}
     - {title: "Peter Mitchell, The Archaeology of Southern Africa (2002)"}
+    - {title: "Ashley N. Coutu and others, Earliest Evidence for the Ivory Trade in Southern Africa (African Archaeological Review, 2016)", url: "https://eprints.whiterose.ac.uk/id/eprint/105511/1/Coutu_et_al_2016_African_Archaeological_Review.pdf"}
   ranges:
     - from: "c. 500"
       shape: [[27.6, -23.0], [28.6, -22.4], [30.0, -22.4], [31.2, -22.6], [31.6, -23.6], [31.4, -24.8], [30.6, -25.6], [29.4, -25.8], [28.2, -25.4], [27.4, -24.6], [27.2, -23.8]]
@@ -302,7 +306,9 @@
       shape:
         - [[27.6, -23.0], [28.6, -22.4], [30.0, -22.4], [31.2, -22.6], [31.6, -23.6], [31.4, -24.8], [30.6, -25.6], [29.4, -25.8], [28.2, -25.4], [27.4, -24.6], [27.2, -23.8]]
         - [[29.8, -27.6], [30.4, -27.3], [31.0, -27.2], [31.6, -27.3], [32.0, -27.6], [31.8, -28.6], [31.2, -29.6], [30.4, -30.2], [29.8, -29.6], [29.4, -28.6]]
-  until: "800"
+    - from: "c. 1030"
+      shape: [[27.6, -23.0], [28.6, -22.4], [30.0, -22.4], [31.2, -22.6], [31.6, -23.6], [31.4, -24.8], [30.6, -25.6], [29.4, -25.8], [28.2, -25.4], [27.4, -24.6], [27.2, -23.8]]
+  until: "1075"
   moves:
     - {from: "c. 400", until: "c. 500", path: [[26.6, -17.0], [27.0, -18.8], [27.6, -20.6], [28.4, -22.0], [29.2, -22.8]]}
     - {from: "c. 600", until: "c. 650", path: [[31.0, -24.6], [31.6, -25.6], [31.6, -26.6], [31.0, -27.6]]}
@@ -311,7 +317,7 @@
 
 - id: early-khoe-herders
   name: Early Khoe herders
-  note: Herders of sheep and later cattle, probably early speakers of Khoe languages, appear in northern Botswana and southern Zimbabwe between about 200 BCE and 300 CE, where they took up livestock from farmers and herders further north. By about 500 small, scattered herding groups had spread south towards the Orange River and the Cape. Sheep bones and pottery at Cape sites are older, about 2,000 years; whether they came with herders or passed between hunter-gatherer groups is debated, and large herding communities south of the Orange are attested only after 1000.
+  note: Herders of sheep and later cattle, probably early speakers of Khoe languages, appear in northern Botswana and southern Zimbabwe between about 200 BCE and 300 CE, where they took up livestock from farmers and herders further north. By about 500 small, scattered herding groups had spread south towards the Orange River and the Cape. Sheep bones and pottery at Cape sites are older, about 2,000 years; whether they came with herders or passed between hunter-gatherer groups is debated, and large herding communities south of the Orange are attested only after 1000, where the heat mark of the early herders ends. The Khoekhoe of the Cape are first described by Portuguese sailors in the 15th and 16th centuries.
   sources:
     - {title: "Khoekhoe (Wikipedia)", url: "https://en.wikipedia.org/wiki/Khoekhoe"}
     - {title: "Peter Mitchell, The Archaeology of Southern Africa (2002)"}
@@ -323,7 +329,7 @@
       shape:
         - [[21.6, -18.4], [23.0, -18.0], [24.6, -18.2], [25.8, -19.2], [27.0, -19.4], [28.4, -19.4], [29.6, -19.8], [29.8, -20.8], [29.2, -21.6], [27.8, -21.8], [26.2, -21.6], [25.4, -21.4], [23.8, -21.6], [22.4, -21.0], [21.6, -20.2], [21.2, -19.2]]
         - [[17.0, -28.6], [17.8, -29.0], [18.4, -30.4], [18.8, -31.6], [19.2, -32.8], [19.6, -33.8], [19.0, -34.4], [18.4, -34.2], [18.0, -33.2], [17.8, -32.0], [17.4, -30.8], [16.8, -29.6]]
-  until: "800"
+  until: "c. 1000"
   moves:
     - {from: "c. 200", until: "c. 500", path: [[23.0, -20.6], [22.2, -23.4], [20.8, -26.4], [19.8, -28.6], [18.8, -31.0], [18.6, -33.4]]}
   countries: [bw, zw, na, za]
@@ -331,14 +337,14 @@
 
 - id: first-malagasy-settlers
   name: First settlers of Madagascar
-  note: Madagascar was settled by Austronesian seafarers from island South-East Asia, who probably reached its coasts in outrigger canoes around the turn of the era or earlier, and later by Bantu-speaking people from East Africa. The earliest clear evidence of people living there without a break comes from Andavakoera in the far north and dates to about 490 CE; the highlands show no settlement until about 1200. The first settlers lived by fishing, farming and foraging in small coastal communities.
+  note: Madagascar was settled by Austronesian seafarers from island South-East Asia, who probably reached its coasts in outrigger canoes around the turn of the era or earlier, and later by Bantu-speaking people from East Africa. The earliest clear evidence of people living there without a break comes from Andavakoera in the far north and dates to about 490 CE; the highlands show no settlement until about 1200. The first settlers lived by fishing, farming and foraging in small coastal communities. The heat mark ends about 1000, when Bantu-speaking migrants from the Great Lakes brought zebu to the island and Arab traders were reaching it along the Swahili coast.
   sources:
     - {title: "History of Madagascar (Wikipedia)", url: "https://en.wikipedia.org/wiki/History_of_Madagascar"}
     - {title: "Robert E. Dewar and Henry T. Wright, The culture history of Madagascar, Journal of World Prehistory 7 (1993)"}
   ranges:
     - from: "c. 490"
       shape: [[48.6, -13.0], [49.2, -11.9], [49.6, -12.2], [50.0, -13.0], [50.2, -14.2], [49.6, -14.6], [48.6, -14.4], [47.8, -14.8], [47.2, -15.6], [46.6, -15.6], [47.0, -14.6], [48.0, -13.6]]
-  until: "800"
+  until: "c. 1000"
   countries: [mg]
   color: "#fdcbb5"
 
@@ -385,14 +391,18 @@
 
 - id: sao
   name: Sao
-  note: The Sao, as the later chronicles of Bornu call the earlier people of the land south of Lake Chad, lived along the lower Chari and Logone in walled towns built on mounds; fortified settlements such as Zilum, south-west of the lake, had already appeared in the late Gajiganna culture (about 600–400 BCE). Archaeologists date the Sao culture from the 1st millennium BCE; its towns, each under its own ruler and never united, made terracottas and later bronzes, and were at their height from the 9th century CE until Bornu conquered them in the 16th century.
+  note: The Sao, as the later chronicles of Bornu call the earlier people of the land south of Lake Chad, lived along the lower Chari and Logone in walled towns built on mounds; fortified settlements such as Zilum, south-west of the lake, had already appeared in the late Gajiganna culture (about 600–400 BCE). Archaeologists date the Sao culture from the 1st millennium BCE; its towns, each under its own ruler and never united, made terracottas and later bronzes, and were at their height from the 9th century CE. When the kings of Kanem moved west of the lake to Bornu (about 1380), the Sao west of the Chari came under them; most scholars hold that the Sao ceased to exist as a separate culture in the 16th century, as Bornu expanded and its people took up Islam, and the Kotoko of the Logone and the Chari are seen as the heirs of their towns. The heat mark leaves the plain west of the Logone when Mandara took it, about 1500, and ends when Baguirmi was founded on the Chari, in 1522.
   sources:
     - {title: "Sao civilisation (Wikipedia)", url: "https://en.wikipedia.org/wiki/Sao_civilisation"}
     - {title: "Graham Connah, Three Thousand Years in Africa: Man and His Environment in the Lake Chad Region of Nigeria (1981)"}
   ranges:
     - from: "c. -500"
       shape: [[13.6, 12.4], [14.2, 13.0], [14.8, 12.9], [15.4, 12.4], [15.6, 11.6], [15.4, 10.8], [15.0, 10.4], [14.4, 10.6], [14.0, 11.2], [13.6, 11.8]]
-  until: "800"
+    - from: "1380"
+      shape: [[14.45, 12.6], [14.9, 12.8], [15.4, 12.4], [15.6, 11.6], [15.4, 10.8], [15.0, 10.4], [14.6, 10.6], [14.5, 11.2], [14.7, 11.5], [14.72, 12.0], [14.7, 12.3]]
+    - from: "1500"
+      shape: [[15.0, 12.55], [15.4, 12.4], [15.5, 12.0], [15.6, 11.6], [15.5, 11.2], [15.4, 10.8], [15.3, 10.6], [15.2, 10.9], [15.15, 11.3], [15.2, 11.8], [15.05, 12.3]]
+  until: "1522"
   countries: [td, cm, ng]
   color: "#fdcbb5"
 
@@ -411,7 +421,7 @@
 
 - id: djenne-djenno
   name: Djenné-Djenno
-  note: Djenné-Djenno, in the floodplain of the Inland Niger Delta, was settled for good about 250 BCE, after Dia further west, which was settled from about 900 BCE. Its farmers grew African rice, fished and traded iron, copper and salt, and by the 5th century it covered some 25 hectares, the centre of a cluster of mounds; around 800 it and its surroundings may have held 10,000 to 27,000 people. It was a town of many crafts with no sign of a palace or of a ruler over the delta.
+  note: Djenné-Djenno, in the floodplain of the Inland Niger Delta, was settled for good about 250 BCE, after Dia further west, which was settled from about 900 BCE. Its farmers grew African rice, fished and traded iron, copper and salt, and by the 5th century it covered some 25 hectares, the centre of a cluster of mounds; around 800 it and its surroundings may have held 10,000 to 27,000 people. It was a town of many crafts with no sign of a palace or of a ruler over the delta. It covered more than 33 hectares by about 1000, then slowly lost its people and was abandoned about 1400, beside the new town of Djenné. The Mali Empire ruled the plain of Ségou from about 1235 and the delta by 1325, when the heat mark ends.
   sources:
     - {title: "Djenné-Djenno (Wikipedia)", url: "https://en.wikipedia.org/wiki/Djenn%C3%A9-Djenno"}
     - {title: "Inner Niger Delta (Wikipedia)", url: "https://en.wikipedia.org/wiki/Inner_Niger_Delta"}
@@ -419,7 +429,9 @@
   ranges:
     - from: "c. -250"
       shape: [[-5.6, 13.6], [-5.4, 14.4], [-5.0, 15.0], [-4.4, 15.6], [-3.6, 15.6], [-3.4, 15.0], [-3.8, 14.2], [-4.2, 13.6], [-4.8, 13.2], [-5.4, 13.2]]
-  until: "800"
+    - from: "1235"
+      shape: [[-4.95, 14.05], [-5.0, 14.4], [-4.8, 15.0], [-4.3, 15.5], [-3.7, 15.5], [-3.4, 15.0], [-3.7, 14.3], [-3.95, 14.0], [-4.3, 13.92], [-4.65, 13.95]]
+  until: "1325"
   countries: [ml]
   color: "#fdcbb5"
 
@@ -432,19 +444,21 @@
   ranges:
     - from: "c. 250"
       shape: [[0.2, 13.6], [0.4, 14.6], [1.0, 15.0], [1.8, 14.8], [2.4, 14.0], [2.6, 13.2], [2.0, 12.6], [1.2, 12.6], [0.6, 12.9], [0.2, 13.2]]
-  until: "800"
+  until: "c. 1300"
   countries: [ne, bf]
   color: "#fdcbb5"
 
 - id: senegambian-stone-circles
   name: Senegambian stone circles
-  note: More than a thousand circles of standing stones and burial mounds stand in a belt about 350 km long between the Gambia and Saloum rivers. The range usually given for them runs from the 3rd century BCE to the 16th century CE, but the dated sites are mostly later; at Sine Ngayène building began about 700 CE. Who raised them is not known, and no living people claims them.
+  note: More than a thousand circles of standing stones and burial mounds stand in a belt about 350 km long between the Gambia and Saloum rivers. The range usually given for them runs from the 3rd century BCE to the 16th century CE, but the dated sites are mostly later; at Sine Ngayène building began about 700 CE. Who raised them is not known, and no living people claims them. Building went on for centuries; the burial mounds near Wassu are dated 927–1305, and the last cycle at Sine Ngayène 1235–1427. When the Mali Empire extended its rule to the Gambia, in the 13th century, the heat mark shrinks to the land between the Gambia and the Saloum that Mali did not hold, around Sine Ngayène and Wanar, and it ends with the last building cycle there, about 1430.
   sources:
     - {title: "Senegambian stone circles (Wikipedia)", url: "https://en.wikipedia.org/wiki/Senegambian_stone_circles"}
     - {title: "Stone Circles of Senegambia (UNESCO World Heritage Centre)", url: "https://whc.unesco.org/en/list/1226"}
   ranges:
     - from: "c. 700"
       shape: [[-16.0, 13.6], [-15.6, 14.2], [-14.8, 14.4], [-14.0, 14.2], [-13.6, 13.8], [-13.8, 13.4], [-14.4, 13.3], [-15.0, 13.3], [-15.6, 13.4], [-16.0, 13.4]]
-  until: "800"
+    - from: "1250"
+      shape: [[-15.9, 13.7], [-15.95, 14.0], [-15.8, 14.25], [-15.4, 14.35], [-15.0, 14.35], [-14.72, 14.2], [-14.7, 14.0], [-14.9, 13.85], [-15.3, 13.82], [-15.47, 13.72], [-15.6, 13.6]]
+  until: "c. 1430"
   countries: [sn, gm]
   color: "#fdcbb5"

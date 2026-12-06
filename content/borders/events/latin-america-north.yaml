@@ -4,9 +4,12 @@
 # north-america.yaml). Written for wave 15; edit directly.
 #
 # Rules, in addition to CONTENT_GUIDE "Borders":
-# - Pre-Columbian states that held territory are shown (Maya city-states to about
-#   900, the K’iche’, Kaqchikel and Tz’utujil kingdoms, the Itza, Cuzcatlan, the
-#   Muisca, the Inca Empire); peoples without a state are none.
+# - Pre-Columbian states that held territory are shown (the Classic Maya
+#   kingdoms, which carry on from mesoamerica-before-800.yaml until their
+#   collapse, Quiriguá about 810, Copán about 830 and the rest about 900; the
+#   K’iche’, Kaqchikel and Tz’utujil kingdoms, the Itza, Cuzcatlan, the Muisca
+#   from about 1450, the Inca Empire); peoples without a state are none, with
+#   heat marks (the Muisca chiefdoms before about 1450).
 # - Spanish rule starts with the conquest or the first lasting town of the
 #   province. Colonial polities follow the audiencia/viceroyalty the province
 #   belonged to: Honduras and Nicaragua are their own governorates (honduras,
@@ -34,14 +37,27 @@
 - date: "0800"
   note: "Central America and northern South America about 800. In the Maya lowlands of Petén, Belize, Copán and Chiapas the great Classic city-states, among them Tikal, Caracol, Copán, Quiriguá, Palenque and Toniná, are near the end of their history, while the Guatemalan highlands, the Pacific coast and the isthmus are divided among many chiefdoms. In the eastern Andes of Colombia the Muisca are forming the chiefdoms that will become their confederation; elsewhere, from the Caribbean coast to the Andes of Ecuador and the Amazon and Orinoco basins, peoples live in chiefdoms and villages that no state ruled."
   owners:
-    maya-city-states: [GT-PE, GT-IZ, BZ-BZ, BZ-CY, BZ-CZL, BZ-OW, BZ-SC, BZ-TOL, HN-CP, MX-CHP]
-    muisca: [CO-CUN, COL-1398, CO-BOY]
+    maya-city-states: [GT-PE!, BZ-BZ, BZ-CZL, BZ-OW, BZ-SC, BZ-TOL, MX-CHP!]
+    tikal: [GT-PE~itza]
+    caracol: [BZ-CY]
+    copan: [HN-CP]
+    quirigua: [GT-IZ]
     none: [GT-AV, GT-BV, GT-CM, GT-CQ, GT-ES, GT-GU, GT-HU, GT-JA, GT-JU, GT-PR, GT-QC, GT-QZ, GT-RE, GT-SA, GT-SM, GT-SO, GT-SR, GT-SU, GT-TO, GT-ZA, SV-AH, SV-CA, SV-CH, SV-CU, SV-LI, SV-MO, SV-PA, SV-SA, SV-SM, SV-SO, SV-SS, SV-SV, SV-UN, SV-US, HN-AT, HN-CH, HN-CL, HN-CM, HN-CR, HN-EP, HN-FM, HN-GD, HN-IB, HN-IN, HN-LE, HN-LP, HN-OC, HN-OL, HN-SB, HN-VA, HN-YO, NI-AN, NI-AS, NI-BO, NI-CA, NI-CI, NI-CO, NI-ES, NI-GR, NI-JI, NI-LE, NI-MD, NI-MN, NI-MS, NI-MT, NI-NS, NI-RI, NI-SJ, CR-A, CR-C, CR-G, CR-H, CR-L, CR-P, CR-SJ, PA-1, PA-2, PA-3, PA-4, PA-5, PA-6, PA-7, PA-8, PA-9, PA-EM, PA-KY, PA-NB, CO-AMA, CO-ANT, CO-ARA, CO-ATL, CO-BOL, CO-CAL, CO-CAQ, CO-CAS, CO-CAU, CO-CES, CO-CHO, CO-COR, CO-GUA, CO-GUV, CO-HUI, CO-LAG, CO-MAG, CO-MET, CO-NAR, CO-NSA, CO-PUT, CO-QUI, CO-RIS, CO-SAN, CO-SAP, CO-SUC, CO-TOL, CO-VAC, CO-VAU, CO-VID, "COL+99?", VE-A, VE-B, VE-C, VE-D, VE-E, VE-F, VE-G, VE-H, VE-I, VE-J, VE-K, VE-L, VE-M, VE-N, VE-O, VE-P, VE-R, VE-S, VE-T, VE-U, VE-V, VE-W, VE-X, VE-Y, VE-Z, "VEN+99?", GY-BA, GY-CU, GY-DE, GY-EB, GY-ES, GY-MA, GY-PM, GY-PT, GY-UD, GY-UT, SR-BR, SR-CM, SR-CR, SR-MA, SR-NI, SR-PM, SR-PR, SR-SA, SR-SI, SR-WA, FR-GF, EC-A, EC-B, EC-C, EC-D, EC-E, EC-F, EC-G, EC-H, EC-I, EC-L, EC-M, EC-N, EC-O, EC-P, EC-R, EC-S, EC-SD, EC-SE, EC-T, EC-U, EC-W, EC-X, EC-Y, EC-Z]
 
-- date: "0900"
-  note: "By about 900 the Classic Maya cities of the southern lowlands have collapsed: Copán’s last king is recorded in 822, Tikal’s last monument dates from 869 and Toniná’s from 909. Smaller towns such as Lamanai in Belize live on, but no great state holds the lowlands."
+- date: "c. 810"
+  note: "The last known date at Quiriguá, on Structure 1B-1, falls in June 810, in the reign of K’ahk’ Jolow Chan Yopaat (Jade Sky), its last recorded ruler. Within a few years the city is all but deserted, and all building has stopped by about 850."
   owners:
-    none: [GT-PE, GT-IZ, BZ-BZ, BZ-CY, BZ-CZL, BZ-OW, BZ-SC, BZ-TOL, HN-CP, MX-CHP]
+    none: [GT-IZ]
+
+- date: "c. 830"
+  note: "Royal rule at Copán collapses between 800 and 830. Ukit Took’, who took the throne on 6 February 822, is the last known king, and his Altar L was never finished. People go on living in the valley, in falling numbers, for another century and more."
+  owners:
+    none: [HN-CP]
+
+- date: "0900"
+  note: "By about 900 the Classic Maya cities of the southern lowlands have collapsed: Caracol’s last dated monument is of 859 and its palace, Caana, is abandoned about 900; Tikal’s last monument dates from 869 and Toniná’s from 909. Smaller towns such as Lamanai in Belize live on, but no great state holds the lowlands."
+  owners:
+    none: [GT-PE, BZ-BZ, BZ-CY, BZ-CZL, BZ-OW, BZ-SC, BZ-TOL, MX-CHP]
 
 - date: "1200"
   note: "By about 1200 the Nahua-speaking Pipil, who had migrated from Mexico in earlier centuries, rule western and central El Salvador from the Paz to the Lempa river as the lordship of Cuzcatlan. East of the Lempa live the Lenca."
@@ -58,6 +74,11 @@
   note: "After the fall of Mayapan, the Maya province of Chetumal (Chactemal), with its capital near Santa Rita, rules the coast of northern Belize and southern Quintana Roo."
   owners:
     maya-provinces: [BZ-CZL, BZ-OW]
+
+- date: "c. 1450"
+  note: "About 1450, by the dates of the chronicler Lucas Fernández de Piedrahíta, which are not reliable, Meicuchuca is zipa of Bacatá (Bogotá) and Hunzahúa zaque of Hunza (Tunja): the earliest rulers on record of the Muisca confederations that the Spaniards found in 1537. The zipa and the zaque took tribute from the caciques of the Altiplano Cundiboyacense; their confederations, which fought each other, are drawn as one, the Muisca Confederation. Before them the chiefdoms of the Altiplano have a heat mark."
+  owners:
+    muisca: [CO-CUN, COL-1398, CO-BOY]
 
 - date: "1450"
   note: "Under K’iq’ab (about 1425–1475) the K’iche’ kingdom reaches its greatest extent, ruling the Mam of Quetzaltenango and San Marcos, the Pacific coast and the Kaqchikel, who live under K’iche’ overlordship."

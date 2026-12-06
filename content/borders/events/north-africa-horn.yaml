@@ -5,7 +5,7 @@
 # Splits in splits/99d-north-africa-horn.geojson. Written for wave 12; edit directly.
 
 - date: "0800"
-  note: "North Africa, the Sahel and the Horn about 800. In the Maghreb the Idrisids (from 789) rule around Fez and Tlemcen, the Barghawata the Atlantic plain, the Emirate of Nekor the Rif and the Midrarids Sijilmasa; the Ibadi Rustamids rule from Tahert, and the Aghlabids (from 800) govern Ifriqiya and Tripoli for the Abbasid caliph, whose governors in Egypt hold Barqa. South of the Sahara the Ghana Empire (Wagadu) rules from Koumbi Saleh, Gao (Kawkaw) is a kingdom on the Niger, and Kanem lies north-east of Lake Chad. On the Nile, Christian Makuria and Alwa rule Nubia, and in the highlands the late Kingdom of Aksum survives. Desert and pastoral peoples without a state (the Sanhaja, the Tuareg, the Beja, the Somali and Oromo clans) are shown as no state."
+  note: "North Africa, the Sahel and the Horn about 800. In the Maghreb the Idrisids (from 789) rule around Fez and Tlemcen, the Barghawata the Atlantic plain, the Emirate of Nekor the Rif and the Midrarids Sijilmasa; the Ibadi Rustamids rule from Tahert, and the Aghlabids (from 800) govern Ifriqiya and Tripoli for the Abbasid caliph, whose governors in Egypt hold Barqa. South of the Sahara the Ghana Empire (Wagadu) rules from Koumbi Saleh; Gao (Kawkaw) on the Niger and Kanem north-east of Lake Chad are first recorded as kingdoms about 872. On the Nile, Christian Makuria and Alwa rule Nubia, and in the highlands the late Kingdom of Aksum survives. Desert and pastoral peoples without a state (the Sanhaja, the Tuareg, the Beja, the Somali and Oromo clans) are shown as no state."
   owners:
     idrisids: [MA-05, MA-06!, MA-02, MA-01!, MA-01~tangier, MA-03!, MA-07, MA-04!, DZ-13, DZ-46]
     nekor: [MA-03~rif, MA-04~nador]
@@ -15,8 +15,6 @@
     aghlabids: [TN-11, TN-13, TN-14, TN-21, TN-22, TN-23, TN-31, TN-32, TN-33, TN-34, TN-51, TN-52, TN-53, TN-61, TN-41, TN-42, TN-43, TN-71, TN-72, TN-73, TN-81, TN-82, TN-83~ksour, DZ-25, DZ-43, DZ-18, DZ-21, DZ-23, DZ-36, DZ-24, DZ-41, DZ-05, DZ-40, DZ-04, DZ-12, DZ-07, DZ-28, DZ-34, DZ-19, LY-TN, LY-JI, LY-ZA, LY-NQ, LY-MB, LY-MI]
     abbasid: [LY-BA, LY-JA, LY-MJ, LY-QB, LY-BU~coast, LY-AJ~coast]
     ghana-empire: [MR-01~hodh, ML-1, ML-2, MR-10]
-    songhai: [ML-7~niger]
-    kanem-bornu: [TD-KA~kanem, TD-BG, TD-LC, NE-2~south, TD-BA~fitri]
     makuria: [SD-NO~nile]
     alwa: [SD-KH, SD-GZ, SD-SI, SD-NW, SD-NB, SD-GD, SD-NR~nile]
     aksum: [ET-TI, ET-AM!, ER-AN, ER-MA, ER-DU]
@@ -26,6 +24,16 @@
   note: "Ahmad ibn Tulun, governor of Egypt, rules on his own; Barqa passes with Egypt to the Tulunids."
   owners:
     tulunid: [LY-BA, LY-JA, LY-MJ, LY-QB, LY-BU~coast, LY-AJ~coast]
+
+- date: "c. 872"
+  note: "About 872 al-Ya‘qubi, in his history, describes the kingdom of Kawkaw (Gao) on the Niger as the greatest of the realms of the Sudan, whose king other kings obey while ruling their own lands; al-Khwarizmi had named the town earlier in the century. The kingdom is drawn over the Niger valley around Gao."
+  owners:
+    songhai: [ML-7~niger]
+
+- date: "c. 872"
+  note: "About 872 al-Ya‘qubi gives the earliest written record of Kanem. Its heartland lies between Lake Chad and the Bahr el Ghazal, north-east of the lake, where its first capital, Njimi, probably stood. Bornu, west of the lake, became tributary only in the 13th century and the seat of the kings about 1380; Lake Fitri was the land of the Bulala."
+  owners:
+    kanem-bornu: [TD-KA~kanem, TD-BG, TD-LC]
 
 - date: "0905-01"
   note: "The Abbasids end Tulunid rule in Egypt and Barqa."
@@ -413,6 +421,7 @@
   note: "The Bulala drive the Sayfawa kings out of Kanem (from about 1380); the dynasty moves west of Lake Chad to Bornu, and Kanem’s hold on the Fezzan ends."
   owners:
     bulala: [TD-KA~kanem, TD-BG, TD-BA~fitri]
+    kanem-bornu: [NE-2~south]
     none: [LY-MQ, LY-SB, LY-WD, LY-WS]
 
 - date: "1390"
