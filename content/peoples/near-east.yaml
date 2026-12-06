@@ -7,8 +7,9 @@
 # approximate. A heat mark ends when the people lost its land, merged into a
 # kingdom or empire, or submitted to one; the note says which. Where the
 # sources only stop naming a people, the note says that instead.
-# `gutians`, `magan`, `cimmerians` and `qedar` share their ids with war sides
-# (content/polities/actors-w17-a.yaml and actors-w17-b.yaml) and their names.
+# `gutians`, `magan`, `cimmerians`, `qedar` and `sea-peoples` share their ids
+# with war sides (content/polities/actors-w17-a.yaml and actors-w17-b.yaml)
+# and their names.
 
 # ---- Mesopotamia, Syria and the Zagros, Bronze Age
 
@@ -27,6 +28,8 @@
     - from: "c. -1900"
       shape: [[38.2, 35.6], [39.2, 36.4], [39.9, 36.6], [40.6, 36.8], [41.6, 36.4], [41.8, 35.4], [41.2, 34.4], [40.2, 34.0], [39.0, 34.2], [38.0, 34.8]]
   until: "c. -1600"
+  moves:
+    - {from: "c. -2200", until: "c. -2100", path: [[39.5, 35.2], [40.4, 34.8], [40.9, 34.4], [42.0, 34.1], [43.4, 33.6], [44.4, 33.5]]}
   countries: [sy, iq]
   color: "#aae1f8"
 
@@ -131,7 +134,7 @@
 
 - id: cimmerians
   name: Cimmerians
-  note: The Cimmerians, horse nomads from the steppes north of the Black Sea, appear south of the Caucasus about 714 BCE, when they defeated Urartu. They then moved into Anatolia, overran Phrygia and, in the 640s BCE, killed Gyges of Lydia and took Sardis except its citadel. Alyattes of Lydia drove them out of Asia around 600 BCE.
+  note: The Cimmerians, horse nomads from the steppes north of the Black Sea, appear south of the Caucasus about 714 BCE, when they defeated Urartu; Herodotus says they came along the coast of the Black Sea. They then moved into Anatolia, overran Phrygia and, in the 640s BCE, killed Gyges of Lydia and took Sardis except its citadel. Alyattes of Lydia drove them out of Asia around 600 BCE.
   sources:
     - {title: "Cimmerians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Cimmerians"}
     - {title: "Askold I. Ivantchik, Cimmerians (Encyclopaedia Iranica)", url: "https://www.iranicaonline.org/articles/cimmerians-nomadic-people/"}
@@ -142,12 +145,15 @@
     - from: "c. -695"
       shape: [[33.6, 41.4], [34.4, 41.7], [35.2, 42.0], [36.8, 41.4], [37.6, 40.4], [37.2, 39.2], [36.4, 38.9], [35.6, 38.6], [34.0, 39.0], [33.2, 40.0]]
   until: "c. -600"
+  moves:
+    - {from: "c. -720", until: "c. -714", path: [[38.6, 45.2], [38.2, 44.6], [39.4, 43.8], [40.6, 43.0], [41.6, 42.1], [42.8, 41.6]]}
+    - {from: "c. -705", until: "c. -695", path: [[42.4, 41.0], [41.0, 40.8], [39.6, 40.4], [38.0, 40.2], [36.4, 40.4], [35.4, 40.6]]}
   countries: [tr, ge, am]
   color: "#fdcbb5"
 
 - id: scythians
   name: Scythians
-  note: The Scythians were Iranian-speaking horse nomads of the steppe north of the Black Sea, where their culture appears in the 700s BCE; in the 600s BCE they also held the Kuban and the plains north of the Caucasus, where their chiefs were buried in the rich mounds of Kelermes. In the 600s BCE groups of them came south of the Caucasus and settled around Lake Urmia, beside the Mannaeans; Assyrian texts name their leaders Ishpakaia and Bartatua, the second an ally of Esarhaddon. Herodotus tells of twenty-eight years of Scythian rule over the Medes, ended when Cyaxares had their leaders killed at a banquet and drove them out, around 600 BCE. North of the Black Sea the Royal Scythians led the other peoples from the Danube to the Don; they wore down the invasion of Darius I about 513 BCE, and their king Ateas was killed fighting Philip II of Macedon in 339 BCE. From the 200s BCE the Sarmatians pushed them back into Crimea and the lower Dnieper, where Scythian kings ruled from Neapolis until the Goths overran them in the 200s CE.
+  note: The Scythians were Iranian-speaking horse nomads of the steppe north of the Black Sea, where their culture appears in the 700s BCE; Herodotus has them come from the east across the Araxes, driven by the Massagetae, which many scholars take for the Volga, and their homeland in Central Asia is debated; in the 600s BCE they also held the Kuban and the plains north of the Caucasus, where their chiefs were buried in the rich mounds of Kelermes. In the 600s BCE groups of them came south of the Caucasus, by Herodotus along the Caspian shore, and settled around Lake Urmia, beside the Mannaeans; Assyrian texts name their leaders Ishpakaia and Bartatua, the second an ally of Esarhaddon. Herodotus tells of twenty-eight years of Scythian rule over the Medes, ended when Cyaxares had their leaders killed at a banquet and drove them out, around 600 BCE. North of the Black Sea the Royal Scythians led the other peoples from the Danube to the Don; they wore down the invasion of Darius I about 513 BCE, and their king Ateas was killed fighting Philip II of Macedon in 339 BCE. From the 200s BCE the Sarmatians pushed them back into Crimea and the lower Dnieper, where Scythian kings ruled from Neapolis until the Goths overran them in the 200s CE.
   sources:
     - {title: "Scythians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Scythians"}
     - {title: "Scythian (Encyclopaedia Britannica)", url: "https://www.britannica.com/topic/Scythian"}
@@ -165,6 +171,10 @@
     - from: "c. -250"
       shape: [[32.4, 46.4], [33.6, 47.3], [35.0, 47.4], [35.2, 46.5], [34.8, 45.6], [35.3, 45.2], [34.4, 44.8], [33.5, 44.6], [32.6, 45.4], [33.6, 46.1], [32.0, 46.5]]
   until: "c. 260"
+  moves:
+    - {from: "c. -750", until: "c. -700", path: [[47.6, 47.8], [46.0, 47.6], [44.0, 47.4], [42.0, 47.4], [40.0, 47.6]]}
+    - {from: "c. -700", until: "c. -680", path: [[44.6, 44.6], [46.6, 43.2], [47.6, 42.6], [48.3, 42.0], [49.0, 40.8], [48.4, 39.4], [47.0, 38.4]]}
+    - {from: "c. -615", until: "c. -600", path: [[46.6, 38.2], [48.4, 39.6], [49.0, 40.8], [48.3, 42.0], [47.0, 43.2], [45.0, 44.6]]}
   countries: [ua, ru, md, ro, ir, az, tr]
   color: "#fdcbb5"
 
@@ -216,8 +226,31 @@
     - from: "c. -900"
       shape: [[45.2, 33.4], [46.2, 33.2], [47.0, 32.6], [47.8, 31.8], [48.0, 31.0], [47.4, 30.8], [46.8, 31.4], [46.4, 31.8], [46.0, 32.2], [45.2, 32.6]]
   until: "-710"
+  moves:
+    - {from: "c. -1150", until: "c. -1050", path: [[39.8, 35.0], [40.4, 35.6], [40.9, 36.2], [41.6, 36.7]]}
+    - {from: "c. -1150", until: "c. -1050", path: [[38.8, 35.0], [38.2, 35.6], [37.6, 36.0], [37.2, 36.4]]}
+    - {from: "c. -1000", until: "c. -900", path: [[41.8, 34.2], [43.0, 33.6], [44.4, 32.9], [45.6, 32.4], [46.8, 31.6]]}
   countries: [sy, iq, tr]
   color: "#aae1f8"
+
+- id: sea-peoples
+  note: The Sea Peoples is the modern name for the seafaring groups that Egyptian texts name as attackers of Egypt at the end of the Bronze Age, the Sherden, Shekelesh, Lukka, Teresh and Ekwesh under Merneptah in 1208 BCE, and the Peleset, Tjeker, Shekelesh, Denyen and Weshesh under Ramesses III. Where most of them came from is debated, the Aegean, western Anatolia and the islands of the central Mediterranean among the guesses; the heat mark stands on the Lukka lands of Lycia and Pamphylia, which Hittite texts place there as never fully subject. About 1185 BCE raiders from the sea sacked Ugarit and the coast of Cyprus; in his year 8, about 1177 BCE, Ramesses III fought their land army in Djahy and their fleet at the mouths of the Nile. The Peleset settled the southern coast of Canaan as the Philistines about 1175 BCE.
+  sources:
+    - {title: "Sea Peoples (Wikipedia)", url: "https://en.wikipedia.org/wiki/Sea_Peoples"}
+    - {title: "Lukka (Wikipedia)", url: "https://en.wikipedia.org/wiki/Lukka"}
+    - {title: "Eric H. Cline, 1177 B.C.: The Year Civilization Collapsed (2014)"}
+    - {title: "Assaf Yasur-Landau, The Philistines and Aegean Migration at the End of the Late Bronze Age (2010)"}
+    - {title: "Trevor Bryce, The Kingdom of the Hittites, new ed. (2005)"}
+  ranges:
+    - from: "c. -1208"
+      shape: [[28.4, 36.8], [28.8, 37.3], [29.6, 37.4], [30.4, 37.4], [31.2, 37.3], [32.0, 37.0], [32.2, 36.6], [31.4, 36.7], [30.6, 36.6], [30.2, 36.2], [29.4, 36.2], [28.8, 36.4]]
+  until: "c. -1175"
+  moves:
+    - {from: "c. -1190", until: "c. -1185", path: [[30.4, 36.2], [31.6, 36.5], [33.2, 36.0], [34.4, 35.6], [35.6, 35.6]]}
+    - {from: "c. -1185", until: "c. -1177", path: [[35.7, 35.4], [35.8, 34.6], [35.4, 33.6], [34.9, 32.6], [34.4, 31.6], [33.4, 31.2], [32.2, 31.4], [31.2, 31.6]]}
+    - {from: "c. -1177", until: "c. -1175", path: [[31.8, 31.4], [33.0, 31.2], [34.1, 31.3], [34.6, 31.7]]}
+  countries: [tr, cy, sy, lb, il, ps, eg]
+  color: "#c5e2b7"
 
 - id: chaldeans
   name: Chaldeans
@@ -388,9 +421,11 @@
     - {title: "Irfan Shahîd, Byzantium and the Arabs in the Fourth Century (1984)"}
     - {title: "Greg Fisher, Between Empires: Arabs, Romans, and Sasanians in Late Antiquity (2011)"}
   ranges:
-    - from: "c. 200"
+    - from: "c. 250"
       shape: [[36.8, 34.6], [38.6, 35.2], [40.4, 34.8], [42.0, 33.6], [43.6, 32.4], [43.8, 31.4], [42.4, 31.2], [40.4, 32.0], [38.4, 32.6], [37.0, 33.4]]
   until: "c. 500"
+  moves:
+    - {from: "c. 200", until: "c. 250", path: [[49.4, 25.6], [48.6, 27.4], [47.8, 28.8], [46.6, 30.2], [45.2, 31.4], [44.3, 32.0]]}
   countries: [sy, iq, jo]
   color: "#e8cbf6"
 
@@ -495,9 +530,11 @@
     - {title: "Banu Taghlib (Wikipedia)", url: "https://en.wikipedia.org/wiki/Banu_Taghlib"}
     - {title: "Greg Fisher, Between Empires: Arabs, Romans, and Sasanians in Late Antiquity (2011)"}
   ranges:
-    - from: "c. 500"
+    - from: "c. 525"
       shape: [[39.6, 36.4], [40.3, 36.6], [41.0, 36.8], [41.7, 36.6], [42.4, 36.4], [43.2, 35.6], [42.6, 34.6], [41.4, 34.4], [40.2, 35.0], [39.4, 35.6]]
   until: "640"
+  moves:
+    - {from: "c. 500", until: "c. 525", path: [[46.4, 25.6], [45.4, 28.0], [44.4, 30.4], [43.4, 32.4], [42.4, 34.0], [41.6, 35.4]]}
   countries: [iq, sy]
   color: "#aae1f8"
 
