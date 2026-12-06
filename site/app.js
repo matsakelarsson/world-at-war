@@ -10,7 +10,9 @@ import { applyLocale, count, esc, formatDate, formatYear, formatYears, locale, r
 import { defaultLocale } from './locales/index.js';
 import { localizeMap, localizeWar, translateText } from './localized-content.js';
 import { bucketOf } from './buckets.js';
-import { keyOfYear, yearOfKey } from './dates.js';
+import { addYears, keyOfYear, yearOfKey, yearsBetween } from './dates.js';
+import { yearScale, sliderTicks } from './year-scale.js';
+import { YearDial } from './year-dial.js';
 import { BorderTimeline } from './border-timeline.js';
 import { mapAt, mapChanges, polityName } from './map-at-date.js';
 import { AREA_STYLES, FIRST_DATA, labelPlacement, markerShape } from './lists.js';
@@ -933,14 +935,36 @@ function drawArrows(instant) {
 const exploreEl = $('explore'), storyViewEl = $('storyView');
 const yearEl = $('year'), yearOut = $('yearOut'), badge = $('yearbadge');
 const timelineEl = yearEl.parentElement;
-const timelineStart = +yearEl.min, timelineEnd = +yearEl.max, timelineSpan = timelineEnd - timelineStart;
+// The timeline runs from the first border date to the end year in index.html.
+// The long slider's scale gives recent centuries more room (site/year-scale.js);
+// the dial above it turns through the years one at a time (site/year-dial.js).
+const timelineStart = yearOf(borders.keys[0]), timelineEnd = +timelineEl.dataset.end;
+const scale = yearScale(timelineStart, timelineEnd);
 const yearPrev = $('yprev'), yearNext = $('ynext');
 // The timeline can extend beyond the first and last recorded border states.
 const borderYears = [...new Set(borders.keys.map(yearOf))];
-const timelinePosition = (year) => ((year - timelineStart) / timelineSpan) * 100 + '%';
-for (const tick of timelineEl.querySelectorAll('.tl-ticks span')) {
-  tick.style.insetInlineStart = timelinePosition(+tick.dataset.year);
+const timelinePosition = (year) => scale.position(year) * 100 + '%';
+const tickMeasure = document.createElement('canvas').getContext('2d');
+function renderTicks() {
+  const ticks = $('tlTicks'), width = ticks.clientWidth;
+  if (!width) return;
+  const style = getComputedStyle(ticks);
+  tickMeasure.font = `${style.fontSize} ${style.fontFamily}`;
+  ticks.innerHTML = sliderTicks(scale, width, (y) => tickMeasure.measureText(formatYear(y)).width)
+    .map(({ year: y, at, align }) => `<span class="${align}" style="inset-inline-start:${at * 100}%">${esc(formatYear(y))}</span>`).join('');
 }
+const dial = new YearDial($('yearDial'), {
+  start: timelineStart, end: timelineEnd, format: formatYear,
+  // A coast or settle can outlast the year view (a war opened mid-flick): only the year view takes its years.
+  onTurn: (y, { scrub }) => {
+    if (mode !== 'explore') return;
+    cancelAnimationFrame(yearRaf); yearRaf = requestAnimationFrame(() => setYear(y, { scrub, fromDial: true }));
+  },
+});
+dial.setRange(timelineStart, timelineEnd);
+new ResizeObserver(() => { dial.resize(); renderTicks(); }).observe(timelineEl);
+new MutationObserver(() => dial.draw()).observe(themeRoot, { attributes: true, attributeFilter: ['data-theme'] });
+matchMedia('(forced-colors: active)').addEventListener('change', () => dial.draw());
 const countryEl = $('country'), qEl = $('q');
 const regionNames = (() => { try { return new Intl.DisplayNames([locale], { type: 'region' }); } catch { return null; } })();
 const countryName = (cc) => { if (cc === 'xk') return t('kosovo'); try { return regionNames?.of(cc.toUpperCase()) || cc.toUpperCase(); } catch { return cc.toUpperCase(); } };
@@ -993,15 +1017,17 @@ const lensSteps = (cc) => {
 function renderTimelineBars() {
   const cc = countryEl.value;
   const list = WARS.filter((w) => !cc || w.countries.includes(cc));
-  const lanes = [];
+  const lanes = [], bars = [];
   const html = list.map((w) => {
     const a = Math.max(timelineStart, yearOf(w.sk));
     const b = w.end === 'ongoing' ? timelineEnd : Math.min(timelineEnd, yearOf(w.ek));
-    let lane = lanes.findIndex((end) => end < a - 3); if (lane < 0) { lane = lanes.length; lanes.push(b); } else lanes[lane] = b;
+    bars.push({ a, b });
+    let lane = lanes.findIndex((end) => yearsBetween(end, a) > 3); if (lane < 0) { lane = lanes.length; lanes.push(b); } else lanes[lane] = b;
     if (lane > 3) return '';
-    return `<span data-a="${a}" data-b="${b}" style="inset-inline-start:${timelinePosition(a)};width:${((b - a + 1) / timelineSpan) * 100}%;top:${lane * 4.5}px" title="${esc(w.name)}"></span>`;
+    return `<span data-a="${a}" data-b="${b}" style="inset-inline-start:${timelinePosition(a)};width:${(scale.position(addYears(b, 1)) - scale.position(a)) * 100}%;top:${lane * 4.5}px" title="${esc(w.name)}"></span>`;
   }).join('');
   $('tlBars').innerHTML = html;
+  dial.setBars(bars);
 }
 function markTimeline() {
   for (const s of $('tlBars').children) s.classList.toggle('a', +s.dataset.a <= year && +s.dataset.b >= year);
@@ -1047,8 +1073,9 @@ let yearRaf = 0, hashT = 0;
 function setYear(y, opts = {}) {
   const token = ++goToken;
   $('storyError').hidden = true;
-  year = Math.max(timelineStart, Math.min(timelineEnd, Math.round(y)));
-  yearEl.value = year; yearOut.textContent = formatYear(year); badge.textContent = formatYear(year);
+  year = Math.max(timelineStart, Math.min(timelineEnd, Math.round(y) || 1));
+  yearEl.value = scale.position(year);
+  if (!opts.fromDial) dial.setYear(year); yearOut.textContent = formatYear(year); badge.textContent = formatYear(year);
   yearEl.setAttribute('aria-valuetext', formatYear(year));
   yearPrev.disabled = year === timelineStart;
   yearNext.disabled = year === timelineEnd;
@@ -1095,7 +1122,16 @@ function setYear(y, opts = {}) {
     }, 250);
   }
 }
-yearEl.addEventListener('input', () => { cancelAnimationFrame(yearRaf); yearRaf = requestAnimationFrame(() => setYear(+yearEl.value, {scrub:true})); });
+yearEl.addEventListener('input', () => { cancelAnimationFrame(yearRaf); yearRaf = requestAnimationFrame(() => setYear(scale.yearAt(+yearEl.value), {scrub:true})); });
+// The keys move the long slider a year at a time (ten with Page Up and Down), whatever its scale.
+yearEl.addEventListener('keydown', (e) => {
+  const back = getComputedStyle(yearEl).direction === 'rtl' ? 1 : -1;
+  const step = { ArrowRight: -back, ArrowUp: 1, ArrowLeft: back, ArrowDown: -1, PageUp: 10, PageDown: -10 }[e.key];
+  const to = step ? addYears(year, step) : e.key === 'Home' ? timelineStart : e.key === 'End' ? timelineEnd : null;
+  if (to === null) return;
+  e.preventDefault();
+  setYear(to);
+});
 yearPrev.addEventListener('click', () => setYear(borderYears.findLast((v) => v < year) ?? timelineStart));
 yearNext.addEventListener('click', () => setYear(borderYears.find((v) => v > year) ?? timelineEnd));
 countryEl.addEventListener('change', () => { renderTimelineBars(); renderWarList(); markTimeline(); showCountry(countryEl.value); });
@@ -1105,7 +1141,7 @@ function explore(y) {
   const storyWasVisible = mode === 'story';
   const entering = mode !== 'explore';
   ++goToken;
-  cancelAnimationFrame(yearRaf);
+  cancelAnimationFrame(yearRaf); dial.stop();
   clearTimeout(hashT);
   $('storyError').hidden = true;
   mode = 'explore'; story = null;
@@ -1253,7 +1289,7 @@ async function go(i, instant = false, destination = story, push = false) {
   if (!destination || i < 0 || i >= destination.items.length) return;
   const token = ++goToken;
   clearTimeout(hashT);
-  cancelAnimationFrame(yearRaf);
+  cancelAnimationFrame(yearRaf); dial.stop();
   $('storyError').hidden = true;
   const same = destination === story;
   if (same) {
@@ -1350,7 +1386,7 @@ document.addEventListener('keydown', (e) => {
   const rtl = document.documentElement.dir === 'rtl';
   const delta = (e.key === 'ArrowRight') !== rtl ? 1 : -1;
   if (mode === 'story') { e.preventDefault(); go(requested + delta); }
-  if (mode === 'explore') { e.preventDefault(); setYear(year + delta); }
+  if (mode === 'explore') { e.preventDefault(); setYear(addYears(year, delta)); }
 });
 /** Size the canvases and the area layer to the map. */
 function resize() {

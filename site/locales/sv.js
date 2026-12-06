@@ -62,6 +62,7 @@ export default {
   close: 'Stäng',
   today: 'i dag',
   yearRange: '{start}–{end}',
+  yearDial: 'Årshjul',
   yearBce: '{year} f.Kr.',
   searchResults: 'Sökresultat ({count})',
   brief: 'kortfattat',

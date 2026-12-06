@@ -104,6 +104,13 @@ The date whose polity names and capitals the map shows. For a war step it is the
 A year BCE. Content writes it with a minus sign, counted as historians count it, with no year 0: `"-480"` is 480 BCE, and the year after `-1` is `1`. The site shows it as "480 BCE", never with the minus sign.
 _Avoid_: negative year (on screen), BC
 
+**Year dial**:
+The wheel above the long slider that turns through the years one at a time; about a hundred years are in view, and the rest are "under" the wheel. The long slider below it is for big jumps.
+_Avoid_: knob, wheel picker
+
+**Long slider**:
+The slider under the **Year dial** that runs over the whole timeline, for big jumps. Its scale gives recent centuries more room than old ones.
+
 **Period**:
 A dated range that includes its start date and excludes its end date, so a change on the end date already belongs to what comes next. Every dated range in the content is a period.
 _Avoid_: span, interval

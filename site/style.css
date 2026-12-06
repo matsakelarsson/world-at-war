@@ -205,8 +205,13 @@ h1 a.home:hover { color: var(--accent); }
 
 .yearlabel { flex: 1; text-align: center; }
 #yearOut { font: 600 2rem/1 var(--display); font-variant-numeric: tabular-nums; }
-.timeline { --timeline-thumb: 16px; --timeline-inset: calc(var(--timeline-thumb) / 2); --timeline-direction: to right; --tick-shift: -50%; margin: 8px 0 0; }
-.timeline:dir(rtl) { --timeline-direction: to left; --tick-shift: 50%; }
+.yeardial { margin: 0 0 2px; }
+.yeardial canvas { display: block; width: 100%; height: 120px; touch-action: pan-y; cursor: grab; border-radius: 8px; }
+.yeardial canvas.turning { cursor: grabbing; }
+.yeardial canvas:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+:root.fullmap .yearbar .yeardial { display: none; }
+.timeline { --timeline-thumb: 16px; --timeline-inset: calc(var(--timeline-thumb) / 2); --timeline-direction: to right; --tick-shift: -50%; --tick-end-shift: -100%; margin: 8px 0 0; }
+.timeline:dir(rtl) { --timeline-direction: to left; --tick-shift: 50%; --tick-end-shift: 100%; }
 .timeline input[type=range] {
   --track-fill: linear-gradient(var(--timeline-direction), var(--accent) var(--year-position, 0%), var(--line) var(--year-position, 0%));
   display: block; appearance: none; width: 100%; height: 30px; margin: 0; padding: 0; border: 0; border-radius: 6px; background: transparent; cursor: pointer;
@@ -225,10 +230,15 @@ h1 a.home:hover { color: var(--accent); }
 .tl-bars span { position: absolute; height: 3px; border-radius: 2px; background: var(--muted); opacity: 0.45; min-width: 2px; }
 .tl-bars span.a { background: var(--accent); opacity: 1; }
 .tl-ticks { height: 1.45rem; font-size: 0.72rem; color: var(--muted); font-variant-numeric: tabular-nums; }
-.tl-ticks span { position: absolute; transform: translateX(var(--tick-shift)); padding-top: 4px; }
+.tl-ticks span { position: absolute; transform: translateX(var(--tick-shift)); padding-top: 4px; white-space: nowrap; }
+.tl-ticks span.start { transform: none; }
+.tl-ticks span.end { transform: translateX(var(--tick-end-shift)); }
+.tl-ticks span.start::before { inset-inline-start: 0; }
+.tl-ticks span.end::before { inset-inline-start: 100%; }
 .tl-ticks span::before { content: ''; position: absolute; inset-block-start: 0; inset-inline-start: 50%; height: 3px; border-inline-start: 1px solid var(--muted); opacity: 0.5; }
 @media (forced-colors: active) {
   .timeline { --line: GrayText; --accent: Highlight; --surface: Canvas; }
+  .yeardial { --line: GrayText; --muted: CanvasText; --accent: Highlight; }
   .timeline input { forced-color-adjust: none; }
 }
 .bsrc { margin: 6px 0 0; font-size: 0.75rem; color: var(--muted); }

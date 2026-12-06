@@ -38,6 +38,15 @@ whose 67 steps are included here as the Sweden view (`#/country/se`).
   names, heat marks, treaty lines, dated labels) is worked out from it in one
   place (`site/map-at-date.js`), so a date always looks the same however the
   reader got there.
+- **The year control.** A dial turns through the years one at a time (drag,
+  flick, swipe sideways or the arrow keys; `site/year-dial.js`), above a long
+  slider for big jumps whose scale gives recent centuries more room
+  (`site/year-scale.js`). Both run from the first border date to the end year
+  set in `site/index.html` (`data-end` on the timeline) and move together
+  with ‹ ›, which step through the dates the borders change. The dial keeps
+  later years on its right in every writing direction.
+  Dates come from one module, `site/dates.js`; a year before 1 shows as
+  "480 BCE".
 - **Wars.** One YAML file per war in `content/wars/`, with steps, markers,
   arrows and shaded areas, all in longitude and latitude. The country filter
   groups countries by world region (UN M49). The inks, marker kinds and area
@@ -116,8 +125,8 @@ The build checks every reference (atoms, polities, sides), dates and
 coordinates, warns about border flip-flops that have not been reviewed, and
 reports the first-load size.
 
-Links into the site use the hash: `#/year/1658`, `#/war/scanian-war/3`,
-`#/country/se/35`.
+Links into the site use the hash: `#/year/1658` (`#/year/-480` for 480 BCE),
+`#/war/scanian-war/3`, `#/country/se/35`.
 
 ### Languages
 

@@ -75,15 +75,16 @@
     <p id="storyError" role="alert" hidden><span data-i18n="storyError">Story could not be loaded.</span> <button id="retryStory" type="button" data-i18n="retry">Retry</button></p>
     <div id="explore" hidden>
       <div class="yearbar" id="yearBar">
+      <div class="yeardial"><canvas id="yearDial" aria-label="Year dial" data-i18n-label="yearDial" aria-describedby="yearOut"></canvas></div>
       <div class="yearctl">
         <button class="navbtn" id="yprev" type="button" aria-label="Previous timeline stop" data-i18n-label="previousTimelineStop"><span aria-hidden="true">‹</span></button>
         <label class="yearlabel" for="year"><span class="vh" data-i18n="year">Year</span><output id="yearOut">1648</output></label>
         <button class="navbtn" id="ynext" type="button" aria-label="Next timeline stop" data-i18n-label="nextTimelineStop"><span aria-hidden="true">›</span></button>
       </div>
-      <div class="timeline">
-        <input type="range" id="year" min="800" max="2026" step="1" value="1648" aria-describedby="yearOut">
+      <div class="timeline" data-end="2026">
+        <input type="range" id="year" min="0" max="1" step="any" value="0" aria-describedby="yearOut">
         <div class="tl-bars" id="tlBars" aria-hidden="true"></div>
-        <div class="tl-ticks" aria-hidden="true"><span data-year="800">800</span><span data-year="1000">1000</span><span data-year="1200">1200</span><span data-year="1400">1400</span><span data-year="1600">1600</span><span data-year="1800">1800</span><span data-year="2000">2000</span></div>
+        <div class="tl-ticks" id="tlTicks" aria-hidden="true"></div>
       </div>
       </div>
       <p class="bsrc" id="bsrc"></p>

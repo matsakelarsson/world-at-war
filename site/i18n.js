@@ -76,7 +76,6 @@ export function applyLocale() {
   for (const [attribute, marker] of [['aria-label', 'data-i18n-label'], ['placeholder', 'data-i18n-placeholder']]) {
     for (const node of document.querySelectorAll(`[${marker}]`)) node.setAttribute(attribute, t(node.getAttribute(marker)));
   }
-  for (const node of document.querySelectorAll('[data-year]')) node.textContent = number(+node.dataset.year);
 
   const language = document.getElementById('language');
   for (const [code, { name }] of Object.entries(locales)) {

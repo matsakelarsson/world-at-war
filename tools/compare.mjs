@@ -142,7 +142,9 @@ async function openBrowser(path, profile) {
     await Promise.all(['Runtime', 'Log', 'Page', 'Network'].map((d) => page.send(`${d}.enable`)));
     // outerHTML leaves out the values scripts give form controls, so they are read too.
     // \`story\`: whether the page shows a story (a war or country) rather than the year view.
+    // \`year\`: the year the year view shows (the dial's value; before the dial, the slider's).
     const STATE = `(() => ({ ready: document.readyState, hash: location.hash, story: document.getElementById('storyView')?.hidden === false,
+      year: document.getElementById('yearDial')?.getAttribute('aria-valuenow') ?? document.getElementById('year')?.value,
       dom: document.documentElement.outerHTML,
       values: [...document.querySelectorAll('input, select, textarea')].map((e) => [e.id || e.name, e.value, e.checked]),
       canvases: [...document.querySelectorAll('canvas')].map((c) => [c.id || c.className, c.width + 'x' + c.height, c.toDataURL()]) }))()`;
@@ -277,8 +279,8 @@ try {
       const asked = `#/${route}`, wantsStory = /^(war|country)\//.test(route);
       if (b.story !== wantsStory) { notes.push(`no such page: the site shows ${b.story ? 'a story' : 'the year view'}`); bad = true; }
       else if (b.hash !== asked && !b.hash.startsWith(`${asked}/`)) { notes.push(`no such page: the site went to ${b.hash || 'its start'}`); bad = true; }
-      else if (/^year\/-?\d+$/.test(route) && b.values.find(([id]) => id === 'year')?.[1] !== String(Number(route.split('/')[1]))) {
-        notes.push(`no such page: the site shows the year ${b.values.find(([id]) => id === 'year')?.[1]}`); bad = true;
+      else if (/^year\/-?\d+$/.test(route) && b.year !== String(Number(route.split('/')[1]))) {
+        notes.push(`no such page: the site shows the year ${b.year}`); bad = true;
       }
       else if (b.hash !== asked) notes.push(`shown as ${b.hash}`);
       if (a.hash !== b.hash) { notes.push(`${ref} went to ${a.hash}, now ${b.hash}`); bad = true; }

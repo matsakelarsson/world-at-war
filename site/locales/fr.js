@@ -62,6 +62,7 @@ export default {
   close: 'Fermer',
   today: 'aujourd’hui',
   yearRange: '{start}–{end}',
+  yearDial: 'Roue des années',
   yearBce: '{year} av. J.-C.',
   searchResults: 'Résultats de recherche ({count})',
   brief: 'en bref',

@@ -62,6 +62,7 @@ export default {
   close: 'Close',
   today: 'today',
   yearRange: '{start}–{end}',
+  yearDial: 'Year dial',
   yearBce: '{year} BCE',
   searchResults: 'Search results ({count})',
   brief: 'brief',

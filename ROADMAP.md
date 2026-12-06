@@ -347,11 +347,15 @@ in one go.
   named by its first year (`-9500` for 500–401 BCE); keyframes for years before
   1 are `bce0480.json`, war files `bce0499-….yaml`; a step's sort date reads
   "480 BCE" as -480.*
-- [ ] **Batch 18: the dial and the long slider.** The year control gets a dial
-  for single years (drag, flick, scroll, arrow keys) above a long slider for
+- [x] **Batch 18: the dial and the long slider.** The year control gets a dial
+  for single years (drag, flick, sideways swipe, arrow keys) above a long slider for
   big jumps, both moving together with ‹ › and the year shown as today. The
   slider runs from the first date the content has, so it starts at 800 until
-  there is content before it. Years before 1 show as "480 BCE".
+  there is content before it. Years before 1 show as "480 BCE". *Done: the
+  dial is a canvas (`site/year-dial.js`), the slider's scale and its tick
+  labels are in `site/year-scale.js`; checked in headless Brave by driving
+  drag, flick, keys, ‹ › and the slider at 1300 and 500 px. In the
+  full-window map the dial is hidden and the slider stays.*
 - [ ] **Batch 19: approximate dates.** A war, border event, polity name or
   capital may have a date that is only known roughly; it sorts and draws like
   the plain year and shows as "c. 2334 BCE". CONTENT_GUIDE.md says which

@@ -60,6 +60,8 @@ export function yearOfKey(key) {
 export const yearNumber = (year) => (year < 0 ? year + 1 : year);
 /** The year at a point of that number line: 0 -> -1 (1 BCE). */
 export const yearAt = (n) => (n <= 0 ? n - 1 : n);
+/** The year `n` years after another (before it for negative `n`), across the missing year 0: addYears(-1, 1) is 1. */
+export const addYears = (year, n) => yearAt(yearNumber(year) + n);
 /** Years from one year to another, counting across the missing year 0: yearsBetween(-1, 1) is 1. */
 export const yearsBetween = (from, to) => yearNumber(to) - yearNumber(from);
 
