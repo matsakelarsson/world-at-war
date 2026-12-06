@@ -63,6 +63,7 @@ export default {
   today: 'i dag',
   yearRange: '{start}–{end}',
   yearDial: 'Årshjul',
+  circa: 'ca {date}',
   yearBce: '{year} f.Kr.',
   searchResults: 'Sökresultat ({count})',
   brief: 'kortfattat',

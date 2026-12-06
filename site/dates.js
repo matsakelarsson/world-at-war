@@ -8,13 +8,19 @@
 // "-9520-00-00"): "-" sorts before every digit, and a later year has a larger
 // number, so keys still sort in date order as plain text. Only this module
 // knows how a key is written; everything else goes through these functions.
+//
+// A date known only roughly starts with "c. " ("c. -2334"): it sorts and draws
+// like the plain date, and the site shows it as "c. 2334 BCE".
 
-const DATE = /^(-?)(\d{1,4})(?:-(\d{2}))?(?:-(\d{2}))?$/;
+const DATE = /^(?:c\. )?(-?)(\d{1,4})(?:-(\d{2}))?(?:-(\d{2}))?$/;
+
+/** Whether a content date is approximate: "c. -2334". */
+export const isApproximate = (d) => d != null && /^c\. /.test(String(d).trim());
 
 // A year as the text it has in a key: 800 -> "0800", -480 -> "-9520".
 const yearText = (year) => (year < 0 ? '-' + String(10000 + year).padStart(4, '0') : String(year).padStart(4, '0'));
 
-/** Sortable date key: "1658" -> "1658-00-00", "1658-02" -> "1658-02-00", "-480" -> "-9520-00-00"; null if it is not a date (there is no year 0). */
+/** Sortable date key: "1658" -> "1658-00-00", "1658-02" -> "1658-02-00", "-480" and "c. -480" -> "-9520-00-00"; null if it is not a date (there is no year 0). */
 export function dateKey(d) {
   if (d === undefined || d === null) return null;
   const m = String(d).trim().match(DATE);
@@ -24,8 +30,9 @@ export function dateKey(d) {
 
 /**
  * Whether a value is a real date, written exactly as the content writes one:
- * "1658", "1658-02" or "1658-02-26" (a minus sign before a year before 1), with
- * no year 0, a month from 01 to 12 and a day that month has.
+ * "1658", "1658-02" or "1658-02-26" (a minus sign before a year before 1, "c. "
+ * before a date known only roughly), with no year 0, a month from 01 to 12
+ * and a day that month has.
  */
 export function isDate(d) {
   const m = d == null ? null : String(d).match(DATE);

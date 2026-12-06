@@ -13,3 +13,10 @@ test('a step without when: sorts by the first year of its shown date', () => {
   assert.equal(sortYear('summer'), undefined);
   assert.equal(sortYear(undefined), undefined);
 });
+
+test('a step dated as content writes dates before 1 sorts by that year', () => {
+  assert.equal(sortYear('c. -2300'), '-2300');
+  assert.equal(sortYear('-2300'), '-2300');
+  assert.equal(sortYear('-44-03-15'), '-44');
+  assert.equal(sortYear('c. 1100'), '1100');
+});

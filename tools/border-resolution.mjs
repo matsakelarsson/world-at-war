@@ -13,7 +13,7 @@ import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { ROOT } from './lib.mjs';
 import { openContent } from './content-store.mjs';
-import { dateKey, inPeriod, yearOfKey, yearsBetween } from '../site/dates.js';
+import { dateKey, inPeriod, isApproximate, yearOfKey, yearsBetween } from '../site/dates.js';
 import { BorderTimeline } from '../site/border-timeline.js';
 
 /**
@@ -57,6 +57,7 @@ export async function resolveBorders(store, { polities, order, allFlips = false 
     const set = new Map([...byAtom].map(([id, p]) => [aidx.get(id), pis.get(p)]));
     const key = dateKey(kf.date);
     if (!key) { err(`keyframe ${f}: bad date ${kf.date}`); continue; }
+    if (isApproximate(kf.date)) err(`keyframe ${f}: a keyframe's date is exact (no "c. ")`);
     const raw = new Map(set);
     for (const i of [...set.keys()]) if (isCurated(i, key)) set.delete(i);
     entries.push({ key, date: String(kf.date), src: kf.source || f, kind: 'keyframe', set, raw });
@@ -97,6 +98,7 @@ export async function resolveBorders(store, { polities, order, allFlips = false 
   for (const r of await store.reviewed()) {
     const k = dateKey(r.at);
     if (!k) err(`borders/reviewed.yaml: bad date ${r.at}`);
+    if (isApproximate(r.at)) err(`borders/reviewed.yaml: ${r.at}: give the exact date of the timeline entry (no "c. ")`);
     for (const a of r.atoms || []) reviewed.add(`${a}@${k}`);
   }
   const flips = [];

@@ -1,5 +1,5 @@
 import { defaultLocale, locales, matchLocale } from './locales/index.js';
-import { yearNumber } from './dates.js';
+import { isApproximate, isDate, yearNumber } from './dates.js';
 
 const url = new URL(location.href);
 const preferenceKey = 'europe-at-war.language';
@@ -25,14 +25,21 @@ export const count = (value) => countFormat.format(value);
 /** A year as the reader sees it: 1648 -> "1648", -480 (a year before 1) -> "480 BCE", never a minus sign. */
 export const formatYear = (year) => (year < 0 ? t('yearBce', { year: number(-year) }) : number(year));
 
-/** A war's years: "1618–1648", "490–479 BCE", "44 BCE–14"; one year once. */
-export function formatYears(start, end) {
-  if (start === end) return formatYear(start);
-  return t('yearRange', { start: start < 0 && end < 0 ? number(-start) : formatYear(start), end: formatYear(end) });
+/**
+ * A war's years: "1618–1648", "490–479 BCE", "44 BCE–14", "c. 2334–2279 BCE",
+ * "1948–today" (no end); one year once. `approximate` says which ends are
+ * approximate: { start, end }.
+ */
+export function formatYears(start, end, approximate = {}) {
+  const c = (rough, text) => (rough ? t('circa', { date: text }) : text);
+  if (end == null) return t('yearRange', { start: c(approximate.start, formatYear(start)), end: t('today') });
+  if (start === end) return c(approximate.start || approximate.end, formatYear(start));
+  return t('yearRange', { start: c(approximate.start, start < 0 && end < 0 ? number(-start) : formatYear(start)), end: c(approximate.end, formatYear(end)) });
 }
 
 /** A content date as the reader sees it ("1658-02-26" -> "26 February 1658"); other text as written. */
 export function formatDate(value) {
+  if (isApproximate(value) && isDate(String(value).trim().slice(3))) return t('circa', { date: formatDate(String(value).trim().slice(3)) });
   const iso = /^(-?)(\d{1,4})(?:-(0[1-9]|1[0-2])(?:-(0[1-9]|[12]\d|3[01]))?)?$/.exec(value);
   if (!iso || +iso[2] === 0) return value;
   const [, minus, digits, month, day] = iso;

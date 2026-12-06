@@ -58,8 +58,8 @@ function el(tag, attrs, parent) {
 }
 const yearOf = yearOfKey;
 function fmtYears(w) {
-  if (w.end === 'ongoing') return t('yearRange', { start: formatYear(yearOf(w.sk)), end: t('today') });
-  return formatYears(yearOf(w.sk), yearOf(w.ek));
+  const approximate = { start: w.ca?.includes('s'), end: w.ca?.includes('e') };
+  return formatYears(yearOf(w.sk), w.end === 'ongoing' ? null : yearOf(w.ek), approximate);
 }
 
 

@@ -1,7 +1,7 @@
 // No build needed: node --test tests/unit/dates.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { dateKey, isDate, keyOfYear, keyYearPart, yearOfKey, yearsBetween, yearNumber, yearAt, BEFORE_ALL, AFTER_ALL, inPeriod } from '../../site/dates.js';
+import { dateKey, isDate, isApproximate, keyOfYear, keyYearPart, yearOfKey, yearsBetween, yearNumber, yearAt, BEFORE_ALL, AFTER_ALL, inPeriod } from '../../site/dates.js';
 import { bucketOf, bucketStarts } from '../../site/buckets.js';
 import { BorderTimeline } from '../../site/border-timeline.js';
 
@@ -72,4 +72,12 @@ test('a border timeline with dates on both sides of year 1 resolves in date orde
 test('a real date is written exactly as the content writes it', () => {
   for (const good of ['1658', '1658-02', '1658-02-26', '50', '-480', '-44-03-15', '-5-02-29', '2000-02-29']) assert.ok(isDate(good), good);
   for (const bad of ['0', '1658-00', '1658-02-00', '1658-00-00', '1658-13', '1658-02-30', '1900-02-29', '-4-02-29', ' 1658', 'soon', null]) assert.ok(!isDate(bad), String(bad));
+});
+
+test('an approximate date sorts like the plain date', () => {
+  assert.equal(dateKey('c. -2334'), dateKey('-2334'));
+  assert.equal(dateKey('c. 1100'), '1100-00-00');
+  assert.ok(isDate('c. -2334') && isDate('c. 1100-05'));
+  assert.ok(isApproximate('c. -2334') && !isApproximate('-2334') && !isApproximate(null));
+  for (const bad of ['c.-2334', 'c -2334', 'ca. 1100', 'c. 0']) assert.equal(dateKey(bad), null, bad);
 });

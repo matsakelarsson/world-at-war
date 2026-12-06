@@ -14,12 +14,13 @@ import { mkdir, readdir, stat } from 'node:fs/promises';
 import { join } from 'node:path';
 import { CONTENT, exists, listFiles, readYAML } from './lib.mjs';
 import { defaultLocale, locales, matchLocale } from '../site/locales/index.js';
+import { isDate } from '../site/dates.js';
 import { localizeCatalogue, localizeMap, localizeWar, translateText } from '../site/localized-content.js';
 
 /** The placeholders in a text ("{count}"), each once, sorted: a translation must have the same. */
 export const placeholders = (text) => [...new Set(String(text).match(/\{\w+\}/g))].sort().join(' ');
-/** Whether a source string needs translating at all: years and numbers do not. */
-const needsTranslation = (text) => /\p{L}/u.test(text);
+/** Whether a source string needs translating at all: years, numbers and content dates ("c. -2300", shown in each language) do not. */
+const needsTranslation = (text) => !isDate(text) && /\p{L}/u.test(text);
 const isDirectory = (path) => stat(path).then(info => info.isDirectory()).catch(error => {
   if (error.code !== 'ENOENT') throw error;
   return false;

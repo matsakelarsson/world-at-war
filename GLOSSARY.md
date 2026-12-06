@@ -104,6 +104,10 @@ The date whose polity names and capitals the map shows. For a war step it is the
 A year BCE. Content writes it with a minus sign, counted as historians count it, with no year 0: `"-480"` is 480 BCE, and the year after `-1` is `1`. The site shows it as "480 BCE", never with the minus sign.
 _Avoid_: negative year (on screen), BC
 
+**Approximate date**:
+A date known only roughly, written with `c. ` before it in the content (`"c. -2334"`). It sorts and draws like the plain date; the site shows "c. 2334 BCE".
+_Avoid_: fuzzy date, circa date
+
 **Year dial**:
 The wheel above the long slider that turns through the years one at a time; about a hundred years are in view, and the rest are "under" the wheel. The long slider below it is for big jumps.
 _Avoid_: knob, wheel picker

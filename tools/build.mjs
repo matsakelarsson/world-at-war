@@ -29,7 +29,7 @@ import { gzipSync } from 'node:zlib';
 import { ROOT, CONTENT, readJSON, readYAML, listFiles, exists, linesHash } from './lib.mjs';
 import { openContent } from './content-store.mjs';
 import { resolveBorders } from './border-resolution.mjs';
-import { dateKey, keyYearPart, BEFORE_ALL } from '../site/dates.js';
+import { dateKey, isApproximate, keyYearPart, yearOfKey, BEFORE_ALL } from '../site/dates.js';
 import { BorderTimeline } from '../site/border-timeline.js';
 import { loadLocales, prepareLocaleOutput, warStrings, mapStrings, compileTranslations, localeFiles } from './locales.mjs';
 import { bucketOf, bucketStarts } from '../site/buckets.js';
@@ -348,13 +348,16 @@ function validLink(u, where, internal = false) {
 }
 
 /**
- * The sort date a step's shown date gives when it has no `when`, as content
- * writes dates: in a date that says BCE, the first year that runs on to "BCE"
+ * The sort date a step's shown date gives when it has no `when`: the year of
+ * a date before 1 written as content writes dates ("c. -2300" -> "-2300",
+ * "-44-03-15" -> "-44"); in a date that says BCE, the first year that runs on to "BCE"
  * or to a dash ("490–479 BCE" -> "-490", "14 March 44 BCE" -> "-44"); else
  * its first four-digit year ("1676–1677" -> "1676"); undefined if there is none.
  */
 export function sortYear(date) {
   const text = String(date ?? '');
+  // A date written as content writes one ("c. -2300", "-44-03-15"): its year.
+  if (/^(?:c\. )?-/.test(text) && dateKey(text)) return String(yearOfKey(dateKey(text)));
   const bce = /BCE/.test(text) && text.match(/(\d{1,4})\s*(?:BCE|[–-])/);
   return bce ? '-' + bce[1] : (text.match(/\d{4}/) || [])[0];
 }
@@ -490,10 +493,12 @@ function buildWar(w, file, ctx) {
   });
   // A step tagged with a country puts the war in that country's view.
   for (const st of steps) for (const c of st.countries || []) countries.add(c);
+  // Which ends of the war are approximate ("c. -2334"): 's', 'e' or 'se'.
+  const approximate = (isApproximate(w.start) ? 's' : '') + (w.end !== 'ongoing' && isApproximate(w.end) ? 'e' : '');
   return {
     war: { id: w.id, name: w.name, start: String(w.start), end: w.end !== undefined ? String(w.end) : null, tier: w.tier, summary: w.summary || '', sides, notes: w.notes || [], sources: w.sources || [], steps },
     // What the site needs at once (the timeline, the lists, routing) …
-    core: { id: w.id, name: w.name, sk: dateKey(w.start), ek: dateKey(w.end === 'ongoing' ? '9999' : w.end ?? w.start), tier: w.tier, countries: [...countries].sort(), n: steps.length, ...(w.end === 'ongoing' ? { end: 'ongoing' } : {}) },
+    core: { id: w.id, name: w.name, sk: dateKey(w.start), ek: dateKey(w.end === 'ongoing' ? '9999' : w.end ?? w.start), tier: w.tier, countries: [...countries].sort(), n: steps.length, ...(w.end === 'ongoing' ? { end: 'ongoing' } : {}), ...(approximate ? { ca: approximate } : {}) },
     // … and what it loads per century when a list, search or country view needs it.
     detail: { summary: w.summary || '', steps: steps.map((s) => ({ t: s.title, d: s.date, c: s.countries, w: s.when })), ...(steps.length ? {} : { sources: w.sources || [] }) },
   };

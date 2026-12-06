@@ -28,8 +28,9 @@ test('every war has its details in the bucket file of its start date', () => {
 
 test('wars.json holds no long text', () => {
   for (const w of wars) {
-    assert.deepEqual(Object.keys(w).filter((k) => !['id', 'name', 'sk', 'ek', 'tier', 'countries', 'n', 'end'].includes(k)), [], w.id);
+    assert.deepEqual(Object.keys(w).filter((k) => !['id', 'name', 'sk', 'ek', 'tier', 'countries', 'n', 'end', 'ca'].includes(k)), [], w.id);
     if (w.end !== undefined) assert.equal(w.end, 'ongoing', w.id);
+    if (w.ca !== undefined) assert.ok(['s', 'e', 'se'].includes(w.ca), `${w.id}: ca is s, e or se`);
   }
 });
 

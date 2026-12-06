@@ -356,10 +356,14 @@ in one go.
   labels are in `site/year-scale.js`; checked in headless Brave by driving
   drag, flick, keys, ‹ › and the slider at 1300 and 500 px. In the
   full-window map the dial is hidden and the slider stays.*
-- [ ] **Batch 19: approximate dates.** A war, border event, polity name or
+- [x] **Batch 19: approximate dates.** A war, border event, polity name or
   capital may have a date that is only known roughly; it sorts and draws like
   the plain year and shows as "c. 2334 BCE". CONTENT_GUIDE.md says which
-  chronology to follow (the middle chronology for Mesopotamia).
+  chronology to follow (the middle chronology for Mesopotamia). *Done: a
+  date starting with `c. ` is accepted wherever content has dates (not
+  keyframes or the reviewed list) and sorts like the plain date; a war's
+  approximate ends are marked in the catalogue (`ca`) and shown as "c."
+  (French "v.", Swedish "ca") in the lists and in step and marker dates.*
 - [ ] **Batch 20: drafted borders before 800.** Keyframes drafted from the
   historical-basemaps maps for 3000, 2000, 1500, 1000, 700, 500, 400, 323, 300,
   200, 100 and 1 BCE and 100–700, with automatic polities for names that have

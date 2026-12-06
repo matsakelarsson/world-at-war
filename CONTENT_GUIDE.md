@@ -39,6 +39,25 @@ with no year 0: `"-480"` is 480 BCE, `"-44-03-15"` the Ides of March 44 BCE,
 and the year after `"-1"` is `"1"`. The site shows such a year as "480 BCE".
 Text that is shown as written (a step's `date`) says "480 BCE".
 
+A date known only roughly starts with `c. `: `start: "c. -2334"`. It sorts
+and draws like the plain date, and the site shows it as "c. 2334 BCE" (a war's
+years in the lists, step and marker dates). Text shown as written says "c.
+2334 BCE". Elsewhere (border events, polity names, capitals, peoples, treaty
+lines) a "c." date sorts the same but the site shows no "c.". Keyframe dates
+and `reviewed.yaml` dates are exact and may not have it.
+Before about 1000 BCE most dates are approximate, and scholars disagree.
+Follow one chronology per region and say so in a war's `notes` when it
+matters:
+
+- **Mesopotamia, the Levant and Anatolia**: the middle chronology (Hammurabi
+  1792–1750 BCE, the fall of Babylon 1595 BCE).
+- **Egypt**: the dates in Ian Shaw (ed.), *The Oxford History of Ancient
+  Egypt* (2000).
+- **China**: the dates of the Xia–Shang–Zhou Chronology Project for the Shang
+  and Western Zhou (the Zhou conquest in 1046 BCE); from 841 BCE the dates
+  are exact.
+- **Elsewhere**: the dates the main reference work for the region uses.
+
 ## Content tiers
 
 | Tier | What it has |

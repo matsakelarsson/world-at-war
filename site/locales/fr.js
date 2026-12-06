@@ -63,6 +63,7 @@ export default {
   today: 'aujourd’hui',
   yearRange: '{start}–{end}',
   yearDial: 'Roue des années',
+  circa: 'v. {date}',
   yearBce: '{year} av. J.-C.',
   searchResults: 'Résultats de recherche ({count})',
   brief: 'en bref',

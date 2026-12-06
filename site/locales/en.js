@@ -63,6 +63,7 @@ export default {
   today: 'today',
   yearRange: '{start}–{end}',
   yearDial: 'Year dial',
+  circa: 'c. {date}',
   yearBce: '{year} BCE',
   searchResults: 'Search results ({count})',
   brief: 'brief',
