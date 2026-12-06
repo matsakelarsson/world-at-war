@@ -10,7 +10,10 @@
 # sources name the culture's article.
 # The Chechens and Ingush start in the 7th century, when the Armenian
 # Geography first names them, and the Circassians in 969, taking over from
-# the Zygii of iran-central-asia-ancient.yaml.
+# the Zygii of iran-central-asia-ancient.yaml. The Pechenegs start with an
+# 8th-century Uyghur envoy's report (on the Syr Darya, about 750), the
+# Bashkirs with Sallam the Interpreter (about 850), the Votes in 1069, and the
+# Livonians and the Komi with the Primary Chronicle (about 1113).
 # The Slavs of Bohemia, Poland and the lands of Rus' are drawn one by one,
 # each from the date a source first names it, never as one Slavic mark; land
 # no source names a people for has no heat mark.
@@ -471,16 +474,13 @@
   color: "#aae1f8"
 
 - id: livonians
-  # From 800 for want of a better date: the first source to name them, the
-  # Primary Chronicle (about 1113), lists them undated among the peoples who
-  # paid tribute to Rus', and no source at hand dates their settlement.
   name: Livonians
-  note: The Livonians, a Finnic people of the Gulf of Riga, were the first to be conquered by the German crusaders who founded Riga (1201); their last resistance was broken in 1206.
+  note: The Livonians, a Finnic people of the Gulf of Riga, are first named in the Primary Chronicle (about 1113), which lists them among the peoples of Japheth's portion and among those who paid tribute to Rus'; Henry of Livonia's chronicle tells of them from the mission of Meinhard in the 1180s. They were the first to be conquered by the German crusaders who founded Riga (1201); their last resistance was broken in 1206.
   sources:
     - {title: "The Tale of Bygone Years, text and Russian translation by O. V. Tvorogov, Biblioteka literatury Drevnei Rusi, vol. 1 (azbyka.ru)", url: "https://azbyka.ru/otechnik/Istorija_Tserkvi/biblioteka-literatury-drevnej-rusi-tom-1/2"}
     - {title: "Eric Christiansen, The Northern Crusades (1997)"}
   ranges:
-    - from: "800"
+    - from: "c. 1113"
       shape: [[22.6, 57.7], [24.4, 57.9], [24.9, 57.3], [24.2, 56.9], [23.3, 57.0]]
   until: "1206"
   countries: [lv]
@@ -501,11 +501,12 @@
 
 - id: votes
   name: Votes and Izhorians
-  note: The Votes and Izhorians, Finnic peoples of Ingria, lived south of the Gulf of Finland under their own elders and paid tribute to Novgorod, which made their land its Votskaya pyatina.
+  note: The Votes and Izhorians, Finnic peoples of Ingria, lived south of the Gulf of Finland under their own elders and paid tribute to Novgorod, which made their land its Votskaya pyatina. The Votes are first named in 1069, when they took part in the attack of the Principality of Polotsk on Novgorod.
   sources:
     - {title: "Simon Franklin and Jonathan Shepard, The Emergence of Rus, 750–1200 (1996)"}
+    - {title: "Votians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Votians"}
   ranges:
-    - from: "800"
+    - from: "1069"
       shape: [[28.0, 59.4], [30.0, 59.9], [30.5, 59.6], [29.5, 59.0], [28.2, 59.0]]
   until: "1150"
   countries: [ru]
@@ -613,11 +614,13 @@
 
 - id: permians
   name: Komi
-  note: The Komi (Permians) lived by hunting, fishing and the fur trade on the Vychegda, the upper Kama and the Pechora, paying tribute to Novgorod. Stephen of Perm converted them in the 1380s; Ivan III annexed Great Perm in 1472.
+  note: The Komi (Permians) lived by hunting, fishing and the fur trade on the Vychegda, the upper Kama and the Pechora, paying tribute to Novgorod. They are first named as Perm in the Primary Chronicle (about 1113), among the peoples who paid tribute to Rus'; Ohthere's Beormas (about 890), whose name many historians derive from the same word, lived on the White Sea and the Northern Dvina, and cannot be tied to the Komi. Stephen of Perm converted them in the 1380s; Ivan III annexed Great Perm in 1472.
   sources:
     - {title: "Janet Martin, Treasure of the Land of Darkness: The Fur Trade and its Significance for Medieval Russia (1986)"}
+    - {title: "The Tale of Bygone Years, text and Russian translation by O. V. Tvorogov, Biblioteka literatury Drevnei Rusi, vol. 1 (azbyka.ru)", url: "https://azbyka.ru/otechnik/Istorija_Tserkvi/biblioteka-literatury-drevnej-rusi-tom-1/2"}
+    - {title: "Bjarmaland (Wikipedia)", url: "https://en.wikipedia.org/wiki/Bjarmaland"}
   ranges:
-    - from: "800"
+    - from: "c. 1113"
       shape: [[48.0, 60.0], [52.0, 59.5], [57.0, 60.5], [59.0, 62.5], [59.0, 65.5], [55.0, 66.5], [52.0, 64.5], [49.0, 62.5]]
   until: "1472"
   countries: [ru]
@@ -669,25 +672,28 @@
 
 - id: bashkirs
   name: Bashkirs
-  note: The Bashkirs, Turkic herders in clans and tribes with no common ruler, lived in the southern Urals. They paid tribute to Volga Bulgaria, the Golden Horde and its successors, the Nogai and Kazan, until most of their tribes accepted the tsar's rule (1557) in return for keeping their land.
+  note: The Bashkirs, Turkic herders in clans and tribes with no common ruler, lived in the southern Urals. Sallam the Interpreter, who travelled to their land about 850, is the first to describe its borders (a mention in the Chinese Book of Sui, 636, is uncertain), and Ibn Fadlan, crossing it in 922, gives the first account of the people. They paid tribute to Volga Bulgaria, the Golden Horde and its successors, the Nogai and Kazan, until most of their tribes accepted the tsar's rule (1557) in return for keeping their land.
   sources:
     - {title: "Andreas Kappeler, The Russian Empire: A Multiethnic History (2001)"}
     - {title: "Peter B. Golden, An Introduction to the History of the Turkic Peoples (1992)"}
+    - {title: "Bashkirs (Wikipedia)", url: "https://en.wikipedia.org/wiki/Bashkirs"}
   ranges:
-    - from: "800"
+    - from: "c. 850"
       shape: [[53.5, 52.0], [55.0, 55.8], [57.5, 56.5], [60.5, 55.5], [60.0, 52.5], [58.0, 51.5], [55.0, 51.3]]
   until: "1557"
   countries: [ru]
   color: "#c7d6ff"
 
 - id: pechenegs
-  note: The Pechenegs, a league of eight Turkic tribes with no common ruler, lived between the Ural and the Volga until about 893, when the Oghuz and the Khazars drove them west over the Volga and the Don. In 895, allied with Simeon of Bulgaria, they fell on the Magyars in Etelköz and took the steppe from the Don to the Danube. They raided Rus and Byzantium. Pressed by the Oghuz and the Cumans, most of them crossed the frozen Danube into Byzantine land in the winter of 1048–1049, and the Byzantines destroyed them at Levounion (1091).
+  note: The Pechenegs, a league of eight Turkic tribes with no common ruler, are first named in an 8th-century Uyghur envoy's report, known in a Tibetan translation, which has them at war with the Oghuz by the Syr Darya. Pressed by the Oghuz, who held the lower Syr Darya by the 780s and beat them near the Aral Sea before 850 (al-Masudi), they moved west; Muslim writers drawing on 9th-century sources place them between the Ural and the Volga. They lived there until about 893, when the Oghuz and the Khazars drove them west over the Volga and the Don. In 895, allied with Simeon of Bulgaria, they fell on the Magyars in Etelköz and took the steppe from the Don to the Danube. They raided Rus and Byzantium. Pressed by the Oghuz and the Cumans, most of them crossed the frozen Danube into Byzantine land in the winter of 1048–1049, and the Byzantines destroyed them at Levounion (1091).
   sources:
     - {title: "Peter B. Golden, An Introduction to the History of the Turkic Peoples (1992)"}
     - {title: "Pechenegs (Wikipedia)", url: "https://en.wikipedia.org/wiki/Pechenegs"}
     - {title: "Paul Stephenson, Byzantium’s Balkan Frontier, 900–1204 (2000)"}
   ranges:
-    - from: "800"
+    - from: "c. 750" # the Syr Darya and the Aral steppe
+      shape: [[67.28, 45.96], [67.44, 45.7], [67.29, 45.25], [67.59, 45.07], [67.61, 44.31], [68.2, 43.91], [67.75, 43.36], [67.97, 43.2], [66.18, 42.35], [66.01, 42.37], [66.1, 42.99], [65.79, 42.88], [64.92, 43.72], [64.43, 43.55], [61.99, 43.49], [61.04, 44.38], [59.06, 45.32], [59.03, 45.82], [59.67, 46.58], [60.76, 47.1], [61.33, 47.73], [61.57, 47.78], [61.86, 47.78], [62.45, 47.25], [62.84, 47.18], [62.65, 47.05]]
+    - from: "c. 780" # between the Ural and the Volga, as the Oghuz take the Syr Darya
       shape: [[49.24, 50.8], [49.79, 48.03], [51.37, 48.66], [52.59, 48.43], [52.91, 48.99], [53.47, 49.01], [53.71, 49.46], [54.45, 49.81], [54.55, 50.03], [54.39, 50.36], [54.68, 50.6], [54.55, 51.01], [55.66, 50.53], [56.72, 51.07], [55.0, 52.5], [51.42, 52.24], [50.74, 51.74], [50.79, 51.6], [50.58, 51.63], [50.33, 51.3], [49.78, 51.1], [49.42, 51.1], [49.28, 50.8]]
     - from: "c. 893"
       shape: "-"
@@ -695,6 +701,7 @@
       shape: [[22.54, 44.68], [26.61, 44.09], [28.05, 44.78], [28.18, 45.13], [28.04, 45.41], [31.0, 46.6], [34.29, 46.08], [37.0, 46.8], [38.4, 46.8], [39.3, 47.08], [39.09, 47.29], [38.22, 47.1], [38.29, 47.56], [39.06, 47.92], [38.42, 48.29], [38.27, 48.84], [37.85, 49.23], [37.55, 49.23], [37.18, 48.83], [36.34, 48.53], [35.98, 48.95], [35.15, 49.15], [34.43, 49.07], [34.24, 48.75], [33.31, 49.04], [30.61, 48.7], [29.86, 48.42], [29.68, 48.09], [28.86, 48.0], [28.53, 48.15], [27.21, 47.16], [27.0, 47.5], [25.06, 47.18], [25.87, 46.91], [25.84, 46.67], [26.48, 46.02], [26.33, 45.62], [25.31, 45.39], [25.09, 45.57], [24.32, 45.56], [22.89, 45.29]]
   until: "1061"
   moves:
+    - {from: "c. 770", until: "c. 780", path: [[63.5, 46.0], [61.5, 47.0], [59.5, 48.2], [57.5, 49.2], [55.5, 50.0], [53.5, 50.5]]}
     - {from: "c. 893", until: "895", path: [[52.0, 50.5], [49.5, 49.6], [47.0, 48.7], [45.0, 48.5], [42.5, 48.4], [40.0, 48.0], [37.5, 47.8], [35.0, 47.6]]}
     - {from: "895", until: "896", path: [[35.0, 47.6], [33.5, 47.3], [31.5, 47.2], [30.0, 46.9], [28.8, 46.6]]}
     - {from: "1048", until: "1049", path: [[30.0, 46.3], [29.2, 45.8], [28.6, 45.25], [28.2, 44.8], [27.9, 44.0]]}
