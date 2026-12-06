@@ -1,0 +1,271 @@
+id: nebuchadnezzar-ii-wars-in-the-levant
+name: Nebuchadnezzar II’s wars in the Levant
+start: "-604"
+end: "-573"
+tier: A
+summary: "The campaigns in which Nebuchadnezzar II of Babylon made the Levant a Babylonian possession after his victory over Egypt at Carchemish in 605 BCE. He sacked Ashkelon in 604 and fought an indecisive battle with Necho II on the border of Egypt in 601, after which Jehoiakim of Judah rebelled. In 597 Nebuchadnezzar took Jerusalem, deported King Jehoiachin and much of the elite to Babylonia and made Zedekiah king. When Zedekiah too rebelled, trusting in Egypt, the Babylonians besieged Jerusalem for a year and a half, took it in 587 (or 586) and burned the city and the Temple of Solomon; the kingdom of Judah ended and more of its people were deported. A siege of Tyre, said to have lasted thirteen years, ended about 573 with the city’s submission."
+countries: [il, ps, lb, jo, eg, iq]
+sides:
+  - id: bab
+    name: Babylonia
+    polities: [babylonia]
+    ink: purple
+    moves: Babylonian moves
+    success: Babylonian success
+  - id: ju
+    name: Judah
+    polities: [judah]
+    ink: blue
+    moves: Judahite moves
+    success: Judahite success
+  - id: eg
+    name: Egypt
+    polities: [ancient-egypt]
+    ink: gold
+    moves: Egyptian moves
+    success: Egyptian success
+  - id: lev
+    name: Ashkelon and Tyre
+    polities: [philistia, phoenician-city-states]
+    ink: teal
+    moves: Philistine and Phoenician moves
+    success: Philistine or Phoenician success
+notes:
+  - The fall of Jerusalem is dated 587 BCE here, as by many historians; others date it to 586. The difference comes from how the regnal years of Zedekiah and Nebuchadnezzar in the Bible (2 Kings 25, Jeremiah 39 and 52) are counted, since the Babylonian Chronicle breaks off after 594. The first capture of the city, in 597, is dated to the day by the chronicle (2 Adar, 15 or 16 March 597).
+  - The thirteen-year siege of Tyre is known from Josephus (Against Apion 1.21), who cites Phoenician records, and from Ezekiel; its exact years are uncertain.
+  - The numbers of people deported are given differently in 2 Kings 24–25 (10,000 or 8,000 in 597) and Jeremiah 52:28–30 (3,023 in 597, 832 in 587, 745 in 582).
+sources:
+  - title: Nebuchadnezzar II (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Nebuchadnezzar_II
+  - title: Siege of Jerusalem (597 BC) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(597_BC)
+  - title: Siege of Jerusalem (587 BC) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(587_BC)
+  - title: Siege of Tyre (586–573 BC) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Tyre_(586%E2%80%93573_BC)
+  - title: Lachish letters (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Lachish_letters
+  - title: "ABC 5 (Jerusalem Chronicle), translation (Livius.org)"
+    url: https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-5-jerusalem-chronicle/
+  - title: "Oded Lipschits, The Fall and Rise of Jerusalem: Judah under Babylonian Rule (2005)"
+  - title: "Amélie Kuhrt, The Ancient Near East c. 3000–330 BC, vol. 2 (1995), chapter 10"
+steps:
+  - title: The sack of Ashkelon
+    date: 604 BCE
+    when: "-604"
+    borders: "-604-12"
+    countries: [il, ps]
+    body:
+      - After his victory at Carchemish and his coronation in 605 BCE, Nebuchadnezzar II spent almost every year campaigning in “Hatti-land”, as the Babylonians called Syria and the Levant, collecting tribute from its kings. In the winter of 604 he marched against Ashkelon, the Philistine port, which had refused to submit. According to the Babylonian Chronicle he took it in the month of Kislev, captured its king, plundered it and turned it “into a mound and ruins”.
+      - Excavations at Ashkelon have found the destruction of 604, with burnt buildings, collapsed shops and the bodies of people killed in the city. A letter in Aramaic found in Egypt, from a king called Adon, probably of Ekron, asks Pharaoh for help against the advancing Babylonian army. Jehoiakim of Judah, whom Necho II had put on the throne, now submitted to Babylon and paid tribute for three years (2 Kings 24:1).
+    facts:
+      - [Fall of Ashkelon, "Kislev (November–December) 604 BCE"]
+      - [Judah becomes a Babylonian vassal, "604 BCE"]
+    markers:
+      - kind: taken
+        side: bab
+        name: Ashkelon
+        date: 604 BCE
+        text: Taken and destroyed by Nebuchadnezzar; its king was captured. The destruction layer has been excavated.
+        lonlat: [34.55, 31.67]
+        lp: l
+      - kind: event
+        side: bab
+        name: Jerusalem
+        date: 604 BCE
+        text: Jehoiakim of Judah submitted to Babylon and paid tribute.
+        lonlat: [35.23, 31.78]
+    arrows:
+      - side: bab
+        label: Nebuchadnezzar II
+        via: [[36.6, 34.6], [35.9, 33.6], [35.2, 32.6], [34.7, 31.85]]
+  - title: Battle on the border of Egypt
+    date: 601 BCE
+    when: "-601"
+    borders: "-601"
+    countries: [eg, il, ps]
+    body:
+      - In 601 Nebuchadnezzar marched against Egypt itself. The chronicle says that Necho II came out to meet him, that the two armies fought in the open field and that both suffered heavy losses; Nebuchadnezzar returned to Babylon and spent the next year rebuilding his chariot force. The site of the battle is not known; it was probably near the border fortresses of the eastern Delta, such as Migdol.
+      - The setback encouraged Babylon’s vassals. Jehoiakim of Judah stopped paying tribute, although the prophet Jeremiah urged submission. In 599 the Babylonians raided the Arabs of the Syrian desert, and bands of Babylonians, Arameans, Moabites and Ammonites attacked Judah (2 Kings 24:2).
+    facts:
+      - [Battle, "601 BCE, heavy losses on both sides"]
+      - [Jehoiakim’s revolt, "about 600 BCE"]
+    markers:
+      - kind: battle
+        side: none
+        name: Border of Egypt
+        date: 601 BCE
+        text: Nebuchadnezzar II and Necho II fought a pitched battle in which both armies suffered heavy losses. The site is not known; the marker is approximate.
+        lonlat: [32.45, 30.85]
+        lp: l
+      - kind: event
+        side: ju
+        name: Jerusalem
+        date: about 600 BCE
+        text: Jehoiakim stopped paying tribute to Babylon.
+        lonlat: [35.23, 31.78]
+    arrows:
+      - side: bab
+        label: Nebuchadnezzar II
+        via: [[34.6, 31.6], [33.8, 31.15], [32.6, 30.9]]
+      - side: eg
+        label: Necho II
+        via: [[31.25, 30.0], [31.8, 30.5], [32.35, 30.8]]
+  - title: The first capture of Jerusalem
+    date: 598–597 BCE
+    when: "-597"
+    borders: "-597-03-16"
+    countries: [il, ps, iq]
+    body:
+      - In December 598 Nebuchadnezzar marched west again. Jehoiakim died at about this time, and his eighteen-year-old son Jehoiachin was king when the Babylonians laid siege to Jerusalem. On the second day of Adar, 15 or 16 March 597, the city surrendered. The Babylonian Chronicle records that Nebuchadnezzar “seized the city and captured the king. He appointed there a king of his own choice, received its heavy tribute and sent it to Babylon.”
+      - Jehoiachin, his mother, his officials and thousands of soldiers, craftsmen and leading citizens were taken to Babylonia, among them the priest and prophet Ezekiel. Ration lists found in Babylon name “Jehoiachin, king of Judah” and his sons as receivers of oil. Nebuchadnezzar made Jehoiachin’s uncle Mattaniah king under the name Zedekiah.
+    facts:
+      - [Jerusalem surrenders, "2 Adar (15 or 16 March) 597 BCE"]
+      - [King deported, Jehoiachin]
+      - [King appointed, Zedekiah]
+    markers:
+      - kind: taken
+        side: bab
+        name: Jerusalem
+        date: 16 March 597 BCE
+        text: Surrendered to Nebuchadnezzar after a short siege; Jehoiachin and thousands of Judahites were deported to Babylonia.
+        lonlat: [35.23, 31.78]
+      - kind: event
+        side: bab
+        name: Babylon
+        date: 597 BCE
+        text: Jehoiachin and his family lived at the royal court in Babylon, where tablets record their rations.
+        lonlat: [44.42, 32.54]
+    arrows:
+      - side: bab
+        label: Nebuchadnezzar II
+        phase: 1
+        via: [[44.3, 32.7], [41.8, 34.4], [38.8, 35.6], [36.7, 34.6], [35.7, 33.0], [35.25, 31.85]]
+      - side: bab
+        label: Deportees
+        phase: 2
+        via: [[35.3, 31.8], [36.0, 33.1], [37.2, 35.0], [40.0, 35.4], [42.5, 33.9], [44.35, 32.6]]
+  - title: The siege and fall of Jerusalem
+    date: 589–587 BCE
+    when: "-589"
+    borders: "-587-08"
+    countries: [il, ps, jo, eg]
+    body:
+      - About 589 Zedekiah rebelled, counting on Egypt, where Pharaoh Apries (the Hophra of the Bible) had just come to the throne. Nebuchadnezzar set up his headquarters at Riblah in central Syria and sent his army into Judah. Jerusalem was besieged from the tenth day of the tenth month of Zedekiah’s ninth year, in January 588 or 587. The Babylonians took the fortified towns of the Shephelah one by one; one of the ostraca found at Lachish, written by an officer at an outpost, says that “we are watching for the signals of Lachish … for we cannot see Azekah”.
+      - When an Egyptian army marched into Palestine the Babylonians broke off the siege for a time, but the Egyptians withdrew and the siege resumed (Jeremiah 37). In the summer of 587 the city ran out of food and the Babylonians breached the wall. Zedekiah fled by night towards the Jordan, was caught near Jericho and brought to Riblah, where his sons were killed before his eyes and he was blinded and taken in chains to Babylon. A month later the Babylonian commander Nebuzaradan burned the Temple, the palace and the houses of Jerusalem, pulled down its walls and deported more of its people. Judah became a Babylonian province.
+    facts:
+      - [Siege of Jerusalem, "January 588 or 587 – July 587 BCE"]
+      - [Temple burned, "August 587 BCE (586 by another count)"]
+      - [Lachish, "taken and burnt during the siege"]
+    markers:
+      - kind: siege
+        side: bab
+        name: Jerusalem
+        date: 588–587 BCE
+        text: Besieged for about eighteen months, taken in the summer of 587 and burnt, with the Temple, a month later.
+        lonlat: [35.23, 31.78]
+      - kind: taken
+        side: bab
+        name: Lachish
+        date: 588–587 BCE
+        text: The second city of Judah, taken and burnt. Letters written on potsherds by its defenders were found in the gate.
+        lonlat: [34.85, 31.57]
+        lp: l
+      - kind: taken
+        side: bab
+        name: Azekah
+        date: 588–587 BCE
+        text: A fortress of the Shephelah whose signal fires could no longer be seen, as one of the Lachish letters reports.
+        lonlat: [34.94, 31.70]
+        lp: l
+      - kind: event
+        side: bab
+        name: Riblah
+        date: 587 BCE
+        text: Nebuchadnezzar’s headquarters, where Zedekiah was blinded after his sons were killed.
+        lonlat: [36.55, 34.45]
+      - kind: event
+        side: ju
+        name: Jericho
+        date: 587 BCE
+        text: Zedekiah, fleeing towards the Jordan, was captured on the plains of Jericho.
+        lonlat: [35.44, 31.87]
+        lp: r
+    arrows:
+      - side: bab
+        label: Babylonian army
+        phase: 1
+        via: [[36.55, 34.4], [35.9, 33.3], [35.35, 32.3], [35.25, 31.85]]
+      - side: eg
+        label: Apries
+        phase: 2
+        via: [[32.5, 30.9], [33.7, 31.1], [34.4, 31.4]]
+      - side: ju
+        label: Zedekiah’s flight
+        phase: 3
+        via: [[35.24, 31.79], [35.34, 31.83], [35.43, 31.86]]
+  - title: Gedaliah and the flight to Egypt
+    date: 587–582 BCE
+    when: "-587"
+    borders: "-582"
+    countries: [il, ps, jo, eg]
+    body:
+      - The Babylonians made Gedaliah, a Judahite of a leading family, governor of what was left of Judah, with his seat at Mizpah, north of Jerusalem. Some months or years later Ishmael, a member of the royal house, murdered Gedaliah and the Babylonian garrison with him; according to Jeremiah he was encouraged by Baalis, king of Ammon. Fearing reprisals, many of the remaining Judahites fled to Egypt, taking the prophet Jeremiah with them, and settled in the towns of the Delta and Upper Egypt.
+      - Jeremiah 52:30 records a third deportation in Nebuchadnezzar’s 23rd year, 582, perhaps a reprisal for the murder. Josephus says that Nebuchadnezzar campaigned against Ammon and Moab in the same year. The exiles in Babylonia kept their identity, and their descendants were allowed to return after the Persian conquest of Babylon in 539.
+    facts:
+      - [Governor, "Gedaliah, at Mizpah"]
+      - [Third deportation, "582 BCE (745 people, Jeremiah 52:30)"]
+    markers:
+      - kind: event
+        side: bab
+        name: Mizpah
+        date: 587–582 BCE
+        text: Seat of the governor Gedaliah, today’s Tell en-Nasbeh, where he was murdered.
+        lonlat: [35.22, 31.89]
+      - kind: event
+        side: none
+        name: Rabbah
+        date: 582 BCE
+        text: Rabbath Ammon, capital of Ammon (today’s Amman), whose king Baalis was said to have encouraged the murder of Gedaliah.
+        lonlat: [35.93, 31.95]
+      - kind: event
+        side: none
+        name: Tahpanhes
+        date: about 582 BCE
+        text: Judahite refugees, Jeremiah among them, settled at this fortress town on the eastern border of Egypt.
+        lonlat: [32.16, 30.87]
+        lp: l
+    arrows:
+      - side: ju
+        label: Refugees to Egypt
+        via: [[35.2, 31.8], [34.6, 31.4], [33.6, 31.05], [32.25, 30.88]]
+  - title: The siege of Tyre
+    date: about 586–573 BCE
+    when: "-586"
+    borders: "-573"
+    countries: [lb]
+    body:
+      - Tyre, the great Phoenician port, stood on an island about 700 m off the coast, with its own walls and fleet. When it refused to submit, Nebuchadnezzar blockaded it from the mainland. Josephus, citing the records of Tyre, says that the siege lasted thirteen years in the reign of King Ithobaal III; it is usually dated from about 586 to 573.
+      - "The Babylonians could not storm the island without a fleet. In the end Tyre came to terms: it accepted Babylonian overlordship, Ithobaal was replaced by a king called Baal II, and members of the royal family went to Babylon. The prophet Ezekiel, who had foretold the destruction of Tyre, later wrote that Nebuchadnezzar and his army “had no wages from Tyre” for their labour (Ezekiel 29:18). Sidon and the other Phoenician cities also became Babylonian vassals."
+    facts:
+      - [Siege of Tyre, "about 586–573 BCE (thirteen years)"]
+      - [Kings of Tyre, "Ithobaal III, then Baal II"]
+    markers:
+      - kind: siege
+        side: bab
+        name: Tyre
+        date: about 586–573 BCE
+        text: The island city held out for thirteen years and then accepted Babylonian rule on terms.
+        lonlat: [35.19, 33.27]
+        lp: l
+      - kind: event
+        side: bab
+        name: Sidon
+        date: about 573 BCE
+        text: Sidon and the other Phoenician cities were Babylonian vassals.
+        lonlat: [35.37, 33.56]
+        lp: l
+    arrows:
+      - side: bab
+        label: Nebuchadnezzar II
+        via: [[36.55, 34.4], [36.0, 33.9], [35.5, 33.5], [35.25, 33.29]]

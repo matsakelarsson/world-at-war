@@ -1,0 +1,300 @@
+id: conquests-of-sargon-of-akkad
+name: Conquests of Sargon of Akkad
+start: "c. -2334"
+end: "c. -2279"
+tier: A
+summary: The wars by which Sargon, king of Akkad, a city in central Mesopotamia whose site has not been found, became the first ruler known to have held all of Lower Mesopotamia. After taking over the hegemony of Kish in the north, he defeated Lugalzagesi of Uruk, who had united the Sumerian city-states of the south, in three battles, razed the walls of Uruk and brought its king to Nippur in a neck stock. He then took Ur, Lagash and Umma and claimed to have washed his weapons in the Gulf. Year names and inscriptions record campaigns against Elam and Simurrum in the east and against Mari in the west, where he said the god Dagan gave him the “Upper Land” as far as the Cedar Forest and the Silver Mountains. Sargon claimed 34 victories; the far campaigns were raids rather than lasting conquests, and his sons and his grandson Naram-Sin had to put down revolts and build the empire he began.
+countries: [iq, ir, sy]
+sides:
+  - id: akkad
+    name: Akkad
+    polities: [akkad]
+    ink: gold
+    moves: Akkadian moves
+    success: Akkadian success
+  - id: sumer
+    name: Uruk and the Sumerian cities
+    polities: [uruk]
+    ink: blue
+    moves: Sumerian moves
+    success: Sumerian success
+  - id: elam
+    name: Elam
+    polities: [elam]
+    ink: teal
+    moves: Elamite moves
+    success: Elamite success
+  - id: mari
+    name: Mari
+    polities: [mari]
+    ink: purple
+    moves: Mari’s moves
+    success: Mari’s success
+notes:
+  - Dates follow the middle chronology. The length of Sargon’s reign is uncertain (the Sumerian King List gives 40 or 54–56 years), and historians have proposed c. 2334–2279, 2324–2285 and 2316–2277 BCE. When in his reign each campaign took place is not known; the victory over Lugalzagesi is placed around 2300 BCE. The order of the steps here is that of most modern accounts.
+  - Few of Sargon’s own inscriptions survive; most are known from copies made some 500 years later, and later legends about him (his birth, his service as cupbearer of Ur-Zababa of Kish) cannot be checked. The site of Akkad (Agade) is not known; it probably lay on the Tigris between the mouths of the Adhem and the Diyala, and its marker is approximate. The Gulf shore lay farther inland than today.
+sources:
+  - title: Sargon of Akkad (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sargon_of_Akkad
+  - title: Akkadian Empire (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Akkadian_Empire
+  - title: Lugalzagesi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Lugalzagesi
+  - title: "Douglas R. Frayne, Sargonic and Gutian Periods (2334–2113 BC), Royal Inscriptions of Mesopotamia, Early Periods 2 (1993)"
+  - title: "Marc Van De Mieroop, A History of the Ancient Near East, ca. 3000–323 BC, 3rd ed. (2016)"
+  - title: "Benjamin R. Foster, The Age of Agade: Inventing Empire in Ancient Mesopotamia (2016)"
+steps:
+  - title: The king of Akkad and Kish
+    date: c. 2334 BCE
+    when: "-2334"
+    borders: "-2334"
+    countries: [iq]
+    body:
+      - In the 24th century BCE Lower Mesopotamia was divided among city-states, each ruled from a main city with its temples and fields. The north, where most people spoke Akkadian, had long been dominated by Kish. In the Sumerian south, kings of Uruk, Ur and Umma had begun to fight for control of the whole plain; the latest, Lugalzagesi, had made himself master of Umma, Uruk, Ur, Lagash and the holy city of Nippur.
+      - Sargon, whose name means “the king is legitimate”, appears as ruler of Akkad, a city of no great age on the Tigris north of Kish. How he came to power is not known. A much later tradition says he had been cupbearer to Ur-Zababa, king of Kish, and overthrew him; historians think there may be a core of truth in it, since “king of Kish” was the title Sargon used most often. By the time he turned south he held the northern plain, the land that took its name from his city, Akkad.
+    facts:
+      - [Capital, "Akkad (Agade), site unknown"]
+      - [Title used most often, "King of Kish"]
+    markers:
+      - kind: capital
+        side: akkad
+        name: Akkad
+        date: c. 2334–2279 BCE
+        text: Sargon’s city and capital. Its site has never been found; it probably lay on the Tigris near the mouth of the Diyala or the Adhem. Location approximate.
+        lonlat: [44.45, 33.2]
+      - kind: taken
+        side: akkad
+        name: Kish
+        date: c. 2334 BCE
+        text: The old leading city of the north, whose hegemony Sargon took over; its decline in this period is confirmed by finds at the site.
+        lonlat: [44.61, 32.55]
+        lp: l
+      - kind: capital
+        side: sumer
+        name: Uruk
+        date: c. 2340–2300 BCE
+        text: Lugalzagesi, king of Umma, made Uruk his capital after uniting the cities of Sumer.
+        lonlat: [45.64, 31.32]
+    areas:
+      - style: outline
+        side: akkad
+        label: The land of Akkad, the northern plain (approximate)
+        polygon: [[43.6, 33.9], [44.9, 34.0], [45.3, 33.3], [45.1, 32.7], [44.7, 32.3], [44.0, 32.4], [43.8, 33.0]]
+      - style: outline
+        side: sumer
+        label: Lugalzagesi’s Sumer (approximate)
+        polygon: [[44.8, 32.2], [45.6, 32.3], [46.4, 31.8], [46.6, 31.2], [46.3, 30.7], [45.6, 30.9], [45.1, 31.5]]
+  - title: The fall of Uruk and the conquest of Sumer
+    date: c. 2300 BCE
+    when: "-2300"
+    borders: "-2300"
+    countries: [iq]
+    body:
+      - Sargon’s inscriptions say he needed three battles to defeat Lugalzagesi and the fifty governors who fought for him. He took Uruk and razed its walls, captured Lugalzagesi and led him in a neck stock to the gate of the god Enlil at Nippur, the god who granted kingship over the land. He went on to take Ur, Eninmar, Lagash and Umma, destroying city walls “as far as the shore of the sea”, and in a gesture of victory washed his weapons in the Lower Sea, the Gulf.
+      - For the first time one king held both the north and the south of the plain. Sargon placed men of Akkad as governors in the Sumerian cities, made his daughter Enheduanna high priestess of the moon god at Ur, and took the titles “king of the land” and “governor for Enlil”.
+    facts:
+      - [Battles against Lugalzagesi, "three, by Sargon’s account"]
+      - [Cities taken, "Uruk, Ur, Eninmar, Lagash, Umma"]
+      - [Date, "around 2300 BCE (uncertain)"]
+    markers:
+      - kind: battle
+        side: akkad
+        name: Uruk
+        date: c. 2300 BCE
+        text: After three battles Sargon took the city, razed its walls and captured Lugalzagesi.
+        lonlat: [45.64, 31.32]
+      - kind: event
+        side: akkad
+        name: Nippur
+        date: c. 2300 BCE
+        text: Lugalzagesi was brought here in a neck stock to the gate of Enlil, the god who granted kingship over the land.
+        lonlat: [45.23, 32.13]
+        lp: l
+      - kind: taken
+        side: akkad
+        name: Ur
+        date: c. 2300 BCE
+        text: Taken after Uruk; Sargon later made his daughter Enheduanna high priestess of the moon god here.
+        lonlat: [46.10, 30.96]
+        lp: b
+      - kind: taken
+        side: akkad
+        name: Lagash
+        date: c. 2300 BCE
+        text: Taken in the same campaign, “as far as the sea”.
+        lonlat: [46.41, 31.41]
+      - kind: taken
+        side: akkad
+        name: Umma
+        date: c. 2300 BCE
+        text: Lugalzagesi’s home city, taken in the same campaign.
+        lonlat: [45.88, 31.67]
+        lp: t
+      - kind: event
+        side: akkad
+        name: The Lower Sea
+        date: c. 2300 BCE
+        text: Sargon washed his weapons in the Gulf. Its shore then lay farther inland than today; location approximate.
+        lonlat: [47.3, 30.5]
+    arrows:
+      - side: akkad
+        label: Sargon
+        phase: 1
+        via: [[44.5, 33.1], [44.7, 32.5], [45.2, 31.8], [45.6, 31.38]]
+      - side: akkad
+        phase: 2
+        via: [[45.7, 31.3], [46.0, 31.05], [46.08, 30.98]]
+      - side: akkad
+        phase: 2
+        via: [[45.7, 31.36], [46.05, 31.4], [46.38, 31.41]]
+      - side: akkad
+        phase: 3
+        via: [[46.15, 30.95], [46.7, 30.7], [47.25, 30.52]]
+    areas:
+      - style: gained
+        side: akkad
+        label: Sumer, won by Sargon (approximate)
+        polygon: [[44.8, 32.2], [45.6, 32.3], [46.4, 31.8], [46.6, 31.2], [46.3, 30.7], [45.6, 30.9], [45.1, 31.5]]
+  - title: Elam and the mountains of the east
+    date: c. 2300–2290 BCE
+    when: "-2295"
+    borders: "-2295"
+    countries: [iq, ir]
+    body:
+      - Sargon turned east, towards the Iranian plateau and the routes to its metals and stone. Of the four year names known from his reign, three celebrate eastern campaigns, “the year Sargon went to Simurrum”, in the western Zagros, “the year Sargon destroyed Uru’a”, a town on the road to Elam, and “the year Sargon destroyed Elam”. His inscriptions list the captured rulers of Elam and Awan and of Marhashi farther east, and the spoil taken from Susa, where a stele in his name was later found.
+      - These campaigns did not make Elam a province. Susa and its neighbours paid tribute while Akkad was strong, and Sargon’s successors Rimush, Manishtushu and Naram-Sin had to fight in the east again.
+    facts:
+      - [Year names, "Simurrum, Uru’a, Elam"]
+      - [Rulers defeated, "of Elam, Awan, Marhashi and Susa"]
+    markers:
+      - kind: battle
+        side: akkad
+        name: Elam
+        date: c. 2300–2290 BCE
+        text: “The year Sargon destroyed Elam.” His inscriptions list the captured rulers of Elam and Awan; a stele in his name was found at Susa.
+        lonlat: [48.26, 32.19]
+      - kind: taken
+        side: akkad
+        name: Uru’a
+        date: c. 2300–2290 BCE
+        text: A town on the road from Mesopotamia to Elam, destroyed by Sargon. Its site is not known; location approximate.
+        lonlat: [47.2, 32.6]
+        lp: b
+      - kind: event
+        side: akkad
+        name: Simurrum
+        date: c. 2300–2290 BCE
+        text: A land in the western Zagros, the target of one of Sargon’s year names. Location approximate.
+        lonlat: [45.4, 34.7]
+      - kind: capital
+        side: akkad
+        name: Akkad
+        date: c. 2334–2279 BCE
+        text: Sargon’s capital (location approximate).
+        lonlat: [44.45, 33.2]
+        lp: l
+    arrows:
+      - side: akkad
+        phase: 1
+        via: [[44.6, 33.25], [45.0, 33.9], [45.35, 34.6]]
+      - side: akkad
+        phase: 2
+        via: [[44.6, 33.1], [45.8, 32.9], [47.1, 32.6], [48.2, 32.25]]
+  - title: The Upper Land, Mari and the Cedar Forest
+    date: c. 2300–2280 BCE
+    when: "-2290"
+    borders: "-2290"
+    countries: [iq, sy]
+    body:
+      - In the west three powers shared Syria, Mari on the middle Euphrates, Nagar in the Khabur plain and Ebla near Aleppo. One of Sargon’s year names records that “Mari was destroyed”, and the palace of Mari was burnt around this time, though some historians date its destruction to Naram-Sin. Ebla had been sacked shortly before, probably by Mari.
+      - Sargon claimed that at Tuttul on the Euphrates he bowed to Dagan, the great god of the region, who gave him “the Upper Land, Mari, Yarmuti and Ebla, as far as the Cedar Forest and the Silver Mountains”, the Amanus or Lebanon and the Taurus. He boasted of ships from Dilmun, Magan and Meluhha moored at the quay of Akkad. These expeditions brought timber, metal and prestige, but not lasting rule.
+    facts:
+      - [Year name, "“The year Mari was destroyed”"]
+      - [Farthest points claimed, "the Cedar Forest and the Silver Mountains"]
+      - [Victories claimed, "34 battles"]
+    markers:
+      - kind: taken
+        side: akkad
+        name: Mari
+        date: c. 2300–2290 BCE
+        text: “The year Mari was destroyed.” The city on the middle Euphrates was burnt around this time.
+        lonlat: [40.89, 34.55]
+        lp: b
+      - kind: event
+        side: akkad
+        name: Tuttul
+        date: c. 2300–2290 BCE
+        text: Sargon bowed to the god Dagan here, who, he said, gave him the Upper Land.
+        lonlat: [39.05, 35.95]
+      - kind: event
+        side: akkad
+        name: Ebla
+        date: c. 2300–2290 BCE
+        text: Named among the lands Dagan gave to Sargon. The city had been sacked shortly before, probably by Mari.
+        lonlat: [36.80, 35.80]
+        lp: l
+      - kind: event
+        side: akkad
+        name: Cedar Forest
+        date: c. 2300–2290 BCE
+        text: The mountains of cedar on the Mediterranean, the Amanus or Lebanon, the farthest point Sargon claimed in the west.
+        lonlat: [36.3, 36.7]
+        lp: l
+      - kind: event
+        side: akkad
+        name: Silver Mountains
+        date: c. 2300–2290 BCE
+        text: Probably the Taurus in Anatolia, a source of silver. Location approximate.
+        lonlat: [35.3, 37.6]
+        lp: t
+    arrows:
+      - side: akkad
+        label: Sargon
+        phase: 1
+        via: [[44.4, 33.3], [42.9, 34.2], [41.5, 34.4], [40.95, 34.5]]
+      - side: akkad
+        phase: 2
+        via: [[40.85, 34.6], [40.1, 35.3], [39.1, 35.9]]
+      - side: akkad
+        phase: 3
+        via: [[39.0, 35.95], [37.9, 35.9], [36.85, 35.82], [36.35, 36.65]]
+      - side: akkad
+        phase: 3
+        via: [[39.0, 36.0], [37.5, 36.9], [35.4, 37.55]]
+  - title: Sargon’s last years and his heirs
+    date: c. 2290–2279 BCE
+    when: "-2279"
+    borders: "-2279"
+    countries: [iq]
+    body:
+      - Sargon kept a standing army; one inscription says 5,400 men ate daily before him. A Babylonian chronicle written much later says he destroyed the city of Kazallu so that “not even a perch for a bird” was left, and that in his old age all the lands rose against him and besieged him in Akkad, until he defeated them. How much of this is history cannot be told.
+      - Sargon died around 2279 BCE. His sons Rimush and Manishtushu followed him, and Rimush had to fight a great revolt of the Sumerian cities, Ur, Umma, Lagash and others, and campaign again in Elam. Sargon’s grandson Naram-Sin made the realm an empire with governors, standard measures and a king worshipped as a god. Later Mesopotamian kings took Sargon as their model, and two of them, in Assyria, took his name.
+    facts:
+      - [Death of Sargon, "c. 2279 BCE"]
+      - [Successors, "Rimush and Manishtushu, then Naram-Sin"]
+    markers:
+      - kind: capital
+        side: akkad
+        name: Akkad
+        date: c. 2334–2279 BCE
+        text: Sargon’s capital (location approximate). A late chronicle says he was besieged here by rebels in his old age.
+        lonlat: [44.45, 33.2]
+      - kind: taken
+        side: akkad
+        name: Kazallu
+        date: c. 2290–2279 BCE
+        text: According to a much later chronicle, Sargon turned the city into a ruin heap. Location approximate.
+        lonlat: [44.3, 32.45]
+        lp: l
+      - kind: event
+        side: sumer
+        name: Ur
+        date: c. 2278 BCE
+        text: Under Rimush the Sumerian cities, Ur among them, rose against Akkad and were crushed.
+        lonlat: [46.10, 30.96]
+        lp: b
+    areas:
+      - style: gained
+        side: akkad
+        label: Lower Mesopotamia under Akkad (approximate)
+        polygon: [[43.6, 33.9], [44.9, 34.0], [45.4, 33.3], [46.4, 31.8], [46.6, 31.2], [46.3, 30.7], [45.6, 30.9], [44.7, 32.0], [44.0, 32.4], [43.8, 33.0]]

@@ -1,0 +1,131 @@
+id: sennacherib-campaign-in-the-levant
+name: Sennacherib’s campaign in the Levant
+start: "-701"
+end: "-701"
+tier: B
+summary: "The campaign of 701 BCE in which Sennacherib of Assyria put down a revolt of Hezekiah of Judah, Luli of Sidon, Sidqa of Ashkelon and the people of Ekron, who had stopped paying tribute after the death of Sargon II and looked to the Kushite kings of Egypt for help. Luli fled to Cyprus, Ashkelon was taken, and a Kushite-Egyptian army was defeated at Eltekeh. Sennacherib then took Lachish and, by his own account, 46 walled towns of Judah and 200,150 people, and shut Hezekiah up in Jerusalem “like a bird in a cage”. Jerusalem was not taken: Hezekiah submitted and paid a heavy tribute, and Judah survived as a much reduced vassal kingdom. The siege of Lachish is shown in reliefs from Sennacherib’s palace at Nineveh."
+countries: [il, ps, lb, jo, eg]
+sides:
+  - id: as
+    name: Assyria
+    polities: [assyria]
+    ink: red
+    moves: Assyrian moves
+    success: Assyrian success
+  - id: reb
+    name: Judah, Sidon, Ashkelon and Ekron
+    polities: [judah, phoenician-city-states, philistia]
+    ink: blue
+    moves: Rebel moves
+    success: Rebel success
+  - id: ku
+    name: Kush and Egypt
+    polities: [kush]
+    ink: brown
+    moves: Kushite and Egyptian moves
+    success: Kushite and Egyptian success
+notes:
+  - Sennacherib’s annals (the Taylor and Chicago Prisms) and the Bible (2 Kings 18–19, Isaiah 36–37, 2 Chronicles 32) both describe the campaign. They agree that Lachish fell and that Hezekiah paid tribute, but differ on the end. The Bible says that an angel struck down 185,000 Assyrians before Jerusalem and Sennacherib went home; Herodotus has a story of mice eating the bowstrings of an Assyrian army in Egypt. The Assyrian figures for captives are probably exaggerated.
+  - Egypt was then ruled by the Kushite 25th Dynasty; the Bible names Taharqa, who became king only about 690, as the commander of the relief army.
+sources:
+  - title: Sennacherib’s campaign in the Levant (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sennacherib%27s_campaign_in_the_Levant
+  - title: Siege of Lachish (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Lachish
+  - title: Lachish reliefs (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Lachish_reliefs
+  - title: Sennacherib’s Annals (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sennacherib%27s_Annals
+  - title: "Amélie Kuhrt, The Ancient Near East c. 3000–330 BC, vol. 2 (1995), chapter 9"
+steps:
+  - title: Sidon, Ashkelon and Eltekeh
+    date: 701 BCE
+    when: "-701"
+    borders: "-701"
+    countries: [lb, il, ps, jo]
+    body:
+      - When Sargon II was killed in battle in Anatolia in 705 BCE, revolts broke out across the empire. In the west Hezekiah of Judah led a league that included Luli, king of Sidon and Tyre, Sidqa of Ashkelon and the nobles of Ekron, who handed their pro-Assyrian king Padi over to Hezekiah. Hezekiah strengthened Jerusalem and dug the Siloam tunnel to bring the water of the Gihon spring inside the walls.
+      - In 701 Sennacherib marched down the coast. Luli fled to Cyprus, and Sennacherib put Ethbaal (Tuba’lu) on the throne of Sidon; the kings of Byblos, Arvad, Ashdod, Ammon, Moab and Edom hurried to bring tribute. Sidqa of Ashkelon was deported with his family. An army of Egyptian and Kushite chariots and archers, sent by the 25th Dynasty, met the Assyrians on the plain of Eltekeh and was beaten, and Sennacherib took Eltekeh, Timnah and Ekron, executing the nobles who had rebelled.
+    facts:
+      - [Luli flees to Cyprus, "701 BCE"]
+      - [Battle of Eltekeh, "701 BCE, Assyrian victory over Kush and Egypt"]
+    markers:
+      - kind: taken
+        side: as
+        name: Sidon
+        date: 701 BCE
+        text: Luli fled to Cyprus; Sennacherib made Ethbaal king.
+        lonlat: [35.37, 33.56]
+        lp: l
+      - kind: taken
+        side: as
+        name: Ashkelon
+        date: 701 BCE
+        text: King Sidqa was deported to Assyria with his family.
+        lonlat: [34.55, 31.67]
+        lp: l
+      - kind: battle
+        side: as
+        name: Eltekeh
+        date: 701 BCE
+        text: The Assyrians defeated the Kushite and Egyptian relief army. The site, probably near Ekron, is not certain.
+        lonlat: [34.78, 31.86]
+        lp: l
+      - kind: taken
+        side: as
+        name: Ekron
+        date: 701 BCE
+        text: Taken; the nobles who had rebelled were executed and Padi restored.
+        lonlat: [34.85, 31.78]
+        lp: b
+    arrows:
+      - side: as
+        label: Sennacherib
+        phase: 1
+        via: [[35.9, 34.6], [35.45, 33.7], [35.2, 33.0], [34.9, 32.3], [34.75, 31.9]]
+      - side: ku
+        phase: 1
+        via: [[32.5, 30.9], [33.8, 31.15], [34.5, 31.6], [34.75, 31.82]]
+      - side: as
+        phase: 2
+        via: [[34.6, 31.85], [34.57, 31.72]]
+  - title: Lachish and Jerusalem
+    date: 701 BCE
+    when: "-701"
+    borders: "-701-12"
+    countries: [il, ps]
+    body:
+      - Sennacherib then turned on Judah. He set up his camp before Lachish, the strongest town of the Shephelah, built a great siege ramp against its walls and stormed it; the reliefs of his palace at Nineveh show the battering rams, the defenders on the walls and the families led away into exile, and the ramp can still be seen at the site. His annals claim 46 walled towns of Judah taken and 200,150 people carried off.
+      - An Assyrian army came to Jerusalem and Sennacherib’s officials called on Hezekiah to surrender (2 Kings 18). The city was blockaded, but not taken. Hezekiah submitted and sent to Nineveh 30 talents of gold, 800 talents of silver, his daughters and his musicians. Sennacherib gave towns of the Shephelah to the kings of Ashdod, Ekron and Gaza, and Judah, which kept its king and its capital, remained an Assyrian vassal for the rest of the century.
+    facts:
+      - [Siege of Lachish, "701 BCE, Assyrian victory"]
+      - [Hezekiah’s tribute, "30 talents of gold, 800 talents of silver (Assyrian figures)"]
+      - [Jerusalem, "blockaded, not taken"]
+    markers:
+      - kind: siege
+        side: as
+        name: Lachish
+        date: 701 BCE
+        text: Stormed after a siege; the Assyrian siege ramp and the reliefs at Nineveh record the battle.
+        lonlat: [34.85, 31.57]
+        lp: l
+      - kind: held
+        side: reb
+        name: Jerusalem
+        date: 701 BCE
+        text: Blockaded but not taken; Hezekiah submitted and paid tribute.
+        lonlat: [35.23, 31.78]
+    arrows:
+      - side: as
+        label: Sennacherib
+        phase: 1
+        via: [[34.85, 31.78], [34.82, 31.68], [34.84, 31.6]]
+      - side: as
+        label: The Rabshakeh
+        phase: 2
+        via: [[34.9, 31.6], [35.05, 31.68], [35.2, 31.76]]
+    areas:
+      - style: lost
+        side: reb
+        label: Towns of the Shephelah given to Philistine kings (approximate)
+        polygon: [[34.78, 31.85], [35.0, 31.85], [35.0, 31.45], [34.75, 31.45]]

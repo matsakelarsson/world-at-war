@@ -1,0 +1,595 @@
+# The Near East from 330 BCE to 800: Egypt, the Levant, Anatolia, Cyprus, Iraq and
+# Arabia (curated range "Near East before 800" in curated.yaml). Earlier periods
+# are in near-east-bronze-age.yaml and near-east-iron-age.yaml; from 800 the
+# regional files take over (levant.yaml, anatolia.yaml, balkans.yaml,
+# iran-central-asia.yaml, arabia.yaml).
+#
+# How the map is drawn:
+# - Inside the range keyframes are ignored: every owner comes from these events,
+#   and an atom no event gives an owner is plain land. The file starts by giving
+#   every atom its owner in 330 BCE, so the period stands on its own.
+# - Atoms are provinces and governorates; a province changes hands with its main
+#   town, so lines are approximate. The deserts (the Eastern and Western Deserts
+#   outside the oases and the Red Sea road, the Syrian desert beyond Palmyra, inner
+#   Arabia, the desert of al-Anbar) have no owner. South Sinai is shown with the
+#   province of Arabia (from 106); the Negev goes with Idumaea and Palestine.
+# - Peoples and confederations without a state (the Celts of Tylis in Thrace, the Arab tribes of the desert and of inner
+#   Arabia, the Kinda, the Paphlagonian princes after 281 BCE) have no owner;
+#   they are heat marks in peoples/near-east.yaml.
+# - The Galatians are drawn as a state (galatia) from about 275 BCE: their three
+#   tribes had tetrarchs and a common council, and kings from Deiotarus on.
+# - Client kings are drawn as their own states where they held a kingdom of their
+#   own (Cappadocia, Commagene, Osroene, Characene, Judea under the Hasmoneans and
+#   Herod, Galatia, Pontus, Thrace, Armenia, Himyar, the Lakhmids). Smaller
+#   dynasts inside a province are not: Emesa, Ituraea and Chalcis, Hatra, Adiabene,
+#   Gordyene, Sophene (drawn with Armenia), the Lycian League, and the Ghassanids,
+#   who held no land of their own. Free Greek cities with an atom to themselves are
+#   drawn as greek-city-states, as in near-east-iron-age.yaml (Byzantion until
+#   about 73, Chalcedon until 74 BCE, Heraclea Pontica until about 70 BCE, Sinope
+#   with Kerasous and Trapezus until 183 BCE); the others go with the kingdom or
+#   province around them. The Phoenician and Cypriot city-kings keep the ids of
+#   the Iron Age file until Ptolemy takes their lands.
+# - Rhodes is drawn holding Caria from 188 BCE until the province of Asia (129 BCE),
+#   although Rome freed most Carian cities from it in 167 BCE.
+# - Short occupations are left out: the Ptolemies in Seleucia Pieria and on the
+#   Ionian coast (246–219 BCE and later), the Fourth Syrian War (219–217 BCE),
+#   Attalus I in Asia Minor (228–223 BCE), Achaeus at Sardis (220–213 BCE),
+#   Antiochus IV in Egypt and Cyprus (170–168 BCE), the Parthian invasion of Syria
+#   (40–38 BCE), the restored kings of Osroene (239–242), Shapur I's raids into
+#   Syria (253 and 260), the Persian war of 502–506, and the Persian armies in
+#   Anatolia (603–626). The two empires' wars with the Arabs in Anatolia after 640
+#   move no lasting border before the Abbasid frontier towns.
+# - Rival caliphs are drawn where they ruled for years: Ibn al-Zubayr (684–692).
+#   The first civil war (656–661) is not.
+# - The last event before 800 is the Ibadi imamate of Oman (about 793). No closing
+#   event is needed on 800: the 800 events of the regional files give every atom of
+#   the range an owner or none (checked with a script, Wave 17).
+
+# ---- The Near East in 330 BCE (start of this file)
+- date: "-330-07"
+  note: "Darius III is killed in July 330 BCE. Alexander of Macedon holds the Achaemenid lands from Egypt and Thrace to Babylonia. The Phoenician and Cypriot city-kings rule as his vassals. Bithynia, northern Cappadocia under Ariarathes, Armenia under its Orontid satraps, the free Greek cities of Heraclea Pontica, Sinope, Chalcedon and Byzantion, and the kingdoms of South Arabia are outside his direct rule. The Nabataeans around Petra, the Carduchi of the Tigris mountains and the Arabs of the desert are independent peoples without a state; Tylos (Bahrain), the former Dilmun, is not known as a state of its own."
+  owners:
+    macedon: [EG-ALX, EG-ASN, EG-AST, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-KB, EG-KFS, EG-KN, EG-LX, EG-MN, EG-MNF, EG-PTS, EG-SHG, EG-SHR, EG-SUZ, EG-SIN, EG-BA~coast, EG-MT~coast, EG-WAD~oases, IL-HA, IL-Z, IL-TA, IL-M, IL-JM, IL-D, PS-WBK, PS-GZZ, LB-BI, SY-DI, SY-RD, SY-DR, SY-SU, SY-QU, SYR-5261, SY-HL, SY-ID, SY-LA, SY-HM, SY-HI~homs, SY-RA, SY-DY, SY-HA, JO-IR, JO-AJ, JO-JA, JO-BA, JO-AM, JO-AZ, JO-MD, IQ-BG, IQ-BB, IQ-KA, IQ-NA, IQ-QA, IQ-WA, IQ-DI, IQ-MU, IQ-BA, IQ-MA, IQ-DQ, IQ-SD, IQ-NI, IQ-DA, IQ-AR, IQ-SU, IQ-TS, IQ-AN~euphrates, TR-22, TR-39, TR-59, TR-17~gelibolu, TR-17!, TR-10, TR-16, TR-35, TR-45, TR-09, TR-64, TR-48, TR-43, TR-03, TR-26, TR-20, TR-37, TR-78, TR-74, TR-18, TR-06, TR-71, TR-66, TR-42, TR-70, TR-32, TR-15, TR-07, TR-33, TR-01, TR-80, TR-31, TR-79, TR-27, TR-02, TR-46, TR-63, TR-47, TR-21, TR-72, TR-56, TR-50, TR-51, TR-68]
+    cappadocia: [TR-38, TR-40, TR-58, TR-44, TR-55, TR-05, TR-60, TR-52, TR-19]
+    bithynia: [TR-41, TR-77, TR-54, TR-11, TR-81, TR-14]
+    greek-city-states: [TR-67, TR-57, TR-28, TR-61, TR-34!, TR-34~asia]
+    phoenician-city-states: [LB-NA, LB-JA, LB-AS, LB-JL, LB-BA, SY-TA]
+    cypriot-kingdoms: [CY-01, CY-02, CY-03, CY-04, CY-05, CYN+00?, ESB-5132, WSB-5133]
+    ancient-armenia: [TR-25, TR-04, TR-76, TR-49, TR-13, TR-65, TR-23, TR-62, TR-12, TR-24]
+    maeen: [YE-JA]
+    saba: [YE-MA, YE-SN, YE-SA, YE-AM, SA-10~najran, YE-DH]
+    qataban: [YE-SH!, YE-BA, YE-IB, YE-TA, YE-DA, YE-LA, YE-AD, YE-AB]
+    hadramawt: [YE-HD~wadi]
+    "none": [SY-HI!, JO-AQ, JO-AT, JO-KA, JO-MA, JO-MN, EG-BA!, EG-JS, EG-MT!, EG-WAD!, TR-29, TR-30, TR-53, TR-69, TR-73, TR-36, TR-75, TR-08, IQ-AN!, SA-02, SA-03, SA-07, SA-11, SA-01!, SA-01~najd, SA-05, SA-06, SA-12, SA-08, SA-04!, SA-04~hasa, SA-04~north, SA-14, SA-09, SA-10!, BH-13, BH-14, BH-15, BH-16, BH-17, QA-DA, QA-KH, QA-MS, QA-RA, QA-US, QA-WA, QA-ZA, KW-AH, KW-FA, KW-HA, KW-JA, KW-KU, KW-MU, AE-AJ, AE-AZ!, AE-AZ~desert, AE-DU, AE-FU, AE-RK, AE-SH, AE-UQ, ARE-344, ARE-347, OM-BA, OM-BJ, OM-DA!, OM-DA~desert, OM-MA, OM-SH, OM-SS, OM-WU!, OM-WU~coast, OM-ZA, OM-BU, OM-MU, OM-ZU!, OM-ZU~dhofar, YE-SD, YE-HJ, YE-MW, YE-HU, YE-RA, YE-SH~desert, YE-HD!, YE-HD~socotra, YE-MR!, YE-MR~coast]
+
+# ---- Alexander’s successors, 323–281 BCE
+- date: "-323"
+  note: "Alexander dies in Babylon (June 323 BCE). Ptolemy takes Egypt as its satrap and rules it as his own; Lysimachus receives Thrace."
+  owners:
+    ptolemaic-kingdom: [EG-ALX, EG-ASN, EG-AST, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-KB, EG-KFS, EG-KN, EG-LX, EG-MN, EG-MNF, EG-PTS, EG-SHG, EG-SHR, EG-SUZ, EG-SIN, EG-BA~coast, EG-MT~coast, EG-WAD~oases]
+    kingdom-of-lysimachus: [TR-22, TR-39, TR-59, TR-17~gelibolu]
+- date: "-322"
+  note: "The regent Perdiccas conquers Cappadocia and Paphlagonia for Eumenes; Ariarathes I is killed."
+  owners:
+    macedon: [TR-38, TR-40, TR-58, TR-44, TR-55, TR-05, TR-60, TR-52, TR-19]
+- date: "c. -320"
+  note: "About 320 BCE. Ptolemy occupies Syria and Phoenicia (Coele-Syria), driving out its satrap Laomedon; the Phoenician kings come under his rule."
+  owners:
+    ptolemaic-kingdom: [IL-HA, IL-Z, IL-TA, IL-M, IL-JM, IL-D, PS-WBK, PS-GZZ, LB-AS, LB-BA, LB-JL, LB-JA, LB-NA, LB-BI, SY-DI, SY-RD, SY-DR, SY-SU, SY-QU, SYR-5261, JO-IR, JO-AJ, JO-JA, JO-BA, JO-AM, JO-AZ, JO-MD]
+- date: "-316"
+  note: "After the defeat and death of Eumenes (316 BCE), Antigonus the One-Eyed is master of Asia from the Aegean to Babylonia; Seleucus flees Babylon to Ptolemy."
+  owners:
+    kingdom-of-antigonus: [SY-HL, SY-ID, SY-LA, SY-TA, SY-HM, SY-HI~homs, SY-RA, SY-DY, SY-HA, IQ-BG, IQ-BB, IQ-KA, IQ-NA, IQ-QA, IQ-WA, IQ-DI, IQ-MU, IQ-BA, IQ-MA, IQ-DQ, IQ-SD, IQ-NI, IQ-DA, IQ-AR, IQ-SU, IQ-TS, IQ-AN~euphrates, TR-17!, TR-10, TR-16, TR-35, TR-45, TR-09, TR-64, TR-48, TR-43, TR-03, TR-26, TR-20, TR-37, TR-78, TR-74, TR-18, TR-06, TR-71, TR-66, TR-42, TR-70, TR-32, TR-15, TR-07, TR-33, TR-01, TR-80, TR-31, TR-79, TR-27, TR-02, TR-46, TR-63, TR-47, TR-21, TR-72, TR-56, TR-38, TR-40, TR-58, TR-44, TR-50, TR-51, TR-68, TR-55, TR-05, TR-60, TR-52, TR-19]
+- date: "-315"
+  note: "Antigonus takes Coele-Syria from Ptolemy; Tyre falls in 314 BCE after a long siege."
+  owners:
+    kingdom-of-antigonus: [IL-HA, IL-Z, IL-TA, IL-M, IL-JM, IL-D, PS-WBK, PS-GZZ, LB-AS, LB-BA, LB-JL, LB-JA, LB-NA, LB-BI, SY-DI, SY-RD, SY-DR, SY-SU, SY-QU, SYR-5261, JO-IR, JO-AJ, JO-JA, JO-BA, JO-AM, JO-AZ, JO-MD]
+- date: "c. -312"
+  note: "About 312 BCE. Ptolemy brings the city-kings of Cyprus under his rule."
+  owners:
+    ptolemaic-kingdom: [CY-01, CY-02, CY-03, CY-04, CY-05, CYN+00?, ESB-5132, WSB-5133]
+- date: "-312"
+  note: "Seleucus returns to Babylon (312 BCE), the start of the Seleucid era, and holds Babylonia against Antigonus."
+  owners:
+    seleucid-kingdom: [IQ-BG, IQ-BB, IQ-KA, IQ-NA, IQ-QA, IQ-WA, IQ-DI, IQ-MU, IQ-BA, IQ-MA, IQ-DQ]
+- date: "-306"
+  note: "Demetrius, son of Antigonus, defeats Ptolemy’s fleet off Salamis and takes Cyprus."
+  owners:
+    kingdom-of-antigonus: [CY-01, CY-02, CY-03, CY-04, CY-05, CYN+00?, ESB-5132, WSB-5133]
+- date: "-301"
+  note: "Battle of Ipsus. Antigonus is killed and his kingdom divided: Lysimachus takes Asia Minor, Seleucus Syria and Mesopotamia, and Ptolemy occupies Coele-Syria. Demetrius keeps Cyprus, Tyre and Sidon; Cilicia, given to Cassander’s brother Pleistarchus, is his again by 299 BCE. About this time Ariarathes II wins back Cappadocia."
+  owners:
+    kingdom-of-lysimachus: [TR-17!, TR-10, TR-16, TR-35, TR-45, TR-09, TR-64, TR-48, TR-43, TR-03, TR-26, TR-20, TR-37, TR-78, TR-74, TR-18, TR-06, TR-71, TR-66, TR-42, TR-70, TR-32, TR-15, TR-07, TR-55, TR-05, TR-60, TR-52, TR-19]
+    seleucid-kingdom: [SY-HL, SY-ID, SY-LA, SY-TA, SY-HM, SY-HI~homs, SY-RA, SY-DY, SY-HA, IQ-SD, IQ-NI, IQ-DA, IQ-AR, IQ-SU, IQ-TS, IQ-AN~euphrates, TR-31, TR-79, TR-27, TR-02, TR-46, TR-63, TR-47, TR-21, TR-72, TR-56]
+    ptolemaic-kingdom: [IL-HA, IL-Z, IL-TA, IL-M, IL-JM, IL-D, PS-WBK, PS-GZZ, LB-AS, LB-BA, LB-JL, LB-NA, LB-BI, SY-DI, SY-RD, SY-DR, SY-SU, SY-QU, SYR-5261, JO-IR, JO-AJ, JO-JA, JO-BA, JO-AM, JO-AZ, JO-MD]
+    cappadocia: [TR-38, TR-40, TR-58, TR-44, TR-50, TR-51, TR-68]
+- date: "c. -294"
+  note: "About 294 BCE. While Demetrius fights for Macedon, Ptolemy takes Cyprus and Seleucus takes Cilicia."
+  owners:
+    ptolemaic-kingdom: [CY-01, CY-02, CY-03, CY-04, CY-05, CYN+00?, ESB-5132, WSB-5133]
+    seleucid-kingdom: [TR-33, TR-01, TR-80]
+- date: "c. -287"
+  note: "About 287 BCE. Tyre and Sidon pass from Demetrius to Ptolemy."
+  owners:
+    ptolemaic-kingdom: [LB-JA]
+
+# ---- The Hellenistic kingdoms, 281–129 BCE
+- date: "-281"
+  note: "Seleucus defeats and kills Lysimachus at Corupedium and takes his lands in Asia; Mithridates I takes the title of king of Pontus. Paphlagonia is left to local princes."
+  owners:
+    seleucid-kingdom: [TR-17!, TR-10, TR-16, TR-35, TR-45, TR-09, TR-64, TR-48, TR-43, TR-03, TR-26, TR-20, TR-06, TR-71, TR-66, TR-42, TR-70, TR-32, TR-15, TR-07]
+    pontus: [TR-55, TR-05, TR-60, TR-52, TR-19]
+    "none": [TR-37, TR-78, TR-74, TR-18]
+- date: "-281-09"
+  note: "Ptolemy Keraunos murders Seleucus and makes himself king of Macedon and Thrace."
+  owners:
+    macedon: [TR-22, TR-39, TR-59, TR-17~gelibolu]
+- date: "-279"
+  note: "Celtic armies overrun Macedon and Thrace; Keraunos is killed. A Celtic kingdom at Tylis lives on tribute from eastern Thrace and Byzantion until about 212 BCE."
+  owners:
+    "none": [TR-22, TR-39, TR-59, TR-17~gelibolu]
+- date: "c. -275"
+  note: "About 275 BCE. The Galatians, Celts who crossed into Asia in 278 BCE, settle in the middle of Anatolia after Antiochus I defeats them; their three tribes are ruled by tetrarchs and a common council. Ptolemy II holds the coasts of Caria, Lycia and Pamphylia."
+  owners:
+    galatia: [TR-06, TR-71, TR-66]
+    ptolemaic-kingdom: [TR-48, TR-07]
+- date: "-261"
+  note: "Eumenes I, ruler of Pergamon since 263 BCE, breaks with the Seleucids and defeats Antiochus I near Sardis."
+  owners:
+    pergamon: [TR-35]
+- date: "-200"
+  note: "Antiochus III defeats Ptolemy V’s army at Panium and takes Coele-Syria; the conquest is complete by 198 BCE."
+  owners:
+    seleucid-kingdom: [IL-HA, IL-Z, IL-TA, IL-M, IL-JM, IL-D, PS-WBK, PS-GZZ, LB-AS, LB-BA, LB-JL, LB-JA, LB-NA, LB-BI, SY-DI, SY-RD, SY-DR, SY-SU, SY-QU, SYR-5261, JO-IR, JO-AJ, JO-JA, JO-BA, JO-AM, JO-AZ, JO-MD]
+- date: "-196"
+  note: "Antiochus III takes the Ptolemaic towns on the coasts of Asia Minor (197 BCE) and crosses into Europe to rebuild Lysimachia on the Gallipoli peninsula."
+  owners:
+    seleucid-kingdom: [TR-48, TR-07, TR-17~gelibolu]
+- date: "-188"
+  note: "Treaty of Apamea. Defeated by Rome, Antiochus III gives up Asia Minor north and west of the Taurus: Pergamon receives most of it, Rhodes receives Caria and Lycia, and Bithynia keeps Prusa. In Armenia the Seleucid governors Artaxias and Zariadres make themselves kings, and Artaxias takes lands to the north from the Iberians."
+  owners:
+    pergamon: [TR-17!, TR-10, TR-35, TR-45, TR-09, TR-64, TR-43, TR-03, TR-26, TR-20, TR-42, TR-70, TR-32, TR-15, TR-07, TR-17~gelibolu]
+    rhodes: [TR-48]
+    bithynia: [TR-16]
+    ancient-armenia: [TR-36, TR-75]
+- date: "-183"
+  note: "Pharnaces I of Pontus takes Sinope, with Kerasous and Trapezus, and makes it his capital."
+  owners:
+    pontus: [TR-57, TR-28, TR-61]
+- date: "c. -168"
+  note: "About 168 BCE. Aretas I, the first known king of the Nabataeans, rules from Petra."
+  owners:
+    nabatean-kingdom: [JO-KA, JO-AT, JO-MN, JO-AQ]
+- date: "c. -163"
+  note: "About 163 BCE. Ptolemy, the Seleucid governor of Commagene, makes it an independent kingdom."
+  owners:
+    commagene: [TR-02, TR-46]
+- date: "-141"
+  note: "Mithridates I of Parthia takes Seleucia on the Tigris and Babylonia. Hyspaosines, the Seleucid governor of the head of the Gulf, rules it from Charax as his own kingdom (Characene)."
+  owners:
+    parthian-empire: [IQ-BG, IQ-BB, IQ-KA, IQ-NA, IQ-QA, IQ-WA, IQ-DI, IQ-MU, IQ-SD, IQ-NI, IQ-DA, IQ-AR, IQ-SU, IQ-TS]
+    characene: [IQ-BA, IQ-MA, IQ-DQ]
+- date: "-141-06"
+  note: "Simon the Hasmonean expels the Seleucid garrison from the Acra in Jerusalem: Judea, with Joppa and Gezer, is independent."
+  owners:
+    hasmonean: [IL-JM, PS-WBK, IL-M, IL-TA]
+- date: "c. -132"
+  note: "About 132 BCE. The Abgarid dynasty founds the kingdom of Osroene at Edessa."
+  owners:
+    osroene: [TR-63]
+- date: "-129"
+  note: "Antiochus VII dies fighting the Parthians, who keep Mesopotamia up to the Euphrates. In Asia Minor Rome puts down the rising of Aristonicus and makes the kingdom of Pergamon, bequeathed to it by Attalus III in 133 BCE, the province of Asia, with Caria; Phrygia goes to Mithridates V of Pontus and Lycaonia to Cappadocia."
+  owners:
+    parthian-empire: [SY-RA, SY-DY, SY-HA, IQ-AN~euphrates, TR-47, TR-21, TR-72, TR-56]
+    roman-empire: [TR-17!, TR-10, TR-35, TR-45, TR-09, TR-64, TR-48, TR-32, TR-15, TR-07, TR-17~gelibolu]
+    pontus: [TR-43, TR-03, TR-26, TR-20]
+    cappadocia: [TR-42, TR-70]
+
+# ---- Rome, Pontus, Armenia and the Hasmoneans, 129–30 BCE
+- date: "c. -116"
+  note: "About 116 BCE. After the death of Mithridates V, Rome takes Phrygia back from Pontus."
+  owners:
+    roman-empire: [TR-43, TR-03, TR-26, TR-20]
+- date: "c. -110"
+  note: "About 110 BCE. John Hyrcanus conquers Idumaea, Samaria and Madaba."
+  owners:
+    hasmonean: [IL-D, PS-WBK, JO-MD]
+- date: "c. -110"
+  note: "About 110 BCE. The Himyarites break away from Qataban and found a kingdom in the southern highlands of Yemen, with its capital at Zafar; the Himyarite era starts in 115 or 110 BCE."
+  owners:
+    himyar: [YE-IB, YE-DH, YE-TA, YE-AB, YE-DA, YE-LA, YE-AD]
+- date: "c. -107"
+  note: "About 107 BCE. Mithridates VI of Pontus takes Lesser Armenia and the tribes of the eastern Black Sea coast."
+  owners:
+    pontus: [TR-24, TR-53, TR-29, TR-69]
+- date: "-104"
+  note: "Aristobulus I adds Galilee to the Hasmonean state."
+  owners:
+    hasmonean: [IL-Z]
+- date: "c. -100"
+  note: "About 100 BCE. The Minaean kingdom of the Jawf disappears; its land passes to Saba."
+  owners:
+    saba: [YE-JA]
+- date: "-88"
+  note: "Mithridates VI overruns Bithynia, Cappadocia, Galatia and the Roman province of Asia (the First Mithridatic War)."
+  owners:
+    pontus: [TR-17!, TR-10, TR-35, TR-45, TR-09, TR-64, TR-48, TR-43, TR-03, TR-26, TR-20, TR-17~gelibolu, TR-41, TR-77, TR-54, TR-11, TR-81, TR-14, TR-16, TR-38, TR-40, TR-58, TR-44, TR-50, TR-51, TR-68, TR-42, TR-70, TR-37, TR-78, TR-74, TR-18, TR-06, TR-71, TR-66]
+- date: "-85"
+  note: "Treaty of Dardanus. Mithridates gives up his conquests: Rome has Asia again, and the kings of Bithynia and Cappadocia return."
+  owners:
+    roman-empire: [TR-17!, TR-10, TR-35, TR-45, TR-09, TR-64, TR-48, TR-43, TR-03, TR-26, TR-20, TR-17~gelibolu]
+    bithynia: [TR-41, TR-77, TR-54, TR-11, TR-81, TR-14, TR-16]
+    cappadocia: [TR-38, TR-40, TR-58, TR-44, TR-50, TR-51, TR-68, TR-42, TR-70]
+    galatia: [TR-06, TR-71, TR-66]
+    "none": [TR-37, TR-78, TR-74, TR-18]
+- date: "c. -85"
+  note: "About 85 BCE. Aretas III of Nabataea takes Damascus and the Hauran from the last Seleucids."
+  owners:
+    nabatean-kingdom: [SY-DI, SY-RD, SY-DR, SY-SU, JO-MA]
+- date: "-83"
+  note: "Tigranes II of Armenia, who has taken Upper Mesopotamia from Parthia, is accepted as king in Seleucid Syria, Phoenicia and Cilicia."
+  owners:
+    ancient-armenia: [SY-HL, SY-ID, SY-LA, SY-TA, SY-HM, SY-HI~homs, TR-31, TR-79, TR-27, TR-33, TR-01, TR-80, LB-AS, LB-BA, LB-JL, LB-JA, LB-NA, LB-BI, SY-RA, SY-DY, SY-HA, TR-47, TR-21, TR-72, TR-56]
+- date: "c. -80"
+  note: "About 80 BCE. Alexander Jannaeus has conquered the coast from Gaza to Dor, the Golan and Gilead."
+  owners:
+    hasmonean: [PS-GZZ, IL-HA, JO-IR, JO-AJ, JO-JA, JO-BA, SY-QU, SYR-5261]
+- date: "-74"
+  note: "Nicomedes IV dies and leaves Bithynia to Rome; Chalcedon goes with it."
+  owners:
+    roman-empire: [TR-41, TR-77, TR-54, TR-11, TR-81, TR-14, TR-16, TR-34~asia]
+- date: "c. -70"
+  note: "About 70 BCE. Heraclea Pontica, which had sided with Mithridates, falls to the Roman commander Cotta after a long siege."
+  owners:
+    roman-empire: [TR-67]
+- date: "-69"
+  note: "Lucullus defeats Tigranes at Tigranocerta. Syria, Phoenicia and Cilicia return to the Seleucid Antiochus XIII."
+  owners:
+    seleucid-kingdom: [SY-HL, SY-ID, SY-LA, SY-TA, SY-HM, SY-HI~homs, TR-31, TR-79, TR-27, TR-33, TR-01, TR-80, LB-AS, LB-BA, LB-JL, LB-JA, LB-NA, LB-BI]
+- date: "-66"
+  note: "Tigranes submits to Pompey and keeps Armenia; Upper Mesopotamia goes back to Parthia."
+  owners:
+    parthian-empire: [SY-RA, SY-DY, SY-HA, TR-47, TR-21, TR-72, TR-56]
+- date: "-64"
+  note: "Pompey deposes Antiochus XIII and makes Syria, with Phoenicia and Damascus, a Roman province; the plain of Cilicia is joined to the province of Cilicia."
+  owners:
+    roman-empire: [SY-HL, SY-ID, SY-LA, SY-TA, SY-HM, SY-HI~homs, TR-31, TR-79, TR-27, TR-33, TR-01, TR-80, LB-AS, LB-BA, LB-JL, LB-JA, LB-NA, LB-BI, SY-DI, SY-RD]
+- date: "-63"
+  note: "Pompey takes Jerusalem. The Hasmonean Hyrcanus II keeps Judea, Galilee, Idumaea and Perea under Roman protection; the coastal cities and the Decapolis go to the province of Syria. In the north Pompey joins western Pontus, with Sinope and Amisos, to the province of Bithynia and gives eastern Pontus, around Pharnacia and Trapezus, and Lesser Armenia to the Galatian tetrarch Deiotarus."
+  owners:
+    roman-empire: [PS-GZZ, IL-HA, IL-TA, JO-IR, JO-AJ, JO-JA, JO-AM, JO-AZ, SY-QU, SYR-5261, TR-57, TR-55, TR-05, TR-60, TR-19]
+    galatia: [TR-06, TR-71, TR-66, TR-24, TR-53, TR-29, TR-69, TR-52, TR-28, TR-61]
+- date: "-58"
+  note: "Rome annexes Cyprus."
+  owners:
+    roman-empire: [CY-01, CY-02, CY-03, CY-04, CY-05, CYN+00?, ESB-5132, WSB-5133]
+- date: "-47"
+  note: "Julius Caesar gives Cyprus back to the Ptolemies."
+  owners:
+    ptolemaic-kingdom: [CY-01, CY-02, CY-03, CY-04, CY-05, CYN+00?, ESB-5132, WSB-5133]
+- date: "-37"
+  note: "Herod, made king of Judea by the Roman Senate, takes Jerusalem from Antigonus, the last Hasmonean king, whom the Parthians had put on the throne in 40 BCE."
+  owners:
+    herodian-judea: [IL-JM, PS-WBK, IL-M, IL-D, IL-Z, JO-BA, JO-MD]
+- date: "-36"
+  note: "Mark Antony gives eastern Pontus and Lesser Armenia to Polemon and makes Amyntas king of Galatia, Lycaonia, Pisidia and Pamphylia."
+  owners:
+    pontus: [TR-52, TR-28, TR-61, TR-53, TR-29, TR-69, TR-24]
+    galatia: [TR-06, TR-71, TR-66, TR-42, TR-70, TR-32, TR-15, TR-07]
+- date: "c. -31"
+  note: "About 31 BCE, soon after Actium, Rome sets up the Sapaean dynasty at Bizye as client kings of Thrace."
+  owners:
+    kingdom-of-thrace: [TR-22, TR-39, TR-59]
+- date: "-30"
+  note: "Octavian takes Alexandria; Cleopatra VII dies. Egypt and Cyprus become Roman."
+  owners:
+    roman-empire: [EG-ALX, EG-ASN, EG-AST, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-KB, EG-KFS, EG-KN, EG-LX, EG-MN, EG-MNF, EG-PTS, EG-SHG, EG-SHR, EG-SUZ, EG-SIN, EG-BA~coast, EG-MT~coast, EG-WAD~oases, CY-01, CY-02, CY-03, CY-04, CY-05, CYN+00?, ESB-5132, WSB-5133]
+- date: "-30-09"
+  note: "Octavian gives Herod Gaza, Joppa, Strato’s Tower, Gadara and Hippos."
+  owners:
+    herodian-judea: [IL-TA, IL-HA, PS-GZZ, JO-IR, SY-QU]
+
+# ---- The Roman Empire and Parthia, 30 BCE–226
+- date: "-25"
+  note: "Amyntas is killed; his kingdom becomes the Roman province of Galatia."
+  owners:
+    roman-empire: [TR-06, TR-71, TR-66, TR-42, TR-70, TR-32, TR-15, TR-07]
+- date: "-23"
+  note: "Augustus gives Herod Trachonitis, Batanaea and Auranitis."
+  owners:
+    herodian-judea: [SY-DR, SY-SU, SYR-5261]
+- date: "-20"
+  note: "Augustus gives Lesser Armenia to Archelaus of Cappadocia."
+  owners:
+    cappadocia: [TR-24]
+- date: "c. -6"
+  note: "About 6 BCE. After the death of its last king, Deiotarus Philadelphus, Paphlagonia is joined to the province of Galatia."
+  owners:
+    roman-empire: [TR-37, TR-78, TR-74, TR-18]
+- date: "-4"
+  note: "Herod dies and his kingdom is divided among his sons Archelaus, Antipas and Philip; Gaza and Gadara pass to the province of Syria."
+  owners:
+    roman-empire: [PS-GZZ, JO-IR]
+- date: "6"
+  note: "Augustus deposes Archelaus: Judea, Samaria and Idumaea become the Roman province of Judaea."
+  owners:
+    roman-empire: [IL-JM, PS-WBK, IL-M, IL-D, IL-TA, IL-HA]
+- date: "17"
+  note: "Tiberius annexes Cappadocia, with Lesser Armenia, after the death of Archelaus, and Commagene after the death of Antiochus III."
+  owners:
+    roman-empire: [TR-38, TR-40, TR-58, TR-44, TR-50, TR-51, TR-68, TR-42, TR-70, TR-24, TR-02, TR-46]
+- date: "38"
+  note: "Caligula restores Commagene to Antiochus IV."
+  owners:
+    commagene: [TR-02, TR-46]
+- date: "41"
+  note: "Claudius gives Judea and Samaria to Agrippa I, who now rules all of Herod’s kingdom."
+  owners:
+    herodian-judea: [IL-JM, PS-WBK, IL-M, IL-D, IL-TA, IL-HA, SY-QU, SYR-5261, SY-DR, SY-SU]
+- date: "44"
+  note: "Agrippa I dies; his kingdom becomes the Roman province of Judaea."
+  owners:
+    roman-empire: [IL-HA, IL-Z, IL-TA, IL-M, IL-JM, IL-D, PS-WBK, PS-GZZ, JO-BA, JO-MD, SY-QU, SYR-5261, SY-DR, SY-SU]
+- date: "46"
+  note: "Rome dissolves the client kingdom of Thrace and makes it the province of Thracia."
+  owners:
+    roman-empire: [TR-22, TR-39, TR-59]
+- date: "53"
+  note: "Claudius gives Agrippa II the former tetrarchy of Philip (Batanaea, Trachonitis and Gaulanitis)."
+  owners:
+    herodian-judea: [SY-QU, SYR-5261, SY-DR, SY-SU]
+- date: "c. 62"
+  note: "About 62 (some give 64). Nero makes Polemon II give up the kingdom of Pontus, which is joined to the province of Galatia."
+  owners:
+    roman-empire: [TR-52, TR-28, TR-61, TR-53, TR-29, TR-69]
+- date: "72"
+  note: "Vespasian annexes Commagene."
+  owners:
+    roman-empire: [TR-02, TR-46]
+- date: "c. 73"
+  note: "About 73. Vespasian takes away the freedom of Byzantion, which becomes part of a Roman province."
+  owners:
+    roman-empire: [TR-34!]
+- date: "c. 92"
+  note: "About 92 (the date is disputed). Agrippa II dies and his lands pass to the province of Syria."
+  owners:
+    roman-empire: [SY-QU, SYR-5261, SY-DR, SY-SU]
+- date: "106"
+  note: "Trajan annexes the Nabataean kingdom as the province of Arabia, with Bostra as its capital."
+  owners:
+    roman-empire: [JO-KA, JO-AT, JO-MN, JO-AQ, JO-MA, EG-JS]
+- date: "114"
+  note: "Trajan deposes the king of Armenia and makes it a Roman province."
+  owners:
+    roman-empire: [TR-25, TR-04, TR-76, TR-49, TR-13, TR-65, TR-23, TR-62, TR-12, TR-36, TR-75]
+- date: "116"
+  note: "Trajan takes Osroene, Upper Mesopotamia and Babylonia; the Parthian capital Ctesiphon falls, and Characene submits."
+  owners:
+    roman-empire: [IQ-BG, IQ-BB, IQ-KA, IQ-NA, IQ-QA, IQ-WA, IQ-DI, IQ-MU, IQ-SD, IQ-NI, IQ-DA, IQ-AR, IQ-SU, IQ-TS, IQ-AN~euphrates, SY-RA, SY-DY, SY-HA, TR-47, TR-21, TR-72, TR-56, TR-63]
+- date: "117"
+  note: "Hadrian gives up Trajan’s conquests east of the Euphrates. Osroene and Armenia have their own kings again."
+  owners:
+    parthian-empire: [IQ-BG, IQ-BB, IQ-KA, IQ-NA, IQ-QA, IQ-WA, IQ-DI, IQ-MU, IQ-SD, IQ-NI, IQ-DA, IQ-AR, IQ-SU, IQ-TS, IQ-AN~euphrates, SY-RA, SY-DY, SY-HA, TR-47, TR-21, TR-72, TR-56]
+    osroene: [TR-63]
+    ancient-armenia: [TR-25, TR-04, TR-76, TR-49, TR-13, TR-65, TR-23, TR-62, TR-12, TR-36, TR-75]
+- date: "165"
+  note: "In Lucius Verus’s war with Parthia, Rome takes Dura-Europos and the middle Euphrates."
+  owners:
+    roman-empire: [SY-DY, SY-RA]
+- date: "c. 175"
+  note: "About 175 (the date is uncertain: the late 1st or the 2nd century). Hadramawt and Himyar divide Qataban between them; Hadramawt takes its capital Timna."
+  owners:
+    hadramawt: [YE-SH!]
+    himyar: [YE-BA]
+- date: "198"
+  note: "Septimius Severus makes Upper Mesopotamia, from Nisibis to the Khabur, a Roman province."
+  owners:
+    roman-empire: [TR-47, TR-21, TR-72, TR-56, SY-HA]
+- date: "c. 213"
+  note: "About 213. Caracalla deposes Abgar IX of Osroene, and his kingdom becomes part of the Roman province of Osroene."
+  owners:
+    roman-empire: [TR-63]
+
+# ---- Rome and the Sasanians, 226–395
+- date: "226"
+  note: "Ardashir I, who defeated the last Parthian king in 224, takes Ctesiphon; Characene had fallen to him a few years earlier."
+  owners:
+    sasanian-empire: [IQ-BG, IQ-BB, IQ-KA, IQ-NA, IQ-QA, IQ-WA, IQ-DI, IQ-MU, IQ-SD, IQ-NI, IQ-DA, IQ-AR, IQ-SU, IQ-TS, IQ-AN~euphrates, IQ-BA, IQ-MA, IQ-DQ]
+- date: "c. 240"
+  note: "About 240. Ardashir I brings the coasts of eastern Arabia, Bahrayn and Mazun (Oman), under Sasanian rule."
+  owners:
+    sasanian-empire: [BH-13, BH-14, BH-15, BH-16, BH-17, SA-04~hasa, OM-BA, OM-BJ, OM-MA]
+- date: "252"
+  note: "Shapur I takes Armenia and sets his son Hormizd-Ardashir over it."
+  owners:
+    sasanian-empire: [TR-25, TR-04, TR-76, TR-49, TR-13, TR-65, TR-23, TR-62, TR-12, TR-36, TR-75]
+- date: "256"
+  note: "Shapur I takes and destroys Dura-Europos."
+  owners:
+    sasanian-empire: [SY-DY]
+- date: "270"
+  note: "Zenobia, ruling Palmyra for her son Vaballathus, takes over the Roman East, at first still in the emperor’s name: her armies hold Syria, Palestine, Arabia and Upper Mesopotamia."
+  owners:
+    palmyra: [EG-JS, SY-HL, SY-ID, SY-LA, SY-TA, SY-HM, SY-HI~homs, SY-DI, SY-RD, SY-DR, SY-SU, SY-QU, SYR-5261, LB-AS, LB-BA, LB-JL, LB-JA, LB-NA, LB-BI, IL-HA, IL-Z, IL-TA, IL-M, IL-JM, IL-D, PS-WBK, PS-GZZ, JO-IR, JO-AJ, JO-JA, JO-BA, JO-AM, JO-AZ, JO-MD, JO-KA, JO-AT, JO-MN, JO-AQ, JO-MA, TR-31, TR-79, TR-27, TR-02, TR-46, TR-63, TR-47, TR-21, TR-72, TR-56, SY-HA, SY-RA]
+- date: "270-10"
+  note: "A Palmyrene army invades Egypt (October 270) and by the end of the year holds the whole country."
+  owners:
+    palmyra: [EG-ALX, EG-ASN, EG-AST, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-KB, EG-KFS, EG-KN, EG-LX, EG-MN, EG-MNF, EG-PTS, EG-SHG, EG-SHR, EG-SUZ, EG-SIN, EG-BA~coast, EG-MT~coast, EG-WAD~oases]
+- date: "271"
+  note: "The Palmyrenes take Cilicia, Cappadocia and Galatia up to Ancyra."
+  owners:
+    palmyra: [TR-33, TR-01, TR-80, TR-38, TR-40, TR-58, TR-44, TR-50, TR-51, TR-68, TR-06, TR-71, TR-66]
+- date: "272"
+  note: "Aurelian defeats Zenobia at Immae and Emesa and takes Palmyra; Egypt and the East are Roman again."
+  owners:
+    roman-empire: [EG-ALX, EG-ASN, EG-AST, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-KB, EG-KFS, EG-KN, EG-LX, EG-MN, EG-MNF, EG-PTS, EG-SHG, EG-SHR, EG-SUZ, EG-SIN, EG-BA~coast, EG-MT~coast, EG-WAD~oases, EG-JS, SY-HL, SY-ID, SY-LA, SY-TA, SY-HM, SY-HI~homs, SY-DI, SY-RD, SY-DR, SY-SU, SY-QU, SYR-5261, LB-AS, LB-BA, LB-JL, LB-JA, LB-NA, LB-BI, IL-HA, IL-Z, IL-TA, IL-M, IL-JM, IL-D, PS-WBK, PS-GZZ, JO-IR, JO-AJ, JO-JA, JO-BA, JO-AM, JO-AZ, JO-MD, JO-KA, JO-AT, JO-MN, JO-AQ, JO-MA, TR-31, TR-79, TR-27, TR-02, TR-46, TR-63, TR-47, TR-21, TR-72, TR-56, SY-HA, SY-RA, TR-33, TR-01, TR-80, TR-38, TR-40, TR-58, TR-44, TR-50, TR-51, TR-68, TR-06, TR-71, TR-66]
+- date: "c. 280"
+  note: "About 280. Shammar Yahrish of Himyar conquers Saba and unites the highlands and the Red Sea coast of Yemen."
+  owners:
+    himyar: [YE-MA, YE-SN, YE-SA, YE-AM, YE-BA, SA-10~najran, YE-JA, YE-HU, YE-HJ, YE-RA, YE-MW, YE-SD, SA-09]
+- date: "c. 298"
+  note: "Peace of Nisibis (298 or 299). Narseh gives up Upper Mesopotamia and five districts beyond the Tigris; Rome holds the Euphrates down to Circesium, and Tiridates III rules Armenia as a Roman ally."
+  owners:
+    roman-empire: [SY-DY, TR-73, TR-30, TR-23, TR-62, TR-12]
+    ancient-armenia: [TR-25, TR-04, TR-76, TR-49, TR-13, TR-65, TR-36, TR-75]
+- date: "c. 300"
+  note: "About 300. Himyar conquers Hadramawt and rules all of South Arabia. In southern Iraq the Lakhmid kings rule the Arabs of the desert edge from al-Hira for the Sasanians."
+  owners:
+    himyar: [YE-SH!, YE-HD~wadi]
+    lakhmids: [IQ-NA]
+- date: "363"
+  note: "After Julian’s defeat, Jovian gives Nisibis and the districts beyond the Tigris to Shapur II."
+  owners:
+    sasanian-empire: [TR-47, TR-56, TR-72, TR-73, TR-30]
+- date: "c. 387"
+  note: "About 387. Rome and Persia divide Armenia: Rome takes the west around Theodosiopolis; the Arsacid kings keep the larger east under Persian protection."
+  owners:
+    roman-empire: [TR-25]
+- date: "395-01-17"
+  note: "Theodosius I dies and the empire is divided between his sons; Arcadius rules the East from Constantinople."
+  owners:
+    byzantium: [SY-DI, SY-DR, SY-DY, SY-HA, SY-HI~homs, SY-HL, SY-HM, SY-ID, SY-LA, SY-QU, SY-RA, SY-RD, SY-SU, SY-TA, SYR-5261, LB-AS, LB-BA, LB-BI, LB-JA, LB-JL, LB-NA, IL-D, IL-HA, IL-JM, IL-M, IL-TA, IL-Z, PS-GZZ, PS-WBK, JO-AJ, JO-AM, JO-AQ, JO-AT, JO-AZ, JO-BA, JO-IR, JO-JA, JO-KA, JO-MA, JO-MD, JO-MN, EG-ALX, EG-ASN, EG-AST, EG-BA~coast, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-JS, EG-KB, EG-KFS, EG-KN, EG-LX, EG-MN, EG-MNF, EG-MT~coast, EG-PTS, EG-SHG, EG-SHR, EG-SIN, EG-SUZ, EG-WAD~oases, TR-22, TR-39, TR-59, TR-17~gelibolu, TR-01, TR-02, TR-03, TR-05, TR-06, TR-07, TR-09, TR-10, TR-11, TR-12, TR-14, TR-15, TR-16, TR-17!, TR-18, TR-19, TR-20, TR-21, TR-23, TR-24, TR-25, TR-26, TR-27, TR-28, TR-29, TR-31, TR-32, TR-33, TR-34!, TR-34~asia, TR-35, TR-37, TR-38, TR-40, TR-41, TR-42, TR-43, TR-44, TR-45, TR-46, TR-48, TR-50, TR-51, TR-52, TR-53, TR-54, TR-55, TR-57, TR-58, TR-60, TR-61, TR-62, TR-63, TR-64, TR-66, TR-67, TR-68, TR-69, TR-70, TR-71, TR-74, TR-77, TR-78, TR-79, TR-80, TR-81, CY-01, CY-02, CY-03, CY-04, CY-05, CYN+00?, ESB-5132, WSB-5133]
+
+# ---- Byzantium, Persia and Arabia, 395–628
+- date: "428"
+  note: "The Persian king deposes Artaxias IV, the last Arsacid king of Armenia; Persian Armenia is ruled by a governor (marzban)."
+  owners:
+    sasanian-empire: [TR-04, TR-13, TR-49, TR-65, TR-36, TR-75, TR-76]
+- date: "525"
+  note: "An army of Kaleb of Aksum defeats and kills the Himyarite king Yusuf (Dhu Nuwas); Himyar is ruled for Aksum."
+  owners:
+    aksum: [SA-09, SA-10~najran, YE-SD, YE-AM, YE-SA, YE-SN, YE-HJ, YE-MW, YE-DH, YE-JA, YE-MA, YE-HU, YE-RA, YE-IB, YE-TA, YE-BA, YE-AD, YE-LA, YE-DA, YE-AB, YE-SH!, YE-HD~wadi]
+- date: "c. 535"
+  note: "About 535. Abraha, an Aksumite commander, takes power in Yemen and rules Himyar as its king, paying Aksum only tribute."
+  owners:
+    himyar: [SA-09, SA-10~najran, YE-SD, YE-AM, YE-SA, YE-SN, YE-HJ, YE-MW, YE-DH, YE-JA, YE-MA, YE-HU, YE-RA, YE-IB, YE-TA, YE-BA, YE-AD, YE-LA, YE-DA, YE-AB, YE-SH!, YE-HD~wadi]
+- date: "c. 575"
+  note: "About 575 (the dates given range from 570 to 578). A Persian force sent by Khosrow I lands in Yemen; Himyar is ruled by a Persian client king and from about 598 by Persian governors."
+  owners:
+    sasanian-empire: [SA-09, SA-10~najran, YE-SD, YE-AM, YE-SA, YE-SN, YE-HJ, YE-MW, YE-DH, YE-JA, YE-MA, YE-HU, YE-RA, YE-IB, YE-TA, YE-BA, YE-AD, YE-LA, YE-DA, YE-AB, YE-SH!, YE-HD~wadi]
+- date: "591"
+  note: "Khosrow II, restored to his throne with Byzantine help, gives Byzantium most of Persian Armenia, with Tigranocerta and Manzikert, and returns Dara and Martyropolis."
+  owners:
+    byzantium: [TR-04, TR-76, TR-49, TR-13, TR-65, TR-36, TR-75, TR-56, TR-72, TR-47]
+- date: "602"
+  note: "Khosrow II deposes al-Nu‘man III, the last Lakhmid king; al-Hira is ruled by Persian governors."
+  owners:
+    sasanian-empire: [IQ-NA]
+- date: "c. 609"
+  note: "About 609. In the war that follows the murder of the emperor Maurice, the Persians take Dara (604), Edessa and Upper Mesopotamia, and Byzantine Armenia."
+  owners:
+    sasanian-empire: [TR-63, TR-47, TR-21, TR-72, TR-56, SY-RA, SY-DY, SY-HA, TR-25, TR-04, TR-76, TR-49, TR-13, TR-65, TR-36, TR-75]
+- date: "613"
+  note: "The Persians defeat Heraclius near Antioch and take Antioch, Damascus and Cilicia."
+  owners:
+    sasanian-empire: [SY-HL, SY-ID, SY-LA, SY-TA, SY-HM, SY-HI~homs, TR-31, TR-79, TR-27, TR-02, TR-46, SY-DI, SY-RD, SY-DR, SY-SU, SY-QU, SYR-5261, TR-33, TR-01, TR-80]
+- date: "614"
+  note: "The Persians take Jerusalem; Palestine, Phoenicia and Arabia are theirs."
+  owners:
+    sasanian-empire: [IL-HA, IL-Z, IL-TA, IL-M, IL-JM, IL-D, PS-WBK, PS-GZZ, LB-AS, LB-BA, LB-JL, LB-JA, LB-NA, LB-BI, JO-IR, JO-AJ, JO-JA, JO-BA, JO-AM, JO-AZ, JO-MD, JO-KA, JO-AT, JO-MN, JO-AQ, JO-MA]
+- date: "619"
+  note: "The Persians take Alexandria; by 621 they hold all of Egypt."
+  owners:
+    sasanian-empire: [EG-ALX, EG-ASN, EG-AST, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-KB, EG-KFS, EG-KN, EG-LX, EG-MN, EG-MNF, EG-PTS, EG-SHG, EG-SHR, EG-SUZ, EG-SIN, EG-BA~coast, EG-MT~coast, EG-WAD~oases, EG-JS]
+
+# ---- The caliphates, 628–800
+- date: "628"
+  note: "Muhammad, ruling Medina, takes Khaybar and makes the truce of Hudaybiyya with Mecca. Badhan, the Persian governor of Yemen, accepts Islam and Yemen joins Medina."
+  owners:
+    rashidun: [SA-03, YE-JA, YE-MA, YE-SN, YE-SA, YE-AM, YE-BA, SA-10~najran, YE-IB, YE-DH, YE-TA, YE-AB, YE-DA, YE-LA, YE-AD, YE-SH!, YE-HD~wadi, YE-HU, YE-HJ, YE-RA, YE-MW, YE-SD, SA-09]
+- date: "629-07"
+  note: "Heraclius and the Persian general Shahrbaraz agree on the withdrawal of the Persians from Egypt, Syria, Palestine and Mesopotamia; the border of 591 is restored."
+  owners:
+    byzantium: [TR-63, TR-47, TR-21, TR-72, TR-56, SY-RA, SY-DY, SY-HA, TR-25, TR-04, TR-76, TR-49, TR-13, TR-65, TR-36, TR-75, SY-HL, SY-ID, SY-LA, SY-TA, SY-HM, SY-HI~homs, TR-31, TR-79, TR-27, TR-02, TR-46, SY-DI, SY-RD, SY-DR, SY-SU, SY-QU, SYR-5261, TR-33, TR-01, TR-80, IL-HA, IL-Z, IL-TA, IL-M, IL-JM, IL-D, PS-WBK, PS-GZZ, LB-AS, LB-BA, LB-JL, LB-JA, LB-NA, LB-BI, JO-IR, JO-AJ, JO-JA, JO-BA, JO-AM, JO-AZ, JO-MD, JO-KA, JO-AT, JO-MN, JO-AQ, JO-MA, EG-ALX, EG-ASN, EG-AST, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-KB, EG-KFS, EG-KN, EG-LX, EG-MN, EG-MNF, EG-PTS, EG-SHG, EG-SHR, EG-SUZ, EG-SIN, EG-BA~coast, EG-MT~coast, EG-WAD~oases, EG-JS]
+- date: "630"
+  note: "Mecca surrenders to Muhammad (January 630) and Ta’if submits; on the expedition to Tabuk the towns of the north, Ayla among them, make treaties with him."
+  owners:
+    rashidun: [SA-02, SA-11, SA-07, JO-AQ]
+- date: "c. 630"
+  note: "About 630. The rulers of Bahrayn and Oman accept Islam and the Persian garrisons leave."
+  owners:
+    rashidun: [BH-13, BH-14, BH-15, BH-16, BH-17, SA-04~hasa, QA-DA, QA-KH, QA-MS, QA-RA, QA-US, QA-WA, QA-ZA, OM-BA, OM-BJ, OM-DA!, OM-MA, OM-SH, OM-SS, OM-WU~coast, OM-ZA, OM-BU, OM-MU, AE-AJ, AE-AZ!, AE-DU, AE-FU, AE-RK, AE-SH, AE-UQ, ARE-344, ARE-347]
+- date: "633"
+  note: "After the battle of Yamama (December 632) ends the Ridda wars, the caliph Abu Bakr rules Yamama; Khalid ibn al-Walid defeats the Persians at Kazima."
+  owners:
+    rashidun: [SA-01~najd, KW-AH, KW-FA, KW-HA, KW-JA, KW-KU, KW-MU]
+- date: "634"
+  note: "The Arabs take Bostra and defeat a Byzantine army at Ajnadayn: southern Palestine and Transjordan are lost to Byzantium."
+  owners:
+    rashidun: [JO-KA, JO-AT, JO-MN, JO-MA, SY-DR, SY-SU, IL-D, PS-GZZ]
+- date: "635-09"
+  note: "Damascus surrenders to the Arabs, after their victory at Fahl (Pella) in January."
+  owners:
+    rashidun: [SY-DI, SY-RD, SY-QU, SYR-5261, JO-IR, JO-AJ, JO-JA, JO-BA, JO-AM, JO-AZ, JO-MD]
+- date: "636-08-20"
+  note: "Battle of the Yarmuk. The Byzantine army is destroyed; Emesa, the Lebanon and the Palestinian countryside fall to the Arabs."
+  owners:
+    rashidun: [LB-AS, LB-BA, LB-JL, LB-JA, LB-NA, LB-BI, SY-HI~homs, SY-HM, IL-Z, IL-M, IL-TA, PS-WBK]
+- date: "637"
+  note: "Jerusalem capitulates to the caliph Umar (637 or 638); Aleppo, Qinnasrin and Antioch fall."
+  owners:
+    rashidun: [IL-JM, SY-HL, SY-ID, SY-LA, SY-TA, TR-31, TR-79, TR-27]
+- date: "637-03"
+  note: "After their victory at Qadisiyya the Arabs take Ctesiphon, then Jalula and Mosul: Iraq is lost to the Sasanians."
+  owners:
+    rashidun: [IQ-BG, IQ-BB, IQ-KA, IQ-NA, IQ-QA, IQ-WA, IQ-DI, IQ-MU, IQ-BA, IQ-MA, IQ-DQ, IQ-SD, IQ-NI, IQ-DA, IQ-AR, IQ-SU, IQ-TS, IQ-AN~euphrates]
+- date: "640"
+  note: "‘Iyad ibn Ghanm takes Upper Mesopotamia from Edessa to Nisibis and Amida (639–640); Mu‘awiya takes Caesarea, the last Byzantine city in Palestine."
+  owners:
+    rashidun: [SY-RA, SY-DY, SY-HA, TR-63, TR-47, TR-21, TR-72, TR-56, TR-73, TR-30, TR-02, TR-46, IL-HA]
+- date: "641-11-08"
+  note: "‘Amr ibn al-‘As, who took the fortress of Babylon in April, makes a treaty for the surrender of Alexandria: Egypt is lost to Byzantium."
+  owners:
+    rashidun: [EG-ALX, EG-ASN, EG-AST, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-KB, EG-KFS, EG-KN, EG-LX, EG-MN, EG-MNF, EG-PTS, EG-SHG, EG-SHR, EG-SUZ, EG-SIN, EG-BA~coast, EG-MT~coast, EG-WAD~oases, EG-JS]
+- date: "c. 650"
+  note: "About 650. Cilicia, abandoned by the Byzantines behind the Taurus, is a deserted march between the empire and the caliphate."
+  owners:
+    "none": [TR-33, TR-01, TR-80]
+- date: "653"
+  note: "Theodore Rshtuni, prince of Armenia, submits to Mu‘awiya: Armenia pays tribute to the caliphate under its own princes."
+  owners:
+    rashidun: [TR-25, TR-04, TR-76, TR-49, TR-13, TR-65, TR-36, TR-75, TR-23, TR-62, TR-12]
+- date: "661"
+  note: "The caliph ‘Ali is murdered; Mu‘awiya, governor of Syria, is caliph and founds the Umayyad dynasty."
+  owners:
+    umayyad-caliphate: [SY-DI, SY-DR, SY-DY, SY-HA, SY-HI~homs, SY-HL, SY-HM, SY-ID, SY-LA, SY-QU, SY-RA, SY-RD, SY-SU, SY-TA, SYR-5261, LB-AS, LB-BA, LB-BI, LB-JA, LB-JL, LB-NA, IL-D, IL-HA, IL-JM, IL-M, IL-TA, IL-Z, PS-GZZ, PS-WBK, JO-AJ, JO-AM, JO-AQ, JO-AT, JO-AZ, JO-BA, JO-IR, JO-JA, JO-KA, JO-MA, JO-MD, JO-MN, EG-ALX, EG-ASN, EG-AST, EG-BA~coast, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-JS, EG-KB, EG-KFS, EG-KN, EG-LX, EG-MN, EG-MNF, EG-MT~coast, EG-PTS, EG-SHG, EG-SHR, EG-SIN, EG-SUZ, EG-WAD~oases, TR-02, TR-04, TR-12, TR-13, TR-21, TR-23, TR-25, TR-27, TR-30, TR-31, TR-46, TR-47, TR-49, TR-56, TR-62, TR-63, TR-65, TR-72, TR-73, TR-79, TR-36, TR-75, TR-76, IQ-BG, IQ-BB, IQ-KA, IQ-NA, IQ-QA, IQ-WA, IQ-DI, IQ-SD, IQ-AN~euphrates, IQ-BA, IQ-MU, IQ-DQ, IQ-MA, IQ-NI, IQ-DA, IQ-AR, IQ-SU, IQ-TS, SA-02, SA-03, SA-07, SA-11, SA-01~najd, SA-04~hasa, SA-09, SA-10~najran, BH-13, BH-14, BH-15, BH-16, BH-17, QA-DA, QA-KH, QA-MS, QA-RA, QA-US, QA-WA, QA-ZA, KW-AH, KW-FA, KW-HA, KW-JA, KW-KU, KW-MU, AE-AJ, AE-AZ!, AE-DU, AE-FU, AE-RK, AE-SH, AE-UQ, ARE-344, ARE-347, OM-BA, OM-BJ, OM-DA!, OM-MA, OM-SH, OM-SS, OM-WU~coast, OM-ZA, OM-BU, OM-MU, YE-SD, YE-AM, YE-SA, YE-SN, YE-HJ, YE-MW, YE-DH, YE-JA, YE-MA, YE-HU, YE-RA, YE-IB, YE-TA, YE-BA, YE-AD, YE-LA, YE-DA, YE-AB, YE-SH!, YE-HD~wadi]
+- date: "684"
+  note: "After the death of Yazid I, ‘Abd Allah ibn al-Zubayr is recognized as caliph in the Hejaz, Yemen, Iraq and Egypt; the Umayyads keep Syria."
+  owners:
+    zubayrids: [SA-02, SA-03, SA-11, SA-07, YE-JA, YE-MA, YE-SN, YE-SA, YE-AM, YE-BA, SA-10~najran, YE-IB, YE-DH, YE-TA, YE-AB, YE-DA, YE-LA, YE-AD, YE-SH!, YE-HD~wadi, YE-HU, YE-HJ, YE-RA, YE-MW, YE-SD, SA-09, IQ-BG, IQ-BB, IQ-KA, IQ-NA, IQ-QA, IQ-WA, IQ-DI, IQ-MU, IQ-BA, IQ-MA, IQ-DQ, IQ-SD, IQ-NI, IQ-DA, IQ-AR, IQ-SU, IQ-TS, IQ-AN~euphrates, EG-ALX, EG-ASN, EG-AST, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-KB, EG-KFS, EG-KN, EG-LX, EG-MN, EG-MNF, EG-PTS, EG-SHG, EG-SHR, EG-SUZ, EG-SIN, EG-BA~coast, EG-MT~coast, EG-WAD~oases, EG-JS]
+- date: "685"
+  note: "Marwan I takes Egypt back for the Umayyads."
+  owners:
+    umayyad-caliphate: [EG-ALX, EG-ASN, EG-AST, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-KB, EG-KFS, EG-KN, EG-LX, EG-MN, EG-MNF, EG-PTS, EG-SHG, EG-SHR, EG-SUZ, EG-SIN, EG-BA~coast, EG-MT~coast, EG-WAD~oases, EG-JS]
+- date: "688"
+  note: "A treaty between Justinian II and ‘Abd al-Malik makes Cyprus a neutral island whose taxes the two empires share."
+  owners:
+    cyprus: [CY-01, CY-02, CY-03, CY-04, CY-05, CYN+00?, ESB-5132, WSB-5133]
+- date: "691"
+  note: "‘Abd al-Malik defeats Mus‘ab ibn al-Zubayr at Maskin and takes Iraq."
+  owners:
+    umayyad-caliphate: [IQ-BG, IQ-BB, IQ-KA, IQ-NA, IQ-QA, IQ-WA, IQ-DI, IQ-MU, IQ-BA, IQ-MA, IQ-DQ, IQ-SD, IQ-NI, IQ-DA, IQ-AR, IQ-SU, IQ-TS, IQ-AN~euphrates]
+- date: "692"
+  note: "Al-Hajjaj takes Mecca; Ibn al-Zubayr is killed and the Hejaz and Yemen return to the Umayyads."
+  owners:
+    umayyad-caliphate: [SA-02, SA-03, SA-11, SA-07, YE-JA, YE-MA, YE-SN, YE-SA, YE-AM, YE-BA, SA-10~najran, YE-IB, YE-DH, YE-TA, YE-AB, YE-DA, YE-LA, YE-AD, YE-SH!, YE-HD~wadi, YE-HU, YE-HJ, YE-RA, YE-MW, YE-SD, SA-09]
+- date: "c. 703"
+  note: "About 703. The Umayyads garrison Mopsuestia in Cilicia."
+  owners:
+    umayyad-caliphate: [TR-01, TR-80]
+- date: "750"
+  note: "The Abbasids defeat Marwan II on the Great Zab (January 750) and take Damascus (April); Marwan is killed in Egypt in August."
+  owners:
+    abbasid: [SY-DI, SY-DR, SY-DY, SY-HA, SY-HI~homs, SY-HL, SY-HM, SY-ID, SY-LA, SY-QU, SY-RA, SY-RD, SY-SU, SY-TA, SYR-5261, LB-AS, LB-BA, LB-BI, LB-JA, LB-JL, LB-NA, IL-D, IL-HA, IL-JM, IL-M, IL-TA, IL-Z, PS-GZZ, PS-WBK, JO-AJ, JO-AM, JO-AQ, JO-AT, JO-AZ, JO-BA, JO-IR, JO-JA, JO-KA, JO-MA, JO-MD, JO-MN, EG-ALX, EG-ASN, EG-AST, EG-BA~coast, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-JS, EG-KB, EG-KFS, EG-KN, EG-LX, EG-MN, EG-MNF, EG-MT~coast, EG-PTS, EG-SHG, EG-SHR, EG-SIN, EG-SUZ, EG-WAD~oases, TR-01, TR-02, TR-04, TR-12, TR-13, TR-21, TR-23, TR-25, TR-27, TR-30, TR-31, TR-46, TR-47, TR-49, TR-56, TR-62, TR-63, TR-65, TR-72, TR-73, TR-79, TR-80, TR-36, TR-75, TR-76, IQ-BG, IQ-BB, IQ-KA, IQ-NA, IQ-QA, IQ-WA, IQ-DI, IQ-SD, IQ-AN~euphrates, IQ-BA, IQ-MU, IQ-DQ, IQ-MA, IQ-NI, IQ-DA, IQ-AR, IQ-SU, IQ-TS, SA-02, SA-03, SA-07, SA-11, SA-01~najd, SA-04~hasa, SA-09, SA-10~najran, BH-13, BH-14, BH-15, BH-16, BH-17, QA-DA, QA-KH, QA-MS, QA-RA, QA-US, QA-WA, QA-ZA, KW-AH, KW-FA, KW-HA, KW-JA, KW-KU, KW-MU, AE-AJ, AE-AZ!, AE-DU, AE-FU, AE-RK, AE-SH, AE-UQ, ARE-344, ARE-347, OM-BA, OM-BJ, OM-DA!, OM-MA, OM-SH, OM-SS, OM-WU~coast, OM-ZA, OM-BU, OM-MU, YE-SD, YE-AM, YE-SA, YE-SN, YE-HJ, YE-MW, YE-DH, YE-JA, YE-MA, YE-HU, YE-RA, YE-IB, YE-TA, YE-BA, YE-AD, YE-LA, YE-DA, YE-AB, YE-SH!, YE-HD~wadi]
+- date: "757"
+  note: "The Abbasid caliph al-Mansur rebuilds and garrisons Melitene, destroyed by Constantine V in 751."
+  owners:
+    abbasid: [TR-44]
+- date: "c. 787"
+  note: "About 787. Harun al-Rashid’s governor rebuilds Tarsus as a frontier fortress."
+  owners:
+    abbasid: [TR-33]
+- date: "c. 793"
+  note: "About 793. The Ibadis of Oman elect an imam and are independent of the Abbasids."
+  owners:
+    oman: [OM-BA, OM-BJ, OM-DA!, OM-MA, OM-SH, OM-SS, OM-WU~coast, OM-ZA, OM-BU, OM-MU, AE-AJ, AE-AZ!, AE-DU, AE-FU, AE-RK, AE-SH, AE-UQ, ARE-344, ARE-347]

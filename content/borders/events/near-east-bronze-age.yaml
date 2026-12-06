@@ -1,0 +1,328 @@
+# The Near East in the Bronze Age, 3000–1200 BCE (curated range "Near East
+# before 800" in curated.yaml). Egypt, the Levant, Anatolia, Cyprus, Iraq and
+# Arabia; the Iron Age follows in near-east-iron-age.yaml, from after 1200 BCE.
+# Polities in content/polities/near-east-bronze-age.yaml.
+#
+# How the map is drawn:
+# - Dates follow the middle chronology for Mesopotamia, the Levant and
+#   Anatolia (Hammurabi 1792–1750 BCE, the fall of Babylon 1595 BCE) and Ian
+#   Shaw (ed.), The Oxford History of Ancient Egypt (2000), for Egypt. Almost
+#   every date is approximate ("c.").
+# - Atoms are modern provinces, and a province changes hands with its main
+#   town. City-states are states: where several share an atom, the atom goes
+#   to the leading one. Dhi Qar (IQ-DQ) holds Ur, Lagash, Umma, Larsa and
+#   Eridu (Umma is Tell Jokha, in Dhi Qar too); Lagash, the leading city from
+#   about 2500 BCE, holds it, so Umma has no fill of its own and the
+#   Lagash–Umma border war does not show on the base map; Al-Qadisiyyah (IQ-QA)
+#   holds Nippur, Isin, Shuruppak and Adab, and stays unfilled until one power
+#   rules it; Homs (SY-HI~homs) holds both Qatna and Kadesh.
+# - Vassals with an atom of their own and well-known kings keep their own
+#   polity (Assur under Mitanni, Kizzuwatna, Ugarit, Amurru, Mira and the
+#   Seha River Land under Hatti). Small vassal city-states fall inside their
+#   overlord's fill: the Canaanite kings under Egypt from 1457 BCE, Alalakh and
+#   Nuhashshe under Mitanni and Hatti, Ebla under Yamhad, the Khabur kings
+#   under Mari. The Canaanite city-states before Egypt's conquest are one
+#   grouping, `canaan`.
+# - The state test is applied strictly: the Gutians, Lullubi, Amorite and
+#   Sutean nomads, the Kaska of the Pontic hills, the Lukka lands, the Shasu
+#   and the peoples of the deserts have no fill (heat marks in
+#   content/peoples/near-east.yaml). The towns of the Early Bronze Age Levant
+#   (before about 1900 BCE) are not drawn as states. Deserts (Sinai, the
+#   Syrian and Arabian deserts, the Negev beyond its towns, Transjordan south
+#   of the Jordan valley) have no owner unless a state held them; southern
+#   Sinai's mines were reached by expeditions only.
+# - Left out: the Egyptian 14th Dynasty in the Delta (c. 1773–1650 BCE, its
+#   existence debated); the kingdoms of the Khabur plain after Mari's fall
+#   (Apum and others); the Kassite rule of Babylon right after 1595 BCE, which
+#   the map shows as one Babylonia (the Hittite sack of 1595 BCE changes no
+#   border); Magan in Oman (no state the map can draw); Ahhiyawa's Millawanda
+#   (Miletus) and the appanage kingdom of Tarhuntassa; Ramesses II's forts on
+#   the Libyan coast.
+
+# ---- 3000 BCE (start of the curated range)
+- date: "-3000"
+  note: "About 3000 BCE. Egypt is one kingdom from the Delta to the First Cataract at Elephantine (the Early Dynastic Period). In southern Mesopotamia Uruk is the greatest of the first cities."
+  owners:
+    ancient-egypt: [EG-ALX, EG-ASN, EG-AST, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-KB, EG-KFS, EG-KN, EG-LX, EG-MN, EG-MNF, EG-PTS, EG-SHG, EG-SHR, EG-SUZ]
+    uruk: [IQ-MU]
+    none: [EG-, SY-, SYR-5261, LB-, IL-, PS-, JO-, TR-, CY-, CYN+00?, ESB-5132, WSB-5133, IQ-, SA-, YE-, OM-, AE-, ARE-344, ARE-347, QA-, BH-, KW-]
+
+# ---- The Early Dynastic city-states and Akkad, 2900–2154 BCE
+- date: "c. -2900"
+  note: "About 2900 BCE, the start of the Early Dynastic period in Mesopotamia. City-states share the land: Ur leads the cities of Dhi Qar, Kish the north (its kings claim a primacy over Sumer), Eshnunna the Diyala valley, and Mari is founded on the middle Euphrates."
+  owners:
+    ur: [IQ-DQ]
+    kish: [IQ-BB, IQ-BG]
+    eshnunna: [IQ-DI]
+    mari: [SY-DY, IQ-AN~euphrates]
+- date: "c. -2500"
+  note: "About 2500 BCE. Ur-Nanshe founds the First Dynasty of Lagash; Lagash, with Girsu and its port Guabba, becomes the leading city-state of the lower Tigris and Euphrates, in a border war with neighbouring Umma that lasts five generations."
+  owners:
+    lagash: [IQ-DQ, IQ-BA]
+- date: "c. -2400"
+  note: "About 2400 BCE, the time of the palace archives of Ebla. The kingdom of Ebla rules the land around Ebla and Aleppo, with vassal cities as far as the Euphrates; Nagar (Tell Brak) is the leading kingdom of the Khabur plain."
+  owners:
+    ebla: [SY-ID, SY-HL]
+    nagar: [SY-HA]
+- date: "c. -2350"
+  note: "About 2350 BCE. Lugalzagesi, ruler of Umma, defeats Lagash, becomes king of Uruk and rules Sumer from the Gulf to Nippur."
+  owners:
+    uruk: [IQ-DQ, IQ-BA, IQ-QA]
+- date: "c. -2334"
+  note: "Sargon (c. 2334–2279 BCE), once cupbearer to the king of Kish, makes himself king at his new city of Akkad and rules Kish and northern Babylonia; Lugalzagesi of Uruk still rules Sumer."
+  owners:
+    akkad: [IQ-BB, IQ-BG]
+- date: "c. -2330"
+  note: "Early in his reign (the exact year is not known; Lugalzagesi's reign is dated c. 2358–2334 BCE) Sargon defeats Lugalzagesi, takes Uruk, Ur and Lagash and unites Sumer and Akkad in the first empire of Mesopotamia; Eshnunna and the lands east of the Tigris come under his governors too."
+  owners:
+    akkad: [IQ-DQ, IQ-MU, IQ-BA, IQ-QA, IQ-DI, IQ-WA, IQ-MA]
+- date: "c. -2300"
+  note: "About 2300 BCE. Mari and the middle Euphrates come under Akkad, whose kings later rule Mari through military governors (shakkanakku). The palace of Ebla burns at about the same time, by the hand of Akkad, of Mari or of another enemy; a smaller kingdom of Ebla follows, and Aleppo's land is left to small towns."
+  owners:
+    akkad: [SY-DY, IQ-AN~euphrates]
+    none: [SY-HL]
+- date: "c. -2300"
+  note: "By the Sixth Dynasty (2345–2181 BCE) governors of the king of Egypt reside at Balat in the Dakhla oasis; the oases of the Western Desert are Egyptian."
+  owners:
+    ancient-egypt: [EG-WAD~oases]
+- date: "c. -2250"
+  note: "Under Naram-Sin (c. 2254–2218 BCE) Akkad holds Upper Mesopotamia: Nagar (Tell Brak), where he builds a fortified palace, Assur, Nineveh and Gasur (Nuzi)."
+  owners:
+    akkad: [SY-HA, IQ-SD, IQ-NI, IQ-TS]
+- date: "c. -2193"
+  note: "After Shar-kali-sharri's death (c. 2193 BCE) the Akkadian Empire falls apart. Akkad keeps its home around Akkad and Kish; Lagash under its Second Dynasty (Gudea) and Uruk are independent, the military governors of Mari rule in their own right, and the Hurrian kings of Urkesh lead the Khabur plain. Gutian bands hold sway along the Tigris and the Diyala, where the map draws no state."
+  owners:
+    lagash: [IQ-DQ, IQ-BA]
+    uruk: [IQ-MU]
+    mari: [SY-DY, IQ-AN~euphrates]
+    urkesh: [SY-HA]
+    none: [IQ-QA, IQ-DI, IQ-WA, IQ-MA, IQ-SD, IQ-NI, IQ-TS]
+- date: "c. -2160"
+  note: "About 2160 BCE (Shaw), the start of the First Intermediate Period. The Memphite kings of the Old Kingdom give way to the 9th and 10th Dynasties of Herakleopolis, whose kings claim all Egypt while the nomarchs of the provinces rule much as they please."
+  owners:
+    herakleopolis: [EG-ALX, EG-ASN, EG-AST, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-KB, EG-KFS, EG-KN, EG-LX, EG-MN, EG-MNF, EG-PTS, EG-SHG, EG-SHR, EG-SUZ, EG-WAD~oases]
+- date: "c. -2154"
+  note: "About 2154 BCE. The last kings of Akkad disappear; northern Babylonia is under the Gutians."
+  owners:
+    none: [IQ-BB, IQ-BG]
+- date: "c. -2125"
+  note: "About 2125 BCE. Intef I makes Thebes the seat of a rival kingdom (the 11th Dynasty), which soon holds Upper Egypt from Elephantine to Dendera."
+  owners:
+    ancient-egypt: [EG-LX, EG-KN, EG-ASN]
+
+# ---- Ur III, Isin and Larsa, Babylon, 2112–1750 BCE
+- date: "c. -2112"
+  note: "Ur-Nammu (2112–2095 BCE), governor of Ur for Utu-hengal of Uruk, who had driven out the Gutians, founds the Third Dynasty of Ur and unites Sumer and Akkad, Lagash included."
+  owners:
+    ur: [IQ-DQ, IQ-MU, IQ-BA, IQ-QA, IQ-BB, IQ-BG, IQ-DI, IQ-WA, IQ-MA]
+- date: "c. -2100"
+  note: "Intef II of Thebes (2112–2063 BCE) takes Thinis and Abydos from Herakleopolis; the border between the two kingdoms settles north of Abydos."
+  owners:
+    ancient-egypt: [EG-SHG]
+- date: "c. -2050"
+  note: "About 2050 BCE. Dilmun, the trading kingdom of Bahrain, flourishes, with its capital at Qal'at al-Bahrain and its kings buried in the great mounds of A'ali."
+  owners:
+    dilmun: [BH-13, BH-14, BH-15, BH-16, BH-17]
+- date: "c. -2045"
+  note: "Beyond its core Ur rules a ring of military provinces: Assur under the governor Zariqum, and Urbilum (Erbil), taken by Amar-Sin (2046–2038 BCE)."
+  owners:
+    ur: [IQ-SD, IQ-AR]
+- date: "c. -2040"
+  note: "Mentuhotep II of Thebes (2055–2004 BCE) defeats Herakleopolis and reunites Egypt, the start of the Middle Kingdom."
+  owners:
+    ancient-egypt: [EG-ALX, EG-AST, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-KB, EG-KFS, EG-MN, EG-MNF, EG-PTS, EG-SHR, EG-SUZ, EG-WAD~oases]
+- date: "c. -2025"
+  note: "The empire of Ur crumbles under Ibbi-Sin (2028–2004 BCE): Eshnunna breaks away (c. 2026 BCE), and Assur becomes an independent city-state under Puzur-Ashur I, the start of the Old Assyrian period. Urbilum is lost."
+  owners:
+    eshnunna: [IQ-DI]
+    assyria: [IQ-SD]
+    none: [IQ-AR]
+- date: "c. -2021"
+  note: "About 2021 BCE, in Ibbi-Sin's 8th year, Ishbi-Erra, an officer sent to buy grain, makes himself master of Isin and starts dating by his own years; he holds Isin and Nippur, and Ur's hold on northern Babylonia ends. His 33-year reign as king of Isin is usually dated c. 2017–1985 BCE."
+  owners:
+    isin: [IQ-QA]
+    none: [IQ-BB, IQ-BG]
+- date: "c. -2004"
+  note: "Elam and Shimashki sack Ur and carry Ibbi-Sin off to Elam; an Elamite garrison holds Ur. The rest of Sumer has no master for some years."
+  owners:
+    elam: [IQ-DQ]
+    none: [IQ-MU, IQ-BA, IQ-WA, IQ-MA]
+- date: "c. -2000"
+  note: "About 2000 BCE. Qatna becomes the seat of a kingdom in central Syria, ruling the land around Homs."
+  owners:
+    qatna: [SY-HI~homs]
+- date: "c. -1990"
+  note: "Ishbi-Erra of Isin (c. 2017–1985 BCE) drives the Elamite garrison out of Ur, as a year name of his 27th year records, and rules Sumer; his successors call themselves kings of Ur, Uruk and Eridu."
+  owners:
+    isin: [IQ-DQ, IQ-MU, IQ-BA]
+- date: "c. -1950"
+  note: "About 1950 BCE. Kanesh (Kültepe), the seat of a kingdom in central Anatolia, hosts the chief trading colony (karum) of the merchants of Assur."
+  owners:
+    kanesh: [TR-38]
+- date: "c. -1926"
+  note: "Gungunum of Larsa (1932–1906 BCE) takes Ur from Isin; Larsa leads the cities of the lower Euphrates."
+  owners:
+    larsa: [IQ-DQ, IQ-BA]
+- date: "c. -1900"
+  note: "About 1900 BCE. Towns grow again in the Levant in the Middle Bronze Age. The Egyptian Execration Texts of the 19th century BCE name the rulers of many city-states, and Hazor is among the largest; the map shows them together as the Canaanite city-states."
+  owners:
+    canaan: [IL-D, IL-HA, IL-JM, IL-M, IL-TA, IL-Z, PS-GZZ, PS-WBK, JO-IR, JO-AJ, JO-JA, JO-BA, SY-QU, SYR-5261, SY-DR, SY-DI, SY-RD, LB-AS, LB-BA, LB-BI, LB-JA, LB-JL, LB-NA, SY-TA]
+- date: "c. -1894"
+  note: "About 1894 BCE. The Amorite chief Sumu-abum founds the First Dynasty of Babylon."
+  owners:
+    babylonia: [IQ-BB]
+- date: "c. -1865"
+  note: "About 1865 BCE. Sin-kashid makes Uruk independent of Isin."
+  owners:
+    uruk: [IQ-MU]
+- date: "c. -1860"
+  note: "Under Sumu-la-El (c. 1880–1845 BCE) Babylon brings Sippar and the other towns of northern Babylonia under its rule."
+  owners:
+    babylonia: [IQ-BG]
+- date: "c. -1810"
+  note: "About 1810 BCE. Sumu-Epuh rules Yamhad from Aleppo, with Alalakh; under Yarim-Lim I (c. 1780–1764 BCE) Ebla becomes its vassal and Yamhad the leading kingdom of Syria."
+  owners:
+    yamhad: [SY-HL, SY-ID, TR-31, TR-79]
+- date: "c. -1808"
+  note: "Shamshi-Adad I, an Amorite king from Ekallatum, takes Assur (c. 1808 BCE) and Nineveh."
+  owners:
+    assyria: [IQ-NI]
+- date: "c. -1802"
+  note: "Rim-Sin I of Larsa (1822–1763 BCE) takes Uruk."
+  owners:
+    larsa: [IQ-MU]
+- date: "c. -1800"
+  note: "About 1800 BCE. Ugarit, a port kingdom on the Syrian coast, appears in the archives of Mari; its kings rule the land around Ras Shamra."
+  owners:
+    ugarit: [SY-LA]
+- date: "c. -1794"
+  note: "Rim-Sin takes Isin; the kingdom of Isin ends, and Larsa rules all of the south."
+  owners:
+    larsa: [IQ-QA]
+- date: "c. -1792"
+  note: "Shamshi-Adad takes Mari, where he makes his son Yasmah-Addu king, and rules the whole of Upper Mesopotamia from Shubat-Enlil (Tell Leilan) on the Khabur: the Kingdom of Upper Mesopotamia."
+  owners:
+    assyria: [SY-DY, IQ-AN~euphrates, SY-HA, SY-RA]
+- date: "c. -1775"
+  note: "Shamshi-Adad dies (c. 1776 BCE) and his kingdom breaks up; his son Ishme-Dagan keeps Ekallatum and Assur. Zimri-Lim takes back the throne of Mari (c. 1775 BCE) and becomes overlord of the small kingdoms of the Khabur plain and the Balikh."
+  owners:
+    mari: [SY-DY, IQ-AN~euphrates, SY-RA, SY-HA]
+    none: [IQ-NI]
+- date: "c. -1763"
+  note: "Hammurabi of Babylon (1792–1750 BCE) takes Larsa after a long siege; Rim-Sin's kingdom, the whole south, is his."
+  owners:
+    babylonia: [IQ-DQ, IQ-MU, IQ-BA, IQ-QA, IQ-WA, IQ-MA]
+- date: "c. -1762"
+  note: "Hammurabi defeats Eshnunna and takes the Diyala valley."
+  owners:
+    babylonia: [IQ-DI]
+- date: "c. -1761"
+  note: "Hammurabi takes Mari, his former ally, and destroys it two years later. The small kingdoms of the Khabur plain and the Balikh (Apum at Shubat-Enlil and others) go their own ways; no one of them leads, and the map leaves them unfilled."
+  owners:
+    babylonia: [SY-DY, IQ-AN~euphrates]
+    none: [SY-HA, SY-RA]
+
+# ---- Hyksos, Sealand, Hittites and Mitanni, 1750–1450 BCE
+- date: "c. -1732"
+  note: "After the revolts of the south against Samsu-iluna (1749–1712 BCE), Babylon gives up Ur, Uruk and Larsa; the First Sealand dynasty of Ilum-ma-ili rules the far south and the marshes."
+  owners:
+    sealand: [IQ-DQ, IQ-MU, IQ-BA]
+- date: "c. -1721"
+  note: "Ilum-ma-ili of the Sealand takes Nippur in Samsu-iluna's 29th year."
+  owners:
+    sealand: [IQ-QA]
+- date: "c. -1720"
+  note: "As Babylon's hold weakens, the kingdom of Hana, ruled from Terqa, takes over the land of Mari: the lower Khabur and the middle Euphrates."
+  owners:
+    hana: [SY-DY]
+    none: [IQ-AN~euphrates]
+- date: "c. -1700"
+  note: "About 1700 BCE. Kanesh, which Anitta of Kussara had made his capital, is destroyed, and the trade of Assur with Anatolia ends. In the north-west, Troy VI, the citadel of Wilusa, is built."
+  owners:
+    none: [TR-38]
+    wilusa: [TR-17!]
+- date: "c. -1650"
+  note: "About 1650 BCE (Shaw). The Hyksos, rulers of Asiatic origin at Avaris in the eastern Delta (the 15th Dynasty), take Memphis and rule Lower and Middle Egypt as far south as Cusae; Theban kings (the 16th and 17th Dynasties) hold Upper Egypt from Cusae to Elephantine. The oases are lost to both."
+  owners:
+    hyksos: [EG-ALX, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-KB, EG-KFS, EG-MN, EG-MNF, EG-PTS, EG-SHR, EG-SUZ]
+    none: [EG-WAD~oases]
+- date: "c. -1650"
+  note: "About 1650 BCE. Hattusili I rules from Hattusa: the Hittite Old Kingdom holds the land within the bend of the Halys (Kızılırmak) and the Lower Land to the south. In the west his annals name Arzawa, a kingdom around Apasa (Ephesus) and the valleys of the Cayster and the Maeander."
+  owners:
+    hittites: [TR-19, TR-66, TR-71, TR-40, TR-06, TR-18, TR-05, TR-60, TR-58, TR-38, TR-50, TR-68, TR-51, TR-42, TR-70]
+    arzawa: [TR-35, TR-09]
+- date: "c. -1550"
+  note: "About 1550 BCE. Mitanni, a Hurrian kingdom ruled from Washukanni, takes shape in the plains of the Khabur and the Balikh and the hills of Tur Abdin."
+  owners:
+    mitanni: [SY-HA, SY-RA, TR-63, TR-47]
+- date: "c. -1530"
+  note: "Ahmose I (1550–1525 BCE), founder of the New Kingdom, takes Avaris and drives the Hyksos out of Egypt; the siege of Sharuhen in southern Canaan follows. The oases are Egyptian again."
+  owners:
+    ancient-egypt: [EG-ALX, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-KB, EG-KFS, EG-MN, EG-MNF, EG-PTS, EG-SHR, EG-SUZ, EG-WAD~oases]
+- date: "c. -1524"
+  note: "About 1524 BCE. Parshatatar of Mitanni backs a revolt in Aleppo and annexes it, ending Yamhad; Idrimi, son of the last king, later rules Aleppo's land from Alalakh as Mitanni's vassal (c. 1517 BCE). Yamhad had been re-established in a smaller form after the Hittite king Mursili I sacked Aleppo (c. 1600 BCE) on his way to Babylon; the Hittites did not hold it, and the map keeps Yamhad through that sack. Carchemish and the lands of Nuhashshe around Hama follow Mitanni too."
+  owners:
+    mitanni: [SY-HL, SY-ID, TR-31, TR-79, TR-27, SY-HM]
+- date: "c. -1500"
+  note: "About 1500 BCE. Kizzuwatna in Cilicia is an independent kingdom under Isputahsu, who makes a treaty with the Hittite king Telipinu."
+  owners:
+    kizzuwatna: [TR-01, TR-33, TR-80]
+- date: "c. -1475"
+  note: "Ulamburiash, brother of the Kassite king of Babylon, Kashtiliash III, conquers the Sealand; all of Babylonia is united under the Kassite dynasty. Dilmun comes under Babylon too: letters of about 1370 BCE name a Kassite governor of Dilmun."
+  owners:
+    babylonia: [IQ-DQ, IQ-MU, IQ-BA, IQ-QA, BH-13, BH-14, BH-15, BH-16, BH-17]
+
+# ---- Egypt's empire, Hatti and Assyria, 1457–1200 BCE
+- date: "-1457"
+  note: "Thutmose III (1479–1425 BCE) defeats the coalition of the king of Kadesh at Megiddo in his 23rd year and takes the city after a siege. The kings of Canaan become his vassals, with Egyptian garrisons and governors and Gaza as the seat of the province; forts along the Ways of Horus guard the road across northern Sinai. The small vassal city-states are drawn inside Egypt's fill."
+  owners:
+    ancient-egypt: [IL-D, IL-HA, IL-JM, IL-M, IL-TA, IL-Z, PS-GZZ, PS-WBK, JO-IR, JO-AJ, JO-JA, JO-BA, SY-QU, SYR-5261, SY-DR, LB-JA, LB-NA, EG-SIN]
+- date: "c. -1450"
+  note: "In the campaigns that follow, Thutmose III takes the Lebanese coast as far as Ullaza and Sumur and the land of Upe around Damascus, with Kumidi in the Beqaa as an Egyptian seat."
+  owners:
+    ancient-egypt: [LB-JL, LB-BA, LB-AS, LB-BI, SY-TA, SY-DI, SY-RD]
+- date: "c. -1450"
+  note: "About 1450 BCE. Mitanni at its height under Saustatar: it takes the kingdom of Hana on the middle Euphrates, Nineveh and Arrapha (Kirkuk), whose archives at Nuzi show it as a Mitannian vassal, and sacks Assur, which stays a tributary city-state."
+  owners:
+    mitanni: [SY-DY, IQ-NI, IQ-TS]
+- date: "c. -1400"
+  note: "About 1400 BCE. Tudhaliya I wins Kizzuwatna from Mitanni by a treaty with its king Sunassura, and it becomes part of the Hittite kingdom, which now reaches the sea in Cilicia."
+  owners:
+    hittites: [TR-01, TR-33, TR-80]
+- date: "c. -1400"
+  note: "About 1400 BCE. Alashiya, the copper kingdom of Cyprus, appears in Hittite texts; in the Amarna letters (about 1350 BCE) its king writes to the pharaoh as a brother. Whether one king ruled the whole island is debated; the map gives Alashiya all of Cyprus."
+  owners:
+    alashiya: [CY-01, CY-02, CY-03, CY-04, CY-05, CYN+00?, ESB-5132, WSB-5133]
+- date: "c. -1350"
+  note: "About 1350 BCE. Abdi-Ashirta and his son Aziru build the kingdom of Amurru between the Orontes and the sea, taking Sumur from Egypt, as the Amarna letters of Rib-Hadda of Byblos tell."
+  owners:
+    amurru: [SY-TA, LB-AS]
+- date: "c. -1340"
+  note: "Suppiluliuma I's “one-year campaign” (about 1340 BCE): the Hittites sack Washukanni and take Mitanni's lands west of the Euphrates (Aleppo, Mukish, Nuhashshe), with Isuwa in the north. Qatna is destroyed and Kadesh goes over to Hatti. Ugarit and Amurru become Hittite vassals and keep their kings."
+  owners:
+    hittites: [SY-HL, SY-ID, SY-HM, TR-31, TR-79, SY-HI~homs, TR-46, TR-02, TR-44, TR-23]
+- date: "c. -1340"
+  note: "With Mitanni broken, Ashur-uballit I of Assyria (c. 1364–1328 BCE) takes Nineveh, Arbela and Arrapha, whose capital Nuzi is destroyed in these years."
+  owners:
+    assyria: [IQ-NI, IQ-AR, IQ-TS]
+- date: "c. -1327"
+  note: "Carchemish falls to Suppiluliuma after a siege; his son Piyassili (Sharri-Kushuh) rules it as the Hittite viceroy of northern Syria."
+  owners:
+    hittites: [TR-27]
+- date: "c. -1318"
+  note: "Mursili II (c. 1321–1295 BCE) conquers Arzawa in his third and fourth years and deports its people. Its lands go to vassal kings: Mira, with Apasa, under Mashhuiluwa, and the Seha River Land under Manapa-Tarhunta."
+  owners:
+    mira: [TR-35, TR-09, TR-20]
+    seha-river-land: [TR-45]
+- date: "c. -1272"
+  note: "Shalmaneser I of Assyria (1273–1244 BCE) defeats Shattuara of Hanigalbat and his Hittite allies in his second year and annexes what is left of Mitanni, from Taidu to the Euphrates at Carchemish, which becomes the line between Assyria and Hatti."
+  owners:
+    assyria: [SY-HA, SY-RA, TR-63, TR-47, SY-DY]
+- date: "c. -1225"
+  note: "Tukulti-Ninurta I of Assyria (1243–1207 BCE) defeats the Kassite king Kashtiliash IV, takes Babylon and rules Babylonia through governors."
+  owners:
+    assyria: [IQ-BB, IQ-BG, IQ-DI, IQ-QA, IQ-DQ, IQ-MU, IQ-BA, IQ-WA, IQ-MA]
+- date: "c. -1216"
+  note: "The Babylonian nobles rise against Assyria and put Adad-shuma-usur (c. 1216–1187 BCE) on the throne; the Kassite kingdom is restored. He is king in the south (Nippur, Uruk) for some years before he holds Babylon itself."
+  owners:
+    babylonia: [IQ-BB, IQ-BG, IQ-DI, IQ-QA, IQ-DQ, IQ-MU, IQ-BA, IQ-WA, IQ-MA]

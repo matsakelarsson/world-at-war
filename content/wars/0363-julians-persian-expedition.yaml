@@ -1,0 +1,114 @@
+id: julians-persian-expedition
+name: Julian’s Persian expedition
+start: "363-03"
+end: "363-07"
+tier: B
+summary: The invasion of the Sasanian Empire led by the emperor Julian in 363, which ended in his death and a peace that gave Persia Nisibis and the lands beyond the Tigris. Julian marched from Antioch in March with perhaps 65,000 men and a large river fleet, sent a second army to the upper Tigris and went down the Euphrates, taking fortresses on the way. He defeated the Persians before Ctesiphon but did not besiege the city. He burned his fleet, turned north along the Tigris under constant attack from Shapur II’s army, and was mortally wounded in a skirmish near Samarra on 26 June. His successor Jovian, to save the army, agreed to a thirty-year peace giving up five districts east of the Tigris, Nisibis and Singara.
+countries: [iq, tr, sy]
+sides:
+  - id: rom
+    name: Roman Empire
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: sas
+    name: Sasanian Empire
+    polities: [sasanian-empire]
+    ink: orange
+    moves: Sasanian moves
+    success: Sasanian success
+notes:
+  - The historian Ammianus Marcellinus served in the campaign and wrote the main account (books 23–25); Zosimus and Libanius add details. The size of Julian’s army is uncertain; ancient figures run from 65,000 to 95,000 men in both armies.
+sources:
+  - title: Julian's Persian expedition (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Julian%27s_Persian_expedition
+  - title: Battle of Ctesiphon (363) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Ctesiphon_(363)
+  - title: Battle of Samarra (363) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Samarra_(363)
+  - title: Jovian (emperor) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jovian_(emperor)
+  - title: Ammianus Marcellinus, Res Gestae, books 23–25
+  - title: "Geoffrey Greatrex and Samuel N. C. Lieu, The Roman Eastern Frontier and the Persian Wars, Part II: AD 363–630 (Routledge, 2002)"
+steps:
+  - title: Down the Euphrates to Ctesiphon
+    date: March–June 363
+    when: "363-03"
+    borders: "363-05"
+    countries: [sy, iq, tr]
+    body:
+      - "Julian set out from Antioch on 5 March 363. At Carrhae he sent his kinsman Procopius and Sebastianus with perhaps 30,000 men towards the upper Tigris, to join the Armenian king Arsaces II, while he led the main army down the Euphrates with a fleet of over a thousand boats carrying supplies. The army took Anatha, Pirisabora and Maiozamalcha, and dug out old canals to bring the fleet across to the Tigris."
+      - "Near the end of May Julian’s troops crossed the Tigris by night and defeated a Persian army before Ctesiphon. But the capital was strongly held, Shapur II was approaching with his main army and the northern army had not come. Julian burned most of his fleet, which could not be towed upstream, and turned north up the Tigris."
+    facts:
+      - [Start of the campaign, "5 March 363, Antioch"]
+      - [Battle of Ctesiphon, "May 363, Roman victory"]
+      - [Sasanian king, "Shapur II (309–379)"]
+    markers:
+      - kind: event
+        side: rom
+        name: Carrhae
+        date: March 363
+        text: Julian divided his forces here, sending a second army towards the Tigris.
+        lonlat: [39.03, 36.87]
+      - kind: taken
+        side: rom
+        name: Pirisabora
+        date: May 363
+        text: The fortress on the Euphrates surrendered after a short siege and was burned.
+        lonlat: [43.55, 33.38]
+        lp: l
+      - kind: battle
+        side: rom
+        name: Battle of Ctesiphon
+        date: May 363
+        text: The Romans crossed the Tigris and drove the Persians back into the city, but did not attempt a siege.
+        lonlat: [44.58, 33.09]
+    arrows:
+      - side: rom
+        label: Julian
+        via: [[36.16, 36.2], [37.6, 36.5], [39.0, 36.85], [39.9, 35.9], [40.5, 35.0], [41.9, 34.4], [43.5, 33.4], [44.5, 33.12]]
+      - side: rom
+        label: Procopius and Sebastianus
+        via: [[39.1, 36.95], [40.5, 37.2], [41.5, 37.0]]
+  - title: Samarra and the peace of Jovian
+    date: June–July 363
+    when: "363-06"
+    borders: "363-07"
+    countries: [iq, tr]
+    body:
+      - "On the march north the army was short of food, harried day after day by Persian cavalry and elephants, and fought a battle at Maranga. On 26 June, near Samarra, Julian rushed into a skirmish without his armour and was struck by a spear; he died that night. The officers chose Jovian, commander of the guard, as emperor."
+      - "With the army trapped on the east bank of the Tigris and running out of food, Jovian accepted Shapur’s terms: a thirty-year peace, five districts east of the Tigris, the fortresses of Nisibis, Singara and Castra Maurorum, and a promise not to help Armenia. The people of Nisibis, who had resisted three Persian sieges, were made to leave their city. The line then drawn lasted, with few changes, until the Arab conquests."
+    facts:
+      - [Death of Julian, "26 June 363, near Samarra"]
+      - [Peace of Jovian, "July 363, for thirty years"]
+      - [Ceded to Persia, "five districts beyond the Tigris, Nisibis, Singara"]
+    markers:
+      - kind: battle
+        side: sas
+        name: Battle of Samarra
+        date: 26 June 363
+        text: Julian was mortally wounded in a skirmish with the Persian rearguard.
+        lonlat: [43.87, 34.2]
+      - kind: treaty
+        side: sas
+        name: Peace of Jovian
+        date: July 363
+        text: Jovian gave up Nisibis and the lands beyond the Tigris to bring the army home.
+        lonlat: [43.6, 34.6]
+        lp: l
+      - kind: event
+        side: sas
+        name: Nisibis
+        date: "363"
+        text: The city passed to Persia, and its people were moved to Amida and other Roman cities.
+        lonlat: [41.22, 37.07]
+    arrows:
+      - side: rom
+        label: Retreat
+        via: [[44.5, 33.2], [44.2, 33.7], [43.9, 34.15], [43.6, 34.7]]
+    areas:
+      - style: lost
+        side: rom
+        label: Given up by Rome in 363 (approximate)
+        atoms: [TR-47, TR-73, TR-56, TR-72, TR-13, IQ-DA]

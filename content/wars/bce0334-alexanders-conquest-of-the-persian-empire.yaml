@@ -1,0 +1,391 @@
+id: alexanders-conquest-of-the-persian-empire
+name: Alexander’s conquest of the Persian Empire
+start: "-334-05"
+end: "-330-07"
+tier: A
+summary: The invasion of the Achaemenid Persian Empire by Alexander III of Macedon, which in four years brought the largest empire yet known under Macedonian rule. Alexander crossed into Asia in 334 BCE with about 37,000 men, beat the Persian satraps at the Granicus and took the Greek cities of Asia Minor. In 333 BCE he defeated King Darius III at Issus. He took Tyre after a seven-month siege and Gaza, and was accepted in Egypt, where he founded Alexandria. In 331 BCE he defeated Darius again at Gaugamela, then took Babylon, Susa and Persepolis, whose palace was burned. Darius, fleeing east, was killed by his own nobles in 330 BCE. Alexander went on to conquer the eastern satrapies and the Indus valley and died at Babylon in 323 BCE.
+countries: [tr, sy, lb, il, ps, jo, eg, iq, ir, gr]
+sides:
+  - id: mac
+    name: Macedon and the League of Corinth
+    polities: [macedon]
+    ink: blue
+    moves: Macedonian moves
+    success: Macedonian success
+  - id: per
+    name: Achaemenid Empire
+    polities: [achaemenid-empire]
+    ink: red
+    moves: Persian moves
+    success: Persian success
+notes:
+  - The main sources are Arrian’s Anabasis, written in the 2nd century from the memoirs of Ptolemy and Aristobulus, who served with Alexander, and Diodorus, Plutarch, Quintus Curtius and Justin. Their figures for the Persian armies, up to a million men at Gaugamela, are far too high; modern estimates vary widely.
+  - The date of Gaugamela, 1 October 331 BCE, is fixed by a lunar eclipse eleven days before, recorded in a Babylonian astronomical diary. The sites of Thapsacus and the Persian Gate are uncertain.
+sources:
+  - title: Wars of Alexander the Great (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Wars_of_Alexander_the_Great
+  - title: Battle of the Granicus (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Granicus
+  - title: Battle of Issus (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Issus
+  - title: Siege of Tyre (332 BC) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Tyre_(332_BC)
+  - title: Siege of Gaza (332 BC) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Gaza_(332_BC)
+  - title: Battle of Gaugamela (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Gaugamela
+  - title: Battle of the Persian Gate (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Persian_Gate
+  - title: "A. B. Bosworth, Conquest and Empire: The Reign of Alexander the Great (Cambridge University Press, 1988)"
+  - title: "Pierre Briant, From Cyrus to Alexander: A History of the Persian Empire (Eisenbrauns, 2002)"
+  - title: Arrian, Anabasis of Alexander, books 1–3
+steps:
+  - title: The crossing and the Granicus
+    date: 334 BCE
+    when: "-334"
+    borders: "-334-05"
+    countries: [tr, gr]
+    body:
+      - "Alexander became king of Macedon in 336 BCE, when his father Philip II was murdered while preparing a war on Persia, and he took over Philip’s plans. In spring 334 BCE he crossed the Hellespont with about 32,000 foot and 5,000 horse, Macedonians and Greek allies of the League of Corinth, leaving Antipater to hold Macedon. The satraps of western Asia Minor, with Greek mercenaries, waited for him on the river Granicus. Memnon of Rhodes, their mercenary general, had advised them to burn the land and avoid battle."
+      - "In May Alexander led his cavalry across the river and up the steep bank. In the melee he was nearly killed, saved by his officer Cleitus. The Persian cavalry broke, and the Greek mercenaries, left standing, were cut down or enslaved as traitors to the Greek cause. Sardis surrendered without a fight. Alexander took Ephesus and Miletus and in the autumn besieged Halicarnassus, where Memnon held out in the citadels and then withdrew by sea."
+    facts:
+      - [Battle of the Granicus, "May 334 BCE, Macedonian victory"]
+      - [Alexander’s army, "about 32,000 foot and 5,000 horse"]
+      - [Persian king, "Darius III (336–330 BCE)"]
+    markers:
+      - kind: event
+        side: mac
+        name: Crossing of the Hellespont
+        date: spring 334 BCE
+        text: The army crossed from Sestos to Abydos; Alexander visited Troy and sacrificed at the tomb of Achilles.
+        lonlat: [26.4, 40.19]
+        lp: l
+      - kind: battle
+        side: mac
+        name: Battle of the Granicus
+        date: May 334 BCE
+        text: Alexander’s cavalry charged across the river and routed the satraps’ army.
+        lonlat: [27.25, 40.22]
+      - kind: taken
+        side: mac
+        name: Sardis
+        date: 334 BCE
+        text: The capital of the satrapy of Lydia was surrendered by its commander Mithrenes.
+        lonlat: [28.04, 38.49]
+      - kind: siege
+        side: mac
+        name: Siege of Miletus
+        date: summer 334 BCE
+        text: The city was stormed while the Greek fleet kept the larger Persian fleet away.
+        lonlat: [27.28, 37.53]
+        lp: l
+      - kind: siege
+        side: mac
+        name: Siege of Halicarnassus
+        date: autumn 334 BCE
+        text: The city fell after a hard siege, but Persian troops held its citadels into 333 BCE. Alexander restored Ada as queen of Caria.
+        lonlat: [27.42, 37.04]
+        lp: l
+    arrows:
+      - side: mac
+        label: Alexander
+        phase: 1
+        via: [[26.4, 40.19], [26.9, 40.25], [27.22, 40.22]]
+      - side: mac
+        phase: 2
+        via: [[27.35, 40.1], [27.8, 39.3], [28.0, 38.55], [27.4, 37.98], [27.3, 37.56], [27.42, 37.08]]
+    areas:
+      - style: gained
+        side: mac
+        label: Taken by Alexander, 334 BCE (approximate)
+        atoms: [TR-17!, TR-10, TR-16, TR-45, TR-35, TR-09, TR-48]
+  - title: Gordion and Issus
+    date: 333 BCE
+    when: "-333"
+    borders: "-333-11"
+    countries: [tr, sy]
+    body:
+      - "Through the winter Alexander marched along the coasts of Lycia and Pamphylia, taking their cities, and then north through Pisidia to Gordion, where Parmenion joined him. There, according to the story, he cut the knot that whoever untied was to rule Asia. Memnon’s fleet meanwhile carried the war into the Aegean, but his death in 333 BCE ended the threat to Greece. Alexander crossed the Taurus by the Cilician Gates and fell ill at Tarsus."
+      - "Darius III gathered a large army in Babylonia and marched into Syria. While Alexander moved south along the coast, Darius crossed the Amanus mountains behind him and came down to Issus, cutting his communications. Alexander turned back and in November attacked him on the river Pinarus. His cavalry broke the Persian left, and Darius fled from his chariot; his mother, wife and daughters were captured in the camp. Parmenion took the Persian baggage and treasure left at Damascus."
+    facts:
+      - [Gordion, "spring 333 BCE"]
+      - [Battle of Issus, "November 333 BCE, Macedonian victory"]
+      - [Captured, "Darius’s mother Sisygambis, his wife and daughters"]
+    markers:
+      - kind: event
+        side: mac
+        name: Gordion
+        date: spring 333 BCE
+        text: The old Phrygian capital, where Alexander is said to have cut the Gordian knot.
+        lonlat: [31.99, 39.65]
+      - kind: event
+        side: mac
+        name: Cilician Gates
+        date: summer 333 BCE
+        text: The pass through the Taurus was abandoned by its defenders, and Alexander reached Tarsus before the Persians could burn it.
+        lonlat: [34.78, 37.28]
+      - kind: battle
+        side: mac
+        name: Battle of Issus
+        date: November 333 BCE
+        text: On the narrow plain between the sea and the mountains, Alexander’s charge broke the Persian line and Darius fled.
+        lonlat: [36.22, 36.8]
+      - kind: taken
+        side: mac
+        name: Damascus
+        date: late 333 BCE
+        text: Parmenion seized the royal treasure and baggage that Darius had sent there.
+        lonlat: [36.3, 33.51]
+    arrows:
+      - side: mac
+        label: Alexander
+        phase: 1
+        via: [[27.42, 37.04], [29.1, 36.6], [30.6, 36.9], [30.9, 37.6], [31.3, 38.6], [31.95, 39.6]]
+      - side: mac
+        phase: 2
+        via: [[32.0, 39.65], [32.85, 39.9], [34.2, 38.5], [34.78, 37.32], [34.9, 36.95], [35.9, 36.9], [36.17, 36.6]]
+      - side: per
+        label: Darius III
+        phase: 3
+        via: [[37.0, 36.4], [36.6, 36.9], [36.3, 36.95], [36.24, 36.84]]
+      - side: mac
+        phase: 3
+        via: [[36.17, 36.58], [36.2, 36.72]]
+  - title: Tyre and Gaza
+    date: 332 BCE
+    when: "-332"
+    borders: "-332-08"
+    countries: [sy, lb, il, ps]
+    body:
+      - "Instead of pursuing Darius, Alexander went south to take the Phoenician ports and deprive the Persian fleet of its bases. At Marathus he received a letter from Darius asking for his family back and offering friendship; Byblos and Sidon opened their gates. Tyre, on an island off the coast, offered submission but refused to let him enter. Alexander besieged it from January 332 BCE, building a causeway from the mainland while the Tyrians destroyed his works with fire ships."
+      - "When the Phoenician and Cypriot fleets left the Persians and joined him, Alexander could attack from the sea, and in July or August the city was stormed. Arrian says 8,000 Tyrians were killed and 30,000 sold into slavery. Gaza, held by the eunuch Batis, fell after a siege of two months in the autumn. Darius offered all land west of the Euphrates and a large ransom; according to the story, Parmenion said he would accept if he were Alexander, and Alexander replied that so would he, if he were Parmenion."
+    facts:
+      - [Siege of Tyre, "January–July or August 332 BCE"]
+      - [Siege of Gaza, "September–November 332 BCE"]
+      - [Darius’s offer, "the land west of the Euphrates and 10,000 talents"]
+    markers:
+      - kind: event
+        name: Marathus
+        date: 333–332 BCE
+        text: Alexander received Darius’s first letter here and refused his terms.
+        lonlat: [35.9, 34.9]
+        lp: l
+      - kind: taken
+        side: mac
+        name: Sidon
+        date: 332 BCE
+        text: The city opened its gates, and Alexander made a new king there.
+        lonlat: [35.37, 33.56]
+        lp: l
+      - kind: siege
+        side: mac
+        name: Siege of Tyre
+        date: January–August 332 BCE
+        text: The causeway Alexander built to the island city turned it into the peninsula it is today.
+        lonlat: [35.2, 33.27]
+        lp: l
+      - kind: siege
+        side: mac
+        name: Siege of Gaza
+        date: autumn 332 BCE
+        text: The fortress on its mound held out for two months; Alexander was wounded in the shoulder.
+        lonlat: [34.45, 31.5]
+        lp: l
+    arrows:
+      - side: mac
+        label: Alexander
+        phase: 1
+        via: [[36.2, 36.75], [36.0, 35.6], [35.92, 34.95], [35.6, 34.1], [35.37, 33.6], [35.23, 33.3]]
+      - side: mac
+        phase: 2
+        via: [[35.22, 33.22], [34.95, 32.5], [34.7, 31.9], [34.48, 31.54]]
+  - title: Egypt
+    date: 332–331 BCE
+    when: "-332"
+    borders: "-331-04"
+    countries: [eg]
+    body:
+      - "Egypt, which had won back its independence from Persia between 404 and 343 BCE, gave no resistance. At Pelusium the satrap Mazaces surrendered in late 332 BCE, and Alexander went on to Memphis, where he sacrificed to the Egyptian gods; later tradition says he was crowned pharaoh."
+      - "Early in 331 BCE he sailed down the western branch of the Nile and marked out a new city on the coast, Alexandria. He then travelled along the coast to Paraetonium and through the desert to the oracle of Amun at Siwa, which greeted him as son of the god. He returned to Memphis, organised the government of Egypt and set out again for Asia in the spring."
+    facts:
+      - [Surrender of Egypt, "late 332 BCE"]
+      - [Foundation of Alexandria, "early 331 BCE"]
+      - [Oracle of Amun at Siwa, "winter 332–331 BCE"]
+    markers:
+      - kind: taken
+        side: mac
+        name: Pelusium
+        date: late 332 BCE
+        text: The satrap Mazaces surrendered Egypt without a fight.
+        lonlat: [32.57, 31.04]
+      - kind: event
+        side: mac
+        name: Memphis
+        date: 332–331 BCE
+        text: The old capital of Egypt, where Alexander sacrificed to Apis and held games.
+        lonlat: [31.25, 29.85]
+      - kind: event
+        side: mac
+        name: Alexandria
+        date: early 331 BCE
+        text: Alexander laid out the city that became the capital of the Ptolemies and one of the great cities of the ancient world.
+        lonlat: [29.92, 31.2]
+        lp: l
+      - kind: event
+        side: mac
+        name: Siwa
+        date: 331 BCE
+        text: The priests of the oracle of Amun greeted Alexander as son of the god.
+        lonlat: [25.52, 29.2]
+    arrows:
+      - side: mac
+        label: Alexander
+        phase: 1
+        via: [[34.45, 31.5], [33.5, 31.15], [32.57, 31.04], [31.7, 30.5], [31.27, 29.9]]
+      - side: mac
+        phase: 2
+        via: [[31.2, 29.95], [30.6, 30.6], [29.95, 31.17]]
+      - side: mac
+        phase: 3
+        via: [[29.88, 31.2], [28.5, 31.0], [27.24, 31.33], [26.4, 30.3], [25.55, 29.25]]
+    areas:
+      - style: gained
+        side: mac
+        label: Surrendered to Alexander, 332 BCE
+        atoms: [EG-ALX, EG-BH, EG-KFS, EG-GH, EG-MNF, EG-DK, EG-DT, EG-SHR, EG-KB, EG-C, EG-GZ, EG-FYM, EG-BNS, EG-MN, EG-AST, EG-SHG, EG-KN, EG-LX, EG-ASN, EG-PTS, EG-IS]
+  - title: Gaugamela
+    date: 331 BCE
+    when: "-331"
+    borders: "-331-10-01"
+    countries: [sy, iq, tr]
+    body:
+      - "Alexander marched north from Tyre through Syria and crossed the Euphrates at Thapsacus in summer 331 BCE. Instead of heading straight for Babylon down the river, he turned north-east across upper Mesopotamia and crossed the Tigris unopposed. Darius had gathered the forces of the eastern satrapies, with scythed chariots and Indian elephants, on a plain near Gaugamela, east of the Tigris, which he had levelled for his chariots."
+      - "On 1 October Alexander, heavily outnumbered, advanced obliquely to his right, drawing the Persian left after him until a gap opened in the line. He led his Companion cavalry into it, straight towards Darius, who fled. On the Macedonian left Parmenion held out against the Persian right until the rout spread. Darius escaped by way of Arbela to Ecbatana in Media."
+    facts:
+      - [Battle of Gaugamela, "1 October 331 BCE, Macedonian victory"]
+      - [Alexander’s army, "about 40,000 foot and 7,000 horse"]
+      - [Lunar eclipse, "20 September 331 BCE"]
+    markers:
+      - kind: event
+        side: mac
+        name: Thapsacus
+        date: summer 331 BCE
+        text: The army crossed the Euphrates on bridges here; the site of the town is uncertain.
+        lonlat: [38.2, 36.0]
+      - kind: battle
+        side: mac
+        name: Battle of Gaugamela
+        date: 1 October 331 BCE
+        text: Alexander’s charge through a gap in the Persian line decided the battle; Darius fled.
+        lonlat: [43.45, 36.6]
+      - kind: event
+        side: per
+        name: Arbela
+        date: October 331 BCE
+        text: Darius passed through the city in his flight; the Macedonians took his baggage and treasure there.
+        lonlat: [44.01, 36.19]
+    arrows:
+      - side: mac
+        label: Alexander
+        phase: 1
+        via: [[35.25, 33.35], [36.3, 33.7], [36.75, 34.75], [37.0, 35.9], [38.2, 36.0], [39.5, 36.8], [41.2, 36.9], [42.8, 36.55], [43.38, 36.6]]
+      - side: per
+        label: Darius III
+        phase: 1
+        via: [[44.42, 32.6], [44.3, 34.5], [44.0, 36.1], [43.55, 36.55]]
+      - side: per
+        phase: 2
+        via: [[43.55, 36.6], [44.0, 36.2], [46.0, 35.5], [48.4, 34.8]]
+  - title: Babylon, Susa and Persepolis
+    date: 331–330 BCE
+    when: "-331"
+    borders: "-330-01"
+    countries: [iq, ir]
+    body:
+      - "Babylon surrendered in October 331 BCE; its governor Mazaeus, who had commanded the Persian right at Gaugamela, was kept on as satrap, and Alexander honoured the Babylonian gods. At Susa in December he took over the royal treasury, said to hold 50,000 talents of silver. He then forced his way into Persis, the homeland of the dynasty, where the satrap Ariobarzanes blocked the pass called the Persian Gate; guided by prisoners, part of the army went round by mountain paths and took the defenders from behind."
+      - "In January 330 BCE Alexander entered Persepolis, the ceremonial capital, let his troops plunder the city and carried off its treasure. In spring the great palace was burned, by design as revenge for the burning of Athens in 480 BCE, or, as later writers tell it, at the urging of a courtesan after a drinking party."
+    facts:
+      - [Babylon, "surrendered October 331 BCE"]
+      - [Susa, "December 331 BCE"]
+      - [Persepolis, "taken January 330 BCE, palace burned spring 330 BCE"]
+    markers:
+      - kind: taken
+        side: mac
+        name: Babylon
+        date: October 331 BCE
+        text: The city opened its gates, and Mazaeus was made satrap.
+        lonlat: [44.42, 32.54]
+        lp: l
+      - kind: taken
+        side: mac
+        name: Susa
+        date: December 331 BCE
+        text: The satrap Abulites handed over the city and its treasure.
+        lonlat: [48.25, 32.19]
+      - kind: battle
+        side: mac
+        name: Persian Gate
+        date: January 330 BCE
+        text: Ariobarzanes’s men were surrounded in the pass and killed; its site in the Zagros is debated.
+        lonlat: [51.65, 30.65]
+        lp: l
+      - kind: taken
+        side: mac
+        name: Persepolis
+        date: January 330 BCE
+        text: The ceremonial capital of the Achaemenids was plundered, and its palace burned months later.
+        lonlat: [52.89, 29.93]
+    arrows:
+      - side: mac
+        label: Alexander
+        phase: 1
+        via: [[43.45, 36.5], [44.3, 34.5], [44.42, 32.6]]
+      - side: mac
+        phase: 2
+        via: [[44.5, 32.5], [46.5, 32.3], [48.2, 32.2]]
+      - side: mac
+        phase: 3
+        via: [[48.3, 32.1], [50.0, 31.3], [51.65, 30.68], [52.85, 29.96]]
+  - title: The death of Darius
+    date: 330 BCE
+    when: "-330"
+    borders: "-330-07"
+    countries: [ir, iq]
+    body:
+      - "In late spring 330 BCE Alexander marched north to Ecbatana, where Darius had spent the winter. Darius fled east before him, and Alexander sent home the Greek allies of the League of Corinth: the war of revenge was over, and the war for the empire went on with Macedonians and paid troops. He chased Darius through the Caspian Gates at great speed, but in July, near Hecatompylos, the king’s own nobles, led by Bessus, satrap of Bactria, stabbed him and left him to die. Alexander sent his body to Persepolis for a royal burial."
+      - "Alexander now presented himself as Darius’s heir and began to adopt Persian court dress and ceremony. Bessus, who had taken the title Artaxerxes V, was caught in 329 BCE. The campaigns in Bactria and Sogdiana and the invasion of the Indus valley followed until 325 BCE. Alexander died at Babylon in June 323 BCE, aged 32, and his generals fought over his empire in the Wars of the Diadochi."
+    facts:
+      - [Death of Darius III, "July 330 BCE"]
+      - [Death of Alexander, "June 323 BCE, Babylon"]
+      - [Empire at his death, "from Macedon and Egypt to the Indus"]
+    markers:
+      - kind: taken
+        side: mac
+        name: Ecbatana
+        date: June 330 BCE
+        text: The capital of Media fell without a fight; Alexander left Parmenion there with the treasure.
+        lonlat: [48.51, 34.8]
+      - kind: event
+        name: Caspian Gates
+        date: July 330 BCE
+        text: Alexander pursued Darius through the pass east of Rhagae.
+        lonlat: [52.07, 35.38]
+        lp: t
+      - kind: event
+        side: per
+        name: Death of Darius III
+        date: July 330 BCE
+        text: The last Achaemenid king was killed by Bessus and his fellow conspirators before Alexander could reach him.
+        lonlat: [54.35, 36.1]
+    arrows:
+      - side: mac
+        label: Alexander
+        phase: 1
+        via: [[52.89, 29.93], [51.7, 32.6], [48.6, 34.7]]
+      - side: mac
+        phase: 2
+        via: [[48.65, 34.85], [51.4, 35.6], [52.07, 35.42], [54.25, 36.1]]
+      - side: per
+        label: Darius III
+        phase: 1
+        via: [[48.5, 34.9], [51.3, 35.65], [53.0, 35.6], [54.3, 36.05]]

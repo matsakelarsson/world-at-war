@@ -1,0 +1,71 @@
+id: tukulti-ninurta-war-with-babylon
+name: Tukulti-Ninurta I’s war with Babylon
+start: "c. -1225"
+end: "c. -1216"
+tier: B
+summary: The war in which Tukulti-Ninurta I of Assyria defeated the Kassite king of Babylon, Kashtiliash IV, around 1225 BCE, took him to Assyria in chains, pulled down the walls of Babylon and carried off the statue of Marduk. For some seven years Assyria ruled Babylonia through governors and client kings, while Elam raided the land; then the Babylonian nobles rose and put Adad-shuma-usur, a Kassite, on the throne, and Assyrian rule ended. Tukulti-Ninurta celebrated the war in a long epic, took the old title “king of Sumer and Akkad”, and was later murdered by his own son.
+countries: [iq]
+sides:
+  - id: as
+    name: Assyria
+    polities: [assyria]
+    ink: red
+    moves: Assyrian moves
+    success: Assyrian success
+  - id: bab
+    name: Kassite Babylonia
+    polities: [babylonia]
+    ink: green
+    moves: Babylonian moves
+    success: Babylonian success
+notes:
+  - Dates follow the middle chronology (Tukulti-Ninurta I c. 1243–1207 BCE) and are approximate. Most of the story comes from the Assyrian side, the Tukulti-Ninurta Epic and the king’s inscriptions, and from later Babylonian chronicles.
+sources:
+  - title: Tukulti-Ninurta I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tukulti-Ninurta_I
+  - title: Kashtiliash IV (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kashtiliash_IV
+  - title: "Peter Machinist, Literature as Politics: The Tukulti-Ninurta Epic and the Bible, Catholic Biblical Quarterly 38 (1976)"
+  - title: "Amélie Kuhrt, The Ancient Near East, c. 3000–330 BC (1995)"
+steps:
+  - title: The fall of Babylon to Assyria
+    date: c. 1225–1216 BCE
+    when: "-1225"
+    borders: "-1225"
+    countries: [iq]
+    body:
+      - Tukulti-Ninurta I inherited from his father Shalmaneser I a kingdom that reached from the Zagros to the Euphrates. After border quarrels with Kassite Babylonia, he invaded it around 1225 BCE. His epic accuses Kashtiliash IV of breaking his oath and tells how the Babylonian king fled from battle; in the end he was captured, and Tukulti-Ninurta wrote that he “trod with my feet upon his lordly neck as though it were a footstool”. Kashtiliash was led to Assyria in chains. The Assyrians pulled down the walls of Babylon, killed many of its people and took the statue of Marduk from the Esagila temple to Assur.
+      - Tukulti-Ninurta named himself king of Babylon and “king of Sumer and Akkad” and ruled the land through governors and client kings. Elam under Kidin-Hutran raided Babylonia, sacking Nippur and Der. After about seven years the Babylonian nobles rebelled and made Adad-shuma-usur king, and Assyrian rule came to an end. Tukulti-Ninurta, who had built a new capital, Kar-Tukulti-Ninurta, across the Tigris from Assur, was later murdered by one of his sons.
+    facts:
+      - [Babylon taken, "c. 1225 BCE"]
+      - [Kassite king captured, Kashtiliash IV]
+      - [End of Assyrian rule, "c. 1216 BCE, accession of Adad-shuma-usur"]
+    markers:
+      - kind: capital
+        side: as
+        name: Assur
+        date: c. 1225 BCE
+        text: The Assyrian capital, where Kashtiliash IV was brought in chains and the statue of Marduk was taken.
+        lonlat: [43.26, 35.46]
+        lp: l
+      - kind: taken
+        side: as
+        name: Babylon
+        date: c. 1225 BCE
+        text: Its walls were pulled down and many of its people killed; the statue of Marduk was carried off.
+        lonlat: [44.42, 32.54]
+      - kind: event
+        side: bab
+        name: Nippur
+        date: c. 1220 BCE
+        text: Sacked by Elamite raiders under Kidin-Hutran while Assyria ruled Babylonia.
+        lonlat: [45.23, 32.13]
+    arrows:
+      - side: as
+        label: Tukulti-Ninurta I
+        via: [[43.3, 35.4], [43.9, 34.5], [44.4, 33.6], [44.42, 32.6]]
+    areas:
+      - style: occupied
+        side: as
+        label: Babylonia under Assyrian rule (approximate)
+        polygon: [[43.8, 33.8], [45.0, 34.0], [46.6, 32.6], [47.4, 31.0], [46.4, 30.4], [45.0, 31.0], [43.9, 32.4]]

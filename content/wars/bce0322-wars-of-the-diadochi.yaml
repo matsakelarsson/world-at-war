@@ -1,0 +1,162 @@
+id: wars-of-the-diadochi
+name: Wars of the Diadochi
+start: "-322"
+end: "-281"
+tier: B
+summary: The forty years of wars among Alexander the Great’s generals, the Diadochi or “successors”, over his empire after his death at Babylon in 323 BCE. The regent Perdiccas was killed in 320 BCE after failing to invade Ptolemy’s Egypt, and the empire was shared out again at Triparadisus. Antigonus the One-Eyed then came close to winning all of Asia, but a coalition of Ptolemy, Seleucus, Lysimachus and Cassander resisted him; Seleucus won back Babylonia after the battle of Gaza in 312 BCE. At Ipsus in 301 BCE Antigonus was defeated and killed, and at Corupedium in 281 BCE Seleucus defeated Lysimachus. The wars left three great kingdoms, the Ptolemaic in Egypt, the Seleucid in Asia and the Antigonid in Macedon, and a lasting quarrel between the first two over Coele-Syria.
+countries: [tr, sy, lb, il, ps, eg, iq, gr, ir]
+sides:
+  - id: reg
+    name: The royal regents (Perdiccas, then Eumenes)
+    polities: [macedon]
+    ink: blue
+    moves: Moves of the regents
+    success: Success of the regents
+  - id: ant
+    name: Antigonus and Demetrius
+    polities: [kingdom-of-antigonus]
+    ink: red
+    moves: Antigonid moves
+    success: Antigonid success
+  - id: coa
+    name: Ptolemy, Seleucus, Lysimachus and Cassander
+    polities: [ptolemaic-kingdom, seleucid-kingdom, kingdom-of-lysimachus]
+    ink: teal
+    moves: Moves of the coalition
+    success: Success of the coalition
+notes:
+  - The main sources are Diodorus Siculus (books 18–20, drawing on Hieronymus of Cardia, who served Eumenes and the Antigonids), Plutarch’s lives of Eumenes and Demetrius, and Babylonian chronicles. Two chronologies, a “high” and a “low” one, differ by a year for the events of 321–316 BCE.
+  - The alliances changed often. In 321–320 BCE Antigonus fought on the side of Ptolemy and Antipater against Perdiccas; he is shown with his later side.
+sources:
+  - title: Wars of the Diadochi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Wars_of_the_Diadochi
+  - title: Battle of Gaza (312 BC) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Gaza_(312_BC)
+  - title: Babylonian War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Babylonian_War
+  - title: Battle of Ipsus (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Ipsus
+  - title: Battle of Corupedium (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Corupedium
+  - title: "Robin Waterfield, Dividing the Spoils: The War for Alexander the Great’s Empire (Oxford University Press, 2011)"
+  - title: "Peter Green, Alexander to Actium: The Historical Evolution of the Hellenistic Age (University of California Press, 1990)"
+steps:
+  - title: Perdiccas in Egypt and the partition of Triparadisus
+    date: 322–320 BCE
+    when: "-321"
+    borders: "-320"
+    countries: [eg, sy, lb, tr]
+    body:
+      - "After Alexander’s death the generals at Babylon made his half-brother Philip III and his posthumous son Alexander IV joint kings, with Perdiccas as regent, and gave the satrapies to the leading officers: Egypt to Ptolemy, Thrace to Lysimachus, Phrygia to Antigonus. Ptolemy soon acted on his own. In 321 BCE he seized Alexander’s body on its way to Macedon and took it to Egypt, and Antigonus, Antipater and Craterus in Europe turned against the regent."
+      - "Perdiccas marched on Egypt while his ally Eumenes defended Asia Minor, where he defeated and killed Craterus. Ptolemy held the line of the Nile; at a crossing near Memphis many of the royal troops drowned or were eaten by crocodiles, and Perdiccas was murdered by his own officers, among them Seleucus. At Triparadisus in Syria the generals shared out the empire again: Antipater became regent, Antigonus commander of the royal army in Asia, and Seleucus satrap of Babylonia."
+    facts:
+      - [Death of Alexander, "Babylon, June 323 BCE"]
+      - [Death of Perdiccas, "321 or 320 BCE, near Memphis"]
+      - [Partition of Triparadisus, "321 or 320 BCE"]
+    markers:
+      - kind: event
+        side: coa
+        name: Alexander’s body taken to Egypt
+        date: 321 BCE
+        text: Ptolemy took the funeral carriage from its escort in Syria and buried the king first at Memphis, later at Alexandria.
+        lonlat: [31.25, 29.85]
+        lp: l
+      - kind: battle
+        side: coa
+        name: Crossing of the Nile
+        date: 321 or 320 BCE
+        text: The regent’s attempt to cross the Nile near Memphis failed with heavy losses, and his officers killed him in his tent.
+        lonlat: [31.15, 29.98]
+        lp: b
+      - kind: treaty
+        name: Partition of Triparadisus
+        date: 321 or 320 BCE
+        text: The generals met in a royal park in northern Syria, whose site is uncertain, perhaps near the source of the Orontes, and shared out the satrapies again.
+        lonlat: [36.4, 34.35]
+    arrows:
+      - side: reg
+        label: Perdiccas
+        via: [[36.2, 36.0], [36.3, 33.6], [34.9, 31.9], [33.6, 31.15], [32.4, 30.9], [31.35, 30.0]]
+  - title: Antigonus, Tyre and Gaza
+    date: 316–311 BCE
+    when: "-316"
+    borders: "-311"
+    countries: [sy, lb, il, ps, eg, iq, ir]
+    body:
+      - "Antigonus fought Eumenes, who held out for the royal house, in two battles in Iran, at Paraitakene in 317 and Gabiene in 316 BCE; after the second, Eumenes’s own troops handed him over, and Antigonus had him executed. He then demanded accounts from the satraps; Seleucus fled from Babylon to Ptolemy, and Ptolemy, Cassander and Lysimachus joined against Antigonus. Antigonus took the Levant from Ptolemy and besieged Tyre for fifteen months until it fell in 314 BCE."
+      - "In 312 BCE Ptolemy and Seleucus defeated Antigonus’s son Demetrius at Gaza. Seleucus rode back to Babylon with a small force and was welcomed there; the Seleucid era, used for dating for centuries, counts from this return. Antigonus and Demetrius failed to dislodge him in the Babylonian War of 311–309 BCE, and the peace of 311 BCE left Antigonus master of Asia Minor and Syria, but not of the east."
+    facts:
+      - [Siege of Tyre, "315–314 BCE, 15 months"]
+      - [Battle of Gaza, "312 BCE, victory of Ptolemy and Seleucus"]
+      - [Seleucus in Babylon, "312 BCE; the Seleucid era starts in 312/311 BCE"]
+    markers:
+      - kind: siege
+        side: ant
+        name: Siege of Tyre
+        date: 315–314 BCE
+        text: Antigonus built a fleet in Phoenicia and took the island city after fifteen months.
+        lonlat: [35.2, 33.27]
+        lp: l
+      - kind: battle
+        side: coa
+        name: Battle of Gaza
+        date: 312 BCE
+        text: Ptolemy and Seleucus routed Demetrius, whose elephants were stopped by spiked barriers.
+        lonlat: [34.45, 31.5]
+        lp: l
+      - kind: taken
+        side: coa
+        name: Babylon
+        date: 312–311 BCE
+        text: Seleucus returned with a few hundred men and held Babylonia against Antigonid armies until 309 BCE.
+        lonlat: [44.42, 32.54]
+    arrows:
+      - side: ant
+        label: Antigonus
+        phase: 1
+        via: [[35.0, 37.0], [36.2, 36.0], [35.9, 34.6], [35.3, 33.4]]
+      - side: coa
+        label: Seleucus
+        phase: 2
+        via: [[34.6, 31.5], [36.3, 32.6], [38.6, 34.2], [41.6, 34.4], [44.3, 32.65]]
+  - title: Ipsus and Corupedium
+    date: 301–281 BCE
+    when: "-301"
+    borders: "-301"
+    countries: [tr, sy, lb, il, eg]
+    body:
+      - "After Alexander IV was murdered by Cassander about 310 BCE, the generals took the title of king, Antigonus and Demetrius first in 306 BCE. Demetrius’s siege of Rhodes failed in 305–304 BCE, and in 302 BCE Lysimachus crossed into Asia Minor while Seleucus marched west from India with some 480 elephants. At Ipsus in Phrygia in 301 BCE their armies met Antigonus, then over eighty; Demetrius’s cavalry rode too far in pursuit, the elephants cut it off, and Antigonus was killed."
+      - "The victors divided his lands: Lysimachus took most of Asia Minor and Seleucus northern Syria, where he founded Antioch and Seleucia Pieria. Ptolemy had occupied Coele-Syria and kept it, which the Seleucids never accepted; this led to the six Syrian Wars. In 281 BCE Seleucus defeated and killed Lysimachus at Corupedium near Sardis and crossed to Europe to claim Macedon, but was murdered there by Ptolemy Keraunos."
+    facts:
+      - [Battle of Ipsus, "301 BCE, Antigonus killed"]
+      - [Battle of Corupedium, "281 BCE, Lysimachus killed"]
+      - [Kingdoms that emerged, "Ptolemaic Egypt, the Seleucid kingdom, Antigonid Macedon"]
+    markers:
+      - kind: battle
+        side: coa
+        name: Battle of Ipsus
+        date: 301 BCE
+        text: Seleucus’s elephants kept Demetrius’s cavalry away while the allies surrounded Antigonus’s phalanx.
+        lonlat: [30.97, 38.68]
+      - kind: event
+        side: coa
+        name: Antioch
+        date: 300 BCE
+        text: Seleucus founded Antioch on the Orontes, which became the main Seleucid capital in the west.
+        lonlat: [36.16, 36.2]
+      - kind: battle
+        side: coa
+        name: Battle of Corupedium
+        date: 281 BCE
+        text: Seleucus defeated Lysimachus, the last of Alexander’s companions after himself, in the plain near Sardis.
+        lonlat: [27.75, 38.6]
+        lp: l
+    arrows:
+      - side: coa
+        label: Seleucus
+        phase: 1
+        via: [[44.3, 33.0], [40.0, 36.4], [37.0, 37.6], [33.6, 38.6], [31.1, 38.7]]
+      - side: coa
+        label: Lysimachus
+        phase: 1
+        via: [[26.6, 40.3], [28.6, 39.7], [30.85, 38.75]]

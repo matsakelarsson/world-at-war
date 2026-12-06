@@ -1,0 +1,290 @@
+id: muslim-conquest-of-the-levant
+name: Muslim conquest of the Levant
+start: "634"
+end: "641"
+tier: A
+summary: The conquest of Byzantine Syria and Palestine by the armies of the Rashidun Caliphate. In 634 several Arab columns entered the south of the country, joined by Khalid ibn al-Walid after a march across the desert from Iraq, and defeated the Byzantines at Ajnadayn. Damascus, Pella and Emesa followed. In August 636 a large Byzantine army sent by the emperor Heraclius was destroyed on the Yarmuk, and Heraclius left Syria. Jerusalem surrendered in 637, Antioch and the cities of the north the same year, and upper Mesopotamia in 638–640; Caesarea, the last Byzantine stronghold on the coast, fell in 640 or 641. Syria became the core of the caliphate and, from 661, the seat of the Umayyad caliphs.
+countries: [sy, jo, il, ps, lb, tr, iq]
+sides:
+  - id: rsh
+    name: Rashidun Caliphate
+    polities: [rashidun]
+    ink: green
+    moves: Muslim moves
+    success: Muslim success
+  - id: byz
+    name: Byzantine Empire and the Ghassanids
+    polities: [byzantium, ghassanids]
+    ink: purple
+    moves: Byzantine moves
+    success: Byzantine success
+notes:
+  - The Arabic accounts, written down from the 8th century (al-Waqidi, al-Baladhuri, Sayf ibn Umar as preserved by al-Tabari), differ widely on the order and dates of events; Byzantine and Syriac chronicles are brief. The dates here follow the reconstruction of Fred Donner and Walter Kaegi; the capture of Damascus, for example, is dated 634 by some sources and 635 by others, and Khalid’s route across the desert is debated.
+sources:
+  - title: Muslim conquest of Syria (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Muslim_conquest_of_Syria
+  - title: Battle of Ajnadayn (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Ajnadayn
+  - title: Battle of the Yarmuk (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Yarmuk
+  - title: First Muslim conquest of Jerusalem (Wikipedia)
+    url: https://en.wikipedia.org/wiki/First_Muslim_conquest_of_Jerusalem
+  - title: Fred M. Donner, The Early Islamic Conquests (Princeton University Press, 1981)
+  - title: Walter E. Kaegi, Byzantium and the Early Islamic Conquests (Cambridge University Press, 1992)
+  - title: "Hugh Kennedy, The Great Arab Conquests (Weidenfeld & Nicolson, 2007)"
+steps:
+  - title: Dathin, Khalid’s march and Ajnadayn
+    date: "634"
+    when: "634-02"
+    borders: "634-07"
+    countries: [ps, il, jo, sy]
+    body:
+      - "Raids into southern Syria had begun under Muhammad, who sent an expedition that was beaten at Mu’ta, east of the Dead Sea, in 629. After the Ridda wars, Abu Bakr sent several columns north in the autumn of 633, under Amr ibn al-As towards Palestine and Yazid ibn Abi Sufyan, Shurahbil ibn Hasana and Abu Ubayda ibn al-Jarrah into the lands east of the Jordan. In February 634 Arab troops defeated a Byzantine force under the commander Sergius at Dathin near Gaza."
+      - "Abu Bakr ordered Khalid ibn al-Walid, campaigning in Iraq, to join the Syrian armies. Khalid crossed the desert with a few hundred picked men, according to tradition giving his camels extra water to drink and slaughtering them on the way to reach the next wells, took Palmyra and appeared near Damascus at Easter 634. Bosra surrendered. The combined Arab armies then met a Byzantine army led by the emperor’s brother Theodore at Ajnadayn, between Jerusalem and the coast, and defeated it in July 634."
+    facts:
+      - [Battle of Dathin, "February 634, Arab victory"]
+      - [Khalid’s desert march, "spring 634"]
+      - [Battle of Ajnadayn, "July 634, Arab victory"]
+    markers:
+      - kind: battle
+        side: rsh
+        name: Battle of Dathin
+        date: February 634
+        text: The first Byzantine defeat in the conquest of Palestine; the Byzantine commander Sergius was killed.
+        lonlat: [34.5, 31.43]
+        lp: l
+      - kind: taken
+        side: rsh
+        name: Palmyra
+        date: spring 634
+        text: The desert city surrendered to Khalid on his march from Iraq.
+        lonlat: [38.27, 34.55]
+      - kind: taken
+        side: rsh
+        name: Bosra
+        date: "634"
+        text: The capital of the province of Arabia surrendered on terms, the first major city of Syria to fall.
+        lonlat: [36.48, 32.52]
+      - kind: battle
+        side: rsh
+        name: Battle of Ajnadayn
+        date: July 634
+        text: The Arab armies defeated a Byzantine army under Theodore, brother of Heraclius.
+        lonlat: [34.95, 31.68]
+        lp: l
+    arrows:
+      - side: rsh
+        label: Khalid ibn al-Walid
+        phase: 1
+        via: [[43.5, 32.57], [41.5, 33.2], [39.7, 34.1], [38.3, 34.55], [37.2, 33.9], [36.5, 33.62], [36.48, 32.6]]
+      - side: rsh
+        label: Amr ibn al-As
+        phase: 1
+        via: [[36.6, 28.5], [35.0, 29.55], [34.85, 30.6], [34.55, 31.35]]
+      - side: rsh
+        phase: 2
+        via: [[36.4, 32.5], [35.7, 32.2], [35.1, 31.75], [34.98, 31.69]]
+  - title: Fahl, Damascus and Emesa
+    date: 634–636
+    when: "634-08"
+    borders: "636-02"
+    countries: [sy, jo, lb]
+    body:
+      - "Abu Bakr died in August 634, and his successor Umar gave the supreme command in Syria to Abu Ubayda. The Arabs defeated the Byzantines again at Fahl, ancient Pella, in the Jordan valley, early in 635, after the Byzantines had flooded the fields around them, and at Marj al-Saffar south of Damascus. Damascus, besieged for months, surrendered on terms negotiated, according to tradition, by its official Mansur ibn Sarjun, grandfather of John of Damascus."
+      - "The Arab armies moved north through Baalbek to Emesa, which surrendered over the winter of 635–636 after a siege. The terms granted to such cities, protection of lives, property and churches in return for a poll tax, set the pattern for Muslim rule over the Christian population of Syria."
+    facts:
+      - [Battle of Fahl, "January 635, Arab victory"]
+      - [Damascus surrendered, "634 or 635"]
+      - [Emesa surrendered, "winter 635–636"]
+    markers:
+      - kind: battle
+        side: rsh
+        name: Battle of Fahl
+        date: January 635
+        text: The Byzantine army that had gathered in the Jordan valley after Ajnadayn was defeated near Pella.
+        lonlat: [35.62, 32.45]
+        lp: l
+      - kind: siege
+        side: rsh
+        name: Siege of Damascus
+        date: 634–635
+        text: The city surrendered on terms after a long blockade.
+        lonlat: [36.3, 33.51]
+      - kind: siege
+        side: rsh
+        name: Emesa
+        date: winter 635–636
+        text: Emesa (Homs) surrendered after a winter siege.
+        lonlat: [36.71, 34.73]
+    arrows:
+      - side: rsh
+        label: Abu Ubayda
+        phase: 1
+        via: [[35.0, 31.75], [35.4, 32.1], [35.58, 32.42]]
+      - side: rsh
+        phase: 2
+        via: [[35.7, 32.55], [36.05, 33.0], [36.28, 33.45]]
+      - side: rsh
+        phase: 3
+        via: [[36.3, 33.6], [36.2, 34.0], [36.68, 34.68]]
+  - title: Yarmuk
+    date: "636"
+    when: "636-05"
+    borders: "636-08-20"
+    countries: [jo, sy, il]
+    body:
+      - "Heraclius, at Antioch, raised the largest army he could: Byzantine troops, Armenians under Vahan and Christian Arabs under the Ghassanid Jabala ibn al-Ayham. As it advanced in 636 the Arabs gave up Emesa and Damascus, returning, it is said, the poll tax they had collected, and concentrated their forces near al-Jabiya and the river Yarmuk, a tributary of the Jordan."
+      - "After weeks of skirmishing, the battle was fought over about six days in August 636 on the plateau between the Yarmuk and its tributaries. The Arab cavalry under Khalid cut off the Byzantine army from its line of retreat; much of it was driven into the ravines of the Wadi al-Ruqqad and destroyed, and Theodore Trithyrius was killed. Heraclius is said to have left Syria with the words “Farewell, Syria, my fair province”. The Arabs reoccupied Damascus."
+    facts:
+      - [Battle of the Yarmuk, "August 636, decisive Arab victory"]
+      - [Byzantine commanders, "Vahan, Theodore Trithyrius, Jabala ibn al-Ayham"]
+      - [Arab commanders, "Abu Ubayda and Khalid ibn al-Walid"]
+    markers:
+      - kind: event
+        side: rsh
+        name: Al-Jabiya
+        date: "636"
+        text: The Arab armies gathered at the old Ghassanid camp before the battle.
+        lonlat: [35.97, 32.95]
+      - kind: battle
+        side: rsh
+        name: Battle of the Yarmuk
+        date: August 636
+        text: The Byzantine army was surrounded and destroyed on the plateau above the Yarmuk gorge.
+        lonlat: [35.9, 32.78]
+        lp: l
+      - kind: event
+        side: byz
+        name: Antioch
+        date: "636"
+        text: Heraclius directed the campaign from the city and left Syria after the defeat.
+        lonlat: [36.16, 36.2]
+    arrows:
+      - side: byz
+        label: Byzantine army
+        phase: 1
+        via: [[36.16, 36.2], [36.6, 35.3], [36.71, 34.73], [36.3, 33.6], [36.0, 32.95], [35.92, 32.82]]
+      - side: rsh
+        label: Arab withdrawal
+        phase: 1
+        via: [[36.7, 34.7], [36.35, 33.6], [36.0, 33.0]]
+  - title: Jerusalem
+    date: 636–637
+    when: "636-11"
+    borders: "637-04"
+    countries: [il, ps, jo]
+    body:
+      - "After Yarmuk Arab forces under Amr ibn al-As and Abu Ubayda blockaded Jerusalem, where the patriarch Sophronius led the defence. The city held out for months and then agreed to surrender, on condition, according to tradition, that the caliph himself come to receive it. Umar came from Medina, met his commanders at al-Jabiya and entered the city, probably in 637, granting its people safety for their lives, property and churches."
+      - "The text of the agreement given in later sources, the “Covenant of Umar”, is at least partly a later composition. Umar is said to have prayed near the Holy Sepulchre without entering it and to have had the Temple Mount, then in ruins, cleared for prayer. At al-Jabiya he organised the conquered country into military districts, the junds."
+    facts:
+      - [Siege of Jerusalem, "636–637"]
+      - [Surrender of Jerusalem, "637 (some sources 638)"]
+      - [Patriarch of Jerusalem, "Sophronius"]
+    markers:
+      - kind: siege
+        side: rsh
+        name: Jerusalem
+        date: "637"
+        text: The patriarch Sophronius surrendered the city to the caliph Umar.
+        lonlat: [35.235, 31.778]
+        lp: l
+      - kind: event
+        side: rsh
+        name: Conference of al-Jabiya
+        date: 637 or 638
+        text: Umar met his commanders here and set up the administration of Syria.
+        lonlat: [35.97, 32.95]
+    arrows:
+      - side: rsh
+        label: Umar
+        via: [[39.61, 24.47], [37.6, 28.0], [36.6, 30.5], [36.1, 32.0], [35.97, 32.9]]
+      - side: rsh
+        via: [[35.95, 32.9], [35.6, 32.3], [35.25, 31.82]]
+  - title: Northern Syria and the Jazira
+    date: 637–640
+    when: "637"
+    borders: "639"
+    countries: [sy, tr, iq]
+    body:
+      - "In 637 Abu Ubayda and Khalid advanced into northern Syria. They defeated the Byzantines at Hazir near Qinnasrin, besieged Aleppo until it surrendered and beat a Byzantine army at the Iron Bridge over the Orontes, after which Antioch surrendered in October 637. Heraclius withdrew his remaining forces behind the Taurus, leaving a belt of abandoned land along the new frontier."
+      - "In 638 Christian Arabs of the Jazira, with Byzantine encouragement, besieged the Muslims in Emesa and were driven off. The caliph then sent Iyad ibn Ghanm into upper Mesopotamia, where Raqqa, Harran, Edessa and the other cities surrendered one after another in 638–640. Meanwhile the plague of Amwas, named after Emmaus in Palestine, killed thousands of the Arab troops in 638–639, among them Abu Ubayda and Yazid ibn Abi Sufyan."
+    facts:
+      - [Fall of Antioch, "October 637"]
+      - [Conquest of the Jazira, "638–640, Iyad ibn Ghanm"]
+      - [Plague of Amwas, "638–639"]
+    markers:
+      - kind: battle
+        side: rsh
+        name: Battle of Hazir
+        date: "637"
+        text: Khalid defeated a Byzantine army near Qinnasrin, which then surrendered.
+        lonlat: [36.98, 35.95]
+        lp: b
+      - kind: taken
+        side: rsh
+        name: Aleppo
+        date: "637"
+        text: The city surrendered after a siege.
+        lonlat: [37.16, 36.2]
+      - kind: taken
+        side: rsh
+        name: Antioch
+        date: October 637
+        text: The great city surrendered on terms after a Byzantine defeat at the Iron Bridge.
+        lonlat: [36.16, 36.2]
+        lp: l
+      - kind: taken
+        side: rsh
+        name: Raqqa
+        date: "639"
+        text: Callinicum on the Euphrates surrendered to Iyad ibn Ghanm.
+        lonlat: [39.0, 35.95]
+      - kind: taken
+        side: rsh
+        name: Edessa
+        date: "639"
+        text: The city surrendered on terms; Harran and the other cities of upper Mesopotamia followed.
+        lonlat: [38.79, 37.16]
+    arrows:
+      - side: rsh
+        label: Abu Ubayda and Khalid
+        phase: 1
+        via: [[36.71, 34.73], [36.8, 35.4], [37.0, 35.9], [37.15, 36.15]]
+      - side: rsh
+        phase: 2
+        via: [[37.1, 36.2], [36.6, 36.25], [36.2, 36.2]]
+      - side: rsh
+        label: Iyad ibn Ghanm
+        phase: 3
+        via: [[37.2, 36.2], [38.2, 36.0], [39.0, 35.97], [39.0, 36.6], [38.82, 37.12]]
+  - title: Caesarea and the end of Byzantine Syria
+    date: 640–641
+    when: "640"
+    borders: "641"
+    countries: [il, ps, lb, sy]
+    body:
+      - "The coastal cities, which Byzantine fleets could supply, held out longest. Caesarea, the capital of Palestine, had been blockaded on and off for years; in 640 or 641 Mu’awiya ibn Abi Sufyan, brother of Yazid and now governor in Syria, took it by storm, according to one tradition after a Jew showed the attackers a way in through a tunnel. Ascalon and the last ports were taken in the following years."
+      - "In about seven years the Byzantine Levant had passed to the caliphate. Most of its people, Christians, Jews and Samaritans, stayed and kept their religions under Muslim rule, while Arab garrisons settled in the junds of Damascus, Emesa, Jordan and Palestine. Mu’awiya built up a fleet in the Syrian ports, and Syria became the base of his power and, from 661, of the Umayyad caliphate."
+    facts:
+      - [Fall of Caesarea, "640 or 641"]
+      - [Governor of Syria, "Mu’awiya ibn Abi Sufyan (from 639)"]
+      - [Junds of Syria, "Damascus, Emesa, Jordan, Palestine"]
+    markers:
+      - kind: siege
+        side: rsh
+        name: Siege of Caesarea
+        date: 640 or 641
+        text: The last great Byzantine city of Palestine was stormed by Mu’awiya.
+        lonlat: [34.89, 32.5]
+        lp: l
+      - kind: event
+        side: rsh
+        name: Damascus
+        date: from 639
+        text: The seat of Mu’awiya, governor of Syria and later the first Umayyad caliph.
+        lonlat: [36.3, 33.51]
+    areas:
+      - style: gained
+        side: rsh
+        label: Taken by the caliphate, 634–641 (approximate)
+        atoms: [SY-, LB-, IL-, PS-, JO-, TR-31, TR-79, TR-27, TR-63, TR-47]

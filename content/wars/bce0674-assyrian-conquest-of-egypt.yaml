@@ -1,0 +1,153 @@
+id: assyrian-conquest-of-egypt
+name: Assyrian conquest of Egypt
+start: "-674"
+end: "-663"
+tier: B
+summary: "The wars in which Assyria drove the Kushite kings of the 25th Dynasty out of Egypt. After a failed invasion in 674 BCE, Esarhaddon crossed the Sinai in 671, beat Taharqa in three battles and took Memphis, capturing the queen and the crown prince; he left Egypt to local rulers under Assyrian officials. Taharqa came back, and Esarhaddon died on his way to fight him in 669. Ashurbanipal’s armies retook Memphis in 667 and reached Thebes. When Taharqa’s successor Tantamani reconquered Egypt in 664, the Assyrians returned and sacked Thebes in 663. Kush never ruled Egypt again; the Assyrian vassal Psamtik I of Sais soon made himself independent and reunited the country."
+countries: [eg, il, ps, sd]
+sides:
+  - id: as
+    name: Assyria and its Egyptian vassals
+    polities: [assyria]
+    ink: red
+    moves: Assyrian moves
+    success: Assyrian success
+  - id: ku
+    name: Kush (25th Dynasty)
+    polities: [kush]
+    ink: brown
+    moves: Kushite moves
+    success: Kushite success
+notes:
+  - Dates of the Egyptian and Kushite kings follow Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000) (Taharqa 690–664 BCE, Tantamani 664–656 BCE); the Assyrian dates come from the Babylonian Chronicle and Esarhaddon’s and Ashurbanipal’s inscriptions. Some historians date the sack of Thebes to 664.
+sources:
+  - title: Assyrian conquest of Egypt (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Assyrian_conquest_of_Egypt
+  - title: Taharqa (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Taharqa
+  - title: Tantamani (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tantamani
+  - title: "Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000), chapter 12 (John Taylor, The Third Intermediate Period)"
+  - title: "Robert Morkot, The Black Pharaohs: Egypt’s Nubian Rulers (2000)"
+steps:
+  - title: Esarhaddon takes Memphis
+    date: 674–671 BCE
+    when: "-671"
+    borders: "-671"
+    countries: [eg, il, ps]
+    body:
+      - Since about 715 BCE Egypt had been ruled by kings from Kush, the Nubian kingdom of Napata, who backed the rebels of Philistia and Judah against Assyria. In 674 Esarhaddon of Assyria sent an army against Egypt, and according to the Babylonian Chronicle it was defeated.
+      - In 671 he tried again. With water carried by camels supplied by Arab chiefs, his army crossed the Sinai. In the month of Tammuz it fought three battles against Taharqa in the eastern Delta and took Memphis “in half a day”, Esarhaddon says. Taharqa, wounded, fled south, and his wife and his son and heir were taken to Assyria. Esarhaddon confirmed the local princes of the Delta, among them Necho I of Sais, as rulers under Assyrian officials, and set up a victory stela at Sam’al in Syria that shows the Kushite prince kneeling before him with a rope through his lips.
+    facts:
+      - [Failed invasion, "674 BCE"]
+      - [Memphis taken, "Tammuz (June–July) 671 BCE"]
+      - [Kushite king, Taharqa (690–664 BCE)]
+    markers:
+      - kind: battle
+        side: ku
+        name: Eastern Delta
+        date: 674 BCE
+        text: The Babylonian Chronicle records an Assyrian defeat in Egypt; the place is not named, and the marker is approximate.
+        lonlat: [31.8, 30.7]
+        lp: b
+      - kind: taken
+        side: as
+        name: Memphis
+        date: 671 BCE
+        text: Stormed by Esarhaddon after three battles; Taharqa fled south and his family was captured.
+        lonlat: [31.25, 29.85]
+        lp: l
+      - kind: event
+        side: as
+        name: Sais
+        date: 671 BCE
+        text: Necho I of Sais was confirmed as ruler under Assyrian supervision.
+        lonlat: [30.77, 30.97]
+        lp: l
+    arrows:
+      - side: as
+        label: Esarhaddon
+        via: [[34.5, 31.5], [33.6, 31.1], [32.5, 30.8], [31.6, 30.3], [31.3, 29.95]]
+      - side: ku
+        label: Taharqa
+        via: [[31.2, 29.7], [31.0, 28.5], [31.2, 27.0], [32.5, 25.8]]
+  - title: Ashurbanipal retakes Egypt
+    date: 669–666 BCE
+    when: "-667"
+    borders: "-667"
+    countries: [eg]
+    body:
+      - Taharqa returned and won back Memphis. Esarhaddon set out to deal with him but fell ill and died on the way, in November 669. His son Ashurbanipal sent an army that, with troops of the Levantine vassals, beat the Kushites near Memphis about 667 and retook the city; Taharqa fled to Thebes and then to Napata, and the Assyrians followed him as far as Thebes.
+      - Some of the Delta princes, Necho among them, then plotted with Taharqa. The Assyrians found out and executed most of them, but Ashurbanipal pardoned Necho, sent him back to Sais with gifts and made his son Psamtik ruler of Athribis.
+    facts:
+      - [Death of Esarhaddon, "November 669 BCE"]
+      - [Memphis retaken, "about 667 BCE"]
+    markers:
+      - kind: taken
+        side: as
+        name: Memphis
+        date: about 667 BCE
+        text: Retaken by Ashurbanipal’s army after a battle with the Kushites.
+        lonlat: [31.25, 29.85]
+        lp: l
+      - kind: taken
+        side: as
+        name: Thebes
+        date: about 667 BCE
+        text: The Assyrians followed Taharqa as far as Thebes, which submitted.
+        lonlat: [32.64, 25.70]
+        lp: l
+      - kind: capital
+        side: ku
+        name: Napata
+        date: 667 BCE
+        text: The Kushite capital below the Fourth Cataract, to which Taharqa withdrew.
+        lonlat: [31.83, 18.53]
+        lp: l
+    arrows:
+      - side: as
+        via: [[33.6, 31.1], [32.3, 30.7], [31.35, 29.95]]
+      - side: as
+        via: [[31.2, 29.7], [30.9, 28.0], [31.6, 26.6], [32.6, 25.8]]
+  - title: Tantamani and the sack of Thebes
+    date: 664–663 BCE
+    when: "-664"
+    borders: "-663"
+    countries: [eg, sd]
+    body:
+      - Taharqa died in 664 and his successor Tantamani marched north from Napata. Thebes welcomed him, he took Memphis and the Delta princes submitted; according to Herodotus and later Egyptian tradition, Necho I was killed at this time, and his son Psamtik fled to Assyria.
+      - Ashurbanipal sent his army back. Tantamani fled from Memphis to Thebes and then to Kush, and the Assyrians sacked Thebes, the great city of the god Amun, and carried off its treasures, among them two obelisks, to Nineveh. The prophet Nahum recalled the fall of “No-Amon” as a warning to Nineveh itself. Assyria made Psamtik I ruler of Egypt; within a few years he had brought the whole country under his control, Thebes included (656), and stopped acting as an Assyrian vassal. Tantamani ruled on in Kush.
+    facts:
+      - [Kushite king, Tantamani (664–656 BCE)]
+      - [Sack of Thebes, "663 BCE"]
+      - [Thebes accepts Psamtik I, "656 BCE"]
+    markers:
+      - kind: taken
+        side: ku
+        name: Memphis
+        date: 664 BCE
+        text: Taken by Tantamani, who received the submission of the Delta princes.
+        lonlat: [31.25, 29.85]
+        lp: l
+      - kind: taken
+        side: as
+        name: Thebes
+        date: 663 BCE
+        text: Sacked by the Assyrian army; the temple treasures and two obelisks were taken to Nineveh.
+        lonlat: [32.64, 25.70]
+        lp: l
+      - kind: capital
+        side: ku
+        name: Napata
+        date: 663 BCE
+        text: Tantamani withdrew to Kush, which his successors ruled for another thousand years.
+        lonlat: [31.83, 18.53]
+        lp: l
+    arrows:
+      - side: ku
+        label: Tantamani
+        phase: 1
+        via: [[31.83, 18.6], [32.9, 21.5], [32.9, 24.2], [32.6, 25.8], [31.5, 27.5], [31.3, 29.7]]
+      - side: as
+        phase: 2
+        via: [[32.5, 30.8], [31.4, 30.0], [30.9, 28.2], [31.6, 26.6], [32.6, 25.8]]

@@ -1,0 +1,252 @@
+# The Near East in the Iron Age, about 1200–330 BCE (wave 17): the states that
+# start in this period. Borders in content/borders/events/near-east-iron-age.yaml.
+# Egypt (ancient-egypt), Assyria and Babylonia are in near-east-bronze-age.yaml;
+# Macedon is in near-east-classical.yaml. Colours are placeholders for
+# tools/palette.mjs.
+#
+# Groupings: where several small states shared the atoms, one id stands for
+# them all: `syro-hittite-states` (the Luwian and Aramean kingdoms of northern
+# Syria and south-eastern Anatolia besides Carchemish, Hamath and Damascus),
+# `philistia` (the five Philistine cities), `phoenician-city-states` (Tyre,
+# Sidon, Byblos, Arwad and the smaller towns) and `cypriot-kingdoms` (the
+# city-kingdoms of Cyprus).
+
+# ---- Syria and the Levant
+
+- id: carchemish
+  name: Carchemish
+  color: "#ffd4e8"
+  ink: brown
+  countries: [tr, sy]
+  sources:
+    - title: Carchemish (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Carchemish
+    - title: "Trevor Bryce, The World of the Neo-Hittite Kingdoms: A Political and Military History (2012)"
+- id: syro-hittite-states
+  name: Syro-Hittite states
+  color: "#e0d4b4"
+  ink: slate
+  countries: [tr, sy]
+  sources:
+    - title: Neo-Hittite states (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Neo-Hittite_states
+    - title: "Trevor Bryce, The World of the Neo-Hittite Kingdoms: A Political and Military History (2012)"
+- id: hamath
+  name: Hamath
+  color: "#efd3ec"
+  ink: teal
+  countries: [sy]
+  sources:
+    - title: Hama (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Hama
+    - title: "Trevor Bryce, The World of the Neo-Hittite Kingdoms: A Political and Military History (2012)"
+- id: aram-damascus
+  name: Aram-Damascus
+  color: "#ace0e9"
+  ink: orange
+  countries: [sy, lb, jo]
+  sources:
+    - title: Aram-Damascus (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Aram-Damascus
+    - title: "Wayne T. Pitard, Ancient Damascus: A Historical Study of the Syrian City-State from Earliest Times until Its Fall to the Assyrians in 732 B.C.E. (1987)"
+- id: kingdom-of-israel
+  name: Kingdom of Israel
+  color: "#e2dcfd"
+  ink: blue
+  countries: [il, ps, jo]
+  sources:
+    - title: Kingdom of Israel (Samaria) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kingdom_of_Israel_(Samaria)
+    - title: "Israel Finkelstein, The Forgotten Kingdom: The Archaeology and History of Northern Israel (2013)"
+- id: judah
+  name: Kingdom of Judah
+  color: "#eedfc8"
+  ink: gold
+  countries: [il, ps]
+  sources:
+    - title: Kingdom of Judah (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kingdom_of_Judah
+    - title: "Mario Liverani, Israel’s History and the History of Israel (2005)"
+- id: philistia
+  name: Philistia
+  color: "#f4d4d4"
+  ink: red
+  countries: [ps, il]
+  sources:
+    - title: Philistia (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Philistia
+    - title: "Assaf Yasur-Landau, The Philistines and Aegean Migration at the End of the Late Bronze Age (2010)"
+- id: phoenician-city-states
+  name: Phoenician city-states
+  color: "#f5dccc"
+  ink: purple
+  countries: [lb, sy]
+  sources:
+    - title: Phoenicia (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Phoenicia
+    - title: "Josette Elayi, The History of Phoenicia (2018)"
+- id: ammon
+  name: Ammon
+  color: "#d4d9b7"
+  ink: green
+  countries: [jo]
+  sources:
+    - title: Ammon (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Ammon
+    - title: "Burton MacDonald and Randall W. Younker (eds.), Ancient Ammon (1999)"
+- id: moab
+  name: Moab
+  color: "#facbd3"
+  ink: olive
+  countries: [jo]
+  sources:
+    - title: Moab (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Moab
+    - title: "Piotr Bienkowski (ed.), Early Edom and Moab: The Beginning of the Iron Age in Southern Jordan (1992)"
+- id: edom
+  name: Edom
+  color: "#b6eade"
+  ink: magenta
+  countries: [jo]
+  sources:
+    - title: Edom (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Edom
+    - title: "Piotr Bienkowski (ed.), Early Edom and Moab: The Beginning of the Iron Age in Southern Jordan (1992)"
+
+# ---- Anatolia
+
+- id: urartu
+  name: Urartu
+  color: "#f5d8e3"
+  ink: red
+  countries: [tr, am, ir]
+  aliases: [Urartu]
+  sources:
+    - title: Urartu (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Urartu
+    - title: "Paul E. Zimansky, Ecology and Empire: The Structure of the Urartian State (1985)"
+- id: phrygia
+  name: Phrygia
+  color: "#fcccc8"
+  ink: navy
+  countries: [tr]
+  aliases: [Phrygians]
+  sources:
+    - title: Phrygia (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Phrygia
+    - title: "C. Brian Rose (ed.), The Archaeology of Phrygian Gordion, Royal City of Midas (2012)"
+- id: lydia
+  name: Lydia
+  color: "#ace0e9"
+  ink: gold
+  countries: [tr]
+  sources:
+    - title: Lydia (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Lydia
+    - title: "Herodotus, Histories, book 1"
+    - title: "Christopher H. Roosevelt, The Archaeology of Lydia, from Gyges to Alexander (2009)"
+- id: cilicia
+  name: Cilicia
+  names: [["c. -555", Hume and Hilakku]]
+  color: "#fcccc8"
+  ink: teal
+  countries: [tr]
+  sources:
+    - title: Ḫiyawa (Wikipedia)
+      url: https://en.wikipedia.org/wiki/%E1%B8%AAiyawa
+    - title: Hilakku (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Hilakku
+    - title: Syennesis (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Syennesis
+    - title: "Trevor Bryce, The World of the Neo-Hittite Kingdoms: A Political and Military History (2012)"
+
+# ---- Iran
+
+- id: media
+  name: Media
+  color: "#eae2c0"
+  ink: green
+  countries: [ir, iq, tr]
+  sources:
+    - title: Medes (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Medes
+    - title: "Herodotus, Histories, book 1 (chapters 72–74 and 95–107)"
+    - title: "Amélie Kuhrt, The Ancient Near East c. 3000–330 BC (1995)"
+- id: achaemenid-empire
+  name: Achaemenid Empire
+  color: "#cce6cb"
+  ink: purple
+  countries: [ir, iq, tr, sy, lb, il, ps, jo, eg, af, pk, am, az, ge, tm, uz, tj]
+  aliases: [Achaemenid Empire]
+  sources:
+    - title: Achaemenid Empire (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Achaemenid_Empire
+    - title: "Pierre Briant, From Cyrus to Alexander: A History of the Persian Empire (2002)"
+
+# ---- Africa
+
+- id: kush
+  name: Kush
+  color: "#e7e3c1"
+  ink: brown
+  countries: [sd, eg]
+  aliases: [Kush]
+  sources:
+    - title: Kingdom of Kush (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kingdom_of_Kush
+    - title: "László Török, The Kingdom of Kush: Handbook of the Napatan-Meroitic Civilization (1997)"
+    - title: "Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000)"
+
+# ---- Arabia
+
+- id: saba
+  name: Saba
+  color: "#cddac3"
+  ink: blue
+  countries: [ye]
+  aliases: [Saba]
+  sources:
+    - title: Sheba (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Sheba
+    - title: "Alessandra Avanzini, By Land and by Sea: A History of South Arabia before Islam Recounted from Inscriptions (2016)"
+- id: qataban
+  name: Qataban
+  color: "#eed8f5"
+  ink: orange
+  countries: [ye]
+  aliases: [Qataban]
+  sources:
+    - title: Qataban (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Qataban
+    - title: "Alessandra Avanzini, By Land and by Sea: A History of South Arabia before Islam Recounted from Inscriptions (2016)"
+- id: maeen
+  name: Ma‘in
+  color: "#edcee5"
+  ink: magenta
+  countries: [ye]
+  sources:
+    - title: Ma‘in (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Ma%27in
+    - title: "Alessandra Avanzini, By Land and by Sea: A History of South Arabia before Islam Recounted from Inscriptions (2016)"
+
+# ---- Cyprus and Thrace
+
+- id: cypriot-kingdoms
+  name: Cypriot city-kingdoms
+  color: "#cbe9df"
+  ink: teal
+  countries: [cy]
+  sources:
+    - title: Ancient history of Cyprus (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Ancient_history_of_Cyprus
+    - title: "Maria Iacovou, “Cyprus during the Iron Age through the Persian Period”, in The Oxford Handbook of the Archaeology of the Levant (2014)"
+- id: odrysian-kingdom
+  name: Odrysian Kingdom
+  color: "#ace0e9"
+  ink: navy
+  countries: [bg, gr, tr]
+  aliases: [Odrysian Kingdom]
+  sources:
+    - title: Odrysian kingdom (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Odrysian_kingdom
+    - title: "Zosia H. Archibald, The Odrysian Kingdom of Thrace: Orpheus Unmasked (1998)"

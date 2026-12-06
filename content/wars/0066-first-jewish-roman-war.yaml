@@ -1,0 +1,271 @@
+id: first-jewish-roman-war
+name: First Jewish–Roman War
+start: "66"
+end: "73"
+tier: A
+summary: The great revolt of the Jews of Judea against Roman rule, which ended in the destruction of Jerusalem and its Temple. Long tensions under the Roman governors broke into open revolt in 66; the rebels took Jerusalem and routed the army of the governor of Syria, Cestius Gallus, at Beth Horon. Vespasian reconquered Galilee in 67 and most of the country in 68, then paused while Rome went through a year of civil war that made him emperor. In Jerusalem rival rebel groups fought each other. In 70 Vespasian’s son Titus besieged the city; after five months the Temple was burned and the city destroyed. The last rebel fortresses fell by 73 or 74, ending with Masada. The war ended the Temple cult and the priestly aristocracy, and Judaism was reshaped around the rabbis and the synagogue.
+countries: [il, ps, jo]
+sides:
+  - id: rom
+    name: Roman Empire and allied kings
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: reb
+    name: Judean rebels
+    polities: [judean-rebels]
+    ink: blue
+    moves: Rebel moves
+    success: Rebel success
+notes:
+  - Almost everything known about the war comes from Flavius Josephus, who commanded the rebels in Galilee, surrendered at Jotapata and wrote The Jewish War in Rome under the patronage of Vespasian and Titus. His figures (1.1 million dead in the siege of Jerusalem, 97,000 taken captive) are thought much too high.
+  - The fall of Masada is dated 73 or 74; an inscription naming its besieger, Flavius Silva, as governor suggests the later date to some historians.
+sources:
+  - title: First Jewish–Roman War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/First_Jewish%E2%80%93Roman_War
+  - title: Battle of Beth Horon (66) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Beth_Horon_(66)
+  - title: Siege of Yodfat (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Yodfat
+  - title: Siege of Jerusalem (70 CE) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(70_CE)
+  - title: Siege of Masada (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Masada
+  - title: "Martin Goodman, Rome and Jerusalem: The Clash of Ancient Civilizations (Allen Lane, 2007)"
+  - title: "E. Mary Smallwood, The Jews under Roman Rule: From Pompey to Diocletian (Brill, 1976)"
+  - title: Flavius Josephus, The Jewish War
+steps:
+  - title: The revolt of 66
+    date: "66"
+    when: "66"
+    borders: "66-11"
+    countries: [il, ps]
+    body:
+      - "Judea had been governed by Roman procurators since 44, and conflicts over taxes, religion and the rivalry between Jews and Greeks in the mixed cities grew under Gessius Florus. In May 66 Florus took seventeen talents from the Temple treasury and let his troops loose on Jerusalem. The Temple captain Eleazar ben Hananiah stopped the daily sacrifice for the emperor, in effect a declaration of revolt. Rebels took the Antonia fortress and killed the Roman garrison after it had surrendered, and the sicarii of Menahem seized Masada. In Caesarea and the Greek cities of the region, Jews and Greeks massacred each other."
+      - "In the autumn the governor of Syria, Cestius Gallus, marched south with the Twelfth Legion and allied troops, burned Joppa and attacked the Temple Mount. Then, for reasons that remain unclear, he withdrew. In the pass of Beth Horon the rebels fell on his retreating column; Josephus says nearly 6,000 Romans were killed, and the siege engines and much equipment were lost. A provisional government in Jerusalem, led by the former high priest Ananus ben Ananus, appointed commanders for the districts, among them Joseph ben Matthias, later the historian Josephus, for Galilee."
+    facts:
+      - [Start of the revolt, "May 66"]
+      - [Battle of Beth Horon, "November 66, rebel victory"]
+      - [Roman governor of Syria, "Cestius Gallus"]
+    markers:
+      - kind: event
+        name: Caesarea
+        date: "66"
+        text: The capital of the Roman province, where clashes between Jews and Greeks helped start the war; Josephus says 20,000 Jews were killed there.
+        lonlat: [34.89, 32.5]
+        lp: l
+      - kind: taken
+        side: reb
+        name: Jerusalem
+        date: summer 66
+        text: The rebels took the upper city and the Antonia fortress and killed the Roman garrison.
+        lonlat: [35.235, 31.778]
+      - kind: taken
+        side: reb
+        name: Masada
+        date: "66"
+        text: Sicarii under Menahem took Herod’s desert fortress and its arsenal.
+        lonlat: [35.354, 31.316]
+      - kind: battle
+        side: reb
+        name: Battle of Beth Horon
+        date: November 66
+        text: The rebels ambushed Cestius Gallus’s retreating army on the descent to the coastal plain.
+        lonlat: [35.1, 31.88]
+        lp: l
+    arrows:
+      - side: rom
+        label: Cestius Gallus
+        phase: 1
+        via: [[35.07, 32.92], [34.9, 32.5], [34.88, 31.95], [35.05, 31.86], [35.2, 31.8]]
+      - side: rom
+        phase: 2
+        via: [[35.18, 31.82], [35.1, 31.88], [34.92, 31.95]]
+  - title: Galilee
+    date: "67"
+    when: "67"
+    borders: "67-11"
+    countries: [il]
+    body:
+      - "Nero gave the war to Vespasian, an experienced general, who gathered three legions, the Fifth, Tenth and Fifteenth, with auxiliaries and troops of the client kings Agrippa II, Antiochus IV of Commagene, Soaemus of Emesa and Malichus II of Nabatea, about 60,000 men, at Ptolemais in spring 67. Sepphoris, the largest town of Galilee, had already declared for Rome. Josephus shut himself up in Jotapata, which fell after 47 days of siege in July; he hid in a cave with forty others, survived a suicide pact and surrendered, foretelling to Vespasian that he would become emperor."
+      - "Tiberias opened its gates; Tarichaeae was stormed, and the Romans pursued those who fled onto the Sea of Galilee on rafts and killed them. Gamla, on its ridge in the Golan, held out for a month and fell in the autumn. Gischala surrendered, and its leader, John, escaped to Jerusalem. By the end of 67 all the north was in Roman hands."
+    facts:
+      - [Roman commander, "Vespasian, with his son Titus"]
+      - [Siege of Jotapata, "47 days, May–July 67"]
+      - [Fall of Gamla, "October–November 67"]
+    markers:
+      - kind: event
+        side: rom
+        name: Ptolemais
+        date: spring 67
+        text: Vespasian gathered his army in the port city, joined by Titus with a legion from Egypt.
+        lonlat: [35.07, 32.92]
+        lp: l
+      - kind: event
+        side: rom
+        name: Sepphoris
+        date: "67"
+        text: The chief town of Galilee received a Roman garrison and stayed loyal to Rome.
+        lonlat: [35.28, 32.75]
+        lp: b
+      - kind: siege
+        side: rom
+        name: Siege of Jotapata
+        date: May–July 67
+        text: The fortified town fell after 47 days; Josephus surrendered to Vespasian.
+        lonlat: [35.28, 32.84]
+        lp: t
+      - kind: taken
+        side: rom
+        name: Tarichaeae
+        date: September 67
+        text: The town on the Sea of Galilee was stormed and its defenders were hunted down on the lake.
+        lonlat: [35.51, 32.82]
+      - kind: siege
+        side: rom
+        name: Siege of Gamla
+        date: October–November 67
+        text: The town on a steep ridge in the Golan fell after the Romans broke in a second time.
+        lonlat: [35.74, 32.9]
+      - kind: taken
+        side: rom
+        name: Gischala
+        date: late 67
+        text: The last rebel town of Galilee surrendered; John of Gischala fled to Jerusalem.
+        lonlat: [35.45, 33.02]
+        lp: t
+    arrows:
+      - side: rom
+        label: Vespasian
+        phase: 1
+        via: [[35.07, 32.92], [35.2, 32.86], [35.27, 32.84]]
+      - side: rom
+        phase: 2
+        via: [[35.3, 32.82], [35.45, 32.8], [35.5, 32.82]]
+      - side: rom
+        phase: 3
+        via: [[35.55, 32.86], [35.65, 32.9], [35.72, 32.9]]
+    areas:
+      - style: occupied
+        side: rom
+        label: Galilee and the Golan, retaken in 67 (approximate)
+        atoms: [IL-Z]
+  - title: Civil war in Jerusalem and the year of the emperors
+    date: 68–69
+    when: "68"
+    borders: "69-07"
+    countries: [il, ps, jo]
+    body:
+      - "In Jerusalem the Zealots, joined by refugees from the countryside, turned against the moderate leaders. In the winter of 67–68 they let in a force of Idumaeans, and Ananus and other former high priests were killed. In spring 68 Vespasian subdued Perea east of the Jordan, the coastal plain and Idumaea, garrisoned Emmaus and Jericho and closed in on Jerusalem. The settlement at Qumran by the Dead Sea, often linked with the Dead Sea Scrolls, was destroyed about this time."
+      - "When news came that Nero had died in June 68, Vespasian halted his advance. In the struggle that followed in Rome, the year of the four emperors, the legions of the East proclaimed him emperor in July 69 at Alexandria. Inside Jerusalem three rebel groups now held parts of the city: John of Gischala, the Zealots of Eleazar ben Simon in the Temple, and Simon bar Giora, admitted in 69, and in their fighting much of the city’s stored grain was burned."
+    facts:
+      - [Death of Nero, "June 68"]
+      - [Vespasian proclaimed emperor, "July 69, Alexandria"]
+      - [Rebel leaders in Jerusalem, "John of Gischala, Eleazar ben Simon, Simon bar Giora"]
+    markers:
+      - kind: event
+        side: reb
+        name: Jerusalem
+        date: 68–69
+        text: Rival rebel groups fought for control of the city and the Temple.
+        lonlat: [35.235, 31.778]
+        lp: l
+      - kind: taken
+        side: rom
+        name: Gadara in Perea
+        date: March 68
+        text: The leading men of the town opened it to Vespasian, and his troops then cleared Perea.
+        lonlat: [35.73, 32.04]
+      - kind: taken
+        side: rom
+        name: Jericho
+        date: June 68
+        text: Vespasian occupied the town and set up a camp, cutting Jerusalem off from the east.
+        lonlat: [35.44, 31.87]
+      - kind: taken
+        side: rom
+        name: Qumran
+        date: c. 68
+        text: The settlement by the Dead Sea was destroyed, probably by the Romans.
+        lonlat: [35.46, 31.74]
+      - kind: event
+        side: rom
+        name: Emmaus
+        date: "68"
+        text: The Fifth Legion was stationed here to guard the road from the coast to Jerusalem.
+        lonlat: [34.99, 31.84]
+        lp: l
+    arrows:
+      - side: rom
+        label: Vespasian, 68
+        via: [[34.9, 32.5], [34.93, 32.1], [34.9, 31.95], [34.99, 31.84], [35.25, 31.85], [35.43, 31.87]]
+  - title: The siege of Jerusalem
+    date: "70"
+    when: "70-04"
+    borders: "70-09"
+    countries: [il, ps]
+    body:
+      - "In spring 70 Titus came with four legions and auxiliaries and camped on Mount Scopus and the Mount of Olives as pilgrims gathered for Passover. The rebel groups joined against him. The Romans broke through the third and second walls in May, but their ramps against the Antonia were undermined and burned. Titus then had a wall built around the whole city to starve it, and Josephus, sent to call on the defenders to surrender, describes the famine inside. The Antonia was taken in July."
+      - "In August, during the fighting for the Temple courts, the Temple was set on fire and burned, on a day Jewish tradition remembers as the ninth of Av. The upper city held out until September; it was then taken, plundered and burned. John of Gischala and Simon bar Giora were captured, and the Temple treasures were carried to Rome, where they are shown on the Arch of Titus. The Tenth Legion stayed in the ruined city as its garrison."
+    facts:
+      - [Siege of Jerusalem, "April–September 70"]
+      - [Burning of the Temple, "August 70 (9 or 10 Av)"]
+      - [Roman commander, "Titus, with four legions"]
+    markers:
+      - kind: event
+        side: rom
+        name: Mount Scopus
+        date: April 70
+        text: Titus camped with two legions on the ridge north-east of the city; the Tenth Legion was on the Mount of Olives.
+        lonlat: [35.24, 31.795]
+        lp: t
+      - kind: siege
+        side: rom
+        name: Siege of Jerusalem
+        date: April–September 70
+        text: After five months the Romans took the city in stages, from the outer walls to the Antonia, the Temple and finally the upper city.
+        lonlat: [35.235, 31.778]
+      - kind: event
+        side: rom
+        name: The Temple
+        date: August 70
+        text: The Temple burned during the fighting and was never rebuilt.
+        lonlat: [35.2355, 31.7781]
+        lp: b
+    arrows:
+      - side: rom
+        label: Titus
+        via: [[34.9, 32.5], [35.15, 32.1], [35.23, 31.88], [35.24, 31.8]]
+  - title: Herodium, Machaerus and Masada
+    date: 71–73
+    when: "71"
+    borders: "73"
+    countries: [il, ps, jo]
+    body:
+      - "Titus and Vespasian celebrated a triumph in Rome in 71, and Simon bar Giora was executed at its close. A tax of two drachmas that Jews had paid to the Temple was now paid to the temple of Jupiter in Rome. In Judea the governor Lucilius Bassus took the Herodian fortress of Herodium and then Machaerus, east of the Dead Sea, whose defenders surrendered when one of their young men was captured and threatened with crucifixion."
+      - "The last stronghold, Masada, held by the sicarii under Eleazar ben Ya’ir, was besieged by Flavius Silva with the Tenth Legion. The Romans walled it in and built a great ramp up its western side. When the wall was breached, according to Josephus, the 960 defenders killed their families and themselves rather than be taken; two women and five children survived to tell the story. The Roman siege works can still be seen."
+    facts:
+      - [Triumph of Vespasian and Titus, "71, Rome"]
+      - [Fall of Machaerus, "c. 72"]
+      - [Fall of Masada, "73 or 74"]
+    markers:
+      - kind: taken
+        side: rom
+        name: Herodium
+        date: c. 71
+        text: Lucilius Bassus took Herod’s fortress south of Bethlehem.
+        lonlat: [35.24, 31.67]
+        lp: l
+      - kind: siege
+        side: rom
+        name: Machaerus
+        date: c. 72
+        text: The fortress east of the Dead Sea surrendered after a siege.
+        lonlat: [35.63, 31.56]
+      - kind: siege
+        side: rom
+        name: Siege of Masada
+        date: 73 or 74
+        text: Flavius Silva’s legion built a siege ramp against the cliff-top fortress; Josephus says its defenders died by their own hands.
+        lonlat: [35.354, 31.316]

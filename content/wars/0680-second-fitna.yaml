@@ -1,0 +1,167 @@
+id: second-fitna
+name: Second Fitna
+start: "680"
+end: "692"
+tier: B
+summary: The second Muslim civil war, fought over the succession after the death of Mu’awiya I in 680. Husayn, the son of Ali, set out for Kufa to claim the caliphate and was killed with most of his family and followers at Karbala. Abd Allah ibn al-Zubayr, based in Mecca, was recognised as caliph in much of the caliphate after Mu’awiya’s son Yazid I died in 683, and for a time the Umayyads held little beyond parts of Syria. Marwan I won back Syria at Marj Rahit and then Egypt; in Kufa al-Mukhtar ruled for two years in the name of an Alid until Ibn al-Zubayr’s brother Mus’ab killed him. Marwan’s son Abd al-Malik defeated Mus’ab in 691, and his general al-Hajjaj took Mecca in 692, where Ibn al-Zubayr was killed. The war ended with the Umayyad caliphate restored and strengthened.
+countries: [iq, sy, sa, eg, jo, lb, il]
+sides:
+  - id: uma
+    name: Umayyad Caliphate
+    polities: [umayyad-caliphate]
+    ink: green
+    moves: Umayyad moves
+    success: Umayyad success
+  - id: zub
+    name: Abd Allah ibn al-Zubayr
+    polities: [zubayrids]
+    ink: gold
+    moves: Zubayrid moves
+    success: Zubayrid success
+  - id: ali
+    name: Alid partisans (Husayn, the Penitents, al-Mukhtar)
+    polities: []
+    ink: teal
+    moves: Alid moves
+    success: Alid success
+notes:
+  - The killing of Husayn at Karbala is commemorated by Shi’i Muslims every year on Ashura, and its accounts, going back to Abu Mikhnaf as transmitted by al-Tabari, carry strong religious meaning. Dates and figures in the sources are uncertain.
+sources:
+  - title: Second Fitna (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Second_Fitna
+  - title: Battle of Karbala (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Karbala
+  - title: Battle of Marj Rahit (684) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Marj_Rahit_(684)
+  - title: Mukhtar al-Thaqafi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mukhtar_al-Thaqafi
+  - title: Siege of Mecca (692) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Mecca_(692)
+  - title: "G. R. Hawting, The First Dynasty of Islam: The Umayyad Caliphate AD 661–750 (2nd ed., Routledge, 2000)"
+steps:
+  - title: Karbala and the revolt of the Hijaz
+    date: 680–683
+    when: "680"
+    borders: "683"
+    countries: [iq, sa]
+    body:
+      - "Mu’awiya had his son Yazid accepted as heir, the first hereditary succession in Islam, which many refused. When Mu’awiya died in April 680, Husayn ibn Ali and Abd Allah ibn al-Zubayr, son of the companion killed after the Camel, left Medina for Mecca rather than swear allegiance. Invited by supporters in Kufa, Husayn set out for Iraq with his family and a small following, but the governor Ubayd Allah ibn Ziyad had secured the city. His troops stopped Husayn’s party at Karbala, cut it off from the Euphrates and, on 10 October 680, killed Husayn and about seventy of his men."
+      - "Ibn al-Zubayr built up his following in Mecca. In 683 the people of Medina expelled the Umayyads; Yazid’s army defeated them at al-Harra outside the town in August and sacked it, then besieged Mecca, during which the Kaaba caught fire. The news of Yazid’s death in November 683 ended the siege, and the Syrian army went home."
+    facts:
+      - [Battle of Karbala, "10 October 680, Husayn killed"]
+      - [Battle of al-Harra, "August 683, Umayyad victory"]
+      - [Siege of Mecca, "September–November 683"]
+    markers:
+      - kind: battle
+        side: uma
+        name: Battle of Karbala
+        date: 10 October 680
+        text: Husayn, grandson of Muhammad, was killed with most of the men of his party; the women and children were taken to Damascus.
+        lonlat: [44.03, 32.62]
+        lp: l
+      - kind: battle
+        side: uma
+        name: Battle of al-Harra
+        date: August 683
+        text: The Syrian army defeated the people of Medina on the lava field outside the town.
+        lonlat: [39.6, 24.44]
+        lp: l
+      - kind: siege
+        side: zub
+        name: Siege of Mecca
+        date: September–November 683
+        text: Ibn al-Zubayr held Mecca against the Syrian army until it withdrew on news of Yazid’s death.
+        lonlat: [39.83, 21.42]
+        lp: l
+    arrows:
+      - side: ali
+        label: Husayn
+        via: [[39.83, 21.5], [41.0, 24.5], [42.5, 28.5], [43.8, 31.6], [44.0, 32.55]]
+      - side: uma
+        label: Syrian army, 683
+        via: [[36.3, 33.5], [36.8, 30.0], [38.3, 27.0], [39.55, 24.55]]
+  - title: Marj Rahit and al-Mukhtar
+    date: 684–687
+    when: "684"
+    borders: "686"
+    countries: [sy, iq, eg]
+    body:
+      - "After Yazid’s death and that of his young son Mu’awiya II, Ibn al-Zubayr was recognised as caliph in the Hijaz, Iraq, Egypt and much of Syria. The Umayyad tribal allies chose the elderly Marwan ibn al-Hakam at al-Jabiya, and in August 684 his forces defeated the pro-Zubayrid Qays tribes at Marj Rahit near Damascus, which left a lasting feud between the Qays and the Kalb. Marwan took Egypt early in 685 and died soon after, leaving the caliphate to his son Abd al-Malik."
+      - "In Iraq, Kufans who regretted abandoning Husayn, the Penitents, marched against the Syrians and were destroyed at Ayn al-Warda in January 685. Al-Mukhtar ibn Abi Ubayd then took Kufa in the name of Muhammad ibn al-Hanafiyya, a son of Ali, gave a share of power to non-Arab converts and had the killers of Husayn hunted down. His general Ibrahim ibn al-Ashtar defeated and killed Ubayd Allah ibn Ziyad on the river Khazir near Mosul in August 686. In 687 Mus’ab ibn al-Zubayr, governor of Basra for his brother, defeated al-Mukhtar and killed him after a siege of the palace of Kufa."
+    facts:
+      - [Battle of Marj Rahit, "August 684, Umayyad victory"]
+      - [Battle of the Khazir, "August 686, victory of al-Mukhtar’s army"]
+      - [Death of al-Mukhtar, "687, Kufa"]
+    markers:
+      - kind: battle
+        side: uma
+        name: Battle of Marj Rahit
+        date: August 684
+        text: Marwan’s Kalb allies defeated al-Dahhak ibn Qays, who had declared for Ibn al-Zubayr.
+        lonlat: [36.5, 33.62]
+        lp: l
+      - kind: battle
+        side: uma
+        name: Battle of Ayn al-Warda
+        date: January 685
+        text: The Penitents under Sulayman ibn Surad were destroyed by the Syrian army.
+        lonlat: [40.07, 36.85]
+      - kind: battle
+        side: ali
+        name: Battle of the Khazir
+        date: August 686
+        text: Ibrahim ibn al-Ashtar defeated the Syrian army; Ubayd Allah ibn Ziyad was killed.
+        lonlat: [43.5, 36.3]
+      - kind: siege
+        side: zub
+        name: Kufa
+        date: "687"
+        text: Mus’ab ibn al-Zubayr besieged al-Mukhtar in the palace and killed him and thousands of his followers.
+        lonlat: [44.4, 32.03]
+        lp: l
+    areas:
+      - style: outline
+        side: zub
+        label: Recognising Ibn al-Zubayr after 687 (approximate)
+        atoms: [IQ-BA, IQ-DQ, IQ-MA, IQ-MU, IQ-QA, IQ-NA, IQ-KA, IQ-BB, IQ-WA, IQ-BG, SA-02, SA-03]
+  - title: Abd al-Malik reunites the caliphate
+    date: 690–692
+    when: "690"
+    borders: "692-10"
+    countries: [iq, sa, sy]
+    body:
+      - "Abd al-Malik first secured Syria, made a truce with Byzantium and won over the Qaysi leader Zufar ibn al-Harith at Qarqisiya in 691. He then invaded Iraq. Many of Mus’ab’s commanders had been won over in advance, and at Maskin, near Dayr al-Jathaliq on the Tigris, Mus’ab was abandoned and killed in 691."
+      - "Abd al-Malik sent al-Hajjaj ibn Yusuf against Mecca. He besieged the city from March 692, bombarding it with catapults; Ibn al-Zubayr’s supporters drifted away, and in the autumn he was killed fighting near the Kaaba. Abd al-Malik went on to make Arabic the language of government and to strike Islamic coins; the Dome of the Rock in Jerusalem was completed in these years."
+    facts:
+      - [Battle of Maskin, "691, Mus’ab killed"]
+      - [Siege of Mecca, "March–October 692"]
+      - [Death of Ibn al-Zubayr, "autumn 692"]
+    markers:
+      - kind: event
+        side: uma
+        name: Qarqisiya
+        date: "691"
+        text: Zufar ibn al-Harith, who had held the town for Ibn al-Zubayr since Marj Rahit, came to terms with Abd al-Malik.
+        lonlat: [40.43, 35.17]
+      - kind: battle
+        side: uma
+        name: Battle of Maskin
+        date: "691"
+        text: Most of Mus’ab’s army deserted; he was killed with his son.
+        lonlat: [44.25, 33.85]
+      - kind: siege
+        side: uma
+        name: Siege of Mecca
+        date: March–October 692
+        text: Al-Hajjaj took the city, and Abd Allah ibn al-Zubayr was killed.
+        lonlat: [39.83, 21.42]
+        lp: l
+    arrows:
+      - side: uma
+        label: Abd al-Malik
+        phase: 1
+        via: [[36.3, 33.5], [38.2, 35.6], [40.4, 35.2], [42.6, 34.5], [44.2, 33.9]]
+      - side: uma
+        label: Al-Hajjaj
+        phase: 2
+        via: [[39.6, 24.4], [39.75, 22.6], [39.82, 21.5]]

@@ -1,0 +1,100 @@
+id: revolt-of-cyrus-the-younger
+name: Revolt of Cyrus the Younger
+start: "-401"
+end: "-400"
+tier: B
+summary: "The attempt of Cyrus the Younger, Persian prince and commander in western Anatolia, to take the throne from his brother Artaxerxes II. In the spring of 401 BCE he marched from Sardis with an Asian army and more than 10,000 Greek mercenaries, through Cilicia and Syria and down the Euphrates. At Cunaxa, north of Babylon, the Greeks routed the troops facing them, but Cyrus was killed charging at his brother, and the revolt collapsed. After their generals were seized and executed during a truce, the Greeks, among them the Athenian Xenophon, fought their way north through the mountains of Kurdistan and Armenia and reached the Black Sea at Trapezus early in 400. Xenophon’s account of the march, the Anabasis, showed the Greeks how vulnerable the Persian Empire was."
+countries: [tr, sy, iq]
+sides:
+  - id: cy
+    name: Cyrus the Younger and the Ten Thousand
+    polities: [cyrus-the-younger]
+    ink: orange
+    moves: Moves of Cyrus and the Greeks
+    success: Success of Cyrus or the Greeks
+  - id: per
+    name: Artaxerxes II
+    polities: [achaemenid-empire]
+    ink: teal
+    moves: Royal moves
+    success: Royal success
+notes:
+  - The main source is Xenophon’s Anabasis, written by a participant some years later from the Greek side; Ctesias, a Greek doctor at Artaxerxes’ court who treated the king’s wound, and Plutarch’s Life of Artaxerxes give other details. The exact site of Cunaxa is not known, and the month of the battle (usually given as September 401) is reconstructed.
+sources:
+  - title: Battle of Cunaxa (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Cunaxa
+  - title: Ten Thousand (Greek mercenaries) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ten_Thousand_(Greek_mercenaries)
+  - title: "Xenophon, Anabasis (Perseus Digital Library)"
+    url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0202
+  - title: "Robin Lane Fox (ed.), The Long March: Xenophon and the Ten Thousand (2004)"
+  - title: "Pierre Briant, From Cyrus to Alexander: A History of the Persian Empire (2002), chapter 15"
+steps:
+  - title: The march to Cunaxa
+    date: 401 BCE
+    when: "-401"
+    borders: "-401"
+    countries: [tr, sy, iq]
+    body:
+      - Cyrus, the younger son of Darius II, had been given command of the Persian forces in western Anatolia and had helped Sparta win the Peloponnesian War. When his elder brother became king as Artaxerxes II in 404, Cyrus was accused of plotting against him and barely escaped execution. Back in Sardis he gathered an army, including more than 10,000 Greek hoplites and light troops hired on the pretext of a campaign against the Pisidians.
+      - In March 401 he set out. The army crossed Anatolia to Tarsus, passed the Cilician Gates and the Syrian Gates, crossed the Euphrates at Thapsacus and marched down the river. At Cunaxa, about 70 km north of Babylon, Artaxerxes met it with a much larger army. The Greeks on the right wing drove back the troops in front of them, but in the centre Cyrus charged with his bodyguard at his brother, wounded him and was killed. His Asian troops fled, and his cause died with him.
+    facts:
+      - [Battle of Cunaxa, "401 BCE, royal victory; Cyrus killed"]
+      - [Greek mercenaries, "about 10,400 hoplites and 2,500 light troops (Xenophon)"]
+    markers:
+      - kind: capital
+        side: cy
+        name: Sardis
+        date: March 401 BCE
+        text: Cyrus’s seat as commander in the west, where the march began.
+        lonlat: [28.04, 38.49]
+      - kind: event
+        side: cy
+        name: Thapsacus
+        date: 401 BCE
+        text: Cyrus’s army crossed the Euphrates here, at a ford whose exact site is not known.
+        lonlat: [38.20, 36.00]
+        lp: l
+      - kind: battle
+        side: per
+        name: Cunaxa
+        date: 401 BCE
+        text: Artaxerxes II defeated and killed his brother Cyrus, although the Greek mercenaries won on their wing. The site is approximate.
+        lonlat: [44.05, 33.25]
+        lp: l
+    arrows:
+      - side: cy
+        label: Cyrus the Younger
+        via: [[28.1, 38.5], [30.2, 38.1], [32.5, 37.9], [34.9, 36.9], [36.2, 36.6], [38.2, 36.0], [40.5, 35.0], [42.4, 34.2], [44.0, 33.3]]
+      - side: per
+        label: Artaxerxes II
+        via: [[44.4, 32.5], [44.2, 32.9], [44.07, 33.2]]
+  - title: The retreat of the Ten Thousand
+    date: 401–400 BCE
+    when: "-401"
+    borders: "-400"
+    countries: [iq, tr]
+    body:
+      - The Greeks refused to surrender. Under a truce the satrap Tissaphernes led them north along the Tigris, then invited their generals, Clearchus among them, to a conference and had them seized and later executed. The army chose new leaders, among them Xenophon, and marched on through the mountains of the Carduchians, whom some scholars link with the later Kurds, fighting for every pass, and across the snows of Armenia in midwinter.
+      - Early in 400 the vanguard saw the sea from Mount Theches and raised the cry “Thalatta! Thalatta!” (“The sea! The sea!”). At Trapezus, a Greek city on the Black Sea, the army rested before moving west along the coast; most of its survivors later took service with Sparta against Persia in Anatolia.
+    facts:
+      - [Generals seized, "late 401 BCE, by Tissaphernes"]
+      - [Trapezus reached, "early 400 BCE"]
+    markers:
+      - kind: event
+        side: per
+        name: Great Zab
+        date: 401 BCE
+        text: Near here, on the march north along the Tigris, Tissaphernes seized the Greek generals during a truce. The site is approximate.
+        lonlat: [43.40, 36.00]
+        lp: l
+      - kind: event
+        side: cy
+        name: Trapezus
+        date: early 400 BCE
+        text: The Greek city on the Black Sea where the march of the Ten Thousand ended.
+        lonlat: [39.72, 41.00]
+    arrows:
+      - side: cy
+        label: The Ten Thousand
+        via: [[44.0, 33.3], [43.9, 34.6], [43.4, 36.0], [42.6, 37.3], [41.6, 38.6], [41.2, 39.9], [40.2, 40.6], [39.75, 40.95]]

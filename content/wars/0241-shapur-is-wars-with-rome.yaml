@@ -1,0 +1,147 @@
+id: shapur-is-wars-with-rome
+name: Shapur I’s wars with Rome
+start: "241"
+end: "263"
+tier: B
+summary: The wars between the second Sasanian king, Shapur I, and the Roman Empire during its crisis of the third century. Shapur’s armies took Hatra and Roman fortresses in Mesopotamia; Gordian III drove them back in 243, but died during or after a defeat at Misiche in 244, and his successor Philip the Arab bought peace. In 252 or 253 Shapur destroyed a Roman army at Barbalissos and sacked Antioch, and in 256 he took Dura-Europos on the Euphrates. In 260 he defeated and captured the emperor Valerian near Edessa, the first Roman emperor taken prisoner, and raided Syria, Cilicia and Cappadocia. On his way home the Palmyrene prince Odaenathus attacked his army, and in 262–263 Odaenathus, fighting for Rome, won back Roman Mesopotamia and reached Ctesiphon.
+countries: [iq, sy, tr]
+sides:
+  - id: sas
+    name: Sasanian Empire
+    polities: [sasanian-empire]
+    ink: orange
+    moves: Sasanian moves
+    success: Sasanian success
+  - id: rom
+    name: Roman Empire and Palmyra
+    polities: [roman-empire, palmyra]
+    ink: red
+    moves: Roman and Palmyrene moves
+    success: Roman and Palmyrene success
+notes:
+  - Shapur’s own account survives in his trilingual inscription on the Ka’ba-ye Zartosht near Persepolis, which lists the cities he took and gives very different versions of events from the Roman writers. The dates of Barbalissos and the sack of Antioch (252, 253 or 256) are disputed.
+sources:
+  - title: Shapur I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Shapur_I
+  - title: Battle of Misiche (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Misiche
+  - title: Battle of Barbalissos (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Barbalissos
+  - title: Siege of Dura-Europos (256) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Dura-Europos_(256)
+  - title: Battle of Edessa (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Edessa
+  - title: Ka'ba-ye Zartosht (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ka%27ba-ye_Zartosht
+  - title: "Michael H. Dodgeon and Samuel N. C. Lieu, The Roman Eastern Frontier and the Persian Wars, AD 226–363 (Routledge, 1991)"
+steps:
+  - title: Gordian III and Misiche
+    date: 241–244
+    when: "241"
+    borders: "244"
+    countries: [iq, sy, tr]
+    body:
+      - "In the last years of his father Ardashir I and the first of his own reign, Shapur took the desert city of Hatra, an ally of Rome, and the Roman garrisons of Nisibis and Carrhae. The young emperor Gordian III came east with a large army, beat the Persians at Resaena in 243 and recovered Mesopotamia, then marched down the Euphrates towards Ctesiphon."
+      - "Early in 244 Gordian died. Shapur’s inscription says he was killed in a great battle at Misiche on the Euphrates, which Shapur renamed Peroz-Shapur, “victorious is Shapur”; Roman writers say he was murdered by his own officers. His successor Philip the Arab made peace, paying 500,000 denarii according to Shapur’s inscription, and returned to Rome."
+    facts:
+      - [Battle of Resaena, "243, Roman victory"]
+      - [Battle of Misiche, "244, Sasanian victory; Gordian III died"]
+      - [Peace of Philip, "244, 500,000 denarii (Shapur’s inscription)"]
+    markers:
+      - kind: taken
+        side: sas
+        name: Hatra
+        date: c. 240–241
+        text: The Arab city that had resisted Trajan and Septimius Severus fell to the Sasanians and was abandoned.
+        lonlat: [42.72, 35.59]
+      - kind: battle
+        side: rom
+        name: Battle of Resaena
+        date: "243"
+        text: Gordian’s praetorian prefect Timesitheus defeated the Persians and recovered Carrhae and Nisibis.
+        lonlat: [40.07, 36.85]
+      - kind: battle
+        side: sas
+        name: Battle of Misiche
+        date: early 244
+        text: Shapur claimed a great victory here, near today’s Fallujah, in which the emperor died.
+        lonlat: [43.78, 33.35]
+    arrows:
+      - side: rom
+        label: Gordian III
+        via: [[38.8, 37.1], [40.0, 36.85], [40.6, 35.3], [41.9, 34.4], [43.7, 33.4]]
+  - title: Barbalissos, Antioch and Dura-Europos
+    date: 252–256
+    when: "252"
+    borders: "256"
+    countries: [sy, tr, iq]
+    body:
+      - "Shapur went to war again over Armenia, where the Romans had backed a rival king. At Barbalissos on the Euphrates, in 252 or 253, he destroyed a Roman army that his inscription numbers at 60,000. He then took dozens of cities in Syria, among them Antioch, which he sacked with the help of a Roman renegade named Mariades, and deported many of their people to Persia, where they settled in new cities such as Gundeshapur."
+      - "In 256 the Persians besieged Dura-Europos, the Roman fortress on the middle Euphrates. They dug mines under the walls, and the Romans dug counter-mines; the bodies of about twenty Roman soldiers found in one tunnel may have been killed by smoke from burning sulphur and bitumen. The city fell and was abandoned, its painted synagogue, church and temples preserved under the earth of the Roman defences."
+    facts:
+      - [Battle of Barbalissos, "252 or 253, Sasanian victory"]
+      - [Sack of Antioch, "253 (some date it 256)"]
+      - [Fall of Dura-Europos, "256"]
+    markers:
+      - kind: battle
+        side: sas
+        name: Battle of Barbalissos
+        date: 252 or 253
+        text: A Roman army was destroyed here on the Euphrates, opening Syria to the Persians.
+        lonlat: [38.08, 36.02]
+      - kind: taken
+        side: sas
+        name: Antioch
+        date: c. 253
+        text: The great city was sacked and many of its people deported to Persia.
+        lonlat: [36.16, 36.2]
+        lp: l
+      - kind: siege
+        side: sas
+        name: Siege of Dura-Europos
+        date: "256"
+        text: The Persians took the fortress after a siege fought above and below ground.
+        lonlat: [40.73, 34.75]
+    arrows:
+      - side: sas
+        label: Shapur I
+        phase: 1
+        via: [[40.6, 34.6], [39.6, 35.6], [38.2, 36.0]]
+      - side: sas
+        phase: 2
+        via: [[37.9, 36.05], [37.0, 36.2], [36.25, 36.2]]
+  - title: Edessa and Odaenathus
+    date: 260–263
+    when: "260"
+    borders: "260"
+    countries: [tr, sy, iq]
+    body:
+      - "In 260 Shapur besieged Edessa and Carrhae. The emperor Valerian, his army weakened by plague, came to relieve them and was defeated and taken prisoner with many of his officers, possibly while trying to negotiate. He died in captivity; a rock relief at Naqsh-e Rostam shows him before the mounted king. Shapur’s armies raided Syria, Cilicia and Cappadocia and took Caesarea in Cappadocia."
+      - "As the Persians returned with their booty, Odaenathus, the leading man of Palmyra, attacked them at the Euphrates. Rome’s western provinces were in revolt, and Valerian’s son Gallienus made Odaenathus his commander in the East. In 262 or 263 Odaenathus won back Carrhae and Nisibis and advanced to the walls of Ctesiphon, making Palmyra the leading power of the Roman East."
+    facts:
+      - [Battle of Edessa, "260, Valerian captured"]
+      - [Odaenathus at Ctesiphon, "262 or 263"]
+      - [Roman emperors, "Valerian (253–260), Gallienus (253–268)"]
+    markers:
+      - kind: battle
+        side: sas
+        name: Battle of Edessa
+        date: "260"
+        text: Valerian was captured with his praetorian prefect and senators, the first Roman emperor taken prisoner by a foreign enemy.
+        lonlat: [38.79, 37.16]
+      - kind: taken
+        side: sas
+        name: Caesarea in Cappadocia
+        date: c. 260
+        text: The Persians took the city after a siege and carried off many of its people.
+        lonlat: [35.48, 38.72]
+      - kind: battle
+        side: rom
+        name: Odaenathus at Ctesiphon
+        date: 262 or 263
+        text: The Palmyrene army reached the Sasanian capital but did not take it.
+        lonlat: [44.58, 33.09]
+    arrows:
+      - side: rom
+        label: Odaenathus
+        via: [[38.27, 34.55], [40.0, 36.6], [41.2, 37.05], [42.8, 35.0], [44.5, 33.2]]

@@ -1,0 +1,146 @@
+id: ashurbanipal-wars-with-babylon-and-elam
+name: Ashurbanipal’s wars with Babylon and Elam
+start: "-653"
+end: "-646"
+tier: B
+summary: "The wars in which Ashurbanipal of Assyria defeated Elam, crushed the revolt of his own brother in Babylon and destroyed the Elamite kingdom’s capital. In 653 BCE his army beat and killed King Teumman of Elam at Til-Tuba on the Ulai river. In 652 his elder brother Shamash-shum-ukin, king of Babylon under Assyrian overlordship, rose against him with the support of Elam, the Chaldean and Aramean tribes and Arab allies. After four years of war and a two-year siege, Babylon fell in 648 and Shamash-shum-ukin died. Ashurbanipal then invaded Elam, which had harboured his enemies, and about 646 sacked Susa, looted its temples and desecrated its royal tombs. Elam never recovered as a great power."
+countries: [iq, ir]
+sides:
+  - id: as
+    name: Assyria
+    polities: [assyria]
+    ink: red
+    moves: Assyrian moves
+    success: Assyrian success
+  - id: bab
+    name: Shamash-shum-ukin’s Babylon
+    polities: [babylonia]
+    ink: purple
+    moves: Babylonian moves
+    success: Babylonian success
+  - id: el
+    name: Elam
+    polities: [elam]
+    ink: brown
+    moves: Elamite moves
+    success: Elamite success
+notes:
+  - The wars are known almost only from Ashurbanipal’s own inscriptions and palace reliefs, which give dates by campaign rather than by year; the years of the battle of Til-Tuba (653) and of the sack of Susa (647 or 646) are reconstructions. The Babylonian side survives in a few letters and chronicles.
+sources:
+  - title: Ashurbanipal (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ashurbanipal
+  - title: Battle of Ulai (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Ulai
+  - title: Shamash-shum-ukin (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Shamash-shum-ukin
+  - title: Battle of Susa (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Susa
+  - title: "Amélie Kuhrt, The Ancient Near East c. 3000–330 BC, vol. 2 (1995), chapter 9"
+  - title: "Daniel T. Potts, The Archaeology of Elam (2nd ed., 2016), chapter 8"
+steps:
+  - title: Til-Tuba
+    date: 653 BCE
+    when: "-653"
+    borders: "-653"
+    countries: [ir, iq]
+    body:
+      - Elam, the kingdom of the lowlands and mountains of south-western Iran with its capitals at Susa and Madaktu, had backed every rising in Babylonia against Assyria for a century. In 653 BCE its king Teumman marched towards Babylonia, and Ashurbanipal sent an army against him. The Assyrians met the Elamites at Til-Tuba on the Ulai river near Susa and routed them; Teumman and his son were caught and beheaded, and Teumman’s head was taken to Nineveh.
+      - The reliefs of the battle in Ashurbanipal’s palace at Nineveh show the Elamites driven into the river and the king’s head carried from the field; another relief shows it hanging from a tree in the garden where Ashurbanipal and his queen feast. Ashurbanipal divided Elam between two princes who had taken refuge at his court.
+    facts:
+      - [Battle of Til-Tuba (Ulai), "653 BCE, Assyrian victory"]
+      - [Elamite king, "Teumman, killed in the battle"]
+    markers:
+      - kind: battle
+        side: as
+        name: Til-Tuba
+        date: 653 BCE
+        text: The Assyrians routed the Elamite army on the Ulai river; King Teumman was killed. The site is approximate.
+        lonlat: [48.30, 32.35]
+      - kind: capital
+        side: el
+        name: Susa
+        date: 653 BCE
+        text: One of the two capitals of Elam.
+        lonlat: [48.25, 32.19]
+        lp: b
+      - kind: capital
+        side: as
+        name: Nineveh
+        date: 653 BCE
+        text: Ashurbanipal’s capital, where the head of Teumman was displayed.
+        lonlat: [43.15, 36.36]
+    arrows:
+      - side: as
+        via: [[44.6, 33.4], [46.2, 33.0], [47.6, 32.6], [48.2, 32.4]]
+  - title: The revolt of Shamash-shum-ukin
+    date: 652–648 BCE
+    when: "-652"
+    borders: "-648"
+    countries: [iq]
+    body:
+      - Esarhaddon had left Assyria to Ashurbanipal and Babylon to his elder son Shamash-shum-ukin, who was to rule it as a junior king. In 652 Shamash-shum-ukin rebelled, with the support of most of Babylonia, of the Chaldean and Aramean tribes of the south, of Elam and of Arab tribes of the desert. Ashurbanipal called the rebellion a betrayal by his “faithless brother”.
+      - The Assyrians won the open war and from 650 besieged Babylon, Sippar, Borsippa and Kutha. Hunger in Babylon grew so bad, Ashurbanipal’s annals say, that the people ate their children. In 648 the city fell; Shamash-shum-ukin died, by tradition in the burning palace. Ashurbanipal put a king named Kandalanu on the throne of Babylon.
+    facts:
+      - [Revolt begins, "652 BCE"]
+      - [Siege of Babylon, "650–648 BCE"]
+      - [Fall of Babylon, "648 BCE"]
+    markers:
+      - kind: siege
+        side: as
+        name: Babylon
+        date: 650–648 BCE
+        text: Besieged for two years and taken; Shamash-shum-ukin died in the fall of the city.
+        lonlat: [44.42, 32.54]
+      - kind: siege
+        side: as
+        name: Borsippa
+        date: 650–648 BCE
+        text: Besieged with Babylon, Sippar and Kutha.
+        lonlat: [44.34, 32.39]
+        lp: l
+      - kind: siege
+        side: as
+        name: Sippar
+        date: 650–648 BCE
+        text: Besieged with Babylon.
+        lonlat: [44.25, 33.06]
+        lp: l
+    arrows:
+      - side: as
+        label: Assyrian army
+        via: [[43.2, 36.2], [43.8, 34.8], [44.3, 33.4], [44.42, 32.65]]
+      - side: el
+        label: Elamite help
+        via: [[48.0, 32.4], [46.6, 32.6], [45.2, 32.6]]
+  - title: The sack of Susa
+    date: 647–646 BCE
+    when: "-647"
+    borders: "-646"
+    countries: [ir]
+    body:
+      - Elam had sent troops to Shamash-shum-ukin and sheltered his allies. In two campaigns Ashurbanipal’s army marched through Elam against King Humban-haltash III, taking and burning its towns. About 646 it took Susa.
+      - Ashurbanipal’s inscriptions describe what followed. The Assyrians looted the treasury and the temples, carried off the statues of the gods, destroyed the ziggurat and broke open the tombs of the Elamite kings, taking their bones to Assyria so that their spirits would find no rest; the land was scattered with salt and cress. Elam survived as a small kingdom in the mountains, and within a century its lowlands had passed to the Persians.
+    facts:
+      - [Sack of Susa, "about 646 BCE"]
+      - [Elamite king, Humban-haltash III]
+    markers:
+      - kind: taken
+        side: as
+        name: Susa
+        date: about 646 BCE
+        text: Sacked by Ashurbanipal’s army; its temples were looted and the royal tombs desecrated.
+        lonlat: [48.25, 32.19]
+      - kind: taken
+        side: as
+        name: Madaktu
+        date: 647 BCE
+        text: The other royal city of Elam, taken and burnt. Its site is not known exactly.
+        lonlat: [47.45, 32.85]
+        lp: l
+    arrows:
+      - side: as
+        phase: 1
+        via: [[45.9, 33.2], [46.8, 33.0], [47.4, 32.9]]
+      - side: as
+        phase: 2
+        via: [[47.5, 32.8], [47.9, 32.5], [48.2, 32.25]]

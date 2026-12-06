@@ -250,6 +250,8 @@ whatever fills the land below it.
   resistance, or for peoples that kept their land into modern times a land
   claims settlement (Alaska 1971, Nunavut 1993). A people that has never
   ceded its land (the Innu) has no `until`. Say in the note what ended it.
+  Before 800 a heat mark also ends when the people merged into a kingdom
+  or the sources stop naming it (the Amorites, the Gutians).
 - `node tools/draft-peoples.mjs <name> <box> [years…]` writes drafts from the
   historical-basemaps snapshots to `content/peoples/drafts/`. Their shapes
   are coarse and sometimes in the wrong place (it puts the Comanche of 1500 in
@@ -445,6 +447,7 @@ they ever border, keeping curated colours.
   | 800–1812 | Moldavia east of the Prut, the Budjak, Transnistria, Khotyn and Northern Bukovina | `balkans.yaml` (with `bessarabia.yaml` and `rus-and-russia.yaml`) |
   | 800–today | Hungary, Slovakia, Romania, the former Yugoslavia, Albania, Greece, Bulgaria, Cyprus, Turkey (without Kars, Ardahan, Artvin and Iğdır before 1801) and Carpathian Ruthenia | `balkans.yaml`, `anatolia.yaml` (Anatolia, and Turkey from 1922), `ww2.yaml` (1941–1945) |
   | 800–1801 | Kars, Ardahan, Artvin and Iğdır | `anatolia.yaml` |
+  | 3000 BCE–800 | Egypt, Syria, Lebanon, Israel, Palestine, Jordan, Turkey, Cyprus, Iraq and Arabia | `near-east-bronze-age.yaml` (to 1200 BCE), `near-east-iron-age.yaml` (to 330 BCE), `near-east-classical.yaml` (to 800) |
   | 800–today | Syria, Lebanon, Israel, Palestine, Jordan, Egypt | `levant.yaml` |
   | 800–today | Iran (without Azerbaijan before 1801), Iraq, Afghanistan, Uzbekistan, Turkmenistan, Tajikistan, Kyrgyzstan | `iran-central-asia.yaml` (`russia.yaml` for 1991) |
   | 1801–today | Iranian Azerbaijan (East and West Azerbaijan, Ardabil) | `iran-central-asia.yaml` |
@@ -523,6 +526,11 @@ they ever border, keeping curated colours.
   the Bulala under Bornu, the Somali sultanates of Hobyo and Majeerteen
   until Italy's conquest, and the Midrarids under the Fatimids. Colonies ruled directly
   take the colonial power's polity.
+  Before 800 the small vassals of an empire, which the sources hardly
+  name as states of their own (the city-states of Canaan under Egypt, the
+  dynasts inside a Roman or Persian province), take their overlord's fill;
+  the larger client kingdoms (Armenia, Commagene, Judea, Nabataea) keep
+  their own polity.
 - **The Holy Roman Empire.** Until 1500 the Empire is one polity (`hre`), with
   Bohemia, Habsburg Austria (from 1282) and the Swiss Confederacy (from 1291)
   separate. From the Diet of Augsburg (1500-07-02) the larger territorial

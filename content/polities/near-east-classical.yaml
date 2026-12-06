@@ -1,0 +1,363 @@
+# The Near East from 330 BCE to 800 (Wave 17, classical border agent). Borders in
+# content/borders/events/near-east-classical.yaml. Colours are placeholders for
+# tools/palette.mjs. Curated entries that take over an automatic polity keep its
+# id and aliases; `macedon` takes over `empire-of-alexander`, `himyar` takes over
+# `himyarite-kingdom` and `herodian-judea` takes over `judea` through their aliases.
+# `roman-empire` absorbed `roman-republic-ancient` (tools/rename-polity.mjs).
+# Existing polities used as they are: byzantium, abbasid, aksum, cyprus, oman,
+# hadramawt; from the Iron Age file: saba, qataban, maeen, greek-city-states,
+# phoenician-city-states, cypriot-kingdoms. `adiabene` (a Parthian vassal kingdom)
+# and `ghassanids` (Byzantine Arab federates) own no land on the map; they are
+# sides in wars.
+
+# ---- Alexander and his successors
+
+- id: macedon
+  name: Macedon
+  names: [["-334", Macedon], ["-310", Empire of Alexander]]
+  color: "#f8cbdb"
+  ink: blue
+  countries: [gr, mk, bg, tr, eg, sy, lb, il, ps, jo, iq, cy]
+  aliases: [Empire of Alexander]
+  sources:
+    - title: Alexander the Great (Britannica)
+      url: https://www.britannica.com/biography/Alexander-the-Great
+    - title: Wars of Alexander the Great (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Wars_of_Alexander_the_Great
+    - title: Diadochoi (Britannica)
+      url: https://www.britannica.com/topic/Diadochoi
+- id: kingdom-of-antigonus
+  name: Kingdom of Antigonus
+  color: "#d4d8be"
+  ink: red
+  countries: [tr, sy, lb, il, ps, jo, iq, cy]
+  aliases: [Kingdom of Antigonus]
+  sources:
+    - title: Antigonus I Monophthalmus (Britannica)
+      url: https://www.britannica.com/biography/Antigonus-I-Monophthalmus
+    - title: Antigonus I Monophthalmus (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Antigonus_I_Monophthalmus
+    - title: Battle of Ipsos (Britannica)
+      url: https://www.britannica.com/event/Battle-of-Ipsos
+- id: kingdom-of-lysimachus
+  name: Kingdom of Lysimachus
+  color: "#d7d6f0"
+  ink: purple
+  countries: [tr, bg, gr]
+  aliases: [Kingdom of Lysimachus]
+  sources:
+    - title: Lysimachus (Britannica)
+      url: https://www.britannica.com/biography/Lysimachus
+    - title: Lysimachus (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Lysimachus
+- id: seleucid-kingdom
+  name: Seleucid Kingdom
+  color: "#ffd7c2"
+  ink: orange
+  countries: [sy, tr, iq, lb, il, ps, jo]
+  aliases: [Seleucid Kingdom]
+  sources:
+    - title: Seleucid empire (Britannica)
+      url: https://www.britannica.com/place/Seleucid-Empire
+    - title: Seleucid Empire (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Seleucid_Empire
+    - title: Syrian Wars (Britannica)
+      url: https://www.britannica.com/topic/Syrian-Wars
+- id: ptolemaic-kingdom
+  name: Ptolemaic Kingdom
+  names: [["-305", Egypt under Ptolemy]]
+  color: "#e5dbfc"
+  ink: teal
+  countries: [eg, cy, il, ps, lb, jo, sy]
+  aliases: [Ptolemaic Kingdom]
+  sources:
+    - title: Ptolemaic dynasty (Britannica)
+      url: https://www.britannica.com/topic/Ptolemaic-dynasty
+    - title: Ptolemaic Kingdom (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Ptolemaic_Kingdom
+
+# ---- Kingdoms and cities of Anatolia
+
+- id: pergamon
+  name: Pergamon
+  color: "#facbd3"
+  ink: navy
+  countries: [tr]
+  aliases: [Pergamon]
+  sources:
+    - title: Pergamum (Britannica)
+      url: https://www.britannica.com/place/Pergamum
+    - title: Kingdom of Pergamon (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kingdom_of_Pergamon
+- id: bithynia
+  name: Kingdom of Bithynia
+  color: "#ade1da"
+  ink: green
+  countries: [tr]
+  aliases: [Bithynia]
+  sources:
+    - title: Bithynia-Pontus (Britannica)
+      url: https://www.britannica.com/place/Bithynia-Pontus
+    - title: Kingdom of Bithynia (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kingdom_of_Bithynia
+- id: pontus
+  name: Kingdom of Pontus
+  color: "#f0dfc0"
+  ink: red
+  countries: [tr]
+  sources:
+    - title: Pontus (Britannica)
+      url: https://www.britannica.com/place/Pontus-ancient-district-Turkey
+    - title: Kingdom of Pontus (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kingdom_of_Pontus
+    - title: Mithradates VI Eupator (Britannica)
+      url: https://www.britannica.com/biography/Mithradates-VI-Eupator
+- id: cappadocia
+  name: Kingdom of Cappadocia
+  color: "#b3e9ea"
+  ink: magenta
+  countries: [tr]
+  aliases: [Cappadocia]
+  sources:
+    - title: Cappadocia (Britannica)
+      url: https://www.britannica.com/place/Cappadocia
+    - title: Kingdom of Cappadocia (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kingdom_of_Cappadocia
+- id: galatia
+  name: Kingdom of Galatia
+  names: [["c. -63", Galatia]]
+  color: "#d4d9b7"
+  ink: olive
+  countries: [tr]
+  sources:
+    - title: Galatia (Britannica)
+      url: https://www.britannica.com/place/Galatia
+    - title: Galatia (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Galatia
+- id: commagene
+  name: Commagene
+  color: "#e1d3ea"
+  ink: purple
+  countries: [tr]
+  sources:
+    - title: Commagene (Britannica)
+      url: https://www.britannica.com/place/Commagene
+    - title: Commagene (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Commagene
+- id: rhodes
+  name: Rhodes
+  color: "#f4dccb"
+  ink: orange
+  countries: [gr, tr]
+  sources:
+    - title: Rhodes (Britannica)
+      url: https://www.britannica.com/place/Rhodes-Greece
+    - title: Rhodian Peraea (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Rhodian_Peraia
+- id: kingdom-of-thrace
+  name: Kingdom of Thrace
+  color: "#c1dec6"
+  ink: brown
+  countries: [bg, tr, gr]
+  sources:
+    - title: Odrysian kingdom, the Sapaean client kings (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Odrysian_kingdom
+    - title: Thrace (Britannica)
+      url: https://www.britannica.com/place/Thrace
+
+# ---- Armenia and Mesopotamia
+
+- id: ancient-armenia
+  name: Kingdom of Armenia
+  color: "#d3dbff"
+  ink: orange
+  countries: [am, tr, az, ir, sy, lb]
+  sources:
+    - title: Armenia, history (Britannica)
+      url: https://www.britannica.com/place/Armenia/History
+    - title: Tigranes II the Great (Britannica)
+      url: https://www.britannica.com/biography/Tigranes-II-the-Great
+    - title: Kingdom of Armenia (antiquity) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kingdom_of_Armenia_(antiquity)
+- id: osroene
+  name: Osroene
+  color: "#e0d4b4"
+  ink: green
+  countries: [tr, sy]
+  sources:
+    - title: History of Mesopotamia, the Parthian period (Britannica)
+      url: https://www.britannica.com/place/Mesopotamia-historical-region-Asia/The-Parthian-period
+    - title: Osroene (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Osroene
+- id: characene
+  name: Characene
+  color: "#ded9f3"
+  ink: blue
+  countries: [iq, kw]
+  sources:
+    - title: Mesene (Britannica)
+      url: https://www.britannica.com/place/Mesene
+    - title: Characene (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Characene
+- id: adiabene
+  name: Adiabene
+  color: "#d9e4c9"
+  ink: olive
+  countries: [iq]
+  sources:
+    - title: History of Mesopotamia, the Parthian period (Britannica)
+      url: https://www.britannica.com/place/Mesopotamia-historical-region-Asia/The-Parthian-period
+    - title: Adiabene (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Adiabene
+- id: parthian-empire
+  name: Parthian Empire
+  color: "#dae7c7"
+  ink: purple
+  countries: [iq, ir, sy, tr]
+  aliases: [Parthian Empire]
+  sources:
+    - title: Parthia (Britannica)
+      url: https://www.britannica.com/place/Parthia
+    - title: Parthian Empire (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Parthian_Empire
+- id: sasanian-empire
+  name: Sasanian Empire
+  color: "#dcd5bc"
+  ink: red
+  countries: [iq, ir, sy, tr, ye, bh, om]
+  aliases: [Sasanian Empire]
+  sources:
+    - title: Sasanian dynasty (Britannica)
+      url: https://www.britannica.com/topic/Sasanian-dynasty
+    - title: Sasanian Empire (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Sasanian_Empire
+- id: lakhmids
+  name: Lakhmid kingdom
+  color: "#ace0e9"
+  ink: brown
+  countries: [iq]
+  sources:
+    - title: Lakhmid dynasty (Britannica)
+      url: https://www.britannica.com/topic/Lakhmid-dynasty
+    - title: Lakhmid kingdom (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Lakhmid_kingdom
+
+# ---- Judea, the Nabataeans and Palmyra
+
+- id: hasmonean
+  name: Hasmonean Judea
+  color: "#c1dec6"
+  ink: teal
+  countries: [il, ps, jo, sy]
+  sources:
+    - title: Palestine, the Hasmonean priest-princes (Britannica)
+      url: https://www.britannica.com/place/Palestine/The-Hasmonean-priest-princes
+    - title: Hasmonean dynasty (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Hasmonean_dynasty
+- id: herodian-judea
+  name: Herodian kingdom
+  color: "#ade1da"
+  ink: green
+  countries: [il, ps, jo, sy]
+  aliases: [Judea]
+  sources:
+    - title: Herod (Britannica)
+      url: https://www.britannica.com/biography/Herod-king-of-Judaea
+    - title: Herodian dynasty (Britannica)
+      url: https://www.britannica.com/topic/Herodian-dynasty
+    - title: Herodian kingdom (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Herodian_kingdom
+- id: nabatean-kingdom
+  name: Nabataean Kingdom
+  color: "#e5e3c8"
+  ink: olive
+  countries: [jo, sy, il, eg, sa]
+  aliases: [Nabatean Kingdom]
+  sources:
+    - title: Nabataean (Britannica)
+      url: https://www.britannica.com/topic/Nabataean-people
+    - title: Nabataean Kingdom (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Nabataean_Kingdom
+- id: palmyra
+  name: Palmyrene Empire
+  color: "#ace0e9"
+  ink: gold
+  countries: [sy, eg, lb, il, ps, jo, tr]
+  sources:
+    - title: Zenobia (Britannica)
+      url: https://www.britannica.com/biography/Zenobia
+    - title: Palmyrene Empire (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Palmyrene_Empire
+
+# ---- Rome
+
+- id: roman-empire
+  name: Roman Empire
+  names: [["-27", Roman Republic]]
+  color: "#ffd0df"
+  ink: red
+  countries: [it, gr, tr, sy, lb, il, ps, jo, eg, cy]
+  aliases: [Roman Empire, Roman Republic]
+  sources:
+    - title: Roman Empire (Britannica)
+      url: https://www.britannica.com/place/Roman-Empire
+    - title: Roman Empire (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Roman_Empire
+    - title: Roman Republic (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Roman_Republic
+
+# ---- Arabia and the caliphates
+
+- id: himyar
+  name: Himyarite Kingdom
+  color: "#ffcdcd"
+  ink: blue
+  countries: [ye, sa]
+  aliases: [Himyarite Kingdom]
+  sources:
+    - title: Himyar (Britannica)
+      url: https://www.britannica.com/topic/Himyar
+    - title: Himyarite Kingdom (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Himyarite_Kingdom
+- id: ghassanids
+  name: Ghassanids
+  color: "#e9dcc6"
+  ink: brown
+  countries: [sy, jo]
+  sources:
+    - title: Ghassanid dynasty (Britannica)
+      url: https://www.britannica.com/place/Ghassanid-dynasty
+    - title: Ghassanids (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Ghassanids
+- id: rashidun
+  name: Rashidun Caliphate
+  names: [["632-06-08", State of Medina]]
+  color: "#ace0e9"
+  ink: green
+  countries: [sa, ye, om, bh, qa, kw, ae, iq, sy, lb, il, ps, jo, eg, tr]
+  sources:
+    - title: Rashidun (Britannica)
+      url: https://www.britannica.com/topic/Rashidun
+    - title: Rashidun Caliphate (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Rashidun_Caliphate
+- id: umayyad-caliphate
+  name: Umayyad Caliphate
+  color: "#ace0e9"
+  ink: navy
+  countries: [sy, lb, il, ps, jo, eg, iq, sa, ye, om, bh, qa, kw, ae, tr]
+  aliases: [Umayyad Caliphate]
+  sources:
+    - title: Caliphate (Britannica)
+      url: https://www.britannica.com/place/Caliphate
+    - title: Umayyad Caliphate (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Umayyad_Caliphate
+- id: zubayrids
+  name: Caliphate of Ibn al-Zubayr
+  color: "#ffd3c4"
+  ink: gold
+  countries: [sa, ye, iq, eg]
+  sources:
+    - title: Abd Allah ibn al-Zubayr (Britannica)
+      url: https://www.britannica.com/biography/Abd-Allah-ibn-al-Zubayr
+    - title: Second Fitna (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Second_Fitna

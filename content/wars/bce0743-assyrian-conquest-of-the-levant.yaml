@@ -1,0 +1,346 @@
+id: assyrian-conquest-of-the-levant
+name: Assyrian conquest of the Levant
+start: "-743"
+end: "-711"
+tier: A
+summary: "The campaigns in which the Neo-Assyrian Empire turned the kingdoms of Syria, Phoenicia, Israel and Philistia from tribute-paying neighbours into provinces and vassals. Tiglath-Pileser III beat Urartu and its Syrian allies in 743 BCE, took Arpad after a three-year siege and annexed northern Syria. In 734–732 he marched to the border of Egypt, broke the alliance of Rezin of Damascus and Pekah of Israel against Judah, took Damascus and annexed Galilee and Gilead. Shalmaneser V besieged Samaria, which fell in 722, and Sargon II crushed a last rising of Hamath, Gaza and their allies at Qarqar and Raphia in 720 and took Ashdod in 712 or 711. Tens of thousands of people were deported in both directions, and the northern kingdom of Israel came to an end."
+countries: [sy, lb, il, ps, jo, tr, iq]
+sides:
+  - id: as
+    name: Assyria
+    polities: [assyria]
+    ink: red
+    moves: Assyrian moves
+    success: Assyrian success
+  - id: lev
+    name: Kingdoms of Syria, Israel and Philistia
+    polities: [syro-hittite-states, hamath, aram-damascus, kingdom-of-israel, philistia]
+    ink: green
+    moves: Syrian, Israelite and Philistine moves
+    success: Success of the Levantine kingdoms
+  - id: ur
+    name: Urartu
+    polities: [urartu]
+    ink: slate
+    moves: Urartian moves
+    success: Urartian success
+  - id: eg
+    name: Egypt and Kush
+    polities: [ancient-egypt, kush]
+    ink: gold
+    moves: Egyptian moves
+    success: Egyptian success
+  - id: ju
+    name: Judah
+    polities: [judah]
+    ink: blue
+    moves: Judahite moves
+    success: Judahite success
+notes:
+  - Assyrian dates of the 8th century BCE are exact to the year, from the eponym lists, the royal annals and the Babylonian Chronicle. The order of events in the Levant comes from these and from the Hebrew Bible (2 Kings 15–18, Isaiah 7–8 and 20), which do not always agree; where they differ the text says so.
+  - Who took Samaria is disputed. The Babylonian Chronicle credits Shalmaneser V, who died in 722; Sargon II claimed the conquest in his own inscriptions, which may refer to a second capture after the revolt of 720.
+  - Judah paid tribute to Assyria from 734 and fought on neither side; it is shown as a side because Rezin and Pekah attacked it.
+sources:
+  - title: Tiglath-Pileser III (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tiglath-Pileser_III
+  - title: Syro-Ephraimite War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Syro-Ephraimite_War
+  - title: Assyrian captivity of Israel (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Assyrian_captivity_of_Israel
+  - title: Sargon II (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sargon_II
+  - title: Hoshea (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Hoshea
+  - title: "Amélie Kuhrt, The Ancient Near East c. 3000–330 BC, vol. 2 (1995), chapter 9"
+  - title: "Marc Van De Mieroop, A History of the Ancient Near East ca. 3000–323 BC (3rd ed., 2016), chapter 11"
+  - title: Neo-Assyrian Empire (World History Encyclopedia)
+    url: https://www.worldhistory.org/Neo-Assyrian_Empire/
+steps:
+  - title: Arpad and the defeat of Urartu
+    date: 743–740 BCE
+    when: "-743"
+    borders: "-740"
+    countries: [tr, sy]
+    body:
+      - Tiglath-Pileser III seized the Assyrian throne in 745 BCE, when Assyria had lost its hold on most of the lands west of the Euphrates. The strongest power in northern Syria was then Urartu, the kingdom of the Armenian highlands, and the kingdoms of Arpad (Bit Agusi), Kummuh, Melid and Gurgum were its allies.
+      - In 743 Tiglath-Pileser met Sarduri II of Urartu and Mati’-ilu of Arpad in Kummuh, on the upper Euphrates, and routed them; by his own account Sarduri fled by night. He then laid siege to Arpad, the city near today’s Aleppo that had led the opposition to Assyria for a generation. It fell in 740 after three years, and its land became an Assyrian province, ruled by a governor and taxed directly instead of paying tribute through a local king.
+    facts:
+      - [Battle in Kummuh, "743 BCE, Assyrian victory over Urartu and Arpad"]
+      - [Siege of Arpad, "743–740 BCE"]
+      - [Assyrian king, Tiglath-Pileser III (745–727 BCE)]
+    markers:
+      - kind: battle
+        side: as
+        name: Kummuh
+        date: 743 BCE
+        text: Tiglath-Pileser III defeated Sarduri II of Urartu and his Syrian allies in the land of Kummuh (Commagene). The exact site is not known.
+        lonlat: [38.48, 37.58]
+      - kind: siege
+        side: as
+        name: Arpad
+        date: 743–740 BCE
+        text: Capital of Bit Agusi, today’s Tell Rifaat. It fell after a three-year siege and became an Assyrian province.
+        lonlat: [37.10, 36.47]
+        lp: l
+      - kind: capital
+        side: as
+        name: Kalhu
+        date: 743 BCE
+        text: Kalhu (Nimrud) on the Tigris, Tiglath-Pileser’s capital.
+        lonlat: [43.33, 36.10]
+    arrows:
+      - side: as
+        label: Tiglath-Pileser III
+        phase: 1
+        via: [[43.2, 36.2], [41.0, 36.9], [39.2, 37.3], [38.6, 37.55]]
+      - side: ur
+        label: Sarduri II
+        phase: 1
+        via: [[43.0, 38.6], [41.0, 38.4], [39.2, 37.9], [38.62, 37.65]]
+      - side: as
+        phase: 2
+        via: [[38.4, 37.4], [37.7, 36.9], [37.15, 36.52]]
+  - title: Northern Syria becomes Assyrian
+    date: 738 BCE
+    when: "-738"
+    borders: "-738"
+    countries: [sy, tr, lb, il]
+    body:
+      - In 738 Tiglath-Pileser annexed Unqi, the kingdom of the lower Orontes around Kullania (Tell Tayinat), and nineteen districts of Hamath along the coast and in the hills, after a rising that Assyrian texts link with a king called Azriyau. Assyrian governors now ruled the whole of northern Syria, and Assyria began to move people on a large scale, settling deportees from the east in Syria and Syrians in the Zagros.
+      - Most of the remaining kings of the west sent tribute that year. The list in Tiglath-Pileser’s annals names Rezin of Damascus, Menahem of Samaria, Hiram of Tyre, Eni-ilu of Hamath, kings of Byblos, Kummuh, Carchemish and Gurgum, and Zabibe, “queen of the Arabs”. The Bible remembers the same payment from the Israelite side, saying that Menahem gave “Pul” a thousand talents of silver, raised from every wealthy man of Israel (2 Kings 15:19–20).
+    facts:
+      - [Provinces formed, "Arpad (740), Unqi and northern Hamath (738)"]
+      - [Tributaries of 738, "Damascus, Israel, Tyre, Byblos, Hamath, Carchemish, the Arabs of Zabibe"]
+    markers:
+      - kind: taken
+        side: as
+        name: Kullania
+        date: 738 BCE
+        text: Capital of Unqi (Patina), today’s Tell Tayinat in the Amuq plain. Annexed as an Assyrian province.
+        lonlat: [36.38, 36.25]
+      - kind: event
+        side: as
+        name: Hamath
+        date: 738 BCE
+        text: The kingdom of Hamath lost nineteen districts to Assyria; its king, Eni-ilu, kept the rest as a tributary.
+        lonlat: [36.75, 35.13]
+      - kind: event
+        side: as
+        name: Samaria
+        date: 738 BCE
+        text: Menahem, king of Israel, paid tribute to Tiglath-Pileser.
+        lonlat: [35.19, 32.28]
+      - kind: event
+        side: as
+        name: Damascus
+        date: 738 BCE
+        text: Rezin of Damascus paid tribute.
+        lonlat: [36.31, 33.51]
+    areas:
+      - style: gained
+        side: as
+        label: Annexed by Assyria, 740–738 BCE (approximate)
+        polygon: [[36.0, 36.9], [37.8, 36.9], [38.0, 36.2], [37.3, 35.6], [36.5, 35.3], [35.9, 35.4], [35.8, 36.0]]
+  - title: To the border of Egypt, and the fall of Damascus
+    date: 734–732 BCE
+    when: "-734"
+    borders: "-732"
+    countries: [il, ps, sy, jo, lb]
+    body:
+      - In 734 Tiglath-Pileser marched down the coast to Philistia. Hanunu of Gaza fled to Egypt, and the Assyrians set up a trading post and a stela at the “Brook of Egypt”, the Wadi el-Arish, closing the route by which Egypt could stir up the coastal cities.
+      - In the same years Rezin of Damascus and Pekah of Israel tried to force Ahaz of Judah into a coalition against Assyria and besieged Jerusalem, meaning to put a king of their own on its throne, and Judah lost its Red Sea port of Elath (2 Kings 16:6). Ahaz sent the treasures of the temple and the palace to Tiglath-Pileser and asked for help, against the advice of the prophet Isaiah (2 Kings 16; Isaiah 7). Historians call it the Syro-Ephraimite war, after Aram (Syria) and Ephraim, a biblical name for Israel.
+      - Tiglath-Pileser answered in 733 and 732. He took Galilee and the lands east of the Jordan from Israel, deporting their people, and besieged Damascus, which fell in 732; Rezin was killed and the kingdom of Aram-Damascus became Assyrian provinces. In Samaria, Hoshea murdered Pekah and paid tribute, and Assyria left him a small kingdom in the hills around the capital.
+    facts:
+      - [Philistine campaign, "734 BCE"]
+      - [Siege of Jerusalem by Rezin and Pekah, "about 734 BCE"]
+      - [Fall of Damascus, "732 BCE"]
+      - [New provinces, "Damascus, Megiddo (Galilee), Gilead"]
+    markers:
+      - kind: taken
+        side: as
+        name: Gaza
+        date: 734 BCE
+        text: King Hanunu fled to Egypt; Tiglath-Pileser took the city and later let Hanunu return as a vassal.
+        lonlat: [34.46, 31.50]
+        lp: l
+      - kind: event
+        side: as
+        name: Brook of Egypt
+        date: 734 BCE
+        text: The Wadi el-Arish, where the Assyrians set up a stela and a trading post on the border of Egypt.
+        lonlat: [33.80, 31.13]
+        lp: b
+      - kind: siege
+        side: ju
+        name: Jerusalem
+        date: about 734 BCE
+        text: Rezin of Damascus and Pekah of Israel besieged Ahaz in Jerusalem but could not take it.
+        lonlat: [35.23, 31.78]
+      - kind: siege
+        side: as
+        name: Damascus
+        date: 733–732 BCE
+        text: Taken after a siege; King Rezin was killed and his kingdom annexed.
+        lonlat: [36.31, 33.51]
+      - kind: taken
+        side: as
+        name: Hazor
+        date: 732 BCE
+        text: One of the Israelite towns of Galilee destroyed in the campaign; excavations show a destruction at this time.
+        lonlat: [35.57, 33.02]
+      - kind: capital
+        side: lev
+        name: Samaria
+        date: 732 BCE
+        text: Hoshea killed Pekah and submitted; Israel was cut down to the hills around Samaria.
+        lonlat: [35.19, 32.28]
+        lp: l
+    arrows:
+      - side: as
+        label: 734 BCE
+        phase: 1
+        via: [[35.9, 34.8], [35.4, 33.8], [34.9, 32.6], [34.55, 31.7], [33.9, 31.2]]
+      - side: lev
+        label: Rezin and Pekah
+        phase: 1
+        via: [[36.2, 33.4], [35.7, 32.7], [35.3, 32.2], [35.24, 31.85]]
+      - side: as
+        label: 733–732 BCE
+        phase: 2
+        via: [[36.9, 35.0], [36.6, 34.4], [36.35, 33.6]]
+      - side: as
+        phase: 2
+        via: [[36.0, 33.4], [35.6, 33.1], [35.55, 32.8]]
+    areas:
+      - style: gained
+        side: as
+        label: Taken from Israel, 732 BCE
+        atoms: [IL-Z, JO-IR, JO-AJ, JO-JA]
+      - style: gained
+        side: as
+        label: Aram-Damascus annexed, 732 BCE
+        atoms: [SY-DI, SY-RD, SY-QU, SY-DR]
+  - title: The fall of Samaria
+    date: 725–720 BCE
+    when: "-722"
+    borders: "-722"
+    countries: [il, ps]
+    body:
+      - After Tiglath-Pileser’s death in 727 Hoshea of Israel stopped paying tribute and, according to 2 Kings 17, sent envoys to “So, king of Egypt”, a ruler who has not been identified with certainty. Shalmaneser V arrested Hoshea and besieged Samaria for three years. The city fell in 722, the year Shalmaneser died.
+      - His successor Sargon II claimed the conquest in his own inscriptions and said that he carried off 27,290 people. The deportees were settled in Assyria, on the Habur and in the towns of Media, and people from Babylonia and Syria were brought to Samaria in their place (2 Kings 17:6, 24). Samaria became the capital of an Assyrian province, Samerina, and the kingdom of Israel was not restored. The exiles became known in later tradition as the lost ten tribes.
+    facts:
+      - [Siege of Samaria, "725–722 BCE"]
+      - [Deported, "27,290 people (Sargon II’s figure)"]
+      - [Assyrian kings, "Shalmaneser V (727–722), Sargon II (722–705)"]
+    markers:
+      - kind: siege
+        side: as
+        name: Samaria
+        date: 725–722 BCE
+        text: Besieged for three years by Shalmaneser V and taken in 722; it became the Assyrian province of Samerina.
+        lonlat: [35.19, 32.28]
+      - kind: event
+        side: none
+        name: Jerusalem
+        date: 722 BCE
+        text: Judah, under Ahaz and then Hezekiah, remained an Assyrian tributary; refugees from the north settled in and around Jerusalem.
+        lonlat: [35.23, 31.78]
+        lp: l
+    arrows:
+      - side: as
+        label: Shalmaneser V
+        via: [[36.3, 33.4], [35.8, 32.9], [35.3, 32.4]]
+    areas:
+      - style: lost
+        side: lev
+        label: The last lands of Israel, annexed 722–720 BCE
+        polygon: [[34.95, 32.55], [35.55, 32.55], [35.55, 32.0], [35.0, 32.0]]
+  - title: Qarqar and Raphia
+    date: 720 BCE
+    when: "-720"
+    borders: "-720"
+    countries: [sy, il, ps, eg]
+    body:
+      - In 720, while Sargon II was busy with a war against Elam on the Babylonian frontier, Yau-bi’di (also called Ilu-bi’di) of Hamath raised a revolt that the provinces of Arpad, Simirra, Damascus and Samaria joined. Hanunu of Gaza, back on his throne, made common cause with Egypt.
+      - Sargon defeated the rebels of the north at Qarqar on the Orontes, took Hamath, had Yau-bi’di flayed and annexed what was left of his kingdom. He then marched south and met Hanunu and an Egyptian army at Raphia, on the coast at the edge of the Sinai. The Egyptians fled, Raphia was destroyed, and Hanunu was taken in chains to Assyria. The revolt was the last attempt by the kingdoms of Syria to win back their independence together.
+    facts:
+      - [Battle of Qarqar, "720 BCE, Assyrian victory"]
+      - [Battle of Raphia, "720 BCE, Assyrian victory over Gaza and Egypt"]
+      - [Hamath annexed, "720 BCE"]
+    markers:
+      - kind: battle
+        side: as
+        name: Qarqar
+        date: 720 BCE
+        text: Sargon II defeated Yau-bi’di of Hamath and the rebel provinces near Tell Qarqur on the Orontes.
+        lonlat: [36.32, 35.75]
+        lp: l
+      - kind: taken
+        side: as
+        name: Hamath
+        date: 720 BCE
+        text: The city was taken and the kingdom annexed; its king was flayed.
+        lonlat: [36.75, 35.13]
+      - kind: battle
+        side: as
+        name: Raphia
+        date: 720 BCE
+        text: Sargon defeated Hanunu of Gaza and the Egyptian army sent to help him. Raphia was destroyed and Hanunu deported.
+        lonlat: [34.25, 31.29]
+        lp: l
+      - kind: taken
+        side: as
+        name: Gaza
+        date: 720 BCE
+        text: Hanunu was captured and taken to Assyria.
+        lonlat: [34.46, 31.50]
+        lp: l
+    arrows:
+      - side: as
+        label: Sargon II
+        phase: 1
+        via: [[38.0, 36.6], [37.2, 36.2], [36.4, 35.8]]
+      - side: as
+        phase: 2
+        via: [[36.6, 35.1], [36.3, 34.2], [35.6, 33.2], [34.95, 32.4], [34.5, 31.6], [34.3, 31.33]]
+      - side: eg
+        phase: 2
+        via: [[32.5, 31.0], [33.3, 31.1], [34.2, 31.27]]
+  - title: Ashdod
+    date: 712–711 BCE
+    when: "-711"
+    borders: "-711"
+    countries: [il, ps, eg]
+    body:
+      - The last rising of this war was in Philistia. Azuri, king of Ashdod, stopped his tribute and sought allies; Sargon deposed him and set up his brother, but the people of Ashdod drove the new king out and chose Yamani, who looked to Egypt, then ruled by the Kushite kings of the 25th Dynasty. In 712 or 711 Sargon’s commander-in-chief (the turtanu) took Ashdod, its port Ashdod-Yam and Gath, and Ashdod was made an Assyrian province.
+      - Yamani fled to the border of Kush, but the Kushite king handed him over in chains, as an inscription of Sargon’s found at Tang-i Var in Iran records; it names the king as Shebitku, whose place in the order of the Kushite kings is debated. Isaiah 20 dates a prophecy to “the year that the Tartan came to Ashdod”. By 711 the whole of the Levant from the Taurus to the border of Egypt was either Assyrian provinces or vassal kingdoms (Judah, the Phoenician cities, Ammon, Moab, Edom and the Philistine cities other than Ashdod), and Assyria and Kush faced each other across the Sinai.
+    facts:
+      - [Fall of Ashdod, "712 or 711 BCE"]
+      - [Yamani extradited, "by the king of Kush (Shebitku)"]
+    markers:
+      - kind: taken
+        side: as
+        name: Ashdod
+        date: 712–711 BCE
+        text: Taken by Sargon’s commander-in-chief and made an Assyrian province.
+        lonlat: [34.66, 31.75]
+        lp: l
+      - kind: taken
+        side: as
+        name: Gath
+        date: 712–711 BCE
+        text: Gath (Gimtu, Tell es-Safi) was taken in the same campaign.
+        lonlat: [34.85, 31.70]
+      - kind: event
+        side: eg
+        name: Memphis
+        date: 711 BCE
+        text: The Kushite kings ruled Egypt from Memphis and Napata. Their king handed Yamani over to Assyria.
+        lonlat: [31.25, 29.85]
+    arrows:
+      - side: as
+        label: The turtanu
+        via: [[35.2, 32.5], [34.85, 32.1], [34.7, 31.8]]
+      - side: lev
+        label: Yamani’s flight
+        via: [[34.6, 31.7], [33.6, 31.1], [32.4, 30.6], [31.4, 30.0]]

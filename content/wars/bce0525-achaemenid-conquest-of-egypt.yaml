@@ -1,0 +1,122 @@
+id: achaemenid-conquest-of-egypt
+name: Achaemenid conquest of Egypt
+start: "-525"
+end: "c. -524"
+tier: B
+summary: "The conquest of Egypt by Cambyses II, son of Cyrus the Great, in 525 BCE. With the help of an Arab king who supplied water for the crossing of the Sinai, and of Phanes, a Greek mercenary commander who had deserted Pharaoh Amasis, the Persian army defeated Psamtik III at Pelusium. Memphis surrendered after a siege, and Psamtik was captured; the Libyans and the Greek cities of Cyrene and Barca submitted. Cambyses made himself pharaoh, the first of the 27th Dynasty. His expeditions against Kush in the south and the oasis of Siwa in the western desert failed. Egypt remained a Persian satrapy, with risings, until 404."
+countries: [eg, sd, ly]
+sides:
+  - id: per
+    name: Achaemenid Empire
+    polities: [achaemenid-empire]
+    ink: teal
+    moves: Persian moves
+    success: Persian success
+  - id: eg
+    name: Egypt
+    polities: [ancient-egypt]
+    ink: gold
+    moves: Egyptian moves
+    success: Egyptian success
+  - id: ku
+    name: Kush
+    polities: [kush]
+    ink: brown
+    moves: Kushite moves
+    success: Kushite success
+notes:
+  - The main account is Herodotus (Histories 3.1–38), who was hostile to Cambyses and tells stories of his madness and of his killing the sacred Apis bull, which Egyptian records contradict. Egyptian sources, such as the inscription on the statue of the official Udjahorresnet in the Vatican Museums, show Cambyses taking the titles of a pharaoh and caring for the temple of Neith at Sais.
+  - Egyptian dates follow Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000) (Psamtik III 526–525 BCE).
+sources:
+  - title: Battle of Pelusium (525 BC) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Pelusium_(525_BC)
+  - title: Cambyses II (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Cambyses_II
+  - title: Lost Army of Cambyses (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Lost_Army_of_Cambyses
+  - title: "Muhammad A. Dandamayev, Cambyses (Encyclopaedia Iranica)"
+    url: https://www.iranicaonline.org/articles/cambyses-opers/
+  - title: "Pierre Briant, From Cyrus to Alexander: A History of the Persian Empire (2002), chapter 2"
+steps:
+  - title: Pelusium and Memphis
+    date: 525 BCE
+    when: "-525"
+    borders: "-525"
+    countries: [eg]
+    body:
+      - Amasis, the long-reigning pharaoh of the 26th Dynasty, had made alliances with Lydia and with the Greeks against Persia, and Egypt was the last great kingdom of the Near East outside the Persian Empire. He died in 526, just before the Persians came, and his son Psamtik III took the throne. Cambyses II assembled an army in Palestine, with a fleet drawn from the Phoenician cities and from Cyprus and Samos, which had gone over to him. Herodotus says that an Arab king had camels carry water to the stations across the desert of northern Sinai, and that Phanes of Halicarnassus, a commander of Amasis’s Greek mercenaries, had deserted to Persia and advised on the route.
+      - The armies met at Pelusium, the fortress at the eastern mouth of the Nile. The Egyptians were routed and fled to Memphis. When they killed the herald Cambyses sent to them, the Persians besieged the city until it surrendered. Psamtik was taken prisoner and treated well at first, but was executed after he was found plotting a revolt. Cambyses was crowned as pharaoh.
+    facts:
+      - [Battle of Pelusium, "525 BCE, Persian victory"]
+      - [Last pharaoh of the 26th Dynasty, Psamtik III]
+      - [Persian king, Cambyses II (530–522 BCE)]
+    markers:
+      - kind: battle
+        side: per
+        name: Pelusium
+        date: 525 BCE
+        text: Cambyses II defeated the army of Psamtik III at the fortress guarding the eastern border of Egypt.
+        lonlat: [32.54, 31.04]
+      - kind: siege
+        side: per
+        name: Memphis
+        date: 525 BCE
+        text: The Egyptians held out in Memphis until it surrendered to the Persians; Psamtik III was captured.
+        lonlat: [31.25, 29.85]
+        lp: l
+      - kind: event
+        side: per
+        name: Sais
+        date: 525 BCE
+        text: The capital of the 26th Dynasty. Cambyses visited its temple of Neith, as the official Udjahorresnet records.
+        lonlat: [30.77, 30.97]
+        lp: l
+    arrows:
+      - side: per
+        label: Cambyses II
+        phase: 1
+        via: [[34.4, 31.4], [33.6, 31.1], [32.6, 31.05]]
+      - side: eg
+        phase: 2
+        via: [[32.4, 30.95], [31.8, 30.5], [31.3, 29.95]]
+      - side: per
+        phase: 2
+        via: [[32.5, 31.0], [31.9, 30.6], [31.35, 29.95]]
+  - title: The expeditions to Kush and Siwa
+    date: c. 524 BCE
+    when: "-524"
+    borders: "-524"
+    countries: [eg, sd]
+    body:
+      - Cambyses then planned to extend his rule west to Carthage and south to Kush. The Phoenicians refused to sail against Carthage, their own colony. Herodotus says that Cambyses led an army up the Nile against the Kushites without enough supplies, so that his soldiers starved and turned to eating one another, and he had to turn back. A Persian presence at Elephantine and later lists of subject peoples suggest that at least the lands just south of the First Cataract came under Persian control.
+      - A second force was sent from Thebes across the western desert towards the oasis of Siwa and its oracle of Amun. Herodotus says it was overwhelmed by a sandstorm and never seen again; the fate of this “lost army” is unknown.
+    facts:
+      - [Campaign against Kush, "about 524 BCE, turned back"]
+      - [Expedition to Siwa, "lost in the desert, according to Herodotus"]
+    markers:
+      - kind: held
+        side: ku
+        name: Kush
+        date: about 524 BCE
+        text: The Persian expedition up the Nile turned back for lack of supplies; Kush kept its independence.
+        lonlat: [31.83, 18.53]
+        lp: l
+      - kind: event
+        side: per
+        name: Elephantine
+        date: about 524 BCE
+        text: The island fortress at the First Cataract, the southern border post of Persian Egypt.
+        lonlat: [32.89, 24.09]
+        lp: l
+      - kind: event
+        side: none
+        name: Siwa
+        date: about 524 BCE
+        text: The oasis of the oracle of Amun. The army sent against it is said to have been lost in a sandstorm.
+        lonlat: [25.52, 29.20]
+    arrows:
+      - side: per
+        label: Cambyses
+        via: [[32.6, 25.7], [32.9, 24.1], [32.6, 22.0], [31.6, 20.2]]
+      - side: per
+        via: [[32.6, 25.7], [30.5, 25.5], [28.5, 26.8], [26.5, 28.4]]

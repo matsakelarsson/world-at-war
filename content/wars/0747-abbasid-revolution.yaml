@@ -1,0 +1,129 @@
+id: abbasid-revolution
+name: Abbasid revolution
+start: "747-06"
+end: "750-08"
+tier: B
+summary: The revolution that overthrew the Umayyad Caliphate and brought the Abbasid family, descendants of Muhammad’s uncle al-Abbas, to power. A secret movement, the Hashimiyya, had prepared support for a ruler from the family of the Prophet for decades, especially among the Arab settlers and Iranian converts of Khurasan. In June 747 its agent Abu Muslim raised the black banners near Merv. While the Umayyads were weakened by the civil war of the 740s, Khurasani armies under Qahtaba ibn Shabib swept west across Iran and took Kufa in 749, where Abu al-Abbas al-Saffah was proclaimed caliph. His uncle Abd Allah ibn Ali defeated the last Umayyad caliph, Marwan II, on the Great Zab in January 750. Marwan fled through Syria and Palestine to Egypt, where he was killed in August 750, and most of the Umayyad family was hunted down. The new dynasty moved the centre of the caliphate from Syria to Iraq.
+countries: [iq, ir, sy, eg, tm, jo, lb, il, ps]
+sides:
+  - id: abb
+    name: Abbasids
+    polities: [abbasid]
+    ink: slate
+    moves: Abbasid moves
+    success: Abbasid success
+  - id: uma
+    name: Umayyad Caliphate
+    polities: [umayyad-caliphate]
+    ink: green
+    moves: Umayyad moves
+    success: Umayyad success
+notes:
+  - The movement’s propaganda called for a chosen one from the family of Muhammad, which Alid supporters understood as one of Ali’s descendants; only in 749 was an Abbasid named. The main sources are al-Tabari and the anonymous Akhbar al-Dawla al-Abbasiyya.
+sources:
+  - title: Abbasid revolution (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Abbasid_revolution
+  - title: Battle of the Zab (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Zab
+  - title: Abu Muslim (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Abu_Muslim
+  - title: Qahtaba ibn Shabib al-Ta'i (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Qahtaba_ibn_Shabib_al-Ta%27i
+  - title: "Moshe Sharon, Black Banners from the East (Magnes Press, 1983)"
+  - title: "Hugh Kennedy, The Early Abbasid Caliphate: A Political History (Croom Helm, 1981)"
+steps:
+  - title: From Khurasan to Kufa
+    date: 747–749
+    when: "747-06"
+    borders: "749-11"
+    countries: [ir, tm, iq]
+    body:
+      - "The Umayyad caliphate was torn by the Third Fitna of 744–747, and its governor in Khurasan, Nasr ibn Sayyar, was fighting rival Arab tribal groups. In June 747 Abu Muslim, sent by the Abbasid imam, raised the black banners in a village near Merv and drew in settlers and converts who resented Umayyad rule. He took Merv early in 748, and Nasr fled west and died that winter."
+      - "Abu Muslim’s general Qahtaba ibn Shabib led the Khurasani army across Iran, defeating Umayyad forces near Nishapur, at Jabalq near Isfahan and at Nahavand. In August 749 he crossed into Iraq and was drowned in the Euphrates during a night battle with the Umayyad governor Ibn Hubayra, but his army won and entered Kufa in September. There Abu al-Abbas, a great-great-grandson of al-Abbas, was proclaimed caliph in November 749 under the title al-Saffah. Ibn Hubayra held out in Wasit until 750."
+    facts:
+      - [Rising of Abu Muslim, "June 747, near Merv"]
+      - [Kufa taken, "September 749"]
+      - [Al-Saffah proclaimed caliph, "November 749"]
+    markers:
+      - kind: event
+        side: abb
+        name: Merv
+        date: June 747
+        text: Abu Muslim raised the black banners of the Abbasid movement near the capital of Khurasan.
+        lonlat: [61.84, 37.6]
+      - kind: battle
+        side: abb
+        name: Nahavand
+        date: "749"
+        text: The Khurasani army defeated and besieged the Umayyad forces in the Zagros.
+        lonlat: [48.37, 34.19]
+      - kind: taken
+        side: abb
+        name: Kufa
+        date: September 749
+        text: The Khurasani army entered the city, where Abu al-Abbas was proclaimed caliph in November.
+        lonlat: [44.4, 32.03]
+        lp: l
+      - kind: held
+        side: uma
+        name: Wasit
+        date: 749–750
+        text: The Umayyad governor Yazid ibn Umar ibn Hubayra held out here until he surrendered on terms in 750 and was killed.
+        lonlat: [46.3, 32.2]
+    arrows:
+      - side: abb
+        label: Qahtaba ibn Shabib
+        via: [[61.8, 37.6], [58.8, 36.2], [54.0, 35.6], [51.6, 33.0], [48.4, 34.2], [46.0, 33.6], [44.45, 32.1]]
+  - title: The Zab and the end of the Umayyads
+    date: 750
+    when: "750-01"
+    borders: "750-08"
+    countries: [iq, sy, jo, lb, il, ps, eg]
+    body:
+      - "Marwan II gathered the army of Syria and the Jazira and advanced to the Great Zab, east of Mosul. There, in January 750, he was defeated by an Abbasid army under Abd Allah ibn Ali, the new caliph’s uncle. Marwan fled to Harran, then to Damascus, which Abd Allah took in April, and on through Palestine to Egypt."
+      - "An Abbasid force caught Marwan at Busir, south of Fustat, where he was killed in August 750. At Abu Futrus in Palestine, Abd Allah ibn Ali invited members of the Umayyad family to a reconciliation and had them killed. One grandson of the caliph Hisham, Abd al-Rahman, escaped to al-Andalus, where he founded an Umayyad emirate in 756. The Abbasids ruled from Iraq, and in 762 al-Saffah’s brother al-Mansur founded Baghdad."
+    facts:
+      - [Battle of the Zab, "January 750, Abbasid victory"]
+      - [Damascus taken, "April 750"]
+      - [Death of Marwan II, "August 750, Busir in Egypt"]
+    markers:
+      - kind: battle
+        side: abb
+        name: Battle of the Zab
+        date: January 750
+        text: The army of Marwan II broke while crossing the river to attack, and many drowned.
+        lonlat: [43.45, 36.1]
+      - kind: event
+        side: uma
+        name: Harran
+        date: "750"
+        text: Marwan’s capital in the Jazira, where he fled after the battle.
+        lonlat: [39.03, 36.87]
+      - kind: taken
+        side: abb
+        name: Damascus
+        date: April 750
+        text: Abd Allah ibn Ali took the Umayyad capital after a short siege.
+        lonlat: [36.3, 33.51]
+        lp: l
+      - kind: event
+        side: abb
+        name: Abu Futrus
+        date: "750"
+        text: Members of the Umayyad family invited to a banquet of reconciliation were killed.
+        lonlat: [34.93, 32.1]
+        lp: l
+      - kind: event
+        side: abb
+        name: Busir
+        date: August 750
+        text: The last Umayyad caliph of Damascus was caught and killed.
+        lonlat: [31.05, 29.2]
+        lp: l
+    arrows:
+      - side: uma
+        label: Flight of Marwan II
+        via: [[43.4, 36.1], [41.0, 36.6], [39.1, 36.85], [37.2, 35.0], [36.35, 33.6], [35.0, 32.0], [32.6, 31.0], [31.1, 29.3]]
+      - side: abb
+        label: Abd Allah ibn Ali
+        via: [[43.6, 35.9], [41.5, 36.0], [39.2, 36.75], [37.2, 34.9], [36.35, 33.55]]

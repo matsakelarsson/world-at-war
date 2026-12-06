@@ -1,0 +1,283 @@
+id: conquests-of-cyrus-the-great
+name: Conquests of Cyrus the Great
+start: "c. -553"
+end: "-539"
+tier: A
+summary: "The wars in which Cyrus II, king of the Persians of Anshan in south-western Iran, overthrew the three great kingdoms of the Near East and founded the Achaemenid Empire. About 550 BCE he defeated his overlord Astyages of Media, whose army went over to him, and took Ecbatana. Croesus of Lydia crossed the Halys to attack him, fought an indecisive battle at Pteria and withdrew; Cyrus followed him to Sardis and took it, about 547. His general Harpagus then subdued the Greek cities of Ionia, Caria and Lycia. In October 539 Cyrus defeated the Babylonian army at Opis, and Babylon opened its gates to him without a battle. The Levant, Phoenicia and the lands of the Neo-Babylonian Empire passed to Persia, and the Judean exiles were allowed to go home."
+countries: [ir, tr, iq, sy, lb, il]
+sides:
+  - id: per
+    name: Persia under Cyrus II
+    polities: [achaemenid-empire]
+    ink: teal
+    moves: Persian moves
+    success: Persian success
+  - id: med
+    name: Media
+    polities: [media]
+    ink: olive
+    moves: Median moves
+    success: Median success
+  - id: lyd
+    name: Lydia
+    polities: [lydia]
+    ink: orange
+    moves: Lydian moves
+    success: Lydian success
+  - id: bab
+    name: Babylonia
+    polities: [babylonia]
+    ink: purple
+    moves: Babylonian moves
+    success: Babylonian success
+notes:
+  - The fall of Media is dated by the Nabonidus Chronicle to Nabonidus’s sixth year (550/549 BCE); Herodotus, writing a century later, tells of a longer war. The year of the fall of Sardis is uncertain. It used to be dated to 547 or 546 from a line of the Nabonidus Chronicle about a campaign of Cyrus in 547, but the name of the country in that line is damaged and may not be Lydia; some historians now place the fall of Sardis a few years later.
+  - The account of the Lydian war and of Harpagus’s campaigns comes almost entirely from Herodotus (Histories 1.71–94 and 1.141–176), much of it legend. The fall of Babylon is known from the Nabonidus Chronicle and from Cyrus’s own Cylinder.
+sources:
+  - title: Cyrus the Great (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Cyrus_the_Great
+  - title: Battle of Thymbra (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Thymbra
+  - title: Battle of Opis (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Opis
+  - title: Fall of Babylon (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Fall_of_Babylon
+  - title: Cyrus Cylinder (British Museum)
+    url: https://www.britishmuseum.org/collection/object/W_1880-0617-1941
+  - title: "Muhammad A. Dandamayev, Cyrus iii. Cyrus II the Great (Encyclopaedia Iranica)"
+    url: https://www.iranicaonline.org/articles/cyrus-iii/
+  - title: "ABC 7 (Nabonidus Chronicle), translation (Livius.org)"
+    url: https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-7-nabonidus-chronicle/
+  - title: "Pierre Briant, From Cyrus to Alexander: A History of the Persian Empire (2002), chapter 1"
+steps:
+  - title: Cyrus overthrows Astyages
+    date: c. 553–550 BCE
+    when: "-550"
+    borders: "-550"
+    countries: [ir]
+    body:
+      - Cyrus II came to the throne of Anshan, the Persian kingdom of Fars, about 559 BCE, as a vassal of Astyages, king of the Medes, whose grandson he was according to Herodotus. A few years later he rebelled. The Nabonidus Chronicle says only that in 550 Astyages marched against Cyrus, that his own army mutinied, seized him and handed him over, and that Cyrus marched to Ecbatana, the Median capital, and carried off its silver, gold and goods to Anshan. Herodotus tells how the Median noble Harpagus, whom Astyages had wronged, led the defection.
+      - Cyrus kept the Median nobility in high office, and to the Greeks the Persians and the Medes were long almost one people. With Media he took over its claims to the north of Mesopotamia, Armenia and eastern Anatolia as far as the Halys river, the border agreed between Media and Lydia in 585.
+    facts:
+      - [Fall of Astyages, "550 BCE (Nabonidus Chronicle)"]
+      - [Median capital, Ecbatana (Hamadan)]
+    markers:
+      - kind: taken
+        side: per
+        name: Ecbatana
+        date: 550 BCE
+        text: The Median capital, taken and plundered by Cyrus after Astyages’ army mutinied and handed him over.
+        lonlat: [48.52, 34.80]
+      - kind: capital
+        side: per
+        name: Pasargadae
+        date: 550 BCE
+        text: Cyrus’s royal city in Fars, later said to have been built where he defeated the Medes.
+        lonlat: [53.17, 30.20]
+      - kind: capital
+        side: lyd
+        name: Sardis
+        date: 550 BCE
+        text: Capital of Croesus, king of Lydia, Astyages’ brother-in-law.
+        lonlat: [28.04, 38.49]
+      - kind: capital
+        side: bab
+        name: Babylon
+        date: 550 BCE
+        text: Capital of Nabonidus, who at first welcomed the fall of Media.
+        lonlat: [44.42, 32.54]
+    arrows:
+      - side: med
+        label: Astyages
+        phase: 1
+        via: [[48.5, 34.7], [50.5, 32.8], [52.6, 30.6]]
+      - side: per
+        label: Cyrus
+        phase: 2
+        via: [[53.0, 30.4], [51.0, 32.6], [48.7, 34.6]]
+  - title: Croesus crosses the Halys
+    date: c. 547 BCE
+    when: "-547"
+    borders: "-548"
+    countries: [tr]
+    body:
+      - Croesus of Lydia, whose kingdom stretched from the Aegean to the Halys (the Kızılırmak), feared the new power in the east. He made alliances with Amasis of Egypt, Nabonidus of Babylon and Sparta, and, Herodotus says, asked the oracle at Delphi whether he should attack. Told that if he crossed the Halys he would destroy a great empire, he marched into Cappadocia and took Pteria, a city often identified with the great hill fortress on Kerkenes Dağ.
+      - Cyrus came to meet him, and the two armies fought a hard battle near Pteria that neither won. Croesus withdrew to Sardis, dismissed his mercenaries for the winter and sent for his allies to join him in the spring.
+    facts:
+      - [Battle of Pteria, "about 547 BCE, indecisive"]
+      - [Allies of Lydia, "Egypt, Babylon, Sparta"]
+    markers:
+      - kind: battle
+        side: none
+        name: Pteria
+        date: about 547 BCE
+        text: Croesus took the city and fought an indecisive battle with Cyrus nearby. Pteria is often identified with Kerkenes Dağ.
+        lonlat: [35.07, 39.75]
+      - kind: capital
+        side: lyd
+        name: Sardis
+        date: about 547 BCE
+        text: Croesus withdrew to his capital for the winter.
+        lonlat: [28.04, 38.49]
+    arrows:
+      - side: lyd
+        label: Croesus
+        phase: 1
+        via: [[28.1, 38.6], [30.5, 39.1], [32.8, 39.6], [34.95, 39.75]]
+      - side: per
+        label: Cyrus
+        phase: 1
+        via: [[39.0, 37.2], [37.0, 38.4], [35.6, 39.4], [35.15, 39.7]]
+      - side: lyd
+        phase: 2
+        via: [[34.9, 39.6], [32.0, 39.1], [29.6, 38.7], [28.15, 38.5]]
+  - title: The fall of Sardis
+    date: c. 547 BCE
+    when: "-547"
+    borders: "-546"
+    countries: [tr]
+    body:
+      - Cyrus did not wait for the spring. He marched west at once and appeared before Sardis before Croesus’s allies could come. In the battle on the plain outside the city, Herodotus says, Cyrus put his baggage camels in front of his army, and the Lydian horses, frightened by their smell, would not face them. The Lydians were driven into the city, which fell after a siege of fourteen days when Persian soldiers climbed an unguarded cliff of the citadel.
+      - Croesus was taken prisoner. Greek legend told that Cyrus put him on a pyre and spared him; other sources suggest he died. Lydia became a Persian satrapy with its seat at Sardis, the western end of what would become the Royal Road.
+    facts:
+      - [Battle before Sardis, "about 547 BCE, Persian victory"]
+      - [Siege of Sardis, "fourteen days (Herodotus)"]
+    markers:
+      - kind: battle
+        side: per
+        name: Plain of Sardis
+        date: about 547 BCE
+        text: Cyrus defeated the Lydian cavalry in the plain before the city; Xenophon calls the battle Thymbra.
+        lonlat: [28.20, 38.56]
+        lp: b
+      - kind: siege
+        side: per
+        name: Sardis
+        date: about 547 BCE
+        text: Taken after fourteen days; Croesus was captured and Lydia became a Persian satrapy.
+        lonlat: [28.04, 38.49]
+        lp: l
+    arrows:
+      - side: per
+        label: Cyrus
+        via: [[35.0, 39.7], [32.3, 39.3], [30.0, 38.9], [28.3, 38.55]]
+  - title: Harpagus in Ionia, Caria and Lycia
+    date: c. 546–540 BCE
+    when: "-546"
+    borders: "-540"
+    countries: [tr]
+    body:
+      - The Greek cities of the Aegean coast had refused Cyrus’s call to rebel against Croesus, and now asked for the same terms they had had under Lydia. Cyrus refused, except to Miletus, and went east. A Lydian named Pactyes, whom he had left in charge of the treasury, rose and besieged Sardis; Cyrus’s general Mazares put down the rising and enslaved the people of Priene.
+      - After Mazares died, Harpagus the Mede took the cities one by one, building ramps against their walls. Most of the people of Phocaea sailed away to the west rather than submit, and the people of Teos moved to Abdera in Thrace. Harpagus then conquered Caria and Lycia. Herodotus says that at Xanthos the Lycians, outnumbered, shut their women, children and slaves in the citadel and burned it, then fell fighting. By about 540 all of western Anatolia was Persian, ruled through satraps and local tyrants.
+    facts:
+      - [Revolt of Pactyes, "about 546 BCE"]
+      - [Persian commanders, "Mazares, then Harpagus"]
+    markers:
+      - kind: taken
+        side: per
+        name: Phocaea
+        date: about 546–545 BCE
+        text: Besieged by Harpagus; most of its citizens sailed away to the west rather than submit.
+        lonlat: [26.75, 38.67]
+        lp: l
+      - kind: taken
+        side: per
+        name: Priene
+        date: about 546 BCE
+        text: Taken by Mazares, who enslaved its people.
+        lonlat: [27.30, 37.66]
+        lp: l
+      - kind: event
+        side: per
+        name: Miletus
+        date: about 546 BCE
+        text: The only Ionian city to which Cyrus granted the terms it had had under Lydia.
+        lonlat: [27.28, 37.53]
+        lp: l
+      - kind: taken
+        side: per
+        name: Xanthos
+        date: about 540 BCE
+        text: The Lycians fought to the last man after burning their families in the citadel, Herodotus says.
+        lonlat: [29.33, 36.36]
+    arrows:
+      - side: per
+        label: Harpagus
+        via: [[28.0, 38.5], [27.0, 38.6], [27.2, 38.0], [27.5, 37.4], [28.3, 37.0], [29.3, 36.45]]
+  - title: The fall of Babylon
+    date: October 539 BCE
+    when: "-539"
+    borders: "-539-10-12"
+    countries: [iq]
+    body:
+      - Nabonidus of Babylon had spent ten years at the oasis of Tayma in Arabia, leaving his son Belshazzar to rule, and had offended the priests of Marduk by neglecting the New Year festival. In the autumn of 539 Cyrus invaded Babylonia. In the month of Tashritu he defeated the Babylonian army at Opis on the Tigris and plundered the town. Sippar fell without a battle, and two days later, on 12 October, Ugbaru (Gobryas), governor of Gutium, entered Babylon with Cyrus’s army, also without a battle. Nabonidus was captured.
+      - Cyrus himself entered Babylon on 29 October and presented himself as the chosen king of Marduk, restoring the gods that Nabonidus had brought into the capital to their cities. His Cylinder, written in Akkadian, describes the conquest in these terms. Herodotus’s story that the Persians entered the city by diverting the Euphrates is not supported by the Babylonian sources.
+    facts:
+      - [Battle of Opis, "September or October 539 BCE, Persian victory"]
+      - [Sippar taken, "10 October 539 BCE"]
+      - [Babylon taken, "12 October 539 BCE"]
+      - [Cyrus enters Babylon, "29 October 539 BCE"]
+    markers:
+      - kind: battle
+        side: per
+        name: Opis
+        date: 539 BCE
+        text: Cyrus defeated the Babylonian army on the Tigris. The site of Opis is not known exactly.
+        lonlat: [44.55, 33.15]
+      - kind: taken
+        side: per
+        name: Sippar
+        date: 10 October 539 BCE
+        text: Surrendered without a battle; Nabonidus fled.
+        lonlat: [44.25, 33.06]
+        lp: l
+      - kind: taken
+        side: per
+        name: Babylon
+        date: 12 October 539 BCE
+        text: Ugbaru’s army entered the city without a battle; Cyrus followed on 29 October.
+        lonlat: [44.42, 32.54]
+    arrows:
+      - side: per
+        label: Cyrus
+        phase: 1
+        via: [[46.5, 34.3], [45.4, 33.6], [44.6, 33.2]]
+      - side: per
+        phase: 2
+        via: [[44.5, 33.1], [44.3, 33.07]]
+      - side: per
+        label: Ugbaru
+        phase: 3
+        via: [[44.3, 33.0], [44.38, 32.75], [44.42, 32.6]]
+  - title: The empire after Babylon
+    date: 539–538 BCE
+    when: "-539"
+    borders: "-539-12"
+    countries: [iq, sy, lb, il, ps]
+    body:
+      - With Babylon, Cyrus took over all the lands of the Neo-Babylonian Empire west to the border of Egypt. The Phoenician cities, whose fleets would later serve Persia, and the kings and governors of Syria and Palestine submitted without fighting, and the whole region became one great satrapy, “Babylon and Beyond the River”.
+      - According to the Book of Ezra, Cyrus allowed the Judean exiles in Babylonia to return and rebuild the Temple in Jerusalem, and gave back the vessels Nebuchadnezzar had taken. His Cylinder speaks in general terms of returning gods and peoples to their homes. Cyrus died in 530, fighting the Massagetae in Central Asia, and his son Cambyses added Egypt to the empire in 525.
+    facts:
+      - [Satrapy, "Babylon and Beyond the River"]
+      - [Return of the exiles, "from 538 BCE (Ezra 1)"]
+      - [Death of Cyrus, "530 BCE"]
+    markers:
+      - kind: capital
+        side: per
+        name: Babylon
+        date: 539 BCE
+        text: Seat of the satrap of Babylon and Beyond the River, and one of the royal residences of the Persian kings.
+        lonlat: [44.42, 32.54]
+      - kind: event
+        side: per
+        name: Jerusalem
+        date: 538 BCE
+        text: Exiles returning from Babylonia began to rebuild the Temple, finished in 515.
+        lonlat: [35.23, 31.78]
+      - kind: event
+        side: per
+        name: Sidon
+        date: 539 BCE
+        text: The Phoenician cities submitted to Persia and later provided much of its fleet.
+        lonlat: [35.37, 33.56]
+        lp: l

@@ -1,0 +1,65 @@
+# Wave 17, Bronze Age wars (the Near East, 3000–1200 BCE): peoples,
+# coalitions and rival kingdoms that appear as sides in the wars but never own
+# land on the base map. None has aliases, so the drafted keyframes are
+# unchanged; lands they held or raided are drawn as areas in the war steps.
+# `gutians` and `sea-peoples` may share their ids with heat marks of the same
+# peoples. Colours are placeholders for the coordinator.
+
+- id: gutians
+  name: Gutians
+  color: "#e6d1bd"
+  ink: brown
+  countries: [iq, ir]
+  sources:
+    - title: Gutian people (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Gutian_people
+    - title: Gutian dynasty (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Gutian_dynasty
+    - title: "Marc Van De Mieroop, A History of the Ancient Near East, ca. 3000–323 BC, 3rd ed. (2016)"
+- id: magan
+  name: Magan
+  color: "#e6d1bd"
+  ink: teal
+  countries: [om, ae]
+  # The copper land of the Oman peninsula in Mesopotamian texts; Akkadian
+  # inscriptions name a “lord of Magan”, but its towns are not known to have
+  # formed one state that the map could draw.
+  sources:
+    - title: Magan (civilization) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Magan_(civilization)
+    - title: "Daniel T. Potts, The Arabian Gulf in Antiquity, vol. 1 (1990)"
+- id: canaanite-coalition
+  name: Coalition of Kadesh
+  color: "#e6d1bd"
+  ink: red
+  countries: [sy, lb, il, ps, jo]
+  # The kings of Canaan and Syria led by the king of Kadesh who rose against
+  # Egypt in 1458–1457 BCE and later, with Mitanni behind them.
+  sources:
+    - title: Battle of Megiddo (15th century BC) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Battle_of_Megiddo_(15th_century_BC)
+    - title: "Donald B. Redford, The Wars in Syria and Palestine of Thutmose III (2003)"
+- id: libyan-coalition
+  name: Libyans
+  color: "#e6d1bd"
+  ink: orange
+  countries: [eg, ly]
+  # The Libu, Meshwesh and other Libyan peoples west of the Delta who invaded
+  # Egypt under Merneptah and Ramesses III.
+  sources:
+    - title: Libu (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Libu
+    - title: Merneptah (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Merneptah
+- id: sea-peoples
+  name: Sea Peoples
+  color: "#e6d1bd"
+  ink: navy
+  countries: [eg, sy, lb, il, cy, tr]
+  # The seafaring groups named in Egyptian texts of Merneptah and Ramesses III
+  # (Sherden, Shekelesh, Lukka, Teresh, Ekwesh, Peleset, Tjeker, Denyen,
+  # Weshesh); their origins are debated.
+  sources:
+    - title: Sea Peoples (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Sea_Peoples
+    - title: "Eric H. Cline, 1177 B.C.: The Year Civilization Collapsed (2014)"

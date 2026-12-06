@@ -1,0 +1,260 @@
+id: muslim-conquest-of-mesopotamia
+name: Muslim conquest of Mesopotamia
+start: "633"
+end: "642"
+tier: A
+summary: The conquest of Sasanian Iraq by the armies of the Rashidun Caliphate. In 633 Khalid ibn al-Walid and al-Muthanna ibn Haritha of the Banu Shayban raided the lower Euphrates and took al-Hira. After a defeat at the Bridge in 634, the caliph Umar sent a large army under Sa’d ibn Abi Waqqas, which destroyed the Sasanian army of Rostam Farrokhzad at al-Qadisiyya in 636. Sa’d took the capital Ctesiphon, where the Arabs found the treasures of the Sasanian kings, and defeated the Persians again at Jalula. Tikrit, Mosul and Khuzestan followed, and after a further victory at Nahavand in 642 the Arab armies moved on to conquer Iran. The new garrison cities of Basra and Kufa became centres of the early caliphate.
+countries: [iq, kw, ir, sa, sy]
+sides:
+  - id: rsh
+    name: Rashidun Caliphate
+    polities: [rashidun]
+    ink: green
+    moves: Muslim moves
+    success: Muslim success
+  - id: sas
+    name: Sasanian Empire
+    polities: [sasanian-empire]
+    ink: orange
+    moves: Sasanian moves
+    success: Sasanian success
+notes:
+  - The Arabic traditions, especially those of Sayf ibn Umar preserved by al-Tabari, give many named battles whose places and dates are uncertain; the battle of al-Qadisiyya is dated 636 by most modern historians and 637 or 638 by others. Figures for the armies, up to 120,000 Persians at al-Qadisiyya, are not reliable.
+sources:
+  - title: Arab conquest of Mesopotamia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Arab_conquest_of_Mesopotamia
+  - title: Battle of the Bridge (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Bridge
+  - title: Battle of al-Qadisiyyah (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_al-Qadisiyyah
+  - title: Siege of Ctesiphon (637) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Ctesiphon_(637)
+  - title: Battle of Jalula (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Jalula
+  - title: Fred M. Donner, The Early Islamic Conquests (Princeton University Press, 1981)
+  - title: "Hugh Kennedy, The Great Arab Conquests (Weidenfeld & Nicolson, 2007)"
+  - title: "Parvaneh Pourshariati, Decline and Fall of the Sasanian Empire (I. B. Tauris, 2008)"
+steps:
+  - title: Khalid on the lower Euphrates
+    date: 633
+    when: "633"
+    borders: "633-06"
+    countries: [iq, kw, sa]
+    body:
+      - "The Sasanian empire was in turmoil after the overthrow of Khosrow II in 628, with a series of short reigns until the young Yazdegerd III came to the throne in 632. The Arab tribes of the Iraqi borderlands, among them al-Muthanna ibn Haritha of the Shayban, had already been raiding the settled lands when Abu Bakr sent Khalid ibn al-Walid to join them in 633."
+      - "Khalid and al-Muthanna won a series of battles named in the traditions, at Kazima, often called the Battle of Chains, on the river, at Walaja and at Ullais, and took al-Hira, the old Lakhmid capital, whose Christian Arab notables agreed to pay tribute. Khalid then took al-Anbar and Ayn al-Tamr on the edge of the desert and fought Byzantine and Persian troops and their Arab allies at al-Firad on the upper Euphrates early in 634, before marching to Syria."
+    facts:
+      - [Arab commanders, "Khalid ibn al-Walid and al-Muthanna ibn Haritha"]
+      - [Al-Hira surrendered, "633"]
+      - [Sasanian king, "Yazdegerd III (632–651)"]
+    markers:
+      - kind: battle
+        side: rsh
+        name: Battle of Chains
+        date: "633"
+        text: Khalid’s first battle in Iraq, near Kazima at the head of the Gulf; the site is approximate.
+        lonlat: [47.7, 29.45]
+      - kind: taken
+        side: rsh
+        name: Al-Hira
+        date: "633"
+        text: The former capital of the Lakhmids surrendered and agreed to pay tribute.
+        lonlat: [44.37, 31.89]
+        lp: l
+      - kind: taken
+        side: rsh
+        name: Al-Anbar
+        date: "633"
+        text: The town on the Euphrates, Persian Peroz-Shapur, surrendered after a siege.
+        lonlat: [43.55, 33.38]
+      - kind: taken
+        side: rsh
+        name: Ayn al-Tamr
+        date: "633"
+        text: The desert oasis fell after a siege; among the captives taken there was the grandfather of the later historian Ibn Ishaq, according to tradition.
+        lonlat: [43.5, 32.57]
+        lp: l
+      - kind: battle
+        side: rsh
+        name: Battle of al-Firad
+        date: January 634
+        text: Khalid defeated a mixed force on the upper Euphrates; the site is approximate.
+        lonlat: [41.0, 34.45]
+    arrows:
+      - side: rsh
+        label: Khalid ibn al-Walid
+        phase: 1
+        via: [[47.0, 28.0], [47.65, 29.4], [47.0, 30.5], [45.6, 31.3], [44.45, 31.85]]
+      - side: rsh
+        phase: 2
+        via: [[44.3, 32.0], [43.6, 33.3], [43.5, 32.65]]
+      - side: rsh
+        phase: 3
+        via: [[43.45, 33.4], [42.2, 34.2], [41.05, 34.45]]
+  - title: The Bridge and Buwayb
+    date: 634–635
+    when: "634"
+    borders: "634-11"
+    countries: [iq]
+    body:
+      - "With Khalid gone to Syria, the Persians under the regent Rostam Farrokhzad began to recover the lost ground. The new caliph Umar sent reinforcements under Abu Ubayd al-Thaqafi, who crossed the Euphrates on a bridge of boats near al-Hira to attack a Persian army under Bahman Jadhuyih in late 634. Hemmed in with the river at their backs and facing war elephants, the Arabs were routed; Abu Ubayd was killed by an elephant, and al-Muthanna saved part of the army by holding the bridge."
+      - "Al-Muthanna gathered fresh troops from the tribes and soon afterwards defeated a Persian army at al-Buwayb, near the later site of Kufa, and raided as far as the markets near Ctesiphon. But a decisive campaign needed a larger army, and al-Muthanna died of his wounds before it arrived."
+    facts:
+      - [Battle of the Bridge, "late 634, Persian victory"]
+      - [Battle of al-Buwayb, "634 or 635, Arab victory"]
+      - [Persian commander, "Bahman Jadhuyih"]
+    markers:
+      - kind: battle
+        side: sas
+        name: Battle of the Bridge
+        date: late 634
+        text: The Persians, with elephants, routed the Arab army after it crossed the Euphrates; the site, near al-Hira, is approximate.
+        lonlat: [44.45, 31.97]
+        lp: l
+      - kind: battle
+        side: rsh
+        name: Battle of al-Buwayb
+        date: 634 or 635
+        text: Al-Muthanna defeated a Persian army on the Euphrates near later Kufa.
+        lonlat: [44.3, 32.12]
+    arrows:
+      - side: sas
+        label: Bahman Jadhuyih
+        via: [[44.58, 33.09], [44.6, 32.6], [44.5, 32.05]]
+  - title: Al-Qadisiyya
+    date: "636"
+    when: "636"
+    borders: "636-11"
+    countries: [iq, sa]
+    body:
+      - "Umar raised a new army from the tribes of Arabia, perhaps 30,000 men, under Sa’d ibn Abi Waqqas, an early companion of Muhammad. Sa’d camped at al-Qadisiyya on the edge of the desert, south-west of al-Hira, and waited for months while envoys went back and forth. Yazdegerd ordered Rostam to attack, and Rostam brought the main Sasanian army, with war elephants, across the canals."
+      - "The battle lasted three or four days, named in the traditions as the days of Armath, Aghwath and Imas and the “night of clamour”. The Arabs blinded or drove off the elephants, a sandstorm blew into the Persians’ faces, and on the last day Rostam was killed and his army broke. The great banner of the Sasanian kings, the Derafsh Kaviani, was captured. Lower Iraq lay open."
+    facts:
+      - [Battle of al-Qadisiyya, "636 (some date it 637 or 638), Arab victory"]
+      - [Commanders, "Sa’d ibn Abi Waqqas; Rostam Farrokhzad"]
+      - [Captured, "the Derafsh Kaviani, banner of the Sasanian kings"]
+    markers:
+      - kind: battle
+        side: rsh
+        name: Battle of al-Qadisiyya
+        date: "636"
+        text: The Sasanian field army was destroyed in a battle of several days and its commander Rostam killed.
+        lonlat: [44.3, 31.75]
+        lp: l
+    arrows:
+      - side: rsh
+        label: Sa’d ibn Abi Waqqas
+        via: [[42.6, 29.9], [43.6, 30.9], [44.25, 31.7]]
+      - side: sas
+        label: Rostam Farrokhzad
+        via: [[44.58, 33.09], [44.6, 32.6], [44.45, 32.1], [44.34, 31.8]]
+  - title: Ctesiphon and Jalula
+    date: "637"
+    when: "637"
+    borders: "637-12"
+    countries: [iq, ir]
+    body:
+      - "Sa’d advanced on the Sasanian capital. Its western half, Veh-Ardashir, held out under siege for some months; then the Persians abandoned it, and the Arabs found a ford across the Tigris and entered Ctesiphon. Yazdegerd fled with his court into the Zagros. The Arabs took the palace with its great vaulted hall, the Taq Kasra, and booty so rich that tradition tells of a carpet of the royal garden being cut up and shared out."
+      - "The Persians gathered a new army behind fortifications at Jalula on the road to the Iranian plateau. The Arabs under Sa’d’s nephew Hashim ibn Utba stormed it after a long siege at the end of 637, and Yazdegerd withdrew further east. Hulwan, at the foot of the Zagros, became the frontier."
+    facts:
+      - [Fall of Ctesiphon, "637"]
+      - [Battle of Jalula, "late 637, Arab victory"]
+      - [Yazdegerd III, "fled to Hulwan, then further into Iran"]
+    markers:
+      - kind: siege
+        side: rsh
+        name: Ctesiphon
+        date: "637"
+        text: After the fall of Veh-Ardashir on the west bank, the Arabs crossed the Tigris and took the Sasanian capital.
+        lonlat: [44.58, 33.09]
+        lp: l
+      - kind: battle
+        side: rsh
+        name: Battle of Jalula
+        date: late 637
+        text: The fortified Persian camp was stormed, and the Persians lost Iraq east of the Tigris.
+        lonlat: [45.17, 34.27]
+      - kind: taken
+        side: rsh
+        name: Hulwan
+        date: c. 638
+        text: The town at the foot of the Zagros was taken and became the frontier for some years.
+        lonlat: [45.86, 34.46]
+    arrows:
+      - side: rsh
+        label: Sa’d ibn Abi Waqqas
+        phase: 1
+        via: [[44.3, 31.8], [44.4, 32.5], [44.55, 33.05]]
+      - side: rsh
+        phase: 2
+        via: [[44.65, 33.15], [45.0, 33.8], [45.15, 34.22]]
+      - side: sas
+        label: Yazdegerd III
+        phase: 1
+        via: [[44.6, 33.12], [45.2, 34.0], [45.85, 34.45], [47.0, 34.4]]
+  - title: Upper Iraq, Khuzestan and Nahavand
+    date: 637–642
+    when: "637"
+    borders: "642"
+    countries: [iq, ir, kw]
+    body:
+      - "Arab columns took Tikrit in 637 and Mosul on the upper Tigris soon after, and the Christian Arab tribes of the region came over. In the south a camp at the head of the Gulf grew into the garrison city of Basra, and in 638 Sa’d founded Kufa on the Euphrates near al-Hira; the tribes who had fought the war settled in them and lived on the taxes of the conquered land."
+      - "From Basra the Arabs invaded Khuzestan, where the Persian governor Hormuzan held out at Shushtar until it was taken after a long siege, probably in 642; he was sent to Medina. In 642 the last great Sasanian army, gathered by Yazdegerd, was defeated at Nahavand in the Zagros, the battle Arab tradition calls the “victory of victories”. Iraq was now firmly held, and the conquest of the Iranian plateau followed in the next decade."
+    facts:
+      - [Kufa founded, "638"]
+      - [Siege of Shushtar, "c. 641–642"]
+      - [Battle of Nahavand, "642, Arab victory"]
+    markers:
+      - kind: taken
+        side: rsh
+        name: Tikrit
+        date: "637"
+        text: The town on the Tigris was taken after a siege, opening the way to Mosul.
+        lonlat: [43.68, 34.6]
+        lp: l
+      - kind: taken
+        side: rsh
+        name: Mosul
+        date: c. 638
+        text: The town opposite the ruins of Nineveh surrendered, and the Arabs held upper Iraq.
+        lonlat: [43.13, 36.34]
+      - kind: event
+        side: rsh
+        name: Basra
+        date: c. 636–638
+        text: The garrison city at the head of the Gulf, the base for the conquest of Khuzestan and southern Iran.
+        lonlat: [47.8, 30.5]
+      - kind: event
+        side: rsh
+        name: Kufa
+        date: "638"
+        text: Sa’d founded the garrison city that became the capital of Iraq for a generation.
+        lonlat: [44.4, 32.03]
+        lp: l
+      - kind: siege
+        side: rsh
+        name: Siege of Shushtar
+        date: c. 642
+        text: The Persian governor Hormuzan held the city until it was taken; he was sent to the caliph in Medina.
+        lonlat: [48.85, 32.05]
+      - kind: battle
+        side: rsh
+        name: Battle of Nahavand
+        date: "642"
+        text: The defeat of the last great Sasanian army opened Iran to the Arab armies.
+        lonlat: [48.37, 34.19]
+    arrows:
+      - side: rsh
+        phase: 1
+        via: [[44.5, 33.2], [44.0, 34.0], [43.7, 34.55]]
+      - side: rsh
+        phase: 2
+        via: [[43.65, 34.7], [43.3, 35.6], [43.15, 36.3]]
+      - side: rsh
+        phase: 2
+        via: [[47.8, 30.6], [48.4, 31.3], [48.8, 32.0]]
+    areas:
+      - style: gained
+        side: rsh
+        label: Taken by the caliphate, 633–642 (approximate)
+        atoms: [IQ-]

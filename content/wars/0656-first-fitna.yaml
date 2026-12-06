@@ -1,0 +1,143 @@
+id: first-fitna
+name: First Fitna
+start: "656"
+end: "661"
+tier: B
+summary: The first civil war of the Muslim community, which followed the killing of the caliph Uthman in 656 and ended with the rule of the Umayyad dynasty. Ali ibn Abi Talib, Muhammad’s cousin and son-in-law, was acclaimed caliph in Medina. A party led by Muhammad’s widow Aisha and the companions Talha and al-Zubayr demanded punishment of Uthman’s killers and was defeated by Ali at the Battle of the Camel near Basra. Mu’awiya, Uthman’s kinsman and governor of Syria, refused to recognise Ali; their armies met at Siffin on the Euphrates in 657, and the fighting was stopped for an arbitration. Part of Ali’s army, rejecting the arbitration, broke away as the Kharijites, and Ali crushed them at Nahrawan. Mu’awiya’s forces took Egypt, and in 661 Ali was murdered by a Kharijite in Kufa. His son al-Hasan gave up his claim, and Mu’awiya became caliph of the whole community.
+countries: [iq, sy, sa, eg]
+sides:
+  - id: ali
+    name: Ali ibn Abi Talib
+    polities: [rashidun]
+    ink: teal
+    moves: Moves of Ali
+    success: Success of Ali
+  - id: mua
+    name: Mu’awiya and the Syrians
+    polities: [umayyad-caliphate]
+    ink: green
+    moves: Moves of Mu’awiya
+    success: Success of Mu’awiya
+  - id: cam
+    name: Aisha, Talha and al-Zubayr
+    polities: []
+    ink: gold
+    moves: Moves of Aisha’s party
+    success: Success of Aisha’s party
+  - id: kha
+    name: Kharijites
+    polities: [kharijites]
+    ink: brown
+    moves: Kharijite moves
+    success: Kharijite success
+notes:
+  - The war shaped the later division between Sunni and Shi’i Islam, and its events are told differently in Sunni and Shi’i traditions. The main narrative sources, al-Tabari and al-Baladhuri, drew on Iraqi historians such as Abu Mikhnaf, who wrote about a century later; dates and figures are uncertain.
+sources:
+  - title: First Fitna (Wikipedia)
+    url: https://en.wikipedia.org/wiki/First_Fitna
+  - title: Battle of the Camel (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Camel
+  - title: Battle of Siffin (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Siffin
+  - title: Battle of Nahrawan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Nahrawan
+  - title: "Wilferd Madelung, The Succession to Muhammad: A Study of the Early Caliphate (Cambridge University Press, 1997)"
+  - title: "Hugh Kennedy, The Prophet and the Age of the Caliphates (3rd ed., Routledge, 2016)"
+steps:
+  - title: The Camel and Siffin
+    date: 656–657
+    when: "656-06"
+    borders: "657-07"
+    countries: [sa, iq, sy]
+    body:
+      - "Opposition to Uthman’s government, accused of favouring his Umayyad kin, grew in the garrison cities. In June 656 rebels from Egypt and Iraq besieged him in his house in Medina and killed him. Ali was acclaimed caliph. Aisha, Talha and al-Zubayr went to Basra to raise support against those who had sheltered the killers; Ali followed them, and in December 656 defeated them outside the city in the Battle of the Camel, named after the camel from which Aisha watched the fighting. Talha and al-Zubayr were killed, and Aisha was sent back to Medina."
+      - "Ali made Kufa his capital. Mu’awiya, who had governed Syria for almost twenty years, demanded vengeance for Uthman and refused to recognise him. In the summer of 657 their armies faced each other for weeks at Siffin on the Euphrates. When Ali’s troops gained the upper hand, Syrian soldiers raised leaves of the Qur’an on their lances, calling for a judgement by the book of God, and Ali agreed to an arbitration."
+    facts:
+      - [Killing of Uthman, "June 656, Medina"]
+      - [Battle of the Camel, "December 656, victory of Ali"]
+      - [Battle of Siffin, "July 657, ended in arbitration"]
+    markers:
+      - kind: event
+        name: Medina
+        date: June 656
+        text: Uthman was killed in his house by rebels, and Ali was acclaimed caliph.
+        lonlat: [39.61, 24.47]
+      - kind: battle
+        side: ali
+        name: Battle of the Camel
+        date: December 656
+        text: Ali defeated the army of Aisha, Talha and al-Zubayr outside Basra.
+        lonlat: [47.75, 30.45]
+      - kind: event
+        side: ali
+        name: Kufa
+        date: from 657
+        text: Ali made the garrison city of Kufa his capital.
+        lonlat: [44.4, 32.03]
+        lp: l
+      - kind: battle
+        name: Battle of Siffin
+        date: July 657
+        text: Weeks of skirmishing and days of battle ended when both sides agreed to arbitration.
+        lonlat: [38.75, 35.9]
+    arrows:
+      - side: cam
+        label: Aisha, Talha and al-Zubayr
+        phase: 1
+        via: [[39.83, 21.5], [42.5, 25.5], [45.8, 29.0], [47.65, 30.4]]
+      - side: ali
+        label: Ali
+        phase: 1
+        via: [[39.65, 24.5], [42.0, 27.5], [44.5, 31.5], [47.6, 30.5]]
+      - side: ali
+        phase: 2
+        via: [[44.4, 32.1], [42.0, 34.2], [40.0, 35.3], [38.85, 35.9]]
+      - side: mua
+        label: Mu’awiya
+        phase: 2
+        via: [[36.3, 33.5], [37.0, 35.0], [38.65, 35.88]]
+  - title: Nahrawan, Egypt and the end of the war
+    date: 658–661
+    when: "658"
+    borders: "661-08"
+    countries: [iq, eg, sy, jo]
+    body:
+      - "Thousands of Ali’s soldiers rejected the arbitration, saying that judgement belonged to God alone, and left his camp; they became known as the Kharijites, “those who went out”. In July 658 Ali attacked and destroyed their main force at Nahrawan, east of the Tigris, which cost him support in Kufa. The arbiters, Abu Musa al-Ash’ari for Ali and Amr ibn al-As for Mu’awiya, met at Dumat al-Jandal and Adhruh, and their talks brought no settlement that Ali accepted."
+      - "In 658 Amr ibn al-As took Egypt for Mu’awiya, and Syrian raids reached Iraq and Arabia. In 660 Mu’awiya was proclaimed caliph in Jerusalem. In January 661 the Kharijite Ibn Muljam struck Ali with a poisoned sword in the mosque of Kufa, and he died two days later. His son al-Hasan, faced with Mu’awiya’s advance, gave up his claim in a settlement that summer, and Mu’awiya ruled the whole caliphate from Damascus."
+    facts:
+      - [Battle of Nahrawan, "July 658, Kharijites defeated"]
+      - [Death of Ali, "January 661, Kufa"]
+      - [Mu’awiya recognised as caliph, "661"]
+    markers:
+      - kind: battle
+        side: ali
+        name: Battle of Nahrawan
+        date: July 658
+        text: Ali’s army destroyed the main Kharijite force; most of its men were killed.
+        lonlat: [44.7, 33.3]
+      - kind: treaty
+        name: Arbitration
+        date: 658 or 659
+        text: The two arbiters met at Dumat al-Jandal and Adhruh; the outcome was disputed.
+        lonlat: [39.87, 29.81]
+      - kind: taken
+        side: mua
+        name: Fustat
+        date: "658"
+        text: Amr ibn al-As defeated Ali’s governor, Muhammad ibn Abi Bakr, and took Egypt for Mu’awiya.
+        lonlat: [31.23, 30.0]
+        lp: l
+      - kind: event
+        side: mua
+        name: Jerusalem
+        date: "660"
+        text: Mu’awiya received the oath of allegiance as caliph.
+        lonlat: [35.235, 31.778]
+        lp: l
+      - kind: event
+        side: kha
+        name: Kufa
+        date: January 661
+        text: Ali was murdered by a Kharijite in the mosque of Kufa.
+        lonlat: [44.4, 32.03]
+        lp: l

@@ -1,0 +1,172 @@
+id: ionian-revolt
+name: Ionian Revolt
+start: "-499"
+end: "-493"
+tier: B
+summary: "A rising of the Greek cities of Ionia against the Achaemenid Empire, which spread to the Hellespont, Caria and Cyprus. It began in 499 BCE when Aristagoras, tyrant of Miletus, after a failed expedition against Naxos with Persian forces, gave up his tyranny and called the cities to revolt. With twenty ships from Athens and five from Eretria, the rebels marched inland and burned Sardis in 498, but were beaten near Ephesus. Persia retook Cyprus in 497 and, after hard fighting in Caria, gathered its fleet against Miletus. At the naval battle of Lade in 494 several rebel contingents deserted and the Persian and Phoenician fleet won; Miletus was taken and many of its people deported. The last rebel islands and cities were subdued in 493. Athenian help in the revolt gave Darius I a reason for the expeditions against Greece that followed."
+countries: [tr, cy, gr]
+sides:
+  - id: per
+    name: Achaemenid Empire
+    polities: [achaemenid-empire]
+    ink: teal
+    moves: Persian moves
+    success: Persian success
+  - id: ion
+    name: Ionian, Carian and Cypriot rebels, with Athens and Eretria
+    polities: [ionian-rebels, cypriot-kingdoms]
+    ink: navy
+    moves: Rebel moves
+    success: Rebel success
+notes:
+  - Almost all that is known of the revolt comes from Herodotus (Histories 5.28–6.33), who wrote two generations later and blamed the Ionians and Aristagoras for it. The years of the individual events, especially in Caria and Cyprus, are reconstructions; Herodotus says that Miletus fell in the sixth year of the revolt.
+  - The campaigns of Darius I and Xerxes I in mainland Greece (Marathon, Thermopylae, Salamis, Plataea) belong to the Greco-Persian Wars and are not part of this entry.
+sources:
+  - title: Ionian Revolt (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ionian_Revolt
+  - title: Battle of Lade (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Lade
+  - title: Siege of Sardis (498 BC) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Sardis_(498_BC)
+  - title: "Herodotus, Histories, book 5 (Perseus Digital Library)"
+    url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=5
+  - title: "Pierre Briant, From Cyrus to Alexander: A History of the Persian Empire (2002), chapter 3"
+  - title: "Peter Green, The Greco-Persian Wars (1996)"
+steps:
+  - title: The burning of Sardis
+    date: 499–498 BCE
+    when: "-499"
+    borders: "-498"
+    countries: [tr, gr]
+    body:
+      - The Greek cities of the Aegean coast of Anatolia had been under Persian rule since about 546 BCE, governed by local tyrants who answered to the satrap at Sardis. In 499 Aristagoras, who ruled Miletus for his father-in-law Histiaeus, persuaded the satrap Artaphernes to send a fleet against the island of Naxos; the siege failed, and Aristagoras, fearing for his position, laid down his tyranny and called on the Ionians to revolt. The cities expelled their tyrants. Sparta refused to help, but Athens sent twenty ships and Eretria five.
+      - In 498 the rebels landed at Ephesus and marched inland to Sardis, the Persian capital of the west. They took the lower city, and a fire set by a soldier spread through its houses of reed and burned the temple of the goddess Cybebe; Artaphernes held the citadel. On their way back the Greeks were overtaken and beaten near Ephesus by Persian troops, and the Athenians went home. The revolt nevertheless spread north to the Hellespont and Byzantium and south to Caria.
+    facts:
+      - [Revolt begins, "499 BCE, at Miletus"]
+      - [Sardis burned, "498 BCE"]
+      - [Battle of Ephesus, "498 BCE, Persian victory"]
+    markers:
+      - kind: event
+        side: ion
+        name: Miletus
+        date: 499 BCE
+        text: Aristagoras gave up his tyranny and called the Ionians to revolt.
+        lonlat: [27.28, 37.53]
+        lp: l
+      - kind: taken
+        side: ion
+        name: Sardis
+        date: 498 BCE
+        text: The rebels burned the lower city; the Persian satrap Artaphernes held the citadel.
+        lonlat: [28.04, 38.49]
+      - kind: battle
+        side: per
+        name: Ephesus
+        date: 498 BCE
+        text: The retreating Greeks were defeated by Persian troops near the city.
+        lonlat: [27.34, 37.94]
+        lp: l
+    arrows:
+      - side: ion
+        label: Ionians and Athenians
+        phase: 1
+        via: [[27.36, 37.96], [27.6, 38.25], [27.9, 38.45]]
+      - side: ion
+        phase: 2
+        via: [[27.95, 38.4], [27.6, 38.1], [27.4, 37.98]]
+      - side: per
+        phase: 2
+        via: [[28.1, 38.45], [27.75, 38.15], [27.45, 37.97]]
+  - title: Cyprus and Caria
+    date: 497–496 BCE
+    when: "-497"
+    borders: "-497"
+    countries: [cy, tr]
+    body:
+      - "In Cyprus all the Greek and Phoenician kingdoms except Amathus joined the revolt under Onesilus, who had seized power in Salamis from his brother. In 497 a Persian army under Artybius crossed from Cilicia while the Phoenician fleet sailed round. The Ionian fleet beat the Phoenicians at sea off Salamis, but on land the Cypriots lost: Onesilus was killed, and the Persians took the cities one by one, Soli after a siege of five months."
+      - In Caria the Persians won two pitched battles, at the Marsyas river and at the sanctuary of Labraunda, but the Carians then destroyed a Persian army in a night ambush on the road to Pedasus. Aristagoras left for Thrace, where he was killed.
+    facts:
+      - [Battle of Salamis in Cyprus, "497 BCE, Persian victory on land, Ionian victory at sea"]
+      - [Battles in Caria, "Marsyas and Labraunda (Persian victories), Pedasus (Carian victory)"]
+    markers:
+      - kind: battle
+        side: per
+        name: Salamis
+        date: 497 BCE
+        text: The Persians defeated the Cypriot rebels on land and killed Onesilus; the Ionian fleet won the battle at sea.
+        lonlat: [33.90, 35.18]
+      - kind: siege
+        side: per
+        name: Soli
+        date: 497 BCE
+        text: The last Cypriot city to hold out, taken after five months.
+        lonlat: [32.81, 35.14]
+        lp: l
+      - kind: held
+        side: per
+        name: Amathus
+        date: 497 BCE
+        text: The only Cypriot kingdom that stayed loyal to Persia; Onesilus besieged it.
+        lonlat: [33.14, 34.71]
+        lp: b
+      - kind: battle
+        side: per
+        name: Labraunda
+        date: about 496 BCE
+        text: The Persians defeated the Carians at their sanctuary of Zeus.
+        lonlat: [27.81, 37.42]
+      - kind: battle
+        side: ion
+        name: Pedasus
+        date: about 496 BCE
+        text: The Carians destroyed a Persian army in a night ambush. The site is approximate.
+        lonlat: [27.48, 37.12]
+        lp: l
+    arrows:
+      - side: per
+        label: Artybius
+        phase: 1
+        via: [[34.6, 36.6], [34.3, 35.9], [33.95, 35.25]]
+      - side: per
+        phase: 2
+        via: [[28.1, 38.3], [28.0, 37.8], [27.85, 37.45]]
+  - title: Lade and the fall of Miletus
+    date: 494–493 BCE
+    when: "-494"
+    borders: "-493"
+    countries: [tr]
+    body:
+      - In 494 the Persians brought their army and a fleet of about 600 ships, mostly Phoenician, Cypriot, Cilician and Egyptian, against Miletus. The Ionians left the defence of the city walls to the Milesians and gathered 353 triremes at the island of Lade, off the harbour. When the battle began, most of the Samian ships and the Lesbians sailed away, and the Chians, who fought on, were defeated with the rest.
+      - Miletus was besieged by land and sea and taken by storm. Herodotus says that most of its men were killed, and its women and children enslaved; the survivors were settled at Ampe, at the mouth of the Tigris. In 493 the Persian fleet took the islands of Chios, Lesbos and Tenedos and the cities of the Hellespont. Artaphernes then had the cities agree to settle their disputes by arbitration and reassessed their tribute, and in 492 Darius’s son-in-law Mardonius replaced several tyrants with democracies before marching towards Greece.
+    facts:
+      - [Battle of Lade, "494 BCE, Persian victory"]
+      - [Ships at Lade, "353 Greek, about 600 Persian (Herodotus)"]
+      - [Fall of Miletus, "494 BCE"]
+    markers:
+      - kind: naval
+        side: per
+        name: Lade
+        date: 494 BCE
+        text: The Persian fleet defeated the Ionians after the Samian and Lesbian ships deserted. The island is now inland.
+        lonlat: [27.22, 37.50]
+        lp: l
+      - kind: siege
+        side: per
+        name: Miletus
+        date: 494 BCE
+        text: Taken by storm; its people were killed, enslaved or deported to the mouth of the Tigris.
+        lonlat: [27.28, 37.53]
+        lp: r
+      - kind: taken
+        side: per
+        name: Chios
+        date: 493 BCE
+        text: The Persian fleet took the rebel islands in the year after Lade.
+        lonlat: [26.14, 38.37]
+        lp: l
+    arrows:
+      - side: per
+        label: Persian fleet
+        via: [[27.0, 36.8], [26.9, 37.2], [27.18, 37.47]]
+      - side: per
+        via: [[28.0, 38.3], [27.7, 37.9], [27.32, 37.56]]

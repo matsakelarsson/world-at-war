@@ -1,0 +1,95 @@
+id: bar-kokhba-revolt
+name: Bar Kokhba revolt
+start: "132"
+end: "136"
+tier: B
+summary: The last great Jewish revolt against Rome, led by Simon ben Kosiba, called Bar Kokhba, “son of the star”. Its causes are debated; ancient writers name Hadrian’s founding of a Roman colony, Aelia Capitolina, on the site of Jerusalem and a ban on circumcision. The rebels, prepared with hiding places and tunnels, took control of much of Judea and set up a government that minted coins and leased land. Hadrian brought in troops from across the empire under Sextus Julius Severus, who wore the rebels down fortress by fortress. Betar, their last stronghold, fell in 135, and Bar Kokhba was killed. Cassius Dio writes that 580,000 men were killed and nearly all of Judea laid waste. Jews were barred from Jerusalem, and the province was renamed Syria Palaestina.
+countries: [il, ps]
+sides:
+  - id: rom
+    name: Roman Empire
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: reb
+    name: Bar Kokhba’s rebels
+    polities: [bar-kokhba-rebels]
+    ink: blue
+    moves: Rebel moves
+    success: Rebel success
+notes:
+  - The main written source is the abridgement of Cassius Dio, book 69; rabbinic traditions, coins and letters of Bar Kokhba found in caves of the Judean Desert add details. Whether the rebels held Jerusalem is uncertain.
+sources:
+  - title: Bar Kokhba revolt (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Bar_Kokhba_revolt
+  - title: Siege of Betar (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Betar
+  - title: Cave of Letters (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Cave_of_Letters
+  - title: Peter Schäfer (ed.), The Bar Kokhba War Reconsidered (Mohr Siebeck, 2003)
+  - title: "Werner Eck, “The Bar Kokhba Revolt: The Roman Point of View”, Journal of Roman Studies 89 (1999)"
+steps:
+  - title: The rising
+    date: 132–134
+    when: "132"
+    borders: "132"
+    countries: [il, ps]
+    body:
+      - "After visiting the region in 129–130, Hadrian decided to rebuild Jerusalem, in ruins since 70, as a Roman colony named Aelia Capitolina, with a temple of Jupiter. In 132 the Jews of Judea rose under Simon ben Kosiba. Supporters hailed him with the name Bar Kokhba, “son of the star”, recalling a messianic prophecy, and the leading sage Rabbi Akiva is said to have backed him; opponents later called him Bar Koziba, “son of the lie”."
+      - "The rebels avoided open battle and fought from fortified villages and underground hiding complexes. Bar Kokhba took the title nasi, prince of Israel, and his government struck coins dated “year one of the redemption of Israel” and leased land, as documents from En Gedi and other places show. The governor Tineius Rufus and the governor of Syria could not put down the revolt, and the Romans brought in legions and detachments from Egypt to Britain; one legion may have been destroyed."
+    facts:
+      - [Leader, "Simon ben Kosiba (Bar Kokhba)"]
+      - [Roman emperor, "Hadrian (117–138)"]
+      - [Rebel coins, "dated by the years of the redemption and freedom of Israel"]
+    markers:
+      - kind: event
+        side: rom
+        name: Aelia Capitolina
+        date: c. 130
+        text: Hadrian’s new colony on the ruins of Jerusalem, one of the causes of the revolt named by ancient writers.
+        lonlat: [35.235, 31.778]
+      - kind: held
+        side: reb
+        name: Herodium
+        date: 132–135
+        text: Herod’s hilltop fortress was a rebel base and seat of one of Bar Kokhba’s commanders.
+        lonlat: [35.24, 31.67]
+        lp: l
+      - kind: held
+        side: reb
+        name: En Gedi
+        date: 132–135
+        text: Letters found in nearby caves show Bar Kokhba giving orders to his officers in this oasis by the Dead Sea.
+        lonlat: [35.39, 31.46]
+    areas:
+      - style: contested
+        side: reb
+        label: Main area of the revolt (approximate)
+        polygon: [[34.85, 31.95], [35.3, 31.97], [35.45, 31.6], [35.42, 31.3], [34.95, 31.3], [34.82, 31.6]]
+  - title: Betar and after
+    date: 134–136
+    when: "134"
+    borders: "135"
+    countries: [il, ps]
+    body:
+      - "Hadrian sent Sextus Julius Severus from Britain, who isolated the rebel strongholds and starved them out. Bar Kokhba made his last stand at Betar, a hilltop south-west of Jerusalem, which fell in 135 after a long siege; Jewish tradition dates its fall to the ninth of Av, the day of the destruction of both Temples. Refugees hid in caves of the Judean Desert, where Roman camps above the cliffs cut them off."
+      - "Cassius Dio counts 50 fortresses and 985 villages destroyed and 580,000 men killed, besides those who died of hunger and disease, and says the Romans also lost so many that Hadrian left out the usual words “I and the legions are well” in his report to the Senate. Jews were forbidden to enter Aelia Capitolina, rabbis who taught were put to death, the province was renamed Syria Palaestina, and the centre of Jewish life moved to Galilee."
+    facts:
+      - [Fall of Betar, "135"]
+      - [Roman commander, "Sextus Julius Severus"]
+      - [New name of the province, "Syria Palaestina"]
+    markers:
+      - kind: siege
+        side: rom
+        name: Siege of Betar
+        date: "135"
+        text: The last rebel stronghold fell and Bar Kokhba was killed.
+        lonlat: [35.135, 31.73]
+        lp: l
+      - kind: siege
+        side: rom
+        name: Cave of Letters
+        date: c. 135
+        text: Refugees from En Gedi died in this cave in Nahal Hever, where their documents, including letters of Bar Kokhba, were found in 1960–1961.
+        lonlat: [35.37, 31.42]

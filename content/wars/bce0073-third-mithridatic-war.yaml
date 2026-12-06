@@ -1,0 +1,170 @@
+id: third-mithridatic-war
+name: Third Mithridatic War
+start: "-73"
+end: "-63"
+tier: B
+summary: The last war between Mithridates VI of Pontus and Rome, which ended with Roman rule over most of Anatolia and the Levant. It began when the last king of Bithynia left his kingdom to Rome and Mithridates invaded it. Lucius Licinius Lucullus starved his army at Cyzicus, drove him out of Pontus and pursued him into Armenia, where Lucullus defeated Mithridates’s son-in-law Tigranes the Great at Tigranocerta in 69 BCE. Lucullus’s troops then mutinied and Mithridates won back Pontus. In 66 BCE Pompey took command, defeated Mithridates and accepted the surrender of Tigranes. Mithridates fled to the Crimea, where he died in 63 BCE. Pompey reorganised the East, made Pontus and Syria Roman provinces, ended the Seleucid kingdom and took Jerusalem.
+countries: [tr, am, sy, lb, il, ps, ge]
+sides:
+  - id: rom
+    name: Roman Republic
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: pon
+    name: Pontus and Armenia
+    polities: [pontus, ancient-armenia]
+    ink: magenta
+    moves: Moves of Pontus and Armenia
+    success: Success of Pontus and Armenia
+notes:
+  - The main sources are Plutarch’s lives of Lucullus and Pompey, Appian’s Mithridatic Wars and Cassius Dio. The site of Tigranocerta is still debated; the marker is at Silvan, one of the places proposed. Some historians date the start of the war to 74 BCE.
+sources:
+  - title: Third Mithridatic War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Third_Mithridatic_War
+  - title: Siege of Cyzicus (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Cyzicus
+  - title: Battle of Tigranocerta (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Tigranocerta
+  - title: Brian C. McGing, The Foreign Policy of Mithridates VI Eupator, King of Pontus (Brill, 1986)
+  - title: "Robin Seager, Pompey the Great: A Political Biography (2nd ed., Blackwell, 2002)"
+steps:
+  - title: Cyzicus and Cabira
+    date: 73–71 BCE
+    when: "-73"
+    borders: "-71"
+    countries: [tr]
+    body:
+      - "Nicomedes IV of Bithynia died about 74 BCE and left his kingdom to Rome. Mithridates, who had rebuilt his army on Roman lines, invaded Bithynia in 73 BCE, defeated the consul Marcus Aurelius Cotta at Chalcedon and laid siege to Cyzicus on the Sea of Marmara. The other consul, Lucullus, did not attack him but cut off his supplies. Through the winter hunger and disease destroyed much of the Pontic army, and Mithridates withdrew with heavy losses."
+      - "Lucullus followed him into Pontus and in 72 or 71 BCE routed his army near Cabira. Mithridates fled to the court of Tigranes in Armenia, while the Romans besieged and took the coastal cities of Amisus and Sinope over the next two years."
+    facts:
+      - [Siege of Cyzicus, "73–72 BCE"]
+      - [Battle of Cabira, "72 or 71 BCE, Roman victory"]
+      - [Roman commander, "Lucius Licinius Lucullus"]
+    markers:
+      - kind: battle
+        side: pon
+        name: Chalcedon
+        date: 73 BCE
+        text: Mithridates defeated Cotta by land and sea and destroyed the Roman ships in the harbour.
+        lonlat: [29.03, 40.99]
+      - kind: siege
+        side: rom
+        name: Siege of Cyzicus
+        date: 73–72 BCE
+        text: The city held out while Lucullus blockaded the besiegers; the Pontic army lost tens of thousands to hunger and disease.
+        lonlat: [27.88, 40.38]
+        lp: l
+      - kind: battle
+        side: rom
+        name: Battle of Cabira
+        date: 72 or 71 BCE
+        text: The Pontic army broke after a failed attack on a Roman convoy, and Mithridates escaped with a few followers.
+        lonlat: [36.95, 40.59]
+      - kind: taken
+        side: rom
+        name: Sinope
+        date: 70 BCE
+        text: Mithridates’s capital fell after a siege; Amisus had fallen the year before.
+        lonlat: [35.15, 42.02]
+    arrows:
+      - side: pon
+        label: Mithridates
+        phase: 1
+        via: [[36.0, 40.9], [33.0, 41.0], [30.5, 40.8], [29.2, 40.95]]
+      - side: pon
+        phase: 2
+        via: [[29.0, 40.75], [28.3, 40.45], [27.95, 40.4]]
+      - side: rom
+        label: Lucullus
+        phase: 3
+        via: [[28.2, 40.2], [31.0, 40.0], [34.0, 40.3], [36.8, 40.55]]
+  - title: Tigranocerta
+    date: 69–67 BCE
+    when: "-69"
+    borders: "-69-10-06"
+    countries: [tr, am]
+    body:
+      - "When Tigranes refused to hand over his father-in-law, Lucullus crossed the Euphrates with a small army in 69 BCE and laid siege to Tigranocerta, the new capital Tigranes had built and filled with people moved from conquered lands. On 6 October Tigranes came to relieve it with a much larger force, and Lucullus routed it; the city was then taken and its people sent home. In 68 BCE Lucullus marched on Artaxata, the old capital, but turned back in the mountains and took Nisibis instead."
+      - "His soldiers, worn out and stirred up by his enemies in Rome, then refused to go further. Mithridates returned to Pontus and in 67 BCE destroyed a Roman army under Triarius at Zela, and Lucullus could not retake the kingdom."
+    facts:
+      - [Battle of Tigranocerta, "6 October 69 BCE, Roman victory"]
+      - [Battle of Zela, "67 BCE, Pontic victory"]
+      - [Armenian king, "Tigranes II the Great (95–55 BCE)"]
+    markers:
+      - kind: battle
+        side: rom
+        name: Battle of Tigranocerta
+        date: 6 October 69 BCE
+        text: A Roman army of perhaps 15,000 routed Tigranes’s far larger host; ancient writers put the Armenian losses at more than 100,000, which modern historians doubt.
+        lonlat: [41.0, 38.14]
+      - kind: taken
+        side: rom
+        name: Nisibis
+        date: 68 BCE
+        text: Lucullus took the city by a night assault in a storm and wintered there.
+        lonlat: [41.22, 37.07]
+      - kind: battle
+        side: pon
+        name: Battle of Zela
+        date: 67 BCE
+        text: Mithridates surprised the legate Triarius; some 7,000 Romans were killed.
+        lonlat: [35.9, 40.3]
+    arrows:
+      - side: rom
+        label: Lucullus
+        phase: 1
+        via: [[38.3, 38.4], [39.5, 38.3], [40.9, 38.15]]
+      - side: rom
+        phase: 2
+        via: [[41.0, 38.0], [41.1, 37.5], [41.2, 37.1]]
+  - title: Pompey and the settlement of the East
+    date: 66–63 BCE
+    when: "-66"
+    borders: "-63"
+    countries: [tr, am, sy, lb, il, ps]
+    body:
+      - "In 66 BCE the Manilian law gave Pompey, fresh from clearing the Mediterranean of pirates, command of the war. He trapped Mithridates in a night attack near the upper Lycus, where he later founded Nicopolis, and destroyed his army. Mithridates escaped over the mountains to the Crimea. Tigranes, threatened also by his own rebellious son, came to Pompey’s camp near Artaxata, laid down his crown and received it back as a friend of Rome, giving up Syria and his other conquests."
+      - "Pompey marched through the Caucasus and then south. In 64 BCE he made Syria a province, ending the Seleucid dynasty, and in 63 BCE he took Jerusalem after a three-month siege, intervening in the Hasmonean civil war. The same year Mithridates, faced with a revolt by his son Pharnaces, died at Panticapaeum. Pompey’s settlement created the provinces of Bithynia and Pontus and of Syria, enlarged Cilicia and set up a ring of client kingdoms, from Cappadocia and Galatia to Judea."
+    facts:
+      - [Battle of the Lycus, "66 BCE, Roman victory"]
+      - [Province of Syria, "64 BCE"]
+      - [Death of Mithridates VI, "63 BCE, Panticapaeum (Kerch)"]
+    markers:
+      - kind: battle
+        side: rom
+        name: Battle of the Lycus
+        date: 66 BCE
+        text: Pompey caught the retreating Pontic army in a night attack; the city of Nicopolis was founded near the site.
+        lonlat: [38.3, 40.15]
+      - kind: treaty
+        side: rom
+        name: Submission of Tigranes
+        date: 66 BCE
+        text: Tigranes kept Armenia as a client of Rome, paid 6,000 talents and gave up his conquests in Syria and Anatolia.
+        lonlat: [44.55, 39.88]
+      - kind: event
+        side: rom
+        name: Antioch
+        date: 64 BCE
+        text: Pompey refused to restore the last Seleucid king and made Syria a Roman province, with Antioch as its capital.
+        lonlat: [36.16, 36.2]
+      - kind: siege
+        side: rom
+        name: Siege of Jerusalem
+        date: 63 BCE
+        text: Pompey took the Temple Mount from the followers of Aristobulus II after three months.
+        lonlat: [35.235, 31.778]
+    arrows:
+      - side: rom
+        label: Pompey
+        phase: 1
+        via: [[34.5, 39.5], [36.5, 40.0], [38.2, 40.1]]
+      - side: pon
+        label: Mithridates
+        phase: 2
+        via: [[38.4, 40.25], [39.8, 40.6], [41.5, 41.3]]
+      - side: rom
+        phase: 3
+        via: [[37.0, 37.6], [36.4, 36.5], [36.2, 34.8], [35.6, 33.0], [35.25, 31.85]]

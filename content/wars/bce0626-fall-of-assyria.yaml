@@ -1,0 +1,280 @@
+id: fall-of-assyria
+name: Fall of Assyria
+start: "-626"
+end: "-605"
+tier: A
+summary: "The war in which Babylonia and Media destroyed the Neo-Assyrian Empire. Nabopolassar, a leader from southern Babylonia, took the throne of Babylon in 626 BCE and fought the Assyrian armies out of Babylonia over the next ten years. In 614 the Medes under Cyaxares sacked the old capital, Assur, and in 612 the allies took Nineveh after a siege of about three months; the Assyrian king Sin-shar-ishkun died in the city. The last king, Ashur-uballit II, held out at Harran with Egyptian help, but lost it in 610 and failed to win it back in 609, the year Pharaoh Necho II killed King Josiah of Judah at Megiddo on his way north. The Babylonian crown prince Nebuchadnezzar destroyed the Egyptian army at Carchemish in 605, and Syria and the Levant passed to Babylon."
+countries: [iq, sy, tr, il, ir]
+sides:
+  - id: bab
+    name: Babylonia
+    polities: [babylonia]
+    ink: purple
+    moves: Babylonian moves
+    success: Babylonian success
+  - id: med
+    name: Media
+    polities: [media]
+    ink: olive
+    moves: Median moves
+    success: Median success
+  - id: as
+    name: Assyria
+    polities: [assyria]
+    ink: red
+    moves: Assyrian moves
+    success: Assyrian success
+  - id: eg
+    name: Egypt
+    polities: [ancient-egypt]
+    ink: gold
+    moves: Egyptian moves
+    success: Egyptian success
+  - id: ju
+    name: Judah
+    polities: [judah]
+    ink: blue
+    moves: Judahite moves
+    success: Judahite success
+notes:
+  - The main source is a series of Babylonian chronicles (the Chronicle of the Fall of Nineveh, ABC 3, and its neighbours), which give events year by year from the Babylonian side but have gaps, notably for 622–617. The Medes appear in them as the Umman-manda. Assyrian sources stop almost entirely after about 630.
+  - Why Josiah of Judah marched against Necho at Megiddo is not known; the Bible (2 Kings 23:29; 2 Chronicles 35:20–24) gives only short accounts. He is shown as a side of his own, not as an ally of Babylon.
+  - The years of Ashurbanipal’s death and of his successors’ reigns before 626 are disputed by a few years.
+sources:
+  - title: Medo-Babylonian conquest of the Assyrian Empire (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Medo-Babylonian_conquest_of_the_Assyrian_Empire
+  - title: Battle of Nineveh (612 BC) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Nineveh_(612_BC)
+  - title: Battle of Carchemish (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Carchemish
+  - title: Battle of Megiddo (609 BC) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Megiddo_(609_BC)
+  - title: "ABC 3 (Fall of Nineveh Chronicle), translation (Livius.org)"
+    url: https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/
+  - title: "Amélie Kuhrt, The Ancient Near East c. 3000–330 BC, vol. 2 (1995), chapters 9 and 10"
+  - title: "Eckart Frahm (ed.), A Companion to Assyria (2017), chapter on the fall of Assyria"
+steps:
+  - title: Nabopolassar takes Babylon
+    date: 626–616 BCE
+    when: "-626"
+    borders: "-626-11"
+    countries: [iq]
+    body:
+      - After the death of Ashurbanipal, about 631 BCE, his sons and generals fought over the succession, and Assyria’s hold on Babylonia weakened. Nabopolassar, probably a governor or leader from the south of the country, drove an Assyrian army back from Babylon and was crowned king there in November 626.
+      - "For the next ten years the war was fought in Babylonia itself. Sin-shar-ishkun of Assyria campaigned in the south almost every year, and cities such as Nippur and Uruk changed hands more than once. By about 620 Nabopolassar controlled most of the country, and in 616 he carried the war north, up the Euphrates and along the Tigris. In the same year an Egyptian army under Psamtik I came to Assyria’s aid: Egypt now feared Babylon more than its old enemy."
+    facts:
+      - [Nabopolassar crowned, "November 626 BCE"]
+      - [Assyrian king, Sin-shar-ishkun (about 627–612 BCE)]
+      - [Egypt joins Assyria, "616 BCE"]
+    markers:
+      - kind: capital
+        side: bab
+        name: Babylon
+        date: 626 BCE
+        text: Nabopolassar was crowned king of Babylon after beating an Assyrian army outside the city.
+        lonlat: [44.42, 32.54]
+      - kind: siege
+        side: bab
+        name: Nippur
+        date: about 626–620 BCE
+        text: The religious centre of Babylonia, held for Assyria and besieged during the war.
+        lonlat: [45.23, 32.13]
+      - kind: event
+        side: bab
+        name: Uruk
+        date: about 626–616 BCE
+        text: The city changed hands between the two sides during the war in the south.
+        lonlat: [45.64, 31.32]
+      - kind: capital
+        side: as
+        name: Nineveh
+        date: 626 BCE
+        text: The Assyrian capital.
+        lonlat: [43.15, 36.36]
+    arrows:
+      - side: as
+        label: Sin-shar-ishkun
+        via: [[43.2, 36.2], [43.8, 34.8], [44.4, 33.4], [44.9, 32.5]]
+      - side: bab
+        label: 616 BCE
+        via: [[44.3, 32.7], [43.4, 33.9], [42.0, 34.6], [40.9, 35.3]]
+  - title: The Medes take Assur
+    date: 615–614 BCE
+    when: "-614"
+    borders: "-614"
+    countries: [iq, ir]
+    body:
+      - In 615 Nabopolassar attacked Assur, the oldest city of Assyria and the seat of its god, but had to withdraw. The next year the Medes under Cyaxares came down from the Zagros. They failed to take Nineveh, then stormed Assur, plundered its temples and killed many of its people.
+      - Nabopolassar arrived with his army after the city had fallen. On its ruins, the chronicle says, he and Cyaxares “established friendship and peace”, an alliance later remembered as sealed by the marriage of Nebuchadnezzar, Nabopolassar’s son, to a Median princess.
+    facts:
+      - [Fall of Assur, "614 BCE, to the Medes"]
+      - [Median king, Cyaxares (Umakishtar)]
+    markers:
+      - kind: taken
+        side: med
+        name: Assur
+        date: 614 BCE
+        text: The old capital and religious centre of Assyria was stormed and sacked by the Medes. Nabopolassar and Cyaxares made their alliance here.
+        lonlat: [43.26, 35.46]
+        lp: l
+      - kind: treaty
+        side: none
+        name: Alliance at Assur
+        date: 614 BCE
+        text: Nabopolassar and Cyaxares swore friendship on the ruins of the city.
+        lonlat: [43.60, 35.35]
+        lp: r
+      - kind: held
+        side: as
+        name: Nineveh
+        date: 614 BCE
+        text: The Medes attacked Nineveh first but did not take it.
+        lonlat: [43.15, 36.36]
+    arrows:
+      - side: med
+        label: Cyaxares
+        phase: 1
+        via: [[46.5, 35.2], [45.0, 35.9], [43.4, 36.3]]
+      - side: med
+        phase: 2
+        via: [[43.3, 36.2], [43.35, 35.9], [43.3, 35.55]]
+      - side: bab
+        label: Nabopolassar
+        phase: 2
+        via: [[44.4, 33.0], [43.9, 34.2], [43.4, 35.3]]
+  - title: The fall of Nineveh
+    date: 612 BCE
+    when: "-612"
+    borders: "-612-08"
+    countries: [iq]
+    body:
+      - In the summer of 612 the armies of Nabopolassar and Cyaxares met on the Tigris and laid siege to Nineveh, the largest city of the empire, with walls about 12 km round. After about three months, from the month of Simanu to the month of Abu (roughly June to August), they took it. The chronicle says that Sin-shar-ishkun died and that the victors carried off great booty and turned the city into a ruin; later Greek writers told how the king burned himself in his palace.
+      - Excavations at Nineveh have found the bodies of defenders at the Halzi gate, where the walls had been hastily narrowed, and burnt palaces. Nimrud and the other Assyrian cities of the heartland were sacked in the same years. The Hebrew prophet Nahum celebrated the fall of the city that had ruled the Levant for more than a century.
+    facts:
+      - [Siege of Nineveh, "about June–August 612 BCE"]
+      - [Death of Sin-shar-ishkun, "612 BCE"]
+    markers:
+      - kind: siege
+        side: bab
+        name: Nineveh
+        date: 612 BCE
+        text: Taken by the Babylonians and the Medes after a siege of about three months and destroyed. Sin-shar-ishkun died in the city.
+        lonlat: [43.15, 36.36]
+        lp: l
+      - kind: taken
+        side: bab
+        name: Kalhu
+        date: 614–612 BCE
+        text: Kalhu (Nimrud), the old royal city, was sacked and burnt in these years.
+        lonlat: [43.33, 36.10]
+      - kind: taken
+        side: med
+        name: Assur
+        date: 614 BCE
+        text: Already in ruins.
+        lonlat: [43.26, 35.46]
+    arrows:
+      - side: bab
+        label: Nabopolassar
+        via: [[44.0, 34.4], [43.6, 35.4], [43.25, 36.25]]
+      - side: med
+        label: Cyaxares
+        via: [[45.5, 36.6], [44.4, 36.5], [43.3, 36.4]]
+  - title: Harran, and Josiah’s death at Megiddo
+    date: 610–609 BCE
+    when: "-610"
+    borders: "-609"
+    countries: [tr, sy, il]
+    body:
+      - Ashur-uballit II, probably a member of the royal family, was proclaimed king at Harran, in the west of the empire, where Egyptian troops joined him. In 610 the Babylonians and the Medes marched on Harran; Ashur-uballit and his allies abandoned it, and it was taken and plundered.
+      - In 609 Pharaoh Necho II led a large army north to help him. At Megiddo, where the coast road passes into the Jezreel valley, King Josiah of Judah tried to stop him and was killed (2 Kings 23:29). Necho went on, crossed the Euphrates and, with Ashur-uballit, besieged Harran from about July to September, but failed to take it. Ashur-uballit is not heard of again. On his way back Necho deposed Josiah’s son Jehoahaz and made Jehoiakim king of Judah, and Egypt held Syria and the Levant for the next four years.
+    facts:
+      - [Fall of Harran, "610 BCE"]
+      - [Battle of Megiddo, "609 BCE, death of Josiah"]
+      - [Failed siege of Harran, "about July–September 609 BCE"]
+    markers:
+      - kind: taken
+        side: bab
+        name: Harran
+        date: 610 BCE
+        text: The last Assyrian capital was abandoned by Ashur-uballit II and his Egyptian allies and taken by the Babylonians and the Medes.
+        lonlat: [39.03, 36.86]
+      - kind: battle
+        side: eg
+        name: Megiddo
+        date: 609 BCE
+        text: Necho II’s army killed King Josiah of Judah, who had tried to block its march north.
+        lonlat: [35.18, 32.59]
+        lp: l
+      - kind: siege
+        side: bab
+        name: Harran
+        date: 609 BCE
+        text: Ashur-uballit and Necho tried to retake the city and failed.
+        lonlat: [39.03, 36.86]
+        lp: b
+      - kind: held
+        side: eg
+        name: Carchemish
+        date: 609–605 BCE
+        text: The crossing of the Euphrates, held by an Egyptian garrison.
+        lonlat: [38.02, 36.83]
+        lp: l
+    arrows:
+      - side: eg
+        label: Necho II
+        phase: 1
+        via: [[32.5, 31.0], [34.3, 31.4], [35.0, 32.4]]
+      - side: ju
+        label: Josiah
+        phase: 1
+        via: [[35.23, 31.78], [35.25, 32.2], [35.2, 32.5]]
+      - side: eg
+        phase: 2
+        via: [[35.2, 32.7], [36.2, 34.3], [37.0, 35.8], [38.0, 36.75], [38.9, 36.85]]
+      - side: bab
+        phase: 2
+        via: [[40.9, 35.4], [39.9, 36.0], [39.15, 36.75]]
+  - title: Carchemish
+    date: 605 BCE
+    when: "-605"
+    borders: "-605"
+    countries: [tr, sy, il, lb]
+    body:
+      - In 607 and 606 the Babylonians and the Egyptians fought for the crossings of the middle Euphrates. In the spring of 605 Nabopolassar, now old and ill, gave the army to his son, the crown prince Nebuchadnezzar, who crossed the river and attacked the Egyptian army at Carchemish. The chronicle says that he defeated it so completely that “not a single man escaped to his own country”; he caught the fleeing troops near Hamath and destroyed them there. Excavations at Carchemish found burnt houses, arrowheads and Egyptian objects from the battle.
+      - Nabopolassar died in August 605, and Nebuchadnezzar hurried back to Babylon to be crowned. Egypt withdrew behind the Sinai, and the kingdoms of Syria and the Levant, among them Judah, Tyre and the Philistine cities, now owed tribute to Babylon. The Neo-Babylonian Empire held most of the lands Assyria had ruled; the Medes took the Assyrian lands in the mountains to the north and east.
+    facts:
+      - [Battle of Carchemish, "605 BCE, Babylonian victory"]
+      - [Death of Nabopolassar, "August 605 BCE"]
+      - [Nebuchadnezzar II crowned, "September 605 BCE"]
+    markers:
+      - kind: battle
+        side: bab
+        name: Carchemish
+        date: 605 BCE
+        text: Nebuchadnezzar destroyed the Egyptian army on the Euphrates.
+        lonlat: [38.02, 36.83]
+        lp: l
+      - kind: battle
+        side: bab
+        name: Hamath
+        date: 605 BCE
+        text: The Babylonians caught and destroyed the Egyptians who had escaped from Carchemish.
+        lonlat: [36.75, 35.13]
+      - kind: capital
+        side: bab
+        name: Babylon
+        date: 605 BCE
+        text: Nebuchadnezzar returned to be crowned after his father’s death.
+        lonlat: [44.42, 32.54]
+    arrows:
+      - side: bab
+        label: Nebuchadnezzar
+        phase: 1
+        via: [[39.0, 36.4], [38.5, 36.6], [38.1, 36.8]]
+      - side: bab
+        phase: 2
+        via: [[37.9, 36.6], [37.3, 35.9], [36.8, 35.2]]
+      - side: eg
+        phase: 2
+        via: [[37.8, 36.6], [37.1, 35.8], [36.7, 35.0], [36.3, 34.0]]

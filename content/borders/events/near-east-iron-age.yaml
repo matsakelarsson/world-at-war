@@ -1,0 +1,405 @@
+# The Near East in the Iron Age, after 1200 BCE up to 330 BCE (curated range
+# "Near East before 800" in curated.yaml). Egypt, the Levant, Anatolia,
+# Cyprus, Iraq and Arabia. The Bronze Age is in near-east-bronze-age.yaml,
+# Alexander's successors onwards in near-east-classical.yaml. Polities that
+# start here are in content/polities/near-east-iron-age.yaml.
+#
+# How the map is drawn:
+# - Dates follow the middle chronology for Mesopotamia, the Levant and Anatolia
+#   and Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000), for Egypt.
+#   Before about 900 BCE most dates are approximate ("c.").
+# - Atoms are modern provinces and districts. A province changes hands with
+#   its main ancient town, so lines are approximate. Two coarse cases: the
+#   Southern District of Israel (IL-D) holds the Philistine coast (Ashdod,
+#   Ashkelon, Gath) as well as Judah's Lachish, Beersheba, Arad and the Negev;
+#   it is Philistine until Judah appears (c. 930) and Judah's afterwards.
+#   Sidon and Tyre share South Lebanon (LB-JA).
+# - City-states are states. Where several shared the atoms, one id stands for
+#   them all: `philistia` (Gaza, Ashkelon, Ashdod, Ekron, Gath),
+#   `phoenician-city-states` (Tyre, Sidon, Byblos, Arwad), `cypriot-kingdoms`
+#   and `syro-hittite-states` (the Luwian and Aramean kingdoms of northern
+#   Syria and south-eastern Anatolia: Palistin and Unqi, Arpad, Bit Adini, Bit
+#   Bahiani, Bit Zamani, Laqe, Gurgum, Kummuh, Melid, Que and Tabal);
+#   Carchemish, Hamath and Damascus have their own ids. The Ionian and other
+#   Greek cities of Asia are `greek-city-states`.
+# - Vassal kingdoms keep their own polity until they are annexed as provinces
+#   (CONTENT_GUIDE, "Protectorates and vassals"): Israel, Judah, Ammon, Moab,
+#   Edom and the Philistine and Phoenician cities under Assyria, the
+#   Phoenician and Cypriot kings and the kings of Cilicia under Persia, the
+#   Saite kings of Egypt under Assyria (663–c. 655). Assyrian or Persian kings
+#   who ruled Babylonia themselves count as Assyria or Persia; Babylonian kings
+#   under Assyrian overlordship as Babylonia.
+# - Tribes and nomads have no state: the Arameans before their kingdoms, the
+#   Arabs of the desert (Qedar), the Cimmerians and Scythians, the Thracians
+#   before the Odrysian kingdom, the Pisidians and the peoples of the Pontic
+#   mountains are `none` (some have heat marks in content/peoples/near-east.yaml).
+#   Deserts (Sinai, the Negev beyond Judah's forts, the Syrian desert, inner
+#   Arabia) are `none` unless a state held them.
+# - Shown as notes only: Egyptian rule of Cyprus under Amasis (tribute), the
+#   Babylonian claims to Cilicia, Psamtik I's siege of Ashdod, the Ionian
+#   Revolt (499–493) and Inaros's rising in Egypt (460–454), which are war
+#   areas. Left out for want of clear evidence: the united kingdom of David
+#   and Solomon, Dilmun before its kings appear in Assyrian records (709),
+#   Oman, and Dedan and Lihyan. The Canaanite towns of the valleys between
+#   Egypt’s withdrawal and Israel are `canaan` (near-east-bronze-age.yaml's
+#   grouping).
+
+# ---- After the collapse, about 1180 BCE
+- date: "c. -1180"
+  note: "About 1180 BCE. The Hittite kingdom has fallen, and Ugarit and the cities of the Syrian coast lie in ruins. Ramesses III’s Egypt still holds southern Canaan; Assyria holds northern Mesopotamia to the Khabur and the Balikh, and the Kassite kings rule Babylonia. Kuzi-Teshub, of the Hittite royal house, keeps Carchemish as a kingdom. Tyre, Sidon, Byblos and Arwad survive."
+  owners:
+    ancient-egypt: [EG-ALX, EG-ASN, EG-AST, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-KB, EG-KFS, EG-KN, EG-LX, EG-MN, EG-MNF, EG-PTS, EG-SHG, EG-SHR, EG-SUZ, EG-BA~coast, EG-WAD~oases, PS-GZZ, IL-D, IL-TA, IL-M, IL-HA, IL-Z]
+    assyria: [IQ-NI, IQ-SD, IQ-AR, IQ-DA, IQ-TS, TR-73, SY-HA, SY-RA, SY-DY, TR-63, TR-47, TR-21]
+    babylonia: [IQ-BB, IQ-BG, IQ-DI, IQ-WA, IQ-QA, IQ-KA, IQ-NA, IQ-DQ, IQ-MU, IQ-BA, IQ-MA, IQ-AN~euphrates]
+    carchemish: [TR-27, SY-HL, TR-79]
+    phoenician-city-states: [LB-JA, LB-NA, LB-BA, LB-JL, LB-AS, SY-TA]
+    none: [SY-, SYR-5261, LB-, IL-, PS-, JO-, EG-, TR-, CY-, CYN+00?, ESB-5132, WSB-5133, IQ-, SA-, YE-, OM-, AE-, ARE-344, ARE-347, QA-, BH-, KW-]
+
+# ---- The Sea Peoples and the end of Egyptian Canaan, 1180–1100
+- date: "c. -1175"
+  note: "About 1175 BCE. After Ramesses III repels the Sea Peoples (his year 8, about 1177 BCE), the Philistines settle the southern coast of Canaan: Gaza, Ashkelon, Ashdod, Ekron and Gath, each ruled by its own lord."
+  owners:
+    philistia: [PS-GZZ, IL-D, IL-TA]
+- date: "c. -1140"
+  note: "About 1140 BCE. Egypt gives up its garrisons in Canaan; Ramesses VI is the last king attested there. The towns of the valleys and the coast (Megiddo, Beth Shean, Gezer, and Dor of the Tjeker) are ruled each by its own lord; the hill country is settled by villagers without a state."
+  owners:
+    canaan: [IL-M, IL-HA, IL-Z]
+- date: "c. -1100"
+  note: "About 1100 BCE. In northern Syria Luwian kingdoms take over from the Hittite viceroys: Taita, king of Palistin, rules from the Amuq to Aleppo and Hama, and Melid has its own kings (Tiglath-Pileser I receives tribute from Allumari of Melid). Carchemish keeps the Euphrates."
+  owners:
+    syro-hittite-states: [SY-HL, TR-31, SY-ID, SY-HM, TR-44]
+- date: "c. -1050"
+  note: "About 1050 BCE. After Ashur-bel-kala, Aramean tribes overrun Assyria’s lands on the Khabur, the Balikh and the upper Tigris; Assyria is reduced to its heartland on the Tigris."
+  owners:
+    none: [SY-HA, SY-RA, SY-DY, TR-63, TR-47, TR-21]
+
+# ---- The Iron Age kingdoms, 930–800
+- date: "c. -930"
+  note: "About 930 BCE, the traditional date of the division of the monarchy. The Kingdom of Israel (capital Shechem, later Tirzah and, from about 880 BCE, Samaria) rules the hill country of Samaria, Galilee, the Jezreel valley and Gilead; the Kingdom of Judah rules Jerusalem, the Shephelah and the Negev. Both are attested in the 9th century (the Kurkh monolith, the Mesha stele, the Tel Dan stele); the united kingdom of David and Solomon that the Bible describes before them is debated and not shown."
+  owners:
+    kingdom-of-israel: [PS-WBK, IL-Z, IL-HA, IL-M, JO-IR, JO-AJ, JO-JA, JO-BA]
+    judah: [IL-JM, IL-D]
+- date: "c. -900"
+  note: "About 900 BCE. The kingdoms that Assyrian records of the 9th century name have formed: Aram-Damascus, Hamath (with Lu’ash and the coast at Siyannu), Ammon and Moab east of the Jordan, and the Aramean and Luwian kingdoms of the north (Bit Adini, Bit Bahiani, Bit Zamani, Laqe, Gurgum, Kummuh and Que in the Cilician plain). The Palistin kingdom has broken up into Unqi (Patina) and Arpad (Bit Agusi)."
+  owners:
+    aram-damascus: [SY-DI, SY-RD, SY-DR, SY-SU, SY-QU, SYR-5261, LB-BI]
+    hamath: [SY-HM, SY-ID, SY-HI~homs, SY-LA]
+    ammon: [JO-AM, JO-AZ]
+    moab: [JO-KA, JO-MD]
+    syro-hittite-states: [TR-46, TR-02, TR-01, TR-80, TR-33, SY-RA, TR-63, SY-HA, SY-DY, TR-21, TR-47]
+- date: "c. -880"
+  note: "About 880 BCE. Omri of Israel takes the Madaba plain north of the Arnon from Moab (the Mesha stele: Omri “oppressed Moab many days”)."
+  owners:
+    kingdom-of-israel: [JO-MD]
+- date: "c. -880"
+  note: "About 880 BCE. Assyria recovers the north: Adad-nirari II took Nasibina (896 BCE), and Ashurnasirpal II rebuilds Tushhan on the upper Tigris (882), conquers Laqe on the Euphrates (878) and makes Zamua in the Zagros a province (880)."
+  owners:
+    assyria: [SY-DY, TR-21, TR-47, TR-72, IQ-SU]
+- date: "c. -860"
+  note: "About 860 BCE. Arame unites the lands of Nairi around Lake Van into the kingdom of Urartu; Sarduri I makes Tushpa (Van) its capital about 830 BCE."
+  owners:
+    urartu: [TR-65, TR-04, TR-76, TR-13, TR-49, TR-30]
+- date: "-856"
+  note: "856 BCE. Shalmaneser III annexes Bit Adini; its capital Til Barsip becomes Kar-Shalmaneser. Assyria now holds the Euphrates crossing and Harran."
+  owners:
+    assyria: [SY-RA, TR-63]
+- date: "c. -840"
+  note: "About 840 BCE. Mesha of Moab throws off Israel’s rule and takes back the Madaba plain, as his stele from Dibon records."
+  owners:
+    moab: [JO-MD]
+- date: "-837"
+  note: "837 BCE. Shalmaneser III receives tribute from twenty-four kings of Tabal, the Luwian kingdoms north of the Taurus (Tabal proper, Tuwana, Hupisna and others), first named in his annals."
+  owners:
+    syro-hittite-states: [TR-38, TR-50, TR-51, TR-68, TR-70]
+- date: "c. -835"
+  note: "About 835 BCE. Hazael of Damascus takes Gilead east of the Jordan from Israel (2 Kings 10:32–33) and makes Aram-Damascus the leading power of southern Syria."
+  owners:
+    aram-damascus: [JO-IR, JO-AJ, JO-JA, JO-BA]
+- date: "-808"
+  note: "808 BCE. Guzana (Bit Bahiani), tributary to Assyria since 894 BCE, becomes an Assyrian province."
+  owners:
+    assyria: [SY-HA]
+
+# ---- Phrygia, Urartu and the Assyrian conquest of the west, 800–700
+- date: "c. -800"
+  note: "About 800 BCE. A Phrygian kingdom rules central Anatolia from Gordion; it reaches its height under Midas (Mita of Mushki in Assyrian texts), about 740–700 BCE."
+  owners:
+    phrygia: [TR-06, TR-26, TR-03, TR-43, TR-64, TR-71, TR-42]
+- date: "c. -800"
+  note: "About 800 BCE. Edom, with its capital at Bozrah, is named among the tributaries of Adad-nirari III."
+  owners:
+    edom: [JO-AT, JO-MN, JO-AQ]
+- date: "c. -800"
+  note: "About 800 BCE. The kingdom of Saba rules the oasis of Marib and Sirwah; its rulers take the title mukarrib."
+  owners:
+    saba: [YE-MA]
+- date: "c. -790"
+  note: "About 790 BCE. With Damascus weakened by Adad-nirari III (796 BCE), Joash of Israel defeats Ben-Hadad III three times and recovers the towns of Israel that Aram had taken (2 Kings 13:25); under his son Jeroboam II Israel holds Gilead again (2 Kings 14:25)."
+  owners:
+    kingdom-of-israel: [JO-IR, JO-AJ, JO-JA, JO-BA]
+- date: "c. -780"
+  note: "About 780 BCE. Menua (about 810–786 BCE) and Argishti I extend Urartu west to the upper Euphrates (Menua’s inscription at Palu) and north to Erzurum and the Aras."
+  owners:
+    urartu: [TR-25, TR-36, TR-12, TR-23, TR-62, TR-24]
+- date: "c. -750"
+  note: "About 750 BCE. Kashta, king of Kush, rules Upper Egypt as far as Thebes; his successor Piye (from 747 BCE, the start of the 25th Dynasty in Shaw’s dates) keeps it, while Lower and Middle Egypt are divided among the Libyan kings and chiefs of the 22nd and 23rd Dynasties."
+  owners:
+    kush: [EG-ASN, EG-LX, EG-KN, EG-SHG, EG-BA~coast]
+- date: "c. -750"
+  note: "About 750 BCE. The Ionian cities of the Asian coast (Miletus, Ephesus, Phocaea, Colophon, Smyrna and others) are self-governing city-states."
+  owners:
+    greek-city-states: [TR-35, TR-09]
+- date: "c. -750"
+  note: "About 750 BCE. Cyprus is divided among city-kingdoms (Salamis, Kition, Paphos, Amathus, Kourion, Soloi, Idalion, Tamassos and others); seven kings of Cyprus submit to Sargon II in 707 BCE and ten are listed under Esarhaddon."
+  owners:
+    cypriot-kingdoms: [CY-, CYN+00?, ESB-5132, WSB-5133]
+- date: "-740"
+  note: "740 BCE. After a three-year siege Tiglath-Pileser III takes Arpad and annexes Bit Agusi."
+  owners:
+    assyria: [SY-HL, TR-79]
+- date: "-738"
+  note: "738 BCE. Tiglath-Pileser III annexes Unqi and the northern and coastal districts of Hamath (Hatarikka, Siyannu, Ushnu, Simirra); the Phoenician island of Arwad keeps its king."
+  owners:
+    assyria: [TR-31, SY-ID, SY-LA]
+- date: "-732"
+  note: "732 BCE. Tiglath-Pileser III takes Damascus and makes it a province; from Israel he takes Galilee, the coast at Dor and Gilead (the provinces of Megiddo, Dor and Gilead), leaving Hoshea the hill country of Samaria."
+  owners:
+    assyria: [SY-DI, SY-RD, SY-DR, SY-SU, SY-QU, SYR-5261, LB-BI, IL-Z, IL-HA, JO-IR, JO-AJ, JO-JA, JO-BA]
+- date: "-729"
+  note: "729 BCE. Tiglath-Pileser III takes Babylon from the Chaldean Mukin-zeri and becomes king of Babylon himself."
+  owners:
+    assyria: [IQ-BB, IQ-BG, IQ-DI, IQ-WA, IQ-QA, IQ-KA, IQ-NA, IQ-DQ, IQ-MU, IQ-BA, IQ-MA, IQ-AN~euphrates]
+- date: "-722"
+  note: "722 BCE. Shalmaneser V takes Samaria after a long siege; Sargon II deports its people (720 BCE) and makes it the province of Samerina. The Kingdom of Israel ends."
+  owners:
+    assyria: [PS-WBK, IL-M]
+- date: "-721"
+  note: "721 BCE. Merodach-baladan II, a Chaldean chief of Bit Yakin, makes himself king of Babylon with Elamite help."
+  owners:
+    babylonia: [IQ-BB, IQ-BG, IQ-DI, IQ-WA, IQ-QA, IQ-KA, IQ-NA, IQ-DQ, IQ-MU, IQ-BA, IQ-MA, IQ-AN~euphrates]
+- date: "-720"
+  note: "720 BCE. Sargon II defeats Yau-bi’di of Hamath at Qarqar and annexes what was left of Hamath."
+  owners:
+    assyria: [SY-HM, SY-HI~homs]
+- date: "-717"
+  note: "717 BCE. Sargon II deposes Pisiri, the last king of Carchemish, and annexes the city."
+  owners:
+    assyria: [TR-27]
+- date: "c. -715"
+  note: "About 715 BCE. Shabaqo of Kush (716–702 BCE in Shaw’s dates) conquers Lower Egypt and puts Bakenranef of Sais to death; the 25th Dynasty rules all Egypt."
+  owners:
+    kush: [EG-ALX, EG-AST, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-KB, EG-KFS, EG-MN, EG-MNF, EG-PTS, EG-SHR, EG-SUZ, EG-WAD~oases]
+- date: "-710"
+  note: "710 BCE. Sargon II drives Merodach-baladan from Babylon and takes the kingship himself."
+  owners:
+    assyria: [IQ-BB, IQ-BG, IQ-DI, IQ-WA, IQ-QA, IQ-KA, IQ-NA, IQ-DQ, IQ-MU, IQ-BA, IQ-MA, IQ-AN~euphrates]
+- date: "c. -710"
+  note: "About 710 BCE. Uperi, king of Dilmun (Bahrain), sends gifts to Sargon II (709 BCE); kings of Dilmun appear in Assyrian records until Ashurbanipal’s reign."
+  owners:
+    dilmun: [BH-]
+- date: "c. -710"
+  note: "About 710 BCE. Sargon II annexes the last Luwian kingdoms south of the Taurus: Melid (712 BCE), Gurgum (711) and Kummuh (708). Que in the Cilician plain is an Assyrian province by then, under Shalmaneser V or Sargon II; an Assyrian governor of Que is attested from about 713 BCE."
+  owners:
+    assyria: [TR-44, TR-46, TR-02, TR-01, TR-80, TR-33]
+
+# ---- Assyria at its height, Kush and Egypt, 700–620
+- date: "c. -695"
+  note: "About 695 BCE. Cimmerian invaders defeat the Phrygians and Midas dies (695 BCE in Eusebius, 676 in other ancient reckonings); no Phrygian kingdom is attested after him."
+  owners:
+    none: [TR-06, TR-26, TR-03, TR-43, TR-64, TR-71, TR-42]
+- date: "-694"
+  note: "694 BCE. The Elamites carry off Ashur-nadin-shumi, Sennacherib’s son and king of Babylon; Nergal-ushezib and then Mushezib-Marduk rule Babylon against Assyria."
+  owners:
+    babylonia: [IQ-BB, IQ-BG, IQ-DI, IQ-WA, IQ-QA, IQ-KA, IQ-NA, IQ-DQ, IQ-MU, IQ-BA, IQ-MA, IQ-AN~euphrates]
+- date: "-689"
+  note: "689 BCE. Sennacherib takes and destroys Babylon; Assyria rules Babylonia directly, from 681 BCE under Esarhaddon."
+  owners:
+    assyria: [IQ-BB, IQ-BG, IQ-DI, IQ-WA, IQ-QA, IQ-KA, IQ-NA, IQ-DQ, IQ-MU, IQ-BA, IQ-MA, IQ-AN~euphrates]
+- date: "c. -685"
+  note: "About 685 BCE. Karib’il Watar of Saba (named in Sennacherib’s records in 685 BCE) wins the highlands, the Jawf and Ma‘afir and destroys Awsan, as his inscription at Sirwah records; Qataban (capital Timna) and Hadramawt (capital Shabwa) are his allies."
+  owners:
+    saba: [YE-JA, YE-SN, YE-SA, YE-AM, YE-DH, YE-BA, YE-IB, YE-TA]
+    qataban: [YE-SH!]
+    hadramawt: [YE-HD~wadi]
+- date: "c. -680"
+  note: "About 680 BCE. Gyges founds the Mermnad dynasty of Lydia, ruling from Sardis; Assyrian texts call him Guggu of Luddu."
+  owners:
+    lydia: [TR-45, TR-64]
+- date: "-671"
+  note: "671 BCE. Esarhaddon takes Memphis from Taharqo and rules Lower and Middle Egypt through local kings and Assyrian officials. Taharqo retakes Memphis in 669 BCE; Ashurbanipal’s army drives him out again in 667."
+  owners:
+    assyria: [EG-ALX, EG-AST, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-KB, EG-KFS, EG-MN, EG-MNF, EG-PTS, EG-SHR, EG-SUZ, EG-WAD~oases]
+- date: "-668"
+  note: "668 BCE. Shamash-shum-ukin, Ashurbanipal’s brother, becomes king of Babylon under Assyrian overlordship. He rebels in 652 BCE; after Babylon falls (648), Kandalanu reigns there until 627."
+  owners:
+    babylonia: [IQ-BB, IQ-BG, IQ-DI, IQ-WA, IQ-QA, IQ-KA, IQ-NA, IQ-DQ, IQ-MU, IQ-BA, IQ-MA, IQ-AN~euphrates]
+- date: "-664"
+  note: "664 BCE. Tantamani of Kush retakes Memphis and Lower Egypt."
+  owners:
+    kush: [EG-ALX, EG-AST, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-KB, EG-KFS, EG-MN, EG-MNF, EG-PTS, EG-SHR, EG-SUZ, EG-WAD~oases]
+- date: "-663"
+  note: "663 BCE. Ashurbanipal drives out Tantamani and sacks Thebes. Psamtik I of Sais (664–610 BCE), first king of the 26th Dynasty, rules Lower and Middle Egypt as Assyria’s vassal and soon on his own; Thebes still dates by Tantamani."
+  owners:
+    ancient-egypt: [EG-ALX, EG-AST, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-KB, EG-KFS, EG-MN, EG-MNF, EG-PTS, EG-SHR, EG-SUZ, EG-WAD~oases]
+- date: "c. -660"
+  note: "About 660 BCE. Megarian colonists have founded Chalcedon (about 685 BCE) and Byzantium (about 667–660) on the Bosporus."
+  owners:
+    greek-city-states: [TR-34!, TR-34~asia]
+- date: "-656"
+  note: "656 BCE. Psamtik I’s daughter Nitocris is adopted as God’s Wife of Amun at Thebes; Upper Egypt accepts Psamtik, and Egypt is united again."
+  owners:
+    ancient-egypt: [EG-ASN, EG-LX, EG-KN, EG-SHG, EG-BA~coast]
+- date: "c. -640"
+  note: "About 640 BCE. Tabal is last named under Ashurbanipal (its king Mugallu); amid the Cimmerian raids its kingdoms disappear from the record."
+  owners:
+    none: [TR-38, TR-50, TR-51, TR-68, TR-70]
+- date: "c. -630"
+  note: "About 630 BCE. Sinope, a colony of Miletus, rules the middle of the Black Sea coast of Anatolia."
+  owners:
+    greek-city-states: [TR-57]
+- date: "c. -625"
+  note: "About 625 BCE. Ma‘in, the city of Qarnawu in the Jawf, becomes a kingdom of its own."
+  owners:
+    maeen: [YE-JA]
+
+# ---- The fall of Assyria, 612–605
+- date: "-612"
+  note: "612 BCE. The Medes under Cyaxares (who took Assur in 614 BCE) and the Babylonians under Nabopolassar take and destroy Nineveh. The Medes keep the northern Zagros; Babylon has a governor at Assur. Where exactly the line between them ran is not known, and no evidence places Nineveh itself under Babylon; the map gives it to Babylon for want of a better line. Ashur-uballit II holds out at Harran."
+  owners:
+    babylonia: [IQ-NI, IQ-SD, IQ-TS]
+    media: [IQ-AR, IQ-SU, IQ-DA, TR-73]
+- date: "c. -612"
+  note: "About 612 BCE. With Assyria’s fall the Cilician plain (Hume) and Rough Cilicia (Hilakku, called Pirindu in Babylonian texts) are free of Assyria. Herodotus names Syennesis king of the Cilicians when he mediates the peace on the Halys (585 BCE), and the map follows him; Babylonian texts, though, treat Hume as Babylonian, and Neriglissar marches through it against Appuashu of Pirindu in 557–556 BCE."
+  owners:
+    cilicia: [TR-01, TR-80, TR-33]
+- date: "-610"
+  note: "610 BCE. Nabopolassar and the Medes take Harran; an Egyptian and Assyrian attempt to retake it fails in 609. Babylon holds the Jazira, though Nabonidus later wrote that the Medes had kept Harran in ruins for 54 years."
+  owners:
+    babylonia: [TR-63, SY-RA, SY-HA, SY-DY, TR-21, TR-47, TR-72]
+- date: "-609"
+  note: "609 BCE. Necho II of Egypt marches to the Euphrates to help the last Assyrians, kills Josiah of Judah at Megiddo and makes Judah a vassal. Egypt holds the former Assyrian provinces of Syria and Palestine, with a garrison at Carchemish."
+  owners:
+    ancient-egypt: [SY-HL, TR-79, TR-31, SY-ID, SY-LA, SY-HM, SY-HI~homs, SY-DI, SY-RD, SY-DR, SY-SU, SY-QU, SYR-5261, LB-BI, TR-27, TR-46, TR-02, IL-Z, IL-HA, JO-IR, JO-AJ, JO-JA, JO-BA, PS-WBK, IL-M]
+    none: [TR-44]
+- date: "-605"
+  note: "605 BCE. Nebuchadnezzar defeats the Egyptians at Carchemish and again at Hamath, and takes Syria and Palestine (“all of Hatti”) for Babylon in 605–604."
+  owners:
+    babylonia: [SY-HL, TR-79, TR-31, SY-ID, SY-LA, SY-HM, SY-HI~homs, SY-DI, SY-RD, SY-DR, SY-SU, SY-QU, SYR-5261, LB-BI, TR-27, TR-46, TR-02, IL-Z, IL-HA, JO-IR, JO-AJ, JO-JA, JO-BA, PS-WBK, IL-M]
+- date: "-604"
+  note: "604 BCE. Nebuchadnezzar destroys Ashkelon, and Ekron falls soon after; the Philistines lose their independence. Kings of Gaza and Ashdod still appear at the Babylonian court as vassals."
+  owners:
+    babylonia: [PS-GZZ, IL-TA]
+
+# ---- Babylon, Media and Lydia, 605–550
+- date: "c. -600"
+  note: "About 600 BCE. Greek colonies (Sestos, Cardia and others) hold the Thracian Chersonese; from about 555 BCE the Athenian Miltiades rules it."
+  owners:
+    greek-city-states: [TR-17~gelibolu]
+- date: "c. -590"
+  note: "About 590 BCE. The Medes take Van and end the kingdom of Urartu (some historians think it survived until Cyrus)."
+  owners:
+    media: [TR-65, TR-04, TR-76, TR-13, TR-49, TR-30, TR-25, TR-36, TR-12, TR-23, TR-62, TR-24, TR-56]
+- date: "-587"
+  note: "587 BCE (586 in some reckonings). Nebuchadnezzar takes and destroys Jerusalem; the Kingdom of Judah ends and its people are deported to Babylon."
+  owners:
+    babylonia: [IL-JM, IL-D]
+- date: "-585-05-28"
+  note: "28 May 585 BCE. An eclipse ends the battle between Alyattes of Lydia and Cyaxares of Media; the peace makes the Halys the border. Lydia rules Phrygia and the lands west of the river; the Cappadocians east of it are subject to the Medes (Herodotus 1.72–74)."
+  owners:
+    media: [TR-19, TR-66, TR-58, TR-60, TR-05, TR-38, TR-50, TR-51, TR-68, TR-40, TR-44]
+    lydia: [TR-06, TR-26, TR-03, TR-43, TR-71, TR-42, TR-10, TR-20]
+- date: "-582"
+  note: "582 BCE. Nebuchadnezzar’s army subdues Ammon and Moab (Josephus, Antiquities 10.181), which become Babylonian provinces."
+  owners:
+    babylonia: [JO-AM, JO-AZ, JO-KA, JO-MD]
+- date: "c. -567"
+  note: "By about 567 BCE. Dilmun (Bahrain) is under the king of Babylon: Neo-Babylonian administrative records of 567 BCE say that Dilmun was controlled by the king of Babylon. Its own kings are last attested under Ashurbanipal."
+  owners:
+    babylonia: [BH-]
+- date: "c. -560"
+  note: "About 560 BCE. Croesus of Lydia subdues the Ionian, Aeolian and Dorian cities, Caria, Mysia, Bithynia, Paphlagonia and Pamphylia: all the peoples west of the Halys except the Lycians and Cilicians (Herodotus 1.28)."
+  owners:
+    lydia: [TR-35, TR-09, TR-48, TR-07, TR-17!, TR-16, TR-11, TR-54, TR-41, TR-77, TR-14, TR-81, TR-67, TR-78, TR-74, TR-37, TR-18]
+- date: "-552"
+  note: "552 BCE. Nabonidus conquers Edom and the oases of northern Arabia: Tayma, where he stays for ten years, Dedan and Yathrib."
+  owners:
+    babylonia: [JO-AT, JO-MN, JO-AQ, SA-07, SA-03]
+
+# ---- The Persian Empire, 550–334
+- date: "-550"
+  note: "550 BCE. Cyrus the Great of Persia overthrows Astyages, king of the Medes, and takes over his lands."
+  owners:
+    achaemenid-empire: [IQ-AR, IQ-SU, IQ-DA, TR-73, TR-65, TR-04, TR-76, TR-13, TR-49, TR-30, TR-25, TR-36, TR-12, TR-23, TR-62, TR-24, TR-56, TR-19, TR-66, TR-58, TR-60, TR-05, TR-38, TR-50, TR-51, TR-68, TR-40, TR-44]
+- date: "-547"
+  note: "547 BCE (or 546). Cyrus takes Sardis and ends the Lydian kingdom; in 546–545 his general Harpagus subdues the Greek cities, Caria and Lycia."
+  owners:
+    achaemenid-empire: [TR-45, TR-64, TR-06, TR-26, TR-03, TR-43, TR-71, TR-42, TR-10, TR-20, TR-35, TR-09, TR-48, TR-07, TR-17!, TR-16, TR-11, TR-54, TR-41, TR-77, TR-14, TR-81, TR-67, TR-78, TR-74, TR-37, TR-18]
+- date: "-539-10-12"
+  note: "12 October 539 BCE. Babylon opens its gates to Cyrus’s army after the battle of Opis; the Neo-Babylonian Empire and its provinces pass to Persia. The Arabian oases are not held, and the Phoenician cities, Cyprus and Cilicia keep their kings."
+  owners:
+    achaemenid-empire: [BH-, IQ-BB, IQ-BG, IQ-DI, IQ-WA, IQ-QA, IQ-KA, IQ-NA, IQ-DQ, IQ-MU, IQ-BA, IQ-MA, IQ-AN~euphrates, IQ-NI, IQ-SD, IQ-TS, TR-63, SY-RA, SY-HA, SY-DY, TR-21, TR-47, TR-72, SY-HL, TR-79, TR-31, SY-ID, SY-LA, SY-HM, SY-HI~homs, SY-DI, SY-RD, SY-DR, SY-SU, SY-QU, SYR-5261, LB-BI, TR-27, TR-46, TR-02, IL-Z, IL-HA, JO-IR, JO-AJ, JO-JA, JO-BA, PS-WBK, IL-M, PS-GZZ, IL-TA, IL-JM, IL-D, JO-AM, JO-AZ, JO-KA, JO-MD, JO-AT, JO-MN, JO-AQ]
+    none: [SA-07, SA-03]
+- date: "-525"
+  note: "525 BCE. Cambyses II defeats Psamtik III at Pelusium and takes Egypt, which becomes a Persian satrapy (the 27th Dynasty)."
+  owners:
+    achaemenid-empire: [EG-ALX, EG-ASN, EG-AST, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-KB, EG-KFS, EG-KN, EG-LX, EG-MN, EG-MNF, EG-PTS, EG-SHG, EG-SHR, EG-SUZ, EG-BA~coast, EG-WAD~oases]
+- date: "c. -512"
+  note: "About 512 BCE. After Darius I’s campaign against the Scythians, Megabazus subdues Thrace and Otanes takes Byzantium and Chalcedon (Herodotus 5.1–2, 5.26)."
+  owners:
+    achaemenid-empire: [TR-22, TR-39, TR-59, TR-17~gelibolu, TR-34!, TR-34~asia]
+- date: "-479"
+  note: "479 BCE. After the Greek victory at Mycale the Ionian cities break away from Persia; from 478 they belong to the Athenian-led Delian League."
+  owners:
+    greek-city-states: [TR-35, TR-09]
+- date: "-478"
+  note: "478 BCE. The Greeks take Sestos (winter 479–478) and Byzantium; Persia loses the Chersonese and the Bosporus, and its hold on inland Thrace ends (Doriscus held out into the 460s)."
+  owners:
+    greek-city-states: [TR-34!, TR-34~asia, TR-17~gelibolu]
+    none: [TR-22, TR-39, TR-59]
+- date: "c. -475"
+  note: "About 475 BCE. Teres I unites the Thracian tribes of the Hebrus valley into the Odrysian kingdom."
+  owners:
+    odrysian-kingdom: [TR-22, TR-39, TR-59]
+- date: "c. -404"
+  note: "About 404 BCE. Amyrtaeus of Sais drives the Persians out of Egypt; by about 400 BCE he is recognised as far as Elephantine. Egypt stays independent under the 28th, 29th and 30th Dynasties."
+  owners:
+    ancient-egypt: [EG-ALX, EG-ASN, EG-AST, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-KB, EG-KFS, EG-KN, EG-LX, EG-MN, EG-MNF, EG-PTS, EG-SHG, EG-SHR, EG-SUZ, EG-BA~coast, EG-WAD~oases]
+- date: "c. -400"
+  note: "About 400 BCE. After the revolt of Cyrus the Younger (401 BCE), whom Syennesis had helped, the native kings of Cilicia disappear and Cilicia becomes a Persian satrapy."
+  owners:
+    achaemenid-empire: [TR-01, TR-80, TR-33]
+- date: "c. -400"
+  note: "About 400 BCE (the date is uncertain). Qataban, no longer under Saba’s lead, holds the south-west of Yemen to the Bab al-Mandab, as at its height in the 4th to 2nd centuries BCE; the Himyarites are part of it until about 110 BCE. Saba keeps Marib, the highlands and Najran."
+  owners:
+    qataban: [YE-SH!, YE-BA, YE-IB, YE-TA, YE-DA, YE-LA, YE-AD, YE-AB]
+    saba: [YE-MA, YE-SN, YE-SA, YE-AM, SA-10~najran, YE-DH]
+- date: "-387"
+  note: "387 BCE. The King’s Peace (Peace of Antalcidas) gives the Greek cities of Asia and Cyprus to the Persian king. Persia had already won back much of Ionia after 412 BCE, and Sparta fought it there in 400–394."
+  owners:
+    achaemenid-empire: [TR-35, TR-09, TR-34~asia]
+- date: "-343"
+  note: "343 BCE. Artaxerxes III defeats Nectanebo II, the last native pharaoh, and retakes Egypt."
+  owners:
+    achaemenid-empire: [EG-ALX, EG-ASN, EG-AST, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-KB, EG-KFS, EG-KN, EG-LX, EG-MN, EG-MNF, EG-PTS, EG-SHG, EG-SHR, EG-SUZ, EG-BA~coast, EG-WAD~oases]
+- date: "-341"
+  note: "341 BCE. Philip II of Macedon completes the conquest of the Odrysian kingdom (342–340 BCE); Perinthus and Byzantium hold out against him in 340."
+  owners:
+    macedon: [TR-22, TR-39, TR-59]
+
+# ---- Alexander, 334–331
+- date: "-334"
+  note: "334 BCE. Alexander crosses to Asia, wins at the Granicus (May) and takes Sardis, Ephesus, Miletus and Halicarnassus: Hellespontine Phrygia, Lydia, Ionia and Caria. The Bithynian dynast Bas keeps his land."
+  owners:
+    macedon: [TR-17!, TR-10, TR-16, TR-45, TR-35, TR-09, TR-48, TR-64, TR-20]
+- date: "-333"
+  note: "333 BCE. Alexander takes Lycia and Pamphylia (winter 334–333), Gordion and Greater Phrygia, receives the submission of Paphlagonia, enters Cilicia and defeats Darius III at Issus (November). Cappadocia is left to its satrap Ariarathes."
+  owners:
+    macedon: [TR-06, TR-26, TR-03, TR-43, TR-42, TR-71, TR-07, TR-33, TR-01, TR-80, TR-31, TR-18, TR-37]
+- date: "-332"
+  note: "332 BCE. Alexander takes Syria and Palestine, besieges and takes Tyre (January–August) and Gaza (October), and enters Egypt (November), which submits without a fight. The other Phoenician and the Cypriot kings keep their thrones as his vassals."
+  owners:
+    macedon: [SY-HL, TR-79, SY-ID, SY-LA, SY-HM, SY-HI~homs, SY-DI, SY-RD, SY-DR, SY-SU, SY-QU, SYR-5261, LB-BI, TR-27, TR-46, TR-02, IL-Z, IL-HA, JO-IR, JO-AJ, JO-JA, JO-BA, PS-WBK, IL-M, PS-GZZ, IL-TA, IL-JM, IL-D, JO-AM, JO-AZ, JO-KA, JO-MD, JO-AT, JO-MN, JO-AQ, EG-ALX, EG-ASN, EG-AST, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-KB, EG-KFS, EG-KN, EG-LX, EG-MN, EG-MNF, EG-PTS, EG-SHG, EG-SHR, EG-SUZ, EG-BA~coast, EG-WAD~oases]
+- date: "-331-10-01"
+  note: "1 October 331 BCE. Alexander defeats Darius III at Gaugamela and enters Babylon later in October; Mesopotamia and the Jazira are his. Armenia and Cappadocia stay under their Persian satraps."
+  owners:
+    macedon: [IQ-BB, IQ-BG, IQ-DI, IQ-WA, IQ-QA, IQ-KA, IQ-NA, IQ-DQ, IQ-MU, IQ-BA, IQ-MA, IQ-AN~euphrates, IQ-NI, IQ-SD, IQ-TS, IQ-AR, IQ-SU, IQ-DA, TR-73, TR-63, SY-RA, SY-HA, SY-DY, TR-21, TR-47, TR-72]

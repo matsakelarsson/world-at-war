@@ -1,0 +1,71 @@
+id: fourth-syrian-war
+name: Fourth Syrian War
+start: "-219"
+end: "-217"
+tier: B
+summary: The war in which the young Seleucid king Antiochus III tried to take Coele-Syria from Ptolemy IV and was beaten at Raphia. Antiochus took Seleucia Pieria, the port of Antioch, in 219 BCE, and the Ptolemaic governor Theodotus went over to him with Tyre and Ptolemais. While Ptolemy’s ministers spun out negotiations, they trained a new army that for the first time included about 20,000 native Egyptians in the phalanx. At Raphia, south of Gaza, on 22 June 217 BCE, one of the largest battles of the Hellenistic age, Ptolemy defeated Antiochus. Antiochus gave up Coele-Syria but kept Seleucia Pieria.
+countries: [sy, lb, il, ps, eg]
+sides:
+  - id: sel
+    name: Seleucid kingdom
+    polities: [seleucid-kingdom]
+    ink: gold
+    moves: Seleucid moves
+    success: Seleucid success
+  - id: pt
+    name: Ptolemaic kingdom
+    polities: [ptolemaic-kingdom]
+    ink: teal
+    moves: Ptolemaic moves
+    success: Ptolemaic success
+notes:
+  - The war is described in detail by Polybius (book 5). His figures for Raphia are about 70,000 foot, 5,000 horse and 73 African elephants for Ptolemy, and 62,000 foot, 6,000 horse and 102 Indian elephants for Antiochus. The Raphia decree, set up in Egyptian temples, gives the Ptolemaic account.
+sources:
+  - title: Syrian Wars (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Syrian_Wars
+  - title: Battle of Raphia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Raphia
+  - title: John D. Grainger, The Syrian Wars (Brill, 2010)
+  - title: Polybius, Histories, book 5
+steps:
+  - title: Seleucia Pieria and Raphia
+    date: 219–217 BCE
+    when: "-219"
+    borders: "-217-06-22"
+    countries: [sy, lb, il, ps, eg]
+    body:
+      - "Antiochus III came to the throne in 223 BCE and first had to put down the revolt of Molon, his governor in Media. In 219 BCE he took Seleucia Pieria, held by the Ptolemies since the Third Syrian War, and Theodotus, the Ptolemaic governor of Coele-Syria, handed him Tyre and Ptolemais. Antiochus overran most of the Levant in 219 and 218 BCE, while the Ptolemaic ministers Sosibius and Agathocles kept him talking and recruited and drilled an army at Alexandria."
+      - "In spring 217 BCE Ptolemy IV marched out from Pelusium with his sister and wife Arsinoe III and met Antiochus near Raphia. Antiochus’s elephants drove back the smaller African elephants of Ptolemy, and his cavalry on that wing won, but the Ptolemaic phalanx, with its new Egyptian units, broke the Seleucid centre. Antiochus withdrew to Antioch and made peace, giving up his conquests in Coele-Syria. Arming the Egyptians is often seen as a cause of the native revolts that followed."
+    facts:
+      - [Battle of Raphia, "22 June 217 BCE, Ptolemaic victory"]
+      - [Kings, "Antiochus III (223–187 BCE); Ptolemy IV (221–204 BCE)"]
+      - [Outcome, "Coele-Syria stayed Ptolemaic; Seleucia Pieria Seleucid"]
+    markers:
+      - kind: taken
+        side: sel
+        name: Seleucia Pieria
+        date: 219 BCE
+        text: Antiochus took the port of Antioch by storm and bribery after 27 years of Ptolemaic rule.
+        lonlat: [35.93, 36.12]
+        lp: l
+      - kind: taken
+        side: sel
+        name: Tyre and Ptolemais
+        date: 219 BCE
+        text: The Ptolemaic governor Theodotus the Aetolian changed sides and handed over the two ports and the fleet in them.
+        lonlat: [35.15, 33.1]
+        lp: l
+      - kind: battle
+        side: pt
+        name: Battle of Raphia
+        date: 22 June 217 BCE
+        text: More than 140,000 men and 175 elephants took part. Polybius gives Antiochus’s losses as nearly 10,000 foot, 300 horse and 4,000 prisoners.
+        lonlat: [34.25, 31.29]
+        lp: l
+    arrows:
+      - side: sel
+        label: Antiochus III
+        via: [[36.16, 36.2], [36.6, 35.2], [36.2, 34.0], [35.4, 33.0], [34.9, 32.1], [34.33, 31.36]]
+      - side: pt
+        label: Ptolemy IV
+        via: [[32.55, 31.04], [33.4, 31.15], [34.18, 31.26]]

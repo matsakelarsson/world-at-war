@@ -1,0 +1,516 @@
+# Peoples without a state in and around the Near East, Egypt and Arabia,
+# 3000 BCE–800 (CONTENT_GUIDE.md, "Peoples" and "What counts as a border").
+# Shapes are rough on purpose: where a people lived and herded at each date,
+# not every place it raided. Dates follow the middle chronology for
+# Mesopotamia, the Levant and Anatolia, and Ian Shaw (ed.), The Oxford History
+# of Ancient Egypt (2000), for Egypt; most dates before 1000 BCE are
+# approximate. A heat mark ends when the people lost its land, merged into a
+# kingdom or empire, or submitted to one; the note says which. Where the
+# sources only stop naming a people, the note says that instead.
+# `gutians`, `magan`, `cimmerians` and `qedar` share their ids with war sides
+# (content/polities/actors-w17-a.yaml and actors-w17-b.yaml) and their names.
+
+# ---- Mesopotamia, Syria and the Zagros, Bronze Age
+
+- id: amorites
+  name: Amorites
+  note: The Amorites (Martu in Sumerian, Amurru in Akkadian) were herders of the Syrian steppe around Jebel Bishri. From the 2000s BCE groups of them moved into Mesopotamia, where the kings of Ur built a wall against them, and Amorite leaders founded the dynasties of Babylon, Larsa, Mari and other kingdoms. The herding groups that stayed in the steppe, such as the Yaminites and Sim’alites of the Mari letters, kept their own chiefs. By about 1600 BCE they had settled in the kingdoms their leaders founded, and the name no longer stands for a people of the steppe.
+  sources:
+    - {title: "Amorites (Wikipedia)", url: "https://en.wikipedia.org/wiki/Amorites"}
+    - {title: "Amorite (Encyclopaedia Britannica)", url: "https://www.britannica.com/topic/Amorite"}
+    - {title: "Aaron A. Burke, The Amorites and the Bronze Age Near East (2021)"}
+  ranges:
+    - from: "c. -2400"
+      shape: [[37.6, 35.2], [38.6, 35.6], [39.6, 35.6], [40.4, 35.2], [40.8, 34.6], [40.4, 34.0], [39.4, 33.6], [38.4, 33.6], [37.6, 34.0], [37.2, 34.6]]
+    - from: "c. -2100"
+      shape: [[36.8, 35.4], [38.0, 36.0], [39.6, 36.0], [41.0, 35.6], [42.4, 35.2], [43.8, 35.0], [44.8, 34.6], [44.6, 34.0], [43.4, 33.8], [42.0, 33.8], [40.6, 33.4], [39.0, 33.0], [37.6, 33.2], [36.8, 34.2]]
+    - from: "c. -1900"
+      shape: [[38.2, 35.6], [39.2, 36.4], [40.6, 36.8], [41.6, 36.4], [41.8, 35.4], [41.2, 34.4], [40.2, 34.0], [39.0, 34.2], [38.0, 34.8]]
+  until: "c. -1600"
+  countries: [sy, iq]
+  color: "#aae1f8"
+
+- id: gutians
+  name: Gutians
+  note: The Gutians were a people of the central Zagros, east of the Tigris. They raided the Akkadian Empire, and after its fall Gutian kings ruled parts of Sumer for some decades, until Utu-hengal of Uruk drove the last of them out shortly before the Third Dynasty of Ur rose. After that they fade from the record as a distinct people; later Mesopotamian texts use “Gutium” loosely for the highlanders east of the Tigris.
+  sources:
+    - {title: "Gutian people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Gutian_people"}
+    - {title: "Guti (Encyclopaedia Britannica)", url: "https://www.britannica.com/topic/Guti"}
+    - {title: "Marc Van De Mieroop, A History of the Ancient Near East, ca. 3000–323 BC, 3rd ed. (2016)"}
+  ranges:
+    - from: "c. -2250"
+      shape: [[45.8, 36.4], [46.8, 36.6], [47.6, 35.8], [47.8, 34.8], [47.2, 34.2], [46.4, 34.6], [46.2, 35.6]]
+  until: "c. -2000"
+  countries: [iq, ir]
+  color: "#c5e2b7"
+
+- id: lullubi
+  name: Lullubi
+  note: The Lullubi lived in the western Zagros, from the Shahrizor plain to the pass of Sar-i Pul-i Zohab, under their own chiefs. Naram-Sin of Akkad’s victory stele shows his war against them, and their leaders carved their own rock reliefs. Assyrian texts later call their land Zamua; the campaigns of Ashurnasirpal II in 881–880 BCE made it an Assyrian province.
+  sources:
+    - {title: "Lullubi (Wikipedia)", url: "https://en.wikipedia.org/wiki/Lullubi"}
+    - {title: "Musée du Louvre, Victory stele of Naram-Sin (Sb 4)"}
+    - {title: "Marc Van De Mieroop, A History of the Ancient Near East, ca. 3000–323 BC, 3rd ed. (2016)"}
+  ranges:
+    - from: "c. -2300"
+      shape: [[45.0, 35.8], [45.6, 36.2], [46.2, 35.8], [46.4, 35.0], [46.0, 34.4], [45.4, 34.4], [45.0, 34.9]]
+  until: "c. -880"
+  countries: [iq, ir]
+  color: "#fdcbb5"
+
+- id: kassites
+  name: Kassites
+  note: The Kassites, probably from the Zagros, first appear in Babylonian texts under Samsu-iluna in the 1700s BCE, as warriors and as groups camped near Sippar and along the middle Euphrates. After the Hittite sack of Babylon in 1595 BCE a Kassite dynasty took the city and ruled Babylonia for more than four centuries.
+  sources:
+    - {title: "Kassites (Wikipedia)", url: "https://en.wikipedia.org/wiki/Kassites"}
+    - {title: "Kassite (Encyclopaedia Britannica)", url: "https://www.britannica.com/topic/Kassite"}
+    - {title: "Paul-Alain Beaulieu, A History of Babylon, 2200 BC – AD 75 (2018)"}
+  ranges:
+    - from: "c. -1750"
+      shape: [[45.4, 34.6], [46.4, 34.8], [47.6, 34.2], [48.2, 33.4], [47.6, 32.8], [46.4, 32.8], [45.6, 33.4]]
+  until: "c. -1595"
+  countries: [ir, iq]
+  color: "#aae1f8"
+
+- id: suteans
+  name: Suteans
+  note: The Suteans were herders of the steppe west of the Euphrates, named in the Mari letters of the 1700s BCE and the Amarna letters of the 1300s, where some served as hired troops. In the 1000s BCE the Arameans took their place in the steppe, and later texts use the name loosely for any nomads.
+  sources:
+    - {title: "Suteans (Wikipedia)", url: "https://en.wikipedia.org/wiki/Suteans"}
+    - {title: "Paul-Alain Beaulieu, A History of Babylon, 2200 BC – AD 75 (2018)"}
+  ranges:
+    - from: "c. -1800"
+      shape: [[36.8, 34.4], [38.0, 35.2], [39.6, 35.0], [40.8, 34.4], [41.6, 33.4], [40.6, 32.4], [39.0, 32.0], [37.6, 32.4], [36.8, 33.4]]
+  until: "c. -1000"
+  countries: [sy, jo, iq]
+  color: "#fdcbb5"
+
+- id: magan
+  name: Magan
+  note: Magan, the copper land of the Oman peninsula in Mesopotamian texts, was a land of fortified towers and villages of the Umm an-Nar culture. Sargon of Akkad boasted of ships from Magan at his quay, and Naram-Sin fought a “lord of Magan”, but its towns are not known to have formed one kingdom. Mesopotamian texts stop naming Magan in the early second millennium BCE, when Dilmun took over the Gulf trade.
+  sources:
+    - {title: "Magan (civilization) (Wikipedia)", url: "https://en.wikipedia.org/wiki/Magan_(civilization)"}
+    - {title: "Daniel T. Potts, The Arabian Gulf in Antiquity, vol. 1 (1990)"}
+  ranges:
+    - from: "c. -2300"
+      shape: [[55.6, 25.8], [56.4, 26.2], [57.2, 24.6], [58.8, 23.6], [59.6, 22.4], [58.6, 21.8], [57.0, 22.6], [55.8, 23.8], [55.4, 24.8]]
+  until: "c. -1800"
+  countries: [om, ae]
+  color: "#fdcbb5"
+
+# ---- Anatolia and Armenia
+
+- id: kaska
+  name: Kaska
+  note: The Kaska lived in the Pontic mountains north of the Hittite heartland, in villages under their own chiefs, without a king. Hittite texts name them from the 1400s BCE; they raided the Hittite lands again and again and burned Hattusa in the early 1300s. After the Hittite collapse they moved south, and they fade from the record after the annals of Tiglath-Pileser I, around 1100 BCE, which name them beside the Mushki.
+  sources:
+    - {title: "Kaskians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Kaskians"}
+    - {title: "Trevor Bryce, The Kingdom of the Hittites, new ed. (2005)"}
+  ranges:
+    - from: "c. -1450"
+      shape: [[33.4, 41.8], [35.0, 42.0], [36.4, 41.6], [37.8, 41.2], [38.4, 40.6], [37.0, 40.2], [35.4, 40.4], [34.0, 40.6], [33.2, 41.2]]
+  until: "c. -1100"
+  countries: [tr]
+  color: "#e8cbf6"
+
+- id: nairi
+  name: Nairi
+  note: Nairi was the Assyrian name for the lands around Lake Van, held by many small chiefs. Tukulti-Ninurta I claimed victory over forty “kings of Nairi” and Tiglath-Pileser I over twenty-three. In the 800s BCE the kings of Urartu united these lands.
+  sources:
+    - {title: "Nairi (Wikipedia)", url: "https://en.wikipedia.org/wiki/Nairi"}
+    - {title: "Paul E. Zimansky, Ecology and Empire: The Structure of the Urartian State (1985)"}
+  ranges:
+    - from: "c. -1300"
+      shape: [[40.6, 39.4], [42.0, 39.8], [43.6, 39.6], [44.4, 38.8], [44.2, 37.8], [43.0, 37.4], [41.6, 37.8], [40.6, 38.4]]
+  until: "c. -850"
+  countries: [tr]
+  color: "#c5e2b7"
+
+- id: cimmerians
+  name: Cimmerians
+  note: The Cimmerians, horse nomads from the steppes north of the Black Sea, appear south of the Caucasus about 714 BCE, when they defeated Urartu. They then moved into Anatolia, overran Phrygia and, in the 640s BCE, killed Gyges of Lydia and took Sardis except its citadel. Alyattes of Lydia drove them out of Asia around 600 BCE.
+  sources:
+    - {title: "Cimmerians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Cimmerians"}
+    - {title: "Askold I. Ivantchik, Cimmerians (Encyclopaedia Iranica)", url: "https://www.iranicaonline.org/articles/cimmerians-nomadic-people/"}
+    - {title: "Herodotus, Histories, book 1, 15–16"}
+  ranges:
+    - from: "c. -714"
+      shape: [[42.0, 41.6], [43.4, 42.0], [44.8, 41.6], [45.4, 40.8], [44.6, 40.2], [43.2, 40.4], [42.2, 40.8]]
+    - from: "c. -695"
+      shape: [[33.6, 41.4], [35.2, 42.0], [36.8, 41.4], [37.6, 40.4], [37.2, 39.2], [35.6, 38.6], [34.0, 39.0], [33.2, 40.0]]
+  until: "c. -600"
+  countries: [tr, ge, am]
+  color: "#fdcbb5"
+
+- id: scythians
+  name: Scythians
+  note: Scythian horse nomads came south of the Caucasus in the 600s BCE and settled around Lake Urmia, beside the Mannaeans. Assyrian texts name their leaders Ishpakaia and Bartatua, the second an ally of Esarhaddon. Herodotus tells of twenty-eight years of Scythian rule over the Medes, ended when Cyaxares had their leaders killed at a banquet and drove them out, around 600 BCE.
+  sources:
+    - {title: "Scythians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Scythians"}
+    - {title: "Scythian (Encyclopaedia Britannica)", url: "https://www.britannica.com/topic/Scythian"}
+    - {title: "Herodotus, Histories, book 1, 103–106"}
+  ranges:
+    - from: "c. -680"
+      shape: [[44.4, 39.6], [45.8, 39.6], [47.4, 38.8], [47.8, 37.6], [47.0, 36.6], [46.0, 36.4], [45.0, 37.0], [44.4, 38.2]]
+  until: "c. -600"
+  countries: [ir, az, tr]
+  color: "#fdcbb5"
+
+- id: carduchi
+  name: Carduchi
+  note: The Carduchi held the mountains between the Tigris and Lake Van. Xenophon, who crossed their land with the Ten Thousand in 401 BCE, says they had never submitted to the Persian king. By the first century BCE their land was the kingdom of Corduene.
+  sources:
+    - {title: "Corduene (Wikipedia)", url: "https://en.wikipedia.org/wiki/Corduene"}
+    - {title: "Xenophon, Anabasis, books 3–4 (Perseus Digital Library)", url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0202"}
+  ranges:
+    - from: "c. -500"
+      shape: [[41.6, 38.0], [42.8, 38.0], [43.8, 37.6], [43.8, 37.0], [42.8, 36.9], [41.8, 37.2]]
+  until: "c. -100"
+  countries: [tr, iq]
+  color: "#fdcbb5"
+
+- id: isaurians
+  name: Isaurians
+  note: The Isaurians lived in the Taurus mountains of south-central Anatolia. Publius Servilius Vatia took their towns for Rome in 78–75 BCE. From the later 200s Roman rule in the mountains broke down, and the Isaurians, who had spread into Rough Cilicia, raided the provinces around them and rose again and again. The Isaurian War of 492–497 under Anastasius ended their independence, and many were moved to Thrace.
+  sources:
+    - {title: "Isauria (Wikipedia)", url: "https://en.wikipedia.org/wiki/Isauria"}
+    - {title: "Isauria (Encyclopaedia Britannica)", url: "https://www.britannica.com/place/Isauria"}
+    - {title: "Noel Lenski, Assimilation and Revolt in the Territory of Isauria, from the 1st Century BC to the 6th Century AD, Journal of the Economic and Social History of the Orient 42 (1999)"}
+  ranges:
+    - from: "c. -300"
+      shape: [[31.6, 37.6], [32.6, 37.6], [33.4, 37.2], [33.6, 36.6], [32.8, 36.4], [32.0, 36.8], [31.4, 37.2]]
+    - from: "-75"
+      shape: "-"
+    - from: "c. 260"
+      shape: [[31.4, 37.6], [32.8, 37.7], [33.8, 37.2], [34.2, 36.6], [33.6, 36.1], [32.4, 36.1], [31.6, 36.5], [31.0, 37.0]]
+  until: "497"
+  countries: [tr]
+  color: "#a9e6d9"
+
+# ---- Mesopotamia and Syria, Iron Age
+
+- id: arameans
+  name: Arameans
+  note: The Arameans, with the Ahlamu, first appear in the annals of Tiglath-Pileser I around 1100 BCE as herders of the steppe crossing the Euphrates. They spread over Syria and Upper Mesopotamia, where their leaders founded kingdoms by the 900s BCE, and into Babylonia, where groups such as the Puqudu and Gambulu kept their own chiefs along the Tigris. Tiglath-Pileser III and Sargon II deported many of them and made their lands Assyrian provinces; Sargon’s campaign of 710 BCE took the land of the Gambulu.
+  sources:
+    - {title: "Arameans (Wikipedia)", url: "https://en.wikipedia.org/wiki/Arameans"}
+    - {title: "Aramaean (Encyclopaedia Britannica)", url: "https://www.britannica.com/topic/Aramaean"}
+    - {title: "Edward Lipiński, The Aramaeans: Their Ancient History, Culture, Religion (2000)"}
+  ranges:
+    - from: "c. -1200"
+      shape: [[38.0, 34.6], [38.8, 35.8], [39.8, 36.6], [41.0, 36.8], [41.6, 36.0], [41.2, 34.8], [40.2, 34.0], [39.0, 33.8]]
+    - from: "c. -1050"
+      shape: [[37.2, 35.2], [38.0, 36.6], [39.6, 37.2], [41.4, 37.2], [42.6, 36.4], [42.6, 35.0], [43.4, 34.0], [44.0, 33.0], [43.0, 32.4], [41.4, 33.2], [39.6, 33.4], [38.0, 33.8]]
+    - from: "c. -900"
+      shape: [[45.2, 33.4], [46.2, 33.2], [47.0, 32.6], [47.8, 31.8], [48.0, 31.0], [47.4, 30.8], [46.8, 31.4], [46.0, 32.2], [45.2, 32.6]]
+  until: "-710"
+  countries: [sy, iq, tr]
+  color: "#aae1f8"
+
+- id: chaldeans
+  name: Chaldeans
+  note: The Chaldeans lived in southern Babylonia, along the lower Euphrates and in the marshes by the Gulf, in houses (clans) such as Bit Yakin, Bit Dakkuri and Bit Amukani under their own chiefs. Assyrian annals name them from the 800s BCE. Merodach-baladan of Bit Yakin twice held the throne of Babylon against Assyria. Nabopolassar, who took the throne in 626 BCE, may have been of Chaldean descent, and his kingdom absorbed them.
+  sources:
+    - {title: "Chaldea (Wikipedia)", url: "https://en.wikipedia.org/wiki/Chaldea"}
+    - {title: "Chaldea (Encyclopaedia Britannica)", url: "https://www.britannica.com/place/Chaldea"}
+    - {title: "Paul-Alain Beaulieu, A History of Babylon, 2200 BC – AD 75 (2018)"}
+  ranges:
+    - from: "c. -880"
+      shape: [[44.2, 32.5], [45.0, 32.4], [45.8, 31.6], [46.6, 31.0], [47.6, 30.6], [48.0, 30.0], [47.2, 29.9], [46.2, 30.4], [45.2, 31.0], [44.4, 31.8]]
+  until: "-626"
+  countries: [iq]
+  color: "#fdcbb5"
+
+# ---- The Levant, Sinai and Egypt’s borders
+
+- id: heryu-sha
+  name: Sand-dwellers
+  note: Old Kingdom Egyptian texts call the herders of Sinai and the lands towards Canaan Heryu-sha, “sand-dwellers”, and Mentju. Kings are shown striking them on the rocks of Wadi Maghara, near the turquoise and copper mines, and Weni led five campaigns against them under Pepi I. From the New Kingdom, Egyptian texts call the herders of these lands Shasu instead.
+  sources:
+    - {title: "Weni (Wikipedia)", url: "https://en.wikipedia.org/wiki/Weni"}
+    - {title: "Donald B. Redford, Egypt, Canaan, and Israel in Ancient Times (1992)"}
+  ranges:
+    - from: "c. -2600"
+      shape: [[32.6, 30.6], [33.8, 31.0], [34.8, 31.2], [35.2, 30.4], [34.8, 29.4], [34.4, 28.2], [33.6, 27.8], [33.0, 28.8], [32.6, 29.8]]
+  until: "c. -1550"
+  countries: [eg, il]
+  color: "#c5e2b7"
+
+- id: shasu
+  name: Shasu
+  note: The Shasu were herders of the Negev, Edom (Seir) and southern Transjordan, named in Egyptian texts from the 1400s BCE; a list of Amenhotep III speaks of “the land of the Shasu of Yhw”. Seti I and Ramesses II fought them on the road to Canaan, and Ramesses III claimed to have destroyed “the people of Seir among the Shasu”. They fade from Egyptian texts after the 1100s BCE; the kingdom of Edom later rose in their land.
+  sources:
+    - {title: "Shasu (Wikipedia)", url: "https://en.wikipedia.org/wiki/Shasu"}
+    - {title: "Raphael Giveon, Les bédouins Shosou des documents égyptiens (1971)"}
+    - {title: "Donald B. Redford, Egypt, Canaan, and Israel in Ancient Times (1992)"}
+  ranges:
+    - from: "c. -1500"
+      shape: [[34.2, 31.2], [35.2, 31.4], [36.0, 31.2], [36.4, 30.4], [35.8, 29.6], [35.0, 29.4], [34.4, 29.8], [33.8, 30.4]]
+  until: "c. -1150"
+  countries: [il, jo, eg]
+  color: "#c5e2b7"
+
+- id: tjehenu
+  name: Tjehenu
+  note: Tjehenu was the Egyptian name for the Libyan herders west of the Delta, on the coast and the desert edge, shown as enemies and captives from the time of unification and in the reliefs of Sahure; the Tjemehu lived further south. From the 1200s BCE Egyptian texts name the Libu and Meshwesh in these lands instead.
+  sources:
+    - {title: "Tehenu (Wikipedia)", url: "https://en.wikipedia.org/wiki/Tehenu"}
+    - {title: "Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000)"}
+  ranges:
+    - from: "c. -3000"
+      shape: [[25.0, 31.6], [27.0, 31.4], [29.0, 31.0], [30.2, 30.8], [30.4, 30.0], [29.4, 29.4], [27.6, 29.4], [25.6, 29.8], [24.8, 30.6]]
+  until: "c. -1250"
+  countries: [eg, ly]
+  color: "#e8cbf6"
+
+- id: libu
+  name: Libu and Meshwesh
+  note: The Libu and the Meshwesh were Libyan herders of Marmarica and Cyrenaica. They attacked Egypt with the Sea Peoples under Merneptah, whose army defeated the Libu chief Meryey in 1208 BCE, and again under Ramesses III. Many settled in the western Delta, where the descendants of Meshwesh chiefs ruled as the 22nd Dynasty from 945 BCE and chiefs of the Libu held Sais. Greek writers, after Greeks founded Cyrene about 631 BCE, name the peoples of this coast differently (see Marmaridae).
+  sources:
+    - {title: "Libu (Wikipedia)", url: "https://en.wikipedia.org/wiki/Libu"}
+    - {title: "Meshwesh (Wikipedia)", url: "https://en.wikipedia.org/wiki/Meshwesh"}
+    - {title: "Anthony Leahy (ed.), Libya and Egypt c1300–750 BC (1990)"}
+  ranges:
+    - from: "c. -1250"
+      shape: [[20.4, 32.0], [22.0, 32.9], [23.6, 32.4], [25.4, 31.8], [27.4, 31.4], [29.0, 31.0], [29.4, 30.2], [27.4, 29.6], [24.6, 29.8], [22.4, 30.6], [20.6, 31.0]]
+  until: "-631"
+  countries: [ly, eg]
+  color: "#fdcbb5"
+
+- id: marmaridae
+  name: Marmaridae
+  note: The Marmaridae, as Greek and Roman writers called them, and the peoples Herodotus names on this coast (Adyrmachidae, Giligamae, Asbystae) were Libyan herders of Marmarica, between Egypt and the Greek towns of Cyrenaica. Ptolemaic and Roman rule held the coast and its towns; under Augustus, Quirinius fought them in the desert. In 642–643 Amr ibn al-As took Barqa, and the Berber Lawata of the land agreed to pay tribute to the caliphate.
+  sources:
+    - {title: "Marmaridae (Wikipedia)", url: "https://en.wikipedia.org/wiki/Marmaridae"}
+    - {title: "Herodotus, Histories, book 4, 168–172"}
+    - {title: "Oric Bates, The Eastern Libyans (1914)"}
+  ranges:
+    - from: "-631"
+      shape: [[22.6, 32.2], [24.0, 32.0], [25.4, 31.7], [27.4, 31.3], [29.0, 30.9], [29.2, 30.0], [27.4, 29.4], [24.6, 29.6], [22.0, 30.4], [21.4, 31.2]]
+  until: "643"
+  countries: [ly, eg]
+  color: "#fdcbb5"
+
+- id: medjay
+  name: Medjay
+  note: The Medjay were herders of the Eastern Desert between the Nile and the Red Sea, south of Egypt, linked with the Pan-Grave culture. Egyptian texts name them from the Old Kingdom; many served as scouts and soldiers, among them in the Theban war against the Hyksos. After the New Kingdom conquered Nubia in the 1500s BCE, “Medjay” became the name of a corps of desert police in Egypt, and the people fade from the record.
+  sources:
+    - {title: "Medjay (Wikipedia)", url: "https://en.wikipedia.org/wiki/Medjay"}
+    - {title: "David O’Connor, Ancient Nubia: Egypt’s Rival in Africa (1993)"}
+    - {title: "Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000)"}
+  ranges:
+    - from: "c. -2300"
+      shape: [[32.6, 24.0], [34.0, 24.2], [35.4, 23.0], [36.2, 21.6], [35.6, 20.4], [34.2, 20.2], [33.0, 21.0], [32.4, 22.4]]
+  until: "c. -1500"
+  countries: [eg, sd]
+  color: "#fdcbb5"
+
+- id: blemmyes
+  name: Blemmyes
+  note: The Blemmyes, named by Greek writers from the 200s BCE, herded in the Eastern Desert between the Nile and the Red Sea. They raided Upper Egypt in the 200s–400s, and after Diocletian pulled the Roman frontier back to Philae in 298 their leaders, called kings in Greek letters, held Talmis (Kalabsha) and part of the Nile valley. The kings of Nobatia, Silko among them, drove them back into the desert. Arabic sources call the people of these hills Beja, and their heat mark continues as the Beja from 800.
+  sources:
+    - {title: "Blemmyes (Wikipedia)", url: "https://en.wikipedia.org/wiki/Blemmyes"}
+    - {title: "Blemmyes (Encyclopaedia Britannica)", url: "https://www.britannica.com/topic/Blemmyes"}
+    - {title: "Jitse H. F. Dijkstra, Philae and the End of Ancient Egyptian Religion (2008)"}
+  ranges:
+    - from: "c. -300"
+      shape: [[32.8, 24.4], [34.0, 24.6], [35.2, 23.6], [36.4, 22.0], [37.2, 20.4], [36.4, 19.6], [35.0, 20.2], [33.8, 21.4], [33.0, 22.6]]
+    - from: "298"
+      shape: [[32.4, 24.0], [33.0, 24.2], [34.0, 24.6], [35.2, 23.6], [36.4, 22.0], [37.2, 20.4], [36.4, 19.6], [35.0, 20.2], [33.8, 21.4], [32.8, 22.0], [32.2, 22.6], [32.0, 23.4]]
+    - from: "c. 500"
+      shape: [[32.8, 24.4], [34.0, 24.6], [35.2, 23.6], [36.4, 22.0], [37.2, 20.4], [36.4, 19.6], [35.0, 20.2], [33.8, 21.4], [33.0, 22.6]]
+  until: "800"
+  countries: [eg, sd]
+  color: "#e8cbf6"
+
+# ---- The Arabs of the desert
+
+- id: qedar
+  name: Qedarite Arabs
+  note: Qedar was the leading confederation of the Arabs of the Syrian desert and northern Arabia, centred on Dumat al-Jandal (Adummatu). Its queens and chiefs, Zabibe, Samsi and Hazael among them, paid tribute to Assyria or fought it from the 730s BCE, and Ashurbanipal waged long wars against them. Under the Persians a “king of Qedar” controlled the incense routes into the Negev and Sinai. Qedar is last named in the 300s BCE, when the Nabataeans took over the routes.
+  sources:
+    - {title: "Qedarites (Wikipedia)", url: "https://en.wikipedia.org/wiki/Qedarites"}
+    - {title: "Israel Eph‘al, The Ancient Arabs: Nomads on the Borders of the Fertile Crescent, 9th–5th Centuries B.C. (1982)"}
+    - {title: "Jan Retsö, The Arabs in Antiquity: Their History from the Assyrians to the Umayyads (2003)"}
+  ranges:
+    - from: "c. -740"
+      shape: [[36.6, 32.6], [38.0, 33.0], [39.6, 32.6], [40.6, 31.6], [40.4, 30.2], [39.4, 29.4], [38.2, 29.6], [37.2, 30.4], [36.6, 31.4]]
+    - from: "c. -500"
+      shape: [[33.6, 31.0], [35.0, 31.4], [36.6, 32.4], [38.4, 32.6], [40.0, 31.8], [40.6, 30.4], [39.4, 29.0], [37.0, 28.6], [35.0, 29.2], [33.8, 29.8]]
+  until: "c. -300"
+  countries: [sa, jo, sy, il, eg]
+  color: "#e8cbf6"
+
+- id: thamud
+  name: Thamud
+  note: The Thamud were herders of the Hisma and the northern Hejaz. Sargon II claims to have defeated and deported some of them in 715 BCE; in the 160s a “confederation of the Thamud” dedicated a temple at Ruwafa to Marcus Aurelius and Lucius Verus, and Roman army lists of about 400 name Thamudene cavalry. After that they fade from the record; the Quran remembers them as a people of the past.
+  sources:
+    - {title: "Thamud (Wikipedia)", url: "https://en.wikipedia.org/wiki/Thamud"}
+    - {title: "Thamud (Encyclopaedia Britannica)", url: "https://www.britannica.com/topic/Thamud"}
+    - {title: "Jan Retsö, The Arabs in Antiquity: Their History from the Assyrians to the Umayyads (2003)"}
+  ranges:
+    - from: "c. -715"
+      shape: [[35.4, 29.4], [36.6, 29.6], [38.0, 29.0], [38.8, 27.6], [38.6, 26.4], [37.6, 25.8], [36.8, 26.6], [35.8, 27.6], [35.2, 28.4]]
+  until: "c. 450"
+  countries: [sa, jo]
+  color: "#c5e2b7"
+
+- id: scenitae
+  name: Scenite Arabs
+  note: Strabo and Pliny call the tent-dwelling Arabs of the steppe between Syria and the Euphrates and of northern Mesopotamia Scenitae, herders under their own chiefs who took tolls from the caravans. From the 200s Roman and Arabic sources name the Tanukh and other confederations in this steppe instead.
+  sources:
+    - {title: "Strabo, Geography, book 16, 1.26–28 (Perseus Digital Library)", url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0239:book=16:chapter=1:section=26"}
+    - {title: "Jan Retsö, The Arabs in Antiquity: Their History from the Assyrians to the Umayyads (2003)"}
+  ranges:
+    - from: "c. -100"
+      shape: [[37.6, 35.6], [39.4, 36.4], [41.0, 36.2], [42.2, 35.2], [42.2, 34.0], [41.2, 33.2], [39.6, 33.4], [38.2, 34.2]]
+  until: "c. 200"
+  countries: [sy, iq]
+  color: "#fdcbb5"
+
+- id: tanukh
+  name: Tanukh
+  note: The Tanukh, a confederation that came north from eastern Arabia in the 200s, ranged over the steppe from the Euphrates near al-Hira to Syria. In the 300s they served Rome as allies, and their queen Mavia led a revolt against Valens in 378. By about 500 they had settled around Aleppo and Qinnasrin, and the Salih and then the Ghassanids took their place as Rome’s allies in the desert.
+  sources:
+    - {title: "Tanukhids (Wikipedia)", url: "https://en.wikipedia.org/wiki/Tanukhids"}
+    - {title: "Irfan Shahîd, Byzantium and the Arabs in the Fourth Century (1984)"}
+    - {title: "Greg Fisher, Between Empires: Arabs, Romans, and Sasanians in Late Antiquity (2011)"}
+  ranges:
+    - from: "c. 200"
+      shape: [[36.8, 34.6], [38.6, 35.2], [40.4, 34.8], [42.0, 33.6], [43.6, 32.4], [43.8, 31.4], [42.4, 31.2], [40.4, 32.0], [38.4, 32.6], [37.0, 33.4]]
+  until: "c. 500"
+  countries: [sy, iq, jo]
+  color: "#e8cbf6"
+
+- id: maadd
+  name: Ma‘add
+  note: Ma‘add was the name of the herding peoples of central Arabia in the 300s and 400s. The Namara inscription of 328 says that Imru’ al-Qays ruled them, Himyarite inscriptions record campaigns against them, and in the 400s the kings of Kinda led them. From the 500s the sources name their parts, among them Asad, Ghatafan, Tamim and Bakr ibn Wa’il.
+  sources:
+    - {title: "Ma'add (Wikipedia)", url: "https://en.wikipedia.org/wiki/Ma%27add"}
+    - {title: "Greg Fisher, Between Empires: Arabs, Romans, and Sasanians in Late Antiquity (2011)"}
+  ranges:
+    - from: "c. 300"
+      shape: [[42.6, 27.0], [44.6, 27.4], [46.4, 26.2], [46.8, 24.6], [46.0, 23.2], [44.2, 22.6], [42.4, 23.2], [41.4, 24.6], [41.6, 26.0]]
+  until: "c. 500"
+  countries: [sa]
+  color: "#e8cbf6"
+
+- id: tayy
+  name: Tayyi’
+  note: The Tayyi’ held the mountains of Aja and Salma in northern Najd, the Jabal Shammar, from the 200s or 300s; Syriac writers called all Arabs Tayyaye after them. Their chief Adi ibn Hatim submitted to Muhammad in 630, and the Tayyi’ who joined Tulayha’s rising were defeated at Buzakha in 632, bringing them under Medina.
+  sources:
+    - {title: "Tayy (Wikipedia)", url: "https://en.wikipedia.org/wiki/Tayy"}
+    - {title: "Greg Fisher, Between Empires: Arabs, Romans, and Sasanians in Late Antiquity (2011)"}
+  ranges:
+    - from: "c. 300"
+      shape: [[40.6, 28.4], [42.0, 28.6], [43.0, 27.8], [42.8, 26.8], [41.6, 26.6], [40.4, 27.2]]
+  until: "632"
+  countries: [sa]
+  color: "#aae1f8"
+
+- id: banu-asad
+  name: Asad
+  note: The Banu Asad herded in northern Najd, south of the Tayyi’. In 632 their leader Tulayha, who claimed to be a prophet, led the rising against Medina in northern Arabia, and his defeat at Buzakha brought them under the caliphate.
+  sources:
+    - {title: "Banu Asad (Wikipedia)", url: "https://en.wikipedia.org/wiki/Banu_Asad"}
+    - {title: "Ridda wars (Encyclopaedia Britannica)", url: "https://www.britannica.com/event/Riddah"}
+  ranges:
+    - from: "c. 500"
+      shape: [[42.0, 26.6], [43.4, 26.8], [44.2, 26.0], [43.6, 25.2], [42.2, 25.2], [41.6, 25.8]]
+  until: "632"
+  countries: [sa]
+  color: "#e8cbf6"
+
+- id: ghatafan
+  name: Ghatafan
+  note: The Ghatafan herded in the uplands north-east of Medina, towards Khaybar. They fought Medina beside Quraysh in the siege of 627, joined Tulayha’s rising after Muhammad’s death, and came under the caliphate after his defeat at Buzakha in 632.
+  sources:
+    - {title: "Ghatafan (Wikipedia)", url: "https://en.wikipedia.org/wiki/Ghatafan"}
+    - {title: "Ridda wars (Encyclopaedia Britannica)", url: "https://www.britannica.com/event/Riddah"}
+  ranges:
+    - from: "c. 500"
+      shape: [[38.8, 26.6], [40.2, 26.6], [41.4, 25.8], [41.2, 24.6], [40.0, 24.2], [39.0, 24.8], [38.6, 25.8]]
+  until: "632"
+  countries: [sa]
+  color: "#c5e2b7"
+
+- id: hawazin
+  name: Hawazin
+  note: The Hawazin herded in the uplands east of Ta’if and Mecca. After the Muslims took Mecca they gathered an army against them and were defeated at Hunayn in 630, and they submitted to Muhammad.
+  sources:
+    - {title: "Hawazin (Wikipedia)", url: "https://en.wikipedia.org/wiki/Hawazin"}
+    - {title: "Battle of Hunayn (Wikipedia)", url: "https://en.wikipedia.org/wiki/Battle_of_Hunayn"}
+    - {title: "W. Montgomery Watt, Muhammad at Medina (1956)"}
+  ranges:
+    - from: "c. 500"
+      shape: [[40.6, 22.2], [42.0, 22.6], [43.0, 21.8], [42.6, 20.8], [41.4, 20.6], [40.6, 21.2]]
+  until: "630"
+  countries: [sa]
+  color: "#aae1f8"
+
+- id: tamim
+  name: Tamim
+  note: The Banu Tamim herded in eastern Najd, from the sands of the Dahna towards the Gulf. In 632 some of them followed the prophetess Sajah and Malik ibn Nuwayra against Medina; the campaigns of Khalid ibn al-Walid in the Ridda wars brought them under the caliphate.
+  sources:
+    - {title: "Banu Tamim (Wikipedia)", url: "https://en.wikipedia.org/wiki/Banu_Tamim"}
+    - {title: "Ridda wars (Encyclopaedia Britannica)", url: "https://www.britannica.com/event/Riddah"}
+  ranges:
+    - from: "c. 500"
+      shape: [[45.4, 29.0], [47.4, 29.2], [48.0, 28.0], [48.0, 26.6], [47.0, 25.6], [45.8, 25.6], [45.0, 26.6], [44.8, 27.8]]
+  until: "632"
+  countries: [sa, kw]
+  color: "#c5e2b7"
+
+- id: bakr-ibn-wail
+  name: Bakr ibn Wa’il
+  note: The Bakr ibn Wa’il held al-Yamama, the land of their branch the Banu Hanifa, and the desert edge west of the lower Euphrates, where their branch the Shayban defeated a Sasanian army at Dhu Qar around 609. The Banu Hanifa followed Musaylima against Medina and were defeated at al-Yamama in the winter of 632–633; the Shayban under al-Muthanna joined the Muslim conquest of Iraq.
+  sources:
+    - {title: "Banu Bakr (Wikipedia)", url: "https://en.wikipedia.org/wiki/Banu_Bakr"}
+    - {title: "Greg Fisher, Between Empires: Arabs, Romans, and Sasanians in Late Antiquity (2011)"}
+  ranges:
+    - from: "c. 500"
+      shape:
+        - [[45.6, 25.0], [47.0, 25.2], [47.6, 24.2], [47.2, 23.2], [46.0, 23.0], [45.2, 23.8]]
+        - [[43.6, 31.4], [45.0, 31.6], [46.4, 31.0], [47.2, 30.2], [46.4, 29.6], [45.0, 30.2], [43.8, 30.8]]
+  until: "633"
+  countries: [sa, iq]
+  color: "#fdcbb5"
+
+- id: taghlib
+  name: Taghlib
+  note: The Banu Taghlib, Christian herders, moved in the 500s from eastern Arabia to the steppe of Upper Mesopotamia, between the Euphrates and the Tigris, in the borderland of the Romans and the Sasanians. They came under the caliphate when Iyad ibn Ghanm conquered Upper Mesopotamia in 639–640, keeping their faith.
+  sources:
+    - {title: "Banu Taghlib (Wikipedia)", url: "https://en.wikipedia.org/wiki/Banu_Taghlib"}
+    - {title: "Greg Fisher, Between Empires: Arabs, Romans, and Sasanians in Late Antiquity (2011)"}
+  ranges:
+    - from: "c. 500"
+      shape: [[39.6, 36.4], [41.0, 36.8], [42.4, 36.4], [43.2, 35.6], [42.6, 34.6], [41.4, 34.4], [40.2, 35.0], [39.4, 35.6]]
+  until: "640"
+  countries: [iq, sy]
+  color: "#aae1f8"
+
+- id: kalb
+  name: Kalb
+  note: The Banu Kalb herded in the Syrian desert, from Dumat al-Jandal north towards Palmyra, from the 400s or earlier. Khalid ibn al-Walid took Dumat al-Jandal in 633, and the Kalb came under the caliphate; they later became a mainstay of the Umayyads.
+  sources:
+    - {title: "Banu Kalb (Wikipedia)", url: "https://en.wikipedia.org/wiki/Banu_Kalb"}
+    - {title: "Greg Fisher, Between Empires: Arabs, Romans, and Sasanians in Late Antiquity (2011)"}
+  ranges:
+    - from: "c. 400"
+      shape: [[37.4, 33.6], [38.8, 34.2], [40.2, 33.6], [40.6, 32.0], [40.6, 30.4], [39.6, 29.4], [38.6, 29.6], [37.6, 30.8], [37.0, 32.2]]
+  until: "633"
+  countries: [sa, sy, jo, iq]
+  color: "#fdcbb5"
+
+- id: judham
+  name: Judham
+  note: The Banu Judham herded in southern Transjordan, the Hisma and the Negev, on the edge of Roman Palaestina. They fought on the Roman side at Mu’ta in 629, and came under the caliphate after the Muslim victory at the Yarmuk in 636.
+  sources:
+    - {title: "Banu Judham (Wikipedia)", url: "https://en.wikipedia.org/wiki/Banu_Judham"}
+    - {title: "Irfan Shahîd, Byzantium and the Arabs in the Sixth Century (1995–2010)"}
+  ranges:
+    - from: "c. 500"
+      shape: [[34.4, 31.0], [35.2, 31.2], [36.2, 30.8], [36.6, 29.8], [36.0, 28.8], [35.0, 28.6], [34.4, 29.4], [34.0, 30.2]]
+  until: "636"
+  countries: [jo, il, eg, sa]
+  color: "#c7d6ff"

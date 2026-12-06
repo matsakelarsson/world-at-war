@@ -379,8 +379,17 @@ in one go.
   drafted as one fill (Greek city-states, Zhou states, Hindu kingdoms,
   minor states, Sixteen Kingdoms, Maya chiefdoms and states); early dated
   names (Chola Empire, Japan).*
-- [ ] Wave 17: the Near East, Egypt and the eastern Mediterranean, 3000 BCE–800:
-  Sumer and Akkad to the Abbasids; curated borders, peoples and wars.
+- [x] Wave 17: the Near East, Egypt and the eastern Mediterranean, 3000 BCE–800:
+  Sumer and Akkad to the Abbasids; curated borders, peoples and wars. *Done:
+  108 wars (13 tier A, 33 B, 62 C; 146 steps); a curated range "Near East
+  before 800" over Egypt, the Levant, Anatolia, Cyprus, Iraq and Arabia with
+  269 border events in three files by period; 89 polities and 14 war actors;
+  35 peoples. Arabia, which no other wave covered, is part of it. Outside
+  the range events/world.yaml follows the caliphates until the regional
+  ranges start in 800: Iran, Khurasan, Armenia and Arran from 651, Iberia,
+  Septimania, Ifriqiya and Libya from 711. Keyframe 700's Sasanian atoms
+  are now Umayyad, Elam holds Khuzestan in 3000 and 2000 BCE, and the drafted
+  Roman Republic is merged into `roman-empire`.*
 - [ ] Wave 18: Greece, Rome and the rest of Europe.
 - [ ] Wave 19: Iran and Central Asia.
 - [ ] Wave 20: South Asia.

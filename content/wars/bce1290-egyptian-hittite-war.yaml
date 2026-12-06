@@ -1,0 +1,337 @@
+id: egyptian-hittite-war
+name: Egyptian–Hittite war
+start: "c. -1290"
+end: "-1259"
+tier: A
+summary: The war between Egypt under Seti I and Ramesses II and the Hittite kingdom under Muwatalli II and Hattusili III for Kadesh and Amurru, the borderlands of Syria between their empires. Seti I took Kadesh around 1290 BCE, but it soon returned to the Hittites. In 1274 BCE Ramesses II marched on Kadesh with four divisions and was ambushed by Muwatalli’s army beside the Orontes; he saved his camp and drove the Hittite chariots back, but left without the city, and the Hittites went on to take the land around Damascus. Ramesses campaigned in Canaan, Transjordan and Syria for years more, reaching Dapur and Tunip, without lasting gains. In 1259 BCE, with Assyria rising in the east and a deposed Hittite king in exile in Egypt, Ramesses and Hattusili III made a peace treaty, the oldest whose text survives in both parties’ versions, which left Kadesh and Amurru to the Hittites and held until the Hittite kingdom fell.
+countries: [eg, il, ps, jo, lb, sy, tr]
+sides:
+  - id: eg
+    name: Egypt
+    polities: [ancient-egypt]
+    ink: gold
+    moves: Egyptian moves
+    success: Egyptian success
+  - id: ht
+    name: Hittites
+    polities: [hittites]
+    ink: navy
+    moves: Hittite moves
+    success: Hittite success
+notes:
+  - Dates follow Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000), with Seti I from 1294 and Ramesses II from 1279 BCE; the battle of Kadesh falls in May 1274 BCE and the treaty in November 1259 BCE. Older works give dates about 15–25 years earlier. When in his reign Seti I took Kadesh is not known.
+  - Most of what is known about Kadesh comes from Ramesses II’s own accounts, the Poem and the Bulletin with their reliefs, carved in at least five temples, which make the king the hero who won alone. Hittite texts say Ramesses was defeated, and historians judge the battle a draw that left the Hittites in control of the land they fought for. The sites of Dapur and Shabtuna are not known for certain.
+sources:
+  - title: Battle of Kadesh (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Kadesh
+  - title: Egyptian–Hittite peace treaty (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Egyptian%E2%80%93Hittite_peace_treaty
+  - title: Seti I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Seti_I
+  - title: Ramesses II (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ramesses_II
+  - title: "Trevor Bryce, The Kingdom of the Hittites, new ed. (2005)"
+  - title: "Kenneth A. Kitchen, Pharaoh Triumphant: The Life and Times of Ramesses II (1982)"
+  - title: "Mark Healy, Qadesh 1300 BC: Clash of the Warrior Kings (1993)"
+steps:
+  - title: Seti I takes Kadesh
+    date: c. 1294–1290 BCE
+    when: "-1290"
+    borders: "-1290"
+    countries: [eg, il, lb, sy]
+    body:
+      - Under Akhenaten, Egypt had lost its northernmost Syrian lands, Kadesh on the upper Orontes and the coastal kingdom of Amurru, to the Hittite king Suppiluliuma I, who had also broken Mitanni and made the kings of northern Syria his vassals. The new kings of the 19th Dynasty, soldiers by origin, set out to win them back.
+      - In his first year, 1294 BCE, Seti I marched along the chain of forts and wells across northern Sinai, fought the Shasu nomads on the way, and took Beth-Shean and Yenoam in northern Canaan, where some local rulers had turned against Egypt; the chiefs of Lebanon cut cedar for him. In a later campaign he defeated a Hittite army, entered Kadesh with his son Ramesses and set up a victory stele there, which has been found. Egypt could not hold the city so close to the Hittite lands, and Kadesh and Amurru soon went back to Muwatalli II, possibly by an informal agreement with Seti.
+    facts:
+      - [Seti I’s first campaign, "1294 BCE"]
+      - [Kadesh taken, "c. 1290 BCE (date uncertain)"]
+    markers:
+      - kind: taken
+        side: eg
+        name: Beth-Shean
+        date: 1294 BCE
+        text: Taken by a division of Seti I’s army; a stele of Seti found here records the campaign.
+        lonlat: [35.50, 32.50]
+        lp: l
+      - kind: taken
+        side: eg
+        name: Yenoam
+        date: 1294 BCE
+        text: A town in northern Canaan whose capture Seti showed in his war scenes at Karnak. Location approximate.
+        lonlat: [35.58, 32.72]
+      - kind: taken
+        side: eg
+        name: Kadesh
+        date: c. 1290 BCE
+        text: Seti I defeated a Hittite army and entered the city with his son Ramesses; his victory stele was found at the site.
+        lonlat: [36.52, 34.56]
+    arrows:
+      - side: eg
+        label: Seti I
+        phase: 1
+        via: [[32.36, 30.91], [33.4, 31.15], [34.46, 31.5], [35.0, 32.1], [35.48, 32.5]]
+      - side: eg
+        phase: 2
+        via: [[35.55, 32.75], [35.8, 33.5], [36.2, 34.1], [36.5, 34.5]]
+  - title: Ramesses II wins Amurru
+    date: 1275 BCE
+    when: "-1275"
+    borders: "-1275"
+    countries: [lb, sy]
+    body:
+      - Ramesses II came to the throne in 1279 BCE. In his fourth year he marched up the coast to Amurru, the kingdom between Byblos and Ugarit that controlled the valley from the sea to the Orontes, and its king Benteshina, a Hittite vassal, went over to Egypt. Ramesses left an inscription at the Dog River north of Beirut and left troops in Amurru.
+      - Muwatalli II could not let a vassal go. He gathered the largest army the Hittites had ever raised, from his own lands and from his vassals and allies in Anatolia and Syria, and marched south to win Amurru back.
+    facts:
+      - [Campaign, "1275 BCE (regnal year 4)"]
+      - [King of Amurru, Benteshina]
+    markers:
+      - kind: event
+        side: eg
+        name: Dog River
+        date: 1275 BCE
+        text: Ramesses II left inscriptions on the rocks at the mouth of the Nahr al-Kalb, north of Beirut.
+        lonlat: [35.62, 33.96]
+        lp: l
+      - kind: event
+        side: eg
+        name: Sumur
+        date: 1275–1274 BCE
+        text: The port of Amurru. The force called the Ne’arin, probably the troops Ramesses had left in Amurru, marched from there to Kadesh the next year; location approximate.
+        lonlat: [35.97, 34.82]
+        lp: l
+      - kind: capital
+        side: ht
+        name: Hattusa
+        date: 1275 BCE
+        text: The Hittite capital. Muwatalli II had moved his royal seat to Tarhuntassa in the south, but the army gathered from all his lands.
+        lonlat: [34.61, 40.02]
+    arrows:
+      - side: eg
+        label: Ramesses II
+        via: [[34.5, 31.55], [35.0, 32.8], [35.4, 33.5], [35.65, 34.1], [35.95, 34.75]]
+    areas:
+      - style: gained
+        side: eg
+        label: Amurru, changed sides (approximate)
+        polygon: [[35.75, 34.25], [36.35, 34.45], [36.4, 34.9], [36.2, 35.3], [35.85, 35.25], [35.85, 34.7]]
+  - title: The march on Kadesh
+    date: April–May 1274 BCE
+    when: "-1274-05"
+    borders: "-1274-05"
+    countries: [eg, il, lb, sy]
+    body:
+      - In spring 1274 BCE Ramesses left his new capital, Pi-Ramesses in the eastern Delta, with four divisions named after gods, Amun, Re, Ptah and Seth, perhaps 20,000 men with about 2,000 chariots. A fifth force, the Ne’arin, was to come from Amurru along the coast. A month later he was in the valley of the Litani and the Beqaa, south of Kadesh, with the divisions strung out along the road.
+      - Near the town of Shabtuna two Shasu told him that the Hittite king was far away in the land of Aleppo and afraid to come south. They had been sent by Muwatalli. Ramesses hurried ahead with the Amun division, crossed the Orontes and pitched camp north-west of Kadesh. Only then did two Hittite scouts, beaten by his men, admit that the whole Hittite army, with chariots from 19 lands, was hidden behind the old city of Kadesh.
+    facts:
+      - [Egyptian divisions, "Amun, Re, Ptah, Seth, and the Ne’arin from Amurru"]
+      - [Hittite allies, "19 lands, by the Egyptian list"]
+    markers:
+      - kind: capital
+        side: eg
+        name: Pi-Ramesses
+        date: 1274 BCE
+        text: Ramesses II’s new capital in the eastern Delta, where the army set out.
+        lonlat: [31.83, 30.80]
+      - kind: event
+        side: eg
+        name: Shabtuna
+        date: May 1274 BCE
+        text: Here two Shasu sent by Muwatalli told Ramesses that the Hittites were far away. Location approximate.
+        lonlat: [36.55, 34.4]
+        lp: l
+      - kind: held
+        side: ht
+        name: Kadesh
+        date: May 1274 BCE
+        text: The Hittite army waited, hidden, behind the old city on the far side of the Orontes.
+        lonlat: [36.52, 34.56]
+    arrows:
+      - side: eg
+        label: Ramesses II
+        phase: 1
+        via: [[31.83, 30.8], [32.4, 30.92], [33.4, 31.15], [34.46, 31.5], [35.0, 32.4], [35.6, 33.3], [36.1, 34.0], [36.5, 34.45]]
+      - side: eg
+        label: Ne’arin
+        phase: 2
+        via: [[35.97, 34.82], [36.25, 34.7], [36.48, 34.6]]
+      - side: ht
+        label: Muwatalli II
+        phase: 1
+        via: [[34.61, 40.0], [35.3, 38.5], [36.4, 37.0], [37.0, 36.0], [36.7, 35.0], [36.56, 34.62]]
+  - title: The battle of Kadesh
+    date: May 1274 BCE
+    when: "-1274-05"
+    borders: "-1274-05"
+    countries: [sy, lb]
+    view:
+      center: [36.52, 34.55]
+      size: [60, 50]
+    body:
+      - While Ramesses held council, the Hittite chariots crossed the Orontes south of Kadesh, broke through the Re division on the march and swept north into the Egyptian camp. Ramesses, left with his guard and the Amun division, charged again and again; the Hittite charioteers, busy plundering the camp, were driven back towards the river. When Muwatalli sent a second wave of about a thousand chariots, the Ne’arin arrived from Amurru and fell on them, and the Ptah division came up from the south. Hittite charioteers who were cut off swam the Orontes, and many drowned, among them high officers and the king’s brothers.
+      - Muwatalli still held the city and his infantry, which had not fought. The next day the armies faced each other again without a decision, and Ramesses marched home without Kadesh. He had his own rescue of the battle carved on the walls of five temples, while Hittite texts recorded an Egyptian defeat. Modern historians see a draw on the field and a Hittite gain in the war, since Kadesh and Amurru stayed Hittite.
+    facts:
+      - [Battle of Kadesh, "May 1274 BCE, indecisive"]
+      - [Chariots, "about 5,000–6,000 on both sides (modern estimate)"]
+      - [Kings, "Ramesses II and Muwatalli II"]
+    markers:
+      - kind: battle
+        side: none
+        name: Battle of Kadesh
+        date: May 1274 BCE
+        text: The Hittite chariots routed the Re division and attacked Ramesses’s camp, then were driven back across the Orontes. Neither side won the war here.
+        lonlat: [36.5, 34.6]
+        lp: l
+      - kind: held
+        side: ht
+        name: Kadesh
+        date: May 1274 BCE
+        text: The city stayed in Hittite hands.
+        lonlat: [36.52, 34.56]
+        lp: b
+      - kind: event
+        side: eg
+        name: Egyptian camp
+        date: May 1274 BCE
+        text: The camp of the Amun division, north-west of Kadesh, where Ramesses rallied his guard. Location approximate.
+        lonlat: [36.49, 34.6]
+        lp: t
+    arrows:
+      - side: ht
+        label: Hittite chariots
+        phase: 1
+        via: [[36.56, 34.54], [36.53, 34.53], [36.5, 34.54], [36.49, 34.58]]
+      - side: eg
+        label: Ne’arin
+        phase: 2
+        via: [[36.38, 34.66], [36.44, 34.63], [36.48, 34.61]]
+      - side: eg
+        label: Ptah division
+        phase: 2
+        via: [[36.5, 34.45], [36.5, 34.52], [36.5, 34.57]]
+  - title: The Hittite counter-stroke
+    date: 1274–1273 BCE
+    when: "-1274-06"
+    borders: "-1273"
+    countries: [sy, lb]
+    body:
+      - Muwatalli followed the retreating Egyptians south and took Upi, the Egyptian province around Damascus, which he gave to his brother Hattusili to govern. Benteshina of Amurru was deposed and taken to Hattusa, and a loyal king was put on the throne. Egypt’s rule in Asia shrank to Canaan and the coast, and some Canaanite rulers, encouraged by the Hittites, rebelled.
+    facts:
+      - [Upi (the land of Damascus), "taken by the Hittites"]
+      - [Benteshina, "deposed and taken to Hattusa"]
+    markers:
+      - kind: taken
+        side: ht
+        name: Damascus
+        date: 1274 BCE
+        text: Muwatalli took Upi, the Egyptian province around Damascus, and put his brother Hattusili in charge.
+        lonlat: [36.30, 33.51]
+      - kind: held
+        side: ht
+        name: Kadesh
+        date: 1274 BCE
+        text: The city remained Hittite.
+        lonlat: [36.52, 34.56]
+    arrows:
+      - side: ht
+        label: Muwatalli II
+        via: [[36.52, 34.5], [36.45, 34.1], [36.35, 33.6]]
+    areas:
+      - style: gained
+        side: ht
+        label: Won by the Hittites, Amurru and Upi (approximate)
+        polygon: [[35.75, 34.25], [36.35, 34.45], [36.4, 34.9], [36.2, 35.3], [35.85, 35.25], [35.85, 34.7]]
+      - style: gained
+        side: ht
+        polygon: [[35.85, 33.7], [36.6, 33.9], [36.75, 33.4], [36.4, 33.1], [35.95, 33.25]]
+  - title: Campaigns in Canaan, Moab and Syria
+    date: 1272–1269 BCE
+    when: "-1272"
+    borders: "-1272"
+    countries: [jo, il, lb, sy]
+    body:
+      - In 1272 BCE Ramesses came back in force. One army, under his son Amun-her-khepeshef, drove the Shasu across the Negev and took Edom-Seir and Moab, east of the Dead Sea, a land no Egyptian king had campaigned in before; Ramesses joined him there with the other army, and together they marched north past Damascus and won back Upi.
+      - In the next years Ramesses pushed north through Amurru past Kadesh to Dapur, which he besieged and took, and to Tunip, where no Egyptian army had been since Thutmose III. The gains did not last; within a year the land had gone back to the Hittites, and around 1270 BCE Ramesses had to take Dapur again. After that the fighting died down. Neither side could defeat the other.
+    facts:
+      - [Edom-Seir and Moab, "taken, 1272 BCE"]
+      - [Dapur, "taken twice, c. 1272 and c. 1270 BCE"]
+    markers:
+      - kind: taken
+        side: eg
+        name: Moab
+        date: 1272 BCE
+        text: The first Egyptian campaign east of the Dead Sea; towns of Moab were taken. Marker at Dibon, approximate.
+        lonlat: [35.78, 31.50]
+      - kind: event
+        side: eg
+        name: Edom-Seir
+        date: 1272 BCE
+        text: Amun-her-khepeshef drove the Shasu of Seir across the Negev. Location approximate.
+        lonlat: [35.55, 30.6]
+      - kind: taken
+        side: eg
+        name: Damascus
+        date: 1272 BCE
+        text: Upi, the land of Damascus, was won back for Egypt.
+        lonlat: [36.30, 33.51]
+        lp: l
+      - kind: taken
+        side: eg
+        name: Tunip
+        date: c. 1271 BCE
+        text: Ramesses reached Tunip, beyond Kadesh, and took Dapur nearby (site unknown). Location approximate.
+        lonlat: [36.4, 35.25]
+    arrows:
+      - side: eg
+        label: Amun-her-khepeshef
+        phase: 1
+        via: [[34.5, 31.3], [34.9, 30.9], [35.5, 30.65], [35.75, 31.4]]
+      - side: eg
+        label: Ramesses II
+        phase: 1
+        via: [[34.5, 31.5], [35.2, 31.7], [35.7, 31.55]]
+      - side: eg
+        phase: 2
+        via: [[35.8, 31.6], [36.0, 32.5], [36.28, 33.45]]
+      - side: eg
+        phase: 3
+        via: [[35.65, 34.0], [36.0, 34.5], [36.3, 34.9], [36.4, 35.2]]
+  - title: The peace treaty
+    date: 1259 BCE
+    when: "-1259-11"
+    borders: "-1259-11"
+    countries: [eg, tr, sy, lb]
+    body:
+      - In Hatti, Muwatalli’s son Mursili III (Urhi-Teshub) was overthrown around 1267 BCE by his uncle Hattusili III, the former governor of Upi, and after a failed attempt to regain the throne he fled to Egypt. Hattusili demanded his return, and Ramesses denied knowing where he was. At the same time Assyria, under Shalmaneser I, had annexed what was left of Mitanni and stood on the Euphrates, a threat to both kingdoms.
+      - In November 1259 BCE, the 21st year of Ramesses II, Hittite envoys brought the treaty, written on a silver tablet, to Pi-Ramesses. The kings swore eternal peace and brotherhood, promised not to attack each other, to help each other against foreign enemies and rebels, and to hand back fugitives, who were not to be punished. Each version says the other side asked for peace. The treaty fixed no border, but in practice Kadesh and Amurru stayed Hittite, and Canaan and the coast south of Amurru Egyptian. In 1245 BCE Ramesses married a daughter of Hattusili, and the peace held until the end of the Hittite kingdom some 80 years later.
+    facts:
+      - [Treaty, "November 1259 BCE (regnal year 21 of Ramesses II)"]
+      - [Kings, "Ramesses II and Hattusili III"]
+      - [Copies, "Egyptian in hieroglyphs at Karnak and the Ramesseum; Hittite in Akkadian on clay tablets from Hattusa"]
+    markers:
+      - kind: treaty
+        side: none
+        name: Pi-Ramesses
+        date: November 1259 BCE
+        text: The Hittite envoys delivered the treaty on a silver tablet to Ramesses II here.
+        lonlat: [31.83, 30.80]
+      - kind: treaty
+        side: none
+        name: Hattusa
+        date: 1259 BCE
+        text: The Hittite version, in Akkadian, was found on clay tablets in the archives of the Hittite capital.
+        lonlat: [34.61, 40.02]
+      - kind: held
+        side: ht
+        name: Kadesh
+        date: 1259 BCE
+        text: Kadesh and Amurru stayed Hittite.
+        lonlat: [36.52, 34.56]
+    areas:
+      - style: outline
+        side: eg
+        label: Egypt’s lands in Asia after the treaty (approximate)
+        polygon: [[34.2, 31.3], [34.8, 32.6], [35.1, 33.3], [35.55, 34.1], [35.75, 34.35], [36.25, 34.35], [36.2, 33.9], [36.7, 33.3], [36.3, 32.2], [35.8, 31.2], [35.0, 30.4], [34.3, 30.9]]
+      - style: outline
+        side: ht
+        label: Hittite Syria after the treaty (approximate)
+        polygon: [[35.95, 34.9], [36.3, 34.5], [36.8, 34.3], [37.4, 35.0], [38.4, 35.8], [38.5, 36.9], [36.6, 36.9], [35.9, 36.2], [35.8, 35.5]]

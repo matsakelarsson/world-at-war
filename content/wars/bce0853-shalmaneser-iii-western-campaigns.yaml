@@ -1,0 +1,134 @@
+id: shalmaneser-iii-western-campaigns
+name: Shalmaneser III’s western campaigns
+start: "-853"
+end: "-838"
+tier: B
+summary: "The wars of Shalmaneser III of Assyria against the kingdoms of central and southern Syria. In 853 BCE a coalition led by Hadadezer of Damascus and Irhuleni of Hamath, with Ahab of Israel, an Arab leader named Gindibu and contingents from Phoenicia and elsewhere, met him at Qarqar on the Orontes. Shalmaneser claimed a great victory, but the coalition held, and he fought it again in 849, 848 and 845 without breaking it. After Hazael seized the throne of Damascus the alliance fell apart: in 841 Shalmaneser defeated Hazael, besieged Damascus without taking it, and received tribute from Tyre, Sidon and Jehu of Israel, the scene shown on the Black Obelisk. Assyria made no lasting conquests south of the Euphrates bend, but the wars mark the first time that Israel and Arabs appear in Assyrian records."
+countries: [sy, il, lb, jo, tr, iq]
+sides:
+  - id: as
+    name: Assyria
+    polities: [assyria]
+    ink: red
+    moves: Assyrian moves
+    success: Assyrian success
+  - id: co
+    name: Damascus, Hamath, Israel and their allies
+    polities: [aram-damascus, hamath, kingdom-of-israel]
+    ink: green
+    moves: Coalition moves
+    success: Coalition success
+notes:
+  - The war is known almost only from Shalmaneser’s inscriptions, chiefly the Kurkh Monolith and the Black Obelisk, which give different numbers of enemy dead at Qarqar (14,000 to 29,000) and do not admit any setbacks. The Bible does not mention Qarqar. The figure of 2,000 chariots for Ahab is very high and may be a scribal error. Assyrian dates of this period are exact to the year.
+sources:
+  - title: Battle of Qarqar (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Qarqar
+  - title: Shalmaneser III (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Shalmaneser_III
+  - title: Kurkh Monoliths (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kurkh_Monoliths
+  - title: Black Obelisk of Shalmaneser III (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Black_Obelisk_of_Shalmaneser_III
+  - title: "Amélie Kuhrt, The Ancient Near East c. 3000–330 BC, vol. 2 (1995), chapter 9"
+steps:
+  - title: Qarqar
+    date: 853 BCE
+    when: "-853"
+    borders: "-853"
+    countries: [sy, il, tr]
+    body:
+      - Shalmaneser III, king of Assyria from 859 to 824 BCE, had made the Aramean kingdom of Bit Adini on the Euphrates an Assyrian province in 856, opening the way west. In 853 he crossed the river, received the submission of Aleppo and marched south into the kingdom of Hamath, burning its towns, until he reached Qarqar on the Orontes.
+      - There an alliance of “twelve kings” was waiting for him. According to his Kurkh Monolith, Hadadezer (Adad-idri) of Damascus brought 1,200 chariots, 1,200 horsemen and 20,000 foot soldiers, Irhuleni of Hamath 700 chariots, 700 horsemen and 10,000 foot, “Ahab the Israelite” 2,000 chariots and 10,000 foot, and Gindibu the Arab 1,000 camels, with smaller contingents from Byblos, Arvad, Egypt or a land called Musri, and others. Shalmaneser claimed to have killed 14,000 of them and filled the Orontes with their bodies; but he did not take Hamath or Damascus, and he came back four years later.
+    facts:
+      - [Battle of Qarqar, "853 BCE"]
+      - [Coalition, "Damascus, Hamath, Israel, Arabs, Phoenician cities and others"]
+      - [Outcome, "claimed as a victory by Assyria; the coalition held"]
+    markers:
+      - kind: battle
+        side: none
+        name: Qarqar
+        date: 853 BCE
+        text: Shalmaneser III fought the coalition of the kings of Syria and Israel near Tell Qarqur on the Orontes. He claimed victory but turned back.
+        lonlat: [36.32, 35.75]
+        lp: l
+      - kind: taken
+        side: as
+        name: Aleppo
+        date: 853 BCE
+        text: Aleppo (Halman) submitted, and Shalmaneser sacrificed to its storm god.
+        lonlat: [37.16, 36.20]
+      - kind: capital
+        side: co
+        name: Hamath
+        date: 853 BCE
+        text: Capital of Irhuleni, one of the leaders of the coalition.
+        lonlat: [36.75, 35.13]
+      - kind: capital
+        side: co
+        name: Damascus
+        date: 853 BCE
+        text: Capital of Hadadezer, the leader of the coalition.
+        lonlat: [36.31, 33.51]
+      - kind: capital
+        side: co
+        name: Samaria
+        date: 853 BCE
+        text: Capital of Ahab of Israel.
+        lonlat: [35.19, 32.28]
+    arrows:
+      - side: as
+        label: Shalmaneser III
+        via: [[38.12, 36.67], [37.6, 36.3], [37.0, 36.0], [36.45, 35.8]]
+      - side: co
+        via: [[36.3, 33.6], [36.6, 34.6], [36.7, 35.2], [36.4, 35.65]]
+  - title: Hazael, Jehu and the Black Obelisk
+    date: 849–838 BCE
+    when: "-841"
+    borders: "-841"
+    countries: [sy, il, lb, jo]
+    body:
+      - Shalmaneser fought the coalition again in 849, 848 and 845, the last time, he says, with 120,000 men, but it held together as long as Hadadezer lived. About 842 Hazael, whom the Assyrians called “son of nobody”, seized the throne of Damascus, and in Israel Jehu overthrew the house of Omri in a bloody coup (2 Kings 9–10). The alliance broke up.
+      - In 841 Shalmaneser defeated Hazael at Mount Senir, a peak of the Anti-Lebanon, besieged him in Damascus and cut down the orchards around the city, but could not take it. He then marched to Mount Ba’li-ra’si by the sea and received tribute from Tyre, Sidon and “Jehu son of Omri”. The Black Obelisk from Kalhu shows Jehu, or his envoy, bowing to the ground before the Assyrian king, the only known contemporary picture of a king of Israel or Judah. Shalmaneser attacked Damascus once more in 838; afterwards Assyria, troubled by revolts at home, left the west alone for half a century, and Hazael became the strongest king in the Levant.
+    facts:
+      - [Later campaigns, "849, 848, 845, 841 and 838 BCE"]
+      - [Siege of Damascus, "841 BCE, not taken"]
+      - [Tributaries in 841, "Tyre, Sidon, Jehu of Israel"]
+    markers:
+      - kind: battle
+        side: as
+        name: Mount Senir
+        date: 841 BCE
+        text: Shalmaneser defeated Hazael of Damascus in the Anti-Lebanon. The site is approximate.
+        lonlat: [35.95, 33.65]
+        lp: l
+      - kind: siege
+        side: co
+        name: Damascus
+        date: 841 BCE
+        text: Besieged by Shalmaneser, who cut down its orchards but could not take it.
+        lonlat: [36.31, 33.51]
+      - kind: event
+        side: as
+        name: Ba’li-ra’si
+        date: 841 BCE
+        text: A headland by the sea, perhaps Mount Carmel or the cape at the mouth of the Nahr al-Kalb, where Shalmaneser received the tribute of Tyre, Sidon and Jehu.
+        lonlat: [35.00, 32.73]
+        lp: l
+      - kind: capital
+        side: co
+        name: Samaria
+        date: 841 BCE
+        text: Jehu of Israel paid tribute to Assyria.
+        lonlat: [35.19, 32.28]
+        lp: l
+    arrows:
+      - side: as
+        label: Shalmaneser III
+        phase: 1
+        via: [[36.7, 35.0], [36.4, 34.4], [36.05, 33.8]]
+      - side: as
+        phase: 2
+        via: [[36.0, 33.6], [36.2, 33.52]]
+      - side: as
+        phase: 3
+        via: [[36.1, 33.4], [35.6, 33.1], [35.1, 32.8]]

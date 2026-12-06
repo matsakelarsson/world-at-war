@@ -1,0 +1,76 @@
+id: campaigns-of-mursili-i
+name: Campaigns of Mursili I
+start: "c. -1600"
+end: "c. -1595"
+tier: B
+summary: The campaigns of the Hittite king Mursili I, who destroyed Aleppo, the capital of Yamhad, the kingdom that had resisted his grandfather Hattusili I, and then marched down the Euphrates to sack Babylon in 1595 BCE (middle chronology). The raid ended the dynasty of Hammurabi; the Hittites carried off the statue of Marduk and went home without trying to hold the land, and the Kassites soon took the throne of Babylon. Mursili was murdered on his return by his brother-in-law Hantili, and the Hittites lost their Syrian conquests in the troubles that followed.
+countries: [tr, sy, iq]
+sides:
+  - id: ht
+    name: Hittites
+    polities: [hittites]
+    ink: navy
+    moves: Hittite moves
+    success: Hittite success
+  - id: ym
+    name: Yamhad
+    polities: [yamhad]
+    ink: purple
+    moves: Moves of Yamhad
+    success: Success of Yamhad
+  - id: bab
+    name: Babylon
+    polities: [babylonia]
+    ink: green
+    moves: Babylonian moves
+    success: Babylonian success
+notes:
+  - The sack of Babylon is a fixed point of the chronology of the ancient Near East; the middle chronology used here dates it to 1595 BCE, while other chronologies put it as much as a century earlier or later. The sources are brief, a line in a Babylonian chronicle (“In the time of Samsu-ditana the Hittites marched on Akkad”) and a passage of the Hittite Proclamation of Telipinu written about two generations later. Why Mursili marched so far is not known; an understanding with the Kassites has been suggested.
+sources:
+  - title: Mursili I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mursili_I
+  - title: Yamhad (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Yamhad
+  - title: "Trevor Bryce, The Kingdom of the Hittites, new ed. (2005)"
+  - title: "Amélie Kuhrt, The Ancient Near East, c. 3000–330 BC (1995)"
+steps:
+  - title: Aleppo and Babylon
+    date: c. 1600–1595 BCE
+    when: "-1595"
+    borders: "-1595"
+    countries: [tr, sy, iq]
+    body:
+      - Hattusili I had fought for years against Yamhad, the kingdom of Aleppo that dominated northern Syria, and had taken Alalakh and other cities allied to it, but not Aleppo itself. His grandson Mursili I, according to the Proclamation of Telipinu, “marched to Aleppo, destroyed Aleppo and brought captives and possessions of Aleppo to Hattusa”.
+      - Then, the same text says, “he marched to Babylon, destroyed Babylon, and defeated the Hurrian troops”. The army followed the Euphrates downstream, a march of more than 800 km from Aleppo. Babylon, ruled by Samsu-ditana, the last king of Hammurabi’s line, was sacked in 1595 BCE, and the statues of Marduk and his consort were carried off. The Hittites did not stay. The Kassites, a people from the Zagros who had long pressed on Babylonia, took the throne and ruled it for more than four centuries. Back at Hattusa, Mursili was murdered by his brother-in-law Hantili, who became king; in the strife that followed the Hittites lost their gains in Syria.
+    facts:
+      - [Aleppo destroyed, "shortly before 1595 BCE"]
+      - [Sack of Babylon, "1595 BCE (middle chronology)"]
+      - [End of, "the First Dynasty of Babylon, Hammurabi’s line"]
+    markers:
+      - kind: capital
+        side: ht
+        name: Hattusa
+        date: c. 1600 BCE
+        text: The Hittite capital, where Mursili brought the captives and treasures of Aleppo and Babylon.
+        lonlat: [34.61, 40.02]
+      - kind: taken
+        side: ht
+        name: Aleppo
+        date: c. 1600 BCE
+        text: The capital of Yamhad, which had resisted Hattusili I, was destroyed.
+        lonlat: [37.16, 36.20]
+        lp: l
+      - kind: taken
+        side: ht
+        name: Babylon
+        date: 1595 BCE
+        text: Sacked by Mursili I; the dynasty of Hammurabi ended and the statue of Marduk was carried off.
+        lonlat: [44.42, 32.54]
+    arrows:
+      - side: ht
+        label: Mursili I
+        phase: 1
+        via: [[34.61, 40.0], [35.4, 38.6], [36.4, 37.1], [37.1, 36.3]]
+      - side: ht
+        phase: 2
+        via: [[37.3, 36.2], [38.4, 36.0], [39.9, 35.4], [40.9, 34.5], [42.4, 33.9], [43.8, 33.2], [44.4, 32.6]]

@@ -1,0 +1,130 @@
+id: kushite-conquest-of-egypt
+name: Kushite conquest of Egypt
+start: "c. -728"
+end: "c. -715"
+tier: B
+summary: "The campaigns in which the kings of Kush, the Nubian kingdom of Napata, made themselves pharaohs of all Egypt, founding the 25th Dynasty. Egypt was then divided among Libyan dynasts and princes. About 728 BCE, when Tefnakht of Sais had united the western Delta and pushed south into Middle Egypt, Piye of Kush, who already held Thebes, sent his army north and then came himself. He took Hermopolis, stormed Memphis and received the submission of the kings and chiefs of the Delta, Tefnakht included, and went home to Napata. His brother Shabaqo returned about 715, overthrew Tefnakht’s successor Bakenranef and ruled Egypt directly from Memphis, until the Assyrian conquest half a century later."
+countries: [eg, sd]
+sides:
+  - id: ku
+    name: Kush
+    polities: [kush]
+    ink: brown
+    moves: Kushite moves
+    success: Kushite success
+  - id: eg
+    name: Tefnakht of Sais and the princes of Lower Egypt
+    polities: [ancient-egypt]
+    ink: gold
+    moves: Moves of Tefnakht and his allies
+    success: Success of Tefnakht and his allies
+notes:
+  - Dates follow Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000), which gives Piye 747–716 BCE and Shabaqo 716–702 BCE; the campaign of Piye is dated to his 20th or 21st year. Other chronologies put Shabaqo’s conquest of the Delta a few years later, about 712.
+  - "The order of Shabaqo and Shebitku is debated: an inscription of Sargon II found at Tang-i Var names Shebitku as king of Kush by 706 BCE, and several historians now place his reign before Shabaqo’s."
+  - Piye’s campaign is known in detail from his own Victory Stela from Gebel Barkal, now in the Egyptian Museum in Cairo; Shabaqo’s from Manetho and his own monuments. The story that Shabaqo burned Bakenranef alive comes from Manetho.
+sources:
+  - title: Piye (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Piye
+  - title: Twenty-fifth Dynasty of Egypt (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Twenty-fifth_Dynasty_of_Egypt
+  - title: Shabaka (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Shabaka
+  - title: "Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000), chapter 12 (John Taylor, The Third Intermediate Period)"
+  - title: "László Török, The Kingdom of Kush: Handbook of the Napatan-Meroitic Civilization (1997)"
+steps:
+  - title: Piye’s campaign
+    date: c. 728 BCE
+    when: "-728"
+    borders: "-728"
+    countries: [eg, sd]
+    body:
+      - In the 8th century BCE Egypt was split among several kings and chiefs of Libyan descent, with seats at Tanis, Bubastis, Leontopolis, Herakleopolis, Hermopolis and Sais, while the kings of Kush ruled Nubia and had extended their rule north to Thebes. About 728 Tefnakht, chief of the West at Sais, brought the western Delta and Memphis under his control and advanced up the Nile; Nimlot of Hermopolis went over to him and Herakleopolis was besieged.
+      - Piye sent his army north from Thebes and, when it failed to finish the war, came himself. His Victory Stela tells how he besieged Hermopolis until Nimlot surrendered, sending his queen to plead with Piye’s wives, and how Piye refused to touch the horses of the starving city. He then stormed Memphis from the river side, using the boats in its harbour to climb the walls. At Athribis the four kings of the Delta, Osorkon IV, Iuput II, Nimlot and Peftjauawybast, came to kiss the ground before him, and Tefnakht swore loyalty by envoy. Piye left them in their places and went back to Napata.
+    facts:
+      - [Kushite king, Piye (747–716 BCE)]
+      - [Fall of Memphis, "about 728 BCE"]
+      - [Submission at Athribis, "four kings and Tefnakht"]
+    markers:
+      - kind: siege
+        side: ku
+        name: Hermopolis
+        date: about 728 BCE
+        text: Besieged by Piye until King Nimlot surrendered.
+        lonlat: [30.80, 27.78]
+        lp: l
+      - kind: held
+        side: ku
+        name: Herakleopolis
+        date: about 728 BCE
+        text: King Peftjauawybast, loyal to Kush, held out against Tefnakht’s siege.
+        lonlat: [30.94, 29.09]
+        lp: l
+      - kind: taken
+        side: ku
+        name: Memphis
+        date: about 728 BCE
+        text: Stormed by Piye’s army from the harbour.
+        lonlat: [31.25, 29.85]
+        lp: l
+      - kind: event
+        side: ku
+        name: Athribis
+        date: about 728 BCE
+        text: The kings and chiefs of the Delta submitted to Piye here.
+        lonlat: [31.18, 30.47]
+      - kind: capital
+        side: eg
+        name: Sais
+        date: about 728 BCE
+        text: Seat of Tefnakht, who submitted by envoy and kept his lands.
+        lonlat: [30.77, 30.97]
+        lp: l
+      - kind: capital
+        side: ku
+        name: Napata
+        date: about 728 BCE
+        text: The Kushite capital at Gebel Barkal, where Piye set up his Victory Stela.
+        lonlat: [31.83, 18.53]
+        lp: l
+    arrows:
+      - side: eg
+        label: Tefnakht
+        phase: 1
+        via: [[30.8, 30.9], [31.1, 30.2], [31.0, 29.3]]
+      - side: ku
+        label: Piye
+        phase: 2
+        via: [[31.83, 18.6], [32.9, 21.5], [32.9, 24.2], [32.6, 25.8], [31.3, 27.0], [30.85, 27.7]]
+      - side: ku
+        phase: 3
+        via: [[30.85, 27.9], [30.95, 29.0], [31.25, 29.75]]
+  - title: Shabaqo rules all Egypt
+    date: c. 716–715 BCE
+    when: "-716"
+    borders: "-715"
+    countries: [eg]
+    body:
+      - After Piye withdrew, Tefnakht and then his son Bakenranef (Bocchoris), counted by Manetho as the 24th Dynasty, ruled again at Sais and Memphis. Piye’s brother Shabaqo, who succeeded him about 716, marched north in his first years, defeated Bakenranef and, according to Manetho, burned him alive.
+      - "Shabaqo did not leave the Delta to vassals but ruled Egypt himself as pharaoh, from Memphis as well as Napata. The Kushite 25th Dynasty restored temples across Egypt and revived the art of the Old and Middle Kingdoms, and it soon faced Assyria across the Sinai: a few years later a Kushite king, named Shebitku in an inscription of Sargon II, handed the rebel Yamani of Ashdod over to Assyria."
+    facts:
+      - [Kushite king, Shabaqo (716–702 BCE)]
+      - [Fall of Bakenranef, "about 715 BCE"]
+    markers:
+      - kind: taken
+        side: ku
+        name: Sais
+        date: about 715 BCE
+        text: Shabaqo overthrew Bakenranef, the last king of the 24th Dynasty.
+        lonlat: [30.77, 30.97]
+        lp: l
+      - kind: capital
+        side: ku
+        name: Memphis
+        date: about 715 BCE
+        text: The Kushite pharaohs ruled Egypt from Memphis.
+        lonlat: [31.25, 29.85]
+        lp: l
+    arrows:
+      - side: ku
+        label: Shabaqo
+        via: [[32.6, 25.8], [31.3, 27.2], [31.1, 29.0], [31.0, 30.2], [30.8, 30.9]]

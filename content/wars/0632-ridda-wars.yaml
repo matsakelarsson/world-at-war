@@ -1,0 +1,125 @@
+id: ridda-wars
+name: Ridda wars
+start: "632"
+end: "633"
+tier: B
+summary: The campaigns of the first caliph, Abu Bakr, against the Arab tribes that broke away from Medina after Muhammad’s death in 632, called in Muslim tradition the wars of the ridda, “apostasy”. Some tribes refused to keep paying the alms tax, and others followed leaders who claimed to be prophets, among them Tulayha of the Banu Asad and Musaylima of the Banu Hanifa in al-Yamama. Abu Bakr’s armies, led above all by Khalid ibn al-Walid, defeated Tulayha at Buzakha and Musaylima, after very heavy fighting, at Aqraba in al-Yamama. Other columns subdued Bahrayn, Oman, Mahra, Yemen and Hadramawt. By 633 all of Arabia was under the caliphate for the first time, and the united tribes turned to the conquest of Iraq and Syria.
+countries: [sa, ye, om, ae, bh, qa, kw]
+sides:
+  - id: rsh
+    name: Rashidun Caliphate
+    polities: [rashidun]
+    ink: green
+    moves: Moves of the caliph’s armies
+    success: Success of the caliphate
+  - id: tri
+    name: Tribes and rival prophets
+    polities: []
+    ink: slate
+    moves: Tribal moves
+    success: Tribal success
+notes:
+  - The wars are known from Muslim traditions collected by Sayf ibn Umar, al-Waqidi and al-Tabari. Many tribes had never fully submitted to Medina, and modern historians see the wars as much as a first conquest of Arabia as a suppression of revolts. The dates of individual campaigns are uncertain.
+sources:
+  - title: Ridda wars (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ridda_wars
+  - title: Battle of al-Yamama (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_al-Yamama
+  - title: Battle of Buzakha (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Buzakha
+  - title: Musaylimah (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Musaylimah
+  - title: Elias S. Shoufani, Al-Riddah and the Muslim Conquest of Arabia (University of Toronto Press, 1973)
+  - title: Fred M. Donner, The Early Islamic Conquests (Princeton University Press, 1981)
+steps:
+  - title: Medina and Buzakha
+    date: 632
+    when: "632-06"
+    borders: "632-09"
+    countries: [sa]
+    body:
+      - "Muhammad died in Medina in June 632, and Abu Bakr was chosen as his successor, caliph. Many tribes held that their agreements had been with Muhammad himself. Some, near Medina, refused to pay the alms tax and threatened the town, but were driven off. In the Najd, Tulayha ibn Khuwaylid had won over the Banu Asad and many of the Ghatafan and Tayy, and in al-Yamama, east of the Najd, Musaylima led the large settled tribe of the Banu Hanifa. In Yemen, al-Aswad al-Ansi, another claimant to prophecy, had been killed shortly before Muhammad’s death, but the country was in turmoil."
+      - "Abu Bakr sent the army of Usama ibn Zayd on a raid to the Syrian frontier as Muhammad had planned, then divided his forces into several corps. Khalid ibn al-Walid defeated Tulayha at Buzakha in September 632; Tulayha fled to Syria and later became a Muslim. Khalid then turned against the Banu Tamim, where the killing of their chief Malik ibn Nuwayra caused a quarrel in Medina."
+    facts:
+      - [Death of Muhammad, "June 632, Medina"]
+      - [First caliph, "Abu Bakr (632–634)"]
+      - [Battle of Buzakha, "September 632, victory of Khalid ibn al-Walid"]
+    markers:
+      - kind: event
+        side: rsh
+        name: Medina
+        date: June 632
+        text: Abu Bakr was chosen caliph after Muhammad’s death and organised the campaigns from here.
+        lonlat: [39.61, 24.47]
+        lp: l
+      - kind: battle
+        side: rsh
+        name: Battle of Buzakha
+        date: September 632
+        text: Khalid defeated the forces of Tulayha at a well in the Najd; the site is approximate.
+        lonlat: [41.9, 26.8]
+    arrows:
+      - side: rsh
+        label: Khalid ibn al-Walid
+        via: [[39.65, 24.5], [40.6, 25.6], [41.8, 26.75]]
+  - title: Al-Yamama and the conquest of Arabia
+    date: 632–633
+    when: "632-12"
+    borders: "633-06"
+    countries: [sa, ye, om, ae, bh]
+    body:
+      - "Musaylima had already beaten two of the caliph’s armies. Late in 632 Khalid marched against him with a reinforced army and met the Banu Hanifa at Aqraba in al-Yamama. In one of the hardest battles of early Islam, the Muslims broke into a walled garden where Musaylima had taken refuge, later called the “garden of death”, and killed him. Many of those who knew the Qur’an by heart fell in the battle, which tradition gives as a reason for collecting it in writing."
+      - "Other armies went to the east and south. Al-Ala ibn al-Hadrami subdued the tribes of Bahrayn, on the Gulf coast; at Dibba in Oman, Hudhayfa, Arfaja and Ikrima defeated Laqit ibn Malik; and in Yemen and Hadramawt al-Muhajir ibn Abi Umayya and Ikrima retook Sanaa and besieged the Kinda in the fortress of al-Nujayr until their leader al-Ash’ath ibn Qays surrendered early in 633."
+    facts:
+      - [Battle of al-Yamama, "December 632 or early 633, Musaylima killed"]
+      - [Battle of Dibba, "632 or 633"]
+      - [Surrender of al-Nujayr, "early 633"]
+    markers:
+      - kind: battle
+        side: rsh
+        name: Battle of al-Yamama
+        date: December 632
+        text: The forces of the Banu Hanifa were defeated at Aqraba, north-west of today’s Riyadh, and Musaylima was killed.
+        lonlat: [46.45, 24.9]
+      - kind: battle
+        side: rsh
+        name: Bahrayn
+        date: "633"
+        text: Al-Ala ibn al-Hadrami defeated the rebels of Bahrayn, led by al-Hutam of the Bakr ibn Wa’il, in a night attack in the oasis of al-Hasa.
+        lonlat: [49.6, 25.4]
+      - kind: battle
+        side: rsh
+        name: Battle of Dibba
+        date: 632 or 633
+        text: The caliph’s commanders defeated Laqit ibn Malik, called Dhu al-Taj, on the coast of Oman.
+        lonlat: [56.27, 25.62]
+      - kind: taken
+        side: rsh
+        name: Sanaa
+        date: "632"
+        text: The caliph’s forces and local allies retook the town from Qays ibn Makshuh.
+        lonlat: [44.2, 15.35]
+        lp: l
+      - kind: siege
+        side: rsh
+        name: Siege of al-Nujayr
+        date: early 633
+        text: The Kinda held out in this fortress of Hadramawt until al-Ash’ath ibn Qays surrendered; the site is approximate.
+        lonlat: [48.98, 15.95]
+    arrows:
+      - side: rsh
+        label: Khalid
+        phase: 1
+        via: [[41.9, 26.8], [44.0, 26.0], [46.4, 24.95]]
+      - side: rsh
+        label: Al-Ala ibn al-Hadrami
+        phase: 1
+        via: [[39.7, 24.5], [43.0, 25.0], [47.0, 25.4], [49.5, 25.4]]
+      - side: rsh
+        label: Ikrima
+        phase: 2
+        via: [[46.5, 24.8], [50.5, 23.5], [54.0, 24.2], [56.1, 25.5]]
+      - side: rsh
+        label: Al-Muhajir
+        phase: 2
+        via: [[39.8, 21.5], [42.5, 18.5], [44.1, 15.6]]

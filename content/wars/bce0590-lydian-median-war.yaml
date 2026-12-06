@@ -1,0 +1,71 @@
+id: lydian-median-war
+name: Lydian–Median war
+start: "c. -590"
+end: "-585-05-28"
+tier: B
+summary: "A war between Alyattes of Lydia and Cyaxares of Media for central Anatolia, after Media had conquered the Assyrian lands in the north and advanced west through Armenia and Cappadocia. According to Herodotus it began when Alyattes refused to hand over a band of Scythians who had fled to him from Cyaxares, and it lasted five years without a decision. In the sixth year, during a battle, the day turned to night: a total eclipse of the sun, which Herodotus says Thales of Miletus had predicted and which astronomers date to 28 May 585 BCE. Both armies stopped fighting, and with the kings of Cilicia and Babylon as mediators the two kings made peace, fixing the border on the Halys river and sealing it with a marriage."
+countries: [tr]
+sides:
+  - id: lyd
+    name: Lydia
+    polities: [lydia]
+    ink: orange
+    moves: Lydian moves
+    success: Lydian success
+  - id: med
+    name: Media
+    polities: [media]
+    ink: olive
+    moves: Median moves
+    success: Median success
+notes:
+  - The only account of the war is Herodotus (Histories 1.73–74), written more than a century later. The date of the battle comes from the eclipse; the identification with the eclipse of 28 May 585 BCE is generally accepted but not certain. Herodotus calls the Babylonian mediator Labynetus, a name he also uses for Nabonidus; at the time the king of Babylon was Nebuchadnezzar II.
+sources:
+  - title: Battle of the Eclipse (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Eclipse
+  - title: Alyattes (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Alyattes
+  - title: "Herodotus, Histories 1.73–74 (Perseus Digital Library)"
+    url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=1:chapter=74
+  - title: "Muhammad A. Dandamayev and Ilya Gershevitch, Media (Encyclopaedia Iranica)"
+    url: https://www.iranicaonline.org/articles/media/
+steps:
+  - title: The battle of the eclipse
+    date: 590–585 BCE
+    when: "-585"
+    borders: "-585-05-28"
+    countries: [tr]
+    body:
+      - After the fall of Assyria the Medes under Cyaxares pushed west into eastern Anatolia, where Urartu had fallen, and came up against Lydia, the kingdom of western Anatolia ruled from Sardis by Alyattes. Herodotus says that the war began over a band of Scythian hunters who had served Cyaxares, killed one of his household and fled to Sardis; Alyattes refused to give them up. For five years the two kings fought, each winning some battles, and one battle was fought at night.
+      - "In the sixth year, as the armies fought, the sun went dark. Seeing day turned into night, both sides stopped the battle and wanted peace. Syennesis of Cilicia and the king of Babylon arranged it: the Halys river (the Kızılırmak) became the border between the two kingdoms, and Alyattes’ daughter Aryenis married Cyaxares’ son Astyages. The border lasted until Croesus, Alyattes’ son, crossed the Halys against Cyrus the Great about 547."
+    facts:
+      - [Eclipse, "28 May 585 BCE"]
+      - [Peace, "the Halys river as the border"]
+      - [Mediators, "Syennesis of Cilicia and the king of Babylon"]
+    markers:
+      - kind: battle
+        side: none
+        name: Battle of the Eclipse
+        date: 28 May 585 BCE
+        text: A total eclipse of the sun stopped the battle between the Lydians and the Medes. The site is not known; it is usually placed near the Halys, and the marker is approximate.
+        lonlat: [34.10, 39.60]
+      - kind: treaty
+        side: none
+        name: The Halys
+        date: 585 BCE
+        text: The peace made the Halys river (the Kızılırmak) the border between Lydia and Media.
+        lonlat: [33.40, 40.40]
+        lp: l
+      - kind: capital
+        side: lyd
+        name: Sardis
+        date: 585 BCE
+        text: Capital of Alyattes of Lydia.
+        lonlat: [28.04, 38.49]
+    arrows:
+      - side: lyd
+        label: Alyattes
+        via: [[28.2, 38.6], [30.5, 39.1], [32.5, 39.4], [33.9, 39.6]]
+      - side: med
+        label: Cyaxares
+        via: [[41.0, 39.9], [38.0, 39.7], [35.5, 39.6], [34.3, 39.6]]

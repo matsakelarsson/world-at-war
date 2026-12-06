@@ -1,0 +1,125 @@
+id: trajans-parthian-campaign
+name: Trajan’s Parthian campaign
+start: "114"
+end: "117"
+tier: B
+summary: The campaign in which the emperor Trajan carried Roman rule briefly to the Persian Gulf. After the Parthian king Osroes I placed his nephew Parthamasiris on the throne of Armenia without Roman consent, Trajan annexed Armenia in 114, conquered northern Mesopotamia in 115 and in 116 marched down the Tigris, took the Parthian capital Ctesiphon and reached the Gulf. Revolts then broke out behind him in the conquered cities, while the Jews of the eastern provinces rose in the Kitos War. Trajan crowned a Parthian prince as client king, failed to take Hatra and fell ill; he died in Cilicia in August 117. His successor Hadrian gave up the new provinces beyond the Euphrates.
+countries: [tr, am, iq, sy, kw, ir]
+sides:
+  - id: rom
+    name: Roman Empire
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: par
+    name: Parthian Empire and Armenia
+    polities: [parthian-empire, ancient-armenia]
+    ink: olive
+    moves: Parthian moves
+    success: Parthian success
+notes:
+  - The main source is the abridgement of Cassius Dio, book 68; the order of events in 115 and 116, and whether a province of Assyria was ever created, are debated.
+sources:
+  - title: Trajan's Parthian campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Trajan%27s_Parthian_campaign
+  - title: Charax Spasinu (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Charax_Spasinu
+  - title: Parthamaspates of Parthia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Parthamaspates_of_Parthia
+  - title: "Julian Bennett, Trajan: Optimus Princeps (2nd ed., Routledge, 2001)"
+  - title: Rose Mary Sheldon, Rome’s Wars in Parthia (Vallentine Mitchell, 2010)
+steps:
+  - title: Armenia, Mesopotamia and the Gulf
+    date: 114–116
+    when: "114"
+    borders: "116"
+    countries: [tr, am, iq, kw]
+    body:
+      - "Trajan left Rome in 113 and gathered a large army in Syria. In 114 he marched into Armenia; at Elegeia Parthamasiris laid his crown at the emperor’s feet expecting to receive it back, but Trajan declared Armenia a Roman province, and the prince was killed soon after on his way home. In 115 the Romans took northern Mesopotamia with Nisibis and Batnae, and Abgar VII of Osroene submitted at Edessa. That winter Trajan barely survived a great earthquake at Antioch."
+      - "In 116 Trajan crossed the Tigris into Adiabene, then marched south through Babylonia. Ctesiphon fell without much resistance, and Osroes’s daughter and his golden throne were captured. Trajan sailed down the Tigris to the Gulf, where Athambelos, king of Characene, submitted at Charax Spasinu; according to Dio, watching a ship leave for India, he said he would have gone there too if he were younger."
+    facts:
+      - [Province of Armenia, "114"]
+      - [Ctesiphon taken, "116"]
+      - [Parthian king, "Osroes I"]
+    markers:
+      - kind: event
+        side: rom
+        name: Elegeia
+        date: "114"
+        text: Parthamasiris surrendered his crown to Trajan, who annexed Armenia.
+        lonlat: [41.1, 39.95]
+      - kind: taken
+        side: rom
+        name: Nisibis
+        date: "115"
+        text: The Romans took the main city of northern Mesopotamia, which became part of a new province.
+        lonlat: [41.22, 37.07]
+      - kind: taken
+        side: rom
+        name: Ctesiphon
+        date: "116"
+        text: The Parthian winter capital fell, and Trajan took the title Parthicus.
+        lonlat: [44.58, 33.09]
+      - kind: event
+        side: rom
+        name: Charax Spasinu
+        date: "116"
+        text: The king of Characene, at the head of the Gulf, submitted to Trajan.
+        lonlat: [47.8, 30.75]
+    arrows:
+      - side: rom
+        label: Trajan, 114
+        phase: 1
+        via: [[38.3, 38.4], [39.5, 39.6], [41.0, 39.95]]
+      - side: rom
+        label: "115"
+        phase: 2
+        via: [[38.8, 37.2], [40.0, 37.2], [41.15, 37.1]]
+      - side: rom
+        label: "116"
+        phase: 3
+        via: [[42.2, 36.9], [43.4, 35.8], [44.2, 34.2], [44.55, 33.2], [46.3, 31.8], [47.75, 30.8]]
+  - title: Revolts and Hatra
+    date: 116–117
+    when: "116"
+    borders: "117-08"
+    countries: [iq, tr, sy]
+    body:
+      - "While Trajan was in the south, the conquered cities rose with the help of Parthian forces. One Roman army was destroyed and its commander killed; Lusius Quietus retook Nisibis and sacked Edessa, and other generals burned Seleucia on the Tigris. At Ctesiphon Trajan crowned Osroes’s son Parthamaspates as a client king to hold southern Mesopotamia for Rome."
+      - "In 117 Trajan laid siege to Hatra, an Arab city in the desert west of the Tigris, but the heat, flies and a lack of water forced him back. He fell ill, set out for Rome and died at Selinus in Cilicia in August 117. Hadrian withdrew from Mesopotamia and Adiabene, Parthamaspates was soon driven out, and Armenia became a client kingdom again."
+    facts:
+      - [Siege of Hatra, "117, Roman failure"]
+      - [Death of Trajan, "August 117, Selinus"]
+      - [Outcome, "the conquests east of the Euphrates given up by Hadrian"]
+    markers:
+      - kind: taken
+        side: rom
+        name: Edessa
+        date: "116"
+        text: Lusius Quietus sacked the rebellious city.
+        lonlat: [38.79, 37.16]
+      - kind: taken
+        side: rom
+        name: Seleucia on the Tigris
+        date: "116"
+        text: The great Greek city, which had joined the revolt, was taken and burned.
+        lonlat: [44.52, 33.1]
+        lp: l
+      - kind: event
+        side: rom
+        name: Ctesiphon
+        date: "116"
+        text: Trajan crowned Parthamaspates king of the Parthians.
+        lonlat: [44.58, 33.09]
+      - kind: siege
+        side: par
+        name: Siege of Hatra
+        date: "117"
+        text: The walls of the desert city held, and Trajan himself was nearly hit by an arrow.
+        lonlat: [42.72, 35.59]
+      - kind: event
+        name: Selinus
+        date: August 117
+        text: Trajan died here on his way back to Rome.
+        lonlat: [32.3, 36.27]

@@ -1,0 +1,134 @@
+id: antonys-parthian-war
+name: Antony’s Parthian War
+start: "-40"
+end: "-33"
+tier: B
+summary: The war between Rome and Parthia in the years when Mark Antony ruled the Roman East. In 40 BCE a Parthian army under the king’s son Pacorus and the Roman renegade Quintus Labienus overran Syria, much of Asia Minor and Judea, where they made the Hasmonean Antigonus II king. Antony’s general Publius Ventidius Bassus drove them back in 39 BCE and in 38 BCE defeated and killed Pacorus at Mount Gindarus, and Herod, named king of Judea by the Roman Senate, took Jerusalem in 37 BCE. In 36 BCE Antony invaded Media Atropatene with about 100,000 men, lost his siege train and failed before Phraaspa, and lost tens of thousands of men on the retreat through Armenia. In 34 BCE he seized the Armenian king Artavasdes II, whom he blamed for the defeat. The coming war with Octavian ended his plans in the East.
+countries: [sy, tr, lb, il, ps, jo, am, ir]
+sides:
+  - id: rom
+    name: Roman Republic and Herod
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: par
+    name: Parthian Empire and Antigonus II
+    polities: [parthian-empire, hasmonean]
+    ink: olive
+    moves: Parthian moves
+    success: Parthian success
+notes:
+  - The main sources are Plutarch’s Life of Antony, Cassius Dio and, for Judea, Josephus. Plutarch puts Antony’s losses in 36 BCE at 20,000 foot and 4,000 horse. The site of Phraaspa, the capital of Atropatene, is unknown.
+sources:
+  - title: Roman–Parthian Wars (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Roman%E2%80%93Parthian_Wars
+  - title: Publius Ventidius Bassus (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Publius_Ventidius_Bassus
+  - title: Battle of Mount Gindarus (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Mount_Gindarus
+  - title: Antony's Atropatene campaign (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Antony%27s_Atropatene_campaign
+  - title: Rose Mary Sheldon, Rome’s Wars in Parthia (Vallentine Mitchell, 2010)
+steps:
+  - title: Pacorus and Labienus
+    date: 40–37 BCE
+    when: "-40"
+    borders: "-40"
+    countries: [sy, tr, lb, il, ps]
+    body:
+      - "While the Romans fought their civil wars, Quintus Labienus, sent by the murderers of Caesar to seek Parthian help, stayed at the Parthian court. Early in 40 BCE he and Pacorus, son of King Orodes II, invaded Syria and killed its governor, Decidius Saxa. Labienus overran Cilicia and much of Asia Minor as far as Caria, while Pacorus took the cities of Syria and Phoenicia except Tyre. In Judea the Parthians made Antigonus II, the son of Aristobulus II, king; his uncle Hyrcanus II was mutilated so that he could no longer serve as high priest, and Herod fled to Rome."
+      - "In 39 BCE Ventidius defeated Labienus at the Cilician Gates and the Parthian general Pharnapates at the Amanus pass, and Labienus was caught and killed. In 38 BCE Pacorus invaded again and was killed at Mount Gindarus, north-east of Antioch. Herod, named king by the Senate, landed at Ptolemais and with Roman help took Jerusalem in 37 BCE after a siege of several months; Antigonus was executed at Antioch, ending the Hasmonean dynasty."
+    facts:
+      - [Parthian invasion, "40 BCE"]
+      - [Battle of Mount Gindarus, "38 BCE, Roman victory, Pacorus killed"]
+      - [Siege of Jerusalem, "37 BCE, Herod and Sosius"]
+    markers:
+      - kind: taken
+        side: par
+        name: Jerusalem
+        date: 40 BCE
+        text: The Parthians installed Antigonus II and carried off Hyrcanus II.
+        lonlat: [35.235, 31.778]
+      - kind: held
+        side: rom
+        name: Tyre
+        date: 40 BCE
+        text: The only city of the coast that held out against Pacorus.
+        lonlat: [35.2, 33.27]
+        lp: l
+      - kind: battle
+        side: rom
+        name: Cilician Gates
+        date: 39 BCE
+        text: Ventidius beat Labienus’s army in the Taurus; Labienus fled and was later caught and killed in Cilicia.
+        lonlat: [34.78, 37.28]
+      - kind: battle
+        side: rom
+        name: Amanus pass
+        date: 39 BCE
+        text: Ventidius’s legate Pompaedius Silo defeated and killed Pharnapates.
+        lonlat: [36.4, 36.95]
+        lp: t
+      - kind: battle
+        side: rom
+        name: Battle of Mount Gindarus
+        date: 38 BCE
+        text: The Parthian cavalry attacked uphill against the fortified Roman camp, and Pacorus fell in the fighting.
+        lonlat: [36.75, 36.4]
+      - kind: siege
+        side: rom
+        name: Siege of Jerusalem
+        date: 37 BCE
+        text: Herod and the Roman governor Gaius Sosius took the city after a siege of about five months.
+        lonlat: [35.235, 31.75]
+        lp: b
+    arrows:
+      - side: par
+        label: Pacorus
+        phase: 1
+        via: [[38.0, 36.4], [36.9, 35.8], [36.3, 34.6], [35.8, 33.2], [35.3, 31.85]]
+      - side: par
+        label: Labienus
+        phase: 1
+        via: [[36.6, 36.6], [35.2, 37.0], [33.5, 37.4], [30.5, 37.6], [28.2, 37.4]]
+  - title: Phraaspa and Armenia
+    date: 36–33 BCE
+    when: "-36"
+    borders: "-36"
+    countries: [tr, am, ir, az]
+    body:
+      - "Antony gathered about sixteen legions and allied troops, perhaps 100,000 men, and in 36 BCE marched from Zeugma north through Armenia, whose king Artavasdes II joined him, into Media Atropatene, to strike at the new Parthian king Phraates IV. He left his slow siege train behind under Oppius Statianus; the Parthians and the Medes destroyed it with the two legions guarding it, and Artavasdes went home. Without engines Antony could not take Phraaspa."
+      - "In October he began a retreat of 27 days through the mountains, harried by Parthian horse archers and short of food, and reached Armenia in winter with heavy losses. Antony blamed Artavasdes; in 34 BCE he lured him into his camp, took him prisoner to Alexandria and occupied Armenia. He made an alliance with the king of Media Atropatene, but in 33 BCE he withdrew his troops for the war with Octavian, and the Parthians and their candidate retook Armenia."
+    facts:
+      - [Antony’s army, "about 16 legions and allies"]
+      - [Losses on the retreat, "about 24,000 men (Plutarch)"]
+      - [Capture of Artavasdes II, "34 BCE"]
+    markers:
+      - kind: event
+        side: par
+        name: Loss of the siege train
+        date: 36 BCE
+        text: Phraates’s cavalry destroyed the convoy of Oppius Statianus with its siege engines; the exact place is not known.
+        lonlat: [45.6, 38.4]
+        lp: l
+      - kind: siege
+        side: par
+        name: Siege of Phraaspa
+        date: 36 BCE
+        text: The Atropatenian capital held out; its site, probably south of Lake Urmia, has not been found.
+        lonlat: [46.3, 37.0]
+      - kind: taken
+        side: rom
+        name: Artaxata
+        date: 34 BCE
+        text: Antony seized Artavasdes II and occupied Armenia, leaving troops there over the winter.
+        lonlat: [44.55, 39.88]
+    arrows:
+      - side: rom
+        label: Antony
+        phase: 1
+        via: [[37.9, 37.1], [39.5, 38.6], [42.0, 39.5], [44.5, 39.6], [45.8, 38.2], [46.2, 37.15]]
+      - side: rom
+        phase: 2
+        via: [[46.0, 37.2], [45.2, 38.4], [44.7, 39.5]]

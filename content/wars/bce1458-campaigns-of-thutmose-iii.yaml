@@ -1,0 +1,327 @@
+id: campaigns-of-thutmose-iii
+name: Campaigns of Thutmose III
+start: "-1458"
+end: "-1438"
+tier: A
+summary: The campaigns in Canaan and Syria of the Egyptian king Thutmose III, who led his army abroad almost every year after the death of his co-ruler Hatshepsut. In 1457 BCE he marched against a coalition of Canaanite and Syrian rulers led by the king of Kadesh, took the narrow Aruna pass, routed them before Megiddo and took the city after a siege of seven months. Over the next twenty years he subdued the ports of the Lebanese coast and the lands of Kadesh, carried boats overland to cross the Euphrates and raid Mitanni, the power behind the Syrian revolts, fought a Mitannian army near Aleppo and in 1438 BCE took Tunip and the towns around Kadesh. His annals at Karnak, which record sixteen or seventeen campaigns, are the fullest military record of the period; the empire they describe, a network of vassal kings with Egyptian garrisons and hostages, lasted until the Amarna age.
+countries: [eg, il, ps, lb, sy, tr]
+sides:
+  - id: eg
+    name: Egypt
+    polities: [ancient-egypt]
+    ink: gold
+    moves: Egyptian moves
+    success: Egyptian success
+  - id: kd
+    name: Kadesh and its allies
+    polities: [canaanite-coalition, canaan]
+    ink: red
+    moves: Moves of Kadesh and its allies
+    success: Success of Kadesh and its allies
+  - id: mt
+    name: Mitanni
+    polities: [mitanni]
+    ink: purple
+    moves: Mitannian moves
+    success: Mitannian success
+notes:
+  - Dates follow Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000), with Thutmose III’s accession in 1479 BCE; the campaigns are dated in the annals by his regnal years (year 23 is 1457 BCE). Older works place them about 25 years earlier. The battle of Megiddo, on the 21st day of the first month of Shemu in year 23, is usually dated to 16 April 1457 BCE; other readings of the calendar give other days.
+  - Nearly everything is known from Egyptian sources, above all the annals carved at Karnak from the war diary of the scribe Tjaneni, which present every campaign as a victory. Army sizes are modern estimates (about 10,000 men on each side at Megiddo). The sites of Tunip, Niy and Ullaza are not known for certain, and their markers are approximate.
+sources:
+  - title: Thutmose III (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Thutmose_III
+  - title: Battle of Megiddo (15th century BC) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Megiddo_(15th_century_BC)
+  - title: "Donald B. Redford, The Wars in Syria and Palestine of Thutmose III (2003)"
+  - title: "Eric H. Cline and David O’Connor (eds.), Thutmose III: A New Biography (2006)"
+  - title: "Betsy M. Bryan, The 18th Dynasty before the Amarna Period, in Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000)"
+steps:
+  - title: The march to Megiddo
+    date: 1458–1457 BCE
+    when: "-1457"
+    borders: "-1458"
+    countries: [eg, ps, il]
+    body:
+      - For more than twenty years Thutmose III had shared the throne with his aunt and stepmother Hatshepsut, who had commanded little fighting in Asia. Around the time of her death in 1458 BCE the king of Kadesh, a city on the upper Orontes, gathered the rulers of many cities of Canaan and Syria, backed by Mitanni, and brought his army south to Megiddo, the fortress that guarded the road between Egypt and Syria where it crosses the Carmel ridge.
+      - Thutmose mustered his army, perhaps about 10,000 men with chariots, at the border fortress of Tjaru and reached the loyal city of Gaza ten days later. Eleven days more brought him to Yehem, south of the Carmel ridge. From there three roads led to Megiddo. His officers urged him to take one of the two wider roads around the hills, but Thutmose chose the narrow pass of Aruna, where, the annals say, the army had to march “horse after horse and man after man”. The enemy had guarded the other roads, and the Egyptian army came out of the pass unopposed into the Jezreel Valley.
+    facts:
+      - [Tjaru to Gaza, "10 days"]
+      - [Gaza to Yehem, "11 days"]
+      - [Route chosen, "the Aruna pass (Wadi Ara)"]
+    markers:
+      - kind: event
+        side: eg
+        name: Tjaru
+        date: 1458 BCE
+        text: The border fortress on the road from the Delta to Canaan, where the army assembled.
+        lonlat: [32.36, 30.91]
+      - kind: held
+        side: eg
+        name: Gaza
+        date: 1457 BCE
+        text: The city stayed loyal and was the army’s base in southern Canaan.
+        lonlat: [34.46, 31.50]
+        lp: l
+      - kind: event
+        side: eg
+        name: Yehem
+        date: 1457 BCE
+        text: Here Thutmose held his council of war and chose the road through the hills.
+        lonlat: [35.02, 32.40]
+        lp: l
+      - kind: event
+        side: eg
+        name: Aruna pass
+        date: 1457 BCE
+        text: The narrow road through the Carmel ridge (Wadi Ara). The enemy had left it unguarded.
+        lonlat: [35.09, 32.50]
+        lp: t
+      - kind: held
+        side: kd
+        name: Megiddo
+        date: 1457 BCE
+        text: The coalition led by the king of Kadesh gathered at Megiddo and expected the Egyptians by the road from Taanach.
+        lonlat: [35.18, 32.585]
+    arrows:
+      - side: eg
+        label: Thutmose III
+        phase: 1
+        via: [[32.36, 30.91], [33.4, 31.15], [34.46, 31.5]]
+      - side: eg
+        phase: 2
+        via: [[34.5, 31.55], [34.75, 31.95], [35.02, 32.38]]
+      - side: eg
+        phase: 3
+        via: [[35.03, 32.42], [35.09, 32.5], [35.16, 32.57]]
+      - side: kd
+        label: King of Kadesh
+        phase: 1
+        via: [[36.52, 34.56], [36.0, 33.6], [35.5, 32.95], [35.2, 32.62]]
+  - title: The battle and siege of Megiddo
+    date: 1457 BCE
+    when: "-1457"
+    borders: "-1457"
+    countries: [il, ps]
+    body:
+      - Thutmose camped before Megiddo, and the next morning drew up his army in three wings, with himself in the centre, and attacked. The coalition broke at once, and its soldiers fled into the city, whose people pulled the kings of Kadesh and Megiddo up over the walls on knotted clothes. The Egyptians stopped to plunder the camp, taking 924 chariots and 200 suits of armour, and lost the chance to take the city by storm.
+      - Thutmose surrounded Megiddo with a ditch and a wooden wall, and after a siege of seven months the city surrendered; the king of Kadesh had escaped. The city and its people were spared. The rulers of the coalition swore loyalty and sent sons to be brought up at the Egyptian court, and the Egyptians harvested the fields of the Jezreel Valley for themselves. The next year gifts arrived from Assyria, which the annals called tribute.
+    facts:
+      - [Battle of Megiddo, "1457 BCE, Egyptian victory"]
+      - [Siege, "seven months"]
+      - [Booty, "924 chariots, 200 suits of armour, 2,041 mares"]
+    markers:
+      - kind: battle
+        side: eg
+        name: Battle of Megiddo
+        date: 1457 BCE
+        text: The coalition was routed in front of the city and fled inside.
+        lonlat: [35.14, 32.6]
+        lp: l
+      - kind: siege
+        side: eg
+        name: Megiddo
+        date: 1457 BCE
+        text: Besieged for seven months and then surrendered. The king of Kadesh escaped.
+        lonlat: [35.18, 32.585]
+      - kind: event
+        side: kd
+        name: Taanach
+        date: 1457 BCE
+        text: The coalition’s southern wing waited here for an Egyptian army that came by another road.
+        lonlat: [35.22, 32.52]
+        lp: b
+    arrows:
+      - side: eg
+        via: [[35.1, 32.53], [35.13, 32.57], [35.15, 32.6]]
+    areas:
+      - style: gained
+        side: eg
+        label: Jezreel Valley and northern Canaan, won back for Egypt (approximate)
+        polygon: [[34.95, 32.75], [35.3, 33.1], [35.65, 33.2], [35.65, 32.45], [35.3, 32.35], [35.0, 32.45]]
+  - title: The Lebanese coast and Kadesh
+    date: 1451–1449 BCE
+    when: "-1450"
+    borders: "-1450"
+    countries: [lb, sy]
+    body:
+      - The next campaigns were tours to collect tribute, or are lost. In 1451 BCE Thutmose turned north. He took a town garrisoned by Tunip and then Ardata, whose wheat fields were burnt, and he placed garrisons in Djahy, the southern Levant, so that troops and supplies could come by sea.
+      - In 1450 BCE the army landed on the Lebanese coast, marched inland and pillaged the lands of Kadesh, then took Simyra and put down a second revolt in Ardata. In 1449 BCE, after another revolt, Thutmose took the port of Ullaza and the smaller harbours of the coast. From now on he took the sons and brothers of Syrian rulers to Egypt as hostages and had the grain of the region brought to the ports he held, to feed his garrisons and leave the inland cities without means for new revolts.
+    facts:
+      - [Campaigns, "5th to 7th (regnal years 29–31)"]
+      - [Ports taken, "Simyra, Ullaza and the harbours of the coast"]
+    markers:
+      - kind: taken
+        side: eg
+        name: Ardata
+        date: 1451 and 1450 BCE
+        text: Taken and pillaged in 1451 BCE, its fields burnt; it revolted and was taken again the next year.
+        lonlat: [35.89, 34.40]
+        lp: l
+      - kind: taken
+        side: eg
+        name: Simyra
+        date: 1450 BCE
+        text: The port at the mouth of the Eleutheros valley, the gate from the coast to the Orontes.
+        lonlat: [35.97, 34.82]
+        lp: l
+      - kind: taken
+        side: eg
+        name: Ullaza
+        date: 1449 BCE
+        text: A port north of Byblos, taken with the smaller harbours of the coast. Location approximate.
+        lonlat: [35.95, 34.55]
+        lp: l
+      - kind: event
+        side: eg
+        name: Kadesh
+        date: 1450 BCE
+        text: The lands of Kadesh were pillaged; the city itself was not taken.
+        lonlat: [36.52, 34.56]
+      - kind: held
+        side: eg
+        name: Byblos
+        date: 1450–1438 BCE
+        text: The old port, loyal to Egypt, where the army landed and later built its boats.
+        lonlat: [35.65, 34.12]
+        lp: l
+    arrows:
+      - side: eg
+        label: By sea
+        phase: 1
+        via: [[32.4, 31.45], [33.6, 32.6], [35.0, 33.7], [35.6, 34.1]]
+      - side: eg
+        phase: 2
+        via: [[35.7, 34.15], [36.1, 34.3], [36.5, 34.5]]
+      - side: eg
+        phase: 3
+        via: [[36.45, 34.6], [36.2, 34.75], [36.0, 34.8]]
+  - title: Across the Euphrates
+    date: 1447 BCE
+    when: "-1447"
+    borders: "-1447"
+    countries: [lb, sy, tr]
+    body:
+      - With the coast secure, Thutmose struck at Mitanni, the Hurrian kingdom east of the Euphrates whose kings stood behind the Syrian rulers. In 1447 BCE he had boats built at Byblos and carried them on carts overland. He marched north past Kadesh, through the lands of Aleppo and Carchemish, and crossed the Euphrates by boat; Mitannian ships on the river tried in vain to stop him.
+      - The Mitannian king had no army ready, and the Egyptians plundered the towns east of the river while, the annals say, their nobles hid in caves. Thutmose set up a stele beside the one his grandfather Thutmose I had left there half a century earlier. On the way back he hunted elephants in the land of Niy. Babylon, Assyria and the Hittites sent gifts.
+    facts:
+      - [Campaign, "8th (regnal year 33)"]
+      - [Euphrates crossed, "near Carchemish"]
+      - [Elephant hunt, "Niy, on the Orontes"]
+    markers:
+      - kind: event
+        side: eg
+        name: Euphrates crossing
+        date: 1447 BCE
+        text: The boats carried overland from Byblos took the army across the river. Location approximate.
+        lonlat: [38.1, 36.55]
+      - kind: event
+        side: mt
+        name: Carchemish
+        date: 1447 BCE
+        text: The Mitannian-held city on the Euphrates; the Egyptians marched through its lands without taking it.
+        lonlat: [38.01, 36.83]
+        lp: t
+      - kind: event
+        side: mt
+        name: Aleppo
+        date: 1447 BCE
+        text: Aleppo, a vassal of Mitanni, was passed but not taken.
+        lonlat: [37.16, 36.20]
+        lp: l
+      - kind: event
+        side: eg
+        name: Niy
+        date: 1447 BCE
+        text: Thutmose hunted elephants here on his way home. Location approximate.
+        lonlat: [36.4, 35.45]
+        lp: l
+    arrows:
+      - side: eg
+        label: Thutmose III
+        phase: 1
+        via: [[35.7, 34.15], [36.4, 34.7], [36.7, 35.5], [37.2, 36.1], [37.9, 36.5], [38.3, 36.55]]
+      - side: eg
+        label: Raids east of the river
+        phase: 2
+        via: [[38.3, 36.6], [38.9, 36.75], [39.5, 36.8]]
+      - side: eg
+        phase: 3
+        via: [[38.1, 36.45], [37.3, 35.8], [36.45, 35.5]]
+    areas:
+      - style: occupied
+        side: eg
+        label: Raided by the Egyptian army (approximate)
+        polygon: [[38.15, 36.3], [38.15, 37.0], [39.7, 37.0], [39.8, 36.4], [38.9, 36.2]]
+  - title: War with Mitanni in Syria
+    date: 1446–1439 BCE
+    when: "-1445"
+    borders: "-1445"
+    countries: [sy, jo]
+    body:
+      - Thutmose came back almost every year. In 1446 BCE he raided Nukhashshe, the steppe between the Orontes and the Euphrates. In 1445 BCE the king of Mitanni met him with a large army in the land of Aleppo. The annals claim a crushing victory, but list only ten prisoners, and the battle may have been indecisive; the Hittites sent gifts afterwards.
+      - Of the following campaigns little is known beyond the tribute lists. In 1441 BCE Thutmose fought the Shasu, nomads of the lands east and south of Canaan, whose home cannot be fixed more closely.
+    facts:
+      - [Battle in the land of Aleppo, "1445 BCE, claimed as an Egyptian victory"]
+      - [Campaign against the Shasu, "1441 BCE (regnal year 39)"]
+    markers:
+      - kind: battle
+        side: eg
+        name: Land of Aleppo
+        date: 1445 BCE
+        text: Thutmose met a Mitannian army; the annals claim victory but record only ten prisoners. Location approximate.
+        lonlat: [37.0, 36.0]
+      - kind: event
+        side: eg
+        name: Nukhashshe
+        date: 1446 BCE
+        text: A raid into the steppe lands between the Orontes and the Euphrates. Location approximate.
+        lonlat: [37.3, 35.4]
+        lp: r
+    arrows:
+      - side: eg
+        via: [[36.5, 34.6], [36.8, 35.3], [37.0, 35.9]]
+      - side: mt
+        via: [[38.4, 36.6], [37.8, 36.3], [37.1, 36.05]]
+  - title: The last campaign, Tunip and Kadesh
+    date: 1438 BCE
+    when: "-1438"
+    borders: "-1438"
+    countries: [lb, sy]
+    body:
+      - Before 1438 BCE Mitanni had stirred up revolt in the main cities of Syria. Thutmose came up the coast road, put down the rebels of the Arka plain and took Tunip. He then turned on Kadesh again and destroyed three towns around it that held Mitannian garrisons, but he did not take the city.
+      - It was Thutmose III’s last campaign in Asia; in 1430 BCE he campaigned in Nubia as far as the Fourth Cataract. The vassal system he built, local kings bound by oath, with sons held at the Egyptian court and garrisons in the ports, outlived him. His son Amenhotep II fought in Syria again, and under Thutmose IV Egypt made peace with Mitanni, sealed by a royal marriage.
+    facts:
+      - [Campaign, "1438 BCE (regnal year 42)"]
+      - [Tunip, "taken"]
+      - [Kadesh, "not taken"]
+    markers:
+      - kind: taken
+        side: eg
+        name: Arka plain
+        date: 1438 BCE
+        text: The rebels of the Arka plain were put down as the army came north along the coast.
+        lonlat: [36.04, 34.53]
+        lp: l
+      - kind: taken
+        side: eg
+        name: Tunip
+        date: 1438 BCE
+        text: The Syrian city, an ally of Mitanni, was taken. Its site is not known for certain; location approximate.
+        lonlat: [36.4, 35.25]
+      - kind: held
+        side: kd
+        name: Kadesh
+        date: 1438 BCE
+        text: Three towns around Kadesh with Mitannian garrisons were destroyed, but the city held out.
+        lonlat: [36.52, 34.56]
+    arrows:
+      - side: eg
+        label: Thutmose III
+        phase: 1
+        via: [[35.3, 33.0], [35.5, 33.9], [35.9, 34.4], [36.05, 34.53]]
+      - side: eg
+        phase: 2
+        via: [[36.1, 34.6], [36.3, 34.9], [36.4, 35.2]]
+      - side: eg
+        phase: 3
+        via: [[36.42, 35.18], [36.5, 34.9], [36.52, 34.62]]

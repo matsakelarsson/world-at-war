@@ -1,0 +1,77 @@
+id: crassuss-invasion-of-parthia
+name: Crassus’s invasion of Parthia
+start: "-54"
+end: "-53"
+tier: B
+summary: The Roman invasion of the Parthian Empire led by Marcus Licinius Crassus, one of the three men who then dominated Roman politics, which ended in disaster at Carrhae. Crassus, governor of Syria, seized towns across the Euphrates in 54 BCE and in 53 BCE crossed again at Zeugma with seven legions. In the open plain south of Carrhae the Parthian general Surena, with only cavalry, about 1,000 armoured lancers and 9,000 horse archers kept supplied with arrows by a camel train, wore the Roman army down. Crassus’s son Publius was killed, the army retreated to Carrhae, and Crassus was killed when he went to negotiate. Some 20,000 Romans died and 10,000 were taken prisoner. Parthia became Rome’s great rival in the East, and the legions’ eagles lost at Carrhae were returned only in 20 BCE.
+countries: [tr, sy, iq]
+sides:
+  - id: rom
+    name: Roman Republic
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: par
+    name: Parthian Empire
+    polities: [parthian-empire]
+    ink: olive
+    moves: Parthian moves
+    success: Parthian success
+notes:
+  - The main account is Plutarch’s Life of Crassus, which blames an Arab chief, usually identified with Abgar II of Osroene, for leading the Romans into the open plain. The figures for Roman losses come from Plutarch.
+sources:
+  - title: Battle of Carrhae (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Carrhae
+  - title: Marcus Licinius Crassus (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Marcus_Licinius_Crassus
+  - title: Surena (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Surena
+  - title: "Gareth C. Sampson, The Defeat of Rome: Crassus, Carrhae and the Invasion of the East (Pen & Sword, 2008)"
+  - title: Plutarch, Life of Crassus
+steps:
+  - title: Carrhae
+    date: 54–53 BCE
+    when: "-54"
+    borders: "-53"
+    countries: [tr, sy, iq]
+    body:
+      - "Crassus arrived in Syria in 54 BCE looking for a war of conquest. He crossed the Euphrates that summer, took several Greek towns in Mesopotamia and left garrisons there, then wintered in Syria, where he took the treasure of the Temple in Jerusalem. In spring 53 BCE he crossed at Zeugma with about 35,000 legionaries, 4,000 cavalry and 4,000 light troops. He turned down the Armenian king Artavasdes II, who urged him to march through the hills of Armenia, and struck out across the plain towards Seleucia. The Parthian king Orodes II invaded Armenia, while his general Surena faced the Romans."
+      - "Near Carrhae Surena’s horse archers surrounded the Roman square and shot into it hour after hour, while camels brought fresh arrows. Publius Crassus led a charge with his Gallic cavalry, was cut off and killed, and his head was shown to his father. At night the Romans retreated to Carrhae, leaving 4,000 wounded behind. Trying to escape north into the hills, Crassus was forced by his men to accept Surena’s offer of a parley and was killed in a scuffle. Orodes later had Surena put to death."
+    facts:
+      - [Battle of Carrhae, "53 BCE, Parthian victory"]
+      - [Roman losses, "about 20,000 killed and 10,000 captured (Plutarch)"]
+      - [Commanders, "Marcus Licinius Crassus; Surena"]
+    markers:
+      - kind: event
+        side: rom
+        name: Zeugma
+        date: spring 53 BCE
+        text: The Roman army crossed the Euphrates here, at the main crossing between Syria and Mesopotamia.
+        lonlat: [37.87, 37.06]
+        lp: l
+      - kind: battle
+        side: par
+        name: Battle of Carrhae
+        date: 53 BCE
+        text: Surena’s cavalry destroyed the Roman army in the plain south of Carrhae over a day of fighting and the retreat that followed.
+        lonlat: [39.0, 36.75]
+      - kind: event
+        side: par
+        name: Carrhae
+        date: 53 BCE
+        text: The survivors took refuge in the town, today’s Harran. Crassus was killed in a parley as he tried to escape into the hills.
+        lonlat: [39.03, 36.87]
+        lp: t
+    arrows:
+      - side: rom
+        label: Crassus
+        phase: 1
+        via: [[37.9, 37.05], [38.4, 36.95], [38.85, 36.8]]
+      - side: par
+        label: Surena
+        phase: 1
+        via: [[40.4, 36.2], [39.6, 36.5], [39.12, 36.72]]
+      - side: rom
+        phase: 2
+        via: [[38.98, 36.77], [39.02, 36.84]]

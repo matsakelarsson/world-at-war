@@ -1,0 +1,160 @@
+id: maccabean-revolt
+name: Maccabean revolt
+start: "-167"
+end: "-141"
+tier: B
+summary: The Jewish revolt against the Seleucid kingdom that led to an independent Judea under the Hasmonean dynasty. In 167 BCE Antiochus IV Epiphanes, backing a party of Hellenising Jews in Jerusalem, banned Jewish religious practice and dedicated the Temple to Zeus Olympios. The priest Mattathias and his sons rose in revolt; his son Judas, called Maccabeus, defeated several Seleucid armies and in 164 BCE retook and rededicated the Temple, the origin of the festival of Hanukkah. The Seleucids restored religious freedom in 162 BCE but fought on; Judas was killed at Elasa in 160 BCE. His brothers Jonathan and Simon used the Seleucid civil wars to gain power and recognition, and in 141 BCE Simon took the Akra, the last Seleucid fortress in Jerusalem.
+countries: [il, ps, jo]
+sides:
+  - id: mac
+    name: Maccabees
+    polities: [hasmonean]
+    ink: blue
+    moves: Maccabean moves
+    success: Maccabean success
+  - id: sel
+    name: Seleucid kingdom
+    polities: [seleucid-kingdom]
+    ink: gold
+    moves: Seleucid moves
+    success: Seleucid success
+notes:
+  - The main sources are the First and Second Books of Maccabees and Josephus. Their dates follow the Seleucid era, which the two books count from different starting points, so several dates are a year uncertain.
+sources:
+  - title: Maccabean Revolt (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Maccabean_Revolt
+  - title: Hasmonean dynasty (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Hasmonean_dynasty
+  - title: "Bezalel Bar-Kochva, Judas Maccabaeus: The Jewish Struggle against the Seleucids (Cambridge University Press, 1989)"
+  - title: Peter Schäfer, The History of the Jews in the Greco-Roman World (Routledge, 2003)
+steps:
+  - title: From Modein to the rededication of the Temple
+    date: 167–164 BCE
+    when: "-167"
+    borders: "-164"
+    countries: [il, ps]
+    body:
+      - "In 167 BCE Antiochus IV forbade circumcision, the Sabbath and the Jewish dietary laws, and pagan sacrifice was offered in the Temple. At Modein, a village in the hills north-west of Jerusalem, the old priest Mattathias killed a Jew who came forward to sacrifice and the royal officer who demanded it, and fled to the hills with his five sons. After his death his son Judas Maccabeus led the rebels in a guerrilla war."
+      - "Judas defeated Apollonius, the governor of Samaria, and Seron at the pass of Beth Horon, and in 165 BCE he surprised and routed the camp of Gorgias near Emmaus. The regent Lysias, governing in the king’s name while Antiochus campaigned in the east, came south and was checked at Beth Zur. In December 164 BCE Judas took Jerusalem except for the Akra, the Seleucid citadel, cleansed the Temple and rededicated it, an event celebrated since as Hanukkah."
+    facts:
+      - [Decrees of Antiochus IV, "167 BCE"]
+      - [Battle of Emmaus, "165 BCE, Maccabean victory"]
+      - [Rededication of the Temple, "December 164 BCE"]
+    markers:
+      - kind: event
+        side: mac
+        name: Modein
+        date: 167 BCE
+        text: The revolt began in the home village of Mattathias and his sons, the Hasmoneans.
+        lonlat: [35.03, 31.93]
+        lp: l
+      - kind: battle
+        side: mac
+        name: Battle of Beth Horon
+        date: 166 BCE
+        text: Judas ambushed the army of Seron on the steep ascent from the coastal plain to Jerusalem.
+        lonlat: [35.1, 31.88]
+        lp: t
+      - kind: battle
+        side: mac
+        name: Battle of Emmaus
+        date: 165 BCE
+        text: While Gorgias searched the hills for the rebels by night, Judas fell on the Seleucid camp and burned it.
+        lonlat: [34.99, 31.84]
+        lp: l
+      - kind: battle
+        side: mac
+        name: Battle of Beth Zur
+        date: 164 BCE
+        text: Lysias’s advance from the south was halted; he withdrew on news of trouble at the court.
+        lonlat: [35.09, 31.59]
+        lp: l
+      - kind: taken
+        side: mac
+        name: Jerusalem
+        date: December 164 BCE
+        text: The Temple was purified and rededicated, while a Seleucid garrison still held the Akra.
+        lonlat: [35.235, 31.778]
+    arrows:
+      - side: sel
+        label: Gorgias
+        phase: 1
+        via: [[34.75, 31.75], [34.88, 31.81], [34.97, 31.84]]
+      - side: mac
+        label: Judas
+        phase: 1
+        via: [[35.2, 31.9], [35.08, 31.87], [35.0, 31.85]]
+      - side: sel
+        label: Lysias
+        phase: 2
+        via: [[35.0, 31.25], [35.07, 31.45], [35.09, 31.57]]
+  - title: Beth Zechariah, Adasa and Elasa
+    date: 162–160 BCE
+    when: "-162"
+    borders: "-160"
+    countries: [il, ps]
+    body:
+      - "Judas besieged the Akra in 162 BCE. Lysias, now regent for the boy king Antiochus V, came with a large army and war elephants and defeated Judas at Beth Zechariah, where Judas’s brother Eleazar was killed stabbing an elephant from beneath. Lysias besieged Jerusalem but had to hurry back to Antioch to face a rival, and before leaving he withdrew the decrees of 167 BCE, so that the Jews could again live by their own laws."
+      - "The new king, Demetrius I, backed the high priest Alcimus against Judas. In 161 BCE Judas defeated and killed the general Nicanor at Adasa, a day kept for a time as a festival, and sought an alliance with Rome. In 160 BCE Bacchides came with a larger army, and Judas, left with a few hundred men, was killed fighting at Elasa."
+    facts:
+      - [Battle of Beth Zechariah, "162 BCE, Seleucid victory"]
+      - [Battle of Adasa, "161 BCE, Maccabean victory"]
+      - [Battle of Elasa, "160 BCE, Judas killed"]
+    markers:
+      - kind: battle
+        side: sel
+        name: Battle of Beth Zechariah
+        date: 162 BCE
+        text: The Seleucid army, with elephants, broke the Maccabean force south of Bethlehem.
+        lonlat: [35.12, 31.66]
+        lp: l
+      - kind: battle
+        side: mac
+        name: Battle of Adasa
+        date: 161 BCE
+        text: Nicanor, who had threatened to burn the Temple, was killed and his army scattered.
+        lonlat: [35.21, 31.85]
+      - kind: battle
+        side: sel
+        name: Battle of Elasa
+        date: 160 BCE
+        text: Most of Judas’s men deserted before the battle; he fell with those who stayed.
+        lonlat: [35.17, 31.91]
+        lp: t
+    arrows:
+      - side: sel
+        label: Lysias and Antiochus V
+        via: [[35.0, 31.2], [35.08, 31.45], [35.12, 31.64]]
+  - title: Jonathan, Simon and the Akra
+    date: 160–141 BCE
+    when: "-160"
+    borders: "-141-06"
+    countries: [il, ps, jo]
+    body:
+      - "Judas’s brother Jonathan led the survivors from the wilderness and then from Michmash. When rival claimants fought over the Seleucid throne, each bid for his support: Alexander Balas made him high priest in 152 BCE, and he went on to take Joppa and other towns and to rule much of Judea for the Seleucid kings. In 143 BCE the general Diodotus Tryphon lured him to Ptolemais, took him prisoner and later killed him."
+      - "Simon, the last of the brothers, made terms with Demetrius II, who freed Judea from tribute in 142 BCE. In 141 BCE Simon starved out and took the Akra, and in 140 BCE an assembly in Jerusalem made him high priest, commander and leader of the people, with the office passing to his heirs. The Seleucids tried once more under Antiochus VII, who besieged Jerusalem in 134 BCE, but after his death in 129 BCE the Hasmonean state was fully independent."
+    facts:
+      - [Jonathan high priest, "152 BCE"]
+      - [Capture of the Akra, "141 BCE"]
+      - [Simon confirmed as ruler, "140 BCE"]
+    markers:
+      - kind: event
+        side: mac
+        name: Michmash
+        date: from 157 BCE
+        text: Jonathan’s base after a truce with Bacchides, from which he ruled the surrounding country.
+        lonlat: [35.28, 31.87]
+      - kind: taken
+        side: mac
+        name: Joppa
+        date: 147–142 BCE
+        text: Jonathan and Simon took the port, giving Judea an outlet to the sea, and Simon settled Jews there.
+        lonlat: [34.75, 32.05]
+        lp: l
+      - kind: taken
+        side: mac
+        name: The Akra, Jerusalem
+        date: 141 BCE
+        text: The Seleucid garrison in the citadel of Jerusalem surrendered to Simon after a long blockade.
+        lonlat: [35.235, 31.775]
+        lp: b

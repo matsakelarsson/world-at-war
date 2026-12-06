@@ -1,0 +1,371 @@
+# The Near East in the Bronze Age (Wave 17): the polities whose history starts
+# between 3000 and 1200 BCE. Borders in
+# content/borders/events/near-east-bronze-age.yaml (later ones in
+# near-east-iron-age.yaml and near-east-classical.yaml). Dates follow the
+# middle chronology for Mesopotamia, the Levant and Anatolia, and Ian Shaw
+# (ed.), The Oxford History of Ancient Egypt (2000), for Egypt.
+# ancient-egypt, ur, assyria, babylonia, elam, hittites and canaan replace the
+# automatic polities of the same ids and keep their aliases. Colours are
+# placeholders until tools/palette.mjs runs. `umma` holds no land of its own on
+# the map (Lagash, Ur and Umma share the atom of Dhi Qar), but is a side in
+# the wars.
+
+- id: ancient-egypt
+  name: Late Period Egypt
+  names: [["-2686", Early Dynastic Egypt], ["-2160", Old Kingdom of Egypt], ["c. -2040", Theban kingdom], ["-1650", Middle Kingdom of Egypt], ["-1550", Theban kingdom], ["-1069", New Kingdom of Egypt], ["-664", Egypt]]
+  color: "#e1d3ea"
+  ink: gold
+  countries: [eg]
+  aliases: [Ancient Egypt]
+  sources:
+    - title: Ancient Egypt (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Ancient_Egypt
+    - title: "Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000)"
+- id: hyksos
+  name: Hyksos kingdom
+  color: "#ffd3c4"
+  ink: olive
+  countries: [eg]
+  sources:
+    - title: Hyksos (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Hyksos
+    - title: Second Intermediate Period of Egypt (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Second_Intermediate_Period_of_Egypt
+    - title: "Janine Bourriau, The Second Intermediate Period, in Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000)"
+- id: uruk
+  name: Uruk
+  color: "#e3e4c9"
+  ink: purple
+  countries: [iq]
+  sources:
+    - title: Uruk (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Uruk
+    - title: "Marc Van De Mieroop, A History of the Ancient Near East, ca. 3000–323 BC, 3rd ed. (2016)"
+- id: ur
+  name: Third Dynasty of Ur
+  names: [["-2112", Ur]]
+  color: "#d3dbff"
+  ink: blue
+  countries: [iq]
+  aliases: [Ur]
+  sources:
+    - title: Ur (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Ur
+    - title: Third Dynasty of Ur (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Third_Dynasty_of_Ur
+    - title: "Marc Van De Mieroop, A History of the Ancient Near East, ca. 3000–323 BC, 3rd ed. (2016)"
+- id: kish
+  name: Kish
+  color: "#ace0e9"
+  ink: olive
+  countries: [iq]
+  sources:
+    - title: Kish (Sumer) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kish_(Sumer)
+    - title: "Marc Van De Mieroop, A History of the Ancient Near East, ca. 3000–323 BC, 3rd ed. (2016)"
+- id: lagash
+  name: Lagash
+  color: "#d3dbff"
+  ink: teal
+  countries: [iq]
+  sources:
+    - title: Lagash (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Lagash
+    - title: "Marc Van De Mieroop, A History of the Ancient Near East, ca. 3000–323 BC, 3rd ed. (2016)"
+- id: umma
+  name: Umma
+  color: "#ecd8c4"
+  ink: brown
+  countries: [iq]
+  sources:
+    - title: Umma (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Umma
+    - title: "Marc Van De Mieroop, A History of the Ancient Near East, ca. 3000–323 BC, 3rd ed. (2016)"
+- id: eshnunna
+  name: Eshnunna
+  color: "#facbd3"
+  ink: green
+  countries: [iq]
+  sources:
+    - title: Eshnunna (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Eshnunna
+    - title: "Trevor Bryce, The Routledge Handbook of the Peoples and Places of Ancient Western Asia (2009)"
+- id: mari
+  name: Mari
+  color: "#ffd3c4"
+  ink: orange
+  countries: [sy, iq]
+  sources:
+    - title: Mari, Syria (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Mari,_Syria
+    - title: "Trevor Bryce, The Routledge Handbook of the Peoples and Places of Ancient Western Asia (2009)"
+- id: ebla
+  name: Ebla
+  color: "#e9ddbc"
+  ink: brown
+  countries: [sy]
+  sources:
+    - title: Ebla (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Ebla
+    - title: "Paolo Matthiae, Ebla: An Empire Rediscovered (1980)"
+- id: nagar
+  name: Nagar
+  color: "#cee0c1"
+  ink: olive
+  countries: [sy]
+  sources:
+    - title: Tell Brak (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Tell_Brak
+    - title: "Trevor Bryce, The Routledge Handbook of the Peoples and Places of Ancient Western Asia (2009)"
+- id: akkad
+  name: Akkad
+  names: [["c. -2193", Akkadian Empire]]
+  color: "#ace0e9"
+  ink: red
+  countries: [iq, sy]
+  sources:
+    - title: Akkadian Empire (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Akkadian_Empire
+    - title: "Marc Van De Mieroop, A History of the Ancient Near East, ca. 3000–323 BC, 3rd ed. (2016)"
+- id: urkesh
+  name: Urkesh
+  color: "#f8d6ea"
+  ink: purple
+  countries: [sy]
+  sources:
+    - title: Urkesh (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Urkesh
+    - title: "Giorgio Buccellati and Marilyn Kelly-Buccellati, Urkesh: the Hurrian capital (excavation website)"
+      url: https://urkesh.org/
+- id: elam
+  name: Elam
+  color: "#bcdfcc"
+  ink: purple
+  countries: [ir, iq]
+  aliases: [Elam]
+  sources:
+    - title: Elam (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Elam
+    - title: "Daniel T. Potts, The Archaeology of Elam (1999)"
+- id: isin
+  name: Isin
+  color: "#f8d9d8"
+  ink: navy
+  countries: [iq]
+  sources:
+    - title: Isin (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Isin
+    - title: Isin-Larsa period (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Isin-Larsa_period
+    - title: "Marc Van De Mieroop, A History of the Ancient Near East, ca. 3000–323 BC, 3rd ed. (2016)"
+- id: larsa
+  name: Larsa
+  color: "#e8d1b5"
+  ink: magenta
+  countries: [iq]
+  sources:
+    - title: Larsa (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Larsa
+    - title: "Marc Van De Mieroop, A History of the Ancient Near East, ca. 3000–323 BC, 3rd ed. (2016)"
+- id: assyria
+  name: Neo-Assyrian Empire
+  names: [["c. -1808", Assur], ["c. -1776", Kingdom of Upper Mesopotamia], ["c. -1363", Assur], ["-911", Middle Assyrian Empire]]
+  color: "#b8e3e1"
+  ink: red
+  countries: [iq, sy, tr]
+  aliases: [Assyria]
+  sources:
+    - title: Assyria (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Assyria
+    - title: Old Assyrian period (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Old_Assyrian_period
+    - title: Middle Assyrian Empire (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Middle_Assyrian_Empire
+    - title: "Marc Van De Mieroop, A History of the Ancient Near East, ca. 3000–323 BC, 3rd ed. (2016)"
+- id: babylonia
+  name: Neo-Babylonian Empire
+  names: [["-1595", Old Babylonian kingdom], ["-1155", Kassite Babylonia], ["-626", Babylonia]]
+  color: "#d3dbff"
+  ink: blue
+  countries: [iq]
+  aliases: [Babylonia]
+  sources:
+    - title: Babylonia (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Babylonia
+    - title: Old Babylonian Empire (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Old_Babylonian_Empire
+    - title: Kassite dynasty (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kassite_dynasty
+    - title: "Marc Van De Mieroop, A History of the Ancient Near East, ca. 3000–323 BC, 3rd ed. (2016)"
+- id: dilmun
+  name: Dilmun
+  color: "#e2dcfd"
+  ink: green
+  countries: [bh]
+  sources:
+    - title: Dilmun (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Dilmun
+    - title: "Harriet Crawford, Dilmun and its Gulf Neighbours (1998)"
+- id: qatna
+  name: Qatna
+  color: "#d1dab9"
+  ink: teal
+  countries: [sy]
+  sources:
+    - title: Qatna (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Qatna
+    - title: "Trevor Bryce, The Routledge Handbook of the Peoples and Places of Ancient Western Asia (2009)"
+- id: canaan
+  name: Canaanite city-states
+  color: "#b6eade"
+  ink: purple
+  countries: [il, ps, lb, jo, sy]
+  aliases: [Canaan]
+  # A grouping, like italian-communes: the many small city-states of the
+  # southern Levant (Hazor, Megiddo, Shechem, Byblos, Sidon …) while no
+  # greater power ruled them.
+  sources:
+    - title: Canaan (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Canaan
+    - title: "Amihai Mazar, Archaeology of the Land of the Bible, 10,000–586 B.C.E. (1990)"
+- id: ugarit
+  name: Ugarit
+  color: "#ded6b4"
+  ink: blue
+  countries: [sy]
+  sources:
+    - title: Ugarit (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Ugarit
+    - title: "Trevor Bryce, The Routledge Handbook of the Peoples and Places of Ancient Western Asia (2009)"
+- id: yamhad
+  name: Yamhad
+  color: "#cfe5c8"
+  ink: green
+  countries: [sy, tr]
+  sources:
+    - title: Yamhad (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Yamhad
+    - title: "Trevor Bryce, The Routledge Handbook of the Peoples and Places of Ancient Western Asia (2009)"
+- id: kanesh
+  name: Kanesh
+  color: "#f5dccc"
+  ink: orange
+  countries: [tr]
+  sources:
+    - title: Kültepe (Wikipedia)
+      url: https://en.wikipedia.org/wiki/K%C3%BCltepe
+    - title: "Trevor Bryce, The Kingdom of the Hittites, new ed. (2005)"
+- id: sealand
+  name: Sealand
+  color: "#eedfc8"
+  ink: teal
+  countries: [iq, kw]
+  sources:
+    - title: First Sealand dynasty (Wikipedia)
+      url: https://en.wikipedia.org/wiki/First_Sealand_dynasty
+    - title: "Odette Boivin, The First Dynasty of the Sealand in Mesopotamia (2018)"
+- id: hana
+  name: Hana
+  color: "#ace0e9"
+  ink: brown
+  countries: [sy]
+  sources:
+    - title: Kingdom of Ḫana (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kingdom_of_%E1%B8%AAana
+    - title: "Giorgio Buccellati, The Kingdom and Period of Khana (1988)"
+      url: https://urkesh.org/EL-TQ/Buccellati_1988_Kingdom_and_Period_of_Khana_Part_1.pdf
+- id: wilusa
+  name: Wilusa
+  color: "#f3d7f0"
+  ink: blue
+  countries: [tr]
+  sources:
+    - title: Wilusa (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Wilusa
+    - title: "Trevor Bryce, The Trojans and their Neighbours (2006)"
+- id: hittites
+  name: Hittite Empire
+  names: [["c. -1400", Hittite Old Kingdom]]
+  color: "#f4d7c0"
+  ink: magenta
+  countries: [tr, sy]
+  aliases: [Hittites]
+  sources:
+    - title: Hittites (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Hittites
+    - title: "Trevor Bryce, The Kingdom of the Hittites, new ed. (2005)"
+- id: arzawa
+  name: Arzawa
+  color: "#f8cbdb"
+  ink: green
+  countries: [tr]
+  sources:
+    - title: Arzawa (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Arzawa
+    - title: "Trevor Bryce, The Kingdom of the Hittites, new ed. (2005)"
+- id: mitanni
+  name: Hanigalbat
+  names: [["c. -1340", Mitanni]]
+  color: "#ffcdcd"
+  ink: teal
+  countries: [sy, tr, iq]
+  sources:
+    - title: Mitanni (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Mitanni
+    - title: "Trevor Bryce, The Routledge Handbook of the Peoples and Places of Ancient Western Asia (2009)"
+- id: kizzuwatna
+  name: Kizzuwatna
+  color: "#d6e7d1"
+  ink: olive
+  countries: [tr]
+  sources:
+    - title: Kizzuwatna (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Kizzuwatna
+    - title: "Trevor Bryce, The Kingdom of the Hittites, new ed. (2005)"
+- id: alashiya
+  name: Alashiya
+  color: "#eedfc8"
+  ink: teal
+  countries: [cy]
+  sources:
+    - title: Alashiya (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Alashiya
+    - title: "A. Bernard Knapp, The Archaeology of Cyprus (2013)"
+- id: amurru
+  name: Amurru
+  color: "#b6eade"
+  ink: orange
+  countries: [sy, lb]
+  sources:
+    - title: Amurru kingdom (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Amurru_kingdom
+    - title: "Trevor Bryce, The Routledge Handbook of the Peoples and Places of Ancient Western Asia (2009)"
+- id: mira
+  name: Mira
+  color: "#dae7c7"
+  ink: green
+  countries: [tr]
+  sources:
+    - title: Mira (kingdom) (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Mira_(kingdom)
+    - title: "J. David Hawkins, Tarkasnawa, King of Mira, Anatolian Studies 48 (1998)"
+- id: seha-river-land
+  name: Seha River Land
+  color: "#f8cbdb"
+  ink: olive
+  countries: [tr]
+  sources:
+    - title: Seha River Land (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Seha_River_Land
+    - title: "Trevor Bryce, The Kingdom of the Hittites, new ed. (2005)"
+- id: herakleopolis
+  name: Herakleopolitan kingdom
+  color: "#f7dcc3"
+  ink: olive
+  countries: [eg]
+  # The 9th and 10th Dynasties, kings of Lower and Middle Egypt from
+  # Herakleopolis in the First Intermediate Period (c. 2160–2025 BCE).
+  sources:
+    - title: First Intermediate Period of Egypt (Wikipedia)
+      url: https://en.wikipedia.org/wiki/First_Intermediate_Period_of_Egypt
+    - title: "Stephan Seidlmayer, The First Intermediate Period, in Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000)"

@@ -1,0 +1,138 @@
+id: syrian-wars-of-suppiluliuma-i
+name: Syrian wars of Suppiluliuma I
+start: "c. -1345"
+end: "c. -1327"
+tier: B
+summary: The wars in which the Hittite king Suppiluliuma I broke the kingdom of Mitanni and took northern Syria. In the “One-Year War” he crossed the upper Euphrates, plundered the Mitannian capital Washukanni and then subdued Mitanni’s Syrian vassals, Aleppo, Mukish, Niya, Qatna and Nukhashshe, and drew Ugarit and Kadesh to his side, while Egypt under Akhenaten did nothing. Years later, in the “Six-Year War”, his sons fought off Mitannian counter-attacks, and Suppiluliuma besieged and took Carchemish, the last Mitannian stronghold west of the river, around 1327 BCE. While he was there his generals raided the Egyptian lands of Amqa, and the widowed queen of Egypt asked him for a son to marry; the prince he sent, Zannanza, was killed on the way. Suppiluliuma made his sons kings of Aleppo and Carchemish and set Tushratta’s son Shattiwaza on what was left of Mitanni as a Hittite vassal, while Assyria took its eastern lands.
+countries: [tr, sy, lb]
+sides:
+  - id: ht
+    name: Hittites
+    polities: [hittites]
+    ink: navy
+    moves: Hittite moves
+    success: Hittite success
+  - id: mt
+    name: Mitanni
+    polities: [mitanni]
+    ink: purple
+    moves: Mitannian moves
+    success: Mitannian success
+  - id: eg
+    name: Egypt
+    polities: [ancient-egypt]
+    ink: gold
+    moves: Egyptian moves
+    success: Egyptian success
+notes:
+  - Dates are approximate; they follow the Hittite dates of Trevor Bryce (Suppiluliuma I c. 1350–1322 BCE) and the Egyptian dates of Ian Shaw’s Oxford History of Ancient Egypt (2000), by which Tutankhamun died in 1327 BCE. Whether the widowed queen was Tutankhamun’s widow Ankhesenamun or the widow of Akhenaten is debated. The main source is the Deeds of Suppiluliuma written by his son Mursili II, with the treaty between Suppiluliuma and Shattiwaza.
+sources:
+  - title: Suppiluliuma I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Suppiluliuma_I
+  - title: Mitanni (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mitanni
+  - title: Tushratta (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tushratta
+  - title: "Trevor Bryce, The Kingdom of the Hittites, new ed. (2005)"
+  - title: "Amélie Kuhrt, The Ancient Near East, c. 3000–330 BC (1995)"
+steps:
+  - title: The One-Year War
+    date: c. 1345 BCE
+    when: "-1345"
+    borders: "-1345"
+    countries: [tr, sy]
+    body:
+      - Mitanni, the Hurrian kingdom of upper Mesopotamia, had dominated northern Syria for more than a century and had made peace with Egypt. An early Hittite attack failed, and King Tushratta sent part of the booty to the pharaoh. Suppiluliuma made an alliance with Tushratta’s rival Artatama II and prepared a new war.
+      - Answering an appeal from a king of Nukhashshe, he struck across the upper Euphrates, overran Mitanni’s vassal Isuwa and plundered Washukanni; Tushratta would not fight and withdrew. Suppiluliuma then crossed back into Syria and took the kingdoms that had obeyed Mitanni, Aleppo, Mukish with Alalakh, Niya, Qatna and Nukhashshe. Ugarit became his ally, and the king of Kadesh, who came out against him, was taken to Hattusa with his son. Only Carchemish held out for Mitanni.
+    facts:
+      - [Mitannian capital plundered, Washukanni]
+      - [Syrian kingdoms taken, "Aleppo, Mukish, Niya, Qatna, Nukhashshe"]
+    markers:
+      - kind: taken
+        side: ht
+        name: Washukanni
+        date: c. 1345 BCE
+        text: The Mitannian capital was plundered; Tushratta withdrew without battle. Location approximate.
+        lonlat: [40.05, 36.83]
+      - kind: taken
+        side: ht
+        name: Aleppo
+        date: c. 1345 BCE
+        text: Taken from Mitanni with the other kingdoms of northern Syria.
+        lonlat: [37.16, 36.20]
+        lp: l
+      - kind: taken
+        side: ht
+        name: Qatna
+        date: c. 1345 BCE
+        text: The southernmost of the Syrian kingdoms Suppiluliuma took in this campaign.
+        lonlat: [36.86, 34.84]
+      - kind: event
+        side: ht
+        name: Kadesh
+        date: c. 1345 BCE
+        text: Its king came out against the Hittites and was taken to Hattusa; Kadesh passed from Egypt’s sphere to the Hittites.
+        lonlat: [36.52, 34.56]
+        lp: l
+      - kind: held
+        side: mt
+        name: Carchemish
+        date: c. 1345 BCE
+        text: The Mitannian stronghold on the Euphrates held out.
+        lonlat: [38.01, 36.83]
+        lp: t
+    arrows:
+      - side: ht
+        label: Suppiluliuma I
+        phase: 1
+        via: [[34.6, 40.0], [37.0, 39.4], [39.0, 38.7], [40.0, 37.6], [40.05, 36.9]]
+      - side: ht
+        phase: 2
+        via: [[39.9, 36.8], [38.8, 36.5], [37.3, 36.25], [37.0, 35.6], [36.9, 34.9]]
+  - title: Carchemish, Amqa and the end of Mitanni
+    date: c. 1330–1327 BCE
+    when: "-1327"
+    borders: "-1327"
+    countries: [sy, lb, tr]
+    body:
+      - In the following years Tushratta’s forces struck back across the Euphrates, and the war was fought mostly by Suppiluliuma’s son Telipinu, whom he had made king of Aleppo. Egypt attacked Kadesh while the Hittite king was away. Suppiluliuma returned and laid siege to Carchemish, and sent two generals to raid Amqa, the Egyptian-held Beqaa valley.
+      - At the siege a letter arrived from the widowed queen of Egypt, who had no son, asking for a Hittite prince to marry and make king. After sending an envoy to make sure, Suppiluliuma sent his son Zannanza, who was killed on the way. Carchemish fell on the eighth day of the siege, and Suppiluliuma made his son Piyassili (Sharri-Kushuh) its king. Tushratta was murdered by one of his sons, and Assyria and Alshe seized the eastern lands of Mitanni. Shattiwaza, a son of Tushratta, fled to Suppiluliuma, married his daughter and was restored with a Hittite army to a reduced Mitanni, a Hittite vassal later known as Hanigalbat. Prisoners brought from Amqa carried a plague that ravaged the Hittite lands for twenty years and probably killed Suppiluliuma himself.
+    facts:
+      - [Fall of Carchemish, "c. 1327 BCE"]
+      - [Raid on Amqa, "by the generals Lupakki and Tarhunta-zalma"]
+      - [Hittite kings of Syria, "Telipinu at Aleppo, Piyassili at Carchemish"]
+    markers:
+      - kind: siege
+        side: ht
+        name: Carchemish
+        date: c. 1327 BCE
+        text: Taken on the eighth day of the siege; Suppiluliuma’s son Piyassili became its king.
+        lonlat: [38.01, 36.83]
+        lp: t
+      - kind: event
+        side: ht
+        name: Amqa
+        date: c. 1327 BCE
+        text: Hittite generals raided the Egyptian-held Beqaa valley. Prisoners taken here are said to have brought plague to the Hittites.
+        lonlat: [36.0, 33.8]
+        lp: l
+      - kind: event
+        side: eg
+        name: Kadesh
+        date: c. 1330 BCE
+        text: An Egyptian attack on Kadesh while Suppiluliuma was away from Syria.
+        lonlat: [36.52, 34.56]
+        lp: l
+    arrows:
+      - side: ht
+        label: Suppiluliuma I
+        via: [[36.0, 37.6], [37.0, 37.2], [37.95, 36.88]]
+      - side: ht
+        via: [[37.1, 36.1], [36.7, 35.0], [36.2, 34.2], [36.0, 33.85]]
+      - side: eg
+        via: [[35.6, 33.2], [36.1, 33.9], [36.48, 34.5]]
+    areas:
+      - style: gained
+        side: ht
+        label: Hittite Syria (approximate)
+        polygon: [[35.8, 35.6], [35.9, 36.5], [36.6, 37.0], [38.4, 37.0], [38.6, 36.0], [37.5, 35.0], [36.8, 34.3], [36.3, 34.5], [35.9, 35.2]]

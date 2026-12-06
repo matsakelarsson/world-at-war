@@ -1,0 +1,128 @@
+id: expulsion-of-the-hyksos
+name: Expulsion of the Hyksos
+start: "c. -1560"
+end: "c. -1530"
+tier: B
+summary: The war in which the kings of Thebes in Upper Egypt drove out the Hyksos, the dynasty of West Asian origin that ruled the Delta and northern Egypt from Avaris. Seqenenre Tao, whose mummy shows the wounds of a violent death, probably fell fighting them; his successor Kamose sailed north around 1553 BCE, took the Hyksos-held towns of Middle Egypt and intercepted a letter from the Hyksos king Apepi to the ruler of Kush. Ahmose I, founder of the 18th Dynasty, took Heliopolis and the border fortress of Tjaru, cutting Avaris off from Canaan, then captured Avaris after several assaults and took Sharuhen in southern Canaan after a three-year siege, reuniting Egypt and beginning the New Kingdom.
+countries: [eg, ps]
+sides:
+  - id: th
+    name: Thebes (17th and 18th Dynasties)
+    polities: [ancient-egypt]
+    ink: gold
+    moves: Theban moves
+    success: Theban success
+  - id: hy
+    name: Hyksos
+    polities: [hyksos]
+    ink: purple
+    moves: Hyksos moves
+    success: Hyksos success
+notes:
+  - Dates follow Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000), with Kamose c. 1555–1550 and Ahmose I 1550–1525 BCE; Avaris fell by Ahmose’s 18th or 19th year at the latest. The order of Ahmose’s campaigns is uncertain. The sources are Theban, chiefly the stelae of Kamose and the tomb inscription of the soldier Ahmose son of Ebana, with a few dated notes on the back of the Rhind Mathematical Papyrus; the Theban kingdom is shown with the Egypt of the following periods.
+sources:
+  - title: Hyksos (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Hyksos
+  - title: Kamose (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kamose
+  - title: Ahmose I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ahmose_I
+  - title: Seqenenre Tao (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Seqenenre_Tao
+  - title: "Janine Bourriau, The Second Intermediate Period, in Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000)"
+  - title: "Kim Ryholt, The Political Situation in Egypt during the Second Intermediate Period, c. 1800–1550 B.C. (1997)"
+steps:
+  - title: Seqenenre and Kamose
+    date: c. 1560–1550 BCE
+    when: "-1553"
+    borders: "-1553"
+    countries: [eg]
+    body:
+      - In the 16th century BCE Egypt was divided. The Hyksos kings of the 15th Dynasty ruled the Delta and the north from Avaris, and the Theban 17th Dynasty held Upper Egypt, with Kush, the kingdom of Kerma in Nubia, to the south. A later tale tells how the Hyksos king Apepi provoked Seqenenre Tao of Thebes; Seqenenre’s mummy has axe and dagger wounds to the head, and he probably died in battle against the Hyksos.
+      - His successor Kamose complained, in words carved on his stelae, of sitting “united with an Asiatic and a Nubian, each in possession of his slice of Egypt”. In his third year he sailed north, and his Medjay troops took Nefrusy near Cusae, a garrison loyal to the Hyksos. His men captured a messenger carrying a letter from Apepi to the ruler of Kush asking him to attack Thebes from the south, and Kamose sent troops to seize the Bahariya oasis on the desert road. His fleet raided the lands of Avaris, but he did not take the city.
+    facts:
+      - [Kamose’s campaign, "c. 1553 BCE (his third year)"]
+      - [Hyksos king, Apepi]
+    markers:
+      - kind: capital
+        side: th
+        name: Thebes
+        date: c. 1560–1550 BCE
+        text: The capital of the 17th Dynasty, which held Upper Egypt.
+        lonlat: [32.65, 25.70]
+      - kind: taken
+        side: th
+        name: Nefrusy
+        date: c. 1553 BCE
+        text: A garrison loyal to the Hyksos near Cusae, overrun by Kamose’s Medjay troops. Location approximate.
+        lonlat: [30.85, 27.6]
+        lp: l
+      - kind: taken
+        side: th
+        name: Bahariya oasis
+        date: c. 1553 BCE
+        text: Seized to close the desert road between the Hyksos and Kush, after a letter from Apepi was intercepted.
+        lonlat: [28.87, 28.35]
+        lp: l
+      - kind: capital
+        side: hy
+        name: Avaris
+        date: c. 1560–1530 BCE
+        text: The Hyksos capital in the eastern Delta (Tell el-Dab‘a).
+        lonlat: [31.82, 30.79]
+    arrows:
+      - side: th
+        label: Kamose
+        via: [[32.6, 25.8], [31.8, 26.6], [31.1, 27.3], [30.85, 27.6], [30.9, 28.6], [31.2, 29.8], [31.6, 30.6]]
+  - title: Ahmose takes Avaris
+    date: c. 1540–1530 BCE
+    when: "-1532"
+    borders: "-1530"
+    countries: [eg, ps]
+    body:
+      - Ahmose I came to the throne as a child, and his mother Ahhotep held power for him. When he was grown he took up the war. Notes on the back of a mathematical papyrus record that Heliopolis was entered and, three months later, that the “Prince of the South” broke into Tjaru, the fortress on the road to Canaan. Avaris was cut off from help from Asia.
+      - The soldier Ahmose son of Ebana, who fought on the king’s ships, tells of several battles at Avaris before the city was taken and plundered, and of a three-year siege of Sharuhen in southern Canaan, the last Hyksos stronghold. Ahmose then put down revolts in Upper Egypt and campaigned in Nubia. Kings of his dynasty later built palaces on the ruins of Avaris, and Egyptians counted his victory as the start of a new dynasty, the 18th, and of the New Kingdom.
+    facts:
+      - [Avaris taken, "by Ahmose’s 18th or 19th year (c. 1532 BCE)"]
+      - [Siege of Sharuhen, "three years"]
+    markers:
+      - kind: taken
+        side: th
+        name: Heliopolis
+        date: c. 1540 BCE
+        text: Entered by Ahmose’s army before it turned east to the border.
+        lonlat: [31.31, 30.13]
+        lp: l
+      - kind: taken
+        side: th
+        name: Tjaru
+        date: c. 1540 BCE
+        text: The border fortress on the road to Canaan; its capture cut Avaris off from Asia.
+        lonlat: [32.36, 30.91]
+      - kind: taken
+        side: th
+        name: Avaris
+        date: c. 1532 BCE
+        text: Taken after several assaults and plundered; 18th Dynasty palaces were later built on its ruins.
+        lonlat: [31.82, 30.79]
+        lp: l
+      - kind: siege
+        side: th
+        name: Sharuhen
+        date: c. 1532–1529 BCE
+        text: The last Hyksos stronghold, in southern Canaan, taken after a siege of three years. Location approximate.
+        lonlat: [34.42, 31.3]
+    arrows:
+      - side: th
+        label: Ahmose
+        phase: 1
+        via: [[31.2, 29.8], [31.31, 30.1]]
+      - side: th
+        phase: 2
+        via: [[31.35, 30.2], [31.9, 30.55], [32.33, 30.88]]
+      - side: th
+        phase: 3
+        via: [[32.3, 30.85], [32.0, 30.8], [31.86, 30.79]]
+      - side: th
+        phase: 4
+        via: [[32.4, 30.95], [33.4, 31.15], [34.38, 31.28]]

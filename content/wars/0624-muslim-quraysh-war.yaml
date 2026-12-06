@@ -1,0 +1,130 @@
+id: muslim-quraysh-war
+name: Muslim–Quraysh War
+start: "624"
+end: "630"
+tier: B
+summary: The war between the early Muslim community at Medina, led by Muhammad, and the Quraysh, the leading tribe of Mecca. After Muhammad and his followers moved from Mecca to Medina in 622, they raided Meccan caravans. The Muslims won at Badr in 624, the Meccans at Uhud in 625, and a Meccan-led alliance failed to take Medina in the Battle of the Trench in 627. The truce of Hudaybiyya in 628 recognised the Muslims as an equal power. When allies of the Quraysh attacked allies of the Muslims in 629, Muhammad marched on Mecca, which surrendered with little fighting in January 630. Victory at Hunayn weeks later brought most of western Arabia under Medina.
+countries: [sa]
+sides:
+  - id: med
+    name: Muhammad and the Muslims of Medina
+    polities: []
+    ink: green
+    moves: Muslim moves
+    success: Muslim success
+  - id: qur
+    name: Quraysh of Mecca and allies
+    polities: []
+    ink: slate
+    moves: Meccan moves
+    success: Meccan success
+notes:
+  - The events are known from Muslim traditions written down from the 8th century, above all the biography of Muhammad by Ibn Ishaq (as edited by Ibn Hisham) and the campaign history of al-Waqidi; the Qur’an alludes to several of them. Dates follow the usual conversion of the Islamic calendar, and numbers of fighters are traditional figures.
+sources:
+  - title: Muslim–Quraysh War (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Muslim%E2%80%93Quraysh_War
+  - title: Battle of Badr (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Badr
+  - title: Battle of Uhud (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Uhud
+  - title: Battle of the Trench (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Trench
+  - title: Conquest of Mecca (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Conquest_of_Mecca
+  - title: W. Montgomery Watt, Muhammad at Medina (Oxford University Press, 1956)
+  - title: "Hugh Kennedy, The Prophet and the Age of the Caliphates (3rd ed., Routledge, 2016)"
+steps:
+  - title: Badr, Uhud and the Trench
+    date: 624–627
+    when: "624"
+    borders: "627"
+    countries: [sa]
+    body:
+      - "In 622 Muhammad and his followers left Mecca, where they had been persecuted, for the oasis town of Yathrib, later called Medina. From 623 they raided the caravans of the Quraysh on the trade route to Syria. In March 624 a Muslim force of about 300 met a larger Meccan army that had come to protect a caravan at the wells of Badr and defeated it; many Meccan leaders were killed. In March 625 Abu Sufyan led about 3,000 Meccans against Medina. At Uhud, north of the town, the Muslims gave way after their archers left their post, and about seventy of them were killed, among them Muhammad’s uncle Hamza."
+      - "In 627 an alliance of the Quraysh and tribes of the Najd, some 10,000 men, besieged Medina. The defenders had dug a trench across the open northern side of the town, and after two weeks or more of skirmishing the besiegers, short of supplies and divided, went home. Two Jewish tribes of Medina had already been expelled, after Badr and after Uhud; after the siege the men of the third, the Banu Qurayza, accused of negotiating with the besiegers, were put to death and their families enslaved."
+    facts:
+      - [Battle of Badr, "March 624, Muslim victory"]
+      - [Battle of Uhud, "March 625, Meccan victory"]
+      - [Battle of the Trench, "627, siege of Medina failed"]
+    markers:
+      - kind: battle
+        side: med
+        name: Battle of Badr
+        date: March 624
+        text: About 300 Muslims defeated a Meccan force of about 950; Abu Jahl and other Meccan leaders were killed.
+        lonlat: [38.77, 23.73]
+        lp: l
+      - kind: battle
+        side: qur
+        name: Battle of Uhud
+        date: March 625
+        text: The Meccans under Abu Sufyan, with Khalid ibn al-Walid leading their cavalry, won but did not press on to Medina.
+        lonlat: [39.61, 24.52]
+        lp: t
+      - kind: held
+        side: med
+        name: Battle of the Trench
+        date: "627"
+        text: A trench and the walls of houses protected Medina against the alliance besieging it.
+        lonlat: [39.61, 24.47]
+        lp: b
+    arrows:
+      - side: qur
+        label: Meccans, 624
+        phase: 1
+        via: [[39.83, 21.42], [39.3, 22.4], [38.85, 23.6]]
+      - side: med
+        phase: 1
+        via: [[39.55, 24.42], [39.1, 24.1], [38.82, 23.78]]
+      - side: qur
+        label: Meccans, 625
+        phase: 2
+        via: [[39.83, 21.5], [39.6, 23.0], [39.55, 24.0], [39.6, 24.48]]
+  - title: Hudaybiyya and the surrender of Mecca
+    date: 628–630
+    when: "628"
+    borders: "630-01"
+    countries: [sa]
+    body:
+      - "In March 628 Muhammad led some 1,400 followers towards Mecca as pilgrims. Stopped at al-Hudaybiyya, at the edge of the sacred area, he made a ten-year truce with the Quraysh that allowed the Muslims to make the pilgrimage the following year. Free in the south, the Muslims took the Jewish oasis of Khaybar in the north that summer, whose people kept their land in return for half its harvest."
+      - "Late in 629 the Banu Bakr, allies of the Quraysh, attacked the Khuza’a, allies of Muhammad. Muhammad marched on Mecca with about 10,000 men. Abu Sufyan came out to him and accepted Islam, and in January 630 the Muslim columns entered the city with little fighting. Muhammad granted a general amnesty, with a few exceptions, and the idols of the Kaaba were destroyed. Weeks later the Muslims and their new Meccan allies defeated the Hawazin at Hunayn and besieged Ta’if, which submitted the following year."
+    facts:
+      - [Truce of Hudaybiyya, "March 628"]
+      - [Surrender of Mecca, "January 630"]
+      - [Battle of Hunayn, "630, Muslim victory"]
+    markers:
+      - kind: treaty
+        name: Truce of Hudaybiyya
+        date: March 628
+        text: A ten-year truce between Muhammad and the Quraysh, agreed at the edge of the sacred area of Mecca.
+        lonlat: [39.6, 21.45]
+        lp: l
+      - kind: taken
+        side: med
+        name: Khaybar
+        date: "628"
+        text: The fortified Jewish oasis north of Medina was taken after a siege of several weeks.
+        lonlat: [39.29, 25.7]
+      - kind: taken
+        side: med
+        name: Mecca
+        date: January 630
+        text: The city surrendered almost without a fight, and its leaders accepted Islam.
+        lonlat: [39.83, 21.42]
+      - kind: battle
+        side: med
+        name: Battle of Hunayn
+        date: "630"
+        text: An ambush in the valley first scattered the Muslim army, which rallied and defeated the Hawazin and Thaqif.
+        lonlat: [40.05, 21.5]
+      - kind: siege
+        side: qur
+        name: Siege of Ta’if
+        date: "630"
+        text: The walled town of the Thaqif held out for some weeks; it submitted in 631.
+        lonlat: [40.42, 21.27]
+        lp: b
+    arrows:
+      - side: med
+        label: Muhammad, 630
+        via: [[39.61, 24.45], [39.55, 23.4], [39.6, 22.2], [39.8, 21.5]]

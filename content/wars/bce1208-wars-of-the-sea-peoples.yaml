@@ -1,0 +1,159 @@
+id: wars-of-the-sea-peoples
+name: Wars of the Sea Peoples
+start: "c. -1208"
+end: "c. -1177"
+tier: B
+summary: The attacks by seafaring peoples on the coasts of the eastern Mediterranean at the end of the Bronze Age, part of the collapse in which the Hittite kingdom, Ugarit and many other states of the region ended. In 1208 BCE the Egyptian king Merneptah defeated a Libyan coalition joined by Sherden, Shekelesh, Lukka, Teresh and Ekwesh in the western Delta. Around 1185 BCE Ugarit, whose army and ships were away with the Hittites, was sacked by enemies from the sea, and the Hittite capital was abandoned. In 1177 BCE Ramesses III fought a land army in Djahy and a fleet at the mouths of the Nile, and recorded his victories over the Peleset, Tjeker, Shekelesh, Denyen and Weshesh at Medinet Habu. Some of the defeated, among them the Peleset (the Philistines), settled on the coast of Canaan.
+countries: [eg, sy, lb, il, ps, cy, tr]
+sides:
+  - id: sp
+    name: Sea Peoples and Libyans
+    polities: [sea-peoples, libyan-coalition]
+    ink: navy
+    moves: Moves of the Sea Peoples and Libyans
+    success: Success of the Sea Peoples and Libyans
+  - id: eg
+    name: Egypt
+    polities: [ancient-egypt]
+    ink: gold
+    moves: Egyptian moves
+    success: Egyptian success
+  - id: ht
+    name: Hittites and their vassals
+    polities: [hittites, ugarit, alashiya]
+    ink: teal
+    moves: Hittite moves
+    success: Hittite success
+notes:
+  - Dates follow Ian Shaw (ed.), The Oxford History of Ancient Egypt (2000), with Merneptah 1213–1203 and Ramesses III 1184–1153 BCE; the battle of Perire (Merneptah’s 5th year) is dated 1208 BCE, and Ramesses III’s 8th year 1177 BCE (some date it 1178 or 1175 BCE). The destruction of Ugarit is dated around 1185 BCE.
+  - “Sea Peoples” is a modern name for groups named in Egyptian texts; where they came from, and how far they caused the collapse rather than taking part in it, is debated. Drought, famine, earthquakes, revolts and the breakdown of trade are also blamed. Egyptian accounts of victories are one-sided, and the sites of Perire and of the battles of 1177 BCE are not known.
+sources:
+  - title: Sea Peoples (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sea_Peoples
+  - title: Late Bronze Age collapse (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse
+  - title: Battle of Perire (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Perire
+  - title: Battle of Djahy (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Djahy
+  - title: Battle of the Delta (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_the_Delta
+  - title: Ugarit (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ugarit
+  - title: "Eric H. Cline, 1177 B.C.: The Year Civilization Collapsed (2014)"
+  - title: "Trevor Bryce, The Kingdom of the Hittites, new ed. (2005)"
+steps:
+  - title: Merneptah and the Libyans
+    date: 1208 BCE
+    when: "-1208"
+    borders: "-1208"
+    countries: [eg]
+    body:
+      - In the fifth year of Merneptah, son of Ramesses II, Meryey, chief of the Libu, led an alliance of Libyan peoples, with their wives and children, against Egypt from the west. With them came warriors of five peoples “of the sea”, the Sherden, Shekelesh, Ekwesh, Lukka and Teresh. They occupied part of the western Delta for about a month.
+      - At Perire, probably on the western edge of the Delta, Merneptah’s archers fought them for six hours before his chariots routed them. Meryey fled. The great inscription at Karnak lists more than 6,000 Libyans killed and thousands of prisoners. A stele of the same year, which also boasts of victories in Canaan, has the earliest known mention of Israel.
+    facts:
+      - [Battle of Perire, "1208 BCE, Egyptian victory"]
+      - [Peoples of the sea named, "Sherden, Shekelesh, Ekwesh, Lukka, Teresh"]
+    markers:
+      - kind: battle
+        side: eg
+        name: Perire
+        date: 1208 BCE
+        text: Merneptah defeated the Libyans and their allies from the sea after a six-hour battle. Location unknown; marker approximate.
+        lonlat: [30.4, 30.6]
+        lp: l
+      - kind: capital
+        side: eg
+        name: Pi-Ramesses
+        date: 1208 BCE
+        text: The royal residence in the eastern Delta.
+        lonlat: [31.83, 30.80]
+    arrows:
+      - side: sp
+        label: Meryey
+        via: [[27.5, 30.9], [28.8, 30.8], [29.8, 30.7], [30.35, 30.62]]
+  - title: Ugarit and the fall of the Hittites
+    date: c. 1200–1185 BCE
+    when: "-1185"
+    borders: "-1185"
+    countries: [sy, tr, cy]
+    body:
+      - The last Hittite king, Suppiluliuma II, fought sea battles off Alashiya, on Cyprus, and wars in southern Anatolia, while famine forced the Hittites to beg grain from Egypt and Syria. Ammurapi, the last king of Ugarit, wrote to the king of Alashiya that enemy ships had come and burnt his towns, while his troops were in the land of Hatti and his ships in the land of Lukka. Later the enemy stood at Ugarit’s second port, and a letter written after the end says that the city had been sacked before the help sent from Carchemish arrived.
+      - Around 1185 BCE Ugarit was destroyed and never rebuilt. Hattusa was abandoned by its court and later burnt, and the Hittite kingdom came to an end, though kings of the Hittite line went on ruling at Carchemish. Towns on Cyprus and along the Levantine coast were destroyed in the same years. Ramesses III later wrote that “no land could stand before their arms, from Hatti, Qode, Carchemish, Arzawa and Alashiya on”.
+    facts:
+      - [Destruction of Ugarit, "c. 1185 BCE"]
+      - [Last Hittite great king at Hattusa, Suppiluliuma II]
+    markers:
+      - kind: taken
+        side: sp
+        name: Ugarit
+        date: c. 1185 BCE
+        text: The trading city was sacked by enemies who came by sea and was never rebuilt.
+        lonlat: [35.78, 35.60]
+        lp: l
+      - kind: event
+        side: ht
+        name: Hattusa
+        date: c. 1185 BCE
+        text: The Hittite capital was abandoned by its court and later burnt.
+        lonlat: [34.61, 40.02]
+      - kind: naval
+        side: ht
+        name: Off Alashiya
+        date: c. 1200 BCE
+        text: Suppiluliuma II recorded three sea battles against the ships of Alashiya and a battle on land. Location approximate.
+        lonlat: [33.4, 35.6]
+      - kind: held
+        side: ht
+        name: Carchemish
+        date: c. 1185 BCE
+        text: The Hittite kingdom of Carchemish survived the collapse.
+        lonlat: [38.01, 36.83]
+        lp: t
+    arrows:
+      - side: sp
+        via: [[32.0, 36.2], [33.8, 36.0], [35.0, 35.8], [35.72, 35.62]]
+  - title: Ramesses III in Djahy and the Delta
+    date: 1177 BCE
+    when: "-1177"
+    borders: "-1177"
+    countries: [eg, lb, il, ps]
+    body:
+      - In the eighth year of Ramesses III, according to his inscriptions at Medinet Habu, the Peleset, Tjeker, Shekelesh, Denyen and Weshesh, who had set up a camp in Amurru, came south by land, with their families in ox carts, and by sea. Ramesses met the land army in Djahy, on Egypt’s Asian frontier, and defeated it.
+      - The fleet reached the mouths of the Nile, where Egyptian warships and archers on the shore trapped and destroyed it; the reliefs at Medinet Habu show the battle ship by ship. Egypt survived, though Ramesses had to fight the Libyans again three years later, and the cost weakened the kingdom. Within decades Egypt had lost Canaan, where the Peleset, the Philistines, settled in Gaza, Ashkelon, Ashdod and other towns of the southern coast.
+    facts:
+      - [Battle of Djahy, "1177 BCE, Egyptian victory"]
+      - [Battle of the Delta, "1177 BCE, Egyptian victory"]
+      - [Peoples named, "Peleset, Tjeker, Shekelesh, Denyen, Weshesh"]
+    markers:
+      - kind: battle
+        side: eg
+        name: Djahy
+        date: 1177 BCE
+        text: Ramesses III defeated the land army of the Sea Peoples on Egypt’s Asian frontier. Location unknown; marker approximate.
+        lonlat: [35.25, 33.0]
+      - kind: naval
+        side: eg
+        name: Battle of the Delta
+        date: 1177 BCE
+        text: The invaders’ fleet was trapped and destroyed at the mouths of the Nile. Location approximate.
+        lonlat: [31.9, 31.35]
+      - kind: event
+        side: eg
+        name: Medinet Habu
+        date: c. 1170 BCE
+        text: Ramesses III’s temple at Thebes, whose walls record the war in text and reliefs.
+        lonlat: [32.60, 25.72]
+    arrows:
+      - side: sp
+        label: Sea Peoples, by land
+        phase: 1
+        via: [[36.0, 34.6], [35.6, 33.9], [35.3, 33.1]]
+      - side: sp
+        label: By sea
+        phase: 2
+        via: [[34.5, 33.5], [33.5, 32.4], [32.2, 31.5]]
+      - side: eg
+        label: Ramesses III
+        phase: 1
+        via: [[32.4, 30.9], [33.4, 31.15], [34.5, 31.6], [35.2, 32.8]]

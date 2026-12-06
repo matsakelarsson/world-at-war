@@ -1,0 +1,350 @@
+id: byzantine-sasanian-war-of-602-628
+name: Byzantine–Sasanian War of 602–628
+start: "602"
+end: "628"
+tier: A
+summary: The last and greatest war between the Eastern Roman (Byzantine) and Sasanian empires. When the emperor Maurice was overthrown and killed by Phocas in 602, the Sasanian king Khosrow II, whom Maurice had restored to his throne, went to war as his avenger. Persian armies took the fortresses of Mesopotamia, then Syria and Palestine, where Jerusalem fell in 614 and the True Cross was carried off, and in 618–621 Egypt. Persian troops reached the Bosporus, and in 626 Avars and Persians besieged Constantinople together. The emperor Heraclius rebuilt his army and from 622 struck back through Asia Minor, Armenia and Iran; in 627 he won at Nineveh and advanced on Ctesiphon, and Khosrow was overthrown and killed. The peace of 628 restored the old frontier, but both empires were exhausted when the Arab conquests began a few years later.
+countries: [tr, sy, lb, il, ps, jo, eg, iq, ir, am, az, ge]
+sides:
+  - id: byz
+    name: Byzantine Empire and the Western Turks
+    polities: [byzantium]
+    ink: purple
+    moves: Byzantine moves
+    success: Byzantine success
+  - id: sas
+    name: Sasanian Empire
+    polities: [sasanian-empire]
+    ink: orange
+    moves: Sasanian moves
+    success: Sasanian success
+  - id: ava
+    name: Avars and Slavs
+    polities: []
+    ink: brown
+    moves: Avar moves
+    success: Avar success
+notes:
+  - The main sources are the chronicles of Theophanes and the Chronicon Paschale, the poems of George of Pisidia, the Armenian history ascribed to Sebeos, and Syriac chronicles; Persian accounts survive mostly in later Arabic histories. James Howard-Johnston has reconstructed Heraclius’s campaigns from them. Many dates, such as the fall of Antioch and Alexandria, differ by a year between the sources.
+  - Figures for the dead of Jerusalem in 614, given by the monk Strategius as tens of thousands, are disputed.
+sources:
+  - title: Byzantine–Sasanian War of 602–628 (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628
+  - title: Sasanian conquest of Jerusalem (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sasanian_conquest_of_Jerusalem
+  - title: Sasanian conquest of Egypt (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sasanian_conquest_of_Egypt
+  - title: Siege of Constantinople (626) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Siege_of_Constantinople_(626)
+  - title: Battle of Nineveh (627) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Nineveh_(627)
+  - title: "Walter E. Kaegi, Heraclius, Emperor of Byzantium (Cambridge University Press, 2003)"
+  - title: "James Howard-Johnston, Witnesses to a World Crisis: Historians and Histories of the Middle East in the Seventh Century (Oxford University Press, 2010)"
+  - title: "Geoffrey Greatrex and Samuel N. C. Lieu, The Roman Eastern Frontier and the Persian Wars, Part II: AD 363–630 (Routledge, 2002)"
+steps:
+  - title: The fall of the Mesopotamian frontier
+    date: 602–610
+    when: "602"
+    borders: "610"
+    countries: [tr, sy, iq, am]
+    body:
+      - "In November 602 the army on the Danube mutinied and proclaimed the officer Phocas emperor, and Maurice and his sons were executed. Khosrow II, who owed his throne to Maurice, declared war in the name of a young man presented as Maurice’s surviving son Theodosius. The general Narses, commanding in the East, rebelled against Phocas at Edessa and called on the Persians for help. Khosrow besieged Dara, which fell in 604 after a long siege."
+      - "Phocas’s reign of terror and civil war weakened the defence. Year by year the Persians took the fortress cities of northern Mesopotamia and Armenia, among them Amida, Mardin, Resaina, Theodosiopolis and, in 609, Edessa, and by 610 they stood on the Euphrates. In October 610 Heraclius, son of the exarch of Africa, sailed to Constantinople with a fleet, overthrew Phocas and was crowned emperor."
+    facts:
+      - [Murder of Maurice, "November 602"]
+      - [Fall of Dara, "604"]
+      - [Heraclius emperor, "October 610"]
+    markers:
+      - kind: siege
+        side: sas
+        name: Siege of Dara
+        date: 603–604
+        text: Khosrow II took the great frontier fortress after a siege of many months.
+        lonlat: [40.94, 37.18]
+      - kind: taken
+        side: sas
+        name: Amida
+        date: 604–610
+        text: The city on the upper Tigris fell to the Persians in these years, like the other fortresses of the frontier.
+        lonlat: [40.23, 37.91]
+      - kind: taken
+        side: sas
+        name: Theodosiopolis
+        date: c. 607
+        text: The main Roman fortress of Armenia was taken.
+        lonlat: [41.27, 39.9]
+      - kind: taken
+        side: sas
+        name: Edessa
+        date: "609"
+        text: The capital of Osroene fell, and the Persians advanced to the Euphrates.
+        lonlat: [38.79, 37.16]
+        lp: l
+    arrows:
+      - side: sas
+        label: Khosrow II
+        phase: 1
+        via: [[41.22, 37.07], [41.0, 37.15]]
+      - side: sas
+        phase: 2
+        via: [[40.9, 37.2], [40.3, 37.5], [39.6, 37.3], [38.85, 37.17]]
+      - side: sas
+        phase: 3
+        via: [[38.75, 37.15], [38.3, 37.0], [37.95, 36.9]]
+  - title: Antioch, Damascus and Jerusalem
+    date: 611–614
+    when: "611"
+    borders: "614-05"
+    countries: [sy, tr, lb, il, ps, jo]
+    body:
+      - "The Persians under Shahrbaraz took Antioch in 611 and moved up the Orontes to Apamea and Emesa, cutting the empire in two, while Shahin raided into Asia Minor and seized Caesarea in Cappadocia. In 613 Heraclius and his brother Theodore attacked the Persians near Antioch and were defeated. Damascus fell the same year, and Cilicia was overrun."
+      - "In 614 Shahrbaraz marched into Palestine. Jerusalem surrendered and then rose against its Persian garrison; it was besieged for about three weeks and stormed in May. Many inhabitants were killed or deported, the Church of the Holy Sepulchre was burned, and the True Cross was sent to Ctesiphon. Jews of Palestine, who had joined the Persians, held a share of power in Jerusalem until about 617, when the Persians turned to the Christian majority."
+    facts:
+      - [Fall of Antioch, "611"]
+      - [Battle of Antioch, "613, Persian victory"]
+      - [Fall of Jerusalem, "May 614"]
+    markers:
+      - kind: taken
+        side: sas
+        name: Caesarea in Cappadocia
+        date: "611"
+        text: Shahin took the city; besieged there by the Byzantine general Priscus, his army broke out in 612.
+        lonlat: [35.48, 38.72]
+      - kind: battle
+        side: sas
+        name: Battle of Antioch
+        date: "613"
+        text: Heraclius’s first attempt to drive the Persians from Syria ended in defeat.
+        lonlat: [36.16, 36.2]
+        lp: l
+      - kind: taken
+        side: sas
+        name: Damascus
+        date: "613"
+        text: The city opened its gates to the Persians.
+        lonlat: [36.3, 33.51]
+      - kind: siege
+        side: sas
+        name: Siege of Jerusalem
+        date: April–May 614
+        text: The city was stormed after a siege of about three weeks, and the True Cross was carried off to Persia.
+        lonlat: [35.235, 31.778]
+        lp: l
+    arrows:
+      - side: sas
+        label: Shahrbaraz
+        phase: 1
+        via: [[37.9, 36.6], [36.9, 36.3], [36.2, 36.2]]
+      - side: sas
+        phase: 2
+        via: [[36.4, 35.6], [36.7, 34.7], [36.35, 33.6]]
+      - side: sas
+        phase: 3
+        via: [[36.2, 33.3], [35.7, 32.6], [35.3, 31.85]]
+  - title: Chalcedon and Egypt
+    date: 615–621
+    when: "615"
+    borders: "621"
+    countries: [tr, eg, ps, il]
+    body:
+      - "In 615 Shahin marched across Asia Minor to Chalcedon, on the Asian shore opposite Constantinople. Heraclius sent envoys to Khosrow asking for peace and calling himself his son, but Khosrow had them imprisoned. Persian forces raided deep into Anatolia, taking Ancyra about 620 and later Rhodes, and the empire also faced Avar and Slav invasions in the Balkans."
+      - "From 618 Shahrbaraz conquered Egypt, the empire’s richest province. Pelusium fell, Alexandria was taken in 619 after a siege, betrayed according to one account by a man who showed the Persians a way in, and the Persians moved up the Nile until all Egypt was theirs by 621. The loss of its grain led to the end of the free bread dole in Constantinople. Persia now held more of the Near East than at any time since the Achaemenids."
+    facts:
+      - [Persians at Chalcedon, "615"]
+      - [Fall of Alexandria, "619"]
+      - [Egypt under Persian rule, "619–629"]
+    markers:
+      - kind: event
+        side: sas
+        name: Chalcedon
+        date: "615"
+        text: Shahin’s army reached the Bosporus, in sight of Constantinople.
+        lonlat: [29.03, 40.99]
+      - kind: taken
+        side: sas
+        name: Ancyra
+        date: c. 620
+        text: The capital of Galatia was taken and sacked.
+        lonlat: [32.85, 39.93]
+      - kind: taken
+        side: sas
+        name: Pelusium
+        date: "618"
+        text: The fortress guarding Egypt’s eastern approach fell to Shahrbaraz.
+        lonlat: [32.57, 31.04]
+      - kind: siege
+        side: sas
+        name: Alexandria
+        date: "619"
+        text: The capital of Egypt fell after a siege; Persian rule over the whole country followed by 621.
+        lonlat: [29.92, 31.2]
+        lp: l
+    arrows:
+      - side: sas
+        label: Shahin
+        phase: 1
+        via: [[35.48, 38.72], [33.0, 39.5], [31.0, 40.2], [29.1, 40.95]]
+      - side: sas
+        label: Shahrbaraz
+        phase: 2
+        via: [[34.45, 31.5], [33.4, 31.15], [32.6, 31.05], [31.0, 31.0], [29.98, 31.18]]
+    areas:
+      - style: occupied
+        side: sas
+        label: Occupied by Persia, c. 621 (approximate)
+        atoms: [SY-, LB-, IL-, PS-, JO-, EG-ALX, EG-BH, EG-KFS, EG-GH, EG-MNF, EG-DK, EG-DT, EG-SHR, EG-KB, EG-C, EG-GZ, EG-FYM, EG-BNS, EG-MN, EG-AST, EG-SHG, EG-KN, EG-LX, EG-ASN, EG-PTS, EG-IS, EG-SUZ, EG-SIN, TR-63, TR-47, TR-21, TR-02, TR-27, TR-79, TR-31, TR-80, TR-01, TR-33, TR-46, TR-44, TR-23, TR-12, TR-49, TR-72, TR-56, TR-13, TR-65, TR-04, TR-25]
+  - title: Heraclius strikes back
+    date: 622–625
+    when: "622"
+    borders: "625"
+    countries: [tr, am, az, ir]
+    body:
+      - "In April 622 Heraclius left Constantinople, after borrowing the treasures of the churches, and spent the summer training his army in Asia Minor. In the autumn he outmanoeuvred and defeated Shahrbaraz, probably in Cappadocia or Armenia. In 623 he narrowly escaped capture by the Avar khagan at a meeting outside Constantinople, and made peace with the Avars at a high price."
+      - "In 624 he marched through Armenia into Atropatene, the heart of Sasanian kingship, took Ganzak and destroyed the great fire temple of Adur Gushnasp, at today’s Takht-e Soleyman. He wintered in Caucasian Albania and in 625 fought off three Persian armies sent against him, then marched back west and beat Shahrbaraz again on the river Sarus in Cilicia."
+    facts:
+      - [Heraclius sets out, "April 622"]
+      - [Fire temple of Adur Gushnasp destroyed, "624"]
+      - [Battle of the Sarus, "625"]
+    markers:
+      - kind: battle
+        side: byz
+        name: Victory over Shahrbaraz
+        date: autumn 622
+        text: Heraclius’s first victory in the field over the Persians; its site, in Cappadocia or Armenia, is uncertain.
+        lonlat: [38.0, 39.6]
+      - kind: taken
+        side: byz
+        name: Ganzak and Takht-e Soleyman
+        date: "624"
+        text: Heraclius sacked the city and destroyed the fire temple of Adur Gushnasp, one of the holiest of Zoroastrian shrines.
+        lonlat: [47.24, 36.6]
+      - kind: battle
+        side: byz
+        name: Battle of the Sarus
+        date: "625"
+        text: Heraclius checked Shahrbaraz on the river in Cilicia, near today’s Adana.
+        lonlat: [35.32, 37.0]
+        lp: l
+    arrows:
+      - side: byz
+        label: Heraclius, 624
+        phase: 1
+        via: [[39.6, 40.9], [41.3, 39.9], [43.6, 39.5], [45.5, 38.4], [47.2, 36.65]]
+      - side: byz
+        label: "625"
+        phase: 2
+        via: [[47.0, 39.0], [44.5, 39.0], [41.5, 38.6], [38.5, 38.0], [35.4, 37.05]]
+  - title: Constantinople besieged
+    date: "626"
+    when: "626-06"
+    borders: "626-08"
+    countries: [tr, ge, iq]
+    body:
+      - "In 626 Khosrow sent Shahrbaraz with an army to Chalcedon, while the Avar khagan brought a great host of Avars, Slavs and Bulgars against the land walls of Constantinople at the end of June. Heraclius stayed in the east and sent part of his army back to the capital, which was defended by the patriarch Sergius and the patrician Bonus. The Byzantine fleet in the Bosporus kept the Persians from crossing, and early in August it destroyed the Slav boats in the Golden Horn. The khagan burned his siege engines and withdrew on 7 August."
+      - "In the same year Heraclius’s brother Theodore defeated the army of Shahin, and Heraclius made an alliance with the Western Turks. Their army broke through the Caspian Gates at Derbent and, joined by Heraclius in 627, besieged Tiflis in Iberia."
+    facts:
+      - [Siege of Constantinople, "late June to 7 August 626"]
+      - [Defenders, "the patriarch Sergius and the patrician Bonus"]
+      - [Turkish alliance, "626–627, siege of Tiflis"]
+    markers:
+      - kind: held
+        side: byz
+        name: Siege of Constantinople
+        date: June–August 626
+        text: The land walls held against the Avars, and the fleet destroyed the Slav canoes in the Golden Horn.
+        lonlat: [28.95, 41.02]
+        lp: l
+      - kind: event
+        side: sas
+        name: Chalcedon
+        date: "626"
+        text: Shahrbaraz camped opposite the capital but could not cross the Bosporus to join the Avars.
+        lonlat: [29.03, 40.99]
+        lp: b
+      - kind: siege
+        side: byz
+        name: Siege of Tiflis
+        date: "627"
+        text: The Turks and Heraclius besieged the city, held for the Persians; the Turks later took it.
+        lonlat: [44.8, 41.7]
+    arrows:
+      - side: ava
+        label: Avars and Slavs
+        via: [[27.5, 42.0], [28.3, 41.4], [28.9, 41.05]]
+      - side: sas
+        label: Shahrbaraz
+        via: [[32.0, 39.4], [30.5, 40.3], [29.1, 40.97]]
+  - title: Nineveh and the fall of Khosrow
+    date: 627–628
+    when: "627-09"
+    borders: "628-02"
+    countries: [iq, ir, tr, ge]
+    body:
+      - "In September 627 Heraclius left the Turks before Tiflis and marched south through Armenia into Mesopotamia with perhaps 25,000–50,000 men. Near the ruins of Nineveh, on 12 December 627, he attacked the Persian army of Rhahzadh, who was killed, and won a complete victory. He then marched on the royal residences north of Ctesiphon and sacked Khosrow’s palace at Dastagird in January 628, recovering hundreds of captured Roman standards."
+      - "Khosrow refused to make peace. Heraclius stopped short of Ctesiphon, behind the Nahrawan canal, and withdrew north before winter set in. In February 628 a group of nobles and generals freed Khosrow’s son Kavad II, who overthrew his father and had him put to death."
+    facts:
+      - [Battle of Nineveh, "12 December 627, Byzantine victory"]
+      - [Sack of Dastagird, "January 628"]
+      - [Death of Khosrow II, "February 628"]
+    markers:
+      - kind: battle
+        side: byz
+        name: Battle of Nineveh
+        date: 12 December 627
+        text: Heraclius destroyed the Persian field army in a day-long battle in fog near the ruins of Nineveh.
+        lonlat: [43.15, 36.36]
+        lp: l
+      - kind: taken
+        side: byz
+        name: Dastagird
+        date: January 628
+        text: Khosrow fled from his favourite palace, which Heraclius plundered and burned.
+        lonlat: [45.0, 33.95]
+      - kind: event
+        side: byz
+        name: Ctesiphon
+        date: February 628
+        text: Khosrow II was overthrown by his son Kavad II and executed.
+        lonlat: [44.58, 33.09]
+        lp: l
+    arrows:
+      - side: byz
+        label: Heraclius
+        phase: 1
+        via: [[44.8, 41.6], [44.3, 40.0], [43.6, 38.5], [43.3, 37.2], [43.2, 36.45]]
+      - side: byz
+        phase: 2
+        via: [[43.3, 36.3], [44.0, 35.3], [44.95, 34.0]]
+      - side: byz
+        phase: 3
+        via: [[45.1, 34.1], [45.6, 35.0], [46.2, 36.0]]
+  - title: The peace and the return of the Cross
+    date: 628–630
+    when: "628-04"
+    borders: "629-07"
+    countries: [tr, sy, lb, il, ps, jo, eg]
+    body:
+      - "Kavad II made peace at once, in the spring of 628: the frontier of 602 was restored, prisoners were released and the True Cross was to be returned. Kavad died of plague within months, and Persia fell into a series of short reigns. In July 629 Heraclius met Shahrbaraz at Arabissus in Cappadocia and agreed that the Persian armies would leave Egypt, Palestine and Syria; Shahrbaraz then seized the Persian throne himself in 630 and was killed within weeks."
+      - "On 21 March 630, according to most accounts, Heraclius brought the True Cross back to Jerusalem in triumph. Twenty-six years of war had emptied both treasuries, depopulated cities and broken the old order of the Near East. Within a decade the armies of the new caliphate in Medina had taken Syria, Palestine, Egypt and Iraq."
+    facts:
+      - [Peace with Kavad II, "April 628"]
+      - [Agreement of Arabissus, "July 629"]
+      - [True Cross returned to Jerusalem, "21 March 630 (some sources 629)"]
+    markers:
+      - kind: treaty
+        name: Arabissus
+        date: July 629
+        text: Heraclius and Shahrbaraz agreed on the withdrawal of the Persian armies from the Roman provinces.
+        lonlat: [36.91, 38.25]
+      - kind: event
+        side: byz
+        name: Jerusalem
+        date: March 630
+        text: Heraclius restored the True Cross to the Church of the Holy Sepulchre.
+        lonlat: [35.235, 31.778]
+        lp: l
+    areas:
+      - style: gained
+        side: byz
+        label: Returned to the empire, 628–630 (approximate)
+        atoms: [SY-, LB-, IL-, PS-, JO-, EG-ALX, EG-BH, EG-KFS, EG-GH, EG-MNF, EG-DK, EG-DT, EG-SHR, EG-KB, EG-C, EG-GZ, EG-FYM, EG-BNS, EG-MN, EG-AST, EG-SHG, EG-KN, EG-LX, EG-ASN, EG-PTS, EG-IS, EG-SUZ, EG-SIN, TR-63, TR-47, TR-21, TR-02, TR-27, TR-79, TR-31, TR-80, TR-01, TR-33, TR-46, TR-44, TR-23, TR-12, TR-49, TR-72, TR-56, TR-13, TR-65, TR-04, TR-25]

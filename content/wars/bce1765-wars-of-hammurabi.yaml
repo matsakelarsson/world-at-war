@@ -1,0 +1,136 @@
+id: wars-of-hammurabi
+name: Wars of Hammurabi
+start: "c. -1765"
+end: "c. -1754"
+tier: B
+summary: The wars in which Hammurabi of Babylon, after thirty years as one king among several in Mesopotamia, made himself master of the whole land. In 1765–1764 BCE Babylon, Mari and their allies drove back an Elamite invasion that had overrun Eshnunna. Hammurabi then turned on Rim-Sin of Larsa, the old rival who had sent no help, and took Larsa after a six-month siege in 1763 BCE, winning all of the south. He defeated Eshnunna, and in 1761 BCE conquered Mari, the kingdom of his former ally Zimri-Lim, whose walls he pulled down two years later. Campaigns in the north against Subartu and Gutium, and the abandonment of Eshnunna, left him ruling from the Gulf to Assur and the middle Euphrates. The empire largely fell apart under his son Samsu-iluna.
+countries: [iq, sy, ir]
+sides:
+  - id: bab
+    name: Babylon
+    polities: [babylonia]
+    ink: green
+    moves: Babylonian moves
+    success: Babylonian success
+  - id: elam
+    name: Elam
+    polities: [elam]
+    ink: teal
+    moves: Elamite moves
+    success: Elamite success
+  - id: lar
+    name: Larsa
+    polities: [larsa]
+    ink: red
+    moves: Larsa’s moves
+    success: Larsa’s success
+  - id: esh
+    name: Eshnunna
+    polities: [eshnunna]
+    ink: brown
+    moves: Eshnunna’s moves
+    success: Eshnunna’s success
+  - id: mari
+    name: Mari
+    polities: [mari]
+    ink: purple
+    moves: Mari’s moves
+    success: Mari’s success
+notes:
+  - Dates follow the middle chronology (Hammurabi 1792–1750 BCE) and come from his year names; a proposed revision would make them eight years later, and other chronologies move them by decades. The course of the wars is known in detail from the letters found in the palace of Mari, which end when Mari fell, so the last campaigns are known only from year names.
+sources:
+  - title: Hammurabi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Hammurabi
+  - title: Rim-Sin I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Rim-Sin_I
+  - title: Zimri-Lim (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Zimri-Lim
+  - title: "Dominique Charpin, Hammurabi of Babylon (2012)"
+  - title: "Marc Van De Mieroop, King Hammurabi of Babylon: A Biography (2005)"
+steps:
+  - title: The Elamite war and the fall of Larsa
+    date: 1765–1763 BCE
+    when: "-1764"
+    borders: "-1763"
+    countries: [iq, ir]
+    body:
+      - In 1765 BCE the king of Elam, the great power of south-western Iran, led an army into the Mesopotamian plain, with Babylon and Mari at first on his side, and conquered Eshnunna on the Diyala. When he went on to threaten Babylon itself, a coalition of Babylon, Mari and the kingdoms of the north drove the Elamites back in 1764 BCE. Rim-Sin of Larsa had promised troops but sent none.
+      - Hammurabi turned on him at once. With soldiers sent by Zimri-Lim of Mari he took Mashkan-shapir on Larsa’s northern border and laid siege to Larsa itself. After six months, in 1763 BCE, the starving city fell; Rim-Sin, who had ruled for sixty years, was taken prisoner. Babylon now held all of southern Mesopotamia.
+    facts:
+      - [Elamite invasion, "1765–1764 BCE"]
+      - [Siege of Larsa, "six months, ending 1763 BCE"]
+    markers:
+      - kind: taken
+        side: elam
+        name: Eshnunna
+        date: 1765 BCE
+        text: The Elamites conquered Eshnunna before marching on Babylon.
+        lonlat: [44.73, 33.48]
+      - kind: capital
+        side: bab
+        name: Babylon
+        date: 1764 BCE
+        text: Hammurabi’s capital, threatened by the Elamites and saved with troops from Mari and the north.
+        lonlat: [44.42, 32.54]
+        lp: l
+      - kind: siege
+        side: bab
+        name: Larsa
+        date: 1763 BCE
+        text: Taken after a six-month siege; Rim-Sin was brought out alive.
+        lonlat: [45.85, 31.29]
+    arrows:
+      - side: elam
+        via: [[48.2, 32.4], [46.6, 33.4], [45.2, 33.6], [44.8, 33.5]]
+      - side: bab
+        label: Hammurabi
+        via: [[44.5, 32.45], [45.0, 32.1], [45.5, 31.6], [45.8, 31.33]]
+    areas:
+      - style: gained
+        side: bab
+        label: Larsa’s kingdom, won by Babylon (approximate)
+        polygon: [[45.0, 32.2], [45.8, 32.4], [46.6, 31.7], [46.6, 30.9], [46.0, 30.7], [45.4, 31.1], [45.0, 31.7]]
+  - title: Eshnunna, Mari and the north
+    date: 1762–1754 BCE
+    when: "-1761"
+    borders: "-1759"
+    countries: [iq, sy]
+    body:
+      - Soon after, Hammurabi defeated Eshnunna and its allies from the mountains of Subartu and Gutium. He then fell out with Zimri-Lim of Mari over the lands of the Jebel Sinjar. In 1761 BCE Mari was taken, and in 1759 BCE, after a revolt, Hammurabi had its walls and palace destroyed; the palace archive of more than 20,000 tablets was buried in the ruins.
+      - In his last campaigns he defeated a coalition of the kings of Subartu, Turukkum and Gutium in the north and took Assur and Nineveh. Eshnunna, struck by floods, was abandoned. In the prologue to his law code, written near the end of his reign, Hammurabi lists the cities he ruled from Eridu on the Gulf to Mari, Tuttul, Assur and Nineveh. He died in 1750 BCE; his son Samsu-iluna later lost much of the south.
+    facts:
+      - [Mari conquered, "1761 BCE; walls destroyed 1759 BCE"]
+      - [Eshnunna defeated, "c. 1762 BCE"]
+      - ["Victory over Subartu, Turukkum and Gutium", "c. 1757 BCE"]
+    markers:
+      - kind: battle
+        side: bab
+        name: Eshnunna
+        date: c. 1762 BCE
+        text: Eshnunna and its allies were defeated; the city was abandoned a few years later.
+        lonlat: [44.73, 33.48]
+      - kind: taken
+        side: bab
+        name: Mari
+        date: 1761 and 1759 BCE
+        text: Conquered in 1761 BCE; its walls and palace were destroyed two years later.
+        lonlat: [40.89, 34.55]
+        lp: b
+      - kind: taken
+        side: bab
+        name: Assur
+        date: c. 1757 BCE
+        text: Hammurabi took Assur in his campaigns in the north.
+        lonlat: [43.26, 35.46]
+    arrows:
+      - side: bab
+        via: [[44.4, 32.65], [44.6, 33.1], [44.72, 33.45]]
+      - side: bab
+        via: [[44.3, 32.7], [43.3, 33.6], [41.8, 34.3], [40.95, 34.52]]
+      - side: bab
+        via: [[44.75, 33.55], [43.9, 34.6], [43.3, 35.4]]
+    areas:
+      - style: outline
+        side: bab
+        label: Hammurabi’s kingdom at his death (approximate)
+        polygon: [[40.6, 34.4], [41.4, 35.2], [43.2, 36.4], [44.0, 36.1], [45.4, 34.2], [46.7, 32.5], [47.2, 31.0], [46.3, 30.6], [45.0, 31.3], [44.0, 32.4], [42.5, 33.4], [41.0, 34.0]]

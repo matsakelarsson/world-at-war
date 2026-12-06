@@ -1,0 +1,108 @@
+id: revolt-of-inaros
+name: Revolt of Inaros
+start: "c. -460"
+end: "c. -454"
+tier: B
+summary: "A rising in Egypt against the Achaemenid Empire led by Inaros, a Libyan prince from the western Delta, with the help of Athens and its allies. About 460 BCE Inaros won over much of the Delta, and Athens sent a fleet of about 200 ships, which had been campaigning in Cyprus, up the Nile. The rebels defeated and killed the satrap Achaemenes at Papremis and besieged the Persian garrison in the citadel of Memphis. About 456 a new Persian army under Megabyzus defeated them, relieved Memphis and shut the Athenians and Egyptians up on the island of Prosopitis in the Delta. After eighteen months the Persians drained the channel round the island and took it, about 454; most of the Greeks were killed and a relief fleet was destroyed. Inaros was captured and later executed, although Amyrtaeus held out in the marshes."
+countries: [eg, ly, gr]
+sides:
+  - id: reb
+    name: Inaros and the Delian League
+    polities: [inaros, delian-league]
+    ink: gold
+    moves: Rebel and Athenian moves
+    success: Rebel or Athenian success
+  - id: per
+    name: Achaemenid Empire
+    polities: [achaemenid-empire]
+    ink: teal
+    moves: Persian moves
+    success: Persian success
+notes:
+  - The main sources are Thucydides (1.104 and 1.109–110), Herodotus and Ctesias, who differ on the details and on the size of the Athenian loss; the years are uncertain by one or two, and some historians date the start of the revolt to 462. Thucydides says that the war lasted six years. Some historians think the Athenian disaster was smaller than he implies.
+sources:
+  - title: Inaros II (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Inaros_II
+  - title: Battle of Papremis (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Papremis
+  - title: "Thucydides, History of the Peloponnesian War 1.104 and 1.109–110 (Perseus Digital Library)"
+    url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0200:book=1:chapter=109
+  - title: "Russell Meiggs, The Athenian Empire (1972), chapter 6"
+  - title: "Pierre Briant, From Cyrus to Alexander: A History of the Persian Empire (2002), chapter 14"
+steps:
+  - title: Papremis and Memphis
+    date: c. 460–456 BCE
+    when: "-460"
+    borders: "-459"
+    countries: [eg, ly]
+    body:
+      - After the murder of Xerxes I in 465 BCE, Inaros, son of Psamtik, a prince of the Libyans of the western Delta, raised a revolt and took control of much of Lower Egypt. He asked Athens for help, and the Athenians, who were at war with Persia in Cyprus, sent their fleet of about 200 ships up the Nile.
+      - At Papremis in the Delta the rebels defeated a Persian army and killed its commander, the satrap Achaemenes, a brother of Xerxes. The Athenians took Memphis except for its citadel, the “White Wall”, where the Persians and the Egyptians loyal to them held out. Artaxerxes I tried in vain to bribe Sparta to invade Attica and draw the Athenians home.
+    facts:
+      - [Battle of Papremis, "about 459 BCE, rebel victory"]
+      - [Athenian fleet, "about 200 ships"]
+      - [Persian king, Artaxerxes I (465–424 BCE)]
+    markers:
+      - kind: battle
+        side: reb
+        name: Papremis
+        date: about 459 BCE
+        text: Inaros and the Athenians defeated the Persians and killed the satrap Achaemenes. The site in the Delta is not known; the marker is approximate.
+        lonlat: [30.95, 30.85]
+        lp: l
+      - kind: siege
+        side: reb
+        name: Memphis
+        date: about 459–456 BCE
+        text: The Athenians held the city while the Persians held the citadel, the White Wall.
+        lonlat: [31.25, 29.85]
+        lp: l
+    arrows:
+      - side: reb
+        label: Athenian fleet
+        phase: 1
+        via: [[31.9, 31.6], [31.6, 31.0], [31.3, 30.3], [31.25, 29.95]]
+      - side: reb
+        label: Inaros
+        phase: 1
+        via: [[29.9, 30.9], [30.4, 30.9], [30.85, 30.85]]
+  - title: Prosopitis
+    date: c. 456–454 BCE
+    when: "-456"
+    borders: "-454"
+    countries: [eg]
+    body:
+      - About 456 Artaxerxes sent Megabyzus, satrap of Syria, with a large army and a Phoenician fleet. He defeated the Egyptians and their allies, relieved the citadel of Memphis and drove the Athenians onto Prosopitis, an island between two branches of the Nile in the Delta, where he besieged them for eighteen months.
+      - In the end the Persians diverted the water of the channel, left the Athenian ships high and dry and crossed to the island on foot. Most of the Greeks were killed; a few escaped across the desert to Cyrene. A relief squadron of fifty Athenian ships that sailed into the Mendesian mouth of the Nile, unaware of the defeat, was destroyed by the Phoenician fleet. Inaros was captured, taken to Persia and later executed. Amyrtaeus, another rebel leader, held out in the marshes of the Delta, and Athens sent ships to help him as late as 450.
+    facts:
+      - [Siege of Prosopitis, "about 456–454 BCE (eighteen months)"]
+      - [Persian commander, "Megabyzus, satrap of Syria"]
+    markers:
+      - kind: siege
+        side: per
+        name: Prosopitis
+        date: about 456–454 BCE
+        text: The Athenians and the rebels were besieged on the island for eighteen months until the Persians drained the channel. The site is approximate.
+        lonlat: [30.85, 30.55]
+        lp: l
+      - kind: naval
+        side: per
+        name: Mendesian mouth
+        date: about 454 BCE
+        text: An Athenian relief squadron of fifty ships was caught and destroyed by the Phoenician fleet.
+        lonlat: [31.75, 31.35]
+      - kind: taken
+        side: per
+        name: Memphis
+        date: about 456 BCE
+        text: Megabyzus relieved the Persian garrison in the citadel.
+        lonlat: [31.25, 29.85]
+        lp: l
+    arrows:
+      - side: per
+        label: Megabyzus
+        phase: 1
+        via: [[34.4, 31.4], [33.0, 31.0], [31.9, 30.4], [31.3, 30.0]]
+      - side: reb
+        phase: 2
+        via: [[31.2, 30.0], [31.0, 30.3], [30.88, 30.5]]

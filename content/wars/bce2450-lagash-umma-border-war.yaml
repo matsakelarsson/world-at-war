@@ -1,0 +1,104 @@
+id: lagash-umma-border-war
+name: Lagash–Umma border war
+start: "c. -2450"
+end: "c. -2350"
+tier: B
+summary: The long conflict between the Sumerian city-states of Lagash and Umma over the Gu’edena, a fertile plain on the canals between them, the earliest war known from the inscriptions of the cities that fought it. A border marked by Mesilim, king of Kish, was broken by Umma; around 2450 BCE Eannatum of Lagash defeated Umma, whose ruler Ush had torn out the marker, and made Enakalle of Umma swear to a new boundary ditch, a victory shown on the Stele of the Vultures. Around 2400 BCE Entemena of Lagash beat Urlumma and Il of Umma, who had diverted the boundary canals. The war ended in Umma’s favour when Lugalzagesi of Umma sacked Girsu and the shrines of Lagash under its king Urukagina around 2350 BCE, before making himself king of all Sumer.
+countries: [iq]
+sides:
+  - id: lg
+    name: Lagash
+    polities: [lagash]
+    ink: blue
+    moves: Lagash’s moves
+    success: Lagash’s success
+  - id: um
+    name: Umma
+    polities: [umma]
+    ink: red
+    moves: Umma’s moves
+    success: Umma’s success
+notes:
+  - Dates follow the middle chronology and are approximate to a generation. Almost everything known comes from inscriptions of the rulers of Lagash, chiefly Eannatum’s Stele of the Vultures and the clay cones of Entemena, which tell the history of the border from Lagash’s side; the lament for the sack of Lagash blames Lugalzagesi. The Gu’edena lay between Girsu (Tello) and Umma (Tell Jokha); markers are at the excavated sites.
+sources:
+  - title: Stele of the Vultures (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Stele_of_the_Vultures
+  - title: Eannatum (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Eannatum
+  - title: Entemena (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Entemena
+  - title: Lugalzagesi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Lugalzagesi
+  - title: "Jerrold S. Cooper, Reconstructing History from Ancient Inscriptions: The Lagash–Umma Border Conflict (1983)"
+steps:
+  - title: Eannatum and the Stele of the Vultures
+    date: c. 2450 BCE
+    when: "-2450"
+    borders: "-2450"
+    countries: [iq]
+    body:
+      - Lagash and Umma lay about 30 km apart in the south of the Mesopotamian plain, and between them was the Gu’edena, “the edge of the plain”, irrigated by canals and claimed by both cities’ gods. An earlier king of Kish, Mesilim, had arbitrated the border and set up a marker stone. Lagash’s inscriptions say that Ush, ruler of Umma, tore it out and took the plain.
+      - Eannatum of Lagash went to war and defeated Umma. On the Stele of the Vultures he is shown leading a close-packed phalanx of spearmen over the bodies of the enemy, while vultures carry off the dead. He made Enakalle, the new ruler of Umma, swear by the great gods to a boundary ditch with a strip of land left empty between the cities, restored Mesilim’s stone and laid a tax of grain on Umma. Eannatum also fought Kish, Akshak, Mari and Elam and claimed the kingship of Kish.
+    facts:
+      - [Rulers, "Eannatum of Lagash, Ush and Enakalle of Umma"]
+      - [Monument, "the Stele of the Vultures, now in the Louvre"]
+    markers:
+      - kind: battle
+        side: lg
+        name: Gu’edena
+        date: c. 2450 BCE
+        text: Eannatum defeated the army of Umma and laid down a boundary ditch across the disputed plain. Location approximate.
+        lonlat: [46.0, 31.62]
+        lp: b
+      - kind: capital
+        side: lg
+        name: Girsu
+        date: c. 2450 BCE
+        text: The religious centre of the state of Lagash, where the fragments of the Stele of the Vultures were found.
+        lonlat: [46.17, 31.55]
+      - kind: capital
+        side: um
+        name: Umma
+        date: c. 2450 BCE
+        text: Lagash’s rival, made to pay a tax of grain.
+        lonlat: [45.88, 31.67]
+        lp: l
+    arrows:
+      - side: lg
+        label: Eannatum
+        via: [[46.15, 31.55], [46.05, 31.6], [45.93, 31.66]]
+  - title: Entemena, Urlumma and the fall of Lagash
+    date: c. 2400–2350 BCE
+    when: "-2350"
+    borders: "-2350"
+    countries: [iq]
+    body:
+      - The settlement did not last. Urlumma of Umma diverted water from the boundary canals, smashed the boundary stones and crossed the ditch with hired foreign troops. Entemena of Lagash defeated him, and later fought his successor Il, who claimed the canals as his own, with the help of the king of Uruk. Entemena’s clay cones, the oldest known account of a border dispute, tell the whole history from Mesilim onwards.
+      - Two generations later the balance turned. Lugalzagesi of Umma attacked Lagash under its ruler Urukagina, burnt the temples of Girsu and plundered their treasures; a lament written in Lagash calls it a sin against the god Ningirsu. Lugalzagesi went on to take Uruk, Ur and Nippur and to rule all Sumer from Uruk, until Sargon of Akkad defeated him.
+    facts:
+      - [Entemena’s victories, "over Urlumma and Il of Umma, c. 2400 BCE"]
+      - [Sack of Lagash, "by Lugalzagesi, c. 2350 BCE"]
+    markers:
+      - kind: battle
+        side: lg
+        name: Boundary canals
+        date: c. 2400 BCE
+        text: Entemena defeated Urlumma of Umma, who had diverted the boundary canals and burnt the boundary shrines. Location approximate.
+        lonlat: [46.0, 31.62]
+        lp: b
+      - kind: taken
+        side: um
+        name: Girsu
+        date: c. 2350 BCE
+        text: Lugalzagesi burnt and plundered the temples of Lagash under its ruler Urukagina.
+        lonlat: [46.17, 31.55]
+      - kind: taken
+        side: um
+        name: Lagash
+        date: c. 2350 BCE
+        text: The city of Lagash (Tell al-Hiba) was attacked in the same war.
+        lonlat: [46.41, 31.41]
+    arrows:
+      - side: um
+        label: Lugalzagesi
+        via: [[45.9, 31.66], [46.05, 31.62], [46.15, 31.56]]

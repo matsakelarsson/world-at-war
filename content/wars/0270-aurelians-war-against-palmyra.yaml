@@ -1,0 +1,116 @@
+id: aurelians-war-against-palmyra
+name: Aurelian’s war against Palmyra
+start: "270"
+end: "273"
+tier: B
+summary: The war in which the emperor Aurelian brought the Roman East back under the central government after the Palmyrene state of Zenobia had taken it over. After Odaenathus of Palmyra was murdered in 267, his widow Zenobia ruled for their young son Vaballathus. In 270 her armies took Egypt and Arabia, and their rule reached into Asia Minor as far as Ancyra. In 272 Aurelian marched east, defeated the Palmyrene army under Zabdas at Immae near Antioch and at Emesa, and besieged Palmyra. Zenobia was captured trying to flee to Persia, and the city surrendered. When Palmyra rebelled again in 273, Aurelian returned and sacked it. Zenobia was shown in Aurelian’s triumph in Rome and, according to most accounts, ended her life in Italy.
+countries: [sy, eg, jo, lb, il, ps, tr]
+sides:
+  - id: rom
+    name: Roman Empire
+    polities: [roman-empire]
+    ink: red
+    moves: Roman moves
+    success: Roman success
+  - id: pal
+    name: Palmyra under Zenobia
+    polities: [palmyra]
+    ink: magenta
+    moves: Palmyrene moves
+    success: Palmyrene success
+notes:
+  - The main sources, Zosimus and the Historia Augusta, are late and partly unreliable; coins and papyri show that Vaballathus and Zenobia took the titles Augustus and Augusta only late in 271 or in 272.
+sources:
+  - title: Palmyrene Empire (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Palmyrene_Empire
+  - title: Zenobia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Zenobia
+  - title: Battle of Immae (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Immae
+  - title: Battle of Emesa (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Emesa
+  - title: "Pat Southern, Empress Zenobia: Palmyra’s Rebel Queen (Continuum, 2008)"
+  - title: Udo Hartmann, Das palmyrenische Teilreich (Franz Steiner, 2001)
+steps:
+  - title: Zenobia’s conquests
+    date: 270–271
+    when: "270"
+    borders: "271"
+    countries: [sy, eg, jo, tr]
+    body:
+      - "Odaenathus, made commander of the East by Gallienus, was murdered with his eldest son in 267, and his widow Zenobia took power for her son Vaballathus. While the emperors were occupied with the Goths and the Alamanni, she extended Palmyrene rule. Her general Septimius Zabdas took the province of Arabia, where the Romans at Bostra resisted and a temple was destroyed, and in 270 invaded Egypt; the prefect Tenagino Probus was defeated and killed, and Alexandria was taken."
+      - "Palmyrene garrisons were also placed in Asia Minor as far as Ancyra in Galatia. Zenobia’s court still minted coins in the name of the emperor Aurelian alongside her son, describing Palmyra’s rule as Roman authority in the East, but the grain of Egypt, which fed Rome, was now in her hands."
+    facts:
+      - [Ruler, "Zenobia, for her son Vaballathus"]
+      - [Conquest of Egypt, "270"]
+      - [Palmyrene general, "Septimius Zabdas"]
+    markers:
+      - kind: taken
+        side: pal
+        name: Bostra
+        date: c. 270
+        text: The capital of the province of Arabia was taken by the Palmyrene army.
+        lonlat: [36.48, 32.52]
+      - kind: taken
+        side: pal
+        name: Alexandria
+        date: "270"
+        text: Zabdas took Egypt after defeating the prefect Tenagino Probus.
+        lonlat: [29.92, 31.2]
+        lp: l
+      - kind: held
+        side: pal
+        name: Ancyra
+        date: 271
+        text: The furthest point of Palmyrene rule in Asia Minor.
+        lonlat: [32.85, 39.93]
+    areas:
+      - style: occupied
+        side: pal
+        label: Under Palmyrene control, c. 271 (approximate)
+        atoms: [EG-ALX, EG-BH, EG-KFS, EG-GH, EG-MNF, EG-DK, EG-DT, EG-SHR, EG-KB, EG-C, EG-GZ, EG-FYM, EG-BNS, EG-MN, EG-AST, EG-SHG, EG-KN, EG-LX, EG-ASN, EG-PTS, EG-IS, EG-SUZ, SY-, LB-, IL-, PS-, JO-AJ, JO-IR, JO-JA, JO-BA, JO-AM, JO-MD, JO-KA, JO-AZ, JO-MA, TR-31, TR-27, TR-79, TR-63, TR-01, TR-80, TR-33, TR-46]
+  - title: Immae, Emesa and Palmyra
+    date: 272–273
+    when: "272"
+    borders: "272"
+    countries: [tr, sy]
+    body:
+      - "In 272 Aurelian crossed Asia Minor, sparing Tyana after it opened its gates. Zabdas met him at Immae, east of Antioch; the Roman cavalry feigned flight until the heavily armoured Palmyrene horsemen were exhausted, then turned on them. The Palmyrenes fell back on Emesa, where Aurelian won a second, harder battle, and Zenobia retreated to Palmyra. Aurelian besieged the city in the desert; Zenobia rode east to seek Persian help but was caught at the Euphrates, and Palmyra surrendered."
+      - "Aurelian spared the city, but in 273, after he had left, its people rose again and killed the Roman garrison. He came back quickly, took Palmyra and sacked it, and it never regained its importance. A rising in Egypt was put down the same year. In 274 Zenobia walked in Aurelian’s triumph in Rome."
+    facts:
+      - [Battle of Immae, "272, Roman victory"]
+      - [Battle of Emesa, "272, Roman victory"]
+      - [Sack of Palmyra, "273"]
+    markers:
+      - kind: event
+        side: rom
+        name: Tyana
+        date: "272"
+        text: Aurelian spared the city that opened its gates to him, winning over others in the East.
+        lonlat: [34.62, 37.83]
+      - kind: battle
+        side: rom
+        name: Battle of Immae
+        date: "272"
+        text: Aurelian’s light cavalry wore out the Palmyrene cataphracts and then routed them.
+        lonlat: [36.62, 36.25]
+      - kind: battle
+        side: rom
+        name: Battle of Emesa
+        date: "272"
+        text: After a hard fight the Roman infantry broke the Palmyrene army, which retreated into the desert.
+        lonlat: [36.71, 34.73]
+        lp: l
+      - kind: siege
+        side: rom
+        name: Palmyra
+        date: 272–273
+        text: The city surrendered in 272 after Zenobia’s capture, and was sacked after its second revolt in 273.
+        lonlat: [38.27, 34.55]
+    arrows:
+      - side: rom
+        label: Aurelian
+        via: [[34.6, 37.85], [35.4, 37.2], [36.3, 36.4], [36.6, 36.25], [36.8, 35.3], [36.75, 34.8], [37.6, 34.6], [38.2, 34.56]]
+      - side: pal
+        label: Zabdas
+        via: [[36.55, 36.15], [36.85, 35.4], [36.75, 34.85]]
