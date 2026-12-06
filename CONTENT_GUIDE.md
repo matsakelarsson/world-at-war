@@ -301,7 +301,8 @@ whatever fills the land below it.
   claims settlement (Alaska 1971, Nunavut 1993). A people that has never
   ceded its land (the Innu) has no `until`. Say in the note what ended it.
   Before 800 a heat mark also ends when the people merged into a kingdom
-  or the sources stop naming it (the Amorites, the Gutians).
+  or the sources stop naming it (the Amorites, the Gutians); at any date,
+  when the settlers died out or left (Norse Greenland, about 1450).
 - A migration is a list of `moves`, one per stage the sources date (the
   Visigoths: across the Danube in 376, into Greece in 395, into Italy in 401,
   to Aquitaine in 418). The map draws a stage as chevrons in the people's ink
@@ -727,8 +728,8 @@ they ever border, keeping curated colours.
   West Francia, the Rus' from 862. Norse settlement on land no polity held has
   a heat mark, the Norse settlers (`peoples/norse.yaml`): Ladoga and the
   Volkhov (800–862), the Faroes (about 825–1035), Iceland (874–930) and
-  Greenland (from about 985). It ends in 1066 with the label "Vikings" over
-  Scandinavia (from 793).
+  Greenland (about 985 until the settlements were gone, about 1450). The
+  label "Vikings" over Scandinavia runs from 793 to 1066.
 - **Iran, Iraq, Afghanistan and Central Asia.** The Abbasids in 800, then the
   Tahirids (821), Saffarids (861), Samanids (873), Alids of Tabaristan,
   Ziyarids, Buyids (934–1062), Ghaznavids (962) and Karakhanids (999); the

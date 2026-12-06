@@ -1,5 +1,6 @@
 # Norse settlers of the Viking Age on land no polity held, drawn as a heat
-# mark (CONTENT_GUIDE.md, "Peoples"), from 793 to 1066 at most. Where a
+# mark (CONTENT_GUIDE.md, "Peoples"); from 1035 only on Greenland, until
+# about 1450. Where a
 # polity held the land (the Danelaw, Dublin, the Isles, Orkney under Norway,
 # Normandy inside West Francia, Rus' from 862), the polity's fill shows it
 # instead. Each range:
@@ -12,13 +13,19 @@
 #   crown 1035 (denmark.yaml). History of the Faroe Islands (Wikipedia).
 # - Iceland, 874–930: Ingólfr Arnarson's settlement (874, by tradition) to
 #   the first Althing (930, denmark.yaml). Settlement of Iceland (Wikipedia).
-# - Greenland, about 985–1066: Erik the Red's settlement, fourteen or fifteen
+# - Greenland, about 985–1450: Erik the Red's settlement, fourteen or fifteen
 #   winters before Iceland became Christian (Íslendingabók); the Eastern and
-#   Western Settlements. Erik the Red, Eastern Settlement (Wikipedia).
+#   Western Settlements. Ivar Bárðarson found the Western Settlement empty
+#   (about 1350); the last record from the Eastern is the Hvalsey wedding
+#   (1408), and it was gone by about 1450. Norway's overlordship (1261)
+#   brought tribute and a royal trade monopoly but no royal officials, so it
+#   is not drawn (no polity holds the land) and the mark goes on. Erik the Red, Eastern
+#   Settlement, Western Settlement, Hvalsey Church (Wikipedia); Arneborg,
+#   "Norse Greenland" in Fitzhugh and Ward, Vikings (2000).
 
 - id: norse-settlers
   name: Norse settlers
-  note: "Scandinavians of the Viking Age who settled lands no state ruled: the traders of Ladoga on the Volkhov from the 750s, before the Rus’ princes ruled there (862); the Faroes, which Norse farmers took over in the ninth century, until the Norwegian crown (1035); Iceland, settled from 874 by tradition, until the Althing founded the Commonwealth (930); and from about 985 the south-west coast of Greenland. Where Norse rulers held land as kings or earls, at Dublin, York, in the Isles and Orkney, or in Normandy, the map shows their realm instead. The mark ends in 1066, the usual end of the Viking Age; the Greenland settlements lasted until the fifteenth century."
+  note: "Scandinavians of the Viking Age who settled lands no state ruled: the traders of Ladoga on the Volkhov from the 750s, before the Rus’ princes ruled there (862); the Faroes, which Norse farmers took over in the ninth century, until the Norwegian crown (1035); Iceland, settled from 874 by tradition, until the Althing founded the Commonwealth (930); and from about 985 the south-west coast of Greenland. Where Norse rulers held land as kings or earls, at Dublin, York, in the Isles and Orkney, or in Normandy, the map shows their realm instead. On Greenland the mark goes on after the Viking Age, for the Greenlanders accepted the Norwegian king in 1261 but his rule hardly reached them: the Western Settlement was abandoned by about 1350, and the last written record from the Eastern Settlement is a wedding at Hvalsey in 1408; it was gone by about 1450."
   countries: [ru, fo, is, gl]
   sources:
     - {title: "Simon Franklin and Jonathan Shepard, The Emergence of Rus, 750–1200 (1996)"}
@@ -29,6 +36,9 @@
     - {title: "Erik the Red (Wikipedia)", url: "https://en.wikipedia.org/wiki/Erik_the_Red"}
     - {title: "Eastern Settlement (Wikipedia)", url: "https://en.wikipedia.org/wiki/Eastern_Settlement"}
     - {title: "Ari Þorgilsson, Íslendingabók (about 1125)"}
+    - {title: "Western Settlement (Wikipedia)", url: "https://en.wikipedia.org/wiki/Western_Settlement"}
+    - {title: "Hvalsey Church (Wikipedia)", url: "https://en.wikipedia.org/wiki/Hvalsey_Church"}
+    - {title: "Jette Arneborg, \"Norse Greenland: Reflections on Settlement and Depopulation\", in William W. Fitzhugh and Elisabeth I. Ward (eds.), Vikings: The North Atlantic Saga (2000)"}
   ranges:
     - from: "800" # Ladoga
       shape: [[31.5, 60.45], [32.3, 60.6], [33.1, 60.45], [33.6, 60.1], [33.4, 59.6], [32.8, 59.25], [32.1, 59.2], [31.4, 59.35], [30.9, 59.7], [31.0, 60.2]]
@@ -54,5 +64,7 @@
         - [[-49.0, 60.3], [-47.0, 59.5], [-44.5, 59.6], [-43.0, 60.3], [-44.0, 61.3], [-46.5, 62.3], [-48.6, 63.7], [-49.8, 65.0], [-51.5, 65.3], [-53.2, 64.5], [-51.8, 63.0], [-50.2, 61.5]]
     - from: "1035" # the Faroes under the Norwegian crown
       shape: [[-49.0, 60.3], [-47.0, 59.5], [-44.5, 59.6], [-43.0, 60.3], [-44.0, 61.3], [-46.5, 62.3], [-48.6, 63.7], [-49.8, 65.0], [-51.5, 65.3], [-53.2, 64.5], [-51.8, 63.0], [-50.2, 61.5]]
-  until: "1066"
+    - from: "c. 1350" # the Western Settlement abandoned
+      shape: [[-49.0, 60.3], [-47.0, 59.5], [-44.5, 59.6], [-43.0, 60.3], [-44.0, 61.3], [-45.3, 61.8], [-46.5, 62.3], [-47.6, 62.4], [-48.8, 62.1], [-49.8, 61.6], [-50.2, 61.2]]
+  until: "c. 1450"
   color: "#bbdaff"
