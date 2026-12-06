@@ -310,7 +310,14 @@ whatever fills the land below it.
   a stage of a few months gets the year it happened. Give the ranges a shape
   for each stop, so that the heat mark moves with them: a range from the
   `until` of each stage. Draw the path along the way the sources describe
-  (rivers, passes, coasts), not straight across.
+  (rivers, passes, coasts), not straight across. Stages show after `until`
+  too: a people that moved on over a polity's land after its heat mark
+  ended keeps its stages (the Ostrogoths, 473–493); for time on a polity's
+  land before the heat mark ends, give a `"-"` range (the Visigoths in the
+  empire, 376–418). A people the map shows as a polity all along can carry
+  stages alone, with `"-"` as its one range, since a people needs at least
+  one, and a `color` of its own, since the palette tool sees no neighbours
+  for it (the Magyars, who are `hungary` in Etelköz (830–895) and after).
 - `node tools/draft-peoples.mjs <name> <box> [years…]` writes drafts from the
   historical-basemaps snapshots to `content/peoples/drafts/`. Their shapes
   are coarse and sometimes in the wrong place (it puts the Comanche of 1500 in
