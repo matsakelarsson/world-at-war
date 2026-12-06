@@ -84,6 +84,18 @@ _Avoid_: box, viewport (in the content)
 **First visit**:
 What a reader loads before the map can be drawn the first time: the page, its scripts and style, and the data it fetches at once. Everything else is loaded when needed.
 
+**Lens**:
+Steps gathered from many wars into one reading order, by their sort dates: every step of a country's wars (tagged with the country, or with none), or every step tagged with a **Commander**.
+_Avoid_: view (that is where a **Step** opens), playlist
+
+**Commander**:
+A person whose campaigns a reader can follow across wars, such as a general, an admiral or a ruler who led armies in person: their **Lens**, with their **Trail** on the map.
+_Avoid_: hero, leader, person (in code)
+
+**Trail**:
+The places a **Commander** went, in date order. A step of their **Lens** shows the trail up to the step's **Border date** (or its `trail_until` date), the stops it adds drawn as the current leg; their last step shows all of it.
+_Avoid_: path, track, route (as names for it)
+
 ## Translations
 
 **Stale translation**:

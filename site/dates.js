@@ -74,3 +74,6 @@ export const yearsBetween = (from, to) => yearNumber(to) - yearNumber(from);
 
 /** Whether a date key lies in the period from `from` until `until`; a missing end leaves that side open. */
 export const inPeriod = (key, from, until) => (from == null || key >= from) && (until == null || key < until);
+
+/** The last key of the period a key names: a year ("1805-00-00") runs to "1805-99-99", a month ("1805-10-00") to "1805-10-99"; a day is itself. */
+export const endOfKey = (key) => key.replace(/-00-00$/, '-99-99').replace(/-00$/, '-99');

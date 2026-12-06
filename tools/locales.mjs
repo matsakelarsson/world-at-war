@@ -15,7 +15,7 @@ import { join } from 'node:path';
 import { CONTENT, exists, listFiles, readYAML } from './lib.mjs';
 import { defaultLocale, locales, matchLocale } from '../site/locales/index.js';
 import { isDate } from '../site/dates.js';
-import { localizeCatalogue, localizeMap, localizeWar, translateText } from '../site/localized-content.js';
+import { localizeCatalogue, localizeCommander, localizeMap, localizeWar, translateText } from '../site/localized-content.js';
 
 /** The placeholders in a text ("{count}"), each once, sorted: a translation must have the same. */
 export const placeholders = (text) => [...new Set(String(text).match(/\{\w+\}/g))].sort().join(' ');
@@ -180,23 +180,29 @@ export function compileTranslations(locales, { map: mapSources, known = {}, wars
 
 /**
  * The files of each language: its war translations, its index (map strings,
- * war names, translated stories), its copy of data/peoples.json, and its
- * copies of the bucket files, with translated border notes and catalogue
- * details. The index keeps only the names of polities on the map
+ * war names, translated stories), its copies of data/peoples.json and of the
+ * commanders' files, and its copies of the bucket files, with translated
+ * border notes and catalogue details. The index keeps only the names of polities on the map
  * (`shippedNames`). Returns [[path under dist/, text], …].
  */
-export function localeFiles(compiled, { borderChunks, catalogueFiles, peoples = [], lines = [], shippedNames }) {
+export function localeFiles(compiled, { borderChunks, catalogueFiles, peoples = [], lines = [], commanders = [], shippedNames }) {
   const files = [];
   const sorted = (object) => Object.fromEntries(Object.entries(object).sort(([a], [b]) => a.localeCompare(b)));
   for (const { code, map, wars, names, details, notes, stories } of compiled) {
     for (const [id, text] of wars) files.push([`data/locales/${code}/wars/${id}.json`, JSON.stringify(text)]);
-    const { borderSources, peopleNotes = {}, treatyLines = {}, treatyNotes = {}, ...index } = map;
+    const { borderSources, peopleNotes = {}, treatyLines = {}, treatyNotes = {}, commanders: commanderText = {}, ...index } = map;
     // People names and notes, and colonial treaty lines, go to the language's copy of data/peoples.json.
     const peopleText = { polities: { ...map.polities }, peopleNotes, treatyLines, treatyNotes };
     if (index.polities) index.polities = Object.fromEntries(Object.entries(index.polities).filter(([k]) => shippedNames.has(k)));
     const translated = { polities: [], peoples: structuredClone(peoples), lines: structuredClone(lines) };
     localizeMap(translated, { labels: [] }, (category, value) => translateText(peopleText[category], value));
     files.push([`data/locales/${code}/peoples.json`, JSON.stringify({ peoples: translated.peoples, lines: translated.lines })]);
+    // Commanders: the index has their names, and each one's file its summary, trail and sources.
+    const commanderNames = Object.fromEntries(commanders.filter((c) => Object.hasOwn(commanderText, c.name)).map((c) => [c.name, commanderText[c.name]]));
+    if (Object.keys(commanderNames).length) index.commanders = commanderNames;
+    for (const commander of commanders) {
+      files.push([`data/locales/${code}/commanders/${commander.id}.json`, JSON.stringify(localizeCommander(structuredClone(commander), (value) => translateText(commanderText, value)))]);
+    }
     files.push([`data/locales/${code}/index.json`, JSON.stringify({ map: index, names: sorted(names), stories: [...stories].sort() })]);
     for (const [bucket, chunk] of borderChunks) {
       const entries = chunk.entries.map((entry) => (notes.has(entry.s) ? { ...entry, s: notes.get(entry.s) } : entry));
@@ -210,5 +216,5 @@ export function localeFiles(compiled, { borderChunks, catalogueFiles, peoples = 
 }
 
 export async function prepareLocaleOutput(locales, out) {
-  await Promise.all(locales.flatMap(({ code }) => ['wars', 'catalogue', 'borders'].map(dir => mkdir(join(out, 'data', 'locales', code, dir), { recursive: true }))));
+  await Promise.all(locales.flatMap(({ code }) => ['wars', 'catalogue', 'borders', 'commanders'].map(dir => mkdir(join(out, 'data', 'locales', code, dir), { recursive: true }))));
 }

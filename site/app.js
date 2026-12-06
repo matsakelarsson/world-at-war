@@ -11,6 +11,7 @@ import { defaultLocale } from './locales/index.js';
 import { localizeMap, localizeWar, translateText } from './localized-content.js';
 import { bucketOf } from './buckets.js';
 import { addYears, keyOfYear, yearOfKey, yearsBetween } from './dates.js';
+import { commanderSteps, countrySteps, trailAt, trailPoints } from './lenses.js';
 import { yearScale, sliderTicks } from './year-scale.js';
 import { YearDial } from './year-dial.js';
 import { BorderTimeline } from './border-timeline.js';
@@ -18,7 +19,7 @@ import { mapAt, mapChanges, polityName } from './map-at-date.js';
 import { AREA_STYLES, FIRST_DATA, labelPlacement, markerShape } from './lists.js';
 import { joinTopology } from './topology.js';
 import { peopleCSS, peopleColors, polityCSS } from './colors.js';
-import { Globe, R, capOf, capVisible, fitBox, laeaInvert, linesPath, lonLat, projector, ringsPath, screenLines, screenRings, unit, vecRings } from './globe.js';
+import { Globe, R, arcLine, boxAround, capOf, capVisible, fitBox, laeaInvert, linesPath, lonLat, projector, ringsPath, screenLines, screenRings, unit, vecRings } from './globe.js';
 
 applyLocale();
 const topojson = window.topojson;
@@ -179,6 +180,18 @@ function loadWar(id) {
   }
   return warCache.get(id);
 }
+// A commander's summary, sources and trail (data/commanders/, translated
+// copies in data/locales/), loaded when the reader picks them.
+const commanderCache = new Map();
+function loadCommander(id) {
+  if (!commanderCache.has(id)) {
+    commanderCache.set(id, bucketFile(`commanders/${id}.json`).catch((error) => {
+      commanderCache.delete(id);
+      throw error;
+    }));
+  }
+  return commanderCache.get(id);
+}
 const POL = B.polities;
 // Polity fills as CSS variables (--p<i>, --q<i>) for the legends; the globe makes its own from the same colours.
 const polityStyle = document.createElement('style');
@@ -307,6 +320,7 @@ const gOv = el('g', { 'aria-hidden': 'true' }, areasSvg);
 const gLbl = el('g', { class: 'lbl', 'aria-hidden': 'true' }, svg);
 const gPLbl = el('g', null, gLbl);
 const gCaps = el('g', { role: 'group', 'aria-label': t('capitals') }, svg);
+const gTrail = el('g', { 'aria-hidden': 'true' }, svg);
 const gArrows = el('g', { 'aria-hidden': 'true', 'pointer-events': 'none' }, svg);
 const gMarkers = el('g', null, svg);
 
@@ -418,6 +432,7 @@ function apply(v) {
   for (const l of staticLabels) { place(l, NEAR_HORIZON); show(l.g, l.vis && zoom >= l.minZoom && l.dateOk && !l.coll); }
   for (const l of polScalables) { place(l, NEAR_HORIZON); show(l.g, l.vis && !l.coll && l.wr * v.k > l.tw && l.hr * v.k > l.th); }
   for (const it of stepScalables) { place(it, 0.02); show(it.g, it.vis); }
+  for (const it of trailStops) { place(it, 0.02); show(it.g, it.vis); }
   drawStepGeometry();
 }
 function cullLabels() {
@@ -826,6 +841,35 @@ function openPeople(hit, x, y, lines = []) {
   showPopover(peopleAnchor, html);
 }
 
+// ---------- A commander's trail ----------
+let trailLines = [], trailStops = [], trailShown = null;
+function clearTrail() {
+  gTrail.textContent = ''; trailLines = []; trailStops = []; trailShown = null;
+}
+/**
+ * Draw the first `shown` stops of a commander's trail, those from `from` on
+ * (and the way to them) as the current leg.
+ */
+function showTrail(commander, shown, from) {
+  const key = `${commander.id} ${shown} ${from}`;
+  if (trailShown === key) return;
+  clearTrail();
+  trailShown = key;
+  const trail = commander.trail;
+  const line = (a, b, cls) => { if (b > a) trailLines.push({ el: el('path', { class: cls }, gTrail), line: arcLine(trailPoints(trail, a, b)) }); };
+  const legStart = Math.max(0, from - 1);
+  line(0, Math.min(legStart, shown - 1), 'trail');
+  line(legStart, shown - 1, 'trail leg');
+  for (let j = 0; j < shown; j++) {
+    if (!trail[j].n) continue;
+    const g = el('g', { class: j >= from ? 'trail-stop leg' : 'trail-stop' }, gTrail);
+    el('circle', { r: 2.8 }, g);
+    el('title', null, g).textContent = `${trail[j].n} · ${formatDate(trail[j].d)}`;
+    trailStops.push({ g, v: unit(trail[j].ll[0], trail[j].ll[1]) });
+  }
+  apply(view);
+}
+
 // ---------- Step layers (arrows, markers, areas) ----------
 let arrowItems = [], stepAreas = [], stepFronts = [];
 function clearStepLayers() {
@@ -835,6 +879,7 @@ function clearStepLayers() {
 /** Re-project the step's areas, fronts and arrows for the current view. */
 function drawStepGeometry() {
   if (!pj) return;
+  for (const t of trailLines) t.el.setAttribute('d', linesPath(pj, [t.line]));
   for (const a of stepAreas) a.el.setAttribute('d', ringsPath(pj, a.rings));
   for (const f of stepFronts) f.el.setAttribute('d', linesPath(pj, f.lines));
   for (const a of arrowItems) {
@@ -990,6 +1035,24 @@ const regionKey = (r) => 'region' + r[0].toUpperCase() + r.slice(1);
       .forEach(([c, n]) => { const o = document.createElement('option'); o.value = c; o.textContent = n; parent.appendChild(o); });
   }
 })();
+// Commanders, in order of birth: the list shows each one's years.
+const commanderEl = $('commander');
+const COMMANDERS = B.commanders || [];
+const commanderById = new Map(COMMANDERS.map((c) => [c.id, c]));
+const commanderName = (id) => commanderById.get(id)?.name || id;
+for (const c of COMMANDERS) {
+  const o = document.createElement('option');
+  o.value = c.id;
+  o.textContent = t('commanderOption', { commander: c.name, years: formatYears(yearOf(c.b), yearOf(c.d)) });
+  commanderEl.appendChild(o);
+}
+commanderEl.closest('label').hidden = !COMMANDERS.length;
+/** The list's filter: a country, a commander, or neither. Picking one clears the other. */
+const filter = () => ({ cc: countryEl.value, cm: commanderEl.value });
+/** Whether a war is in the filter's list. */
+function inFilter(w, { cc, cm } = filter()) {
+  return cc ? w.countries.includes(cc) : cm ? !!w.cm?.includes(cm) : true;
+}
 /** Is [lon, lat] on screen (on the near side of the globe, inside the map)? */
 function onScreen(lon, lat) {
   const [x, y, z] = projector(view, cw, ch).point(lon, lat);
@@ -1006,17 +1069,11 @@ let mode = null, year = 1648;
 $('language').addEventListener('change', () => {
   if (mode === 'explore' && hashT) history.replaceState(null, '', `#/year/${year}`);
 }, { capture: true });
-// A country view: every step of every war that involves the country, in
-// reading order (step "when" date, then war start, then step order).
-const lensSteps = (cc) => {
-  const items = [];
-  WARS.forEach((w, wi) => { if (!w.countries.includes(cc)) return; w.steps.forEach((s, i) => { if (!s.c || s.c.includes(cc)) items.push({ w: w.id, s: i, k: s.w || w.sk, wi }); }); });
-  items.sort((a, b) => (a.k < b.k ? -1 : a.k > b.k ? 1 : a.wi - b.wi || a.s - b.s));
-  return items;
-};
+// A country's or a commander's lens: their steps from every war, in reading
+// order (site/lenses.js). The wars' step lists must be loaded.
+const lensItems = (kind, id) => (kind === 'country' ? countrySteps(WARS, id) : commanderSteps(WARS, id));
 function renderTimelineBars() {
-  const cc = countryEl.value;
-  const list = WARS.filter((w) => !cc || w.countries.includes(cc));
+  const list = WARS.filter((w) => inFilter(w));
   const lanes = [], bars = [];
   const html = list.map((w) => {
     const a = Math.max(timelineStart, yearOf(w.sk));
@@ -1034,22 +1091,24 @@ function markTimeline() {
 }
 let listToken = 0;
 function renderWarList() {
-  const cc = countryEl.value, q = searchText(qEl.value.trim());
-  const countryWars = cc ? WARS.filter((w) => w.countries.includes(cc)) : [];
+  const { cc, cm } = filter(), q = searchText(qEl.value.trim());
+  const filtered = cc || cm ? WARS.filter((w) => inFilter(w, { cc, cm })) : [];
   let list, head;
   if (q) {
-    list = WARS.filter((w) => (!cc || w.countries.includes(cc)) && searchIndex.get(w.id).some(text => text.includes(q)));
+    list = WARS.filter((w) => inFilter(w, { cc, cm }) && searchIndex.get(w.id).some(text => text.includes(q)));
     head = t('searchResults', { count: list.length });
   } else {
     const k0 = keyOfYear(year), k1 = keyOfYear(year, '99-99');
-    list = WARS.filter((w) => (!cc || w.countries.includes(cc)) && w.sk <= k1 && w.ek >= k0);
-    head = t(cc ? 'warsInCountryYear' : 'warsInYear', { year: formatYear(year), country: countryName(cc) });
+    list = WARS.filter((w) => inFilter(w, { cc, cm }) && w.sk <= k1 && w.ek >= k0);
+    head = cc ? t('warsInCountryYear', { year: formatYear(year), country: countryName(cc) })
+      : cm ? t('warsInCommanderYear', { year: formatYear(year), commander: commanderName(cm) })
+      : t('warsInYear', { year: formatYear(year) });
   }
-  // The list shows summaries, search reads every summary, and the country view
-  // needs every step of the country's wars. Until those are loaded, show what
-  // is known, then draw the list again.
+  // The list shows summaries, search reads every summary, and a country's or
+  // commander's view needs every step of their wars. Until those are loaded,
+  // show what is known, then draw the list again.
   const token = ++listToken;
-  const needed = (q ? WARS : cc ? countryWars : list).filter((w) => !w.steps);
+  const needed = (q ? WARS : cc || cm ? filtered : list).filter((w) => !w.steps);
   if (needed.length) withDetails(needed).then(() => { if (token === listToken) renderWarList(); }, () => {});
   $('listHead').textContent = head;
   $('warList').innerHTML = list.length ? list.map((w) => {
@@ -1059,13 +1118,13 @@ function renderWarList() {
     return n ? `<li><a href="#/war/${encodeURIComponent(w.id)}">${inner}</a></li>` : `<li><div class="wcard">${inner}${w.sources?.length ? `<span class="wsrc">${w.sources.map((s) => `<a href="${esc(s.url)}">${esc(s.title)}</a>`).join(' · ')}</span>` : ''}</div></li>`;
   }).join('') : `<li class="empty">${esc(t(q ? 'noSearchResults' : 'noWars'))}</li>`;
   const lens = $('lensLink');
-  if (cc && countryWars.every((w) => w.steps)) {
-    const n = lensSteps(cc).length;
+  if ((cc || cm) && filtered.every((w) => w.steps)) {
+    const n = lensItems(cc ? 'country' : 'commander', cc || cm).length;
     lens.hidden = !n;
-    lens.href = `#/country/${cc}`;
-    lens.innerHTML = rich('followCountry', {
-      country: `<b>${esc(countryName(cc))}</b>`, steps: esc(t('stepCount', { count: n })),
-    });
+    lens.href = `#/${cc ? 'country' : 'commander'}/${encodeURIComponent(cc || cm)}`;
+    lens.innerHTML = cc
+      ? rich('followCountry', { country: `<b>${esc(countryName(cc))}</b>`, steps: esc(t('stepCount', { count: n })) })
+      : rich('followCommander', { commander: `<b>${esc(commanderName(cm))}</b>`, steps: esc(t('stepCount', { count: n })) });
   } else lens.hidden = true;
 }
 let exploreListKey;
@@ -1134,7 +1193,37 @@ yearEl.addEventListener('keydown', (e) => {
 });
 yearPrev.addEventListener('click', () => setYear(borderYears.findLast((v) => v < year) ?? timelineStart));
 yearNext.addEventListener('click', () => setYear(borderYears.find((v) => v > year) ?? timelineEnd));
-countryEl.addEventListener('change', () => { renderTimelineBars(); renderWarList(); markTimeline(); showCountry(countryEl.value); });
+countryEl.addEventListener('change', () => {
+  if (countryEl.value) commanderEl.value = '';
+  renderTimelineBars(); renderWarList(); markTimeline(); exploreTrail(); showCountry(countryEl.value);
+});
+commanderEl.addEventListener('change', () => {
+  const id = commanderEl.value;
+  if (id) countryEl.value = '';
+  // A year outside the commander's life moves to the start of their first war.
+  const c = commanderById.get(id);
+  if (c && (year < yearOf(c.b) || year > yearOf(c.d))) {
+    const first = WARS.find((w) => w.cm?.includes(id));
+    if (first) setYear(yearOf(first.sk));
+  }
+  renderTimelineBars(); renderWarList(); markTimeline(); exploreTrail(true);
+});
+/**
+ * In the year view, the picked commander's whole trail; `turn` also turns the
+ * globe to it.
+ */
+function exploreTrail(turn = false) {
+  const id = commanderEl.value;
+  if (!id) { clearTrail(); apply(view); return; }
+  loadCommander(id).then((c) => {
+    if (mode !== 'explore' || commanderEl.value !== id) return;
+    showTrail(c, c.trail.length, 0);
+    if (turn) {
+      targetBox = boxAround(trailPoints(c.trail, 0, c.trail.length - 1));
+      animateTo(fit(targetBox), 900);
+    }
+  }, () => {});
+}
 qEl.addEventListener('input', renderWarList);
 
 function explore(y) {
@@ -1155,6 +1244,7 @@ function explore(y) {
     renderTimelineBars();
   }
   setYear(y ?? year, { noHash: true });
+  exploreTrail();
   if (entering) {
     // Back from a war far from the home view, the map stays in that part of
     // the world, zoomed out; otherwise it returns to the home view.
@@ -1176,7 +1266,7 @@ let START_BOX = (() => {
   return [...laeaInvert(v[0] + v[2] / 2, v[1] + v[3] / 2), v[2], v[3]];
 })();
 
-// ---------- Story mode (one war, or one country's wars) ----------
+// ---------- Story mode (one war, or one country's or commander's wars) ----------
 const storyEl = $('story'), legendEl = $('legend'), jumpEl = $('jump'), progEl = $('progress');
 const prevBtn = $('prev'), nextBtn = $('next');
 let story = null, cur = -1, requested = -1, goToken = 0;
@@ -1214,7 +1304,7 @@ function renderNav(i) {
   prevBtn.disabled = i === 0;
   nextBtn.disabled = i === story.items.length - 1;
 }
-function renderLegend(war, step) {
+function renderLegend(war, step, commander) {
   const h = [];
   const minA = (cw * ch) / 2500;
   const present = new Set(visiblePolities(fit(stepBox(step))).filter((V) => V.sum > minA).map((V) => V.o));
@@ -1238,6 +1328,7 @@ function renderLegend(war, step) {
   for (const sid of arrowSides) { const s = sideOf(sid); h.push(`<span>${lineSw(s?.ink || 'none')}${esc(step.moveNames?.[sid] || s?.moves || (s ? t('sideMoves', { side: s.name }) : t('moves')))}</span>`); }
   const mSides = [...new Set(step.markers.filter((m) => m.kind !== 'toll' && m.kind !== 'treaty').map((m) => m.side))];
   for (const sid of mSides) { const s = sideOf(sid); h.push(`<span>${markSw('taken', s?.ink || 'none')}${esc(step.sideNames?.[sid] || s?.success || (s ? t('sideSuccess', { side: s.name }) : t('neutral')))}</span>`); }
+  if (commander) h.push(`<span><svg width="22" height="12" aria-hidden="true"><path d="M1,6H21" class="trail leg"/><circle cx="11" cy="6" r="2.8" class="trail-stop leg"/></svg>${esc(t('commanderTrail', { commander: commander.name }))}</span>`);
   legendEl.innerHTML = h.join('');
 }
 function renderStory(i, war, step) {
@@ -1271,10 +1362,12 @@ function renderStory(i, war, step) {
     });
   }
 }
-function renderFooter(war) {
+const sourceList = (sources) => `<ul>${sources.map((s) => `<li>${s.url ? `<a href="${esc(s.url)}">${esc(s.title)}</a>` : esc(s.title)}</li>`).join('')}</ul>`;
+function renderFooter(war, commander) {
   let h = '';
+  if (commander) h += `<h3>${esc(commander.name)}</h3><p>${esc(commander.summary)}</p>${commander.notes.map((n) => `<p>${esc(n)}</p>`).join('')}<h3>${esc(t('sourcesFor', { war: commander.name }))}</h3>${sourceList(commander.sources)}`;
   if (war.notes?.length) h += war.notes.map((n) => `<p>${esc(n)}</p>`).join('');
-  if (war.sources?.length) h += `<h3>${esc(t('sourcesFor', { war: war.name }))}</h3><ul>${war.sources.map((s) => `<li>${s.url ? `<a href="${esc(s.url)}">${esc(s.title)}</a>` : esc(s.title)}</li>`).join('')}</ul>`;
+  if (war.sources?.length) h += `<h3>${esc(t('sourcesFor', { war: war.name }))}</h3>${sourceList(war.sources)}`;
   $('footStory').innerHTML = h;
 }
 let retryStory;
@@ -1298,9 +1391,9 @@ async function go(i, instant = false, destination = story, push = false) {
     nextBtn.disabled = i === story.items.length - 1;
   }
   const it = destination.items[i];
-  let war;
+  let war, commander = null;
   try {
-    war = await loadWar(it.w);
+    [war, commander] = await Promise.all([loadWar(it.w), destination.kind === 'commander' ? loadCommander(destination.id) : null]);
     await Promise.all([borders.ready(war.steps[it.s].borders), loadFarGeometry()]);
   } catch {
     if (token !== goToken) return;
@@ -1321,7 +1414,8 @@ async function go(i, instant = false, destination = story, push = false) {
     buildNav();
     const back = $('back');
     back.href = `#/year/${yearOf(warById.get(story.items[0].w).sk)}`;
-    back.textContent = story.kind === 'country' ? t('backFromCountry', { country: countryName(story.id) }) : t('allWars');
+    back.textContent = story.kind === 'country' ? t('backFromCountry', { country: countryName(story.id) })
+      : story.kind === 'commander' ? t('backFromCommander', { commander: commanderName(story.id) }) : t('allWars');
     if (window.matchMedia('(min-width: 900px)').matches) $('others').open = true;
   }
   requested = i;
@@ -1331,11 +1425,15 @@ async function go(i, instant = false, destination = story, push = false) {
   const focus = new Set(war.sides.flatMap((s) => s.polities));
   setBorders(step.borders, focus, step.when || step.borders, true);
   buildStepLayers(war, step);
+  if (commander) {
+    const { shown, from } = trailAt(commander.trail, story.items.map((x) => warById.get(x.w).steps[x.s].u), i);
+    showTrail(commander, shown, from);
+  } else clearTrail();
   renderStory(i, war, step);
   if (themeRoot.classList.contains('fullmap')) $('panel').scrollTop = 0;
-  renderLegend(war, step);
+  renderLegend(war, step, commander && trailStops.length ? commander : null);
   renderNav(i);
-  renderFooter(war);
+  renderFooter(war, commander);
   targetBox = stepBox(step);
   $('otherList').innerHTML = otherListHTML(fit(targetBox), focus);
   $('others').hidden = !$('otherList').innerHTML;
@@ -1354,10 +1452,12 @@ async function openStory(kind, id, i, push = false) {
     // A catalogue entry with no steps: show its years and list it there.
     if (!w.n) { location.replace(`#/year/${yearOf(w.sk)}`); return; }
   }
-  // The step list needs the step titles (and a country view, every step of
-  // the country's wars). Anything else the reader does meanwhile wins.
+  if (kind === 'commander' && !commanderById.has(id)) return explore();
+  // The step list needs the step titles (and a country's or commander's
+  // view, every step of their wars). Anything else the reader does meanwhile wins.
   const token = ++goToken;
-  try { await withDetails(w ? [w] : WARS.filter((war) => war.countries.includes(id))); }
+  const wars = w ? [w] : WARS.filter((war) => inFilter(war, kind === 'country' ? { cc: id } : { cm: id }));
+  try { await withDetails(wars); }
   catch {
     if (token !== goToken) return;
     if (!mode) explore(year);
@@ -1366,7 +1466,7 @@ async function openStory(kind, id, i, push = false) {
   }
   if (token !== goToken) return;
   if (w) items = w.steps.map((_, k) => ({ w: id, s: k }));
-  else items = lensSteps(id);
+  else items = lensItems(kind, id);
   if (!items.length) return explore();
   const same = story && story.kind === kind && story.id === id;
   go(Math.max(0, Math.min(items.length - 1, i || 0)), !mode,
@@ -1457,14 +1557,14 @@ window.addEventListener('resize', () => {
 });
 function route() {
   const h = decodeURIComponent(location.hash.replace(/^#\/?/, '')).split('/');
-  if ((h[0] === 'war' || h[0] === 'country') && h[1]) openStory(h[0], h[1], (parseInt(h[2], 10) || 1) - 1);
+  if ((h[0] === 'war' || h[0] === 'country' || h[0] === 'commander') && h[1]) openStory(h[0], h[1], (parseInt(h[2], 10) || 1) - 1);
   else explore(h[0] === 'year' && h[1] ? parseInt(h[1], 10) : undefined);
 }
 // Commit an in-page story link to history when its content is ready.
 document.addEventListener('click', e => {
   if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
   const link = e.target.closest('a[href^="#/"]');
-  const match = link?.hash.match(/^#\/(war|country)\/([^/]+)(?:\/(\d+))?$/);
+  const match = link?.hash.match(/^#\/(war|country|commander)\/([^/]+)(?:\/(\d+))?$/);
   if (!match || link.target || link.hasAttribute('download')) return;
   e.preventDefault();
   if (mode === 'explore' && hashT) {

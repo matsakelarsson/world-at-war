@@ -37,6 +37,17 @@ export function localizeCatalogue(war, translate) {
   return war;
 }
 
+// A commander: their name, and (in data/commanders/<id>.json) their summary,
+// notes, the names of the stops on their trail, and their sources.
+export function localizeCommander(commander, translate) {
+  commander.name = translate(commander.name);
+  if (commander.summary != null) commander.summary = translate(commander.summary);
+  if (commander.notes) commander.notes = commander.notes.map(translate);
+  for (const stop of commander.trail || []) if (stop.n) stop.n = translate(stop.n);
+  for (const source of commander.sources || []) source.title = translate(source.title);
+  return commander;
+}
+
 export function localizeMap(borders, labels, translate) {
   for (const polity of borders.polities) {
     polity.name = translate('polities', polity.name);
@@ -53,6 +64,10 @@ export function localizeMap(borders, labels, translate) {
     line.name = translate('treatyLines', line.name);
     if (line.note) line.note = translate('treatyNotes', line.note);
   }
+  // Commanders: the site's list has their names; the build also passes their
+  // summaries, trails and sources, which it translates into each language's
+  // copy of data/commanders/<id>.json.
+  for (const commander of borders.commanders || []) localizeCommander(commander, (value) => translate('commanders', value));
   // On the site, border notes are translated as their century loads.
   for (const row of borders.timeline || []) row.s = translate('borderSources', row.s);
   for (const label of labels.labels) label.t = translate('labels', label.t);

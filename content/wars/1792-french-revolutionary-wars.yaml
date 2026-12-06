@@ -42,6 +42,12 @@ sides:
     ink: teal
     moves: Sardinian and Neapolitan moves
     success: Sardinian and Neapolitan success
+  - id: es
+    name: Spain
+    polities: [spain]
+    ink: gold
+    moves: Spanish moves
+    success: Spanish success
 notes:
   - Dates are given by the Gregorian calendar. From late 1793 to 1805 the French Republic used its own Revolutionary calendar, so French sources date Bonaparte’s seizure of power 18 Brumaire Year VIII (9 November 1799).
   - The wars are usually divided into the War of the First Coalition (1792–1797) and the War of the Second Coalition (1798–1802). Spain fought France in 1793–1795 and was its ally from 1796; Prussia left the war in 1795, and Russia fought only in 1799. The war in the Pyrenees, at sea, in the colonies and in Egypt is only outlined here; the War in the Vendée and the Irish Rebellion of 1798 have their own stories.
@@ -71,6 +77,10 @@ sources:
     url: https://en.wikipedia.org/wiki/Italian_campaigns_of_the_French_Revolutionary_Wars
   - title: Rhine campaign of 1796 (Wikipedia)
     url: https://en.wikipedia.org/wiki/Rhine_campaign_of_1796
+  - title: Battle of Cape St. Vincent (1797) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Cape_St._Vincent_(1797)
+  - title: Battle of Santa Cruz de Tenerife (1797) (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Battle_of_Santa_Cruz_de_Tenerife_(1797)
   - title: Treaty of Campo Formio (Wikipedia)
     url: https://en.wikipedia.org/wiki/Treaty_of_Campo_Formio
   - title: Second Battle of Zurich (Wikipedia)
@@ -192,6 +202,7 @@ steps:
     when: "1793-02-01"
     borders: "1793-12-19"
     countries: [fr, be, nl, de, gb, at]
+    commanders: [napoleon]
     body:
       - After the execution of Louis XVI on 21 January 1793 France declared war on Britain and the Dutch Republic, and soon Spain, Portugal, Naples and the Holy Roman Empire were at war with it too, in what became known as the First Coalition. Dumouriez invaded the Dutch Republic in February, but an Austrian army under the Prince of Saxe-Coburg drove the French back and beat them at Neerwinden on 18 March. Belgium was lost, and in April Dumouriez, having failed to turn his army against the Convention, went over to the Austrians. The allies besieged and took the frontier fortresses of Condé and Valenciennes, and the Prussians retook Mainz in July. Inside France revolts broke out in the Vendée, Lyon, Marseille and Toulon.
       - The Republic answered with the Terror and with mass mobilisation. The levée en masse of 23 August 1793 put the whole nation at the service of the war and called up all unmarried men aged 18 to 25; by 1794 the armies, organised by Lazare Carnot, numbered some 750,000 men. Generals who failed were guillotined, among them Houchard, who beat the Duke of York’s Hanoverians at Hondschoote in September, saving Dunkirk, but did not follow up. Jourdan beat Coburg at Wattignies in October. At Toulon, which royalists had handed to an Anglo-Spanish fleet in August, a young artillery officer, Napoleon Bonaparte, helped plan the attack that forced the allies out on 19 December; hundreds of Toulonnais were shot in reprisal.
@@ -416,6 +427,7 @@ steps:
     when: "1796-03"
     borders: "1797-10-17"
     countries: [it, de, at, fr, hr]
+    commanders: [napoleon]
     body:
       - In 1796 the Directory sent two armies across the Rhine into Germany, under Jourdan and Moreau, and gave a third, the small and ragged Army of Italy, to the 26-year-old Napoleon Bonaparte. In Germany the Archduke Charles, the Emperor’s brother, used his central position to beat Jourdan at Amberg in August and Würzburg in September, and both French armies fell back across the Rhine. In Italy Bonaparte split the Austrians from the Piedmontese at Montenotte in April, forced Sardinia out of the war within a month, and then beat the Austrians at Lodi on 10 May and entered Milan.
       - He besieged Mantua, Austria’s great fortress in Italy, and beat four Austrian attempts to relieve it, at Castiglione in August, Bassano in September, Arcole in November and Rivoli in January 1797; Mantua surrendered on 2 February. He then crossed the Alps towards Vienna, and on 18 April the Austrians agreed to preliminaries of peace at Leoben. In May Bonaparte put an end to the Republic of Venice, and he made Lombardy the core of a new Cisalpine Republic. By the Treaty of Campo Formio on 17 October 1797 Austria gave up Belgium and Lombardy and recognised the Cisalpine Republic, and received Venice, Istria and Dalmatia; secretly it agreed that France should have most of the left bank of the Rhine.
@@ -502,6 +514,43 @@ steps:
       - style: gained
         label: Venetian lands given to Austria at Campo Formio
         atoms: [IT-VE, IT-PD, IT-VI, IT-VR, IT-TV, IT-BL, IT-RO, IT-UD, IT-PN, HR-18, HR-13, HR-15, HR-17]
+  - title: Cape St Vincent and Tenerife
+    date: February–July 1797
+    when: "1797-02-14"
+    borders: "1797-07-25"
+    countries: [es, pt, gb]
+    commanders: [horatio-nelson]
+    body:
+      - In 1796 Spain changed sides. By the Treaty of San Ildefonso in August it allied itself with France, and in October it declared war on Britain. Facing the French and Spanish fleets together, the British Mediterranean fleet under Sir John Jervis gave up Corsica and withdrew to the coast of Portugal, Britain’s ally. One of its captains was Horatio Nelson, who had lost the sight of his right eye at the siege of Calvi in Corsica in 1794.
+      - On 14 February 1797 Jervis, with 15 ships of the line, met a Spanish fleet of 27 under José de Córdoba off Cape St Vincent and cut through a gap in its line. Nelson, in the Captain, left the line without orders to block the Spanish van, then boarded the San Nicolás and from it the San José; four Spanish ships were taken in all. Jervis was made Earl of St Vincent, and Nelson a Knight of the Bath; he was promoted rear-admiral at the same time.
+      - The fleet went on to blockade Cádiz. In July Jervis sent Nelson with a squadron to Santa Cruz de Tenerife, in the Canary Islands, to seize a Spanish treasure ship. The landings on the night of 24–25 July failed against the defences of General Antonio Gutiérrez. Nelson’s right arm was shattered by a musket ball as he came ashore and had to be amputated, and the British withdrew under a truce.
+    facts:
+      - [Battle of Cape St Vincent, "14 February 1797, British victory"]
+      - [Santa Cruz de Tenerife, "22–25 July 1797, Spanish victory"]
+    markers:
+      - kind: naval
+        side: gb
+        name: Battle of Cape St Vincent
+        date: 14 February 1797
+        text: Jervis’s 15 ships of the line beat Córdoba’s 27 and took four of them, two boarded by Nelson.
+        lonlat: [-9.3, 36.85]
+        lp: l
+      - kind: siege
+        side: gb
+        name: Blockade of Cádiz
+        date: from April 1797
+        text: The British fleet kept the Spanish fleet in Cádiz for the rest of the war.
+        lonlat: [-6.29, 36.53]
+      - kind: battle
+        side: es
+        name: Santa Cruz de Tenerife
+        date: 22–25 July 1797
+        text: The British landings failed, and Nelson lost his right arm.
+        lonlat: [-16.25, 28.47]
+    arrows:
+      - side: gb
+        label: Nelson
+        via: [[-6.6, 36.3], [-10.5, 32.6], [-16.0, 28.6]]
   - title: The Second Coalition, Zürich and Holland
     date: 1798–1799
     when: "1798"
@@ -587,6 +636,7 @@ steps:
     when: "1800"
     borders: "1800-12-03"
     countries: [it, de, at, fr, ch]
+    commanders: [napoleon]
     body:
       - Bonaparte, now First Consul, offered peace, which Austria and Britain refused. In the spring of 1800 the Austrians under Michael von Melas besieged Masséna in Genoa, while Moreau crossed the upper Rhine and pushed the Austrians in Swabia back to Ulm. Bonaparte led a new Reserve Army over the Great St Bernard Pass in May and came down into Lombardy behind Melas, entering Milan on 2 June. Genoa, starving, surrendered two days later.
       - On 14 June Melas attacked Bonaparte’s army at Marengo, near Alessandria, and by the afternoon the French were retreating. Then General Desaix arrived with fresh troops; he was killed leading the counter-attack that, with a cavalry charge by Kellermann, broke the Austrians. The next day Melas agreed to withdraw east of the Mincio, leaving northern Italy to the French and Bonaparte more secure in power at home. Austria still would not make peace. On 3 December, in snowy forests east of Munich, Moreau destroyed the army of Archduke John at Hohenlinden and advanced towards Vienna, and on 25 December Austria agreed an armistice at Steyr.

@@ -9,7 +9,7 @@ import { bucketOf } from '../site/buckets.js';
 const DATA = new URL('../dist/data/', import.meta.url);
 const load = (name) => JSON.parse(readFileSync(new URL(name, DATA)));
 const wars = load('wars.json');
-const { buckets } = load('borders.json');
+const { buckets, commanders } = load('borders.json');
 const files = (dir) => readdirSync(new URL(dir, DATA)).filter((f) => f.endsWith('.json')).sort();
 const centuries = readdirSync(new URL('catalogue/', DATA)).filter((f) => f.endsWith('.json'));
 const details = new Map(centuries.flatMap((f) => Object.entries(load('catalogue/' + f)).map(([id, d]) => [id, { ...d, file: f }])));
@@ -28,7 +28,7 @@ test('every war has its details in the bucket file of its start date', () => {
 
 test('wars.json holds no long text', () => {
   for (const w of wars) {
-    assert.deepEqual(Object.keys(w).filter((k) => !['id', 'name', 'sk', 'ek', 'tier', 'countries', 'n', 'end', 'ca'].includes(k)), [], w.id);
+    assert.deepEqual(Object.keys(w).filter((k) => !['id', 'name', 'sk', 'ek', 'tier', 'countries', 'n', 'cm', 'end', 'ca'].includes(k)), [], w.id);
     if (w.end !== undefined) assert.equal(w.end, 'ongoing', w.id);
     if (w.ca !== undefined) assert.ok(['s', 'e', 'se'].includes(w.ca), `${w.id}: ca is s, e or se`);
   }
@@ -59,9 +59,25 @@ test('translated names are in the language index, details in translated bucket f
       for (const [id, d] of Object.entries(translated)) {
         const e = english[id];
         assert.equal(typeof d.summary, 'string', `${code} ${id}`);
-        assert.deepEqual(d.steps.map((s) => [s.c, s.w]), e.steps.map((s) => [s.c, s.w]), `${code} ${id}`);
+        assert.deepEqual(d.steps.map((s) => [s.c, s.w, s.m, s.u]), e.steps.map((s) => [s.c, s.w, s.m, s.u]), `${code} ${id}`);
         assert.deepEqual((d.sources || []).map((s) => s.url), (e.sources || []).map((s) => s.url), `${code} ${id}`);
       }
+    }
+  }
+});
+
+test('every commander has steps, and a file in every language with the same trail', () => {
+  const tagged = new Set([...details.values()].flatMap((d) => d.steps.flatMap((s) => s.m || [])));
+  const listed = new Set(wars.flatMap((w) => w.cm || []));
+  assert.deepEqual(files('commanders/'), commanders.map((c) => c.id + '.json').sort());
+  for (const c of commanders) {
+    assert.ok(tagged.has(c.id) && listed.has(c.id), `${c.id} has tagged steps`);
+    const english = load(`commanders/${c.id}.json`);
+    assert.ok(english.trail.length >= 2, c.id);
+    for (const code of readdirSync(new URL('locales/', DATA))) {
+      const translated = load(`locales/${code}/commanders/${c.id}.json`);
+      assert.deepEqual(translated.trail.map((t) => [t.d, t.ll, t.via]), english.trail.map((t) => [t.d, t.ll, t.via]), `${code} ${c.id}`);
+      assert.deepEqual(translated.sources.map((t) => t.url), english.sources.map((t) => t.url), `${code} ${c.id}`);
     }
   }
 });

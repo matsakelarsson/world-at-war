@@ -13,6 +13,7 @@
 //   dist/data/wars/<id>.json                       one per war
 //   dist/data/labels.json                          seas, regions, capitals
 //   dist/data/peoples.json                         peoples without a state (heat marks) and colonial treaty lines
+//   dist/data/commanders/<id>.json                 a commander's summary, sources and trail
 //
 // The site draws a globe, so everything it places is in [lon, lat]. Curves and
 // views are worked out here in the authoring projection's km (projection.mjs)
@@ -29,7 +30,7 @@ import { gzipSync } from 'node:zlib';
 import { ROOT, CONTENT, readJSON, readYAML, listFiles, exists, linesHash } from './lib.mjs';
 import { openContent } from './content-store.mjs';
 import { resolveBorders } from './border-resolution.mjs';
-import { dateKey, isApproximate, keyYearPart, yearOfKey, BEFORE_ALL } from '../site/dates.js';
+import { dateKey, endOfKey, isApproximate, keyYearPart, yearOfKey, BEFORE_ALL } from '../site/dates.js';
 import { BorderTimeline } from '../site/border-timeline.js';
 import { loadLocales, prepareLocaleOutput, warStrings, mapStrings, compileTranslations, localeFiles } from './locales.mjs';
 import { bucketOf, bucketStarts } from '../site/buckets.js';
@@ -347,6 +348,58 @@ function validLink(u, where, internal = false) {
   if (!ok) err(`${where}: link must be a web link (https://…)${internal ? ' or a link inside the site (#/…)' : ''}, got ${JSON.stringify(u)}`);
 }
 
+/** Check a list of sources (title, optional web link). */
+function validSources(sources, where) {
+  if (!sources?.length) err(`${where}: no sources`);
+  (sources || []).forEach((s, i) => {
+    if (!s?.title) err(`${where}: source ${i + 1} has no title`);
+    if (s?.url !== undefined) validLink(s.url, `${where}: source ${i + 1}`);
+  });
+}
+
+// ---------------------------------------------------------------- commanders
+/**
+ * The commanders whose campaigns a reader can follow (content/commanders/),
+ * checked, in order of birth: { id, name, born, died, summary, notes, sources,
+ * trail: [{ d: date, n: name, ll: [lon, lat], via }] }.
+ */
+async function buildCommanders() {
+  const list = [];
+  for (const f of await listFiles(join(CONTENT, 'commanders'), '.yaml')) {
+    const c = await readYAML(join(CONTENT, 'commanders', f)) || {};
+    const where = `commander ${f}`;
+    for (const k of ['id', 'name', 'born', 'died', 'summary']) if (c[k] === undefined) err(`${where}: missing ${k}`);
+    if (c.id !== undefined && !/^[a-z0-9-]+$/.test(c.id)) err(`${where}: id must be lowercase letters, digits and hyphens`);
+    if (c.id && f !== `${c.id}.yaml`) err(`${where}: file name does not match id ${c.id}`);
+    for (const k of ['born', 'died']) if (c[k] !== undefined && !dateKey(c[k])) err(`${where}: bad ${k} ${c[k]}`);
+    for (const [k, v] of [['name', c.name], ['summary', c.summary], ...(c.notes || []).map((n, i) => [`note ${i + 1}`, n])]) if (isObj(v)) err(`${where}: ${k} ${NOT_TEXT}`);
+    validSources(c.sources, where);
+    const born = dateKey(c.born), died = dateKey(c.died);
+    if (!Array.isArray(c.trail) || c.trail.length < 2) err(`${where}: a trail needs at least two stops`);
+    let last = null;
+    const trail = (Array.isArray(c.trail) ? c.trail : []).map((s, i) => {
+      const sw = `${where} stop ${s?.name || i + 1}`;
+      if (isObj(s?.name)) err(`${sw}: name ${NOT_TEXT}`);
+      const key = dateKey(s?.date);
+      if (!key) err(`${sw}: bad date ${s?.date}`);
+      else {
+        if (last && key < last) err(`${sw}: dated before the stop above it`);
+        if ((born && key < born) || (died && key > endOfKey(died))) err(`${sw}: dated outside the commander's life`);
+        last = key;
+      }
+      const ok = validLonLat(s?.lonlat, sw);
+      let via = [];
+      if (s?.via !== undefined && !Array.isArray(s.via)) err(`${sw}: via must be a list of [lon, lat] points`);
+      else if (s?.via && s.via.map((p) => validLonLat(p, `${sw} via`)).every(Boolean)) via = s.via.map((p) => p.map(r4));
+      return { d: String(s?.date), ...(s?.name ? { n: s.name } : {}), ll: ok ? s.lonlat.map(r4) : [0, 0], ...(via.length ? { via } : {}) };
+    });
+    list.push({ id: c.id, name: c.name, born: String(c.born), died: String(c.died), summary: c.summary || '', notes: c.notes || [], sources: c.sources || [], trail });
+  }
+  const ids = new Set();
+  for (const c of list) { if (ids.has(c.id)) err(`commander ${c.id}: duplicate id`); ids.add(c.id); }
+  return list.sort((a, b) => (dateKey(a.born) < dateKey(b.born) ? -1 : 1));
+}
+
 /**
  * The sort date a step's shown date gives when it has no `when`: the year of
  * a date before 1 written as content writes dates ("c. -2300" -> "-2300",
@@ -371,11 +424,7 @@ function buildWar(w, file, ctx) {
   if (!['A', 'B', 'C'].includes(w.tier)) err(`${where}: tier must be A, B or C`);
   if (w.tier !== 'C' && !w.steps?.length) err(`${where}: tier ${w.tier} needs steps (or make it tier C)`);
   if (w.tier === 'C' && !w.summary) err(`${where}: a tier C entry needs a summary`);
-  if (!w.sources?.length) err(`${where}: no sources`);
-  (w.sources || []).forEach((s, i) => {
-    if (!s?.title) err(`${where}: source ${i + 1} has no title`);
-    if (s?.url !== undefined) validLink(s.url, `${where}: source ${i + 1}`);
-  });
+  validSources(w.sources, where);
   const sides = (w.sides || []).map((s, i) => {
     for (const p of s.polities || []) if (!ctx.pol.index.has(p)) err(`${where}: side ${s.id}: unknown polity ${p}`);
     const first = ctx.pol.list[ctx.pol.index.get((s.polities || [])[0])];
@@ -386,6 +435,15 @@ function buildWar(w, file, ctx) {
   const sideIds = new Set(sides.map((s) => s.id).concat('none'));
   const countries = new Set(w.countries || []);
   for (const s of w.sides || []) for (const p of s.polities || []) for (const c of ctx.pol.list[ctx.pol.index.get(p)]?.countries || []) if (!w.countries) countries.add(c);
+  // Commanders: those named on the war, and those its steps are tagged with.
+  const commanders = new Set();
+  const commanderTags = (list, at) => {
+    if (list === undefined) return null;
+    if (!Array.isArray(list)) { err(`${at}: commanders must be a list`); return null; }
+    for (const id of list) { if (!ctx.commanders.has(id)) err(`${at}: unknown commander ${id}`); commanders.add(id); }
+    return list;
+  };
+  commanderTags(w.commanders, where);
 
   for (const [k, v] of [['name', w.name], ['summary', w.summary], ...(w.notes || []).map((n, i) => [`note ${i + 1}`, n])]) if (isObj(v)) err(`${where}: ${k} ${NOT_TEXT}`);
   const steps = (w.steps || []).map((s, si) => {
@@ -485,8 +543,13 @@ function buildWar(w, file, ctx) {
     if (view) view = boxView(view);
     const when = dateKey(s.when ?? sortYear(s.date) ?? w.start);
     if (!when) err(`${sw}: cannot work out a sort date (add when:)`);
+    const stepCommanders = commanderTags(s.commanders, sw);
+    // How far a commander's trail runs on this step: its border date, unless the step says otherwise.
+    if (s.trail_until !== undefined && !dateKey(s.trail_until)) err(`${sw}: bad trail_until ${s.trail_until}`);
+    if (s.trail_until !== undefined && !stepCommanders) err(`${sw}: trail_until without commanders`);
+    const trailUntil = dateKey(s.trail_until) || bkey;
     return {
-      title: s.title, date: String(s.date ?? ''), when, borders: bkey, countries: s.countries || null,
+      title: s.title, date: String(s.date ?? ''), when, borders: bkey, countries: s.countries || null, ...(stepCommanders ? { commanders: stepCommanders, trailUntil } : {}),
       body: s.body || [], facts: s.facts || [], link: s.link || null, view, markers, arrows, areas,
       sideNames: s.side_names || null, moveNames: s.move_names || null,
     };
@@ -498,9 +561,9 @@ function buildWar(w, file, ctx) {
   return {
     war: { id: w.id, name: w.name, start: String(w.start), end: w.end !== undefined ? String(w.end) : null, tier: w.tier, summary: w.summary || '', sides, notes: w.notes || [], sources: w.sources || [], steps },
     // What the site needs at once (the timeline, the lists, routing) …
-    core: { id: w.id, name: w.name, sk: dateKey(w.start), ek: dateKey(w.end === 'ongoing' ? '9999' : w.end ?? w.start), tier: w.tier, countries: [...countries].sort(), n: steps.length, ...(w.end === 'ongoing' ? { end: 'ongoing' } : {}), ...(approximate ? { ca: approximate } : {}) },
+    core: { id: w.id, name: w.name, sk: dateKey(w.start), ek: dateKey(w.end === 'ongoing' ? '9999' : w.end ?? w.start), tier: w.tier, countries: [...countries].sort(), n: steps.length, ...(commanders.size ? { cm: [...commanders].sort() } : {}), ...(w.end === 'ongoing' ? { end: 'ongoing' } : {}), ...(approximate ? { ca: approximate } : {}) },
     // … and what it loads per century when a list, search or country view needs it.
-    detail: { summary: w.summary || '', steps: steps.map((s) => ({ t: s.title, d: s.date, c: s.countries, w: s.when })), ...(steps.length ? {} : { sources: w.sources || [] }) },
+    detail: { summary: w.summary || '', steps: steps.map((s) => ({ t: s.title, d: s.date, c: s.countries, w: s.when, ...(s.commanders ? { m: s.commanders, u: s.trailUntil } : {}) })), ...(steps.length ? {} : { sources: w.sources || [] }) },
   };
 }
 
@@ -540,6 +603,7 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
     await mkdir(join(OUT, 'data/wars'), { recursive: true });
     await mkdir(join(OUT, 'data/catalogue'), { recursive: true });
     await mkdir(join(OUT, 'data/borders'), { recursive: true });
+    await mkdir(join(OUT, 'data/commanders'), { recursive: true });
     await cp(join(ROOT, 'site'), OUT, { recursive: true });
   }
 
@@ -566,6 +630,8 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
   for (const c of labels.capitals) c.owner = shipIndex(c.owner);
 
   const locales = await loadLocales(err);
+  const commanders = await buildCommanders();
+  const commanderIds = new Set(commanders.map((c) => c.id));
   if (!CHECK) await prepareLocaleOutput(locales, OUT);
   const wars = [];
   const catalogue = [];
@@ -579,7 +645,7 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
       const f = batch[i];
       if (seen.has(w.id)) err(`war ${f}: duplicate id ${w.id}`);
       seen.add(w.id);
-      const { war, core, detail } = buildWar(w, f, { pol, borders, renumber, store });
+      const { war, core, detail } = buildWar(w, f, { pol, borders, renumber, store, commanders: commanderIds });
       wars.push(core);
       catalogue.push({ id: core.id, sk: core.sk || BEFORE_ALL, detail });
       if (!warSources.has(war.id)) warSources.set(war.id, { ...warStrings(war), entry: { name: core.name, detail } });
@@ -588,6 +654,9 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
     await Promise.all(outputs.map((war) => emit(`data/wars/${war.id}.json`, JSON.stringify(war))));
   }
   wars.sort((a, b) => (a.sk < b.sk ? -1 : a.sk > b.sk ? 1 : a.name.localeCompare(b.name)));
+  const taggedSteps = new Map();
+  for (const { detail } of catalogue) for (const s of detail.steps) for (const id of s.m || []) taggedSteps.set(id, (taggedSteps.get(id) || 0) + 1);
+  for (const c of commanders) if (!taggedSteps.has(c.id)) err(`commander ${c.id}: no war step is tagged with this commander`);
 
   // The border timeline is split by century: borders.json has every change's
   // date, and data/borders/<century>.json the changes themselves (atom index,
@@ -611,6 +680,8 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
     // Country code -> [region, lon, lat, w, h] (only the region when the
     // country has no atoms of its own), for the country filter.
     countries: await buildCountries(topo, new Set(wars.flatMap((w) => w.countries)), store),
+    // The commander filter: born and died as keys; the rest comes with data/commanders/<id>.json.
+    commanders: commanders.map((c) => ({ id: c.id, name: c.name, b: dateKey(c.born), d: dateKey(c.died) })),
   };
   // Translations, checked against what the site shows. Translated border
   // notes and catalogue details are needed to size the buckets. A key for a
@@ -619,7 +690,7 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
   const politiesOut = (list) => list.map((p) => ({ name: p.name, names: (p.names || []).map(([until, n]) => [dateKey(until), n]) }));
   const { polities: known } = mapStrings({ polities: politiesOut(pol.list) }, { labels: [] });
   const translated = compileTranslations(locales, {
-    map: mapStrings({ polities: politiesOut(shipped.map((i) => pol.list[i])), timeline, peoples, lines: treatyLines }, labels),
+    map: mapStrings({ polities: politiesOut(shipped.map((i) => pol.list[i])), timeline, peoples, lines: treatyLines, commanders }, labels),
     known: { polities: known }, wars: warSources,
   });
   for (const p of translated.problems) err(p);
@@ -639,6 +710,7 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
   bordersOut.buckets = { borders: borderStarts, catalogue: catalogueStarts };
 
   const borderChunks = shippedTimeline.buckets(borderStarts);
+  const commanderFiles = commanders.map(({ id, name, summary, notes, sources, trail }) => ({ id, name, summary, notes, sources, trail }));
   const catalogueFiles = new Map();
   for (const { id, sk, detail } of catalogue) {
     const bucket = bucketOf(catalogueStarts, sk);
@@ -646,7 +718,7 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
     catalogueFiles.get(bucket).push([id, detail]);
   }
   for (const entries of catalogueFiles.values()) entries.sort(([a], [b]) => a.localeCompare(b));
-  for (const [file, text] of localeFiles(translations, { borderChunks, catalogueFiles, peoples, lines: treatyLines, shippedNames })) await emit(file, text);
+  for (const [file, text] of localeFiles(translations, { borderChunks, catalogueFiles, peoples, lines: treatyLines, commanders: commanderFiles, shippedNames })) await emit(file, text);
   // The first visit loads the core atoms; the rest of the world comes right
   // after the first render (site/topology.js). An atom is in the core when
   // its interior point is inside DATA_CLIP, where build-geo keeps full detail.
@@ -661,6 +733,8 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
   await emit('data/labels.json', JSON.stringify(labels));
   // Heat marks load after the first render, like the far atoms.
   await emit('data/peoples.json', JSON.stringify({ peoples, lines: treatyLines }));
+  // A commander's summary, sources and trail load when the reader picks them.
+  for (const c of commanderFiles) await emit(`data/commanders/${c.id}.json`, JSON.stringify(c));
 
   for (const p of checkPreloads(await readFile(join(ROOT, 'site/index.html'), 'utf8'))) err(p);
   // Size report: what a first visit downloads.

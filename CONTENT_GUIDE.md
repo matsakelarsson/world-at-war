@@ -101,15 +101,19 @@ notes:
 sources:
   - title: Scanian War (Wikipedia)
     url: https://en.wikipedia.org/wiki/Scanian_War
+commanders: []               # optional: commander ids (see "Commanders"); lists the war
+                             # under them even where no step is tagged (a tier C entry)
 steps:
   - title: Lund, the bloodiest battle
     date: 1676–1677          # shown as written
-    when: "1676"             # sort date for country views, and the date for polity
+    when: "1676"             # sort date for country and commander lenses, and the date for polity
                              # names and capitals; default: first year in `date`
                              # ("490–479 BCE" counts as -490; for a day range
                              # before year 1, add when:)
     borders: "1676-12-04"    # border state to show; default: `date`
     countries: [se, dk]      # optional, for country views
+    commanders: []           # optional: commander ids; puts the step in their lenses (see "Commanders")
+    trail_until: "1677-01"   # optional, with commanders: how far their trails run on this step; default: borders
     view:                    # optional; default fits markers, arrows, areas and marker names
       center: [13.4, 55.8]   # lon, lat
       size: [420, 360]       # width, height in km
@@ -178,6 +182,44 @@ summaries, notes, step titles, dates, body paragraphs, facts and marker text.
 - [ ] Border changes from the peace are in `content/borders/events/`, not only in the text
 - [ ] Markers and arrows checked on the map at desktop and phone widths
 - [ ] `npm run build` passes with no new warnings
+
+## Commanders: `content/commanders/<id>.yaml`
+
+A commander is a person whose campaigns a reader can follow across wars: they
+pick the commander as they pick a country, and read every step tagged with
+them in date order, their lens (`#/commander/napoleon`), with their trail on
+the map. One
+file per commander; the file name is the id.
+
+```yaml
+id: napoleon                 # used in links and in step tags
+name: Napoleon Bonaparte
+born: "1769-08-15"           # dates as everywhere in the content
+died: "1821-05-05"
+summary: One paragraph, shown under their steps.
+notes:
+  - Optional caveats, shown under the summary.
+sources:
+  - title: Napoleon (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Napoleon
+trail:                       # where they went, in date order
+  - { date: "1796-04-12", name: Montenotte, lonlat: [8.37, 44.4] }
+  - { date: "1798-06-10", name: Malta, lonlat: [14.51, 35.9], via: [[9.75, 42.8], [12.2, 37.5]] }
+```
+
+- **Steps.** Tag a step with `commanders: [id]` when the commander took part
+  in it in person; a war's `commanders` lists the war under them even where
+  no step is tagged. The build refuses a commander with no tagged step.
+- **Trail.** Each stop has a date within the commander's life, in order, and
+  `lonlat`. A stop with a `name` gets a dot that shows the name when the
+  reader points at it; a stop without one is drawn as part of the line only.
+  The way to a stop runs along great circles through its `via` points: use
+  them to keep the way at sea off the land, or for a journey without stops of
+  its own. A step shows the stops dated up to its border date, and the stops it adds
+  since the step before it as the current leg; the commander's last step shows
+  the whole trail. When a step's border date is earlier than the events it
+  tells (it shows the map before a battle, say), give it a `trail_until` date
+  so that its leg reaches the end of the step.
 
 ## Polities: `content/polities.yaml`
 
@@ -1360,7 +1402,8 @@ placeholders in any order. Catalog messages are plain text.
 Historical translations live in `content/locales/<tag>/`. The optional
 `map.yaml` maps English source text to translated text under `polities`
 (including dated names and the names of peoples), `labels`, `capitals`,
-`capitalRoles`, `borderSources` and `peopleNotes`. Each optional `wars/<war-id>.yaml` maps source text to its
+`capitalRoles`, `borderSources`, `peopleNotes` and `commanders` (their names,
+summaries, notes, source titles and the names of the stops on their trails). Each optional `wars/<war-id>.yaml` maps source text to its
 translation within one war. This covers the name, summary, notes, source titles,
 side names and legend text, step titles, display dates, prose, facts, link
 labels, markers, arrows and areas. The build uses the same translations in both

@@ -97,6 +97,39 @@ export function vecRings(rings) {
     return out;
   });
 }
+/**
+ * A line through [lon, lat] points along great circles, as flat unit vectors
+ * (like vecRings), with a point at least every `step` radians.
+ */
+export function arcLine(points, step = 0.01) {
+  const out = [];
+  let p = null;
+  for (const [lon, lat] of points) {
+    const q = unit(lon, lat);
+    if (p) {
+      const angle = Math.acos(Math.max(-1, Math.min(1, p[0] * q[0] + p[1] * q[1] + p[2] * q[2])));
+      const n = Math.ceil(angle / step), s = Math.sin(angle);
+      for (let i = 1; i < n; i++) {
+        const a = Math.sin((1 - i / n) * angle) / s, b = Math.sin((i / n) * angle) / s;
+        out.push(a * p[0] + b * q[0], a * p[1] + b * q[1], a * p[2] + b * q[2]);
+      }
+    }
+    out.push(q[0], q[1], q[2]);
+    p = q;
+  }
+  return Float64Array.from(out);
+}
+/** A box ([lon, lat, width km, height km]) around [lon, lat] points, `margin` times their extent and at least `min` km. */
+export function boxAround(points, margin = 1.2, min = 600) {
+  let sx = 0, sy = 0, sz = 0;
+  for (const [lon, lat] of points) { const v = unit(lon, lat); sx += v[0]; sy += v[1]; sz += v[2]; }
+  const l = Math.hypot(sx, sy, sz) || 1;
+  const [lon, lat] = lonLat(sx / l, sy / l, sz / l);
+  const pj = projector({ lon, lat, k: R }, 0, 0);
+  let w = 0, h = 0;
+  for (const p of points) { const [x, y] = pj.point(p[0], p[1]); w = Math.max(w, Math.abs(x)); h = Math.max(h, Math.abs(y)); }
+  return [lon, lat, Math.max(min, 2 * w * margin), Math.max(min, 2 * h * margin)];
+}
 /** Bounding cap of flat unit-vector rings: [x, y, z, radius in radians]. */
 export function capOf(rings) {
   let sx = 0, sy = 0, sz = 0;
