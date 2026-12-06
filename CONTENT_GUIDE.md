@@ -497,6 +497,8 @@ they ever border, keeping curated colours.
   | 1240–1815 | Sweden at War's map (Nordic, Baltic, Polish and Russian lands; in Germany only Swedish Pomerania, Bremen-Verden and Schleswig-Holstein) | `sweden-at-war.yaml`, `sapmi.yaml` |
   | 1240–today | Germany, Austria, the Czech lands, Switzerland, Liechtenstein, South Tyrol and Trentino (from 1815 also Swedish Pomerania and Bremen-Verden) | `german-lands.yaml` |
   | 1815–today | Sweden, Norway, Denmark | `denmark.yaml` |
+  | 800–900 | Scania, Halland, Bohuslän and Viken (Østfold, Oslo, Vestfold) | `east-of-the-sound.yaml` (Viken's petty kingdoms from about 700 are in `danube-north-before-800.yaml`) |
+  | 800–1240 | Blekinge and Bornholm | `east-of-the-sound.yaml` (Blekinge in the kingdom of the Svear from about 890 is in `sweden.yaml`) |
   | 800–today | Iceland, the Faroes, Greenland, Svalbard, Jan Mayen | `denmark.yaml` |
   | 1815–1945 | Schleswig-Holstein | `denmark.yaml` |
   | 1772–today | Poland, Lithuania, Latvia, Estonia, Belarus, Kaliningrad, right-bank Ukraine | `poland-lithuania.yaml` |
@@ -744,15 +746,18 @@ they ever border, keeping curated colours.
   the Gutar, the small lands of Småland and the peoples of Norway that
   Jordanes lists and scholars can place (551). Land no source names a people
   for has no heat mark.
-  The kingdoms: Norway's petty kingdoms (about 700), Denmark (about 710,
-  Zealand 726, Scania, Halland and Blekinge 800) and the kingdom of the Svear
-  around Lake Mälaren (about 750, Birka). Möre and Öland (`SE-H!`, split from
-  the rest of Kalmar, `SE-H~north`) and Gotland are drawn in it from about
-  890 (Wulfstan), Västergötland, Dalsland, Östergötland and the rest of
-  Småland from about 1000, when Olof Skötkonung ruled both the Svear and the
-  Götar; from then on it is Sweden (`events/sweden.yaml`). The Gutar keep
-  their heat mark over the fill: they governed themselves, paying tribute,
-  until Valdemar IV took Gotland (drawn Danish from 1360).
+  The kingdoms: Norway's petty kingdoms (about 700, Viken included, until
+  Harald Fairhair's Norway in 900), Denmark (about 710, Zealand 726, Scania
+  and Halland about 890, as Ohthere and Wulfstan describe them, Bornholm, a
+  kingdom of its own in Wulfstan's day, about 1080, Blekinge about 1200;
+  `events/east-of-the-sound.yaml`) and the kingdom of the Svear around Lake
+  Mälaren (about 750, Birka). Möre and Öland (`SE-H!`, split from the rest of
+  Kalmar, `SE-H~north`), Gotland and Blekinge are drawn in it from about 890
+  (Wulfstan), Västergötland, Dalsland, Östergötland and the rest of Småland
+  from about 1000, when Olof Skötkonung ruled both the Svear and the Götar;
+  from then on it is Sweden (`events/sweden.yaml`). The Gutar keep their heat
+  mark over the fill: they governed themselves, paying tribute, until Valdemar
+  IV took Gotland (drawn Danish from 1360).
 - **Iran, Iraq, Afghanistan and Central Asia.** The Abbasids in 800, then the
   Tahirids (821), Saffarids (861), Samanids (873), Alids of Tabaristan,
   Ziyarids, Buyids (934–1062), Ghaznavids (962) and Karakhanids (999); the

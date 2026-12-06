@@ -302,6 +302,21 @@
   until: "1240"
   atoms: [SE-AB, SE-C, SE-D, SE-E, SE-F, SE-G, SE-H, SE-I, SE-O!, SE-T, SE-U]
 
+# Denmark's lands east of the Sound, Bohuslän and Viken, so that keyframe 0800
+# does not hand them to Denmark on 1 January 800: events in
+# events/east-of-the-sound.yaml (Viken's owner carries on from the event of
+# about 700 in danube-north-before-800.yaml, Blekinge's c. 890 event is in
+# sweden.yaml). Scania, Halland, Bohuslän and Viken follow keyframe 0900 from
+# 900; Blekinge and Bornholm are curated until Sweden at War's map.
+- name: Scania, Halland, Bohuslän and Viken before 900
+  from: "800"
+  until: "900"
+  atoms: [SE-M, SE-N, SE-O~bohus, NO-01, NO-03, NO-07]
+- name: Blekinge and Bornholm before 1240
+  from: "800"
+  until: "1240"
+  atoms: [SE-K, DK-84~bornholm]
+
 # Iceland, the Faroes, Greenland, Jan Mayen (NO-18!) and Svalbard: events in events/denmark.yaml.
 - name: Atlantic islands
   from: "800"
