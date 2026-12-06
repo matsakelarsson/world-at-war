@@ -30,7 +30,8 @@
 #   Apsilae and Sanigae of the Abkhazian coast before their principality.
 #   Etiuni and Diauehi, the tribal unions north of Urartu, are left out too.
 #   The Bosporan kingdom held no atom of this file. The Alans are given no
-#   owner before 800: Alania appears as a polity only in caucasus.yaml.
+#   owner before 800: they lived under Khazar overlordship, and Alania appears
+#   as a polity in caucasus.yaml from about 890, when it broke free.
 # - Vassal kingdoms keep their own polity: Iberia, Albania, Colchis and Lazica
 #   under Persia, Rome or the caliphs; Armenia under Rome or Persia (as in the
 #   Near East files). Armenia under the caliphs is shown as the caliphate, as in
@@ -51,9 +52,9 @@
 #   campaign in Iberia and Albania (65 BCE) moved no border there.
 # - Derbent (Dagestan's Derbent district) has its own owner from the Sasanian
 #   walls on; the rest of Dagestan follows the northern plains.
-# - The last events are the Kingdom of Abkhazia (about 778) and the Principality
-#   of Kakheti (about 786). On 800 the first event of caucasus.yaml gives every
-#   atom an owner or none.
+# - The last events are the Kingdom of Abkhazia (about 778) and the
+#   principalities of Kakheti (about 786) and Hereti (about 787). The first
+#   event of caucasus.yaml, on 800, gives every atom the owner it had in 799.
 
 # ---- The Bronze Age and Urartu, 3000–590 BCE
 - date: "-3000"
@@ -272,3 +273,7 @@
   note: "About 786. Grigol, the chorbishop, separates Kakheti from the Principality of Iberia."
   owners:
     kakheti: [GE-KA]
+- date: "c. 787"
+  note: "About 787. The lords of Hereti, between Kakheti and the Kura, to whom Archil of Iberia had given the land for their help against the Arabs, make it a principality of its own, with its seat at Sheki."
+  owners:
+    hereti: [AZ-BAL, AZ-ZAQ, AZ-QAX, AZ-SA, AZE-5564, AZ-OGU, AZ-QAB]

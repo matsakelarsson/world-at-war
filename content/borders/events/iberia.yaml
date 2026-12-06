@@ -13,6 +13,14 @@
 #   Portugal stays Portugal during the Iberian Union (1580–1640).
 # - Occupations (the Napoleonic war, the Civil War fronts) are war-step areas.
 # - Roussillon (FR-66) is in france-low-countries.yaml.
+# - Ceuta (ruined after the Berber revolt of about 740) and the Canary Islands
+#   have no owner in 800, and Melilla goes with the Emirate of Nekor; their
+#   owners before 800 come from west-before-800.yaml and
+#   italy-maghreb-before-800.yaml. The Canary islanders had chiefs on each
+#   island but no state, and have heat marks (peoples/africa.yaml) from the
+#   voyage of 1341 until each island was conquered. The two Canary areas
+#   change hands with their main islands: Las Palmas with Gran Canaria (1483),
+#   Santa Cruz with Tenerife (1496).
 
 # ---- Iberia in 800 (start of the curated range)
 - date: "800"
@@ -22,8 +30,6 @@
     carolingian: [ES-GI, ES-L~pallars, ES-HU~jaca, AD-02, AD-03, AD-04, AD-05, AD-06, AD-07, AD-08]
     cordoba: [ES-NA!, ES-NA~tudela, ES-SS, ES-LO, ES-LE, ES-P, ES-ZA, ES-VA, ES-SO, ES-BU, ES-SA, ES-SG, ES-AV, ES-M, ES-TO, ES-GU, ES-CU, ES-CR, ES-AB, ES-Z, ES-TE, ES-B, ES-T, ES-CS, ES-V, ES-A, ES-MU, ES-CC, ES-H, ES-SE, ES-CA, ES-MA, ES-CO, ES-J, ES-GR, ES-AL, ES-HU!, ES-L!, ES-BA!, ES-BA~olivenza, PT-16, PT-03, PT-13, PT-04, PT-17, PT-01, PT-18, PT-09, PT-06, PT-05, PT-10, PT-11, PT-14, PT-15, PT-12, PT-07, PT-02, PT-08]
     byzantium: [ES-PM!, ES-PM~menorca]
-    guanches: [ES-GC, ES-TF]
-    idrisids: [ES-CE, ES-ML]
 
 # ---- The Christian north and the Emirate, 800–1031
 - date: "801"
@@ -87,7 +93,7 @@
   owners:
     cordoba: [ES-ML]
 - date: "931"
-  note: "Abd al-Rahman III takes Ceuta."
+  note: "The ruler of Ceuta, of the Banu Isam family whose forebear Majakas had resettled its ruins in the 9th century, abdicates in favour of Abd al-Rahman III, and the town passes to Córdoba."
   owners:
     cordoba: [ES-CE]
 - date: "950"
@@ -423,9 +429,7 @@
   owners:
     aragon: [ES-PM!, ES-PM~menorca]
 - date: "1405"
-  note: "Jean de Béthencourt completes the conquest of Lanzarote and Fuerteventura for Castile."
-  owners:
-    castile: [ES-GC]
+  note: "Jean de Béthencourt, a vassal of the king of Castile, completes the conquest of Lanzarote and Fuerteventura. The map draws these islands in one area with Gran Canaria, the seat of the province, which stays unconquered until 1483, so the area keeps no owner until then."
 - date: "1415-08-21"
   note: "Portugal takes Ceuta."
   owners:
@@ -438,6 +442,10 @@
   note: "Portugal begins to settle the Azores."
   owners:
     portugal: [PT-20]
+- date: "1483-04-29"
+  note: "Guayarmina Semidán, held to be queen of Gran Canaria, surrenders at the fortress of Ansite, and the conquest of Gran Canaria, begun by Castile's landing at La Isleta in June 1478, is over."
+  owners:
+    castile: [ES-GC]
 - date: "1487-08-18"
   note: "Málaga surrenders to Ferdinand and Isabella after a siege."
   owners:

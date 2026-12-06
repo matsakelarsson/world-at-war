@@ -5,6 +5,9 @@
 # give way to the Baltic peoples about 650; the Götar, the small lands of
 # Småland and the Gutar, named from about 150 and 551, run on past 800);
 # where they rest on archaeology, the sources name the culture's article.
+# The Chechens and Ingush start in the 7th century, when the Armenian
+# Geography first names them, and the Circassians in 969, taking over from
+# the Zygii of iran-central-asia-ancient.yaml.
 
 - id: east-slavs
   name: East Slavic tribes
@@ -443,13 +446,14 @@
 
 - id: circassia
   name: Circassians
-  note: The Circassians (Adyghe), the Kasogs of the Rus chronicles, lived in tribes between the Kuban and the Black Sea, some under princely families and others, such as the Shapsugs, Natukhais and Abadzekhs, governed by assemblies of free men, with no ruler over them all. The Crimean khans and the Ottomans took tribute and slaves from them and held forts on the coast. Russia claimed their land by the Treaty of Adrianople (1829) and conquered it in a long war that ended in 1864 with the killing or expulsion of most Circassians to the Ottoman Empire. In 1863–1864 the Russian army drove them to the coast, from where they were shipped across the Black Sea to Trabzon, Samsun, Sinop, Varna and Constanța; many thousands died of hunger and disease on the way and in the camps.
+  note: The Circassians (Adyghe), the Kasogs of the Rus chronicles, are usually held to descend from the Zygii of the coast. Their heat mark takes over from the Zygii in 969, when Sviatoslav of Kiev destroyed the Khazar khaganate; his campaigns also took him against the Yasians and the Kasogs. They lived in tribes between the Kuban and the Black Sea, some under princely families and others, such as the Shapsugs, Natukhais and Abadzekhs, governed by assemblies of free men, with no ruler over them all. The Crimean khans and the Ottomans took tribute and slaves from them and held forts on the coast. Russia claimed their land by the Treaty of Adrianople (1829) and conquered it in a long war that ended in 1864 with the killing or expulsion of most Circassians to the Ottoman Empire. In 1863–1864 the Russian army drove them to the coast, from where they were shipped across the Black Sea to Trabzon, Samsun, Sinop, Varna and Constanța; many thousands died of hunger and disease on the way and in the camps.
   sources:
     - {title: "Walter Richmond, The Circassian Genocide (2013)"}
     - {title: "Charles King, The Ghost of Freedom: A History of the Caucasus (2008)"}
     - {title: "Circassian genocide (Wikipedia)", url: "https://en.wikipedia.org/wiki/Circassian_genocide"}
+    - {title: "Svyatoslav I (Encyclopedia.com)", url: "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/svyatoslav-i"}
   ranges:
-    - from: "800"
+    - from: "969"
       shape: [[36.9, 45.15], [38.5, 45.1], [39.5, 45.15], [40.5, 45.2], [41.5, 44.6], [42.0, 44.0], [41.5, 43.4], [40.0, 43.4], [38.5, 44.2], [37.3, 44.7]]
   until: "1864-05-21"
   moves:
@@ -463,13 +467,14 @@
 
 - id: vainakh
   name: Chechens and Ingush
-  note: The Chechens and Ingush (Vainakh, the Durdzuks of Arab and Georgian writers) lived in mountain clan communities (teips) that met in councils, with no princes over them. Alania, the Golden Horde and the Kabardian princes ruled parts of the plain at times. They rose against the Russian advance from the 1780s and joined Imam Shamil's imamate in 1840; Russia conquered them in 1859.
+  note: The Chechens and Ingush (Vainakh, the Durdzuks of Arab and Georgian writers, first named as the Dourtsk in the Armenian Geography of the 7th century) lived in mountain clan communities (teips) that met in councils, with no princes over them. Alania, the Golden Horde and the Kabardian princes ruled parts of the plain at times. They rose against the Russian advance from the 1780s and joined Imam Shamil's imamate in 1840; Russia conquered them in 1859.
   sources:
     - {title: "Moshe Gammer, The Lone Wolf and the Bear: Three Centuries of Chechen Defiance of Russian Rule (2006)"}
     - {title: "Charles King, The Ghost of Freedom: A History of the Caucasus (2008)"}
+    - {title: "Dzurdzuks (Wikipedia)", url: "https://en.wikipedia.org/wiki/Dzurdzuks"}
   ranges:
-    - from: "800"
-      shape: [[44.6, 43.55], [46.4, 43.6], [46.6, 43.0], [46.0, 42.6], [45.2, 42.5], [44.5, 42.8]]
+    - from: "c. 650"
+      shape: [[44.6, 43.55], [45.5, 43.62], [46.4, 43.6], [46.5, 43.3], [46.6, 43.0], [46.0, 42.6], [45.2, 42.5], [44.85, 42.62], [44.5, 42.8], [44.52, 43.2]]
   until: "1859-09-06"
   countries: [ru]
   color: "#a5e4ef"

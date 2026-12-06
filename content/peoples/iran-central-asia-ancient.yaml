@@ -12,9 +12,11 @@
 # and the kings of Iranian tradition, are left out. A heat mark ends when the
 # people lost its land, merged into a kingdom or empire, or submitted to one;
 # where the sources only stop naming a people, the note says that instead.
-# Every heat mark in this file ends by 800, where the medieval files take
-# over, even where the note tells how the people fared later (the
-# Daylamites, the Zichs).
+# Three heat marks run past 800, to the end their sources give, so that the
+# map does not change on the first day of 800: the Alans until Alania broke
+# free of the Khazars (about 890), the Daylamites until they joined the
+# Zaydi state of Tabaristan (914), and the Zygii until they continue as the
+# Circassians (969, peoples/europe.yaml). All others end by 800.
 #
 # The Lullubi, Gutians, Kassites, Cimmerians and Scythians of the Zagros and
 # the Caucasus are in near-east.yaml, the Sarmatians and Huns in
@@ -99,15 +101,17 @@
 
 - id: daylamites
   name: Daylamites
-  note: The Daylamites lived in the highlands of Daylam in the Alborz, between Gilan and Tabaristan. They served the Sasanian kings as infantry; Procopius, in the 550s, writes that they lived in the middle of Persian lands but had never been subject to the Persian king, and always marched with the Persians as hired soldiers. After the fall of the Sasanians they held their mountains against the Arabs under their own chiefs; al-Mansur’s campaign of 759–760 brought back plunder and captives but not the land. Most of them were not yet Muslims in 800; Alid refugees began to convert them under Harun al-Rashid.
+  note: The Daylamites lived in the highlands of Daylam in the Alborz, between Gilan and Tabaristan. They served the Sasanian kings as infantry; Procopius, in the 550s, writes that they lived in the middle of Persian lands but had never been subject to the Persian king, and always marched with the Persians as hired soldiers. After the fall of the Sasanians they held their mountains against the Arabs under their own chiefs; al-Mansur’s campaign of 759–760 brought back plunder and captives but not the land. From the end of the 8th century the Justanid kings of Daylam ruled from the Rudbar of Alamut; their small mountain realm lies inside the province of Qazvin, which the map gives to the holder of the town, so it is drawn as the Daylamites’ heat mark. Most Daylamites were not yet Muslims in 800; Alid refugees began to convert them under Harun al-Rashid, and Hasan al-Utrush, who preached among them and the Gilites after 903, won them over to Zaydi Islam. They recognised him as imam, and he made the Justanid king swear allegiance to him; after his victory at Burdidah (December 913) Amol opened its gates to him, and from his reign (January 914) Daylam was part of the Zaydi state of Tabaristan.
   sources:
     - {title: "Daylamites (Wikipedia)", url: "https://en.wikipedia.org/wiki/Daylamites"}
     - {title: "Wilferd Madelung and Wolfgang Felix, Deylamites (Encyclopaedia Iranica)"}
     - {title: "Procopius, History of the Wars, book 8, 14"}
+    - {title: "Justanids (Wikipedia)", url: "https://en.wikipedia.org/wiki/Justanids"}
+    - {title: "Hasan al-Utrush (Wikipedia)", url: "https://en.wikipedia.org/wiki/Hasan_al-Utrush"}
   ranges:
     - from: "c. 500"
       shape: [[49.3, 36.5], [49.55, 36.75], [49.8, 37], [50.4, 37], [50.7, 36.85], [51, 36.7], [50.9, 36.3], [50.3, 36.1], [49.7, 36.1], [49.3, 36.2]]
-  until: "800"
+  until: "914"
   countries: [ir]
   color: "#fdcbb5"
 
@@ -197,29 +201,31 @@
 
 - id: zygii
   name: Zygii
-  note: The Zygii, whom later Greek writers call Zichs, lived on the north-east coast of the Black Sea and the slopes of the western Caucasus above it, from about Gagra towards the Kuban. Strabo describes them, with their neighbours the Achaei and Heniochi, as pirates who raided ships and coasts in light boats holding about twenty-five men. Procopius, in the 550s, writes that the Roman emperor had once appointed their king but that they no longer heeded Rome. Their land is later called Zichia, and the Circassians are usually held to descend from them.
+  note: The Zygii, whom later Greek writers call Zichs, lived on the north-east coast of the Black Sea and the slopes of the western Caucasus above it, from about Gagra towards the Kuban. Strabo describes them, with their neighbours the Achaei and Heniochi, as pirates who raided ships and coasts in light boats holding about twenty-five men. Procopius, in the 550s, writes that the Roman emperor had once appointed their king but that they no longer heeded Rome. Their land is later called Zichia, which the emperor Constantine VII (913–959) still describes, and the Circassians are usually held to descend from them; their heat mark continues as the Circassians from 969, when the Khazar khaganate fell.
   sources:
     - {title: "Zygii (Wikipedia)", url: "https://en.wikipedia.org/wiki/Zygii"}
     - {title: "Strabo, Geography, book 11, 2, 12–14 (LacusCurtius)", url: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/11B*.html"}
     - {title: "Procopius, History of the Wars, book 8, 4"}
+    - {title: "Zichia (Wikipedia)", url: "https://en.wikipedia.org/wiki/Zichia"}
   ranges:
     - from: "c. -20"
       shape: [[37.8, 44.8], [38.6, 45], [39.1, 44.85], [39.6, 44.7], [40.4, 44.2], [40.7, 43.6], [40.3, 43.2], [39.6, 43.5], [38.8, 44], [38, 44.4]]
-  until: "800"
+  until: "969"
   countries: [ru, ge]
   color: "#bae4c1"
 
 - id: caucasus-alans
   name: Alans
-  note: The Alans were Sarmatian horse nomads (see the Sarmatians). When the Huns overran the steppe about 370, many fled west with the Goths, and those who stayed held the foothills of the central Caucasus, from the upper Kuban to the Terek, under their own chiefs. In the 500s they were mostly allies of Byzantium against Persia, and in 558 their chief Sarosius passed the first Avar envoys on to Justinian. From the 650s the Khazars took the plains below them, and in the Arab–Khazar wars of the 700s Arab armies marched through the Alans’ land. Their kingdom, Alania, is on the map from 800.
+  note: The Alans were Sarmatian horse nomads (see the Sarmatians). When the Huns overran the steppe about 370, many fled west with the Goths, and those who stayed held the foothills of the central Caucasus, from the upper Kuban to the Terek, under their own chiefs. In the 500s they were mostly allies of Byzantium against Persia, and in 558 their chief Sarosius passed the first Avar envoys on to Justinian. From the 650s the Khazars took the plains below them and the Alans came under their overlordship; in the Arab–Khazar wars of the 700s Arab armies marched through the Alans’ land. In the late 9th century they broke free, and their kingdom, Alania, is on the map from about 890.
   sources:
     - {title: "Alans (Wikipedia)", url: "https://en.wikipedia.org/wiki/Alans"}
     - {title: "Alans (Encyclopaedia Iranica)"}
+    - {title: "Alania (Wikipedia)", url: "https://en.wikipedia.org/wiki/Alania"}
     - {title: "Agustí Alemany, Sources on the Alans: A Critical Compilation (2000)"}
   ranges:
     - from: "c. 370"
       shape: [[41, 44], [41.6, 44.4], [42.8, 44.5], [44, 44.2], [45.2, 43.8], [45.9, 43.4], [45.6, 42.9], [44.6, 42.7], [43.6, 43], [42.6, 43.2], [41.6, 43.4], [41, 43.7]]
-  until: "800"
+  until: "c. 890"
   countries: [ru]
   color: "#d2d2ff"
 

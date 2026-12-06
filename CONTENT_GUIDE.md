@@ -640,6 +640,11 @@ they ever border, keeping curated colours.
   Almohads (1147–1228), Ibn Mardanish's and Ibn Hud's Murcia, Niebla and Nasrid
   Granada (1238–1492). A province changes hands with its main town. Castile and
   Aragon become `spain` on 1516-01-23; Portugal stays Portugal in 1580–1640.
+  Ceuta, ruined in the Berber revolt (about 740), is `none` until Córdoba
+  (931); Melilla goes with Nekor (710) until Córdoba (927). The Canary
+  Islands are `none` until the conquest, Las Palmas with Gran Canaria (1483)
+  and Santa Cruz with Tenerife (1496), with heat marks for the islanders of
+  each island from 1341 (`peoples/africa.yaml`).
   Gibraltar is too small to be an atom (use a marker or a polygon area).
 - **Italy.** Carolingian to 888, the Kingdom of Italy to 962, then `hre` until
   Frederick II's death (1250-12-13), except Venice, the Papal States and, from
@@ -666,7 +671,8 @@ they ever border, keeping curated colours.
   Second World War is in the war files, except the Vienna Awards and the
   Treaty of Craiova. Fiume (Rijeka) is too small to be an atom; use a marker.
 - **Anatolia and the Levant.** The Abbasid frontier (thughur) and the
-  Byzantine reconquest (934–1045); Rum, the Danishmendids and the crusader
+  Byzantine reconquest (934–1045); Artvin and Ardahan with Ashot I's Iberia
+  from about 813; Rum, the Danishmendids and the crusader
   states after 1081; the Ilkhanate (1243) and the Turkish beyliks
   (`anatolian-beyliks` groups the smaller emirates); the Eretnids, Karamanids,
   Kara Koyunlu and Aq Qoyunlu; the Ottomans, who stay on the base map until
@@ -704,7 +710,8 @@ they ever border, keeping curated colours.
   Swedish until 1751, and Sør-Varanger (`NO-20~varanger`), shared by Norway
   and Russia, is `none` until 1826 (`events/sapmi.yaml`,
   `held-land/europe.yaml`, `99m-europe.geojson`).
-- **The Caucasus.** Abbasid Arminiya in 800, then the emirates of Tbilisi
+- **The Caucasus.** Abbasid Arminiya in 800, with Kakheti (about 786) and
+  Hereti (about 787) on their own, then the emirates of Tbilisi
   (833), Shirvan (861) and Derbent (869), Bagratid Armenia (885) with Tashir
   (979), Syunik (987) and Khachen, the Sajids, Sallarids, Shaddadids
   (`arran`) and Rawwadids; Georgia united in 1008; the Seljuks, the
@@ -716,13 +723,15 @@ they ever border, keeping curated colours.
   khanates (Karabakh, Ganja, Sheki, Shirvan, Baku, Quba, Derbent, Talysh,
   Javad, Erivan, Nakhchivan) are shown from Nader Shah's death (1747);
   Erivan and Nakhchivan are Persian again from 1795. North of the mountains:
-  Alania, Sarir and the Dagestani principalities (`dagestan`) and Kabarda
-  (from 1395). The Circassians and the Chechens and Ingush had no ruler over
-  them all and have heat marks (`peoples/europe.yaml`) until Russia conquered
-  them (1864, 1859); their land is `none`. Krasnodar beyond the Kuban
-  (`RU-KDA~transkuban`) is `none` until the Treaty of Adrianople (1829), when
-  Russia's claim to it is agreed with the Ottomans; the Crimean Khanate and
-  then Russia (1783) hold only the right bank.
+  Alania (from about 890, when it broke free of the Khazars; before that its
+  land is `none` with a heat mark for the Alans), Sarir and the Dagestani
+  principalities (`dagestan`) and Kabarda (from 1395). The Circassians (from
+  969, after the Zygii) and the Chechens and Ingush (from the 7th century)
+  had no ruler over them all and have heat marks (`peoples/europe.yaml`)
+  until Russia conquered them (1864, 1859); their land is `none`. Krasnodar
+  beyond the Kuban (`RU-KDA~transkuban`) is `none` until the Treaty of
+  Adrianople (1829), when Russia's claim to it is agreed with the Ottomans;
+  the Crimean Khanate and then Russia (1783) hold only the right bank.
 - **The British Isles.** The Anglo-Saxon kingdoms and the Danelaw until England
   (927/954; Mercian client kingdoms are shown as Mercia); Wales until 1283, with
   the Marcher lordships under the English crown from 1070/1093; Pictland, Dál
@@ -763,9 +772,13 @@ they ever border, keeping curated colours.
   the Shaybanids (`bukhara`, 1500), Khiva (1511), Babur and the Mughals in
   Kabul (1504) and Kandahar, the Ottomans in Iraq (1534), the Hotaki (1709),
   Nader Shah, the Durrani Empire (`afghanistan`, 1747), Kokand, the Qajars
-  (1779/1794) and the Russian conquest (1862–1895). Tribal lands with no state
-  (Ghor before the Ghurids, the Turkmen steppe 1599–1881, Kyrgyz lands after
-  1570 and 1758) use `none`. The oasis states hold their oases
+  (1779/1794) and the Russian conquest (1862–1895). In Afghanistan in 800 the
+  Kabul Shahis, the Zunbils and the kings of Bamyan (`bamyan`, about 758–870)
+  are outside the caliphate, which holds Bost with Sistan. Tribal lands with
+  no state (Ghor before the Ghurids, Nuristan before the Ghaznavids, the
+  Turkmen steppe 1599–1881, Kyrgyz lands after 1570 and 1758) use `none`;
+  the Daylamites have a heat mark until they join the Zaydi state of
+  Tabaristan (914). The oasis states hold their oases
   (`held-land/central-asia.yaml`): Merv (`TM-M~merv`) and the Amu Darya
   (`TM-L~amu`) until Russia takes the Karakum (1884), with a heat mark for
   the Turkmen; Sistan (`AF-NIM~sistan`) until the Afghan–Baluch border
@@ -774,8 +787,9 @@ they ever border, keeping curated colours.
   goes with the nomads of Mangyshlak, not with Khwarazm, until 1873. Two
   straight lines are left between nomad realms: 45.9° N in the Betpak-Dala
   and the old Aral shore east of Karakalpakstan.
-- **Arabia.** Abbasid governors in the Hejaz, Yemen and Bahrayn in 800; Najd,
-  Asir, Dhofar and Hadramawt are `none` until a state takes them. The
+- **Arabia.** Abbasid governors in the Hejaz, Yemen (with Jazan, Ziyadid
+  819–1022) and Bahrayn in 800; Najd (from 750), Asir, Dhofar and Hadramawt
+  (from the Ibadi revolt, 748) are `none` until a state takes them. The
   Qarmatians (899) and their successors in eastern Arabia (`hasa`), the Yemeni
   dynasties (Ziyadids, Yufirids, the Zaydi imams, Sulayhids, Rasulids,
   Tahirids), the Sharifate of Mecca (`hejaz`, 967), Oman and Hormuz (the
@@ -942,9 +956,9 @@ they ever border, keeping curated colours.
   Vientiane Province have their own atoms (`PHL-…`, `LAO-3284`).
 - **North Africa, the Sahel and the Horn** (`north-africa-horn.yaml`).
   Maghreb: `idrisids` (to 974), `nekor`, `barghawata`, `midrarids`,
-  `rustamids` (to 909), `aghlabids` (to 909), the `fatimid` west (909–972),
-  `zirids` (972–1148), `hammadids` (1015–1152), `zenata` emirs, then
-  `almoravid-dynasty` (1054–1147) and `almohad-caliphate` (1140–1269);
+  `rustamids` (to 909), `aghlabids` (9 July 800–909), the `fatimid` west
+  (909–972), `zirids` (972–1148), `hammadids` (1015–1152), `zenata` emirs,
+  then `almoravid-dynasty` (1054–1147) and `almohad-caliphate` (1140–1269);
   `hafsids` (1229–1574), `zayyanids` (1236–1554) and `marinids`
   (1244–1472), `wattasids` (1472–1554), with `hintata` in Marrakesh (1472–1525), and `morocco` (the Saadian
   Sultanate from 1510, the Alaouites from 1659). The Ottoman west is

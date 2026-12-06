@@ -43,7 +43,9 @@
 #   The first civil war (656–661) is not.
 # - The last event before 800 is the Ibadi imamate of Oman (about 793). No closing
 #   event is needed on 800: the 800 events of the regional files give every atom of
-#   the range an owner or none (checked with a script, Wave 17).
+#   the range an owner or none, the same as in 799. Najd is plain land from 750,
+#   when the Abbasids left it to its tribes, and Hadramawt and Shabwah from 748,
+#   when the Ibadis there kept their autonomy.
 
 # ---- The Near East in 330 BCE (start of this file)
 - date: "-330-07"
@@ -577,10 +579,15 @@
   note: "About 703. The Umayyads garrison Mopsuestia in Cilicia."
   owners:
     umayyad-caliphate: [TR-01, TR-80]
-- date: "750"
-  note: "The Abbasids defeat Marwan II on the Great Zab (January 750) and take Damascus (April); Marwan is killed in Egypt in August."
+- date: "748"
+  note: "The Umayyad commander Ibn Atiyya defeats the Ibadi rebels in the Hejaz and Yemen and marches on Hadramawt, where their revolt began in 747 under Abd Allah ibn Yahya, who overcame its governor. Called back to Mecca to lead the pilgrimage, Ibn Atiyya makes peace with the Ibadis of Hadramawt without defeating them, and they are left their effective autonomy: Hadramawt and Shabwah are no longer ruled by the caliphs' governors. Most Hadramis were still Ibadis in 944."
   owners:
-    abbasid: [SY-DI, SY-DR, SY-DY, SY-HA, SY-HI~homs, SY-HL, SY-HM, SY-ID, SY-LA, SY-QU, SY-RA, SY-RD, SY-SU, SY-TA, SYR-5261, LB-AS, LB-BA, LB-BI, LB-JA, LB-JL, LB-NA, IL-D, IL-HA, IL-JM, IL-M, IL-TA, IL-Z, PS-GZZ, PS-WBK, JO-AJ, JO-AM, JO-AQ, JO-AT, JO-AZ, JO-BA, JO-IR, JO-JA, JO-KA, JO-MA, JO-MD, JO-MN, EG-ALX, EG-ASN, EG-AST, EG-BA~coast, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-JS, EG-KB, EG-KFS, EG-KN, EG-LX, EG-MN, EG-MNF, EG-MT~coast, EG-PTS, EG-SHG, EG-SHR, EG-SIN, EG-SUZ, EG-WAD~oases, TR-01, TR-02, TR-04, TR-12, TR-13, TR-21, TR-23, TR-25, TR-27, TR-30, TR-31, TR-46, TR-47, TR-49, TR-56, TR-62, TR-63, TR-65, TR-72, TR-73, TR-79, TR-80, TR-36, TR-75, TR-76, IQ-BG, IQ-BB, IQ-KA, IQ-NA, IQ-QA, IQ-WA, IQ-DI, IQ-SD, IQ-AN~euphrates, IQ-BA, IQ-MU, IQ-DQ, IQ-MA, IQ-NI, IQ-DA, IQ-AR, IQ-SU, IQ-TS, SA-02, SA-03, SA-07, SA-11, SA-01~najd, SA-04~hasa, SA-09, SA-10~najran, BH-13, BH-14, BH-15, BH-16, BH-17, QA-DA, QA-KH, QA-MS, QA-RA, QA-US, QA-WA, QA-ZA, KW-AH, KW-FA, KW-HA, KW-JA, KW-KU, KW-MU, AE-AJ, AE-AZ!, AE-DU, AE-FU, AE-RK, AE-SH, AE-UQ, ARE-344, ARE-347, OM-BA, OM-BJ, OM-DA!, OM-MA, OM-SH, OM-SS, OM-WU~coast, OM-ZA, OM-BU, OM-MU, YE-SD, YE-AM, YE-SA, YE-SN, YE-HJ, YE-MW, YE-DH, YE-JA, YE-MA, YE-HU, YE-RA, YE-IB, YE-TA, YE-BA, YE-AD, YE-LA, YE-DA, YE-AB, YE-SH!, YE-HD~wadi]
+    "none": [YE-HD~wadi, YE-SH!]
+- date: "750"
+  note: "The Abbasids defeat Marwan II on the Great Zab (January 750) and take Damascus (April); Marwan is killed in Egypt in August. Al-Yamama (Najd) is theirs only in name: the caliphs neglect it, and its tribes govern themselves apart from occasional raids."
+  owners:
+    abbasid: [SY-DI, SY-DR, SY-DY, SY-HA, SY-HI~homs, SY-HL, SY-HM, SY-ID, SY-LA, SY-QU, SY-RA, SY-RD, SY-SU, SY-TA, SYR-5261, LB-AS, LB-BA, LB-BI, LB-JA, LB-JL, LB-NA, IL-D, IL-HA, IL-JM, IL-M, IL-TA, IL-Z, PS-GZZ, PS-WBK, JO-AJ, JO-AM, JO-AQ, JO-AT, JO-AZ, JO-BA, JO-IR, JO-JA, JO-KA, JO-MA, JO-MD, JO-MN, EG-ALX, EG-ASN, EG-AST, EG-BA~coast, EG-BH, EG-BNS, EG-C, EG-DK, EG-DT, EG-FYM, EG-GH, EG-GZ, EG-IS, EG-JS, EG-KB, EG-KFS, EG-KN, EG-LX, EG-MN, EG-MNF, EG-MT~coast, EG-PTS, EG-SHG, EG-SHR, EG-SIN, EG-SUZ, EG-WAD~oases, TR-01, TR-02, TR-04, TR-12, TR-13, TR-21, TR-23, TR-25, TR-27, TR-30, TR-31, TR-46, TR-47, TR-49, TR-56, TR-62, TR-63, TR-65, TR-72, TR-73, TR-79, TR-80, TR-36, TR-75, TR-76, IQ-BG, IQ-BB, IQ-KA, IQ-NA, IQ-QA, IQ-WA, IQ-DI, IQ-SD, IQ-AN~euphrates, IQ-BA, IQ-MU, IQ-DQ, IQ-MA, IQ-NI, IQ-DA, IQ-AR, IQ-SU, IQ-TS, SA-02, SA-03, SA-07, SA-11, SA-04~hasa, SA-09, SA-10~najran, BH-13, BH-14, BH-15, BH-16, BH-17, QA-DA, QA-KH, QA-MS, QA-RA, QA-US, QA-WA, QA-ZA, KW-AH, KW-FA, KW-HA, KW-JA, KW-KU, KW-MU, AE-AJ, AE-AZ!, AE-DU, AE-FU, AE-RK, AE-SH, AE-UQ, ARE-344, ARE-347, OM-BA, OM-BJ, OM-DA!, OM-MA, OM-SH, OM-SS, OM-WU~coast, OM-ZA, OM-BU, OM-MU, YE-SD, YE-AM, YE-SA, YE-SN, YE-HJ, YE-MW, YE-DH, YE-JA, YE-MA, YE-HU, YE-RA, YE-IB, YE-TA, YE-BA, YE-AD, YE-LA, YE-DA, YE-AB]
+    "none": [SA-01~najd]
 - date: "757"
   note: "The Abbasid caliph al-Mansur rebuilds and garrisons Melitene, destroyed by Constantine V in 751."
   owners:
