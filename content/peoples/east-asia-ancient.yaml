@@ -18,13 +18,15 @@
 # people. A heat mark ends when the people lost its land, merged into a
 # kingdom or empire, or the culture gave way to another; where the sources
 # only stop naming a people, the note says that instead. Every heat mark in
-# this file ends by 800, where the medieval files take over, even where the
-# people lived on (the Li of Hainan, the Shiwei).
+# this file ends by 800.
 #
-# The Taiwanese peoples (formosan-peoples), the Emishi, the Ainu with the
-# Okhotsk and Satsumon cultures before them, and the Jurchens with the Mohe
-# before them continue past 800 under the same ids, and their earlier ranges
-# are in east-asia.yaml. The Merya and the Mari and Mordvins have ranges from
+# The peoples of East Asia who were named before 800 and lived on past it are in
+# east-asia.yaml, with their earlier ranges: the Taiwanese peoples
+# (formosan-peoples), the Emishi, the Ainu with the Okhotsk and Satsumon
+# cultures before them, the Jurchens with the Mohe before them, the Li of
+# Hainan, the Khitans and Kumo Xi (to 907), the Shiwei (to 924), the
+# Kurykans (to 840) and the Shellmidden culture of the Ryukyus (to about
+# 1100). The Merya and the Mari and Mordvins have ranges from
 # about 550 in europe.yaml: Jordanes' Getica, written in 551, names the Merens
 # and the Mordens among the peoples of the forest zone. The Scythians are in near-east.yaml, the Sarmatians, Huns and
 # Kutrigurs in europe-ancient.yaml, and the Sakas and Yuezhi in
@@ -348,22 +350,6 @@
   countries: [cn]
   color: "#aae1f8"
 
-- id: hlai
-  name: Li (Hlai)
-  note: The Li, or Hlai, are the people of Hainan. The Han set up the commanderies of Zhuya and Dan'er on the island in 110 BCE; after repeated risings the court gave up Zhuya on Jia Juanzhi's advice in 46 BCE, and the island was left to its own chiefs. In the 530s, at the request of Lady Xian of the Li and Yue of Gaoliang, the Liang court set up Yazhou, and the Sui and Tang held the coasts with their prefectures, while the Li of the mountains in the interior kept their own chiefs.
-  sources:
-    - {title: "Hlai people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Hlai_people"}
-    - {title: "Lady Xian (Wikipedia)", url: "https://en.wikipedia.org/wiki/Lady_Xian"}
-    - {title: "Edward H. Schafer, Shore of Pearls: Hainan Island in Early Times (1970)"}
-  ranges:
-    - from: "c. -46"
-      shape: [[108.6, 19.2], [108.7, 19.8], [109.2, 20.0], [110.0, 20.1], [110.7, 20.0], [111.0, 19.6], [110.6, 18.9], [110.0, 18.4], [109.4, 18.2], [108.8, 18.5]]
-    - from: "c. 540"
-      shape: [[109.0, 19.0], [109.3, 19.5], [109.8, 19.6], [110.2, 19.4], [110.4, 19.0], [110.2, 18.6], [109.8, 18.4], [109.4, 18.4], [109.1, 18.6], [108.95, 18.8]]
-  until: "800"
-  countries: [cn]
-  color: "#fdcbb5"
-
 - id: kunming-people
   name: Kunming
   note: The Kunming were herders of western Yunnan, around Lake Erhai. Sima Qian, about 100 BCE, writes that the Sui and the Kunming, west of the kingdom of Dian, wore their hair in plaits, moved with their herds and had no lord. Han envoys seeking a road to India were stopped by them, and the Han set up Yongchang commandery on their western edge in 69. In Tang times the name still covered the peoples of the Erhai region, until one of the six zhao, Mengshe, united them as Nanzhao in the 730s.
@@ -608,58 +594,6 @@
   countries: [mn, cn, ru]
   color: "#fdcbb5"
 
-- id: khitan-tribes
-  name: Khitans
-  note: The Khitans were herders of the Xar Moron and Laoha valleys in south-eastern Inner Mongolia, in eight tribes under their own chiefs, who chose a leader among them for war. Chinese histories first name them as a people apart about 388, when the Northern Wei defeated them and the Kumo Xi. They paid tribute in turn to the Northern Wei, the Turks and the Tang; in 696–697 Li Jinzhong and Sun Wanrong led them in a great rising against the Tang. The Yila tribe's chief Abaoji made himself their khagan in 907 and founded the Liao.
-  sources:
-    - {title: "Khitan people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Khitan_people"}
-    - {title: "Denis Twitchett and Klaus-Peter Tietze, The Liao, in The Cambridge History of China, vol. 6 (1994)"}
-  ranges:
-    - from: "c. 388"
-      shape: [[117.6, 42.6], [118.2, 43.6], [119.0, 44.4], [120.2, 44.8], [121.4, 44.6], [122.4, 44.0], [122.6, 43.0], [121.8, 42.2], [120.6, 41.8], [119.4, 41.8], [118.4, 42.0]]
-  until: "800"
-  countries: [cn]
-  color: "#bae4c1"
-
-- id: kumo-xi
-  name: Kumo Xi
-  note: The Kumo Xi, or Xi, were herders and farmers of the hills between the Khitans and the Chinese frontier, in the north of Hebei and the upper Laoha valley, in five tribes under their own chiefs. The Northern Wei defeated them and the Khitans about 388. They paid tribute to the Turks and the Tang, which set up a commandery for them in 648, and fought beside or against the Khitans and the Tang through the eighth century; the Khitans brought them under their rule in the early tenth century.
-  sources:
-    - {title: "Kumo Xi (Wikipedia)", url: "https://en.wikipedia.org/wiki/Kumo_Xi"}
-    - {title: "Denis Twitchett and Klaus-Peter Tietze, The Liao, in The Cambridge History of China, vol. 6 (1994)"}
-  ranges:
-    - from: "c. 388"
-      shape: [[115.8, 40.6], [116.2, 41.6], [117.0, 42.4], [118.0, 42.8], [119.0, 42.4], [119.4, 41.6], [119.0, 40.8], [118.2, 40.4], [117.2, 40.4], [116.4, 40.4]]
-  until: "800"
-  countries: [cn]
-  color: "#c7d6ff"
-
-- id: shiwei
-  name: Shiwei
-  note: The Shiwei were Mongolic-speaking peoples of the Greater Khingan, the Hulunbuir steppe and the upper Amur, north of the Khitans, in many tribes under their own chiefs; they hunted, fished, raised pigs and farmed a little. Chinese histories name them from the sixth century. They paid tribute to the Turks, the Uyghurs and the Tang; among their tribes the Old Book of Tang names the Mengwu Shiwei, usually taken to be the forebears of the Mongols.
-  sources:
-    - {title: "Shiwei people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Shiwei_people"}
-    - {title: "Christopher P. Atwood, Encyclopedia of Mongolia and the Mongol Empire (2004)"}
-  ranges:
-    - from: "c. 550"
-      shape: [[116.6, 47.8], [117.4, 49.6], [118.8, 51.4], [120.4, 52.8], [122.6, 53.4], [125.0, 53.0], [126.6, 51.8], [127.0, 50.0], [125.6, 48.6], [124.0, 47.6], [122.2, 47.0], [120.0, 47.0], [118.0, 47.2]]
-  until: "800"
-  countries: [cn, ru]
-  color: "#ffc7ca"
-
-- id: kurykans
-  name: Kurykans
-  note: The Kurykans, the Guligan of Chinese records, lived west of Lake Baikal, on the Angara and the upper Lena, where they bred horses and cattle and farmed in the river valleys. They sent envoys to the Tang in the 640s, and the Orkhon inscriptions of the Second Turkic Khaganate name the Three Kurykans among the peoples who sent mourners to the funeral of the first khagans. Many scholars see them as forebears of the Sakha.
-  sources:
-    - {title: "Kurykans (Wikipedia)", url: "https://en.wikipedia.org/wiki/Kurykans"}
-    - {title: "Peter B. Golden, An Introduction to the History of the Turkic Peoples (1992)"}
-  ranges:
-    - from: "c. 600"
-      shape: [[101.6, 52.6], [102.0, 54.4], [103.0, 56.0], [104.6, 57.4], [106.6, 57.8], [108.4, 57.0], [109.0, 55.6], [107.6, 54.0], [106.0, 52.8], [104.6, 52.2], [103.0, 52.0]]
-  until: "800"
-  countries: [ru]
-  color: "#fdcbb5"
-
 # ---- Manchuria and Korea
 
 - id: jeulmun-culture
@@ -840,19 +774,6 @@
   until: "721"
   countries: [jp]
   color: "#e8d6a7"
-
-- id: shellmidden-culture
-  name: Shellmidden culture
-  note: The islands of Amami and Okinawa were home, through the whole period before 800, to communities of fishers and gatherers who left great shell middens, the source of the archaeologists' name for their culture; they traded shells to Kyushu for metal and pottery. Japanese records tell of islanders from the south bringing tribute to the court from the 680s, but the islands remained outside its provinces.
-  sources:
-    - {title: "Shellmidden period (Wikipedia)"}
-    - {title: "Richard Pearson, Ancient Ryukyu: An Archaeological Study of Island Communities (2013)"}
-  ranges:
-    - from: "-3000"
-      shape: [[127.6, 26.0], [127.6, 26.8], [128.0, 27.4], [128.6, 27.8], [129.2, 28.4], [129.8, 28.6], [129.6, 28.0], [129.0, 27.6], [128.4, 26.9], [128.0, 26.2], [127.8, 25.9]]
-  until: "800"
-  countries: [jp]
-  color: "#c7d6ff"
 
 # ---- European Russia
 

@@ -1,15 +1,19 @@
 # Peoples without a state in South Asia, drawn as heat marks
 # (CONTENT_GUIDE.md, "What counts as a border"). Their land is `none` in
-# events/south-asia.yaml until a state took it.
+# events/south-asia.yaml until a state took it, except the Vedda's, whose
+# forests lay in the Sri Lankan kingdoms. The Andamanese and the Vedda have
+# ranges from before 800 too.
 
 - id: nagas
   name: Nagas
-  note: The Naga peoples, among them the Angami, Ao, Konyak and Sema, lived in hill villages on the borders of Assam and Burma, each governed by its own chiefs or council of elders, with no ruler over them all. The British fought them from the 1830s, made Kohima their headquarters in 1878 and completed the annexation of the Naga Hills in about 1881.
+  note: The Naga peoples, among them the Angami, Ao, Konyak and Sema, lived in hill villages on the borders of Assam and Burma, each governed by its own chiefs or council of elders, with no ruler over them all. They enter the written record in the chronicles of the Ahom, whose founder Sukaphaa subdued Naga villages on his way over the Patkai into Assam about 1227–1228; the map shows them from then. The British fought them from the 1830s, made Kohima their headquarters in 1878 and completed the annexation of the Naga Hills in about 1881.
   sources:
     - {title: "Julian Jacobs, The Nagas: Hill Peoples of Northeast India (1990)"}
     - {title: "Verrier Elwin, Nagaland (1961)"}
+    - {title: "Sukaphaa (Wikipedia)", url: "https://en.wikipedia.org/wiki/Sukaphaa"}
+    - {title: "Nagaland (Wikipedia)", url: "https://en.wikipedia.org/wiki/Nagaland"}
   ranges:
-    - from: "800"
+    - from: "c. 1228"
       shape: [[93.3, 25.6], [94.0, 25.2], [94.4, 25.3], [94.8, 25.4], [95.05, 25.8], [95.3, 26.2], [95.2, 26.9], [94.6, 27.1], [94.0, 26.6], [93.5, 26.2]]
   until: "1881"
   countries: [in, mm]
@@ -17,11 +21,13 @@
 
 - id: mizo
   name: Mizo
-  note: The Mizo (Lushai) lived in hill villages between Manipur, Tripura and Arakan, ruled by chiefs of the Sailo and other clans, each over his own villages. Their raids on the tea gardens of Cachar led to the British expeditions of 1871–1872 and 1889–1890 and the annexation of the Lushai Hills (1890).
+  note: The Mizo (Lushai) lived in hill villages between Manipur, Tripura and Arakan, ruled by chiefs of the Sailo and other clans, each over his own villages. They had moved into these hills centuries before (the sources say in the 14th or by the 16th century), but the first Lushai chiefs named in the records are the Rivung chiefs near Tripura, in 1777; the map shows them from then. Their raids on the tea gardens of Cachar led to the British expeditions of 1871–1872 and 1889–1890 and the annexation of the Lushai Hills (1890).
   sources:
     - {title: "Joy L. K. Pachuau and Willem van Schendel, The Camera as Witness: A Social History of Mizoram, Northeast India (2015)"}
+    - {title: "Mizo people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Mizo_people"}
+    - {title: "Mizoram (Wikipedia)", url: "https://en.wikipedia.org/wiki/Mizoram"}
   ranges:
-    - from: "800"
+    - from: "1777"
       shape: [[92.3, 22.5], [92.7, 21.9], [93.3, 22.2], [93.38, 22.75], [93.45, 23.3], [93.33, 23.8], [93.2, 24.3], [92.6, 24.5], [92.3, 23.6], [92.3, 23.05]]
   until: "1890"
   countries: [in]
@@ -29,11 +35,13 @@
 
 - id: khasi-garo
   name: Khasi and Garo
-  note: The Khasi lived in small chiefdoms under their syiems, and the Garo in villages under their headmen, in the hills between the Brahmaputra and the plains of Sylhet. The British took the Khasi hills after the war of 1829–1833 and annexed the Jaintia kingdom in 1835; the Garo hills followed in the 1860s and 1870s.
+  note: The Khasi lived in small chiefdoms under their syiems, and the Garo in villages under their headmen, in the hills between the Brahmaputra and the plains of Sylhet. The first record of the hill peoples here is of the Jaintia kingdom on the southern edge of the Khasi hills, whose raja Dhan Manik gave his daughter to the Ahom king in 1618; the Garo are first written about around 1800. The map shows the mark from 1618. The British took the Khasi hills after the war of 1829–1833 and annexed the Jaintia kingdom in 1835; the Garo hills followed in the 1860s and 1870s.
   sources:
     - {title: "David R. Syiemlieh, British Administration in Meghalaya: Policy and Pattern (1989)"}
+    - {title: "Jaintia Kingdom (Wikipedia)", url: "https://en.wikipedia.org/wiki/Jaintia_Kingdom"}
+    - {title: "Garo people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Garo_people"}
   ranges:
-    - from: "800"
+    - from: "1618"
       shape: [[89.8, 25.4], [90.5, 25.15], [91.25, 25.13], [92.0, 25.1], [92.8, 25.4], [92.4, 26.0], [91.7, 26.05], [91.0, 26.1], [90.5, 26.0], [90.0, 25.9]]
   until: "1835"
   countries: [in]
@@ -41,12 +49,14 @@
 
 - id: eastern-himalaya-peoples
   name: Nyishi, Adi and Mishmi
-  note: The Nyishi, Adi, Mishmi and other peoples of the hills north of the Brahmaputra lived in villages under their own councils, trading with Assam and Tibet. The McMahon Line (1914) put their hills on the British side of the border with Tibet, but British and then Indian rule reached most of them only in the 1940s and after 1951.
+  note: The Nyishi, Adi, Mishmi and other peoples of the hills north of the Brahmaputra lived in villages under their own councils, trading with Assam and Tibet. They enter the written record when the Ahom annexed the Chutia kingdom of upper Assam (1523–1524) and came into contact with the Miris, Abors (Adi), Mishmis and Daflas (Nyishi); the map shows them from then. The McMahon Line (1914) put their hills on the British side of the border with Tibet, but British and then Indian rule reached most of them only in the 1940s and after 1951.
   sources:
     - {title: "Verrier Elwin, A Philosophy for NEFA (1957)"}
     - {title: "Alastair Lamb, The McMahon Line: A Study in the Relations between India, China and Tibet, 1904 to 1914 (1966)"}
+    - {title: "Suhungmung (Wikipedia)", url: "https://en.wikipedia.org/wiki/Suhungmung"}
+    - {title: "Nyishi people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Nyishi_people"}
   ranges:
-    - from: "800"
+    - from: "c. 1524"
       shape: [[92.6, 27.0], [94.0, 27.3], [95.5, 27.3], [96.8, 27.3], [97.3, 28.0], [96.5, 29.0], [95.3, 29.2], [94.0, 28.9], [93.0, 28.2], [92.6, 27.7]]
   until: "1951"
   countries: [in]
@@ -60,8 +70,23 @@
   ranges:
     - from: "-3000"
       shape: [[92.2, 10.5], [92.6, 10.5], [92.8, 11.2], [93.0, 12.0], [93.1, 12.8], [93.1, 13.7], [92.8, 13.7], [92.6, 13.0], [92.5, 12.2], [92.3, 11.5], [92.2, 11.0]]
-    - from: "800"
-      shape: [[92.2, 10.5], [92.7, 10.5], [92.9, 11.35], [93.1, 12.2], [93.1, 12.95], [93.1, 13.7], [92.7, 13.7], [92.45, 12.85], [92.2, 12.0], [92.2, 11.25]]
   until: "1858-03-10"
   countries: [in]
+  color: "#fdcbb5"
+
+- id: vedda
+  name: Vedda
+  note: The Vedda are hunter-gatherers of the forests of Sri Lanka; groups ancestral to them were probably the island’s first inhabitants, and they are linked with its Mesolithic stone-tool cultures. Iron-using farmers settled the dry north of the island from the early first millennium BCE, and the kingdom of Anuradhapura rose there; the Vedda kept to the forests of the east and south-east and the hills of Sabaragamuwa, where place names still recall them. The chronicles tell that the Pulindas, usually taken to be the Vedda, descend from Vijaya and the yakkhini Kuveni; the tale is traditional. They kept to their forests under the kings of Sri Lanka and colonial rule, until the Mahaweli irrigation scheme (1977–1983) cleared much of their land and the Maduru Oya National Park, designated in November 1983, closed their last hunting grounds to them.
+  sources:
+    - {title: "Veddas (Wikipedia)", url: "https://en.wikipedia.org/wiki/Veddas"}
+    - {title: "Maduru Oya National Park (Wikipedia)", url: "https://en.wikipedia.org/wiki/Maduru_Oya_National_Park"}
+    - {title: "Vedda (Encyclopaedia Britannica)", url: "https://www.britannica.com/topic/Vedda"}
+    - {title: "S. U. Deraniyagala, The Prehistory of Sri Lanka: An Ecological Perspective (1992)"}
+  ranges:
+    - from: "-3000"
+      shape: [[79.9, 9.8], [80.3, 9.8], [80.9, 9.0], [81.3, 8.4], [81.8, 7.6], [81.9, 6.9], [81.5, 6.3], [80.6, 5.9], [80.1, 6.1], [79.8, 6.9], [79.8, 7.8], [79.9, 8.6]]
+    - from: "c. -440"
+      shape: [[80.4, 7.6], [80.9, 8.2], [81.3, 8.3], [81.7, 7.6], [81.8, 7.0], [81.6, 6.5], [81.0, 6.3], [80.5, 6.4], [80.2, 6.7], [80.2, 7.2]]
+  until: "1983-11-09" # Maduru Oya National Park
+  countries: [lk]
   color: "#fdcbb5"

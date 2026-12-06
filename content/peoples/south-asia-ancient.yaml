@@ -11,11 +11,10 @@
 # their islands is shown by archaeology (the Vedda) and genetics (the
 # Andamanese). The Vedic tribes are placed where the Vedic texts place them;
 # the kings of epic and Puranic tradition are left out. A heat mark ends when
-# the people lost its land, merged into a kingdom or submitted to one; the note
-# says which. Every heat mark in this file ends by 800, the end of the curated
-# range, even where the people lived on (the Vedda, the forest peoples of
-# central India). The Andamanese continue past 800 under the same id, and their
-# earlier range is in south-asia.yaml. The Sakas are in
+# the people lost its land, merged into a kingdom or submitted to one, or when
+# the sources stop naming it; the note says which. Every heat mark in this file ends by 800, the end of the curated
+# range. The Andamanese and the Vedda continue past 800 under the same ids, and
+# their earlier ranges are in south-asia.yaml. The Sakas are in
 # iran-central-asia-ancient.yaml.
 
 # ---- The Indus and the Ganges, Bronze and Iron Age
@@ -78,7 +77,7 @@
 
 - id: central-india-forest-peoples
   name: Forest peoples of central India
-  note: The forests and hills of central India, from the Vindhyas and the Chota Nagpur plateau to the Dandakaranya, were home to peoples whom Sanskrit texts call Pulindas, Shabaras and other names, living by hunting, gathering and farming in clearings. Ashoka’s thirteenth rock edict, issued after the Kalinga war of about 261 BCE, speaks of the forest peoples (atavi) in his domains and warns them that he has the power to punish them. Samudragupta’s Allahabad pillar inscription, about 350, boasts that he made all the forest kings (atavika-raja) his servants, and the Parivrajaka maharaja Hastin (about 475–517) ruled Dahala together with eighteen forest kingdoms, probably in the Vindhyas. Their chiefs paid tribute to the empires around them but kept their own rule in the forests.
+  note: The forests and hills of central India, from the Vindhyas and the Chota Nagpur plateau to the Dandakaranya, were home to peoples whom Sanskrit texts call Pulindas, Shabaras and other names, living by hunting, gathering and farming in clearings. Ashoka’s thirteenth rock edict, issued after the Kalinga war of about 261 BCE, speaks of the forest peoples (atavi) in his domains and warns them that he has the power to punish them. Samudragupta’s Allahabad pillar inscription, about 350, boasts that he made all the forest kings (atavika-raja) his servants, and the Parivrajaka maharaja Hastin (about 475–517) ruled Dahala together with eighteen forest kingdoms, probably in the Vindhyas. Their chiefs paid tribute to the empires around them but kept their own rule in the forests. The last record of the forest kingdoms is the Khoh inscription of Hastin’s son Samkshobha (528), which says that his father ruled them; the map ends the mark there.
   sources:
     - {title: "Edicts of Ashoka (Wikipedia)", url: "https://en.wikipedia.org/wiki/Edicts_of_Ashoka"}
     - {title: "Allahabad Pillar (Wikipedia)", url: "https://en.wikipedia.org/wiki/Allahabad_Pillar"}
@@ -89,24 +88,6 @@
       shape:
         - [[78.8, 24.4], [80.2, 24.9], [81.8, 24.8], [83.4, 24.5], [84.8, 24.3], [86.0, 24.1], [86.9, 23.5], [86.6, 22.6], [85.4, 22.3], [84.2, 22.6], [83.0, 22.9], [81.8, 22.9], [80.6, 22.6], [79.6, 23.2], [78.8, 23.7]]
         - [[80.4, 19.9], [81.2, 20.4], [82.2, 20.4], [83.2, 20.2], [84.2, 20.3], [84.6, 19.6], [84.0, 18.9], [83.2, 18.4], [82.2, 17.9], [81.2, 17.9], [80.5, 18.4], [80.2, 19.2]]
-  until: "800"
+  until: "529" # after the Khoh inscription of Samkshobha (528)
   countries: [in]
-  color: "#fdcbb5"
-
-# ---- Sri Lanka
-
-- id: vedda
-  name: Vedda
-  note: The Vedda are hunter-gatherers of the forests of Sri Lanka; groups ancestral to them were probably the island’s first inhabitants, and they are linked with its Mesolithic stone-tool cultures. Iron-using farmers settled the dry north of the island from the early first millennium BCE, and the kingdom of Anuradhapura rose there; the Vedda kept to the forests of the east and south-east and the hills of Sabaragamuwa, where place names still recall them. The chronicles tell that the Pulindas, usually taken to be the Vedda, descend from Vijaya and the yakkhini Kuveni; the tale is traditional.
-  sources:
-    - {title: "Vedda (Wikipedia)", url: "https://en.wikipedia.org/wiki/Vedda"}
-    - {title: "Vedda (Encyclopaedia Britannica)", url: "https://www.britannica.com/topic/Vedda"}
-    - {title: "S. U. Deraniyagala, The Prehistory of Sri Lanka: An Ecological Perspective (1992)"}
-  ranges:
-    - from: "-3000"
-      shape: [[79.9, 9.8], [80.3, 9.8], [80.9, 9.0], [81.3, 8.4], [81.8, 7.6], [81.9, 6.9], [81.5, 6.3], [80.6, 5.9], [80.1, 6.1], [79.8, 6.9], [79.8, 7.8], [79.9, 8.6]]
-    - from: "c. -440"
-      shape: [[80.4, 7.6], [80.9, 8.2], [81.3, 8.3], [81.7, 7.6], [81.8, 7.0], [81.6, 6.5], [81.0, 6.3], [80.5, 6.4], [80.2, 6.7], [80.2, 7.2]]
-  until: "800"
-  countries: [lk]
   color: "#fdcbb5"

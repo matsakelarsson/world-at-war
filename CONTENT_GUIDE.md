@@ -301,8 +301,11 @@ whatever fills the land below it.
   claims settlement (Alaska 1971, Nunavut 1993). A people that has never
   ceded its land (the Innu) has no `until`. Say in the note what ended it.
   Before 800 a heat mark also ends when the people merged into a kingdom
-  or the sources stop naming it (the Amorites, the Gutians); at any date,
-  when the settlers died out or left (Norse Greenland, about 1450).
+  or the sources stop naming it (the Amorites, the Gutians); so does a mark
+  for a people or culture known from before 800 that runs on past it (the
+  Kurykans, 840; the Shellmidden culture, which gave way to the Gusuku
+  culture about 1100). At any date it ends when the settlers died out or left
+  (Norse Greenland, about 1450).
 - A migration is a list of `moves`, one per stage the sources date (the
   Visigoths: across the Danube in 376, into Greece in 395, into Italy in 401,
   to Aquitaine in 418). The map draws a stage as chevrons in the people's ink
@@ -682,10 +685,12 @@ they ever border, keeping curated colours.
   (`peoples/europe.yaml`): the East Slavic tribes (to 981), the Veps, the
   Merya and Muroma, the Mari and Mordvins (to 1552), the Komi (to 1472) and
   the Bashkirs (to 1557); on the steppe the Pechenegs (from the Urals to the
-  Danube, 895–1061) and the Cumans and Kipchaks (1050–1239). The Khazars,
-  the Magyars of Etelköz (830–895), the Oghuz east of the Volga and Volga
-  Bulgaria are states. Kievan Rus' grows from Novgorod (862)
-  and Kiev (882) to the Vyatichi (965), Rostov and Murom (988) and Volhynia
+  Danube, 895–1061), the Oghuz (from the Aral steppe about 780, the Volga
+  and the Ural 893, the lower Volga 969; on Mangyshlak until 1242;
+  `peoples/central-asia.yaml`) and the Cumans and Kipchaks (1050–1239). The
+  Khazars, the Magyars of Etelköz (830–895) and Volga Bulgaria are states.
+  Kievan Rus' grows from Novgorod (862) and Kiev (882) to the Vyatichi (965),
+  Rostov and Murom (988) and Volhynia
   (993); Polotsk has its own princes from 1001, and the principalities of the
   break-up start in 1132. Three cuts in Siberia (`RU-IRK~north`,
   `RU-KYA~minusinsk`, `RU-KHA~amur`) follow no survey line and are drawn
@@ -716,9 +721,10 @@ they ever border, keeping curated colours.
   khanates (Karabakh, Ganja, Sheki, Shirvan, Baku, Quba, Derbent, Talysh,
   Javad, Erivan, Nakhchivan) are shown from Nader Shah's death (1747);
   Erivan and Nakhchivan are Persian again from 1795. North of the mountains:
-  Alania, Sarir and the Dagestani principalities (`dagestan`) and Kabarda
-  (from 1395). The Circassians and the Chechens and Ingush had no ruler over
-  them all and have heat marks (`peoples/europe.yaml`) until Russia conquered
+  Alania (from about 900, when the Alans had broken free of the Khazars;
+  before that they have a heat mark), Sarir and the Dagestani principalities
+  (`dagestan`) and Kabarda (from 1395). The Circassians and the Chechens and
+  Ingush had no ruler over them all and have heat marks (`peoples/europe.yaml`) until Russia conquered
   them (1864, 1859); their land is `none`. Krasnodar beyond the Kuban
   (`RU-KDA~transkuban`) is `none` until the Treaty of Adrianople (1829), when
   Russia's claim to it is agreed with the Ottomans; the Crimean Khanate and
@@ -794,9 +800,18 @@ they ever border, keeping curated colours.
   the Treaty of Jeddah for the Empty Quarter (1974). The Dasht-e Kavir
   (`IR-12~kavir`, `IR-04~kavir`) is `none` until the Safavids (1503).
 - **South Asia.** In 800 the Pratiharas, Palas and Rashtrakutas contend for
-  the north, the Pallavas, Pandyas and Chera Perumals share the south, the
-  Abbasids hold Sind and the Hindu Shahis (`kabul-shahis`) Gandhara. Then the
-  Cholas (848–1258), the Western Chalukyas (973), the Rajput kingdoms, the
+  the north, the Pallavas and Pandyas share the Tamil country, the Abbasids
+  hold Sind and the Hindu Shahis (`kabul-shahis`) Gandhara. Kerala and the
+  Manipur valley have no owner until a record shows a ruler: the Chera
+  Perumals in Kerala about 844 (Sthanu Ravi) and Manipur from Kiyamba (1467),
+  the first king of the valley known from an inscription. Saurashtra, under
+  the Saindhavas and the Chalukyas of Saurashtra, and the Punjab plains
+  (`PK-PB!`), under the Takka kingdom and later the rulers of Lahore, are
+  small kingdoms not shown as states, so their land has no owner until the
+  Pratiharas take Saurashtra (about 810, Nagabhata II) and the Shahis annex
+  Lahore (about 999). Kashmir holds Taxila (Islamabad) from Xuanzang's time
+  (about 625) until the Shahis move their capital to the Indus (about 870).
+  Then the Cholas (848–1258), the Western Chalukyas (973), the Rajput kingdoms, the
   Ghaznavids and Ghurids, the Delhi Sultanate (1206), the regional sultanates
   and Vijayanagara (1336), the Mughals (1526), the Deccan sultanates, the
   Marathas (1674; Scindia and Holkar as `gwalior-state` and `indore-state` from
@@ -808,9 +823,13 @@ they ever border, keeping curated colours.
   inside the British atoms. Groupings without one capital are `hill-states`
   (Nepal), `punjab-hill-states` (western Himalaya), `kathiawar`, `gonds` and
   `sikh-misls`. Hill and forest peoples of the north-east, the Kirat hills, the
-  Thar and Kutch are `none` until a state takes them; the Nagas, the Mizo,
-  the Khasi and Garo, the peoples north of the Brahmaputra and the
-  Andamanese have heat marks (`peoples/south-asia.yaml`). The groupings of
+  Thar and Kutch are `none` until a state takes them; the Nagas (from about
+  1228, in the Ahom chronicles), the Mizo (1777), the Khasi and Garo (1618,
+  the Jaintia raja's marriage alliance with the Ahom), the peoples north of
+  the Brahmaputra (about 1524, when the Ahom reached them) and the Andamanese
+  have heat marks (`peoples/south-asia.yaml`), each from its first record.
+  The Vedda keep theirs over the Sri Lankan kingdoms until the Maduru Oya
+  National Park took their last hunting grounds (1983). The groupings of
   hill rajas and Gond kingdoms stay polities: each raja ruled his valley. Sri Lanka: Anuradhapura
   and its successors (`sinhala`, from 1412 Kotte), Jaffna, Kandy (1469), the
   Portuguese, the Dutch (1656/58) and the British (1795/1815). Remainders of
@@ -818,7 +837,15 @@ they ever border, keeping curated colours.
   `IN-MH!` Desh, `IN-KA!` Mysore, `IN-KL!` Travancore, `IN-RJ!` Dhundhar).
 - **East Asia and Siberia.** In 800 Tang China has lost the north-west to the
   Tibetan Empire; the Uyghur Khaganate rules Mongolia, Balhae Manchuria and
-  Nanzhao (`dali`) Yunnan. Then the Five Dynasties (one id, `five-dynasties`,
+  Nanzhao (`dali`) Yunnan. Liaodong has no owner until Balhae takes it
+  (about 820). The Khitans and the Kumo Xi have heat marks until Abaoji
+  becomes khagan (907-02-27), when the Liao take their land; the Liao take
+  Liaoyang from Balhae in 918. The Shiwei have a heat mark until the Liao take
+  Hulunbuir (924), over the Uyghur fill while they are the Uyghurs' vassals
+  (792–842); the Kurykans have one until 840, and the Li of Hainan one over
+  the island's fill until 1950. On the steppe the Oghuz are a heat mark, a union of tribes under a
+  nominal yabghu, and the Kimeks (named from 821) a heat mark until their
+  khaganate (about 880). Then the Five Dynasties (one id, `five-dynasties`,
   with the dynasty names as earlier names) and Ten Kingdoms, the Song (`song`,
   Southern Song from 1127), the Liao, Western Xia and Jurchen Jin, the Mongols
   (`mongol-empire` until Ariq Böke surrenders in 1264, then `yuan`), the Ming,
@@ -835,7 +862,11 @@ they ever border, keeping curated colours.
   three steps, Macau, Kwantung, Kiautschou, Weihaiwei, Guangzhouwan) have their
   own splits. Siberia is `none` with heat marks for its peoples
   (`peoples/east-asia.yaml`: the Khanty and Mansi, Nenets, Evenks and Evens,
-  Sakha, Yukaghirs, Chukchi, Koryaks, Itelmens and Nivkh) and goes to Russia
+  Sakha, Yukaghirs, Chukchi, Koryaks, Itelmens and Nivkh), each from its first
+  record: the Yugra and the Samoyeds in the Russian chronicles (about 1100),
+  the Nivkh as the Yuan's allies (1263), the Sakha from their move to the
+  Lena (about 1300), the others as the Cossacks reached them (1610–1695);
+  before that the land has no mark. It goes to Russia
   fort by fort (1586–1778); the Amur and Primorye in 1858 and 1860. The
   Jurchens are a heat mark too, between Balhae and the Jin (926–1115) and
   between the Yuan and the Later Jin (1387–1643). Puppet states on the base map: Manchukuo,
@@ -858,8 +889,9 @@ they ever border, keeping curated colours.
   courts, daimyo and rebels are areas). The Emishi in the north of Tōhoku
   (until 802 and about 1100) and the Ainu in Hokkaido (Matsumae from 1604,
   the rest from 1799), southern Sakhalin and the Kurils are heat marks over
-  unruled land. `sanzan` and `ryukyu` hold the Ryukyu Islands until 1879,
-  and `uscar` holds them in 1946–1972. Russia takes the
+  unruled land, and so is the Shellmidden culture of Amami and Okinawa until
+  the Gusuku period (about 1100). `sanzan` and `ryukyu` hold the Ryukyu
+  Islands until 1879, and `uscar` holds them in 1946–1972. Russia takes the
   northern Kurils in 1711 and northern Sakhalin in 1853; then the treaties of
   1855, 1875 and 1905 and the Soviet annexation of 1946 (`RU-SAK~karafuto`, `RU-SAK~skurils`, `RU-SAK~nkurils`; `RU-SAK!` is
   northern Sakhalin). Remainders: `JP-01!` is Hokkaido without the Matsumae
