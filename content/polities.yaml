@@ -212,10 +212,22 @@
 # ---------- Central Europe ----------
 - id: carolingian
   name: Carolingian Empire
+  names: [["486", Kingdom of the Salian Franks], ["800-12-25", Frankish Kingdom]]
   color: "#e7e0c9"
   ink: gold
-  countries: [fr, de, it, nl, be, ch, at]
-  aliases: [Carolingian Empire]
+  countries: [fr, de, it, nl, be, lu, ch, at, es, ad]
+  aliases: [Carolingian Empire, Frankish Kingdom, Neustria]
+  # The Franks from Clovis (481): one realm, the Frankish Kingdom, until
+  # Charlemagne's imperial coronation in Rome (25 December 800), then the
+  # Carolingian Empire. The Merovingian sub-kingdoms are not drawn.
+  sources:
+    - title: Francia (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Francia
+    - title: Merovingian dynasty (Britannica)
+      url: https://www.britannica.com/topic/Merovingian-dynasty
+    - title: Carolingian Empire (Wikipedia)
+      url: https://en.wikipedia.org/wiki/Carolingian_Empire
+    - title: "Ian Wood, The Merovingian Kingdoms 450–751 (Longman, 1994)"
 - id: east-francia
   name: East Francia
   color: "#e7e0c9"

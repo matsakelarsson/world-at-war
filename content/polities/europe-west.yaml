@@ -1,9 +1,11 @@
 # Iberia, France, the Low Countries and the British Isles from 3000 BCE to 800
 # (Wave 18). Borders in content/borders/events/west-before-800.yaml. Curated entries that take over
-# an automatic polity keep its id and aliases: frankish-kingdom, visigothic-kingdom,
-# suebi, burgundians and dumnonia. frankish-kingdom also takes the alias of the
-# automatic `neustria`, so the Merovingian sub-kingdom is retired into the Frankish
-# kingdom. The automatic `asturias` is already replaced by `leon` (south.yaml).
+# an automatic polity keep its id and aliases: visigothic-kingdom, suebi and
+# burgundians. The automatic `asturias` is already replaced by `leon` (south.yaml).
+# Polities that continue past 800 are kept as one, with their earlier names: the
+# Frankish Kingdom is `carolingian` (polities.yaml, which also takes the aliases of
+# the automatic `frankish-kingdom` and `neustria`), Dumnonia is `cornwall` and the
+# Breton kingdoms are `brittany` (west.yaml).
 # Existing polities used as they are: roman-empire, western-roman-empire,
 # byzantium, carthage, mauretania, vandals, ostrogoths, umayyad-caliphate, cordoba,
 # leon, england (Wessex), scotland (Dál Riata), wales, strathclyde, picts, kent,
@@ -61,7 +63,7 @@
 - id: visigothic-kingdom
   name: Visigothic Kingdom
   names: [["507", Visigothic Kingdom of Toulouse]]
-  color: "#e0e4ca"
+  color: "#c1dec6"
   ink: orange
   countries: [es, pt, fr, ad]
   aliases: [Visigothic Kingdom]
@@ -91,32 +93,6 @@
     - title: Domain of Soissons (Wikipedia)
       url: https://en.wikipedia.org/wiki/Domain_of_Soissons
     - title: "Penny MacGeorge, Late Roman Warlords (Oxford University Press, 2002)"
-- id: frankish-kingdom
-  name: Frankish Kingdom
-  names: [["486", Kingdom of the Salian Franks]]
-  color: "#ffcfd3"
-  ink: olive
-  countries: [fr, be, nl, lu, de, ch, es, ad]
-  aliases: [Frankish Kingdom, Neustria]
-  # The Franks from Clovis (481) to the imperial coronation of 800, when
-  # `carolingian` takes over; the Merovingian sub-kingdoms are not drawn.
-  sources:
-    - title: Francia (Wikipedia)
-      url: https://en.wikipedia.org/wiki/Francia
-    - title: Merovingian dynasty (Britannica)
-      url: https://www.britannica.com/topic/Merovingian-dynasty
-    - title: "Ian Wood, The Merovingian Kingdoms 450–751 (Longman, 1994)"
-- id: breton-kingdoms
-  name: Breton kingdoms
-  color: "#cfdac1"
-  ink: olive
-  countries: [fr]
-  # Domnonée, Cornouaille and Bro Waroch in western Armorica, from about 555 until
-  # Brittany passes into the Carolingian age (`brittany` from 800).
-  sources:
-    - title: History of Brittany (Wikipedia)
-      url: https://en.wikipedia.org/wiki/History_of_Brittany
-    - title: "Julia M. H. Smith, Province and Empire: Brittany and the Carolingians (Cambridge University Press, 1992)"
 - id: aquitaine
   name: Duchy of Aquitaine
   color: "#e2dfff"
@@ -154,18 +130,6 @@
   sources:
     - title: Hen Ogledd (Wikipedia)
       url: https://en.wikipedia.org/wiki/Hen_Ogledd
-    - title: "T. M. Charles-Edwards, Wales and the Britons 350–1064 (Oxford University Press, 2013)"
-- id: dumnonia
-  name: Dumnonia
-  color: "#ead0b7"
-  ink: purple
-  countries: [gb]
-  aliases: [Dumnonia]
-  # The British kingdom of the south-west, about 500 until 800; Cornwall alone
-  # after 710, `cornwall` from 800.
-  sources:
-    - title: Dumnonia (Wikipedia)
-      url: https://en.wikipedia.org/wiki/Dumnonia
     - title: "T. M. Charles-Edwards, Wales and the Britons 350–1064 (Oxford University Press, 2013)"
 - id: bernicia
   name: Bernicia

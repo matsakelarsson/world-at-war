@@ -44,8 +44,9 @@
 #   Visigoths (Toulouse from 418, Hispania from about 469, Toledo; the last king
 #   about 721 and the last Gothic counts in Septimania until 725), the Burgundians
 #   (443–534), the Domain of Soissons (461–486), the Ostrogoths in Provence
-#   (508–537), the Franks from Clovis (481), Byzantine Spania (552–about 625) and
-#   the Byzantine Balearics. The Frankish sub-kingdoms (Neustria, Austrasia,
+#   (508–537), the Franks from Clovis (481; carolingian, the polity the Frankish
+#   Kingdom stays after the imperial coronation of 800), Byzantine Spania
+#   (552–about 625) and the Byzantine Balearics. The Frankish sub-kingdoms (Neustria, Austrasia,
 #   Burgundy, Aquitaine under the Merovingians) are not drawn; the Duchy of
 #   Aquitaine is drawn from about 700 to Pepin's conquest (761–769), when its
 #   dukes ruled it as their own. Short occupations are left out: the Visigoths
@@ -55,8 +56,10 @@
 #   Pamplona (778).
 # - Brittany: Armorica has no ruler after 461; Clovis's Franks hold the east of it
 #   from about 500. The Breton kingdoms of the west (Domnonée, Cornouaille, and
-#   from 579 Bro Waroch around Vannes) are drawn together as breton-kingdoms. The
-#   Frankish count Guy's campaign of 799 is not drawn: the Bretons soon rose again.
+#   from 579 Bro Waroch around Vannes) are drawn together as brittany, named the
+#   Breton kingdoms until Nominoe's victory at Ballon (845). The Frankish count
+#   Guy's campaign of 799 is not drawn: Frankish rule there stayed nominal, and
+#   the Bretons soon rose again.
 # - The Frisian kingdom (about 678–734) holds the coast north of the Rhine. Its
 #   land east of the Lauwers has no ruler from 734 until the Franks take it with
 #   the Saxon lands of Drenthe and Overijssel in 785. Flevoland, then the lake
@@ -76,7 +79,8 @@
 #   ruled them, or are plain land before one did; overlordships (bretwaldas,
 #   Northumbria over the Picts 650s–685 and over Mercia 655–658) are not drawn.
 #   Northumbria's conquest of Kyle (750) and the siege of Dumbarton (756) are left
-#   out. Dumnonia, reduced to Cornwall in 710, becomes cornwall at 800.
+#   out. Dumnonia (cornwall, named Dumnonia until it is reduced to Cornwall in
+#   710) runs on into british-isles.yaml as the same polity.
 # - Ireland: kingdoms are many and small (the túatha), but the provincial
 #   over-kings who took tribute and hostages from them pass the state test. Ireland
 #   is drawn from about 560, when the annals become contemporary records, as
@@ -95,10 +99,8 @@
 #   Byzantium (534), the Umayyads (about 710), and plain land after the Berber
 #   revolt (about 740). The Canary Islands, the Azores and Madeira have no events.
 # - The owners in the 790s match the 800 events of iberia.yaml and
-#   british-isles.yaml and the 800 keyframe, except that the Franks become
-#   carolingian at the imperial coronation of 800, Dumnonia becomes cornwall, and
-#   those files give Ceuta and Melilla to the Idrisids, the Canaries to the
-#   Guanches and Man to the Kingdom of the Isles in 800.
+#   british-isles.yaml and the 800 keyframe, except that those files give Ceuta
+#   and Melilla to the Idrisids and the Canaries to the Guanches in 800.
 
 
 # ---- Phoenician and Greek colonies, before 237 BCE
@@ -421,24 +423,24 @@
 - date: "481"
   note: "Clovis succeeds his father Childeric as king of the Salian Franks of Tournai, the start of the Frankish kingdom drawn here. Other Frankish kings rule at Cambrai and Cologne."
   owners:
-    frankish-kingdom: [BE-VWV, BE-VOV, BE-WHT]
+    carolingian: [BE-VWV, BE-VOV, BE-WHT]
 - date: "486"
   note: "Clovis defeats Syagrius at Soissons and takes the Domain of Soissons; Syagrius flees to the Visigoths, who hand him over."
   owners:
-    frankish-kingdom: [FR-02, FR-60, FR-80, FR-95, FR-75, FR-92, FR-93, FR-94, FR-77, FR-78, FR-91, FR-51, FR-08, FR-55, FR-10, FR-89, FR-45, FR-28, FR-27, FR-76, FR-41, FR-72, FR-49, FR-14, FR-61]
+    carolingian: [FR-02, FR-60, FR-80, FR-95, FR-75, FR-92, FR-93, FR-94, FR-77, FR-78, FR-91, FR-51, FR-08, FR-55, FR-10, FR-89, FR-45, FR-28, FR-27, FR-76, FR-41, FR-72, FR-49, FR-14, FR-61]
 - date: "c. 496"
   note: "About 496 (or 506). Clovis defeats the Alemanni at Tolbiac and takes Alsace."
   owners:
-    frankish-kingdom: [FR-67, FR-68]
+    carolingian: [FR-67, FR-68]
 - date: "c. 500"
   note: "About 500. The peoples of Armorica come to terms with Clovis: Rennes, Nantes, Vannes and the Cotentin are under the Franks. British settlers hold the far west of the peninsula, not yet in kingdoms the sources name."
   owners:
-    frankish-kingdom: [FR-35, FR-44, FR-56, FR-50, FR-53, JEY+00?, GGY+00?]
+    carolingian: [FR-35, FR-44, FR-56, FR-50, FR-53, JEY+00?, GGY+00?]
 - date: "c. 500"
   note: "By about 500 the Britons of the west have kings of their own, though the sources are late and thin: Gildas, writing in about 540, names the kings of Dumnonia, Dyfed and Gwynedd. Drawn here are the Welsh kingdoms (with Powys reaching into the Severn valley and the Cheshire plain), Dumnonia in the south-west, and a group of British kingdoms in the north and the west Midlands: Rheged around the Solway, Elmet in the Pennines, the Gododdin of Lothian and the kingdoms of the lower Severn (Gloucester, Cirencester and Bath). Their borders are guesses. The Anglo-Saxon settlers of the east and south have chiefs but no kingdoms that the sources date reliably before about 550."
   owners:
     wales: [GB-GWN, GB-AGY, GB-CWY, GB-DEN, GB-FLN, GB-WRX, GB-POW, GB-CGN, GB-CMN, GB-PEM, GB-SWA, GB-NTL, GB-BGE, GB-VGL, GB-CRF, GB-RCT, GB-MTY, GB-CAY, GB-BGW, GB-TOF, GB-NWP, GB-MON, GB-SHR, GB-TFW, GB-HEF, GB-CHE, GB-CHW, GB-HAL, GB-WRL, GB-SKP]
-    dumnonia: [GB-CON, GB-DEV, GB-PLY, GB-TOB, GB-SOM, GB-NSM, GB-DOR, GB-BMH, GB-POL]
+    cornwall: [GB-CON, GB-DEV, GB-PLY, GB-TOB, GB-SOM, GB-NSM, GB-DOR, GB-BMH, GB-POL]
     british-kingdoms: [GB-CMA, GB-DGY, GB-LAN, GB-BPL, GB-BBD, GB-LDS, GB-BRD, GB-WKF, GB-KIR, GB-CLD, GB-SHF, GB-ROT, GB-BNS, GB-DNC, GB-EDH, GB-ELN, GB-MLN, GB-WLN, GB-SCB, GB-FAL, GB-STG, GB-CLK, GB-GLS, GB-SGC, GB-BST, GB-BAS]
 - date: "c. 500"
   note: "About 500. Gaelic kings of Dál Riata, from Antrim in Ireland, rule Argyll; the date and the story of Fergus Mór, its first king, are traditional."
@@ -447,7 +449,7 @@
 - date: "507"
   note: "Clovis defeats and kills Alaric II at Vouillé near Poitiers; in 507–508 the Franks take Aquitaine and Toulouse. The Visigoths keep Septimania, and the kingdom’s centre moves to Hispania."
   owners:
-    frankish-kingdom: [FR-86, FR-79, FR-85, FR-17, FR-16, FR-87, FR-23, FR-19, FR-24, FR-33, FR-47, FR-46, FR-12, FR-81, FR-31, FR-82, FR-15, FR-63, FR-43, FR-48, FR-03, FR-18, FR-36, FR-32, FR-40, FR-64, FR-65, FR-09, FR-37]
+    carolingian: [FR-86, FR-79, FR-85, FR-17, FR-16, FR-87, FR-23, FR-19, FR-24, FR-33, FR-47, FR-46, FR-12, FR-81, FR-31, FR-82, FR-15, FR-63, FR-43, FR-48, FR-03, FR-18, FR-36, FR-32, FR-40, FR-64, FR-65, FR-09, FR-37]
 - date: "508"
   note: "Theodoric’s Ostrogoths, coming to the aid of the Visigoths, take Provence; Arles holds out against the Franks and Burgundians."
   owners:
@@ -455,7 +457,7 @@
 - date: "c. 509"
   note: "About 509. Clovis has the Frankish kings of Cologne and Cambrai killed and takes their lands; the Franks hold the Low Countries south of the Rhine delta and Lorraine."
   owners:
-    frankish-kingdom: [FR-59, FR-62, BE-VBR, BE-BRU, BE-WBR, BE-VAN, BE-VLI, BE-WNA, BE-WLG, BE-WLX, LU-D, LU-G, LU-L, NL-NB, NL-LI, FR-57, FR-54, FR-88]
+    carolingian: [FR-59, FR-62, BE-VBR, BE-BRU, BE-WBR, BE-VAN, BE-VLI, BE-WNA, BE-WLG, BE-WLX, LU-D, LU-G, LU-L, NL-NB, NL-LI, FR-57, FR-54, FR-88]
 - date: "523"
   note: "After the Franks capture the Burgundian king Sigismund, the Ostrogoths take the Burgundian lands between the Durance and the Isère."
   owners:
@@ -463,7 +465,7 @@
 - date: "534"
   note: "The sons of Clovis conquer the kingdom of the Burgundians (532–534)."
   owners:
-    frankish-kingdom: [FR-38, FR-73, FR-74, FR-07, FR-71, FR-21, FR-58, FR-25, FR-39, FR-70, FR-90, FR-52, FR-01, FR-69, FR-42]
+    carolingian: [FR-38, FR-73, FR-74, FR-07, FR-71, FR-21, FR-58, FR-25, FR-39, FR-70, FR-90, FR-52, FR-01, FR-69, FR-42]
 - date: "534"
   note: "Belisarius destroys the Vandal kingdom; the Balearic Islands and Septem (Ceuta) pass to the East Roman (Byzantine) Empire."
   owners:
@@ -471,7 +473,7 @@
 - date: "537"
   note: "The Ostrogothic king Witiges, at war with Justinian, cedes Provence to the Franks (536–537)."
   owners:
-    frankish-kingdom: [FR-13, FR-83, FR-04, FR-06, MCO+00?, FR-84, FR-26, FR-05]
+    carolingian: [FR-13, FR-83, FR-04, FR-06, MCO+00?, FR-84, FR-26, FR-05]
 - date: "547"
   note: "Ida founds the Anglian kingdom of Bernicia at Bamburgh (the traditional date in the Anglo-Saxon Chronicle)."
   owners:
@@ -487,7 +489,7 @@
 - date: "c. 555"
   note: "About 555. Breton kingdoms are known in western Armorica: Domnonée in the north and Cornouaille in the south-west, ruled by kings such as Conomor (died about 560)."
   owners:
-    breton-kingdoms: [FR-22, FR-29]
+    brittany: [FR-22, FR-29]
 - date: "c. 560"
   note: "About 560. Ireland is divided among many small kingdoms (túatha) under provincial over-kings: the Uí Néill, the Connachta, the Eóganachta of Munster, the Laigin and the Ulaid. They are drawn together as the Irish kingdoms, as from 800, from the time the annals become contemporary records."
   owners:
@@ -519,7 +521,7 @@
 - date: "579"
   note: "Waroch, a Breton king, takes Vannes from the Franks; the Vannetais becomes Bro Waroch."
   owners:
-    breton-kingdoms: [FR-56]
+    brittany: [FR-56]
 - date: "585"
   note: "Leovigild conquers the kingdom of the Suebi and makes it part of the Visigothic kingdom."
   owners:
@@ -599,7 +601,7 @@
 - date: "c. 690"
   note: "About 690. Pepin of Herstal defeats the Frisian king Redbad near Dorestad (689); the Franks take Utrecht, Dorestad and the Frisian lands south of the Rhine."
   owners:
-    frankish-kingdom: [NL-ZE, NL-ZH, NL-UT, NL-GE]
+    carolingian: [NL-ZE, NL-ZH, NL-UT, NL-GE]
 - date: "c. 700"
   note: "About 700. Under Duke Odo (from about 700; his predecessor Lupus already ruled in the 670s) Aquitaine and Gascony are a duchy independent of the Frankish kings in all but name."
   owners:
@@ -649,7 +651,7 @@
 - date: "719"
   note: "Redbad dies; Charles Martel takes the Rhine delta again and West Frisia up to the Vlie."
   owners:
-    frankish-kingdom: [NL-ZH, NL-UT, NL-NH]
+    carolingian: [NL-ZH, NL-UT, NL-NH]
 - date: "c. 720"
   note: "About 720. The governor al-Samh takes Narbonne; the last Visigothic king, Ardo, dies about 721, and Gothic counts hold Nîmes, Béziers and Agde. Al-Samh is defeated and killed at Toulouse by Odo of Aquitaine (9 June 721)."
   owners:
@@ -669,7 +671,7 @@
 - date: "734"
   note: "Charles Martel defeats the Frisians at the Boarn and kills their king Poppo; the Franks take Frisia west of the Lauwers. The Frisian kingdom ends; the Frisians east of the Lauwers have no king."
   owners:
-    frankish-kingdom: [NL-FR]
+    carolingian: [NL-FR]
     "none": [NL-GR]
 - date: "739"
   note: "Alfonso I, son of Duke Peter of Cantabria and son-in-law of Pelagius, becomes king of Asturias and joins Cantabria to it."
@@ -698,11 +700,11 @@
 - date: "752"
   note: "The Gothic count Ansemund hands Nîmes, Maguelone, Agde and Béziers to Pepin the Short."
   owners:
-    frankish-kingdom: [FR-30, FR-34]
+    carolingian: [FR-30, FR-34]
 - date: "759"
   note: "Pepin takes Narbonne after a seven-year siege; Septimania and Roussillon are Frankish."
   owners:
-    frankish-kingdom: [FR-11, FR-66]
+    carolingian: [FR-11, FR-66]
 - date: "c. 760"
   note: "About 760. Fruela I of Asturias subdues the Basques of Álava and Biscay."
   owners:
@@ -710,27 +712,27 @@
 - date: "761"
   note: "Pepin begins the conquest of Aquitaine: he takes Bourbon and Clermont in the Auvergne."
   owners:
-    frankish-kingdom: [FR-03, FR-63, FR-15, FR-43]
+    carolingian: [FR-03, FR-63, FR-15, FR-43]
 - date: "762"
   note: "Pepin takes Bourges and Thouars."
   owners:
-    frankish-kingdom: [FR-18, FR-36, FR-79, FR-85]
+    carolingian: [FR-18, FR-36, FR-79, FR-85]
 - date: "766"
   note: "Pepin takes Agen, Périgueux and Angoulême and the land up to the Garonne."
   owners:
-    frankish-kingdom: [FR-47, FR-24, FR-16, FR-17]
+    carolingian: [FR-47, FR-24, FR-16, FR-17]
 - date: "767"
   note: "Pepin takes Toulouse, Albi, the Rouergue and the Gévaudan."
   owners:
-    frankish-kingdom: [FR-31, FR-81, FR-12, FR-48, FR-82, FR-46, FR-09]
+    carolingian: [FR-31, FR-81, FR-12, FR-48, FR-82, FR-46, FR-09]
 - date: "768-06"
   note: "Duke Waifer is killed (June 768); Aquitaine is Frankish."
   owners:
-    frankish-kingdom: [FR-86, FR-87, FR-23, FR-19, FR-33]
+    carolingian: [FR-86, FR-87, FR-23, FR-19, FR-33]
 - date: "769"
   note: "Lupus, duke of the Gascons, hands over the rebel Hunald to Charlemagne and submits; Gascony is Frankish."
   owners:
-    frankish-kingdom: [FR-32, FR-40, FR-64, FR-65]
+    carolingian: [FR-32, FR-40, FR-64, FR-65]
 - date: "c. 772"
   note: "About 772. Offa of Mercia subdues the South Saxons, whose kings become his ealdormen; Sussex is part of Mercia."
   owners:
@@ -742,7 +744,7 @@
 - date: "785"
   note: "The people of Girona hand the city to the Franks. In Frisia, the rising of the Frisians east of the Lauwers with the Saxons ends; the Franks hold Frisia to the Ems, and the Saxon lands of Drenthe and Overijssel."
   owners:
-    frankish-kingdom: [ES-GI, NL-GR, NL-DR, NL-OV]
+    carolingian: [ES-GI, NL-GR, NL-DR, NL-OV]
 - date: "785"
   note: "Offa takes direct rule of Kent after the death of its king Ealhmund."
   owners:
@@ -750,7 +752,7 @@
 - date: "c. 789"
   note: "About 789. Urgell, Cerdanya and the Andorran valleys are under Frankish counts."
   owners:
-    frankish-kingdom: [ES-L~pallars, AD-02, AD-03, AD-04, AD-05, AD-06, AD-07, AD-08]
+    carolingian: [ES-L~pallars, AD-02, AD-03, AD-04, AD-05, AD-06, AD-07, AD-08]
 - date: "794"
   note: "Offa has Æthelberht, king of the East Angles, beheaded and takes East Anglia."
   owners:
@@ -766,4 +768,4 @@
 - date: "c. 798"
   note: "About 798. Upper Aragon, around Jaca, becomes a county on the Frankish frontier, held in the first years of the 9th century by Count Aureolus."
   owners:
-    frankish-kingdom: [ES-HU~jaca]
+    carolingian: [ES-HU~jaca]
