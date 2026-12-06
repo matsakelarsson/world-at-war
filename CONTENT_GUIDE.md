@@ -653,20 +653,29 @@ they ever border, keeping curated colours.
   are separate (the Two Sicilies from 1816). Naples, Sicily, Sardinia and Milan
   keep their own polities under Aragonese, Spanish or Austrian rule.
 - **The Balkans and Hungary.** Bulgaria, Byzantium, the Franks and the Avars
-  in 800; Great Moravia (833) and the Magyars (895–907); Samuel's Bulgaria and
-  Basil II's conquest (1018). Croatia is its own kingdom in union with Hungary
-  (1102–1527); the Second Bulgarian Empire (1185), Nemanjić Serbia, Bosnia
-  (1180), Zeta and the Albanian principalities (1355) follow. The Latin states
-  of 1204 are separate (Latin Empire, Thessalonica, Achaea, Athens, the
-  Archipelago, Epirus). Ottoman vassals (Wallachia, Moldavia, Transylvania,
-  Ragusa, Serbia from 1817, Bulgaria 1878–1908, Eastern Rumelia, the Cretan
-  State) are shown as their own states. After Mohács (1526) the line between
-  Habsburg Royal Hungary, Zápolya's kingdom (later Transylvania) and Ottoman
-  Hungary moves with each fortress that fell; the Great Turkish War changes the
-  map at Karlowitz (1699), the Balkan Wars at the treaties of 1913, and
-  Kosovo is shown from its declaration of independence (2008-02-17). The
-  Second World War is in the war files, except the Vienna Awards and the
-  Treaty of Craiova. Fiume (Rijeka) is too small to be an atom; use a marker.
+  in 800; nothing changes hands on that date. The Slavs of the interior
+  (Macedonia, Kosovo, the Morava valley, inland Albania, Epirus and Duklja)
+  have no owner until Bulgaria takes the western Danube plain and Wallachia
+  (about 805), Serdica's hinterland (809), Macedonia (about 850) and inland
+  Albania (904), Byzantium Epirus (theme of Nicopolis, about 899) and Duklja
+  has a prince of its own (about 1000). Serbia is drawn from Višeslav (about
+  780, with Bosnia and Hum from about 842, Travunia about 847), Croatia from
+  Frankish overlordship in northern Dalmatia (803); the Byzantine towns and
+  islands of Dalmatia are Croatian from 1069. Great Moravia (833) and the
+  Magyars (895–907); Samuel's Bulgaria and Basil II's conquest (1018). Croatia
+  is its own kingdom in union with Hungary (1102–1527); the Second Bulgarian
+  Empire (1185), Nemanjić Serbia, Bosnia (1180), Zeta and the Albanian
+  principalities (1355) follow. The Latin states of 1204 are separate (Latin
+  Empire, Thessalonica, Achaea, Athens, the Archipelago, Epirus). Ottoman
+  vassals (Wallachia, Moldavia, Transylvania, Ragusa, Serbia from 1817,
+  Bulgaria 1878–1908, Eastern Rumelia, the Cretan State) are shown as their
+  own states. After Mohács (1526) the line between Habsburg Royal Hungary,
+  Zápolya's kingdom (later Transylvania) and Ottoman Hungary moves with each
+  fortress that fell; the Great Turkish War changes the map at Karlowitz
+  (1699), the Balkan Wars at the treaties of 1913, and Kosovo is shown from
+  its declaration of independence (2008-02-17). The Second World War is in the
+  war files, except the Vienna Awards and the Treaty of Craiova. Fiume
+  (Rijeka) is too small to be an atom; use a marker.
 - **Anatolia and the Levant.** The Abbasid frontier (thughur) and the
   Byzantine reconquest (934–1045); Rum, the Danishmendids and the crusader
   states after 1081; the Ilkhanate (1243) and the Turkish beyliks
