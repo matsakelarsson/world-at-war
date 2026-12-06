@@ -1,87 +1,55 @@
-# Southeast Asia from 800 (and, at the top, the Red River delta before 800): Myanmar, Thailand, Laos, Cambodia, Vietnam, Malaysia,
+# Southeast Asia from 800: Myanmar, Thailand, Laos, Cambodia, Vietnam, Malaysia,
 # Singapore, Brunei, Indonesia, the Philippines and Timor-Leste (curated range
 # "Southeast Asia" in curated.yaml). Splits in splits/99c-southeast-asia.geojson.
 # Written for wave 11; edit directly.
 
-# Before 800 the drafted keyframes hold northern Vietnam; the events below
-# hand the Chinese commanderies of the Red River delta (Jiaozhi, Jiuzhen,
-# Rinan) from each Chinese dynasty to the next between keyframes, so that no
-# dynasty keeps them after its fall.
+# The owners of 799 carry on from southeast-asia-before-800.yaml: about 800
+# the Pyu city-states hold the dry zone of Burma and Arakan its coast,
+# Dvaravati the Chao Phraya plain and Hariphunchai the north of Thailand, Chenla
+# (divided into Land and Water Chenla) the Khmer lands from southern Laos and
+# the Khorat plateau to the Mekong delta, the Tang protectorate of Annan the
+# Red River delta down to Hà Tĩnh, Champa the coast to the south, Srivijaya
+# southern Sumatra and the Strait of Malacca with the Malay peninsula, and
+# Mataram (Medang) Central Java. Lower Burma, northern Sumatra, West and East
+# Java, Bali and the Lesser Sunda Islands, Timor, the Philippines, Borneo,
+# Sulawesi, the Moluccas and New Guinea have no owner until a source shows a
+# polity there (the events below); the northern hills of Burma, Laos and
+# Vietnam have none either.
 
-- date: "-111"
-  note: "Han armies end Nanyue (winter 112–111 BCE), and its commanderies of Jiaozhi and Jiuzhen in the Red River delta pass to the Han."
+- date: "c. 825"
+  note: "About 825. The Mon kingdom of Lower Burma, centred on Thaton and Pegu, probably came into being in the 800s, after Mon from the Chao Phraya plain moved into Lower Burma; the Shwemawdaw chronicle gives 825 for the founding of Pegu, a date no inscription confirms (Pegu is first named in 1266). Mon tradition places Thaton in the time of the Buddha."
   owners:
-    han-dynasty: [VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP]
-- date: "210"
-  note: "Shi Xie, master of Jiao province, submits to Sun Quan (210), who sends Bu Zhi to govern it; the Red River delta passes to Wu with the rest of Lingnan."
-  owners:
-    eastern-wu: [LA-BL, LA-HO, VN-01, VN-02, VN-03, VN-04, VN-05, VN-06, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP, VN-22, VN-23, VN-71]
-- date: "280-05"
-  note: "Wu surrenders to the Jin (May 280); Jiao province passes to the Jin."
-  owners:
-    jin-dynasty: [LA-BL, LA-HO, VN-01, VN-02, VN-03, VN-04, VN-05, VN-06, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP, VN-22, VN-23, VN-71]
-- date: "420-07"
-  note: "Liu Yu ends the Eastern Jin and founds the Song; Jiao province passes to it."
-  owners:
-    liu-song: [LA-BL, LA-HO, VN-01, VN-02, VN-03, VN-04, VN-05, VN-06, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP, VN-22, VN-23, VN-71]
-- date: "479-05"
-  note: "Xiao Daocheng ends the Liu Song and founds the Southern Qi; Jiao province passes to it."
-  owners:
-    southern-qi: [LA-BL, LA-HO, VN-01, VN-02, VN-03, VN-04, VN-05, VN-06, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP, VN-22, VN-23, VN-71]
-- date: "502-04"
-  note: "Xiao Yan ends the Southern Qi and founds the Liang; Jiao province passes to it."
-  owners:
-    liang-dynasty: [LA-BL, LA-HO, VN-01, VN-02, VN-03, VN-04, VN-05, VN-06, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP, VN-22, VN-23, VN-71]
-- date: "557-11"
-  note: "Chen Baxian ends the Liang and founds the Chen, which claims Jiao province; Lý Bí’s Early Lý kingdom (from 544) is not drawn apart."
-  owners:
-    chen-dynasty: [LA-BL, LA-HO, VN-01, VN-02, VN-03, VN-04, VN-05, VN-06, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP, VN-22, VN-23, VN-71]
-- date: "589-02"
-  note: "The Sui take Jiankang and end the Chen (February 589); the Lý rulers of the delta submit to the Sui in name until the Sui general Liu Fang ends their rule in 602."
-  owners:
-    sui: [LA-BL, LA-HO, VN-01, VN-02, VN-03, VN-04, VN-05, VN-06, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP, VN-22, VN-23, VN-71]
-- date: "618-04"
-  note: "Emperor Yang of Sui is killed (April 618). Qiu He, the Sui governor of Jiaozhi, submits in name to Xiao Xian’s Liang but rules the delta himself until 622."
-  owners:
-    none: [LA-BL, LA-HO, LA-KH, VN-04, VN-22, VN-23, VN-24, VN-25, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP]
-- date: "622"
-  note: "Qiu He submits to the Tang, who make the delta the area command of Jiaozhou, later the protectorate of Annan."
-  owners:
-    tang: [LA-BL, LA-HO, LA-KH, VN-04, VN-22, VN-23, VN-24, VN-25, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP]
-
-- date: "800"
-  note: "About 800. In Burma the Pyu city-states (Sri Ksetra near Prome, Halin) hold the dry zone and the Mon city-states of Thaton and Pegu the coast; Arakan is a kingdom of its own (Waithali). In Thailand the Mon city-states of Dvaravati hold the Chao Phraya plain and Hariphunchai (Lamphun) the north. The Khmer lands of Chenla, divided at this time, stretch from southern Laos and the Khorat plateau over Cambodia to the Mekong delta. The Tang protectorate of Annan rules the Red River delta down to Hà Tĩnh, and Champa the coast to the south. Srivijaya, from Palembang, rules southern Sumatra and the Strait of Malacca with the Malay peninsula; the Sailendra and Sanjaya kings of Mataram (Medang) rule Central Java, and the kingdom of Sunda West Java. Bali has kings of its own. The rest of the islands — northern Sumatra, Borneo, Sulawesi, the Moluccas, the Philippines, Timor and New Guinea — are the land of smaller polities and peoples outside these kingdoms. The northern hills of Burma, Laos and Vietnam are outside any state."
-  owners:
-    pyu: [MM-04, MM-01, MM-03!, MM-03~thayet, MM-02~prome]
     ramanya: [MM-02~taungoo, MM-02!, MM-06, MM-07, MM-15~thaton, MM-15!, MM-13!, MM-13~hpapun]
-    arakan: [MM-16]
-    none: [MM-11, MM-14, MM-12, MM-17!, MM-17~kengtung, MM-05~tavoy, MM-05!, TH-53, TH-54, TH-55, TH-56, TH-57, TH-58, TH-64, TH-65, TH-62, TH-63, TH-66, TH-67, TH-40, TH-41, TH-42, TH-43, TH-38, TH-39, TH-46, TH-47, TH-48, TH-49, TH-44, TH-45, LA-LP, LA-XA, LA-OU, LA-PH, LA-LM, LA-BK, LA-HO, LA-XI, LA-VI, LAO-3284, LA-BL, VN-05, VN-01, VN-71, VN-28, VN-30, VN-33, VN-72, VN-35, ID-AC!, ID-AC~pasai, ID-SU, ID-JI!, ID-JI~madura, ID-JI~blambangan, ID-NB!, ID-NB~sumbawa, ID-NT!, ID-KB, ID-KT, ID-KS, ID-KI, ID-SA, ID-GO, ID-ST, ID-SR, ID-SN!, ID-SN~bone, ID-SN~luwu, ID-SG, ID-MU!, ID-MU~tidore, ID-MA, BN-BE, BN-BM, BN-TE, BN-TU, MY-12!, MY-12~coast, MY-12~west, MY-13~kuching, MY-13!, MY-13~rajang, MY-13~baram, MY-13~limbang, MY-15, ID-PB, ID-PA, PH-QUI, PH-NUV, PH-BEN, PH-IFU, PH-MOU, PH-APA, PH-KAL, PHL-5539, PH-BUK]
-    dvaravati: [TH-10, TH-11, TH-12, TH-13, TH-14, TH-15, TH-16, TH-17, TH-18, TH-19, TH-70, TH-71, TH-72, TH-73, TH-74, TH-75, TH-76, TH-77, TH-26, TH-24, TH-25, TH-20, TH-21, TH-60, TH-61, TH-30, TH-36]
-    haripunchai: [TH-50, TH-51, TH-52]
-    cambodia: [KH-3, KH-4, KH-5, KH-6, KH-7, KH-8, KH-10, KH-11, KH-12, KH-14, KH-15, KH-18, KH-20, KH-21, KH-23, KH-9, KH-1, KH-2, KH-17, KH-22, KH-24, KH-19, KH-16, KH-13, LA-SL, LA-XE, LA-AT, LA-CH, LA-KH, LA-SV, TH-34, TH-35, TH-37, TH-31, TH-32, TH-33, TH-22, TH-23, TH-27, VN-SG, VN-39, VN-43, VN-57, VN-58, VN-41, VN-46, VN-49, VN-50, VN-37, VN-51, VN-52, VN-44, VN-45, VN-CT, VN-73, VN-55, VN-59, VN-47]
-    tang: [VN-HN, VN-HP, VN-56, VN-54, VN-61, VN-66, VN-63, VN-67, VN-20, VN-18, VN-70, VN-68, VN-69, VN-13, VN-14, VN-09, VN-04, VN-53, VN-07, VN-03, VN-02, VN-06, VN-21, VN-22, VN-23]
-    champa: [VN-24, VN-25, VN-26, VN-27, VN-DN, VN-29, VN-31, VN-32, VN-34, VN-36, VN-40]
-    srivijaya-empire: [ID-SS, ID-JA, ID-BB, ID-LA, ID-BE, ID-RI, ID-KR, ID-SB, MY-01, MY-02, MY-03, MY-04, MY-05, MY-06, MY-07, MY-08, MY-09, MY-11, MY-10, MY-14, MY-16, SG-01, SG-02, SG-03, SG-04, SG-05, TH-86, TH-85, TH-84, TH-82, TH-83, TH-81, TH-80, TH-92, TH-93, TH-90, TH-94, TH-95, TH-96, TH-91]
-    medang: [ID-JT!, ID-JT~kedu, ID-JT~surakarta, ID-YO, ID-JI~kediri]
-    sunda: [ID-JB!, ID-JB~cirebon, ID-BT, ID-JK]
-    bali: [ID-BA!, ID-BA~north]
-    barangay-polities: [PH-CEB, PH-LAP, PH-MDE, PHL-2514, PH-CAP, PH-ILI, PH-AKL, PH-ANT, PH-GUI, PHL-5526, PH-MNL, PH-BUL, PH-PAM, PH-CAV, PH-LAG, PH-BTG, PH-RIZ, PH-BAN, PH-MDR, PH-MDC, PH-MAD, PHL-5538, PHL-5542, PHL-5543, PHL-5544, PHL-5545, PHL-5546, PHL-5547, PHL-5549, PHL-5550, PHL-5551, PHL-5552, PHL-5553, PHL-5554, PHL-5555, PHL-5557, PHL-5558, PHL-5559, PH-ILN, PH-ILS, PH-ABR, PH-LUN, PH-PAN, PH-TAR, PH-NUE, PH-ZMB, PH-QUE, PH-AUR, PH-CAN, PH-CAS, PH-ALB, PH-SOR, PH-CAT, PH-MAS, PH-ROM, PH-LEY, PH-SLE, PH-BIL, PH-WSA, PH-EAS, PH-NSA, PH-NEC, PH-NER, PH-BCD, PH-SIG, PH-BOH, PHL-2560, PHL-5534, PHL-5535, PHL-5536, PHL-5541, PHL-5560, PH-CAG, PH-ISA, PHL-5537, PH-AGN, PH-SUR, PH-SUN, PH-MSR, PH-MSC, PH-CAM, PH-AGS, PHL-5531, PHL-5532, PH-ZAS, PH-ZSI, PH-ZAN, PHL-4932, PH-DAV, PH-COM, PH-DAO, PHL-5528, PH-MAG, PH-NCO, PH-SUK, PH-SAR, PH-SCO, PH-DAS, PHL-2579, PHL-2599, PH-LAS, PH-LAN, PHL-2573, PH-PLW, PHL-5533, PH-BTN, PH-SLU, PH-TAW, PH-BAS]
-    timorese-kingdoms: [TL-AL, TL-AN, TL-BA, TL-BO, TL-CO, TL-DI, TL-ER, TL-LA, TL-LI, TL-MF, TL-MT, TL-OE, TL-VI, ID-NT~timor]
 
 - date: "0849"
   note: "Pagan is founded on the Irrawaddy, by the traditional date, after Nanzhao’s raids of the 830s have broken the Pyu cities."
   owners:
     pagan: [MM-04]
 
+- date: "0902-07-27"
+  note: "Balitung, king of Mataram (Medang) from 898, rules East Java as well as Central Java; his Watukura inscription of 27 July 902 is the oldest of his East Javanese charters. The plains of Madiun and Kediri on the upper Brantas are drawn in his kingdom from here."
+  owners:
+    medang: [ID-JI~kediri]
+
 - date: "0905"
   note: "Khúc Thừa Dụ, a local leader, takes over the Tang circuit of Tĩnh Hải (Jinghai) in the Red River delta as the Tang dynasty breaks up, and rules it in its name."
   owners:
     jinghai: [VN-HN, VN-HP, VN-56, VN-54, VN-61, VN-66, VN-63, VN-67, VN-20, VN-18, VN-70, VN-68, VN-69, VN-13, VN-14, VN-09, VN-04, VN-53, VN-07, VN-03, VN-02, VN-06, VN-21, VN-22, VN-23]
 
+- date: "0914-02"
+  note: "The Blanjong pillar at Sanur, dated February 914, names Sri Kesari Warmadewa, the first king of Bali known from an inscription of his own; Buddhist clay tablets with inscriptions date from about the 700s, but name no ruler."
+  owners:
+    bali: [ID-BA!, ID-BA~north]
+
 - date: "0929"
   note: "Mpu Sindok moves the court of Mataram (Medang) from Central Java to the Brantas valley in East Java, perhaps after an eruption of Merapi; East Java becomes the centre of the kingdom."
   owners:
     medang: [ID-JI!, ID-JI~madura]
+
+- date: "0932"
+  note: "The Kebon Kopi II inscription near Bogor, dated 854 Śaka (932), is the first to name a kingdom of Sunda in West Java. Its earlier history rests on the Carita Parahyangan, written in the 1400s or 1500s."
+  owners:
+    sunda: [ID-JB!, ID-JB~cirebon, ID-BT, ID-JK]
 
 - date: "0939"
   note: "Ngô Quyền, victor over the Southern Han fleet at the Bạch Đằng River in 938, proclaims himself king at Cổ Loa: the Red River delta becomes an independent kingdom. Đinh Bộ Lĩnh reunites it in 968 after the wars of the twelve warlords and names it Đại Cồ Việt."
@@ -365,6 +333,11 @@
   note: "About 1520. Sharif Kabungsuwan, from Johor, founds the sultanate of Maguindanao in the Cotabato valley of Mindanao."
   owners:
     maguindanao: [PH-MAG, PH-NCO, PH-SUK, PH-SAR, PH-SCO, PH-DAS, PHL-2579, PHL-2599]
+
+- date: "1522-02"
+  note: "The Victoria, the last ship of Magellan's fleet, stops at Timor on its way home and leaves on 11 February 1522; Antonio Pigafetta records four brothers as the kings of the island, with their seats at Oibich, Lichsana, Suai and Cabanaza. Chinese records of the 1200s and the Nagarakretagama (1365) name Timor as a source of sandalwood, but no ruler. Timor's many small kingdoms are drawn as one polity from here."
+  owners:
+    timorese-kingdoms: [TL-AL, TL-AN, TL-BA, TL-BO, TL-CO, TL-DI, TL-ER, TL-LA, TL-LI, TL-MF, TL-MT, TL-OE, TL-VI, ID-NT~timor]
 
 - date: "1524"
   note: "Aceh takes Pasai, which the Portuguese have held since 1521, and Pedir; by 1530 it rules the north of Sumatra."

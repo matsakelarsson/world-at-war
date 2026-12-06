@@ -1,0 +1,204 @@
+# Myanmar, Thailand, Laos, Cambodia, Vietnam, Malaysia, Singapore, Brunei,
+# Indonesia, the Philippines and Timor-Leste from 3000 BCE to 800 (curated range
+# "Southeast Asia before 800" in curated.yaml). From 800 southeast-asia.yaml
+# takes over; the owners these events give on 31 December 799 carry on into it,
+# so nothing changes on 1 January 800.
+#
+# How the map is drawn:
+# - Inside the range keyframes are ignored: every owner comes from these events,
+#   and an atom no event gives an owner is plain land.
+# - A polity holds land from the first source that shows it there: an
+#   inscription, a Chinese record or, where nothing else survives, a dated
+#   site. The Đông Sơn culture, Văn Lang and An Dương Vương's Âu Lạc are
+#   known from archaeology and later tradition and are not drawn; nor is
+#   Mulavarman's kingdom at Kutai in Borneo (about 400), whose seven
+#   inscriptions all come from his reign: no source shows how long it
+#   lasted. Kingdoms of the Chinese records whose place is
+#   uncertain (Dunsun, Pan Pan, Chitu, Poli, Heluodan) and the ports of the
+#   isthmus before Srivijaya are not drawn either; Langkasuka, near Pattani, is.
+#   Kedah (Yijing's Jiecha) is drawn only from when it came under Srivijaya.
+# - The Mon kingdom of Lower Burma probably came into being in the 800s and is
+#   drawn from about 825 (southeast-asia.yaml), Bali's kings from 914 and
+#   Sunda's from 932; the Philippines, Borneo, Sulawesi, the Moluccas, New
+#   Guinea and Timor have no owner before 800.
+# - Raids and short occupations are left out: the Liu Song sack of the Cham
+#   capital (446), the Sui one (605), the Javanese raids on Champa (774, 787)
+#   and Nanzhao's raids into Burma from the 750s and its outposts on the upper
+#   Irrawaddy.
+# - Atoms are whole provinces, so lines are approximate: a province goes to the
+#   polity that held its main sites. Before the Tang the Chinese commanderies
+#   of the Red River delta (Jiaozhi, Jiuzhen, Rinan) pass from each dynasty to the
+#   next on the date it fell, so that no dynasty keeps them after its fall.
+
+- date: "-3000"
+  note: "About 3000 BCE. No polity holds land in Southeast Asia. Farming villages spread across the mainland, and Austronesian-speaking seafarers are starting to move south from Taiwan into the islands."
+  owners:
+    none: [MM-, TH-, LA-, LAO-, KH-, VN-, MY-, SG-, BN-, ID-, PH-, PHL-, TL-]
+
+# ---- The first kingdoms, about 180 BCE–550
+- date: "c. -180"
+  note: "About 180 BCE. Beikthano, near Taungdwingyi in the Minbu region, is the oldest known walled city of the Pyu; its remains date from about 200 BCE to 100 CE. The Pyu city-states grow on the irrigated plains of the dry zone, and the chiefs of the larger cities later take the title of king."
+  owners:
+    pyu: [MM-03!]
+- date: "-179"
+  note: "Zhao Tuo of Nanyue marches south and annexes Âu Lạc, the kingdom of the Red River delta, which he divides into the commanderies of Jiaozhi and Jiuzhen."
+  owners:
+    nanyue: [VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP]
+- date: "-111"
+  note: "Han armies end Nanyue (winter 112–111 BCE), and its commanderies of Jiaozhi and Jiuzhen in the Red River delta pass to the Han, with the uplands around them. The Han add a third commandery, Rinan, on the coast to the south, as far as the county of Xianglin at Huế."
+  owners:
+    han-dynasty: [VN-24, VN-25, VN-26, LA-BL, LA-HO, VN-01, VN-02, VN-03, VN-04, VN-05, VN-06, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-22, VN-23, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-71, VN-HN, VN-HP]
+- date: "c. 50"
+  note: "About 50. Funan, the first kingdom of the Mekong delta, rises in the 1st century; a Chinese source of 84 mentions it, and the envoys Kang Tai and Zhu Ying, who stayed there in the mid-3rd century, describe its kings. Its port of Óc Eo traded with India, Persia and Rome, and canals joined it to Angkor Borei in Takéo."
+  owners:
+    funan: [VN-44, VN-47, VN-45, VN-41, VN-CT, VN-73, VN-52, VN-51, VN-49, VN-50, VN-46, VN-55, VN-59, VN-SG, VN-37, KH-21, KH-14, KH-8, KH-12, KH-20, KH-7, KH-23]
+- date: "c. 70"
+  note: "About 70. Halin, in the Mu valley, the northernmost Pyu city (its wooden gates are radiocarbon-dated to about 70), and Maingmaw in the Kyaukse plain join Beikthano as walled Pyu cities."
+  owners:
+    pyu: [MM-01, MM-04]
+- date: "c. 100"
+  note: "About 100. Langkasuka, on the east coast of the isthmus near Pattani, is founded: the Liang annals, which record its embassies to China in 515, 523, 531 and 568, say it was founded more than four hundred years before."
+  owners:
+    langkasuka: [TH-94, TH-95]
+- date: "192"
+  note: "Khu Liên (Ou Lian), an official of the Han, rebels in the county of Xianglin, at modern Huế, the southernmost county of the commandery of Rinan, and founds the kingdom the Chinese call Linyi (Lâm Ấp), the forerunner of Champa."
+  owners:
+    champa: [VN-26, VN-27, VN-DN]
+- date: "210"
+  note: "Shi Xie, master of Jiao province, submits to Sun Quan (210), who sends Bu Zhi to govern it; the Red River delta passes to Wu with the rest of Lingnan."
+  owners:
+    eastern-wu: [VN-24, VN-25, LA-BL, LA-HO, VN-01, VN-02, VN-03, VN-04, VN-05, VN-06, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP, VN-22, VN-23, VN-71]
+- date: "c. 225"
+  note: "About 225. Fan Shiman, king of Funan, builds a fleet and attacks more than ten kingdoms, and Funan sends embassies to the Wu court (225–230, 243). Funan's rule is drawn over the plains of southern Cambodia and the coast east of the delta; how far inland it reached is not recorded."
+  owners:
+    funan: [KH-3, KH-4, KH-5, KH-18, KH-9, VN-39, VN-43, VN-57, VN-58]
+- date: "248"
+  note: "Linyi seizes most of the commandery of Rinan and marches into Jiuzhen. The land south of the Hoành Sơn range stays with Linyi and Champa until 1069."
+  owners:
+    champa: [VN-24, VN-25]
+- date: "280-05"
+  note: "Wu surrenders to the Jin (May 280); Jiao province passes to the Jin."
+  owners:
+    jin-dynasty: [LA-BL, LA-HO, VN-01, VN-02, VN-03, VN-04, VN-05, VN-06, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP, VN-22, VN-23, VN-71]
+- date: "c. 300"
+  note: "About 300. Sri Ksetra, near Prome, becomes a Pyu city: its oldest burials date from about 270 and its stamped sherds from about 340. It grows into the largest Pyu city, whose kings start a calendar in 638."
+  owners:
+    pyu: [MM-02~prome, MM-03~thayet]
+- date: "c. 370"
+  note: "About 370. Dvenchandra founds the Chandra dynasty at Waithali (Vesali), north-east of Sittwe, in Arakan. The Anandachandra inscription of 729 lists the kings of Waithali and records that they followed Mahayana Buddhism."
+  owners:
+    arakan: [MM-16]
+- date: "c. 400"
+  note: "About 400. Bhadravarman I (380–413), the first king of Linyi named in its own inscriptions, founds the sanctuary of Mỹ Sơn; his kingdom holds the coast from Quảng Nam to Quảng Ngãi."
+  owners:
+    champa: [VN-29]
+- date: "420-07"
+  note: "Liu Yu ends the Eastern Jin and founds the Song; Jiao province passes to it."
+  owners:
+    liu-song: [LA-BL, LA-HO, VN-01, VN-02, VN-03, VN-04, VN-05, VN-06, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP, VN-22, VN-23, VN-71]
+- date: "c. 450"
+  note: "About 450. Purnawarman, king of Tarumanagara in West Java, has his inscriptions cut in the 5th century at Ciaruteun and the other sites near Bogor, at Tugu (North Jakarta), where he records a canal, and at Cidanghiang in southern Banten."
+  owners:
+    tarumanagara: [ID-JB!, ID-JK, ID-BT]
+- date: "479-05"
+  note: "Xiao Daocheng ends the Liu Song and founds the Southern Qi; Jiao province passes to it."
+  owners:
+    southern-qi: [LA-BL, LA-HO, VN-01, VN-02, VN-03, VN-04, VN-05, VN-06, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP, VN-22, VN-23, VN-71]
+- date: "502-04"
+  note: "Xiao Yan ends the Southern Qi and founds the Liang; Jiao province passes to it."
+  owners:
+    liang-dynasty: [LA-BL, LA-HO, VN-01, VN-02, VN-03, VN-04, VN-05, VN-06, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP, VN-22, VN-23, VN-71]
+
+# ---- Chenla, Dvaravati and Srivijaya, about 550–800
+- date: "c. 550"
+  note: "About 550. Chenla, a Khmer kingdom based at Champasak beneath the mountain of Wat Phu, north of Funan, breaks away from Funan's overlordship; that overlordship is not drawn."
+  owners:
+    cambodia: [LA-CH, LA-SL, KH-19]
+- date: "557-11"
+  note: "Chen Baxian ends the Liang and founds the Chen, which claims Jiao province; Lý Bí’s Early Lý kingdom (from 544) is not drawn apart."
+  owners:
+    chen-dynasty: [LA-BL, LA-HO, VN-01, VN-02, VN-03, VN-04, VN-05, VN-06, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP, VN-22, VN-23, VN-71]
+- date: "589-02"
+  note: "The Sui take Jiankang and end the Chen (February 589); the Lý rulers of the delta submit to the Sui in name until the Sui general Liu Fang ends their rule in 602."
+  owners:
+    sui: [LA-BL, LA-HO, VN-01, VN-02, VN-03, VN-04, VN-05, VN-06, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP, VN-22, VN-23, VN-71]
+- date: "c. 600"
+  note: "About 600. Chenla spreads along the Mekong and the Mun. An inscription of Bhavavarman I (about 580–600) is dated 13 April 598 at Sambor Prei Kuk, and those of Mahendravarman (Chitrasena, about 600–616) stand at Pak Mun in Ubon and at Basăk in southern Laos."
+  owners:
+    cambodia: [KH-6, KH-10, KH-13, KH-17, LA-AT, LA-XE, TH-31, TH-32, TH-33, TH-34, TH-35, TH-37]
+- date: "c. 600"
+  note: "About 600. Dvaravati, the Mon city-states of the Chao Phraya plain (Nakhon Pathom, U Thong, Khu Bua, Lopburi, Chansen, Si Mahosot), flourishes from the 600s to the 800s; its coins name Śrī Dvāravatī, and Chinese pilgrims describe it in the mid-7th century as a Buddhist kingdom, To-lo-po-ti. Its culture reaches the Khorat plateau at Muang Sema. It may have been a loose gathering of chiefdoms rather than one kingdom."
+  owners:
+    dvaravati: [TH-10, TH-11, TH-12, TH-13, TH-14, TH-15, TH-16, TH-17, TH-18, TH-19, TH-20, TH-21, TH-24, TH-25, TH-26, TH-30, TH-36, TH-60, TH-61, TH-70, TH-71, TH-72, TH-73, TH-74, TH-75, TH-76, TH-77]
+- date: "618-04"
+  note: "Emperor Yang of Sui is killed (April 618). Qiu He, the Sui governor of Jiaozhi, submits in name to Xiao Xian’s Liang but rules the delta himself until 622; the uplands of the north-west and of Laos fall away from Chinese rule."
+  owners:
+    none: [LA-BL, LA-HO, VN-01, VN-02, VN-03, VN-04, VN-05, VN-06, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-22, VN-23, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-71, VN-HN, VN-HP]
+- date: "622"
+  note: "Qiu He submits to the Tang, who make the delta the area command of Jiaozhou, later the protectorate of Annan, with the upper Red River valley; the Hoành Sơn range is its border with Linyi."
+  owners:
+    tang: [VN-02, VN-03, VN-04, VN-06, VN-07, VN-09, VN-13, VN-14, VN-18, VN-20, VN-21, VN-22, VN-23, VN-53, VN-54, VN-56, VN-61, VN-63, VN-66, VN-67, VN-68, VN-69, VN-70, VN-HN, VN-HP]
+- date: "c. 627"
+  note: "About 627. Chenla subdues Funan: the New Book of Tang puts the conquest at the start of the Zhenguan era (627–649), under a son of Mahendravarman, Īśānavarman I, whose capital Īśānapura (Sambor Prei Kuk) has an inscription of 13 September 627. The Mekong delta and the uplands to the east join Chenla."
+  owners:
+    cambodia: [VN-44, VN-47, VN-45, VN-41, VN-CT, VN-73, VN-52, VN-51, VN-49, VN-50, VN-46, VN-55, VN-59, VN-SG, VN-37, VN-39, VN-43, VN-57, VN-58, KH-21, KH-14, KH-8, KH-12, KH-20, KH-7, KH-23, KH-3, KH-4, KH-5, KH-18, KH-9, KH-11, KH-16]
+- date: "637-05-07"
+  note: "An inscription of Īśānavarman I at Khao Noi, near Aranyaprathet, is dated 7 May 637: Chenla's rule reaches from the Tonlé Sap north-west to the edge of the Chao Phraya plain."
+  owners:
+    cambodia: [KH-1, TH-27]
+- date: "c. 640"
+  note: "About 640. Kalingga (Heling), on the north coast of Central Java between Pekalongan and Jepara, sends envoys to the Tang court in the Zhenguan era; the monk Huining stays there from 664, and in 674 it is ruled by Queen Shima."
+  owners:
+    kalingga: [ID-JT!]
+- date: "657-06-14"
+  note: "The first inscriptions of Jayavarman I of Chenla, at Tuol Kok Preah in Prey Veng and at Baset in Battambang, are dated 14 June 657. Battambang and the lands west of the Tonlé Sap are drawn in his kingdom from here, with the coast of Chanthaburi and Trat; how far west Chenla reached on the coast is not recorded."
+  owners:
+    cambodia: [KH-2, KH-15, KH-22, KH-24, TH-22, TH-23]
+- date: "c. 663"
+  note: "About 663. By the northern Thai chronicles, Queen Camadevi comes north from Lavo (Lopburi) to rule Hariphunchai (Lamphun), a Mon city founded a few years before; the Jinakalamali gives 662 and another chronicle 663. Scholars put its foundation anywhere from the 600s to the 1100s; it is drawn from the chronicles' date."
+  owners:
+    haripunchai: [TH-50, TH-51, TH-52]
+- date: "671"
+  note: "The Chinese monk Yijing stops at Melayu, on the Batang Hari in Jambi, on his way to India; it is the first record of the kingdom, which Srivijaya absorbs within a few years."
+  owners:
+    melayu: [ID-JA]
+- date: "c. 682"
+  note: "About 682. The Kedukan Bukit inscription, found near Palembang and dated 605 Śaka (682 or 683), records the expedition of Dapunta Hyang Śrī Jayanāśa with 20,000 troops and the founding of the ‘glorious Srivijaya’ on the Musi."
+  owners:
+    srivijaya-empire: [ID-SS]
+- date: "686-02-28"
+  note: "The Kota Kapur inscription on Bangka, dated 28 February 686, curses those who rebel against Srivijaya as its army sets out against Java. Srivijaya has conquered the hinterland of Jambi, where Melayu is absorbed, and Bangka, and its inscriptions reach Palas Pasemah in Lampung; most of southern Sumatra is drawn in its realm from here."
+  owners:
+    srivijaya-empire: [ID-JA, ID-BB, ID-LA, ID-BE, ID-SB]
+- date: "c. 690"
+  note: "About 690. Srivijaya rules the Strait of Malacca. Langkasuka becomes part of its realm in the 7th century, and Kedah is under its rule by the turn of the 8th; the rest of the peninsula south of them and the islands of the Strait, with no rulers of their own on record, are drawn in Srivijaya's realm from here."
+  owners:
+    srivijaya-empire: [MY-01, MY-02, MY-03, MY-04, MY-05, MY-06, MY-07, MY-08, MY-09, MY-10, MY-11, MY-14, MY-16, SG-01, SG-02, SG-03, SG-04, SG-05, ID-KR, ID-RI, TH-91, TH-94, TH-95, TH-96]
+- date: "c. 690"
+  note: "About 690. Tarumanagara, whose last envoys may have reached the Tang court in the 660s, is not heard of again after Srivijaya's expedition against Java of 686; by later Sundanese tradition its last king, Tarusbawa, moved inland near Bogor, but no inscription names a kingdom in West Java again until Sunda's in 932."
+  owners:
+    none: [ID-JB!, ID-JK, ID-BT]
+- date: "c. 707"
+  note: "About 707. After the end of the Shenlong era (707) the Tang annals know two Chenlas: Land Chenla (Wendan) in the north, which sends an embassy in 717, and Water Chenla on the delta and the coast. Both are drawn as one Khmer realm, with Land Chenla reaching up the Mekong to Savannakhet and Khammouane."
+  owners:
+    cambodia: [LA-SV, LA-KH]
+- date: "732"
+  note: "Sanjaya erects a linga on a hill in Kunjarakunja, as the Canggal inscription of 732 at Gunung Wukir, south-west of Magelang, records: the first record of the kingdom of Mataram (Medang) in the Kedu plain and the plain of Mataram around Yogyakarta."
+  owners:
+    medang: [ID-JT~kedu, ID-YO]
+- date: "c. 750"
+  note: "About 750. Between 742 and 755, the Chinese records say, Kalingga's court moves east; the north coast of Central Java, where the Sojomerto inscription names Dapunta Selendra, the forebear of the Sailendras, is drawn in Mataram from here."
+  owners:
+    medang: [ID-JT!]
+- date: "757"
+  note: "The kings of Champa move their capital south to Virapura, near Phan Rang (757–875); the southern lands of Kauthara (Nha Trang), whose temple of Po Nagar Javanese raiders burn in 774, and Panduranga are drawn in Champa from here."
+  owners:
+    champa: [VN-31, VN-32, VN-34, VN-36, VN-40]
+- date: "775"
+  note: "The Ligor inscription, dated 775 and found at Wat Sema Mueang in Nakhon Si Thammarat, records the sanctuaries a king of Srivijaya had built on the isthmus: Srivijaya's rule reaches north to the Bay of Bandon and Chumphon."
+  owners:
+    srivijaya-empire: [TH-80, TH-81, TH-82, TH-83, TH-84, TH-85, TH-86, TH-90, TH-92, TH-93]
+- date: "782"
+  note: "The Kelurak inscription of 782, near Prambanan, names the Sailendra king Dharanindra; with the Kalasan inscription of his predecessor Panangkaran (778), it shows Mataram's kings building on the Prambanan plain, which is drawn in their kingdom from here."
+  owners:
+    medang: [ID-JT~surakarta]
