@@ -1255,8 +1255,11 @@ they ever border, keeping curated colours.
   Western Desert peoples until 1984. Lines between two colonies are drawn
   where both held the land up to them. New Zealand is filled from the
   Treaty of Waitangi (1840), with a heat mark for the Māori that shrinks
-  with the sales and confiscations until 1885. In
-  New Guinea the colonies hold only their stations on the coasts
+  with the sales and confiscations until 1885. The Polynesian settlers of
+  Hawaiʻi (about 1250 until the island kingdoms, about 1600), Rapa Nui
+  (about 1200 until Chile's annexation, 1888) and the Chathams (the Moriori,
+  about 1500 until the Māori invasion, 1835) have heat marks, each reached
+  by its voyage (`moves`). In New Guinea the colonies hold only their stations on the coasts
   (`PG-…~coast`, `held-land/oceania.yaml`, `99l-oceania.geojson`), growing
   from 1884 to 1913; the central highlands follow in 1933 and 1950, and the
   rest at independence (1975). The Anglo-German line of 1885 and 141° E
