@@ -1254,7 +1254,27 @@ they ever border, keeping curated colours.
   from about 300 BCE), `tepanec` (about 1370–1428), `aztec-empire`
   (1428–1521), `tarascan-state` and `tlaxcala`. The Native nations north of
   Mexico fail the state test; they are heat marks in
-  `content/peoples/north-america.yaml` and appear in the wars as areas. The
+  `content/peoples/north-america.yaml` and appear in the wars as areas. A
+  heat mark leaves out a colony's held land from the date the colony holds
+  it, and the land of these cessions from the date of the treaty: Fort
+  Stanwix (1768), Phelps and Gorham (1788), Fort Clark (1808), St. Mary's
+  (1818), the Dakota, Ojibwe, Pawnee, Chickasaw and Ute cessions, and
+  Treaties 5 and 8. Over a fill from an agreed line it stays on top while
+  the people held the land. Where a colony's fill is larger than the land it
+  held, the mark still lies on it until the atom is split or the mark ends:
+  Virginia (1607), Massachusetts (1620), Maryland (1631), Connecticut and
+  Rhode Island (1633–1636), New Jersey (1630), New Sweden on the Delaware
+  (1643), Pennsylvania (1681), North Carolina (1663), South Carolina (1670),
+  Acadia (1605–1720), Newfoundland (1610), Chihuahua (1567), Sonora (1617),
+  the mission coast of Alta California (held whole from 1769 though Monterey
+  dates from 1770 and San Buenaventura from 1782) and the bay of San
+  Francisco (from 1776, though Santa Clara dates from 1777 and San José from
+  1797). In Rupert's Land and New Caledonia it lies on the fill until the
+  post on the people's land: on the bay from 1670 until Moose Factory
+  (1673), Fort Albany (1679), York Factory (1684) and Fort Severn (1689); on
+  the Saskatchewan from 1774 until 1795, when with Fort Edmonton the posts
+  line the river; and on the lower Fraser from 1821 until Fort Langley
+  (1827). The
   cultures of `peoples/americas-ancient.yaml` carry on past 800 to their
   sourced ends: Old Bering Sea to about 900, Weeden Island to about 1000,
   Laurel to about 1050, Effigy Mounds and Coles Creek to about 1200,

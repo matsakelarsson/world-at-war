@@ -2,6 +2,12 @@
 # Shapes are rough on purpose: where a people lived, hunted and held the
 # land at each date. A heat mark ends when the people lost control of its
 # land: removal, confinement to a reservation, or the end of armed resistance.
+# A mark leaves out a colony's held land (missions, posts, settled districts)
+# from the date the colony holds it, and the land of the cessions listed in
+# CONTENT_GUIDE.md from the date of the treaty; over a fill from an agreed
+# line it stays on top while the people still held the land. Where a colony's
+# fill is larger than the land it held, the mark stays on it until the post
+# on the people's land is built, the atom is split or the mark ends.
 
 # ---- The Southwest and the Southern Plains
 
@@ -26,7 +32,7 @@
   color: "#fdc6d6"
 
 - id: apache
-  note: Apachean peoples, who came south from the subarctic between about 1300 and 1500 (by which ways is debated; the evidence points to more than one route), lived on the southern Plains and in the mountains of the Southwest. Pushed off the Plains by the Comanche in the early 1700s, the Western Apache, Chiricahua, Mescalero, Jicarilla and Lipan held Apachería, the mountains and deserts on both sides of today's border, against Spain, Mexico and the United States. Geronimo's band surrendered in 1886, and the Chiricahua were sent by train as prisoners of war to Florida.
+  note: Apachean peoples, who came south from the subarctic between about 1300 and 1500 (by which ways is debated; the evidence points to more than one route), lived on the southern Plains and in the mountains of the Southwest. Pushed off the Plains by the Comanche in the early 1700s, the Western Apache, Chiricahua, Mescalero, Jicarilla and Lipan held Apachería, the mountains and deserts on both sides of today's border, against Spain, Mexico and the United States. Geronimo's band surrendered in 1886, and the Chiricahua were sent by train as prisoners of war to Florida. The mark leaves out El Paso from 1682 and the Pimería Alta missions from 1687 and 1691; on the shape of 1725 it leaves out the Spanish valleys, missions and towns (the Rio Grande, El Paso, Pimería Alta, San Antonio, Sonora, Chihuahua and northern Coahuila), and it leaves out Escandón's Gulf coast from 1749 and settled Texas from 1836.
   sources:
     - {title: "Handbook of North American Indians, vol. 10: Southwest (1983)"}
     - {title: "Edward H. Spicer, Cycles of Conquest (1962)", url: "https://uapress.arizona.edu/book/cycles-of-conquest"}
@@ -36,11 +42,33 @@
       shape:
         - [[-105.5, 38.5], [-103.75, 38.55], [-102.0, 38.6], [-100.0, 36.5], [-100.2, 34.75], [-100.4, 33.0], [-102.5, 31.6], [-104.4, 31.9], [-105.4, 34.0], [-105.3, 36.5]]
         - [[-112.0, 34.8], [-109.6, 35.0], [-107.6, 34.4], [-106.9, 32.8], [-105.4, 32.4], [-104.9, 30.6], [-107.5, 30.2], [-109.5, 30.8], [-111.0, 31.8], [-112.2, 33.5]]
+    - from: "1682"
+      shape:
+        - [[-112.2, 33.5], [-111.0, 31.8], [-109.5, 30.8], [-107.5, 30.2], [-104.92, 30.6], [-105.67, 31.12], [-105.86, 31.28], [-105.87, 31.25], [-105.91, 31.28], [-105.91, 31.26], [-106.04, 31.36], [-106.2, 31.42], [-106.32, 31.55], [-106.4, 31.69], [-106.54, 31.74], [-106.63, 31.79], [-106.6, 31.8], [-106.64, 31.83], [-106.59, 31.84], [-106.63, 31.86], [-106.4, 31.91], [-106.17, 31.8], [-106.07, 31.59], [-105.9, 31.52], [-105.8, 31.43], [-105.79, 31.4], [-105.83, 31.26], [-105.66, 31.12], [-105.66, 31.13], [-104.91, 30.62], [-105.4, 32.4], [-106.9, 32.8], [-107.6, 34.4], [-109.6, 35.0], [-112.0, 34.8]]
+        - [[-105.5, 38.5], [-105.3, 36.5], [-105.4, 34.0], [-104.4, 31.9], [-102.5, 31.6], [-100.4, 33.0], [-100.2, 34.75], [-100.0, 36.5], [-102.0, 38.6], [-103.75, 38.55]]
+    - from: "1687-03-13"
+      shape:
+        - [[-112.2, 33.5], [-111.0, 31.8], [-109.92, 31.08], [-109.6, 31.09], [-109.44, 31.08], [-109.2, 31.01], [-109.02, 31.01], [-109.02, 30.99], [-108.99, 30.99], [-108.99, 30.96], [-108.97, 30.96], [-108.99, 30.84], [-108.86, 30.74], [-108.85, 30.71], [-108.85, 30.6], [-107.5, 30.2], [-104.92, 30.6], [-105.67, 31.12], [-105.86, 31.28], [-105.87, 31.25], [-105.91, 31.28], [-105.91, 31.26], [-106.04, 31.36], [-106.2, 31.42], [-106.32, 31.55], [-106.4, 31.69], [-106.54, 31.74], [-106.63, 31.79], [-106.6, 31.8], [-106.64, 31.83], [-106.59, 31.84], [-106.63, 31.86], [-106.4, 31.91], [-106.17, 31.8], [-106.07, 31.59], [-105.91, 31.52], [-105.8, 31.43], [-105.79, 31.4], [-105.83, 31.26], [-105.66, 31.12], [-105.66, 31.13], [-104.91, 30.62], [-105.4, 32.4], [-106.9, 32.8], [-107.6, 34.4], [-109.6, 35.0], [-112.0, 34.8]]
+        - [[-105.5, 38.5], [-105.3, 36.5], [-105.4, 34.0], [-104.4, 31.9], [-102.5, 31.6], [-100.4, 33.0], [-100.2, 34.75], [-100.0, 36.5], [-102.0, 38.6], [-103.75, 38.55]]
+    - from: "1691"
+      shape:
+        - [[-112.2, 33.5], [-111.26, 32.16], [-111.16, 32.38], [-110.92, 32.44], [-110.75, 32.34], [-110.7, 32.22], [-110.75, 32.08], [-110.78, 31.65], [-109.92, 31.08], [-109.6, 31.09], [-109.44, 31.08], [-109.2, 31.01], [-109.02, 31.01], [-109.02, 30.99], [-108.98, 30.99], [-108.99, 30.96], [-108.97, 30.96], [-108.99, 30.84], [-108.86, 30.74], [-108.85, 30.71], [-108.85, 30.6], [-107.5, 30.2], [-104.92, 30.6], [-105.67, 31.12], [-105.86, 31.28], [-105.87, 31.25], [-105.91, 31.28], [-105.91, 31.26], [-106.04, 31.36], [-106.2, 31.42], [-106.32, 31.55], [-106.4, 31.69], [-106.54, 31.74], [-106.63, 31.79], [-106.6, 31.8], [-106.64, 31.83], [-106.59, 31.84], [-106.63, 31.86], [-106.4, 31.91], [-106.17, 31.8], [-106.07, 31.59], [-105.91, 31.52], [-105.8, 31.43], [-105.79, 31.4], [-105.83, 31.26], [-105.66, 31.12], [-105.66, 31.13], [-104.91, 30.62], [-105.4, 32.4], [-106.9, 32.8], [-107.6, 34.4], [-109.6, 35.0], [-112.0, 34.8]]
+        - [[-105.5, 38.5], [-105.3, 36.5], [-105.4, 34.0], [-104.4, 31.9], [-102.5, 31.6], [-100.4, 33.0], [-100.2, 34.75], [-100.0, 36.5], [-102.0, 38.6], [-103.75, 38.55]]
     - from: "1725"
       shape:
-        - [[-112.0, 34.8], [-109.8, 35.0], [-108.0, 34.2], [-106.9, 33.6], [-105.3, 34.0], [-104.0, 32.8], [-102.8, 30.6], [-103.5, 29.2], [-105.5, 29.0], [-107.8, 29.6], [-109.5, 30.3], [-111.0, 31.5], [-112.2, 33.5]]
-        - [[-101.6, 31.6], [-100.3, 31.4], [-99.0, 31.2], [-97.8, 30.2], [-98.6, 28.8], [-99.55, 28.7], [-100.5, 28.6], [-101.2, 29.15], [-101.9, 29.7], [-101.75, 30.65]]
-        - [[-106.0, 37.4], [-105.1, 37.5], [-104.2, 37.6], [-103.9, 36.9], [-103.6, 36.2], [-104.2, 35.9], [-104.8, 35.6], [-105.3, 35.8], [-105.8, 36.0], [-105.9, 36.7]]
+        - [[-112.2, 33.5], [-111.28, 31.97], [-111.27, 32.12], [-111.16, 32.38], [-110.92, 32.44], [-110.75, 32.34], [-110.7, 32.22], [-110.78, 31.64], [-110.68, 31.52], [-110.69, 31.25], [-110.54, 31.13], [-110.36, 31.18], [-109.98, 31.08], [-109.6, 31.09], [-109.02, 31.01], [-108.99, 31.01], [-109.03, 31.21], [-108.98, 31.26], [-108.73, 31.25], [-108.46, 31.15], [-108.02, 31.13], [-107.56, 31.05], [-107.42, 31.08], [-107.18, 31.24], [-106.76, 31.38], [-106.79, 31.62], [-106.7, 31.81], [-106.59, 31.84], [-106.63, 31.86], [-106.4, 31.91], [-106.17, 31.8], [-106.07, 31.59], [-105.91, 31.52], [-105.8, 31.43], [-105.82, 31.31], [-105.6, 31.11], [-105.75, 31.19], [-105.59, 31.07], [-105.77, 31.16], [-105.69, 31.08], [-105.91, 31.2], [-105.95, 31.14], [-105.9, 30.65], [-105.97, 30.31], [-105.71, 30.06], [-105.62, 29.77], [-105.38, 29.51], [-105.22, 29.19], [-105.07, 29.04], [-103.5, 29.2], [-102.8, 30.6], [-104.0, 32.8], [-105.3, 34.0], [-106.6, 33.68], [-106.86, 33.57], [-107.01, 33.6], [-107.18, 33.75], [-108.0, 34.2], [-109.8, 35.0], [-112.0, 34.8]]
+        - [[-106.0, 37.4], [-105.93, 36.93], [-105.88, 36.99], [-105.85, 37.0], [-105.84, 37.01], [-105.6, 37.03], [-105.57, 37.02], [-105.56, 37.02], [-105.42, 36.95], [-105.34, 36.84], [-105.34, 36.83], [-105.33, 36.81], [-105.36, 36.51], [-105.32, 36.37], [-105.34, 36.34], [-105.34, 36.33], [-105.51, 36.09], [-105.71, 35.97], [-105.71, 35.96], [-105.3, 35.8], [-104.8, 35.6], [-103.6, 36.2], [-103.9, 36.9], [-104.2, 37.6], [-105.1, 37.5]]
+        - [[-101.9, 29.7], [-101.46, 29.36], [-101.41, 29.67], [-101.4, 29.67], [-101.4, 29.7], [-101.37, 29.69], [-101.36, 29.72], [-101.32, 29.7], [-101.18, 29.64], [-101.13, 29.53], [-101.04, 29.5], [-101.0, 29.49], [-100.99, 29.46], [-100.98, 29.46], [-100.97, 29.42], [-100.78, 29.3], [-100.63, 29.15], [-100.63, 29.13], [-100.62, 29.12], [-100.58, 28.94], [-100.48, 28.84], [-100.36, 28.62], [-99.55, 28.7], [-98.6, 28.8], [-98.49, 28.99], [-98.87, 29.41], [-98.86, 29.42], [-98.88, 29.44], [-98.87, 29.48], [-98.74, 29.73], [-98.7, 29.74], [-98.18, 29.89], [-98.03, 30.11], [-97.81, 30.21], [-99.0, 31.2], [-100.3, 31.4], [-101.6, 31.6], [-101.75, 30.65], [-101.88, 29.85], [-101.53, 29.81], [-101.57, 29.81], [-101.49, 29.8], [-101.64, 29.79], [-101.47, 29.77], [-101.65, 29.75], [-101.49, 29.74], [-101.58, 29.73], [-101.53, 29.72], [-101.86, 29.7]]
+    - from: "1749"
+      shape:
+        - [[-112.2, 33.5], [-111.28, 31.97], [-111.27, 32.12], [-111.16, 32.38], [-110.92, 32.44], [-110.75, 32.34], [-110.7, 32.22], [-110.78, 31.64], [-110.68, 31.52], [-110.69, 31.25], [-110.54, 31.13], [-110.36, 31.18], [-109.98, 31.08], [-109.6, 31.09], [-109.02, 31.01], [-108.99, 31.01], [-109.03, 31.21], [-108.98, 31.26], [-108.73, 31.25], [-108.46, 31.15], [-108.02, 31.13], [-107.56, 31.05], [-107.42, 31.08], [-107.18, 31.24], [-106.76, 31.38], [-106.79, 31.62], [-106.7, 31.81], [-106.59, 31.84], [-106.63, 31.86], [-106.4, 31.91], [-106.17, 31.8], [-106.07, 31.59], [-105.91, 31.52], [-105.8, 31.43], [-105.82, 31.31], [-105.6, 31.11], [-105.75, 31.19], [-105.59, 31.07], [-105.77, 31.16], [-105.69, 31.08], [-105.91, 31.2], [-105.95, 31.14], [-105.9, 30.65], [-105.97, 30.31], [-105.71, 30.06], [-105.62, 29.77], [-105.38, 29.51], [-105.22, 29.19], [-105.07, 29.04], [-103.5, 29.2], [-102.8, 30.6], [-104.0, 32.8], [-105.3, 34.0], [-106.6, 33.68], [-106.86, 33.57], [-107.01, 33.6], [-107.18, 33.75], [-108.0, 34.2], [-109.8, 35.0], [-112.0, 34.8]]
+        - [[-106.0, 37.4], [-105.93, 36.93], [-105.88, 36.99], [-105.85, 37.0], [-105.84, 37.01], [-105.6, 37.03], [-105.57, 37.02], [-105.56, 37.02], [-105.42, 36.95], [-105.34, 36.84], [-105.34, 36.83], [-105.33, 36.81], [-105.36, 36.51], [-105.32, 36.37], [-105.34, 36.34], [-105.34, 36.33], [-105.51, 36.09], [-105.71, 35.97], [-105.71, 35.96], [-105.3, 35.8], [-104.8, 35.6], [-103.6, 36.2], [-103.9, 36.9], [-104.2, 37.6], [-105.1, 37.5]]
+        - [[-101.9, 29.7], [-101.46, 29.36], [-101.41, 29.67], [-101.4, 29.67], [-101.4, 29.7], [-101.37, 29.68], [-101.36, 29.72], [-101.33, 29.7], [-101.32, 29.7], [-101.29, 29.68], [-100.4, 29.85], [-100.39, 29.83], [-100.36, 29.83], [-99.96, 29.23], [-99.96, 29.21], [-99.95, 29.2], [-99.78, 28.71], [-99.71, 28.68], [-99.55, 28.7], [-98.6, 28.8], [-98.49, 28.99], [-98.87, 29.41], [-98.86, 29.42], [-98.88, 29.44], [-98.87, 29.48], [-98.74, 29.73], [-98.7, 29.74], [-98.18, 29.89], [-98.03, 30.11], [-97.81, 30.21], [-99.0, 31.2], [-100.3, 31.4], [-101.6, 31.6], [-101.75, 30.65], [-101.88, 29.85], [-101.53, 29.81], [-101.57, 29.81], [-101.49, 29.8], [-101.64, 29.79], [-101.47, 29.77], [-101.65, 29.75], [-101.49, 29.74], [-101.58, 29.73], [-101.53, 29.72], [-101.86, 29.7]]
+    - from: "1836-04-21"
+      shape:
+        - [[-112.2, 33.5], [-111.28, 31.97], [-111.27, 32.12], [-111.16, 32.38], [-110.92, 32.44], [-110.75, 32.34], [-110.7, 32.22], [-110.78, 31.64], [-110.68, 31.52], [-110.69, 31.25], [-110.54, 31.13], [-110.36, 31.18], [-109.98, 31.08], [-109.6, 31.09], [-109.02, 31.01], [-108.99, 31.01], [-109.03, 31.21], [-108.98, 31.26], [-108.73, 31.25], [-108.46, 31.15], [-108.02, 31.13], [-107.56, 31.05], [-107.42, 31.08], [-107.18, 31.24], [-106.76, 31.38], [-106.79, 31.62], [-106.7, 31.81], [-106.59, 31.84], [-106.63, 31.86], [-106.4, 31.91], [-106.17, 31.8], [-106.07, 31.59], [-105.91, 31.52], [-105.8, 31.43], [-105.82, 31.31], [-105.6, 31.11], [-105.75, 31.19], [-105.59, 31.07], [-105.77, 31.16], [-105.69, 31.08], [-105.91, 31.2], [-105.95, 31.14], [-105.9, 30.65], [-105.97, 30.31], [-105.71, 30.06], [-105.62, 29.77], [-105.38, 29.51], [-105.22, 29.19], [-105.07, 29.04], [-103.5, 29.2], [-102.8, 30.6], [-104.0, 32.8], [-105.3, 34.0], [-106.6, 33.68], [-106.86, 33.57], [-107.01, 33.6], [-107.18, 33.75], [-108.0, 34.2], [-109.8, 35.0], [-112.0, 34.8]]
+        - [[-106.0, 37.4], [-105.93, 36.93], [-105.88, 36.99], [-105.85, 37.0], [-105.84, 37.01], [-105.6, 37.03], [-105.57, 37.02], [-105.56, 37.02], [-105.42, 36.95], [-105.34, 36.84], [-105.34, 36.83], [-105.33, 36.81], [-105.36, 36.51], [-105.32, 36.37], [-105.34, 36.34], [-105.34, 36.33], [-105.51, 36.09], [-105.71, 35.97], [-105.71, 35.96], [-105.3, 35.8], [-104.8, 35.6], [-103.6, 36.2], [-103.9, 36.9], [-104.2, 37.6], [-105.1, 37.5]]
+        - [[-101.9, 29.7], [-101.46, 29.36], [-101.41, 29.67], [-101.4, 29.67], [-101.4, 29.7], [-101.37, 29.68], [-101.36, 29.72], [-101.33, 29.7], [-101.32, 29.7], [-101.29, 29.68], [-100.4, 29.85], [-100.39, 29.83], [-100.36, 29.83], [-99.96, 29.23], [-99.96, 29.21], [-99.95, 29.2], [-99.78, 28.71], [-99.71, 28.68], [-99.55, 28.7], [-98.72, 28.79], [-98.99, 29.17], [-98.98, 29.17], [-99.0, 29.2], [-98.99, 29.23], [-98.74, 29.73], [-98.7, 29.74], [-98.18, 29.89], [-98.0, 30.17], [-97.95, 30.33], [-99.0, 31.2], [-100.3, 31.4], [-101.6, 31.6], [-101.75, 30.65], [-101.88, 29.85], [-101.53, 29.81], [-101.57, 29.81], [-101.49, 29.8], [-101.64, 29.79], [-101.47, 29.77], [-101.65, 29.75], [-101.49, 29.74], [-101.58, 29.73], [-101.53, 29.72], [-101.86, 29.7]]
   until: "1886-09-04"
   moves:
     - from: "c. 1300"
@@ -165,12 +193,16 @@
 - id: oodham
   name: O’odham
   countries: [us, mx]
-  note: The Akimel O’odham farmed with irrigation on the Gila, and the Tohono O’odham lived in the desert to the south, moving between summer fields and winter wells. Kino's missions reached them from the 1690s; the Gila River reservation was set aside for the Akimel O’odham and the Maricopa in 1859.
+  note: The Akimel O’odham farmed with irrigation on the Gila, and the Tohono O’odham lived in the desert to the south, moving between summer fields and winter wells. Kino's missions reached them from 1687; the Gila River reservation was set aside for the Akimel O’odham and the Maricopa in 1859. The mark leaves out the mission land of Pimería Alta from 1687 and of the Santa Cruz valley from 1691.
   sources:
     - {title: "Handbook of North American Indians, vol. 10: Southwest (1983)"}
   ranges:
     - from: "1450"
       shape: [[-113.8, 33.2], [-111.4, 33.4], [-110.6, 32.6], [-110.6, 31.4], [-111.6, 30.6], [-112.9, 30.6], [-114.0, 31.6], [-114.3, 32.6]]
+    - from: "1687-03-13"
+      shape: [[-114.3, 32.6], [-114.0, 31.6], [-112.9, 30.6], [-112.55, 30.6], [-112.45, 30.78], [-112.35, 30.9], [-112.33, 30.9], [-112.31, 30.92], [-112.07, 30.87], [-111.86, 30.86], [-111.7, 30.98], [-111.53, 31.05], [-111.47, 31.2], [-111.45, 31.44], [-111.44, 31.44], [-111.44, 31.47], [-111.4, 31.46], [-111.4, 31.49], [-111.01, 31.37], [-110.74, 31.37], [-110.74, 31.36], [-110.7, 31.36], [-110.7, 31.33], [-110.69, 31.33], [-110.6, 31.4], [-110.6, 32.6], [-111.4, 33.4], [-113.8, 33.2]]
+    - from: "1691"
+      shape: [[-114.3, 32.6], [-114.0, 31.6], [-112.9, 30.6], [-112.55, 30.6], [-112.45, 30.78], [-112.35, 30.9], [-112.33, 30.9], [-112.31, 30.92], [-112.07, 30.87], [-111.86, 30.86], [-111.7, 30.98], [-111.53, 31.05], [-111.47, 31.2], [-111.45, 31.44], [-111.44, 31.44], [-111.44, 31.47], [-111.4, 31.46], [-111.4, 31.49], [-111.24, 31.43], [-111.3, 31.55], [-111.31, 31.58], [-111.27, 32.12], [-111.17, 32.35], [-111.16, 32.38], [-111.12, 32.39], [-110.92, 32.44], [-110.89, 32.42], [-110.88, 32.43], [-110.75, 32.34], [-110.74, 32.31], [-110.73, 32.31], [-110.7, 32.22], [-110.75, 32.08], [-110.78, 31.64], [-110.7, 31.55], [-110.7, 31.54], [-110.68, 31.52], [-110.66, 31.35], [-110.6, 31.4], [-110.6, 32.6], [-111.4, 33.4], [-113.8, 33.2]]
   until: "1859-02-28"
   color: "#c7d6ff"
 
@@ -185,13 +217,20 @@
   color: "#bae4c1"
 
 - id: ute
-  note: The Ute (Núuchi-u) lived in the mountains and parks of Colorado and the valleys of eastern Utah, and were among the first peoples of the region to take up the horse in the 1600s. After the Meeker fight of 1879 the United States removed most of them from Colorado to a reservation in Utah in 1881.
+  note: The Ute (Núuchi-u) lived in the mountains and parks of Colorado and the valleys of eastern Utah, and were among the first peoples of the region to take up the horse in the 1600s. The treaty of 1868 left them western Colorado west of the 107th meridian and south of a line fifteen miles north of the 40th parallel, and in the Brunot Agreement of 1873 they gave up the San Juan Mountains; the mark leaves out both from then. After the Meeker fight of 1879 the United States removed most of them from Colorado to a reservation in Utah in 1881.
   sources:
     - {title: "Handbook of North American Indians, vol. 11: Great Basin (1986)"}
     - {title: "Virginia McConnell Simmons, The Ute Indians of Utah, Colorado, and New Mexico (2000)"}
+    - {title: "Ute people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Ute_people"}
+    - {title: "Forcing the Utes out for gold and silver (Town of Lake City)", url: "https://www.townoflakecityco.gov/forcing-the-utes-out-for-gold-silver"}
+    - {title: "Treaty with the Ute, 2 March 1868, 15 Stat. 619 (Library of Congress)", url: "https://tile.loc.gov/storage-services/service/ll/llsl//llsl-c40/llsl-c40.pdf"}
   ranges:
     - from: "1500"
       shape: [[-112.3, 40.8], [-109.0, 41.0], [-107.1, 40.8], [-105.2, 40.6], [-104.9, 39.0], [-105.5, 37.2], [-107.4, 36.9], [-109.5, 37.3], [-111.6, 38.3], [-112.5, 39.6]]
+    - from: "1868-03-02"
+      shape: [[-112.5, 39.6], [-111.6, 38.3], [-109.5, 37.3], [-107.4, 36.9], [-107.0, 36.96], [-107.0, 38.59], [-107.0, 40.22], [-109.05, 40.22], [-109.05, 41.0], [-112.3, 40.8]]
+    - from: "1873-09-13"
+      shape: [[-112.5, 39.6], [-111.6, 38.3], [-109.5, 37.3], [-107.4, 36.9], [-107.0, 36.96], [-107.0, 37.22], [-108.69, 37.22], [-108.69, 38.15], [-107.0, 38.15], [-107.0, 40.22], [-109.05, 40.22], [-109.05, 41.0], [-112.3, 40.8]]
   until: "1881-09-07"
   moves:
     - from: "1881-09"
@@ -295,13 +334,19 @@
   color: "#fdcbb5"
 
 - id: dakota
-  note: The Dakota, the eastern division of the Očhéthi Šakówiŋ, lived along the upper Mississippi and the Minnesota River, hunting, fishing and gathering wild rice. After the treaties of 1851 and the Dakota War of 1862, the United States expelled them from Minnesota.
+  note: The Dakota, the eastern division of the Očhéthi Šakówiŋ, lived along the upper Mississippi and the Minnesota River, hunting, fishing and gathering wild rice. They ceded their land east of the Mississippi in 1837, and in the treaties of Traverse des Sioux and Mendota of 1851 all but a strip about 20 miles wide along the Minnesota River; the mark shrinks with each. After the Dakota War of 1862 the United States expelled them from Minnesota.
   sources:
     - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
     - {title: "Dakota War of 1862 (Wikipedia)", url: "https://en.wikipedia.org/wiki/Dakota_War_of_1862"}
+    - {title: "Minnesota Treaties (Minnesota Historical Society)", url: "https://www.mnhs.org/usdakotawar/stories/history/treaties/minnesota-treaties"}
+    - {title: "Treaty of Traverse des Sioux (Wikipedia)", url: "https://en.wikipedia.org/wiki/Treaty_of_Traverse_des_Sioux"}
   ranges:
     - from: "1500"
       shape: [[-95.6, 47.5], [-94.0, 47.25], [-92.4, 47.0], [-92.0, 45.0], [-93.0, 43.6], [-94.4, 43.55], [-95.8, 43.5], [-96.2, 44.5], [-96.6, 45.5], [-96.1, 46.5]]
+    - from: "1837-09-29"
+      shape: [[-96.6, 45.5], [-96.2, 44.5], [-95.8, 43.5], [-94.4, 43.55], [-93.0, 43.6], [-92.36, 44.5], [-92.53, 44.56], [-92.85, 44.74], [-93.09, 44.94], [-93.27, 44.98], [-93.39, 45.2], [-93.8, 45.33], [-94.16, 45.56], [-94.36, 45.98], [-94.33, 46.27], [-94.2, 46.36], [-93.7, 46.53], [-93.64, 47.19], [-95.6, 47.5]]
+    - from: "1851-08-05"
+      shape: [[-96.6, 45.5], [-96.47, 45.17], [-96.04, 44.92], [-95.84, 44.83], [-95.26, 44.44], [-95.2, 44.41], [-95.02, 44.4], [-94.65, 44.29], [-94.57, 44.3], [-94.46, 44.37], [-94.45, 44.43], [-94.51, 44.53], [-94.9, 44.68], [-95.05, 44.69], [-95.58, 45.04], [-95.78, 45.13], [-96.21, 45.39], [-96.44, 45.83]]
   until: "1862-12-26"
   moves:
     - from: "1863"
@@ -380,25 +425,34 @@
 - id: pawnee
   name: Pawnee
   countries: [us]
-  note: The Pawnee (Chatiks si chatiks) lived in earth-lodge towns on the Platte and Loup rivers, farming maize and going out on summer and winter bison hunts. Weakened by epidemics and Lakota raids, they ceded their land and moved to Indian Territory in 1874–1875.
+  note: The Pawnee (Chatiks si chatiks) lived in earth-lodge towns on the Platte and Loup rivers, farming maize and going out on summer and winter bison hunts. Weakened by epidemics and Lakota raids, they ceded their land south of the Platte in 1833 and the rest in 1857, but for a reservation on the Loup, and the mark shrinks with each; they moved to Indian Territory in 1874–1875.
   sources:
     - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
+    - {title: "Treaty with the Pawnee (1833) (Wikipedia)", url: "https://en.wikipedia.org/wiki/Treaty_with_the_Pawnee_(1833)"}
+    - {title: "Treaty with the Pawnee (1857) (Wikipedia)", url: "https://en.wikipedia.org/wiki/Treaty_with_the_Pawnee_(1857)"}
   ranges:
     - from: "1500"
       shape: [[-101.0, 42.6], [-97.0, 42.6], [-96.2, 41.0], [-97.6, 39.6], [-100.4, 39.8], [-101.4, 41.2]]
+    - from: "1833-10-09"
+      shape: [[-101.4, 41.2], [-101.33, 41.1], [-100.77, 41.13], [-100.16, 40.93], [-99.74, 40.77], [-99.08, 40.68], [-98.34, 40.92], [-98.0, 41.1], [-97.37, 41.41], [-97.06, 41.44], [-96.5, 41.43], [-96.37, 41.04], [-96.22, 41.03], [-97.0, 42.6], [-101.0, 42.6]]
+    - from: "1857-09-24"
+      shape: [[-98.3, 41.28], [-98.15, 41.28], [-98.01, 41.28], [-97.86, 41.28], [-97.72, 41.28], [-97.72, 41.39], [-97.86, 41.5], [-97.97, 41.5], [-98.08, 41.5], [-98.3, 41.5]]
   until: "1875-10"
   color: "#e8d6a7"
 
 - id: osage
   name: Osage
   countries: [us]
-  note: The Osage (Ni-u-kon-ska) lived in towns on the Osage River and dominated the trade and hunting grounds between the Missouri and the Arkansas in the 1700s. They ceded most of their land in 1808 and 1825 and moved to a reservation in Kansas.
+  note: The Osage (Ni-u-kon-ska) lived in towns on the Osage River and dominated the trade and hunting grounds between the Missouri and the Arkansas in the 1700s. They ceded most of their land in 1808 and 1825 and moved to a reservation in Kansas; from 1808 the mark leaves out the land east of a line due south from Fort Clark.
   sources:
     - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
     - {title: "Willard H. Rollings, The Osage (1992)"}
+    - {title: "Treaty of Fort Clark (Wikipedia)", url: "https://en.wikipedia.org/wiki/Treaty_of_Fort_Clark"}
   ranges:
     - from: "1650"
       shape: [[-95.8, 39.4], [-92.4, 39.0], [-91.6, 37.4], [-93.2, 36.2], [-96.6, 36.3], [-97.2, 37.8]]
+    - from: "1808-11-10"
+      shape: [[-97.2, 37.8], [-96.9, 37.05], [-96.6, 36.3], [-95.39, 36.27], [-94.19, 36.23], [-94.19, 37.72], [-94.19, 39.21], [-94.99, 39.31], [-95.8, 39.4], [-96.5, 38.6]]
   until: "1825-06-02"
   color: "#c5e2b7"
 
@@ -439,34 +493,47 @@
 - id: blackfoot
   name: Blackfoot (Niitsitapi)
   countries: [ca, us]
-  note: The Blackfoot Confederacy, the Siksika, Kainai and Piikani, held the northern Plains from the North Saskatchewan to the Missouri, and kept American trappers out for decades. Treaty 7 of 1877 and the end of the bison put them on reserves in Canada and a reservation in Montana.
+  note: The Blackfoot Confederacy, the Siksika, Kainai and Piikani, held the northern Plains from the North Saskatchewan to the Missouri, and kept American trappers out for decades. Treaty 7 of 1877 and the end of the bison put them on reserves in Canada and a reservation in Montana. The mark leaves out the Saskatchewan from 1795, when with Fort Edmonton the fur-trade posts line the river.
   sources:
     - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
+    - {title: "Fort Edmonton (Wikipedia)", url: "https://en.wikipedia.org/wiki/Fort_Edmonton"}
   ranges:
     - from: "1650"
       shape: [[-115.6, 54.0], [-110.0, 54.2], [-109.4, 51.0], [-108.0, 48.6], [-109.8, 46.8], [-112.6, 46.6], [-114.2, 48.6], [-115.4, 51.6]]
+    - from: "1795"
+      shape:
+        - [[-115.6, 54.0], [-115.4, 51.6], [-114.2, 48.6], [-112.6, 46.6], [-109.8, 46.8], [-108.0, 48.6], [-109.4, 51.0], [-109.83, 53.29], [-109.88, 53.32], [-110.0, 53.3], [-110.18, 53.33], [-110.19, 53.34], [-110.21, 53.34], [-110.55, 53.49], [-110.7, 53.61], [-110.82, 53.63], [-110.93, 53.55], [-111.1, 53.51], [-111.12, 53.5], [-111.46, 53.56], [-112.04, 53.69], [-112.63, 53.8], [-112.79, 53.74], [-112.97, 53.51], [-113.08, 53.43], [-113.1, 53.42], [-113.32, 53.37], [-113.5, 53.27], [-113.52, 53.27], [-113.81, 53.2], [-113.97, 53.24], [-113.99, 53.24], [-114.08, 53.34], [-114.08, 53.35], [-114.04, 53.45], [-114.04, 53.46], [-114.03, 53.47], [-113.66, 53.73], [-113.55, 53.9], [-113.55, 53.91], [-113.33, 54.04], [-113.31, 54.04], [-113.21, 54.07], [-113.17, 54.09]]
+        - [[-111.88, 54.13], [-111.83, 54.11], [-111.46, 54.11], [-111.45, 54.1], [-111.44, 54.1], [-111.26, 54.02], [-110.6, 54.05], [-110.34, 53.99], [-110.32, 53.99], [-109.98, 53.77], [-109.92, 53.75], [-110.0, 54.2]]
   until: "1877-09-22"
   color: "#d2d2ff"
 
 - id: assiniboine
-  note: The Assiniboine (Nakoda), allies of the Cree, traded furs to the Hudson's Bay posts and hunted bison between the Saskatchewan and the Missouri. They signed treaties with the United States in 1851 and with Canada in Treaty 4 in 1874.
+  note: The Assiniboine (Nakoda), allies of the Cree, traded furs to the Hudson's Bay posts and hunted bison between the Saskatchewan and the Missouri. They signed treaties with the United States in 1851 and with Canada in Treaty 4 in 1874. The mark leaves out the Saskatchewan from 1795, when with Fort Edmonton the fur-trade posts line the river.
   sources:
     - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
+    - {title: "Fort Edmonton (Wikipedia)", url: "https://en.wikipedia.org/wiki/Fort_Edmonton"}
   ranges:
     - from: "1650"
       shape: [[-107.0, 53.0], [-101.5, 53.0], [-99.5, 50.6], [-100.8, 48.6], [-104.4, 47.6], [-107.6, 48.4], [-108.0, 50.6]]
+    - from: "1795"
+      shape: [[-108.0, 50.6], [-107.6, 48.4], [-104.4, 47.6], [-100.8, 48.6], [-99.5, 50.6], [-101.5, 53.0], [-104.51, 53.0], [-104.52, 53.0], [-104.64, 52.92], [-104.66, 52.92], [-104.85, 52.9], [-104.86, 52.91], [-104.87, 52.91], [-105.02, 53.0], [-105.51, 53.0], [-105.8, 52.9], [-105.81, 52.9], [-105.83, 52.89], [-105.99, 52.9], [-106.27, 52.72], [-106.65, 52.33], [-107.24, 52.13], [-107.25, 52.13], [-107.26, 52.13], [-107.36, 52.13]]
   until: "1874-09-15"
   color: "#fdc6d6"
 
 - id: plains-cree
   name: Plains Cree
   countries: [ca]
-  note: Cree who moved out of the forests onto the parkland and Plains of Saskatchewan and Alberta in the 1700s, with horses and guns from the fur trade. They signed Treaty 6 in 1876; Big Bear surrendered in 1885, after the North-West Resistance.
+  note: Cree who moved out of the forests onto the parkland and Plains of Saskatchewan and Alberta in the 1700s, with horses and guns from the fur trade. They signed Treaty 6 in 1876; Big Bear surrendered in 1885, after the North-West Resistance. The mark leaves out the Saskatchewan from 1795, when with Fort Edmonton the fur-trade posts line the river.
   sources:
     - {title: "Handbook of North American Indians, vol. 13: Plains (2001)"}
+    - {title: "Fort Edmonton (Wikipedia)", url: "https://en.wikipedia.org/wiki/Fort_Edmonton"}
   ranges:
     - from: "1750"
       shape: [[-114.0, 55.0], [-108.0, 55.0], [-101.0, 53.8], [-101.5, 51.6], [-106.0, 51.4], [-111.0, 52.2], [-114.2, 53.5]]
+    - from: "1795"
+      shape:
+        - [[-114.2, 53.5], [-114.05, 53.44], [-114.03, 53.47], [-113.66, 53.73], [-113.55, 53.91], [-113.33, 54.04], [-113.21, 54.07], [-112.84, 54.23], [-112.52, 54.25], [-112.29, 54.29], [-112.1, 54.24], [-111.83, 54.11], [-111.46, 54.11], [-111.26, 54.02], [-110.6, 54.05], [-110.34, 53.99], [-109.98, 53.77], [-109.86, 53.72], [-109.39, 53.74], [-109.1, 53.59], [-108.99, 53.48], [-108.54, 53.19], [-108.26, 53.05], [-108.03, 52.82], [-107.61, 52.75], [-107.29, 52.56], [-107.08, 52.91], [-106.49, 53.21], [-106.27, 53.4], [-106.08, 53.44], [-105.9, 53.39], [-105.39, 53.43], [-105.22, 53.48], [-104.99, 53.5], [-104.77, 53.45], [-104.54, 53.45], [-104.25, 53.49], [-104.16, 53.61], [-103.9, 53.76], [-103.53, 53.8], [-103.34, 53.88], [-103.37, 54.04], [-103.32, 54.16], [-103.29, 54.19], [-108.0, 55.0], [-114.0, 55.0]]
+        - [[-113.59, 53.25], [-111.0, 52.2], [-106.0, 51.4], [-101.5, 51.6], [-101.08, 53.46], [-101.3, 53.66], [-101.58, 53.68], [-101.8, 53.63], [-102.14, 53.69], [-102.37, 53.79], [-102.7, 53.81], [-102.79, 53.62], [-103.17, 53.55], [-103.43, 53.45], [-103.65, 53.18], [-103.82, 53.11], [-104.23, 53.1], [-104.52, 53.0], [-104.66, 52.92], [-104.87, 52.91], [-105.12, 53.06], [-105.42, 53.03], [-105.83, 52.89], [-105.99, 52.9], [-106.27, 52.72], [-106.65, 52.33], [-107.26, 52.13], [-107.59, 52.14], [-107.8, 52.29], [-108.0, 52.38], [-108.34, 52.42], [-108.61, 52.56], [-108.67, 52.75], [-109.09, 52.89], [-109.24, 52.98], [-109.45, 53.17], [-109.62, 53.21], [-109.88, 53.32], [-110.0, 53.3], [-110.21, 53.34], [-110.55, 53.49], [-110.7, 53.61], [-110.82, 53.63], [-110.93, 53.55], [-111.12, 53.5], [-111.46, 53.56], [-112.04, 53.69], [-112.63, 53.8], [-112.79, 53.74], [-112.97, 53.51], [-113.08, 53.43], [-113.32, 53.37], [-113.5, 53.27]]
   until: "1885-07-02"
   color: "#a5e4ef"
 
@@ -485,7 +552,7 @@
 - id: caddo
   name: Caddo
   countries: [us]
-  note: The Caddo lived in farming hamlets and mound centres on the Red River and in East Texas, grouped in the Kadohadacho and Hasinai confederacies; their ancestors built Spiro and other mound centres from about 800. Texas drove them out, and the Brazos reserve was moved to Indian Territory in 1859.
+  note: The Caddo lived in farming hamlets and mound centres on the Red River and in East Texas, grouped in the Kadohadacho and Hasinai confederacies; their ancestors built Spiro and other mound centres from about 800. Texas drove them out, and the Brazos reserve was moved to Indian Territory in 1859. The mark leaves out the Spanish missions of East Texas from 1716, the French post of Natchitoches on the Red River from 1718 and settled Texas from 1836.
   sources:
     - {title: "Handbook of North American Indians, vol. 14: Southeast (2004)"}
   ranges:
@@ -493,6 +560,12 @@
       shape: [[-95.8, 35.8], [-93.0, 35.4], [-92.4, 32.6], [-93.4, 31.0], [-95.6, 31.0], [-96.0, 32.6]]
     - from: "1500"
       shape: [[-95.8, 34.2], [-93.0, 34.4], [-92.4, 32.6], [-93.4, 31.0], [-95.6, 31.0], [-96.0, 32.6]]
+    - from: "1716"
+      shape: [[-96.0, 32.6], [-95.72, 31.47], [-95.35, 31.65], [-95.33, 31.66], [-95.32, 31.67], [-94.72, 31.83], [-94.63, 31.84], [-93.83, 31.79], [-93.83, 31.78], [-93.8, 31.78], [-93.79, 31.75], [-93.78, 31.75], [-93.77, 31.6], [-93.65, 31.44], [-93.66, 31.44], [-93.64, 31.41], [-93.67, 31.4], [-93.65, 31.37], [-93.69, 31.36], [-93.87, 31.31], [-94.62, 31.36], [-95.08, 31.23], [-95.54, 31.0], [-93.4, 31.0], [-92.4, 32.6], [-93.0, 34.4], [-95.8, 34.2]]
+    - from: "1718-05"
+      shape: [[-96.0, 32.6], [-95.72, 31.47], [-95.35, 31.65], [-95.33, 31.66], [-95.32, 31.67], [-94.72, 31.83], [-94.63, 31.84], [-93.83, 31.79], [-93.83, 31.78], [-93.8, 31.78], [-93.79, 31.75], [-93.78, 31.75], [-93.77, 31.6], [-93.65, 31.44], [-93.66, 31.44], [-93.64, 31.41], [-93.67, 31.4], [-93.65, 31.37], [-93.69, 31.36], [-93.87, 31.31], [-94.62, 31.36], [-95.08, 31.23], [-95.54, 31.0], [-93.4, 31.0], [-93.04, 31.58], [-93.18, 31.57], [-93.19, 31.59], [-93.22, 31.59], [-93.32, 31.72], [-93.31, 31.73], [-93.33, 31.76], [-93.28, 31.87], [-93.26, 31.9], [-93.13, 31.95], [-93.09, 31.97], [-92.96, 31.92], [-92.92, 31.91], [-92.91, 31.88], [-92.89, 31.82], [-92.4, 32.6], [-93.0, 34.4], [-95.8, 34.2]]
+    - from: "1836-04-21"
+      shape: [[-95.84, 33.92], [-95.78, 33.91], [-95.6, 34.0], [-95.58, 33.98], [-95.56, 33.98], [-95.51, 33.93], [-95.37, 33.92], [-95.22, 34.01], [-94.94, 33.89], [-94.84, 33.79], [-94.45, 33.68], [-94.37, 33.61], [-94.3, 33.64], [-94.01, 33.59], [-94.01, 33.56], [-94.0, 33.55], [-93.99, 32.02], [-93.87, 31.91], [-93.79, 31.78], [-93.78, 31.75], [-93.77, 31.6], [-93.65, 31.44], [-93.63, 31.34], [-93.46, 31.04], [-93.47, 31.0], [-93.4, 31.0], [-93.04, 31.58], [-93.18, 31.57], [-93.19, 31.59], [-93.22, 31.59], [-93.32, 31.72], [-93.33, 31.76], [-93.26, 31.9], [-93.09, 31.97], [-92.92, 31.91], [-92.89, 31.82], [-92.4, 32.6], [-93.0, 34.4], [-95.8, 34.2]]
   until: "1859-08"
   color: "#aae1f8"
 
@@ -537,13 +610,21 @@
 # ---- The East and the Great Lakes
 
 - id: haudenosaunee
-  note: The Haudenosaunee, the Mohawk, Oneida, Onondaga, Cayuga and Seneca, joined by the Tuscarora in 1722, lived in longhouse towns across central New York and were governed by the Grand Council of the League. After the Revolution they lost most of their land; the Treaty of Big Tree of 1797 sold the Seneca lands in western New York except for reservations.
+  note: The Haudenosaunee, the Mohawk, Oneida, Onondaga, Cayuga and Seneca, joined by the Tuscarora in 1722, lived in longhouse towns across central New York and were governed by the Grand Council of the League. After the Revolution they lost most of their land; the Treaty of Big Tree of 1797 sold the Seneca lands in western New York except for reservations. The mark leaves out the Hudson valley, which was Mahican land, and the Niagara peninsula west of the river, which was Neutral land and which the Crown bought from the Mississauga from 1781. It also leaves out the land east of the line agreed at Fort Stanwix in 1768, which ran from Owego by Deposit and the Unadilla to Wood Creek near Rome, and from 1788 the land between the Genesee and the Preemption Line, sold to Phelps and Gorham.
   sources:
     - {title: "Daniel K. Richter, The Ordeal of the Longhouse (1992)"}
     - {title: "Handbook of North American Indians, vol. 15: Northeast (1978)"}
+    - {title: "Line of Property (Wikipedia)", url: "https://en.wikipedia.org/wiki/Line_of_Property"}
+    - {title: "Phelps and Gorham Purchase (Wikipedia)", url: "https://en.wikipedia.org/wiki/Phelps_and_Gorham_Purchase"}
+    - {title: "Neutral Confederacy (Wikipedia)", url: "https://en.wikipedia.org/wiki/Neutral_Confederacy"}
+    - {title: "Mississaugas (Wikipedia)", url: "https://en.wikipedia.org/wiki/Mississaugas"}
   ranges:
     - from: "1450"
-      shape: [[-79.6, 43.3], [-76.0, 43.6], [-73.8, 43.0], [-74.2, 42.2], [-77.5, 42.0], [-79.6, 42.2]]
+      shape: [[-79.6, 42.2], [-77.5, 42.0], [-74.26, 42.2], [-74.25, 42.22], [-74.14, 42.38], [-74.08, 42.7], [-74.21, 42.78], [-74.42, 42.83], [-74.45, 42.84], [-74.46, 42.86], [-74.51, 42.95], [-74.5, 42.97], [-74.41, 43.09], [-74.38, 43.09], [-74.38, 43.1], [-74.25, 43.12], [-76.0, 43.6], [-79.06, 43.34], [-79.01, 43.26], [-79.03, 43.12], [-79.0, 43.03], [-78.89, 42.97], [-78.89, 42.96], [-78.87, 42.95], [-78.89, 42.93], [-78.99, 42.78], [-79.6, 42.57]]
+    - from: "1768-11-05"
+      shape: [[-79.6, 42.2], [-77.5, 42.0], [-76.26, 42.08], [-76.26, 42.1], [-76.05, 42.09], [-75.41, 42.13], [-75.39, 42.31], [-75.33, 42.62], [-75.25, 42.8], [-75.62, 43.21], [-75.45, 43.21], [-75.23, 43.1], [-74.86, 43.04], [-74.57, 42.9], [-74.49, 42.91], [-74.51, 42.95], [-74.5, 42.97], [-74.41, 43.09], [-74.38, 43.09], [-74.38, 43.1], [-74.25, 43.12], [-76.0, 43.6], [-79.06, 43.34], [-79.01, 43.26], [-79.03, 43.12], [-79.0, 43.03], [-78.89, 42.97], [-78.89, 42.96], [-78.87, 42.95], [-78.89, 42.93], [-78.99, 42.78], [-79.6, 42.57]]
+    - from: "1788-07-08"
+      shape: [[-79.6, 42.2], [-78.0, 42.05], [-78.0, 42.2], [-77.95, 42.5], [-77.88, 42.73], [-77.75, 42.95], [-77.62, 43.15], [-77.6, 43.4], [-76.97, 43.4], [-76.97, 42.03], [-76.26, 42.08], [-76.26, 42.1], [-76.05, 42.09], [-75.41, 42.13], [-75.39, 42.31], [-75.33, 42.62], [-75.25, 42.8], [-75.62, 43.21], [-75.45, 43.21], [-75.23, 43.1], [-74.86, 43.04], [-74.57, 42.9], [-74.49, 42.91], [-74.51, 42.95], [-74.5, 42.97], [-74.41, 43.09], [-74.38, 43.09], [-74.38, 43.1], [-74.25, 43.12], [-76.0, 43.6], [-79.06, 43.34], [-79.01, 43.26], [-79.03, 43.12], [-79.0, 43.03], [-78.89, 42.97], [-78.89, 42.96], [-78.87, 42.95], [-78.89, 42.93], [-78.99, 42.78], [-79.6, 42.57]]
   until: "1797-09-15"
   color: "#fdcbb5"
 
@@ -573,7 +654,7 @@
   color: "#c5e2b7"
 
 - id: lenape
-  note: The Lenape (Delaware) lived in the Delaware valley, New Jersey and the lower Hudson. They sold land to Dutch, Swedish and English settlers, and the fraudulent Walking Purchase of 1737 took the last of their land in the Delaware valley. They moved west to the Susquehanna and the Allegheny, and after 1756 to the Tuscarawas and the Muskingum in Ohio, which they ceded in the Treaty of Greenville of 1795.
+  note: The Lenape (Delaware) lived in the Delaware valley, New Jersey and the lower Hudson. They sold land to Dutch, Swedish and English settlers, and the fraudulent Walking Purchase of 1737 took the last of their land in the Delaware valley. They moved west to the Susquehanna and the Allegheny, and after 1756 to the Tuscarawas and the Muskingum in Ohio, which they ceded in the Treaty of Greenville of 1795. The mark leaves out the settled Hudson valley from 1624, Delaware from 1638 and the settled west bank of the Delaware from 1643.
   sources:
     - {title: "Handbook of North American Indians, vol. 15: Northeast (1978)"}
     - {title: "C. A. Weslager, The Delaware Indians: A History (1972)"}
@@ -581,10 +662,16 @@
   ranges:
     - from: "1300"
       shape: [[-75.8, 41.6], [-74.9, 41.6], [-74.0, 41.6], [-73.8, 40.6], [-73.9, 39.8], [-74.0, 39.0], [-75.2, 38.6], [-75.55, 39.1], [-75.9, 39.6], [-75.85, 40.6]]
+    - from: "1624"
+      shape: [[-75.9, 39.6], [-75.55, 39.1], [-75.2, 38.6], [-74.0, 39.0], [-73.9, 39.8], [-73.84, 40.25], [-73.96, 40.19], [-73.97, 40.19], [-73.99, 40.18], [-74.0, 40.2], [-74.01, 40.19], [-73.97, 40.33], [-74.03, 40.42], [-74.28, 40.5], [-74.21, 40.63], [-74.03, 40.71], [-73.95, 40.89], [-73.95, 40.98], [-74.26, 41.12], [-74.27, 41.14], [-74.33, 41.49], [-74.3, 41.6], [-75.8, 41.6], [-75.85, 40.6]]
+    - from: "1638-03-29"
+      shape: [[-75.9, 39.6], [-75.8, 39.46], [-75.82, 39.72], [-75.81, 39.73], [-75.81, 39.74], [-75.63, 39.86], [-75.62, 39.86], [-75.6, 39.87], [-75.42, 39.83], [-75.41, 39.83], [-75.39, 39.84], [-75.21, 39.89], [-75.23, 39.86], [-75.23, 39.85], [-75.4, 39.79], [-75.48, 39.7], [-75.51, 39.65], [-75.53, 39.48], [-75.16, 39.2], [-75.03, 39.21], [-74.9, 39.15], [-74.89, 39.14], [-74.97, 38.94], [-74.88, 38.94], [-74.75, 39.05], [-74.74, 39.07], [-74.72, 39.07], [-74.72, 39.05], [-74.71, 39.05], [-74.69, 38.83], [-74.67, 38.82], [-74.61, 38.82], [-74.61, 38.81], [-74.58, 38.82], [-74.58, 38.81], [-74.0, 39.0], [-73.9, 39.8], [-73.84, 40.25], [-73.96, 40.19], [-73.97, 40.19], [-73.99, 40.18], [-74.0, 40.2], [-74.01, 40.19], [-73.97, 40.33], [-74.03, 40.42], [-74.28, 40.5], [-74.21, 40.63], [-74.03, 40.71], [-73.95, 40.89], [-73.94, 40.98], [-74.26, 41.12], [-74.26, 41.14], [-74.27, 41.14], [-74.33, 41.49], [-74.3, 41.6], [-75.8, 41.6], [-75.85, 40.6]]
+    - from: "1643"
+      shape: [[-75.87, 40.26], [-75.62, 40.37], [-75.22, 40.64], [-75.17, 40.64], [-75.06, 40.58], [-75.03, 40.47], [-74.7, 40.18], [-74.72, 40.17], [-74.71, 40.17], [-75.0, 40.0], [-75.12, 39.88], [-75.39, 39.79], [-75.51, 39.65], [-75.53, 39.48], [-75.16, 39.2], [-75.03, 39.21], [-74.89, 39.14], [-74.97, 38.94], [-74.88, 38.94], [-74.72, 39.07], [-74.67, 38.82], [-74.61, 38.82], [-74.58, 38.81], [-74.0, 39.0], [-73.84, 40.25], [-73.96, 40.19], [-73.99, 40.18], [-74.01, 40.19], [-73.97, 40.33], [-74.03, 40.42], [-74.28, 40.5], [-74.21, 40.63], [-74.03, 40.71], [-73.95, 40.89], [-73.94, 40.98], [-74.26, 41.12], [-74.33, 41.49], [-74.3, 41.6], [-75.8, 41.6]]
     - from: "1724"
       shape:
-        - [[-75.8, 41.6], [-74.9, 41.6], [-74.0, 41.6], [-73.8, 40.6], [-73.9, 39.8], [-74.0, 39.0], [-75.2, 38.6], [-75.55, 39.1], [-75.9, 39.6], [-75.85, 40.6]]
-        - [[-80.2, 41.4], [-79.4, 41.4], [-78.9, 41.0], [-78.9, 40.5], [-79.3, 40.2], [-79.9, 40.2], [-80.4, 40.4], [-80.6, 40.7], [-80.5, 41.1], [-80.4, 41.3]]
+        - [[-80.6, 40.7], [-80.4, 40.4], [-79.9, 40.2], [-79.3, 40.2], [-78.9, 40.5], [-78.9, 41.0], [-79.4, 41.4], [-80.2, 41.4], [-80.4, 41.3], [-80.5, 41.1]]
+        - [[-75.87, 40.26], [-75.62, 40.37], [-75.22, 40.64], [-75.17, 40.64], [-75.06, 40.58], [-75.03, 40.47], [-74.7, 40.18], [-74.72, 40.17], [-74.71, 40.17], [-75.0, 40.0], [-75.12, 39.88], [-75.39, 39.79], [-75.51, 39.65], [-75.53, 39.48], [-75.16, 39.2], [-75.03, 39.21], [-74.89, 39.14], [-74.97, 38.94], [-74.88, 38.94], [-74.72, 39.07], [-74.67, 38.82], [-74.61, 38.82], [-74.58, 38.81], [-74.0, 39.0], [-73.84, 40.25], [-73.96, 40.19], [-73.99, 40.18], [-74.01, 40.19], [-73.97, 40.33], [-74.03, 40.42], [-74.28, 40.5], [-74.21, 40.63], [-74.03, 40.71], [-73.95, 40.89], [-73.94, 40.98], [-74.26, 41.12], [-74.33, 41.49], [-74.3, 41.6], [-75.8, 41.6]]
     - from: "1737-09-19"
       shape: [[-80.2, 41.4], [-79.4, 41.4], [-78.9, 41.0], [-78.9, 40.5], [-79.3, 40.2], [-79.9, 40.2], [-80.4, 40.4], [-80.6, 40.7], [-80.5, 41.1], [-80.4, 41.3]]
     - from: "1765"
@@ -634,12 +721,14 @@
 
 - id: wabanaki
   name: Wabanaki
-  note: The Wabanaki, "People of the Dawnland", the Abenaki, Penobscot, Passamaquoddy, Wolastoqiyik (Maliseet) and Mi’kmaq, held northern New England and the Maritimes, allied with the French and formed a confederacy around 1680. The Peace and Friendship Treaties of 1760–1761 ended their wars with Britain.
+  note: The Wabanaki, "People of the Dawnland", the Abenaki, Penobscot, Passamaquoddy, Wolastoqiyik (Maliseet) and Mi’kmaq, held northern New England and the Maritimes, allied with the French and formed a confederacy around 1680. The Peace and Friendship Treaties of 1760–1761 ended their wars with Britain. The mark leaves out the English settlements on the coasts of New Hampshire and Maine from 1623.
   sources:
     - {title: "Handbook of North American Indians, vol. 15: Northeast (1978)"}
   ranges:
     - from: "1500"
       shape: [[-72.6, 45.4], [-68.0, 47.4], [-64.6, 48.4], [-61.4, 47.2], [-59.8, 46.0], [-63.0, 44.4], [-66.0, 43.6], [-69.6, 43.8], [-71.6, 43.2], [-72.8, 44.2]]
+    - from: "1623"
+      shape: [[-72.8, 44.2], [-71.91, 43.46], [-71.6, 43.43], [-70.96, 43.61], [-70.96, 43.59], [-70.93, 43.6], [-70.93, 43.58], [-70.92, 43.58], [-70.94, 43.4], [-70.85, 43.42], [-70.85, 43.43], [-70.5, 43.79], [-70.01, 44.08], [-69.99, 44.08], [-69.78, 44.12], [-69.38, 44.06], [-69.35, 44.06], [-69.36, 44.04], [-69.34, 44.04], [-69.36, 44.02], [-69.35, 44.02], [-69.26, 43.93], [-69.12, 44.04], [-69.09, 44.09], [-68.88, 44.06], [-68.85, 44.06], [-68.87, 44.04], [-68.84, 44.04], [-68.86, 44.02], [-68.85, 44.02], [-68.93, 43.95], [-69.13, 43.88], [-69.17, 43.83], [-69.03, 43.81], [-69.0, 43.8], [-69.01, 43.79], [-68.99, 43.78], [-69.01, 43.77], [-66.0, 43.6], [-63.0, 44.4], [-59.8, 46.0], [-61.4, 47.2], [-64.6, 48.4], [-68.0, 47.4], [-72.6, 45.4]]
   until: "1760-03-10"
   color: "#c5e2b7"
 
@@ -682,12 +771,20 @@
 - id: timucua
   name: Timucua
   countries: [us]
-  note: Timucua-speaking chiefdoms covered north-east and north-central Florida. Most were drawn into the Spanish missions in the 1600s, and epidemics and the Carolina and Creek raids of 1702–1706 destroyed them.
+  note: Timucua-speaking chiefdoms covered north-east and north-central Florida. Most were drawn into the Spanish missions in the 1600s, and epidemics and the Carolina and Creek raids of 1702–1706 destroyed them. The mark leaves out St Augustine from 1565 and the mission road from 1633 until it was destroyed in 1704.
   sources:
     - {title: "Jerald T. Milanich, The Timucua (1996)"}
   ranges:
     - from: "1500"
       shape: [[-83.2, 30.8], [-81.4, 30.7], [-81.2, 29.2], [-82.6, 29.0], [-83.4, 29.8]]
+    - from: "1565-09-08"
+      shape: [[-83.4, 29.8], [-82.6, 29.0], [-81.2, 29.2], [-81.26, 29.61], [-81.42, 29.61], [-81.43, 29.62], [-81.44, 29.62], [-81.55, 29.68], [-81.63, 29.8], [-81.63, 29.81], [-81.64, 29.82], [-81.64, 29.96], [-81.63, 29.98], [-81.59, 30.07], [-81.63, 30.44], [-81.62, 30.45], [-81.62, 30.46], [-81.52, 30.57], [-81.51, 30.56], [-81.5, 30.57], [-81.49, 30.56], [-81.43, 30.68], [-81.48, 30.7], [-83.2, 30.8]]
+    - from: "1633"
+      shape:
+        - [[-83.4, 29.8], [-82.6, 29.0], [-81.2, 29.2], [-81.26, 29.61], [-81.42, 29.61], [-82.31, 29.43], [-82.44, 29.44], [-82.45, 29.44], [-82.46, 29.44], [-82.57, 29.5], [-82.79, 29.7], [-82.95, 29.79], [-83.34, 30.08]]
+        - [[-83.23, 30.65], [-83.22, 30.64], [-83.21, 30.64], [-82.98, 30.46], [-82.59, 30.18], [-82.39, 30.08], [-82.27, 29.96], [-81.59, 30.09], [-81.63, 30.44], [-81.62, 30.45], [-81.62, 30.46], [-81.52, 30.57], [-81.51, 30.56], [-81.5, 30.57], [-81.49, 30.56], [-81.43, 30.68], [-81.48, 30.7], [-83.2, 30.8]]
+    - from: "1704-01"
+      shape: [[-83.4, 29.8], [-82.6, 29.0], [-81.2, 29.2], [-81.26, 29.61], [-81.42, 29.61], [-81.43, 29.62], [-81.44, 29.62], [-81.55, 29.68], [-81.63, 29.8], [-81.63, 29.81], [-81.64, 29.82], [-81.64, 29.96], [-81.63, 29.98], [-81.59, 30.07], [-81.63, 30.44], [-81.62, 30.45], [-81.62, 30.46], [-81.52, 30.57], [-81.51, 30.56], [-81.5, 30.57], [-81.49, 30.56], [-81.43, 30.68], [-81.48, 30.7], [-83.2, 30.8]]
   until: "1706"
   color: "#fdc6d6"
 
@@ -707,12 +804,14 @@
   color: "#a9e6d9"
 
 - id: natchez
-  note: The Natchez, the last Mississippian chiefdom, were ruled by the Great Sun from the Grand Village near today's Natchez. Their rising of 1729 against Fort Rosalie led to French reprisals that destroyed them as a people in 1731.
+  note: The Natchez, the last Mississippian chiefdom, were ruled by the Great Sun from the Grand Village near today's Natchez. Their rising of 1729 against Fort Rosalie led to French reprisals that destroyed them as a people in 1731. The mark leaves out Fort Rosalie from 1716.
   sources:
     - {title: "George Edward Milne, Natchez Country (2015)"}
   ranges:
     - from: "1500"
       shape: [[-91.6, 31.8], [-91.1, 31.8], [-91.0, 31.3], [-91.5, 31.2]]
+    - from: "1716-08"
+      shape: [[-91.6, 31.8], [-91.55, 31.51], [-91.55, 31.52], [-91.47, 31.59], [-91.44, 31.72], [-91.43, 31.74], [-91.41, 31.74], [-91.41, 31.75], [-91.3, 31.73], [-91.3, 31.72], [-91.28, 31.72], [-91.19, 31.62], [-91.19, 31.61], [-91.18, 31.6], [-91.18, 31.52], [-91.19, 31.51], [-91.19, 31.5], [-91.28, 31.4], [-91.3, 31.4], [-91.3, 31.39], [-91.5, 31.4], [-91.52, 31.4], [-91.53, 31.42], [-91.54, 31.45], [-91.5, 31.2], [-91.0, 31.3], [-91.1, 31.8]]
   until: "1731-01"
   color: "#c5e2b7"
 
@@ -737,15 +836,17 @@
   color: "#a5e4ef"
 
 - id: muscogee
-  note: The Muscogee (Creek) Confederacy joined the Upper and Lower towns of Alabama and Georgia, heirs of Coosa and other chiefdoms. The Treaty of Fort Jackson after the Creek War of 1813–1814 took half their land, and they were removed to Indian Territory in 1836.
+  note: The Muscogee (Creek) Confederacy joined the Upper and Lower towns of Alabama and Georgia, heirs of Coosa and other chiefdoms. The Treaty of Fort Jackson after the Creek War of 1813–1814 took half their land, and they were removed to Indian Territory in 1836. The mark leaves out the French Fort Toulouse from 1717.
   sources:
     - {title: "Steven C. Hahn, The Invention of the Creek Nation (2004)"}
     - {title: "Trail of Tears National Historic Trail (National Park Service)", url: "https://www.nps.gov/trte/"}
   ranges:
     - from: "1600"
       shape: [[-87.6, 34.0], [-85.8, 33.9], [-84.0, 33.8], [-83.5, 32.9], [-83.0, 32.0], [-83.8, 31.6], [-84.6, 31.2], [-86.0, 31.3], [-87.4, 31.4], [-88.0, 32.6]]
+    - from: "1717"
+      shape: [[-88.0, 32.6], [-87.4, 31.4], [-86.27, 31.32], [-86.27, 32.36], [-86.29, 32.35], [-86.3, 32.36], [-86.31, 32.36], [-86.43, 32.49], [-86.43, 32.5], [-86.44, 32.51], [-86.43, 32.53], [-86.35, 32.65], [-86.33, 32.65], [-86.17, 32.65], [-86.16, 32.65], [-86.15, 32.65], [-86.07, 32.53], [-86.06, 32.51], [-86.1, 32.41], [-86.11, 32.4], [-86.14, 32.39], [-86.24, 32.37], [-86.24, 31.32], [-86.0, 31.3], [-84.6, 31.2], [-83.8, 31.6], [-83.0, 32.0], [-84.0, 33.8], [-87.6, 34.0]]
     - from: "1814-08-09"
-      shape: [[-87.0, 33.6], [-86.5, 33.6], [-86.0, 33.6], [-85.5, 33.6], [-85.0, 33.6], [-85.0, 33.0], [-85.0, 32.4], [-85.8, 32.3], [-86.6, 32.2], [-86.8, 32.9]]
+      shape: [[-87.0, 33.6], [-86.8, 32.9], [-86.6, 32.2], [-86.27, 32.24], [-86.27, 32.36], [-86.29, 32.35], [-86.3, 32.36], [-86.31, 32.36], [-86.43, 32.49], [-86.43, 32.5], [-86.44, 32.51], [-86.43, 32.53], [-86.35, 32.65], [-86.33, 32.65], [-86.17, 32.65], [-86.16, 32.65], [-86.15, 32.65], [-86.07, 32.53], [-86.06, 32.51], [-86.1, 32.41], [-86.11, 32.4], [-86.14, 32.39], [-86.24, 32.37], [-86.24, 32.25], [-85.8, 32.3], [-85.0, 32.4], [-85.0, 33.6]]
   until: "1836-07"
   moves:
     - from: "1836-07"
@@ -775,13 +876,16 @@
   color: "#fdc6d6"
 
 - id: chickasaw
-  note: The Chickasaw of northern Mississippi, allies of the British, defeated French invasions in 1736 and 1740. The Treaty of Pontotoc Creek of 1832 ceded their land, and they moved to Indian Territory in 1837.
+  note: The Chickasaw of northern Mississippi, allies of the British, defeated French invasions in 1736 and 1740. In 1818 they ceded their land north of the Mississippi border, in Tennessee and Kentucky, which the mark leaves out from then. The Treaty of Pontotoc Creek of 1832 ceded their land, and they moved to Indian Territory in 1837.
   sources:
     - {title: "Handbook of North American Indians, vol. 14: Southeast (2004)"}
     - {title: "Trail of Tears National Historic Trail (National Park Service)", url: "https://www.nps.gov/trte/"}
+    - {title: "Jackson Purchase (Wikipedia)", url: "https://en.wikipedia.org/wiki/Jackson_Purchase"}
   ranges:
     - from: "1600"
       shape: [[-90.0, 35.6], [-88.9, 35.6], [-87.8, 35.6], [-87.8, 34.7], [-87.8, 33.8], [-88.7, 33.8], [-89.6, 33.8], [-89.7, 34.25], [-89.8, 34.7], [-89.9, 35.15]]
+    - from: "1818-10-19"
+      shape: [[-89.87, 35.0], [-89.8, 34.7], [-89.7, 34.25], [-89.6, 33.8], [-88.7, 33.8], [-87.8, 33.8], [-87.8, 34.4], [-87.8, 35.0], [-88.83, 35.0], [-89.35, 35.0]]
   until: "1832-10-20"
   moves:
     - from: "1837-07"
@@ -790,13 +894,13 @@
   color: "#f8cead"
 
 - id: seminole
-  note: The Seminole formed in Florida in the 1700s from Creek migrants, the remnants of Florida's peoples and people who had escaped slavery; after the Creek War of 1813–1814 many Red Stick Creeks fled to them. After the Treaty of Moultrie Creek of 1823 they held central Florida; the Second Seminole War ended in 1842 with most of them removed, a few hundred staying in the Everglades.
+  note: The Seminole formed in Florida in the 1700s from Creek migrants, the remnants of Florida's peoples and people who had escaped slavery; after the Creek War of 1813–1814 many Red Stick Creeks fled to them. After the Treaty of Moultrie Creek of 1823 they held central Florida; the Second Seminole War ended in 1842 with most of them removed, a few hundred staying in the Everglades. The mark leaves out St Augustine.
   sources:
     - {title: "John K. Mahon, History of the Second Seminole War (1967)"}
     - {title: "Brent R. Weisman, Like Beads on a String: A Culture History of the Seminole Indians (1989)"}
   ranges:
     - from: "1750"
-      shape: [[-83.8, 30.6], [-82.7, 30.5], [-81.6, 30.4], [-81.4, 29.5], [-81.2, 28.6], [-81.8, 28.1], [-82.4, 27.6], [-82.7, 28.3], [-83.0, 29.0], [-83.4, 29.8]]
+      shape: [[-83.8, 30.6], [-83.4, 29.8], [-83.0, 29.0], [-82.4, 27.6], [-81.8, 28.1], [-81.2, 28.6], [-81.4, 29.5], [-81.43, 29.62], [-81.44, 29.62], [-81.55, 29.68], [-81.63, 29.8], [-81.63, 29.81], [-81.64, 29.82], [-81.64, 29.96], [-81.63, 29.98], [-81.59, 30.07], [-81.63, 30.4], [-82.7, 30.5]]
     - from: "1823-09-18"
       shape: [[-82.6, 29.0], [-81.4, 29.0], [-81.2, 28.35], [-81.0, 27.7], [-80.8, 27.05], [-80.6, 26.4], [-81.6, 25.6], [-81.8, 26.3], [-82.0, 27.0], [-82.3, 28.0]]
   until: "1842-08-14"
@@ -837,13 +941,18 @@
 - id: miami
   name: Miami (Myaamia)
   countries: [us]
-  note: The Miami lived on the upper Wabash and the Maumee, around their town of Kekionga at today's Fort Wayne. Under Little Turtle they defeated two American armies in 1790 and 1791; after a string of cessions most were removed to Kansas in 1846.
+  note: The Miami lived on the upper Wabash and the Maumee, around their town of Kekionga at today's Fort Wayne. Under Little Turtle they defeated two American armies in 1790 and 1791; after a string of cessions most were removed to Kansas in 1846. The mark leaves out the French posts on the Wabash from 1717 and, from the Treaty of St. Mary's of 1818, the land south of the Wabash outside the Big Miami Reserve.
   sources:
     - {title: "Handbook of North American Indians, vol. 15: Northeast (1978)"}
     - {title: "Stewart Rafert, The Miami Indians of Indiana (1996)"}
+    - {title: "Treaty of St. Mary's (Wikipedia)", url: "https://en.wikipedia.org/wiki/Treaty_of_St._Mary%27s"}
   ranges:
     - from: "1700"
       shape: [[-87.4, 41.6], [-86.7, 41.6], [-86.0, 41.6], [-85.3, 41.6], [-84.6, 41.6], [-84.6, 40.9], [-84.6, 40.2], [-85.8, 40.1], [-87.0, 40.0], [-87.2, 40.8]]
+    - from: "1717-06"
+      shape: [[-87.4, 41.6], [-87.2, 40.8], [-87.12, 40.47], [-87.04, 40.54], [-87.03, 40.54], [-87.02, 40.55], [-86.88, 40.52], [-86.86, 40.52], [-86.85, 40.5], [-86.82, 40.37], [-86.83, 40.36], [-86.83, 40.35], [-86.95, 40.29], [-86.96, 40.3], [-86.98, 40.29], [-86.99, 40.3], [-87.0, 40.29], [-87.09, 40.36], [-87.0, 40.0], [-84.6, 40.2], [-84.6, 41.6], [-85.12, 41.6], [-85.12, 41.21], [-85.09, 41.21], [-85.08, 41.2], [-85.07, 41.2], [-84.97, 41.13], [-84.97, 41.12], [-84.96, 41.11], [-84.97, 41.02], [-84.98, 41.02], [-84.98, 41.01], [-85.11, 40.95], [-85.13, 40.95], [-85.15, 40.96], [-85.16, 40.95], [-85.3, 41.06], [-85.29, 41.07], [-85.31, 41.08], [-85.29, 41.1], [-85.3, 41.1], [-85.22, 41.19], [-85.2, 41.2], [-85.15, 41.21], [-85.15, 41.6]]
+    - from: "1818-10-06"
+      shape: [[-87.4, 41.6], [-87.2, 40.8], [-87.12, 40.47], [-87.04, 40.54], [-87.03, 40.54], [-87.02, 40.55], [-86.88, 40.52], [-86.86, 40.52], [-86.85, 40.5], [-86.84, 40.46], [-86.68, 40.59], [-86.36, 40.75], [-86.36, 40.37], [-85.73, 40.37], [-85.73, 40.84], [-85.5, 40.88], [-85.17, 40.74], [-85.15, 40.73], [-85.15, 40.95], [-85.16, 40.95], [-85.3, 41.06], [-85.29, 41.07], [-85.31, 41.08], [-85.29, 41.1], [-85.3, 41.1], [-85.22, 41.19], [-85.2, 41.2], [-85.09, 41.21], [-85.08, 41.2], [-85.07, 41.2], [-84.97, 41.13], [-84.97, 41.12], [-84.96, 41.11], [-84.97, 41.02], [-84.98, 41.02], [-84.98, 41.01], [-85.11, 40.95], [-85.12, 40.95], [-85.12, 40.69], [-84.75, 40.35], [-84.6, 40.32], [-84.6, 41.6]]
   until: "1846-10"
   moves:
     - from: "1846-10"
@@ -852,7 +961,7 @@
   color: "#fdc6d6"
 
 - id: odawa
-  note: The Odawa (Ottawa), traders of the upper Great Lakes, lived on Manitoulin Island. Fleeing the Haudenosaunee in the Beaver Wars, they went west to Chequamegon Bay on Lake Superior in the 1650s, and in 1670–1671 came back to Michilimackinac and the northern Lower Peninsula of Michigan. Pontiac led the rising of 1763; the Treaty of Washington of 1836 ceded their land in Michigan.
+  note: The Odawa (Ottawa), traders of the upper Great Lakes, lived on Manitoulin Island. Fleeing the Haudenosaunee in the Beaver Wars, they went west to Chequamegon Bay on Lake Superior in the 1650s, and in 1670–1671 came back to Michilimackinac and the northern Lower Peninsula of Michigan. Pontiac led the rising of 1763; the Treaty of Washington of 1836 ceded their land in Michigan. The mark leaves out the French posts in Michigan from 1671.
   sources:
     - {title: "Helen Hornbeck Tanner (ed.), Atlas of Great Lakes Indian History (1987)"}
   ranges:
@@ -862,6 +971,8 @@
       shape: [[-91.4, 46.9], [-90.6, 47.0], [-90.0, 46.8], [-89.9, 46.5], [-90.2, 46.2], [-90.8, 46.1], [-91.3, 46.2], [-91.6, 46.4], [-91.7, 46.6], [-91.6, 46.8]]
     - from: "1671"
       shape: [[-86.4, 46.0], [-85.2, 45.95], [-84.0, 45.9], [-83.7, 45.25], [-83.4, 44.6], [-84.5, 44.1], [-85.6, 43.6], [-86.1, 44.1], [-86.6, 44.6], [-86.5, 45.3]]
+    - from: "1671-06-14"
+      shape: [[-86.6, 44.6], [-85.6, 43.6], [-83.4, 44.6], [-84.0, 45.9], [-84.54, 45.92], [-84.52, 45.9], [-84.5, 45.88], [-84.52, 45.87], [-84.61, 45.71], [-84.63, 45.71], [-84.83, 45.71], [-84.85, 45.71], [-84.95, 45.83], [-84.96, 45.85], [-84.95, 45.87], [-84.89, 45.94], [-85.2, 45.95], [-86.4, 46.0], [-86.5, 45.3]]
   until: "1836-03-28"
   moves:
     - from: "1650"
@@ -875,9 +986,13 @@
 - id: ojibwe
   name: Ojibwe (Anishinaabe)
   countries: [us, ca]
-  note: The Ojibwe spread out from Sault Ste. Marie along both shores of Lake Superior in the 1600s and 1700s, pushing the Dakota out of northern Wisconsin and Minnesota. The Robinson Treaties of 1850 in Canada and the Treaty of La Pointe of 1854 in the United States ceded most of their land around the lake.
+  note: The Ojibwe spread out from Sault Ste. Marie along both shores of Lake Superior in the 1600s and 1700s, pushing the Dakota out of northern Wisconsin and Minnesota. The Robinson Treaties of 1850 in Canada and the Treaty of La Pointe of 1854 in the United States ceded most of their land around the lake. The mark leaves out the land ceded in Michigan in 1836, in Wisconsin and between the Mississippi and the St. Croix in 1837, the rest of their land in Wisconsin and Michigan in 1842 and the Canadian shores in 1850.
   sources:
     - {title: "Helen Hornbeck Tanner (ed.), Atlas of Great Lakes Indian History (1987)"}
+    - {title: "Treaty of Washington (1836) (Wikipedia)", url: "https://en.wikipedia.org/wiki/Treaty_of_Washington_(1836)"}
+    - {title: "White Pine Treaty (Wikipedia)", url: "https://en.wikipedia.org/wiki/White_Pine_Treaty"}
+    - {title: "Treaty of La Pointe (Wikipedia)", url: "https://en.wikipedia.org/wiki/Treaty_of_La_Pointe"}
+    - {title: "Robinson Treaties (Wikipedia)", url: "https://en.wikipedia.org/wiki/Robinson_Treaties"}
   ranges:
     - from: "1500"
       shape: [[-88.0, 48.4], [-86.0, 48.2], [-85.0, 48.1], [-84.0, 48.0], [-83.8, 47.1], [-83.6, 46.2], [-85.3, 46.2], [-87.0, 46.2], [-87.8, 46.7], [-88.6, 47.2]]
@@ -885,6 +1000,18 @@
       shape: [[-92.4, 47.0], [-90.0, 47.6], [-88.0, 48.6], [-85.0, 48.2], [-84.0, 47.6], [-83.6, 46.2], [-85.4, 46.2], [-87.4, 46.3], [-89.6, 46.3], [-91.2, 46.4], [-92.4, 46.5]]
     - from: "1750"
       shape: [[-95.0, 49.0], [-91.5, 49.1], [-88.0, 49.2], [-84.0, 48.2], [-83.6, 46.2], [-85.8, 46.1], [-88.0, 46.0], [-90.3, 45.8], [-92.6, 45.6], [-95.0, 46.6]]
+    - from: "1836-03-28"
+      shape: [[-95.0, 46.6], [-92.6, 45.6], [-90.3, 45.8], [-88.0, 46.0], [-87.42, 46.03], [-87.43, 46.03], [-87.65, 46.33], [-87.66, 46.35], [-87.64, 46.36], [-87.65, 46.37], [-87.39, 46.61], [-87.39, 47.91], [-87.38, 47.9], [-87.38, 47.92], [-87.35, 47.91], [-87.35, 47.93], [-87.32, 47.92], [-84.85, 46.92], [-84.84, 46.9], [-84.74, 46.65], [-84.56, 46.5], [-84.51, 46.48], [-84.45, 46.53], [-84.43, 46.53], [-84.42, 46.54], [-84.21, 46.57], [-84.2, 46.56], [-84.18, 46.56], [-84.17, 46.54], [-84.07, 46.35], [-84.05, 46.21], [-84.02, 46.18], [-83.6, 46.2], [-84.0, 48.2], [-88.0, 49.2], [-95.0, 49.0]]
+    - from: "1837-07-29"
+      shape: [[-95.0, 46.6], [-94.29, 46.3], [-92.9, 46.48], [-92.3, 46.48], [-91.82, 46.38], [-91.0, 46.28], [-90.3, 46.23], [-89.1, 46.15], [-89.1, 46.14], [-89.07, 46.14], [-89.08, 46.12], [-89.06, 46.12], [-89.07, 46.1], [-89.21, 45.9], [-88.0, 46.0], [-87.42, 46.03], [-87.43, 46.03], [-87.65, 46.33], [-87.66, 46.35], [-87.64, 46.36], [-87.65, 46.37], [-87.39, 46.61], [-87.39, 47.91], [-87.38, 47.9], [-87.38, 47.92], [-87.35, 47.91], [-87.35, 47.93], [-87.32, 47.92], [-84.85, 46.92], [-84.84, 46.9], [-84.74, 46.65], [-84.56, 46.5], [-84.51, 46.48], [-84.45, 46.53], [-84.43, 46.53], [-84.42, 46.54], [-84.21, 46.57], [-84.2, 46.56], [-84.18, 46.56], [-84.17, 46.54], [-84.07, 46.35], [-84.05, 46.21], [-84.02, 46.18], [-83.6, 46.2], [-84.0, 48.2], [-88.0, 49.2], [-95.0, 49.0]]
+    - from: "1842-10-04"
+      shape: [[-95.0, 46.6], [-94.24, 46.28], [-92.9, 46.45], [-92.33, 46.45], [-92.33, 46.66], [-92.32, 46.67], [-92.32, 46.68], [-92.14, 46.79], [-92.13, 46.79], [-92.11, 46.8], [-91.97, 46.76], [-91.5, 46.94], [-90.68, 47.33], [-90.67, 47.33], [-90.65, 47.33], [-89.98, 47.31], [-89.53, 48.01], [-89.51, 48.01], [-89.5, 48.02], [-89.35, 48.01], [-88.67, 48.28], [-88.66, 48.28], [-88.64, 48.28], [-88.35, 48.33], [-88.33, 48.32], [-88.32, 48.32], [-86.61, 47.64], [-84.85, 46.92], [-84.84, 46.9], [-84.74, 46.65], [-84.56, 46.5], [-84.51, 46.48], [-84.45, 46.53], [-84.43, 46.53], [-84.42, 46.54], [-84.21, 46.57], [-84.2, 46.56], [-84.18, 46.56], [-84.17, 46.54], [-84.07, 46.35], [-84.05, 46.21], [-84.02, 46.18], [-83.6, 46.2], [-84.0, 48.2], [-88.0, 49.2], [-95.0, 49.0]]
+    - from: "1850-09-07"
+      shape:
+        - [[-95.0, 46.6], [-94.24, 46.28], [-92.9, 46.45], [-92.33, 46.45], [-92.33, 46.66], [-92.32, 46.67], [-92.32, 46.68], [-92.14, 46.79], [-92.13, 46.79], [-92.11, 46.8], [-91.97, 46.76], [-91.5, 46.94], [-90.68, 47.33], [-90.67, 47.33], [-90.65, 47.33], [-89.98, 47.31], [-89.53, 48.01], [-89.51, 48.01], [-89.5, 48.02], [-90.0, 48.07], [-90.02, 48.08], [-90.03, 48.08], [-90.63, 48.28], [-90.63, 48.3], [-90.64, 48.3], [-90.64, 49.12], [-95.0, 49.0]]
+        - [[-84.81, 46.83], [-84.74, 46.65], [-84.56, 46.5], [-84.51, 46.48], [-84.45, 46.53], [-84.43, 46.53], [-84.42, 46.54], [-84.21, 46.57], [-84.2, 46.56], [-84.18, 46.56], [-84.17, 46.54], [-84.07, 46.35], [-84.05, 46.21], [-84.02, 46.18], [-83.6, 46.2], [-84.0, 48.2], [-84.56, 48.34], [-84.56, 46.8], [-84.57, 46.8], [-84.57, 46.78], [-84.6, 46.79], [-84.6, 46.77]]
+    - from: "1850-09-09"
+      shape: [[-95.0, 46.6], [-94.24, 46.28], [-92.9, 46.45], [-92.33, 46.45], [-92.33, 46.66], [-92.32, 46.67], [-92.32, 46.68], [-92.14, 46.79], [-92.13, 46.79], [-92.11, 46.8], [-91.97, 46.76], [-91.5, 46.94], [-90.68, 47.33], [-90.67, 47.33], [-90.65, 47.33], [-89.98, 47.31], [-89.53, 48.01], [-89.51, 48.01], [-89.5, 48.02], [-90.0, 48.07], [-90.02, 48.08], [-90.03, 48.08], [-90.63, 48.28], [-90.63, 48.3], [-90.64, 48.3], [-90.64, 49.12], [-95.0, 49.0]]
   until: "1854-09-30"
   moves:
     - from: "1680"
@@ -898,13 +1025,15 @@
 - id: potawatomi
   name: Potawatomi
   countries: [us]
-  note: The Potawatomi moved south around Lake Michigan in the late 1600s and held the country from Detroit to Chicago and Milwaukee. The Treaty of Chicago of 1833 ceded the last of it, and the Potawatomi of Indiana were marched west on the Trail of Death in 1838.
+  note: The Potawatomi moved south around Lake Michigan in the late 1600s and held the country from Detroit to Chicago and Milwaukee. The Treaty of Chicago of 1833 ceded the last of it, and the Potawatomi of Indiana were marched west on the Trail of Death in 1838. The mark leaves out the French post on Green Bay from 1671.
   sources:
     - {title: "Helen Hornbeck Tanner (ed.), Atlas of Great Lakes Indian History (1987)"}
     - {title: "Potawatomi Trail of Death (Wikipedia)", url: "https://en.wikipedia.org/wiki/Potawatomi_Trail_of_Death"}
   ranges:
     - from: "1650"
       shape: [[-88.4, 45.3], [-87.6, 45.4], [-86.9, 45.3], [-86.9, 44.9], [-87.4, 44.6], [-87.8, 44.4], [-88.2, 44.3], [-88.5, 44.6], [-88.6, 45.0], [-88.5, 45.2]]
+    - from: "1671-06-14"
+      shape: [[-88.6, 45.0], [-88.5, 44.6], [-88.2, 44.3], [-88.03, 44.34], [-88.11, 44.35], [-88.11, 44.36], [-88.14, 44.36], [-88.24, 44.48], [-88.23, 44.48], [-88.25, 44.5], [-88.2, 44.59], [-88.19, 44.59], [-88.18, 44.61], [-88.16, 44.61], [-88.16, 44.62], [-87.93, 44.65], [-87.92, 44.64], [-87.9, 44.64], [-87.8, 44.52], [-87.81, 44.52], [-87.79, 44.5], [-87.82, 44.44], [-87.82, 44.43], [-87.83, 44.42], [-87.95, 44.36], [-87.8, 44.4], [-87.4, 44.6], [-86.9, 44.9], [-86.9, 45.3], [-87.6, 45.4], [-88.4, 45.3], [-88.5, 45.2]]
     - from: "1700"
       shape: [[-88.6, 42.6], [-87.85, 42.6], [-87.1, 42.6], [-85.6, 42.6], [-85.3, 41.9], [-85.0, 41.2], [-86.3, 41.0], [-87.6, 40.8], [-88.2, 41.2], [-88.8, 41.6]]
   until: "1838-09"
@@ -931,12 +1060,14 @@
 
 - id: sauk
   name: Sauk and Meskwaki
-  note: The Sauk and Meskwaki (Fox) left Wisconsin for the Rock River and the Mississippi in the 1730s, after their wars with the French. A disputed treaty of 1804 ceded their land east of the Mississippi; Black Hawk's attempt to return ended in the massacre at Bad Axe in August 1832.
+  note: The Sauk and Meskwaki (Fox) left Wisconsin for the Rock River and the Mississippi in the 1730s, after their wars with the French. A disputed treaty of 1804 ceded their land east of the Mississippi; Black Hawk's attempt to return ended in the massacre at Bad Axe in August 1832. The mark leaves out the French post on Green Bay from 1671.
   sources:
     - {title: "Helen Hornbeck Tanner (ed.), Atlas of Great Lakes Indian History (1987)"}
   ranges:
     - from: "1667"
       shape: [[-89.2, 44.8], [-88.4, 44.8], [-87.9, 44.6], [-88.1, 44.2], [-88.3, 43.8], [-88.8, 43.6], [-89.3, 43.6], [-89.6, 43.9], [-89.6, 44.3], [-89.5, 44.6]]
+    - from: "1671-06-14"
+      shape: [[-89.6, 43.9], [-89.3, 43.6], [-88.8, 43.6], [-88.3, 43.8], [-88.03, 44.34], [-88.11, 44.35], [-88.11, 44.36], [-88.14, 44.36], [-88.24, 44.48], [-88.23, 44.48], [-88.25, 44.5], [-88.2, 44.59], [-88.19, 44.59], [-88.18, 44.61], [-88.16, 44.61], [-88.16, 44.62], [-88.0, 44.64], [-88.4, 44.8], [-89.2, 44.8], [-89.5, 44.6], [-89.6, 44.3]]
     - from: "1735"
       shape: [[-91.6, 43.0], [-90.3, 42.8], [-89.0, 42.6], [-89.1, 41.8], [-89.2, 41.0], [-90.2, 40.8], [-91.2, 40.6], [-91.5, 41.1], [-91.8, 41.6], [-91.7, 42.3]]
   until: "1832-08-02"
@@ -973,12 +1104,15 @@
 - id: coast-salish
   name: Coast Salish
   countries: [ca, us]
-  note: Coast Salish peoples lived in cedar plank-house villages around Puget Sound, the Strait of Georgia and the lower Fraser. In the United States the treaties of Medicine Creek and Point Elliott of 1854–1855 ceded their land; in British Columbia, most of their land was taken without a treaty.
+  note: Coast Salish peoples lived in cedar plank-house villages around Puget Sound, the Strait of Georgia and the lower Fraser. In the United States the treaties of Medicine Creek and Point Elliott of 1854–1855 ceded their land; in British Columbia, most of their land was taken without a treaty. The mark leaves out the lower Fraser from 1827, when the Hudson's Bay Company built Fort Langley.
   sources:
     - {title: "Handbook of North American Indians, vol. 7: Northwest Coast (1990)"}
+    - {title: "Fort Langley (Wikipedia)", url: "https://en.wikipedia.org/wiki/Fort_Langley"}
   ranges:
     - from: "1300"
       shape: [[-124.6, 50.0], [-122.4, 50.0], [-121.6, 49.2], [-121.8, 47.0], [-123.0, 46.9], [-123.6, 48.0], [-124.6, 48.4], [-125.0, 49.4]]
+    - from: "1827"
+      shape: [[-125.0, 49.4], [-124.6, 48.4], [-123.6, 48.0], [-123.0, 46.9], [-121.8, 47.0], [-121.6, 49.15], [-121.94, 49.05], [-122.1, 48.97], [-122.12, 48.97], [-122.13, 48.97], [-122.75, 48.97], [-122.77, 48.97], [-122.78, 48.97], [-122.94, 49.04], [-123.0, 48.97], [-123.03, 48.97], [-123.04, 48.97], [-123.09, 48.97], [-123.1, 48.97], [-123.12, 48.97], [-123.24, 49.11], [-123.26, 49.13], [-123.22, 49.22], [-123.21, 49.23], [-123.21, 49.24], [-122.95, 49.32], [-122.73, 49.42], [-122.71, 49.42], [-122.7, 49.43], [-122.5, 49.45], [-122.48, 49.44], [-122.47, 49.45], [-122.27, 49.33], [-121.91, 49.38], [-121.85, 49.45], [-122.4, 50.0], [-124.6, 50.0]]
   until: "1855-01-22"
   color: "#dddba9"
 
@@ -1016,24 +1150,30 @@
 - id: chumash
   name: Chumash
   countries: [us]
-  note: The Chumash lived in large villages on the Santa Barbara Channel and its islands and crossed to them in plank canoes. The Spanish missions of San Luis Obispo (1772), San Buenaventura (1782), Santa Barbara (1786) and La Purísima took in most of them.
+  note: The Chumash lived in large villages on the Santa Barbara Channel and its islands and crossed to them in plank canoes. The Spanish missions of San Luis Obispo (1772), San Buenaventura (1782), Santa Barbara (1786) and La Purísima took in most of them. From 1782 the mark leaves out the mission coast.
   sources:
     - {title: "Handbook of North American Indians, vol. 8: California (1978)"}
+    - {title: "Mission San Buenaventura (Wikipedia)", url: "https://en.wikipedia.org/wiki/Mission_San_Buenaventura"}
   ranges:
     - from: "1300"
       shape: [[-121.0, 35.4], [-119.4, 35.0], [-118.7, 34.1], [-120.6, 34.4]]
+    - from: "1782-03-31"
+      shape: [[-120.2, 35.2], [-120.09, 34.91], [-119.87, 34.83], [-119.65, 34.76], [-119.43, 34.69], [-119.22, 34.61], [-119.1, 34.61], [-119.25, 34.81], [-119.4, 35.0], [-119.8, 35.1]]
   until: "1786-12-04"
   color: "#dddba9"
 
 - id: ohlone
   name: Ohlone
   countries: [us]
-  note: The Ohlone lived in some fifty independent village communities around San Francisco Bay and Monterey Bay. By the early 1800s the missions of San Francisco, Santa Clara, San José, Santa Cruz and Carmel had taken in nearly all of them.
+  note: The Ohlone lived in some fifty independent village communities around San Francisco Bay and Monterey Bay. By the early 1800s the missions of San Francisco, Santa Clara, San José, Santa Cruz and Carmel had taken in nearly all of them. The mark leaves out Monterey from 1770.
   sources:
     - {title: "Randall Milliken, A Time of Little Choice (1995)"}
+    - {title: "Mission San Carlos Borromeo de Carmelo (Wikipedia)", url: "https://en.wikipedia.org/wiki/Mission_San_Carlos_Borromeo_de_Carmelo"}
   ranges:
     - from: "1300"
       shape: [[-122.6, 37.9], [-121.6, 37.9], [-121.2, 36.6], [-122.0, 36.5]]
+    - from: "1770-06-03"
+      shape: [[-122.6, 37.9], [-122.23, 37.05], [-122.15, 36.98], [-122.03, 36.95], [-121.95, 36.96], [-121.96, 36.97], [-121.93, 36.98], [-121.94, 37.0], [-121.77, 37.13], [-121.74, 37.13], [-121.73, 37.14], [-121.45, 37.17], [-121.42, 37.16], [-121.41, 37.16], [-121.37, 37.14], [-121.6, 37.9]]
   until: "1797-06-11"
   color: "#bbdaff"
 
@@ -1052,12 +1192,29 @@
 # ---- The Subarctic and the Arctic
 
 - id: cree
-  note: The Cree hunted and trapped across the forests and muskeg from the Hudson Bay lowlands to Lake Winnipeg and the Churchill River, and were the main partners of the Hudson's Bay Company posts. Treaties 5 (1875) and 6 (1876) and, in Ontario, Treaty 9 (1905–1906) ceded their land.
+  note: The Cree hunted and trapped across the forests and muskeg from the Hudson Bay lowlands to Lake Winnipeg and the Churchill River, and were the main partners of the Hudson's Bay Company posts. Treaties 5 (1875) and 6 (1876) and, in Ontario, Treaty 9 (1905–1906) ceded their land. The mark leaves out the Company's posts on the bay as each was built (Moose Factory in 1673, Fort Albany in 1679, York Factory in 1684 and Fort Severn in 1689), the Saskatchewan from 1795 and the land of Treaty 5 from 1875.
   sources:
     - {title: "Handbook of North American Indians, vol. 6: Subarctic (1981)"}
+    - {title: "Treaty 5 (Wikipedia)", url: "https://en.wikipedia.org/wiki/Treaty_5"}
+    - {title: "Moose Factory (Wikipedia)", url: "https://en.wikipedia.org/wiki/Moose_Factory"}
+    - {title: "Fort Albany First Nation (Wikipedia)", url: "https://en.wikipedia.org/wiki/Fort_Albany_First_Nation"}
+    - {title: "York Factory (Wikipedia)", url: "https://en.wikipedia.org/wiki/York_Factory"}
+    - {title: "Fort Severn First Nation (Wikipedia)", url: "https://en.wikipedia.org/wiki/Fort_Severn_First_Nation"}
   ranges:
     - from: "1500"
       shape: [[-101.0, 56.6], [-94.0, 57.6], [-88.0, 56.4], [-82.4, 55.0], [-79.0, 52.6], [-80.0, 50.4], [-85.0, 50.0], [-92.0, 51.4], [-98.0, 53.0], [-102.0, 54.6]]
+    - from: "1673"
+      shape: [[-102.0, 54.6], [-98.0, 53.0], [-92.0, 51.4], [-85.0, 50.0], [-80.0, 50.4], [-79.7, 51.06], [-79.74, 51.12], [-80.11, 51.28], [-80.26, 51.04], [-80.45, 50.98], [-80.73, 50.97], [-80.94, 51.04], [-81.09, 51.21], [-81.08, 51.35], [-80.95, 51.5], [-80.54, 51.58], [-80.59, 51.71], [-80.88, 51.87], [-80.98, 52.0], [-81.22, 52.07], [-81.51, 51.94], [-81.84, 51.98], [-82.0, 52.1], [-81.92, 52.14], [-81.19, 52.14], [-81.13, 52.19], [-81.38, 52.22], [-81.56, 52.3], [-81.66, 52.5], [-81.3, 52.5], [-81.21, 52.45], [-81.27, 52.4], [-80.82, 52.38], [-80.82, 52.31], [-81.13, 52.14], [-80.65, 52.12], [-80.65, 52.06], [-80.87, 51.96], [-80.84, 51.89], [-80.52, 51.94], [-80.4, 51.8], [-80.06, 51.82], [-79.96, 51.64], [-79.72, 51.59], [-79.76, 51.38], [-79.7, 51.37], [-79.69, 51.09], [-79.0, 52.6], [-82.4, 55.0], [-88.0, 56.4], [-94.0, 57.6], [-101.0, 56.6]]
+    - from: "1679"
+      shape: [[-102.0, 54.6], [-98.0, 53.0], [-92.0, 51.4], [-85.0, 50.0], [-80.0, 50.4], [-79.7, 51.06], [-79.74, 51.12], [-80.1, 51.28], [-80.12, 51.19], [-80.26, 51.04], [-80.45, 50.98], [-80.73, 50.97], [-80.97, 51.06], [-81.09, 51.21], [-81.08, 51.35], [-80.95, 51.5], [-80.7, 51.58], [-80.54, 51.58], [-80.59, 51.71], [-80.78, 51.85], [-80.88, 51.87], [-80.98, 52.0], [-81.24, 52.08], [-81.51, 51.94], [-81.84, 51.98], [-81.97, 52.06], [-82.04, 52.2], [-81.97, 52.35], [-81.61, 52.47], [-81.91, 52.73], [-81.74, 52.81], [-81.57, 52.83], [-81.49, 52.78], [-81.46, 52.64], [-81.28, 52.72], [-81.11, 52.71], [-81.1, 52.58], [-80.8, 52.35], [-80.88, 52.28], [-80.63, 52.09], [-80.86, 51.96], [-80.84, 51.89], [-80.52, 51.94], [-80.4, 51.8], [-80.29, 51.83], [-80.06, 51.82], [-79.96, 51.64], [-79.71, 51.59], [-79.76, 51.38], [-79.7, 51.37], [-79.75, 51.2], [-79.69, 51.09], [-79.0, 52.6], [-82.4, 55.0], [-88.0, 56.4], [-94.0, 57.6], [-101.0, 56.6]]
+    - from: "1684"
+      shape: [[-102.0, 54.6], [-98.0, 53.0], [-92.0, 51.4], [-85.0, 50.0], [-80.0, 50.4], [-79.74, 51.12], [-80.1, 51.28], [-80.25, 51.04], [-80.45, 50.98], [-80.97, 51.06], [-81.09, 51.35], [-80.95, 51.5], [-80.54, 51.58], [-80.59, 51.71], [-81.23, 52.08], [-81.51, 51.94], [-81.98, 52.06], [-81.97, 52.35], [-81.61, 52.47], [-81.91, 52.73], [-81.57, 52.83], [-81.45, 52.64], [-81.07, 52.71], [-80.76, 52.35], [-80.84, 52.29], [-80.58, 52.09], [-80.93, 51.94], [-80.46, 51.92], [-80.39, 51.79], [-80.02, 51.82], [-79.92, 51.64], [-79.68, 51.59], [-79.69, 51.09], [-79.0, 52.6], [-82.4, 55.0], [-88.0, 56.4], [-91.65, 57.13], [-91.87, 57.08], [-92.0, 56.77], [-92.28, 56.69], [-92.65, 56.72], [-92.92, 56.88], [-92.96, 57.07], [-92.8, 57.22], [-92.49, 57.3], [-94.0, 57.6], [-101.0, 56.6]]
+    - from: "1689"
+      shape: [[-102.0, 54.6], [-98.0, 53.0], [-92.0, 51.4], [-85.0, 50.0], [-80.0, 50.4], [-79.74, 51.12], [-80.1, 51.28], [-80.25, 51.04], [-80.45, 50.98], [-80.97, 51.06], [-81.09, 51.35], [-80.95, 51.5], [-80.54, 51.58], [-80.59, 51.71], [-81.23, 52.08], [-81.51, 51.94], [-81.98, 52.06], [-81.97, 52.35], [-81.61, 52.47], [-81.91, 52.73], [-81.57, 52.83], [-81.45, 52.64], [-81.07, 52.71], [-80.76, 52.35], [-80.84, 52.29], [-80.58, 52.09], [-80.93, 51.94], [-80.46, 51.92], [-80.39, 51.79], [-80.02, 51.82], [-79.92, 51.64], [-79.68, 51.59], [-79.69, 51.09], [-79.0, 52.6], [-82.4, 55.0], [-86.85, 56.11], [-86.59, 55.96], [-86.68, 55.85], [-87.22, 55.95], [-87.3, 55.85], [-87.74, 55.79], [-87.98, 55.94], [-87.74, 56.2], [-87.92, 56.38], [-91.65, 57.13], [-91.87, 57.08], [-92.0, 56.77], [-92.28, 56.69], [-92.65, 56.72], [-92.92, 56.88], [-92.96, 57.07], [-92.8, 57.22], [-92.49, 57.3], [-94.0, 57.6], [-101.0, 56.6]]
+    - from: "1795"
+      shape: [[-102.0, 54.6], [-99.17, 53.47], [-98.75, 53.5], [-98.16, 53.75], [-97.74, 53.73], [-97.54, 53.45], [-97.68, 53.29], [-98.4, 53.16], [-98.0, 53.0], [-92.0, 51.4], [-85.0, 50.0], [-80.0, 50.4], [-79.74, 51.12], [-80.1, 51.28], [-80.45, 50.98], [-80.97, 51.06], [-81.09, 51.35], [-80.95, 51.5], [-80.54, 51.58], [-80.59, 51.71], [-81.23, 52.08], [-81.51, 51.94], [-81.98, 52.06], [-81.97, 52.35], [-81.61, 52.47], [-81.91, 52.73], [-81.57, 52.83], [-81.45, 52.64], [-81.07, 52.71], [-80.58, 52.09], [-80.93, 51.94], [-80.46, 51.92], [-80.39, 51.79], [-80.02, 51.82], [-79.92, 51.64], [-79.68, 51.59], [-79.69, 51.09], [-79.0, 52.6], [-82.4, 55.0], [-86.85, 56.11], [-86.59, 55.96], [-86.68, 55.85], [-87.22, 55.95], [-87.74, 55.79], [-87.98, 55.94], [-87.74, 56.2], [-87.92, 56.38], [-91.65, 57.13], [-91.87, 57.08], [-92.0, 56.77], [-92.65, 56.72], [-92.96, 57.07], [-92.49, 57.3], [-94.0, 57.6], [-101.0, 56.6]]
+    - from: "1875-09-20"
+      shape: [[-102.0, 54.6], [-101.01, 54.2], [-99.5, 54.4], [-97.5, 54.4], [-95.5, 54.1], [-94.9, 53.0], [-94.98, 52.2], [-92.0, 51.4], [-85.0, 50.0], [-80.0, 50.4], [-79.74, 51.12], [-80.1, 51.28], [-80.25, 51.04], [-80.45, 50.98], [-80.97, 51.06], [-81.09, 51.35], [-80.95, 51.5], [-80.54, 51.58], [-80.59, 51.71], [-81.23, 52.08], [-81.51, 51.94], [-81.98, 52.06], [-81.97, 52.35], [-81.61, 52.47], [-81.91, 52.73], [-81.57, 52.83], [-81.45, 52.64], [-81.07, 52.71], [-80.76, 52.35], [-80.84, 52.29], [-80.58, 52.09], [-80.93, 51.94], [-80.46, 51.92], [-80.39, 51.79], [-80.02, 51.82], [-79.92, 51.64], [-79.68, 51.59], [-79.69, 51.09], [-79.0, 52.6], [-82.4, 55.0], [-86.85, 56.11], [-86.59, 55.96], [-86.68, 55.85], [-87.22, 55.95], [-87.3, 55.85], [-87.74, 55.79], [-87.98, 55.94], [-87.74, 56.2], [-87.92, 56.38], [-91.65, 57.13], [-91.87, 57.08], [-92.0, 56.77], [-92.28, 56.69], [-92.65, 56.72], [-92.92, 56.88], [-92.96, 57.07], [-92.8, 57.22], [-92.49, 57.3], [-94.0, 57.6], [-101.0, 56.6]]
   until: "1905-07-12"
   color: "#bae4c1"
 
@@ -1073,12 +1230,21 @@
 - id: dene
   name: Dene
   countries: [ca, us]
-  note: Dene (Athabaskan) peoples, among them the Chipewyan, Dogrib, Slavey, Gwich’in, Koyukon and Dena’ina, hunted moose and caribou across the forests of the Mackenzie and Yukon basins. In Canada Treaties 8 (1899) and 11 (1921) ceded their land; in Alaska the Gold Rush brought towns and roads into it.
+  note: Dene (Athabaskan) peoples, among them the Chipewyan, Dogrib, Slavey, Gwich’in, Koyukon and Dena’ina, hunted moose and caribou across the forests of the Mackenzie and Yukon basins. In Canada Treaties 8 (1899) and 11 (1921) ceded their land; in Alaska the Gold Rush brought towns and roads into it. The mark leaves out the Company's posts on Lake Athabasca, the Peace at Fort Vermilion, the Slave and the Mackenzie from 1821, and the land of Treaty 8 from 1899.
   sources:
     - {title: "Handbook of North American Indians, vol. 6: Subarctic (1981)"}
+    - {title: "Treaty 8 (Wikipedia)", url: "https://en.wikipedia.org/wiki/Treaty_8"}
   ranges:
     - from: "1300"
       shape: [[-158.0, 66.4], [-150.0, 67.6], [-141.0, 68.4], [-128.0, 68.4], [-120.0, 67.0], [-110.0, 64.0], [-102.0, 60.0], [-104.0, 57.0], [-112.0, 56.0], [-121.0, 56.8], [-128.0, 58.4], [-136.0, 60.4], [-145.0, 61.6], [-152.0, 60.6], [-156.0, 62.0], [-159.0, 64.0]]
+    - from: "1821-12-06"
+      shape:
+        - [[-159.0, 64.0], [-156.0, 62.0], [-152.0, 60.6], [-145.0, 61.6], [-136.0, 60.4], [-128.0, 58.4], [-121.0, 56.8], [-116.13, 56.37], [-116.13, 58.07], [-116.52, 58.32], [-116.27, 58.58], [-115.79, 58.66], [-115.46, 58.46], [-115.61, 58.2], [-116.09, 58.07], [-116.09, 56.36], [-112.0, 56.0], [-111.56, 56.05], [-111.56, 58.23], [-112.17, 58.71], [-112.09, 58.96], [-111.73, 59.08], [-111.96, 59.82], [-112.58, 59.96], [-113.61, 60.85], [-114.47, 61.05], [-115.71, 60.75], [-116.89, 60.76], [-118.06, 61.05], [-119.42, 60.96], [-120.79, 61.22], [-121.27, 61.59], [-122.42, 61.89], [-123.56, 61.95], [-124.04, 62.44], [-123.83, 63.02], [-124.12, 63.1], [-124.41, 63.6], [-124.95, 63.8], [-125.01, 64.16], [-125.46, 64.36], [-125.61, 64.68], [-126.35, 64.69], [-126.92, 64.98], [-129.38, 65.53], [-129.84, 66.09], [-129.66, 66.37], [-129.86, 66.52], [-130.48, 66.6], [-130.87, 67.1], [-132.31, 67.05], [-132.92, 66.92], [-134.6, 67.39], [-134.42, 67.67], [-133.56, 67.77], [-133.56, 68.4], [-141.0, 68.4], [-150.0, 67.6], [-158.0, 66.4]]
+        - [[-133.48, 67.77], [-133.1, 67.73], [-132.79, 67.54], [-132.11, 67.6], [-131.65, 67.75], [-130.97, 67.76], [-129.7, 67.46], [-129.55, 66.98], [-128.95, 66.88], [-127.86, 66.38], [-127.98, 66.13], [-128.36, 65.99], [-127.06, 65.6], [-126.32, 65.52], [-125.66, 65.2], [-125.04, 65.17], [-124.76, 65.02], [-123.87, 64.17], [-123.31, 63.94], [-123.24, 63.6], [-122.71, 63.23], [-122.47, 62.72], [-122.6, 62.45], [-121.75, 62.33], [-121.06, 62.06], [-120.47, 62.07], [-120.22, 61.99], [-120.12, 61.71], [-119.06, 61.47], [-118.77, 61.53], [-118.55, 61.76], [-118.21, 61.8], [-117.01, 61.53], [-116.64, 61.33], [-116.09, 61.33], [-114.72, 61.68], [-114.29, 61.66], [-112.9, 61.3], [-112.5, 60.72], [-112.06, 60.54], [-111.91, 60.19], [-111.13, 59.95], [-110.99, 59.12], [-110.4, 58.7], [-110.59, 58.47], [-111.04, 58.29], [-111.52, 58.23], [-111.52, 56.06], [-104.0, 57.0], [-102.0, 60.0], [-110.0, 64.0], [-120.0, 67.0], [-128.0, 68.4], [-133.48, 68.4]]
+    - from: "1899-06-21"
+      shape:
+        - [[-159.0, 64.0], [-156.0, 62.0], [-152.0, 60.6], [-145.0, 61.6], [-136.0, 60.4], [-128.0, 58.4], [-124.44, 57.59], [-125.2, 58.6], [-125.5, 60.0], [-117.0, 60.0], [-115.91, 60.77], [-116.3, 60.82], [-116.89, 60.76], [-118.06, 61.05], [-119.68, 60.99], [-120.29, 61.18], [-120.79, 61.22], [-121.14, 61.34], [-121.27, 61.59], [-122.1, 61.74], [-122.42, 61.89], [-122.66, 61.94], [-123.22, 61.87], [-123.56, 61.95], [-123.88, 62.16], [-124.04, 62.44], [-123.75, 62.91], [-123.83, 63.02], [-124.12, 63.1], [-124.41, 63.6], [-124.95, 63.8], [-125.01, 64.16], [-125.46, 64.36], [-125.61, 64.68], [-126.35, 64.69], [-126.74, 64.81], [-126.92, 64.98], [-127.91, 65.15], [-128.2, 65.32], [-129.07, 65.43], [-129.38, 65.53], [-129.84, 66.09], [-129.66, 66.37], [-129.86, 66.52], [-130.48, 66.6], [-130.78, 66.82], [-130.87, 67.1], [-131.26, 67.14], [-132.31, 67.05], [-132.92, 66.92], [-133.39, 66.99], [-134.6, 67.39], [-134.42, 67.67], [-133.56, 67.77], [-133.56, 68.4], [-141.0, 68.4], [-150.0, 67.6], [-158.0, 66.4]]
+        - [[-133.48, 67.77], [-133.1, 67.73], [-132.79, 67.54], [-132.11, 67.6], [-131.65, 67.75], [-130.97, 67.76], [-129.7, 67.46], [-129.69, 67.1], [-129.55, 66.98], [-128.95, 66.88], [-128.43, 66.56], [-128.05, 66.5], [-127.86, 66.38], [-127.98, 66.13], [-128.36, 65.99], [-127.57, 65.82], [-127.06, 65.6], [-126.32, 65.52], [-125.66, 65.2], [-125.04, 65.17], [-124.76, 65.02], [-123.97, 64.38], [-123.87, 64.17], [-123.47, 64.07], [-123.31, 63.94], [-123.24, 63.6], [-122.71, 63.23], [-122.47, 62.72], [-122.6, 62.45], [-121.75, 62.33], [-121.06, 62.06], [-120.47, 62.07], [-120.22, 61.99], [-120.12, 61.71], [-119.24, 61.49], [-118.77, 61.53], [-118.55, 61.76], [-118.21, 61.8], [-117.01, 61.53], [-116.64, 61.33], [-116.09, 61.33], [-114.8, 61.67], [-114.37, 61.68], [-113.74, 61.49], [-113.32, 61.46], [-112.75, 61.15], [-111.0, 61.8], [-109.5, 62.5], [-105.5, 59.1], [-107.27, 56.59], [-104.0, 57.0], [-102.0, 60.0], [-110.0, 64.0], [-120.0, 67.0], [-128.0, 68.4], [-133.48, 68.4]]
   until: "1921-06-27"
   color: "#fdc6d6"
 
