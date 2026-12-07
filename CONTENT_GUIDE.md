@@ -917,13 +917,17 @@ they ever border, keeping curated colours.
   mountains and east 1875), Japan and the ROC; the heat mark leaves the
   plains as the Dutch, the Spanish and the Qing take them, keeps the
   mountains where the county atoms of these polities reach into them, and
-  from 1895 lies over all of Japan's fill (Shimonoseki). Leased territories (Hong Kong in
+  from 1895 stays over the mountains and the east coast under Japan's fill
+  (Shimonoseki). Leased territories (Hong Kong in
   three steps, Macau, Kwantung, Kiautschou, Weihaiwei, Guangzhouwan) have their
   own splits. Siberia is `none` with heat marks for its peoples
   (`peoples/east-asia.yaml`: the Khanty and Mansi, Nenets, Evenks and Evens,
   Sakha, Yukaghirs, Chukchi, Koryaks, Itelmens and Nivkh) and goes to Russia
-  fort by fort (1586–1778), each heat mark giving way as the forts take its
-  land; the Amur and Primorye in 1858 and 1860. The
+  fort by fort (1586–1778), a fort's whole atom counting as held from the
+  fort's date. Each heat mark gives way as the forts take its land, except
+  the Sakha mark, which stays over the Lena country until Russia put down
+  their armed resistance (1642). The Amur and Primorye go to Russia in 1858
+  and 1860. The
   Jurchens are a heat mark too, between Balhae and the Jin (926–1115, over
   the Liao fill of Heilongjiang, where the wild Jurchens were subject in name
   only) and between the Yuan and the Later Jin (1387–1643). Puppet states on the base map: Manchukuo,
