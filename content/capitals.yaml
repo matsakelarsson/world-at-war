@@ -41,9 +41,14 @@
   source: https://en.wikipedia.org/wiki/Kingdom_of_Tlemcen
 
 - polity: abkhazian-kingdom
+  name: Anacopia
+  lonlat: [40.81, 43.09]
+  until: "0786"
+  source: https://en.wikipedia.org/wiki/Kingdom_of_Abkhazia
+- polity: abkhazian-kingdom
   name: Kutaisi
   lonlat: [42.7, 42.27]
-  from: "0800"
+  from: "0786"
   until: "1008"
   source: https://en.wikipedia.org/wiki/Kingdom_of_Abkhazia
 
@@ -68,13 +73,13 @@
 
 - polity: aghlabid-emirate
   name: al-Abbasiyya
-  lonlat: [10.16, 35.64]
-  from: "0800"
+  lonlat: [10.11, 35.65]
+  from: "0800-07-09"
   until: "0876"
   source: https://en.wikipedia.org/wiki/Aghlabids
 - polity: aghlabid-emirate
   name: Raqqada
-  lonlat: [10.06, 35.6]
+  lonlat: [10.04, 35.59]
   from: "0876"
   until: "0909"
   source: https://en.wikipedia.org/wiki/Aghlabids
@@ -695,9 +700,46 @@
   source: https://en.wikipedia.org/wiki/Principality_of_Capua
 
 - polity: carolingian
+  name: Tournai
+  lonlat: [3.39, 50.61]
+  until: "0486"
+  source: https://en.wikipedia.org/wiki/Tournai
+- polity: carolingian
+  from: "0486"
+  until: "0508"
+  role: No permanent capital
+  source: https://en.wikipedia.org/wiki/Clovis_I
+- polity: carolingian
+  name: Paris
+  lonlat: [2.35, 48.86]
+  from: "0508"
+  until: "0511-11-27"
+  source: https://en.wikipedia.org/wiki/Francia
+- polity: carolingian
+  from: "0511-11-27"
+  until: "0613"
+  role: Territorial grouping
+  source: https://en.wikipedia.org/wiki/Merovingian_dynasty
+- polity: carolingian
+  name: Paris
+  lonlat: [2.35, 48.86]
+  from: "0613"
+  until: "0639"
+  source: https://en.wikipedia.org/wiki/Francia
+- polity: carolingian
+  from: "0639"
+  until: "0751"
+  role: Territorial grouping
+  source: https://en.wikipedia.org/wiki/Merovingian_dynasty
+- polity: carolingian
+  from: "0751"
+  until: "0794"
+  role: Itinerant court
+  source: https://en.wikipedia.org/wiki/Carolingian_Empire
+- polity: carolingian
   name: Aachen
   lonlat: [6.084, 50.776]
-  from: "0800"
+  from: "0794"
   until: "0814"
   role: Principal residence
   source: https://en.wikipedia.org/wiki/Palace_of_Aachen
@@ -2041,11 +2083,22 @@
   source: https://github.com/aourednik/historical-basemaps/blob/master/geojson/world_1530.geojson
 
 - polity: khazars
+  name: Balanjar
+  role: Unlocated seat
+  until: "0723"
+  source: https://en.wikipedia.org/wiki/Balanjar
+- polity: khazars
+  name: Samandar
+  role: Unlocated seat
+  from: "0723"
+  until: "0750"
+  source: https://en.wikipedia.org/wiki/Samandar_(city)
+- polity: khazars
   name: Atil
   role: Unlocated seat
-  from: "0800"
+  from: "0750"
   until: "0969"
-  source: https://dergipark.org.tr/en/pub/gttad/article/1600016
+  source: https://en.wikipedia.org/wiki/Atil
 
 - polity: khiva-khanate
   name: Khiva
@@ -2694,17 +2747,15 @@
 - polity: northumbria
   name: Bamburgh
   lonlat: [-1.711, 55.608]
-  from: "0800"
   until: "0954"
   role: Royal seat
-  source: https://en.wikipedia.org/wiki/Kingdom_of_Northumbria
+  source: https://en.wikipedia.org/wiki/Bamburgh_Castle
 - polity: northumbria
   name: York
   lonlat: [-1.08, 53.96]
-  from: "0800"
-  until: "0867"
+  until: "0866-11-01"
   role: Royal seat
-  source: https://en.wikipedia.org/wiki/Kingdom_of_Northumbria
+  source: https://en.wikipedia.org/wiki/York
 
 - polity: norway
   name: Avaldsnes
@@ -3797,13 +3848,6 @@
   role: Territorial grouping
   source: https://github.com/aourednik/historical-basemaps
 
-- polity: tibetan-empire
-  name: Lhasa
-  lonlat: [91.141, 29.646]
-  from: "0618"
-  until: "0842"
-  source: https://www.wikidata.org/wiki/Q2431480#Q2431480-08afc7a6-4d0f-5836-5d67-ceb0f15b1dbf
-
 - polity: timurid-emirates
   name: Samarkand
   lonlat: [66.96, 39.65]
@@ -4366,9 +4410,9 @@
 - polity: kabul-shahis
   name: Kabul
   lonlat: [69.17, 34.53]
-  from: "0800"
+  from: "0665"
   until: "0870"
-  source: https://en.wikipedia.org/wiki/Hindu_Shahis
+  source: https://en.wikipedia.org/wiki/Turk_Shahis
 - polity: kabul-shahis
   name: Udabhandapura
   lonlat: [72.43, 34.05]
@@ -4442,11 +4486,15 @@
   until: "1596"
   source: https://en.wikipedia.org/wiki/Bavand_dynasty
 - polity: gilan
+  until: "1370"
+  role: Territorial grouping
+  source: https://en.wikipedia.org/wiki/Gilan_province
+- polity: gilan
   name: Lahijan
   lonlat: [50.00, 37.21]
-  from: "0800"
+  from: "1370"
   until: "1592"
-  source: https://en.wikipedia.org/wiki/Gilan_province
+  source: https://en.wikipedia.org/wiki/Kar-Kiya_dynasty
 - polity: sufids
   name: Gurganj
   lonlat: [59.15, 42.33]
@@ -4654,7 +4702,7 @@
 - polity: oman
   name: Nizwa
   lonlat: [57.53, 22.93]
-  from: "0800"
+  from: "0793"
   until: "1154"
   source: https://en.wikipedia.org/wiki/Imamate_of_Oman
 - polity: oman
@@ -4890,7 +4938,7 @@
 - polity: pratiharas
   name: Ujjain
   lonlat: [75.78, 23.18]
-  from: "0800"
+  from: "0730"
   until: "0816"
   source: https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty
 - polity: pratiharas
@@ -4901,16 +4949,27 @@
   source: https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty
 
 - polity: rashtrakutas
+  name: Achalapura
+  lonlat: [77.51, 21.26]
+  from: "0753"
+  until: "0814"
+  source: https://en.wikipedia.org/wiki/Rashtrakuta_dynasty
+- polity: rashtrakutas
   name: Manyakheta
   lonlat: [77.16, 17.19]
-  from: "0800"
+  from: "0814"
   until: "0973"
-  source: https://en.wikipedia.org/wiki/Rashtrakuta_dynasty
+  source: https://en.wikipedia.org/wiki/Manyakheta
 
 - polity: palas
-  name: Pataliputra
-  lonlat: [85.14, 25.61]
-  from: "0800"
+  from: "0750"
+  until: "1078"
+  role: No permanent capital
+  source: https://en.wikipedia.org/wiki/Pala_Empire
+- polity: palas
+  name: Ramavati
+  role: Unlocated seat
+  from: "1078"
   until: "1162"
   source: https://en.wikipedia.org/wiki/Pala_Empire
 
@@ -4930,14 +4989,14 @@
 - polity: pallavas
   name: Kanchipuram
   lonlat: [79.7, 12.83]
-  from: "0800"
+  from: "0275"
   until: "0897"
   source: https://en.wikipedia.org/wiki/Pallava_dynasty
 
 - polity: pandyas
   name: Madurai
   lonlat: [78.12, 9.92]
-  from: "0800"
+  from: "0560"
   until: "0910"
   source: https://en.wikipedia.org/wiki/Pandya_dynasty
 - polity: pandyas
@@ -4970,9 +5029,9 @@
 - polity: eastern-chalukyas
   name: Vengi
   lonlat: [81.07, 16.75]
-  from: "0800"
+  from: "0624"
   until: "1070"
-  source: https://en.wikipedia.org/wiki/Eastern_Chalukyas
+  source: https://en.wikipedia.org/wiki/List_of_Chalukya_kings
 
 - polity: western-chalukyas
   name: Manyakheta
@@ -4990,14 +5049,25 @@
 - polity: bhauma-karas
   name: Jajpur
   lonlat: [86.33, 20.85]
-  from: "0800"
+  from: "0736"
   until: "0940"
   source: https://en.wikipedia.org/wiki/Bhauma-Kara_dynasty
 
 - polity: somavamshis
+  name: Sirpur
+  lonlat: [82.18, 21.35]
+  until: "0800"
+  source: https://en.wikipedia.org/wiki/Panduvamshis_of_Dakshina_Kosala
+- polity: somavamshis
   name: Suvarnapura
   lonlat: [83.92, 20.83]
-  from: "0800"
+  from: "0882"
+  until: "0922"
+  source: https://en.wikipedia.org/wiki/Somavamshi_dynasty
+- polity: somavamshis
+  name: Binka
+  lonlat: [83.8, 21.03]
+  from: "0922"
   until: "0940"
   source: https://en.wikipedia.org/wiki/Somavamshi_dynasty
 - polity: somavamshis
@@ -5043,24 +5113,28 @@
   source: https://en.wikipedia.org/wiki/Chudasama_dynasty
 
 - polity: kamarupa
+  name: Pragjyotishpura
+  lonlat: [91.74, 26.18]
+  until: "0655"
+  source: https://en.wikipedia.org/wiki/Varman_dynasty
+- polity: kamarupa
   name: Tezpur
   lonlat: [92.8, 26.63]
-  from: "0800"
-  until: "0900"
+  from: "0655"
+  until: "0920"
   source: https://en.wikipedia.org/wiki/Kamarupa
 - polity: kamarupa
   name: Guwahati
   lonlat: [91.74, 26.18]
-  from: "0900"
+  from: "0920"
   until: "1257"
   source: https://en.wikipedia.org/wiki/Kamarupa
 
 - polity: kashmir
   name: Srinagar
   lonlat: [74.8, 34.08]
-  from: "0800"
   until: "1586"
-  source: https://en.wikipedia.org/wiki/Kashmir_Shahmiri
+  source: https://en.wikipedia.org/wiki/Srinagar
 
 - polity: habbarids
   name: Mansura
@@ -5079,7 +5153,6 @@
 - polity: chahamanas
   name: Shakambhari
   lonlat: [75.19, 26.91]
-  from: "0800"
   until: "1113"
   source: https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari
 - polity: chahamanas
@@ -5096,9 +5169,15 @@
   source: https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari
 
 - polity: tomaras
+  name: Anangpur
+  lonlat: [77.28, 28.47]
+  from: "0736"
+  until: "1052"
+  source: https://en.wikipedia.org/wiki/Tomaras_of_Delhi
+- polity: tomaras
   name: Dhillika
   lonlat: [77.18, 28.52]
-  from: "0800"
+  from: "1052"
   until: "1150"
   source: https://en.wikipedia.org/wiki/Tomaras_of_Delhi
 
@@ -5144,7 +5223,7 @@
 - polity: kalachuris
   name: Tripuri
   lonlat: [79.88, 23.15]
-  from: "0800"
+  from: "0675"
   until: "1230"
   source: https://en.wikipedia.org/wiki/Kalachuris_of_Tripuri
 
@@ -5192,7 +5271,18 @@
 - polity: sinhala
   name: Anuradhapura
   lonlat: [80.4, 8.35]
-  from: "0800"
+  until: "0477"
+  source: https://en.wikipedia.org/wiki/Anuradhapura_kingdom
+- polity: sinhala
+  name: Sigiriya
+  lonlat: [80.76, 7.96]
+  from: "0477"
+  until: "0495"
+  source: https://en.wikipedia.org/wiki/Sigiriya
+- polity: sinhala
+  name: Anuradhapura
+  lonlat: [80.4, 8.35]
+  from: "0495"
   until: "1017"
   source: https://en.wikipedia.org/wiki/Anuradhapura_kingdom
 - polity: sinhala
@@ -5541,17 +5631,23 @@
 
 - polity: tibet
   name: Lhasa
-  lonlat: [91.13, 29.65]
-  from: "0800"
+  lonlat: [91.11, 29.65]
+  from: "0618"
   until: "0842"
   source: https://en.wikipedia.org/wiki/Tibetan_Empire
 
 - polity: nepal-valley
+  name: Managriha
+  role: Unlocated seat
+  from: "0464"
+  until: "0879"
+  source: https://en.wikipedia.org/wiki/Manadeva
+- polity: nepal-valley
   name: Kathmandu
   lonlat: [85.32, 27.7]
-  from: "0800"
+  from: "0949"
   until: "1200"
-  source: https://en.wikipedia.org/wiki/Malla_(Nepal)
+  source: https://en.wikipedia.org/wiki/Gunakamadeva
 - polity: nepal-valley
   name: Bhaktapur
   lonlat: [85.43, 27.67]
@@ -5570,11 +5666,16 @@
   source: https://en.wikipedia.org/wiki/Chaubisi_Rajya
 
 - polity: kumaon
+  name: Joshimath
+  lonlat: [79.57, 30.56]
+  until: "0850"
+  source: https://en.wikipedia.org/wiki/Katyuri_dynasty
+- polity: kumaon
   name: Baijnath
   lonlat: [79.62, 29.91]
-  from: "0800"
+  from: "0850"
   until: "1100"
-  source: https://en.wikipedia.org/wiki/Kumaon_Kingdom
+  source: https://en.wikipedia.org/wiki/Katyuri_dynasty
 - polity: kumaon
   name: Champawat
   lonlat: [80.1, 29.34]
@@ -5602,15 +5703,20 @@
 - polity: mewar
   name: Nagda
   lonlat: [73.71, 24.67]
-  from: "0800"
-  until: "0950"
-  source: https://en.wikipedia.org/wiki/Mewar
+  until: "0948"
+  source: https://en.wikipedia.org/wiki/Guhila_dynasty
+- polity: mewar
+  name: Ahar
+  lonlat: [73.72, 24.59]
+  from: "0948"
+  until: "1213"
+  source: https://en.wikipedia.org/wiki/Kingdom_of_Mewar
 - polity: mewar
   name: Chittorgarh
   lonlat: [74.65, 24.89]
-  from: "0950"
+  from: "1213"
   until: "1568"
-  source: https://en.wikipedia.org/wiki/Mewar
+  source: https://en.wikipedia.org/wiki/Kingdom_of_Mewar
 - polity: mewar
   name: Udaipur
   lonlat: [73.71, 24.58]
@@ -6147,7 +6253,18 @@
 - polity: tang
   name: Chang’an
   lonlat: [108.94, 34.26]
-  from: "0800"
+  until: "0690-10"
+  source: https://en.wikipedia.org/wiki/Tang_dynasty
+- polity: tang
+  name: Luoyang
+  lonlat: [112.45, 34.62]
+  from: "0690-10"
+  until: "0705-03"
+  source: https://en.wikipedia.org/wiki/Wu_Zhou
+- polity: tang
+  name: Chang’an
+  lonlat: [108.94, 34.26]
+  from: "0705-03"
   until: "0904"
   source: https://en.wikipedia.org/wiki/Tang_dynasty
 - polity: tang
@@ -6384,18 +6501,46 @@
   source: https://en.wikipedia.org/wiki/Eastern_Xia
 
 - polity: dali
+  name: Taihe
+  lonlat: [100.2, 25.63]
+  until: "0779"
+  source: https://en.wikipedia.org/wiki/Nanzhao
+- polity: dali
   name: Yangjumie
   lonlat: [100.16, 25.69]
-  from: "0800"
+  from: "0779"
   until: "1253-12-15"
   source: https://en.wikipedia.org/wiki/Nanzhao
 
 - polity: balhae
-  name: Sanggyeong
-  lonlat: [129.1, 43.85]
-  from: "0800"
-  until: "0926-02-20"
+  name: Mount Dongmo
+  lonlat: [128.23, 43.37]
+  until: "0742"
   source: https://en.wikipedia.org/wiki/Balhae
+- polity: balhae
+  name: Junggyeong
+  lonlat: [129.0, 42.54]
+  from: "0742"
+  until: "0756"
+  source: https://en.wikipedia.org/wiki/Balhae
+- polity: balhae
+  name: Sanggyeong
+  lonlat: [129.14, 44.13]
+  from: "0756"
+  until: "0785"
+  source: https://en.wikipedia.org/wiki/Shangjing_Longquanfu
+- polity: balhae
+  name: Donggyeong
+  lonlat: [130.37, 42.86]
+  from: "0785"
+  until: "0793"
+  source: https://en.wikipedia.org/wiki/Hunchun
+- polity: balhae
+  name: Sanggyeong
+  lonlat: [129.14, 44.13]
+  from: "0793"
+  until: "0926-02-20"
+  source: https://en.wikipedia.org/wiki/Shangjing_Longquanfu
 
 - polity: guiyi
   name: Shazhou
@@ -6421,7 +6566,6 @@
 - polity: khotan-kingdom
   name: Khotan
   lonlat: [79.93, 37.11]
-  from: "0800"
   until: "1006"
   source: https://en.wikipedia.org/wiki/Kingdom_of_Khotan
 
@@ -6450,9 +6594,9 @@
 - polity: uyghur-khaganate
   name: Ordu-Baliq
   lonlat: [102.66, 47.43]
-  from: "0800"
+  from: "0744"
   until: "0840"
-  source: https://en.wikipedia.org/wiki/Uyghur_Khaganate
+  source: https://en.wikipedia.org/wiki/Ordu-Baliq
 
 - polity: yenisei-kyrgyz
   role: Territorial grouping
@@ -6865,9 +7009,8 @@
 - polity: silla
   name: Gyeongju
   lonlat: [129.22, 35.84]
-  from: "0800"
   until: "0935-12"
-  source: https://en.wikipedia.org/wiki/Unified_Silla
+  source: https://en.wikipedia.org/wiki/Silla
 
 - polity: later-baekje
   name: Mujinju (Gwangju)
@@ -6948,7 +7091,6 @@
 - polity: tamna
   name: Jeju
   lonlat: [126.53, 33.51]
-  from: "0800"
   until: "1105"
   source: https://en.wikipedia.org/wiki/Tamna
 
@@ -6976,9 +7118,84 @@
   source: https://en.wikipedia.org/wiki/Pyongyang
 
 - polity: japan
+  until: "0645"
+  role: No permanent capital
+  source: https://en.wikipedia.org/wiki/Capital_of_Japan
+- polity: japan
+  name: Naniwa
+  lonlat: [135.52, 34.68]
+  from: "0645"
+  until: "0654"
+  source: https://en.wikipedia.org/wiki/Capital_of_Japan
+- polity: japan
+  name: Asuka
+  lonlat: [135.81, 34.48]
+  from: "0654"
+  until: "0660"
+  source: https://en.wikipedia.org/wiki/Capital_of_Japan
+- polity: japan
+  name: Asakura
+  lonlat: [130.67, 33.42]
+  from: "0660"
+  until: "0661"
+  source: https://en.wikipedia.org/wiki/Capital_of_Japan
+- polity: japan
+  name: Naniwa
+  lonlat: [135.52, 34.68]
+  from: "0661"
+  until: "0667"
+  source: https://en.wikipedia.org/wiki/Capital_of_Japan
+- polity: japan
+  name: Ōtsu
+  lonlat: [135.86, 35.03]
+  from: "0667"
+  until: "0672"
+  source: https://en.wikipedia.org/wiki/%C5%8Cmi_%C5%8Ctsu_Palace
+- polity: japan
+  name: Asuka
+  lonlat: [135.81, 34.48]
+  from: "0672"
+  until: "0694"
+  source: https://en.wikipedia.org/wiki/Asuka-ky%C5%8D
+- polity: japan
+  name: Fujiwara-kyō
+  lonlat: [135.81, 34.5]
+  from: "0694"
+  until: "0710"
+  source: https://en.wikipedia.org/wiki/Fujiwara-ky%C5%8D
+- polity: japan
+  name: Heijō-kyō (Nara)
+  lonlat: [135.79, 34.69]
+  from: "0710"
+  until: "0741-01-06"
+  source: https://en.wikipedia.org/wiki/Heij%C5%8D-ky%C5%8D
+- polity: japan
+  name: Kuni-kyō
+  lonlat: [135.86, 34.77]
+  from: "0741-01-06"
+  until: "0744"
+  source: https://en.wikipedia.org/wiki/Emperor_Sh%C5%8Dmu
+- polity: japan
+  from: "0744"
+  until: "0745"
+  role: Itinerant court
+  source: https://en.wikipedia.org/wiki/Kuni-ky%C5%8D
+- polity: japan
+  name: Heijō-kyō (Nara)
+  lonlat: [135.79, 34.69]
+  from: "0745"
+  until: "0784"
+  source: https://en.wikipedia.org/wiki/Heij%C5%8D-ky%C5%8D
+- polity: japan
+  name: Nagaoka-kyō
+  lonlat: [135.7, 34.94]
+  from: "0784"
+  until: "0794-11-18"
+  source: https://en.wikipedia.org/wiki/Nagaoka-ky%C5%8D
+- polity: japan
   name: Heian-kyō (Kyoto)
   lonlat: [135.76, 35.02]
-  from: "0800"
+  from: "0794-11-18"
   until: "1180-06"
   source: https://en.wikipedia.org/wiki/Heian-ky%C5%8D
 - polity: japan

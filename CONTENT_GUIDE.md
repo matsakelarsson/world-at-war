@@ -1647,6 +1647,13 @@ precision. The start is inclusive and the end exclusive. A record applies only
 while the polity holds mapped territory on the story or explorer date. For a
 city-state too small to have a border atom, supply `point_only: true` and an
 explicit founding date. Use the same coordinates for a shared city or a rename.
+A seat starts and ends on the dates its sources give, not where a border
+source begins (such as the keyframe of 800). When a polity's land starts
+earlier, give it the seats of those years too. For example, Japan has the
+palaces from Naniwa (645) to Nagaoka-kyō, then Heian-kyō from 18 November 794.
+An automatic polity that redirects to a curated one shares its records, so give
+a seat one record under one id. A second record for the same seat shows the
+seat twice.
 
 Give a temporary or concurrent seat a descriptive `role`. Use `Itinerant court`, `No permanent capital`, or `Territorial grouping`
 for a sourced period without a single seat. Omit the name and coordinates
