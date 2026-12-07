@@ -1383,7 +1383,22 @@ they ever border, keeping curated colours.
   `none` and have heat marks (`content/peoples/latin-america.yaml`), among
   them the Chachapoya (about 550–1475), whose towns were never united, and
   the Muisca chiefdoms (about 800–1450) between the Herrera period and the
-  confederation. The cultures of `peoples/americas-ancient.yaml` carry on
+  confederation. A heat mark leaves out each town, mission and held stage
+  from the date of its event, and stays on top of a fill from an agreed line
+  while its people held the land. Where a whole atom is filled though less
+  land was held, the mark still lies on it until the atom is split or the
+  land is held: the Maule south of the river (1500–1550), the Guairá
+  (1557–1632), Corrientes (from 1588), Rio Grande do Sul (from 1801), the
+  Araucanía, Arauco and Los Ríos (1552–1598) and Los Lagos (1558–1598), the
+  land south of the Biobío (1600–1862), the Araucanía south of the Cautín
+  (1881), Xaraguá (1496–1503) and Higüey (1496–1504), Cuba (1511–1514) and
+  the Bahoruco (1519–1533), the eastern slopes of Junín, Pasco, Cusco,
+  Ayacucho and Huancavelica (1500–1890), Darién and eastern Panama,
+  Martinique and Guadeloupe (from 1635), Brokopondo (from 1667), Quiché and
+  Huehuetenango beside the Lacandon forest (1500–1693), and in Mexico
+  Chihuahua (1567–1696), Nueva Galicia, Nayarit, Sinaloa, Chiapas and the
+  silver towns of the Chichimec country. The cultures of
+  `peoples/americas-ancient.yaml` carry on
   past 800 to their sourced ends (Greater Nicoya and Gran Coclé to the
   conquest, the Zenú to 1535, Marajoara and Casarabe to about 1400). Spanish
   and Portuguese rule starts with the conquest or the first lasting town of a
