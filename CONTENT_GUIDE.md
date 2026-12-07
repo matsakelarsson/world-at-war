@@ -792,7 +792,9 @@ they ever border, keeping curated colours.
   (`RU-ORE~north`, `RU-CHE~west`), Temnikov (`RU-MO~temnikov`, 1536) and the
   Hill side of Mari El (`RU-ME~hill`, 1552) are cut apart for Russia's
   dates; the Meadow Mari (`RU-ME!`) follow in 1585, and `RU-TAM!` is the
-  Tsna forest. Three cuts in Siberia (`RU-IRK~north`, `RU-KYA~minusinsk`,
+  Tsna forest. Udmurtia (`RU-UD`) goes with Bulgaria to the Horde and then
+  to Kazan, which ruled the southern Udmurts directly through its Arsk
+  district. Three cuts in Siberia (`RU-IRK~north`, `RU-KYA~minusinsk`,
   `RU-KHA~amur`) follow no survey line and are drawn irregular.
 - **The Baltic, the Slavs of the west and Sápmi.** The West Slavs are drawn
   one by one, from the date a source first names each (the Bohemians 805,
