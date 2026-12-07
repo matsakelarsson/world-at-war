@@ -4,66 +4,157 @@
 
 - id: papuan-peoples
   name: Papuan peoples
-  note: The Papuan peoples of New Guinea, among them the Asmat, the Dani of the Baliem valley, the Marind, the Enga and the peoples of the Sepik and the highlands, lived in villages and clans with no ruler over them, and many had no contact with outsiders until the 1930s. Tidore took tribute on the Raja Ampat islands and the coast of the Bird's Head; the colonial stations on the coasts date from 1884.
+  note: The Papuan peoples of New Guinea east of 141° E, among them the Enga and the peoples of the Sepik and the highlands, lived in villages and clans with no ruler over them, and many had no contact with outsiders until the 1930s. The colonial stations on the coasts date from 1884. The western half has its own mark (Papuans).
   sources:
-    - {title: "Pieter Drooglever, An Act of Free Choice: Decolonisation and the Right to Self-Determination in West Papua (2009)"}
-    - {title: "Leonard Y. Andaya, The World of Maluku: Eastern Indonesia in the Early Modern Period (1993)"}
     - {title: "Stewart Firth, New Guinea under the Germans (1983)"}
   ranges:
     - from: "800"
-      shape: [[131.0, -1.0], [132.0, -0.3], [134.0, -0.6], [135.0, -1.5], [136.5, -2.0], [138.0, -1.6], [141.0, -2.6], [143.5, -3.4], [145.5, -4.5], [146.5, -5.8], [148.0, -6.5], [148.3, -8.0], [149.5, -9.0], [150.5, -10.3], [149.0, -10.4], [147.0, -9.3], [145.0, -7.8], [143.5, -8.5], [142.5, -9.2], [141.0, -9.1], [139.5, -8.2], [138.0, -8.4], [137.5, -6.5], [135.5, -4.5], [134.0, -3.9], [132.8, -4.0], [132.0, -2.8], [131.2, -1.5]]
-    - from: "1963-05-01"
       shape: [[141.0, -2.6], [143.5, -3.4], [145.5, -4.5], [146.5, -5.8], [148.0, -6.5], [148.3, -8.0], [149.5, -9.0], [150.5, -10.3], [149.0, -10.4], [147.0, -9.3], [145.0, -7.8], [143.5, -8.5], [142.5, -9.2], [141.0, -9.1]]
   until: "1975-09-16"
-  countries: [id, pg]
+  countries: [pg]
   color: "#fdcbb5"
+
+- id: papuans
+  name: Papuans
+  note: "The peoples of western New Guinea lived in villages and clans with no ruler over them; Tidore took tribute on the Raja Ampat islands and the coast of the Bird's Head. They enter the written record about 1512, when Portuguese reports from Malacca (Francisco Rodrigues's map, Tomé Pires) speak of an island of Papua and its people, though where they put it is confused; in 1526 Jorge de Meneses, wintering on Biak, named the coast the islands of the Papuas. The peoples within are named one by one only much later (the Asmat, the Dani and the Marind in the 1900s), so the mark covers the whole west under the one name; Thomas Forrest in 1775 describes the island of Myfory, probably Biak, and the inland farmers of the mountains of Arfak, whom he calls Haraforas, his word for hill farmers across the islands. The Netherlands handed the west to the United Nations (UNTEA) on 1 October 1962, and UNTEA handed it to Indonesia on 1 May 1963."
+  sources:
+    - {title: "Armando Cortesão (ed.), The Suma Oriental of Tomé Pires (1944)", url: "https://archive.org/stream/McGillLibrary-136385-182/136385_djvu.txt"}
+    - {title: "New Guinea (Wikipedia)", url: "https://en.wikipedia.org/wiki/New_Guinea"}
+    - {title: "Biak (Wikipedia)", url: "https://en.wikipedia.org/wiki/Biak"}
+    - {title: "Thomas Forrest, A Voyage to New Guinea and the Moluccas (1779)", url: "https://archive.org/download/voyagetonewguine00forr/voyagetonewguine00forr_djvu.txt"}
+    - {title: "Pieter Drooglever, An Act of Free Choice: Decolonisation and the Right to Self-Determination in West Papua (2009)"}
+    - {title: "Leonard Y. Andaya, The World of Maluku: Eastern Indonesia in the Early Modern Period (1993)"}
+  ranges:
+    - from: "c. 1512"
+      shape:
+        - [[131.0, -1.0], [132.0, -0.3], [134.0, -0.6], [135.0, -1.3], [136.0, -1.45], [137.0, -1.6], [138.0, -1.6], [141.0, -2.6], [141.0, -9.1], [139.5, -8.2], [138.0, -8.4], [137.5, -6.5], [135.5, -4.5], [134.0, -3.9], [132.8, -4.0], [132.0, -2.8], [131.2, -1.5]]
+        - [[136.55, -0.95], [136.44, -0.73], [136.14, -0.59], [135.76, -0.59], [135.46, -0.73], [135.35, -0.95], [135.46, -1.17], [135.76, -1.31], [136.14, -1.31], [136.44, -1.17]]
+    - from: "1898" # without the Dutch posts at Manokwari and Fakfak
+      shape:
+        - [[131.2, -1.0], [132.0, -0.5], [133.4, -0.7], [133.7, -1.2], [135.0, -1.3], [136.0, -1.45], [137.0, -1.6], [138.0, -1.6], [141.0, -2.6], [141.0, -9.1], [139.5, -8.2], [138.0, -8.4], [137.5, -6.5], [135.5, -4.5], [133.6, -3.9], [133.4, -3.3], [132.5, -2.4], [131.4, -1.6]]
+        - [[136.55, -0.95], [136.44, -0.73], [136.14, -0.59], [135.76, -0.59], [135.46, -0.73], [135.35, -0.95], [135.46, -1.17], [135.76, -1.31], [136.14, -1.31], [136.44, -1.17]]
+    - from: "1902" # and without the coast atom (Merauke, Hollandia, Biak) the Dutch hold from 1902
+      shape: [[131.2, -1.0], [131.4, -1.6], [132.5, -2.4], [133.4, -3.3], [133.6, -3.9], [135.5, -4.5], [137.5, -6.5], [138.0, -8.4], [139.5, -8.0], [140.0, -7.9], [141.0, -8.0], [141.0, -3.0], [140.84, -2.88], [140.8, -2.89], [140.5, -2.87], [140.4, -2.83], [140.32, -2.75], [140.3, -2.64], [140.31, -2.49], [140.2, -2.4], [138.0, -1.6], [137.0, -1.6], [135.0, -1.3], [133.7, -1.2], [133.4, -0.7], [132.0, -0.5]]
+  until: "1962-10-01"
+  countries: [id]
+  color: "#e8cbf6"
+
+- id: ngaju
+  name: Ngaju (Biaju)
+  note: "The Ngaju lived along the Kahayan, the Kapuas and the western branches of the Barito, in longhouse villages under their own chiefs. They first appear, as the 買哇柔 (Biaju) beside Banjarmasin who take heads at midnight and adorn them with gold, in Zhang Xie's Dong xi yang kao of about 1617; Daniel Beeckman (1714) calls the inland people the Byajos, and Carl Schwaner, travelling in 1843–1847, records their own name, Ngaju. Banjar took tribute on the lower rivers; Dutch rule reached the upper rivers about 1906."
+  sources:
+    - {title: "Zhang Xie, Dong xi yang kao, vol. 4 (Wikisource)", url: "https://zh.wikisource.org/wiki/東西洋考/卷四"}
+    - {title: "Daniel Beeckman, A Voyage to and from the Island of Borneo (1718)", url: "https://archive.org/download/bim_eighteenth-century_a-voyage-to-and-from-the_beeckman-daniel_1718/bim_eighteenth-century_a-voyage-to-and-from-the_beeckman-daniel_1718_djvu.txt"}
+    - {title: "C. A. L. M. Schwaner, Borneo (1853)", url: "https://archive.org/download/india.history.resource.53441/53441_djvu.txt"}
+    - {title: "J. Thomas Lindblad, Between Dayak and Dutch: The Economic History of Southeast Kalimantan, 1880–1942 (1988)"}
+  ranges:
+    - from: "c. 1617"
+      shape: [[113.0, -1.4], [113.15, -1.9], [113.5, -2.3], [113.77, -2.35], [114.0, -2.34], [114.12, -2.38], [114.45, -2.31], [114.51, -2.29], [114.63, -2.15], [114.67, -2.03], [114.54, -1.76], [114.56, -1.53], [114.61, -1.46], [114.57, -1.31], [114.61, -1.08], [114.58, -0.96], [114.64, -0.85], [114.7, -0.81], [114.3, -0.55], [113.8, -0.5], [113.3, -0.6], [113.1, -0.9]]
+  until: "1906"
+  countries: [id]
+  color: "#c7d6ff"
 
 - id: dayak
   name: Dayak
-  note: The Dayak peoples of inner Borneo, among them the Ngaju, the Iban, the Kenyah and the Kayan, lived in longhouse villages along the upper rivers under their own chiefs, and fought one another in headhunting feuds. The sultanates on the coasts took tribute where they could; Dutch rule reached the upper rivers only between the 1890s and about 1906.
+  note: "The peoples of inner Borneo lived in longhouse villages along the upper rivers under their own chiefs, and fought one another in headhunting feuds. The name Dayak first appears in J. C. M. Radermacher's description of Borneo (1780), for the natives of the interior; J. Hunt (1812) calls those around Pontianak and Sambas Dayers. Most of the peoples of the Kapuas and the Mahakam are named one by one only in the 1800s. The sultanates on the coasts took tribute where they could; Dutch rule reached the upper rivers only between the 1890s and about 1906."
   sources:
+    - {title: "J. C. M. Radermacher, on Borneo, in Verhandelingen van het Bataviaasch Genootschap, vol. 2 (1780)", url: "https://archive.org/download/verhandelingenva21780bata/verhandelingenva21780bata_djvu.txt"}
+    - {title: "Henry Keppel, The Expedition to Borneo of H.M.S. Dido (1846), with J. Hunt's Sketch of Borneo (1812)", url: "https://archive.org/download/expeditiontoborn00kepp_0/expeditiontoborn00kepp_0_djvu.txt"}
     - {title: "Victor T. King, The Peoples of Borneo (1993)"}
-    - {title: "J. Thomas Lindblad, Between Dayak and Dutch: The Economic History of Southeast Kalimantan, 1880–1942 (1988)"}
   ranges:
-    - from: "800"
-      shape: [[110.5, 0.5], [111.5, 0.3], [112.5, 1.2], [113.5, 1.5], [114.5, 2.8], [115.5, 3.6], [116.3, 3.2], [116.6, 2.0], [116.5, 0.8], [116.0, -0.5], [115.5, -1.3], [114.6, -1.6], [113.5, -1.8], [112.0, -1.6], [111.0, -1.0], [110.4, -0.2]]
+    - from: "1780"
+      shape:
+        - [[110.6, -0.6], [111.0, -0.9], [111.5, -0.95], [112.1, -0.8], [112.4, -0.4], [112.6, 0.0], [113.1, 0.4], [113.3, 0.9], [113.0, 1.1], [112.5, 1.1], [111.9, 1.0], [111.5, 0.65], [111.75, 0.45], [111.78, 0.34], [111.8, 0.31], [111.85, 0.05], [111.5, -0.2], [110.9, -0.4]]
+        - [[113.9, 0.2], [114.2, -0.3], [114.6, -0.5], [115.0, -0.3], [115.1, 0.1], [115.36, 0.4], [115.56, 0.46], [115.67, 0.43], [115.7, 0.39], [115.7, 0.9], [115.3, 1.1], [114.8, 1.15], [114.3, 1.15], [113.9, 0.9]]
+    - from: "1853" # without the Ot Danum
+      shape:
+        - [[110.6, -0.6], [111.0, -0.9], [111.5, -0.95], [112.1, -0.8], [112.4, -0.4], [112.6, 0.0], [112.85, 0.2], [113.0, 0.5], [113.17, 0.59], [113.3, 0.9], [113.0, 1.1], [112.5, 1.1], [111.9, 1.0], [111.5, 0.65], [111.75, 0.45], [111.78, 0.34], [111.8, 0.31], [111.85, 0.05], [111.5, -0.2], [110.9, -0.4]]
+        - [[113.9, 0.7], [114.0, 0.7], [114.5, 0.5], [114.7, 0.0], [114.4, -0.25], [114.14, -0.2], [114.2, -0.3], [114.6, -0.5], [115.0, -0.3], [115.1, 0.1], [115.36, 0.4], [115.56, 0.46], [115.67, 0.43], [115.7, 0.39], [115.7, 0.9], [115.3, 1.1], [114.8, 1.15], [114.3, 1.15], [113.9, 0.9]]
   until: "1906"
-  countries: [id, my]
+  countries: [id]
   color: "#fdcbb5"
 
-- id: kadazan-murut
-  name: Kadazan-Dusun and Murut
-  note: The Kadazan-Dusun farmed the valleys and plains of North Borneo and the Murut the hills of the south-west, in villages under their headmen, while Brunei and Sulu held the coasts. The British North Borneo Company extended its rule inland after 1881 and put down the Murut rising at Rundum in 1915.
+- id: ot-danum
+  name: Ot Danum
+  note: "The Ot Danum lived on the upper Kahayan and the upper Kapuas Murung, above the Ngaju, and were feared for their war raids. Carl Schwaner, who travelled there in 1843–1847, is the first to name them, in his Borneo (1853). Dutch rule reached the upper rivers about 1906."
   sources:
+    - {title: "C. A. L. M. Schwaner, Borneo (1853)", url: "https://archive.org/download/india.history.resource.53441/53441_djvu.txt"}
+    - {title: "Victor T. King, The Peoples of Borneo (1993)"}
+  ranges:
+    - from: "1853"
+      shape: [[112.9, -0.25], [113.4, -0.2], [113.9, -0.15], [114.4, -0.25], [114.7, 0.0], [114.5, 0.5], [114.0, 0.7], [113.4, 0.7], [113.0, 0.5], [112.8, 0.1]]
+  until: "1906"
+  countries: [id]
+  color: "#a5e6e5"
+
+- id: kenyah
+  name: Kenyah
+  note: "The Kenyah lived on the Apo Kayan plateau, at the headwaters of the Kayan and the Mahakam, in longhouse villages under their aristocratic chiefs, and from there moved down into the Baram and the Rajang. Charles Brooke is the first to name them, in his journal of 16 June 1863, during his expedition against the Kayan, printed in Ten Years in Sarawak (1866): a tribe above the Kayan country, between the Kutai and Rajang streams. Dutch posts reached the Apo Kayan about 1906."
+  sources:
+    - {title: "Charles Brooke, Ten Years in Sarawak, vol. 2 (1866)", url: "https://archive.org/download/tenyearsinsarawa02broo/tenyearsinsarawa02broo_djvu.txt"}
+    - {title: "Victor T. King, The Peoples of Borneo (1993)"}
+  ranges:
+    - from: "1863-06-16"
+      shape: [[114.54, 1.5], [114.8, 1.3], [115.3, 1.2], [115.8, 1.5], [116.0, 2.0], [115.8, 2.5], [115.4, 2.8], [115.06, 2.8], [115.06, 2.61], [115.16, 2.59], [115.13, 2.48], [114.95, 2.36], [114.92, 2.3], [114.78, 2.25], [114.75, 2.14], [114.85, 2.02], [114.83, 1.9], [114.67, 1.82], [114.67, 1.69]]
+  until: "1906"
+  countries: [id]
+  color: "#c5e2b7"
+
+- id: kadazan-dusun
+  name: Kadazan-Dusun
+  note: "The Kadazan-Dusun farmed the valleys and plains of North Borneo around Kinabalu, in villages under their headmen, while Brunei and Sulu held the coasts. Alexander Dalrymple, writing in April 1763, is the first to name them, as the Idaan, the gentiles who were the most numerous people of the north of Borneo; the name Dusun appears in the 1820s and Kadazan with the Catholic missions of the 1880s. The British North Borneo Company extended its rule inland after 1881, and its capture of Mat Salleh's fort at Tambunan, in the Dusun heartland, on 31 January 1900 brought the interior under its rule."
+  sources:
+    - {title: "Alexander Dalrymple, Essay towards an Account of Sooloo (1763), in Oriental Repertory, vol. 1 (1793)", url: "https://archive.org/download/orientalrepertor01dalr/orientalrepertor01dalr_djvu.txt"}
+    - {title: "Kadazan-Dusun (Wikipedia)", url: "https://en.wikipedia.org/wiki/Kadazan-Dusun"}
+    - {title: "Mat Salleh Rebellion (Wikipedia)", url: "https://en.wikipedia.org/wiki/Mat_Salleh_Rebellion"}
     - {title: "Ian Black, A Gambling Style of Government: The Establishment of the Chartered Company's Rule in Sabah, 1878–1915 (1983)"}
   ranges:
-    - from: "800"
-      shape: [[115.6, 4.8], [115.9, 5.55], [116.2, 6.3], [116.8, 6.1], [117.4, 5.6], [117.7, 5.0], [117.2, 4.4], [116.75, 4.35], [116.3, 4.3], [115.7, 4.3]]
-  until: "1915"
+    - from: "1763-04"
+      shape: [[116.2, 5.45], [116.52, 6.07], [116.55, 6.2], [116.65, 6.38], [116.95, 6.25], [117.3, 5.95], [117.5, 5.55], [117.3, 5.3], [116.9, 5.3], [116.55, 5.35], [116.3, 5.3]]
+  until: "1900-01-31"
   countries: [my]
   color: "#aae1f8"
 
+- id: murut
+  name: Murut
+  note: "The Murut lived in the hills of the south-west of North Borneo and the hinterland of Brunei, in longhouse villages under their headmen. Thomas Forrest is the first to name them, in the journal of his Voyage (1779): at Dory in New Guinea in January 1775 he likens its bachelors' houses to those of the Idaan or Moroots on Borneo, and at Brunei in 1776 he tells of the Maroots, the inland people whom the Bruneians kept from trading with the Chinese; J. Hunt (1812) calls the people of the interior of Borneo Proper Moruts. The British North Borneo Company put down the Murut rising at Rundum in 1915."
+  sources:
+    - {title: "Henry Keppel, The Expedition to Borneo of H.M.S. Dido (1846), with J. Hunt's Sketch of Borneo (1812)", url: "https://archive.org/download/expeditiontoborn00kepp_0/expeditiontoborn00kepp_0_djvu.txt"}
+    - {title: "Thomas Forrest, A Voyage to New Guinea and the Moluccas (1779)", url: "https://archive.org/download/voyagetonewguine00forr/voyagetonewguine00forr_djvu.txt"}
+    - {title: "Ian Black, A Gambling Style of Government: The Establishment of the Chartered Company's Rule in Sabah, 1878–1915 (1983)"}
+  ranges:
+    - from: "1775-01"
+      shape: [[115.78, 4.4], [115.84, 4.9], [115.97, 5.15], [116.3, 5.1], [116.75, 5.05], [117.1, 4.85], [117.2, 4.5], [116.8, 4.35], [116.3, 4.3], [115.9, 4.3]]
+    - from: "1906" # without the Kalimantan side, Dutch from about 1906
+      shape: [[115.78, 4.4], [115.86, 4.33], [115.88, 4.35], [115.97, 4.3], [116.05, 4.3], [116.12, 4.38], [116.31, 4.38], [116.38, 4.31], [116.8, 4.35], [117.2, 4.5], [117.1, 4.85], [116.75, 5.05], [115.97, 5.15], [115.84, 4.9]]
+  until: "1915"
+  countries: [my, id]
+  color: "#fdc6d6"
+
 - id: batak
   name: Batak
-  note: The Batak of the highlands round Lake Toba, the Karo, Simalungun, Pakpak, Toba and Angkola, lived in villages under their own chiefs, and the Toba honoured the priest-kings of the Sisingamangaraja line. The Dutch took Silindung in 1878 and Toba in 1883; the death of Sisingamangaraja XII in 1907 ended the resistance.
+  note: The Batak of the highlands round Lake Toba, the Karo, Simalungun, Pakpak, Toba and Angkola, lived in villages under their own chiefs, and the Toba honoured the priest-kings of the Sisingamangaraja line. The first secure record of them is Niccolò de' Conti's, who was in Sumatra about 1421 and told Poggio Bracciolini, writing about 1444, of a part of the island called Batech whose people ate human flesh; the Pa-t'a that Zhao Rugua lists among Srivijaya's dependencies in 1225 may be the same name. The Dutch took Silindung in 1878 and Toba in 1883; the death of Sisingamangaraja XII in 1907 ended the resistance.
   sources:
+    - {title: "R. H. Major (ed.), India in the Fifteenth Century (1857), with Poggio's account of Conti", url: "https://archive.org/download/indiainfifteenth00majorich/indiainfifteenth00majorich_djvu.txt"}
+    - {title: "Batak (Wikipedia)", url: "https://en.wikipedia.org/wiki/Batak"}
     - {title: "Lance Castles, The Political Life of a Sumatran Residency: Tapanuli 1915–1940 (1972)"}
   ranges:
-    - from: "800"
-      shape: [[97.9, 3.3], [98.5, 3.35], [99.1, 3.0], [99.4, 2.5], [99.3, 1.9], [99.1, 1.5], [98.9, 1.3], [98.4, 1.6], [98.2, 2.0], [97.9, 2.6]]
+    - from: "c. 1444"
+      shape: [[97.9, 3.06], [97.92, 2.91], [98.06, 2.81], [98.07, 2.68], [98.03, 2.58], [98.13, 2.33], [98.1, 2.19], [98.4, 1.6], [98.82, 1.35], [98.79, 1.42], [98.9, 1.33], [99.1, 1.5], [99.15, 1.69], [99.3, 1.9], [99.4, 2.5], [99.17, 2.88], [98.86, 3.14], [98.61, 3.29], [98.38, 3.34], [97.93, 3.3], [97.9, 3.28], [97.9, 3.2], [97.94, 3.14]]
   until: "1907-06-17"
   countries: [id]
   color: "#fdcbb5"
 
 - id: toraja
   name: Toraja
-  note: The Toraja, Pamona and other peoples of the highlands of central Sulawesi lived in hill villages under their own nobles and elders. Luwu and the Bugis kingdoms of the south traded with them and raided them for slaves; Dutch columns occupied the highlands in 1905 and 1906.
+  note: "The Toraja peoples of the highlands of central Sulawesi, among them the Pamona (Bare'e) of Poso and the peoples of Lore and Kulawi, lived in hill villages under their own nobles and elders. Thomas Stamford Raffles's History of Java (1817) is the first to name them: the Turajas, the aborigines of the island, who hold the centre and body of Celebes to the north; the Dutch fixed the name Toraja in 1909. The Sa'dan Toraja further south lived in the highlands Luwu claimed and are drawn under its fill. Luwu and the Bugis kingdoms traded with the highlanders and raided them for slaves; Dutch columns occupied central Sulawesi in 1905."
   sources:
-    - {title: "Terance W. Bigalke, Tana Toraja: A Social History of an Indonesian People (2005)"}
+    - {title: "Thomas Stamford Raffles, The History of Java, vol. 2 (1817)", url: "https://archive.org/download/b22012382_0002/b22012382_0002_djvu.txt"}
+    - {title: "Toraja (Wikipedia)", url: "https://en.wikipedia.org/wiki/Toraja"}
   ranges:
-    - from: "800"
-      shape: [[119.6, -3.2], [120.3, -3.3], [120.8, -2.6], [121.2, -1.8], [121.5, -1.2], [121.0, -0.6], [120.3, -0.8], [119.8, -1.5], [119.7, -1.95], [119.6, -2.4]]
-  until: "1906"
+    - from: "1817"
+      shape: [[119.45, -1.4], [119.7, -1.8], [119.89, -1.95], [120.05, -1.86], [120.29, -1.9], [120.45, -1.87], [120.66, -2.13], [121.0, -2.0], [121.4, -1.7], [121.6, -1.2], [121.2, -0.8], [120.6, -0.6], [120.0, -0.7], [119.5, -1.0]]
+  until: "1905"
   countries: [id]
   color: "#fdcbb5"
 
@@ -111,27 +202,57 @@
 
 - id: igorot
   name: Igorot
-  note: The peoples of the Cordillera of northern Luzon, among them the Ibaloi, Kankanaey, Ifugao, Bontoc and Kalinga, built rice terraces and lived in villages under their elders, with no ruler over them. Spanish expeditions came for their gold from the 1570s, but Spain set up military districts in the mountains only in 1859, and American rule reached most of them after 1900.
+  note: The peoples of the Cordillera of northern Luzon, among them the Ibaloi, Kankanaey, Ifugao, Bontoc and Kalinga, built rice terraces and lived in villages under their elders, with no ruler over them. Spanish expeditions came for the Cordillera's gold from the 1570s; the first record of the Igorot by name comes from Pedro Sid's expedition to Ituy in November 1591, which heard of gold mines "close to the Ygolotes". Spain set up military districts in the mountains only in 1859, and American rule reached most of them after 1900.
   sources:
+    - {title: "Juan Manuel de la Vega, account of the expeditions to Ituy (1609), in E. H. Blair and J. A. Robertson, The Philippine Islands, 1493–1898, vol. 14 (1904)", url: "https://www.gutenberg.org/cache/epub/15445/pg15445.txt"}
+    - {title: "Igorot resistance to Spanish colonization (Wikipedia)", url: "https://en.wikipedia.org/wiki/Igorot_resistance_to_Spanish_colonization"}
     - {title: "William Henry Scott, The Discovery of the Igorots: Spanish Contacts with the Pagans of Northern Luzon (1974)"}
   ranges:
-    - from: "800"
-      shape: [[120.5, 16.2], [121.0, 15.9], [121.6, 16.2], [121.65, 16.6], [121.7, 17.0], [121.6, 17.8], [121.3, 18.4], [120.9, 18.3], [120.9, 17.5], [120.6, 16.9]]
+    - from: "1591-11-16"
+      shape: [[120.51, 16.29], [120.53, 16.23], [120.76, 16.2], [120.89, 16.1], [121.09, 16.12], [121.16, 16.07], [121.35, 16.2], [121.39, 16.7], [121.34, 16.76], [121.39, 16.79], [121.4, 17.0], [121.52, 17.62], [121.32, 17.84], [121.46, 18.09], [121.3, 18.4], [120.96, 18.32], [120.97, 18.19], [120.94, 17.97], [121.03, 17.84], [121.08, 17.84], [121.13, 17.68], [121.12, 17.58], [121.0, 17.46], [120.91, 17.25], [120.78, 17.07], [120.77, 16.92], [120.64, 16.86], [120.59, 16.65], [120.56, 16.59]]
   until: "1859"
   countries: [ph]
   color: "#fdcbb5"
 
-- id: lumad
-  name: Lumad
-  note: The upland peoples of Mindanao, among them the Manobo, the Bukidnon, the Bagobo and the Mandaya, farmed the hills of the interior under their own datus, trading with and sometimes paying tribute to the sultanates of the coasts. Spain founded Davao in 1848 and sent missions into Bukidnon in the following decades.
+- id: subanen
+  name: Subanen
+  note: "The Subanen farmed the hills of the Zamboanga peninsula under their own headmen. A Jesuit report on the Mindanao missions, made in 1654 for the colonial government, is the first to name them: the people of the Subanos, in the district of Iligan and Dapitan, one of the most numerous in the island and heathen, not Muslims like the Mindanaos; Miguel Solana's report of 30 June 1655 says the villages of the Dapitan residence are inhabited by Subanos. Spain rebuilt its fort at Zamboanga in 1718 and from it claimed the peninsula."
   sources:
+    - {title: "The Mindanao Missions (1654) and Miguel Solana, Jesuit missions in 1655, in E. H. Blair and J. A. Robertson, The Philippine Islands, 1493–1898, vol. 36 (1906)", url: "https://www.gutenberg.org/cache/epub/30350/pg30350.txt"}
     - {title: "Oona Paredes, A Mountain of Difference: The Lumad in Early Colonial Mindanao (2013)"}
   ranges:
-    - from: "800"
-      shape: [[124.6, 8.6], [125.0, 8.55], [125.4, 8.5], [125.5, 8.15], [125.6, 7.8], [125.55, 7.4], [125.5, 7.0], [125.0, 6.8], [124.7, 7.4], [124.65, 8.0]]
+    - from: "1654"
+      shape: [[122.1, 7.75], [122.35, 8.15], [122.7, 8.3], [123.05, 8.25], [123.4, 8.05], [123.55, 7.8], [123.45, 7.55], [123.1, 7.45], [122.75, 7.4], [122.4, 7.45], [122.15, 7.55]]
+  until: "1718"
+  countries: [ph]
+  color: "#aae1f8"
+
+- id: manobo
+  name: Manobo
+  note: "The Manobo farmed the uplands of the Pulangi, the upper Agusan and the hills north of the Davao gulf under their own datus, trading with and sometimes paying tribute to the sultanates of the coasts. Francisco Combés's Historia de Mindanao y Joló (1667) is the first to name them: in the realm of Maguindanao the hill peoples are called Manobos. Spain founded Davao in 1848 and sent missions into Bukidnon in the following decades."
+  sources:
+    - {title: "Francisco Combés, Historia de Mindanao y Joló (1667), in E. H. Blair and J. A. Robertson, The Philippine Islands, 1493–1898, vol. 40 (1906)", url: "https://www.gutenberg.org/cache/epub/30253/pg30253.txt"}
+    - {title: "Oona Paredes, A Mountain of Difference: The Lumad in Early Colonial Mindanao (2013)"}
+  ranges:
+    - from: "1667"
+      shape: [[124.65, 8.15], [124.75, 7.85], [125.0, 7.6], [125.16, 7.52], [125.23, 7.59], [125.27, 7.58], [125.25, 7.47], [125.6, 7.25], [125.9, 7.4], [125.85, 7.75], [125.6, 8.0], [125.38, 8.0], [125.32, 8.21], [125.31, 8.38], [125.1, 8.5], [124.81, 8.46], [124.78, 8.4], [124.69, 8.41]]
   until: "1848"
   countries: [ph]
   color: "#fdcbb5"
+
+- id: mandaya
+  name: Mandaya
+  note: "The Mandaya lived in the mountains of the Pacific coast of eastern Mindanao, behind Caraga and Cateel, under their own chiefs. Juan Francisco de San Antonio's Crónicas (Manila, 1738) is the first to name them, as the Tagabaloyes, who he says take their name from mountains they call Baloy in the interior of Caraga, and who paid Spain a yearly due in abacá cloth for protection from the Moros; Nabayra takes the Tagabaloyes for the Mandaya, while Blair and Robertson took them for the Tagabili. Their leaders met the alcalde mayor of Tandag at Cateel in 1797. Spain founded Davao in 1848."
+  sources:
+    - {title: "Juan Francisco de San Antonio, Native peoples and their customs (Crónicas, 1738), in E. H. Blair and J. A. Robertson, The Philippine Islands, 1493–1898, vol. 40 (1906)", url: "https://www.gutenberg.org/cache/epub/30253/pg30253.txt"}
+    - {title: "Emmanuel S. Nabayra, Cosmology of the Mandaya, Aghamtao (2014)", url: "https://pssc.org.ph/wp-content/pssc-archives/Aghamtao/2014/2-Nabayra.pdf"}
+    - {title: "Oona Paredes, A Mountain of Difference: The Lumad in Early Colonial Mindanao (2013)"}
+  ranges:
+    - from: "1738"
+      shape: [[125.97, 7.7], [126.0, 7.3], [126.1, 7.0], [126.3, 6.9], [126.45, 7.1], [126.55, 7.5], [126.5, 7.9], [126.41, 8.03], [126.38, 7.9], [126.29, 8.0], [125.97, 8.0]]
+  until: "1848"
+  countries: [ph]
+  color: "#aae1f8"
 
 - id: tai
   name: Tai
@@ -164,12 +285,18 @@
 
 - id: kachin
   name: Kachin
-  note: The Kachin (Jinghpaw) and related peoples lived in the hills of northern Burma under their duwa chiefs, some ruled as small chiefdoms and some by village councils, around the Shan valleys of Mogaung and Bhamo. Britain annexed Upper Burma in 1886 and brought the Kachin hills under its rule in the 1890s.
+  note: "The Kachin (Jinghpaw) and related peoples lived in the hills of northern Burma under their duwa chiefs, some ruled as small chiefdoms and some by village councils, around the Shan valleys of Mogaung and Bhamo. When they reached these hills is debated. Chinese scholars see their forebears in the Xunchuan whom Nanzhao subdued west of Yongchang in 762; most Western scholars hold that they came south of about 28° N only in the last few centuries and spread west and south from the late 1700s, while Chinese sources mention Kachin in Yunnan from the 1300s or 1400s. The mark starts at the first dated written record: the Ming chief's office of Cha-shan (27 May 1410), between the Nmai river and Lushui in the east of the hills, which some scholars take for a Jinghpaw polity; it takes in the west from 1824, when the Kachin of the Hukawng fought in the First Anglo-Burmese War, the first dated record of them there. Britain annexed Upper Burma in 1886 and brought the Kachin hills under its rule in the 1890s."
   sources:
+    - {title: "Geoff Wade, Southeast Asia in the Ming Shi-lu: Cha-shan chief's office", url: "https://epress.nus.edu.sg/msl/place/cha-shan-chiefs-office"}
+    - {title: "Kachin people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Kachin_people"}
+    - {title: "F. K. Lehman, Kachin, in Encyclopedia of World Cultures (Encyclopedia.com)", url: "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/kachin"}
+    - {title: "Nanzhao Dehua stele (766) (Wikisource)", url: "https://zh.wikisource.org/wiki/南詔德化碑"}
     - {title: "Edmund Leach, Political Systems of Highland Burma (1954)"}
   ranges:
-    - from: "800"
-      shape: [[96.0, 25.8], [97.0, 26.0], [97.7, 25.6], [98.15, 26.05], [98.6, 26.5], [98.7, 27.5], [97.8, 28.3], [97.0, 27.6], [96.2, 27.2], [95.6, 26.6]]
+    - from: "1410-05-27"
+      shape: [[97.55, 26.5], [97.6, 26.0], [98.0, 25.85], [98.3, 26.1], [98.6, 26.5], [98.7, 27.0], [98.65, 27.5], [98.4, 27.65], [98.38, 27.56], [98.29, 27.54], [98.23, 27.67], [97.9, 27.5], [97.7, 27.0]]
+    - from: "1824"
+      shape: [[96.01, 26.39], [96.16, 26.14], [96.16, 26.03], [96.08, 25.89], [96.11, 25.82], [97.0, 26.0], [97.43, 25.78], [97.61, 25.73], [97.71, 25.61], [98.6, 26.5], [98.69, 27.51], [98.57, 27.62], [98.4, 27.68], [98.38, 27.56], [98.29, 27.54], [98.2, 27.73], [98.18, 27.9], [98.11, 27.97], [98.11, 28.02], [97.8, 28.3], [97.0, 27.6], [96.35, 27.28], [96.51, 27.29], [96.59, 27.35], [96.76, 27.34], [96.86, 27.17], [97.06, 27.09], [96.95, 26.99], [96.76, 26.99], [96.45, 26.94], [96.34, 26.96], [96.2, 26.77], [96.07, 26.69], [96.13, 26.58], [96.13, 26.47]]
   until: "1895"
   countries: [mm]
   color: "#e8d6a7"
@@ -187,14 +314,43 @@
   countries: [mm]
   color: "#e8cbf6"
 
-- id: central-highlands-peoples
-  name: Jarai, Ede and Bahnar
-  note: The Jarai, Ede (Rhade), Bahnar, Sedang, Mnong and other peoples of the Central Highlands of Vietnam lived in longhouse villages under their elders, trading with and paying occasional tribute to the Vietnamese, the Lao and Cambodia. France took the highlands in the Siamese cession of 1893 but governed them only from posts until the 1930s.
+- id: jarai
+  name: Jarai
+  note: "The Jarai lived on the plateau of Pleiku and in the valleys of the Ayun and the Ba under their village elders, and honoured two priest-kings, the King of Fire and the King of Water, whom the Vietnamese called the kings of Hỏa Xá and Thủy Xá. Lê Quý Đôn's Phủ biên tạp lục (1776) tells of their tribute to the Nguyễn lords, the earliest written record of them found. The Đại Nam thực lục, compiled by the Nguyễn court in the 1800s, dates one such tribute to 1751 and records their envoys at the court of Gia Long in 1803; later Vietnamese works trace their ties with the Lê court back to the 1400s. The name Jarai appears in the reports of French missionaries from the 1840s. France took the highlands in the Siamese cession of 1893 but governed them only from posts until the 1930s."
   sources:
+    - {title: "Nguyễn Văn Thưởng, Quan hệ của triều Nguyễn với Thủy Xá và Hỏa Xá, Khoa học xã hội Việt Nam 9 (2017)", url: "https://vjol.info.vn/khxhvn/article/download/32452/27573"}
+    - {title: "Thủy Xá and Hỏa Xá (Wikipedia)", url: "https://en.wikipedia.org/wiki/Th%E1%BB%A7y_X%C3%A1_and_H%E1%BB%8Fa_X%C3%A1"}
+    - {title: "Thủy Xá – Hỏa Xá (Vietnamese Wikipedia)", url: "https://vi.wikipedia.org/wiki/Th%E1%BB%A7y_X%C3%A1_%E2%80%93_H%E1%BB%8Fa_X%C3%A1"}
     - {title: "Oscar Salemink, The Ethnography of Vietnam's Central Highlanders: A Historical Contextualization, 1850–1990 (2003)"}
   ranges:
-    - from: "800"
-      shape: [[107.4, 15.2], [108.3, 14.8], [108.45, 14.15], [108.6, 13.5], [108.5, 12.3], [108.0, 11.6], [107.2, 11.8], [107.4, 12.6], [107.4, 13.6], [107.6, 14.4]]
+    - from: "1776"
+      shape: [[107.44, 13.78], [107.6, 13.54], [107.61, 13.4], [107.52, 13.15], [107.6, 13.05], [108.35, 12.95], [108.6, 13.2], [108.55, 13.65], [108.25, 13.85], [107.9, 13.95], [107.5, 13.95]]
   until: "1935"
   countries: [vn]
   color: "#fdcbb5"
+
+- id: ede
+  name: Ede (Rhade)
+  note: "The Ede (Rhade) lived on the Đắk Lắk plateau around Buôn Ma Thuột in longhouse villages under their elders. Bishop Étienne Cuénot of Quy Nhơn described them briefly, with the Cham and the Jarai, in 1841, the earliest record of them found. France took the highlands in the Siamese cession of 1893 but governed them only from posts until the 1930s."
+  sources:
+    - {title: "Montagnard (Vietnam) (Wikipedia)", url: "https://en.wikipedia.org/wiki/Montagnard_(Vietnam)"}
+    - {title: "Oscar Salemink, The Ethnography of Vietnam's Central Highlanders: A Historical Contextualization, 1850–1990 (2003)"}
+  ranges:
+    - from: "1841"
+      shape: [[107.52, 12.37], [107.7, 12.15], [108.0, 12.05], [108.4, 12.1], [108.65, 12.35], [108.6, 12.7], [108.35, 12.85], [107.6, 12.95], [107.53, 12.77], [107.56, 12.47]]
+  until: "1935"
+  countries: [vn]
+  color: "#aae1f8"
+
+- id: bahnar
+  name: Bahnar
+  note: "The Bahnar lived on the plateau of Kon Tum and around An Khê in villages under their elders. French missionaries, guided by the Vietnamese deacon Dô, reached the country of the Bahnar in 1849 and founded the first Christian village of the highlands at Kon Kơxâm on the Bla in 1850. France took the highlands in the Siamese cession of 1893 but governed them only from posts until the 1930s."
+  sources:
+    - {title: "Les Missions catholiques françaises dans le pays des Moïs, À travers le monde 39 (26 September 1896)", url: "https://malraux.org/wp-content/uploads/2019/07/119jg_atraverslemonde_missionscath_26091896-1.pdf"}
+    - {title: "Oscar Salemink, The Ethnography of Vietnam's Central Highlanders: A Historical Contextualization, 1850–1990 (2003)"}
+  ranges:
+    - from: "1849"
+      shape: [[107.7, 14.95], [108.1, 14.9], [108.4, 14.65], [108.6, 14.35], [108.65, 14.1], [108.3, 14.05], [108.0, 14.1], [107.7, 14.15], [107.55, 14.4], [107.6, 14.7]]
+  until: "1935"
+  countries: [vn]
+  color: "#c5e2b7"

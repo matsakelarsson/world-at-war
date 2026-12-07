@@ -433,7 +433,10 @@ in one go.
   Panchala, Harsha's empire, Gauda, Kalinga, the Western Satraps, the
   Maitrakas and Sindh); the Cholas, Cheras and Somavamshis get earlier names
   before 800. Kerala, the Maldives, Manipur, Saurashtra and upper Punjab
-  change owner at 800, where no source names the 800 owner earlier.*
+  now have no owner until a record shows a ruler: the Pratiharas in
+  Saurashtra about 810, the Chera Perumals about 844, the Maldives' queen in
+  851 (Sulayman), the Shahis in Lahore about 999 and Manipur's Kiyamba in
+  1467.*
 - [x] Wave 21: China, Korea, Japan and the steppe. *Done: 127 wars (11
   tier A, 59 B, 57 C; 204 steps), from Wu Ding's campaigns to the Tang–Tibetan
   war of 786, with the Zhou conquest of the Shang, the Wu–Yue wars,
@@ -452,12 +455,12 @@ in one go.
   curated ones (the Zhou, Han, Nanyue, Minyue, Jin, Northern Wei, Sui,
   Nanzhao, Goguryeo, Baekje, the Rouran and the Tibetan Empire); Silla,
   Balhae, Japan, the Tang and Volga Bulgaria get earlier names before 800,
-  and ten events in southeast-asia.yaml hand the Red River delta from each
-  Chinese dynasty to the next.
-  Liaodong, Liaoxi, Rehe and the Khitan lands of Inner Mongolia, the
-  Kimek–Kipchak lands of northern Kazakhstan and western Siberia, and the
-  Oghuz lands from the Syr Darya to Mangyshlak change owner at 800, where no source names
-  the 800 owner earlier.*
+  and ten events (now in southeast-asia-before-800.yaml) hand the Red River
+  delta from each Chinese dynasty to the next. Liaodong has no owner until
+  Balhae takes it (about 820); Liaoxi, Rehe and the Khitan lands of Inner
+  Mongolia keep the Khitan and Kumo Xi heat marks until Abaoji becomes khagan
+  (907); the Kimeks are a heat mark from 821 and a khaganate from about 880,
+  and the Oghuz a heat mark from the Syr Darya to Mangyshlak.*
 - [x] Wave 22: Africa. *Done: 31 wars (1 tier A, 8 B, 22 C; 25 steps), from
   the Early Dynastic raids into Nubia to the Makurian invasion of Egypt
   (c. 748), with the New Kingdom conquest of Kush as a story; a curated range

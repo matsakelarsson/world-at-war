@@ -961,7 +961,9 @@ they ever border, keeping curated colours.
   kingdom of Lower Burma, again 1740–1757), `prome` (1482–1542), `toungoo`
   (1510–1752), `konbaung` (1752), `shan-states` (in Kachin State only the
   valleys of Mogaung and Bhamo, `MM-11~valley`, with heat marks for the
-  Kachin and, from about 1400, the Chin in the hills) and `karenni`; `arakan`
+  Kachin in the hills, from the Ming chief's office of Cha-shan (1410) in
+  the east and the Hukawng (1824) in the west, and for the Chin from about
+  1400) and `karenni`; `arakan`
   until 1785. British Burma comes in three steps (1826, 1852, 1886) as
   `british-india`, then `british-burma` (1937) and `myanmar` (1948).
   Thailand: `dvaravati`, `haripunchai`, `lavo`, `sukhothai`, `lan-na`
@@ -976,8 +978,9 @@ they ever border, keeping curated colours.
   1677), `nguyen` (the Nguyễn lords from about 1600, the empire from 1802),
   `tay-son` (1773–1802) and `champa`, which loses land in 1069, 1306, 1402,
   1471, 1611, 1653 and 1832; the Mekong delta passes from Cambodia in
-  1698–1757; the Central Highlands are `none` until the French claim of 1893, with a
-  heat mark for their peoples until 1935.
+  1698–1757; the Central Highlands are `none` until the French claim of 1893,
+  with heat marks until 1935 for the Jarai (from the Phủ biên tạp lục of
+  1776, as the Fire and Water Kings), the Ede (1841) and the Bahnar (1849).
   `french-indochina` is Cochinchina (1862, 1867), the Lao left bank (1893),
   Tonkin (1897) and the Highlands, and Annam as well once the Nguyễn monarchy
   ends in 1945 (the Viet Minh zones are areas). `south-vietnam` (the State of
@@ -1005,8 +1008,18 @@ they ever border, keeping curated colours.
   `none` until 1907. Western New Guinea is `none` but for the Dutch posts
   (`ID-PB~coast` 1898, `ID-PA~coast` 1902) until UNTEA and Indonesia take
   the whole of it (1962–1963); 141° E is a dashed colonial line
-  (`treaty-lines/southeast-asia.yaml`). The Dayak, Batak, Toraja, Papuans,
-  Kadazan-Dusun and Murut have heat marks (`peoples/southeast-asia.yaml`).
+  (`treaty-lines/southeast-asia.yaml`). The heat marks of the islands
+  (`peoples/southeast-asia.yaml`) start at the first record that names each
+  people, dated by when it was written where the text gives a date: the
+  Batak about 1444 (Conti), the Papuans of western New Guinea about 1512
+  (over the west outside the Dutch posts until UNTEA, 1962), the Ngaju
+  (Biaju) about 1617, the Kadazan-Dusun 1763 (Dalrymple's Idaan; until
+  Tambunan, 1900), the Murut 1775 (Forrest), the upper Kapuas and upper
+  Mahakam as the Dayak 1780 (without the Ot Danum's land from 1853), the
+  Toraja of central Sulawesi 1817 (Raffles), the Ot Danum 1853 and the
+  Kenyah 1863 (Charles Brooke). Other land in inner Borneo has no mark.
+  `MY-12~west`, Brunei's west coast of North Borneo, reaches inland only to
+  the crest of the Crocker Range, so Tambunan and Keningau lie in `MY-12!`.
   The VOC and the Dutch East Indies (`dutch-east-indies`)
   take the islands piece by piece from 1605 to 1911, with British Java in
   1811–1816; `indonesia` from 1949-12-27, `netherlands-new-guinea` and
@@ -1017,7 +1030,9 @@ they ever border, keeping curated colours.
   until a sultanate or Spain takes them, with heat marks for the Tagalogs
   (from the Laguna Copperplate Inscription of 900 until Spanish Manila,
   1571), the Visayans (from Magellan's arrival in 1521 until 1574), the
-  Igorot and the Lumad; `barangay-polities` is a war side only. Then
+  Igorot (1591), the Subanen (1654), the Manobo (1667) and the Mandaya
+  (1738, as the Tagabaloyes); the other upland peoples of Mindanao have no
+  mark. `barangay-polities` is a war side only. Then
   `sulu` (until 1904), `maguindanao` (until 1861),
   `lanao` (until 1895), `spanish-east-indies` (1565–1899), the United States
   and `philippines` (1946). Remainders: `MM-02!` is Pegu and Tharrawaddy,
