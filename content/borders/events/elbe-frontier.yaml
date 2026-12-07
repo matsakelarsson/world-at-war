@@ -22,9 +22,9 @@
 #   land of the Saxons, `DE-SH~holstein~wagria` the land of the Wagri east of
 #   the line, which with Polabia (`DE-SH!`, Lauenburg and Lübeck) stays Slav
 #   until 1143. `DE-SH!` also holds Fehmarn and the north coast of Wagria, and two
-#   pieces north of the Eider left over by the earlier splits (western
+#   parts north of the Eider left over by the earlier splits (western
 #   Eiderstedt, the eastern Dänischer Wohld), which follow it. The same file
-#   splits off `DE-SN~pr1815~olaus`, the Upper Lusatian piece of the Prussian
+#   splits off `DE-SN~pr1815~olaus`, the Upper Lusatian part of the Prussian
 #   part of Saxony, which goes with Lusatia in 963, and `DE-MV~pomN~gutzkow`,
 #   Gützkow, Loitz and Demmin, the part of the atom of Rügen and Stralsund
 #   south of the Ryck and east of the Trebel, which was Pomeranian.
@@ -34,11 +34,10 @@
 #   (843, france-low-countries.yaml), the empire of Otto I (962,
 #   german-lands.yaml) and the Danish rule north of the Elbe (1201–1227) and on
 #   Rügen (from 1168, denmark.yaml, without Gützkow).
-#   Lower Lusatia east of the Neisse (`PL-LB~sax`) goes with the event of 963
-#   until keyframe 1000; Upper Lusatia east of the Neisse (`PL-DS~sax`) does
-#   not, since the Silesians mark still covers it. From 1000 the Sorbian
-#   lands, and from 1240 the rest, follow the drafted keyframes,
-#   german-lands.yaml and Sweden at War's map again.
+#   Lusatia east of the Neisse (`PL-LB~sax`, `PL-DS~sax`) goes with the event
+#   of 963 until keyframe 1000. From 1000 the Sorbian lands, and from 1240 the
+#   rest, follow the drafted keyframes, german-lands.yaml and Sweden at War's
+#   map again.
 # - Brandenburg (`DE-BB!`) is not in a curated range: the drafts leave it
 #   without an owner, german-lands.yaml has the bishopric of 948 and the rising
 #   of 983, and the event of 1157 here gives it to the Empire before keyframe
@@ -70,6 +69,6 @@
   owners:
     east-francia: [DE-SN!, DE-SN~pr1815!, DE-TH~sax, DE-ST~sax]
 - date: "963"
-  note: "The margrave Gero subdues Lusatia, which Widukind says was brought to the last degree of servitude; by this year Upper and Lower Lusatia are provinces of his march, which reaches the Bober. Lower Lusatia east of the Neisse, to the Bober, is drawn with it."
+  note: "The margrave Gero subdues Lusatia, which Widukind says was brought to the last degree of servitude; by this year Upper and Lower Lusatia are provinces of his march, which reaches the Bober. Lower Lusatia east of the Neisse, to the Bober, and Upper Lusatia, to the Queis, are drawn with it."
   owners:
-    hre: [DE-SN~olaus, DE-SN~pr1815~olaus, DE-BB~sax, PL-LB~sax]
+    hre: [DE-SN~olaus, DE-SN~pr1815~olaus, DE-BB~sax, PL-LB~sax, PL-DS~sax]

@@ -656,8 +656,8 @@ they ever border, keeping curated colours.
   845–1157), the Rani (955–1168; Rügen has no mark before) and the Sorbs
   (about 631–963); before 789 one Polabian Slavs mark covers the unnamed
   north. The Sorbian lands are East Frankish from 929; from 963 Lower
-  Lusatia, east to the Bober, and Upper Lusatia, to the Neisse, are in the
-  Empire. Farther Pomerania is Pomeranian from 1121, Hither Pomerania with
+  Lusatia, east to the Bober, and Upper Lusatia, east to the Queis, are in
+  the Empire. Farther Pomerania is Pomeranian from 1121, Hither Pomerania with
   Gützkow and Demmin (`DE-MV~pomN~gutzkow`, south of the Ryck) from about
   1128, and both are in the Empire from 1181 (`pomerania.yaml`); Wagria and
   Polabia (`DE-SH~holstein~wagria`, `DE-SH!`) pass to the Empire in 1143,
