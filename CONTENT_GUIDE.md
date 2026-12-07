@@ -760,10 +760,11 @@ they ever border, keeping curated colours.
   first names each (the Volhynians about 845; the Slovenes of Lake Ilmen, the
   Krivichs, Polans, Severians and Vyatichi 859; the White Croats 907; the
   Dregovichs about 950) until Rus' took its land (862–993), the Veps, the
-  Merya and Muroma (to 988), the Mari and Mordvins (to 1552, giving way to
-  Volga Bulgaria and to the Rus' towns of Ryazan, Nizhny Novgorod and
-  Vyatka), the Komi (about 1113–1472) and the Bashkirs (about 850–1557);
-  on the steppe the Pechenegs
+  Merya and Muroma (to 988), the Mari and Mordvins (to 1585, giving way to
+  Volga Bulgaria, to the Rus' towns of Ryazan, Nizhny Novgorod and Vyatka,
+  to Russia's Temnikov (1536) and to the Mordvin lands and the Hill side of
+  the Volga with Kazan in 1552), the Komi (about 1113–1472) and the Bashkirs
+  (about 850–1557); on the steppe the Pechenegs
   (on the Syr Darya from about 750, between the Ural and the Volga from about
   780, from the Don to the Danube 895–1061) and the Cumans and Kipchaks
   (1050–1239), and the Oghuz (about 780–1242, from the Syr Darya to the
@@ -771,9 +772,20 @@ they ever border, keeping curated colours.
   (830–895) and Volga Bulgaria are states. Kievan Rus' grows from Novgorod
   (862) and Kiev (882) to the Vyatichi (965), Rostov and Murom (988) and
   Volhynia (993); Polotsk has its own princes from 1001, and the
-  principalities of the break-up start in 1132. Three cuts in Siberia
-  (`RU-IRK~north`, `RU-KYA~minusinsk`, `RU-KHA~amur`) follow no survey line
-  and are drawn irregular.
+  principalities of the break-up start in 1132. The Golden Horde and the
+  khanates after it hold the steppe and their towns, not the forest and the
+  hills whose peoples only paid them tribute (`held-land/europe.yaml`,
+  `99m-europe.geojson`): the steppe of southern Tambov and Penza
+  (`RU-TAM~steppe`, `RU-PNZ~steppe`, the Wild Field from 1502 until Tambov,
+  1636, and Penza, 1663), the Horde town of Mokhshi (`RU-PNZ~mokhshi`, 1242
+  to about 1377), and the Nogai steppe south of the Bashkir hills of
+  Orenburg (`RU-ORE!`) and east of those of Chelyabinsk (`RU-CHE!`, without
+  a ruler from 1632 until Chelyabinsk, 1736). The Bashkir hills
+  (`RU-ORE~north`, `RU-CHE~west`), Temnikov (`RU-MO~temnikov`, 1536) and the
+  Hill side of Mari El (`RU-ME~hill`, 1552) are cut apart for Russia's
+  dates; the Meadow Mari (`RU-ME!`) follow in 1585, and `RU-TAM!` is the
+  Tsna forest. Three cuts in Siberia (`RU-IRK~north`, `RU-KYA~minusinsk`,
+  `RU-KHA~amur`) follow no survey line and are drawn irregular.
 - **The Baltic, the Slavs of the west and Sápmi.** The West Slavs are drawn
   one by one, from the date a source first names each (the Bohemians 805,
   the Moravians 822, Pribina's Slavs of Nitra about 827, and from the
@@ -965,10 +977,12 @@ they ever border, keeping curated colours.
   (`peoples/east-asia.yaml`: the Khanty and Mansi, Nenets, Evenks and Evens,
   Sakha, Yukaghirs, Chukchi, Koryaks, Itelmens and Nivkh) and goes to Russia
   fort by fort (1586–1778), a fort's whole atom counting as held from the
-  fort's date. Each heat mark gives way as the forts take its land, except
-  the Sakha mark, which stays over the Lena country until Russia put down
-  their armed resistance (1642). The Amur and Primorye go to Russia in 1858
-  and 1860. The
+  fort's date, except Yakutia (`held-land/east-asia.yaml`): Russia holds the
+  Lena valley from the Lena fort (`RU-SA~lena`, 1632), the Sakha country
+  once it put down their rising (`RU-SA~sakha`, 1642), and the rest with the
+  forts of the Yana, the Indigirka and the Kolyma (about 1650). Each heat
+  mark gives way as the forts take its land. The Amur and Primorye go to
+  Russia in 1858 and 1860. The
   Jurchens are a heat mark too, between Balhae and the Jin (926–1115, over
   the Liao fill of Heilongjiang, where the wild Jurchens were subject in name
   only) and between the Yuan and the Later Jin (1387–1643). Puppet states on the base map: Manchukuo,
@@ -977,7 +991,8 @@ they ever border, keeping curated colours.
   Gannan, `CN-NM!` central Inner Mongolia, `CN-LN!` Liaodong, `CN-JS!` and
   `CN-AH!` the land south of the Yangtze, `CN-FJ!` north-western Fujian,
   `CN-SC!` the Sichuan basin, `CN-XJ!` the northern Tarim, `CN-XZ!` Ü-Tsang,
-  `CN-QH!` Qinghai without Xining, `RU-KHA!` the Okhotsk coast.
+  `CN-QH!` Qinghai without Xining, `RU-KHA!` the Okhotsk coast, `RU-SA!`
+  Yakutia without the Lena valley and the Sakha country.
 - **Korea and Japan** (`korea-japan.yaml`). Korea: `silla`, Later Baekje
   and Taebong (892–936), `goryeo`, `joseon` (the Korean Empire from 1897),
   `tamna` (Jeju, until 1105), with Balhae, the Jurchens, the Jin, Eastern Xia
