@@ -1337,8 +1337,8 @@ they ever border, keeping curated colours.
   heat mark leaves out a colony's held land from the date the colony holds
   it, and the land of these cessions from the date of the treaty: Fort
   Stanwix (1768), Phelps and Gorham (1788), Fort Clark (1808), St. Mary's
-  (1818), the Caddo treaty (1835; the mark ends a year later, when they
-  were to have left the United States), the Dakota, Ojibwe, Pawnee,
+  (1818), the Caddo treaty (1835; a year later the mark leaves the
+  United States, which they had promised to leave), the Dakota, Ojibwe, Pawnee,
   Chickasaw and Ute cessions, and Treaties 5 and 8. Over a fill from an agreed line it stays on top while
   the people held the land. Where a colony's fill is larger than the land it
   held, the mark still lies on it until the atom is split or the mark ends:
