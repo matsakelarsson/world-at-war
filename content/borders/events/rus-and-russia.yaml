@@ -70,7 +70,7 @@
 - date: "1132-04-15"
   note: Mstislav the Great dies, and Kievan Rus' breaks up into rival principalities under branches of the Rurikid dynasty; Novgorod becomes a republic in 1136.
   owners:
-    novgorod: [RU-NGR, RU-LEN, RU-SPE, RU-KR, RU-ARK, RU-PSK]
+    novgorod: [RU-NGR, RU-LEN, RU-SPE, RU-KR!, RU-KR~fi1938, RU-KR~kex, RU-KR~ingria, RU-ARK, RU-PSK]
     russia: [RU-VLA, RU-IVA, RU-YAR, RU-KOS, RU-VLG, RU-MOS, RU-MOW, RU-TVE]
     chernigov: [UA-74, RU-BRY, RU-ORL, RU-KLU, RU-KRS, BY-HO, UA-59]
     ryazan: [RU-RYA, RU-LIP, RU-TUL]
@@ -155,7 +155,7 @@
 - date: "1478-01-15"
   note: Ivan III annexes the Novgorod Republic and its northern lands.
   owners:
-    russia: [RU-KR~kex, RU-KR~ingria, RU-LEN~kex, RU-LEN~ingria, RU-SPE~kex, RU-NGR, RU-LEN!, RU-SPE!, RU-KR!, RU-KR~fi1938, RU-ARK, RU-MUR, RU-NEN]
+    russia: [RU-KR~kex, RU-KR~ingria, RU-LEN~kex, RU-LEN~ingria, RU-SPE~kex, RU-NGR, RU-LEN!, RU-SPE!, RU-KR!, RU-KR~fi1938, RU-KR~lop, RU-ARK, RU-MUR~ter, RU-NEN]
 - date: "1485-09-12"
   note: Ivan III takes Tver.
   owners:
@@ -222,6 +222,29 @@
   note: Verkhoturye is founded on the road across the Urals into Siberia.
   owners:
     russia: [RU-SVE]
+
+# ---- Novgorod and Russia in Sápmi. Northern Karelia and the Kola Peninsula
+# were the land of the Sámi (the Lop' of the Russian sources). Novgorod and
+# then Moscow took tribute from them, as Norway and Sweden did, but held only
+# the land of their settlers and forts: the Karelian lakes, the White Sea
+# villages and Kola. The Kola inland and Pechenga stay `none` under the Sámi
+# heat mark until the border of 1826 (sapmi.yaml).
+- date: "c. 1400"
+  note: About 1400. The Karelians, under Novgorod since 1278, have spread north through the 14th century into the lakes and forests of the Lop', the Sámi of northern Karelia, and reached the White Sea; the Lop' pogosts, the Karelian parishes there, take shape under Ivan III in the 1480s and 1490s, and by the middle of the 16th century only a few dozen Sámi families are left, in the northern pogosts.
+  owners:
+    novgorod: [RU-KR~lop]
+- date: "1466"
+  note: Umba and Varzuga, Pomor villages of Novgorod on the White Sea coast of the Kola Peninsula, appear in the records as permanent settlements for the first time. Novgorod holds the Tersky coast; the Sámi inland only pay it tribute.
+  owners:
+    novgorod: [RU-MUR~ter]
+- date: "1517"
+  note: Kandalaksha, at the head of its gulf on the White Sea, is first named in the records; in 1526 a church is built there and the first Sámi of the place are baptised.
+  owners:
+    russia: [RU-MUR~kandalaksha]
+- date: "1583"
+  note: After Frederick II of Denmark-Norway has demanded the Kola Peninsula, Russia sends a voevoda to Kola, a fishing village first on record in 1565, and begins a fort there. Russia holds Kola and its fjord; the Sámi inland keep their siidas, taxed by Russia and, in the west, by Denmark-Norway too.
+  owners:
+    russia: [RU-MUR~kola]
 
 # ---- The seventeenth and eighteenth centuries
 - date: "1632"

@@ -515,6 +515,7 @@ they ever border, keeping curated colours.
   | 1815–today | Sweden, Norway, Denmark | `denmark.yaml` |
   | 800–900 | Scania, Halland, Bohuslän and Viken (Østfold, Oslo, Vestfold) | `east-of-the-sound.yaml` (Viken's petty kingdoms from about 700 are in `danube-north-before-800.yaml`) |
   | 800–1240 | Blekinge and Bornholm | `east-of-the-sound.yaml` (Blekinge in the kingdom of the Svear from about 890 is in `sweden.yaml`) |
+  | 800–1240 | The Sámi mountains from Trøndelag and Jämtland to Troms (`~fjell`) and Finnish North Karelia (`FI-13`) | none: no polity held them (`curated.yaml` says why; the mountains also in `sapmi.yaml`) |
   | 800–today | Iceland, the Faroes, Greenland, Svalbard, Jan Mayen | `denmark.yaml` |
   | 1815–1945 | Schleswig-Holstein | `denmark.yaml` |
   | 1772–today | Poland, Lithuania, Latvia, Estonia, Belarus, Kaliningrad, right-bank Ukraine | `poland-lithuania.yaml` |
@@ -792,16 +793,30 @@ they ever border, keeping curated colours.
   took part of it first (the Danish and German conquest of Estonia,
   1219–1224), the heat mark gives way there. The Sámi have a
   heat mark until the Treaty of Strömstad (1751), and in the east until
-  Sør-Varanger was divided (1826); it gives way to the Swedish coasts (from
-  1240), the Finnish lake lands (1293, 1323), the Kemi and Tornio valleys
-  (1521) and the Lapp marks and inner Finnmark once Sweden holds them
-  (1606). The Swedish and Norwegian coasts follow the
-  Sweden at War border states, but the inland Lapp marks (`SE-BD~lappmark`,
-  `SE-AC~lappmark`, `FI-10~lappmark`) and inner Finnmark (`NO-20~vidda`) stay
-  `none` until Karl IX's churches and markets (1606); inner Finnmark is
-  Swedish until 1751, and Sør-Varanger (`NO-20~varanger`), shared by Norway
-  and Russia, is `none` until 1826 (`events/sapmi.yaml`,
-  `held-land/europe.yaml`, `99m-europe.geojson`).
+  Sør-Varanger was divided (1826). Taxing them is not counted as holding
+  their land, since two or three crowns taxed the same siidas and no line
+  divided the inland: a crown holds only where its settlers, forts,
+  churches and courts were, or where a treaty left it the only crown to tax
+  them. So the outer coast of Finnmark (`NO-20~coast`) is Norway's from
+  Vardø (1306), the Bothnian coast Sweden's from Umeå and Bygdeå (1314,
+  `SE-AC!`) and Piteå and Luleå (about 1330, `SE-BD!`), and the fjords of
+  Finnmark (`NO-20!`) Denmark-Norway's from Knäred (1613); the mountains
+  from Trøndelag and Jämtland to Troms (`~fjell`) are `none` until
+  Strömstad. The Lapp marks (`SE-BD~lappmark`, `SE-AC~lappmark`,
+  `FI-10~lappmark`) and inner Finnmark (`NO-20~vidda`) stay `none` until
+  Karl IX's churches and markets (1606); inner Finnmark is Swedish until
+  1751, and Sør-Varanger (`NO-20~varanger`), shared by Norway and Russia,
+  is `none` until 1826. In the east the Lop' land, which the Karelians
+  settled (`RU-KR~lop`), is Novgorod's from about 1400, the White Sea coast
+  (`RU-MUR~ter`) from 1466, Kandalaksha from 1517 and Kola from 1583; the
+  Kola inland is `none` until 1826 (`events/sapmi.yaml`,
+  `events/rus-and-russia.yaml`, `held-land/europe.yaml`,
+  `99m-europe.geojson`). The heat mark follows the land no polity held,
+  with a range at each of these dates; only in the southern mountains
+  (Røros, Femunden, Idre, Härjedalen and western Jämtland), where no source
+  dates the edge of the farms, does it lie on the fills of the polities that
+  held the valleys (the Norse petty kingdoms, Norway, Denmark,
+  Denmark-Norway and Sweden), until Strömstad.
 - **The Caucasus.** Abbasid Arminiya in 800, with Kakheti (about 786) and
   Hereti (about 787) on their own, then the emirates of Tbilisi
   (833), Shirvan (861) and Derbent (869), Bagratid Armenia (885) with Tashir
