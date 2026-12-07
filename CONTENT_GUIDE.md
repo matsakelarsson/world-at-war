@@ -503,9 +503,12 @@ they ever border, keeping curated colours.
   | Range | Atoms | Events in |
   | --- | --- | --- |
   | 800–1240 | Uppland, Södermanland, Västmanland, Närke, Västergötland, Dalsland, Östergötland, Småland, Öland and Gotland | `sweden.yaml` (the kingdom of the Svear from about 750 is in `danube-north-before-800.yaml`) |
-  | 800–1240 | Holstein (with Wagria, `DE-SH~holstein~wagria`), Lauenburg and Lübeck, Hamburg, Mecklenburg-Western Pomerania, the land around Brüssow and Gartz (`DE-BB~pomAll`) | `elbe-frontier.yaml` (also `france-low-countries.yaml` for 843, `german-lands.yaml` for 962, `denmark.yaml` for Rügen and 1201–1227) |
+  | 800–1240 | Holstein (with Wagria, `DE-SH~holstein~wagria`), Lauenburg and Lübeck, Hamburg, Mecklenburg-Western Pomerania (with Gützkow, `DE-MV~pomN~gutzkow`), the land around Brüssow and Gartz (`DE-BB~pomAll`) | `elbe-frontier.yaml`, `pomerania.yaml` (also `france-low-countries.yaml` for 843, `german-lands.yaml` for 962, `denmark.yaml` for Rügen and 1201–1227) |
   | 800–1000 | Saxony with Upper Lusatia, and the Saxon parts of Saxony-Anhalt, Thuringia and Brandenburg (with Lower Lusatia) | `elbe-frontier.yaml` (also `german-lands.yaml` for 962) |
+  | 1121–1240 | Farther Pomerania (West Pomerania and the land of Słupsk) | `pomerania.yaml` |
+  | 800–1240 | East Frisia | `east-frisia.yaml` (785 in `danube-north-before-800.yaml`) |
   | 800–900 | Lower Austria, Vienna, Burgenland and Styria | the owners of `danube-north-before-800.yaml` run on; `france-low-countries.yaml` for 843 |
+  | 900–1240 | Burgenland | `german-lands.yaml` for 907; `eastern-march.yaml` explains it |
   | 1240–1815 | Sweden at War's map (Nordic, Baltic, Polish and Russian lands; in Germany only Swedish Pomerania, Bremen-Verden and Schleswig-Holstein) | `sweden-at-war.yaml`, `sapmi.yaml` |
   | 1240–today | Germany, Austria, the Czech lands, Switzerland, Liechtenstein, South Tyrol and Trentino (from 1815 also Swedish Pomerania and Bremen-Verden) | `german-lands.yaml` |
   | 800–1100 | The Czech lands: Bohemia, Moravia and Czech Silesia | `czech-lands.yaml` (907 in `german-lands.yaml`) |
@@ -576,7 +579,8 @@ they ever border, keeping curated colours.
   events (1031, 1069, 1147) that correct the drafts until the next keyframe. `german-lands.yaml` also
   opens with a few events before 1240 (907, 948, 962, 976, 983) that correct
   the drafts until the next keyframe (in the Czech lands, curated from 800
-  to 1100, the 907 event holds until the next event), and
+  to 1100, and in the Burgenland, curated from 900 to 1240, the 907 event
+  holds until the next event), and
   `france-low-countries.yaml` does the same before 1066 (Verdun 843, Brittany
   851, the kingdoms of Burgundy 879/888, Ribemont 880, Lotharingia in the
   Empire 962, Burgundy in the Empire 1033); where Verdun and the events of 962
@@ -640,18 +644,28 @@ they ever border, keeping curated colours.
 - **The Franks and the Elbe.** The Frankish Kingdom is `carolingian` from
   Clovis on, named Frankish Kingdom until the imperial coronation
   (800-12-25), so its fill runs on across 800; at Verdun (843) West and East
-  Francia split off, and Lothair's middle kingdom stays `carolingian`. In 800
-  the Franks hold Saxony to the Elbe and
-  Thuringia to the Saale, and Nordalbingia (`DE-SH~holstein!`) from about
-  810. Beyond, the land is `none`, with heat marks for the peoples the
-  sources name: the Obotrites (789–1167), the Wilzi (789–983) and the Lutici
-  (983–1167), the Hevelli (about 850–1157), the Rani (955–1168) and the
-  Sorbs (about 631–963); before 789 one Polabian Slavs mark covers the
-  unnamed north. The Sorbian lands are East Frankish from 929, and Lusatia
-  is in the Empire from 963; Hither Pomerania is Pomeranian from about 1128 (in the Empire from 1181); Wagria and Polabia
-  (`DE-SH~holstein~wagria`, `DE-SH!`) pass to the Empire in 1143, Brandenburg
-  in 1157 and Mecklenburg in 1167. The splits are in
-  `splits/99n-saxon-frontier.geojson`.
+  Francia split off, and Lothair's middle kingdom stays `carolingian`. Of
+  the Frisian lands only East Frisia is drawn East Frankish from Meerssen
+  (870-08-08), where Louis the German took most of Frisia; the rest follows
+  at Ribemont (880).
+  In 800 the Franks hold Saxony to the Elbe and Thuringia to the Saale, and
+  Nordalbingia (`DE-SH~holstein!`) from about 810. Beyond, the land is
+  `none`, with heat marks for the peoples the sources name, cut back to the
+  land no state held: the Obotrites (789–1167), the Wilzi (789–983, to the
+  Havel and the Spree) and the Lutici (983–1167), the Hevelli (about
+  845–1157), the Rani (955–1168; Rügen has no mark before) and the Sorbs
+  (about 631–963); before 789 one Polabian Slavs mark covers the unnamed
+  north. The Sorbian lands are East Frankish from 929; from 963 Lower
+  Lusatia, east to the Bober, and Upper Lusatia, to the Neisse, are in the
+  Empire. Farther Pomerania is Pomeranian from 1121, Hither Pomerania with
+  Gützkow and Demmin (`DE-MV~pomN~gutzkow`, south of the Ryck) from about
+  1128, and both are in the Empire from 1181 (`pomerania.yaml`); Wagria and
+  Polabia (`DE-SH~holstein~wagria`, `DE-SH!`) pass to the Empire in 1143,
+  Brandenburg in 1157 (with the Uckermark, which was Pomeranian from about
+  1170 to 1250) and Mecklenburg in 1167. The splits are in
+  `splits/99n-saxon-frontier.geojson`. In the south-east the Magyars hold
+  Vienna and the Burgenland from 907; Vienna is in the Austrian march from
+  976, and the Burgenland stays Hungarian (`eastern-march.yaml`).
 - **The Holy Roman Empire.** Until 1500 the Empire is one polity (`hre`), with
   Bohemia, Habsburg Austria (from 1282) and the Swiss Confederacy (from 1291)
   separate. From the Diet of Augsburg (1500-07-02) the larger territorial
@@ -722,7 +736,11 @@ they ever border, keeping curated colours.
   Prague and central Bohemia from 880 and all Bohemia from 907, when the
   Magyars take Moravia. Boleslaus I takes Moravia after the Lechfeld
   (955-08-10); Poland holds it 999–1019, and keeps the land around Cieszyn
-  (`CZ-MO~pl1938`). From 1100 the drafts take over.
+  (`CZ-MO~pl1938`). From 1100 the drafts take over. Each heat mark is cut
+  back to the land no state held. In Slovakia, Pribina's Slavs of Nitra have
+  a heat mark from about 827 until Great Moravia takes the land (833,
+  `balkans.yaml`); no source names a people for the rest of Slovakia before
+  then, so it has no mark.
 - **Anatolia and the Levant.** The Abbasid frontier (thughur) and the
   Byzantine reconquest (934–1045); Artvin and Ardahan with Ashot I's Iberia
   from about 813; Rum, the Danishmendids and the crusader
@@ -758,7 +776,8 @@ they ever border, keeping curated colours.
   and are drawn irregular.
 - **The Baltic, the Slavs of the west and Sápmi.** The West Slavs are drawn
   one by one, from the date a source first names each (the Bohemians 805,
-  the Moravians 822, and from the Bavarian Geographer, about 845, the
+  the Moravians 822, Pribina's Slavs of Nitra about 827, and from the
+  Bavarian Geographer, about 845, the
   Silesians, Vistulans, Lendians, Goplans and Wolinians), until Great
   Moravia, Bohemia, Poland or Rus' took their land (833–999); the
   Pomeranians from 1100, when the drafts stop drawing Pomerania Polish, to
@@ -854,12 +873,15 @@ they ever border, keeping curated colours.
   are outside the caliphate, which holds Bost with Sistan. Tribal lands with
   no state (Ghor before the Ghurids, Nuristan before the Ghaznavids, the
   Turkmen steppe 1599–1881, Kyrgyz lands after 1570 and 1758) use `none`;
-  the Daylamites have a heat mark until they join the Zaydi state of
-  Tabaristan (914). The oasis states hold their oases
-  (`held-land/central-asia.yaml`): Merv (`TM-M~merv`) and the Amu Darya
-  (`TM-L~amu`) until Russia takes the Karakum (1884), with a heat mark for
-  the Turkmen; Sistan (`AF-NIM~sistan`) until the Afghan–Baluch border
-  (1896), when Afghanistan takes the desert south of it and Britain the
+  the Daylamites have a heat mark over their highlands north of Qazvin
+  (`IR-28~daylam`, no owner from about 500, when the sources name them)
+  until they join the Zaydi state of Tabaristan (914). The oasis states hold
+  their oases (`held-land/central-asia.yaml`): Merv (`TM-M~merv`) and the
+  Amu Darya (`TM-L~amu`) until Russia takes the Karakum (1884), with a heat
+  mark for the Turkmen; Russia holds only Krasnovodsk (`TM-B~krasnovodsk`)
+  from 1869 until Geok Tepe (1881), when it takes Akhal and the Balkan
+  steppe; Sistan (`AF-NIM~sistan`) until the Afghan–Baluch border (1896),
+  when Afghanistan takes the desert south of it and Britain the
   Chagai desert (`PK-BA~chagai`). The Ustyurt plateau (`UZ-QR~ustyurt`)
   goes with the nomads of Mangyshlak, not with Khwarazm, until 1873. Two
   straight lines are left between nomad realms: 45.9° N in the Betpak-Dala
@@ -899,9 +921,19 @@ they ever border, keeping curated colours.
   inside the British atoms. Groupings without one capital are `hill-states`
   (Nepal), `punjab-hill-states` (western Himalaya), `kathiawar`, `gonds` and
   `sikh-misls`. Hill and forest peoples of the north-east, the Kirat hills, the
-  Thar and Kutch are `none` until a state takes them; the Nagas, the Mizo,
+  Thar and Kutch are `none` until a polity takes them; the Nagas, the Mizo,
   the Khasi and Garo, the peoples north of the Brahmaputra and the
-  Andamanese have heat marks (`peoples/south-asia.yaml`). The groupings of
+  Andamanese have heat marks (`peoples/south-asia.yaml`), drawn only on
+  land no polity holds: the Nagas, for example, keep to the Naga Hills, and
+  their villages in the hills of Manipur (from 1467) and on the Burmese
+  side have no heat mark. The exception is the British, then Indian, fill
+  of the McMahon Line (1914), agreed over land the peoples north of the
+  Brahmaputra still held, which carries their heat mark until the North-East
+  Frontier Agency (1951). Before 800 the Abhiras (until about 150), the
+  forest peoples of central India and the Vedda (until about 161 BCE, when
+  Dutugamunu ruled all Sri Lanka) lose land range by range as kingdoms take
+  it, and the forest peoples take it back when an empire falls and leaves
+  it without an owner (`peoples/south-asia-ancient.yaml`). The groupings of
   hill rajas and Gond kingdoms stay polities: each raja ruled his valley. Sri Lanka: Anuradhapura
   and its successors (`sinhala`, from 1412 Kotte), Jaffna, Kandy (1469), the
   Portuguese, the Dutch (1656/58) and the British (1795/1815). The Maldives
@@ -923,14 +955,23 @@ they ever border, keeping curated colours.
   Karakhanids, Qara Khitai, the Chagatayids, Moghulistan, Yarkent, Turfan,
   Yettishar (1865–1877) and Russia in Ili (1871–1882). Taiwan: unruled (`none`, with a
   heat mark for its peoples until 1915), Dutch Formosa, the Spanish north, Tungning, the Qing (west 1683, Yilan 1812,
-  mountains and east 1875), Japan and the ROC. Leased territories (Hong Kong in
+  mountains and east 1875), Japan and the ROC; the heat mark leaves the
+  plains as the Dutch, the Spanish and the Qing take them, keeps the
+  mountains where the county atoms of these polities reach into them, and
+  from 1895 stays over the mountains and the east coast under Japan's fill
+  (Shimonoseki). Leased territories (Hong Kong in
   three steps, Macau, Kwantung, Kiautschou, Weihaiwei, Guangzhouwan) have their
   own splits. Siberia is `none` with heat marks for its peoples
   (`peoples/east-asia.yaml`: the Khanty and Mansi, Nenets, Evenks and Evens,
   Sakha, Yukaghirs, Chukchi, Koryaks, Itelmens and Nivkh) and goes to Russia
-  fort by fort (1586–1778); the Amur and Primorye in 1858 and 1860. The
-  Jurchens are a heat mark too, between Balhae and the Jin (926–1115) and
-  between the Yuan and the Later Jin (1387–1643). Puppet states on the base map: Manchukuo,
+  fort by fort (1586–1778), a fort's whole atom counting as held from the
+  fort's date. Each heat mark gives way as the forts take its land, except
+  the Sakha mark, which stays over the Lena country until Russia put down
+  their armed resistance (1642). The Amur and Primorye go to Russia in 1858
+  and 1860. The
+  Jurchens are a heat mark too, between Balhae and the Jin (926–1115, over
+  the Liao fill of Heilongjiang, where the wild Jurchens were subject in name
+  only) and between the Yuan and the Later Jin (1387–1643). Puppet states on the base map: Manchukuo,
   Mengjiang, the Far Eastern Republic, Tuva. Remainders: `CN-HE!` is southern
   Hebei, `CN-SX!` central Shanxi, `CN-SN!` Guanzhong, `CN-GS!` Lanzhou and
   Gannan, `CN-NM!` central Inner Mongolia, `CN-LN!` Liaodong, `CN-JS!` and
@@ -948,9 +989,11 @@ they ever border, keeping curated colours.
   areas, and the base map changes at the armistice (`KR-41~n38`, `KR-42~n38`,
   `KP-05~s38`, `KP-06~s38`). Japan is one polity throughout (`japan`; rival
   courts, daimyo and rebels are areas). The Emishi in the north of Tōhoku
-  (until 802 and about 1100) and the Ainu in Hokkaido (Matsumae from 1604,
-  the rest from 1799), southern Sakhalin and the Kurils are heat marks over
-  unruled land. `sanzan` and `ryukyu` hold the Ryukyu Islands until 1879,
+  (giving way prefecture by prefecture as the court's forts move north:
+  Miyagi about 650, Yamagata 712, Akita 733, Iwate 802, Aomori about 1100)
+  and the Ainu in Hokkaido (Matsumae from 1604, the rest from 1799),
+  southern Sakhalin and the Kurils (south of Urup from 1711, when Urup is
+  drawn with Russia's northern Kurils) are heat marks over unruled land. `sanzan` and `ryukyu` hold the Ryukyu Islands until 1879,
   and `uscar` holds them in 1946–1972. Russia takes the
   northern Kurils in 1711 and northern Sakhalin in 1853; then the treaties of
   1855, 1875 and 1905 and the Soviet annexation of 1946 (`RU-SAK~karafuto`, `RU-SAK~skurils`, `RU-SAK~nkurils`; `RU-SAK!` is
@@ -982,10 +1025,14 @@ they ever border, keeping curated colours.
   (1510–1752), `konbaung` (1752), `shan-states` (in Kachin State only the
   valleys of Mogaung and Bhamo, `MM-11~valley`, with heat marks for the
   Kachin in the hills, from the Ming chief's office of Cha-shan (1410) in
-  the east and the Hukawng (1824) in the west, and for the Chin from about
-  1400) and `karenni`; `arakan`
+  the east and, from 1824, the Hukawng in the west and the hills around the
+  valleys, and for the Chin from about 1400) and `karenni`; `arakan`
   until 1785. British Burma comes in three steps (1826, 1852, 1886) as
-  `british-india`, then `british-burma` (1937) and `myanmar` (1948).
+  `british-india`, with the Kachin hills south of the Mali–Nmai confluence
+  (`MM-11~hills`) only from the Kachin Hill Tribes Regulation of 1895; the
+  hills north of it (`MM-11!`) stay `none`, with the Kachin mark, until
+  `british-burma` (1937), and the mark also stays over the Kachin's edge of
+  the Patkai south of the McMahon Line (1914); then `myanmar` (1948).
   Thailand: `dvaravati`, `haripunchai`, `lavo`, `sukhothai`, `lan-na`
   (Burmese 1558–1596, 1614–1727 and 1763–1775, a Siamese vassal until 1899),
   `ayutthaya` (1351–1767), `tambralinga`, `pattani` (until 1902), then
@@ -998,9 +1045,12 @@ they ever border, keeping curated colours.
   1677), `nguyen` (the Nguyễn lords from about 1600, the empire from 1802),
   `tay-son` (1773–1802) and `champa`, which loses land in 1069, 1306, 1402,
   1471, 1611, 1653 and 1832; the Mekong delta passes from Cambodia in
-  1698–1757; the Central Highlands are `none` until the French claim of 1893,
-  with heat marks until 1935 for the Jarai (from the Phủ biên tạp lục of
-  1776, as the Fire and Water Kings), the Ede (1841) and the Bahnar (1849).
+  1698–1757; the Central Highlands are `none` until Siam cedes them to
+  France in 1893, with heat marks for the Jarai (from the Phủ biên tạp lục
+  of 1776, as the Fire and Water Kings), the Ede (1841) and the Bahnar
+  (1849) that stay over the French fill until France rules them directly:
+  from Kon Tum in 1898, and in the new province of Darlac from 1904 for the
+  Ede.
   `french-indochina` is Cochinchina (1862, 1867), the Lao left bank (1893),
   Tonkin (1897) and the Highlands, and Annam as well once the Nguyễn monarchy
   ends in 1945 (the Viet Minh zones are areas). `south-vietnam` (the State of
@@ -1013,9 +1063,11 @@ they ever border, keeping curated colours.
   Malacca, Penang (1786) and Singapore (1824), `straits-settlements` (1826),
   `federated-malay-states` (1895), `malayan-union` (1946), `malaysia`
   (Federation of Malaya 1948, Malaysia 1963) and `singapore`. Borneo:
-  `brunei`, Brooke `sarawak` in five steps (1841–1890), `north-borneo`
-  (1881) and Labuan. Indonesia: Sumatra (`pagaruyung`, `pasai`, `aceh`,
-  `aru`, `deli`, `siak`, `jambi`, `palembang`), Java (`medang`,
+  `brunei` (on the Rajang and the Baram only the coasts,
+  `MY-13~rajang~coast` and `MY-13~baram~coast`), Brooke `sarawak` in five
+  steps (1841–1890), `north-borneo` (1881) and Labuan. Indonesia: Sumatra
+  (`pagaruyung`, `pasai`, `aceh`, `aru`, `deli`, `siak`, `jambi`,
+  `palembang`), Java (`medang`,
   `sunda`, `kediri`, `singhasari`, `majapahit`, `demak`, `pajang`,
   `surabaya`, `mataram-sultanate`, `yogyakarta` and `surakarta` from 1755,
   `banten`, `cirebon`, `blambangan`), `bali`, `bima`, `tanjungpura`,
@@ -1034,10 +1086,15 @@ they ever border, keeping curated colours.
   Batak about 1444 (Conti), the Papuans of western New Guinea about 1512
   (over the west outside the Dutch posts until UNTEA, 1962), the Ngaju
   (Biaju) about 1617, the Kadazan-Dusun 1763 (Dalrymple's Idaan; until
-  Tambunan, 1900), the Murut 1775 (Forrest), the upper Kapuas and upper
-  Mahakam as the Dayak 1780 (without the Ot Danum's land from 1853), the
-  Toraja of central Sulawesi 1817 (Raffles), the Ot Danum 1853 and the
-  Kenyah 1863 (Charles Brooke). Other land in inner Borneo has no mark.
+  Tambunan, 1900), the Murut 1775 (Forrest; until the Rundum rising, 1915),
+  the upper Kapuas and upper Mahakam as the Dayak 1780 (without the Ot
+  Danum's land from 1853), the Toraja of central Sulawesi 1817 (Raffles),
+  the Kayan 1824 (the Singapore Chronicle; on the Rajang until about 1885,
+  on the Baram until about 1891), the Ot Danum 1853 and the Kenyah 1863
+  (Charles Brooke; the Apo Kayan is theirs from then). Other land in inner
+  Borneo has no mark. These marks stay over the North Borneo charter and
+  the Sarawak cessions, which named river limits over land the peoples
+  still held, until the company or the Rajah ruled them.
   `MY-12~west`, Brunei's west coast of North Borneo, reaches inland only to
   the crest of the Crocker Range, so Tambunan and Keningau lie in `MY-12!`.
   The VOC and the Dutch East Indies (`dutch-east-indies`)
@@ -1176,7 +1233,8 @@ they ever border, keeping curated colours.
   East Africa holds the coast from 1890 and grows by its stations (the
   caravan road 1891, Tabora, Moshi and Mwanza 1893, Lake Tanganyika 1896,
   the south 1897–1899, the north by 1900); the East Africa Protectorate
-  holds the coast and Ukambani from 1895, the south of the Rift from 1902
+  holds the coast and Ukambani from 1895, Kikuyu country (`KE-200`) from
+  Fort Hall (1900), the south of the Rift from 1902
   (`KE-700~south`, Ugandan before), the Northern Frontier District from 1909
   and Turkana from 1920; Uganda grows by district (Bunyoro, Ankole and
   Busoga 1896, Bukedi 1902, Lango and Acholi 1911, Karamoja 1921), and
@@ -1206,8 +1264,10 @@ they ever border, keeping curated colours.
   takes the Haud and the east; Kenya holds only Kismayu (`SO-JH~kismayu`)
   in Jubaland until 1909; the Majeerteen hold Bari but not the Nugal.
   Ethiopia, an independent state, fills the Ogaden from its treaties of
-  1897, with heat marks for the Somali clans and, from the 1500s to 1900,
-  the Oromo. West Africa: `takrur`, `jolof` (1350; `cayor`,
+  1897, with heat marks for the Somali clans and, from the 1500s, the
+  Oromo, whose heat mark leaves each land as Menelik of Shewa conquers it
+  (Harar 1887, the Rift 1894, the Borana and Kaffa 1897, Benishangul
+  1898). West Africa: `takrur`, `jolof` (1350; `cayor`,
   `baol`, `waalo`, `sine` and `saloum` from 1549), `futa-toro` (the
   Denianke kingdom from about 1512, the imamate from 1776), `bundu`,
   `kaabu`, `fuladu`, `futa-jallon` (1725), `wassoulou-empire` (Samori,
@@ -1450,7 +1510,8 @@ they ever border, keeping curated colours.
   (`PG-…~coast`, `held-land/oceania.yaml`, `99l-oceania.geojson`), growing
   from 1884 to 1913; the central highlands follow in 1933 and 1950, and the
   rest at independence (1975). The Anglo-German line of 1885 and 141° E
-  are dashed colonial lines, and the Papuan peoples have a heat mark.
+  are dashed colonial lines, and the Papuan peoples have a heat mark that
+  gives way to the stations and highlands as the colonies take them.
   Protectorates keep their own polity (Tahiti 1842–1880, the Cook Islands,
   Wallis and Futuna, Kauaʻi under Hawaiʻi 1810–1821). Military occupations
   are war areas, except those that became the administration of the time
@@ -1666,6 +1727,13 @@ precision. The start is inclusive and the end exclusive. A record applies only
 while the polity holds mapped territory on the story or explorer date. For a
 city-state too small to have a border atom, supply `point_only: true` and an
 explicit founding date. Use the same coordinates for a shared city or a rename.
+A seat starts and ends on the dates its sources give, not where a border
+source begins (such as the keyframe of 800). When a polity's land starts
+earlier, give it the seats of those years too. For example, Japan has the
+palaces from Naniwa (645) to Nagaoka-kyō, then Heian-kyō from 18 November 794.
+An automatic polity that redirects to a curated one shares its records, so give
+a seat one record under one id. A second record for the same seat shows the
+seat twice.
 
 Give a temporary or concurrent seat a descriptive `role`. Use `Itinerant court`, `No permanent capital`, or `Territorial grouping`
 for a sourced period without a single seat. Omit the name and coordinates

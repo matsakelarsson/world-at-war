@@ -9,12 +9,14 @@
 # - In 800 the Franks hold Saxony to the Elbe and Thuringia to the Saale. Beyond
 #   them the land has no owner, and the peoples the sources name have heat marks
 #   (peoples/europe-ancient.yaml, peoples/europe.yaml): the Nordalbingian Saxons
-#   north of the Elbe until 804, the Obotrites (from 789), the Wilzi (789) and
-#   then the Lutici (983), the Hevelli (about 850), the Rani of Rügen (955) and
-#   the Sorbs between the Saale and the Elbe and in Lusatia (about 631); before
-#   789 one Polabian Slavs mark covers the north. The princes of the Obotrites
-#   and the assembly of the Lutici ruled leagues of peoples, not states, and are
-#   not drawn as polities.
+#   north of the Elbe until 804, the Obotrites (from 789), the Wilzi (789, to
+#   the Havel and the Spree) and then the Lutici (983), the Hevelli (about
+#   845, when the Bavarian Geographer names them apart from the Wilzi), the
+#   Rani of Rügen (955; no source names a people there before) and the Sorbs
+#   between the Saale and the Elbe and in Lusatia (about 631); before 789 one
+#   Polabian Slavs mark covers the north. The princes of the Obotrites and the
+#   assembly of the Lutici ruled leagues of peoples, not states, and are not
+#   drawn as polities. Each mark is cut back to the land no state held.
 # - Holstein is split along the Limes Saxoniae (about 810), in
 #   splits/99n-saxon-frontier.geojson: `DE-SH~holstein!` is Nordalbingia, the
 #   land of the Saxons, `DE-SH~holstein~wagria` the land of the Wagri east of
@@ -23,13 +25,20 @@
 #   pieces north of the Eider left over by the earlier splits (western
 #   Eiderstedt, the eastern Dänischer Wohld), which follow it. The same file
 #   splits off `DE-SN~pr1815~olaus`, the Upper Lusatian piece of the Prussian
-#   part of Saxony, which goes with Lusatia in 963.
+#   part of Saxony, which goes with Lusatia in 963, and `DE-MV~pomN~gutzkow`,
+#   Gützkow, Loitz and Demmin, the part of the atom of Rügen and Stralsund
+#   south of the Ryck and east of the Trebel, which was Pomeranian.
+# - Hither and Farther Pomerania, with Gützkow and the land around Brüssow and
+#   Gartz, are in pomerania.yaml (1121, about 1128 and 1181).
 # - Events in other files that also move these atoms: the Treaty of Verdun
 #   (843, france-low-countries.yaml), the empire of Otto I (962,
 #   german-lands.yaml) and the Danish rule north of the Elbe (1201–1227) and on
-#   Rügen (from 1168, denmark.yaml). From 1000 the Sorbian lands, and from 1240
-#   the rest, follow the drafted keyframes, german-lands.yaml and Sweden at
-#   War's map again.
+#   Rügen (from 1168, denmark.yaml, without Gützkow).
+#   Lower Lusatia east of the Neisse (`PL-LB~sax`) goes with the event of 963
+#   until keyframe 1000; Upper Lusatia east of the Neisse (`PL-DS~sax`) does
+#   not, since the Silesians mark still covers it. From 1000 the Sorbian
+#   lands, and from 1240 the rest, follow the drafted keyframes,
+#   german-lands.yaml and Sweden at War's map again.
 # - Brandenburg (`DE-BB!`) is not in a curated range: the drafts leave it
 #   without an owner, german-lands.yaml has the bishopric of 948 and the rising
 #   of 983, and the event of 1157 here gives it to the Empire before keyframe
@@ -45,23 +54,15 @@
   owners:
     hre: [DE-SH~holstein~wagria, DE-SH!]
 
-# ---- Brandenburg, Mecklenburg and Western Pomerania
-- date: "c. 1128"
-  note: "About 1128. Wartislaw I, duke of the Pomeranians, has subdued the eastern lands of the Lutici west of the Oder, on the Peene, the Tollense and the Uecker, and their nobles accept baptism. Hither Pomerania, with Anklam, Wolgast, Usedom and Pasewalk, and the land around Brüssow and Gartz are drawn in his duchy from here; Demmin and Gützkow lie in the atom of Rügen and Stralsund, which stays without an owner until 1168."
-  owners:
-    pomerania: [DE-MV~pomS, DE-BB~pomAll]
+# ---- Brandenburg and Mecklenburg
 - date: "1157-06-11"
-  note: "Albert the Bear takes Brandenburg back from Jaxa of Köpenick, who had seized it after the death of the Hevellian prince Pribislav-Henry (1150), and on 3 October styles himself margrave of Brandenburg. The land of the Hevelli and the Northern March lost in 983 is drawn in the Empire from here, with Berlin, which the atom of Brandenburg surrounds."
+  note: "Albert the Bear takes Brandenburg back from Jaxa of Köpenick, who had seized it after the death of the Hevellian prince Pribislav-Henry (1150), and on 3 October styles himself margrave of Brandenburg. The land of the Hevelli and the Northern March lost in 983 is drawn in the Empire from here, with Berlin, which the atom of Brandenburg surrounds. The atom also takes in the Uckermark, which the Pomeranian dukes conquered by about 1170 and held until the Treaty of Landin (1250)."
   owners:
     hre: [DE-BB!, DE-BE]
 - date: "1167"
   note: "Henry the Lion, who had conquered the Obotrites in 1160 (their prince Niklot fell in the campaign), restores Niklot's son Pribislav as prince of Mecklenburg, Kessin and Rostock under his overlordship. Mecklenburg is drawn in the Empire from here; the County of Schwerin stays under Saxon control."
   owners:
     hre: [DE-MV!]
-- date: "1181"
-  note: "At his camp before Lübeck, Frederick Barbarossa invests Bogislaw I with his duchy as a fief of the Empire. Hither Pomerania and the land around Brüssow and Gartz are drawn in the Empire from here, as on the map of 1240; from 1185 to 1227 its dukes are vassals of Denmark as well."
-  owners:
-    hre: [DE-MV~pomS, DE-BB~pomAll]
 
 # ---- The Sorbian lands
 - date: "929"
@@ -69,6 +70,6 @@
   owners:
     east-francia: [DE-SN!, DE-SN~pr1815!, DE-TH~sax, DE-ST~sax]
 - date: "963"
-  note: "The margrave Gero subdues Lusatia, which Widukind says was brought to the last degree of servitude; by this year Upper and Lower Lusatia are provinces of his march, which reaches the Bober."
+  note: "The margrave Gero subdues Lusatia, which Widukind says was brought to the last degree of servitude; by this year Upper and Lower Lusatia are provinces of his march, which reaches the Bober. Lower Lusatia east of the Neisse, to the Bober, is drawn with it."
   owners:
-    hre: [DE-SN~olaus, DE-SN~pr1815~olaus, DE-BB~sax]
+    hre: [DE-SN~olaus, DE-SN~pr1815~olaus, DE-BB~sax, PL-LB~sax]
