@@ -16,8 +16,9 @@
 # - Atoms are modern provinces; a province changes hands with its main ancient
 #   town, so lines are approximate. Khuzestan (IR-10) is Susa's land, Fars
 #   (IR-14) Anshan's and later Persepolis's, Hamadan (IR-24) Ecbatana's. The
-#   Dasht-e Kavir (IR-04~kavir, IR-12~kavir) has no owner; the Lut has no atom
-#   of its own and goes with Kerman, South Khorasan and Sistan.
+#   Dasht-e Kavir (IR-04~kavir, IR-12~kavir) has no owner, nor from about 500
+#   the highlands of the Daylamites north of Qazvin (IR-28~daylam); the Lut
+#   has no atom of its own and goes with Kerman, South Khorasan and Sistan.
 # - Elam is drawn in Susa, and in Anshan and the hills between them when its
 #   kings held them: in the Proto-Elamite period (to about 2700 BCE) and from
 #   about 2100 to 1100 BCE. In 1100–646 BCE, when the sources are few, it keeps
@@ -232,6 +233,10 @@
   note: "About 230. Ardashir turns east. Tabaristan, Gorgan, Abarshahr (Nishapur) and Sakastan accept his rule, some under their own shahs, as Shapur I's inscription at the Ka'ba-ye Zartosht later lists them."
   owners:
     sasanian-empire: [IR-30, IR-31, IR-12!, IR-27, IR-21, IR-29, IR-13]
+- date: "c. 500"
+  note: "About 500. The Daylamites of the Alborz highlands north of Qazvin serve the Sasanian kings as hired infantry but are not their subjects: Procopius, in the 550s, writes that they had never been subject to the Persian king. Qazvin, founded under Shapur I, is the Sasanians’ frontier town against them."
+  owners:
+    none: [IR-28~daylam]
 
 # ---- The Arab conquest and the caliphates, 636–800
 - date: "c. 641"
@@ -245,7 +250,7 @@
 - date: "c. 643"
   note: "About 643. Isfahan is taken after a siege of some months; Ray, Qom and Qazvin fall (Ray is taken again after a revolt in 651), and Azerbaijan surrenders under the caliph Umar (d. 644). From Basra the Arabs take Tawwaj and Bishapur on the coast of Fars and subdue Kerman (taken again in 650)."
   owners:
-    rashidun: [IR-04!, IR-08, IR-26, IR-07, IRN-5490, IR-28, IR-01, IR-02, IR-03, IR-11, IR-06, IR-18, IR-15, IR-23]
+    rashidun: [IR-04!, IR-08, IR-26, IR-07, IRN-5490, IR-28!, IR-01, IR-02, IR-03, IR-11, IR-06, IR-18, IR-15, IR-23]
 - date: "648"
   note: "648. Istakhr, the city of the Sasanian kings in Fars, surrenders to the Arabs; it rises in 649/650 and is sacked."
   owners:
@@ -262,15 +267,15 @@
 - date: "661"
   note: "661. Mu'awiya is caliph after Ali's murder; the caliphate's lands in Iran pass to the Umayyads."
   owners:
-    umayyad-caliphate: [IR-01, IR-02, IR-03, IR-04!, IR-05, IR-06, IR-07, IR-08, IR-10, IR-11, IR-12!, IR-13, IR-14, IR-15, IR-16, IR-17, IR-18, IR-20, IR-22, IR-23, IR-24, IR-25, IR-26, IR-27, IR-28, IR-29, IR-30, IR-31, IRN-5490]
+    umayyad-caliphate: [IR-01, IR-02, IR-03, IR-04!, IR-05, IR-06, IR-07, IR-08, IR-10, IR-11, IR-12!, IR-13, IR-14, IR-15, IR-16, IR-17, IR-18, IR-20, IR-22, IR-23, IR-24, IR-25, IR-26, IR-27, IR-28!, IR-29, IR-30, IR-31, IRN-5490]
 - date: "684"
   note: "684. After the death of Yazid I, Iraq recognises Abd Allah ibn al-Zubayr as caliph, and the lands in Iran governed from Basra and Kufa go with it; Abd Allah ibn Khazim holds Khorasan for him. The Kharijites of the Azariqa raid Khuzestan, Fars and Kerman until 699."
   owners:
-    zubayrids: [IR-01, IR-02, IR-03, IR-04!, IR-05, IR-06, IR-07, IR-08, IR-10, IR-11, IR-12!, IR-13, IR-14, IR-15, IR-16, IR-17, IR-18, IR-20, IR-22, IR-23, IR-24, IR-25, IR-26, IR-27, IR-28, IR-29, IR-30, IR-31, IRN-5490]
+    zubayrids: [IR-01, IR-02, IR-03, IR-04!, IR-05, IR-06, IR-07, IR-08, IR-10, IR-11, IR-12!, IR-13, IR-14, IR-15, IR-16, IR-17, IR-18, IR-20, IR-22, IR-23, IR-24, IR-25, IR-26, IR-27, IR-28!, IR-29, IR-30, IR-31, IRN-5490]
 - date: "691"
   note: "691. Abd al-Malik defeats Mus'ab ibn al-Zubayr at Maskin and takes Iraq; western and southern Iran return to the Umayyads."
   owners:
-    umayyad-caliphate: [IR-01, IR-02, IR-03, IR-04!, IR-05, IR-06, IR-07, IR-08, IR-10, IR-11, IR-14, IR-15, IR-16, IR-17, IR-18, IR-20, IR-22, IR-23, IR-24, IR-25, IR-26, IR-28, IRN-5490]
+    umayyad-caliphate: [IR-01, IR-02, IR-03, IR-04!, IR-05, IR-06, IR-07, IR-08, IR-10, IR-11, IR-14, IR-15, IR-16, IR-17, IR-18, IR-20, IR-22, IR-23, IR-24, IR-25, IR-26, IR-28!, IRN-5490]
 - date: "c. 692"
   note: "About 691–692. Abd al-Malik wins over Khorasan and Sistan; Abd Allah ibn Khazim refuses to submit and is killed. Gorgan has stopped paying tribute and stays under its own Turkish rulers."
   owners:
@@ -287,7 +292,7 @@
 - date: "749"
   note: "749. Qahtaba takes Ray, defeats the Umayyads near Isfahan and takes Nahavand after a siege; the Abbasid army enters Kufa in September."
   owners:
-    abbasid: [IR-07, IRN-5490, IR-28, IR-24, IR-17, IR-20, IR-22, IR-26, IR-04!, IR-16, IR-11]
+    abbasid: [IR-07, IRN-5490, IR-28!, IR-24, IR-17, IR-20, IR-22, IR-26, IR-04!, IR-16, IR-11]
 - date: "750"
   note: "750. The Abbasids defeat Marwan II on the Great Zab (January 750); the Umayyad governors in Khuzestan, Fars, Kerman, Sistan and Azerbaijan are replaced."
   owners:

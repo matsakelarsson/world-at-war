@@ -835,12 +835,15 @@ they ever border, keeping curated colours.
   are outside the caliphate, which holds Bost with Sistan. Tribal lands with
   no state (Ghor before the Ghurids, Nuristan before the Ghaznavids, the
   Turkmen steppe 1599–1881, Kyrgyz lands after 1570 and 1758) use `none`;
-  the Daylamites have a heat mark until they join the Zaydi state of
-  Tabaristan (914). The oasis states hold their oases
-  (`held-land/central-asia.yaml`): Merv (`TM-M~merv`) and the Amu Darya
-  (`TM-L~amu`) until Russia takes the Karakum (1884), with a heat mark for
-  the Turkmen; Sistan (`AF-NIM~sistan`) until the Afghan–Baluch border
-  (1896), when Afghanistan takes the desert south of it and Britain the
+  the Daylamites have a heat mark over their highlands north of Qazvin
+  (`IR-28~daylam`, no owner from about 500, when the sources name them)
+  until they join the Zaydi state of Tabaristan (914). The oasis states hold
+  their oases (`held-land/central-asia.yaml`): Merv (`TM-M~merv`) and the
+  Amu Darya (`TM-L~amu`) until Russia takes the Karakum (1884), with a heat
+  mark for the Turkmen; Russia holds only Krasnovodsk (`TM-B~krasnovodsk`)
+  from 1869 until Geok Tepe (1881), when it takes Akhal and the Balkan
+  steppe; Sistan (`AF-NIM~sistan`) until the Afghan–Baluch border (1896),
+  when Afghanistan takes the desert south of it and Britain the
   Chagai desert (`PK-BA~chagai`). The Ustyurt plateau (`UZ-QR~ustyurt`)
   goes with the nomads of Mangyshlak, not with Khwarazm, until 1873. Two
   straight lines are left between nomad realms: 45.9° N in the Betpak-Dala
@@ -1157,7 +1160,8 @@ they ever border, keeping curated colours.
   East Africa holds the coast from 1890 and grows by its stations (the
   caravan road 1891, Tabora, Moshi and Mwanza 1893, Lake Tanganyika 1896,
   the south 1897–1899, the north by 1900); the East Africa Protectorate
-  holds the coast and Ukambani from 1895, the south of the Rift from 1902
+  holds the coast and Ukambani from 1895, Kikuyu country (`KE-200`) from
+  Fort Hall (1900), the south of the Rift from 1902
   (`KE-700~south`, Ugandan before), the Northern Frontier District from 1909
   and Turkana from 1920; Uganda grows by district (Bunyoro, Ankole and
   Busoga 1896, Bukedi 1902, Lango and Acholi 1911, Karamoja 1921), and
@@ -1187,8 +1191,10 @@ they ever border, keeping curated colours.
   takes the Haud and the east; Kenya holds only Kismayu (`SO-JH~kismayu`)
   in Jubaland until 1909; the Majeerteen hold Bari but not the Nugal.
   Ethiopia, an independent state, fills the Ogaden from its treaties of
-  1897, with heat marks for the Somali clans and, from the 1500s to 1900,
-  the Oromo. West Africa: `takrur`, `jolof` (1350; `cayor`,
+  1897, with heat marks for the Somali clans and, from the 1500s, the
+  Oromo, whose heat mark leaves each land as Menelik of Shewa conquers it
+  (Harar 1887, the Rift 1894, the Borana and Kaffa 1897, Benishangul
+  1898). West Africa: `takrur`, `jolof` (1350; `cayor`,
   `baol`, `waalo`, `sine` and `saloum` from 1549), `futa-toro` (the
   Denianke kingdom from about 1512, the imamate from 1776), `bundu`,
   `kaabu`, `fuladu`, `futa-jallon` (1725), `wassoulou-empire` (Samori,
