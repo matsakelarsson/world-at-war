@@ -789,7 +789,7 @@ they ever border, keeping curated colours.
   1636, and Penza, 1663), the Horde town of Mokhshi (`RU-PNZ~mokhshi`, 1242
   to about 1377), and the Nogai steppe south of the Bashkir hills of
   Orenburg (`RU-ORE!`; `RU-ORE~east` beyond Orsk) and east of those of
-  Chelyabinsk (`RU-CHE!`), the last two without a ruler from 1632 until
+  Chelyabinsk (`RU-CHE!`), the last two without a ruler from 1634 until
   Russia's forts (1735, Chelyabinsk 1736). The Bashkir hills
   (`RU-ORE~north`, `RU-CHE~west`), Temnikov (`RU-MO~temnikov`, 1536) and the
   Hill side of Mari El (`RU-ME~hill`, 1552) are cut apart for Russia's
