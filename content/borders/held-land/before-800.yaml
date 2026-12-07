@@ -1,0 +1,57 @@
+# Held land before 800 (CONTENT_GUIDE.md, "What counts as a border"): parts
+# of provinces that an ancient state held only in part, cut off so that its
+# fill covers only the land it held, and the rest can carry the heat mark of
+# the people who held it. Cut into atoms with tools/split-from-hb.mjs
+# (99o-before-800).
+
+# ---- Nubia
+
+# Lower Nubia (EG-ASN~nubia): the Nile valley above the First Cataract, from
+# Philae to the Sudanese border, outside Egypt's frontier at Elephantine
+# until Senusret I's conquest.
+- name: nubia
+  rings:
+    - [[32.40, 24.06], [32.60, 24.06], [32.80, 24.06], [32.88, 24.05], [32.94, 24.04], [33.02, 24.06], [33.40, 24.06], [33.60, 23.50], [33.60, 21.80], [32.30, 21.80], [31.00, 21.80], [31.00, 22.50], [31.80, 23.40], [32.20, 23.90]]
+
+# ---- The northern Black Sea
+
+# The European Bosporus (UA-43~kerch): the Kerch peninsula, east of the
+# isthmus of Ak-Monai, with Theodosia, the Bosporan kings' land in Crimea.
+- name: kerch
+  rings:
+    - [[35.28, 44.90], [35.29, 45.00], [35.31, 45.07], [35.35, 45.14], [35.40, 45.22], [35.44, 45.30], [35.48, 45.38], [35.60, 45.70], [37.20, 45.70], [37.20, 44.80], [35.60, 44.75]]
+# Olbia's land (UA-48~olbia): the right bank of the Bug estuary below
+# Mykolaiv and the shores of the Berezan estuary, where the farms and
+# villages of the city lay. The ring runs through the water of the Bug
+# estuary, so the narrow estuary above it stays whole in Mykolaiv's atom.
+- name: olbia
+  rings:
+    - [[30.95, 46.75], [31.00, 46.90], [31.20, 47.00], [31.50, 47.05], [31.70, 46.98], [31.82, 46.88], [31.93, 46.79], [31.935, 46.70], [31.86, 46.615], [31.60, 46.605], [31.50, 46.61], [31.30, 46.52], [31.05, 46.55], [30.98, 46.62]]
+# Tyras's land (UA-51~ro1938~tyras): the right bank of the Dniester estuary
+# below Shabo, kept clear of the Moldovan border.
+- name: tyras
+  rings:
+    - [[29.85, 46.28], [30.00, 46.32], [30.15, 46.30], [30.25, 46.26], [30.45, 46.21], [30.56, 46.08], [30.50, 45.93], [30.25, 45.92], [30.08, 45.97], [29.95, 46.06], [29.86, 46.17]]
+
+# ---- Central Asia: the deserts outside the oases
+
+# The Kyzylkum in Navoiy (UZ-NW~kyzylkum), north of the Zarafshan valley and
+# the Nuratau, outside Sogdiana.
+- name: kyzylkum-navoiy
+  rings:
+    - [[61.90, 43.90], [64.50, 43.90], [66.30, 43.30], [66.40, 42.20], [67.00, 41.90], [67.00, 40.95], [66.60, 40.85], [66.10, 40.75], [65.75, 40.68], [65.45, 40.62], [65.10, 40.55], [64.80, 40.52], [64.40, 40.62], [64.00, 40.75], [63.60, 40.65], [62.90, 40.95], [62.30, 41.30], [61.60, 41.80]]
+# The Kyzylkum in Karakalpakstan (UZ-QR~kyzylkum), east of the Amu Darya
+# delta and the old oasis of the right bank (Toprak-kala, Ayaz-kala).
+- name: kyzylkum-karakalpakstan
+  rings:
+    - [[61.60, 41.25], [62.70, 40.90], [63.30, 41.50], [63.00, 42.80], [62.60, 43.60], [61.80, 44.40], [61.20, 44.90], [60.30, 44.90], [60.30, 44.20], [60.50, 43.75], [60.65, 43.40], [60.83, 43.10], [61.03, 42.70], [61.23, 42.30], [61.48, 41.90], [61.66, 41.55]]
+# The Karakum in Daşoguz (TM-D~karakum): the desert south of the oasis of the
+# left bank, and the Sarykamysh depression west of Kunya-Urgench.
+- name: karakum-dasoguz
+  rings:
+    - [[56.30, 40.00], [57.20, 39.80], [58.50, 39.90], [59.50, 39.70], [60.65, 39.40], [60.65, 40.40], [60.40, 40.90], [60.00, 41.25], [59.60, 41.30], [59.20, 41.40], [58.80, 41.55], [58.50, 41.75], [58.35, 42.05], [58.20, 42.40], [58.00, 42.65], [57.50, 42.90], [56.30, 42.60]]
+# The Karakum in Ahal (TM-A~karakum), north of the oases along the foot of
+# the Kopet Dag (Nisa, Ashgabat) and of the Tejen delta.
+- name: karakum-ahal
+  rings:
+    - [[56.30, 38.85], [56.90, 38.78], [57.40, 38.62], [57.90, 38.38], [58.40, 38.17], [58.90, 38.02], [59.40, 37.78], [59.90, 37.62], [60.35, 37.72], [60.70, 37.88], [61.10, 37.85], [61.20, 40.20], [56.30, 40.20]]
