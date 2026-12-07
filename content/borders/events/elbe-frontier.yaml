@@ -25,9 +25,10 @@
 #   parts north of the Eider left over by the earlier splits (western
 #   Eiderstedt, the eastern Dänischer Wohld), which follow it. The same file
 #   splits off `DE-SN~pr1815~olaus`, the Upper Lusatian part of the Prussian
-#   part of Saxony, which goes with Lusatia in 963, and `DE-MV~pomN~gutzkow`,
+#   part of Saxony, which goes with Lusatia in 963, `DE-MV~pomN~gutzkow`,
 #   Gützkow, Loitz and Demmin, the part of the atom of Rügen and Stralsund
-#   south of the Ryck and east of the Trebel, which was Pomeranian.
+#   south of the Ryck and east of the Trebel, which was Pomeranian, and
+#   `PL-DS~sax~reichenau`, the Reichenau land (see Lusatia below).
 # - Hither and Farther Pomerania, with Gützkow and the land around Brüssow and
 #   Gartz, are in pomerania.yaml (1121, about 1128 and 1181).
 # - Events in other files that also move these atoms: the Treaty of Verdun
@@ -46,10 +47,20 @@
 #   again from 1031. From 1240 the 1240 event in sweden-at-war.yaml keeps
 #   the land east of the Neisse in the Empire, and german-lands.yaml moves
 #   both banks together until 1815 (to Bohemia in 1329 and 1368, to Saxony
-#   in 1635). In 1815 the atoms put the new Saxon–Prussian line on the
-#   Neisse south of Görlitz, although the Reichenau land (Bogatynia) east of
-#   the river stayed Saxon until 1945; only a split of `PL-DS~sax` would
-#   show that.
+#   in 1635). In 1815 the land east of the Neisse passes to Prussia, except
+#   the Reichenau land (Bogatynia, `PL-DS~sax~reichenau`): the
+#   Saxon–Prussian peace of 18 May 1815 runs the new line along the Wittig
+#   from the Bohemian border at Wiese to the Neisse, and the land south of
+#   the Wittig stays Saxon, in Germany from 1871, until the Oder–Neisse line
+#   of 1945 (german-lands.yaml, poland-lithuania.yaml). Two gaps remain.
+#   The split follows the Wittig up to the Bohemian border, but its parent
+#   `PL-DS~sax`, from the 1783 snapshot, ends at a line from the Wittig near
+#   Niedów to the border, so its last 3 km and about 6 km² south of it stay
+#   in `PL-DS!`, as does Seidenberg, which was Upper Lusatian until 1815.
+#   West of the Neisse the Prussian part (`DE-SN~pr1815~olaus`) ends just
+#   south of Görlitz, not at the Wittig's mouth (between Tauchritz,
+#   Prussian, and Berzdorf, Saxon), so the Neisse between the two shows as
+#   a border.
 # - Brandenburg (`DE-BB!`) is not in a curated range: the drafts leave it
 #   without an owner, german-lands.yaml has the bishopric of 948 and the rising
 #   of 983, and the event of 1157 here gives it to the Empire before keyframe

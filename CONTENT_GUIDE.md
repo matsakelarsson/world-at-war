@@ -666,7 +666,10 @@ they ever border, keeping curated colours.
   September 1031. Until 1815 Lusatia moves whole, on both banks of the
   Neisse, which no source makes a border then: it is curated until 1240 so
   that the drafts' Polish line on the Neisse (keyframes 1000–1200) does not
-  show, and later events move both banks together. Farther Pomerania is
+  show, and later events move both banks together. In 1815 the land east
+  of the Neisse passes to Prussia, except the Reichenau land (Bogatynia,
+  `PL-DS~sax~reichenau`): the new line follows the Wittig to the Neisse,
+  and the land south of it stays Saxon until 1945. Farther Pomerania is
   Pomeranian from 1121, Hither Pomerania with Gützkow and Demmin
   (`DE-MV~pomN~gutzkow`, south of the Ryck) from about 1128, and both are
   in the Empire from 1181 (`pomerania.yaml`); Wagria and
