@@ -882,7 +882,16 @@ they ever border, keeping curated colours.
   `sikh-misls`. Hill and forest peoples of the north-east, the Kirat hills, the
   Thar and Kutch are `none` until a state takes them; the Nagas, the Mizo,
   the Khasi and Garo, the peoples north of the Brahmaputra and the
-  Andamanese have heat marks (`peoples/south-asia.yaml`). The groupings of
+  Andamanese have heat marks (`peoples/south-asia.yaml`), drawn only on
+  land no polity holds: the Nagas, for example, keep to the Naga Hills, and
+  their villages in the hills of Manipur (from 1467) and on the Burmese
+  side lie under those fills. The exception is the British fill of the
+  McMahon Line (1914), agreed over land the peoples north of the
+  Brahmaputra still held, which carries their heat mark until 1951. Before
+  800 the Abhiras (until about 150), the forest peoples of central India
+  and the Vedda (until about 161 BCE, when Dutugamunu ruled all Sri Lanka)
+  lose land range by range as kingdoms take it
+  (`peoples/south-asia-ancient.yaml`). The groupings of
   hill rajas and Gond kingdoms stay polities: each raja ruled his valley. Sri Lanka: Anuradhapura
   and its successors (`sinhala`, from 1412 Kotte), Jaffna, Kandy (1469), the
   Portuguese, the Dutch (1656/58) and the British (1795/1815). The Maldives
