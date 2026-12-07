@@ -330,6 +330,16 @@
   until: "1240"
   atoms: [NO-01, NO-02, NO-03, NO-04, NO-05, NO-06, NO-07, NO-08, NO-09, NO-10, NO-11, NO-12, NO-14, NO-15, NO-16, NO-17!, NO-18~no!, NO-19!, SE-O~bohus]
 
+# Jämtland (without the Sámi mountains, below), Härjedalen and Idre and
+# Särna before Sweden at War's map, so that the drafts (1000 to 1200) do not
+# hand them to Norway from 1000: Jämtland governed itself until 1178,
+# Härjedalen came under Norway about 1100, and Idre and Särna went with the
+# Uplands (about 1018). Events in events/norway.yaml.
+- name: Jämtland, Härjedalen and Idre before 1240
+  from: "800"
+  until: "1240"
+  atoms: [SE-Z!, SE-Z~harjedalen, SE-W~idre]
+
 # The Sámi mountains from Trøndelag and Jämtland to Troms (events/sapmi.yaml
 # says why no crown held them), and Finnish North Karelia (FI-13), which
 # Kievan Rus' never reached, so that the drafts do not hand them to Norway

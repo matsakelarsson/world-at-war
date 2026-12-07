@@ -516,6 +516,7 @@ they ever border, keeping curated colours.
   | 1815–today | Sweden, Norway, Denmark | `denmark.yaml` |
   | 800–900 | Scania and Halland | `east-of-the-sound.yaml` |
   | 800–1240 | Mainland Norway (without the Sámi mountains, `~fjell`, and Finnmark) and Bohuslän | `norway.yaml` (the petty kingdoms from about 700 are in `danube-north-before-800.yaml`, Viken and Bohuslän in the kingdom of the Danes from about 890 in `east-of-the-sound.yaml`) |
+  | 800–1240 | Jämtland (without the Sámi mountains), Härjedalen (`SE-Z~harjedalen`) and Idre and Särna (`SE-W~idre`) | `norway.yaml` |
   | 800–1240 | Blekinge and Bornholm | `east-of-the-sound.yaml` (Blekinge in the kingdom of the Svear from about 890 is in `sweden.yaml`) |
   | 800–1240 | The Sámi mountains from Trøndelag and Jämtland to Troms (`~fjell`) and Finnish North Karelia (`FI-13`) | none: no polity held them (`curated.yaml` says why; the mountains also in `sapmi.yaml`) |
   | 800–today | Iceland, the Faroes, Greenland, Svalbard, Jan Mayen | `denmark.yaml` |
@@ -895,11 +896,16 @@ they ever border, keeping curated colours.
   975); Olaf Tryggvason (995), Svolder (1000, Denmark's but for the
   Uplands and Telemark), Nesjar (1016), Cnut (1028) and Magnus (1035); the
   Uplands and Telemark keep their petty kings until Olaf Haraldsson (about
-  1018)
-  (`events/norway.yaml`). Denmark: about 710, Zealand 726, Scania, Halland,
-  Bohuslän and Viken about 890, as Ohthere and Wulfstan describe them (Viken
-  and Bohuslän until 995), Bornholm, a kingdom of its own in Wulfstan's day,
-  about 1080, Blekinge about 1200 (`events/east-of-the-sound.yaml`). The
+  1018), when Idre and Särna, counted to Østerdalen, join Norway with them.
+  Jämtland governed itself with no king: it is `none`, under the heat mark
+  of the Jamts from the Frösö runestone (about 1030), until King Sverre
+  conquers it (1178); Härjedalen (`SE-Z~harjedalen`) is Norway's from about
+  1100 (`events/norway.yaml`). All three are Sweden's from the Treaty of
+  Brömsebro (13 August 1645, `events/sweden-at-war.yaml`). Denmark: about
+  710, Zealand 726, Scania, Halland, Bohuslän and Viken about 890, as
+  Ohthere and Wulfstan describe them (Viken and Bohuslän until 995),
+  Bornholm, a kingdom of its own in Wulfstan's day, about 1080, Blekinge
+  about 1200 (`events/east-of-the-sound.yaml`). The
   kingdom of the Svear holds the land around Lake Mälaren from about 750
   (Birka). Möre and Öland (`SE-H!`, split from the rest of Kalmar,
   `SE-H~north`), Gotland and Blekinge are drawn in it from about 890
