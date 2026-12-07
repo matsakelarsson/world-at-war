@@ -5,6 +5,7 @@ died: "1632-11-16"
 summary: Gustav II Adolf, known in English as Gustavus Adolphus, became king of Sweden at sixteen in 1611, in the middle of the Kalmar War against Denmark–Norway, in which he stormed Kristianopel and barely escaped at Vittsjö. He besieged Pskov in vain in 1615, but the Treaty of Stolbovo in 1617 still gave Sweden Ingria and Kexholm. Against his cousin Sigismund III of Poland he took Riga in 1621, overran Livonia and from 1626 fought in Prussia, where he was twice wounded, until the Truce of Altmark in 1629. With the army he had reformed he landed in Pomerania in July 1630, routed Tilly at Breitenfeld in September 1631 and marched to the Rhine and into Bavaria, where he forced the Lech at Rain and entered Munich. Held off by Wallenstein at Nuremberg, he followed him into Saxony and was killed leading a cavalry charge at Lützen on 16 November 1632.
 notes:
   - Dates are New Style (Gregorian), as for Germany and Poland in the war texts. Sweden still kept the Julian calendar, ten days behind, so Swedish books give his birth as 9 December 1594 and his death as 6 November 1632.
+  - Of his journey of 1620 the sources name only Stockholm, Berlin, the Palatine court at Heidelberg, Alsace, and Bliesendorf near Potsdam, where his own journal has him spend the night before reaching Berlin. Where he landed and took ship again is not known; the line has him sail to Wolgast in Pomerania and back, and go out by Leipzig and Frankfurt to Strasbourg and come back by Hesse, along the main roads.
 sources:
   - title: Gustavus Adolphus (Wikipedia)
     url: https://en.wikipedia.org/wiki/Gustavus_Adolphus
@@ -20,6 +21,10 @@ sources:
     url: https://runeberg.org/histswed/0270.html
   - title: "Gustav II. Adolf, in Allgemeine Deutsche Biographie (Wikisource)"
     url: https://de.wikisource.org/wiki/ADB:Gustav_II._Adolf
+  - title: "Maria Eleonora, in Svenskt biografiskt lexikon"
+    url: https://sok.riksarkivet.se/sbl/artikel/9106
+  - title: "Johan Kasimir, in Svenskt biografiskt lexikon"
+    url: https://sok.riksarkivet.se/sbl/Presentation.aspx?id=12105
 trips:
   - title: To Berlin for a bride
     date: April – June 1620
@@ -39,4 +44,18 @@ trips:
         date: 19 June 1620
         text: After weeks of travelling incognito, Gustav Adolf wins over the princess’s mother.
         lonlat: [13.4, 52.52]
-    journey: [[18.07, 59.33], [18.6, 59.25], [19.3, 58.7], [17.6, 57.5], [15.5, 55.4], [14.3, 54.3], [13.4, 52.52], [8.69, 49.41], [13.4, 52.52]]
+    journey:
+      - by: river          # out of Stockholm through the skerries
+        via: [[18.07, 59.33], [18.3, 59.3], [18.39, 59.24], [18.5, 59.15]]
+      - by: sea
+        via: [[18.55, 59.0], [18.3, 58.6], [17.75, 57.9], [17.5, 57.2], [17.2, 56.4], [16.6, 55.95], [15.55, 55.3], [14.6, 54.6], [13.95, 54.3], [13.76, 54.23]]
+      - by: river          # up the Peenestrom to Wolgast
+        via: [[13.72, 54.17], [13.76, 54.05]]
+      - by: land
+        via: [[13.69, 53.86], [13.99, 53.5], [13.86, 53.32], [14.0, 53.02], [13.82, 52.83], [13.59, 52.68], [13.4, 52.52], [12.87, 52.1], [12.65, 51.87], [12.37, 51.34], [11.81, 51.15], [11.03, 50.98], [10.7, 50.95], [10.32, 50.98], [9.71, 50.87], [9.68, 50.55], [9.19, 50.2], [8.68, 50.11], [8.65, 49.87], [8.69, 49.41], [8.43, 49.32], [7.75, 48.58], [7.9, 49.0], [8.12, 49.2], [8.36, 49.63], [8.27, 50.0], [8.68, 50.11], [8.76, 50.33], [8.68, 50.58], [8.77, 50.81], [9.5, 51.32], [9.93, 51.53], [10.18, 51.89], [10.52, 52.27], [11.05, 52.2], [11.63, 52.13], [12.55, 52.41], [12.83, 52.33], [13.06, 52.4], [13.4, 52.52], [13.59, 52.68], [13.82, 52.83], [14.0, 53.02], [13.86, 53.32], [13.99, 53.5], [13.69, 53.86], [13.76, 54.05]]
+      - by: river          # down the Peenestrom
+        via: [[13.72, 54.17], [13.8, 54.24]]
+      - by: sea
+        via: [[14.0, 54.3], [14.7, 54.65], [15.7, 55.35], [16.75, 56.0], [17.35, 56.45], [17.65, 57.25], [17.9, 57.95], [18.45, 58.65], [18.65, 59.0], [18.6, 59.12]]
+      - by: river          # in through the skerries to Stockholm
+        via: [[18.45, 59.21], [18.33, 59.28], [18.07, 59.33]]

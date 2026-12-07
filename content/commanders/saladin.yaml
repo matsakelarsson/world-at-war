@@ -5,6 +5,7 @@ died: "1193-03-04"
 summary: Salah al-Din Yusuf ibn Ayyub, a Kurd born in Tikrit, went to Egypt with his uncle Shirkuh in the service of Nur al-Din of Aleppo and Damascus, and became vizier of the Fatimid caliph in 1169. He ended the Fatimid caliphate in 1171, and after Nur al-Din’s death in 1174 he spent twelve years winning Damascus, Aleppo and the Jazira, until he ruled from the Nile to the Euphrates and surrounded the Kingdom of Jerusalem. In 1187 he destroyed its army at Hattin and took Jerusalem and almost every town and castle of the Franks. He could not take Tyre, and in the Third Crusade that followed he lost Acre and was beaten by Richard I of England at Arsuf and Jaffa, but he kept Jerusalem. He made a truce with Richard in September 1192 and died in Damascus six months later.
 notes:
   - The site has no steps for his campaigns in Egypt and Syria before 1187; of those years only his ride to Damascus in 1174 and his last journey out of Egypt in 1182 are told, as trips. Dates are Julian, and some are known only to the month or the year, such as the day he left Cairo in 1174.
+  - Both journeys out of Egypt are drawn along the desert road across Sinai by Nakhl to Aila, which Saladin took in 1182; for 1174 the sources name only Kerak and Bosra on the way. Of the way from Belvoir to Damascus in 1192, Ibn Shaddad names only Beirut and Banias, by which Saladin meant to go; between them the line follows likely roads.
 sources:
   - title: Saladin (Wikipedia)
     url: https://en.wikipedia.org/wiki/Saladin
@@ -38,7 +39,9 @@ trips:
         date: November 1174
         text: The city opens its gates to Saladin, and its citadel surrenders a few days later.
         lonlat: [36.29, 33.51]
-    journey: [[31.24, 30.04], [33.8, 30.6], [35.7, 31.18], [36.48, 32.52], [36.29, 33.51]]
+    journey:
+      - by: land
+        via: [[31.24, 30.04], [31.4, 30.15], [32.0, 30.12], [32.42, 30.06], [33.1, 29.98], [33.75, 29.92], [34.3, 29.76], [34.78, 29.6], [35.0, 29.54], [35.12, 29.72], [35.35, 29.95], [35.73, 30.19], [35.85, 30.62], [35.88, 30.95], [35.77, 31.22], [35.8, 31.55], [35.93, 31.95], [36.09, 32.07], [36.3, 32.3], [36.48, 32.52], [36.3, 32.82], [36.18, 33.07], [36.24, 33.36], [36.29, 33.51]]
   - title: Farewell to Egypt
     date: 11 May – 22 June 1182
     when: "1182-05-11"
@@ -56,7 +59,9 @@ trips:
         date: June 1182
         text: Saladin’s army lays waste the country around the Frankish castle, and Baldwin IV does not attack.
         lonlat: [35.56, 30.53]
-    journey: [[31.24, 30.04], [33.75, 29.9], [35, 29.53], [35.56, 30.53], [35.93, 31.95], [36.29, 33.51]]
+    journey:
+      - by: land
+        via: [[31.24, 30.04], [31.4, 30.15], [32.0, 30.12], [32.42, 30.06], [33.1, 29.98], [33.75, 29.92], [34.3, 29.76], [34.78, 29.6], [35.0, 29.54], [35.12, 29.72], [35.35, 29.95], [35.5, 30.25], [35.56, 30.53], [35.6, 30.84], [35.74, 31.03], [35.8, 31.25], [35.78, 31.5], [35.93, 31.95], [36.0, 32.3], [36.1, 32.62], [36.18, 33.07], [36.24, 33.36], [36.29, 33.51]]
   - title: The last journey to Damascus
     date: 15 October – 4 November 1192
     when: "1192-10-15"
@@ -81,4 +86,6 @@ trips:
         date: 4 March 1193
         text: Saladin dies of a fever in Damascus, six months after the truce with Richard.
         lonlat: [36.29, 33.51]
-    journey: [[35.23, 31.78], [35.22, 31.9], [35.26, 32.22], [35.19, 32.28], [35.52, 32.6], [35.5, 33.89], [36.29, 33.51]]
+    journey:
+      - by: land
+        via: [[35.23, 31.78], [35.22, 31.91], [35.26, 32.22], [35.19, 32.28], [35.3, 32.46], [35.42, 32.55], [35.52, 32.6], [35.53, 32.79], [35.5, 32.96], [35.41, 33.2], [35.38, 33.38], [35.38, 33.56], [35.45, 33.72], [35.5, 33.89], [35.65, 33.83], [35.77, 33.81], [35.86, 33.79], [35.78, 33.63], [35.68, 33.4], [35.69, 33.25], [35.82, 33.13], [36.03, 33.3], [36.29, 33.51]]

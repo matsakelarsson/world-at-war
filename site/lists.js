@@ -29,6 +29,12 @@ export const markerShape = (kind) => MARKER_SHAPES[kind] ?? '<circle r="5" class
 export const AREA_STYLES = { occupied: 'hatch', gained: 'own', pledged: 'own', lost: 'own', outline: 'own', contested: 'hatch', front: 'line' };
 
 /**
+ * How a leg of a trip's journey went, and the class it is drawn with: by land
+ * solid (.journey-land), by sea or river dashed (.journey-water).
+ */
+export const JOURNEY_BY = { land: 'journey-land', sea: 'journey-water', river: 'journey-water' };
+
+/**
  * The symbols a map label can have before its name (content/labels.yaml,
  * `symbol`), each a glyph drawn around (0, 0): a mountain pass, the two
  * slopes facing each other, and a ford, water running across the way.

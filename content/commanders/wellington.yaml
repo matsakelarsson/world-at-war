@@ -5,7 +5,7 @@ died: "1852-09-14"
 summary: Arthur Wellesley, a younger son of an Anglo-Irish noble family, rose as an officer by buying his commissions and first saw battle in the Duke of York’s failed campaign in Flanders in 1794–1795. In India, where his elder brother Richard was Governor-General, he served at the storming of Srirangapatna in 1799, governed Mysore and in 1803 beat the Maratha armies of Scindia and the Bhonsle at Assaye and Argaon. Back in Europe he scattered the Danish militia at Køge during the attack on Copenhagen in 1807, and from 1808 he led the British and Portuguese army in the Peninsular War. He won at Vimeiro and Talavera, held Portugal behind the Lines of Torres Vedras, beat the French at Salamanca in 1812 and Vitoria in 1813 and invaded southern France. Made Duke of Wellington in 1814, he commanded the allied army that, with Blücher’s Prussians, defeated Napoleon at Waterloo in 1815. He then led the army of occupation in France, was Prime Minister from 1828 to 1830 and commander-in-chief of the army, and died at Walmer Castle in 1852.
 notes:
   - He was Arthur Wellesley until he was made Viscount Wellington in 1809, and Duke of Wellington from 1814. His birthday is uncertain; 1 May 1769 is the date usually given.
-  - The lines of his voyages and of the road to St Petersburg are drawn roughly, and the place of the Battle of Argaon is approximate.
+  - His journeys follow the places his letters were written from; between them they are drawn along the usual sea routes and post roads of the time. The place of the Battle of Argaon is approximate.
 sources:
   - title: Arthur Wellesley, 1st Duke of Wellington (Wikipedia)
     url: https://en.wikipedia.org/wiki/Arthur_Wellesley,_1st_Duke_of_Wellington
@@ -30,6 +30,24 @@ sources:
   - title: "Elizabeth Longford, Wellington: The Years of the Sword (Weidenfeld & Nicolson, 1969)"
   - title: "Rory Muir, Wellington: The Path to Victory, 1769–1814 (Yale University Press, 2013)"
   - title: "Rory Muir, Wellington: Waterloo and the Fortunes of Peace, 1814–1852 (Yale University Press, 2015)"
+  - title: "Rory Muir, Wellington: online commentary on The Path to Victory and Waterloo and the Fortunes of Peace"
+    url: https://lifeofwellington.co.uk/explore-the-commentary/
+  - title: "The Dispatches of Field Marshal the Duke of Wellington, ed. John Gurwood, vol. 9 (1812), Internet Archive"
+    url: https://archive.org/details/dispatchesoffie09welluoft
+  - title: "The Dispatches of Field Marshal the Duke of Wellington, ed. John Gurwood, vol. 10 (1813), Internet Archive"
+    url: https://archive.org/details/dispatchesoffiel10welluoft
+  - title: "The Dispatches of Field Marshal the Duke of Wellington, ed. John Gurwood, vol. 12 (1814–1815), Internet Archive"
+    url: https://archive.org/details/dukedispatches12welluoft
+  - title: "Supplementary Despatches and Memoranda of Field Marshal Arthur, Duke of Wellington, vol. 4 (India, 1797–1805), Internet Archive"
+    url: https://archive.org/details/cu31924088001767
+  - title: "Supplementary Despatches and Memoranda of Field Marshal Arthur, Duke of Wellington, vol. 12 (1817–1818), Internet Archive"
+    url: https://archive.org/details/cu31924088001841
+  - title: "Despatches, Correspondence, and Memoranda of Field Marshal Arthur, Duke of Wellington, vol. 3 (1825–1827), Internet Archive"
+    url: https://archive.org/details/despatchescorre02wellgoog
+  - title: "William Pitt Lennox, Three Years with the Duke, or Wellington in Private Life (1853), Internet Archive"
+    url: https://archive.org/details/threeyearswithd00lenngoog
+  - title: "F. S. Larpent, The Private Journal of Judge-Advocate Larpent (1853), Project Gutenberg"
+    url: https://www.gutenberg.org/ebooks/75413
 trips:
   - title: The voyage to India
     date: June 1796 – 17 February 1797
@@ -41,7 +59,13 @@ trips:
     facts:
       - [Full colonel, "3 May 1796"]
       - [Landed at Calcutta, "17 February 1797"]
-    journey: [[18.42, -33.92], [18, -35], [20, -37], [30, -36], [47, -29], [60, -14], [75, 0], [82.5, 5.5], [87, 15], [88.1, 21.3], [88.34, 22.56]]
+    journey:
+      - by: sea
+        via: [[-1.1, 50.8], [-0.95, 50.66], [-1.35, 50.45], [-3.6, 50.08], [-5.3, 49.75], [-7, 49], [-9.5, 46], [-11.5, 42], [-13.5, 37], [-17.7, 33.2], [-19, 29], [-21, 24], [-26.5, 15.5], [-24, 7], [-25, 0], [-29, -9], [-32, -19], [-28, -28], [-18, -34], [-5, -37], [8, -36.5], [15.5, -34.8], [17.6, -33.95], [18.25, -33.86], [18.42, -33.92]]
+      - by: sea
+        via: [[18.25, -33.86], [18.15, -34.3], [18.45, -34.75], [20, -35.6], [25, -37], [35, -38], [50, -37], [63, -32], [73, -22], [82, -10], [88, -1], [91, 6], [91.3, 11], [90.5, 16], [89.3, 19.8], [88.35, 21.1], [88.05, 21.55], [87.97, 21.85]]
+      - by: river
+        via: [[88.1, 22.05], [88.18, 22.19], [88.12, 22.32], [88.12, 22.45], [88.2, 22.5], [88.3, 22.54], [88.34, 22.57]]
   - title: Home from India
     date: March – September 1805
     when: "1805-03-10"
@@ -58,7 +82,13 @@ trips:
         date: September 1805
         text: Wellesley and Nelson meet by chance in a waiting room in London, the only time they meet.
         lonlat: [-0.13, 51.51]
-    journey: [[80.29, 13.08], [81, 12], [82.5, 8], [82, 5], [70, -10], [55, -27], [40, -36], [25, -37], [18, -36.5], [12, -30], [2, -22], [-5.72, -15.93], [-14, -4], [-22, 12], [-17.5, 30], [-10.5, 43.5], [-5.5, 48.8], [-1.5, 50.1], [1.4, 51], [1.45, 51.22], [-0.13, 51.51]]
+    journey:
+      - by: sea
+        via: [[80.29, 13.08], [80.6, 12.9], [81.6, 10.5], [82.6, 7.5], [84, 5], [83, 0], [78, -8], [68, -18], [62, -25], [52, -29.5], [45, -30.5], [36, -33.5], [28, -35.3], [24, -35.6], [20, -36.3], [17.3, -35.2], [12, -30], [3, -22], [-4, -17], [-5.55, -15.86], [-5.72, -15.925]]
+      - by: sea
+        via: [[-6, -15.85], [-10, -12], [-13.9, -8.4], [-19, 0], [-25, 10], [-32, 20], [-37, 30], [-35, 37.5], [-29, 42], [-20, 46.5], [-11, 48.8], [-6.4, 49.7], [-5.2, 49.8], [-3.6, 50.1], [-2.45, 50.38], [-1.3, 50.45], [0.25, 50.6], [1, 50.82], [1.5, 51.1], [1.47, 51.22], [1.41, 51.22]]
+      - by: land
+        via: [[1.08, 51.28], [0.73, 51.34], [0.5, 51.39], [0.22, 51.45], [-0.13, 51.51]]
   - title: To Cádiz and Lisbon
     date: 12 December 1812 – 25 January 1813
     when: "1812-12-12"
@@ -70,19 +100,37 @@ trips:
     facts:
       - [Warrant as commander-in-chief, "reached him 4 December 1812"]
       - [Away from Freineda, "12 December 1812 – 25 January 1813"]
-    journey: [[-6.87, 40.63], [-6.68, 40.25], [-6.99, 39.21], [-6.29, 36.53], [-9.14, 38.71], [-6.87, 40.63]]
+    journey:
+      - by: land
+        via: [[-6.87, 40.63], [-6.68, 40.43], [-6.69, 40.25], [-6.66, 40.07], [-6.87, 39.89], [-6.88, 39.72], [-6.93, 39.47], [-6.99, 39.21], [-6.97, 38.88], [-6.82, 38.72], [-6.63, 38.61], [-6.42, 38.42], [-6.3, 38.25], [-6.27, 38.08], [-6.23, 37.9], [-6.17, 37.72], [-6.06, 37.54], [-5.99, 37.39], [-5.92, 37.28], [-5.93, 37.16], [-5.94, 36.98], [-6.13, 36.69], [-6.23, 36.6], [-6.19, 36.53], [-6.2, 36.465], [-6.29, 36.53]]
+      - by: land
+        via: [[-6.2, 36.465], [-6.19, 36.53], [-6.23, 36.6], [-6.13, 36.69], [-5.94, 36.98], [-5.93, 37.16], [-5.92, 37.28], [-5.99, 37.39], [-6.06, 37.54], [-6.17, 37.72], [-6.23, 37.9], [-6.27, 38.08], [-6.3, 38.25], [-6.42, 38.42], [-6.63, 38.61], [-6.82, 38.72], [-6.97, 38.88], [-7.16, 38.88], [-7.59, 38.84], [-7.99, 38.72], [-8.21, 38.65], [-8.46, 38.68], [-8.68, 38.66], [-8.97, 38.71]]
+      - by: river
+        via: [[-9.05, 38.69], [-9.135, 38.707]]
+      - by: land
+        via: [[-9.13, 38.76], [-9.12, 38.8], [-9.1, 38.85], [-9.07, 38.9], [-9.02, 38.955], [-8.99, 39], [-8.96, 39.04], [-8.87, 39.08], [-8.68, 39.24], [-8.49, 39.4], [-8.34, 39.47], [-8.2, 39.46], [-7.93, 39.46], [-7.65, 39.52], [-7.67, 39.66], [-7.49, 39.82], [-7.17, 40.17], [-7.09, 40.35], [-6.87, 40.63]]
   - title: To Paris and Madrid
     date: May – June 1814
     when: "1814-05-01"
     borders: "1814-06-23"
     body:
-      - With the war over, Wellington was summoned to Paris to confer with the allied sovereigns about Spain. On the way north he wrote from Cahors on 1 May, and he reached Paris on 4 May, the day after he was made Duke of Wellington. On 10 May he set out for Madrid, to try to smooth relations between the restored King Ferdinand VII and his subjects, but he achieved little and left on 8 June.
+      - With the war over, Wellington was summoned to Paris to confer with the allied sovereigns about Spain. On the way north he wrote from Cahors on 1 May, and he reached Paris on 4 May, the day after he was made Duke of Wellington. On 10 May he set out for Madrid, to try to smooth relations between the restored King Ferdinand VII and his subjects, but he achieved little and left about 5 June.
       - At Bordeaux on 14 June he issued his farewell order to the army he had led since 1809, and on 23 June he landed in England. His journey from Dover to London was a triumphal progress. On 28 June he took his seat in the House of Lords, and on 1 July the House of Commons thanked him.
     facts:
       - [Duke of Wellington, "3 May 1814"]
-      - [Left Madrid, "8 June 1814"]
+      - [Left Madrid, "about 5 June 1814"]
       - [Landed in England, "23 June 1814"]
-    journey: [[1.44, 44.45], [2.35, 48.86], [-0.58, 44.84], [-1.47, 43.49], [-3.7, 42.34], [-3.7, 40.42], [-3.7, 42.34], [-1.47, 43.49], [-0.58, 44.84], [2.35, 48.86], [1.85, 50.95], [1.31, 51.12], [-0.13, 51.51]]
+    journey:
+      - by: land
+        via: [[1.44, 43.6], [1.35, 44.02], [1.54, 44.16], [1.44, 44.45], [1.48, 44.9], [1.53, 45.16], [1.56, 45.42], [1.26, 45.83], [1.52, 46.59], [1.69, 46.81], [2.07, 47.22], [1.91, 47.9], [2.16, 48.43], [2.35, 48.86]]
+      - by: land
+        via: [[2.16, 48.43], [1.91, 47.9], [2.07, 47.22], [1.69, 46.81], [1.52, 46.59], [1.26, 45.83], [1.56, 45.42], [1.53, 45.16], [1.48, 44.9], [1.44, 44.45], [1.54, 44.16], [1.35, 44.02], [1.44, 43.6], [1.08, 43.61], [0.59, 43.65], [0.4, 43.52], [0.15, 43.39], [0.08, 43.23], [-0.37, 43.3], [-0.77, 43.49], [-1.11, 43.55], [-1.47, 43.49], [-1.66, 43.39], [-1.79, 43.34], [-1.98, 43.27], [-2.08, 43.13], [-2.18, 43.05], [-2.41, 43.12], [-2.49, 43.06], [-2.67, 42.85], [-2.95, 42.69], [-3.11, 42.63], [-3.32, 42.55], [-3.7, 42.34], [-3.76, 42.03], [-3.69, 41.67], [-3.58, 41.13], [-3.64, 40.99], [-3.7, 40.42]]
+      - by: land
+        via: [[-3.64, 40.99], [-3.58, 41.13], [-3.69, 41.67], [-3.76, 42.03], [-3.7, 42.34], [-3.32, 42.55], [-3.11, 42.63], [-2.95, 42.69], [-2.67, 42.85], [-2.49, 43.06], [-2.41, 43.12], [-2.18, 43.05], [-2.08, 43.13], [-1.98, 43.27], [-1.79, 43.34], [-1.66, 43.39], [-1.47, 43.49], [-1.3, 43.66], [-1.15, 43.88], [-0.87, 44.31], [-0.79, 44.5], [-0.58, 44.84], [-0.15, 45.47], [0.16, 45.65], [0.2, 46.03], [0.34, 46.58], [0.55, 46.82], [0.69, 47.39], [0.98, 47.41], [1.33, 47.59], [1.91, 47.9], [2.16, 48.43], [2.35, 48.86], [2.08, 49.43], [1.83, 50.1], [1.76, 50.46], [1.61, 50.73], [1.85, 50.95]]
+      - by: sea
+        via: [[1.6, 51.06], [1.32, 51.12]]
+      - by: land
+        via: [[1.08, 51.28], [0.73, 51.34], [0.5, 51.39], [0.22, 51.45], [-0.13, 51.51]]
   - title: To the Congress of Vienna
     date: January – April 1815
     when: "1815-01"
@@ -94,7 +142,11 @@ trips:
       - [Ambassador at Paris, "from 22 August 1814"]
       - [Declaration against Napoleon, "13 March 1815"]
       - [Reached Brussels, "4 April 1815"]
-    journey: [[2.35, 48.86], [7.75, 48.58], [11.58, 48.14], [16.37, 48.21], [11.58, 48.14], [8.27, 50], [6.08, 50.78], [4.35, 50.85]]
+    journey:
+      - by: land
+        via: [[2.35, 48.86], [2.88, 48.96], [3.4, 49.05], [3.95, 49.04], [4.36, 48.96], [4.58, 48.73], [4.95, 48.64], [5.16, 48.77], [5.89, 48.68], [6.18, 48.69], [6.5, 48.59], [7.05, 48.73], [7.36, 48.74], [7.75, 48.58], [8.2, 48.86], [8.4, 49.01], [8.7, 48.89], [9.18, 48.78], [9.65, 48.7], [9.99, 48.4], [10.27, 48.45], [10.9, 48.37], [11.58, 48.14], [12.18, 48.16], [12.68, 48.23], [13.04, 48.26], [13.49, 48.21], [14.03, 48.16], [14.29, 48.31], [14.48, 48.21], [14.87, 48.12], [15.33, 48.23], [15.63, 48.2], [16.37, 48.21]]
+      - by: land
+        via: [[15.63, 48.2], [15.33, 48.23], [14.87, 48.12], [14.48, 48.21], [14.29, 48.31], [14.02, 48.31], [13.43, 48.46], [13.46, 48.57], [13.18, 48.63], [12.87, 48.78], [12.57, 48.88], [12.1, 49.01], [11.46, 49.28], [11.08, 49.45], [10.58, 49.58], [10.16, 49.74], [9.93, 49.79], [9.52, 49.86], [9.15, 49.98], [8.92, 50.13], [8.68, 50.11], [8.27, 50], [7.9, 49.97], [7.71, 50.15], [7.59, 50.36], [7.4, 50.44], [7.23, 50.58], [7.1, 50.73], [6.96, 50.94], [6.36, 50.92], [6.08, 50.78], [5.79, 50.64], [5.57, 50.63], [5.19, 50.82], [4.94, 50.81], [4.7, 50.88], [4.35, 50.85]]
   - title: To Aix-la-Chapelle
     date: September – December 1818
     when: "1818-09"
@@ -106,7 +158,17 @@ trips:
       - [Command of the army of occupation, "22 October 1815"]
       - [Treaty of evacuation, "9 October 1818"]
       - [Master-General of the Ordnance, "26 December 1818"]
-    journey: [[3.24, 50.18], [6.08, 50.78], [1.85, 50.95], [1.31, 51.12], [-0.13, 51.51]]
+    journey:
+      - by: land
+        via: [[3.24, 50.18], [3.52, 50.36], [3.95, 50.45], [4.24, 50.73], [4.35, 50.85], [4.7, 50.88], [4.94, 50.81], [5.19, 50.82], [5.57, 50.63], [5.79, 50.64], [6.08, 50.78]]
+      - by: land
+        via: [[5.79, 50.64], [5.57, 50.63], [5.19, 50.82], [4.94, 50.81], [5.24, 50.52], [4.87, 50.47], [4.44, 50.41], [4.24, 50.24], [3.93, 50.12], [3.9, 49.83], [3.62, 49.56], [3.32, 49.38], [3.09, 49.25], [2.68, 49.05], [2.35, 48.86]]
+      - by: land
+        via: [[2.59, 49.21], [2.6, 49.3], [2.79, 49.7], [2.93, 49.93], [3.24, 50.18], [3.52, 50.36], [3.95, 50.45], [4.24, 50.73], [4.35, 50.85], [4.04, 50.94], [3.72, 51.05], [3.22, 51.21], [2.92, 51.23]]
+      - by: sea
+        via: [[2.6, 51.25], [1.9, 51.18], [1.32, 51.12]]
+      - by: land
+        via: [[1.08, 51.28], [0.73, 51.34], [0.5, 51.39], [0.22, 51.45], [-0.13, 51.51]]
   - title: To St Petersburg
     date: February – April 1826
     when: "1826-02"
@@ -117,4 +179,16 @@ trips:
     facts:
       - [Reached St Petersburg, "2 March 1826"]
       - [Protocol of St Petersburg, "4 April 1826"]
-    journey: [[-0.13, 51.51], [1.31, 51.12], [1.85, 50.95], [13.4, 52.52], [20.5, 54.7], [24.1, 56.95], [30.32, 59.94]]
+    journey:
+      - by: land
+        via: [[-0.13, 51.51], [0.22, 51.45], [0.5, 51.39], [0.73, 51.34], [1.08, 51.28], [1.31, 51.12]]
+      - by: sea
+        via: [[1.6, 51.06], [1.85, 50.95]]
+      - by: land
+        via: [[2.25, 50.75], [3.06, 50.63], [3.39, 50.61], [3.78, 50.63], [4.35, 50.85], [4.7, 50.88], [4.94, 50.81], [5.19, 50.82], [5.57, 50.63], [5.79, 50.64], [6.08, 50.78], [6.36, 50.92], [6.96, 50.94], [7.15, 51.26], [7.47, 51.36], [7.69, 51.54], [8.11, 51.57], [8.35, 51.67], [8.75, 51.72], [9.38, 51.77], [9.87, 51.82], [10.18, 51.89], [10.54, 52.16], [10.52, 52.27], [11.01, 52.23], [11.63, 52.13], [11.86, 52.27], [12.16, 52.41], [12.56, 52.41], [13.06, 52.4], [13.4, 52.52], [14.64, 52.57], [15.24, 52.73], [15.53, 52.88], [16.47, 53.27], [16.82, 53.42], [17.56, 53.7], [18.53, 53.97], [18.78, 54.09], [19.03, 54.04], [19.4, 54.16], [19.83, 54.33], [20.51, 54.71], [20.48, 54.96], [20.56, 55], [20.74, 55.1], [20.86, 55.2], [20.96, 55.3], [21.06, 55.4], [21.1, 55.5], [21.13, 55.71], [21.07, 55.92], [21.53, 56.27], [22.49, 56.66], [23.28, 56.62], [23.72, 56.65], [24.11, 56.95], [24.69, 57.1], [25.27, 57.31], [25.43, 57.54], [26.05, 57.78], [26.72, 58.38], [26.75, 58.75], [27, 59.1], [27.41, 59.36], [28.19, 59.38], [28.6, 59.37], [28.92, 59.43], [29.86, 59.67], [30.08, 59.73], [30.32, 59.94]]
+      - by: land
+        via: [[30.08, 59.73], [29.86, 59.67], [28.92, 59.43], [28.6, 59.37], [28.19, 59.38], [27.41, 59.36], [27, 59.1], [26.75, 58.75], [26.72, 58.38], [26.05, 57.78], [25.43, 57.54], [25.27, 57.31], [24.69, 57.1], [24.11, 56.95], [24.19, 56.41], [24.36, 55.73], [23.97, 55.29], [23.9, 54.9], [23.35, 54.56], [23.22, 54.41], [22.93, 54.1], [22.98, 53.84], [22.45, 53.65], [22.06, 53.18], [21.89, 52.8], [21.46, 52.59], [21.01, 52.23], [20.24, 52.23], [19.94, 52.11], [19.36, 52.23], [19.17, 52.26], [18.64, 52.2], [18.25, 52.22], [17.87, 52.29], [17.57, 52.33], [16.93, 52.41], [16.25, 52.51], [15.58, 52.44], [15.12, 52.44], [14.55, 52.35], [14.14, 52.5], [13.4, 52.52], [13.06, 52.4], [12.87, 52.1], [12.65, 51.87], [12.33, 51.62], [11.97, 51.48], [11.55, 51.53], [11.3, 51.47], [10.79, 51.5], [10.14, 51.38], [9.86, 51.34], [9.48, 51.31], [9.02, 51.38], [8.57, 51.4], [8.06, 51.4], [7.47, 51.36], [7.15, 51.26], [6.96, 50.94], [6.36, 50.92], [6.08, 50.78], [5.79, 50.64], [5.57, 50.63], [5.19, 50.82], [4.94, 50.81], [4.7, 50.88], [4.35, 50.85], [3.78, 50.63], [3.39, 50.61], [3.06, 50.63], [2.25, 50.75], [1.85, 50.95]]
+      - by: sea
+        via: [[1.6, 51.06], [1.32, 51.12]]
+      - by: land
+        via: [[1.08, 51.28], [0.73, 51.34], [0.5, 51.39], [0.22, 51.45], [-0.13, 51.51]]

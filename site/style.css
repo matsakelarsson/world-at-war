@@ -22,6 +22,7 @@
   --ink-green: #2f6e3b; --ink-teal: #1d6f6c; --ink-brown: #7a4f2a; --ink-magenta: #9a2f6a;
   --ink-gold: #a87b05; --ink-slate: #4f5d6b; --ink-navy: #23346e; --ink-olive: #5f6b1f; --ink-none: #7a8693;
   --halo: rgba(255, 255, 255, 0.88);
+  --journey-land: #6b3f1d; --journey-water: #1b5e9e;
   --marker-glyph: #fff;
   --map-control-shadow: 0 2px 6px rgb(0 0 0 / 12%);
   --display: 'Spectral', Georgia, 'Times New Roman', serif;
@@ -29,6 +30,7 @@
   color-scheme: light;
 }
 :root[data-theme="dark"] {
+  --journey-land: #e2b98a; --journey-water: #7fbcf2;
   --bg: #11161c; --surface: #1a2129; --ink: #e6eaee; --muted: #9ba7b3; --line: #2c3640;
   --sea: #172633; --sea-ink: #7f9db3; --river: #3f6582; --land: #262c31; --space: #0b0f13; --bline: rgba(220, 228, 236, 0.38); --coast: rgba(127, 157, 179, 0.6);
   --river-major: #5f8fb3;
@@ -129,8 +131,14 @@ h1 a.home:hover { color: var(--accent); }
 .front { fill: none; stroke: var(--mc); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; animation: ovin 0.5s ease; }
 /* A migration under way: chevrons in its people's ink (site/move-marks.js). */
 .move { fill: none; stroke-opacity: 0.75; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
-/* A commander's journey on a trip: a plain line, unlike the arrows of war moves. */
-.journey { fill: none; stroke: var(--ink); stroke-opacity: 0.8; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; animation: ovin 0.5s ease; }
+/* A commander's journey on a trip (site/app.js, buildJourney): smooth lines,
+   not arrows, over a casing that keeps them clear of the map; by land solid,
+   by sea or river dashed in a sea blue. */
+.journey-casing, .journey-land, .journey-water { fill: none; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; animation: ovin 0.5s ease; }
+.journey-casing { stroke: var(--halo); stroke-width: 5.4; }
+.journey-land { stroke: var(--journey-land); stroke-width: 2.4; }
+.journey-water { stroke: var(--journey-water); stroke-width: 2.4; stroke-dasharray: 6 5; }
+.journey-stop circle { fill: var(--surface); stroke: var(--ink); stroke-width: 1.4; pointer-events: none; }
 .ov-outline { fill: none !important; stroke: var(--ink); stroke-width: 2.2; stroke-dasharray: 7 4; }
 .hatch { fill: var(--mc); }
 .hatch-gold { fill: var(--gold); }

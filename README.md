@@ -54,7 +54,8 @@ whose 67 steps are included here as the Sweden view (`#/country/se`).
   arrows and shaded areas, all in longitude and latitude. The country filter
   groups countries by world region (UN M49). Commanders, one file each in
   `content/commanders/`, gather the steps tagged with them from every war,
-  and their trips (`site/lenses.js`). The inks, marker kinds and area
+  and their trips (`site/lenses.js`), whose journeys are smoothed and checked
+  against the land by `tools/journey.mjs`. The inks, marker kinds and area
   styles a war can use are listed once, in `site/lists.js`: the build accepts
   only those, and a test checks that the style sheet and every language have
   each of them. A step without a `view` is fitted by `tools/step-view.mjs`.

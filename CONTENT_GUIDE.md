@@ -205,7 +205,11 @@ trips:                       # voyages, exiles and meetings that matter to their
     date: 24 August – 16 October 1799
     when: "1799-08-24"         # sort date in their lens, and the date for polity names and capitals, as on war steps
     borders: "1799-10-16"
-    journey: [[29.92, 31.2], [12.2, 37.6], [9.4, 41.9], [6.77, 43.42], [2.35, 48.86]]   # the way they went, [lon, lat] points
+    journey:                   # the way they went, leg by leg
+      - by: sea                # land, sea or river
+        via: [[29.92, 31.2], [26.5, 33.6], [12.2, 37.6], [9.4, 41.9], [6.77, 43.42]]
+      - by: land               # goes on from where the leg before ended
+        via: [[5.05, 43.95], [4.83, 45.76], [2.35, 48.86]]
     body:
       - First paragraph.
     facts:                     # optional, as on war steps
@@ -220,10 +224,20 @@ trips:                       # voyages, exiles and meetings that matter to their
 - **Trips.** Travel that matters to the commander's story and is not told
   by a war step (an exile, a voyage home, a meeting of rulers) is a trip: a
   step in their file, written like a war step but with no sides, countries or
-  commanders. Every trip needs a `journey`, at least two points, drawn as a plain line
-  along great circles, not as an arrow: add points to keep the way at sea off
-  the land. Without a `view`, a trip frames its markers and its journey. Give
-  a trip's facts as for a war; add its sources to the commander's.
+  commanders. Without a `view`, a trip frames its markers and its journey.
+  Give a trip's facts as for a war; add its sources to the commander's.
+- **Journeys.** Every trip needs a `journey`: the way the commander really
+  went, from the sources, in legs. Start a new leg wherever the way of
+  travel changes: `land`, `sea`, or `river` (boats on rivers, lakes and
+  canals). The first leg starts at its first point; each later leg goes on
+  from where the one before ended. Each leg is drawn as a smooth curve
+  through its points, solid by land and dashed by sea or river, so give the
+  towns, passes and ports in order, and enough points between them that the
+  curve follows the road or keeps round the capes and islands; no kinks are
+  needed. A way back that differs is drawn as it went; one by the same road
+  is drawn beside the way out. The build warns when a voyage by sea runs over
+  land the map draws (a port at either end may lie up to 10 km inland), and when a march
+  by land runs over more than 25 km of sea.
 
 ## Polities: `content/polities.yaml`
 

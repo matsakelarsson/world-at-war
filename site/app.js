@@ -17,7 +17,7 @@ import { yearScale, sliderTicks } from './year-scale.js';
 import { YearDial } from './year-dial.js';
 import { BorderTimeline } from './border-timeline.js';
 import { mapAt, mapChanges, polityName } from './map-at-date.js';
-import { AREA_STYLES, FIRST_DATA, labelPlacement, labelSymbol, markerShape } from './lists.js';
+import { AREA_STYLES, FIRST_DATA, JOURNEY_BY, labelPlacement, labelSymbol, markerShape } from './lists.js';
 import { joinTopology } from './topology.js';
 import { peopleCSS, peopleColors, polityCSS } from './colors.js';
 import { Globe, R, arcLine, capOf, capVisible, fitBox, laeaInvert, linesPath, lonLat, projector, ringsPath, screenLines, screenRings, unit, vecRings } from './globe.js';
@@ -859,11 +859,41 @@ function showMoves(list) {
 }
 
 // ---------- Step layers (arrows, markers, areas) ----------
-let arrowItems = [], stepAreas = [], stepFronts = [], stepJourney = null;
+let arrowItems = [], stepAreas = [], stepFronts = [], journeyLegs = [];
 function clearStepLayers() {
   gArrows.textContent = ''; gMarkers.textContent = ''; gOv.textContent = '';
-  stepScalables = []; arrowItems = []; stepAreas = []; stepFronts = []; stepJourney = null; popItems = [];
+  stepScalables = []; arrowItems = []; stepAreas = []; stepFronts = []; journeyLegs = []; popItems = [];
 }
+// ---------- A trip's journey ----------
+// Each leg a smooth line, not an arrow, for it was no move in a war: by land
+// solid, by sea or river dashed (GLOSSARY.md, "Journey"). Both run a little
+// to the right of the way the commander went, so that a way back lies beside
+// the way out; a dot marks the start, the end and each change between land
+// and water.
+const JOURNEY_SIDE = 2.2;
+const journeyClass = (by) => JOURNEY_BY[by];
+function buildJourney(journey) {
+  const casings = journey.map(() => el('path', { class: 'journey-casing' }, gArrows));
+  journeyLegs = journey.map((leg, k) => ({ casing: casings[k], el: el('path', { class: journeyClass(leg.by) }, gArrows), line: arcLine(leg.line) }));
+  const stops = [journey[0].line[0], ...journey.slice(1).filter((leg, k) => journeyClass(leg.by) !== journeyClass(journey[k].by)).map((leg) => leg.line[0]), journey.at(-1).line.at(-1)];
+  for (const [lon, lat] of stops) {
+    const g = el('g', { class: 'journey-stop' }, gArrows);
+    el('circle', { r: 2.8 }, g);
+    stepScalables.push({ g, v: unit(lon, lat) });
+  }
+}
+/** A screen line moved `d` pixels to the right of the way it runs. */
+function rightOf(piece, d) {
+  let nx = 0, ny = 0;
+  return piece.map((p, i) => {
+    const a = piece[Math.max(0, i - 1)], b = piece[Math.min(piece.length - 1, i + 1)];
+    const dx = b[0] - a[0], dy = b[1] - a[1], len = Math.hypot(dx, dy);
+    // Where the line doubles back on itself, it keeps the last way it ran.
+    if (len > 1e-6) { nx = -dy / len; ny = dx / len; }
+    return [p[0] + nx * d, p[1] + ny * d];
+  });
+}
+
 /** Re-project the step's areas, fronts and arrows for the current view. */
 function drawStepGeometry() {
   if (!pj) return;
@@ -871,7 +901,10 @@ function drawStepGeometry() {
     const marks = moveMarks(moveItems.map((t) => ({ pieces: screenLines(pj, [t.line]), gap: t.gap })), pj);
     moveItems.forEach((t, i) => t.el.setAttribute('d', marks[i]));
   }
-  if (stepJourney) stepJourney.el.setAttribute('d', linesPath(pj, [stepJourney.line]));
+  for (const leg of journeyLegs) {
+    const d = screenLines(pj, [leg.line]).map((piece) => 'M' + rightOf(piece, JOURNEY_SIDE).map((q) => q[0].toFixed(1) + ',' + q[1].toFixed(1)).join('L')).join('');
+    leg.casing.setAttribute('d', d); leg.el.setAttribute('d', d);
+  }
   for (const a of stepAreas) a.el.setAttribute('d', ringsPath(pj, a.rings));
   for (const f of stepFronts) f.el.setAttribute('d', linesPath(pj, f.lines));
   for (const a of arrowItems) {
@@ -895,8 +928,7 @@ function buildStepLayers(war, step) {
   clearStepLayers();
   const inkOf = (sid) => (war.sides.find((s) => s.id === sid) || { ink: 'none' }).ink;
   const sideIdx = (sid) => Math.max(0, war.sides.findIndex((s) => s.id === sid));
-  // A trip's journey: a plain line, not an arrow, for it was no move in a war.
-  if (step.journey) stepJourney = { el: el('path', { class: 'journey' }, gArrows), line: arcLine(step.journey) };
+  if (step.journey) buildJourney(step.journey);
   for (const ar of step.areas) {
     if (ar.lines) stepFronts.push({ el: el('path', { class: `front side-${inkOf(ar.side)}` }, gOv), lines: vecRings(ar.lines) });
     if (ar.style === 'front' || (!ar.atoms.length && !ar.rings)) continue;
@@ -1321,7 +1353,12 @@ function renderLegend(war, step, commander) {
   // A trip has no sides, so its markers say nothing of whose success it was.
   const mSides = war.sides.length ? [...new Set(step.markers.filter((m) => m.kind !== 'toll' && m.kind !== 'treaty').map((m) => m.side))] : [];
   for (const sid of mSides) { const s = sideOf(sid); h.push(`<span>${markSw('taken', s?.ink || 'none')}${esc(step.sideNames?.[sid] || s?.success || (s ? t('sideSuccess', { side: s.name }) : t('neutral')))}</span>`); }
-  if (commander && step.journey) h.push(`<span><svg width="18" height="12" aria-hidden="true"><path d="M1,6H17" class="journey"/></svg>${esc(t('commanderJourney', { commander: commander.name }))}</span>`);
+  if (commander && step.journey) {
+    // A swatch for each kind of line the journey has: by land, by water.
+    const swatches = ['journey-land', 'journey-water'].filter((cls) => step.journey.some((leg) => journeyClass(leg.by) === cls))
+      .map((cls) => `<svg width="22" height="12" aria-hidden="true"><path d="M2,6H20" class="journey-casing"/><path d="M2,6H20" class="${cls}"/></svg>`);
+    h.push(`<span>${swatches.join('')}${esc(t('commanderJourney', { commander: commander.name }))}</span>`);
+  }
   legendEl.innerHTML = h.join('');
 }
 function renderStory(i, war, step) {

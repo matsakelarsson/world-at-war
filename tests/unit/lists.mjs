@@ -4,7 +4,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { AREA_STYLES, FIRST_DATA, INKS, LABEL_SYMBOLS, MARKER_KINDS, labelPlacement, labelReach, labelSymbol, labelWidth, markerShape } from '../../site/lists.js';
+import { AREA_STYLES, FIRST_DATA, INKS, JOURNEY_BY, LABEL_SYMBOLS, MARKER_KINDS, labelPlacement, labelReach, labelSymbol, labelWidth, markerShape } from '../../site/lists.js';
 import { locales } from '../../site/locales/index.js';
 import { checkPreloads } from '../../tools/build.mjs';
 import { MAP_PX, ZOOM_BUTTONS_PX, stepView } from '../../tools/step-view.mjs';
@@ -23,6 +23,10 @@ test('every ink has a colour in both themes and a side class', () => {
     for (const body of themes) assert.match(body, new RegExp(`--ink-${ink}:`), `--ink-${ink}`);
     assert.ok(rules(`.side-${ink}`).some((b) => b.includes(`var(--ink-${ink})`)), `.side-${ink}`);
   }
+});
+
+test('every way a journey leg went has a class that draws it', () => {
+  for (const [by, cls] of Object.entries(JOURNEY_BY)) assert.ok(rules(`.${cls}`).some((b) => b.includes('stroke:')), `${by}: .${cls}`);
 });
 
 test('every area style is drawn: a class of its own, a hatch or a front line', () => {

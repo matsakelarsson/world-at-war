@@ -36,8 +36,9 @@ import { loadLocales, prepareLocaleOutput, warStrings, mapStrings, compileTransl
 import { bucketOf, bucketStarts } from '../site/buckets.js';
 import { splitTopology } from '../site/topology.js';
 import { waterTier, WATER_TIERS } from '../site/globe.js';
-import { INKS, MARKER_KINDS, AREA_STYLES, FIRST_DATA, LABEL_SYMBOLS, MARSH_KINDS } from '../site/lists.js';
+import { INKS, MARKER_KINDS, AREA_STYLES, JOURNEY_BY, FIRST_DATA, LABEL_SYMBOLS, MARSH_KINDS } from '../site/lists.js';
 import { stepView } from './step-view.mjs';
+import { landTest, smoothLine, wrongGround } from './journey.mjs';
 import { buildModules } from './dev-build.mjs';
 import { compileCapitals } from './capitals.mjs';
 import { feature } from 'topojson-client';
@@ -407,6 +408,7 @@ async function buildCountries(topo, codes, store) {
 // ---------------------------------------------------------------- wars
 const r1 = (v) => Math.round(v * 10) / 10;
 const r4 = (v) => Math.round(v * 1e4) / 1e4;
+const r3 = (v) => Math.round(v * 1e3) / 1e3;
 /** Points along a cubic Bézier in km, about one per 10 km (p0 itself excluded). */
 function sampleCubic(p0, c1, c2, p1, out) {
   const len = Math.hypot(c1[0] - p0[0], c1[1] - p0[1]) + Math.hypot(c2[0] - c1[0], c2[1] - c1[1]) + Math.hypot(p1[0] - c2[0], p1[1] - c2[1]);
@@ -498,8 +500,10 @@ async function buildCommanders() {
 
 /**
  * A commander's trips, checked and made ready like war steps (buildStep): a
- * trip has no sides, and its journey, the way the commander went, is a line
- * through [lon, lat] points that its view takes in when it has none of its own.
+ * trip has no sides, and its journey, the way the commander went, is a list
+ * of legs by land, sea or river, each a smooth curve ({ by, line: [[lon,
+ * lat], …] }, tools/journey.mjs) that its view takes in when it has none of
+ * its own. A voyage over land or a march over the sea is warned about.
  */
 function buildTrips(c, ctx) {
   const where = `commander ${c.id}.yaml`;
@@ -508,12 +512,28 @@ function buildTrips(c, ctx) {
     const sw = `${where} trip ${s?.title || i + 1}`;
     for (const k of ['countries', 'commanders', 'side_names', 'move_names']) if (s?.[k] !== undefined) err(`${sw}: a trip has no ${k}`);
     if (s?.sources !== undefined) err(`${sw}: a trip has no sources of its own; list them in the commander's sources`);
-    let journey = [];
-    if (!Array.isArray(s?.journey) || s.journey.length < 2) err(`${sw}: needs a journey of at least two [lon, lat] points`);
-    else if (s.journey.map((p) => validLonLat(p, `${sw} journey`)).every(Boolean)) journey = s.journey.map((p) => p.map(r4));
-    const step = buildStep(s || {}, sw, { sideIds: new Set(['none']), ctx, frame: journey });
+    const legs = [];
+    if (!Array.isArray(s?.journey) || !s.journey.length) err(`${sw}: needs a journey, a list of legs { by, via }`);
+    else {
+      // Each leg goes on from where the one before it ended.
+      let end = null;
+      s.journey.forEach((leg, k) => {
+        const lw = `${sw} journey leg ${k + 1}`;
+        if (!Object.hasOwn(JOURNEY_BY, leg?.by)) err(`${lw}: by must be one of ${Object.keys(JOURNEY_BY).join(', ')}`);
+        const via = Array.isArray(leg?.via) ? leg.via : [];
+        if (via.length < (end ? 1 : 2)) { err(`${lw}: needs ${end ? 'at least one [lon, lat] point' : 'at least two [lon, lat] points'} in via`); return; }
+        if (!via.map((p) => validLonLat(p, lw)).every(Boolean)) return;
+        const points = [...(end ? [end] : []), ...via];
+        end = via.at(-1);
+        for (const ll of wrongGround(points, leg.by, ctx.onLand)) warn(`${lw}: by ${leg.by}, its line runs over ${leg.by === 'land' ? 'the sea' : 'land'} near [${ll.map((v) => v.toFixed(2)).join(', ')}]`);
+        // At least about 60 points to a leg, so that a short one is as smooth as a long one.
+        const length = points.slice(1).reduce((sum, p, j) => sum + Math.hypot(p[0] - points[j][0], p[1] - points[j][1]), 0) * (Math.PI / 180);
+        legs.push({ by: leg.by, line: smoothLine(points, Math.min(0.004, Math.max(length / 60, 0.0003))).map((p) => p.map(r3)), points });
+      });
+    }
+    const step = buildStep(s || {}, sw, { sideIds: new Set(['none']), ctx, frame: legs.flatMap((l) => l.points) });
     if (step.when && ((born && step.when < born) || (died && step.when > endOfKey(died)))) err(`${sw}: dated outside the commander's life`);
-    return { ...step, journey };
+    return { ...step, journey: legs.map(({ by, line }) => ({ by, line })) };
   });
 }
 
@@ -785,7 +805,8 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
   const taggedSteps = new Map();
   for (const { detail } of catalogue) for (const s of detail.steps) for (const id of s.m || []) taggedSteps.set(id, (taggedSteps.get(id) || 0) + 1);
   for (const c of commanders) if (!taggedSteps.has(c.id)) err(`commander ${c.id}: no war step is tagged with this commander`);
-  for (const c of commanders) c.trips = buildTrips(c, { pol, borders, renumber, store });
+  const onLand = landTest(topo);
+  for (const c of commanders) c.trips = buildTrips(c, { pol, borders, renumber, store, onLand });
 
   // The border timeline is split by century: borders.json has every change's
   // date, and data/borders/<century>.json the changes themselves (atom index,
