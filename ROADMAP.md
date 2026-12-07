@@ -472,7 +472,8 @@ in one go.
   before 800. 3 polities that hold land and 5 war actors; 27 peoples and
   cultures, and the Beja carried back to about 350. The drafted Empire of
   Ghana and Damot (D'mt) are merged into `ghana-empire` and `dmt`. Kanem
-  and Gao change owner at 800, where their first written record is later.
+  and Gao start about 872, at their first written record (since the work
+  on the jump at 800 below).
   The Nubian Nile is two atoms, so the Middle Kingdom forts and the union of
   Nobadia and Makuria are told in notes, not drawn.*
 - [x] Wave 23: the Americas (Oceania has next to no record before 800 and
@@ -490,16 +491,35 @@ in one go.
   actors; 67 peoples and cultures, and six peoples of North America carried
   back. Maya dates use the GMT correlation 584285 in the Gregorian
   calendar. The drafted Zapotec and the two drafted Maya fills are merged
-  into `monte-alban` and `maya-city-states`. At 800 the Maya kingdoms join
-  the Maya city-states, Xochicalco and Cacaxtla end and the Mixteca passes
-  to the Zapotec kingdoms, as the map of 800 has them; the Muisca and the
-  Chachapoya start at 800.*
+  into `monte-alban` and `maya-city-states`. Since the work on the jump at
+  800 below, each Maya kingdom runs on to its own end (Quiriguá about 810
+  to Cobá about 1000), Xochicalco and Cacaxtla end about 900, the Mixteca
+  stays Mixtec, the Muisca Confederation is drawn from about 1450 (with the
+  Muisca chiefdoms as a heat mark from about 800) and the Chachapoya are a
+  heat mark.*
 - [x] Words that say "800": the subtitle, README, GLOSSARY and the curated
   ranges in CONTENT_GUIDE.md, as the content arrives. *Done: the English
   subtitle and description, README, GLOSSARY, CONTRIBUTING and package.json
   say 3000 BCE, and the curated ranges table got its 3000 BCE–800 ranges
   wave by wave; the French and Swedish subtitle and description wait for
   the translations.*
+- [x] No jump at 800. *Done 2026-12-07: the map before 800 and the map from
+  800 were written apart, and 1,233 of 5,211 atoms changed owner on
+  1 January 800 though nothing happened on that day. Region by region
+  (Scandinavia first, then the Frankish realm, the Balkans and the east,
+  the Maghreb and western Asia, the steppe with South and East Asia,
+  Southeast Asia, and Africa, the Americas and Oceania) each change was
+  moved to the dated, sourced event it belongs to, merged away or dropped;
+  no owner changes on 1 January 800 now (the opening "About 800" events of
+  the ranges from 800 still describe the map, but hand over nothing). Broad
+  marks ("Scandinavian peoples", "Slavs", "Polabian Slavs", "Dayak",
+  "Lumad") gave way to the peoples the sources name, each from its first
+  record; groups drawn as polities that fail the state test
+  (`slavic-tribes`, `barangay-polities`, `guanches`, `khoisan`,
+  `oghuz-turks`) now have no owner, with heat marks where a source names a
+  people; the same realm under two ids (`frankish-kingdom` and
+  `carolingian`, `chen-la` and `cambodia`) became one. No translations: the
+  new text is in English only.*
 
 ## Later
 

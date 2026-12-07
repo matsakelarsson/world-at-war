@@ -734,8 +734,9 @@ they ever border, keeping curated colours.
   1113–1472) and the Bashkirs (about 850–1557); on the steppe the Pechenegs
   (on the Syr Darya from about 750, between the Ural and the Volga from about
   780, from the Don to the Danube 895–1061) and the Cumans and Kipchaks
-  (1050–1239). The Khazars, the Magyars of Etelköz (830–895), the Oghuz east
-  of the Volga and Volga Bulgaria are states. Kievan Rus' grows from Novgorod
+  (1050–1239), and the Oghuz (about 780–1242, from the Syr Darya to the
+  lower Volga; `peoples/central-asia.yaml`). The Khazars, the Magyars of Etelköz
+  (830–895) and Volga Bulgaria are states. Kievan Rus' grows from Novgorod
   (862) and Kiev (882) to the Vyatichi (965), Rostov and Murom (988) and
   Volhynia (993); Polotsk has its own princes from 1001, and the
   principalities of the break-up start in 1132. Three cuts in Siberia
