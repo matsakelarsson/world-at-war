@@ -788,15 +788,18 @@ they ever border, keeping curated colours.
   (`RU-TAM~steppe`, `RU-PNZ~steppe`, the Wild Field from 1502 until Tambov,
   1636, and Penza, 1663), the Horde town of Mokhshi (`RU-PNZ~mokhshi`, 1242
   to about 1377), and the Nogai steppe south of the Bashkir hills of
-  Orenburg (`RU-ORE!`) and east of those of Chelyabinsk (`RU-CHE!`, without
-  a ruler from 1632 until Chelyabinsk, 1736). The Bashkir hills
+  Orenburg (`RU-ORE!`; `RU-ORE~east` beyond Orsk) and east of those of
+  Chelyabinsk (`RU-CHE!`), the last two without a ruler from 1632 until
+  Russia's forts (1735, Chelyabinsk 1736). The Bashkir hills
   (`RU-ORE~north`, `RU-CHE~west`), Temnikov (`RU-MO~temnikov`, 1536) and the
   Hill side of Mari El (`RU-ME~hill`, 1552) are cut apart for Russia's
   dates; the Meadow Mari (`RU-ME!`) follow in 1585, and `RU-TAM!` is the
-  Tsna forest. Udmurtia (`RU-UD`) goes with Bulgaria to the Horde and then
-  to Kazan, which ruled the southern Udmurts directly through its Arsk
-  district. Three cuts in Siberia (`RU-IRK~north`, `RU-KYA~minusinsk`,
-  `RU-KHA~amur`) follow no survey line and are drawn irregular.
+  Tsna forest. The southern Udmurts (`RU-UD!`) go to the Horde's Bulgar ulus
+  and then to Kazan, which ruled them directly through its Arsk district;
+  the northern Udmurts on the Cheptsa (`RU-UD~north`) go with Vyatka to
+  Moscow in 1489, and before that have no owner, like Vyatka. Three cuts in
+  Siberia (`RU-IRK~north`, `RU-KYA~minusinsk`, `RU-KHA~amur`) follow no
+  survey line and are drawn irregular.
 - **The Baltic, the Slavs of the west and Sápmi.** The West Slavs are drawn
   one by one, from the date a source first names each (the Bohemians 805,
   the Moravians 822, Pribina's Slavs of Nitra about 827, and from the
