@@ -1,0 +1,35 @@
+# The Duchy of Pomerania before 1240: Farther Pomerania (curated range
+# "Farther Pomerania before 1240", 1121–1240) and Hither Pomerania, with
+# Gützkow and the land around Brüssow and Gartz (range "Nordalbingia and the
+# Slavs on the Baltic before 1240", whose other events are in
+# elbe-frontier.yaml). From 1240 Sweden at War's map and german-lands.yaml take
+# over.
+#
+# How the map is drawn:
+# - Before 1121 the drafts draw Pomerania in Poland until 1100, then the
+#   Pomeranians have a heat mark (peoples/europe.yaml). The duchy of Wartislaw I
+#   is drawn from 1121, when Bolesław III of Poland subdued it; as a Polish
+#   vassal until 1138 it keeps its own polity. West of the Oder it takes the
+#   Lutician lands on the Peene, the Tollense and the Uecker about 1128.
+# - The atom of Rügen and Stralsund (`DE-MV~pomN`) is split along the Trebel
+#   and the Ryck (splits/99n-saxon-frontier.geojson): `DE-MV~pomN~gutzkow`,
+#   Gützkow, Loitz and Demmin, is Pomeranian from about 1128; the rest, the
+#   Rani's mainland north of the Ryck, has no owner until the Danish conquest
+#   of 1168 (denmark.yaml, whose events of 1168 and 1325 move `DE-MV~pomN!`
+#   only, so Gützkow stays with the duchy).
+# - The duchy is drawn in the Empire from 1181, as on the map of 1240.
+# - Pomerelia, east of the land of Słupsk, is not drawn here: the drafts leave
+#   it without an owner from 1100.
+
+- date: "1121"
+  note: "Bolesław III of Poland defeats the Pomeranian dukes at Niekładź, near Gryfice, and in the winter of 1121–1122 takes Szczecin; Wartislaw I, the first known duke of Pomerania, does homage and pays a yearly tribute of 500 marks of silver, later 300. His duchy, from the Oder to the lands of Sławno and Słupsk, which his brother Ratibor's line later ruled, is drawn from here; Polish overlordship ends with Bolesław's death in 1138."
+  owners:
+    pomerania: [PL-ZP, PL-PM~pomE]
+- date: "c. 1128"
+  note: "About 1128. Wartislaw I has subdued the eastern lands of the Lutici west of the Oder, on the Peene, the Tollense and the Uecker, and their nobles accept baptism: by 1128 Demmin, the county of Gützkow and Wolgast are part of his realm, and Otto of Bamberg waits for him at Demmin. Hither Pomerania, with Anklam, Wolgast, Usedom and Pasewalk, the land of Gützkow, Loitz and Demmin south of the Ryck, and the land around Brüssow and Gartz are drawn in his duchy from here. The mainland north of the Ryck is the Rani's."
+  owners:
+    pomerania: [DE-MV~pomS, DE-MV~pomN~gutzkow, DE-BB~pomAll]
+- date: "1181"
+  note: "At his camp before Lübeck, Frederick Barbarossa invests Bogislaw I with his duchy as a fief of the Empire. Pomerania, with Gützkow and the land around Brüssow and Gartz, is drawn in the Empire from here, as on the map of 1240; from 1185 to 1227 its dukes are vassals of Denmark as well."
+  owners:
+    hre: [DE-MV~pomS, DE-MV~pomN~gutzkow, DE-BB~pomAll, PL-ZP, PL-PM~pomE]

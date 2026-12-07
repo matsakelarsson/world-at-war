@@ -409,8 +409,9 @@
 # and Gartz until German lands and Sweden at War take over in 1240; Saxony
 # and the Saxon parts of Saxony-Anhalt, Thuringia and Brandenburg (with Lower
 # Lusatia) until keyframe 1000. Events in events/elbe-frontier.yaml (with
-# france-low-countries.yaml for 843, german-lands.yaml for 962, denmark.yaml
-# for Rügen and the Danish years north of the Elbe).
+# pomerania.yaml for Hither Pomerania, france-low-countries.yaml for 843,
+# german-lands.yaml for 962, denmark.yaml for Rügen and the Danish years
+# north of the Elbe).
 - name: Nordalbingia and the Slavs on the Baltic before 1240
   from: "800"
   until: "1240"
@@ -420,6 +421,23 @@
   until: "1000"
   atoms: [DE-SN, DE-TH~sax, DE-ST~sax, DE-BB~sax]
 
+# Farther Pomerania, in the Duchy of Pomerania from 1121, which the drafts
+# leave without an owner from 1100: events/pomerania.yaml, until Sweden at
+# War takes over in 1240.
+- name: Farther Pomerania before 1240
+  from: "1121"
+  until: "1240"
+  atoms: [PL-ZP, PL-PM~pomE]
+
+# East Frisia, Frankish since 785, East Frankish from Meerssen (870) and in
+# the Empire from 962, which keyframe 0900 would leave Frankish and keyframe
+# 1000 would draw in the Empire only from 1000: events/east-frisia.yaml, until
+# German lands take over in 1240.
+- name: East Frisia before 1240
+  from: "800"
+  until: "1240"
+  atoms: [DE-NI~oger~ofr]
+
 # Lower Austria, Vienna, Burgenland and Styria, Frankish since the Avar war and
 # Carantania, which keyframe 0800 leaves without an owner: they keep the owners
 # of danube-north-before-800.yaml, and pass to East Francia at Verdun (843,
@@ -428,6 +446,14 @@
   from: "800"
   until: "900"
   atoms: [AT-1, AT-3, AT-6, AT-9]
+
+# The Burgenland, Hungarian from 907 (german-lands.yaml) until 1921, which
+# keyframe 1000 would draw in the Empire: events/eastern-march.yaml explains
+# it, until German lands take over in 1240.
+- name: The Burgenland before 1240
+  from: "900"
+  until: "1240"
+  atoms: [AT-1]
 - name: British Isles
   from: "800"
   until: "2100"
