@@ -902,9 +902,19 @@ they ever border, keeping curated colours.
   inside the British atoms. Groupings without one capital are `hill-states`
   (Nepal), `punjab-hill-states` (western Himalaya), `kathiawar`, `gonds` and
   `sikh-misls`. Hill and forest peoples of the north-east, the Kirat hills, the
-  Thar and Kutch are `none` until a state takes them; the Nagas, the Mizo,
+  Thar and Kutch are `none` until a polity takes them; the Nagas, the Mizo,
   the Khasi and Garo, the peoples north of the Brahmaputra and the
-  Andamanese have heat marks (`peoples/south-asia.yaml`). The groupings of
+  Andamanese have heat marks (`peoples/south-asia.yaml`), drawn only on
+  land no polity holds: the Nagas, for example, keep to the Naga Hills, and
+  their villages in the hills of Manipur (from 1467) and on the Burmese
+  side have no heat mark. The exception is the British, then Indian, fill
+  of the McMahon Line (1914), agreed over land the peoples north of the
+  Brahmaputra still held, which carries their heat mark until the North-East
+  Frontier Agency (1951). Before 800 the Abhiras (until about 150), the
+  forest peoples of central India and the Vedda (until about 161 BCE, when
+  Dutugamunu ruled all Sri Lanka) lose land range by range as kingdoms take
+  it, and the forest peoples take it back when an empire falls and leaves
+  it without an owner (`peoples/south-asia-ancient.yaml`). The groupings of
   hill rajas and Gond kingdoms stay polities: each raja ruled his valley. Sri Lanka: Anuradhapura
   and its successors (`sinhala`, from 1412 Kotte), Jaffna, Kandy (1469), the
   Portuguese, the Dutch (1656/58) and the British (1795/1815). The Maldives
@@ -926,14 +936,23 @@ they ever border, keeping curated colours.
   Karakhanids, Qara Khitai, the Chagatayids, Moghulistan, Yarkent, Turfan,
   Yettishar (1865–1877) and Russia in Ili (1871–1882). Taiwan: unruled (`none`, with a
   heat mark for its peoples until 1915), Dutch Formosa, the Spanish north, Tungning, the Qing (west 1683, Yilan 1812,
-  mountains and east 1875), Japan and the ROC. Leased territories (Hong Kong in
+  mountains and east 1875), Japan and the ROC; the heat mark leaves the
+  plains as the Dutch, the Spanish and the Qing take them, keeps the
+  mountains where the county atoms of these polities reach into them, and
+  from 1895 stays over the mountains and the east coast under Japan's fill
+  (Shimonoseki). Leased territories (Hong Kong in
   three steps, Macau, Kwantung, Kiautschou, Weihaiwei, Guangzhouwan) have their
   own splits. Siberia is `none` with heat marks for its peoples
   (`peoples/east-asia.yaml`: the Khanty and Mansi, Nenets, Evenks and Evens,
   Sakha, Yukaghirs, Chukchi, Koryaks, Itelmens and Nivkh) and goes to Russia
-  fort by fort (1586–1778); the Amur and Primorye in 1858 and 1860. The
-  Jurchens are a heat mark too, between Balhae and the Jin (926–1115) and
-  between the Yuan and the Later Jin (1387–1643). Puppet states on the base map: Manchukuo,
+  fort by fort (1586–1778), a fort's whole atom counting as held from the
+  fort's date. Each heat mark gives way as the forts take its land, except
+  the Sakha mark, which stays over the Lena country until Russia put down
+  their armed resistance (1642). The Amur and Primorye go to Russia in 1858
+  and 1860. The
+  Jurchens are a heat mark too, between Balhae and the Jin (926–1115, over
+  the Liao fill of Heilongjiang, where the wild Jurchens were subject in name
+  only) and between the Yuan and the Later Jin (1387–1643). Puppet states on the base map: Manchukuo,
   Mengjiang, the Far Eastern Republic, Tuva. Remainders: `CN-HE!` is southern
   Hebei, `CN-SX!` central Shanxi, `CN-SN!` Guanzhong, `CN-GS!` Lanzhou and
   Gannan, `CN-NM!` central Inner Mongolia, `CN-LN!` Liaodong, `CN-JS!` and
@@ -951,9 +970,11 @@ they ever border, keeping curated colours.
   areas, and the base map changes at the armistice (`KR-41~n38`, `KR-42~n38`,
   `KP-05~s38`, `KP-06~s38`). Japan is one polity throughout (`japan`; rival
   courts, daimyo and rebels are areas). The Emishi in the north of Tōhoku
-  (until 802 and about 1100) and the Ainu in Hokkaido (Matsumae from 1604,
-  the rest from 1799), southern Sakhalin and the Kurils are heat marks over
-  unruled land. `sanzan` and `ryukyu` hold the Ryukyu Islands until 1879,
+  (giving way prefecture by prefecture as the court's forts move north:
+  Miyagi about 650, Yamagata 712, Akita 733, Iwate 802, Aomori about 1100)
+  and the Ainu in Hokkaido (Matsumae from 1604, the rest from 1799),
+  southern Sakhalin and the Kurils (south of Urup from 1711, when Urup is
+  drawn with Russia's northern Kurils) are heat marks over unruled land. `sanzan` and `ryukyu` hold the Ryukyu Islands until 1879,
   and `uscar` holds them in 1946–1972. Russia takes the
   northern Kurils in 1711 and northern Sakhalin in 1853; then the treaties of
   1855, 1875 and 1905 and the Soviet annexation of 1946 (`RU-SAK~karafuto`, `RU-SAK~skurils`, `RU-SAK~nkurils`; `RU-SAK!` is
@@ -985,10 +1006,14 @@ they ever border, keeping curated colours.
   (1510–1752), `konbaung` (1752), `shan-states` (in Kachin State only the
   valleys of Mogaung and Bhamo, `MM-11~valley`, with heat marks for the
   Kachin in the hills, from the Ming chief's office of Cha-shan (1410) in
-  the east and the Hukawng (1824) in the west, and for the Chin from about
-  1400) and `karenni`; `arakan`
+  the east and, from 1824, the Hukawng in the west and the hills around the
+  valleys, and for the Chin from about 1400) and `karenni`; `arakan`
   until 1785. British Burma comes in three steps (1826, 1852, 1886) as
-  `british-india`, then `british-burma` (1937) and `myanmar` (1948).
+  `british-india`, with the Kachin hills south of the Mali–Nmai confluence
+  (`MM-11~hills`) only from the Kachin Hill Tribes Regulation of 1895; the
+  hills north of it (`MM-11!`) stay `none`, with the Kachin mark, until
+  `british-burma` (1937), and the mark also stays over the Kachin's edge of
+  the Patkai south of the McMahon Line (1914); then `myanmar` (1948).
   Thailand: `dvaravati`, `haripunchai`, `lavo`, `sukhothai`, `lan-na`
   (Burmese 1558–1596, 1614–1727 and 1763–1775, a Siamese vassal until 1899),
   `ayutthaya` (1351–1767), `tambralinga`, `pattani` (until 1902), then
@@ -1001,9 +1026,12 @@ they ever border, keeping curated colours.
   1677), `nguyen` (the Nguyễn lords from about 1600, the empire from 1802),
   `tay-son` (1773–1802) and `champa`, which loses land in 1069, 1306, 1402,
   1471, 1611, 1653 and 1832; the Mekong delta passes from Cambodia in
-  1698–1757; the Central Highlands are `none` until the French claim of 1893,
-  with heat marks until 1935 for the Jarai (from the Phủ biên tạp lục of
-  1776, as the Fire and Water Kings), the Ede (1841) and the Bahnar (1849).
+  1698–1757; the Central Highlands are `none` until Siam cedes them to
+  France in 1893, with heat marks for the Jarai (from the Phủ biên tạp lục
+  of 1776, as the Fire and Water Kings), the Ede (1841) and the Bahnar
+  (1849) that stay over the French fill until France rules them directly:
+  from Kon Tum in 1898, and in the new province of Darlac from 1904 for the
+  Ede.
   `french-indochina` is Cochinchina (1862, 1867), the Lao left bank (1893),
   Tonkin (1897) and the Highlands, and Annam as well once the Nguyễn monarchy
   ends in 1945 (the Viet Minh zones are areas). `south-vietnam` (the State of
@@ -1016,9 +1044,11 @@ they ever border, keeping curated colours.
   Malacca, Penang (1786) and Singapore (1824), `straits-settlements` (1826),
   `federated-malay-states` (1895), `malayan-union` (1946), `malaysia`
   (Federation of Malaya 1948, Malaysia 1963) and `singapore`. Borneo:
-  `brunei`, Brooke `sarawak` in five steps (1841–1890), `north-borneo`
-  (1881) and Labuan. Indonesia: Sumatra (`pagaruyung`, `pasai`, `aceh`,
-  `aru`, `deli`, `siak`, `jambi`, `palembang`), Java (`medang`,
+  `brunei` (on the Rajang and the Baram only the coasts,
+  `MY-13~rajang~coast` and `MY-13~baram~coast`), Brooke `sarawak` in five
+  steps (1841–1890), `north-borneo` (1881) and Labuan. Indonesia: Sumatra
+  (`pagaruyung`, `pasai`, `aceh`, `aru`, `deli`, `siak`, `jambi`,
+  `palembang`), Java (`medang`,
   `sunda`, `kediri`, `singhasari`, `majapahit`, `demak`, `pajang`,
   `surabaya`, `mataram-sultanate`, `yogyakarta` and `surakarta` from 1755,
   `banten`, `cirebon`, `blambangan`), `bali`, `bima`, `tanjungpura`,
@@ -1037,10 +1067,15 @@ they ever border, keeping curated colours.
   Batak about 1444 (Conti), the Papuans of western New Guinea about 1512
   (over the west outside the Dutch posts until UNTEA, 1962), the Ngaju
   (Biaju) about 1617, the Kadazan-Dusun 1763 (Dalrymple's Idaan; until
-  Tambunan, 1900), the Murut 1775 (Forrest), the upper Kapuas and upper
-  Mahakam as the Dayak 1780 (without the Ot Danum's land from 1853), the
-  Toraja of central Sulawesi 1817 (Raffles), the Ot Danum 1853 and the
-  Kenyah 1863 (Charles Brooke). Other land in inner Borneo has no mark.
+  Tambunan, 1900), the Murut 1775 (Forrest; until the Rundum rising, 1915),
+  the upper Kapuas and upper Mahakam as the Dayak 1780 (without the Ot
+  Danum's land from 1853), the Toraja of central Sulawesi 1817 (Raffles),
+  the Kayan 1824 (the Singapore Chronicle; on the Rajang until about 1885,
+  on the Baram until about 1891), the Ot Danum 1853 and the Kenyah 1863
+  (Charles Brooke; the Apo Kayan is theirs from then). Other land in inner
+  Borneo has no mark. These marks stay over the North Borneo charter and
+  the Sarawak cessions, which named river limits over land the peoples
+  still held, until the company or the Rajah ruled them.
   `MY-12~west`, Brunei's west coast of North Borneo, reaches inland only to
   the crest of the Crocker Range, so Tambunan and Keningau lie in `MY-12!`.
   The VOC and the Dutch East Indies (`dutch-east-indies`)
@@ -1456,7 +1491,8 @@ they ever border, keeping curated colours.
   (`PG-…~coast`, `held-land/oceania.yaml`, `99l-oceania.geojson`), growing
   from 1884 to 1913; the central highlands follow in 1933 and 1950, and the
   rest at independence (1975). The Anglo-German line of 1885 and 141° E
-  are dashed colonial lines, and the Papuan peoples have a heat mark.
+  are dashed colonial lines, and the Papuan peoples have a heat mark that
+  gives way to the stations and highlands as the colonies take them.
   Protectorates keep their own polity (Tahiti 1842–1880, the Cook Islands,
   Wallis and Futuna, Kauaʻi under Hawaiʻi 1810–1821). Military occupations
   are war areas, except those that became the administration of the time
