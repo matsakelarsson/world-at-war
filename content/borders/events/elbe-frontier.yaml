@@ -1,9 +1,9 @@
 # The frontier on the Elbe and the Saale from 800, where the drafted keyframes
 # give the Franks and their successors land they did not hold: curated ranges
 # "Nordalbingia and the Slavs on the Baltic before 1240" (with the land around
-# Brüssow and Gartz, `DE-BB~pomAll`) and "The Sorbian lands before 1000" in
-# curated.yaml. Before 800 these atoms are in
-# danube-north-before-800.yaml.
+# Brüssow and Gartz, `DE-BB~pomAll`), "The Sorbian lands before 1000" and
+# "Lusatia from 1000 until 1240" in curated.yaml. Before 800 these atoms are
+# in danube-north-before-800.yaml.
 #
 # How the map is drawn:
 # - In 800 the Franks hold Saxony to the Elbe and Thuringia to the Saale. Beyond
@@ -34,10 +34,22 @@
 #   (843, france-low-countries.yaml), the empire of Otto I (962,
 #   german-lands.yaml) and the Danish rule north of the Elbe (1201–1227) and on
 #   Rügen (from 1168, denmark.yaml, without Gützkow).
-#   Lusatia east of the Neisse (`PL-LB~sax`, `PL-DS~sax`) goes with the event
-#   of 963 until keyframe 1000. From 1000 the Sorbian lands, and from 1240 the
-#   rest, follow the drafted keyframes, german-lands.yaml and Sweden at War's
-#   map again.
+#   From 1000 the Sorbian lands other than Lusatia, and from 1240 the rest,
+#   follow the drafted keyframes, german-lands.yaml and Sweden at War's map
+#   again.
+# - Lusatia is drawn whole, on both banks of the Neisse: Upper Lusatia
+#   (`DE-SN~olaus`, `DE-SN~pr1815~olaus`, and `PL-DS~sax` east to the Queis)
+#   and Lower Lusatia (`DE-BB~sax~nlaus`, and `PL-LB~sax` east to the Bober).
+#   The drafts from keyframe 1000 make the Neisse a Polish border, which no
+#   source gives for these centuries, so Lusatia stays curated until 1240:
+#   in the march from 963, Polish 1002–1005 and 1007–1031, in the Empire
+#   again from 1031. From 1240 the 1240 event in sweden-at-war.yaml keeps
+#   the land east of the Neisse in the Empire, and german-lands.yaml moves
+#   both banks together until 1815 (to Bohemia in 1329 and 1368, to Saxony
+#   in 1635). In 1815 the atoms put the new Saxon–Prussian line on the
+#   Neisse south of Görlitz, although the Reichenau land (Bogatynia) east of
+#   the river stayed Saxon until 1945; only a split of `PL-DS~sax` would
+#   show that.
 # - Brandenburg (`DE-BB!`) is not in a curated range: the drafts leave it
 #   without an owner, german-lands.yaml has the bishopric of 948 and the rising
 #   of 983, and the event of 1157 here gives it to the Empire before keyframe
@@ -72,3 +84,21 @@
   note: "The margrave Gero subdues Lusatia, which Widukind says was brought to the last degree of servitude; by this year Upper and Lower Lusatia are provinces of his march, which reaches the Bober. Lower Lusatia east of the Neisse, to the Bober, and Upper Lusatia, to the Queis, are drawn with it."
   owners:
     hre: [DE-SN~olaus, DE-SN~pr1815~olaus, DE-BB~sax, PL-LB~sax, PL-DS~sax]
+
+# ---- Lusatia and Milsko under Poland, 1002–1031
+- date: "c. 1002-05"
+  note: "Otto III dies in January 1002, and the margrave Ekkehard of Meissen, a claimant to the throne, is murdered at Pöhlde on 30 April. Bolesław I of Poland then occupies the march of Lusatia and Milsko, the land of the Milceni around Bautzen, and takes Strehla and Meissen as well. At Merseburg in July the new king, Henry II, grants him Lusatia and Milsko as fiefs, but Meissen goes to Ekkehard's brother Gunzelin. Both lands are drawn Polish from here, on both banks of the Neisse: Lower Lusatia to the Bober and Upper Lusatia to the Queis."
+  owners:
+    poland: [DE-SN~olaus, DE-SN~pr1815~olaus, DE-BB~sax~nlaus, PL-LB~sax, PL-DS~sax]
+- date: "1005-09"
+  note: "In 1004 Henry II drove the Poles out of Bohemia and took Bautzen, but historians date the return of Lusatia and Milsko to his campaign of 1005. Allied with the Lutici, he gathers his army at Leitzkau on 16 August 1005 and marches through Lusatia and Milsko, taking them back on the way, then across the Oder to Poznań, where Archbishop Tagino of Magdeburg makes peace with Bolesław in September. Thietmar gives no terms, but Bolesław gives up Lusatia and Milsko, and both are in the Empire again from here."
+  owners:
+    hre: [DE-SN~olaus, DE-SN~pr1815~olaus, DE-BB~sax~nlaus, PL-LB~sax, PL-DS~sax]
+- date: "1007"
+  note: "Henry II renounces the Peace of Poznań, and Bolesław answers with a raid as far as the neighbourhood of Magdeburg; soon after he takes back Lusatia and Milsko, with Bautzen. He keeps them as fiefs at the Peace of Merseburg (1013), and the Peace of Bautzen (30 January 1018) leaves them to him after Henry's invasions of 1015 and 1017 fail; whether he then held them as imperial fiefs or outright, historians disagree."
+  owners:
+    poland: [DE-SN~olaus, DE-SN~pr1815~olaus, DE-BB~sax~nlaus, PL-LB~sax, PL-DS~sax]
+- date: "1031-09"
+  note: "Conrad II, whose siege of Bautzen failed in 1029, invades Milsko again in the autumn of 1031, and in September Polish rule in Lusatia ends: Mieszko II has to give up Lusatia and Milsko. Lower Lusatia returns to the march of Lusatia, and Milsko to the margraves of Meissen, each on both banks of the Neisse."
+  owners:
+    hre: [DE-SN~olaus, DE-SN~pr1815~olaus, DE-BB~sax~nlaus, PL-LB~sax, PL-DS~sax]

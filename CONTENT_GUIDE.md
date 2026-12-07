@@ -505,6 +505,7 @@ they ever border, keeping curated colours.
   | 800–1240 | Uppland, Södermanland, Västmanland, Närke, Västergötland, Dalsland, Östergötland, Småland, Öland and Gotland | `sweden.yaml` (the kingdom of the Svear from about 750 is in `danube-north-before-800.yaml`) |
   | 800–1240 | Holstein (with Wagria, `DE-SH~holstein~wagria`), Lauenburg and Lübeck, Hamburg, Mecklenburg-Western Pomerania (with Gützkow, `DE-MV~pomN~gutzkow`), the land around Brüssow and Gartz (`DE-BB~pomAll`) | `elbe-frontier.yaml`, `pomerania.yaml` (also `france-low-countries.yaml` for 843, `german-lands.yaml` for 962, `denmark.yaml` for Rügen and 1201–1227) |
   | 800–1000 | Saxony with Upper Lusatia, and the Saxon parts of Saxony-Anhalt, Thuringia and Brandenburg (with Lower Lusatia) | `elbe-frontier.yaml` (also `german-lands.yaml` for 962) |
+  | 1000–1240 | Upper and Lower Lusatia on both banks of the Neisse (`DE-SN~olaus`, `DE-SN~pr1815~olaus`, `DE-BB~sax~nlaus`, `PL-DS~sax`, `PL-LB~sax`) | `elbe-frontier.yaml` |
   | 1121–1240 | Farther Pomerania (West Pomerania and the land of Słupsk) | `pomerania.yaml` |
   | 800–1240 | East Frisia | `east-frisia.yaml` (785 in `danube-north-before-800.yaml`) |
   | 800–900 | Lower Austria, Vienna, Burgenland and Styria | the owners of `danube-north-before-800.yaml` run on; `france-low-countries.yaml` for 843 |
@@ -656,10 +657,17 @@ they ever border, keeping curated colours.
   845–1157), the Rani (955–1168; Rügen has no mark before) and the Sorbs
   (about 631–963); before 789 one Polabian Slavs mark covers the unnamed
   north. The Sorbian lands are East Frankish from 929; from 963 Lower
-  Lusatia, east to the Bober, and Upper Lusatia, east to the Queis, are in
-  the Empire. Farther Pomerania is Pomeranian from 1121, Hither Pomerania with
-  Gützkow and Demmin (`DE-MV~pomN~gutzkow`, south of the Ryck) from about
-  1128, and both are in the Empire from 1181 (`pomerania.yaml`); Wagria and
+  Lusatia, east to the Bober, and Upper Lusatia (Milsko), east to the Queis,
+  are in the Empire. Bolesław I holds both for Poland from about May 1002
+  to the Peace of Poznań (September 1005) and again from 1007, keeps them
+  at the Peace of Bautzen (30 January 1018), and Mieszko II loses them in
+  September 1031. Until 1815 Lusatia moves whole, on both banks of the
+  Neisse, which no source makes a border then: it is curated until 1240 so
+  that the drafts' Polish line on the Neisse (keyframes 1000–1200) does not
+  show, and later events move both banks together. Farther Pomerania is
+  Pomeranian from 1121, Hither Pomerania with Gützkow and Demmin
+  (`DE-MV~pomN~gutzkow`, south of the Ryck) from about 1128, and both are
+  in the Empire from 1181 (`pomerania.yaml`); Wagria and
   Polabia (`DE-SH~holstein~wagria`, `DE-SH!`) pass to the Empire in 1143,
   Brandenburg in 1157 (with the Uckermark, which was Pomeranian from about
   1170 to 1250) and Mecklenburg in 1167. The splits are in
