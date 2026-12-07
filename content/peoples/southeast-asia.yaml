@@ -1,12 +1,17 @@
 # Peoples without a state in Southeast Asia, drawn as heat marks
 # (CONTENT_GUIDE.md, "What counts as a border"). Their land is `none` in
 # events/southeast-asia.yaml until a polity took it. A mark gives way to land
-# a polity holds, with four exceptions where a charter, cession or treaty
-# drew a line over land the people still held: the North Borneo charter
-# over the Kadazan-Dusun (until 1900) and the Murut (until 1915), the
-# Sarawak cessions of the Rajang (1861) and the Baram (1882) over the Kayan,
-# the Siamese cession of 1893 over the Central Highlands (until 1898 and
-# 1904), and the McMahon Line (1914) over the Kachin's edge of the Patkai.
+# a polity holds, with two exceptions where a treaty drew a line over land
+# the people still held: the Siamese cession of 1893 over the Central
+# Highlands (until 1898 and 1904), and the McMahon Line (1914) over the
+# Kachin's edge of the Patkai. In Borneo Brunei and Sulu held only the
+# coasts and lower rivers, so their cessions to Sarawak and their grants to
+# the North Borneo company pass on no land the peoples still held: the Dusun
+# interior (`MY-12~dusun`), the Murut hills (`MY-12~murut`), the Kayan
+# country of the Rajang (`MY-13~rajang~kayan`) and the Baram above Marudi
+# (`MY-13~baram!`) go to the company and the Rajah only when the mark leaves
+# them. The eastern interior of North Borneo (`MY-12!`), where no people
+# has a mark, goes with the charter of 1881.
 # North of the line of 1895 the Kachin mark runs on until the map gives the
 # hills to Burma in 1937.
 
@@ -140,7 +145,7 @@
 
 - id: kayan
   name: Kayan
-  note: "The Kayan lived in longhouse villages on the middle reaches of the rivers of central Borneo, under their aristocratic chiefs: on the Rajang above the Pelagus rapids and on the Balui, on the middle Baram, and on the Kayan river, where their traditions place their first home, the Apo Kayan. An account of Borneo Proper in the Singapore Chronicle is the first to name them: the Rajang and the Balui lead to Sibatu, the capital of the Kayan, the most powerful people of the island. J. H. Moor's reprint (1837) dates it December 1821, but the paper first appeared in 1824, so the mark starts in December 1824, the first December the paper existed. James Brooke, from 1839, calls the Rajang the chief river of the Kayans and places them from the middle Baram across the island towards the east coast. From 1863, when Charles Brooke first names the Kenyah, the Apo Kayan is drawn as theirs. Brunei ruled only the coasts. Sarawak took the Rajang country by cession in 1861 and the Baram in 1882, and the map shows them as Sarawak's from then, but the Kayan kept their land for some years more. Charles Brooke's expedition of 1863 and the peace made at Kanowit that October ended their raids down the Rajang, but the Kayan of the Rajang acknowledged the Rajah's authority only about 1885. On the Baram a fort was built at Marudi in 1883, and by about 1891 nearly all the Kayan there paid the Rajah's tax. Dutch posts reached the Kayan river about 1906."
+  note: "The Kayan lived in longhouse villages on the middle reaches of the rivers of central Borneo, under their aristocratic chiefs: on the Rajang above the Pelagus rapids and on the Balui, on the middle Baram, and on the Kayan river, where their traditions place their first home, the Apo Kayan. An account of Borneo Proper in the Singapore Chronicle is the first to name them: the Rajang and the Balui lead to Sibatu, the capital of the Kayan, the most powerful people of the island. J. H. Moor's reprint (1837) dates it December 1821, but the paper first appeared in 1824, so the mark starts in December 1824, the first December the paper existed. James Brooke, from 1839, calls the Rajang the chief river of the Kayans and places them from the middle Baram across the island towards the east coast. From 1863, when Charles Brooke first names the Kenyah, the Apo Kayan is drawn as theirs. Brunei ruled only the coasts. Sarawak took the Rajang country by cession in 1861 and the Baram in 1882, but the Kayan kept their land for some years more, so the map gives Sarawak the coasts and lower rivers from then, the Kayan country of the Rajang about 1885 and the Baram above Marudi about 1891. Charles Brooke's expedition of 1863 and the peace made at Kanowit that October ended their raids down the Rajang, but the Kayan of the Rajang acknowledged the Rajah's authority only about 1885. On the Baram a fort was built at Marudi in 1883, and by about 1891 nearly all the Kayan there paid the Rajah's tax. Dutch posts reached the Kayan river about 1906."
   sources:
     - {title: "J. H. Moor, Notices of the Indian Archipelago and Adjacent Countries (1837): Borneo Proper, from the Singapore Chronicle", url: "https://archive.org/details/india.history.resource.37061"}
     - {title: "Singapore Chronicle (Wikipedia)", url: "https://en.wikipedia.org/wiki/Singapore_Chronicle"}
@@ -171,7 +176,7 @@
 
 - id: kadazan-dusun
   name: Kadazan-Dusun
-  note: "The Kadazan-Dusun farmed the valleys and plains of North Borneo around Kinabalu, in villages under their headmen, while Brunei and Sulu held the coasts. Alexander Dalrymple, writing in April 1763, is the first to name them, as the Idaan, the gentiles who were the most numerous people of the north of Borneo; the name Dusun appears in the 1820s and Kadazan with the Catholic missions of the 1880s. The British North Borneo Company's charter covered their land from 1881, but the company extended its rule inland only slowly, and its capture of Mat Salleh's fort at Tambunan, in the Dusun heartland, on 31 January 1900 brought the interior under its rule."
+  note: "The Kadazan-Dusun farmed the valleys and plains of North Borneo around Kinabalu, in villages under their headmen, while Brunei and Sulu held the coasts. Alexander Dalrymple, writing in April 1763, is the first to name them, as the Idaan, the gentiles who were the most numerous people of the north of Borneo; the name Dusun appears in the 1820s and Kadazan with the Catholic missions of the 1880s. The British North Borneo Company's charter covered their land from 1881, but the company extended its rule inland only slowly, and its capture of Mat Salleh's fort at Tambunan, in the Dusun heartland, on 31 January 1900 brought the interior under its rule. The map gives the company North Borneo from 1881, but the interior around Tambunan, Ranau and Keningau, where the mark lies, only from 1900."
   sources:
     - {title: "Alexander Dalrymple, Essay towards an Account of Sooloo (1763), in Oriental Repertory, vol. 1 (1793)", url: "https://archive.org/download/orientalrepertor01dalr/orientalrepertor01dalr_djvu.txt"}
     - {title: "Kadazan-Dusun (Wikipedia)", url: "https://en.wikipedia.org/wiki/Kadazan-Dusun"}
@@ -186,7 +191,7 @@
 
 - id: murut
   name: Murut
-  note: "The Murut lived in the hills of the south-west of North Borneo and the hinterland of Brunei, in longhouse villages under their headmen. Thomas Forrest is the first to name them, in the journal of his Voyage (1779): at Dory in New Guinea in January 1775 he likens its bachelors' houses to those of the Idaan or Moroots on Borneo, and at Brunei in 1776 he tells of the Maroots, the inland people whom the Bruneians kept from trading with the Chinese; J. Hunt (1812) calls the people of the interior of Borneo Proper Moruts. The British North Borneo Company's charter covered their hills from 1881, but Rundum and Pensiangan were the last districts it brought under its rule: it put down the Murut rising at Rundum in 1915, which came to an end with the first real surrenders in September."
+  note: "The Murut lived in the hills of the south-west of North Borneo and the hinterland of Brunei, in longhouse villages under their headmen. Thomas Forrest is the first to name them, in the journal of his Voyage (1779): at Dory in New Guinea in January 1775 he likens its bachelors' houses to those of the Idaan or Moroots on Borneo, and at Brunei in 1776 he tells of the Maroots, the inland people whom the Bruneians kept from trading with the Chinese; J. Hunt (1812) calls the people of the interior of Borneo Proper Moruts. The British North Borneo Company's charter covered their hills from 1881, but Rundum and Pensiangan were the last districts it brought under its rule: it put down the Murut rising at Rundum in 1915, which came to an end with the first real surrenders in September. The map gives the company the Murut hills of Tenom, Pensiangan and Rundum, where the mark lies, only from then."
   sources:
     - {title: "Henry Keppel, The Expedition to Borneo of H.M.S. Dido (1846), with J. Hunt's Sketch of Borneo (1812)", url: "https://archive.org/download/expeditiontoborn00kepp_0/expeditiontoborn00kepp_0_djvu.txt"}
     - {title: "Thomas Forrest, A Voyage to New Guinea and the Moluccas (1779)", url: "https://archive.org/download/voyagetonewguine00forr/voyagetonewguine00forr_djvu.txt"}

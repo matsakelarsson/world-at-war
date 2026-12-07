@@ -18,20 +18,27 @@
 #   BCE), Thebes in Boeotia and central Greece (371–338 BCE), Rhodes in the
 #   Dodecanese; the Achaean and Aetolian Leagues where they governed whole
 #   atoms. Elsewhere independent cities are greek-city-states, as are the free
-#   Greek cities with an atom of their own: Tyras (UA-51~ro1938!), Chersonesus
-#   (UA-40), Olbia (UA-48), Apollonia Pontica and Mesembria (BG-02), Odessos
-#   (BG-03), Epidamnus (AL-02) and Apollonia (AL-04). The many Greek colonies on
-#   coasts that also hold a Thracian or Illyrian hinterland (Abdera, Maroneia,
-#   Dionysopolis, the Chalcidice before Macedon) go with the hinterland.
+#   Greek cities with an atom of their own: Tyras (UA-51~ro1938~tyras),
+#   Chersonesus (UA-40), Olbia (UA-48~olbia), Apollonia Pontica and Mesembria
+#   (BG-02), Odessos (BG-03), Epidamnus (AL-02) and Apollonia (AL-04). The many
+#   Greek colonies on coasts that also hold a Thracian or Illyrian hinterland
+#   (Abdera, Maroneia, Dionysopolis, the Chalcidice before Macedon) go with
+#   the hinterland.
 # - The Mycenaean palaces (Mycenae, Tiryns, Pylos, Thebes, Orchomenos, Athens,
 #   Iolkos, Knossos) were separate kingdoms; they are one polity,
 #   mycenaean-greece, because no atom separates them.
-# - Crimea is one atom (UA-43) and is drawn as the Bosporan Kingdom's, although
-#   the kingdom held only the Kerch peninsula and the east coast to Theodosia;
-#   the Crimean steppe was Scythian and the mountains Taurian. The late
-#   Scythian kingdom of Crimea (Neapolis, about 200 BCE–250 CE) is left out for
-#   that reason. The Royal Scythians of the steppe and Ateas's realm are a
-#   people, not a state.
+# - The land of Tyras, Olbia and the Bosporan Kingdom in Crimea is split off
+#   its province (held-land/before-800.yaml): `UA-51~ro1938~tyras`, the right
+#   bank of the Dniester estuary; `UA-48~olbia`, the right bank of the Bug
+#   estuary and the shores of the Berezan estuary; and `UA-43~kerch`, the
+#   Kerch peninsula with Theodosia, which Strabo gives as the old boundary
+#   between the Bosporians and the Taurians. The rest of Crimea (`UA-43!`),
+#   the steppe of the Scythians and the mountains of the Taurians, has no
+#   owner until the Khazars (about 690), but under Pontus (about 107–63 BCE).
+#   The late Scythian kingdom of Crimea (Neapolis, about 200 BCE–250 CE) has
+#   no polity of its own and is drawn with the Scythians' heat mark
+#   (peoples/near-east.yaml), as are the Royal Scythians of the steppe and
+#   Ateas's realm, a people, not a state.
 # - Clients and vassals: Macedon under Persia (about 512–479 BCE), Paeonia under
 #   Philip II, Seuthes III under Lysimachus, the Bosporan kings under Rome and
 #   the Thracian kings before 46 keep their own polity. The four Macedonian
@@ -112,9 +119,9 @@
   owners:
     greek-city-states: [BG-03]
 - date: "c. -550"
-  note: "About 550 BCE. Milesians found Olbia on the estuary of the Bug, after the trading post on Berezan island (about 647 BCE)."
+  note: "About 550 BCE. Milesians found Olbia on the estuary of the Bug, after the trading post on Berezan island (about 647 BCE). The city’s farms and villages line the right bank of the Bug estuary and the shores of the Berezan estuary (UA-48~olbia); the steppe beyond is Scythian."
   owners:
-    greek-city-states: [UA-48]
+    greek-city-states: [UA-48~olbia]
 - date: "c. -550"
   note: "About 550 BCE. The Argead kings of Macedon rule Lower Macedonia from Aegae (Vergina); Amyntas I (died about 498 BCE) is the first king known from history, though Herodotus (8.137–139) traces the dynasty back to Perdiccas I. The Greek cities of the Thermaic Gulf and the Chalcidice keep their independence."
   owners:
@@ -132,13 +139,13 @@
   owners:
     achaemenid-empire: [GR-A~thrace, GR-A!]
 - date: "c. -500"
-  note: "About 500 BCE. Milesians found Tyras at the mouth of the Dniester (Bilhorod-Dnistrovskyi); the date is uncertain, and sources give the 6th century BCE, some about 600 BCE."
+  note: "About 500 BCE. Milesians found Tyras at the mouth of the Dniester (Bilhorod-Dnistrovskyi); the date is uncertain, and sources give the 6th century BCE, some about 600 BCE. The city holds the right bank of the Dniester estuary (UA-51~ro1938~tyras); the steppe beyond is Scythian."
   owners:
-    greek-city-states: [UA-51~ro1938!]
+    greek-city-states: [UA-51~ro1938~tyras]
 - date: "c. -480"
-  note: "About 480 BCE. The Greek cities on both sides of the Cimmerian Bosporus unite under the Archaeanactids of Panticapaeum (Kerch) (Diodorus 12.31); the Spartocids rule from 438 BCE and take Theodosia in the 4th century. The kingdom holds the east of Crimea and the Taman peninsula; the steppe of Crimea belongs to the Scythians and the mountains to the Taurians, but Crimea is one atom."
+  note: "About 480 BCE. The Greek cities on both sides of the Cimmerian Bosporus unite under the Archaeanactids of Panticapaeum (Kerch) (Diodorus 12.31); the Spartocids rule from 438 BCE and take Theodosia in the 4th century. The kingdom holds the Kerch peninsula (UA-43~kerch, drawn with Theodosia) and the Taman peninsula; the steppe of Crimea belongs to the Scythians and the mountains to the Taurians (Strabo 7.4.5)."
   owners:
-    bosporan-kingdom: [UA-43]
+    bosporan-kingdom: [UA-43~kerch]
 
 # ---- Classical Greece, 480–338 BCE
 - date: "-479"
@@ -337,9 +344,10 @@
   owners:
     roman-empire: [GR-M]
 - date: "-63"
-  note: "63 BCE. Mithridates VI dies at Panticapaeum after his son Pharnaces rebels. Pompey confirms Pharnaces II as king of the Bosporus and a friend of Rome. Chersonesus stays subject to the Bosporan rulers (Strabo 7.4.3)."
+  note: "63 BCE. Mithridates VI dies at Panticapaeum after his son Pharnaces rebels. Pompey confirms Pharnaces II as king of the Bosporus and a friend of Rome. Chersonesus stays subject to the Bosporan rulers (Strabo 7.4.3). Strabo says that in his day everything in Crimea was subject to the Bosporan kings whom Rome set up, but the Scythian kings of Neapolis keep their own land under them until the Goths destroy their capital in the mid-3rd century: Crimea west of the Kerch peninsula has no owner again."
   owners:
-    bosporan-kingdom: [UA-43, UA-40]
+    bosporan-kingdom: [UA-43~kerch, UA-40]
+    none: [UA-43!]
 - date: "c. -60"
   note: "About 60 BCE. Burebista, king of the Getae and Dacians, rules from the Tisza to the Dniester (see danube-north-before-800.yaml); the Getic lands of Moldova are drawn as his."
   owners:
@@ -352,8 +360,8 @@
 - date: "-44"
   note: "Burebista is murdered (44 BCE) and his kingdom breaks into four or five parts (Strabo 7.3.11); the Greek cities of the coast are free again."
   owners:
-    greek-city-states: [BG-02, BG-03, UA-51~ro1938!]
-    none: [BG-08, BG-17, BG-18, BG-19, BG-25, BG-27, MD-, MDA-, UA-51~ro1938~1856]
+    greek-city-states: [BG-02, BG-03, UA-51~ro1938~tyras]
+    none: [BG-08, BG-17, BG-18, BG-19, BG-25, BG-27, MD-, MDA-, UA-51~ro1938!, UA-51~ro1938~1856]
 - date: "c. -31"
   note: "About 31 BCE, soon after Actium, Rome makes the Sapaean dynasty of Bizye client kings of Thrace; Rhoemetalces I (about 12 BCE–12 CE) unites the Odrysian and Sapaean lands, from the Aegean coast and the Rhodopes to the Haemus."
   owners:

@@ -505,6 +505,7 @@ they ever border, keeping curated colours.
   | 800–1240 | Uppland, Södermanland, Västmanland, Närke, Västergötland, Dalsland, Östergötland, Småland, Öland and Gotland | `sweden.yaml` (the kingdom of the Svear from about 750 is in `danube-north-before-800.yaml`) |
   | 800–1240 | Holstein (with Wagria, `DE-SH~holstein~wagria`), Lauenburg and Lübeck, Hamburg, Mecklenburg-Western Pomerania (with Gützkow, `DE-MV~pomN~gutzkow`), the land around Brüssow and Gartz (`DE-BB~pomAll`) | `elbe-frontier.yaml`, `pomerania.yaml` (also `france-low-countries.yaml` for 843, `german-lands.yaml` for 962, `denmark.yaml` for Rügen and 1201–1227) |
   | 800–1000 | Saxony with Upper Lusatia, and the Saxon parts of Saxony-Anhalt, Thuringia and Brandenburg (with Lower Lusatia) | `elbe-frontier.yaml` (also `german-lands.yaml` for 962) |
+  | 1000–1240 | Upper and Lower Lusatia on both banks of the Neisse (`DE-SN~olaus`, `DE-SN~pr1815~olaus`, `DE-BB~sax~nlaus`, `PL-DS~sax`, `PL-LB~sax`) | `elbe-frontier.yaml` |
   | 1121–1240 | Farther Pomerania (West Pomerania and the land of Słupsk) | `pomerania.yaml` |
   | 800–1240 | East Frisia | `east-frisia.yaml` (785 in `danube-north-before-800.yaml`) |
   | 800–900 | Lower Austria, Vienna, Burgenland and Styria | the owners of `danube-north-before-800.yaml` run on; `france-low-countries.yaml` for 843 |
@@ -656,10 +657,17 @@ they ever border, keeping curated colours.
   845–1157), the Rani (955–1168; Rügen has no mark before) and the Sorbs
   (about 631–963); before 789 one Polabian Slavs mark covers the unnamed
   north. The Sorbian lands are East Frankish from 929; from 963 Lower
-  Lusatia, east to the Bober, and Upper Lusatia, east to the Queis, are in
-  the Empire. Farther Pomerania is Pomeranian from 1121, Hither Pomerania with
-  Gützkow and Demmin (`DE-MV~pomN~gutzkow`, south of the Ryck) from about
-  1128, and both are in the Empire from 1181 (`pomerania.yaml`); Wagria and
+  Lusatia, east to the Bober, and Upper Lusatia (Milsko), east to the Queis,
+  are in the Empire. Bolesław I holds both for Poland from about May 1002
+  to the Peace of Poznań (September 1005) and again from 1007, keeps them
+  at the Peace of Bautzen (30 January 1018), and Mieszko II loses them in
+  September 1031. Until 1815 Lusatia moves whole, on both banks of the
+  Neisse, which no source makes a border then: it is curated until 1240 so
+  that the drafts' Polish line on the Neisse (keyframes 1000–1200) does not
+  show, and later events move both banks together. Farther Pomerania is
+  Pomeranian from 1121, Hither Pomerania with Gützkow and Demmin
+  (`DE-MV~pomN~gutzkow`, south of the Ryck) from about 1128, and both are
+  in the Empire from 1181 (`pomerania.yaml`); Wagria and
   Polabia (`DE-SH~holstein~wagria`, `DE-SH!`) pass to the Empire in 1143,
   Brandenburg in 1157 (with the Uckermark, which was Pomeranian from about
   1170 to 1250) and Mecklenburg in 1167. The splits are in
@@ -934,14 +942,23 @@ they ever border, keeping curated colours.
   (Nepal), `punjab-hill-states` (western Himalaya), `kathiawar`, `gonds` and
   `sikh-misls`. Hill and forest peoples of the north-east, the Kirat hills, the
   Thar and Kutch are `none` until a polity takes them; the Nagas, the Mizo,
-  the Khasi and Garo, the peoples north of the Brahmaputra and the
+  the Khasi and Garo (who lose the Khasi hills, `IN-ML!`, in January 1833,
+  the Jaintia hills, `IN-ML~jaintia`, in March 1835 and the Garo hills,
+  `IN-ML~garo`, in February 1873), the peoples north of the Brahmaputra and the
   Andamanese have heat marks (`peoples/south-asia.yaml`), drawn only on
   land no polity holds: the Nagas, for example, keep to the Naga Hills, and
   their villages in the hills of Manipur (from 1467) and on the Burmese
   side have no heat mark. The exception is the British, then Indian, fill
   of the McMahon Line (1914), agreed over land the peoples north of the
   Brahmaputra still held, which carries their heat mark until the North-East
-  Frontier Agency (1951). Before 800 the Abhiras (until about 150), the
+  Frontier Agency (1951). Dakshina Kosala has two moon-descended dynasties
+  with a gap between them: the Panduvamshis (`panduvamshis`) hold
+  Chhattisgarh from about 620 to about 790, and the Somavamshis
+  (`somavamshis`) western Odisha (`IN-OR~kosala`, Kosala) from about 882
+  and coastal Odisha (`IN-OR!`) from about 940; Chhattisgarh is `none`
+  between them until the Kalachuris of Ratanpur (about 1000), and Kosala is
+  `none` from about 350 until the Somavamshis, since the kingdoms of the
+  coast did not hold it. Before 800 the Abhiras (until about 150), the
   forest peoples of central India and the Vedda (until about 161 BCE, when
   Dutugamunu ruled all Sri Lanka) lose land range by range as kingdoms take
   it, and the forest peoples take it back when an empire falls and leaves
@@ -1080,7 +1097,11 @@ they ever border, keeping curated colours.
   (Federation of Malaya 1948, Malaysia 1963) and `singapore`. Borneo:
   `brunei` (on the Rajang and the Baram only the coasts,
   `MY-13~rajang~coast` and `MY-13~baram~coast`), Brooke `sarawak` in five
-  steps (1841–1890), `north-borneo` (1881) and Labuan. Indonesia: Sumatra
+  steps (1841–1890), with the Kayan country of the Rajang
+  (`MY-13~rajang~kayan`) from about 1885 and the Baram above Marudi
+  (`MY-13~baram!`) from about 1891, `north-borneo` (1881, with the Dusun
+  interior `MY-12~dusun` from 1900 and the Murut hills `MY-12~murut` from
+  1915) and Labuan. Indonesia: Sumatra
   (`pagaruyung`, `pasai`, `aceh`, `aru`, `deli`, `siak`, `jambi`,
   `palembang`), Java (`medang`,
   `sunda`, `kediri`, `singhasari`, `majapahit`, `demak`, `pajang`,
@@ -1107,11 +1128,17 @@ they ever border, keeping curated colours.
   the Kayan 1824 (the Singapore Chronicle; on the Rajang until about 1885,
   on the Baram until about 1891), the Ot Danum 1853 and the Kenyah 1863
   (Charles Brooke; the Apo Kayan is theirs from then). Other land in inner
-  Borneo has no mark. These marks stay over the North Borneo charter and
-  the Sarawak cessions, which named river limits over land the peoples
-  still held, until the company or the Rajah ruled them.
-  `MY-12~west`, Brunei's west coast of North Borneo, reaches inland only to
-  the crest of the Crocker Range, so Tambunan and Keningau lie in `MY-12!`.
+  Borneo has no mark. The Sarawak cessions and the North Borneo grants
+  were not lines between two states: Brunei and Sulu handed over their own
+  lands, and they held only the coasts and lower rivers, so, like a claim
+  handed over without limits, they pass on no land the peoples still held.
+  The Rajah and the company get those interiors (the Dusun, Murut and Kayan
+  country, and the Baram above Marudi, `MY-13~baram~marudi`) when they ruled
+  them, and the marks need no exception; the eastern interior of North
+  Borneo (`MY-12!`), where no people has a mark, goes with the charter of
+  1881. `MY-12~west`, Brunei's west coast of North Borneo, reaches
+  inland only to the crest of the Crocker Range, so Tambunan and Keningau
+  lie in `MY-12~dusun`.
   The VOC and the Dutch East Indies (`dutch-east-indies`)
   take the islands piece by piece from 1605 to 1911, with British Java in
   1811–1816; `indonesia` from 1949-12-27, `netherlands-new-guinea` and
@@ -1130,7 +1157,7 @@ they ever border, keeping curated colours.
   and `philippines` (1946). Remainders: `MM-02!` is Pegu and Tharrawaddy,
   `MM-03!` Magway north of Thayet, `MM-05!` Mergui and Tenasserim, `MM-13!`
   and `MM-15!` the land east of the Salween, `MM-17!` the Shan plateau west
-  of the Salween, `MY-12!` Sabah without its west coast, `MY-13!` the Batang
+  of the Salween, `MY-12!` the interior of eastern Sabah, with the head of Marudu Bay (Kota Marudu), `MY-13!` the Batang
   Lupar and Saribas, `ID-AC!` Aceh without Pasai, `ID-JB!` West Java without
   Cirebon, `ID-JT!` the north coast of Central Java, `ID-JI!` the Brantas
   valley and Surabaya, `ID-BA!` southern Bali, `ID-NB!` Lombok, `ID-NT!` the
@@ -1250,7 +1277,9 @@ they ever border, keeping curated colours.
   the south 1897–1899, the north by 1900); the East Africa Protectorate
   holds the coast and Ukambani from 1895, Kikuyu country (`KE-200`) from
   Fort Hall (1900), the south of the Rift from 1902
-  (`KE-700~south`, Ugandan before), the Northern Frontier District from 1909
+  (`KE-700~south`, Ugandan before), the Nandi hills
+  (`KE-700~south~nandi`) only when the Nandi were in their reserve
+  (1906-02-18), the Northern Frontier District from 1909
   and Turkana from 1920; Uganda grows by district (Bunyoro, Ankole and
   Busoga 1896, Bukedi 1902, Lango and Acholi 1911, Karamoja 1921), and
   Nyasaland from the Shire Highlands (1891) to the north (1904). Southern
@@ -1632,7 +1661,14 @@ they ever border, keeping curated colours.
   `RS-18~sandzak` (the Serbian Sandžak), and `~hu1938` for the four parts of
   southern Slovakia Hungary held in 1938–1945. `HU-BA~habHun`, `HU-SO~ottH` and
   `HU-VE~ottH` (from Sweden at War's map) follow the Habsburg–Ottoman line in
-  Transdanubia.
+  Transdanubia. Before 800 (`held-land/before-800.yaml`,
+  `99o-before-800.geojson`): `EG-ASN~nubia` Lower Nubia, above the First
+  Cataract; `UA-43~kerch` the Kerch peninsula, the Bosporan Kingdom's land in
+  Crimea; `UA-48~olbia` and `UA-51~ro1938~tyras` the land of Olbia and Tyras;
+  and the deserts outside the oases of Sogdiana, Khwarazm and Parthia,
+  `UZ-NW~kyzylkum`, `UZ-QR~kyzylkum`, `TM-D~karakum` and `TM-A~karakum`, which
+  have no owner until the Abbasid conquest (748–750) and then go with their
+  provinces.
 - **Splits.** `content/borders/splits/*.geojson`, applied in file-name order:
   polygons in lon/lat with `{id: "<atom>~<name>", from: "<atom>", name}`. The
   part of the atom inside the polygon becomes the new atom (it may cut an atom
@@ -1792,7 +1828,11 @@ earlier, give it the seats of those years too. For example, Japan has the
 palaces from Naniwa (645) to Nagaoka-kyō, then Heian-kyō from 18 November 794.
 An automatic polity that redirects to a curated one shares its records, so give
 a seat one record under one id. A second record for the same seat shows the
-seat twice.
+seat twice. A renamed seat ends one record and starts the next on the date of
+the rename (Fort-Lamy, then N'Djamena from 6 April 1973). A record under a
+redirected id shows as a seat of the curated polity, so a seat the curated
+polity never had gets no record: Baikonur under `kab`, which redirects to
+`kazakhstan`, would show as a second capital of Kazakhstan.
 
 Give a temporary or concurrent seat a descriptive `role`. Use `Itinerant court`, `No permanent capital`, or `Territorial grouping`
 for a sourced period without a single seat. Omit the name and coordinates
