@@ -295,6 +295,15 @@ whatever fills the land below it.
 - Each range holds until the next range's `from`, and the last one until
   `until` (or for good). `"-"` as a shape hides the people for that range,
   for example between a removal and a return.
+- A heat mark does not lie on land a polity holds at that date. Where a
+  polity takes only part of the people's land (a Greek colony, a Roman
+  province, a kingdom of the people's own), add a range from that date that
+  cuts the shape back to the land the people still held; where it takes all
+  of it, end the heat mark. The exception is a fill after an agreed line
+  over land the people still held (see
+  [What counts as a border](#what-counts-as-a-border)): there the heat mark
+  stays on top. A sliver of a few hundred km² at the blurred edge does not
+  matter.
 - `until` is when the people lost control of its land: a removal, a
   reservation or reserve, a treaty ceding the land, the end of armed
   resistance, or for peoples that kept their land into modern times a land
@@ -665,6 +674,9 @@ they ever border, keeping curated colours.
   Almohads (1147–1228), Ibn Mardanish's and Ibn Hud's Murcia, Niebla and Nasrid
   Granada (1238–1492). A province changes hands with its main town. Castile and
   Aragon become `spain` on 1516-01-23; Portugal stays Portugal in 1580–1640.
+  Gipuzkoa (`ES-SS`), which neither the Visigoths nor the emirs held, is
+  `none` until Pamplona accepts Frankish overlordship (806), with the Basque
+  heat mark until then.
   Ceuta, ruined in the Berber revolt (about 740), is `none` until Córdoba
   (931); Melilla goes with Nekor (710) until Córdoba (927). The Canary
   Islands are `none` until the conquest, Las Palmas with Gran Canaria (1483)
@@ -730,8 +742,10 @@ they ever border, keeping curated colours.
   first names each (the Volhynians about 845; the Slovenes of Lake Ilmen, the
   Krivichs, Polans, Severians and Vyatichi 859; the White Croats 907; the
   Dregovichs about 950) until Rus' took its land (862–993), the Veps, the
-  Merya and Muroma, the Mari and Mordvins (to 1552), the Komi (about
-  1113–1472) and the Bashkirs (about 850–1557); on the steppe the Pechenegs
+  Merya and Muroma (to 988), the Mari and Mordvins (to 1552, giving way to
+  Volga Bulgaria and to the Rus' towns of Ryazan, Nizhny Novgorod and
+  Vyatka), the Komi (about 1113–1472) and the Bashkirs (about 850–1557);
+  on the steppe the Pechenegs
   (on the Syr Darya from about 750, between the Ural and the Volga from about
   780, from the Don to the Danube 895–1061) and the Cumans and Kipchaks
   (1050–1239), and the Oghuz (about 780–1242, from the Syr Darya to the
@@ -755,9 +769,14 @@ they ever border, keeping curated colours.
   Latgalians, the Livonians (about 1113–1206), the Estonians (to 1227), the
   Votes and Izhorians (1069–1150), the Finns and Tavastians (to 1249) and the
   Karelians (to 1278)
-  are `none` with heat marks until a state took their land. The Sámi have a
+  are `none` with heat marks until a polity took their land; where a polity
+  took part of it first (the Danish and German conquest of Estonia,
+  1219–1224), the heat mark gives way there. The Sámi have a
   heat mark until the Treaty of Strömstad (1751), and in the east until
-  Sør-Varanger was divided (1826). The Swedish and Norwegian coasts follow the
+  Sør-Varanger was divided (1826); it gives way to the Swedish coasts (from
+  1240), the Finnish lake lands (1293, 1323), the Kemi and Tornio valleys
+  (1521) and the Lapp marks and inner Finnmark once Sweden holds them
+  (1606). The Swedish and Norwegian coasts follow the
   Sweden at War border states, but the inland Lapp marks (`SE-BD~lappmark`,
   `SE-AC~lappmark`, `FI-10~lappmark`) and inner Finnmark (`NO-20~vidda`) stay
   `none` until Karl IX's churches and markets (1606); inner Finnmark is
