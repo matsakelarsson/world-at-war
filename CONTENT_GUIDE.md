@@ -791,9 +791,20 @@ they ever border, keeping curated colours.
   to about 1377), and the Nogai steppe south of the Bashkir hills of
   Orenburg (`RU-ORE!`; `RU-ORE~east` beyond Orsk) and east of those of
   Chelyabinsk (`RU-CHE!`), the last two without a ruler from 1634 until
-  Russia's forts (1735, Chelyabinsk 1736). The Bashkir hills
-  (`RU-ORE~north`, `RU-CHE~west`), Temnikov (`RU-MO~temnikov`, 1536) and the
-  Hill side of Mari El (`RU-ME~hill`, 1552) are cut apart for Russia's
+  Russia's forts (1735, Chelyabinsk 1736). On the lower Volga Russia holds
+  the river and its towns from 1556 and 1586; the steppe east of it
+  (`RU-SAR~steppe`, `RU-VGG~steppe`, `RU-AST~steppe` beyond the Akhtuba) is
+  the Nogais' until 1634. The Kalmyks hold the land east and south of the
+  Yaik (`KZ-ATY~east`, `KZ-ZAP~east`, `KZ-AKT`, `RU-ORE~south`) from 1631,
+  when Mangyshlak is left to its Turkmens. In 1634 they break the Nogai
+  Horde and take the steppe between the Yaik and the Volga as far as
+  Saratov's; Tsaritsyn's (Kalmyk from 1639) and Astrakhan's are left without
+  a ruler. They take Mangyshlak in 1639, withdraw east of the Yaik in 1644,
+  and hold both banks of the lower Volga (with `RU-KL`) from Daichin's oath
+  of 1655 until 1771. East and south of the Yaik the Kazakhs take over by
+  1724 and Russia in 1824; Mangyshlak stays Kalmyk until 1771. The Bashkir
+  hills (`RU-ORE~north`, `RU-CHE~west`), Temnikov (`RU-MO~temnikov`, 1536)
+  and the Hill side of Mari El (`RU-ME~hill`, 1552) are cut apart for Russia's
   dates; the Meadow Mari (`RU-ME!`) follow in 1585, and `RU-TAM!` is the
   Tsna forest. The southern Udmurts (`RU-UD!`) go to the Horde's Bulgar ulus
   and then to Kazan, which ruled them directly through its Arsk district;
