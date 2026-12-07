@@ -1777,7 +1777,11 @@ earlier, give it the seats of those years too. For example, Japan has the
 palaces from Naniwa (645) to Nagaoka-kyō, then Heian-kyō from 18 November 794.
 An automatic polity that redirects to a curated one shares its records, so give
 a seat one record under one id. A second record for the same seat shows the
-seat twice.
+seat twice. A renamed seat ends one record and starts the next on the date of
+the rename (Fort-Lamy, then N'Djamena from 6 April 1973). A record under a
+redirected id shows as a seat of the curated polity, so a seat the curated
+polity never had gets no record: Baikonur under `kab`, which redirects to
+`kazakhstan`, would show as a second capital of Kazakhstan.
 
 Give a temporary or concurrent seat a descriptive `role`. Use `Itinerant court`, `No permanent capital`, or `Territorial grouping`
 for a sourced period without a single seat. Omit the name and coordinates
