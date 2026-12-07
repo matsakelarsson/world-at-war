@@ -1333,7 +1333,27 @@ they ever border, keeping curated colours.
   from about 300 BCE), `tepanec` (about 1370–1428), `aztec-empire`
   (1428–1521), `tarascan-state` and `tlaxcala`. The Native nations north of
   Mexico fail the state test; they are heat marks in
-  `content/peoples/north-america.yaml` and appear in the wars as areas. The
+  `content/peoples/north-america.yaml` and appear in the wars as areas. A
+  heat mark leaves out a colony's held land from the date the colony holds
+  it, and the land of these cessions from the date of the treaty: Fort
+  Stanwix (1768), Phelps and Gorham (1788), Fort Clark (1808), St. Mary's
+  (1818), the Dakota, Ojibwe, Pawnee, Chickasaw and Ute cessions, and
+  Treaties 5 and 8. Over a fill from an agreed line it stays on top while
+  the people held the land. Where a colony's fill is larger than the land it
+  held, the mark still lies on it until the atom is split or the mark ends:
+  Virginia (1607), Massachusetts (1620), Maryland (1631), Connecticut and
+  Rhode Island (1633–1636), New Jersey (1630), New Sweden on the Delaware
+  (1643), Pennsylvania (1681), North Carolina (1663), South Carolina (1670),
+  Acadia (1605–1720), Newfoundland (1610), Chihuahua (1567), Sonora (1617),
+  the mission coast of Alta California (held whole from 1769 though Monterey
+  dates from 1770 and San Buenaventura from 1782) and the bay of San
+  Francisco (from 1776, though Santa Clara dates from 1777 and San José from
+  1797). In Rupert's Land and New Caledonia it lies on the fill until the
+  post on the people's land: on the bay from 1670 until Moose Factory
+  (1673), Fort Albany (1679), York Factory (1684) and Fort Severn (1689); on
+  the Saskatchewan from 1774 until 1795, when with Fort Edmonton the posts
+  line the river; and on the lower Fraser from 1821 until Fort Langley
+  (1827). The
   cultures of `peoples/americas-ancient.yaml` carry on past 800 to their
   sourced ends: Old Bering Sea to about 900, Weeden Island to about 1000,
   Laurel to about 1050, Effigy Mounds and Coles Creek to about 1200,
@@ -1442,7 +1462,22 @@ they ever border, keeping curated colours.
   `none` and have heat marks (`content/peoples/latin-america.yaml`), among
   them the Chachapoya (about 550–1475), whose towns were never united, and
   the Muisca chiefdoms (about 800–1450) between the Herrera period and the
-  confederation. The cultures of `peoples/americas-ancient.yaml` carry on
+  confederation. A heat mark leaves out each town, mission and held stage
+  from the date of its event, and stays on top of a fill from an agreed line
+  while its people held the land. Where a whole atom is filled though less
+  land was held, the mark still lies on it until the atom is split or the
+  land is held: the Maule south of the river (1500–1550), the Guairá
+  (1557–1632), Corrientes (from 1588), Rio Grande do Sul (from 1801), the
+  Araucanía, Arauco and Los Ríos (1552–1598) and Los Lagos (1558–1598), the
+  land south of the Biobío (1600–1862), the Araucanía south of the Cautín
+  (1881), Xaraguá (1496–1503) and Higüey (1496–1504), Cuba (1511–1514) and
+  the Bahoruco (1519–1533), the eastern slopes of Junín, Pasco, Cusco,
+  Ayacucho and Huancavelica (1500–1890), Darién and eastern Panama,
+  Martinique and Guadeloupe (from 1635), Brokopondo (from 1667), Quiché and
+  Huehuetenango beside the Lacandon forest (1500–1693), and in Mexico
+  Chihuahua (1567–1696), Nueva Galicia, Nayarit, Sinaloa, Chiapas and the
+  silver towns of the Chichimec country. The cultures of
+  `peoples/americas-ancient.yaml` carry on
   past 800 to their sourced ends (Greater Nicoya and Gran Coclé to the
   conquest, the Zenú to 1535, Marajoara and Casarabe to about 1400). Spanish
   and Portuguese rule starts with the conquest or the first lasting town of a
@@ -1498,7 +1533,15 @@ they ever border, keeping curated colours.
   colony is its own polity until `australia` (1901), which fills the whole
   continent. Fourteen Aboriginal nations or groups of nations have heat
   marks (`peoples/oceania.yaml`) from 3000 BCE, where the map begins, each
-  until the frontier reached it; the Western Desert peoples until 1984.
+  until the frontier reached it; the Western Desert peoples until 1984. A
+  mark leaves out a settled district from the date the colony holds it
+  (the Midlands of Tasmania from 1804, the Nineteen Counties from 1829,
+  the Swan River from 1829); the federal fill of 1901 does not cut the
+  marks of the peoples who still held their land under it. Two held-land
+  atoms are larger than the land held and still lie under a mark:
+  Queensland's stage of 1868 (`AU-QLD~north`) takes in the Kalkadoon
+  hills, held until 1884, and `AU-NT~cobourg`, given back for Port
+  Essington in 1838–1849, takes in Fort Dundas on Melville Island.
   Lines between two colonies are drawn
   where both held the land up to them. New Zealand is filled from the
   Treaty of Waitangi (1840), with a heat mark for the Māori that shrinks
@@ -1511,7 +1554,7 @@ they ever border, keeping curated colours.
   from 1884 to 1913; the central highlands follow in 1933 and 1950, and the
   rest at independence (1975). The Anglo-German line of 1885 and 141° E
   are dashed colonial lines, and the Papuan peoples have a heat mark that
-  gives way to the stations and highlands as the colonies take them.
+  leaves out each station and the highlands from the date they are held.
   Protectorates keep their own polity (Tahiti 1842–1880, the Cook Islands,
   Wallis and Futuna, Kauaʻi under Hawaiʻi 1810–1821). Military occupations
   are war areas, except those that became the administration of the time
