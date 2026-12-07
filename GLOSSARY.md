@@ -93,7 +93,7 @@ _Avoid_: box, viewport (in the content)
 What a reader loads before the map can be drawn the first time: the page, its scripts and style, and the data it fetches at once. Everything else is loaded when needed.
 
 **Lens**:
-Steps gathered from many wars into one reading order, by their sort dates: every step of a country's wars (tagged with the country, or with none), or every step tagged with a **Commander**.
+Steps gathered from many wars into one reading order, by their sort dates: every step of a country's wars (tagged with the country, or with none), or every step tagged with a **Commander**, with their **Trips**.
 _Avoid_: view (that is where a **Step** opens), playlist
 
 **Commander**:
@@ -101,8 +101,12 @@ A person whose campaigns a reader can follow across wars, such as a general, an 
 _Avoid_: hero, leader, person (in code)
 
 **Trail**:
-The places a **Commander** went, in date order. A step of their **Lens** shows the trail up to the step's **Border date** (or its `trail_until` date), the legs to the stops it adds standing out; their last step shows all of it. A leg is the way from one stop to the next, drawn as a row of chevrons pointing the way they went, set off to its right so that a leg back along the same way runs beside it; a leg the same way along an earlier one moves out a lane.
+The places a **Commander** went on one campaign or one journey, in date order; a new campaign, a journey, or a long stay in one place starts a new trail. A step of their **Lens** shows the trail they are on at the step's **Border date** (or its `trail_until` date), as far as they have gone by then, coloured from blue where it began to red where they are; their last step shows the whole of its trail.
 _Avoid_: path, track, route (as names for it)
+
+**Trip**:
+A step of a **Commander**'s own, told in their file rather than in a war: a journey that mattered to their story, read in their **Lens** with their war steps.
+_Avoid_: journey step, travel (in code)
 
 ## Translations
 

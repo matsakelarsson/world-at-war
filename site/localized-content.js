@@ -1,27 +1,33 @@
 // Visit only reader-facing fields. Route IDs, geometry, links, and sort dates
 // stay in the source dataset.
+const fieldsOf = (translate) => (item, keys) => {
+  for (const key of keys) if (item[key] != null) item[key] = translate(item[key]);
+};
+const valuesOf = (translate) => (items) => {
+  for (const key of Object.keys(items || {})) items[key] = translate(items[key]);
+};
+
 export function localizeWar(war, translate) {
-  const fields = (item, keys) => {
-    for (const key of keys) if (item[key] != null) item[key] = translate(item[key]);
-  };
-  const values = (items) => {
-    for (const key of Object.keys(items || {})) items[key] = translate(items[key]);
-  };
+  const fields = fieldsOf(translate), values = valuesOf(translate);
   fields(war, ['name', 'summary']);
   values(war.notes);
   for (const source of war.sources || []) fields(source, ['title']);
   for (const side of war.sides) fields(side, ['name', 'moves', 'success']);
-  for (const step of war.steps) {
-    fields(step, ['title', 'date']);
-    values(step.body);
-    for (const pair of step.facts) values(pair);
-    if (step.link) fields(step.link, ['text']);
-    for (const marker of step.markers) fields(marker, ['name', 'date', 'text']);
-    for (const item of [...step.arrows, ...step.areas]) fields(item, ['label']);
-    values(step.sideNames);
-    values(step.moveNames);
-  }
+  for (const step of war.steps) localizeStep(step, translate);
   return war;
+}
+
+// A step of a war, or a commander's trip.
+function localizeStep(step, translate) {
+  const fields = fieldsOf(translate), values = valuesOf(translate);
+  fields(step, ['title', 'date']);
+  values(step.body);
+  for (const pair of step.facts) values(pair);
+  if (step.link) fields(step.link, ['text']);
+  for (const marker of step.markers) fields(marker, ['name', 'date', 'text']);
+  for (const item of [...step.arrows, ...step.areas]) fields(item, ['label']);
+  values(step.sideNames);
+  values(step.moveNames);
 }
 
 // A catalogue entry: a war's name, plus (once its century is loaded) its
@@ -38,12 +44,18 @@ export function localizeCatalogue(war, translate) {
 }
 
 // A commander: their name, and (in data/commanders/<id>.json) their summary,
-// notes, the names of the stops on their trail, and their sources.
+// notes, the names of their trails and of the stops on them, their trips, and
+// their sources.
 export function localizeCommander(commander, translate) {
   commander.name = translate(commander.name);
   if (commander.summary != null) commander.summary = translate(commander.summary);
   if (commander.notes) commander.notes = commander.notes.map(translate);
-  for (const stop of commander.trail || []) if (stop.n) stop.n = translate(stop.n);
+  for (const trail of commander.trails || []) {
+    if (trail.n) trail.n = translate(trail.n);
+    for (const stop of trail.stops) if (stop.n) stop.n = translate(stop.n);
+  }
+  // Empty texts (a marker without a date) are left as they are.
+  for (const trip of commander.trips || []) localizeStep(trip, (value) => (value === '' ? value : translate(value)));
   for (const source of commander.sources || []) source.title = translate(source.title);
   return commander;
 }
@@ -65,7 +77,7 @@ export function localizeMap(borders, labels, translate) {
     if (line.note) line.note = translate('treatyNotes', line.note);
   }
   // Commanders: the site's list has their names; the build also passes their
-  // summaries, trails and sources, which it translates into each language's
+  // summaries, trails, trips and sources, which it translates into each language's
   // copy of data/commanders/<id>.json.
   for (const commander of borders.commanders || []) localizeCommander(commander, (value) => translate('commanders', value));
   // On the site, border notes are translated as their century loads.
