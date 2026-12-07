@@ -1419,7 +1419,15 @@ they ever border, keeping curated colours.
   colony is its own polity until `australia` (1901), which fills the whole
   continent. Fourteen Aboriginal nations or groups of nations have heat
   marks (`peoples/oceania.yaml`) from 3000 BCE, where the map begins, each
-  until the frontier reached it; the Western Desert peoples until 1984.
+  until the frontier reached it; the Western Desert peoples until 1984. A
+  mark leaves out a settled district from the date the colony holds it
+  (the Midlands of Tasmania from 1804, the Nineteen Counties from 1829,
+  the Swan River from 1829); the federal fill of 1901 does not cut the
+  marks of the peoples who still held their land under it. Two held-land
+  atoms are larger than the land held and still lie under a mark:
+  Queensland's stage of 1868 (`AU-QLD~north`) takes in the Kalkadoon
+  hills, held until 1884, and `AU-NT~cobourg`, given back for Port
+  Essington in 1838–1849, takes in Fort Dundas on Melville Island.
   Lines between two colonies are drawn
   where both held the land up to them. New Zealand is filled from the
   Treaty of Waitangi (1840), with a heat mark for the Māori that shrinks
@@ -1431,7 +1439,8 @@ they ever border, keeping curated colours.
   (`PG-…~coast`, `held-land/oceania.yaml`, `99l-oceania.geojson`), growing
   from 1884 to 1913; the central highlands follow in 1933 and 1950, and the
   rest at independence (1975). The Anglo-German line of 1885 and 141° E
-  are dashed colonial lines, and the Papuan peoples have a heat mark.
+  are dashed colonial lines, and the Papuan peoples have a heat mark that
+  leaves out each station and the highlands from the date they are held.
   Protectorates keep their own polity (Tahiti 1842–1880, the Cook Islands,
   Wallis and Futuna, Kauaʻi under Hawaiʻi 1810–1821). Military occupations
   are war areas, except those that became the administration of the time
