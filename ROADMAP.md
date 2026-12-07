@@ -520,6 +520,27 @@ in one go.
   people; the same realm under two ids (`frankish-kingdom` and
   `carolingian`, `chen-la` and `cambodia`) became one. No translations: the
   new text is in English only.*
+- [x] Heat marks off owned land. *Done 2026-12-07: heat marks lay over land
+  a polity held: 1,773 pairs of a people and an atom, by over 300 km² each
+  (1,167 overlaps of a mark's range with one polity's fill). Each mark now
+  ends when its people lost control of the land, or is cut back to the land
+  they still held, on the date of the event that took it. 520 pairs are
+  left (449 overlaps), of three kinds: a fill from an agreed line over land
+  the people still held, which the guide allows; a fill larger than the
+  land the polity held, which is wrong until the atoms are split; and a
+  draft or the 1240 border event that draws a conquest before it happened.
+  The peoples file headers, or CONTENT_GUIDE.md for the Americas, name most
+  of them; the Uxians, Cossaeans, Massagetae, Dahae, Sakas, Scythians,
+  Isaurians, Arameans, Chaldeans, C-Group and Nandi are still to be named
+  there. On the way, land between the Elbe and the Tatra with neither an
+  owner nor a mark gets one from a sourced date (the Wilzi and then the
+  Hevelli on the Havel, the Slavs of Nitra about 827–833), Farther
+  Pomerania is in Wartislaw I's duchy from 1121, East Frisia, Vienna and the
+  Burgenland follow dated events, the Kayan of Borneo have a mark from
+  1824, and 30 polities whose first seat was on 1 January 800 now have the
+  seats their sources name before it. English only: 71 French and Swedish
+  texts whose English changed were pruned, and show in English until they
+  are translated again.*
 
 ## Later
 
