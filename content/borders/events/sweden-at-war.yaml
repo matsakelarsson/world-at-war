@@ -1,6 +1,7 @@
 # Migrated from Sweden at War (hand-made borders for Scandinavia, the Baltic,
 # Poland–Lithuania and Germany, 1240–1814). Atoms whose old region was left as
-# "other" are set to "-" and fall back to the drafted keyframes.
+# "other" are set to "-" and fall back to the drafted keyframes. The event of
+# 1645 is dated to the Treaty of Brömsebro (13 August), which it draws.
 - date: "1240"
   note: Sweden at War border state “1240”
   owners:
@@ -105,6 +106,7 @@
       - SE-O~bohus
       - SE-W~idre
       - SE-Z!
+      - SE-Z~harjedalen
     novgorod:
       - RU-KR~ingria
       - RU-KR~kex
@@ -425,6 +427,7 @@
       - SE-O~bohus
       - SE-W~idre
       - SE-Z!
+      - SE-Z~harjedalen
     lithuania:
       - RU-SMO
 - date: "1470"
@@ -807,14 +810,15 @@
   owners:
     danish-duchies:
       - DE-NI~bv
-- date: "1645"
-  note: Sweden at War border state “1645”
+- date: "1645-08-13"
+  note: "Treaty of Brömsebro. Denmark-Norway cedes Gotland and Ösel to Sweden, with Jämtland and Härjedalen, Norway's since 1178 and about 1100, where Swedish troops had been driven out again in 1644, and pledges Halland for thirty years. Idre and Särna, which men from Mora and Älvdalen under the chaplain Daniel Buskovius took in 1644, are not clearly named in the treaty, but Sweden keeps them and joins them to the parish of Älvdalen in December 1645; Denmark-Norway gives up its claim to them in the border treaty of 1751."
   owners:
     sweden:
       - EE-74
       - SE-I
       - SE-W~idre
       - SE-Z!
+      - SE-Z~harjedalen
 - date: "1648"
   note: Sweden at War border state “1648”
   owners:
