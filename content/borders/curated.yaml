@@ -303,20 +303,32 @@
   until: "1240"
   atoms: [SE-AB, SE-C, SE-D, SE-E, SE-F, SE-G, SE-H, SE-I, SE-O!, SE-T, SE-U]
 
-# Denmark's lands east of the Sound, Bohuslän and Viken, so that keyframe 0800
-# does not hand them to Denmark on 1 January 800: events in
-# events/east-of-the-sound.yaml (Viken's owner carries on from the event of
-# about 700 in danube-north-before-800.yaml, Blekinge's c. 890 event is in
-# sweden.yaml). Scania, Halland, Bohuslän and Viken follow keyframe 0900 from
-# 900; Blekinge and Bornholm are curated until Sweden at War's map.
-- name: Scania, Halland, Bohuslän and Viken before 900
+# Denmark's lands east of the Sound, so that keyframe 0800 does not hand them
+# to Denmark on 1 January 800: events in events/east-of-the-sound.yaml
+# (Blekinge's c. 890 event is in sweden.yaml). Scania and Halland follow
+# keyframe 0900 from 900; Blekinge and Bornholm are curated until Sweden at
+# War's map. Bohuslän and Viken are curated with the rest of Norway (below).
+- name: Scania and Halland before 900
   from: "800"
   until: "900"
-  atoms: [SE-M, SE-N, SE-O~bohus, NO-01, NO-03, NO-07]
+  atoms: [SE-M, SE-N]
 - name: Blekinge and Bornholm before 1240
   from: "800"
   until: "1240"
   atoms: [SE-K, DK-84~bornholm]
+
+# Mainland Norway and Bohuslän before Sweden at War's map (1240), so that the
+# drafted keyframes (800 to 1200) do not decide who held Norway: keyframe 0900
+# gave all of it to Harald Fairhair but for Oppland, Buskerud and Telemark,
+# which it left with no owner. Events in events/norway.yaml; the petty
+# kingdoms of about 700 (danube-north-before-800.yaml) carry on into the
+# range, and Viken and Bohuslän are Danish from about 890
+# (east-of-the-sound.yaml). Left out: the Sámi mountains (`~fjell`, below),
+# Finnmark, and Jan Mayen and Svalbard (Atlantic islands).
+- name: Mainland Norway and Bohuslän before 1240
+  from: "800"
+  until: "1240"
+  atoms: [NO-01, NO-02, NO-03, NO-04, NO-05, NO-06, NO-07, NO-08, NO-09, NO-10, NO-11, NO-12, NO-14, NO-15, NO-16, NO-17!, NO-18~no!, NO-19!, SE-O~bohus]
 
 # The Sámi mountains from Trøndelag and Jämtland to Troms (events/sapmi.yaml
 # says why no crown held them), and Finnish North Karelia (FI-13), which

@@ -1,0 +1,74 @@
+# Norway from Harald Fairhair until Sweden at War's map takes over in 1240
+# (curated range "Mainland Norway and Bohuslän before 1240"), so that the
+# drafted keyframes do not decide who held Norway. The petty kingdoms hold the
+# land from about 700 (danube-north-before-800.yaml), and Viken and Bohuslän
+# are the Danish king's from about 890 (east-of-the-sound.yaml).
+#
+# The kingdom is drawn as modern historians see it, not as the sagas of the
+# 1200s tell it (Unification of Norway, Harald Fairhair and Haakon the Good on
+# the English and Norwegian Wikipedia):
+# - Harald Fairhair's kingdom after Hafrsfjord (about 885) holds the coast
+#   from Agder to Møre. Claus Krag reckons that his rule "may have been
+#   limited to the coastal areas of western and southern Norway"; others draw
+#   its edge at Lindesnes, which would leave out Aust-Agder. The sagas'
+#   Harald, who conquers all Norway, and Haakon the Good's rule in Viken are
+#   held to be later invention.
+# - The earls of Lade, a family from Hålogaland, hold Trøndelag and
+#   Hålogaland as allies of the kings in the west rather than as their earls;
+#   that Earl Sigurd took Haakon the Good (about 935) as his overking is first
+#   told in the sagas of the 1200s, so no event joins Trøndelag to the kingdom
+#   then. The earls are drawn among the petty kingdoms
+#   (`norse-petty-kingdoms`), as the lists of Norway's petty kingdoms count
+#   Trøndelag and Hålogaland, until Earl Hákon rules the west as well (about
+#   970). Hålogaland reaches from Namdalen to the Lyngen fjord: the coast of
+#   Nordland and Troms (`NO-18~no!`, `NO-19!`); the mountains (`~fjell`) stay
+#   Sámi (sapmi.yaml).
+# - The Uplands (Hedmark, Oppland, Ringerike in Buskerud, Romerike in
+#   Akershus) and Telemark keep their petty kings until Olaf Haraldsson
+#   (about 1018). Svolder does not touch them.
+# - A Norway ruled for a Danish king (by Earl Hákon for Harald Bluetooth
+#   about 970–975, by Earls Eiríkr and Hákon Eiríksson for Sweyn Forkbeard and
+#   his heirs 1000–1016, for Cnut 1028–1035) is drawn as Denmark's. The share Earl Sveinn held for the Swedish king after
+#   Svolder is not drawn, as the sagas disagree on what it was.
+# Jämtland (`SE-Z!`) and Idre (`SE-W~idre`) are not curated: they follow the
+# drafted keyframes (Norway's from 1000), and the owners of Norway from
+# Svolder on, though Jämtland governed itself until Norway conquered it in
+# 1178 (Jämtland on Wikipedia).
+
+- date: "c. 885"
+  note: "About 885. Harald Fairhair defeats the chieftains of Rogaland and the west coast in Hafrsfjord, near Stavanger. The traditional year, 872, is a 19th-century estimate; most scholars now place the battle in the 880s. The sagas, written down in the 1200s, make Harald king of all Norway, but modern historians reckon that he ruled the coast of western and southern Norway, from his royal estates at Avaldsnes and Alrekstad; some end it at Lindesnes, others take in all of Agder. His kingdom is drawn from Agder to Møre. Trøndelag and Hålogaland, which reached from Namdalen to the Lyngen fjord, are held by the earls of Lade, a Hålogaland family who were Harald's allies rather than his men; Hålogaland, where Ohthere, who called himself the northernmost of all the Northmen, lived about 890, is drawn with the petty kingdoms from here. The Uplands and Telemark keep their own kings, and the lands around the Oslofjord are the Danish king's (drawn from about 890)."
+  owners:
+    norway: [NO-09, NO-10, NO-11, NO-12, NO-14, NO-15]
+    norse-petty-kingdoms: [NO-18~no!, NO-19!]
+- date: "c. 970"
+  note: "About 970. Harald Greycloak, Eric Bloodaxe's son, who became king in the west after Haakon the Good fell at Fitjar (961) and had his men kill Earl Sigurd of Lade (962), is lured to Denmark and killed at Hals on the Limfjord, in a plot of Sigurd's son, Earl Hákon, and the Danish king Harald Bluetooth, whose larger Jelling stone names him the Harald who “won the whole of Denmark and Norway”. Hákon accepts Harald Bluetooth as his overlord and rules the west coast, Trøndelag and Hålogaland for him; this land is drawn as Denmark's from here. The Uplands and Telemark keep their own kings."
+  owners:
+    denmark: [NO-09, NO-10, NO-11, NO-12, NO-14, NO-15, NO-16, NO-17!, NO-18~no!, NO-19!]
+- date: "c. 975"
+  note: "About 975. Earl Hákon breaks with Harald Bluetooth, who loses control of Norway after his defeat by Emperor Otto II at the Danevirke (974), and pays no more tribute. He rules western Norway, Trøndelag and Hålogaland on his own from Lade, by the Trondheimsfjord, until 995, and in 986 a Danish fleet with the Jomsvikings is beaten at Hjörungavágr. His land is drawn as Norway from here; the lands around the Oslofjord stay with the Danish king."
+  owners:
+    norway: [NO-09, NO-10, NO-11, NO-12, NO-14, NO-15, NO-16, NO-17!, NO-18~no!, NO-19!]
+- date: "995"
+  note: "The people of Trøndelag rise against Earl Hákon, who is killed by his own slave while hiding at Rimul in Melhus, and they take Olaf Tryggvason, back from the British Isles, as their king. Olaf goes on to the parts of Norway that had been under the Danish king, and Viken and Bohuslän are drawn in his kingdom from here; in 997 he founds his seat at Nidaros (Trondheim). The Uplands and Telemark keep their own kings."
+  owners:
+    norway: [NO-01, NO-03, NO-07, SE-O~bohus]
+- date: "1000-09-09"
+  note: "Battle of Svolder. Olaf Tryggvason falls at sea against the kings of Denmark and Sweden and the earls of Lade, Earl Hákon's sons. The victors share out Norway: Sweyn Forkbeard takes Viken, where Danish influence had long been strong, Earl Eiríkr rules most of the rest for him, and Eiríkr's brother Earl Sveinn holds a part for the Swedish king, which Heimskringla gives as four districts of Trøndelag, Møre, Romsdal and Ranrike, and Fagrskinna as the Uplands and part of Trøndelag. The earls' Norway and Viken are drawn as Denmark's, the Swedish share not, since the sources disagree on it; the petty kings of the Uplands, who still rule in 1015, keep their land, and so does Telemark."
+  owners:
+    denmark: [NO-01, NO-03, NO-07, NO-09, NO-10, NO-11, NO-12, NO-14, NO-15, NO-16, NO-17!, NO-18~no!, NO-19!, SE-O~bohus, SE-W~idre, SE-Z!]
+- date: "1016-03-25"
+  note: "Battle of Nesjar, probably in the Langesundsfjord, on Palm Sunday. Olaf Haraldsson (Saint Olaf), who came back to Norway in 1015, declared himself king and won the backing of the five petty kings of the Uplands, defeats Earl Sveinn, who flees to Sweden; Earl Eiríkr had left Norway to join Cnut in England in 1014 or 1015. The coast, Trøndelag, Hålogaland and Viken are drawn in Olaf's kingdom from here; the Uplands kings keep their land, and Telemark stays with them."
+  owners:
+    norway: [NO-01, NO-03, NO-07, NO-09, NO-10, NO-11, NO-12, NO-14, NO-15, NO-16, NO-17!, NO-18~no!, NO-19!, SE-O~bohus, SE-W~idre, SE-Z!]
+- date: "c. 1018"
+  note: "About 1018. The petty kings of the Uplands, among them Hrœrekr of Hedmark, Gudrød of Gudbrandsdalen and the kings of Romerike and Hadeland, meet at Ringsaker to rise against Olaf; he comes upon them there before dawn and takes them all prisoner. Hrœrekr is blinded, Gudrød's tongue is cut out and the others are banished. Heimskringla dates this to the winter of 1018, when Olaf's stepfather Sigurd Syr, king in Ringerike, who had won the other kings over to Olaf, dies. Olaf, who “annihilated the petty kings of the south”, rules the Uplands from here, and Telemark with them, and no petty kings are left in Norway."
+  owners:
+    norway: [NO-02, NO-04, NO-05, NO-06, NO-08]
+- date: "1028"
+  note: Cnut the Great, king of Denmark and England, drives Olaf out and takes Norway; Olaf falls at Stiklestad in 1030 trying to return.
+  owners:
+    denmark: [NO-01, NO-02, NO-03, NO-04, NO-05, NO-06, NO-07, NO-08, NO-09, NO-10, NO-11, NO-12, NO-14, NO-15, NO-16, NO-17!, NO-18~no!, NO-19!, SE-O~bohus, SE-W~idre, SE-Z!]
+- date: "1035"
+  note: Magnus the Good, Olaf's son, is king of Norway after Cnut's regime collapses.
+  owners:
+    norway: [NO-01, NO-02, NO-03, NO-04, NO-05, NO-06, NO-07, NO-08, NO-09, NO-10, NO-11, NO-12, NO-14, NO-15, NO-16, NO-17!, NO-18~no!, NO-19!, SE-O~bohus, SE-W~idre, SE-Z!]
