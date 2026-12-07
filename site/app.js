@@ -1265,8 +1265,8 @@ commanderEl.addEventListener('change', () => {
 /**
  * In the year view, the trail the picked commander is on at the end of the
  * year shown, if it runs into that year; `turn` also turns the globe to it,
- * after moving on to the year their first trail begins if the year shown is
- * before it.
+ * after moving on to the year their next trail begins if none runs into the
+ * year shown.
  */
 function exploreTrail(turn = false) {
   const id = commanderEl.value;
@@ -1275,11 +1275,14 @@ function exploreTrail(turn = false) {
   const shownYear = year;
   loadCommander(id).then((c) => {
     if (mode !== 'explore' || commanderEl.value !== id || year !== shownYear) return;
-    const begins = yearOf(dateKey(c.trails[0].stops[0].d));
-    if (turn && year < begins) { setYear(begins); exploreTrail(true); return; }
     const on = trailOn(c.trails, keyOfYear(year, '12-31'));
     const stops = on && c.trails[on.t].stops;
-    if (!on || dateKey(stops.at(-1).d) < keyOfYear(year)) { hide(); return; }
+    if (!on || dateKey(stops.at(-1).d) < keyOfYear(year)) {
+      // Only to a year the timeline has, or setYear would stop short and this would run again.
+      const next = turn ? c.trails.map((t) => yearOf(dateKey(t.stops[0].d))).find((y) => y > year && y <= timelineEnd) : undefined;
+      if (next !== undefined) { setYear(next); exploreTrail(true); return; }
+      hide(); return;
+    }
     showTrail(c, on.t, on.shown);
     if (turn) {
       targetBox = boxAround(trailPoints(stops, 0, on.shown - 1));

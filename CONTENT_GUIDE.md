@@ -210,7 +210,7 @@ trails:                      # where they went: one per campaign or journey, in 
 trips:                       # journeys that matter to their story, told as steps of their own
   - title: The return from Egypt
     date: 24 August – 16 October 1799
-    when: "1799-08-24"         # sort date in their lens, as on war steps
+    when: "1799-08-24"         # sort date in their lens, and the date for polity names and capitals, as on war steps
     borders: "1799-10-16"
     trail_until: "1799-10-16"  # optional, as on war steps
     body:
