@@ -13,7 +13,7 @@
 //   dist/data/wars/<id>.json                       one per war
 //   dist/data/labels.json                          seas, regions, capitals
 //   dist/data/peoples.json                         peoples without a state (heat marks) and colonial treaty lines
-//   dist/data/commanders/<id>.json                 a commander's summary, sources and trail
+//   dist/data/commanders/<id>.json                 a commander's summary, sources, trails and trips
 //
 // The site draws a globe, so everything it places is in [lon, lat]. Curves and
 // views are worked out here in the authoring projection's km (projection.mjs)
@@ -38,6 +38,7 @@ import { splitTopology } from '../site/topology.js';
 import { waterTier, WATER_TIERS } from '../site/globe.js';
 import { INKS, MARKER_KINDS, AREA_STYLES, FIRST_DATA, LABEL_SYMBOLS, MARSH_KINDS } from '../site/lists.js';
 import { stepView } from './step-view.mjs';
+import { commanderSteps, trailDate, trailOn, trailPoints } from '../site/lenses.js';
 import { buildModules } from './dev-build.mjs';
 import { compileCapitals } from './capitals.mjs';
 import { feature } from 'topojson-client';
@@ -474,7 +475,8 @@ function validSources(sources, where) {
 /**
  * The commanders whose campaigns a reader can follow (content/commanders/),
  * checked, in order of birth: { id, name, born, died, summary, notes, sources,
- * trail: [{ d: date, n: name, ll: [lon, lat], via }] }.
+ * trails: [{ n: name, stops: [{ d: date, n: name, ll: [lon, lat], via }] }],
+ * tripSteps: their trips as written (buildTrips makes them ready) }.
  */
 async function buildCommanders() {
   const list = [];
@@ -488,29 +490,61 @@ async function buildCommanders() {
     for (const [k, v] of [['name', c.name], ['summary', c.summary], ...(c.notes || []).map((n, i) => [`note ${i + 1}`, n])]) if (isObj(v)) err(`${where}: ${k} ${NOT_TEXT}`);
     validSources(c.sources, where);
     const born = dateKey(c.born), died = dateKey(c.died);
-    if (!Array.isArray(c.trail) || c.trail.length < 2) err(`${where}: a trail needs at least two stops`);
+    if (c.trail !== undefined) err(`${where}: trail is now trails, one per campaign or journey`);
+    if (!Array.isArray(c.trails) || !c.trails.length) err(`${where}: needs trails`);
+    if (c.trips !== undefined && !Array.isArray(c.trips)) err(`${where}: trips must be a list of steps`);
+    // Stops are in date order across all the trails.
     let last = null;
-    const trail = (Array.isArray(c.trail) ? c.trail : []).map((s, i) => {
-      const sw = `${where} stop ${s?.name || i + 1}`;
-      if (isObj(s?.name)) err(`${sw}: name ${NOT_TEXT}`);
-      const key = dateKey(s?.date);
-      if (!key) err(`${sw}: bad date ${s?.date}`);
-      else {
-        if (last && key < last) err(`${sw}: dated before the stop above it`);
-        if ((born && key < born) || (died && key > endOfKey(died))) err(`${sw}: dated outside the commander's life`);
-        last = key;
-      }
-      const ok = validLonLat(s?.lonlat, sw);
-      let via = [];
-      if (s?.via !== undefined && !Array.isArray(s.via)) err(`${sw}: via must be a list of [lon, lat] points`);
-      else if (s?.via && s.via.map((p) => validLonLat(p, `${sw} via`)).every(Boolean)) via = s.via.map((p) => p.map(r4));
-      return { d: String(s?.date), ...(s?.name ? { n: s.name } : {}), ll: ok ? s.lonlat.map(r4) : [0, 0], ...(via.length ? { via } : {}) };
+    const trails = (Array.isArray(c.trails) ? c.trails : []).map((tr, ti) => {
+      const tw = `${where} trail ${tr?.name || ti + 1}`;
+      if (!tr?.name) err(`${tw}: missing name`);
+      else if (isObj(tr.name)) err(`${tw}: name ${NOT_TEXT}`);
+      if (!Array.isArray(tr?.stops) || tr.stops.length < 2) err(`${tw}: a trail needs at least two stops`);
+      const stops = (Array.isArray(tr?.stops) ? tr.stops : []).map((s, i) => {
+        const sw = `${tw} stop ${s?.name || i + 1}`;
+        if (isObj(s?.name)) err(`${sw}: name ${NOT_TEXT}`);
+        const key = dateKey(s?.date);
+        if (!key) err(`${sw}: bad date ${s?.date}`);
+        else {
+          if (last && key < last) err(`${sw}: dated before the stop above it`);
+          if ((born && key < born) || (died && key > endOfKey(died))) err(`${sw}: dated outside the commander's life`);
+          last = key;
+        }
+        const ok = validLonLat(s?.lonlat, sw);
+        let via = [];
+        if (s?.via !== undefined && i === 0) err(`${sw}: the first stop of a trail has no via`);
+        else if (s?.via !== undefined && !Array.isArray(s.via)) err(`${sw}: via must be a list of [lon, lat] points`);
+        else if (s?.via && s.via.map((p) => validLonLat(p, `${sw} via`)).every(Boolean)) via = s.via.map((p) => p.map(r4));
+        return { d: String(s?.date), ...(s?.name ? { n: s.name } : {}), ll: ok ? s.lonlat.map(r4) : [0, 0], ...(via.length ? { via } : {}) };
+      });
+      return { n: tr?.name, stops };
     });
-    list.push({ id: c.id, name: c.name, born: String(c.born), died: String(c.died), summary: c.summary || '', notes: c.notes || [], sources: c.sources || [], trail });
+    list.push({ id: c.id, name: c.name, born: String(c.born), died: String(c.died), summary: c.summary || '', notes: c.notes || [], sources: c.sources || [], trails, tripSteps: Array.isArray(c.trips) ? c.trips : [] });
   }
   const ids = new Set();
   for (const c of list) { if (ids.has(c.id)) err(`commander ${c.id}: duplicate id`); ids.add(c.id); }
   return list.sort((a, b) => (dateKey(a.born) < dateKey(b.born) ? -1 : 1));
+}
+
+/**
+ * A commander's trips, checked and made ready like war steps (buildStep): a
+ * trip has no sides, and without a view of its own it frames its markers and
+ * the trail the commander is on at its date, which it must have.
+ */
+function buildTrips(c, ctx) {
+  const where = `commander ${c.id}.yaml`;
+  const born = dateKey(c.born), died = dateKey(c.died);
+  return c.tripSteps.map((s, i) => {
+    const sw = `${where} trip ${s?.title || i + 1}`;
+    for (const k of ['countries', 'commanders', 'side_names', 'move_names']) if (s?.[k] !== undefined) err(`${sw}: a trip has no ${k}`);
+    if (s?.sources !== undefined) err(`${sw}: a trip has no sources of its own; list them in the commander's sources`);
+    const until = dateKey(s?.trail_until) || dateKey(s?.borders ?? s?.date);
+    const on = until ? trailOn(c.trails, until) : null;
+    if (until && !on) err(`${sw}: no trail has begun by its date`);
+    const step = buildStep(s || {}, sw, { sideIds: new Set(['none']), ctx, frame: on ? trailPoints(c.trails[on.t].stops, 0, on.shown - 1) : [] });
+    if (step.when && ((born && step.when < born) || (died && step.when > endOfKey(died)))) err(`${sw}: dated outside the commander's life`);
+    return step;
+  });
 }
 
 /**
@@ -526,6 +560,138 @@ export function sortYear(date) {
   if (/^(?:c\. )?-/.test(text) && dateKey(text)) return String(yearOfKey(dateKey(text)));
   const bce = /BCE/.test(text) && text.match(/(\d{1,4})\s*(?:BCE|[–-])/);
   return bce ? '-' + bce[1] : (text.match(/\d{4}/) || [])[0];
+}
+
+/**
+ * A step, checked and made ready for the site: a war's step, or a commander's
+ * trip (CONTENT_GUIDE.md, "Wars" and "Commanders"). `sw` names it in messages;
+ * `tier` and `start` are its war's (a trip has neither); `sideIds` the side
+ * ids its markers, arrows and areas may name; `ctx` the build context.
+ * `commanderTags(list, at)` checks a war step's commander tags; a trip has
+ * none, and always gets its trail date. `frame` are more [lon, lat] points
+ * the view takes in when the step has none of its own.
+ */
+function buildStep(s, sw, { tier, start, sideIds, ctx, commanderTags = null, frame = [] }) {
+  // Curves and the view are worked out in kilometres around the step's own
+  // centre (its view centre, or the middle of everything it shows), where
+  // the projection is true, then turned back into [lon, lat].
+  const isLL = (ll) => Array.isArray(ll) && ll.length === 2 && ll.every(Number.isFinite);
+  const stepPoints = [
+    ...(s.markers || []).map((m) => m.lonlat),
+    ...(s.arrows || []).flatMap((a) => [...(a.via || []), ...(a.bezier || []), a.label_at]),
+    ...(s.areas || []).flatMap((ar) => [...(ar.polygon || []), ...(ar.polygons || []).flat(), ...(ar.line || []), ...(ar.lines || []).flat(),
+      ...(ar.atoms || []).flatMap((id) => { const r = ctx.store.ref(id); return !r ? [] : (r.named ? [r.named] : r.ids).map((x) => ctx.store.atom(x).ll); })]),
+    ...(Array.isArray(s.view) ? s.view : []),
+    ...frame,
+  ].filter(isLL);
+  const { project, unproject, boxView } = localProjection(isLL(s.view?.center) ? s.view.center : sphericalCenter(stepPoints) || CENTER);
+  /** km -> [lon, lat], to about 10 m. */
+  const toLL = (xy) => unproject(xy).map(r4);
+  if (!s.title) err(`${sw}: missing title`);
+  if (!s.body?.length && tier !== 'C') err(`${sw}: missing body`);
+  (s.body || []).forEach((b, k) => { if (typeof b !== 'string') err(`${sw}: body paragraph ${k + 1} ${NOT_TEXT}`); });
+  // A fact is [label, value]; an unquoted label with a comma ("75,000") splits into more items.
+  (s.facts || []).forEach((f, k) => { if (!Array.isArray(f) || f.length !== 2) err(`${sw}: fact ${k + 1} is not [label, value] (quote labels that contain a comma)`); });
+  for (const v of [s.title, s.date, ...(s.facts || []).flat(), ...(s.markers || []).flatMap((m) => [m.name, m.text, m.date])]) if (isObj(v)) err(`${sw}: "${Object.keys(v)[0]}…" ${NOT_TEXT}`);
+  if (s.link) validLink(s.link.href, `${sw} link`, true);
+  const bkey = dateKey(s.borders ?? s.date);
+  if (!bkey) err(`${sw}: bad date/borders ${s.borders ?? s.date}`);
+  const pts = [];
+  const markers = (s.markers || []).map((m, mi) => {
+    const mw = `${sw} marker ${m.name || mi + 1}`;
+    if (!MARKER_KINDS.includes(m.kind)) err(`${mw}: unknown kind ${m.kind}`);
+    if (!sideIds.has(m.side || 'none')) err(`${mw}: unknown side ${m.side}`);
+    validLonLat(m.lonlat, mw);
+    pts.push(project(m.lonlat || [0, 0]));
+    return { kind: m.kind, side: m.side || 'none', name: m.name, date: m.date || '', text: m.text || '', ll: (m.lonlat || [0, 0]).map(r4), lp: m.lp || 'r' };
+  });
+  const arrowPhases = new Set();
+  const hasArrowPhases = s.arrows?.some((a) => a.phase !== undefined);
+  const arrows = (s.arrows || []).map((a, ai) => {
+    const aw = `${sw} arrow ${ai + 1}`;
+    if (!sideIds.has(a.side || 'none')) err(`${aw}: unknown side ${a.side}`);
+    if (hasArrowPhases) {
+      if (!Number.isSafeInteger(a.phase) || a.phase < 1) err(`${aw}: phase must be a positive integer on every arrow in a phased step`);
+      else arrowPhases.add(a.phase);
+    }
+    // The curve is drawn in km, as before the globe, and kept as a polyline:
+    // the head points along its last segment, which is the curve's tangent.
+    let line, poly;
+    if (a.bezier) {
+      const P = a.bezier.map((ll) => (validLonLat(ll, aw), project(ll)));
+      if ((P.length - 1) % 3) err(`${aw}: bezier needs 1 + 3n points`);
+      line = [P[0]];
+      for (let k = 0; k < ((P.length - 1) / 3 | 0); k++) sampleCubic(P[3 * k], P[1 + 3 * k], P[2 + 3 * k], P[3 + 3 * k], line);
+      poly = P.filter((_, k) => k % 3 === 0);
+    } else {
+      const P = (a.via || []).map((ll) => (validLonLat(ll, aw), project(ll)));
+      if (P.length < 2) { err(`${aw}: needs at least two points in via`); return null; }
+      line = catmullRom(P);
+      poly = P;
+    }
+    pts.push(...poly);
+    let lxy = null;
+    if (a.label) {
+      if (a.label_at) { validLonLat(a.label_at, aw); lxy = project(a.label_at); }
+      else { const { p, dir } = pathPoint(poly, 0.5); const n = Math.hypot(dir[0], dir[1]) || 1; lxy = [p[0], p[1]]; lxy.auto = [-dir[1] / n, dir[0] / n]; }
+    }
+    return { side: a.side || 'none', phase: a.phase, line: line.map(toLL), label: a.label || null, lxy, auto: lxy?.auto || null };
+  }).filter(Boolean);
+  if ([...arrowPhases].some((phase) => phase > arrowPhases.size)) err(`${sw}: arrow phases must be consecutive starting at 1`);
+  const areas = (s.areas || []).map((ar, ai) => {
+    const aw = `${sw} area ${ai + 1}`;
+    if (!Object.hasOwn(AREA_STYLES, ar.style)) err(`${aw}: unknown style ${ar.style}`);
+    if (ar.side && !sideIds.has(ar.side)) err(`${aw}: unknown side ${ar.side}`);
+    const atoms = [...new Set((ar.atoms || []).flatMap((id) => ctx.borders.expand(id, aw)))];
+    for (const i of atoms) { const m = ctx.borders.meta.get(ctx.borders.order[i]); if (m) pts.push(project(m.ll)); }
+    // Free-form shapes, for lines and zones that do not follow atoms (fronts,
+    // occupation zones): polygon (one ring), polygons (several), line(s) (open).
+    const ring = (r, what) => {
+      if (!Array.isArray(r) || r.length < 2) { err(`${aw}: ${what} needs at least two [lon, lat] points`); return []; }
+      return r.map((ll) => { validLonLat(ll, aw); const xy = project(ll); pts.push(xy); return xy; });
+    };
+    // Edges are straight in km, as they were drawn, so long ones are split
+    // into short pieces before going back to [lon, lat].
+    const rings = [...(ar.polygon ? [ar.polygon] : []), ...(ar.polygons || [])].map((r) => ring(r, 'polygon')).filter((r) => r.length >= 3)
+      .map((r) => densify([...r, r[0]]).map(toLL));
+    const lines = [...(ar.line ? [ar.line] : []), ...(ar.lines || [])].map((r) => ring(r, 'line')).filter((r) => r.length >= 2)
+      .map((r) => densify(r).map(toLL));
+    if (!atoms.length && !rings.length && !lines.length) err(`${aw}: needs atoms, polygon(s) or line(s)`);
+    if (ar.style === 'front' && !lines.length) err(`${aw}: a front needs line or lines`);
+    return { style: ar.style, side: ar.side || null, label: ar.label || null, atoms, ...(rings.length ? { rings } : {}), ...(lines.length ? { lines } : {}) };
+  });
+  for (const ll of frame) if (isLL(ll)) pts.push(project(ll));
+  // View box (tools/step-view.mjs)
+  let view = stepView(s.view, pts, markers, project);
+  if (view) view = view.map(r1);
+  for (const a of arrows) if (a.auto && view) { const off = Math.max(view[2], view[3]) * 0.025; a.lxy = [r1(a.lxy[0] + a.auto[0] * off), r1(a.lxy[1] + a.auto[1] * off)]; }
+  for (const a of arrows) { if (a.lxy) a.lab = toLL(a.lxy); delete a.lxy; delete a.auto; }
+  if (view) view = boxView(view);
+  const when = dateKey(s.when ?? sortYear(s.date) ?? start);
+  if (!when) err(`${sw}: cannot work out a sort date (add when:)`);
+  // A war step tagged with commanders, or a trip: how far the commander's trail runs on it.
+  const stepCommanders = commanderTags ? commanderTags(s.commanders, sw) : null;
+  // trail_until: one date for every commander, or on a war step { id: date } for
+  // some of them (the others' trails run to the border date).
+  let trailUntil = bkey;
+  if (s.trail_until !== undefined && commanderTags && !stepCommanders) err(`${sw}: trail_until without commanders`);
+  else if (isObj(s.trail_until) && stepCommanders) {
+    trailUntil = Object.fromEntries(stepCommanders.map((id) => [id, bkey]));
+    for (const [id, d] of Object.entries(s.trail_until)) {
+      if (!stepCommanders.includes(id)) err(`${sw}: trail_until for ${id}, who is not in its commanders`);
+      else if (!dateKey(d)) err(`${sw}: bad trail_until ${d} for ${id}`);
+      else trailUntil[id] = dateKey(d);
+    }
+  } else if (s.trail_until !== undefined) {
+    if (!dateKey(s.trail_until)) err(`${sw}: bad trail_until ${JSON.stringify(s.trail_until)}`);
+    else trailUntil = dateKey(s.trail_until);
+  }
+  return {
+    title: s.title, date: String(s.date ?? ''), when, borders: bkey, ...(commanderTags ? { countries: s.countries || null } : {}),
+    ...(stepCommanders ? { commanders: stepCommanders, trailUntil } : commanderTags ? {} : { trailUntil }),
+    body: s.body || [], facts: s.facts || [], link: s.link || null, view, markers, arrows, areas,
+    sideNames: s.side_names || null, moveNames: s.move_names || null,
+  };
 }
 
 function buildWar(w, file, ctx) {
@@ -559,114 +725,7 @@ function buildWar(w, file, ctx) {
   commanderTags(w.commanders, where);
 
   for (const [k, v] of [['name', w.name], ['summary', w.summary], ...(w.notes || []).map((n, i) => [`note ${i + 1}`, n])]) if (isObj(v)) err(`${where}: ${k} ${NOT_TEXT}`);
-  const steps = (w.steps || []).map((s, si) => {
-    const sw = `${where} step ${si + 1}`;
-    // Curves and the view are worked out in kilometres around the step's own
-    // centre (its view centre, or the middle of everything it shows), where
-    // the projection is true, then turned back into [lon, lat].
-    const isLL = (ll) => Array.isArray(ll) && ll.length === 2 && ll.every(Number.isFinite);
-    const stepPoints = [
-      ...(s.markers || []).map((m) => m.lonlat),
-      ...(s.arrows || []).flatMap((a) => [...(a.via || []), ...(a.bezier || []), a.label_at]),
-      ...(s.areas || []).flatMap((ar) => [...(ar.polygon || []), ...(ar.polygons || []).flat(), ...(ar.line || []), ...(ar.lines || []).flat(),
-        ...(ar.atoms || []).flatMap((id) => { const r = ctx.store.ref(id); return !r ? [] : (r.named ? [r.named] : r.ids).map((x) => ctx.store.atom(x).ll); })]),
-      ...(Array.isArray(s.view) ? s.view : []),
-    ].filter(isLL);
-    const { project, unproject, boxView } = localProjection(isLL(s.view?.center) ? s.view.center : sphericalCenter(stepPoints) || CENTER);
-    /** km -> [lon, lat], to about 10 m. */
-    const toLL = (xy) => unproject(xy).map(r4);
-    if (!s.title) err(`${sw}: missing title`);
-    if (!s.body?.length && w.tier !== 'C') err(`${sw}: missing body`);
-    (s.body || []).forEach((b, k) => { if (typeof b !== 'string') err(`${sw}: body paragraph ${k + 1} ${NOT_TEXT}`); });
-    // A fact is [label, value]; an unquoted label with a comma ("75,000") splits into more items.
-    (s.facts || []).forEach((f, k) => { if (!Array.isArray(f) || f.length !== 2) err(`${sw}: fact ${k + 1} is not [label, value] (quote labels that contain a comma)`); });
-    for (const v of [s.title, s.date, ...(s.facts || []).flat(), ...(s.markers || []).flatMap((m) => [m.name, m.text, m.date])]) if (isObj(v)) err(`${sw}: "${Object.keys(v)[0]}…" ${NOT_TEXT}`);
-    if (s.link) validLink(s.link.href, `${sw} link`, true);
-    const bkey = dateKey(s.borders ?? s.date);
-    if (!bkey) err(`${sw}: bad date/borders ${s.borders ?? s.date}`);
-    const pts = [];
-    const markers = (s.markers || []).map((m, mi) => {
-      const mw = `${sw} marker ${m.name || mi + 1}`;
-      if (!MARKER_KINDS.includes(m.kind)) err(`${mw}: unknown kind ${m.kind}`);
-      if (!sideIds.has(m.side || 'none')) err(`${mw}: unknown side ${m.side}`);
-      validLonLat(m.lonlat, mw);
-      pts.push(project(m.lonlat || [0, 0]));
-      return { kind: m.kind, side: m.side || 'none', name: m.name, date: m.date || '', text: m.text || '', ll: (m.lonlat || [0, 0]).map(r4), lp: m.lp || 'r' };
-    });
-    const arrowPhases = new Set();
-    const hasArrowPhases = s.arrows?.some((a) => a.phase !== undefined);
-    const arrows = (s.arrows || []).map((a, ai) => {
-      const aw = `${sw} arrow ${ai + 1}`;
-      if (!sideIds.has(a.side || 'none')) err(`${aw}: unknown side ${a.side}`);
-      if (hasArrowPhases) {
-        if (!Number.isSafeInteger(a.phase) || a.phase < 1) err(`${aw}: phase must be a positive integer on every arrow in a phased step`);
-        else arrowPhases.add(a.phase);
-      }
-      // The curve is drawn in km, as before the globe, and kept as a polyline:
-      // the head points along its last segment, which is the curve's tangent.
-      let line, poly;
-      if (a.bezier) {
-        const P = a.bezier.map((ll) => (validLonLat(ll, aw), project(ll)));
-        if ((P.length - 1) % 3) err(`${aw}: bezier needs 1 + 3n points`);
-        line = [P[0]];
-        for (let k = 0; k < ((P.length - 1) / 3 | 0); k++) sampleCubic(P[3 * k], P[1 + 3 * k], P[2 + 3 * k], P[3 + 3 * k], line);
-        poly = P.filter((_, k) => k % 3 === 0);
-      } else {
-        const P = (a.via || []).map((ll) => (validLonLat(ll, aw), project(ll)));
-        if (P.length < 2) { err(`${aw}: needs at least two points in via`); return null; }
-        line = catmullRom(P);
-        poly = P;
-      }
-      pts.push(...poly);
-      let lxy = null;
-      if (a.label) {
-        if (a.label_at) { validLonLat(a.label_at, aw); lxy = project(a.label_at); }
-        else { const { p, dir } = pathPoint(poly, 0.5); const n = Math.hypot(dir[0], dir[1]) || 1; lxy = [p[0], p[1]]; lxy.auto = [-dir[1] / n, dir[0] / n]; }
-      }
-      return { side: a.side || 'none', phase: a.phase, line: line.map(toLL), label: a.label || null, lxy, auto: lxy?.auto || null };
-    }).filter(Boolean);
-    if ([...arrowPhases].some((phase) => phase > arrowPhases.size)) err(`${sw}: arrow phases must be consecutive starting at 1`);
-    const areas = (s.areas || []).map((ar, ai) => {
-      const aw = `${sw} area ${ai + 1}`;
-      if (!Object.hasOwn(AREA_STYLES, ar.style)) err(`${aw}: unknown style ${ar.style}`);
-      if (ar.side && !sideIds.has(ar.side)) err(`${aw}: unknown side ${ar.side}`);
-      const atoms = [...new Set((ar.atoms || []).flatMap((id) => ctx.borders.expand(id, aw)))];
-      for (const i of atoms) { const m = ctx.borders.meta.get(ctx.borders.order[i]); if (m) pts.push(project(m.ll)); }
-      // Free-form shapes, for lines and zones that do not follow atoms (fronts,
-      // occupation zones): polygon (one ring), polygons (several), line(s) (open).
-      const ring = (r, what) => {
-        if (!Array.isArray(r) || r.length < 2) { err(`${aw}: ${what} needs at least two [lon, lat] points`); return []; }
-        return r.map((ll) => { validLonLat(ll, aw); const xy = project(ll); pts.push(xy); return xy; });
-      };
-      // Edges are straight in km, as they were drawn, so long ones are split
-      // into short pieces before going back to [lon, lat].
-      const rings = [...(ar.polygon ? [ar.polygon] : []), ...(ar.polygons || [])].map((r) => ring(r, 'polygon')).filter((r) => r.length >= 3)
-        .map((r) => densify([...r, r[0]]).map(toLL));
-      const lines = [...(ar.line ? [ar.line] : []), ...(ar.lines || [])].map((r) => ring(r, 'line')).filter((r) => r.length >= 2)
-        .map((r) => densify(r).map(toLL));
-      if (!atoms.length && !rings.length && !lines.length) err(`${aw}: needs atoms, polygon(s) or line(s)`);
-      if (ar.style === 'front' && !lines.length) err(`${aw}: a front needs line or lines`);
-      return { style: ar.style, side: ar.side || null, label: ar.label || null, atoms, ...(rings.length ? { rings } : {}), ...(lines.length ? { lines } : {}) };
-    });
-    // View box (tools/step-view.mjs)
-    let view = stepView(s.view, pts, markers, project);
-    if (view) view = view.map(r1);
-    for (const a of arrows) if (a.auto && view) { const off = Math.max(view[2], view[3]) * 0.025; a.lxy = [r1(a.lxy[0] + a.auto[0] * off), r1(a.lxy[1] + a.auto[1] * off)]; }
-    for (const a of arrows) { if (a.lxy) a.lab = toLL(a.lxy); delete a.lxy; delete a.auto; }
-    if (view) view = boxView(view);
-    const when = dateKey(s.when ?? sortYear(s.date) ?? w.start);
-    if (!when) err(`${sw}: cannot work out a sort date (add when:)`);
-    const stepCommanders = commanderTags(s.commanders, sw);
-    // How far a commander's trail runs on this step: its border date, unless the step says otherwise.
-    if (s.trail_until !== undefined && !dateKey(s.trail_until)) err(`${sw}: bad trail_until ${s.trail_until}`);
-    if (s.trail_until !== undefined && !stepCommanders) err(`${sw}: trail_until without commanders`);
-    const trailUntil = dateKey(s.trail_until) || bkey;
-    return {
-      title: s.title, date: String(s.date ?? ''), when, borders: bkey, countries: s.countries || null, ...(stepCommanders ? { commanders: stepCommanders, trailUntil } : {}),
-      body: s.body || [], facts: s.facts || [], link: s.link || null, view, markers, arrows, areas,
-      sideNames: s.side_names || null, moveNames: s.move_names || null,
-    };
-  });
+  const steps = (w.steps || []).map((s, si) => buildStep(s, `${where} step ${si + 1}`, { tier: w.tier, start: w.start, sideIds, ctx, commanderTags }));
   // A step tagged with a country puts the war in that country's view.
   for (const st of steps) for (const c of st.countries || []) countries.add(c);
   // Which ends of the war are approximate ("c. -2334"): 's', 'e' or 'se'.
@@ -770,6 +829,17 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
   const taggedSteps = new Map();
   for (const { detail } of catalogue) for (const s of detail.steps) for (const id of s.m || []) taggedSteps.set(id, (taggedSteps.get(id) || 0) + 1);
   for (const c of commanders) if (!taggedSteps.has(c.id)) err(`commander ${c.id}: no war step is tagged with this commander`);
+  for (const c of commanders) c.trips = buildTrips(c, { pol, borders, renumber, store });
+  // A trail no step of the commander's lens shows is never seen in a story.
+  const details = new Map(catalogue.map(({ id, detail }) => [id, detail]));
+  for (const c of commanders) {
+    const lens = commanderSteps(wars.filter((w) => w.cm?.includes(c.id)).map((w) => ({ ...w, steps: details.get(w.id).steps })), c.id, c.trips.map((s) => ({ w: s.when })));
+    const shown = new Set(lens.map((it, i) => {
+      const u = it.trip === undefined ? details.get(it.w).steps[it.s].u : c.trips[it.trip].trailUntil;
+      return trailOn(c.trails, trailDate(u, c.id), i === lens.length - 1)?.t;
+    }));
+    c.trails.forEach((t, i) => { if (!shown.has(i)) warn(`commander ${c.id}: no step shows the trail ${t.n} (add a trip, or a trail_until)`); });
+  }
 
   // The border timeline is split by century: borders.json has every change's
   // date, and data/borders/<century>.json the changes themselves (atom index,
@@ -794,7 +864,8 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
     // country has no atoms of its own), for the country filter.
     countries: await buildCountries(topo, new Set(wars.flatMap((w) => w.countries)), store),
     // The commander filter: born and died as keys; the rest comes with data/commanders/<id>.json.
-    commanders: commanders.map((c) => ({ id: c.id, name: c.name, b: dateKey(c.born), d: dateKey(c.died) })),
+    // n: how many trips they have, for the length of their lens before their file loads.
+    commanders: commanders.map((c) => ({ id: c.id, name: c.name, b: dateKey(c.born), d: dateKey(c.died), ...(c.trips.length ? { n: c.trips.length } : {}) })),
   };
   // Translations, checked against what the site shows. Translated border
   // notes and catalogue details are needed to size the buckets. A key for a
@@ -823,7 +894,7 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
   bordersOut.buckets = { borders: borderStarts, catalogue: catalogueStarts };
 
   const borderChunks = shippedTimeline.buckets(borderStarts);
-  const commanderFiles = commanders.map(({ id, name, summary, notes, sources, trail }) => ({ id, name, summary, notes, sources, trail }));
+  const commanderFiles = commanders.map(({ id, name, summary, notes, sources, trails, trips }) => ({ id, name, summary, notes, sources, trails, trips }));
   const catalogueFiles = new Map();
   for (const { id, sk, detail } of catalogue) {
     const bucket = bucketOf(catalogueStarts, sk);
@@ -847,7 +918,7 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
   await emit('data/labels.json', JSON.stringify(labels));
   // Heat marks load after the first render, like the far atoms.
   await emit('data/peoples.json', JSON.stringify({ peoples, lines: treatyLines }));
-  // A commander's summary, sources and trail load when the reader picks them.
+  // A commander's summary, sources, trails and trips load when the reader picks them.
   for (const c of commanderFiles) await emit(`data/commanders/${c.id}.json`, JSON.stringify(c));
 
   for (const p of checkPreloads(await readFile(join(ROOT, 'site/index.html'), 'utf8'))) err(p);

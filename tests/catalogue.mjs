@@ -66,17 +66,21 @@ test('translated names are in the language index, details in translated bucket f
   }
 });
 
-test('every commander has steps, and a file in every language with the same trail', () => {
+test('every commander has steps, and a file in every language with the same trails and trips', () => {
   const tagged = new Set([...details.values()].flatMap((d) => d.steps.flatMap((s) => s.m || [])));
   const listed = new Set(wars.flatMap((w) => w.cm || []));
   assert.deepEqual(files('commanders/'), commanders.map((c) => c.id + '.json').sort());
   for (const c of commanders) {
     assert.ok(tagged.has(c.id) && listed.has(c.id), `${c.id} has tagged steps`);
     const english = load(`commanders/${c.id}.json`);
-    assert.ok(english.trail.length >= 2, c.id);
+    assert.ok(english.trails.length && english.trails.every((t) => t.stops.length >= 2), c.id);
+    assert.equal(english.trips.length, c.n || 0, `${c.id}: trips counted in the list`);
     for (const code of readdirSync(new URL('locales/', DATA))) {
       const translated = load(`locales/${code}/commanders/${c.id}.json`);
-      assert.deepEqual(translated.trail.map((t) => [t.d, t.ll, t.via]), english.trail.map((t) => [t.d, t.ll, t.via]), `${code} ${c.id}`);
+      const stops = (file) => file.trails.map((t) => t.stops.map((s) => [s.d, s.ll, s.via]));
+      assert.deepEqual(stops(translated), stops(english), `${code} ${c.id}`);
+      const trips = (file) => file.trips.map((s) => [s.when, s.borders, s.trailUntil, s.view, s.markers.map((m) => m.ll)]);
+      assert.deepEqual(trips(translated), trips(english), `${code} ${c.id} trips`);
       assert.deepEqual(translated.sources.map((t) => t.url), english.sources.map((t) => t.url), `${code} ${c.id}`);
     }
   }

@@ -3,8 +3,8 @@
 An interactive map of the world's wars from 3000 BCE to today. Move through
 the years to watch borders change, open a war to follow it step by step,
 pick a country to read all of its wars in order, or pick a commander, such as
-Alexander the Great or Napoleon, to follow their campaigns across wars, with
-the trail of where they went drawn on the map.
+Alexander the Great or Napoleon, to follow their campaigns and journeys across
+wars, with the trail of where they went drawn on the map.
 
 Live site: https://matsakelarsson.github.io/world-at-war/
 
@@ -54,7 +54,7 @@ whose 67 steps are included here as the Sweden view (`#/country/se`).
   arrows and shaded areas, all in longitude and latitude. The country filter
   groups countries by world region (UN M49). Commanders, one file each in
   `content/commanders/`, gather the steps tagged with them from every war,
-  and their trail of dated stops (`site/lenses.js`). The inks, marker kinds and area
+  their trips, and their trails of dated stops (`site/lenses.js`). The inks, marker kinds and area
   styles a war can use are listed once, in `site/lists.js`: the build accepts
   only those, and a test checks that the style sheet and every language have
   each of them. A step without a `view` is fitted by `tools/step-view.mjs`.
@@ -63,7 +63,7 @@ whose 67 steps are included here as the Sweden view (`#/country/se`).
   countries). Everything else comes in pieces as the reader needs it: a war's
   steps when it is opened (`data/wars/`), war summaries and step titles
   (`data/catalogue/`), border changes and their notes (`data/borders/`), and
-  a commander's summary and trail (`data/commanders/`).
+  a commander's summary, trails and trips (`data/commanders/`).
   These come in files by date: one per century, and a busy century is cut
   into smaller files (`site/buckets.js`). French and Swedish visitors load
   translated copies of the same files. The build fails if a first visit would

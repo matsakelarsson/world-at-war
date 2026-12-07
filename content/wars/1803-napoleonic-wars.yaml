@@ -1114,7 +1114,7 @@ steps:
     borders: "1814-05-30"
     countries: [fr, de, at, ru, gb, es, pt]
     commanders: [napoleon, wellington]
-    trail_until: "1814-05-10"
+    trail_until: { napoleon: "1814-04-19", wellington: "1814-05-10" }
     side_names:
       at: Success for Schwarzenberg’s Army of Bohemia
       pr: Success for Blücher’s Army of Silesia
@@ -1277,6 +1277,7 @@ steps:
     borders: "1815-11-20"
     countries: [fr, be, nl, de, gb]
     commanders: [napoleon, wellington]
+    trail_until: { napoleon: "1815-06-28" }
     side_names:
       gb: Success for Wellington’s allied army
     move_names:
