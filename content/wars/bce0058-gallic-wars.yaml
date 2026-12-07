@@ -129,7 +129,7 @@ steps:
         via: [[4.0, 49.3], [3.0, 49.4], [2.3, 49.9], [3.4, 50.2], [3.95, 50.25]]
   - title: The Veneti and Aquitania
     date: 56 BCE
-    when: "-56"
+    when: "-56-08"
     borders: "-56"
     countries: [fr]
     commanders: [julius-caesar]
@@ -159,20 +159,18 @@ steps:
       - side: rom
         label: Crassus
         via: [[0.3, 45.6], [0.0, 44.7], [-0.2, 43.95]]
-  - title: The Rhine, Britain and Ambiorix
-    date: 55–53 BCE
+  - title: The Rhine and Britain
+    date: 55 BCE
     when: "-55"
-    borders: "-54"
-    countries: [de, gb, be, nl]
+    borders: "-55"
+    countries: [de, gb, nl]
     commanders: [julius-caesar]
-    trail_until: "-53"
     body:
-      - "In 55 BCE two Germanic peoples, the Usipetes and Tencteri, crossed the lower Rhine. Caesar detained their leaders who came to negotiate and attacked their camp; he claims 430,000 people, and some in the Senate called for him to be handed over to them. He then built a timber bridge over the Rhine in ten days, marched into Germany for eighteen days and destroyed it on his return. Late in the summer he crossed to Britain with two legions, and in 54 BCE returned with five; he crossed the Thames, defeated Cassivellaunus and imposed a tribute, but left no garrison."
-      - "In the winter of 54 BCE the Eburones under Ambiorix lured a legion and five cohorts under Sabinus and Cotta out of their camp at Atuatuca and destroyed them, and the Nervii besieged the camp of Quintus Cicero until Caesar relieved it. In 53 BCE Caesar raised new legions, crossed the Rhine again and laid waste the land of the Eburones; Ambiorix escaped. Acco, a leader of the Senones, was condemned for conspiracy and executed."
+      - "In 55 BCE two Germanic peoples, the Usipetes and Tencteri, crossed the lower Rhine. Caesar detained their leaders who came to negotiate and attacked their camp; he claims 430,000 people, and some in the Senate called for him to be handed over to them. He then built a timber bridge over the Rhine in ten days, marched into Germany for eighteen days and destroyed it on his return."
+      - "Late in the summer he crossed to Britain with two legions. With the equinox near and his ships damaged by a storm, he sailed back to Gaul before winter. The Senate, reading his dispatches, decreed twenty days of thanksgiving."
     facts:
       - [First bridge over the Rhine, "55 BCE"]
-      - [Expeditions to Britain, "55 and 54 BCE"]
-      - [Destruction at Atuatuca, "winter 54 BCE, 15 cohorts lost"]
+      - [First expedition to Britain, "late summer 55 BCE, two legions"]
     markers:
       - kind: event
         side: rom
@@ -183,7 +181,31 @@ steps:
       - kind: event
         side: rom
         name: Landing in Britain
-        date: 55 and 54 BCE
+        date: 55 BCE
+        text: Caesar landed on the Kent coast, probably near Deal or Pegwell Bay.
+        lonlat: [1.4, 51.25]
+    arrows:
+      - side: rom
+        label: Caesar
+        via: [[1.6, 50.75], [1.45, 51.1], [1.4, 51.25]]
+  - title: Britain again and Ambiorix
+    date: 54–53 BCE
+    when: "-54"
+    borders: "-54"
+    countries: [gb, be, nl, de]
+    commanders: [julius-caesar]
+    trail_until: "-53"
+    body:
+      - "In 54 BCE Caesar returned to Britain with five legions; he crossed the Thames, defeated Cassivellaunus and imposed a tribute, but left no garrison."
+      - "In the winter of 54 BCE the Eburones under Ambiorix lured a legion and five cohorts under Sabinus and Cotta out of their camp at Atuatuca and destroyed them, and the Nervii besieged the camp of Quintus Cicero until Caesar relieved it. In 53 BCE Caesar raised new legions, crossed the Rhine again and laid waste the land of the Eburones; Ambiorix escaped. Acco, a leader of the Senones, was condemned for conspiracy and executed."
+    facts:
+      - [Second expedition to Britain, "54 BCE, five legions"]
+      - [Destruction at Atuatuca, "winter 54 BCE, 15 cohorts lost"]
+    markers:
+      - kind: event
+        side: rom
+        name: Landing in Britain
+        date: 54 BCE
         text: Caesar landed on the Kent coast, probably near Deal or Pegwell Bay.
         lonlat: [1.4, 51.25]
       - kind: taken
