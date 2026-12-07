@@ -882,6 +882,20 @@ function buildJourney(journey) {
     stepScalables.push({ g, v: unit(lon, lat) });
   }
 }
+/**
+ * An SVG path through screen points, curved between them (Catmull-Rom as
+ * cubic Béziers), so that a leg shows no corners however far in the map is
+ * zoomed.
+ */
+function curvePath(p) {
+  const f = (q) => q[0].toFixed(1) + ',' + q[1].toFixed(1);
+  let d = 'M' + f(p[0]);
+  for (let i = 0; i < p.length - 1; i++) {
+    const a = p[i - 1] || p[i], b = p[i], c = p[i + 1], e = p[i + 2] || c;
+    d += 'C' + f([b[0] + (c[0] - a[0]) / 6, b[1] + (c[1] - a[1]) / 6]) + ' ' + f([c[0] - (e[0] - b[0]) / 6, c[1] - (e[1] - b[1]) / 6]) + ' ' + f(c);
+  }
+  return d;
+}
 /** A screen line moved `d` pixels to the right of the way it runs. */
 function rightOf(piece, d) {
   let nx = 0, ny = 0;
@@ -902,7 +916,7 @@ function drawStepGeometry() {
     moveItems.forEach((t, i) => t.el.setAttribute('d', marks[i]));
   }
   for (const leg of journeyLegs) {
-    const d = screenLines(pj, [leg.line]).map((piece) => 'M' + rightOf(piece, JOURNEY_SIDE).map((q) => q[0].toFixed(1) + ',' + q[1].toFixed(1)).join('L')).join('');
+    const d = screenLines(pj, [leg.line]).map((piece) => curvePath(rightOf(piece, JOURNEY_SIDE))).join('');
     leg.casing.setAttribute('d', d); leg.el.setAttribute('d', d);
   }
   for (const a of stepAreas) a.el.setAttribute('d', ringsPath(pj, a.rings));
