@@ -90,7 +90,7 @@
 - date: "1236"
   note: The Mongols conquer Volga Bulgaria and destroy its cities, and take the steppe beyond it to the Yaik and the Urals. The land of the southern Udmurts on the Kama becomes part of their Bulgar ulus; the Mordvins, the Mari and the Bashkirs of the forest and the hills only pay tribute, through their own chiefs.
   owners:
-    mongol-empire: [RU-TA, RU-CU, RU-UD!, RU-ULY, RU-SAM, RU-PNZ~steppe, RU-ORE!, RU-ORE~east, RU-CHE!]
+    mongol-empire: [RU-TA, RU-CU, RU-UD!, RU-ULY, RU-SAM, RU-PNZ~steppe, RU-ORE!, RU-ORE~south, RU-ORE~east, RU-CHE!]
 - date: "1239"
   note: Batu's armies defeat the Cumans and take the steppe from the Dniester to the Volga.
   owners:
@@ -98,7 +98,7 @@
 - date: "1242"
   note: Batu founds his capital at Sarai on the lower Volga. The western part of the Mongol Empire becomes the Golden Horde (the Ulus of Jochi), and the Rus' princes rule as its tributaries. In the Mordvin forest the Horde holds Mokhshi on the Moksha (Narovchat), which Batu took in 1237; it is a town of the Ulus of Jochi by 1261, and Uzbek Khan strikes coins there in 1313–1321.
   owners:
-    golden-horde: [RU-SE, RU-KB, RU-CE, RU-IN, RU-KC, KZ-ZAP, KZ-ATY, KZ-AKT, KZ-MAN, UZ-QR~ustyurt, KZ-KUS, UA-51~ro1938, UA-12, RU-TA, RU-CU, RU-UD!, RU-ULY, RU-SAM, RU-PNZ~steppe, RU-PNZ~mokhshi, RU-ORE!, RU-ORE~east, RU-CHE!, UA-09, UA-14, UA-23, UA-63, UA-65, UA-48, UA-51!, UA-43, UA-40, RU-BEL, RU-VOR, RU-ROS, RU-VGG, RU-AST, RU-KL, RU-STA, RU-KDA!, RU-SAR, RU-TAM~steppe]
+    golden-horde: [RU-SE, RU-KB, RU-CE, RU-IN, RU-KC, KZ-ZAP, KZ-ATY, KZ-AKT, KZ-MAN, UZ-QR~ustyurt, KZ-KUS, UA-51~ro1938, UA-12, RU-TA, RU-CU, RU-UD!, RU-ULY, RU-SAM, RU-PNZ~steppe, RU-PNZ~mokhshi, RU-ORE!, RU-ORE~south, RU-ORE~east, RU-CHE!, UA-09, UA-14, UA-23, UA-63, UA-65, UA-48, UA-51!, UA-43, UA-40, RU-BEL, RU-VOR, RU-ROS, RU-VGG, RU-AST, RU-KL, RU-STA, RU-KDA!, RU-SAR, RU-TAM~steppe]
 - date: "1247"
   note: Tver becomes a principality of its own under Yaroslav Yaroslavich, Alexander Nevsky's brother.
   owners:
@@ -132,7 +132,7 @@
 - date: "1440"
   note: The Nogai Horde breaks away east of the Volga.
   owners:
-    nogai-horde: [RU-ORE!, RU-ORE~east, RU-CHE!, KZ-ZAP, KZ-ATY, KZ-AKT, KZ-MAN, UZ-QR~ustyurt, KZ-KUS]
+    nogai-horde: [RU-ORE!, RU-ORE~south, RU-ORE~east, RU-CHE!, KZ-ZAP, KZ-ATY, KZ-AKT, KZ-MAN, UZ-QR~ustyurt, KZ-KUS]
 - date: "1441"
   note: Hacı I Giray founds the Crimean Khanate.
   owners:
@@ -203,9 +203,10 @@
   owners:
     russia: [RU-TA, RU-CU, RU-ME~hill, RU-UD!, RU-ULY, RU-MO, RU-PNZ!, RU-PNZ~mokhshi, RU-TAM!]
 - date: "1556"
-  note: Russia annexes the Khanate of Astrakhan; the whole Volga is Russian.
+  note: Russia annexes the Khanate of Astrakhan; the whole Volga is Russian. The steppe east of the Akhtuba goes to the Nogais of Ismail, Moscow's ally in the conquest, who pasture there under Russian protection.
   owners:
-    russia: [RU-AST, RU-KL]
+    russia: [RU-AST!, RU-KL]
+    nogai-horde: [RU-AST~steppe]
 - date: "1557"
   note: Most Bashkir tribes accept the tsar's rule, in return for keeping their land.
   owners:
@@ -223,9 +224,9 @@
   owners:
     russia: [RU-ME!]
 - date: "1586"
-  note: Samara is founded; the Volga route to Astrakhan is secured with forts (Tsaritsyn 1589, Saratov 1590).
+  note: Samara is founded; the Volga route to Astrakhan is secured with forts (Tsaritsyn 1589, Saratov 1590). The steppe east of the river, the "Nogai side", stays with the Nogais.
   owners:
-    russia: [RU-SAM, RU-SAR, RU-VGG]
+    russia: [RU-SAM, RU-SAR!, RU-VGG!]
 - date: "1596"
   note: Belgorod is founded, and the frontier line moves south into the Wild Fields.
   owners:
@@ -259,38 +260,65 @@
     russia: [RU-MUR~kola]
 
 # ---- The seventeenth and eighteenth centuries
-- date: "1632"
-  note: Kalmyk Oirats arrive on the lower Volga and drive the Nogais west; the Kalmyk Khanate accepts Russian suzerainty in 1655.
+# The Kalmyks: Torghut Oirats under Kho-Urlyuk and his son Daichin, on the
+# steppe east of the Yaik from late in 1630; the same events, on the same
+# dates, are in events/east-asia.yaml for western Kazakhstan. Russia keeps
+# the Volga and its towns. The steppe east of the river (`~steppe`) is the
+# Nogais' until 1634; then Saratov's is Kalmyk, while Tsaritsyn's (Kalmyk from
+# 1639) and Astrakhan's have no ruler; all of it has none while the Kalmyks
+# are back beyond the Yaik (1644–1655), and from 1655 to 1771 it is Kalmyk,
+# with the right bank. Orenburg south of the Yaik (`RU-ORE~south`) goes with
+# the land east of the river in Kazakhstan: Kalmyk 1631, Kazakh 1724, and
+# Russian with the Junior Zhuz in 1824 (events/east-asia.yaml).
+- date: "1631"
+  note: The Torghut Kalmyks take the Nogai pastures east of the Yaik, on the Ilek and the Emba.
   owners:
-    kalmyk-khanate: [RU-KL, RU-ORE!]
+    kalmyk-khanate: [RU-ORE~south]
 - date: "1634"
-  note: The Kalmyks break up the Nogai Horde north of the Caspian, and its steppe east of the Yaik and the southern Urals, beyond the Bashkir hills, is left without a ruler.
+  note: The Kalmyks rout the Great Nogai Horde and take its pastures between the Yaik and the Volga, on the Uzens and the upper Samara. The Nogais who escape cross to the right bank of the Volga and the Horde comes to an end; its steppe east of the river at Tsaritsyn and Astrakhan, and on the upper Yaik beyond Orsk and east of the southern Urals, beyond the Bashkir hills, is left without a ruler.
   owners:
-    none: [RU-ORE~east, RU-CHE!]
+    kalmyk-khanate: [RU-ORE!, RU-SAR~steppe]
+    none: [RU-ORE~east, RU-CHE!, RU-VGG~steppe, RU-AST~steppe]
 - date: "1636"
   note: Tambov is founded as part of the Belgorod defensive line.
   owners:
     russia: [RU-TAM]
+- date: "1639"
+  note: Kalmyk uluses move up the Volga to the Yeruslan and the Torgun, on the steppe east of the river; their attempts to come near Astrakhan and to cross the Volga fail.
+  owners:
+    kalmyk-khanate: [RU-VGG~steppe]
+- date: "1644"
+  note: Beaten at Astrakhan in 1643 and by the voivode Pleshcheyev, most of the Kalmyk uluses withdraw east of the Yaik. Kho-Urlyuk is killed the same year on a raid into Kabarda.
+  owners:
+    none: [RU-ORE!, RU-SAR~steppe, RU-VGG~steppe]
 - date: "1654"
   note: Kharkiv is founded by Cossack settlers in Sloboda Ukraine under the tsar.
   owners:
     russia: [UA-63, UA-09]
+- date: "1655"
+  note: Daichin swears an oath to the tsar, the first written one, renewed in 1657 and by his son Monchak in 1661; Russia leaves the Kalmyks the steppe of the lower Volga, on both banks, from the Yaik to the Don steppes and the foothills of the Caucasus, while it keeps the river and its towns.
+  owners:
+    kalmyk-khanate: [RU-KL, RU-AST~steppe, RU-VGG~steppe, RU-SAR~steppe, RU-ORE!]
 - date: "1663"
   note: Penza is built as a frontier fortress on the south-eastern edge of the realm, where the Penza river meets the Sura, and the steppe south of it comes under Russia.
   owners:
     russia: [RU-PNZ~steppe]
+- date: "1724"
+  note: By 1724 Kazakhs of the Junior Zhuz, fleeing the Dzungars, have come west to the Ilek and the Emba, up to the Yaik.
+  owners:
+    kazakh-khanate: [RU-ORE~south]
 - date: "1735"
   note: The Orenburg expedition builds forts on the Ural River (Orenburg 1743).
   owners:
-    russia: [RU-ORE]
+    russia: [RU-ORE!, RU-ORE~east]
 - date: "1736"
   note: Colonel Alexey Tevkelev founds the fort of Chelyabinsk on the Miass, on the site of a Bashkir village, to guard the trade roads.
   owners:
     russia: [RU-CHE!]
 - date: "1771"
-  note: Most of the Kalmyks leave for Dzungaria, and Catherine II abolishes the Kalmyk Khanate.
+  note: Most of the Kalmyks leave for Dzungaria, and Catherine II abolishes the Kalmyk Khanate; the steppe on both banks of the lower Volga comes under direct Russian rule.
   owners:
-    russia: [RU-KL]
+    russia: [RU-KL, RU-AST~steppe, RU-VGG~steppe, RU-SAR~steppe]
 - date: "1774-07-21"
   note: Treaty of Küçük Kaynarca. Russia gains the steppe north of the Sea of Azov, Azov itself, Kerch and Kinburn, and Kabarda in the northern Caucasus (North Ossetia accepts Russian rule the same year); the Crimean Khanate becomes independent of the Ottomans.
   owners:

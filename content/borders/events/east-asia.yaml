@@ -640,6 +640,16 @@
   note: Ladakh conquers the kingdom of Guge.
   owners:
     ladakh: [CN-XZ~ngari, CN-XJ~aksaichin, CN-XZ~aksaichin]
+# The Kalmyks, the Nogais and the Kazakhs on the Yaik: the same events, on
+# the same dates, are in events/rus-and-russia.yaml for the Volga side and
+# Orenburg (1631, 1634, 1644, 1655, 1724, 1771); Orenburg south of the Yaik
+# (`RU-ORE~south`) becomes Russian here, with the Junior Zhuz, in 1824. The
+# Yaik splits (`KZ-ATY~east`, `KZ-ZAP~east`) are in held-land/east-asia.yaml.
+- date: "1631"
+  note: The Torghut uluses of Kho-Urlyuk and his son Daichin, Oirats from the Irtysh, have come to the steppe east of the Yaik late in 1630, after the Khoshut Kalmyks who reached the Emba in 1628 were routed on the Yaik. They take the pastures of the Nogais and the Kazakhs on the Emba, the Ilek and the Irgiz, and raid the Nogais beyond the Yaik in 1631 and 1633. Mangyshlak and the Ustyurt, beyond the Emba and now cut off from the Nogais, are left to their Turkmen tribes.
+  owners:
+    kalmyk-khanate: [KZ-AKT, KZ-ATY~east, KZ-ZAP~east]
+    none: [KZ-MAN, UZ-QR~ustyurt]
 - date: "1632"
   note: The Cossack Pyotr Beketov founds the Lena fort (Yakutsk) among the Sakha and takes fur tribute and oaths from their toyons, and his men found Zhigansk down the river; Olyokminsk follows up the river in 1635. Russia holds the Lena valley from the Vitim to Zhigansk; the Sakha uluses beyond it rise against it in 1634, 1636–1637, 1639 and 1642.
   owners:
@@ -657,10 +667,9 @@
   owners:
     dzungar-khanate: [CN-XJ~ili, CN-XJ~dzungaria, MN-071, MN-046, MN-043, RU-AL, RU-ALT]
 - date: "1634"
-  note: The Kalmyks drive the Nogais west across the Ural river and hold the Caspian shore to Mangyshlak; the Kazakhs of the Junior Zhuz take the steppe of the Emba and the Ilek.
+  note: The Kalmyks rout the Great Nogai Horde and take its pastures between the Yaik and the Volga, and the Caspian shore between their mouths; the Horde comes to an end.
   owners:
-    kalmyk-khanate: [KZ-ATY, KZ-MAN, UZ-QR~ustyurt]
-    kazakh-khanate: [KZ-AKT, KZ-ZAP]
+    kalmyk-khanate: [KZ-ATY!, KZ-ZAP!]
 - date: "1635"
   note: "Ligdan Khan’s son surrenders to the Later Jin: the Northern Yuan ends and the Inner Mongols submit to the Manchus. The Khalkha khans in Outer Mongolia stay independent."
   owners:
@@ -674,6 +683,10 @@
   note: Güshi Khan of the Khoshut defeats the Khalkha Tsogt Taiji at Kokonor; the Khoshut rule Qinghai.
   owners:
     khoshut: [CN-QH!]
+- date: "1639"
+  note: The Kalmyks take the Mangyshlak peninsula and bring its Turkmens under their rule.
+  owners:
+    kalmyk-khanate: [KZ-MAN, UZ-QR~ustyurt]
 - date: "1640"
   note: About 1640. The Dzungars dominate the upper Irtysh.
   owners:
@@ -698,6 +711,10 @@
   note: Qing expeditions bring the Jurchen and Daur peoples of the Amur and Ussuri under tribute.
   owners:
     qing: [RU-AMU, RU-KHA~amur, RU-YEV, RU-PRI]
+- date: "1644"
+  note: Beaten at Astrakhan in 1643 and by the voivode Pleshcheyev, most of the Kalmyk uluses withdraw east of the Yaik.
+  owners:
+    none: [KZ-ATY!, KZ-ZAP!]
 - date: "1644-02-08"
   note: Li Zicheng proclaims the Shun dynasty at Xi’an; he holds Shaanxi, Gansu and Henan.
   owners:
@@ -766,6 +783,10 @@
   note: About 1650. Russian forts and winter quarters on the rivers of the north-east, on the Yana (Verkhoyansk, 1638), the Indigirka (Zashiversk, 1639) and the Kolyma (Nizhnekolymsk, 1644), on the Okhotsk coast and on the Anadyr; the Koryaks and Chukchi remain unsubdued.
   owners:
     russia: [RU-MAG, RU-SA!]
+- date: "1655"
+  note: Daichin swears an oath to the tsar, and Russia leaves the Kalmyks the steppe of the lower Volga, from the Yaik to the Don steppes.
+  owners:
+    kalmyk-khanate: [KZ-ATY!, KZ-ZAP!]
 - date: "1658"
   note: The Russians found Nerchinsk in Transbaikalia.
   owners:
@@ -863,6 +884,10 @@
   owners:
     dzungar-khanate: [KZ-ZHA, KZ-YUZ]
 - date: "1724"
+  note: By 1724 Kazakhs of the Junior Zhuz under Abulkhair, fleeing the Dzungars with the Karakalpaks, have come west to the Emba and the Ilek, up to the Yaik, and raid the Kalmyks beyond it. The Kalmyks keep Mangyshlak, beyond the Kazakh pastures.
+  owners:
+    kazakh-khanate: [KZ-AKT, KZ-ATY~east, KZ-ZAP~east]
+- date: "1724"
   note: The Qing crush Lobzang Danjin’s revolt and annex Kokonor (Qinghai).
   owners:
     qing: [CN-QH!]
@@ -889,7 +914,7 @@
 - date: "1771"
   note: Most of the Kalmyks leave the Volga for Dzungaria; the steppe between the Volga and the Ural comes under direct Russian rule, and Adai Kazakhs move onto Mangyshlak.
   owners:
-    russia: [KZ-ATY]
+    russia: [KZ-ATY!, KZ-ZAP!]
     kazakh-khanate: [KZ-MAN, UZ-QR~ustyurt]
 - date: "1778"
   note: The Chukchi agree to pay tribute after decades of war with Russia.
@@ -914,7 +939,7 @@
 - date: "1824"
   note: Russia abolishes the khanship of the Junior Zhuz.
   owners:
-    russia: [KZ-AKT, KZ-KUS, KZ-ZAP]
+    russia: [KZ-AKT, KZ-KUS, KZ-ZAP~east, KZ-ATY~east, RU-ORE~south]
 - date: "1825"
   note: Kokand builds forts at Aulie-Ata and in the Chu valley.
   owners:
