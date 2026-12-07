@@ -5,7 +5,7 @@ died: "1718-12-11"
 summary: Charles XII became king of Sweden at fourteen in 1697. When Denmark–Norway, Saxony–Poland and Russia attacked him in 1700, he landed on Zealand and forced Denmark to make peace, then routed a much larger Russian army at Narva. He spent the next six years in Poland and Saxony, beat the Saxons at Kliszów, had Stanisław Leszczyński elected king of Poland and made Augustus II give up the Polish crown at Altranstädt in 1706. In 1708 he invaded Russia, won at Holowczyn and turned south into Ukraine, where his army was crushed at Poltava in July 1709. He escaped to the Ottoman Empire and stayed there five years, mostly at Bender, before riding across Europe to Stralsund in 1714. After Stralsund fell he attacked Norway twice, and on 11 December 1718 he was shot dead in the siege trenches at Fredriksten.
 notes:
   - Dates are New Style, as in the Great Northern War. Swedish accounts usually give them in the Old Style, or from 1700 to 1712 in a Swedish calendar of its own, ten or eleven days earlier; by those he was born on 17 June 1682 and died on 30 November 1718.
-  - The trail leaves out many shorter marches and stays, and draws the ride from Pitești to Stralsund in 1714 and the marches into Norway roughly. Some say he rode to the Ottoman camp on the Pruth in July 1711, but accounts differ, so the trail keeps him at Bender.
+  - The trails follow Charles himself, one for each campaign or journey, and leave out many shorter marches and stays; the ride from Pitești to Stralsund in 1714 and the marches into Norway are drawn roughly. His years in Poland from 1701 to 1704, with winters in quarters at Lublin and Heilsberg, are drawn as one trail, and so are his two campaigns in Norway, each told in one step. Some say he rode to the Ottoman camp on the Pruth in July 1711, but accounts differ, so the trails leave that out.
 sources:
   - title: Charles XII of Sweden (Wikipedia)
     url: https://en.wikipedia.org/wiki/Charles_XII_of_Sweden
@@ -15,8 +15,18 @@ sources:
     url: https://www.britannica.com/biography/Charles-XII
   - title: "Ragnhild Hatton, Charles XII of Sweden (Weidenfeld & Nicolson, 1968)"
   - title: "Frans G. Bengtsson, Karl XII:s levnad (Norstedts, 1935–1936)"
+  - title: Laiuse linnus (Estonian Wikipedia)
+    url: https://et.wikipedia.org/wiki/Laiuse_linnus
+  - title: Surrender at Perevolochna (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Surrender_at_Perevolochna
+  - title: Ivan Mazepa (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ivan_Mazepa
+  - title: "After the defeat in the Battle of Poltava (Bendery Fortress)"
+    url: https://bendery-fortress.com/en/?p=216625
+  - title: Skirmish at Bender (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Skirmish_at_Bender
 trails:
-  - name: Campaigns
+  - name: Zealand and Narva
     stops:
       - { date: "1700-04-26", name: Stockholm, lonlat: [18.07, 59.33] }
       - { date: "1700-06", name: Karlskrona, lonlat: [15.59, 56.16] }
@@ -26,6 +36,9 @@ trails:
       - { date: "1700-11", name: Wesenberg, lonlat: [26.36, 59.35] }
       - { date: "1700-11-30", name: Narva, lonlat: [28.19, 59.38] }
       - { date: "1701-01", name: Lais, lonlat: [26.54, 58.8] }
+  - name: Over the Düna into Poland
+    stops:
+      - { date: "1701-05", name: Lais, lonlat: [26.54, 58.8] }
       - { date: "1701-07-19", name: Düna crossing, lonlat: [24.08, 56.97] }
       - { date: "1701-08", name: Mitau, lonlat: [23.72, 56.65] }
       - { date: "1702-05-24", name: Warsaw, lonlat: [21.01, 52.23], via: [[23.6, 55.3], [23.2, 53.9]] }
@@ -37,12 +50,17 @@ trails:
       - { date: "1704-01", name: Heilsberg, lonlat: [20.58, 54.13] }
       - { date: "1704-09-06", name: Lemberg, lonlat: [24.03, 49.84], via: [[21.0, 52.2]] }
       - { date: "1704-11-07", name: Poniec, lonlat: [16.81, 51.76] }
-      - { date: "1705-05", name: Rawicz, lonlat: [16.86, 51.61] }
+  - name: To Saxony
+    stops:
+      - { date: "1705-08", name: Rawicz, lonlat: [16.86, 51.61] }
       - { date: "1705-09", name: Warsaw, lonlat: [21.01, 52.23] }
       - { date: "1706-01-25", name: Grodno, lonlat: [23.83, 53.68] }
       - { date: "1706-04", name: Pinsk, lonlat: [26.1, 52.11] }
       - { date: "1706-07", name: Lutsk, lonlat: [25.33, 50.75] }
       - { date: "1706-09", name: Altranstädt, lonlat: [12.18, 51.31], via: [[16.4, 51.4]] }
+  - name: Into Russia, to Poltava
+    stops:
+      - { date: "1707-09", name: Altranstädt, lonlat: [12.18, 51.31] }
       - { date: "1707-10", name: Brześć Kujawski, lonlat: [18.9, 52.6], via: [[16.4, 51.4]] }
       - { date: "1708-02-07", name: Grodno, lonlat: [23.83, 53.68], via: [[19.6, 52.95], [21.6, 53.75]] }
       - { date: "1708-03", name: Smorgon, lonlat: [26.4, 54.48] }
@@ -52,17 +70,31 @@ trails:
       - { date: "1708-11-12", name: Desna crossing, lonlat: [32.95, 51.85], via: [[31.0, 54.0], [32.0, 53.2]] }
       - { date: "1708-12", name: Romny, lonlat: [33.49, 50.75] }
       - { date: "1709-07-08", name: Poltava, lonlat: [34.55, 49.59], via: [[34.0, 50.37]] }
+      - { date: "1709-07-10", name: Perevolochna, lonlat: [34.23, 49.07] }
+  - name: The flight to Bender
+    stops:
       - { date: "1709-07-11", name: Perevolochna, lonlat: [34.23, 49.07] }
       - { date: "1709-07-15", name: Ochakov, lonlat: [31.53, 46.62], via: [[32.6, 47.9]] }
       - { date: "1709-08", name: Bender, lonlat: [29.48, 46.84] }
-      - { date: "1711-08", name: Varnitsa, lonlat: [29.46, 46.87] }
+  - name: Taken to Demotika
+    stops:
+      - { date: "1713-02-17", name: Varnitsa, lonlat: [29.46, 46.87] }
       - { date: "1713-03-17", name: Demotika, lonlat: [26.5, 41.35], via: [[28.0, 44.2], [26.56, 41.68]] }
-      - { date: "1714-10", name: Pitești, lonlat: [24.87, 44.86], via: [[26.56, 41.68], [25.6, 43.6]] }
+  - name: The ride to Stralsund
+    stops:
+      - { date: "1714-10-01", name: Demotika, lonlat: [26.5, 41.35] }
+      - { date: "1714-11-07", name: Pitești, lonlat: [24.87, 44.86], via: [[26.56, 41.68], [25.6, 43.6]] }
       - { date: "1714-11-22", name: Stralsund, lonlat: [13.09, 54.31], via: [[24.15, 45.8], [19.04, 47.5], [16.37, 48.21], [11.08, 49.45], [9.5, 51.32], [9.73, 52.37], [11.4, 53.63]] }
+  - name: The fall of Stralsund
+    stops:
+      - { date: "1715-11", name: Stralsund, lonlat: [13.09, 54.31] }
       - { date: "1715-11-16", name: Stresow, lonlat: [13.5, 54.32] }
       - { date: "1715-12-21", name: Stralsund, lonlat: [13.09, 54.31] }
       - { date: "1715-12-24", name: Trelleborg, lonlat: [13.16, 55.37], via: [[13.12, 54.42], [13.05, 54.55]] }
       - { date: "1716-01", name: Ystad, lonlat: [13.82, 55.43] }
+  - name: Two campaigns in Norway
+    stops:
+      - { date: "1716-02-27", name: Ystad, lonlat: [13.82, 55.43] }
       - { date: "1716-03-07", name: Høland, lonlat: [11.55, 59.75], via: [[13.0, 56.6], [12.3, 58.3], [12.0, 59.4]] }
       - { date: "1716-03-21", name: Christiania, lonlat: [10.75, 59.91] }
       - { date: "1716-05", name: Svinesund, lonlat: [11.26, 59.1] }
@@ -70,3 +102,40 @@ trails:
       - { date: "1716-09-10", name: Vadstena, lonlat: [14.89, 58.45] }
       - { date: "1716-09-17", name: Lund, lonlat: [13.19, 55.7] }
       - { date: "1718-12-11", name: Fredriksten, lonlat: [11.39, 59.12], via: [[12.3, 58.3], [11.9, 59.0]] }
+trips:
+  - title: The flight to Bender
+    date: 11 July – August 1709
+    when: "1709-07-11"
+    borders: "1709-08"
+    body:
+      - Two days after Poltava the beaten army reached the Dnieper near Perevolochna, with few boats to cross it and the Russians close behind. Charles, who still could not walk because of the wound in his foot, was persuaded to save himself. About 3,000 men, most of them officers and men of his household, crossed with him that day and night, and Mazepa and his Cossacks crossed too. The king left the far bank on the morning of 11 July 1709; shortly afterwards Lewenhaupt surrendered the rest of the army to Menshikov.
+      - The fugitives made south-west across the steppe for the Ottoman fortress of Ochakov. They crossed the Bug on 15 July, only just ahead of a Russian force, which overpowered a group of Swedes and Cossacks left behind. The pasha of Ochakov sold them food at a high price, and Charles went on to Bender on the Dniester, whose governor, Yusuf Pasha, had invited him. He arrived there in August with about 1,500 men.
+      - At first the Swedes lived in tents. Mazepa died at Bender on 2 October 1709. Charles stayed in the Ottoman Empire for five years.
+    facts:
+      - [Crossed the Dnieper, "10–11 July 1709"]
+      - [Crossed the Bug, "15 July 1709"]
+      - [Reached Bender, August 1709]
+    markers:
+      - kind: event
+        name: Crossing of the Dnieper
+        date: 10–11 July 1709
+        text: Charles crosses with about 3,000 men; the army left behind surrenders.
+        lonlat: [34.23, 49.07]
+  - title: The ride to Stralsund
+    date: 1 October – 22 November 1714
+    when: "1714-10-01"
+    borders: "1714-11-22"
+    body:
+      - In the autumn of 1714, with the war at home going badly and the Council of State and the Riksdag warning that they would make peace without him, Charles at last set out for Sweden. He left Demotika on 1 October with farewell gifts from the sultan and an Ottoman escort, and went to Pitești in Wallachia, near the Habsburg border, where the Swedes from Bender gathered. Twenty-nine Ottoman creditors came along to make sure their loans were repaid.
+      - Emperor Charles VI had agreed to let him cross his lands incognito. On 7 November Charles left Pitești with a passport in the name of Captain Peter Frisk and two companions, Gustaf Fredrik von Rosen and Otto Fredrik Düring; to mislead spies, Ture Gabriel Bielke rode after them dressed as the king. He parted from von Rosen the next day and rode on with Düring, changing horses at the post stations, across Hungary to Vienna and on through Germany by Hesse-Kassel, Hanover and Mecklenburg.
+      - On 22 November 1714 he reached Stralsund, where he passed himself off as a courier with urgent letters for General Dücker. He had ridden over 2,000 km in about two weeks. He never saw Stockholm again.
+    facts:
+      - [Left Demotika, "1 October 1714"]
+      - [Left Pitești, "7 November 1714"]
+      - [Reached Stralsund, "22 November 1714"]
+    markers:
+      - kind: event
+        name: Pitești
+        date: 7 November 1714
+        text: Charles sets out incognito, as Captain Peter Frisk.
+        lonlat: [24.87, 44.86]
