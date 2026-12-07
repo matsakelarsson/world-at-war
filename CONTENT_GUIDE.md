@@ -494,9 +494,12 @@ they ever border, keeping curated colours.
   | Range | Atoms | Events in |
   | --- | --- | --- |
   | 800–1240 | Uppland, Södermanland, Västmanland, Närke, Västergötland, Dalsland, Östergötland, Småland, Öland and Gotland | `sweden.yaml` (the kingdom of the Svear from about 750 is in `danube-north-before-800.yaml`) |
-  | 800–1240 | Holstein (with Wagria, `DE-SH~holstein~wagria`), Lauenburg and Lübeck, Hamburg, Mecklenburg-Western Pomerania, the land around Brüssow and Gartz (`DE-BB~pomAll`) | `elbe-frontier.yaml` (also `france-low-countries.yaml` for 843, `german-lands.yaml` for 962, `denmark.yaml` for Rügen and 1201–1227) |
+  | 800–1240 | Holstein (with Wagria, `DE-SH~holstein~wagria`), Lauenburg and Lübeck, Hamburg, Mecklenburg-Western Pomerania (with Gützkow, `DE-MV~pomN~gutzkow`), the land around Brüssow and Gartz (`DE-BB~pomAll`) | `elbe-frontier.yaml`, `pomerania.yaml` (also `france-low-countries.yaml` for 843, `german-lands.yaml` for 962, `denmark.yaml` for Rügen and 1201–1227) |
   | 800–1000 | Saxony with Upper Lusatia, and the Saxon parts of Saxony-Anhalt, Thuringia and Brandenburg (with Lower Lusatia) | `elbe-frontier.yaml` (also `german-lands.yaml` for 962) |
+  | 1121–1240 | Farther Pomerania (West Pomerania and the land of Słupsk) | `pomerania.yaml` |
+  | 800–1240 | East Frisia | `east-frisia.yaml` (785 in `danube-north-before-800.yaml`) |
   | 800–900 | Lower Austria, Vienna, Burgenland and Styria | the owners of `danube-north-before-800.yaml` run on; `france-low-countries.yaml` for 843 |
+  | 900–1240 | Burgenland | `german-lands.yaml` for 907; `eastern-march.yaml` explains it |
   | 1240–1815 | Sweden at War's map (Nordic, Baltic, Polish and Russian lands; in Germany only Swedish Pomerania, Bremen-Verden and Schleswig-Holstein) | `sweden-at-war.yaml`, `sapmi.yaml` |
   | 1240–today | Germany, Austria, the Czech lands, Switzerland, Liechtenstein, South Tyrol and Trentino (from 1815 also Swedish Pomerania and Bremen-Verden) | `german-lands.yaml` |
   | 800–1100 | The Czech lands: Bohemia, Moravia and Czech Silesia | `czech-lands.yaml` (907 in `german-lands.yaml`) |
@@ -567,7 +570,8 @@ they ever border, keeping curated colours.
   events (1031, 1069, 1147) that correct the drafts until the next keyframe. `german-lands.yaml` also
   opens with a few events before 1240 (907, 948, 962, 976, 983) that correct
   the drafts until the next keyframe (in the Czech lands, curated from 800
-  to 1100, the 907 event holds until the next event), and
+  to 1100, and in the Burgenland, curated from 900 to 1240, the 907 event
+  holds until the next event), and
   `france-low-countries.yaml` does the same before 1066 (Verdun 843, Brittany
   851, the kingdoms of Burgundy 879/888, Ribemont 880, Lotharingia in the
   Empire 962, Burgundy in the Empire 1033); where Verdun and the events of 962
@@ -631,18 +635,28 @@ they ever border, keeping curated colours.
 - **The Franks and the Elbe.** The Frankish Kingdom is `carolingian` from
   Clovis on, named Frankish Kingdom until the imperial coronation
   (800-12-25), so its fill runs on across 800; at Verdun (843) West and East
-  Francia split off, and Lothair's middle kingdom stays `carolingian`. In 800
-  the Franks hold Saxony to the Elbe and
-  Thuringia to the Saale, and Nordalbingia (`DE-SH~holstein!`) from about
-  810. Beyond, the land is `none`, with heat marks for the peoples the
-  sources name: the Obotrites (789–1167), the Wilzi (789–983) and the Lutici
-  (983–1167), the Hevelli (about 850–1157), the Rani (955–1168) and the
-  Sorbs (about 631–963); before 789 one Polabian Slavs mark covers the
-  unnamed north. The Sorbian lands are East Frankish from 929, and Lusatia
-  is in the Empire from 963; Hither Pomerania is Pomeranian from about 1128 (in the Empire from 1181); Wagria and Polabia
-  (`DE-SH~holstein~wagria`, `DE-SH!`) pass to the Empire in 1143, Brandenburg
-  in 1157 and Mecklenburg in 1167. The splits are in
-  `splits/99n-saxon-frontier.geojson`.
+  Francia split off, and Lothair's middle kingdom stays `carolingian`. Of
+  the Frisian lands only East Frisia is drawn East Frankish from Meerssen
+  (870-08-08), where Louis the German took most of Frisia; the rest follows
+  at Ribemont (880).
+  In 800 the Franks hold Saxony to the Elbe and Thuringia to the Saale, and
+  Nordalbingia (`DE-SH~holstein!`) from about 810. Beyond, the land is
+  `none`, with heat marks for the peoples the sources name, cut back to the
+  land no state held: the Obotrites (789–1167), the Wilzi (789–983, to the
+  Havel and the Spree) and the Lutici (983–1167), the Hevelli (about
+  845–1157), the Rani (955–1168; Rügen has no mark before) and the Sorbs
+  (about 631–963); before 789 one Polabian Slavs mark covers the unnamed
+  north. The Sorbian lands are East Frankish from 929; from 963 Lower
+  Lusatia, east to the Bober, and Upper Lusatia, to the Neisse, are in the
+  Empire. Farther Pomerania is Pomeranian from 1121, Hither Pomerania with
+  Gützkow and Demmin (`DE-MV~pomN~gutzkow`, south of the Ryck) from about
+  1128, and both are in the Empire from 1181 (`pomerania.yaml`); Wagria and
+  Polabia (`DE-SH~holstein~wagria`, `DE-SH!`) pass to the Empire in 1143,
+  Brandenburg in 1157 (with the Uckermark, which was Pomeranian from about
+  1170 to 1250) and Mecklenburg in 1167. The splits are in
+  `splits/99n-saxon-frontier.geojson`. In the south-east the Magyars hold
+  Vienna and the Burgenland from 907; Vienna is in the Austrian march from
+  976, and the Burgenland stays Hungarian (`eastern-march.yaml`).
 - **The Holy Roman Empire.** Until 1500 the Empire is one polity (`hre`), with
   Bohemia, Habsburg Austria (from 1282) and the Swiss Confederacy (from 1291)
   separate. From the Diet of Augsburg (1500-07-02) the larger territorial
@@ -710,7 +724,11 @@ they ever border, keeping curated colours.
   Prague and central Bohemia from 880 and all Bohemia from 907, when the
   Magyars take Moravia. Boleslaus I takes Moravia after the Lechfeld
   (955-08-10); Poland holds it 999–1019, and keeps the land around Cieszyn
-  (`CZ-MO~pl1938`). From 1100 the drafts take over.
+  (`CZ-MO~pl1938`). From 1100 the drafts take over. Each heat mark is cut
+  back to the land no state held. In Slovakia, Pribina's Slavs of Nitra have
+  a heat mark from about 827 until Great Moravia takes the land (833,
+  `balkans.yaml`); no source names a people for the rest of Slovakia before
+  then, so it has no mark.
 - **Anatolia and the Levant.** The Abbasid frontier (thughur) and the
   Byzantine reconquest (934–1045); Artvin and Ardahan with Ashot I's Iberia
   from about 813; Rum, the Danishmendids and the crusader
@@ -744,7 +762,8 @@ they ever border, keeping curated colours.
   and are drawn irregular.
 - **The Baltic, the Slavs of the west and Sápmi.** The West Slavs are drawn
   one by one, from the date a source first names each (the Bohemians 805,
-  the Moravians 822, and from the Bavarian Geographer, about 845, the
+  the Moravians 822, Pribina's Slavs of Nitra about 827, and from the
+  Bavarian Geographer, about 845, the
   Silesians, Vistulans, Lendians, Goplans and Wolinians), until Great
   Moravia, Bohemia, Poland or Rus' took their land (833–999); the
   Pomeranians from 1100, when the drafts stop drawing Pomerania Polish, to

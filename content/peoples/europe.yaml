@@ -130,21 +130,23 @@
     - {title: "The Tale of Bygone Years, text and Russian translation by O. V. Tvorogov, Biblioteka literatury Drevnei Rusi, vol. 1 (azbyka.ru)", url: "https://azbyka.ru/otechnik/Istorija_Tserkvi/biblioteka-literatury-drevnej-rusi-tom-1/2"}
     - {title: "White Croats (Wikipedia)", url: "https://en.wikipedia.org/wiki/White_Croats"}
   ranges:
-    - from: "907"
-      shape: [[24.11, 50.63], [24.5, 50.55], [24.5, 50.41], [25.18, 50.29], [25.2, 50.09], [25.37, 50.01], [25.47, 50.16], [26.23, 50.25], [26.19, 48.9], [26.38, 48.52], [25.64, 48.68], [25.58, 48.39], [24.99, 48.1], [24.88, 47.72], [24.57, 47.94], [24.64, 48.05], [24.5, 48.27], [24.14, 48.37], [24.14, 48.53], [23.94, 48.47], [22.89, 48.94], [22.71, 49.17], [22.67, 49.57], [23.68, 50.37], [23.98, 50.4]]
+    - from: "907" # north of the Carpathian crest, which the Magyars held
+      shape: [[24.11, 50.63], [24.5, 50.55], [24.5, 50.41], [25.18, 50.29], [25.2, 50.09], [25.37, 50.01], [25.47, 50.16], [26.23, 50.25], [26.19, 48.9], [26.38, 48.52], [25.64, 48.68], [25.58, 48.39], [24.99, 48.1], [24.88, 47.72], [24.74, 47.82], [24.57, 47.94], [24.64, 48.05], [24.5, 48.27], [24.3, 48.39], [24.14, 48.37], [24.14, 48.53], [23.94, 48.47], [23.89, 48.55], [23.78, 48.64], [23.53, 48.72], [23.3, 48.76], [23.06, 48.86], [22.89, 48.94], [22.85, 49.09], [22.71, 49.17], [22.72, 49.37], [22.67, 49.57], [23.68, 50.37], [23.98, 50.4]]
   until: "993"
   countries: [ua]
   color: "#e8d6a7"
 
-# ---- The West Slavs of Bohemia, Moravia and Poland, each from the date a
-# source first names it: the Frankish annals for the Bohemians (805) and the
-# Moravians (822), the Bavarian Geographer (about 845, between the 830s and
-# the 870s) for the rest. Each heat mark ends when Great Moravia or Bohemia
-# (events/czech-lands.yaml, and the 907 event in events/german-lands.yaml),
-# Poland or Rus' took its land. Bohemian rule over Silesia and Kraków from
-# the 950s is not drawn: the Polish lands follow the drafts, which have no
-# owner there until 1000, so those heat marks run on until Poland took the
-# land. The Polans of Greater Poland and the Masovians are first named as
+# ---- The West Slavs of Bohemia, Moravia, Slovakia and Poland, each from the
+# date a source first names it: the Frankish annals for the Bohemians (805)
+# and the Moravians (822), the Conversio Bagoariorum et Carantanorum for
+# Pribina's Slavs of Nitra (about 827), the Bavarian Geographer (about 845,
+# between the 830s and the 870s) for the rest. Each heat mark ends when Great
+# Moravia or Bohemia (events/czech-lands.yaml, balkans.yaml for Slovakia, and
+# the 907 event in events/german-lands.yaml), Poland or Rus' took its land,
+# and is cut back to the land no state held. Bohemian rule over Silesia and
+# Kraków from the 950s is not drawn: the Polish lands follow the drafts, which
+# have no owner there until 1000, so those heat marks run on until Poland took
+# the land. The Polans of Greater Poland and the Masovians are first named as
 # subjects of the Polish dukes and have no heat mark.
 
 - id: bohemians
@@ -154,12 +156,12 @@
     - {title: "Bohemians (tribe) (Wikipedia)", url: "https://en.wikipedia.org/wiki/Bohemians_(tribe)"}
     - {title: "Duchy of Bohemia (Wikipedia)", url: "https://en.wikipedia.org/wiki/Duchy_of_Bohemia"}
   ranges:
-    - from: "805"
-      shape: [[15.52, 50.78], [16.42, 50.59], [16.2, 50.41], [16.66, 50.09], [16.87, 50.19], [16.73, 49.99], [16.84, 49.68], [16.39, 49.6], [16.23, 49.09], [15.54, 48.9], [14.98, 49.01], [14.95, 48.78], [14.66, 48.58], [14.04, 48.6], [12.76, 49.34], [12.38, 49.74], [12.52, 49.9], [12.08, 50.24], [12.17, 50.3], [12.28, 50.16], [12.51, 50.39], [12.96, 50.41], [14.35, 50.88], [14.29, 51.04], [14.7, 50.82], [15.07, 51]]
+    - from: "805" # inside the Bavarian, Austrian and Moravian borders
+      shape: [[12.08, 50.24], [12.52, 49.9], [12.38, 49.74], [12.76, 49.34], [13, 49.3], [13.43, 48.96], [13.59, 48.94], [13.98, 48.71], [14.05, 48.6], [14.41, 48.59], [14.44, 48.64], [14.66, 48.58], [14.8, 48.78], [14.95, 48.78], [14.98, 49.01], [15.54, 48.9], [15.57, 48.97], [15.74, 48.95], [15.94, 49.05], [16.23, 49.09], [16.39, 49.6], [16.84, 49.68], [16.73, 49.83], [16.73, 49.99], [16.87, 50.19], [16.66, 50.09], [16.2, 50.41], [16.42, 50.59], [15.52, 50.78], [15.07, 51], [14.7, 50.82], [14.29, 51.04], [14.35, 50.88], [12.96, 50.41], [12.51, 50.39], [12.28, 50.16], [12.17, 50.3]]
     - from: "880" # Prague and central Bohemia in Bořivoj's duchy: the inner ring is a hole
       shape:
-        - [[15.52, 50.78], [16.42, 50.59], [16.2, 50.41], [16.66, 50.09], [16.87, 50.19], [16.73, 49.99], [16.84, 49.68], [16.39, 49.6], [16.23, 49.09], [15.54, 48.9], [14.98, 49.01], [14.95, 48.78], [14.66, 48.58], [14.04, 48.6], [12.76, 49.34], [12.38, 49.74], [12.52, 49.9], [12.08, 50.24], [12.17, 50.3], [12.28, 50.16], [12.51, 50.39], [12.96, 50.41], [14.35, 50.88], [14.29, 51.04], [14.7, 50.82], [15.07, 51]]
-        - [[14.47, 50.49], [14.35, 50.35], [13.41, 50.09], [13.81, 49.92], [13.69, 49.68], [13.75, 49.49], [14.92, 49.54], [15.44, 49.8], [15.51, 49.95], [15.36, 50.02], [15.35, 50.28], [15.12, 50.34], [15.08, 50.58]]
+        - [[12.08, 50.24], [12.52, 49.9], [12.38, 49.74], [12.76, 49.34], [13, 49.3], [13.43, 48.96], [13.59, 48.94], [13.98, 48.71], [14.05, 48.6], [14.41, 48.59], [14.44, 48.64], [14.66, 48.58], [14.8, 48.78], [14.95, 48.78], [14.98, 49.01], [15.54, 48.9], [15.57, 48.97], [15.74, 48.95], [15.94, 49.05], [16.23, 49.09], [16.39, 49.6], [16.84, 49.68], [16.73, 49.83], [16.73, 49.99], [16.87, 50.19], [16.66, 50.09], [16.2, 50.41], [16.42, 50.59], [15.52, 50.78], [15.07, 51], [14.7, 50.82], [14.29, 51.04], [14.35, 50.88], [12.96, 50.41], [12.51, 50.39], [12.28, 50.16], [12.17, 50.3]]
+        - [[13.41, 50.09], [14, 50.33], [14.35, 50.35], [14.36, 50.43], [14.47, 50.49], [14.71, 50.49], [14.91, 50.6], [15.08, 50.58], [15.13, 50.51], [15.12, 50.34], [15.35, 50.28], [15.41, 50.1], [15.36, 50.02], [15.51, 49.95], [15.44, 49.8], [15.17, 49.7], [15.24, 49.62], [15.16, 49.59], [14.98, 49.6], [14.92, 49.54], [14.77, 49.61], [14.63, 49.52], [14.23, 49.55], [13.75, 49.49], [13.69, 49.68], [13.8, 49.74], [13.81, 49.92], [13.41, 50.03]]
   until: "907-07-04"
   countries: [cz]
   color: "#fdc6d6"
@@ -171,11 +173,25 @@
     - {title: "Great Moravia (Wikipedia)", url: "https://en.wikipedia.org/wiki/Great_Moravia"}
     - {title: "Moravia (Wikipedia)", url: "https://en.wikipedia.org/wiki/Moravia"}
   ranges:
-    - from: "822"
-      shape: [[16.87, 50.19], [17.01, 50.22], [16.89, 50.43], [17.32, 50.32], [17.4, 50.21], [17.23, 50.14], [17.13, 49.85], [17.79, 49.61], [18.02, 49.6], [18.33, 49.92], [18.55, 49.49], [17.86, 48.92], [17.17, 48.86], [16.94, 48.6], [16.64, 48.78], [16.09, 48.74], [15.54, 48.9], [16.23, 49.09], [16.39, 49.6], [16.79, 49.61], [16.73, 49.99]]
+    - from: "822" # north of the Thaya, the border with the Frankish march
+      shape: [[16.87, 50.19], [17.01, 50.22], [16.89, 50.43], [17.32, 50.32], [17.4, 50.21], [17.23, 50.14], [17.13, 49.85], [17.79, 49.61], [18.02, 49.6], [18.33, 49.92], [18.55, 49.49], [17.86, 48.92], [17.17, 48.86], [16.94, 48.6], [16.87, 48.72], [16.78, 48.71], [16.64, 48.78], [16.51, 48.8], [16.43, 48.79], [16.41, 48.76], [16.09, 48.74], [15.82, 48.87], [15.68, 48.86], [15.55, 48.9], [16.23, 49.09], [16.39, 49.6], [16.79, 49.61], [16.73, 49.99]]
   until: "833"
   countries: [cz]
   color: "#e8d6a7"
+
+- id: nitra-slavs
+  name: Slavs of Nitra
+  note: "The Slav prince Pribina ruled the land around Nitra (Nitrava), in the valleys of the Nitra, the Váh and the Hron in today's western Slovakia. About 827 Archbishop Adalram of Salzburg consecrated a church on his estate there, the first written record of the place. Historians disagree whether Pribina ruled on his own or as a lieutenant of Mojmír of Moravia, and some doubt that Nitrava is Nitra. In 833 Mojmír I drove him across the Danube, and his land became part of Great Moravia. No source names a people for the rest of Slovakia before then."
+  sources:
+    - {title: "Pribina (Wikipedia)", url: "https://en.wikipedia.org/wiki/Pribina"}
+    - {title: "Principality of Nitra (Wikipedia)", url: "https://en.wikipedia.org/wiki/Principality_of_Nitra"}
+    - {title: "Great Moravia (Wikipedia)", url: "https://en.wikipedia.org/wiki/Great_Moravia"}
+  ranges:
+    - from: "c. 827"
+      shape: [[17.3, 48.08], [17.8, 47.76], [18.24, 47.75], [18.75, 47.83], [18.74, 47.97], [18.9, 48.05], [19, 48.3], [18.95, 48.55], [18.7, 48.75], [18.4, 48.9], [18.05, 48.95], [17.75, 48.8], [17.45, 48.55], [17.3, 48.25]]
+  until: "833"
+  countries: [sk]
+  color: "#a9e6d9"
 
 - id: silesians
   name: Silesians
@@ -278,8 +294,8 @@
     - {title: "Christian Lübke, Fremde im östlichen Mitteleuropa (2001)"}
     - {title: "Eric Christiansen, The Northern Crusades (1997)"}
   ranges:
-    - from: "c. 650"
-      shape: [[10.8, 54.0], [11.5, 54.1], [13.0, 54.6], [14.3, 53.9], [14.4, 53.0], [14.2, 52.5], [13.4, 52.15], [12.6, 52.15], [12.0, 52.3], [11.6, 52.9], [11.0, 53.4]]
+    - from: "c. 650" # east of the Elbe and of the Saxon lands the Franks took in 777–785
+      shape: [[10.8, 54], [11, 53.4], [11.39, 53.07], [11.58, 53.04], [11.69, 52.98], [11.76, 53], [11.9, 52.9], [12.2, 52.87], [12.23, 52.82], [12.19, 52.74], [12.23, 52.69], [12.2, 52.64], [12.16, 52.64], [12.15, 52.52], [12.23, 52.54], [12.29, 52.51], [12.22, 52.32], [12.24, 52.24], [12.6, 52.15], [13.4, 52.15], [14.2, 52.5], [14.4, 53], [14.3, 53.9], [13, 54.6], [11.5, 54.1]]
   until: "789"
   countries: [de]
   color: "#a9e6d9"
@@ -295,94 +311,110 @@
   ranges:
     - from: "789"
       shape: [[10.2, 54.42], [10.6, 54.38], [11.05, 54.5], [11.25, 54.4], [11.05, 54.1], [11.5, 54.0], [11.9, 54.15], [12.1, 54.17], [12.0, 53.9], [12.25, 53.65], [12.25, 53.4], [11.9, 53.2], [11.5, 53.15], [11.25, 53.15], [10.8, 53.35], [10.45, 53.45], [10.38, 53.7], [10.3, 53.95], [10.28, 54.2]]
-    - from: "804"
-      shape: [[8.85, 54.05], [8.9, 54.3], [9.5, 54.35], [10.2, 54.42], [10.6, 54.38], [11.05, 54.5], [11.25, 54.4], [11.05, 54.1], [11.5, 54.0], [11.9, 54.15], [12.1, 54.17], [12.0, 53.9], [12.25, 53.65], [12.25, 53.4], [11.9, 53.2], [11.5, 53.15], [11.25, 53.15], [10.8, 53.35], [10.45, 53.45], [10.0, 53.42], [9.7, 53.52], [9.3, 53.75], [9.0, 53.88]]
-    - from: "c. 810"
-      shape: [[10.2, 54.42], [10.6, 54.38], [11.05, 54.5], [11.25, 54.4], [11.05, 54.1], [11.5, 54.0], [11.9, 54.15], [12.1, 54.17], [12.0, 53.9], [12.25, 53.65], [12.25, 53.4], [11.9, 53.2], [11.5, 53.15], [11.25, 53.15], [10.8, 53.35], [10.45, 53.45], [10.38, 53.7], [10.3, 53.95], [10.28, 54.2]]
-    - from: "1143"
-      shape: [[10.95, 53.95], [11.5, 54.0], [11.9, 54.15], [12.1, 54.17], [12.0, 53.9], [12.25, 53.65], [12.25, 53.4], [11.9, 53.2], [11.5, 53.15], [11.25, 53.2], [10.95, 53.45], [10.85, 53.75]]
+    - from: "804" # Nordalbingia to the Eider, the Danish border, and the north bank of the Elbe
+      shape: [[8.85, 54.05], [9, 53.88], [9.27, 53.87], [9.57, 53.6], [9.77, 53.53], [10, 53.42], [10.13, 53.43], [10.45, 53.45], [10.8, 53.35], [11.25, 53.15], [11.5, 53.15], [11.9, 53.2], [12.25, 53.4], [12.25, 53.65], [12, 53.9], [12.1, 54.17], [11.9, 54.15], [11.5, 54], [11.05, 54.1], [11.25, 54.4], [11.05, 54.5], [10.6, 54.38], [10.2, 54.42], [10.08, 54.41], [10.14, 54.34], [9.88, 54.25], [9.74, 54.28], [9.67, 54.19], [9.45, 54.19], [9.44, 54.25], [9.3, 54.25], [9.26, 54.3], [9, 54.31], [8.89, 54.23]]
+    - from: "c. 810" # east of the Limes Saxoniae
+      shape: [[10.2, 54.42], [10.26, 54.25], [10.33, 54.15], [10.29, 54.08], [10.3, 53.95], [10.37, 53.77], [10.45, 53.45], [10.8, 53.35], [11.25, 53.15], [11.5, 53.15], [11.9, 53.2], [12.25, 53.4], [12.25, 53.65], [12, 53.9], [12.1, 54.17], [11.9, 54.15], [11.5, 54], [11.05, 54.1], [11.25, 54.4], [11.05, 54.5], [10.6, 54.38]]
+    - from: "948" # the Prignitz in East Francia (german-lands.yaml)
+      shape: [[10.2, 54.42], [10.26, 54.25], [10.33, 54.15], [10.29, 54.08], [10.3, 53.95], [10.37, 53.77], [10.45, 53.45], [10.8, 53.35], [11.25, 53.15], [11.55, 53.16], [11.54, 53.21], [11.6, 53.24], [11.7, 53.25], [11.74, 53.22], [11.84, 53.23], [11.88, 53.27], [12.01, 53.3], [12.06, 53.36], [12.19, 53.37], [12.25, 53.4], [12.25, 53.65], [12, 53.9], [12.1, 54.17], [11.9, 54.15], [11.5, 54], [11.05, 54.1], [11.25, 54.4], [11.05, 54.5], [10.6, 54.38]]
+    - from: "983-06-29"
+      shape: [[10.2, 54.42], [10.26, 54.25], [10.33, 54.15], [10.29, 54.08], [10.3, 53.95], [10.37, 53.77], [10.45, 53.45], [10.8, 53.35], [11.25, 53.15], [11.5, 53.15], [11.9, 53.2], [12.25, 53.4], [12.25, 53.65], [12, 53.9], [12.1, 54.17], [11.9, 54.15], [11.5, 54], [11.05, 54.1], [11.25, 54.4], [11.05, 54.5], [10.6, 54.38]]
+    - from: "1143" # Wagria and Polabia in the Empire
+      shape: [[10.85, 53.75], [10.87, 53.7], [10.94, 53.68], [10.96, 53.66], [10.94, 53.63], [10.95, 53.57], [10.91, 53.57], [10.95, 53.45], [11.25, 53.2], [11.5, 53.15], [11.9, 53.2], [12.25, 53.4], [12.25, 53.65], [12, 53.9], [12.1, 54.17], [11.9, 54.15], [11.5, 54], [10.95, 53.95]]
+    - from: "1157-06-11" # the Prignitz in Albert the Bear's Brandenburg
+      shape: [[10.85, 53.75], [10.87, 53.7], [10.94, 53.68], [10.96, 53.66], [10.94, 53.63], [10.95, 53.57], [10.91, 53.57], [10.95, 53.45], [11.25, 53.2], [11.55, 53.16], [11.54, 53.21], [11.6, 53.24], [11.7, 53.25], [11.74, 53.22], [11.84, 53.23], [11.88, 53.27], [12.01, 53.3], [12.06, 53.36], [12.19, 53.37], [12.25, 53.4], [12.25, 53.65], [12, 53.9], [12.1, 54.17], [11.9, 54.15], [11.5, 54], [10.95, 53.95]]
   until: "1167"
   countries: [de]
   color: "#a9e6d9"
 
 - id: wilzi
   name: Wilzi
-  note: The Wilzi or Veleti lived between the Warnow and the Oder, south to the upper Havel, in peoples such as the Kessini on the lower Warnow, the Circipani on the Peene, the Tollensians and the Redarii, under kings of their own. Charlemagne led his army against them in 789, with Obotrite, Sorbian, Saxon and Frisian troops, and their king Dragovit submitted. Their name fades from the written records in the later 800s; peoples among them rose against the Empire in 983 as the Lutici.
+  note: The Wilzi or Veleti lived between the Warnow and the Oder, south to the Havel and the Spree, in peoples such as the Kessini on the lower Warnow, the Circipani on the Peene, the Tollensians and the Redarii, under kings of their own. Charlemagne led his army against them in 789, with Obotrite, Sorbian, Saxon and Frisian troops, and their king Dragovit submitted. The Bavarian Geographer (about 845) names the Hevelli of the Havel apart from them, and the map draws the Hevelli on their own from then; the Old English Orosius of the 890s still calls the Wilzi Hæfeldan. Their name fades from the written records in the 900s; peoples among them rose against the Empire in 983 as the Lutici.
   sources:
     - {title: "Veleti (Wikipedia)", url: "https://en.wikipedia.org/wiki/Veleti"}
+    - {title: "Wilzen (German Wikipedia)", url: "https://de.wikipedia.org/wiki/Wilzen"}
     - {title: "Dragovit (Wikipedia)", url: "https://en.wikipedia.org/wiki/Dragovit"}
     - {title: "Lutici (Wikipedia)", url: "https://en.wikipedia.org/wiki/Lutici"}
     - {title: "Christian Lübke, Fremde im östlichen Mitteleuropa (2001)"}
   ranges:
-    - from: "789"
-      shape: [[12.1, 54.18], [12.45, 54.42], [12.9, 54.42], [13.1, 54.28], [13.45, 54.12], [13.8, 54.15], [14.2, 53.95], [14.3, 53.6], [14.3, 53.2], [14.1, 52.9], [13.7, 52.85], [13.25, 52.8], [12.9, 52.95], [12.5, 53.15], [12.25, 53.4], [12.25, 53.65], [12.0, 53.9]]
-    - from: "948"
-      shape: [[12.1, 54.18], [12.45, 54.42], [12.9, 54.42], [13.1, 54.28], [13.45, 54.12], [13.8, 54.15], [14.2, 53.95], [14.3, 53.6], [14.0, 53.45], [13.7, 53.45], [13.2, 53.25], [12.6, 53.3], [12.25, 53.45], [12.25, 53.65], [12.0, 53.9]]
+    - from: "789" # to the Havel and the Spree, east of the Frankish land on the Elbe
+      shape: [[11.6, 53.1], [11.9, 52.95], [12.09, 52.89], [12.12, 52.87], [12.2, 52.87], [12.23, 52.82], [12.21, 52.79], [12.25, 52.75], [12.3, 52.6], [12.4, 52.5], [12.55, 52.42], [12.95, 52.37], [13.06, 52.39], [13.15, 52.45], [13.2, 52.53], [13.4, 52.5], [13.58, 52.44], [14.07, 52.36], [14.55, 52.43], [14.63, 52.6], [14.1, 52.9], [14.3, 53.2], [14.3, 53.6], [14.2, 53.95], [13.8, 54.15], [13.45, 54.12], [13.1, 54.28], [12.9, 54.42], [12.45, 54.42], [12.1, 54.18], [12, 53.9], [12.25, 53.65], [12.25, 53.4], [11.9, 53.2]]
+    - from: "c. 845" # the Hevelli of the Havel have a mark of their own
+      shape: [[11.6, 53.1], [11.9, 52.95], [12.09, 52.89], [12.12, 52.87], [12.2, 52.87], [12.23, 52.82], [12.21, 52.79], [12.7, 52.7], [13, 52.68], [13.25, 52.6], [13.28, 52.52], [13.58, 52.44], [14.07, 52.36], [14.3, 52.38], [14.55, 52.43], [14.63, 52.6], [14.1, 52.9], [14.3, 53.2], [14.3, 53.6], [14.2, 53.95], [13.8, 54.15], [13.45, 54.12], [13.1, 54.28], [12.9, 54.42], [12.45, 54.42], [12.1, 54.18], [12, 53.9], [12.25, 53.65], [12.25, 53.4], [11.9, 53.2]]
+    - from: "948" # Brandenburg and Berlin in East Francia (german-lands.yaml)
+      shape: [[12, 53.9], [12.25, 53.65], [12.25, 53.4], [12.19, 53.37], [12.43, 53.27], [12.64, 53.25], [12.74, 53.22], [12.74, 53.2], [13, 53.17], [13.15, 53.26], [13.23, 53.23], [13.28, 53.29], [13.41, 53.27], [13.48, 53.31], [13.54, 53.4], [13.64, 53.44], [14.05, 53.38], [14.15, 53.31], [14.1, 53.27], [14.21, 53.26], [14.3, 53.2], [14.3, 53.6], [14.2, 53.95], [13.8, 54.15], [13.45, 54.12], [13.1, 54.28], [12.9, 54.42], [12.45, 54.42], [12.1, 54.18]]
   until: "983-06-29"
   countries: [de]
   color: "#c5e2b7"
 
 - id: lutici
   name: Lutici
-  note: The Lutici, at least in part the heirs of the Wilzi, were a league of four peoples, the Redarii, Tollensians, Kessini and Circipani, ruled by an assembly that met at the temple of Rethra, with no prince over them. They led the Slav rising of 983, which drove the Empire out of the land between the Elbe and the Oder; Wartislaw I of Pomerania subdued their eastern lands by 1128, the rest passed to Albert the Bear's Brandenburg (1157) and to Mecklenburg, Kessin and Rostock under Henry the Lion's vassal Pribislav (1167).
+  note: The Lutici, at least in part the heirs of the Wilzi, were a league of four peoples, the Redarii, Tollensians, Kessini and Circipani, ruled by an assembly that met at the temple of Rethra, with no prince over them; their land reached from the Warnow to the Oder and south to the Havel, where the Hevelli were their associates. They led the Slav rising of 983, which drove the Empire out of the land between the Elbe and the Oder; Wartislaw I of Pomerania subdued their eastern lands by 1128, the rest passed to Albert the Bear's Brandenburg (1157) and to Mecklenburg, Kessin and Rostock under Henry the Lion's vassal Pribislav (1167). The Ukrani of the Uckermark, presumably Lutici too, kept their land until the Pomeranian dukes conquered it, about 1170 at the latest; the map draws all of Brandenburg in the Empire from 1157, so the mark leaves the Uckermark then.
   sources:
     - {title: "Lutici (Wikipedia)", url: "https://en.wikipedia.org/wiki/Lutici"}
+    - {title: "Duchy of Pomerania (Wikipedia)", url: "https://en.wikipedia.org/wiki/Duchy_of_Pomerania"}
+    - {title: "Ukranen (German Wikipedia)", url: "https://de.wikipedia.org/wiki/Ukranen"}
     - {title: "Pribislav of Mecklenburg (Wikipedia)", url: "https://en.wikipedia.org/wiki/Pribislav_of_Mecklenburg"}
     - {title: "Christian Lübke, Fremde im östlichen Mitteleuropa (2001)"}
   ranges:
-    - from: "983-06-29"
-      shape: [[12.1, 54.18], [12.45, 54.42], [12.9, 54.42], [13.1, 54.28], [13.45, 54.12], [13.8, 54.15], [14.2, 53.95], [14.3, 53.6], [14.3, 53.2], [14.1, 52.9], [13.7, 52.85], [13.25, 52.8], [12.9, 52.95], [12.5, 53.15], [12.25, 53.4], [12.25, 53.65], [12.0, 53.9]]
-    - from: "c. 1128"
-      shape: [[12.1, 54.18], [12.45, 54.42], [12.7, 54.3], [12.75, 54.0], [12.9, 53.7], [13.15, 53.4], [13.5, 53.1], [13.7, 52.85], [13.25, 52.8], [12.9, 52.95], [12.5, 53.15], [12.25, 53.4], [12.25, 53.65], [12.0, 53.9]]
-    - from: "1157-06-11"
-      shape: [[12.1, 54.18], [12.45, 54.42], [12.7, 54.3], [12.75, 54.0], [12.9, 53.7], [13.1, 53.4], [12.7, 53.25], [12.4, 53.3], [12.25, 53.45], [12.25, 53.65], [12.0, 53.9]]
+    - from: "983-06-29" # to the Havel and the Spree, without the Hevelli and the Polish land east of the Oder
+      shape: [[11.6, 53.1], [11.9, 52.95], [12.09, 52.89], [12.12, 52.87], [12.2, 52.87], [12.23, 52.82], [12.21, 52.79], [12.7, 52.7], [13, 52.68], [13.25, 52.6], [13.28, 52.52], [13.58, 52.44], [14.07, 52.36], [14.3, 52.38], [14.55, 52.43], [14.62, 52.59], [14.33, 52.76], [14.15, 52.83], [14.12, 52.85], [14.15, 52.87], [14.1, 52.9], [14.3, 53.2], [14.3, 53.6], [14.26, 53.66], [14.27, 53.7], [14.22, 53.87], [14.2, 53.88], [14.2, 53.95], [13.8, 54.15], [13.45, 54.12], [13.1, 54.28], [12.9, 54.42], [12.45, 54.42], [12.1, 54.18], [12, 53.9], [12.25, 53.65], [12.25, 53.4], [11.9, 53.2]]
+    - from: "c. 1128" # west of Wartislaw's duchy and south of the Rani, with the Uckermark of the Ukrani
+      shape: [[11.6, 53.1], [11.9, 52.95], [12.12, 52.87], [12.2, 52.87], [12.23, 52.82], [12.21, 52.79], [12.7, 52.7], [13, 52.68], [13.25, 52.6], [13.28, 52.52], [13.58, 52.44], [14.07, 52.36], [14.3, 52.38], [14.55, 52.43], [14.62, 52.59], [14.33, 52.76], [14.12, 52.85], [14.15, 52.87], [14.1, 52.9], [14.3, 53.2], [14.05, 53.38], [13.55, 53.45], [13.15, 53.6], [12.85, 53.85], [12.7, 54.05], [12.36, 54.3], [12.35, 54.35], [12.1, 54.18], [12, 53.9], [12.25, 53.65], [12.25, 53.4], [11.9, 53.2]]
+    - from: "1157-06-11" # Mecklenburg east of the Warnow, north of Brandenburg
+      shape: [[12, 53.9], [12.25, 53.65], [12.25, 53.4], [12.19, 53.37], [12.43, 53.27], [12.64, 53.25], [12.74, 53.22], [12.74, 53.2], [13, 53.17], [13.15, 53.26], [13.23, 53.23], [13.28, 53.29], [13.41, 53.27], [13.48, 53.31], [13.54, 53.4], [13.64, 53.44], [13.55, 53.45], [13.15, 53.6], [12.85, 53.85], [12.7, 54.05], [12.36, 54.3], [12.35, 54.35], [12.1, 54.18]]
   until: "1167"
   countries: [de]
   color: "#c5e2b7"
 
 - id: hevelli
   name: Hevelli
-  note: The Hevelli lived on the middle Havel around their stronghold of Brenna (Brandenburg), which the Bavarian Geographer, about 850, credits with eight forts. Henry I took Brenna in 928–929, and Otto I founded a bishopric there in 948, but the Slav rising of 983 freed them. Their last prince, Pribislav-Henry, left his land to Albert the Bear, who took Brandenburg in 1157.
+  note: The Hevelli lived on the middle Havel, from Spandau past their stronghold of Brenna (Brandenburg) to beyond Rathenow. The Bavarian Geographer, about 845, names them (Hehfeldi) apart from the Wilzi and credits them with eight forts; before that the Wilzi mark covers the Havel. Henry I took Brenna in 928–929, and Otto I founded a bishopric there in 948, but the Slav rising of 983 freed them. Their last prince, Pribislav-Henry, left his land to Albert the Bear, who took Brandenburg in 1157.
   sources:
     - {title: "Hevelli (Wikipedia)", url: "https://en.wikipedia.org/wiki/Hevelli"}
+    - {title: "Heveller (German Wikipedia)", url: "https://de.wikipedia.org/wiki/Heveller"}
     - {title: "Bavarian Geographer (Wikipedia)", url: "https://en.wikipedia.org/wiki/Bavarian_Geographer"}
     - {title: "Margraviate of Brandenburg (Wikipedia)", url: "https://en.wikipedia.org/wiki/Margraviate_of_Brandenburg"}
   ranges:
-    - from: "c. 850"
-      shape: [[12.0, 52.85], [12.35, 52.75], [12.7, 52.7], [13.0, 52.68], [13.25, 52.6], [13.3, 52.45], [13.1, 52.33], [12.8, 52.3], [12.5, 52.3], [12.25, 52.28], [12.1, 52.4], [12.0, 52.6]]
+    - from: "c. 845" # east of the Elbe atom of Saxony-Anhalt
+      shape: [[12.15, 52.52], [12.23, 52.54], [12.29, 52.51], [12.25, 52.44], [12.21, 52.31], [12.25, 52.28], [13.1, 52.33], [13.3, 52.45], [13.25, 52.6], [13, 52.68], [12.7, 52.7], [12.21, 52.79], [12.19, 52.74], [12.23, 52.69], [12.2, 52.64], [12.16, 52.64]]
     - from: "948"
       shape: "-"
     - from: "983-06-29"
-      shape: [[12.0, 52.85], [12.35, 52.75], [12.7, 52.7], [13.0, 52.68], [13.25, 52.6], [13.3, 52.45], [13.1, 52.33], [12.8, 52.3], [12.5, 52.3], [12.25, 52.28], [12.1, 52.4], [12.0, 52.6]]
+      shape: [[12.15, 52.52], [12.23, 52.54], [12.29, 52.51], [12.25, 52.44], [12.21, 52.31], [12.25, 52.28], [13.1, 52.33], [13.3, 52.45], [13.25, 52.6], [13, 52.68], [12.7, 52.7], [12.21, 52.79], [12.19, 52.74], [12.23, 52.69], [12.2, 52.64], [12.16, 52.64]]
   until: "1157-06-11"
   countries: [de]
   color: "#f8cead"
 
 - id: rani
   name: Rani
-  note: The Rani lived on Rügen and the mainland across the Strelasund, with their princes' seat at Charenza and the temple of Svantevit at Arkona. They are first named in 955, fighting on Otto I's side against the Obotrites on the Recknitz. Valdemar I of Denmark took Arkona in 1168, and their princes became Danish vassals.
+  note: The Rani lived on Rügen and the mainland across the Strelasund, with their princes' seat at Charenza and the temple of Svantevit at Arkona. Widukind of Corvey first names them in 955, fighting on Otto I's side against the Obotrites on the Recknitz; no earlier source names a people on Rügen, so the island has no mark before then. On the mainland the Lutici mark covers their land until about 1128, when Wartislaw I of Pomerania held Demmin and Gützkow to the south; from then the mark follows the Ryck, which divided Rügen from Pomerania until 1240. Valdemar I of Denmark took Arkona in 1168, and their princes became Danish vassals.
   sources:
     - {title: "Rani (Wikipedia)", url: "https://en.wikipedia.org/wiki/Rani_(Slavic_tribe)"}
+    - {title: "Ranen (German Wikipedia)", url: "https://de.wikipedia.org/wiki/Ranen"}
+    - {title: "Principality of Rügen (Wikipedia)", url: "https://en.wikipedia.org/wiki/Principality_of_R%C3%BCgen"}
   ranges:
     - from: "955"
       shape: [[13.1, 54.25], [12.9, 54.35], [13.0, 54.45], [13.3, 54.6], [13.4, 54.7], [13.65, 54.55], [13.7, 54.35], [13.5, 54.2], [13.3, 54.15], [13.15, 54.18]]
+    - from: "c. 1128" # with the mainland from the Recknitz to the Ryck
+      shape: [[12.42, 54.27], [12.63, 54.1], [12.9, 54.12], [13.25, 54.09], [13.46, 54.1], [13.45, 54.13], [13.38, 54.17], [13.5, 54.2], [13.7, 54.35], [13.65, 54.55], [13.4, 54.7], [13.3, 54.6], [13, 54.45], [12.96, 54.41], [12.88, 54.47], [12.45, 54.45]]
   until: "1168"
   countries: [de]
   color: "#b1deff"
 
 - id: sorbs
   name: Sorbs
-  note: The Sorbs settled between the Saale and the Elbe and in Lusatia in the 500s and 600s. Fredegar names their duke Dervan, who joined Samo after Samo's victory over King Dagobert in 631; the Bavarian Geographer, about 850, lists the Surbi with fifty forts, the Milceni of Upper Lusatia and the Lusici of Lower Lusatia with thirty each. Henry I took Gana, the stronghold of the Daleminzi, early in 929 and made the Sorbs between the Saale and the Elbe tributary; the margrave Gero subdued Lusatia by 963.
+  note: The Sorbs settled between the Saale and the Elbe and in Lusatia in the 500s and 600s. Fredegar names their duke Dervan, who joined Samo after Samo's victory over King Dagobert in 631; the Bavarian Geographer, about 845, lists the Surbi with fifty forts, the Milceni of Upper Lusatia and the Lusici of Lower Lusatia with thirty each. Henry I took Gana, the stronghold of the Daleminzi, early in 929 and made the Sorbs between the Saale and the Elbe tributary; the margrave Gero subdued Lusatia by 963.
   sources:
     - {title: "Sorbs (Wikipedia)", url: "https://en.wikipedia.org/wiki/Sorbs"}
     - {title: "Daleminzi (Wikipedia)", url: "https://en.wikipedia.org/wiki/Daleminzi"}
     - {title: "Gero (Wikipedia)", url: "https://en.wikipedia.org/wiki/Gero"}
     - {title: "Bavarian Geographer (Wikipedia)", url: "https://en.wikipedia.org/wiki/Bavarian_Geographer"}
   ranges:
-    - from: "c. 631"
-      shape: [[11.92, 50.32], [11.45, 50.62], [11.6, 50.93], [11.85, 51.17], [12.0, 51.48], [12.35, 51.62], [12.6, 51.85], [13.0, 51.95], [13.5, 52.05], [13.9, 52.05], [14.3, 52.1], [14.7, 51.9], [14.95, 51.5], [14.95, 51.1], [14.6, 50.9], [14.0, 50.85], [13.4, 50.65], [12.8, 50.45], [12.3, 50.3]]
-    - from: "929"
-      shape: [[14.0, 51.0], [14.0, 51.45], [13.65, 51.6], [13.6, 52.0], [14.2, 52.1], [14.7, 51.95], [14.95, 51.5], [14.95, 51.1], [14.6, 50.9], [14.2, 50.95]]
+    - from: "c. 631" # east of Frankish Thuringia and the Saxon land on the Elbe, north of the Ore Mountains, to the Queis and the Bober
+      shape: [[11.54, 50.56], [11.7, 50.46], [11.77, 50.56], [12, 50.55], [11.94, 50.52], [11.95, 50.46], [11.91, 50.42], [11.98, 50.39], [11.99, 50.35], [12.09, 50.32], [12.3, 50.3], [12.48, 50.35], [12.51, 50.39], [12.8, 50.45], [14, 50.85], [14.35, 50.88], [14.38, 50.92], [14.25, 50.98], [14.29, 51.04], [14.49, 51.02], [14.57, 50.98], [14.55, 50.91], [14.63, 50.92], [14.61, 50.85], [14.7, 50.82], [14.78, 50.81], [14.81, 50.86], [14.98, 50.86], [15, 50.96], [15.01, 51.06], [15.27, 51.02], [15.34, 51.29], [15.26, 51.62], [14.87, 51.59], [14.87, 51.76], [15.17, 51.79], [15.2, 51.99], [14.68, 51.91], [14.3, 52.1], [13.9, 52.05], [13.5, 52.05], [12.6, 51.85], [12.35, 51.62], [12, 51.48], [11.85, 51.17], [11.71, 51.04], [11.73, 51.02], [11.86, 51.02], [12.01, 50.95], [12.16, 50.95], [12.2, 50.93], [12.24, 50.95], [12.24, 50.9], [12.35, 50.89], [12.37, 50.83], [12.2, 50.77], [12.12, 50.82], [11.94, 50.86], [11.7, 50.76]]
+    - from: "929" # Upper and Lower Lusatia, east to the Queis and the Bober
+      shape: [[12.35, 52.06], [12.42, 52.01], [12.46, 52.02], [12.61, 51.97], [12.67, 51.99], [13.07, 51.85], [13.24, 51.86], [13.16, 51.79], [13.15, 51.67], [13.06, 51.61], [13.17, 51.57], [13.21, 51.49], [13.18, 51.4], [13.25, 51.38], [13.41, 51.42], [13.52, 51.37], [13.9, 51.36], [13.92, 51.25], [14.38, 51.02], [14.49, 51.02], [14.57, 50.98], [14.55, 50.91], [14.62, 50.92], [14.63, 50.91], [14.61, 50.85], [14.7, 50.82], [14.78, 50.81], [14.81, 50.86], [14.98, 50.86], [15, 50.96], [14.96, 50.99], [14.99, 51.01], [15.01, 51.06], [15.27, 51.02], [15.34, 51.29], [15.26, 51.62], [14.87, 51.59], [14.87, 51.76], [15.17, 51.79], [15.2, 51.99], [14.53, 51.89], [14.51, 51.96], [14.55, 52.27], [14.32, 52.27], [14.32, 52.33], [14.14, 52.27], [14.05, 52.33], [14.01, 52.15], [13.86, 52.15], [13.8, 52.06], [13.6, 52.11], [13.39, 52.05], [13.4, 52.25], [13.25, 52.23], [13.11, 52.24], [13.14, 52.05], [12.58, 52.1]]
   until: "963"
   countries: [de]
   color: "#d2d2ff"
