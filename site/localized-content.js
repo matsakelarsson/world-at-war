@@ -44,16 +44,11 @@ export function localizeCatalogue(war, translate) {
 }
 
 // A commander: their name, and (in data/commanders/<id>.json) their summary,
-// notes, the names of their trails and of the stops on them, their trips, and
-// their sources.
+// notes, their trips and their sources.
 export function localizeCommander(commander, translate) {
   commander.name = translate(commander.name);
   if (commander.summary != null) commander.summary = translate(commander.summary);
   if (commander.notes) commander.notes = commander.notes.map(translate);
-  for (const trail of commander.trails || []) {
-    if (trail.n) trail.n = translate(trail.n);
-    for (const stop of trail.stops) if (stop.n) stop.n = translate(stop.n);
-  }
   // Empty texts (a marker without a date) are left as they are.
   for (const trip of commander.trips || []) localizeStep(trip, (value) => (value === '' ? value : translate(value)));
   for (const source of commander.sources || []) source.title = translate(source.title);
@@ -77,7 +72,7 @@ export function localizeMap(borders, labels, translate) {
     if (line.note) line.note = translate('treatyNotes', line.note);
   }
   // Commanders: the site's list has their names; the build also passes their
-  // summaries, trails, trips and sources, which it translates into each language's
+  // summaries, trips and sources, which it translates into each language's
   // copy of data/commanders/<id>.json.
   for (const commander of borders.commanders || []) localizeCommander(commander, (value) => translate('commanders', value));
   // On the site, border notes are translated as their century loads.

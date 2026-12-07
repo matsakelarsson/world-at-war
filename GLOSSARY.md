@@ -97,16 +97,16 @@ Steps gathered from many wars into one reading order, by their sort dates: every
 _Avoid_: view (that is where a **Step** opens), playlist
 
 **Commander**:
-A person whose campaigns a reader can follow across wars, such as a general, an admiral or a ruler who led armies in person: their **Lens**, with their **Trail** on the map.
+A person whose campaigns a reader can follow across wars, such as a general, an admiral or a ruler who led armies in person: their **Lens**.
 _Avoid_: hero, leader, person (in code)
 
-**Trail**:
-The places a **Commander** went on one campaign or one journey, in date order; a new campaign, a journey, or a long stay in one place starts a new trail. A step of their **Lens** shows the trail they are on at the step's **Border date** (or its `trail_until` date), as far as they have gone by then, coloured from blue where it began to red where they are; their last step shows the whole of its trail.
-_Avoid_: path, track, route (as names for it)
-
 **Trip**:
-A step of a **Commander**'s own, told in their file rather than in a war: a journey that mattered to their story, read in their **Lens** with their war steps.
+A step of a **Commander**'s own, told in their file rather than in a war: a voyage, exile or meeting that mattered to their story, read in their **Lens** with their war steps. Its **Journey** is drawn on the map.
 _Avoid_: journey step, travel (in code)
+
+**Journey**:
+The way a **Commander** went on a **Trip**, drawn as a plain line, not an arrow, for it was no move in a war.
+_Avoid_: trail, path, route (as names for it)
 
 ## Translations
 

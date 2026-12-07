@@ -1,7 +1,7 @@
 // No build needed: node --test tests/unit/lenses.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { commanderSteps, countrySteps, trailDate, trailOn, trailPoints } from '../../site/lenses.js';
+import { commanderSteps, countrySteps } from '../../site/lenses.js';
 import { dateKey, endOfKey } from '../../site/dates.js';
 import { arcLine, boxAround, lonLat } from '../../site/globe.js';
 
@@ -41,34 +41,7 @@ test('a commander’s trips are read with their steps by date, after war steps o
   assert.deepEqual(commanderSteps(wars, 'nap', trips)[1], { trip: 1, k: dateKey('1805-08') });
 });
 
-test('a step shows the trail the commander is on at its date', () => {
-  const trail = (...dates) => ({ stops: dates.map((d) => ({ d })) });
-  const trails = [trail('-58-03', '-58-04', '-57-05'), trail('-56-04', '-56-06'), trail('-52-01', '-52-09')];
-  assert.equal(trailOn(trails, dateKey('-59')), null, 'before the first trail');
-  assert.deepEqual(trailOn(trails, dateKey('-58')), { t: 0, shown: 2 });
-  // During a stay after a trail, the trail just ended, all of it.
-  assert.deepEqual(trailOn(trails, dateKey('-57-12')), { t: 0, shown: 3 });
-  // A new trail from its first stop.
-  assert.deepEqual(trailOn(trails, dateKey('-56-04-20')), { t: 1, shown: 1 });
-  assert.deepEqual(trailOn(trails, dateKey('-56')), { t: 1, shown: 2 });
-  // The last step of a lens shows its trail to the end.
-  assert.deepEqual(trailOn(trails, dateKey('-52-03'), true), { t: 2, shown: 2 });
-  assert.deepEqual(trailOn(trails, dateKey('-52-03')), { t: 2, shown: 1 });
-});
-
-test('a step runs every commander’s trail to one date, or each to their own', () => {
-  assert.equal(trailDate('1814-04-19', 'nap'), '1814-04-19');
-  assert.equal(trailDate({ nap: '1814-04-19', wel: '1814-05-10' }, 'wel'), '1814-05-10');
-});
-
-test('the way to a stop runs through its via points', () => {
-  const stops = [{ ll: [0, 0] }, { ll: [10, 0], via: [[5, 1]] }, { ll: [20, 0], via: [[15, -1]] }];
-  assert.deepEqual(trailPoints(stops, 0, 2), [[0, 0], [5, 1], [10, 0], [15, -1], [20, 0]]);
-  // The via points of the first stop are the way to it, so they are left out.
-  assert.deepEqual(trailPoints(stops, 1, 2), [[10, 0], [15, -1], [20, 0]]);
-});
-
-test('trail lines follow great circles and boxes centre on their points', () => {
+test('lines follow great circles and boxes centre on their points', () => {
   const line = arcLine([[0, 0], [90, 0]], 0.1);
   assert.equal(line.length % 3, 0);
   assert.ok(line.length / 3 >= 16, 'a point at least every 0.1 radians');

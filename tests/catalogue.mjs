@@ -59,27 +59,24 @@ test('translated names are in the language index, details in translated bucket f
       for (const [id, d] of Object.entries(translated)) {
         const e = english[id];
         assert.equal(typeof d.summary, 'string', `${code} ${id}`);
-        assert.deepEqual(d.steps.map((s) => [s.c, s.w, s.m, s.u]), e.steps.map((s) => [s.c, s.w, s.m, s.u]), `${code} ${id}`);
+        assert.deepEqual(d.steps.map((s) => [s.c, s.w, s.m]), e.steps.map((s) => [s.c, s.w, s.m]), `${code} ${id}`);
         assert.deepEqual((d.sources || []).map((s) => s.url), (e.sources || []).map((s) => s.url), `${code} ${id}`);
       }
     }
   }
 });
 
-test('every commander has steps, and a file in every language with the same trails and trips', () => {
+test('every commander has steps, and a file in every language with the same trips', () => {
   const tagged = new Set([...details.values()].flatMap((d) => d.steps.flatMap((s) => s.m || [])));
   const listed = new Set(wars.flatMap((w) => w.cm || []));
   assert.deepEqual(files('commanders/'), commanders.map((c) => c.id + '.json').sort());
   for (const c of commanders) {
     assert.ok(tagged.has(c.id) && listed.has(c.id), `${c.id} has tagged steps`);
     const english = load(`commanders/${c.id}.json`);
-    assert.ok(english.trails.length && english.trails.every((t) => t.stops.length >= 2), c.id);
     assert.equal(english.trips.length, c.n || 0, `${c.id}: trips counted in the list`);
     for (const code of readdirSync(new URL('locales/', DATA))) {
       const translated = load(`locales/${code}/commanders/${c.id}.json`);
-      const stops = (file) => file.trails.map((t) => t.stops.map((s) => [s.d, s.ll, s.via]));
-      assert.deepEqual(stops(translated), stops(english), `${code} ${c.id}`);
-      const trips = (file) => file.trips.map((s) => [s.when, s.borders, s.trailUntil, s.view, s.markers.map((m) => m.ll)]);
+      const trips = (file) => file.trips.map((s) => [s.when, s.borders, s.journey, s.view, s.markers.map((m) => m.ll)]);
       assert.deepEqual(trips(translated), trips(english), `${code} ${c.id} trips`);
       assert.deepEqual(translated.sources.map((t) => t.url), english.sources.map((t) => t.url), `${code} ${c.id}`);
     }

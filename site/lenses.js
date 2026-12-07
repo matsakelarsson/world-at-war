@@ -1,10 +1,8 @@
 // Lenses, which gather steps from many wars into one reading order: a
 // country's (every step of every war that involves it) and a commander's
-// (every step they took part in, and their trips), and which of a
-// commander's trails each step shows (GLOSSARY.md, "Lens", "Commander",
-// "Trip" and "Trail"). The site uses
-// these rules; tests/unit/lenses.mjs checks them.
-import { dateKey, endOfKey } from './dates.js';
+// (every step they took part in, and their trips) (GLOSSARY.md, "Lens",
+// "Commander" and "Trip"). The site uses these rules; tests/unit/lenses.mjs
+// checks them.
 
 /**
  * The steps of a lens in reading order: by step "when" date, then war start,
@@ -27,37 +25,3 @@ export const countrySteps = (wars, cc) => lensSteps(wars.filter((w) => w.countri
 
 /** A commander's lens: the steps tagged with them, and their trips. */
 export const commanderSteps = (wars, id, trips = []) => lensSteps(wars.filter((w) => w.cm?.includes(id)), (w, s) => !!s.m?.includes(id), trips);
-
-/**
- * The trail a commander is on at the end of the date `until` names (their
- * trails: [{ stops: [{ d: content date }] }], in date order): the last one
- * begun by then, and how many of its stops are dated by then, or all of them
- * if `whole` (on the last step of their lens). Returns { t: trail index,
- * shown } or null before their first trail.
- */
-export function trailOn(trails, until, whole = false) {
-  const end = endOfKey(until);
-  let t = -1;
-  while (t + 1 < trails.length && dateKey(trails[t + 1].stops[0].d) <= end) t++;
-  if (t < 0) return null;
-  const stops = trails[t].stops;
-  let shown = 0;
-  while (shown < stops.length && dateKey(stops[shown].d) <= end) shown++;
-  return { t, shown: whole ? stops.length : shown };
-}
-
-/** The date a step runs commander `id`'s trail to: its `u`, one date for all, or { id: date }. */
-export const trailDate = (u, id) => (u && typeof u === 'object' ? u[id] : u);
-
-/**
- * The points a trail runs through from stop `a` to stop `b` of its `stops`
- * (inclusive): each stop, after the `via` points on its way there. [[lon, lat], …]
- */
-export function trailPoints(stops, a, b) {
-  const out = [];
-  for (let j = a; j <= b && j < stops.length; j++) {
-    if (j > a) for (const p of stops[j].via || []) out.push(p);
-    out.push(stops[j].ll);
-  }
-  return out;
-}

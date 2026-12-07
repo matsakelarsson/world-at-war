@@ -113,7 +113,6 @@ steps:
     borders: "1676-12-04"    # border state to show; default: `date`
     countries: [se, dk]      # optional, for country views
     commanders: []           # optional: commander ids; puts the step in their lenses (see "Commanders")
-    trail_until: "1677-01"   # optional, with commanders: how far their trails run on this step; default: borders
     view:                    # optional; default fits markers, arrows, areas and marker names
       center: [13.4, 55.8]   # lon, lat
       size: [420, 360]       # width, height in km
@@ -187,9 +186,8 @@ summaries, notes, step titles, dates, body paragraphs, facts and marker text.
 
 A commander is a person whose campaigns a reader can follow across wars: they
 pick the commander as they pick a country, and read every step tagged with
-them and their trips in date order, their lens (`#/commander/napoleon`), with
-the trail they are on drawn on the map. One file per commander; the file name
-is the id.
+them and their trips in date order, their lens (`#/commander/napoleon`). One
+file per commander; the file name is the id.
 
 ```yaml
 id: napoleon                 # used in links and in step tags
@@ -202,17 +200,12 @@ notes:
 sources:
   - title: Napoleon (Wikipedia)
     url: https://en.wikipedia.org/wiki/Napoleon
-trails:                      # where they went: one per campaign or journey, in date order
-  - name: The expedition to Egypt
-    stops:
-      - { date: "1798-05-19", name: Toulon, lonlat: [5.93, 43.12] }
-      - { date: "1798-06-10", name: Malta, lonlat: [14.51, 35.9], via: [[9.75, 42.8], [12.2, 37.5]] }
-trips:                       # journeys that matter to their story, told as steps of their own
+trips:                       # voyages, exiles and meetings that matter to their story, told as steps of their own
   - title: The return from Egypt
     date: 24 August – 16 October 1799
     when: "1799-08-24"         # sort date in their lens, and the date for polity names and capitals, as on war steps
     borders: "1799-10-16"
-    trail_until: "1799-10-16"  # optional, as on war steps
+    journey: [[29.92, 31.2], [12.2, 37.6], [9.4, 41.9], [6.77, 43.42], [2.35, 48.86]]   # the way they went, [lon, lat] points
     body:
       - First paragraph.
     facts:                     # optional, as on war steps
@@ -224,30 +217,13 @@ trips:                       # journeys that matter to their story, told as step
 - **Steps.** Tag a step with `commanders: [id]` when the commander took part
   in it in person; a war's `commanders` lists the war under them even where
   no step is tagged. The build refuses a commander with no tagged step.
-- **Trails.** A trail is one campaign or one journey. Start a new one at the
-  start of a new campaign, of a journey, or after a stay of more than about
-  three months in one place; it then begins at that place, with a stop dated
-  the day they left. Each trail has a `name`, shown in the legend, and at
-  least two stops. Each stop has a date within the commander's life, in order
-  across all the trails, and `lonlat`. A stop with a `name` gets a dot that
-  shows the name when the reader points at it; a stop without one is drawn as
-  part of the line only. The way to a stop runs along great circles through
-  its `via` points: use them to keep the way at sea off the land, or for a
-  journey without stops of its own; the first stop of a trail has none.
-- **Which trail a step shows.** The trail the commander is on at the step's
-  border date: the last one begun by then, as far as its stops dated by then,
-  drawn from blue where it began to red where they are. Their last step shows
-  the whole of its trail. When a step's border date is earlier than the events
-  it tells (it shows the map before a battle, say), or later (it shows the
-  peace, after the next journey began), give it a `trail_until` date so that
-  it shows its own trail, to the end of the step. A war step's `trail_until`
-  serves every commander it is tagged with.
-- **Trips.** A journey that matters to the commander's story and is not told
+- **Trips.** Travel that matters to the commander's story and is not told
   by a war step (an exile, a voyage home, a meeting of rulers) is a trip: a
   step in their file, written like a war step but with no sides, countries or
-  commanders, and with a trail of its own. Without a `view`, a trip frames its
-  markers and its trail. Give a trip's facts and sources as for a war; add its
-  sources to the commander's.
+  commanders. Every trip needs a `journey`, at least two points, drawn as a plain line
+  along great circles, not as an arrow: add points to keep the way at sea off
+  the land. Without a `view`, a trip frames its markers and its journey. Give
+  a trip's facts as for a war; add its sources to the commander's.
 
 ## Polities: `content/polities.yaml`
 
@@ -1939,7 +1915,7 @@ Historical translations live in `content/locales/<tag>/`. The optional
 `map.yaml` maps English source text to translated text under `polities`
 (including dated names and the names of peoples), `labels`, `capitals`,
 `capitalRoles`, `borderSources`, `peopleNotes` and `commanders` (their names,
-summaries, notes, source titles, the names of their trails and of the stops on them, and the text of their trips). Each optional `wars/<war-id>.yaml` maps source text to its
+summaries, notes, source titles, and the text of their trips). Each optional `wars/<war-id>.yaml` maps source text to its
 translation within one war. This covers the name, summary, notes, source titles,
 side names and legend text, step titles, display dates, prose, facts, link
 labels, markers, arrows and areas. The build uses the same translations in both

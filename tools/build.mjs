@@ -13,7 +13,7 @@
 //   dist/data/wars/<id>.json                       one per war
 //   dist/data/labels.json                          seas, regions, capitals
 //   dist/data/peoples.json                         peoples without a state (heat marks) and colonial treaty lines
-//   dist/data/commanders/<id>.json                 a commander's summary, sources, trails and trips
+//   dist/data/commanders/<id>.json                 a commander's summary, sources and trips
 //
 // The site draws a globe, so everything it places is in [lon, lat]. Curves and
 // views are worked out here in the authoring projection's km (projection.mjs)
@@ -38,7 +38,6 @@ import { splitTopology } from '../site/topology.js';
 import { waterTier, WATER_TIERS } from '../site/globe.js';
 import { INKS, MARKER_KINDS, AREA_STYLES, FIRST_DATA, LABEL_SYMBOLS, MARSH_KINDS } from '../site/lists.js';
 import { stepView } from './step-view.mjs';
-import { commanderSteps, trailDate, trailOn, trailPoints } from '../site/lenses.js';
 import { buildModules } from './dev-build.mjs';
 import { compileCapitals } from './capitals.mjs';
 import { feature } from 'topojson-client';
@@ -475,7 +474,6 @@ function validSources(sources, where) {
 /**
  * The commanders whose campaigns a reader can follow (content/commanders/),
  * checked, in order of birth: { id, name, born, died, summary, notes, sources,
- * trails: [{ n: name, stops: [{ d: date, n: name, ll: [lon, lat], via }] }],
  * tripSteps: their trips as written (buildTrips makes them ready) }.
  */
 async function buildCommanders() {
@@ -489,37 +487,9 @@ async function buildCommanders() {
     for (const k of ['born', 'died']) if (c[k] !== undefined && !dateKey(c[k])) err(`${where}: bad ${k} ${c[k]}`);
     for (const [k, v] of [['name', c.name], ['summary', c.summary], ...(c.notes || []).map((n, i) => [`note ${i + 1}`, n])]) if (isObj(v)) err(`${where}: ${k} ${NOT_TEXT}`);
     validSources(c.sources, where);
-    const born = dateKey(c.born), died = dateKey(c.died);
-    if (c.trail !== undefined) err(`${where}: trail is now trails, one per campaign or journey`);
-    if (!Array.isArray(c.trails) || !c.trails.length) err(`${where}: needs trails`);
+    if (c.trails !== undefined || c.trail !== undefined) err(`${where}: trails were removed; a trip has a journey`);
     if (c.trips !== undefined && !Array.isArray(c.trips)) err(`${where}: trips must be a list of steps`);
-    // Stops are in date order across all the trails.
-    let last = null;
-    const trails = (Array.isArray(c.trails) ? c.trails : []).map((tr, ti) => {
-      const tw = `${where} trail ${tr?.name || ti + 1}`;
-      if (!tr?.name) err(`${tw}: missing name`);
-      else if (isObj(tr.name)) err(`${tw}: name ${NOT_TEXT}`);
-      if (!Array.isArray(tr?.stops) || tr.stops.length < 2) err(`${tw}: a trail needs at least two stops`);
-      const stops = (Array.isArray(tr?.stops) ? tr.stops : []).map((s, i) => {
-        const sw = `${tw} stop ${s?.name || i + 1}`;
-        if (isObj(s?.name)) err(`${sw}: name ${NOT_TEXT}`);
-        const key = dateKey(s?.date);
-        if (!key) err(`${sw}: bad date ${s?.date}`);
-        else {
-          if (last && key < last) err(`${sw}: dated before the stop above it`);
-          if ((born && key < born) || (died && key > endOfKey(died))) err(`${sw}: dated outside the commander's life`);
-          last = key;
-        }
-        const ok = validLonLat(s?.lonlat, sw);
-        let via = [];
-        if (s?.via !== undefined && i === 0) err(`${sw}: the first stop of a trail has no via`);
-        else if (s?.via !== undefined && !Array.isArray(s.via)) err(`${sw}: via must be a list of [lon, lat] points`);
-        else if (s?.via && s.via.map((p) => validLonLat(p, `${sw} via`)).every(Boolean)) via = s.via.map((p) => p.map(r4));
-        return { d: String(s?.date), ...(s?.name ? { n: s.name } : {}), ll: ok ? s.lonlat.map(r4) : [0, 0], ...(via.length ? { via } : {}) };
-      });
-      return { n: tr?.name, stops };
-    });
-    list.push({ id: c.id, name: c.name, born: String(c.born), died: String(c.died), summary: c.summary || '', notes: c.notes || [], sources: c.sources || [], trails, tripSteps: Array.isArray(c.trips) ? c.trips : [] });
+    list.push({ id: c.id, name: c.name, born: String(c.born), died: String(c.died), summary: c.summary || '', notes: c.notes || [], sources: c.sources || [], tripSteps: Array.isArray(c.trips) ? c.trips : [] });
   }
   const ids = new Set();
   for (const c of list) { if (ids.has(c.id)) err(`commander ${c.id}: duplicate id`); ids.add(c.id); }
@@ -528,8 +498,8 @@ async function buildCommanders() {
 
 /**
  * A commander's trips, checked and made ready like war steps (buildStep): a
- * trip has no sides, and without a view of its own it frames its markers and
- * the trail the commander is on at its date, which it must have.
+ * trip has no sides, and its journey, the way the commander went, is a line
+ * through [lon, lat] points that its view takes in when it has none of its own.
  */
 function buildTrips(c, ctx) {
   const where = `commander ${c.id}.yaml`;
@@ -538,12 +508,12 @@ function buildTrips(c, ctx) {
     const sw = `${where} trip ${s?.title || i + 1}`;
     for (const k of ['countries', 'commanders', 'side_names', 'move_names']) if (s?.[k] !== undefined) err(`${sw}: a trip has no ${k}`);
     if (s?.sources !== undefined) err(`${sw}: a trip has no sources of its own; list them in the commander's sources`);
-    const until = dateKey(s?.trail_until) || dateKey(s?.borders ?? s?.date);
-    const on = until ? trailOn(c.trails, until) : null;
-    if (until && !on) err(`${sw}: no trail has begun by its date`);
-    const step = buildStep(s || {}, sw, { sideIds: new Set(['none']), ctx, frame: on ? trailPoints(c.trails[on.t].stops, 0, on.shown - 1) : [] });
+    let journey = [];
+    if (!Array.isArray(s?.journey) || s.journey.length < 2) err(`${sw}: needs a journey of at least two [lon, lat] points`);
+    else if (s.journey.map((p) => validLonLat(p, `${sw} journey`)).every(Boolean)) journey = s.journey.map((p) => p.map(r4));
+    const step = buildStep(s || {}, sw, { sideIds: new Set(['none']), ctx, frame: journey });
     if (step.when && ((born && step.when < born) || (died && step.when > endOfKey(died)))) err(`${sw}: dated outside the commander's life`);
-    return step;
+    return { ...step, journey };
   });
 }
 
@@ -568,8 +538,8 @@ export function sortYear(date) {
  * `tier` and `start` are its war's (a trip has neither); `sideIds` the side
  * ids its markers, arrows and areas may name; `ctx` the build context.
  * `commanderTags(list, at)` checks a war step's commander tags; a trip has
- * none, and always gets its trail date. `frame` are more [lon, lat] points
- * the view takes in when the step has none of its own.
+ * none. `frame` are more [lon, lat] points the view takes in when the step
+ * has none of its own.
  */
 function buildStep(s, sw, { tier, start, sideIds, ctx, commanderTags = null, frame = [] }) {
   // Curves and the view are worked out in kilometres around the step's own
@@ -669,26 +639,12 @@ function buildStep(s, sw, { tier, start, sideIds, ctx, commanderTags = null, fra
   if (view) view = boxView(view);
   const when = dateKey(s.when ?? sortYear(s.date) ?? start);
   if (!when) err(`${sw}: cannot work out a sort date (add when:)`);
-  // A war step tagged with commanders, or a trip: how far the commander's trail runs on it.
   const stepCommanders = commanderTags ? commanderTags(s.commanders, sw) : null;
-  // trail_until: one date for every commander, or on a war step { id: date } for
-  // some of them (the others' trails run to the border date).
-  let trailUntil = bkey;
-  if (s.trail_until !== undefined && commanderTags && !stepCommanders) err(`${sw}: trail_until without commanders`);
-  else if (isObj(s.trail_until) && stepCommanders) {
-    trailUntil = Object.fromEntries(stepCommanders.map((id) => [id, bkey]));
-    for (const [id, d] of Object.entries(s.trail_until)) {
-      if (!stepCommanders.includes(id)) err(`${sw}: trail_until for ${id}, who is not in its commanders`);
-      else if (!dateKey(d)) err(`${sw}: bad trail_until ${d} for ${id}`);
-      else trailUntil[id] = dateKey(d);
-    }
-  } else if (s.trail_until !== undefined) {
-    if (!dateKey(s.trail_until)) err(`${sw}: bad trail_until ${JSON.stringify(s.trail_until)}`);
-    else trailUntil = dateKey(s.trail_until);
-  }
+  if (s.trail_until !== undefined) err(`${sw}: trail_until was removed with the trails`);
+  if (commanderTags && s.journey !== undefined) err(`${sw}: only a commander's trip has a journey`);
   return {
     title: s.title, date: String(s.date ?? ''), when, borders: bkey, ...(commanderTags ? { countries: s.countries || null } : {}),
-    ...(stepCommanders ? { commanders: stepCommanders, trailUntil } : commanderTags ? {} : { trailUntil }),
+    ...(stepCommanders ? { commanders: stepCommanders } : {}),
     body: s.body || [], facts: s.facts || [], link: s.link || null, view, markers, arrows, areas,
     sideNames: s.side_names || null, moveNames: s.move_names || null,
   };
@@ -735,7 +691,7 @@ function buildWar(w, file, ctx) {
     // What the site needs at once (the timeline, the lists, routing) …
     core: { id: w.id, name: w.name, sk: dateKey(w.start), ek: dateKey(w.end === 'ongoing' ? '9999' : w.end ?? w.start), tier: w.tier, countries: [...countries].sort(), n: steps.length, ...(commanders.size ? { cm: [...commanders].sort() } : {}), ...(w.end === 'ongoing' ? { end: 'ongoing' } : {}), ...(approximate ? { ca: approximate } : {}) },
     // … and what it loads per century when a list, search or country view needs it.
-    detail: { summary: w.summary || '', steps: steps.map((s) => ({ t: s.title, d: s.date, c: s.countries, w: s.when, ...(s.commanders ? { m: s.commanders, u: s.trailUntil } : {}) })), ...(steps.length ? {} : { sources: w.sources || [] }) },
+    detail: { summary: w.summary || '', steps: steps.map((s) => ({ t: s.title, d: s.date, c: s.countries, w: s.when, ...(s.commanders ? { m: s.commanders } : {}) })), ...(steps.length ? {} : { sources: w.sources || [] }) },
   };
 }
 
@@ -830,16 +786,6 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
   for (const { detail } of catalogue) for (const s of detail.steps) for (const id of s.m || []) taggedSteps.set(id, (taggedSteps.get(id) || 0) + 1);
   for (const c of commanders) if (!taggedSteps.has(c.id)) err(`commander ${c.id}: no war step is tagged with this commander`);
   for (const c of commanders) c.trips = buildTrips(c, { pol, borders, renumber, store });
-  // A trail no step of the commander's lens shows is never seen in a story.
-  const details = new Map(catalogue.map(({ id, detail }) => [id, detail]));
-  for (const c of commanders) {
-    const lens = commanderSteps(wars.filter((w) => w.cm?.includes(c.id)).map((w) => ({ ...w, steps: details.get(w.id).steps })), c.id, c.trips.map((s) => ({ w: s.when })));
-    const shown = new Set(lens.map((it, i) => {
-      const u = it.trip === undefined ? details.get(it.w).steps[it.s].u : c.trips[it.trip].trailUntil;
-      return trailOn(c.trails, trailDate(u, c.id), i === lens.length - 1)?.t;
-    }));
-    c.trails.forEach((t, i) => { if (!shown.has(i)) warn(`commander ${c.id}: no step shows the trail ${t.n} (add a trip, or a trail_until)`); });
-  }
 
   // The border timeline is split by century: borders.json has every change's
   // date, and data/borders/<century>.json the changes themselves (atom index,
@@ -894,7 +840,7 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
   bordersOut.buckets = { borders: borderStarts, catalogue: catalogueStarts };
 
   const borderChunks = shippedTimeline.buckets(borderStarts);
-  const commanderFiles = commanders.map(({ id, name, summary, notes, sources, trails, trips }) => ({ id, name, summary, notes, sources, trails, trips }));
+  const commanderFiles = commanders.map(({ id, name, summary, notes, sources, trips }) => ({ id, name, summary, notes, sources, trips }));
   const catalogueFiles = new Map();
   for (const { id, sk, detail } of catalogue) {
     const bucket = bucketOf(catalogueStarts, sk);
@@ -918,7 +864,7 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
   await emit('data/labels.json', JSON.stringify(labels));
   // Heat marks load after the first render, like the far atoms.
   await emit('data/peoples.json', JSON.stringify({ peoples, lines: treatyLines }));
-  // A commander's summary, sources, trails and trips load when the reader picks them.
+  // A commander's summary, sources and trips load when the reader picks them.
   for (const c of commanderFiles) await emit(`data/commanders/${c.id}.json`, JSON.stringify(c));
 
   for (const p of checkPreloads(await readFile(join(ROOT, 'site/index.html'), 'utf8'))) err(p);

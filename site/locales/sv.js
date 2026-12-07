@@ -75,7 +75,7 @@ export default {
   stepCount: { one: '{count} steg', other: '{count} steg' },
   followCountry: 'Följ krigen för {country} steg för steg ({steps}) ›',
   followCommander: 'Följ fälttågen för {commander} steg för steg ({steps}) ›',
-  commanderTrail: 'Vägen {commander} tog',
+  commanderJourney: 'Vägen {commander} tog',
   noSearchResults: 'Inga krig matchar din sökning.',
   noWars: 'Det finns ännu inga krig för det här året i katalogen.',
   borderSource: 'Gränser: {source}',

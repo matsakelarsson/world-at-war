@@ -10,8 +10,8 @@ import { applyLocale, count, esc, formatDate, formatYear, formatYears, locale, r
 import { defaultLocale } from './locales/index.js';
 import { localizeMap, localizeWar, translateText } from './localized-content.js';
 import { bucketOf } from './buckets.js';
-import { addYears, dateKey, keyOfYear, yearOfKey, yearsBetween } from './dates.js';
-import { commanderSteps, countrySteps, trailDate, trailOn, trailPoints } from './lenses.js';
+import { addYears, keyOfYear, yearOfKey, yearsBetween } from './dates.js';
+import { commanderSteps, countrySteps } from './lenses.js';
 import { moveMarks } from './move-marks.js';
 import { yearScale, sliderTicks } from './year-scale.js';
 import { YearDial } from './year-dial.js';
@@ -20,7 +20,7 @@ import { mapAt, mapChanges, polityName } from './map-at-date.js';
 import { AREA_STYLES, FIRST_DATA, labelPlacement, labelSymbol, markerShape } from './lists.js';
 import { joinTopology } from './topology.js';
 import { peopleCSS, peopleColors, polityCSS } from './colors.js';
-import { Globe, R, arcLine, boxAround, capOf, capVisible, fitBox, laeaInvert, linesPath, lonLat, projector, ringsPath, screenLines, screenRings, unit, vecRings } from './globe.js';
+import { Globe, R, arcLine, capOf, capVisible, fitBox, laeaInvert, linesPath, lonLat, projector, ringsPath, screenLines, screenRings, unit, vecRings } from './globe.js';
 
 applyLocale();
 const topojson = window.topojson;
@@ -181,7 +181,7 @@ function loadWar(id) {
   }
   return warCache.get(id);
 }
-// A commander's summary, sources, trails and trips (data/commanders/, translated
+// A commander's summary, sources and trips (data/commanders/, translated
 // copies in data/locales/), loaded when the reader picks them.
 const commanderCache = new Map();
 function loadCommander(id) {
@@ -324,7 +324,6 @@ const gLbl = el('g', { class: 'lbl', 'aria-hidden': 'true' }, svg);
 const gPLbl = el('g', null, gLbl);
 const gCaps = el('g', { role: 'group', 'aria-label': t('capitals') }, svg);
 const gMoves = el('g', { 'aria-hidden': 'true' }, svg);
-const gTrail = el('g', { 'aria-hidden': 'true' }, svg);
 const gArrows = el('g', { 'aria-hidden': 'true', 'pointer-events': 'none' }, svg);
 const gMarkers = el('g', null, svg);
 
@@ -439,7 +438,6 @@ function apply(v) {
   for (const l of staticLabels) { place(l, NEAR_HORIZON); show(l.g, l.vis && zoom >= l.minZoom && l.dateOk && !l.coll); }
   for (const l of polScalables) { place(l, NEAR_HORIZON); show(l.g, l.vis && !l.coll && l.wr * v.k > l.tw && l.hr * v.k > l.th); }
   for (const it of stepScalables) { place(it, 0.02); show(it.g, it.vis); }
-  for (const it of trailStops) { place(it, 0.02); show(it.g, it.vis); }
   drawStepGeometry();
 }
 function cullLabels() {
@@ -860,68 +858,11 @@ function showMoves(list) {
   if (pj) drawStepGeometry();
 }
 
-// ---------- A commander's trail ----------
-// The trail they are on, as far as they have gone: a line coloured from blue
-// where it began to red where they are (GLOSSARY.md, "Trail"), cut by
-// distance along it into bands of one colour each.
-const TRAIL_BANDS = 16;
-let trailBands = [], trailCasing = null, trailStops = [], trailShown = null;
-function clearTrail() {
-  gTrail.textContent = ''; trailBands = []; trailCasing = null; trailStops = []; trailShown = null;
-}
-/** The colour `p` of the way along a trail, 0 at its start and 1 where the commander is. */
-const trailColour = (p) => `color-mix(in oklab, var(--trail-near) ${Math.round(p * 100)}%, var(--trail-far))`;
-/** Draw the first `shown` stops of trail `t` of a commander. */
-function showTrail(commander, t, shown) {
-  const key = `${commander.id} ${t} ${shown}`;
-  if (trailShown === key) return;
-  clearTrail();
-  trailShown = key;
-  const stops = commander.trails[t].stops.slice(0, shown);
-  // The line, leg by leg, with the distance (radians) along it at each point and each stop.
-  const pts = [], along = [], stopAt = [0];
-  let total = 0;
-  for (let j = 1; j < stops.length; j++) {
-    const leg = arcLine(trailPoints(stops, j - 1, j));
-    for (let k = j === 1 ? 0 : 3; k < leg.length; k += 3) {
-      const v = [leg[k], leg[k + 1], leg[k + 2]];
-      if (pts.length) { const q = pts.at(-1); total += Math.acos(Math.max(-1, Math.min(1, q[0] * v[0] + q[1] * v[1] + q[2] * v[2]))); }
-      pts.push(v); along.push(total);
-    }
-    stopAt.push(total);
-  }
-  if (total > 0) {
-    trailCasing = { el: el('path', { class: 'trail-casing' }, gTrail), line: Float64Array.from(pts.flat()) };
-    // Each band runs from one cut to the next, the cuts placed between points where they fall.
-    let k = 0;
-    for (let b = 0; b < TRAIL_BANDS; b++) {
-      const end = (total * (b + 1)) / TRAIL_BANDS;
-      const line = b ? [...trailBands[b - 1].last] : [...pts[0]];
-      while (k + 1 < pts.length && along[k + 1] <= end) { k++; line.push(...pts[k]); }
-      if (k + 1 < pts.length && along[k + 1] > along[k]) {
-        const f = (end - along[k]) / (along[k + 1] - along[k]), p = pts[k], q = pts[k + 1];
-        const v = [0, 1, 2].map((c) => p[c] + (q[c] - p[c]) * f), n = Math.hypot(...v);
-        line.push(...v.map((c) => c / n));
-      }
-      trailBands.push({ el: el('path', { class: 'trail', style: `stroke:${trailColour((b + 0.5) / TRAIL_BANDS)}` }, gTrail), line: Float64Array.from(line), last: line.slice(-3) });
-    }
-  }
-  stops.forEach((stop, j) => {
-    const here = j === stops.length - 1;
-    if (!stop.n && !here) return;
-    const g = el('g', { class: here ? 'trail-stop here' : 'trail-stop', style: `fill:${trailColour(total > 0 ? stopAt[j] / total : 1)}` }, gTrail);
-    el('circle', { r: here ? 4.2 : 2.6 }, g);
-    if (stop.n) el('title', null, g).textContent = `${stop.n} · ${formatDate(stop.d)}`;
-    trailStops.push({ g, v: unit(stop.ll[0], stop.ll[1]) });
-  });
-  apply(view);
-}
-
 // ---------- Step layers (arrows, markers, areas) ----------
-let arrowItems = [], stepAreas = [], stepFronts = [];
+let arrowItems = [], stepAreas = [], stepFronts = [], stepJourney = null;
 function clearStepLayers() {
   gArrows.textContent = ''; gMarkers.textContent = ''; gOv.textContent = '';
-  stepScalables = []; arrowItems = []; stepAreas = []; stepFronts = []; popItems = [];
+  stepScalables = []; arrowItems = []; stepAreas = []; stepFronts = []; stepJourney = null; popItems = [];
 }
 /** Re-project the step's areas, fronts and arrows for the current view. */
 function drawStepGeometry() {
@@ -930,8 +871,7 @@ function drawStepGeometry() {
     const marks = moveMarks(moveItems.map((t) => ({ pieces: screenLines(pj, [t.line]), gap: t.gap })), pj);
     moveItems.forEach((t, i) => t.el.setAttribute('d', marks[i]));
   }
-  if (trailCasing) trailCasing.el.setAttribute('d', linesPath(pj, [trailCasing.line]));
-  for (const b of trailBands) b.el.setAttribute('d', linesPath(pj, [b.line]));
+  if (stepJourney) stepJourney.el.setAttribute('d', linesPath(pj, [stepJourney.line]));
   for (const a of stepAreas) a.el.setAttribute('d', ringsPath(pj, a.rings));
   for (const f of stepFronts) f.el.setAttribute('d', linesPath(pj, f.lines));
   for (const a of arrowItems) {
@@ -955,6 +895,8 @@ function buildStepLayers(war, step) {
   clearStepLayers();
   const inkOf = (sid) => (war.sides.find((s) => s.id === sid) || { ink: 'none' }).ink;
   const sideIdx = (sid) => Math.max(0, war.sides.findIndex((s) => s.id === sid));
+  // A trip's journey: a plain line, not an arrow, for it was no move in a war.
+  if (step.journey) stepJourney = { el: el('path', { class: 'journey' }, gArrows), line: arcLine(step.journey) };
   for (const ar of step.areas) {
     if (ar.lines) stepFronts.push({ el: el('path', { class: `front side-${inkOf(ar.side)}` }, gOv), lines: vecRings(ar.lines) });
     if (ar.style === 'front' || (!ar.atoms.length && !ar.rings)) continue;
@@ -1195,7 +1137,7 @@ function setYear(y, opts = {}) {
   timelineEl.style.setProperty('--year-position', timelinePosition(year));
   const key = keyOfYear(year, '12-31');
   closePop();
-  renderWarList(); markTimeline(); exploreTrail();
+  renderWarList(); markTimeline();
   // The borders follow when their bucket is loaded (at once if it is).
   const showBorders = () => {
     $('loading')?.remove();
@@ -1249,7 +1191,7 @@ yearPrev.addEventListener('click', () => setYear(borderYears.findLast((v) => v <
 yearNext.addEventListener('click', () => setYear(borderYears.find((v) => v > year) ?? timelineEnd));
 countryEl.addEventListener('change', () => {
   if (countryEl.value) commanderEl.value = '';
-  renderTimelineBars(); renderWarList(); markTimeline(); exploreTrail(); showCountry(countryEl.value);
+  renderTimelineBars(); renderWarList(); markTimeline(); showCountry(countryEl.value);
 });
 commanderEl.addEventListener('change', () => {
   const id = commanderEl.value;
@@ -1260,36 +1202,8 @@ commanderEl.addEventListener('change', () => {
     const first = WARS.find((w) => w.cm?.includes(id));
     if (first) setYear(yearOf(first.sk));
   }
-  renderTimelineBars(); renderWarList(); markTimeline(); exploreTrail(true);
+  renderTimelineBars(); renderWarList(); markTimeline();
 });
-/**
- * In the year view, the trail the picked commander is on at the end of the
- * year shown, if it runs into that year; `turn` also turns the globe to it,
- * after moving on to the year their next trail begins if none runs into the
- * year shown.
- */
-function exploreTrail(turn = false) {
-  const id = commanderEl.value;
-  const hide = () => { if (trailShown) { clearTrail(); apply(view); } };
-  if (!id) { hide(); return; }
-  const shownYear = year;
-  loadCommander(id).then((c) => {
-    if (mode !== 'explore' || commanderEl.value !== id || year !== shownYear) return;
-    const on = trailOn(c.trails, keyOfYear(year, '12-31'));
-    const stops = on && c.trails[on.t].stops;
-    if (!on || dateKey(stops.at(-1).d) < keyOfYear(year)) {
-      // Only to a year the timeline has, or setYear would stop short and this would run again.
-      const next = turn ? c.trails.map((t) => yearOf(dateKey(t.stops[0].d))).find((y) => y > year && y <= timelineEnd) : undefined;
-      if (next !== undefined) { setYear(next); exploreTrail(true); return; }
-      hide(); return;
-    }
-    showTrail(c, on.t, on.shown);
-    if (turn) {
-      targetBox = boxAround(trailPoints(stops, 0, on.shown - 1));
-      animateTo(fit(targetBox), 900);
-    }
-  }, () => {});
-}
 qEl.addEventListener('input', renderWarList);
 
 function explore(y) {
@@ -1310,7 +1224,6 @@ function explore(y) {
     renderTimelineBars();
   }
   setYear(y ?? year, { noHash: true });
-  exploreTrail();
   if (entering) {
     // Back from a war far from the home view, the map stays in that part of
     // the world, zoomed out; otherwise it returns to the home view.
@@ -1337,14 +1250,14 @@ const storyEl = $('story'), legendEl = $('legend'), jumpEl = $('jump'), progEl =
 const prevBtn = $('prev'), nextBtn = $('next');
 let story = null, cur = -1, requested = -1, goToken = 0;
 /**
- * A story item's step as the step list shows it ({ t: title, d: date, u: the
- * date its commanders' trails run to, see trailDate }): a war's step from the catalogue, or
- * a commander's trip from their file (story.commander).
+ * A story item's step as the step list shows it ({ t: title, d: date }): a
+ * war's step from the catalogue, or a commander's trip from their file
+ * (story.commander).
  */
 function navStep(it, destination = story) {
   if (it.trip === undefined) return warById.get(it.w).steps[it.s];
   const trip = destination.commander.trips[it.trip];
-  return { t: trip.title, d: trip.date, u: trip.trailUntil };
+  return { t: trip.title, d: trip.date };
 }
 /** What a commander's trips are told in: their name, and no sides. */
 const tripsOf = (commander) => ({ name: commander.name, sides: [], notes: [], sources: [], steps: commander.trips });
@@ -1382,8 +1295,8 @@ function renderNav(i) {
   prevBtn.disabled = i === 0;
   nextBtn.disabled = i === story.items.length - 1;
 }
-/** `trail`: the commander's trail the step shows, { commander, trail }, or null. */
-function renderLegend(war, step, trail) {
+/** `commander`: whose trip the step is, or null for a war's step. */
+function renderLegend(war, step, commander) {
   const h = [];
   const minA = (cw * ch) / 2500;
   const present = new Set(visiblePolities(fit(stepBox(step))).filter((V) => V.sum > minA).map((V) => V.o));
@@ -1408,7 +1321,7 @@ function renderLegend(war, step, trail) {
   // A trip has no sides, so its markers say nothing of whose success it was.
   const mSides = war.sides.length ? [...new Set(step.markers.filter((m) => m.kind !== 'toll' && m.kind !== 'treaty').map((m) => m.side))] : [];
   for (const sid of mSides) { const s = sideOf(sid); h.push(`<span>${markSw('taken', s?.ink || 'none')}${esc(step.sideNames?.[sid] || s?.success || (s ? t('sideSuccess', { side: s.name }) : t('neutral')))}</span>`); }
-  if (trail) h.push(`<span><svg width="24" height="12" aria-hidden="true"><defs><linearGradient id="trail-key" gradientUnits="userSpaceOnUse" x1="2" x2="18"><stop offset="0" style="stop-color:var(--trail-far)"/><stop offset="1" style="stop-color:var(--trail-near)"/></linearGradient></defs><path d="M2,6H18" class="trail" style="stroke:url(#trail-key)"/><g class="trail-stop here" style="fill:var(--trail-near)"><circle cx="19" cy="6" r="3.4"/></g></svg>${esc(t('commanderTrail', { commander: trail.commander.name }))} · ${esc(trail.trail.n)}</span>`);
+  if (commander && step.journey) h.push(`<span><svg width="18" height="12" aria-hidden="true"><path d="M1,6H17" class="journey"/></svg>${esc(t('commanderJourney', { commander: commander.name }))}</span>`);
   legendEl.innerHTML = h.join('');
 }
 function renderStory(i, war, step) {
@@ -1508,11 +1421,9 @@ async function go(i, instant = false, destination = story, push = false) {
   const focus = it.trip === undefined ? new Set(war.sides.flatMap((s) => s.polities)) : null;
   setBorders(step.borders, focus, step.when || step.borders, true);
   buildStepLayers(war, step);
-  const on = commander && trailOn(commander.trails, trailDate(navStep(it).u, commander.id), i === story.items.length - 1);
-  if (on) showTrail(commander, on.t, on.shown); else clearTrail();
   renderStory(i, war, step);
   if (themeRoot.classList.contains('fullmap')) $('panel').scrollTop = 0;
-  renderLegend(war, step, on ? { commander, trail: commander.trails[on.t] } : null);
+  renderLegend(war, step, it.trip === undefined ? null : commander);
   renderNav(i);
   renderFooter(war, commander);
   targetBox = stepBox(step);

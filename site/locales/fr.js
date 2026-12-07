@@ -75,7 +75,7 @@ export default {
   stepCount: { one: '{count} étape', many: '{count} étapes', other: '{count} étapes' },
   followCountry: 'Suivre les guerres concernant {country} étape par étape ({steps}) ›',
   followCommander: 'Suivre les campagnes de {commander} étape par étape ({steps}) ›',
-  commanderTrail: 'Parcours de {commander}',
+  commanderJourney: 'Parcours de {commander}',
   noSearchResults: 'Aucune guerre ne correspond à votre recherche.',
   noWars: 'Le catalogue ne contient encore aucune guerre pour cette année.',
   borderSource: 'Frontières : {source}',

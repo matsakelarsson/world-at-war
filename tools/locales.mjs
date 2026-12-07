@@ -197,7 +197,7 @@ export function localeFiles(compiled, { borderChunks, catalogueFiles, peoples = 
     const translated = { polities: [], peoples: structuredClone(peoples), lines: structuredClone(lines) };
     localizeMap(translated, { labels: [] }, (category, value) => translateText(peopleText[category], value));
     files.push([`data/locales/${code}/peoples.json`, JSON.stringify({ peoples: translated.peoples, lines: translated.lines })]);
-    // Commanders: the index has their names, and each one's file its summary, trails, trips and sources.
+    // Commanders: the index has their names, and each one's file its summary, trips and sources.
     const commanderNames = Object.fromEntries(commanders.filter((c) => Object.hasOwn(commanderText, c.name)).map((c) => [c.name, commanderText[c.name]]));
     if (Object.keys(commanderNames).length) index.commanders = commanderNames;
     for (const commander of commanders) {

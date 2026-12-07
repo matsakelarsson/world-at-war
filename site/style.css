@@ -22,7 +22,6 @@
   --ink-green: #2f6e3b; --ink-teal: #1d6f6c; --ink-brown: #7a4f2a; --ink-magenta: #9a2f6a;
   --ink-gold: #a87b05; --ink-slate: #4f5d6b; --ink-navy: #23346e; --ink-olive: #5f6b1f; --ink-none: #7a8693;
   --halo: rgba(255, 255, 255, 0.88);
-  --trail-far: #2b6cc4; --trail-near: #d0281c;
   --marker-glyph: #fff;
   --map-control-shadow: 0 2px 6px rgb(0 0 0 / 12%);
   --display: 'Spectral', Georgia, 'Times New Roman', serif;
@@ -30,7 +29,6 @@
   color-scheme: light;
 }
 :root[data-theme="dark"] {
-  --trail-far: #5b9bf0; --trail-near: #ff5a47;
   --bg: #11161c; --surface: #1a2129; --ink: #e6eaee; --muted: #9ba7b3; --line: #2c3640;
   --sea: #172633; --sea-ink: #7f9db3; --river: #3f6582; --land: #262c31; --space: #0b0f13; --bline: rgba(220, 228, 236, 0.38); --coast: rgba(127, 157, 179, 0.6);
   --river-major: #5f8fb3;
@@ -131,15 +129,8 @@ h1 a.home:hover { color: var(--accent); }
 .front { fill: none; stroke: var(--mc); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; animation: ovin 0.5s ease; }
 /* A migration under way: chevrons in its people's ink (site/move-marks.js). */
 .move { fill: none; stroke-opacity: 0.75; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
-/* A commander's trail: a line from blue where it began to red where they are,
-   each band's colour set by site/app.js, over a casing that keeps it clear of the map. */
-.trail, .trail-casing { fill: none; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
-.trail { stroke-width: 2.4; }
-.trail-casing { stroke: var(--halo); stroke-width: 4.6; }
-/* Stops take their place's colour; filled, so they do not look like capitals
-   (hollow rings). Where the commander is, a larger dot with a halo. */
-.trail-stop circle { stroke: var(--surface); stroke-width: 1; }
-.trail-stop.here circle { stroke: var(--halo); stroke-width: 2.2; }
+/* A commander's journey on a trip: a plain line, unlike the arrows of war moves. */
+.journey { fill: none; stroke: var(--ink); stroke-opacity: 0.8; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; animation: ovin 0.5s ease; }
 .ov-outline { fill: none !important; stroke: var(--ink); stroke-width: 2.2; stroke-dasharray: 7 4; }
 .hatch { fill: var(--mc); }
 .hatch-gold { fill: var(--gold); }
