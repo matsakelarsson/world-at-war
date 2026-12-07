@@ -2566,11 +2566,21 @@
   role: Royal seat
   source: https://en.wikipedia.org/wiki/York
 
+# Norway's seats run only while Norway rules from them (events/norway.yaml).
+# Norway keeps Orkney and Shetland throughout, so a seat would otherwise show
+# in the years the mainland is drawn Danish: under Harald Bluetooth's
+# overlordship (about 970-975), from Svolder (1000-09-09) to Nesjar
+# (1016-03-25) and under Cnut (1028-1035). Avaldsnes ends when Harald
+# Greycloak falls (about 970); Earl Hákon rules from Lade (about 975-995);
+# Olaf Tryggvason from Avaldsnes, which the list of capitals gives until 997
+# (he built its first church), then from Nidaros, which he founded in 997,
+# until Svolder; Olaf Haraldsson from Borg, founded in 1016, from Nesjar
+# until Cnut; Magnus the Good from Nidaros (1035).
 - polity: norway
   name: Avaldsnes
   lonlat: [5.29, 59.35]
   from: "c. 885"
-  until: "0997"
+  until: "c. 970"
   role: Royal residence
   source: https://en.wikipedia.org/wiki/Avaldsnes_Kongsg%C3%A5rd_estate
 - polity: norway
@@ -2581,15 +2591,28 @@
   role: Seat of the earls of Lade
   source: https://en.wikipedia.org/wiki/Earls_of_Lade
 - polity: norway
+  name: Avaldsnes
+  lonlat: [5.29, 59.35]
+  from: "0995"
+  until: "0997"
+  role: Royal residence
+  source: https://en.wikipedia.org/wiki/List_of_historical_capitals_of_Norway
+- polity: norway
+  name: Nidaros
+  lonlat: [10.396, 63.43]
+  from: "0997"
+  until: "1000-09-09"
+  source: https://en.wikipedia.org/wiki/List_of_historical_capitals_of_Norway
+- polity: norway
   name: Borg
   lonlat: [11.11, 59.28]
-  from: "1016"
+  from: "1016-03-25"
   until: "1028"
   source: https://en.wikipedia.org/wiki/List_of_historical_capitals_of_Norway
 - polity: norway
   name: Nidaros
   lonlat: [10.396, 63.43]
-  from: "1028"
+  from: "1035"
   until: "1067"
   source: https://en.wikipedia.org/wiki/List_of_historical_capitals_of_Norway
 - polity: norway
@@ -2638,12 +2661,6 @@
   name: Oslo
   lonlat: [10.75, 59.91]
   from: "1925-01-01"
-  source: https://en.wikipedia.org/wiki/List_of_historical_capitals_of_Norway
-- polity: norway
-  name: Nidaros
-  lonlat: [10.396, 63.43]
-  from: "997"
-  until: "1016"
   source: https://en.wikipedia.org/wiki/List_of_historical_capitals_of_Norway
 
 - polity: norway-union
