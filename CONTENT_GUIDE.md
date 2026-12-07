@@ -1617,7 +1617,14 @@ they ever border, keeping curated colours.
   `RS-18~sandzak` (the Serbian Sandžak), and `~hu1938` for the four parts of
   southern Slovakia Hungary held in 1938–1945. `HU-BA~habHun`, `HU-SO~ottH` and
   `HU-VE~ottH` (from Sweden at War's map) follow the Habsburg–Ottoman line in
-  Transdanubia.
+  Transdanubia. Before 800 (`held-land/before-800.yaml`,
+  `99o-before-800.geojson`): `EG-ASN~nubia` Lower Nubia, above the First
+  Cataract; `UA-43~kerch` the Kerch peninsula, the Bosporan Kingdom's land in
+  Crimea; `UA-48~olbia` and `UA-51~ro1938~tyras` the land of Olbia and Tyras;
+  and the deserts outside the oases of Sogdiana, Khwarazm and Parthia,
+  `UZ-NW~kyzylkum`, `UZ-QR~kyzylkum`, `TM-D~karakum` and `TM-A~karakum`, which
+  have no owner until the Abbasid conquest (748–750) and then go with their
+  provinces.
 - **Splits.** `content/borders/splits/*.geojson`, applied in file-name order:
   polygons in lon/lat with `{id: "<atom>~<name>", from: "<atom>", name}`. The
   part of the atom inside the polygon becomes the new atom (it may cut an atom

@@ -18,6 +18,13 @@
 # Zaydi state of Tabaristan (914), and the Zygii until they continue as the
 # Circassians (969, peoples/europe.yaml). All others end by 800.
 #
+# A heat mark does not cover land a polity holds at that date. One mark stays
+# on a fill that is larger than the land the state held, because the province
+# is one atom: the Dahae north of Hyrcania (about 250 BCE–50), under the
+# Seleucid and Parthian fill of the Balkan province, which takes in Dehistan
+# and the steppe and deserts beyond it. The Parthian kings drew horsemen from
+# them, and no source draws a line between their land and Hyrcania.
+#
 # The Lullubi, Gutians, Kassites, Cimmerians and Scythians of the Zagros and
 # the Caucasus are in near-east.yaml, the Sarmatians and Huns in
 # europe-ancient.yaml. `medes`, `cadusians`, `massagetae`, `sakas` and
@@ -65,28 +72,28 @@
 
 - id: uxians
   name: Uxians
-  note: The Uxians (Uxii) lived in the mountains between Susa and Persis, on the road to Persepolis. Greek writers say the Persian kings paid them for passage through their land. In 331 BCE Alexander defeated those of the mountains at the Uxian defile and laid a yearly tribute of horses, pack animals and sheep on them; they later threw off Macedonian control. Strabo, writing about the start of the Common Era from older accounts, is the last to name them among the mountain peoples of the Zagros.
+  note: The Uxians (Uxii) lived in the mountains between Susa and Persis (Kohgiluyeh), on the road to Persepolis. Arrian says those of the mountains were not subject to the Persians, and the Persian kings paid them for passage through their land. In the winter of 331–330 BCE Alexander defeated them at the Uxian defile and laid a yearly tribute of horses, pack animals and sheep on them; from then on their land is drawn as Macedonian, and later as Seleucid and Persian (Persis). Strabo, writing about the start of the Common Era from older accounts, is the last to name them among the mountain peoples of the Zagros.
   sources:
     - {title: "Uxians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Uxians"}
     - {title: "Arrian, Anabasis of Alexander, book 3, 17"}
     - {title: "Ali Bahadori, Achaemenid Empire, Tribal Confederations of Southwestern Persia and Seven Families, Iranian Studies 50 (2017)"}
   ranges:
     - from: "c. -400"
-      shape: [[49.2, 31.9], [49.9, 32.2], [50.25, 32], [50.6, 31.8], [50.9, 31.45], [51.2, 31.1], [51, 30.5], [50.4, 30.3], [49.7, 30.6], [49.2, 31.2]]
-  until: "c. 1"
+      shape: [[50.45, 30.3], [50.42, 30.55], [50.45, 30.72], [50.18, 30.95], [50.0, 30.97], [49.99, 31.18], [50.28, 31.42], [50.58, 31.33], [50.95, 31.05], [51.27, 31.08], [51.32, 30.94], [51.58, 30.74], [51.58, 30.62], [51.17, 30.74], [51.12, 30.36], [50.88, 30.23], [50.6, 30.2]]
+  until: "-330-01"
   countries: [ir]
   color: "#aae1f8"
 
 - id: cossaeans
   name: Cossaeans
-  note: The Cossaeans (Kossaioi, Cossaei) lived in the mountains of Luristan, between Susiana and Media; they were probably descendants of the Kassites. Greek writers say the Persian kings gave them gifts on the road between Babylon and Ecbatana. Alexander campaigned against them in the winter of 324–323 BCE; Antigonus, who refused to pay for passage in 317 BCE, lost many men on the march. Strabo tells that they sent 13,000 archers to help the Elymaeans against Babylon and Susa; after him the sources no longer name them.
+  note: The Cossaeans (Kossaioi, Cossaei) lived in the mountains of Luristan, between Susiana and Media; they were probably descendants of the Kassites. Diodorus says they were never conquered while the Persian kingdom lasted, and Greek writers say the Persian kings gave them gifts on the road between Babylon and Ecbatana, so Lorestan has no owner from Cyrus until the Sasanians. Alexander campaigned against them in the winter of 324–323 BCE; Antigonus, who refused to pay for passage in 317 BCE, lost many men on the march. Strabo tells that they sent 13,000 archers to help the Elymaeans against Babylon and Susa; after him the sources no longer name them.
   sources:
     - {title: "Cossaeans (Wikipedia)", url: "https://en.wikipedia.org/wiki/Cossaeans"}
     - {title: "Diodorus Siculus, Library of History, book 17, 111, and book 19, 19"}
     - {title: "Strabo, Geography, book 11, 13, and book 16, 1, 18"}
   ranges:
     - from: "c. -400"
-      shape: [[47.6, 33.8], [47.95, 34], [48.3, 34.2], [48.7, 34.15], [49.1, 34.1], [49.6, 33.5], [49.5, 32.9], [48.8, 32.7], [48.1, 32.9], [47.7, 33.3]]
+      shape: [[47.45, 34.0], [47.62, 34.17], [47.72, 34.28], [48.2, 34.01], [48.68, 34.04], [48.9, 33.94], [48.88, 33.74], [49.18, 33.63], [49.32, 33.78], [49.5, 33.82], [49.58, 33.63], [49.75, 33.53], [49.92, 33.5], [49.93, 33.36], [49.82, 33.18], [49.65, 33.12], [49.58, 32.96], [49.43, 32.86], [49.24, 32.86], [48.57, 33.09], [48.1, 33.06], [47.9, 32.7], [47.6, 33.12], [47.08, 33.4], [46.9, 33.57], [47.0, 33.7], [47.38, 33.84]]
   until: "c. 1"
   countries: [ir]
   color: "#fdcbb5"
@@ -132,7 +139,7 @@
 
 - id: massagetae
   name: Massagetae
-  note: The Massagetae were Iranian-speaking nomads of the lowlands east of the Caspian and south-east of the Aral Sea, between the Amu Darya and the Syr Darya and around Chorasmia. Herodotus tells how Cyrus II attacked them in 530 BCE and was killed by the army of their queen, Tomyris. They joined the Sogdian and Bactrian rising of Spitamenes against Alexander, and gave him up after his defeat. By the 200s BCE the Dahae had taken their place; later writers use the name for other steppe peoples, the Huns and Turks among them.
+  note: The Massagetae were Iranian-speaking nomads of the lowlands east of the Caspian and south-east of the Aral Sea, between the Amu Darya and the Syr Darya and around Chorasmia. From the Persian conquest of the oasis (about 545 BCE) the mark leaves it out and keeps to the deserts on either side, the Ustyurt and the Karakum to the west and the Kyzylkum to the east. Herodotus tells how Cyrus II attacked them in 530 BCE and was killed by the army of their queen, Tomyris. They joined the Sogdian and Bactrian rising of Spitamenes against Alexander, and gave him up after his defeat. By the 200s BCE the Dahae had taken their place; later writers use the name for other steppe peoples, the Huns and Turks among them.
   sources:
     - {title: "Massagetae (Wikipedia)", url: "https://en.wikipedia.org/wiki/Massagetae"}
     - {title: "Massagetae (Encyclopaedia Britannica)", url: "https://www.britannica.com/topic/Massagetai"}
@@ -141,7 +148,9 @@
     - from: "c. -550"
       shape: [[56.8, 42.6], [58, 43.8], [59.6, 44.2], [61.6, 44], [63.6, 43.4], [65.2, 42.4], [65, 41.2], [63.6, 40.4], [61.8, 40.2], [60, 40.6], [58.4, 41.2], [57.2, 41.8]]
     - from: "c. -545"
-      shape: [[56.8, 42.6], [57.2, 41.8], [58.4, 41.2], [60, 40.6], [61.8, 40.2], [61.89, 40.21], [61.52, 40.68], [61.45, 40.95], [61.01, 41.02], [60.91, 41.19], [60.48, 41.16], [60.06, 41.35], [60.01, 41.43], [60.09, 41.6], [60, 41.75], [60.12, 41.85], [60.12, 41.99], [60.3, 42.05], [60.48, 42.01], [60.58, 41.82], [61.3, 41.34], [61.45, 41.44], [61.71, 41.4], [62.19, 41.04], [62.39, 41.1], [62.15, 41.43], [62.54, 41.54], [62.65, 41.53], [63.01, 41.12], [63.77, 40.78], [64.04, 41.02], [64.16, 40.85], [64.35, 40.83], [65, 41.2], [65.2, 42.4], [63.6, 43.4], [61.6, 44], [59.6, 44.2], [58, 43.8]]
+      shape:
+        - [[56.8, 42.6], [57.2, 41.8], [58.4, 41.2], [59.2, 40.95], [60.0, 40.7], [60.3, 40.95], [60.0, 41.18], [59.6, 41.28], [59.2, 41.38], [58.8, 41.5], [58.48, 41.7], [58.3, 42.05], [58.12, 42.4], [58.02, 42.65], [58.15, 43.2], [58.0, 43.8], [57.3, 43.4]]
+        - [[61.7, 41.45], [62.19, 41.04], [62.39, 41.1], [62.15, 41.43], [62.54, 41.54], [62.65, 41.53], [63.01, 41.12], [63.77, 40.78], [64.04, 41.02], [64.16, 40.85], [64.35, 40.83], [65, 41.2], [65.2, 42.4], [63.6, 43.4], [61.6, 44.0], [60.5, 44.4], [60.45, 44.0], [60.6, 43.7], [60.75, 43.4], [60.9, 43.1], [61.1, 42.7], [61.3, 42.3], [61.55, 41.9], [61.72, 41.6]]
   until: "c. -200"
   countries: [uz, tm, kz]
   color: "#aae1f8"
@@ -155,9 +164,9 @@
     - {title: "Tacitus, Annals, book 11, 8–10"}
   ranges:
     - from: "c. -480"
-      shape: [[55.6, 39.6], [56.5, 39.9], [57.4, 40.2], [58.4, 40.1], [59.4, 40], [61, 39.2], [61, 38.4], [59.6, 38.3], [58, 38.6], [56.4, 38.8]]
+      shape: [[57.15, 39.7], [57.15, 40.0], [57.6, 40.15], [58.4, 40.15], [59.2, 40.0], [60.0, 39.95], [60.5, 39.5], [61.0, 39.45], [60.75, 39.2], [60.65, 38.9], [60.45, 38.7], [60.55, 38.35], [59.6, 38.0], [58.6, 38.3], [57.6, 38.6], [56.85, 38.9], [57.0, 39.3]]
     - from: "c. -250"
-      shape: [[53.2, 39.6], [53.4, 38.8], [53.8, 38], [54.4, 37.5], [54.79, 37.64], [54.79, 37.65], [54.81, 37.72], [54.86, 37.76], [55.01, 37.84], [55.05, 37.88], [55.07, 37.91], [55.1, 37.92], [55.13, 37.95], [55.22, 37.97], [55.25, 38], [55.31, 38.01], [55.42, 38.08], [55.51, 38.09], [55.71, 38.12], [55.8, 38.11], [55.85, 38.09], [55.91, 38.09], [55.98, 38.07], [56.01, 38.07], [57, 38.4], [57.4, 39.2], [56.2, 39.9], [55.4, 40.05], [54.6, 40.2]]
+      shape: [[53.2, 39.6], [53.4, 38.8], [53.8, 38.0], [53.95, 37.4], [54.6, 37.5], [54.85, 37.8], [55.4, 38.1], [56.3, 38.1], [56.45, 38.28], [56.6, 38.55], [56.7, 38.85], [57.0, 39.3], [57.1, 39.65], [56.2, 39.9], [55.4, 40.05], [54.6, 40.2]]
   until: "c. 50"
   moves:
     - {from: "c. -280", until: "c. -250", path: [[59.0, 39.6], [58.0, 39.6], [57.0, 39.4], [55.6, 39.0]]}

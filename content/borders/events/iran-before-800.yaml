@@ -26,11 +26,17 @@
 # - The state test is applied strictly: the Gutians, Lullubi and Kassites of the
 #   Zagros, the Medes and Persians before their kingdoms, the city lords of the
 #   Median lands under Assyria, the Cadusii and the Gelae of the Caspian hills,
-#   and the Saka of Drangiana have no owner. Gilan (IR-19) has no owner until
-#   the Dabuyids (651). Marhashi (Parahshum), a kingdom east of Elam in the
-#   3rd millennium BCE, is left out because its place is disputed (Kerman,
-#   eastern Fars or Baluchistan), as is Shimashki in the highlands north of
-#   Anshan, which the map shows as part of Elam.
+#   and the Saka of Drangiana have no owner. Nor have the Uxians of the
+#   mountains between Susa and Persis (Kohgiluyeh, IR-18), who were not
+#   subject to the Persian kings and took a toll from them for passage
+#   (Arrian), until Alexander laid a yearly tribute on them (330 BCE), or the
+#   Cossaeans of Lorestan (IR-20), whom the Persian kings never ruled and
+#   who were independent again by 317 BCE (Diodorus), from Cyrus until the
+#   Sasanians (224). Gilan (IR-19) has no owner until the Dabuyids (651).
+#   Marhashi (Parahshum), a kingdom east of Elam in the 3rd millennium BCE,
+#   is left out because its place is disputed (Kerman, eastern Fars or
+#   Baluchistan), as is Shimashki in the highlands north of Anshan, which the
+#   map shows as part of Elam.
 # - Vassal kingdoms with a land of their own keep their own polity (Mannea and
 #   Ellipi under Assyria, Atropatene, Persis and Elymais under the Seleucids and
 #   Parthians). The house of Suren in Sakastan takes the Parthian fill until
@@ -43,7 +49,8 @@
 #   Dabuyids, Tehran with Ray).
 # - Short occupations and revolts are left out: the raids of Sargon and Rimush
 #   into Elam, the Kassite and Elamite wars of the 13th–12th centuries BCE, the
-#   revolts against Darius I (522–521 BCE), Molon's revolt in Media (222–220
+#   revolts against Darius I (522–521 BCE), Alexander's winter campaign
+#   against the Cossaeans (324–323 BCE), Molon's revolt in Media (222–220
 #   BCE), Antiochus VII in Media (130–129 BCE), the revolt of Hyrcania under
 #   Vologases I, the Hephthalite and Turkish raids into Khorasan, Bahram
 #   Chobin's reign (590–591), the revolt of Fars (649–650), the Kharijites in
@@ -135,29 +142,31 @@
 
 # ---- The Persian Empire, 550–330 BCE
 - date: "-550"
-  note: "550 BCE. Cyrus the Great, king of Anshan, overthrows Astyages, king of the Medes, and takes over his lands."
+  note: "550 BCE. Cyrus the Great, king of Anshan, overthrows Astyages, king of the Medes, and takes over his lands. The Cossaeans of the Lorestan mountains, between Media and Susiana, stay outside his rule: Diodorus says they remained unconquered as long as the Persian kingdom lasted, and the kings gave them gifts for passage on the road between Babylon and Ecbatana (Strabo)."
   owners:
-    achaemenid-empire: [IR-24, IR-17, IR-22, IR-26, IR-07, IRN-5490, IR-28, IR-04!, IR-20, IR-16, IR-01, IR-02, IR-03, IR-11, IR-06, IR-08]
+    none: [IR-20]
+    achaemenid-empire: [IR-24, IR-17, IR-22, IR-26, IR-07, IRN-5490, IR-28, IR-04!, IR-16, IR-01, IR-02, IR-03, IR-11, IR-06, IR-08]
 - date: "c. -545"
   note: "About 545 BCE. In campaigns of about 545–540 BCE, which the sources hardly describe, Cyrus wins the east: Hyrcania, Parthia, Aria, Drangiana and Carmania. Darius I's inscription at Bisotun (520 BCE) lists Parthia, Aria and Drangiana among his provinces, with Maka on the Gulf of Oman; Hyrcania appears in its account of the Parthian revolt, Carmania in his building inscription at Susa."
   owners:
     achaemenid-empire: [IR-30, IR-31, IR-12!, IR-27, IR-21, IR-29, IR-13, IR-15, IR-23, IR-25]
 - date: "c. -540"
-  note: "About 540 BCE. Cyrus takes Susa and the last Elamite kingdom; Susa becomes one of the capitals of the Persian kings."
+  note: "About 540 BCE. Cyrus takes Susa and the last Elamite kingdom; Susa becomes one of the capitals of the Persian kings. The Uxians of the mountains between Susa and Persis (Kohgiluyeh) are not subject to them, Arrian says, unlike the Uxians of the plain, who obeyed the Persian satrap: the kings pay them for passage."
   owners:
-    achaemenid-empire: [IR-10, IR-18, IR-05]
+    none: [IR-18]
+    achaemenid-empire: [IR-10, IR-05]
 - date: "-331-12"
   note: "December 331 BCE. After Gaugamela, Susa surrenders to Alexander of Macedon."
   owners:
     macedon: [IR-10, IR-05]
 - date: "-330-01"
-  note: "January 330 BCE. Alexander defeats the Uxians and forces the Persian Gates, and takes Persepolis and Pasargadae."
+  note: "January 330 BCE. Alexander defeats the Uxians of the mountains, who demanded from him what they used to receive from the Persian king, and lays a yearly tribute of horses, pack animals and sheep on them (Arrian); he forces the Persian Gates and takes Persepolis and Pasargadae."
   owners:
     macedon: [IR-14, IR-18, IR-06, IR-08, IR-25]
 - date: "-330-07"
   note: "July 330 BCE. Alexander takes Ecbatana; Darius III flees east and is killed by Bessus and his companions near Hecatompylos. Alexander goes on through Parthia and Hyrcania and subdues the Mardi; the satrap of Carmania submits. In the autumn he reaches Phrada in Drangiana, whose satrap Barsaentes flees to India. The Cadusii of the Caspian hills stay outside his rule."
   owners:
-    macedon: [IR-24, IR-17, IR-22, IR-26, IR-07, IRN-5490, IR-28, IR-04!, IR-20, IR-16, IR-01, IR-02, IR-03, IR-11, IR-30, IR-31, IR-12!, IR-27, IR-21, IR-29, IR-15, IR-23, IR-13]
+    macedon: [IR-24, IR-17, IR-22, IR-26, IR-07, IRN-5490, IR-28, IR-04!, IR-16, IR-01, IR-02, IR-03, IR-11, IR-30, IR-31, IR-12!, IR-27, IR-21, IR-29, IR-15, IR-23, IR-13]
 
 # ---- Alexander's successors and the Seleucids, 323–148 BCE
 - date: "-323"
@@ -165,13 +174,13 @@
   owners:
     atropatene: [IR-01, IR-02, IR-03, IR-11]
 - date: "-316"
-  note: "316 BCE. Antigonus the One-Eyed defeats Eumenes at Gabiene, executes Peithon and removes Peucestas from Persis: he is master of Iran, with satraps of his choosing in the east."
+  note: "316 BCE. Antigonus the One-Eyed defeats Eumenes at Gabiene, executes Peithon and removes Peucestas from Persis: he is master of Iran, with satraps of his choosing in the east. The Cossaeans of Lorestan, “independent from ancient times”, are not his: on the march from Susiana to Media through their mountains in 317 BCE he would not buy his passage and lost many men (Diodorus)."
   owners:
-    kingdom-of-antigonus: [IR-10, IR-05, IR-14, IR-18, IR-06, IR-08, IR-25, IR-24, IR-17, IR-22, IR-26, IR-07, IRN-5490, IR-28, IR-04!, IR-20, IR-16, IR-30, IR-31, IR-12!, IR-27, IR-21, IR-29, IR-15, IR-23, IR-13]
+    kingdom-of-antigonus: [IR-10, IR-05, IR-14, IR-18, IR-06, IR-08, IR-25, IR-24, IR-17, IR-22, IR-26, IR-07, IRN-5490, IR-28, IR-04!, IR-16, IR-30, IR-31, IR-12!, IR-27, IR-21, IR-29, IR-15, IR-23, IR-13]
 - date: "-311"
   note: "311 BCE. Seleucus, back in Babylon since 312 BCE, defeats Nicanor, Antigonus's general in Media, and takes Media and Susiana."
   owners:
-    seleucid-kingdom: [IR-10, IR-05, IR-08, IR-24, IR-17, IR-22, IR-26, IR-07, IRN-5490, IR-28, IR-04!, IR-20, IR-16]
+    seleucid-kingdom: [IR-10, IR-05, IR-08, IR-24, IR-17, IR-22, IR-26, IR-07, IRN-5490, IR-28, IR-04!, IR-16]
 - date: "c. -308"
   note: "About 308 BCE. With the Babylonian War over, Seleucus brings the upper satrapies under his rule: Persis, Carmania, Parthia, Hyrcania, Aria and Drangiana."
   owners:
@@ -193,7 +202,7 @@
 - date: "c. -148"
   note: "About 148 BCE (148 or 147). Mithridates I of Parthia conquers Media and takes Ecbatana."
   owners:
-    parthian-empire: [IR-24, IR-17, IR-22, IR-26, IR-07, IRN-5490, IR-28, IR-04!, IR-20, IR-16]
+    parthian-empire: [IR-24, IR-17, IR-22, IR-26, IR-07, IRN-5490, IR-28, IR-04!, IR-16]
 - date: "c. -147"
   note: "About 147 BCE. Kamnaskires I makes Elymais, the hill country of Khuzestan with Massabatice and Corbiane, a kingdom independent of the Seleucids."
   owners:

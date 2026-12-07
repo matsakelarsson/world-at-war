@@ -7,6 +7,22 @@
 # approximate. A heat mark ends when the people lost its land, merged into a
 # kingdom or empire, or submitted to one; the note says which. Where the
 # sources only stop naming a people, the note says that instead.
+#
+# A heat mark does not cover land a polity holds at that date. Four marks
+# stay on fills that are larger than the land the state held, because no atom
+# separates the two: the Amorite herders of the steppe under Hana's fill of
+# Deir ez-Zor (about 1720–1600 BCE), whose kingdom held the valley of the
+# Euphrates and the lower Khabur; the Arameans (about 900–710 BCE) and the
+# Chaldeans (about 880–626 BCE) of southern Babylonia, whose tribes and
+# houses lived among the cities under chiefs of their own and paid tribute
+# to Assyria apart from the Babylonian king, under the fills of Babylonia
+# and Assyria; and the Isaurians, whose mountains lie in the provinces of
+# Konya and Karaman, under the fills of the Hellenistic kingdoms that held
+# Lycaonia around them (about 300–75 BCE), and, after they spread south into
+# Rough Cilicia (Antalya and Mersin), under the fill of Rome (Palmyra's in
+# 271) and Byzantium, in whose provinces they lived in virtual independence
+# from the later 200s until the Isaurian War (492–497).
+#
 # `gutians`, `magan`, `cimmerians`, `qedar` and `sea-peoples` share their ids
 # with war sides (content/polities/actors-w17-a.yaml and actors-w17-b.yaml)
 # and their names.
@@ -210,7 +226,7 @@
 
 - id: scythians
   name: Scythians
-  note: The Scythians were Iranian-speaking horse nomads of the steppe north of the Black Sea, where their culture appears in the 700s BCE; Herodotus has them come from the east across the Araxes, driven by the Massagetae, which many scholars take for the Volga, and their homeland in Central Asia is debated; in the 600s BCE they also held the Kuban and the plains north of the Caucasus, where their chiefs were buried in the rich mounds of Kelermes. In the 600s BCE groups of them came south of the Caucasus, by Herodotus along the Caspian shore, and settled around Lake Urmia, beside the Mannaeans; Assyrian texts name their leaders Ishpakaia and Bartatua, the second an ally of Esarhaddon. Herodotus tells of twenty-eight years of Scythian rule over the Medes, ended when Cyaxares had their leaders killed at a banquet and drove them out, around 600 BCE. North of the Black Sea the Royal Scythians led the other peoples from the Danube to the Don; they wore down the invasion of Darius I about 513 BCE, and their king Ateas was killed fighting Philip II of Macedon in 339 BCE. From the 200s BCE the Sarmatians pushed them back into Crimea and the lower Dnieper, where Scythian kings ruled from Neapolis until the Goths overran them in the 200s CE.
+  note: The Scythians were Iranian-speaking horse nomads of the steppe north of the Black Sea, where their culture appears in the 700s BCE; Herodotus has them come from the east across the Araxes, driven by the Massagetae, which many scholars take for the Volga, and their homeland in Central Asia is debated; in the 600s BCE they also held the Kuban and the plains north of the Caucasus, where their chiefs were buried in the rich mounds of Kelermes. In the 600s BCE groups of them came south of the Caucasus, by Herodotus along the Caspian shore, and settled around Lake Urmia, beside the Mannaeans; Assyrian texts name their leaders Ishpakaia and Bartatua, the second an ally of Esarhaddon. Herodotus tells of twenty-eight years of Scythian rule over the Medes, ended when Cyaxares had their leaders killed at a banquet and drove them out, around 600 BCE. North of the Black Sea the Royal Scythians led the other peoples from the Danube to the Don; they wore down the invasion of Darius I about 513 BCE, and their king Ateas was killed fighting Philip II of Macedon in 339 BCE. From the 200s BCE the Sarmatians pushed them back into Crimea and the lower Dnieper, where Scythian kings ruled from Neapolis until the Goths overran them in the 200s CE. The mark leaves out the land of the Greek cities on the coast, Olbia (from about 550 BCE), Tyras (500 BCE) and Chersonesus (422 BCE), and the Bosporan Kingdom’s Kerch peninsula (480 BCE), and Crimea while Mithridates VI of Pontus held it (about 107–63 BCE), after his general Diophantus had defeated the sons of Scilurus and taken Neapolis.
   sources:
     - {title: "Scythians (Wikipedia)", url: "https://en.wikipedia.org/wiki/Scythians"}
     - {title: "Scythian (Encyclopaedia Britannica)", url: "https://www.britannica.com/topic/Scythian"}
@@ -225,8 +241,20 @@
         - [[44.89, 39.6], [44.93, 39.49], [44.96, 39.45], [44.96, 39.43], [45.05, 39.39], [45.1, 39.34], [45.14, 39.28], [45.15, 39.21], [45.18, 39.22], [45.35, 39.16], [45.34, 39.14], [45.4, 39.07], [45.43, 39.05], [45.43, 39.02], [45.54, 38.97], [45.72, 38.95], [46.14, 38.86], [46.2, 38.87], [46.3, 38.92], [46.39, 38.92], [46.51, 38.88], [46.55, 38.89], [46.61, 38.93], [46.64, 38.98], [46.75, 39.04], [46.8, 39.1], [45.8, 39.6]]
     - from: "c. -600"
       shape: [[28.4, 45.6], [28.0, 46.6], [28.6, 47.8], [30.0, 48.8], [32.5, 50.2], [35.0, 50.6], [38.0, 50.2], [39.8, 49.0], [40.4, 47.5], [39.4, 47.2], [38.2, 46.9], [36.5, 46.4], [35.2, 45.4], [36.4, 45.4], [35.5, 45.1], [34.4, 44.8], [33.5, 44.6], [32.6, 45.4], [33.6, 46.1], [32.0, 46.5], [30.6, 46.4], [29.6, 45.3]]
+    - from: "c. -550"
+      shape: [[28.4, 45.6], [28.0, 46.6], [28.6, 47.8], [30.0, 48.8], [32.5, 50.2], [35.0, 50.6], [38.0, 50.2], [39.8, 49.0], [40.4, 47.5], [39.4, 47.2], [38.2, 46.9], [36.5, 46.4], [35.2, 45.4], [36.4, 45.4], [35.5, 45.1], [34.4, 44.8], [33.5, 44.6], [32.6, 45.4], [33.6, 46.1], [32.0, 46.5], [31.96, 46.62], [31.95, 46.72], [31.97, 46.82], [31.87, 46.92], [31.74, 47.02], [31.5, 47.09], [31.2, 47.04], [30.98, 46.95], [31.1, 46.7], [30.95, 46.55], [30.6, 46.4], [29.6, 45.3]]
+    - from: "c. -500"
+      shape: [[28.4, 45.6], [28.0, 46.6], [28.6, 47.8], [30.0, 48.8], [32.5, 50.2], [35.0, 50.6], [38.0, 50.2], [39.8, 49.0], [40.4, 47.5], [39.4, 47.2], [38.2, 46.9], [36.5, 46.4], [35.2, 45.4], [36.4, 45.4], [35.5, 45.1], [34.4, 44.8], [33.5, 44.6], [32.6, 45.4], [33.6, 46.1], [32.0, 46.5], [31.96, 46.62], [31.95, 46.72], [31.97, 46.82], [31.87, 46.92], [31.74, 47.02], [31.5, 47.09], [31.2, 47.04], [30.98, 46.95], [31.1, 46.7], [30.95, 46.55], [30.6, 46.4], [30.45, 46.25], [30.2, 46.31], [30.02, 46.35], [29.85, 46.31], [29.8, 46.17], [29.92, 46.04], [30.1, 45.92], [29.6, 45.3]]
+    - from: "c. -480"
+      shape: [[28.4, 45.6], [28.0, 46.6], [28.6, 47.8], [30.0, 48.8], [32.5, 50.2], [35.0, 50.6], [38.0, 50.2], [39.8, 49.0], [40.4, 47.5], [39.4, 47.2], [38.2, 46.9], [36.5, 46.4], [35.45, 45.45], [35.36, 45.25], [35.26, 45.08], [35.25, 44.95], [34.4, 44.8], [33.5, 44.6], [32.6, 45.4], [33.6, 46.1], [32.0, 46.5], [31.96, 46.62], [31.95, 46.72], [31.97, 46.82], [31.87, 46.92], [31.74, 47.02], [31.5, 47.09], [31.2, 47.04], [30.98, 46.95], [31.1, 46.7], [30.95, 46.55], [30.6, 46.4], [30.45, 46.25], [30.2, 46.31], [30.02, 46.35], [29.85, 46.31], [29.8, 46.17], [29.92, 46.04], [30.1, 45.92], [29.6, 45.3]]
+    - from: "c. -422"
+      shape: [[28.4, 45.6], [28.0, 46.6], [28.6, 47.8], [30.0, 48.8], [32.5, 50.2], [35.0, 50.6], [38.0, 50.2], [39.8, 49.0], [40.4, 47.5], [39.4, 47.2], [38.2, 46.9], [36.5, 46.4], [35.45, 45.45], [35.36, 45.25], [35.26, 45.08], [35.25, 44.95], [34.4, 44.8], [33.9, 44.75], [33.72, 44.82], [33.6, 44.88], [33.45, 44.72], [33.3, 44.65], [32.6, 45.4], [33.6, 46.1], [32.0, 46.5], [31.96, 46.62], [31.95, 46.72], [31.97, 46.82], [31.87, 46.92], [31.74, 47.02], [31.5, 47.09], [31.2, 47.04], [30.98, 46.95], [31.1, 46.7], [30.95, 46.55], [30.6, 46.4], [30.45, 46.25], [30.2, 46.31], [30.02, 46.35], [29.85, 46.31], [29.8, 46.17], [29.92, 46.04], [30.1, 45.92], [29.6, 45.3]]
     - from: "c. -250"
-      shape: [[32.4, 46.4], [33.6, 47.3], [35.0, 47.4], [35.2, 46.5], [34.8, 45.6], [35.3, 45.2], [34.4, 44.8], [33.5, 44.6], [32.6, 45.4], [33.6, 46.1], [32.0, 46.5]]
+      shape: [[32.4, 46.4], [33.6, 47.3], [35.0, 47.4], [35.2, 46.5], [34.8, 45.6], [35.3, 45.2], [34.4, 44.8], [33.9, 44.75], [33.72, 44.82], [33.6, 44.88], [33.45, 44.72], [33.3, 44.65], [32.6, 45.4], [33.6, 46.1], [32.0, 46.5]]
+    - from: "c. -107"
+      shape: [[32.4, 46.4], [33.6, 47.3], [35.0, 47.4], [35.2, 46.5], [34.85, 46.22], [34.4, 46.15], [34.0, 46.22], [33.7, 46.27], [33.3, 46.15], [32.9, 46.2], [32.6, 46.3], [32.0, 46.5]]
+    - from: "-63"
+      shape: [[32.4, 46.4], [33.6, 47.3], [35.0, 47.4], [35.2, 46.5], [34.8, 45.6], [35.3, 45.2], [34.4, 44.8], [33.9, 44.75], [33.72, 44.82], [33.6, 44.88], [33.45, 44.72], [33.3, 44.65], [32.6, 45.4], [33.6, 46.1], [32.0, 46.5]]
   until: "c. 260"
   moves:
     - {from: "c. -750", until: "c. -700", path: [[47.6, 47.8], [46.0, 47.6], [44.0, 47.4], [42.0, 47.4], [40.0, 47.6]]}
@@ -250,14 +278,14 @@
 
 - id: isaurians
   name: Isaurians
-  note: The Isaurians lived in the Taurus mountains of south-central Anatolia. Publius Servilius Vatia took their towns for Rome in 78–75 BCE. From the later 200s Roman rule in the mountains broke down, and the Isaurians, who had spread into Rough Cilicia, raided the provinces around them and rose again and again. The Isaurian War of 492–497 under Anastasius ended their independence, and many were moved to Thrace.
+  note: The Isaurians lived in the Taurus mountains of south-central Anatolia, at first north of the range around Isaura (Bozkır), which they burned rather than surrender to Perdiccas in 322 BCE. Publius Servilius Vatia took their towns for Rome in 78–75 BCE. From the later 200s Roman rule in the mountains broke down, and the Isaurians, who had spread into Rough Cilicia, raided the provinces around them and rose again and again. The Isaurian War of 492–497 under Anastasius ended their independence, and many were moved to Thrace.
   sources:
     - {title: "Isauria (Wikipedia)", url: "https://en.wikipedia.org/wiki/Isauria"}
     - {title: "Isauria (Encyclopaedia Britannica)", url: "https://www.britannica.com/place/Isauria"}
     - {title: "Noel Lenski, Assimilation and Revolt in the Territory of Isauria, from the 1st Century BC to the 6th Century AD, Journal of the Economic and Social History of the Orient 42 (1999)"}
   ranges:
     - from: "c. -300"
-      shape: [[31.6, 37.6], [32.1, 37.6], [32.6, 37.6], [33.0, 37.4], [33.4, 37.2], [33.6, 36.6], [32.8, 36.4], [32.4, 36.6], [32.0, 36.8], [31.4, 37.2]]
+      shape: [[31.7, 37.55], [32.1, 37.5], [32.6, 37.45], [33.0, 37.35], [33.4, 37.2], [33.42, 37.05], [33.2, 36.97], [33.0, 36.88], [32.6, 36.85], [32.38, 36.95], [32.08, 37.22], [31.85, 37.35]]
     - from: "-75"
       shape: "-"
     - from: "c. 260"
@@ -283,7 +311,7 @@
     - from: "c. -1050"
       shape: [[37.35, 34.93], [38, 33.8], [39.6, 33.4], [41.4, 33.2], [43, 32.4], [43.79, 32.88], [43.52, 33.11], [42.48, 33.43], [41.79, 34.2], [41.17, 34.01], [40.62, 34.28], [40.62, 34.35], [40.91, 34.43], [41.08, 34.68], [41.3, 34.79], [42.06, 34.79], [42.52, 34.55], [42.45, 34.92], [41.98, 34.91], [41.14, 35.16], [41.31, 35.66], [41.19, 36.08], [41.24, 36.39], [41.38, 36.56], [41.78, 36.64], [41.99, 36.81], [41.4, 37.2], [39.6, 37.2], [38.61, 36.83], [38.72, 36.63], [38.67, 36.39], [38.12, 36.13], [38.23, 35.97], [38.07, 35.65], [38.35, 35.38], [38.27, 35.05], [37.99, 34.85], [37.73, 35.07], [37.38, 34.92]]
     - from: "c. -900"
-      shape: [[45.2, 33.4], [46.2, 33.2], [47.0, 32.6], [47.8, 31.8], [48.0, 31.0], [47.4, 30.8], [46.8, 31.4], [46.4, 31.8], [46.0, 32.2], [45.2, 32.6]]
+      shape: [[45.2, 33.4], [46.2, 33.2], [47.0, 32.6], [47.5, 32.1], [47.78, 31.8], [47.62, 31.4], [47.62, 31.0], [47.9, 30.95], [47.4, 30.8], [46.8, 31.4], [46.4, 31.8], [46.0, 32.2], [45.2, 32.6]]
   until: "-710"
   moves:
     - {from: "c. -1150", until: "c. -1050", path: [[39.8, 35.0], [40.4, 35.6], [40.9, 36.2], [41.6, 36.7]]}

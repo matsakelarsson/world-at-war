@@ -530,9 +530,8 @@ in one go.
   land the polity held, which is wrong until the atoms are split; and a
   draft or the 1240 border event that draws a conquest before it happened.
   The peoples file headers, or CONTENT_GUIDE.md for the Americas, name most
-  of them; the Uxians, Cossaeans, Massagetae, Dahae, Sakas, Scythians,
-  Isaurians, Arameans, Chaldeans, C-Group and Nandi are still to be named
-  there. On the way, land between the Elbe and the Tatra with neither an
+  of them; the Nandi are still to be named there. On the way, land between
+  the Elbe and the Tatra with neither an
   owner nor a mark gets one from a sourced date (the Wilzi and then the
   Hevelli on the Havel, the Slavs of Nitra about 827–833), Farther
   Pomerania is in Wartislaw I's duchy from 1121, East Frisia, Vienna and the
