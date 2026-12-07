@@ -425,15 +425,15 @@ in one go.
   and the Umayyad conquest of Sindh as stories; a curated range "South Asia
   before 800" over the atoms of the range from 800, with 167 border events
   in three regional files, the first owners the kingdoms of about 600 BCE;
-  43 polities, all holding land, and 1 war actor; 5 peoples (the Indus
+  44 polities, all holding land, and 1 war actor; 5 peoples (the Indus
   civilisation, the Vedic tribes, the Abhiras, the forest peoples of central
   India and the Vedda), and the Andamanese carried back to 3000 BCE.
   events/world.yaml is empty again. Eleven drafted polities are merged into
   curated ones (the Satavahanas, Vishnukundinas, Sinhala kingdom, Kashmir,
   Panchala, Harsha's empire, Gauda, Kalinga, the Western Satraps, the
-  Maitrakas and Sindh); the Cholas, Cheras and Somavamshis get earlier names
-  before 800. Kerala, the Maldives, Manipur, Saurashtra and upper Punjab
-  now have no owner until a record shows a ruler: the Pratiharas in
+  Maitrakas and Sindh); the Cholas and Cheras get earlier names before the
+  year 800. Kerala, the Maldives, Manipur, Saurashtra and upper Punjab now
+  have no owner until a record shows a ruler: the Pratiharas in
   Saurashtra about 810, the Chera Perumals about 844, the Maldives' queen in
   851 (Sulayman), the Shahis in Lahore about 999 and Manipur's Kiyamba in
   1467.*
@@ -530,8 +530,7 @@ in one go.
   land the polity held, which is wrong until the atoms are split; and a
   draft or the 1240 border event that draws a conquest before it happened.
   The peoples file headers, or CONTENT_GUIDE.md for the Americas, name most
-  of them; the Nandi are still to be named there. On the way, land between
-  the Elbe and the Tatra with neither an
+  of them. On the way, land between the Elbe and the Tatra with neither an
   owner nor a mark gets one from a sourced date (the Wilzi and then the
   Hevelli on the Havel, the Slavs of Nitra about 827–833), Farther
   Pomerania is in Wartislaw I's duchy from 1121, East Frisia, Vienna and the
@@ -540,6 +539,33 @@ in one go.
   seats their sources name before it. English only: 71 French and Swedish
   texts whose English changed were pruned, and show in English until they
   are translated again.*
+- [x] Fills larger than the land held. *Done 2026-12-07: the follow-ups of
+  the pass above. Where a polity's fill took in a whole atom it held only in
+  part, the atom is split or left with no owner, and the polity gets land
+  only from a sourced event; the rest lies under the people's heat mark. In
+  Sápmi, on the middle Volga, in Bashkiria and in Yakutia a polity holds
+  only the land its towns, forts, churches and courts, or a treaty, gave
+  it, since tribute or tax alone does not make land a polity's: the
+  mountains of Sápmi wait for the Treaty of Strömstad (1751) and the Kola
+  inland for 1826, the Meadow Mari for 1585, Bashkiria for 1557, and the
+  Sakha country for May 1642, with the Lena valley Russian from 1632. The
+  Khasi, Jaintia and Garo hills (1833, 1835, 1873), the Nandi hills (1906)
+  and the interiors of North Borneo and Sarawak (about 1885–1915) follow on
+  the dates their sources give. Before 800, Lower Nubia
+  has no owner until Senusret I, the Zagros of the Uxians and Cossaeans
+  none under the Achaemenids, the Karakum and Kyzylkum none until the
+  Abbasids, and the Greek cities of the Black Sea hold only their own land.
+  The Panduvamshis of Sirpur and the Somavamshis of Kosala are two polities,
+  not one renamed on 1 January 800. Lusatia has one owner on both banks of
+  the Neisse from 963 to 1815 (Poland 1002–1005 and 1007–1031). Each seat
+  in capitals.yaml has one record under one id (74 periods showed two or
+  more seats; 25 do now, each a real second seat), and Leon II moves the
+  Abkhazian capital to Kutaisi in 790. 475 pairs of a people and an atom are
+  left (from 520); the peoples file headers name those that stay on a fill
+  with no source for a split, such as the Dahae, the Isaurians of Rough
+  Cilicia and the Sámi of the southern mountains. English only: 38 French
+  and Swedish texts whose English changed were pruned, and show in English
+  until they are translated again.*
 
 ## Later
 
