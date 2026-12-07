@@ -1,15 +1,54 @@
 # Peoples without a state in Southeast Asia, drawn as heat marks
 # (CONTENT_GUIDE.md, "What counts as a border"). Their land is `none` in
-# events/southeast-asia.yaml until a state took it.
+# events/southeast-asia.yaml until a polity took it. A mark gives way to land
+# a polity holds, with three exceptions where a charter or cession drew a
+# line over land the people still held: the North Borneo charter over the
+# Kadazan-Dusun (until 1900) and the Murut (until 1915), the Sarawak cessions
+# of the Rajang (1861) and the Baram (1882) over the Kayan, and the Siamese
+# cession of 1893 over the Central Highlands (until 1898 and 1904). North of
+# the line of 1895 the Kachin mark runs on until the map gives the hills to
+# Burma in 1937.
 
 - id: papuan-peoples
   name: Papuan peoples
-  note: The Papuan peoples of New Guinea east of 141° E, among them the Enga and the peoples of the Sepik and the highlands, lived in villages and clans with no ruler over them, and many had no contact with outsiders until the 1930s. The colonial stations on the coasts date from 1884. The western half has its own mark (Papuans).
+  note: "The Papuan peoples of New Guinea east of 141° E, among them the Enga and the peoples of the Sepik and the highlands, lived in villages and clans with no ruler over them, and many had no contact with outsiders until the 1930s. The mark gives way to the colonial stations as they spread: on the coasts from 1884, in the eastern and western highlands from 1933, and in the Southern Highlands and Enga from 1950; the rest of the interior is drawn as theirs until independence (1975). The western half has its own mark (Papuans)."
   sources:
     - {title: "Stewart Firth, New Guinea under the Germans (1983)"}
   ranges:
     - from: "800"
       shape: [[141.0, -2.6], [143.5, -3.4], [145.5, -4.5], [146.5, -5.8], [148.0, -6.5], [148.3, -8.0], [149.5, -9.0], [150.5, -10.3], [149.0, -10.4], [147.0, -9.3], [145.0, -7.8], [143.5, -8.5], [142.5, -9.2], [141.0, -9.1]]
+    - from: "1884-11-06" # without Port Moresby and the Central coast
+      shape: [[141.0, -9.1], [142.5, -9.2], [143.3, -8.64], [142.9, -8.41], [142.98, -8.34], [143.59, -8.24], [143.55, -8.03], [143.94, -7.99], [143.84, -7.72], [144.21, -7.8], [144.43, -7.61], [144.7, -7.62], [144.88, -7.78], [146.0, -8.05], [146.39, -8.58], [146.39, -8.49], [146.53, -8.42], [146.73, -8.49], [146.87, -8.91], [147.18, -8.82], [147.63, -8.99], [147.83, -9.27], [147.76, -9.72], [148.62, -10.19], [149.46, -10.35], [150.5, -10.3], [150.2, -10.09], [149.94, -10.06], [149.73, -9.85], [150.05, -9.72], [149.99, -9.64], [149.23, -9.49], [149.18, -9.37], [149.31, -9.12], [149.24, -9.0], [148.62, -9.08], [148.44, -8.67], [148.24, -8.57], [148.11, -8.06], [147.73, -7.93], [147.58, -7.7], [147.16, -7.39], [146.96, -6.95], [146.98, -6.74], [147.85, -6.69], [147.86, -6.43], [146.5, -5.8], [146.34, -5.59], [145.76, -5.48], [145.78, -4.86], [145.39, -4.44], [145.05, -4.34], [144.94, -4.19], [144.26, -3.82], [143.98, -3.77], [143.54, -3.45], [142.74, -3.27], [141.0, -2.6]]
+    - from: "1885-11" # and the German stations of Finschhafen and Madang
+      shape: [[141.0, -9.1], [142.5, -9.2], [143.3, -8.64], [142.9, -8.41], [142.98, -8.34], [143.59, -8.24], [143.55, -8.03], [143.94, -7.99], [143.84, -7.72], [144.21, -7.8], [144.43, -7.61], [144.7, -7.62], [144.88, -7.78], [146.0, -8.05], [146.34, -8.52], [146.53, -8.37], [146.76, -8.45], [146.9, -8.84], [147.18, -8.77], [147.67, -8.96], [147.88, -9.27], [147.8, -9.74], [148.62, -10.19], [149.46, -10.35], [150.5, -10.3], [149.73, -9.85], [150.05, -9.72], [149.99, -9.64], [149.23, -9.49], [149.24, -9.0], [148.62, -9.08], [148.44, -8.67], [148.24, -8.57], [148.11, -8.06], [147.56, -8.05], [147.37, -7.9], [147.09, -7.13], [146.88, -7.64], [146.7, -7.74], [146.46, -7.59], [146.34, -7.17], [146.72, -7.01], [146.6, -6.73], [146.68, -6.41], [147.18, -6.37], [147.52, -6.75], [147.53, -6.28], [146.5, -5.8], [146.34, -5.59], [145.52, -5.68], [145.27, -5.09], [145.72, -4.78], [145.39, -4.44], [144.93, -4.6], [144.7, -4.44], [144.69, -4.06], [143.54, -3.45], [141.0, -2.6]]
+    - from: "1888-09-04" # and Milne Bay
+      shape: [[141.0, -9.1], [142.5, -9.2], [143.3, -8.64], [142.9, -8.41], [142.98, -8.34], [143.59, -8.24], [143.55, -8.03], [143.94, -7.99], [143.84, -7.72], [144.21, -7.8], [144.43, -7.61], [144.7, -7.62], [144.88, -7.78], [146.0, -8.05], [146.33, -8.51], [146.53, -8.36], [146.76, -8.45], [146.9, -8.83], [147.18, -8.76], [147.67, -8.95], [147.88, -9.27], [147.81, -9.74], [148.62, -10.19], [149.64, -10.34], [149.6, -10.12], [148.9, -9.79], [148.95, -9.65], [149.39, -9.56], [149.18, -9.37], [149.24, -9.0], [148.62, -9.08], [148.44, -8.67], [148.24, -8.57], [148.11, -8.06], [147.56, -8.06], [147.36, -7.9], [147.1, -7.13], [146.89, -7.64], [146.7, -7.74], [146.46, -7.59], [146.33, -7.17], [146.71, -7.01], [146.59, -6.73], [146.68, -6.41], [147.18, -6.36], [147.51, -6.75], [147.53, -6.28], [146.5, -5.8], [146.34, -5.59], [145.51, -5.69], [145.27, -5.09], [145.71, -4.78], [145.39, -4.44], [144.93, -4.6], [144.7, -4.44], [144.69, -4.05], [143.54, -3.45], [141.0, -2.6]]
+    - from: "1895" # and the stations of the Northern and Western coasts
+      shape:
+        - [[141.0, -9.1], [142.5, -9.2], [142.69, -9.06], [142.75, -8.8], [143.12, -8.59], [142.9, -8.41], [142.98, -8.34], [143.59, -8.24], [143.55, -8.03], [143.94, -7.99], [143.84, -7.72], [144.21, -7.8], [144.43, -7.61], [146.0, -8.05], [146.34, -8.52], [146.53, -8.37], [146.76, -8.45], [146.9, -8.84], [147.18, -8.77], [147.47, -8.88], [147.57, -8.56], [147.91, -8.64], [147.98, -8.41], [148.2, -8.28], [148.11, -8.06], [147.56, -8.05], [147.37, -7.9], [147.33, -7.53], [147.09, -7.13], [146.88, -7.64], [146.7, -7.74], [146.46, -7.59], [146.34, -7.17], [146.72, -7.01], [146.6, -6.73], [146.68, -6.41], [147.18, -6.37], [147.39, -6.49], [147.4, -6.75], [147.52, -6.75], [147.53, -6.28], [146.5, -5.8], [146.34, -5.59], [145.52, -5.68], [145.27, -5.09], [145.72, -4.78], [145.39, -4.44], [145.29, -4.39], [145.16, -4.58], [144.93, -4.6], [144.7, -4.44], [144.69, -4.06], [143.54, -3.45], [142.74, -3.27], [141.0, -2.6]]
+        - [[147.8, -9.74], [148.62, -10.19], [148.98, -10.28], [149.07, -10.23], [149.46, -10.35], [149.64, -10.34], [149.61, -10.12], [149.29, -9.96], [149.23, -9.88], [148.96, -9.84], [148.91, -9.79], [148.96, -9.66], [149.39, -9.56], [149.23, -9.49], [149.18, -9.37], [149.31, -9.12], [149.24, -9.0], [148.76, -9.1], [148.62, -9.08], [148.57, -9.02], [148.29, -9.12], [148.16, -9.05], [148.06, -8.9], [147.97, -9.11], [147.84, -9.14], [147.88, -9.27]]
+    - from: "1905" # and Aitape
+      shape:
+        - [[141.0, -9.1], [142.5, -9.2], [142.75, -8.79], [143.12, -8.59], [142.9, -8.41], [142.98, -8.34], [143.59, -8.24], [143.55, -8.03], [143.94, -7.99], [143.84, -7.72], [144.21, -7.8], [144.43, -7.61], [146.0, -8.05], [146.33, -8.51], [146.53, -8.36], [146.77, -8.45], [146.91, -8.83], [147.46, -8.87], [147.57, -8.56], [147.91, -8.63], [148.19, -8.27], [148.11, -8.06], [147.56, -8.06], [147.36, -7.91], [147.1, -7.14], [146.89, -7.65], [146.7, -7.75], [146.45, -7.6], [146.33, -7.17], [146.71, -7.0], [146.59, -6.73], [146.67, -6.41], [147.18, -6.36], [147.51, -6.75], [147.52, -6.28], [146.5, -5.8], [146.34, -5.59], [145.51, -5.69], [145.27, -5.09], [145.71, -4.78], [145.39, -4.44], [145.29, -4.39], [145.13, -4.6], [144.79, -4.54], [144.62, -4.27], [144.69, -4.05], [143.54, -3.45], [142.79, -3.28], [142.56, -3.56], [142.08, -3.57], [141.93, -3.35], [141.93, -2.94], [141.59, -2.8], [141.3, -3.06], [141.12, -2.97], [141.0, -2.6]]
+        - [[147.81, -9.75], [148.62, -10.19], [148.98, -10.28], [149.07, -10.23], [149.46, -10.35], [149.63, -10.34], [149.6, -10.13], [149.29, -9.96], [149.23, -9.88], [148.96, -9.85], [148.9, -9.79], [148.95, -9.65], [149.38, -9.56], [149.23, -9.49], [149.18, -9.37], [149.31, -9.12], [149.24, -9.0], [148.76, -9.1], [148.62, -9.08], [148.58, -9.03], [148.29, -9.13], [148.16, -9.06], [148.07, -8.93], [147.97, -9.12], [147.85, -9.14], [147.89, -9.27]]
+    - from: "1906-09-01" # and the Gulf coast
+      shape:
+        - [[141.0, -9.1], [142.5, -9.2], [142.73, -8.77], [143.12, -8.55], [142.9, -8.41], [142.98, -8.34], [143.59, -8.24], [143.55, -8.03], [143.94, -7.99], [143.82, -7.51], [144.25, -7.0], [144.88, -7.78], [145.32, -7.86], [145.66, -7.47], [146.1, -7.63], [146.27, -7.85], [146.11, -8.18], [146.28, -8.43], [146.79, -8.43], [146.92, -8.79], [147.42, -8.83], [147.55, -8.54], [147.88, -8.58], [148.19, -8.25], [148.11, -8.06], [147.56, -8.09], [147.34, -7.92], [147.11, -7.16], [146.91, -7.67], [146.7, -7.77], [146.43, -7.61], [146.31, -7.17], [146.68, -6.98], [146.66, -6.39], [147.18, -6.33], [147.42, -6.52], [147.5, -6.27], [146.34, -5.59], [145.49, -5.71], [145.24, -5.09], [145.68, -4.76], [145.39, -4.44], [145.13, -4.63], [144.77, -4.56], [144.59, -4.27], [144.66, -4.04], [143.54, -3.45], [142.82, -3.29], [142.7, -3.53], [142.13, -3.61], [141.9, -3.35], [141.91, -2.93], [141.61, -2.81], [141.3, -3.08], [141.0, -2.81]]
+        - [[147.83, -9.76], [148.62, -10.19], [148.98, -10.28], [149.07, -10.23], [149.46, -10.35], [149.61, -10.34], [149.57, -10.14], [149.27, -9.98], [149.21, -9.91], [148.96, -9.87], [148.97, -9.84], [148.9, -9.85], [148.92, -9.78], [148.87, -9.79], [148.93, -9.63], [149.35, -9.54], [149.23, -9.49], [149.18, -9.37], [149.31, -9.12], [149.24, -9.0], [148.76, -9.1], [148.59, -9.05], [148.29, -9.15], [148.14, -9.08], [148.08, -8.99], [147.99, -9.14], [147.88, -9.17], [147.91, -9.27]]
+    - from: "1913" # and the Sepik coast
+      shape:
+        - [[141.0, -9.1], [142.5, -9.2], [142.72, -8.77], [143.12, -8.55], [142.98, -8.34], [143.94, -7.99], [143.81, -7.51], [144.25, -7.0], [144.88, -7.78], [145.31, -7.86], [145.66, -7.47], [146.1, -7.63], [146.28, -8.43], [146.79, -8.42], [146.93, -8.79], [147.42, -8.82], [147.54, -8.53], [147.87, -8.58], [148.19, -8.25], [148.11, -8.06], [147.56, -8.09], [147.34, -7.93], [147.11, -7.16], [146.91, -7.67], [146.7, -7.78], [146.43, -7.62], [146.3, -7.17], [146.67, -6.97], [146.65, -6.38], [147.41, -6.46], [147.49, -6.26], [146.34, -5.59], [145.49, -5.71], [145.24, -5.09], [145.68, -4.76], [145.39, -4.44], [145.13, -4.63], [144.77, -4.57], [144.66, -4.04], [144.43, -3.91], [144.4, -4.4], [144.07, -4.47], [143.68, -4.22], [143.72, -3.97], [143.27, -3.91], [143.19, -3.37], [142.82, -3.29], [142.7, -3.53], [142.13, -3.62], [141.9, -3.35], [141.91, -2.93], [141.62, -2.81], [141.3, -3.09], [141.0, -2.82]]
+        - [[147.84, -9.76], [148.62, -10.19], [148.98, -10.28], [149.07, -10.23], [149.46, -10.35], [149.61, -10.34], [149.57, -10.14], [149.27, -9.99], [149.21, -9.91], [148.96, -9.88], [148.97, -9.84], [148.89, -9.85], [148.92, -9.78], [148.87, -9.79], [148.93, -9.63], [149.34, -9.54], [149.23, -9.49], [149.18, -9.37], [149.31, -9.12], [149.24, -9.0], [148.76, -9.1], [148.59, -9.05], [148.29, -9.16], [148.13, -9.08], [148.08, -8.99], [147.99, -9.14], [147.89, -9.17], [147.92, -9.27]]
+    - from: "1933" # and the eastern and western highlands
+      shape:
+        - [[141.0, -9.1], [142.5, -9.2], [142.72, -8.77], [143.12, -8.55], [142.98, -8.34], [143.94, -7.99], [143.81, -7.51], [144.25, -7.0], [144.88, -7.78], [145.31, -7.86], [145.66, -7.47], [146.1, -7.63], [146.28, -8.43], [146.79, -8.42], [146.93, -8.79], [147.42, -8.82], [147.54, -8.53], [147.87, -8.58], [148.19, -8.25], [148.11, -8.06], [147.56, -8.09], [147.34, -7.93], [147.11, -7.16], [146.91, -7.67], [146.7, -7.78], [146.43, -7.62], [146.3, -7.17], [146.67, -6.97], [146.65, -6.38], [147.41, -6.46], [147.49, -6.26], [146.34, -5.59], [145.49, -5.71], [145.24, -5.09], [145.68, -4.76], [145.39, -4.44], [145.13, -4.63], [144.77, -4.57], [144.66, -4.04], [144.43, -3.91], [144.4, -4.4], [144.07, -4.47], [143.68, -4.22], [143.72, -3.97], [143.27, -3.91], [143.19, -3.37], [142.82, -3.29], [142.7, -3.53], [142.13, -3.62], [141.9, -3.35], [141.91, -2.93], [141.62, -2.81], [141.3, -3.09], [141.0, -2.82]]
+        - [[143.68, -5.87], [143.73, -5.84], [143.71, -5.8], [144.0, -5.66], [143.99, -5.35], [144.15, -5.27], [144.18, -5.2], [144.36, -5.16], [144.57, -5.24], [144.89, -5.47], [145.19, -5.78], [145.35, -5.77], [145.47, -5.85], [145.56, -5.83], [145.88, -5.9], [146.18, -6.14], [146.22, -6.25], [146.08, -6.77], [146.11, -6.88], [145.91, -7.3], [145.78, -7.3], [145.25, -6.95], [144.93, -6.83], [144.65, -6.8], [144.39, -6.64], [144.37, -6.46], [144.41, -6.39], [143.99, -6.11], [143.74, -6.0], [143.71, -5.93]]
+        - [[147.84, -9.76], [148.62, -10.19], [148.98, -10.28], [149.07, -10.23], [149.46, -10.35], [149.61, -10.34], [149.57, -10.14], [149.27, -9.99], [149.21, -9.91], [148.96, -9.88], [148.97, -9.84], [148.89, -9.85], [148.92, -9.78], [148.87, -9.79], [148.93, -9.63], [149.34, -9.54], [149.23, -9.49], [149.18, -9.37], [149.31, -9.12], [149.24, -9.0], [148.76, -9.1], [148.59, -9.05], [148.29, -9.16], [148.13, -9.08], [148.08, -8.99], [147.99, -9.14], [147.89, -9.17], [147.92, -9.27]]
+    - from: "1950" # and the Southern Highlands and Enga
+      shape:
+        - [[141.0, -9.1], [142.5, -9.2], [142.72, -8.77], [143.12, -8.55], [142.98, -8.34], [143.94, -7.99], [143.81, -7.51], [144.25, -7.0], [144.88, -7.78], [145.31, -7.86], [145.66, -7.47], [146.1, -7.63], [146.28, -8.43], [146.79, -8.42], [146.93, -8.79], [147.42, -8.82], [147.54, -8.53], [147.87, -8.58], [148.19, -8.25], [148.11, -8.06], [147.56, -8.09], [147.34, -7.93], [147.11, -7.16], [146.91, -7.67], [146.7, -7.78], [146.43, -7.62], [146.3, -7.17], [146.67, -6.97], [146.65, -6.38], [147.41, -6.46], [147.49, -6.26], [146.34, -5.59], [145.49, -5.71], [145.24, -5.09], [145.68, -4.76], [145.39, -4.44], [145.13, -4.63], [144.77, -4.57], [144.66, -4.04], [144.43, -3.91], [144.4, -4.4], [144.07, -4.47], [143.68, -4.22], [143.72, -3.97], [143.27, -3.91], [143.19, -3.37], [142.82, -3.29], [142.7, -3.53], [142.13, -3.62], [141.9, -3.35], [141.91, -2.93], [141.62, -2.81], [141.3, -3.09], [141.0, -2.82]]
+        - [[142.11, -5.53], [142.15, -5.34], [142.22, -5.29], [142.27, -5.16], [142.23, -4.97], [142.32, -4.88], [142.71, -4.9], [143.06, -4.98], [143.97, -4.89], [144.29, -5.17], [144.57, -5.24], [144.89, -5.47], [145.19, -5.78], [145.35, -5.77], [145.47, -5.85], [145.82, -5.87], [146.18, -6.14], [146.22, -6.25], [146.08, -6.77], [146.11, -6.88], [145.91, -7.3], [145.87, -7.27], [145.85, -7.33], [145.25, -6.95], [144.93, -6.83], [143.68, -6.93], [142.68, -6.9], [142.62, -6.87], [142.57, -6.71], [142.56, -6.02], [142.14, -5.56]]
+        - [[147.84, -9.76], [148.62, -10.19], [148.98, -10.28], [149.07, -10.23], [149.46, -10.35], [149.61, -10.34], [149.57, -10.14], [149.27, -9.99], [149.21, -9.91], [148.96, -9.88], [148.97, -9.84], [148.89, -9.85], [148.92, -9.78], [148.87, -9.79], [148.93, -9.63], [149.34, -9.54], [149.23, -9.49], [149.18, -9.37], [149.31, -9.12], [149.24, -9.0], [148.76, -9.1], [148.59, -9.05], [148.29, -9.16], [148.13, -9.08], [148.08, -8.99], [147.99, -9.14], [147.89, -9.17], [147.92, -9.27]]
   until: "1975-09-16"
   countries: [pg]
   color: "#fdcbb5"
@@ -100,9 +139,40 @@
   countries: [id]
   color: "#c5e2b7"
 
+- id: kayan
+  name: Kayan
+  note: "The Kayan lived in longhouse villages on the middle reaches of the rivers of central Borneo, under their aristocratic chiefs: on the Rajang above the Pelagus rapids and on the Balui, on the middle Baram, and on the Kayan river, where their traditions place their first home, the Apo Kayan. An account of Borneo Proper in the Singapore Chronicle is the first to name them: the Rajang and the Balui lead to Sibatu, the capital of the Kayan, the most powerful people of the island. J. H. Moor's reprint (1837) dates it December 1821, but the paper first appeared in 1824, so the mark starts in December 1824, the first December the paper existed. James Brooke, from 1839, calls the Rajang the chief river of the Kayans and places them from the middle Baram across the island towards the east coast. From 1863, when Charles Brooke first names the Kenyah, the Apo Kayan is drawn as theirs. Brunei ruled only the coasts. Sarawak took the Rajang country by cession in 1861 and the Baram in 1882, and the map shows them as Sarawak's from then, but the Kayan kept their land for some years more. Charles Brooke's expedition of 1863 and the peace made at Kanowit that October ended their raids down the Rajang, but the Kayan of the Rajang acknowledged the Rajah's authority only about 1885. On the Baram a fort was built at Marudi in 1883, and by about 1891 nearly all the Kayan there paid the Rajah's tax. Dutch posts reached the Kayan river about 1906."
+  sources:
+    - {title: "J. H. Moor, Notices of the Indian Archipelago and Adjacent Countries (1837): Borneo Proper, from the Singapore Chronicle", url: "https://archive.org/details/india.history.resource.37061"}
+    - {title: "Singapore Chronicle (Wikipedia)", url: "https://en.wikipedia.org/wiki/Singapore_Chronicle"}
+    - {title: "Henry Keppel, The Expedition to Borneo of H.M.S. Dido (1846), with James Brooke's journals", url: "https://archive.org/download/expeditiontoborn00kepp_0/expeditiontoborn00kepp_0_djvu.txt"}
+    - {title: "Charles Brooke, Ten Years in Sarawak, vol. 2 (1866)", url: "https://archive.org/download/tenyearsinsarawa02broo/tenyearsinsarawa02broo_djvu.txt"}
+    - {title: "Charles Hose and William McDougall, The Pagan Tribes of Borneo (1912)", url: "https://www.gutenberg.org/ebooks/3307"}
+    - {title: "Kayan people (Borneo) (Wikipedia)", url: "https://en.wikipedia.org/wiki/Kayan_people_(Borneo)"}
+  ranges:
+    - from: "1824-12"
+      shape:
+        - [[113.0, 2.32], [113.3, 2.45], [113.6, 2.8], [113.85, 2.95], [114.15, 2.95], [114.45, 2.75], [114.75, 2.45], [114.78, 2.25], [114.75, 2.14], [114.85, 2.02], [114.83, 1.9], [114.55, 2.0], [114.3, 2.25], [114.05, 2.5], [113.8, 2.5], [113.55, 2.35], [113.3, 2.1], [113.05, 2.05]]
+        - [[114.25, 4.05], [114.6, 4.0], [114.65, 3.75], [114.75, 3.55], [114.95, 3.45], [115.05, 3.25], [114.9, 3.1], [114.7, 3.2], [114.5, 3.3], [114.3, 3.45], [114.25, 3.7], [114.2, 3.9]]
+        - [[114.54, 1.5], [114.8, 1.3], [115.3, 1.2], [115.8, 1.5], [116.02, 1.98], [116.2, 2.05], [116.4, 2.3], [116.6, 2.52], [116.85, 2.55], [116.88, 2.8], [116.65, 2.95], [116.4, 2.8], [116.2, 2.65], [116.0, 2.7], [115.8, 2.55], [115.4, 2.8], [115.06, 2.8], [115.06, 2.61], [115.16, 2.59], [115.13, 2.48], [114.95, 2.36], [114.92, 2.3], [114.78, 2.25], [114.75, 2.14], [114.85, 2.02], [114.83, 1.9], [114.67, 1.82], [114.67, 1.69]]
+    - from: "1863-06-16" # the Apo Kayan to the Kenyah
+      shape:
+        - [[113.0, 2.32], [113.3, 2.45], [113.6, 2.8], [113.85, 2.95], [114.15, 2.95], [114.45, 2.75], [114.75, 2.45], [114.78, 2.25], [114.75, 2.14], [114.85, 2.02], [114.83, 1.9], [114.55, 2.0], [114.3, 2.25], [114.05, 2.5], [113.8, 2.5], [113.55, 2.35], [113.3, 2.1], [113.05, 2.05]]
+        - [[114.25, 4.05], [114.6, 4.0], [114.65, 3.75], [114.75, 3.55], [114.95, 3.45], [115.05, 3.25], [114.9, 3.1], [114.7, 3.2], [114.5, 3.3], [114.3, 3.45], [114.25, 3.7], [114.2, 3.9]]
+        - [[115.8, 2.55], [115.95, 2.25], [116.02, 1.98], [116.2, 2.05], [116.4, 2.3], [116.6, 2.52], [116.85, 2.55], [116.88, 2.8], [116.65, 2.95], [116.4, 2.8], [116.2, 2.65], [116.0, 2.7]]
+    - from: "c. 1885" # the Kayan of the Rajang acknowledge the Rajah
+      shape:
+        - [[114.25, 4.05], [114.6, 4.0], [114.65, 3.75], [114.75, 3.55], [114.95, 3.45], [115.05, 3.25], [114.9, 3.1], [114.7, 3.2], [114.5, 3.3], [114.3, 3.45], [114.25, 3.7], [114.2, 3.9]]
+        - [[115.8, 2.55], [115.95, 2.25], [116.02, 1.98], [116.2, 2.05], [116.4, 2.3], [116.6, 2.52], [116.85, 2.55], [116.88, 2.8], [116.65, 2.95], [116.4, 2.8], [116.2, 2.65], [116.0, 2.7]]
+    - from: "c. 1891" # and those of the Baram
+      shape: [[115.8, 2.55], [115.95, 2.25], [116.02, 1.98], [116.2, 2.05], [116.4, 2.3], [116.6, 2.52], [116.85, 2.55], [116.88, 2.8], [116.65, 2.95], [116.4, 2.8], [116.2, 2.65], [116.0, 2.7]]
+  until: "1906"
+  countries: [my, id]
+  color: "#e8d6a7"
+
 - id: kadazan-dusun
   name: Kadazan-Dusun
-  note: "The Kadazan-Dusun farmed the valleys and plains of North Borneo around Kinabalu, in villages under their headmen, while Brunei and Sulu held the coasts. Alexander Dalrymple, writing in April 1763, is the first to name them, as the Idaan, the gentiles who were the most numerous people of the north of Borneo; the name Dusun appears in the 1820s and Kadazan with the Catholic missions of the 1880s. The British North Borneo Company extended its rule inland after 1881, and its capture of Mat Salleh's fort at Tambunan, in the Dusun heartland, on 31 January 1900 brought the interior under its rule."
+  note: "The Kadazan-Dusun farmed the valleys and plains of North Borneo around Kinabalu, in villages under their headmen, while Brunei and Sulu held the coasts. Alexander Dalrymple, writing in April 1763, is the first to name them, as the Idaan, the gentiles who were the most numerous people of the north of Borneo; the name Dusun appears in the 1820s and Kadazan with the Catholic missions of the 1880s. The British North Borneo Company's charter covered their land from 1881, but the company extended its rule inland only slowly, and its capture of Mat Salleh's fort at Tambunan, in the Dusun heartland, on 31 January 1900 brought the interior under its rule."
   sources:
     - {title: "Alexander Dalrymple, Essay towards an Account of Sooloo (1763), in Oriental Repertory, vol. 1 (1793)", url: "https://archive.org/download/orientalrepertor01dalr/orientalrepertor01dalr_djvu.txt"}
     - {title: "Kadazan-Dusun (Wikipedia)", url: "https://en.wikipedia.org/wiki/Kadazan-Dusun"}
@@ -117,17 +187,18 @@
 
 - id: murut
   name: Murut
-  note: "The Murut lived in the hills of the south-west of North Borneo and the hinterland of Brunei, in longhouse villages under their headmen. Thomas Forrest is the first to name them, in the journal of his Voyage (1779): at Dory in New Guinea in January 1775 he likens its bachelors' houses to those of the Idaan or Moroots on Borneo, and at Brunei in 1776 he tells of the Maroots, the inland people whom the Bruneians kept from trading with the Chinese; J. Hunt (1812) calls the people of the interior of Borneo Proper Moruts. The British North Borneo Company put down the Murut rising at Rundum in 1915."
+  note: "The Murut lived in the hills of the south-west of North Borneo and the hinterland of Brunei, in longhouse villages under their headmen. Thomas Forrest is the first to name them, in the journal of his Voyage (1779): at Dory in New Guinea in January 1775 he likens its bachelors' houses to those of the Idaan or Moroots on Borneo, and at Brunei in 1776 he tells of the Maroots, the inland people whom the Bruneians kept from trading with the Chinese; J. Hunt (1812) calls the people of the interior of Borneo Proper Moruts. The British North Borneo Company's charter covered their hills from 1881, but Rundum and Pensiangan were the last districts it brought under its rule: it put down the Murut rising at Rundum in 1915, which came to an end with the first real surrenders in September."
   sources:
     - {title: "Henry Keppel, The Expedition to Borneo of H.M.S. Dido (1846), with J. Hunt's Sketch of Borneo (1812)", url: "https://archive.org/download/expeditiontoborn00kepp_0/expeditiontoborn00kepp_0_djvu.txt"}
     - {title: "Thomas Forrest, A Voyage to New Guinea and the Moluccas (1779)", url: "https://archive.org/download/voyagetonewguine00forr/voyagetonewguine00forr_djvu.txt"}
+    - {title: "Rundum Rebellion (Wikipedia)", url: "https://en.wikipedia.org/wiki/Rundum_Rebellion"}
     - {title: "Ian Black, A Gambling Style of Government: The Establishment of the Chartered Company's Rule in Sabah, 1878–1915 (1983)"}
   ranges:
     - from: "1775-01"
       shape: [[115.78, 4.4], [115.84, 4.9], [115.97, 5.15], [116.3, 5.1], [116.75, 5.05], [117.1, 4.85], [117.2, 4.5], [116.8, 4.35], [116.3, 4.3], [115.9, 4.3]]
     - from: "1906" # without the Kalimantan side, Dutch from about 1906
       shape: [[115.78, 4.4], [115.86, 4.33], [115.88, 4.35], [115.97, 4.3], [116.05, 4.3], [116.12, 4.38], [116.31, 4.38], [116.38, 4.31], [116.8, 4.35], [117.2, 4.5], [117.1, 4.85], [116.75, 5.05], [115.97, 5.15], [115.84, 4.9]]
-  until: "1915"
+  until: "1915-09"
   countries: [my, id]
   color: "#fdc6d6"
 
@@ -191,9 +262,9 @@
         - [[122.95, 10.95], [123.3, 10.85], [123.55, 10.4], [123.35, 9.95], [123.25, 9.4], [123.0, 9.15], [122.6, 9.5], [122.45, 9.95], [122.6, 10.5], [122.8, 10.75]]
         - [[124.75, 9.8], [124.68, 10.0], [124.5, 10.15], [124.25, 10.2], [124.0, 10.15], [123.82, 10.0], [123.75, 9.8], [123.82, 9.6], [124.0, 9.45], [124.25, 9.4], [124.5, 9.45], [124.68, 9.6]]
         - [[124.3, 12.55], [124.8, 12.55], [125.3, 12.3], [125.7, 11.6], [125.6, 11.0], [125.3, 10.4], [125.1, 10.05], [124.8, 10.1], [124.6, 10.6], [124.3, 11.0], [124.35, 11.5], [124.6, 11.8]]
-    - from: "1569"
+    - from: "1569" # without Panay and Guimaras, Spanish
       shape:
-        - [[122.95, 10.95], [123.3, 10.85], [123.55, 10.4], [123.35, 9.95], [123.25, 9.4], [123.0, 9.15], [122.6, 9.5], [122.45, 9.95], [122.6, 10.5], [122.8, 10.75]]
+        - [[122.45, 9.95], [122.6, 9.5], [123.0, 9.15], [123.25, 9.4], [123.35, 9.95], [123.55, 10.4], [123.3, 10.85], [122.95, 10.95], [122.73, 10.66], [122.74, 10.64], [122.63, 10.44], [122.58, 10.43]]
         - [[124.75, 9.8], [124.68, 10.0], [124.5, 10.15], [124.25, 10.2], [124.0, 10.15], [123.82, 10.0], [123.75, 9.8], [123.82, 9.6], [124.0, 9.45], [124.25, 9.4], [124.5, 9.45], [124.68, 9.6]]
         - [[124.3, 12.55], [124.8, 12.55], [125.3, 12.3], [125.7, 11.6], [125.6, 11.0], [125.3, 10.4], [125.1, 10.05], [124.8, 10.1], [124.6, 10.6], [124.3, 11.0], [124.35, 11.5], [124.6, 11.8]]
   until: "1574"
@@ -264,15 +335,17 @@
     - {title: "Sukaphaa (Wikipedia)", url: "https://en.wikipedia.org/wiki/Sukaphaa"}
   ranges:
     - from: "800"
-      shape: [[102.2, 21.0], [102.6, 21.8], [103.0, 22.4], [103.4, 22.5], [103.8, 22.0], [104.2, 21.6], [104.7, 21.3], [104.8, 20.9], [104.3, 20.3], [103.6, 20.1], [102.9, 20.3], [102.4, 20.6]]
+      shape: [[102.2, 21.0], [102.4, 20.6], [102.9, 20.3], [103.6, 20.1], [104.3, 20.3], [104.41, 20.43], [104.36, 20.44], [104.5, 20.54], [104.8, 20.9], [104.7, 21.3], [104.55, 21.39], [104.49, 21.37], [104.36, 21.42], [104.32, 21.53], [104.13, 21.67], [103.83, 21.73], [103.65, 22.0], [103.57, 22.03], [103.64, 22.2], [103.4, 22.5], [103.0, 22.4], [102.6, 21.8]]
     - from: "c. 1100"
-      shape: [[99.6, 19.6], [99.8, 20.4], [100.4, 21.0], [101.1, 21.2], [101.5, 21.5], [101.7, 22.0], [102.4, 22.4], [103.0, 22.6], [103.4, 22.5], [103.8, 22.0], [104.2, 21.6], [104.7, 21.3], [104.6, 20.6], [104.0, 20.0], [103.2, 19.6], [102.4, 19.2], [101.6, 18.8], [100.8, 18.4], [100.2, 18.6]]
+      shape: [[99.6, 19.6], [100.02, 18.91], [100.12, 18.81], [100.2, 18.6], [100.8, 18.4], [104.0, 20.0], [104.43, 20.43], [104.36, 20.44], [104.44, 20.53], [104.54, 20.54], [104.6, 20.63], [104.7, 21.3], [104.55, 21.39], [104.49, 21.37], [104.36, 21.42], [104.32, 21.53], [104.13, 21.67], [103.83, 21.73], [103.65, 22.0], [103.57, 22.03], [103.64, 22.2], [103.4, 22.5], [103.14, 22.56], [102.99, 22.44], [102.86, 22.55], [102.4, 22.4], [101.7, 22.0], [101.66, 21.91], [101.75, 21.81], [101.73, 21.72], [101.79, 21.59], [101.74, 21.55], [101.72, 21.3], [101.82, 21.22], [101.77, 21.16], [101.72, 21.13], [101.49, 21.24], [101.27, 21.17], [101.22, 21.29], [101.1, 21.2], [100.4, 21.0], [99.8, 20.4]]
+    - from: "1180" # without the hills of Vientiane Province, Khmer under Jayavarman VII
+      shape: [[99.6, 19.6], [100.02, 18.91], [100.12, 18.81], [100.2, 18.6], [100.8, 18.4], [101.8, 18.9], [101.81, 19.05], [101.96, 19.15], [102.1, 19.38], [102.37, 19.39], [102.53, 19.26], [104.0, 20.0], [104.43, 20.43], [104.36, 20.44], [104.44, 20.53], [104.54, 20.54], [104.6, 20.63], [104.7, 21.3], [104.55, 21.39], [104.49, 21.37], [104.36, 21.42], [104.32, 21.53], [104.13, 21.67], [103.83, 21.73], [103.65, 22.0], [103.57, 22.03], [103.64, 22.2], [103.4, 22.5], [103.14, 22.56], [102.99, 22.44], [102.86, 22.55], [102.4, 22.4], [101.7, 22.0], [101.66, 21.91], [101.75, 21.81], [101.73, 21.72], [101.79, 21.59], [101.74, 21.55], [101.72, 21.3], [101.82, 21.22], [101.77, 21.16], [101.72, 21.13], [101.49, 21.24], [101.27, 21.17], [101.22, 21.29], [101.1, 21.2], [100.4, 21.0], [99.8, 20.4]]
     - from: "c. 1200"
-      shape: [[96.8, 20.6], [97.2, 21.6], [97.6, 22.4], [98.2, 23.2], [98.6, 23.3], [99.2, 22.3], [99.8, 21.9], [100.4, 21.0], [101.1, 21.2], [101.5, 21.5], [101.7, 22.0], [102.4, 22.4], [103.0, 22.6], [103.4, 22.5], [103.8, 22.0], [104.2, 21.6], [104.7, 21.3], [104.6, 20.6], [104.0, 20.0], [103.2, 19.6], [102.4, 19.2], [101.6, 18.8], [100.8, 18.4], [100.2, 18.6], [99.6, 19.6], [98.8, 19.9], [98.0, 19.8], [97.2, 20.0]]
+      shape: [[96.8, 20.6], [97.2, 20.0], [98.0, 19.8], [98.8, 19.9], [98.99, 19.83], [99.02, 20.04], [99.12, 20.12], [99.29, 20.06], [99.51, 20.15], [99.33, 19.7], [99.6, 19.6], [100.12, 18.81], [100.2, 18.6], [100.8, 18.4], [101.8, 18.9], [101.81, 19.05], [101.96, 19.15], [102.1, 19.38], [102.37, 19.39], [102.53, 19.26], [104.0, 20.0], [104.43, 20.43], [104.36, 20.44], [104.44, 20.53], [104.54, 20.54], [104.6, 20.63], [104.7, 21.3], [104.36, 21.42], [104.32, 21.53], [104.13, 21.67], [103.83, 21.73], [103.57, 22.03], [103.64, 22.2], [103.4, 22.5], [103.14, 22.56], [102.99, 22.44], [102.86, 22.55], [102.4, 22.4], [101.7, 22.0], [101.66, 21.91], [101.75, 21.81], [101.79, 21.59], [101.74, 21.55], [101.72, 21.3], [101.82, 21.22], [101.77, 21.16], [101.49, 21.24], [101.27, 21.17], [101.22, 21.29], [101.1, 21.2], [100.4, 21.0], [99.8, 21.9], [99.47, 22.12], [99.17, 22.13], [99.22, 22.29], [98.6, 23.3], [98.2, 23.2], [97.6, 22.4], [97.2, 21.6]]
     - from: "1262"
-      shape: [[96.8, 20.6], [97.2, 21.6], [97.6, 22.4], [98.2, 23.2], [98.6, 23.3], [99.2, 22.3], [99.8, 21.9], [100.4, 21.0], [101.1, 21.2], [101.5, 21.5], [101.7, 22.0], [102.4, 22.4], [103.0, 22.6], [103.4, 22.5], [103.8, 22.0], [104.2, 21.6], [104.7, 21.3], [104.6, 20.6], [104.0, 20.0], [103.2, 19.6], [102.4, 19.2], [101.6, 18.8], [100.8, 18.4], [100.2, 18.6], [100.5, 19.6], [100.5, 20.3], [99.8, 20.5], [99.0, 20.2], [98.0, 19.9], [97.2, 20.0]]
+      shape: [[96.8, 20.6], [97.2, 20.0], [98.0, 19.9], [99.8, 20.5], [100.24, 20.37], [100.31, 20.4], [100.5, 20.3], [100.54, 20.07], [100.5, 19.6], [100.2, 18.6], [100.8, 18.4], [101.8, 18.9], [101.81, 19.05], [101.96, 19.15], [102.1, 19.38], [102.37, 19.39], [102.53, 19.26], [104.0, 20.0], [104.43, 20.43], [104.36, 20.44], [104.44, 20.53], [104.54, 20.54], [104.6, 20.63], [104.7, 21.3], [104.55, 21.39], [104.36, 21.42], [104.32, 21.53], [104.13, 21.67], [103.83, 21.73], [103.65, 22.0], [103.57, 22.03], [103.64, 22.2], [103.4, 22.5], [103.14, 22.56], [102.99, 22.44], [102.86, 22.55], [102.4, 22.4], [101.7, 22.0], [101.66, 21.91], [101.75, 21.81], [101.73, 21.72], [101.79, 21.59], [101.74, 21.55], [101.72, 21.3], [101.82, 21.22], [101.77, 21.16], [101.72, 21.13], [101.49, 21.24], [101.27, 21.17], [101.22, 21.29], [101.1, 21.2], [100.4, 21.0], [99.8, 21.9], [99.47, 22.12], [99.17, 22.13], [99.22, 22.29], [98.6, 23.3], [98.2, 23.2], [97.6, 22.4], [97.2, 21.6]]
     - from: "1287"
-      shape: [[100.2, 18.4], [100.5, 19.6], [100.2, 20.3], [100.6, 21.0], [101.1, 21.2], [101.5, 21.5], [101.7, 22.0], [102.4, 22.4], [103.0, 22.6], [103.4, 22.5], [103.8, 22.0], [104.2, 21.6], [104.7, 21.3], [104.6, 20.6], [104.0, 20.0], [103.2, 19.6], [102.4, 19.2], [101.6, 18.8], [100.8, 18.2]]
+      shape: [[100.2, 18.4], [100.8, 18.2], [101.6, 18.8], [101.8, 18.9], [101.81, 19.05], [101.96, 19.15], [102.1, 19.38], [102.37, 19.39], [102.53, 19.26], [104.0, 20.0], [104.43, 20.43], [104.36, 20.44], [104.44, 20.53], [104.54, 20.54], [104.6, 20.63], [104.7, 21.3], [104.55, 21.39], [104.49, 21.37], [104.36, 21.42], [104.32, 21.53], [104.13, 21.67], [103.83, 21.73], [103.65, 22.0], [103.57, 22.03], [103.64, 22.2], [103.4, 22.5], [103.14, 22.56], [102.99, 22.44], [102.86, 22.55], [102.4, 22.4], [101.7, 22.0], [101.66, 21.91], [101.75, 21.81], [101.73, 21.72], [101.79, 21.59], [101.74, 21.55], [101.72, 21.3], [101.82, 21.22], [101.77, 21.16], [101.72, 21.13], [101.49, 21.24], [101.27, 21.17], [101.22, 21.29], [101.1, 21.2], [100.6, 21.0], [100.53, 20.88], [100.61, 20.84], [100.49, 20.81], [100.24, 20.37], [100.36, 20.37], [100.54, 20.07], [100.41, 19.8], [100.5, 19.6], [100.48, 19.53], [100.57, 19.51], [100.52, 19.36], [100.61, 19.32], [100.63, 19.12], [100.35, 18.82], [100.3, 18.81]]
   until: "1353"
   moves:
     - {from: "c. 700", until: "800", path: [[107.4, 22.6], [106.4, 22.8], [105.4, 22.8], [104.4, 22.2], [103.6, 21.6], [103.0, 21.4]]}
@@ -285,19 +358,22 @@
 
 - id: kachin
   name: Kachin
-  note: "The Kachin (Jinghpaw) and related peoples lived in the hills of northern Burma under their duwa chiefs, some ruled as small chiefdoms and some by village councils, around the Shan valleys of Mogaung and Bhamo. When they reached these hills is debated. Chinese scholars see their forebears in the Xunchuan whom Nanzhao subdued west of Yongchang in 762; most Western scholars hold that they came south of about 28° N only in the last few centuries and spread west and south from the late 1700s, while Chinese sources mention Kachin in Yunnan from the 1300s or 1400s. The mark starts at the first dated written record: the Ming chief's office of Cha-shan (27 May 1410), between the Nmai river and Lushui in the east of the hills, which some scholars take for a Jinghpaw polity; it takes in the west from 1824, when the Kachin of the Hukawng fought in the First Anglo-Burmese War, the first dated record of them there. Britain annexed Upper Burma in 1886 and brought the Kachin hills under its rule in the 1890s."
+  note: "The Kachin (Jinghpaw) and related peoples lived in the hills of northern Burma under their duwa chiefs, some ruled as small chiefdoms and some by village councils, around the Shan valleys of Mogaung and Bhamo. When they reached these hills is debated. Chinese scholars see their forebears in the Xunchuan whom Nanzhao subdued west of Yongchang in 762; most Western scholars hold that they came south of about 28° N only in the last few centuries and spread west and south from the late 1700s, while Chinese sources mention Kachin in Yunnan from the 1300s or 1400s. The mark starts at the first dated written record: the Ming chief's office of Cha-shan (27 May 1410), between the Nmai river and Lushui in the east of the hills, which some scholars take for a Jinghpaw polity; it takes in the west from 1824, when the Kachin of the Hukawng fought in the First Anglo-Burmese War, the first dated record of them there. Britain annexed Upper Burma in 1886, with the Shan valleys; after the Kachin rising of 1892–1893 the Kachin Hill Tribes Regulation of 1895 brought the hills south of the confluence of the Mali and the Nmai under British civil officers. The Kachin north of that line were left alone. A British post, Fort Hertz, was built near Putao in 1914, and the map gives the north to Burma when it was separated from India in 1937, which ends the mark."
   sources:
     - {title: "Geoff Wade, Southeast Asia in the Ming Shi-lu: Cha-shan chief's office", url: "https://epress.nus.edu.sg/msl/place/cha-shan-chiefs-office"}
     - {title: "Kachin people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Kachin_people"}
     - {title: "F. K. Lehman, Kachin, in Encyclopedia of World Cultures (Encyclopedia.com)", url: "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/kachin"}
     - {title: "Nanzhao Dehua stele (766) (Wikisource)", url: "https://zh.wikisource.org/wiki/南詔德化碑"}
+    - {title: "Putao, Myanmar (Wikipedia)", url: "https://en.wikipedia.org/wiki/Putao,_Myanmar"}
     - {title: "Edmund Leach, Political Systems of Highland Burma (1954)"}
   ranges:
     - from: "1410-05-27"
       shape: [[97.55, 26.5], [97.6, 26.0], [98.0, 25.85], [98.3, 26.1], [98.6, 26.5], [98.7, 27.0], [98.65, 27.5], [98.4, 27.65], [98.38, 27.56], [98.29, 27.54], [98.23, 27.67], [97.9, 27.5], [97.7, 27.0]]
     - from: "1824"
       shape: [[96.01, 26.39], [96.16, 26.14], [96.16, 26.03], [96.08, 25.89], [96.11, 25.82], [97.0, 26.0], [97.43, 25.78], [97.61, 25.73], [97.71, 25.61], [98.6, 26.5], [98.69, 27.51], [98.57, 27.62], [98.4, 27.68], [98.38, 27.56], [98.29, 27.54], [98.2, 27.73], [98.18, 27.9], [98.11, 27.97], [98.11, 28.02], [97.8, 28.3], [97.0, 27.6], [96.35, 27.28], [96.51, 27.29], [96.59, 27.35], [96.76, 27.34], [96.86, 27.17], [97.06, 27.09], [96.95, 26.99], [96.76, 26.99], [96.45, 26.94], [96.34, 26.96], [96.2, 26.77], [96.07, 26.69], [96.13, 26.58], [96.13, 26.47]]
-  until: "1895"
+    - from: "1914-03-24" # without the land south of the McMahon Line
+      shape: [[96.01, 26.39], [96.16, 26.14], [96.16, 26.03], [96.08, 25.89], [96.11, 25.82], [97.0, 26.0], [97.43, 25.78], [97.62, 25.73], [97.81, 25.71], [98.6, 26.5], [98.68, 27.51], [98.58, 27.61], [98.4, 27.68], [98.38, 27.56], [98.29, 27.54], [98.2, 27.73], [98.18, 27.9], [98.11, 27.97], [98.11, 28.02], [97.8, 28.3], [97.0, 27.6], [96.88, 27.54], [96.9, 27.41], [97.13, 27.13], [96.95, 26.99], [96.45, 26.94], [96.34, 26.96], [96.2, 26.77], [96.07, 26.69], [96.13, 26.58], [96.13, 26.47], [96.11, 26.45]]
+  until: "1937-04-01"
   countries: [mm]
   color: "#e8d6a7"
 
@@ -309,48 +385,51 @@
     - {title: "Chin people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Chin_people"}
   ranges:
     - from: "c. 1400"
-      shape: [[93.1, 21.0], [93.9, 20.8], [94.2, 21.6], [94.15, 22.2], [94.1, 22.8], [94.0, 23.4], [93.9, 24.0], [93.4, 23.9], [93.2, 23.0], [93.0, 22.0]]
+      shape: [[93.0, 22.0], [93.09, 21.05], [93.13, 21.04], [93.15, 20.99], [93.67, 20.86], [93.75, 20.87], [93.77, 20.83], [93.9, 20.8], [94.06, 21.24], [94.03, 21.27], [94.13, 21.59], [94.01, 21.79], [94.05, 21.96], [94.05, 22.36], [93.99, 22.92], [94.02, 23.07], [94.01, 23.35], [93.91, 23.93], [93.8, 23.94], [93.77, 23.97], [93.4, 23.9], [93.2, 23.0]]
   until: "1890"
   countries: [mm]
   color: "#e8cbf6"
 
 - id: jarai
   name: Jarai
-  note: "The Jarai lived on the plateau of Pleiku and in the valleys of the Ayun and the Ba under their village elders, and honoured two priest-kings, the King of Fire and the King of Water, whom the Vietnamese called the kings of Hỏa Xá and Thủy Xá. Lê Quý Đôn's Phủ biên tạp lục (1776) tells of their tribute to the Nguyễn lords, the earliest written record of them found. The Đại Nam thực lục, compiled by the Nguyễn court in the 1800s, dates one such tribute to 1751 and records their envoys at the court of Gia Long in 1803; later Vietnamese works trace their ties with the Lê court back to the 1400s. The name Jarai appears in the reports of French missionaries from the 1840s. France took the highlands in the Siamese cession of 1893 but governed them only from posts until the 1930s."
+  note: "The Jarai lived on the plateau of Pleiku and in the valleys of the Ayun and the Ba under their village elders, and honoured two priest-kings, the King of Fire and the King of Water, whom the Vietnamese called the kings of Hỏa Xá and Thủy Xá. Lê Quý Đôn's Phủ biên tạp lục (1776) tells of their tribute to the Nguyễn lords, the earliest written record of them found. The Đại Nam thực lục, compiled by the Nguyễn court in the 1800s, dates one such tribute to 1751 and records their envoys at the court of Gia Long in 1803; later Vietnamese works trace their ties with the Lê court back to the 1400s. The name Jarai appears in the reports of French missionaries from the 1840s. Siam ceded the highlands to France in 1893, and the map shows them as French from then, but the Jarai kept their land for a few years more: they defeated a French column in 1894, were subdued when the French came back in 1897, and from 1898 France ruled the Kon Tum and Pleiku plateaus directly from Kon Tum and collected taxes there."
   sources:
     - {title: "Nguyễn Văn Thưởng, Quan hệ của triều Nguyễn với Thủy Xá và Hỏa Xá, Khoa học xã hội Việt Nam 9 (2017)", url: "https://vjol.info.vn/khxhvn/article/download/32452/27573"}
     - {title: "Thủy Xá and Hỏa Xá (Wikipedia)", url: "https://en.wikipedia.org/wiki/Th%E1%BB%A7y_X%C3%A1_and_H%E1%BB%8Fa_X%C3%A1"}
     - {title: "Thủy Xá – Hỏa Xá (Vietnamese Wikipedia)", url: "https://vi.wikipedia.org/wiki/Th%E1%BB%A7y_X%C3%A1_%E2%80%93_H%E1%BB%8Fa_X%C3%A1"}
+    - {title: "Montagnard (Vietnam) (Wikipedia)", url: "https://en.wikipedia.org/wiki/Montagnard_(Vietnam)"}
     - {title: "Oscar Salemink, The Ethnography of Vietnam's Central Highlanders: A Historical Contextualization, 1850–1990 (2003)"}
   ranges:
     - from: "1776"
       shape: [[107.44, 13.78], [107.6, 13.54], [107.61, 13.4], [107.52, 13.15], [107.6, 13.05], [108.35, 12.95], [108.6, 13.2], [108.55, 13.65], [108.25, 13.85], [107.9, 13.95], [107.5, 13.95]]
-  until: "1935"
+  until: "1898"
   countries: [vn]
   color: "#fdcbb5"
 
 - id: ede
   name: Ede (Rhade)
-  note: "The Ede (Rhade) lived on the Đắk Lắk plateau around Buôn Ma Thuột in longhouse villages under their elders. Bishop Étienne Cuénot of Quy Nhơn described them briefly, with the Cham and the Jarai, in 1841, the earliest record of them found. France took the highlands in the Siamese cession of 1893 but governed them only from posts until the 1930s."
+  note: "The Ede (Rhade) lived on the Đắk Lắk plateau around Buôn Ma Thuột in longhouse villages under their elders. Bishop Étienne Cuénot of Quy Nhơn described them briefly, with the Cham and the Jarai, in 1841, the earliest record of them found. Siam ceded the highlands to France in 1893, and the map shows them as French from then, but the Ede kept their plateau until France made Darlac a province of Annam on 22 November 1904."
   sources:
     - {title: "Montagnard (Vietnam) (Wikipedia)", url: "https://en.wikipedia.org/wiki/Montagnard_(Vietnam)"}
+    - {title: "Đắk Lắk province (Wikipedia)", url: "https://en.wikipedia.org/wiki/%C4%90%E1%BA%AFk_L%E1%BA%AFk_province"}
     - {title: "Oscar Salemink, The Ethnography of Vietnam's Central Highlanders: A Historical Contextualization, 1850–1990 (2003)"}
   ranges:
     - from: "1841"
       shape: [[107.52, 12.37], [107.7, 12.15], [108.0, 12.05], [108.4, 12.1], [108.65, 12.35], [108.6, 12.7], [108.35, 12.85], [107.6, 12.95], [107.53, 12.77], [107.56, 12.47]]
-  until: "1935"
+  until: "1904-11-22"
   countries: [vn]
   color: "#aae1f8"
 
 - id: bahnar
   name: Bahnar
-  note: "The Bahnar lived on the plateau of Kon Tum and around An Khê in villages under their elders. French missionaries, guided by the Vietnamese deacon Dô, reached the country of the Bahnar in 1849 and founded the first Christian village of the highlands at Kon Kơxâm on the Bla in 1850. France took the highlands in the Siamese cession of 1893 but governed them only from posts until the 1930s."
+  note: "The Bahnar lived on the plateau of Kon Tum and around An Khê in villages under their elders. French missionaries, guided by the Vietnamese deacon Dô, reached the country of the Bahnar in 1849 and founded the first Christian village of the highlands at Kon Kơxâm on the Bla in 1850. Siam ceded the highlands to France in 1893, and the map shows them as French from then, but the Bahnar kept their land until 1898, when France began to rule the Kon Tum and Pleiku plateaus directly from Kon Tum and to collect taxes there."
   sources:
     - {title: "Les Missions catholiques françaises dans le pays des Moïs, À travers le monde 39 (26 September 1896)", url: "https://malraux.org/wp-content/uploads/2019/07/119jg_atraverslemonde_missionscath_26091896-1.pdf"}
+    - {title: "Montagnard (Vietnam) (Wikipedia)", url: "https://en.wikipedia.org/wiki/Montagnard_(Vietnam)"}
     - {title: "Oscar Salemink, The Ethnography of Vietnam's Central Highlanders: A Historical Contextualization, 1850–1990 (2003)"}
   ranges:
     - from: "1849"
       shape: [[107.7, 14.95], [108.1, 14.9], [108.4, 14.65], [108.6, 14.35], [108.65, 14.1], [108.3, 14.05], [108.0, 14.1], [107.7, 14.15], [107.55, 14.4], [107.6, 14.7]]
-  until: "1935"
+  until: "1898"
   countries: [vn]
   color: "#c5e2b7"

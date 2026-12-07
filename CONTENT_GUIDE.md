@@ -966,7 +966,10 @@ they ever border, keeping curated colours.
   the east and the Hukawng (1824) in the west, and for the Chin from about
   1400) and `karenni`; `arakan`
   until 1785. British Burma comes in three steps (1826, 1852, 1886) as
-  `british-india`, then `british-burma` (1937) and `myanmar` (1948).
+  `british-india`, with the Kachin hills south of the Mali–Nmai confluence
+  (`MM-11~hills`) only from the Kachin Hill Tribes Regulation of 1895; the
+  hills north of it (`MM-11!`) stay `none`, with the Kachin mark, until
+  `british-burma` (1937); then `myanmar` (1948).
   Thailand: `dvaravati`, `haripunchai`, `lavo`, `sukhothai`, `lan-na`
   (Burmese 1558–1596, 1614–1727 and 1763–1775, a Siamese vassal until 1899),
   `ayutthaya` (1351–1767), `tambralinga`, `pattani` (until 1902), then
@@ -979,9 +982,12 @@ they ever border, keeping curated colours.
   1677), `nguyen` (the Nguyễn lords from about 1600, the empire from 1802),
   `tay-son` (1773–1802) and `champa`, which loses land in 1069, 1306, 1402,
   1471, 1611, 1653 and 1832; the Mekong delta passes from Cambodia in
-  1698–1757; the Central Highlands are `none` until the French claim of 1893,
-  with heat marks until 1935 for the Jarai (from the Phủ biên tạp lục of
-  1776, as the Fire and Water Kings), the Ede (1841) and the Bahnar (1849).
+  1698–1757; the Central Highlands are `none` until Siam cedes them to
+  France in 1893, with heat marks for the Jarai (from the Phủ biên tạp lục
+  of 1776, as the Fire and Water Kings), the Ede (1841) and the Bahnar
+  (1849) that stay over the French fill until France rules them directly:
+  from Kon Tum in 1898, and in the new province of Darlac from 1904 for the
+  Ede.
   `french-indochina` is Cochinchina (1862, 1867), the Lao left bank (1893),
   Tonkin (1897) and the Highlands, and Annam as well once the Nguyễn monarchy
   ends in 1945 (the Viet Minh zones are areas). `south-vietnam` (the State of
@@ -994,9 +1000,11 @@ they ever border, keeping curated colours.
   Malacca, Penang (1786) and Singapore (1824), `straits-settlements` (1826),
   `federated-malay-states` (1895), `malayan-union` (1946), `malaysia`
   (Federation of Malaya 1948, Malaysia 1963) and `singapore`. Borneo:
-  `brunei`, Brooke `sarawak` in five steps (1841–1890), `north-borneo`
-  (1881) and Labuan. Indonesia: Sumatra (`pagaruyung`, `pasai`, `aceh`,
-  `aru`, `deli`, `siak`, `jambi`, `palembang`), Java (`medang`,
+  `brunei` (on the Rajang and the Baram only the coasts,
+  `MY-13~rajang~coast` and `MY-13~baram~coast`), Brooke `sarawak` in five
+  steps (1841–1890), `north-borneo` (1881) and Labuan. Indonesia: Sumatra
+  (`pagaruyung`, `pasai`, `aceh`, `aru`, `deli`, `siak`, `jambi`,
+  `palembang`), Java (`medang`,
   `sunda`, `kediri`, `singhasari`, `majapahit`, `demak`, `pajang`,
   `surabaya`, `mataram-sultanate`, `yogyakarta` and `surakarta` from 1755,
   `banten`, `cirebon`, `blambangan`), `bali`, `bima`, `tanjungpura`,
@@ -1015,10 +1023,15 @@ they ever border, keeping curated colours.
   Batak about 1444 (Conti), the Papuans of western New Guinea about 1512
   (over the west outside the Dutch posts until UNTEA, 1962), the Ngaju
   (Biaju) about 1617, the Kadazan-Dusun 1763 (Dalrymple's Idaan; until
-  Tambunan, 1900), the Murut 1775 (Forrest), the upper Kapuas and upper
-  Mahakam as the Dayak 1780 (without the Ot Danum's land from 1853), the
-  Toraja of central Sulawesi 1817 (Raffles), the Ot Danum 1853 and the
-  Kenyah 1863 (Charles Brooke). Other land in inner Borneo has no mark.
+  Tambunan, 1900), the Murut 1775 (Forrest; until the Rundum rising, 1915),
+  the upper Kapuas and upper Mahakam as the Dayak 1780 (without the Ot
+  Danum's land from 1853), the Toraja of central Sulawesi 1817 (Raffles),
+  the Kayan 1824 (the Singapore Chronicle; on the Rajang until about 1885,
+  on the Baram until about 1891), the Ot Danum 1853 and the Kenyah 1863
+  (Charles Brooke; the Apo Kayan is theirs from then). Other land in inner
+  Borneo has no mark. These marks stay over the North Borneo charter and
+  the Sarawak cessions, which named river limits over land the peoples
+  still held, until the company or the Rajah ruled them.
   `MY-12~west`, Brunei's west coast of North Borneo, reaches inland only to
   the crest of the Crocker Range, so Tambunan and Keningau lie in `MY-12!`.
   The VOC and the Dutch East Indies (`dutch-east-indies`)
@@ -1431,7 +1444,8 @@ they ever border, keeping curated colours.
   (`PG-…~coast`, `held-land/oceania.yaml`, `99l-oceania.geojson`), growing
   from 1884 to 1913; the central highlands follow in 1933 and 1950, and the
   rest at independence (1975). The Anglo-German line of 1885 and 141° E
-  are dashed colonial lines, and the Papuan peoples have a heat mark.
+  are dashed colonial lines, and the Papuan peoples have a heat mark that
+  gives way to the stations and highlands as the colonies take them.
   Protectorates keep their own polity (Tahiti 1842–1880, the Cook Islands,
   Wallis and Futuna, Kauaʻi under Hawaiʻi 1810–1821). Military occupations
   are war areas, except those that became the administration of the time
