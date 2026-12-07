@@ -459,13 +459,17 @@
 
 - id: nandi
   name: Nandi
-  note: The Nandi, cattle herders and farmers of the highlands west of the Rift, lived under age sets and their orkoiyot, a ritual leader, without a state. They resisted the Uganda Railway and British posts for a decade, until the British killed the orkoiyot Koitalel arap Samoei at a parley in October 1905.
+  note: "The Nandi, cattle herders and farmers of the highlands west of the Rift, lived under age sets and their orkoiyot, a ritual leader, without a state. They resisted the Uganda Railway and British posts for a decade. The map gives Kavirondo and the Rift Valley to the Uganda Protectorate from 1896, but not the Nandi hills, the escarpment above the Nyando valley and the plateau beyond, which the Nandi held until the Nandi Field Force of 1905–1906; from 1896 the mark lies on these hills only. The British officer Richard Meinertzhagen shot the orkoiyot Koitalel arap Samoei at a peace meeting on 19 October 1905; after an armistice on 17 November the Nandi were ordered into a reserve, and by 18 February 1906 the bulk of them had moved into it, where the mark ends."
   sources:
     - {title: "A. T. Matson, Nandi Resistance to British Rule 1890–1906 (1972)"}
+    - {title: "The London Gazette, no. 27950, 18 September 1906, pp. 6313–6317: despatch on the Nandi Field Force, 1905–1906", url: "https://www.thegazette.co.uk/London/issue/27950/page/6313"}
+    - {title: "Koitalel Arap Samoei (Wikipedia)", url: "https://en.wikipedia.org/wiki/Koitalel_Arap_Samoei"}
   ranges:
     - from: "1800"
       shape: [[34.8, 0.0], [35.1, 0.0], [35.4, 0.0], [35.45, 0.25], [35.5, 0.5], [35.4, 0.65], [35.3, 0.8], [35.1, 0.75], [34.9, 0.7], [34.85, 0.35]]
-  until: "1905-10"
+    - from: "1896-06-30" # the Nandi hills, outside the Uganda Protectorate
+      shape: [[34.76, -0.01], [34.82, -0.04], [35.0, -0.03], [35.18, -0.04], [35.3, -0.08], [35.4, -0.1], [35.46, -0.04], [35.5, 0.05], [35.53, 0.2], [35.55, 0.35], [35.52, 0.5], [35.45, 0.62], [35.35, 0.72], [35.25, 0.8], [35.15, 0.81], [35.16, 0.71], [35.09, 0.63], [34.97, 0.63], [34.84, 0.57], [34.93, 0.37], [34.91, 0.18]]
+  until: "1906-02-18"
   countries: [ke]
   color: "#aae1f8"
 

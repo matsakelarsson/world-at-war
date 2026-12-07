@@ -40,15 +40,24 @@
 
 - id: khasi-garo
   name: Khasi and Garo
-  note: The Khasi lived in small chiefdoms under their syiems, and the Garo in villages under their headmen, in the hills between the Brahmaputra and the plains of Sylhet. The first record of the hill peoples here is of the Jaintia kingdom on the southern edge of the Khasi hills, whose raja Dhan Manik gave his daughter to the Ahom king in 1618; the Garo are first written about around 1800. The map shows the mark from 1618. The British took the Khasi hills after the war of 1829–1833 and annexed the Jaintia kingdom in 1835. The map draws them in the hills, outside the Assam valley and the plains of Sylhet and Mymensingh, and ends the mark in 1835, when it gives all the hills to the British; in fact the Garo hills came under British rule only in the 1860s and 1870s.
+  note: "The Khasi lived in small chiefdoms under their syiems, and the Garo in villages under their headmen, in the hills between the Brahmaputra and the plains of Sylhet. The first record of the hill peoples here is of the Jaintia kingdom on the southern edge of the Khasi hills, whose raja Dhan Manik gave his daughter to the Ahom king in 1618; the Garo are first written about around 1800. The map shows the mark from 1618, in the hills outside the Assam valley and the plains of Sylhet and Mymensingh. The British took the Khasi hills in the Anglo-Khasi War (1829–1833), capturing its leader Tirot Sing in January 1833, and annexed the Jaintia kingdom on 15 March 1835. They governed the Garo villages near the plains from 1866 and made the Garo hills a district in 1869, but about sixty villages in the centre of the hills stayed independent until the expedition of 1872–73; the mark ends when the last of them submitted, by the middle of February 1873."
   sources:
     - {title: "David R. Syiemlieh, British Administration in Meghalaya: Policy and Pattern (1989)"}
+    - {title: "W. W. Hunter, A Statistical Account of Assam, vol. 2 (1879): The Garo Expedition of 1872–73", url: "https://archive.org/details/statisticalaccou02hunt"}
+    - {title: "Garo Hills (Encyclopædia Britannica, 1911)", url: "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Garo_Hills"}
+    - {title: "U Tirot Sing (Wikipedia)", url: "https://en.wikipedia.org/wiki/U_Tirot_Sing"}
     - {title: "Jaintia Kingdom (Wikipedia)", url: "https://en.wikipedia.org/wiki/Jaintia_Kingdom"}
     - {title: "Garo people (Wikipedia)", url: "https://en.wikipedia.org/wiki/Garo_people"}
   ranges:
     - from: "1618"
       shape: [[89.8, 25.4], [90.46, 25.16], [90.94, 25.16], [91.24, 25.2], [91.47, 25.13], [92.0, 25.18], [92.11, 25.14], [92.75, 25.38], [92.59, 25.5], [92.59, 25.59], [92.38, 25.76], [92.17, 25.69], [92.22, 25.92], [92.19, 26.02], [91.79, 26.04], [91.72, 25.97], [91.58, 26.03], [91.47, 25.9], [91.25, 25.74], [91.18, 25.87], [91.1, 25.84], [90.98, 25.94], [90.51, 26.0], [90.09, 25.92], [89.97, 25.8], [89.94, 25.7], [90.0, 25.59], [89.9, 25.54], [89.82, 25.45]]
-  until: "1835"
+    - from: "1833-01" # the Garo and Jaintia hills, without the Khasi hills
+      shape:
+        - [[89.8, 25.4], [90.46, 25.16], [91.0, 25.16], [90.98, 25.27], [91.01, 25.36], [90.97, 25.45], [90.98, 25.53], [90.93, 25.62], [90.95, 25.72], [90.93, 25.8], [90.96, 25.88], [90.94, 25.97], [90.51, 26.0], [90.09, 25.92], [89.97, 25.8], [89.94, 25.7], [90.0, 25.59], [89.9, 25.54], [89.82, 25.45]]
+        - [[91.97, 25.17], [92.11, 25.14], [92.75, 25.38], [92.59, 25.5], [92.59, 25.59], [92.38, 25.76], [92.17, 25.69], [92.12, 25.69], [92.06, 25.63], [92.03, 25.57], [91.99, 25.5], [92.0, 25.42], [91.98, 25.33], [92.0, 25.25]]
+    - from: "1835-03-15" # the Garo hills
+      shape: [[89.8, 25.4], [90.46, 25.16], [91.0, 25.16], [90.98, 25.27], [91.01, 25.36], [90.97, 25.45], [90.98, 25.53], [90.93, 25.62], [90.95, 25.72], [90.93, 25.8], [90.96, 25.88], [90.94, 25.97], [90.51, 26.0], [90.09, 25.92], [89.97, 25.8], [89.94, 25.7], [90.0, 25.59], [89.9, 25.54], [89.82, 25.45]]
+  until: "1873-02"
   countries: [in]
   color: "#c5e2b7"
 
