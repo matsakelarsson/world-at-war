@@ -1,20 +1,55 @@
-# Sápmi. The inland Sámi lands (the Lapp marks, inner Finnmark and the common
-# district of Sør-Varanger) are cut from their atoms (99m-europe) and stay
-# `none` until a state governed them; the Sámi have a heat mark in
-# content/peoples/europe.yaml. The Bothnian and Norwegian coasts follow the
-# Sweden at War border states.
+# Sápmi. Norway, Sweden and Novgorod (later Russia) all taxed the Sámi, often
+# the same siida two or three times over, and no line divided the inland
+# between them until the Treaty of Strömstad (1751) and the division of
+# Sør-Varanger (1826). Tax alone is not counted as holding land: a crown gets
+# a fill only where its settlers, forts or churches and courts were (the
+# Bothnian and Finnmark coasts, the valleys and fjords of Trøndelag, Nordland
+# and Troms, the Lapp marks from 1606), or where a treaty left it the only
+# crown to rule and tax the Sámi (Knäred 1613, Strömstad 1751, 1826). The
+# rest is cut from its atoms (99m-europe, held-land/europe.yaml) and stays
+# `none` under the Sámi heat mark (content/peoples/europe.yaml): the Lapp
+# marks (`~lappmark`), inner Finnmark (`NO-20~vidda`), the fjords and inland
+# of Finnmark (`NO-20!`), the mountains from Trøndelag and Jämtland to Troms
+# (`~fjell`) and Sør-Varanger (`NO-20~varanger`). The southern mountains
+# (Røros, Femunden, Idre, Härjedalen, western Jämtland) are not split, since
+# no source dates the edge of the farms there; the Sámi mark lies over their
+# fills until 1751. The coasts follow the Sweden at War border states
+# otherwise; northern Karelia and the Kola Peninsula are in
+# rus-and-russia.yaml.
+
+- date: "1306"
+  note: Haakon V has a fort built at Vardø, and in 1307 the archbishop of Nidaros consecrates its church. Norway holds the outer coast of Finnmark, where Norwegian fishermen settle on the islands and headlands as the stockfish trade grows; the fjords and the inland stay Sámi, taxed by Norway and Novgorod alike.
+  owners:
+    norway: [NO-20~coast]
+
+- date: "1314"
+  note: Umeå and Bygdeå appear in the records as church parishes, the first sign of Swedish farmers on the coast of Västerbotten; Lövånger and Skellefteå follow during the century. The inland, the later Lapp marks, stays Sámi.
+  owners:
+    sweden: [SE-AC!]
+
+- date: "c. 1330"
+  note: About 1330. Settlers from the south bring the coast of Norrbotten into the Swedish church and realm; Piteå becomes a parish in the 1320s and Luleå about 1330. The birkarlar trade with the Sámi inland and tax them for the crown.
+  owners:
+    sweden: [SE-BD!]
 
 - date: "1606"
   note: Karl IX has churches and market places built in the Lapp marks (Jokkmokk, Arvidsjaur, Jukkasjärvi, Enontekiö and others, 1603–1609), and Swedish bailiffs, who had taxed the inland Sámi since the 1550s, now govern them. Sweden claims the Lapp marks as far as the Arctic Ocean; Denmark-Norway disputes the claim in the Kalmar War (1611–1613), after which Sweden gives up the coast of Finnmark but keeps the inland.
   owners:
     sweden: [SE-BD~lappmark, SE-AC~lappmark, FI-10~lappmark, NO-20~vidda]
 
-- date: "1751-10-02"
-  note: The Treaty of Strömstad draws the border between Denmark-Norway and Sweden through the Sámi lands of the north. Kautokeino and Karasjok, Swedish until then, go to Norway. Its Lapp Codicil lets the Sámi cross the new border with their reindeer and keeps their rights on both sides.
+- date: "1613-01-20"
+  note: Treaty of Knäred. Sweden gives up every right to rule or tax the coastal Sámi between Tysfjord and the Varangerfjord, and Russia no longer taxes west of Sør-Varanger, so Denmark-Norway alone governs the fjords of Finnmark. The mountains inland stay undivided.
   owners:
-    denmark-norway: [NO-20~vidda]
+    denmark-norway: [NO-20!]
+
+- date: "1751-10-02"
+  note: The Treaty of Strömstad draws the border between Denmark-Norway and Sweden through the Sámi lands of the north, across mountains from Jämtland to Troms that no line had divided before. Kautokeino and Karasjok, Swedish until then, go to Norway. Its Lapp Codicil lets the Sámi cross the new border with their reindeer and keeps their rights on both sides.
+  owners:
+    denmark-norway: [NO-20~vidda, NO-17~fjell, NO-18~no~fjell, NO-19~fjell]
+    sweden: [SE-Z~fjell]
 
 - date: "1826-05-14"
-  note: Norway, in union with Sweden, and Russia divide the common district of Sør-Varanger, where both had taxed the Skolt Sámi. Pechenga goes to Russia, Neiden and the Pasvik valley to Norway.
+  note: Norway, in union with Sweden, and Russia divide the common district of Sør-Varanger, where both had taxed the Skolt Sámi. Pechenga goes to Russia, Neiden and the Pasvik valley to Norway. With the border agreed, the inland of the Kola Peninsula, where Russia had held only Kola and the White Sea coast, is drawn Russian too.
   owners:
     norway-union: [NO-20~varanger]
+    russia: [RU-MUR!, RU-MUR~fi1938]
