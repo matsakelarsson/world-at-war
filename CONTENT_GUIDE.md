@@ -980,13 +980,14 @@ they ever border, keeping curated colours.
   (1510–1752), `konbaung` (1752), `shan-states` (in Kachin State only the
   valleys of Mogaung and Bhamo, `MM-11~valley`, with heat marks for the
   Kachin in the hills, from the Ming chief's office of Cha-shan (1410) in
-  the east and the Hukawng (1824) in the west, and for the Chin from about
-  1400) and `karenni`; `arakan`
+  the east and, from 1824, the Hukawng in the west and the hills around the
+  valleys, and for the Chin from about 1400) and `karenni`; `arakan`
   until 1785. British Burma comes in three steps (1826, 1852, 1886) as
   `british-india`, with the Kachin hills south of the Mali–Nmai confluence
   (`MM-11~hills`) only from the Kachin Hill Tribes Regulation of 1895; the
   hills north of it (`MM-11!`) stay `none`, with the Kachin mark, until
-  `british-burma` (1937); then `myanmar` (1948).
+  `british-burma` (1937), and the mark also stays over the Kachin's edge of
+  the Patkai south of the McMahon Line (1914); then `myanmar` (1948).
   Thailand: `dvaravati`, `haripunchai`, `lavo`, `sukhothai`, `lan-na`
   (Burmese 1558–1596, 1614–1727 and 1763–1775, a Siamese vassal until 1899),
   `ayutthaya` (1351–1767), `tambralinga`, `pattani` (until 1902), then
