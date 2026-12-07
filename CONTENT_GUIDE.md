@@ -904,14 +904,19 @@ they ever border, keeping curated colours.
   Karakhanids, Qara Khitai, the Chagatayids, Moghulistan, Yarkent, Turfan,
   Yettishar (1865–1877) and Russia in Ili (1871–1882). Taiwan: unruled (`none`, with a
   heat mark for its peoples until 1915), Dutch Formosa, the Spanish north, Tungning, the Qing (west 1683, Yilan 1812,
-  mountains and east 1875), Japan and the ROC. Leased territories (Hong Kong in
+  mountains and east 1875), Japan and the ROC; the heat mark leaves the
+  plains as the Dutch, the Spanish and the Qing take them, keeps the
+  mountains where the county atoms of these polities reach into them, and
+  from 1895 lies over all of Japan's fill (Shimonoseki). Leased territories (Hong Kong in
   three steps, Macau, Kwantung, Kiautschou, Weihaiwei, Guangzhouwan) have their
   own splits. Siberia is `none` with heat marks for its peoples
   (`peoples/east-asia.yaml`: the Khanty and Mansi, Nenets, Evenks and Evens,
   Sakha, Yukaghirs, Chukchi, Koryaks, Itelmens and Nivkh) and goes to Russia
-  fort by fort (1586–1778); the Amur and Primorye in 1858 and 1860. The
-  Jurchens are a heat mark too, between Balhae and the Jin (926–1115) and
-  between the Yuan and the Later Jin (1387–1643). Puppet states on the base map: Manchukuo,
+  fort by fort (1586–1778), each heat mark giving way as the forts take its
+  land; the Amur and Primorye in 1858 and 1860. The
+  Jurchens are a heat mark too, between Balhae and the Jin (926–1115, over
+  the Liao fill of Heilongjiang, where the wild Jurchens were subject in name
+  only) and between the Yuan and the Later Jin (1387–1643). Puppet states on the base map: Manchukuo,
   Mengjiang, the Far Eastern Republic, Tuva. Remainders: `CN-HE!` is southern
   Hebei, `CN-SX!` central Shanxi, `CN-SN!` Guanzhong, `CN-GS!` Lanzhou and
   Gannan, `CN-NM!` central Inner Mongolia, `CN-LN!` Liaodong, `CN-JS!` and
@@ -929,9 +934,11 @@ they ever border, keeping curated colours.
   areas, and the base map changes at the armistice (`KR-41~n38`, `KR-42~n38`,
   `KP-05~s38`, `KP-06~s38`). Japan is one polity throughout (`japan`; rival
   courts, daimyo and rebels are areas). The Emishi in the north of Tōhoku
-  (until 802 and about 1100) and the Ainu in Hokkaido (Matsumae from 1604,
-  the rest from 1799), southern Sakhalin and the Kurils are heat marks over
-  unruled land. `sanzan` and `ryukyu` hold the Ryukyu Islands until 1879,
+  (giving way prefecture by prefecture as the court's forts move north:
+  Miyagi about 650, Yamagata 712, Akita 733, Iwate 802, Aomori about 1100)
+  and the Ainu in Hokkaido (Matsumae from 1604, the rest from 1799),
+  southern Sakhalin and the Kurils (south of Urup from 1711, when Urup is
+  drawn with Russia's northern Kurils) are heat marks over unruled land. `sanzan` and `ryukyu` hold the Ryukyu Islands until 1879,
   and `uscar` holds them in 1946–1972. Russia takes the
   northern Kurils in 1711 and northern Sakhalin in 1853; then the treaties of
   1855, 1875 and 1905 and the Soviet annexation of 1946 (`RU-SAK~karafuto`, `RU-SAK~skurils`, `RU-SAK~nkurils`; `RU-SAK!` is
