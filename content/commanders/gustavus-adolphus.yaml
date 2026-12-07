@@ -4,8 +4,8 @@ born: "1594-12-19"
 died: "1632-11-16"
 summary: Gustav II Adolf, known in English as Gustavus Adolphus, became king of Sweden at sixteen in 1611, in the middle of the Kalmar War against Denmark–Norway, in which he stormed Kristianopel and barely escaped at Vittsjö. He besieged Pskov in vain in 1615, but the Treaty of Stolbovo in 1617 still gave Sweden Ingria and Kexholm. Against his cousin Sigismund III of Poland he took Riga in 1621, overran Livonia and from 1626 fought in Prussia, where he was twice wounded, until the Truce of Altmark in 1629. With the army he had reformed he landed in Pomerania in July 1630, routed Tilly at Breitenfeld in September 1631 and marched to the Rhine and into Bavaria, where he forced the Lech at Rain and entered Munich. Held off by Wallenstein at Nuremberg, he followed him into Saxony and was killed leading a cavalry charge at Lützen on 16 November 1632.
 notes:
-  - Dates are New Style (Gregorian), as for Germany and Poland in the war texts. Sweden still kept the Julian calendar, ten days behind, so Swedish books give his birth as 9 December 1594 and his death as 6 November 1632; the trail’s dates in Scandinavia and Russia are mostly Old Style, as usually cited.
-  - The trail leaves out most of his voyages home to Sweden between campaigns, among them those of the winters during the war in Prussia, and his campaign there in 1628. His siege of Pskov in 1615 belongs to the Ingrian War, which is listed under him but has no step of his, so that part of the trail is drawn with his campaigns in Livonia.
+  - Dates are New Style (Gregorian), as for Germany and Poland in the war texts. Sweden still kept the Julian calendar, ten days behind, so Swedish books give his birth as 9 December 1594 and his death as 6 November 1632; the trails’ dates in Scandinavia and Russia are mostly Old Style, as usually cited.
+  - The trails follow Gustav Adolf himself, one for each campaign or journey. His war with Poland from 1621 to 1629 is told in one step and drawn as one trail, which leaves out most of his voyages home to Sweden between campaigns, among them those of the winters during the war in Prussia, and his campaign there in 1628.
 sources:
   - title: Gustavus Adolphus (Wikipedia)
     url: https://en.wikipedia.org/wiki/Gustavus_Adolphus
@@ -13,24 +13,40 @@ sources:
     url: https://sv.wikipedia.org/wiki/Gustav_II_Adolf
   - title: "Michael Roberts, Gustavus Adolphus: A History of Sweden, 1611–1632 (Longmans, 1953–1958)"
   - title: "Peter H. Wilson, Europe’s Tragedy: A History of the Thirty Years War (Allen Lane, 2009)"
+  - title: Maria Eleonora of Brandenburg (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Maria_Eleonora_of_Brandenburg
+  - title: Wedding of Gustav II Adolf and Maria Eleonora (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Wedding_of_Gustav_II_Adolf_and_Maria_Eleonora
+  - title: "Erik Gustaf Geijer, The History of the Swedes, p. 270 (Project Runeberg)"
+    url: https://runeberg.org/histswed/0270.html
+  - title: "Gustav II. Adolf, in Allgemeine Deutsche Biographie (Wikisource)"
+    url: https://de.wikisource.org/wiki/ADB:Gustav_II._Adolf
 trails:
-  - name: Campaigns
+  - name: The Kalmar War
     stops:
       - { date: "1611-06-26", name: Kristianopel, lonlat: [16.04, 56.26] }
       - { date: "1611-07", name: Kalmar, lonlat: [16.36, 56.66] }
       - { date: "1612-02", name: Vä, lonlat: [14.08, 56.0] }
       - { date: "1612-02-11", name: Vittsjö, lonlat: [13.66, 56.34] }
       - { date: "1612-09", name: Stockholm, lonlat: [18.07, 59.33] }
-      - { date: "1614-08", name: Narva, lonlat: [28.19, 59.38], via: [[18.6, 59.25], [19.3, 59.4], [21.5, 59.35], [23.5, 59.6], [26.0, 59.8], [27.5, 59.62], [28.03, 59.47]] }
+  - name: Ingria and Pskov
+    stops:
+      - { date: "1614-08", name: Narva, lonlat: [28.19, 59.38] }
       - { date: "1614-09", name: Gdov, lonlat: [27.82, 58.74] }
       - { date: "1615-08", name: Pskov, lonlat: [28.33, 57.82], via: [[28.2, 58.35]] }
       - { date: "1615-11", name: Narva, lonlat: [28.19, 59.38], via: [[28.2, 58.35], [28.0, 58.9]] }
       - { date: "1616", name: Stockholm, lonlat: [18.07, 59.33], via: [[28.03, 59.47], [27.5, 59.62], [26.0, 59.8], [23.5, 59.6], [21.5, 59.35], [19.3, 59.4], [18.6, 59.25]] }
-      - { date: "1621-08", name: Älvsnabben, lonlat: [18.25, 59.0] }
+  - name: To Berlin for a bride
+    stops:
+      - { date: "1620-04", name: Stockholm, lonlat: [18.07, 59.33] }
+      - { date: "1620-06-19", name: Berlin, lonlat: [13.4, 52.52], via: [[18.6, 59.25], [19.3, 58.7], [17.6, 57.5], [15.5, 55.4], [14.3, 54.3], [13.4, 52.52], [8.69, 49.41]] }
+  - name: The war with Poland
+    stops:
+      - { date: "1621-07-24", name: Sandhamn, lonlat: [18.91, 59.29] }
       - { date: "1621-09-25", name: Riga, lonlat: [24.11, 56.95], via: [[19.3, 58.7], [21.0, 58.0], [22.33, 57.83], [23.5, 57.3], [24.0, 57.05]] }
       - { date: "1621-10", name: Mitau, lonlat: [23.72, 56.65] }
       - { date: "1622", name: Stockholm, lonlat: [18.07, 59.33], via: [[24.0, 57.05], [23.5, 57.3], [22.33, 57.83], [21.0, 58.0], [19.3, 58.7], [18.6, 59.25]] }
-      - { date: "1625-06", name: Riga, lonlat: [24.11, 56.95], via: [[18.6, 59.25], [19.3, 58.7], [21.0, 58.0], [22.33, 57.83], [23.5, 57.3], [24.0, 57.05]] }
+      - { date: "1625-07", name: Riga, lonlat: [24.11, 56.95], via: [[18.6, 59.25], [19.3, 58.7], [21.0, 58.0], [22.33, 57.83], [23.5, 57.3], [24.0, 57.05]] }
       - { date: "1625-07", name: Kokenhusen, lonlat: [25.42, 56.64] }
       - { date: "1626-01-17", name: Wallhof, lonlat: [24.9, 56.55] }
       - { date: "1626-04", name: Stockholm, lonlat: [18.07, 59.33], via: [[24.11, 56.95], [24.0, 57.05], [23.5, 57.3], [22.33, 57.83], [21.0, 58.0], [19.3, 58.7], [18.6, 59.25]] }
@@ -46,6 +62,8 @@ trails:
       - { date: "1629-06-27", name: Trzciana, lonlat: [19.12, 53.8] }
       - { date: "1629-07", name: Marienburg, lonlat: [19.03, 54.04] }
       - { date: "1629-10", name: Stockholm, lonlat: [18.07, 59.33], via: [[19.9, 54.64], [19.6, 54.7], [19.4, 55.5], [19.6, 57.0], [19.6, 58.5], [18.6, 59.25]] }
+  - name: From Pomerania to the Rhine
+    stops:
       - { date: "1630-06", name: Älvsnabben, lonlat: [18.25, 59.0] }
       - { date: "1630-07-06", name: Peenemünde, lonlat: [13.8, 54.14], via: [[18.3, 58.4], [17.6, 57.5], [17.4, 56.4], [15.5, 55.0], [14.2, 54.3], [13.9, 54.25]] }
       - { date: "1630-07-20", name: Stettin, lonlat: [14.55, 53.43] }
@@ -60,6 +78,9 @@ trails:
       - { date: "1631-11-27", name: Frankfurt am Main, lonlat: [8.68, 50.11] }
       - { date: "1631-12-17", name: Oppenheim, lonlat: [8.36, 49.86] }
       - { date: "1631-12-23", name: Mainz, lonlat: [8.27, 50.0] }
+  - name: Into Bavaria, and Lützen
+    stops:
+      - { date: "1632-03", name: Mainz, lonlat: [8.27, 50.0] }
       - { date: "1632-03-31", name: Nuremberg, lonlat: [11.08, 49.45] }
       - { date: "1632-04-05", name: Donauwörth, lonlat: [10.78, 48.72] }
       - { date: "1632-04-15", name: Rain, lonlat: [10.91, 48.68] }
@@ -71,3 +92,22 @@ trails:
       - { date: "1632-10", name: Erfurt, lonlat: [11.03, 50.98] }
       - { date: "1632-11", name: Naumburg, lonlat: [11.81, 51.15] }
       - { date: "1632-11-16", name: Lützen, lonlat: [12.14, 51.26] }
+trips:
+  - title: To Berlin for a bride
+    date: April – June 1620
+    when: "1620-04"
+    borders: "1620-06-19"
+    body:
+      - Gustav Adolf wanted to marry Maria Eleonora, a sister of George William, Elector of Brandenburg. Her mother, the Electress Dowager Anna, held back, and the elector would not consent while Sweden and Poland were still at odds. In April 1620 the king sailed from Stockholm to press his suit in person, travelling incognito with a group of young men under false names.
+      - In Berlin Anna still kept her distance and would not even let him meet the princess. He went on, unknown, to other Protestant courts, as far as the Palatinate and Alsace; at the court of the Elector Palatine he passed himself off as a Swedish captain.
+      - Back in Berlin he won Anna over, and on 19 June 1620 he was engaged to Maria Eleonora. He then hurried home. Anna settled the match herself, out of the elector’s reach, and in the autumn a Swedish squadron carried the princess to Kalmar. They were married in Stockholm on 25 November 1620.
+    facts:
+      - [Sailed from Stockholm, April 1620]
+      - [Engaged, "19 June 1620"]
+      - [Married, "25 November 1620, Stockholm"]
+    markers:
+      - kind: event
+        name: Engaged to Maria Eleonora
+        date: 19 June 1620
+        text: After weeks of travelling incognito, Gustav Adolf wins over the princess’s mother.
+        lonlat: [13.4, 52.52]
