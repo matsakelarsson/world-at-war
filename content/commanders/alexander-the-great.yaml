@@ -4,25 +4,46 @@ born: "-356-07"
 died: "-323-06-11"
 summary: Alexander III of Macedon became king at twenty when his father Philip II was murdered in 336 BCE. He secured the Balkans and Greece, crossed into Asia in 334 BCE and beat the Persian king Darius III at the Granicus, Issus and Gaugamela, taking over the Achaemenid empire from Egypt to Central Asia. He fought for three years in Bactria and Sogdiana and went on into the Punjab, until his army refused to go beyond the Hyphasis in 326 BCE. He came back down the Indus and through the Gedrosian desert, and died in Babylon in June 323 BCE, aged thirty-two, leaving no adult heir; his generals fought over the empire for the next forty years.
 notes:
-  - Many places on the route are uncertain, among them the crossing of the Danube, Pelion, the Sogdian Rock and the sites of several battles in India; the trail shows where most historians place them.
+  - Many places on the trails are uncertain, among them the crossing of the Danube, Pelion, the Sogdian Rock and the sites of several battles in India; the trails, one for each campaign and each journey, show where most historians place them.
 sources:
   - title: Alexander the Great (Wikipedia)
     url: https://en.wikipedia.org/wiki/Alexander_the_Great
   - title: Alexander the Great (Britannica)
     url: https://www.britannica.com/biography/Alexander-the-Great
   - title: Arrian, Anabasis of Alexander
+    url: https://en.wikisource.org/wiki/The_Anabasis_of_Alexander
   - title: "A. B. Bosworth, Conquest and Empire: The Reign of Alexander the Great (Cambridge University Press, 1988)"
+  - title: "Alexander the Great: Chronology (Livius)"
+    url: https://www.livius.org/articles/person/alexander-the-great/alexander-the-great-5/
+  - title: Alexander the Great, 2.2 (Livius)
+    url: https://www.livius.org/articles/person/alexander-the-great/alexander-2.2/
+  - title: Alexander the Great, 2.14 (Livius)
+    url: https://www.livius.org/articles/person/alexander-the-great/alexander-2.14/
+  - title: Alexander the Great, 2.15 (Livius)
+    url: https://www.livius.org/articles/person/alexander-the-great/alexander-2.15/
+  - title: Balkan campaign of Alexander the Great (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Balkan_campaign_of_Alexander_the_Great
+  - title: Gedrosia (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Gedrosia
+  - title: Susa weddings (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Susa_weddings
 # Where he went, in date order (CONTENT_GUIDE.md, "Commanders").
 trails:
-  - name: Campaigns
+  - name: To Corinth
     stops:
       - { date: "-336-10", name: Pella, lonlat: [22.52, 40.76] }
+      - { date: "-336-12", name: Corinth, lonlat: [22.88, 37.91], via: [[22.58, 39.89], [22.54, 38.8]] }
+  - name: North to the Danube, and Thebes
+    stops:
       - { date: "-335-03", name: Amphipolis, lonlat: [23.85, 40.82] }
       - { date: "-335-04", name: Mount Haemus, lonlat: [25.39, 42.75] }
       - { date: "-335-05", name: Danube, lonlat: [25.3, 43.62] }
       - { date: "-335-07", name: Pelion, lonlat: [20.8, 40.62] }
       - { date: "-335-09", name: Thebes, lonlat: [23.32, 38.32] }
       - { date: "-335-11", name: Pella, lonlat: [22.52, 40.76] }
+  - name: Into Asia
+    stops:
+      - { date: "-334-03", name: Pella, lonlat: [22.52, 40.76] }
       - { date: "-334-04", name: Troy, lonlat: [26.24, 39.96], via: [[23.85, 40.82], [25.4, 40.95], [26.4, 40.23]] }
       - { date: "-334-05", name: Granicus, lonlat: [27.3, 40.2] }
       - { date: "-334-06", name: Sardis, lonlat: [28.04, 38.49] }
@@ -30,11 +51,17 @@ trails:
       - { date: "-334-09", name: Halicarnassus, lonlat: [27.42, 37.04] }
       - { date: "-334-12", name: Phaselis, lonlat: [30.55, 36.52], via: [[29.1, 36.65]] }
       - { date: "-333-03", name: Gordion, lonlat: [31.99, 39.65], via: [[30.85, 36.96], [30.5, 37.7], [30.17, 38.07]] }
-      - { date: "-333-06", name: Ancyra, lonlat: [32.85, 39.93] }
+  - name: From Gordion to Issus and Tyre
+    stops:
+      - { date: "-333-07", name: Gordion, lonlat: [31.99, 39.65] }
+      - { date: "-333-07", name: Ancyra, lonlat: [32.85, 39.93] }
       - { date: "-333-08", name: Tarsus, lonlat: [34.9, 36.92], via: [[34.78, 37.28]] }
       - { date: "-333-11", name: Issus, lonlat: [36.2, 36.85] }
       - { date: "-332-01", name: Sidon, lonlat: [35.37, 33.56], via: [[36.0, 36.4], [35.9, 35.3], [35.65, 34.12]] }
       - { date: "-332-01", name: Tyre, lonlat: [35.2, 33.27] }
+  - name: Gaza and Egypt
+    stops:
+      - { date: "-332-07", name: Tyre, lonlat: [35.2, 33.27] }
       - { date: "-332-09", name: Gaza, lonlat: [34.46, 31.5] }
       - { date: "-332-11", name: Pelusium, lonlat: [32.55, 31.04] }
       - { date: "-332-12", name: Memphis, lonlat: [31.25, 29.85] }
@@ -42,6 +69,9 @@ trails:
       - { date: "-331-02", name: Siwa, lonlat: [25.52, 29.2], via: [[27.24, 31.35]] }
       - { date: "-331-04", name: Memphis, lonlat: [31.25, 29.85] }
       - { date: "-331-05", name: Tyre, lonlat: [35.2, 33.27], via: [[32.55, 31.04], [34.46, 31.5]] }
+  - name: Gaugamela and Persepolis
+    stops:
+      - { date: "-331-06", name: Tyre, lonlat: [35.2, 33.27] }
       - { date: "-331-08", name: Thapsacus, lonlat: [38.1, 36.0], via: [[36.4, 34.8]] }
       - { date: "-331-09", name: Tigris, lonlat: [42.6, 36.85] }
       - { date: "-331-10-01", name: Gaugamela, lonlat: [43.43, 36.56] }
@@ -50,6 +80,9 @@ trails:
       - { date: "-331-12", name: Susa, lonlat: [48.26, 32.19] }
       - { date: "-330-01", name: Persian Gate, lonlat: [51.65, 30.7] }
       - { date: "-330-01", name: Persepolis, lonlat: [52.89, 29.93] }
+  - name: The pursuit of Darius and Bessus
+    stops:
+      - { date: "-330-05", name: Persepolis, lonlat: [52.89, 29.93] }
       - { date: "-330-06", name: Ecbatana, lonlat: [48.52, 34.8] }
       - { date: "-330-07", name: Rhagae, lonlat: [51.43, 35.59] }
       - { date: "-330-07", name: Caspian Gates, lonlat: [52.3, 35.4] }
@@ -68,11 +101,20 @@ trails:
       - { date: "-329-08", name: Alexandria Eschate, lonlat: [69.62, 40.28] }
       - { date: "-329-10", name: Maracanda, lonlat: [66.96, 39.65] }
       - { date: "-329-12", name: Bactra, lonlat: [66.9, 36.76] }
+  - name: The war in Sogdiana
+    stops:
+      - { date: "-328", name: Bactra, lonlat: [66.9, 36.76] }
       - { date: "-328-06", name: Maracanda, lonlat: [66.96, 39.65] }
       - { date: "-328-12", name: Nautaca, lonlat: [66.83, 39.05] }
+  - name: The Sogdian rocks
+    stops:
+      - { date: "-327-02", name: Nautaca, lonlat: [66.83, 39.05] }
       - { date: "-327-02", name: Sogdian Rock, lonlat: [68.0, 38.9] }
       - { date: "-327-03", name: Rock of Chorienes, lonlat: [69.5, 38.4] }
       - { date: "-327-05", name: Bactra, lonlat: [66.9, 36.76] }
+  - name: Into India
+    stops:
+      - { date: "-327-06", name: Bactra, lonlat: [66.9, 36.76] }
       - { date: "-327-06", name: Alexandria in the Caucasus, lonlat: [69.25, 35.0], via: [[68.86, 36.73], [69.85, 35.67]] }
       - { date: "-327-08", name: Nicaea, lonlat: [70.45, 34.43] }
       - { date: "-327-11", name: Massaga, lonlat: [71.9, 34.6] }
@@ -83,17 +125,146 @@ trails:
       - { date: "-326-07", name: Sangala, lonlat: [74.0, 31.95], via: [[73.95, 32.4]] }
       - { date: "-326-08", name: Hyphasis, lonlat: [75.2, 31.5] }
       - { date: "-326-11", name: Bucephala, lonlat: [73.4, 32.95], via: [[74.0, 31.95]] }
+  - name: Down the Indus
+    stops:
+      - { date: "-326-11", name: Bucephala, lonlat: [73.4, 32.95] }
       - { date: "-326-11", name: Acesines confluence, lonlat: [72.15, 31.2] }
       - { date: "-325-01", name: Malli town, lonlat: [71.47, 30.2] }
       - { date: "-325-04", name: Sogdi, lonlat: [68.9, 27.67], via: [[70.8, 29.0], [69.6, 28.3]] }
       - { date: "-325-07", name: Patala, lonlat: [68.4, 25.4] }
-      - { date: "-325-08", name: Mouth of the Indus, lonlat: [67.5, 24.3] }
+      - { date: "-325-07", name: Mouth of the Indus, lonlat: [67.5, 24.3] }
+  - name: Through the Gedrosian desert
+    stops:
+      - { date: "-325-08", name: Patala, lonlat: [68.4, 25.4] }
       - { date: "-325-09", name: Oreitae, lonlat: [66.3, 26.2] }
-      - { date: "-325-11", name: Pura, lonlat: [60.45, 27.2], via: [[64.5, 25.5], [62.3, 25.7]] }
+      - { date: "-325-12", name: Pura, lonlat: [60.45, 27.2], via: [[64.5, 25.5], [62.3, 25.7]] }
       - { date: "-325-12", name: Carmania, lonlat: [57.8, 27.9] }
+  - name: Back to Persia
+    stops:
+      - { date: "-324-01", name: Carmania, lonlat: [57.8, 27.9] }
       - { date: "-324-01", name: Pasargadae, lonlat: [53.17, 30.2] }
       - { date: "-324-02", name: Persepolis, lonlat: [52.89, 29.93] }
       - { date: "-324-03", name: Susa, lonlat: [48.26, 32.19] }
-      - { date: "-324-07", name: Opis, lonlat: [44.4, 33.5] }
+  - name: To Opis, Ecbatana and Babylon
+    stops:
+      - { date: "-324-04", name: Susa, lonlat: [48.26, 32.19] }
+      - { date: "-324-07", name: Opis, lonlat: [44.4, 33.5], via: [[48.6, 31.3], [48.9, 30.0], [48.4, 29.85], [47.95, 30.3], [47.43, 31.0], [47.15, 31.84], [45.8, 32.5], [44.9, 33.1]] }
       - { date: "-324-10", name: Ecbatana, lonlat: [48.52, 34.8] }
-      - { date: "-323-04", name: Babylon, lonlat: [44.42, 32.54] }
+      - { date: "-323-04", name: Babylon, lonlat: [44.42, 32.54], via: [[47.6, 33.7]] }
+trips:
+  - title: To Corinth
+    date: October – December 336 BCE
+    when: "-336-10"
+    borders: "-336-12"
+    body:
+      - Philip II was murdered at Aegae, probably on 25 October 336 BCE, and the nobles and the army proclaimed his twenty-year-old son Alexander king. Almost at once Alexander went south, to make sure of the Greeks.
+      - The Thessalians held the pass between Mount Olympus and Mount Ossa against him; he went round them, and they joined him with their cavalry. At Thermopylae he was recognised as leader of the Amphictyonic League, and in the last weeks of 336 BCE, at a meeting at Corinth, every Greek city but Sparta promised to keep its treaty with Macedon. The Greeks named him their leader, hegemon, and commander of the war against Persia that Philip had been preparing; the Spartans said that it was their custom to lead, not to follow.
+      - The story goes that at Corinth he called on the philosopher Diogenes, who asked him only to stand a little aside, out of his sunlight. While at Corinth Alexander heard that the Thracians to the north had risen.
+    facts:
+      - [Philip II murdered, "probably 25 October 336 BCE, Aegae"]
+      - [Meeting at Corinth, "last weeks of 336 BCE"]
+      - [Title, "hegemon of the Greeks, commander against Persia"]
+    markers:
+      - kind: event
+        name: Thermopylae
+        date: 336 BCE
+        text: Alexander is recognised as leader of the Amphictyonic League.
+        lonlat: [22.54, 38.8]
+        lp: l
+  - title: North to the Danube, and Thebes
+    date: spring – autumn 335 BCE
+    when: "-335-03"
+    borders: "-335-11"
+    body:
+      - In the spring of 335 BCE Alexander set out from Amphipolis against the Thracians and the Triballi, neighbours of his kingdom whom he did not trust. He crossed the Nestus and reached Mount Haemus, the Balkan range, on the tenth day, forced the pass and beat the Triballi in the open country beyond. On the third day after the battle he reached the Danube, where ships sent up from Byzantium could not land his men on the island where the Triballi had taken refuge.
+      - Instead he crossed the river by night against the Getae, carrying some 1,500 horsemen and 4,000 foot over on tent hides stuffed with hay and on the dugout boats of the river people. The Getae fled from their town, which he razed, and on the bank he sacrificed to Zeus, Heracles and the river. Envoys came from the Celts; asked what they feared most, they answered that the sky might one day fall on them, and Alexander, says Arrian, thought them boasters.
+      - On his way back he learned that Cleitus, son of Bardylis, had risen in Illyria with Glaucias, king of the Taulantians, and held the strong town of Pelion; Alexander drove them off. Meanwhile Thebes, told that he had been killed in Illyria, had risen against its Macedonian garrison. Alexander marched south so fast that the Thebans did not know he had passed Thermopylae until he reached Onchestus. He stormed the city, and his Greek allies voted to raze it and sell its people into slavery, sparing only the temples and, it is said, the house of the poet Pindar. Back in Macedon he sacrificed to Olympian Zeus and held games at Aegae, and prepared for Asia.
+    facts:
+      - [Danube crossed, "335 BCE, by night"]
+      - [Pelion, "335 BCE, Illyrians driven off"]
+      - [Thebes razed, "autumn 335 BCE"]
+    markers:
+      - kind: event
+        name: Crossing of the Danube
+        date: 335 BCE
+        text: Alexander crosses the river by night and burns the town of the Getae.
+        lonlat: [25.3, 43.62]
+      - kind: siege
+        name: Thebes
+        date: 335 BCE
+        text: The city is stormed and razed.
+        lonlat: [23.32, 38.32]
+        lp: l
+  - title: Through the Gedrosian desert
+    date: August – December 325 BCE
+    when: "-325-08"
+    borders: "-325-12"
+    body:
+      - In August 325 BCE Alexander left Patala with most of the army, perhaps 50,000 to 60,000 people, and marched west for Carmania, while Nearchus waited at the Indus for the monsoon to turn before sailing with the fleet. After beating the Oreitae, he went on into Gedrosia, the Makran, partly to dig wells and leave food along the coast for the fleet, and partly, Nearchus said, because no army but those of Semiramis and Cyrus had tried to cross that desert, and he wished to outdo them.
+      - For sixty days the army marched through the desert in the heat, mostly by night from water to water, over sand as loose as snow. The soldiers killed and ate the pack animals and said they had died of thirst. A flash flood after rain in the hills swept away most of the women and children who followed the army and the royal baggage. Arrian tells that when a little water was brought to Alexander in a helmet, he poured it on the ground in front of his thirsty men. When the guides lost the way, he rode ahead with a few horsemen, found the sea and dug fresh water out of the shingle, and the army marched along the shore for seven days.
+      - In early December they reached Pura, the capital of Gedrosia, and rested. In the last days of 325 BCE, in Carmania, they met Craterus, who had come by the inland road with the elephants and the rest of the army. How many died in the desert is not known; the army itself probably came through better than the women and children who followed it.
+    facts:
+      - [Left Patala, "August 325 BCE"]
+      - [Desert march, "sixty days"]
+      - [Reached Pura, "early December 325 BCE"]
+    markers:
+      - kind: event
+        name: Pura
+        date: December 325 BCE
+        text: The army reaches the capital of Gedrosia after sixty days in the desert.
+        lonlat: [60.45, 27.2]
+  - title: Back to Persia
+    date: January – March 324 BCE
+    when: "-324-01"
+    borders: "-324-03"
+    body:
+      - In Carmania Alexander sacrificed for his victory in India and for the army’s safe passage through Gedrosia, and held games. Nearchus, who had sailed the coast from the Indus, reported to him on his voyage and was sent back to take the fleet on to the Tigris. Hephaestion led most of the army and the elephants into Persis by the milder coast road. Alexander also began to punish the governors who had abused their power while he was in India; the generals Cleander and Sitalces were executed.
+      - At Pasargadae he found that the tomb of Cyrus the Great, whom he had admired since boyhood, had been broken into and robbed and the body thrown out. He had Aristobulus restore it and seal the door. At Persepolis, Arrian says, he did not now approve of the burning of the palace six years before. Orxines, who had ruled Persis after its satrap died, was hanged for robbing temples and royal tombs, and Peucestas, who had saved Alexander’s life among the Malli, became satrap and took to Persian dress and speech.
+      - In March 324 BCE he reached Susa. There, in the Persian manner, he married Stateira, the eldest daughter of Darius, and Parysatis, a daughter of Artaxerxes III, while Hephaestion married Stateira’s sister Drypetis and some eighty of his Companions married daughters of Persian and Median nobles. More than 10,000 Macedonians who had taken Asian wives were given wedding gifts.
+    facts:
+      - [Tomb of Cyrus restored, "January 324 BCE, Pasargadae"]
+      - [Weddings at Susa, "324 BCE"]
+      - [Companions married, "about 80"]
+    markers:
+      - kind: event
+        name: Tomb of Cyrus
+        date: 324 BCE
+        text: Alexander finds the tomb robbed and has it restored.
+        lonlat: [53.17, 30.2]
+        lp: t
+      - kind: event
+        name: Weddings at Susa
+        date: 324 BCE
+        text: Alexander and about eighty Companions marry Persian and Median noblewomen.
+        lonlat: [48.26, 32.19]
+        lp: l
+  - title: Opis, Ecbatana and Babylon
+    date: 324 – June 323 BCE
+    when: "-324-04"
+    borders: "-323-06"
+    body:
+      - From Susa Alexander sailed down the Eulaeus to the sea and up the Tigris to Opis, while Hephaestion brought the army. At Opis he told the Macedonians that he would send home those too old or too badly wounded to serve. They took it as contempt, after his Persian dress and the Persian troops he had brought into the army, and told him to send them all home and go on campaigning with his father Ammon. Alexander had thirteen ringleaders put to death, shut himself in the palace and on the third day began to give commands to Persians. When the Macedonians came to his doors as suppliants, he called them all his kinsmen, and at a banquet for 9,000 guests prayed for harmony and partnership in rule between Macedonians and Persians. About 10,000 veterans went home under Craterus.
+      - In the autumn he went to Ecbatana, in Media. There Hephaestion, his closest friend, fell ill after a drinking bout and died on the seventh day of his fever. Alexander would not eat until the third day after, ordered a funeral pyre at Babylon said to have cost 10,000 talents, and had Hephaestion honoured as a hero. In the winter he campaigned against the Cossaeans, a people of the mountains.
+      - On the way to Babylon envoys came to him from Libya and from the peoples of Italy, and, Arrian heard, from Carthage, the Ethiopians, the Scythians, the Celts and the Iberians. Chaldean priests warned him not to enter the city, and he went in. At Babylon he prepared a fleet for an expedition to Arabia, until, after drinking late at the house of his friend Medius, he fell ill with a fever that grew worse each day. When he could no longer speak, his soldiers filed past his bed, and he greeted each with his right hand. He died in the palace of Nebuchadnezzar on 10 or 11 June 323 BCE, aged thirty-two. Asked to whom he left his kingdom, he is said to have answered “to the best”.
+    facts:
+      - [Mutiny at Opis, "summer 324 BCE"]
+      - [Death of Hephaestion, "autumn 324 BCE, Ecbatana"]
+      - [Death of Alexander, "10 or 11 June 323 BCE, Babylon"]
+    markers:
+      - kind: event
+        name: Mutiny at Opis
+        date: 324 BCE
+        text: The Macedonians refuse to let him send the veterans home, and are reconciled at a banquet.
+        lonlat: [44.4, 33.5]
+        lp: l
+      - kind: event
+        name: Death of Hephaestion
+        date: autumn 324 BCE
+        text: Alexander’s closest friend dies of a fever.
+        lonlat: [48.52, 34.8]
+      - kind: event
+        name: Death of Alexander
+        date: June 323 BCE
+        text: Alexander dies in Babylon, aged thirty-two.
+        lonlat: [44.42, 32.54]
+        lp: b
