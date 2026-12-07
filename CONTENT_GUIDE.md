@@ -514,7 +514,8 @@ they ever border, keeping curated colours.
   | 1240–today | Germany, Austria, the Czech lands, Switzerland, Liechtenstein, South Tyrol and Trentino (from 1815 also Swedish Pomerania and Bremen-Verden) | `german-lands.yaml` |
   | 800–1100 | The Czech lands: Bohemia, Moravia and Czech Silesia | `czech-lands.yaml` (907 in `german-lands.yaml`) |
   | 1815–today | Sweden, Norway, Denmark | `denmark.yaml` |
-  | 800–900 | Scania, Halland, Bohuslän and Viken (Østfold, Oslo, Vestfold) | `east-of-the-sound.yaml` (Viken's petty kingdoms from about 700 are in `danube-north-before-800.yaml`) |
+  | 800–900 | Scania and Halland | `east-of-the-sound.yaml` |
+  | 800–1240 | Mainland Norway (without the Sámi mountains, `~fjell`, and Finnmark) and Bohuslän | `norway.yaml` (the petty kingdoms from about 700 are in `danube-north-before-800.yaml`, Viken and Bohuslän in the kingdom of the Danes from about 890 in `east-of-the-sound.yaml`) |
   | 800–1240 | Blekinge and Bornholm | `east-of-the-sound.yaml` (Blekinge in the kingdom of the Svear from about 890 is in `sweden.yaml`) |
   | 800–1240 | The Sámi mountains from Trøndelag and Jämtland to Troms (`~fjell`) and Finnish North Karelia (`FI-13`) | none: no polity held them (`curated.yaml` says why; the mountains also in `sapmi.yaml`) |
   | 800–today | Iceland, the Faroes, Greenland, Svalbard, Jan Mayen | `denmark.yaml` |
@@ -886,13 +887,22 @@ they ever border, keeping curated colours.
   the Gutar, the small lands of Småland and the peoples of Norway that
   Jordanes lists and scholars can place (551). Land no source names a people
   for has no heat mark.
-  The kingdoms: Norway's petty kingdoms (about 700, Viken included, until
-  Harald Fairhair's Norway in 900), Denmark (about 710, Zealand 726, Scania
-  and Halland about 890, as Ohthere and Wulfstan describe them, Bornholm, a
-  kingdom of its own in Wulfstan's day, about 1080, Blekinge about 1200;
-  `events/east-of-the-sound.yaml`) and the kingdom of the Svear around Lake
-  Mälaren (about 750, Birka). Möre and Öland (`SE-H!`, split from the rest of
-  Kalmar, `SE-H~north`), Gotland and Blekinge are drawn in it from about 890
+  The kingdoms: Norway's petty kingdoms (about 700); Harald Fairhair's Norway
+  on the coast from Agder to Møre after Hafrsfjord (about 885), as modern
+  historians see it, with the earls of Lade in Trøndelag and Hålogaland drawn
+  among the petty kingdoms until Earl Hákon rules the west too, first for
+  Harald Bluetooth (about 970, drawn as Denmark's), then on his own (about
+  975); Olaf Tryggvason (995), Svolder (1000, Denmark's but for the
+  Uplands and Telemark), Nesjar (1016), Cnut (1028) and Magnus (1035); the
+  Uplands and Telemark keep their petty kings until Olaf Haraldsson (about
+  1018)
+  (`events/norway.yaml`). Denmark: about 710, Zealand 726, Scania, Halland,
+  Bohuslän and Viken about 890, as Ohthere and Wulfstan describe them (Viken
+  and Bohuslän until 995), Bornholm, a kingdom of its own in Wulfstan's day,
+  about 1080, Blekinge about 1200 (`events/east-of-the-sound.yaml`). The
+  kingdom of the Svear holds the land around Lake Mälaren from about 750
+  (Birka). Möre and Öland (`SE-H!`, split from the rest of Kalmar,
+  `SE-H~north`), Gotland and Blekinge are drawn in it from about 890
   (Wulfstan), Västergötland, Dalsland, Östergötland and the rest of Småland
   from about 1000, when Olof Skötkonung ruled both the Svear and the Götar;
   from then on it is Sweden (`events/sweden.yaml`). The Gutar keep their heat

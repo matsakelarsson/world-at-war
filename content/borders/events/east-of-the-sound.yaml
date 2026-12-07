@@ -1,23 +1,30 @@
-# Denmark's lands east of the Sound (Scania, Halland, Blekinge, Bornholm),
-# Bohuslän and Viken from 800 (curated ranges "Scania, Halland, Bohuslän and
-# Viken before 900" and "Blekinge and Bornholm before 1240"), so that the
-# drafted keyframe 0800 does not hand them to Denmark on 1 January 800.
+# Denmark's lands east of the Sound (Scania, Halland, Blekinge, Bornholm)
+# from 800 (curated ranges "Scania and Halland before 900" and "Blekinge and
+# Bornholm before 1240"), so that the drafted keyframe 0800 does not hand them
+# to Denmark on 1 January 800, and the Danish king's land in Viken and
+# Bohuslän (curated with the rest of Norway, "Mainland Norway and Bohuslän
+# before 1240", events in norway.yaml).
 #
 # - Scania and Halland have no owner, under the Danes' heat mark
 #   (peoples/europe-ancient.yaml), until Ohthere and Wulfstan describe them as
 #   Danish about 890; from 900 the keyframes, which agree, take over.
 # - Viken (Østfold, Oslo, Vestfold) stays with the Norwegian petty kingdoms
 #   (from about 700, danube-north-before-800.yaml) and Bohuslän has no owner,
-#   until keyframe 0900 draws Viken and Bohuslän in Harald Fairhair's kingdom.
-#   The Royal Frankish Annals say that in 813 the Danish kings Harald and
-#   Reginfrid led an army to Vestfold, "the farthest region of their kingdom",
-#   whose princes and people refused to submit to them; the kings subdued
-#   them, but on their return that same year Godfred's sons drove them from
-#   Denmark: a hold of a few months, which is not drawn. Ohthere's "Denmark"
-#   on his port side from Sciringes heal may take in Østfold and Bohuslän as
-#   well as Halland; no other source records Danish rule there in his day, so
-#   the map draws it only from Halland south, beside the Scania that Wulfstan
-#   names.
+#   until about 890, when they are drawn Danish with Halland. Ohthere, sailing
+#   south from Sciringes heal, has "Denmark" on his port side for three days,
+#   that is the coast from the Oslofjord to the Sound; Claus Krag reads this
+#   as Viken being Danish territory, and other historians likewise hold that
+#   the lands around the Oslofjord probably belonged to the Danish kings in
+#   Harald Fairhair's day (Harald Fairhair, Vingulmark, Viken and Ohthere of
+#   Hålogaland on Wikipedia). The sagas' Viken under Harald and his sons is
+#   held to be later invention. Earlier Danish rule is not drawn: the Royal
+#   Frankish Annals say that in 813 the Danish kings Harald and Reginfrid led
+#   an army to Vestfold, "the farthest region of their kingdom", whose princes
+#   and people refused to submit to them; the kings subdued them, but on
+#   their return that same year Godfred's sons drove them from Denmark, a hold
+#   of a few months. Some historians reckon the Danish king's land reached
+#   west along the coast to Lindesnes; the map draws only Viken, which the
+#   sources name, and Agder in Harald Fairhair's kingdom (norway.yaml).
 # - Blekinge belongs to the kingdom of the Svear from about 890, as Wulfstan
 #   says (the event with Möre, Öland and Gotland in sweden.yaml), and Bornholm,
 #   whose people Wulfstan says have their own king, is drawn as a kingdom of
@@ -25,9 +32,9 @@
 #   Blekinge by about 1200; both are curated until Sweden at War's map (1240).
 
 - date: "c. 890"
-  note: "About 890. Two seafarers tell King Alfred of their voyages. Ohthere, sailing south from Sciringes heal in Norway to Hedeby, has Denmark on his port side and open sea on his starboard side for three days, that is the coast east of the Kattegat; Wulfstan, sailing east from Hedeby, counts Langeland, Lolland, Falster and Scania (Sconeg) as lands that belong to Denmark, and passes Burgenda land (Bornholm), whose people have their own king. Scania and Halland are drawn in the kingdom of the Danes from here, Bornholm as a kingdom of its own; no earlier source tells when they became Danish."
+  note: "About 890. Two seafarers tell King Alfred of their voyages. Ohthere, sailing south from Sciringes heal in Vestfold to Hedeby, has Denmark on his port side and open sea on his starboard side for three days, that is the coast from the Oslofjord to the Sound; Wulfstan, sailing east from Hedeby, counts Langeland, Lolland, Falster and Scania (Sconeg) as lands that belong to Denmark, and passes Burgenda land (Bornholm), whose people have their own king. Historians read this, with the Frankish annals that call Vestfold the farthest region of the Danish kings' realm in 813, as showing that the lands around the Oslofjord belonged to the Danish king. Scania, Halland, Bohuslän and Viken (Østfold, Oslo and Vestfold) are drawn in the kingdom of the Danes from here, Bornholm as a kingdom of its own; no earlier source tells when they became Danish. Viken and Bohuslän stay Danish until Olaf Tryggvason (995)."
   owners:
-    denmark: [SE-M, SE-N]
+    denmark: [SE-M, SE-N, SE-O~bohus, NO-01, NO-03, NO-07]
     bornholm: [DK-84~bornholm]
 - date: "c. 1080"
   note: "About 1080. Bornholm, which had its own king in Wulfstan’s day and its stronghold at Gamleborg, comes under the Danish crown in the late eleventh century, when the king takes over the land of Blood-Egil, the island’s last ruler of its own; Knut IV (1080–1086) uses Gamleborg. In 1149 the king gives three of the island’s four herreder to the Archbishop of Lund."
