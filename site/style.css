@@ -133,11 +133,16 @@ h1 a.home:hover { color: var(--accent); }
 .move { fill: none; stroke-opacity: 0.75; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
 /* A commander's journey on a trip (site/app.js, buildJourney): smooth lines,
    not arrows, over a casing that keeps them clear of the map; by land solid,
-   by sea or river dashed in a sea blue. */
+   by sea or river dashed in a sea blue. Both flow the way the commander went,
+   still for those who ask for less motion. */
 .journey-casing, .journey-land, .journey-water { fill: none; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; animation: ovin 0.5s ease; }
 .journey-casing { stroke: var(--halo); stroke-width: 5.4; }
 .journey-land { stroke: var(--journey-land); stroke-width: 2.4; }
-.journey-water { stroke: var(--journey-water); stroke-width: 2.4; stroke-dasharray: 6 5; }
+.journey-water { stroke: var(--journey-water); stroke-width: 2.4; stroke-dasharray: 6 5; animation: ovin 0.5s ease, journey-flow 0.8s linear infinite; }
+/* By land, light dots run along the solid line the way the commander went. */
+.journey-flow { fill: none; stroke: var(--halo); stroke-width: 1.4; stroke-linecap: round; stroke-dasharray: 0.1 10.9; pointer-events: none; animation: ovin 0.5s ease, journey-flow 0.8s linear infinite; }
+/* A dash pattern of 11 px moves one pattern forward along the line. */
+@keyframes journey-flow { to { stroke-dashoffset: -11; } }
 .journey-stop circle { fill: var(--surface); stroke: var(--ink); stroke-width: 1.4; pointer-events: none; }
 .ov-outline { fill: none !important; stroke: var(--ink); stroke-width: 2.2; stroke-dasharray: 7 4; }
 .hatch { fill: var(--mc); }
@@ -311,7 +316,7 @@ footer ul { margin: 4px 0 8px; padding-inline-start: 18px; columns: 2 260px; }
 footer li { margin: 0 0 2px; }
 
 @media (prefers-reduced-motion: reduce) {
-  .ov, .front, .progress button::before { transition: none; animation: none; }
+  .ov, .front, .progress button::before, .journey-water, .journey-flow { transition: none; animation: none; }
 }
 
 .capital { cursor: pointer; }

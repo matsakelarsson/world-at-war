@@ -866,15 +866,20 @@ function clearStepLayers() {
 }
 // ---------- A trip's journey ----------
 // Each leg a smooth line, not an arrow, for it was no move in a war: by land
-// solid, by sea or river dashed (GLOSSARY.md, "Journey"). Both run a little
-// to the right of the way the commander went, so that a way back lies beside
-// the way out; a dot marks the start, the end and each change between land
-// and water.
+// solid, by sea or river dashed (GLOSSARY.md, "Journey"). Both flow the way
+// the commander went: the dashes by water, and light dots over the line by
+// land. Both run a little to the right of that way, so that a way back lies
+// beside the way out; a dot marks the start, the end and each change between
+// land and water.
 const JOURNEY_SIDE = 2.2;
 const journeyClass = (by) => JOURNEY_BY[by];
 function buildJourney(journey) {
   const casings = journey.map(() => el('path', { class: 'journey-casing' }, gArrows));
-  journeyLegs = journey.map((leg, k) => ({ casing: casings[k], el: el('path', { class: journeyClass(leg.by) }, gArrows), line: arcLine(leg.line) }));
+  journeyLegs = journey.map((leg, k) => {
+    const line = el('path', { class: journeyClass(leg.by) }, gArrows);
+    const flow = journeyClass(leg.by) === 'journey-land' ? el('path', { class: 'journey-flow' }, gArrows) : null;
+    return { casing: casings[k], el: line, flow, line: arcLine(leg.line) };
+  });
   const stops = [journey[0].line[0], ...journey.slice(1).filter((leg, k) => journeyClass(leg.by) !== journeyClass(journey[k].by)).map((leg) => leg.line[0]), journey.at(-1).line.at(-1)];
   for (const [lon, lat] of stops) {
     const g = el('g', { class: 'journey-stop' }, gArrows);
@@ -918,6 +923,7 @@ function drawStepGeometry() {
   for (const leg of journeyLegs) {
     const d = screenLines(pj, [leg.line]).map((piece) => curvePath(rightOf(piece, JOURNEY_SIDE))).join('');
     leg.casing.setAttribute('d', d); leg.el.setAttribute('d', d);
+    if (leg.flow) leg.flow.setAttribute('d', d);
   }
   for (const a of stepAreas) a.el.setAttribute('d', ringsPath(pj, a.rings));
   for (const f of stepFronts) f.el.setAttribute('d', linesPath(pj, f.lines));
@@ -1370,7 +1376,7 @@ function renderLegend(war, step, commander) {
   if (commander && step.journey) {
     // A swatch for each kind of line the journey has: by land, by water.
     const swatches = ['journey-land', 'journey-water'].filter((cls) => step.journey.some((leg) => journeyClass(leg.by) === cls))
-      .map((cls) => `<svg width="22" height="12" aria-hidden="true"><path d="M2,6H20" class="journey-casing"/><path d="M2,6H20" class="${cls}"/></svg>`);
+      .map((cls) => `<svg width="22" height="12" aria-hidden="true"><path d="M2,6H20" class="journey-casing"/><path d="M2,6H20" class="${cls}"/>${cls === 'journey-land' ? '<path d="M2,6H20" class="journey-flow"/>' : ''}</svg>`);
     h.push(`<span>${swatches.join('')}${esc(t('commanderJourney', { commander: commander.name }))}</span>`);
   }
   legendEl.innerHTML = h.join('');

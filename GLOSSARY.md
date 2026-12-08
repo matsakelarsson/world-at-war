@@ -105,7 +105,7 @@ A step of a **Commander**'s own, told in their file rather than in a war: a voya
 _Avoid_: journey step, travel (in code)
 
 **Journey**:
-The way a **Commander** went on a **Trip**, **Leg** by leg, each a smooth line, not an arrow, for it was no move in a war: solid by land, dashed by sea or river.
+The way a **Commander** went on a **Trip**, **Leg** by leg, each a smooth line, not an arrow, for it was no move in a war: solid by land, dashed by sea or river, flowing the way they went.
 _Avoid_: trail, path, route (as names for it)
 
 **Leg**:
