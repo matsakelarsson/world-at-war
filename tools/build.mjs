@@ -30,7 +30,7 @@ import { gzipSync } from 'node:zlib';
 import { ROOT, CONTENT, readJSON, readYAML, listFiles, exists, linesHash } from './lib.mjs';
 import { openContent } from './content-store.mjs';
 import { resolveBorders } from './border-resolution.mjs';
-import { dateKey, endOfKey, isApproximate, keyYearPart, yearOfKey, BEFORE_ALL } from '../site/dates.js';
+import { addYears, dateKey, endOfKey, isApproximate, keyOfYear, keyYearPart, yearOfKey, BEFORE_ALL } from '../site/dates.js';
 import { BorderTimeline } from '../site/border-timeline.js';
 import { loadLocales, prepareLocaleOutput, warStrings, mapStrings, compileTranslations, localeFiles } from './locales.mjs';
 import { bucketOf, bucketStarts } from '../site/buckets.js';
@@ -698,9 +698,11 @@ function buildOutcome(w, where, steps, opts) {
     ...changes.flatMap((c) => c.atoms.map((i) => ctx.borders.meta.get(ctx.borders.order[i])?.ll)),
   ];
   const step = buildStep({ ...o, date: o.date ?? w.end, borders: o.borders ?? w.end }, ow, { ...opts, commanderTags: null, frame });
-  // After the war's last step and the peace, for the lenses and the names.
+  // After the war's last step and the peace, for the lenses and the names;
+  // before: the end of the year before the war, when the land's old owners are
+  // named (as landChanges takes them, so a rename the war began with is left out).
   const when = [endOfKey(dateKey(w.end)), afterKey, ...steps.map((st) => st.when)].filter(Boolean).sort().at(-1);
-  return { ...step, when, borders: afterKey, countries: o.countries || null, outcome: true, changes };
+  return { ...step, when, borders: afterKey, before: keyOfYear(addYears(yearOfKey(startKey), -1), '99-99'), countries: o.countries || null, outcome: true, changes };
 }
 
 function buildWar(w, file, ctx) {

@@ -1380,8 +1380,10 @@ function renderLegend(war, step, commander) {
     if (!h.includes(html)) h.push(html);
   }
   for (const [k, c] of (step.changes || []).slice(0, LEGEND_CHANGES).entries()) {
-    const s = sideOf(c.side), rot = HATCH_ROT[k % 4], ink = s?.ink || 'none';
-    h.push(`<span><span class="side-${ink}" style="display:inline-flex">${swatch(hatch(`${ink}-${rot}`, rot, 'hatch', 1.8, 7), 'var(--mc)')}</span>${esc(t('landChange', { from: c.lost ? sideOf(c.lost)?.name : polName(POL[c.from]), to: polName(POL[c.to]) }))}</span>`);
+    const s = sideOf(c.side), rot = HATCH_ROT[k % 4], ink = s?.ink || 'none', to = polName(POL[c.to]);
+    // The old owner by its name before the war, unless the new owner now bears it.
+    const from = c.lost ? sideOf(c.lost)?.name : [polName(POL[c.from], step.before), polName(POL[c.from])].find((n) => n !== to) ?? to;
+    h.push(`<span><span class="side-${ink}" style="display:inline-flex">${swatch(hatch(`${ink}-${rot}`, rot, 'hatch', 1.8, 7), 'var(--mc)')}</span>${esc(t('landChange', { from, to }))}</span>`);
   }
   const arrowSides = [...new Set(step.arrows.map((a) => a.side))];
   for (const sid of arrowSides) { const s = sideOf(sid); h.push(`<span>${lineSw(s?.ink || 'none')}${esc(step.moveNames?.[sid] || s?.moves || (s ? t('sideMoves', { side: s.name }) : t('moves')))}</span>`); }
