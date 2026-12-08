@@ -233,7 +233,8 @@ outcome:
   another war (`node tools/land-changes.mjs` lists such land as far from the
   fighting). A conquest of a whole realm keeps the default, far parts and all.
 - `land: false`: shade nothing, where the polities cannot tell who won (the
-  winner took over the loser's own polity); say why in a comment.
+  winner took over the loser's own polity), or where all the land they would
+  shade changed hands in another war; say why in a comment.
 - An outcome has no `when` (it sorts after the war's end, its last step and
   the peace), arrows, areas or commanders. A war that is `ongoing` has none.
   Without `countries` it shows in every country view of the war; in a war
