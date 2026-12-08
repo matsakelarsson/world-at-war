@@ -35,6 +35,7 @@ notes:
   - "Dates are Gregorian. The French used the Republican calendar, so French documents date the Battle of the Pyramids 3 Thermidor Year VI. The chronicle of the Cairo scholar ʿAbd al-Raḥmān al-Jabartī is the main Egyptian account of the occupation."
   - "Numbers are uncertain. The army that sailed had about 36,000 soldiers, or some 38,000 with civilians, besides some 10,000 sailors. A commonly cited estimate puts French losses at about 15,000 killed and wounded, with many more lost to plague, dysentery and eye disease; Egyptian, Mamluk and Ottoman losses ran to tens of thousands and were never properly counted. Estimates of the prisoners shot at Jaffa range from about 2,000 to over 4,000."
   - "Whether Bonaparte had plague-stricken French soldiers at Jaffa given lethal doses of opium during the retreat from Syria in May 1799 is disputed; the story was spread by his enemies, but some French witnesses also reported it."
+  - "Nelson’s search is told from his letters, the logs and the French journals, which differ in small things; the step follows most of them. The brig Nelson met off Cape Passero said the French had left Malta on 16 June, and James has part of the fleet sailing on the 18th, but they sailed on the 19th. Nelson’s journal has him reach Syracuse on 20 July, and some accounts have him sail again on the 23rd or 24th; most say 19 and 25 July. One passage of James has the British still in sight of Alexandria on the morning of 30 June; most say Nelson left on the 29th. Where the fleets passed on the night of 22–23 June is worked out from their tracks: James puts the crossing midway between Cape Misrata and the mouth of the Adriatic, Mahan says that for some days they were less than 100 miles apart (the positions in Nelson’s journal put them some 200 km apart on the 26th), and the distance of some 60 nautical miles on the morning of the 22nd is given by Rodger and Mostert; that British signal guns were heard aboard L’Orient is told by some modern accounts only. The tracks on the map are drawn through the positions the sources give and are approximate between them."
   - "The French in Europe and the Second Coalition are told in the French Revolutionary Wars; the British expedition to Alexandria of 1807 is part of the Anglo-Turkish War of 1807–1809."
 sources:
   - title: French invasion of Egypt and Syria (Wikipedia)
@@ -75,6 +76,22 @@ sources:
     url: https://en.wikipedia.org/wiki/Siege_of_Cairo
   - title: Siege of Alexandria (1801) (Wikipedia)
     url: https://en.wikipedia.org/wiki/Siege_of_Alexandria_(1801)
+  - title: Mediterranean campaign of 1798 (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mediterranean_campaign_of_1798
+  - title: Nicholas Harris Nicolas (ed.), The Dispatches and Letters of Vice Admiral Lord Viscount Nelson, vol. 3 (1845)
+    url: https://archive.org/details/in.ernet.dli.2015.32310
+  - title: A. T. Mahan, The Life of Nelson, vol. 1 (1897)
+    url: https://www.gutenberg.org/ebooks/16914
+  - title: William James, The Naval History of Great Britain, vol. 2 (1902 edition)
+    url: https://archive.org/details/navalhistoryofg02jame
+  - title: N. A. M. Rodger, The Command of the Ocean (2004)
+  - title: Noel Mostert, The Line upon a Wind (2007)
+  - title: E. Jurien de La Gravière, Guerres maritimes sous la République et l’Empire, vol. 1 (1860)
+    url: https://archive.org/details/guerresmaritime03unkngoog
+  - title: C. de La Jonquière, L’expédition d’Égypte 1798–1801, vol. 1 (1899)
+    url: https://archive.org/details/la-jonquiere-lexpedition-d-egypte-1798-1801-v-1
+  - title: C. de La Jonquière, L’expédition d’Égypte 1798–1801, vol. 2 (1899)
+    url: https://archive.org/details/la-jonquiere-lexpedition-d-egypte-1798-1801-v-2
 steps:
   - title: Malta and the landing at Alexandria
     date: May – July 1798
@@ -126,15 +143,163 @@ steps:
         label: Bonaparte’s fleet
         phase: 2
         via: [[14.6, 35.8], [20.0, 34.6], [26.0, 32.6], [29.8, 31.15]]
-      - side: gb
-        label: Nelson
-        phase: 2
-        via: [[15.6, 38.2], [20.2, 35.4], [26.0, 32.9], [29.9, 31.3]]
     areas:
       - style: occupied
         side: fr
         label: Malta, taken by France
         atoms: [MT-01, MT-05, MT-22, MT-30, MT-31, MT-37, MT-38, MT-46, MT-51, MT-55, MT-61, MT-64, MT-65, MT-66, MT-67, MT-68]
+  - title: Nelson hunts the French fleet
+    date: May – August 1798
+    when: "1798-05-20"
+    borders: "1798-07-01"
+    countries: [fr, gb, it, mt, eg]
+    commanders: [horatio-nelson, napoleon]
+    side_names:
+      gb: Nelson’s squadron
+      fr: Bonaparte’s fleet
+    body:
+      - "In May 1798 Admiral Lord St Vincent, blockading Cádiz, sent Rear-Admiral Horatio Nelson into the Mediterranean with three ships of the line and some frigates to find out what the armament at Toulon was for. In the night of 20–21 May, the day after the French had sailed, a gale dismasted his flagship Vanguard south of the Îles d’Hyères. The Alexander towed her to the island of San Pietro off Sardinia, where she was re-rigged with spare spars in four days, but the frigates lost touch, thought she would have to go to Gibraltar for repairs, and never came back. The French fleet, 13 ships of the line escorting about 300 transports, went east along the Riviera, where the convoy from Genoa joined, round Cape Corse and down the east coast of Corsica and along Sardinia, picking up the convoy from Ajaccio off the Strait of Bonifacio. Off Cape Carbonara it waited four days for the convoy from Civitavecchia and heard that Nelson had been at San Pietro, then passed west of Sicily to Malta, where the Civitavecchia convoy joined it on 9 June."
+      - "Off Toulon on 7 June Captain Thomas Troubridge brought Nelson ten more 74-gun ships and the 50-gun Leander, but no frigates, so the brig Mutine was his only scout. Not knowing where the French had gone, Nelson went down the Italian coast: round Cape Corse on the 12th, between Elba and Montecristo, past Civitavecchia, where a Tunisian cruiser said they had been seen off western Sicily, to Naples on the 17th, where Sir William Hamilton sent word that they had been off Malta on the 8th, and through the Strait of Messina on the 20th, where he learned that Malta had fallen. On the 22nd, off Cape Passero, a brig from Malta reported that the French had left on the 16th; in fact they had sailed on the 19th. Thinking them six days ahead, and sure they could not go west against the prevailing wind, Nelson judged that they were bound for Egypt, and after consulting four of his captains he steered for Alexandria under all sail. The French were then only about 110 km away. That night the two fleets crossed each other’s track in a haze, unseen; by some accounts the British signal guns were heard aboard Brueys’s flagship L’Orient. The French, slowed by their convoy, steered for the south of Crete, while Nelson ran straight for Egypt."
+      - "Nelson reached Alexandria on 28 June and found no French there. Thinking he had guessed wrong, he left on the 29th to search to the north, along the coast of Anatolia. A French frigate arrived the next day, and the French fleet came in on 1 July and landed the army that night. Nelson beat back west against the wind, past the south of Crete, and anchored at Syracuse on 19 July to take on water. He sailed again on the 25th, and on the 28th, at Coron in the Morea, Troubridge learned that the French had been seen four weeks before steering south-east from Crete. Nelson ran for Egypt and on the afternoon of 1 August found the French fleet at anchor in Aboukir Bay."
+    facts:
+      - [Nelson’s squadron, "13 ships of the line of 74 guns, the 50-gun Leander and the brig Mutine, no frigates"]
+      - [Vanguard dismasted, "night of 20–21 May 1798"]
+      - [Tracks crossed unseen, "night of 22–23 June 1798"]
+      - [Nelson at Alexandria, "28–29 June 1798; the French arrived on 1 July"]
+      - [French fleet found, "1 August 1798, in Aboukir Bay"]
+    markers:
+      - kind: event
+        name: Toulon
+        date: 19 May – 7 June 1798
+        text: The French sailed from here on 19 May. Nelson came back to his rendezvous off the port after the gale, and Troubridge joined him there with ten 74-gun ships on 7 June.
+        lonlat: [5.93, 43.12]
+        lp: l
+      - kind: event
+        side: gb
+        name: Vanguard dismasted
+        date: 20–21 May 1798
+        text: The gale took the flagship’s foremast, main topmast and mizzen about 25 leagues (140 km) south of the Îles d’Hyères. The French, who had sailed on the 19th, were then off the Riviera, some 200 km to the north-east.
+        lonlat: [6.2, 41.8]
+        lp: l
+      - kind: event
+        side: gb
+        name: San Pietro
+        date: 23–27 May 1798
+        text: Towed in by the Alexander, the Vanguard was re-rigged with spare spars in four days with the help of the Orion and the Alexander, and the squadron sailed back north to its rendezvous.
+        lonlat: [8.27, 39.14]
+        lp: l
+      - kind: event
+        side: fr
+        name: Cape Carbonara
+        date: 1–4 June 1798
+        text: Waiting off the south-east corner of Sardinia, the French learned early in June from a privateer that Nelson’s ships had refitted at San Pietro, some 100 km away, and had left a few days before.
+        lonlat: [9.52, 39.10]
+      - kind: taken
+        side: fr
+        name: Malta
+        date: 9–19 June 1798
+        text: The fleet anchored off Valletta on 9 June, took the island from the Knights of St John and sailed for Egypt on 19 June.
+        lonlat: [14.51, 35.90]
+        lp: b
+      - kind: event
+        side: gb
+        name: Naples
+        date: 17 June 1798
+        text: Troubridge went ashore and came back with Hamilton’s news that the French were off Malta on 8 June. Naples was at peace with France and would give no ships, but promised supplies in secret.
+        lonlat: [14.25, 40.84]
+      - kind: event
+        side: gb
+        name: Strait of Messina
+        date: 20 June 1798
+        text: The British consul came aboard to tell Nelson that Malta had surrendered.
+        lonlat: [15.63, 38.22]
+      - kind: event
+        side: gb
+        name: Cape Passero
+        date: 22 June 1798
+        text: At daybreak the Mutine spoke a brig from Malta, and Nelson decided on Egypt. He saw two or three frigates, probably French, but would not scatter his ships to chase them. The French were then about 110 km (60 nautical miles) away.
+        lonlat: [15.15, 36.69]
+        lp: l
+      - kind: event
+        name: Tracks cross
+        date: night of 22–23 June 1798
+        text: The two fleets crossed each other’s track in a haze, about midway between Cape Misrata and the mouth of the Adriatic, without either seeing the other.
+        lonlat: [17.0, 35.95]
+        lp: t
+      - kind: event
+        side: fr
+        name: South of Crete
+        date: 26 June 1798
+        text: At 2 a.m. the convoy sighted the island of Gavdos and the south coast of Crete. Nelson, on a straighter course for Egypt, was then some 200 km to the south.
+        lonlat: [24.08, 34.85]
+        lp: t
+      - kind: event
+        side: gb
+        name: Alexandria
+        date: 28–29 June 1798
+        text: Nelson found only Ottoman and merchant ships in the harbour, and the governor had no news of the French. He left on the 29th; a French frigate sent ahead arrived the next day and learned that the British had sailed the evening before.
+        lonlat: [29.92, 31.20]
+        lp: t
+      - kind: event
+        side: fr
+        name: Marabout
+        date: 1 July 1798
+        text: The French fleet arrived off Alexandria two days after Nelson had left and landed the army on the beach west of the city that night.
+        lonlat: [29.79, 31.11]
+        lp: b
+      - kind: event
+        side: gb
+        name: Syracuse
+        date: 19–25 July 1798
+        text: Back in Sicily without news of the French, the squadron took on water and fresh provisions in the harbour.
+        lonlat: [15.29, 37.06]
+      - kind: event
+        side: gb
+        name: Coron
+        date: 28 July 1798
+        text: Troubridge, sent into the gulf in the Culloden, learned from the Ottoman governor that the French had been seen about four weeks before off Crete, steering south-east. Nelson turned for Egypt.
+        lonlat: [21.96, 36.79]
+    arrows:
+      - side: fr
+        label: Genoa convoy
+        phase: 1
+        via: [[8.88, 44.3], [8.6, 43.95], [7.95, 43.4]]
+      - side: fr
+        label: Bonaparte’s fleet
+        phase: 1
+        via: [[5.93, 43.06], [6.8, 43.0], [7.75, 43.45], [8.45, 42.95], [9.2, 43.12], [9.6, 43.05], [9.65, 42.6], [9.7, 42.0], [9.55, 41.4], [9.6, 41.25]]
+      - side: gb
+        label: Nelson
+        phase: 1
+        via: [[5.9, 42.95], [6.2, 41.8], [7.2, 40.8], [8.0, 39.6], [8.18, 39.25]]
+      - side: fr
+        label: Bonaparte’s fleet
+        phase: 2
+        via: [[9.62, 41.2], [9.85, 41.0], [9.95, 40.4], [9.85, 39.6], [9.65, 38.98], [11.0, 38.35], [11.85, 37.85], [12.4, 37.45], [13.2, 36.95], [14.2, 36.2], [14.45, 36.05], [14.55, 35.95]]
+      - side: gb
+        label: Nelson
+        phase: 2
+        via: [[8.15, 39.3], [7.3, 40.8], [6.4, 42.3], [6.0, 42.85]]
+      - side: gb
+        label: Nelson
+        phase: 3
+        via: [[6.0, 42.9], [7.6, 43.1], [9.2, 43.15], [9.65, 42.85], [10.25, 42.55], [11.5, 42.0], [12.75, 40.95], [13.6, 40.6], [14.05, 40.62], [14.6, 40.1], [15.3, 39.2], [15.55, 38.5], [15.7, 38.34], [15.705, 38.275], [15.645, 38.245], [15.605, 38.215], [15.6, 38.18], [15.58, 38.12], [15.55, 38.04]]
+      - side: fr
+        label: Bonaparte’s fleet
+        phase: 4
+        via: [[14.6, 35.85], [17.0, 35.9], [20.5, 35.45], [23.2, 35.0], [24.1, 34.65], [26.5, 33.0], [28.9, 31.35], [29.6, 31.2], [29.78, 31.17]]
+      - side: gb
+        label: Nelson
+        phase: 4
+        via: [[15.53, 37.98], [15.4, 37.5], [15.38, 37.05], [15.3, 36.62], [15.65, 36.35], [17.0, 36.0], [20.6, 34.6], [23.6, 33.4], [25.3, 32.8], [28.6, 31.6], [29.85, 31.3]]
+      - side: gb
+        label: Nelson
+        phase: 5
+        via: [[29.95, 31.35], [31.3, 35.9], [29.5, 35.6], [27.0, 34.6], [25.0, 34.7], [23.2, 35.2], [19.0, 36.3], [15.3, 36.62], [15.35, 37.0]]
+      - side: gb
+        label: Nelson
+        phase: 6
+        via: [[15.38, 37.03], [18.5, 36.9], [21.75, 36.65], [22.9, 35.3], [25.5, 33.6], [29.0, 32.0], [30.0, 31.5]]
   - title: The Pyramids and the taking of Cairo
     date: July – August 1798
     when: "1798-07-03"
