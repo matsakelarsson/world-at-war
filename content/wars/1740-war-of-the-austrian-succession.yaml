@@ -14,7 +14,7 @@ sides:
     success: Prussian success
   - id: at
     name: Austria
-    polities: [habsburg, austrian-netherlands]
+    polities: [habsburg, austrian-netherlands, milan]
     ink: purple
     moves: Austrian moves
     success: Austrian success
@@ -38,7 +38,7 @@ sides:
     success: Saxon success
   - id: es
     name: Spain, Naples and Genoa
-    polities: [spain, naples, sicily, genoa]
+    polities: [spain, naples, sicily, genoa, parma]
     ink: gold
     moves: Spanish and allied moves
     success: Spanish and allied success
@@ -88,6 +88,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Battle_of_Assietta
   - title: War of the Austrian Succession maps (Royal Collection Trust)
     url: https://militarymaps.rct.uk/war-of-the-austrian-succession-1740-8
+  - title: Statistics of wars, oppressions and atrocities of the eighteenth century (Matthew White)
+    url: http://necrometrics.com/wars18c.htm
 steps:
   - title: Frederick seizes Silesia
     date: December 1740 – May 1741
@@ -502,3 +504,16 @@ steps:
         side: fr
         label: Occupied by France by 1748 (approximate)
         atoms: [BE-VWV, BE-VOV, BE-VAN, BE-VBR, BE-BRU, BE-WBR, BE-WHT, BE-WNA]
+outcome:
+  title: Silesia for Prussia, the rest restored
+  body:
+    - "Prussia was the war’s one clear winner: with Silesia it doubled in size, although by twice making a separate peace it lost the trust of its French ally. France gained nothing for its victories in Flanders. Its finances were near collapse, the British blockade had ruined its customs revenue and caused food shortages, and after Cape Finisterre its navy could no longer protect its colonies, so Louis XV gave up his conquests; the phrase “as stupid as the Peace” became current in France. Maria Theresa had lost Silesia but kept the rest of her inheritance."
+    - "At Dresden in 1745 Saxony had paid an indemnity of one million crowns. Britain got back Madras from the French in return for Louisbourg, to the fury of its colonists, and Spain renewed Britain’s asiento. Reed Browning reckons that some 100,000 soldiers and 400,000 civilians died as a consequence of the war, and Micheal Clodfelter puts the dead and wounded at about 750,000. Pitirim Sorokin counts 381,470 soldiers killed and wounded."
+    - "Britain and France both saw the treaty as a truce rather than a peace. The Dutch Republic, whose Barrier fortresses had failed, ceased to count as a great power, and Britain, doubting the value of its subsidies to Vienna, began to turn to Prussia instead. The realignment led to the Diplomatic Revolution of 1756 and the Seven Years’ War."
+  facts:
+    - [Result, "Prussia kept Silesia; Maria Theresa’s inheritance otherwise confirmed; most conquests returned"]
+    - [Austria lost, "Silesia and Glatz, to Prussia; Parma, Piacenza and Guastalla, to the Infante Philip; Vigevano, the Upper Novarese and the Oltrepò, to Sardinia"]
+    - [Saxony paid, "One million crowns, at the Peace of Dresden in 1745"]
+    - [Dead, "About 100,000 soldiers and 400,000 civilians (Browning)"]
+    - [Killed and wounded, "381,470 soldiers (Sorokin)"]
+    - [Treaties, "Breslau, 11 June 1742; Dresden, 25 December 1745; Aix-la-Chapelle, 18 October 1748"]
