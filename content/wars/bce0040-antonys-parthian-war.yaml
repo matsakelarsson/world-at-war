@@ -8,7 +8,7 @@ countries: [sy, tr, lb, il, ps, jo, am, ir]
 sides:
   - id: rom
     name: Roman Republic and Herod
-    polities: [roman-empire]
+    polities: [roman-empire, herodian-judea]
     ink: red
     moves: Roman moves
     success: Roman success
@@ -30,6 +30,10 @@ sources:
   - title: Antony's Atropatene campaign (Wikipedia)
     url: https://en.wikipedia.org/wiki/Antony%27s_Atropatene_campaign
   - title: Rose Mary Sheldon, Rome’s Wars in Parthia (Vallentine Mitchell, 2010)
+  - title: Plutarch, Life of Antony (LacusCurtius)
+    url: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Antony*.html
+  - title: Augustus, Res Gestae, chapter 29 (LacusCurtius)
+    url: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Augustus/Res_Gestae/5*.html
 steps:
   - title: Pacorus and Labienus
     date: 40–37 BCE
@@ -132,3 +136,16 @@ steps:
       - side: rom
         phase: 2
         via: [[46.0, 37.2], [45.2, 38.4], [44.7, 39.5]]
+outcome:
+  title: Invasion and counter-invasion, borders as before
+  body:
+    - "Neither empire gained land. Rome won the first half of the war: the Parthians were driven out of Syria, Asia Minor and Judea, Pacorus and Labienus were killed, and Ventidius became the first Roman to celebrate a triumph over the Parthians. Antony’s own invasion of 36 BCE failed. No treaty ended the war: Antony turned to the war with Octavian, and Phraates IV, faced with a civil war from 32 to 25 BCE, could not follow up his success."
+    - "Rome’s gains were in its client kings. Herod, its candidate, ruled Judea in place of Antigonus II, Parthia’s; Antiochus of Commagene, who had offered Ventidius 1,000 talents to lift the siege of Samosata, paid Antony 300. Its losses were heavy. Plutarch, whose account goes back to Quintus Dellius and favours Antony, puts the dead of 36 BCE at 20,000 foot and 4,000 horse, more than half of them from disease, and says 8,000 more died on the winter march that followed, 32,000 in all. The Romans, he says, won eighteen battles on the retreat, none of them decisive. Parthia lost Pacorus, the king’s son, at Mount Gindarus."
+    - "The standards lost in 40 and 36 BCE stayed in Parthia until 20 BCE, when Phraates IV gave them back to Augustus with those taken at Carrhae."
+  facts:
+    - [Result, "Parthian invasion beaten off in 39–38 BCE; Antony’s invasion of Media Atropatene failed in 36 BCE"]
+    - [Land, "None changed hands between Rome and Parthia; Judea passed from Antigonus II to Herod, Rome’s client"]
+    - [Roman losses, "20,000 foot and 4,000 horse in 36 BCE, and 8,000 more on the winter march, 32,000 in all (Plutarch)"]
+    - [Parthian losses, "Pacorus, son of King Orodes II, killed at Mount Gindarus"]
+    - [Money, "Antiochus of Commagene paid Antony 300 talents"]
+    - [Standards, "Lost in 40 and 36 BCE; given back by Phraates IV in 20 BCE"]

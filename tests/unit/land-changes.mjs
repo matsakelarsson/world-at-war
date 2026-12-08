@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { BorderTimeline } from '../../site/border-timeline.js';
-import { landChanges, outcomeKey, sidesOf } from '../../tools/land-changes.mjs';
+import { landChanges, outcomeKey, sidesOf, within } from '../../tools/land-changes.mjs';
 
 // Five atoms; alpha (with its successor delta) fights beta, gamma looks on.
 const timeline = BorderTimeline.fromEntries({
@@ -24,6 +24,35 @@ test('an outcome shows the land that changed hands between the sides, from just 
   assert.equal(landChanges(timeline, sides, '1650-03-01', '1655-06-01').find((c) => c.side === 'b').atoms.length, 2);
   // Nothing before the first entry, so nothing changed hands.
   assert.deepEqual(landChanges(timeline, sides, '1500-00-00', '1500-99-99'), []);
+});
+
+test('every entry on the day the war starts is part of the war', () => {
+  const twoOnTheDay = BorderTimeline.fromEntries({
+    polities: [{ id: 'alpha' }, { id: 'beta' }],
+    atoms: ['A', 'B'],
+    entries: [
+      { k: '1600-00-00', c: [0, 0, 1, 1] },
+      { k: '1650-00-00', c: [0, 1] },
+      { k: '1650-00-00', c: [1, 0] },
+    ],
+  });
+  assert.deepEqual(landChanges(twoOnTheDay, sides, '1650-00-00', '1650-99-99').map((c) => [c.side, c.atoms]), [['b', [0]], ['a', [1]]]);
+});
+
+test('land from no owner counts only when taken from a side without land, near the fighting', () => {
+  const landless = BorderTimeline.fromEntries({
+    polities: [{ id: 'alpha' }, { id: 'beta' }],
+    atoms: ['A', 'B', 'C'],
+    entries: [{ k: '1600-00-00', c: [0, 0] }, { k: '1652-00-00', c: [1, 0, 2, 0] }],
+  });
+  const peoples = [{ id: 'a', owners: [0] }, { id: 'p', owners: [] }];
+  assert.deepEqual(landChanges(landless, peoples, '1650-00-00', '1654-99-99'), []);
+  assert.deepEqual(landChanges(landless, peoples, '1650-00-00', '1654-99-99', 'p', (a) => a === 1),
+    [{ side: 'a', from: -1, to: 0, atoms: [1], lost: 'p' }]);
+  // The winner itself takes nothing from itself.
+  assert.deepEqual(landChanges(landless, peoples, '1650-00-00', '1654-99-99', 'a'), []);
+  assert.equal(within([2.35, 48.85], [[4.83, 45.76]]), false);   // Paris is ~390 km from Lyon
+  assert.equal(within([2.35, 48.85], [[4.83, 45.76]], 400), true);
 });
 
 test('the winner is the side that has the new owner and not the old', () => {

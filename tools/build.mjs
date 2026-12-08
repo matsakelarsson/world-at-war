@@ -39,7 +39,7 @@ import { waterTier, WATER_TIERS } from '../site/globe.js';
 import { INKS, MARKER_KINDS, AREA_STYLES, JOURNEY_BY, FIRST_DATA, LABEL_SYMBOLS, MARSH_KINDS } from '../site/lists.js';
 import { stepView } from './step-view.mjs';
 import { landTest, smoothLine, wrongGround } from './journey.mjs';
-import { landChanges, outcomeKey, sidesOf } from './land-changes.mjs';
+import { landChanges, outcomeKey, sidesOf, warPoints, within } from './land-changes.mjs';
 import { buildModules } from './dev-build.mjs';
 import { compileCapitals } from './capitals.mjs';
 import { feature } from 'topojson-client';
@@ -686,8 +686,13 @@ function buildOutcome(w, where, steps, opts) {
   for (const k of ['arrows', 'areas']) if (o[k] !== undefined) err(`${ow}: has no ${k} (the land that changed hands is worked out from the borders)`);
   for (const k of ['commanders', 'journey']) if (o[k] !== undefined) err(`${ow}: has no ${k}`);
   const { ctx } = opts;
-  const changes = landChanges(ctx.borders.timeline, sidesOf(w, (p) => ctx.pol.index.get(p)), startKey, afterKey)
-    .map(({ side, from, to, atoms }) => ({ side, from: ctx.renumber.get(from), to: ctx.renumber.get(to), atoms }));
+  if (o.land !== undefined && o.land !== false) err(`${ow}: land is false or left out`);
+  const takenFrom = o.taken_from, points = takenFrom === undefined ? [] : warPoints(w);
+  if (takenFrom !== undefined && (takenFrom === 'none' || !opts.sideIds.has(takenFrom))) err(`${ow}: taken_from ${takenFrom} is no side of the war`);
+  else if (takenFrom !== undefined && o.land === false) err(`${ow}: has taken_from or land: false, not both`);
+  const changes = o.land === false ? [] : landChanges(ctx.borders.timeline, sidesOf(w, (p) => ctx.pol.index.get(p)), startKey, afterKey, takenFrom,
+    (a) => within(ctx.borders.meta.get(ctx.borders.order[a])?.ll, points))
+    .map(({ from, to, ...c }) => ({ ...c, from: from < 0 ? -1 : ctx.renumber.get(from), to: ctx.renumber.get(to) }));
   const frame = [
     ...steps.flatMap((st) => [...st.markers.map((m) => m.ll), ...st.arrows.flatMap((a) => a.line)]),
     ...changes.flatMap((c) => c.atoms.map((i) => ctx.borders.meta.get(ctx.borders.order[i])?.ll)),

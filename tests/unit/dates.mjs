@@ -1,7 +1,7 @@
 // No build needed: node --test tests/unit/dates.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { dateKey, isDate, isApproximate, keyOfYear, keyYearPart, yearOfKey, yearsBetween, yearNumber, yearAt, BEFORE_ALL, AFTER_ALL, inPeriod } from '../../site/dates.js';
+import { dateKey, isDate, isApproximate, keyOfYear, keyYearPart, yearOfKey, yearsBetween, yearNumber, yearAt, BEFORE_ALL, AFTER_ALL, inPeriod, writtenDate, endOfKey } from '../../site/dates.js';
 import { bucketOf, bucketStarts } from '../../site/buckets.js';
 import { BorderTimeline } from '../../site/border-timeline.js';
 
@@ -80,4 +80,10 @@ test('an approximate date sorts like the plain date', () => {
   assert.ok(isDate('c. -2334') && isDate('c. 1100-05'));
   assert.ok(isApproximate('c. -2334') && !isApproximate('-2334') && !isApproximate(null));
   for (const bad of ['c.-2334', 'c -2334', 'ca. 1100', 'c. 0']) assert.equal(dateKey(bad), null, bad);
+});
+
+test('a key turns back into the date content writes', () => {
+  for (const d of ['-541', '1679', '1679-09', '1679-09-26', '-2334-05']) assert.equal(writtenDate(dateKey(d)), d);
+  assert.equal(writtenDate(endOfKey(dateKey('-541'))), '-541');
+  assert.equal(writtenDate(endOfKey(dateKey('1679-09'))), '1679-09');
 });

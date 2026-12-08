@@ -1381,7 +1381,7 @@ function renderLegend(war, step, commander) {
   }
   for (const [k, c] of (step.changes || []).slice(0, LEGEND_CHANGES).entries()) {
     const s = sideOf(c.side), rot = HATCH_ROT[k % 4], ink = s?.ink || 'none';
-    h.push(`<span><span class="side-${ink}" style="display:inline-flex">${swatch(hatch(`${ink}-${rot}`, rot, 'hatch', 1.8, 7), 'var(--mc)')}</span>${esc(t('landChange', { from: polName(POL[c.from]), to: polName(POL[c.to]) }))}</span>`);
+    h.push(`<span><span class="side-${ink}" style="display:inline-flex">${swatch(hatch(`${ink}-${rot}`, rot, 'hatch', 1.8, 7), 'var(--mc)')}</span>${esc(t('landChange', { from: c.lost ? sideOf(c.lost)?.name : polName(POL[c.from]), to: polName(POL[c.to]) }))}</span>`);
   }
   const arrowSides = [...new Set(step.arrows.map((a) => a.side))];
   for (const sid of arrowSides) { const s = sideOf(sid); h.push(`<span>${lineSw(s?.ink || 'none')}${esc(step.moveNames?.[sid] || s?.moves || (s ? t('sideMoves', { side: s.name }) : t('moves')))}</span>`); }

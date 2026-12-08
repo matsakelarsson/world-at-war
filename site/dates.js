@@ -63,6 +63,12 @@ export function yearOfKey(key) {
   return part[0] === '-' ? +part.slice(1) - 10000 : +part;
 }
 
+/** A key as content writes a date, its open parts left out: "-9459-99-99" -> "-541", "1679-09-00" -> "1679-09", "1679-09-26" -> "1679-09-26". */
+export function writtenDate(key) {
+  const [, month, day] = key.slice(-6).split('-'), open = (p) => p === '00' || p === '99';
+  return `${yearOfKey(key)}${open(month) ? '' : `-${month}${open(day) ? '' : `-${day}`}`}`;
+}
+
 /** A year as a plain number line with a year 0 (1 BCE is 0, 2 BCE is -1), for arithmetic. */
 export const yearNumber = (year) => (year < 0 ? year + 1 : year);
 /** The year at a point of that number line: 0 -> -1 (1 BCE). */

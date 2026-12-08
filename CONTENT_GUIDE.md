@@ -212,7 +212,8 @@ outcome:
 - A treaty marker far from the fighting (signed in a distant capital) widens
   the view to take it in: leave it out, and name the treaty in the text.
 - The map is drawn on `borders` (default the war's end; give the date of
-  the peace if it came later). The site shades the land that changed hands
+  the peace if it came later, or an earlier date when a change at the end
+  belongs to the next war, with a comment saying so). The site shades the land that changed hands
   between the sides, from just before the war to that date, in the winning
   side's ink: land whose old and new owners are both polities of the sides,
   where a side has the new owner and not the old. Land passing within one
@@ -221,6 +222,13 @@ outcome:
   peace keeps the default `borders`. If the map should show a change the outcome
   describes and does not, the border events are missing: add them in
   `content/borders/events/`, not an area.
+- `taken_from: <side id>`: for a side the map draws no land for (a people
+  without a realm on it, such as the Gauls): the land within 300 km of the
+  war's markers, arrows and areas drawn as lines (not as `atoms`) that passed from no owner to another side
+  is shaded as taken from it. Check with `node tools/land-changes.mjs` that
+  only that side's land is shaded.
+- `land: false`: shade nothing, where the polities cannot tell who won (the
+  winner took over the loser's own polity); say why in a comment.
 - An outcome has no `when` (it sorts after the war's end, its last step and
   the peace), arrows, areas or commanders. A war that is `ongoing` has none.
   Without `countries` it shows in every country view of the war; in a war
