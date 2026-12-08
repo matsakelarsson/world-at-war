@@ -173,12 +173,66 @@ it as a mapping and the page would show "[object Object]". Use double quotes and
 keep typographic quotes (“ ”) inside. The build rejects unquoted cases in names,
 summaries, notes, step titles, dates, body paragraphs, facts and marker text.
 
+### Outcome
+
+A war with steps ends with its **outcome**, told after the last step:
+
+```yaml
+outcome:
+  title: A peace dictated by France   # the outcome in a few words
+  date: 1679                  # optional; default the war's end
+  borders: "1680-02-01"       # optional; only for a peace after the period `end` names
+  countries: [se, dk, de]     # optional, for country views, as on a step
+  body:
+    - How the war ended: the last fighting, the peace and who made it.
+    - What each side won and lost, in land and in everything else.
+  facts:
+    - [Result, "Danish and Brandenburg victories in the field, a status quo peace"]
+    - [Sweden lost, "The strip of Pomerania east of the Oder, to Brandenburg"]
+    - [Killed, "…"]
+  markers: []                 # optional, as on a step: the treaties
+                              # view and link: optional, as on a step; the default view
+                              # frames the whole war and the land that changed hands
+```
+
+- Write it from sources, as the steps are, and add them to the war's
+  `sources`. Say who won, by whose account if historians disagree; the
+  treaty or how the fighting ended; the land each side won or lost; and the
+  other gains and losses: men killed, wounded and captured, ships, money
+  (indemnities, tribute, the cost of the war), trade, titles, hostages.
+  Give figures as the sources do, with "about" and ranges where they
+  differ, and "by one count" for a figure the sources doubt. Keep dates in
+  the war's calendar (its notes say which). Do not repeat the last step: the
+  outcome steps back and weighs the whole war.
+- List only sources you read, after the war's other sources.
+- Facts: start with `Result`; then one fact per side for its land won or
+  lost (name the places), or one `Land` fact when none changed hands; then
+  losses (`Killed`, `Ships lost` …), money and the treaties. Leave out what
+  the sources do not give.
+- A treaty marker far from the fighting (signed in a distant capital) widens
+  the view to take it in: leave it out, and name the treaty in the text.
+- The map is drawn on `borders` (default the war's end; give the date of
+  the peace if it came later). The site shades the land that changed hands
+  between the sides, from just before the war to that date, in the winning
+  side's ink: land whose old and new owners are both polities of the sides,
+  where a side has the new owner and not the old. Land passing within one
+  side (a union, a successor state), or to or from a polity that is no side,
+  is left out; say so in the text if it matters. A war that ended without a
+  peace keeps the default `borders`. If the map should show a change the outcome
+  describes and does not, the border events are missing: add them in
+  `content/borders/events/`, not an area.
+- An outcome has no `when` (it sorts after the war's end, its last step and
+  the peace), arrows, areas or commanders. A war that is `ongoing` has none.
+  Without `countries` it shows in every country view of the war; in a war
+  told from several sides, tag it as its steps are.
+
 ### Per-war checklist
 
 - [ ] `id`, `name`, `start`, `end`, `tier`, `summary`, at least one source
 - [ ] Sides list every combatant polity that appears on the map
 - [ ] Each step has a `borders` date that shows the map as it was then
 - [ ] Border changes from the peace are in `content/borders/events/`, not only in the text
+- [ ] A war with steps has an `outcome`, written from sources
 - [ ] Markers and arrows checked on the map at desktop and phone widths
 - [ ] `npm run build` passes with no new warnings
 

@@ -173,6 +173,7 @@ first.
 | `node tools/split-from-hb.mjs 30-poland 1880 Germany memel "Memel land" LT-KL` | Cut atoms along a historical-basemaps border |
 | `node tools/owners-at.mjs 1772-08-06 poland prussia` | Who owns which atoms on a date |
 | `node tools/owner-history.mjs '^PL-PM'` | Every owner change of matching atoms, with its source |
+| `node tools/land-changes.mjs scanian-war` | The land that changed hands between a war's sides, as its outcome shows it |
 | `node tools/audit-anachronisms.mjs --atoms '^(DE\|PL)-'` | Borders that may be anachronistic, for checking |
 | `node tools/box.mjs 21 52 1500` | A `?box=` value for opening the map on an area |
 | `node tools/migrate/sweden.mjs` | One-off import from Sweden at War (already run; refuses to overwrite without `--force`) |

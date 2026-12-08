@@ -1,0 +1,47 @@
+// No build needed: node --test tests/unit/land-changes.mjs
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { BorderTimeline } from '../../site/border-timeline.js';
+import { landChanges, outcomeKey, sidesOf } from '../../tools/land-changes.mjs';
+
+// Five atoms; alpha (with its successor delta) fights beta, gamma looks on.
+const timeline = BorderTimeline.fromEntries({
+  polities: [{ id: 'alpha' }, { id: 'beta' }, { id: 'gamma' }, { id: 'delta' }],
+  atoms: ['A', 'B', 'C', 'D', 'E'],
+  entries: [
+    { k: '1600-00-00', c: [0, 0, 1, 0, 2, 1, 3, 2, 4, 0] },
+    { k: '1650-03-01', c: [1, 1] },            // on the day the war starts: part of the war
+    { k: '1652-00-00', c: [2, 0, 3, 0, 4, 3] }, // C from beta; D from gamma, no side; E to alpha's successor
+    { k: '1655-06-01', c: [0, 1] },            // after the peace
+  ],
+});
+const sides = [{ id: 'a', owners: [0, 3] }, { id: 'b', owners: [1] }];
+
+test('an outcome shows the land that changed hands between the sides, from just before the war', () => {
+  assert.deepEqual(landChanges(timeline, sides, '1650-03-01', '1654-99-99'),
+    [{ side: 'b', from: 0, to: 1, atoms: [1] }, { side: 'a', from: 1, to: 0, atoms: [2] }]);
+  // A change after the peace is not the war's.
+  assert.equal(landChanges(timeline, sides, '1650-03-01', '1655-06-01').find((c) => c.side === 'b').atoms.length, 2);
+  // Nothing before the first entry, so nothing changed hands.
+  assert.deepEqual(landChanges(timeline, sides, '1500-00-00', '1500-99-99'), []);
+});
+
+test('the winner is the side that has the new owner and not the old', () => {
+  // Alpha on both sides: B, alpha to beta, stays within side x, so it is left
+  // out; C, beta to alpha, goes to y, which has alpha and not beta.
+  const civil = [{ id: 'x', owners: [1, 0] }, { id: 'y', owners: [0] }];
+  assert.deepEqual(landChanges(timeline, civil, '1650-03-01', '1654-99-99').map((c) => [c.side, c.atoms]), [['y', [2]]]);
+  // A polity unknown to the timeline counts for nothing.
+  assert.equal(sidesOf({ sides: [{ id: 'a', polities: ['alpha', 'nobody'] }] }, (p) => ({ alpha: 0 })[p])[0].owners.length, 1);
+  // Beta on two sides that both lacked alpha: the first listed wins.
+  const twice = [{ id: 'p', owners: [1] }, { id: 'q', owners: [1] }, { id: 'r', owners: [0] }];
+  assert.equal(landChanges(timeline, twice, '1650-03-01', '1654-99-99').find((c) => c.to === 1).side, 'p');
+});
+
+test('an outcome is drawn on its borders date, or at the end of the war', () => {
+  assert.equal(outcomeKey({ end: '1679', outcome: {} }), '1679-99-99');
+  assert.equal(outcomeKey({ end: '1679', outcome: { borders: '1679-09-26' } }), '1679-09-26');
+  assert.equal(outcomeKey({ end: '1721-09', outcome: {} }), '1721-09-99');
+  assert.equal(outcomeKey({ end: '1679', outcome: { borders: 'late 1679' } }), '1679-99-99');
+  assert.equal(outcomeKey({ end: 'late 1679', outcome: {} }), null);
+});

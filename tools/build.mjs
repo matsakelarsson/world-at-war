@@ -39,6 +39,7 @@ import { waterTier, WATER_TIERS } from '../site/globe.js';
 import { INKS, MARKER_KINDS, AREA_STYLES, JOURNEY_BY, FIRST_DATA, LABEL_SYMBOLS, MARSH_KINDS } from '../site/lists.js';
 import { stepView } from './step-view.mjs';
 import { landTest, smoothLine, wrongGround } from './journey.mjs';
+import { landChanges, outcomeKey, sidesOf } from './land-changes.mjs';
 import { buildModules } from './dev-build.mjs';
 import { compileCapitals } from './capitals.mjs';
 import { feature } from 'topojson-client';
@@ -670,6 +671,33 @@ function buildStep(s, sw, { tier, start, sideIds, ctx, commanderTags = null, fra
   };
 }
 
+/**
+ * A war's outcome, told as its last step: how it ended and what each side
+ * won and lost, on the map as it was after the peace, framed around the
+ * whole war, with the land that changed hands between the sides.
+ */
+function buildOutcome(w, where, steps, opts) {
+  const ow = `${where} outcome`, o = w.outcome;
+  if (!isObj(o) || Array.isArray(o)) { err(`${ow}: must be a mapping`); return null; }
+  if (w.end === undefined || w.end === 'ongoing') { err(`${ow}: only a war that has ended has an outcome`); return null; }
+  const afterKey = outcomeKey(w), startKey = dateKey(w.start);
+  if (!afterKey || !dateKey(w.end) || !startKey) return null;   // buildWar has said why
+  if (o.when !== undefined) err(`${ow}: has no when (it comes after the war's last step)`);
+  for (const k of ['arrows', 'areas']) if (o[k] !== undefined) err(`${ow}: has no ${k} (the land that changed hands is worked out from the borders)`);
+  for (const k of ['commanders', 'journey']) if (o[k] !== undefined) err(`${ow}: has no ${k}`);
+  const { ctx } = opts;
+  const changes = landChanges(ctx.borders.timeline, sidesOf(w, (p) => ctx.pol.index.get(p)), startKey, afterKey)
+    .map(({ side, from, to, atoms }) => ({ side, from: ctx.renumber.get(from), to: ctx.renumber.get(to), atoms }));
+  const frame = [
+    ...steps.flatMap((st) => [...st.markers.map((m) => m.ll), ...st.arrows.flatMap((a) => a.line)]),
+    ...changes.flatMap((c) => c.atoms.map((i) => ctx.borders.meta.get(ctx.borders.order[i])?.ll)),
+  ];
+  const step = buildStep({ ...o, date: o.date ?? w.end, borders: o.borders ?? w.end }, ow, { ...opts, commanderTags: null, frame });
+  // After the war's last step and the peace, for the lenses and the names.
+  const when = [endOfKey(dateKey(w.end)), afterKey, ...steps.map((st) => st.when)].filter(Boolean).sort().at(-1);
+  return { ...step, when, borders: afterKey, countries: o.countries || null, outcome: true, changes };
+}
+
 function buildWar(w, file, ctx) {
   const where = `war ${file}`;
   for (const k of ['id', 'name', 'start', 'tier']) if (w[k] === undefined) err(`${where}: missing ${k}`);
@@ -702,6 +730,8 @@ function buildWar(w, file, ctx) {
 
   for (const [k, v] of [['name', w.name], ['summary', w.summary], ...(w.notes || []).map((n, i) => [`note ${i + 1}`, n])]) if (isObj(v)) err(`${where}: ${k} ${NOT_TEXT}`);
   const steps = (w.steps || []).map((s, si) => buildStep(s, `${where} step ${si + 1}`, { tier: w.tier, start: w.start, sideIds, ctx, commanderTags }));
+  if (w.outcome !== undefined && !steps.length) err(`${where}: only a war with steps has an outcome`);
+  else if (w.outcome !== undefined) { const o = buildOutcome(w, where, steps, { tier: w.tier, start: w.start, sideIds, ctx }); if (o) steps.push(o); }
   // A step tagged with a country puts the war in that country's view.
   for (const st of steps) for (const c of st.countries || []) countries.add(c);
   // Which ends of the war are approximate ("c. -2334"): 's', 'e' or 'se'.

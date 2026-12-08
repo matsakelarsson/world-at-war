@@ -77,6 +77,10 @@ _Avoid_: colour (for a side), palette colour (that is a polity's fill)
 One moment of a war, shown as one map with its text: a **Border date**, a **Name date**, markers, moves and areas.
 _Avoid_: slide, page, frame
 
+**Outcome**:
+A war's last **Step**: how it ended and what each **Side** won and lost, in land, men, ships and money. Its map is framed around the whole war, on the **Border date** after the peace, and shows the land that changed hands between the sides, worked out from the **Border timeline**.
+_Avoid_: result slide, summary step, aftermath
+
 **Marker**:
 A point on a **Step**'s map, of one fixed kind (a battle, a siege, a treaty …), with a name placed beside it.
 _Avoid_: pin, icon

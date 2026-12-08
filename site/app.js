@@ -966,6 +966,15 @@ function buildStepLayers(war, step) {
     if (AREA_STYLES[ar.style] !== 'own') p.classList.add(`side-${inkOf(ar.side)}`);
     stepAreas.push({ el: p, rings: vecRings(rings) });
   }
+  // The outcome's land that changed hands, hatched in the winner's ink; the
+  // angle turns from one change to the next, so that neighbouring changes
+  // to one side can be told apart.
+  step.changes?.forEach((c, k) => {
+    const ink = inkOf(c.side), rot = HATCH_ROT[k % 4];
+    const p = el('path', { class: `ov ov-hatch ov-change side-${ink}` }, gOv);
+    p.style.fill = hatch(`${ink}-${rot}`, rot, 'hatch', 1.8, 7);
+    stepAreas.push({ el: p, rings: vecRings(topojson.merge(topo, c.atoms.map((i) => geoms[i])).coordinates.flat()) });
+  });
   for (const a of step.arrows) {
     const ink = inkOf(a.side);
     const g = el('g', { class: `side-${ink}` }, gArrows);
@@ -1347,6 +1356,8 @@ function renderNav(i) {
   prevBtn.disabled = i === 0;
   nextBtn.disabled = i === story.items.length - 1;
 }
+/** The most changes of hands an outcome's legend names, the largest first; the map shows them all. */
+const LEGEND_CHANGES = 8;
 /** `commander`: whose trip the step is, or null for a war's step. */
 function renderLegend(war, step, commander) {
   const h = [];
@@ -1368,6 +1379,10 @@ function renderLegend(war, step, commander) {
     const html = `<span>${sw}${esc(lab)}</span>`;
     if (!h.includes(html)) h.push(html);
   }
+  for (const [k, c] of (step.changes || []).slice(0, LEGEND_CHANGES).entries()) {
+    const s = sideOf(c.side), rot = HATCH_ROT[k % 4], ink = s?.ink || 'none';
+    h.push(`<span><span class="side-${ink}" style="display:inline-flex">${swatch(hatch(`${ink}-${rot}`, rot, 'hatch', 1.8, 7), 'var(--mc)')}</span>${esc(t('landChange', { from: polName(POL[c.from]), to: polName(POL[c.to]) }))}</span>`);
+  }
   const arrowSides = [...new Set(step.arrows.map((a) => a.side))];
   for (const sid of arrowSides) { const s = sideOf(sid); h.push(`<span>${lineSw(s?.ink || 'none')}${esc(step.moveNames?.[sid] || s?.moves || (s ? t('sideMoves', { side: s.name }) : t('moves')))}</span>`); }
   // A trip has no sides, so its markers say nothing of whose success it was.
@@ -1384,7 +1399,7 @@ function renderLegend(war, step, commander) {
 function renderStory(i, war, step) {
   const displayed = story;
   const N = story.items.length;
-  let h = `<p class="eyebrow"><b>${esc(war.name)}</b> · ${esc(t('stepPosition', { number: count(i + 1), total: count(N) }))} · ${esc(formatDate(step.date))}</p>`;
+  let h = `<p class="eyebrow"><b>${esc(war.name)}</b> · ${esc(t('stepPosition', { number: count(i + 1), total: count(N) }))} · ${esc(formatDate(step.date))}${step.outcome ? ` · ${esc(t('outcome'))}` : ''}</p>`;
   h += `<h2 class="st">${esc(step.title)}</h2><div class="story">`;
   for (const p of step.body) h += `<p>${esc(p)}</p>`;
   if (step.link) h += `<p class="more"><a href="${esc(step.link.href)}">${esc(step.link.text)}</a></p>`;

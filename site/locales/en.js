@@ -91,6 +91,8 @@ export default {
   sideMoves: '{side}: moves',
   sideSuccess: '{side}: success',
   neutral: 'Indecisive or neutral',
+  outcome: 'Outcome',
+  landChange: '{from} → {to}',
   'kind.battle': 'Battle',
   'kind.naval': 'Naval battle',
   'kind.siege': 'Siege or capture',

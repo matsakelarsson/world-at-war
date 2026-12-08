@@ -91,6 +91,8 @@ export default {
   sideMoves: '{side}: trupprörelser',
   sideSuccess: '{side}: framgångar',
   neutral: 'Oavgjort eller neutralt',
+  outcome: 'Utfall',
+  landChange: '{from} → {to}',
   'kind.battle': 'Slag',
   'kind.naval': 'Sjöslag',
   'kind.siege': 'Belägring eller erövring',
