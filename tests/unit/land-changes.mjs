@@ -39,6 +39,20 @@ test('every entry on the day the war starts is part of the war', () => {
   assert.deepEqual(landChanges(twoOnTheDay, sides, '1650-00-00', '1650-99-99').map((c) => [c.side, c.atoms]), [['b', [0]], ['a', [1]]]);
 });
 
+test('entries dated only by the year or month the war starts in are part of the war', () => {
+  const vague = BorderTimeline.fromEntries({
+    polities: [{ id: 'alpha' }, { id: 'beta' }],
+    atoms: ['A', 'B', 'C'],
+    entries: [
+      { k: '1600-00-00', c: [0, 0, 1, 0, 2, 1] },
+      { k: '1650-00-00', c: [0, 1] },   // "1650": the war's
+      { k: '1650-02-10', c: [2, 0] },   // before the war, and between the two
+      { k: '1650-04-00', c: [1, 1] },   // "1650-04": the war's
+    ],
+  });
+  assert.deepEqual(landChanges(vague, sides, '1650-04-20', '1650-99-99').map((c) => [c.side, c.atoms]), [['b', [0, 1]]]);
+});
+
 test('land from no owner counts only when taken from a side without land, near the fighting', () => {
   const landless = BorderTimeline.fromEntries({
     polities: [{ id: 'alpha' }, { id: 'beta' }],
@@ -49,6 +63,15 @@ test('land from no owner counts only when taken from a side without land, near t
   assert.deepEqual(landChanges(landless, peoples, '1650-00-00', '1654-99-99'), []);
   assert.deepEqual(landChanges(landless, peoples, '1650-00-00', '1654-99-99', 'p', (a) => a === 1),
     [{ side: 'a', from: -1, to: 0, atoms: [1], lost: 'p' }]);
+  // Only near the fighting: land between the sides away from it is left out too.
+  const near = BorderTimeline.fromEntries({
+    polities: [{ id: 'alpha' }, { id: 'beta' }],
+    atoms: ['A', 'B'],
+    entries: [{ k: '1600-00-00', c: [0, 1, 1, 1] }, { k: '1652-00-00', c: [0, 0, 1, 0] }],
+  });
+  const two = [{ id: 'a', owners: [0] }, { id: 'b', owners: [1] }];
+  assert.equal(landChanges(near, two, '1650-00-00', '1654-99-99')[0].atoms.length, 2);
+  assert.deepEqual(landChanges(near, two, '1650-00-00', '1654-99-99', undefined, (a) => a === 0, true)[0].atoms, [0]);
   // The winner itself takes nothing from itself.
   assert.deepEqual(landChanges(landless, peoples, '1650-00-00', '1654-99-99', 'a'), []);
   assert.equal(within([2.35, 48.85], [[4.83, 45.76]]), false);   // Paris is ~390 km from Lyon

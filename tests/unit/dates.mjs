@@ -1,7 +1,7 @@
 // No build needed: node --test tests/unit/dates.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { dateKey, isDate, isApproximate, keyOfYear, keyYearPart, yearOfKey, yearsBetween, yearNumber, yearAt, BEFORE_ALL, AFTER_ALL, inPeriod, writtenDate, endOfKey } from '../../site/dates.js';
+import { dateKey, isDate, isApproximate, keyOfYear, keyYearPart, yearOfKey, yearsBetween, yearNumber, yearAt, BEFORE_ALL, AFTER_ALL, inPeriod, writtenDate, endOfKey, keysWithin } from '../../site/dates.js';
 import { bucketOf, bucketStarts } from '../../site/buckets.js';
 import { BorderTimeline } from '../../site/border-timeline.js';
 
@@ -86,4 +86,10 @@ test('a key turns back into the date content writes', () => {
   for (const d of ['-541', '1679', '1679-09', '1679-09-26', '-2334-05']) assert.equal(writtenDate(dateKey(d)), d);
   assert.equal(writtenDate(endOfKey(dateKey('-541'))), '-541');
   assert.equal(writtenDate(endOfKey(dateKey('1679-09'))), '1679-09');
+});
+
+test('a key lies within its month and its year', () => {
+  assert.deepEqual(keysWithin(dateKey('1679-09-26')), ['1679-00-00', '1679-09-00', '1679-09-26']);
+  assert.deepEqual(keysWithin(dateKey('-363')), [dateKey('-363')]);
+  assert.deepEqual(keysWithin(dateKey('568-04')), ['0568-00-00', '0568-04-00']);
 });

@@ -63,6 +63,12 @@ export function yearOfKey(key) {
   return part[0] === '-' ? +part.slice(1) - 10000 : +part;
 }
 
+/** The keys of the vaguer dates a key falls in, and itself: "1679-09-26" -> ["1679-00-00", "1679-09-00", "1679-09-26"]. */
+export function keysWithin(key) {
+  const [, month] = key.slice(-6).split('-');
+  return [...new Set([`${keyYearPart(key)}-00-00`, `${keyYearPart(key)}-${month}-00`, key])];
+}
+
 /** A key as content writes a date, its open parts left out: "-9459-99-99" -> "-541", "1679-09-00" -> "1679-09", "1679-09-26" -> "1679-09-26". */
 export function writtenDate(key) {
   const [, month, day] = key.slice(-6).split('-'), open = (p) => p === '00' || p === '99';

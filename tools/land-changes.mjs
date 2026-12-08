@@ -4,31 +4,43 @@
 //   node tools/land-changes.mjs scanian-war 1679-09-26       … to another date
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { dateKey, endOfKey, isDate, writtenDate } from '../site/dates.js';
+import { dateKey, endOfKey, isDate, keysWithin, writtenDate } from '../site/dates.js';
 
 /**
  * The land that changed hands between a war's sides: atoms whose owners just
- * before `startKey` and on `afterKey` differ, where a side holds the new
+ * before `startKey` (before any entry dated that day, or only by its month or
+ * year) and on `afterKey` differ, where a side holds the new
  * owner and not the old one. Land passing within one side (a union, a
  * successor state) is not the war's. `takenFrom` names a side the map draws
  * no land for (a people without a realm on it): the land near the fighting
  * (`near(atom)`) that passed from no owner to another side is then counted as
- * taken from it, with `from` -1 and `lost` that side. `sides`: [{ id,
- * owners: owner numbers in `timeline` }]. Returns
+ * taken from it, with `from` -1 and `lost` that side. With `onlyNear`, land
+ * away from the fighting is left out too (it changed hands in another war
+ * between the same polities). `sides`: [{ id, owners: owner numbers in
+ * `timeline` }]. Returns
  * [{ side, from, to, atoms, lost? }], `side` being the winner's (the first
  * side listed that has `to` and not `from`), grouped by who lost and who won,
  * largest first.
  */
-export function landChanges(timeline, sides, startKey, afterKey, takenFrom, near = () => true) {
+export function landChanges(timeline, sides, startKey, afterKey, takenFrom, near = () => true, onlyNear = false) {
   const winner = (from, to) => sides.find((s) => s.owners.includes(to) && !s.owners.includes(from))?.id;
-  let i = timeline.index(startKey);
-  while (i >= 0 && timeline.keys[i] === startKey) i--; // several entries may share a key
-  const before = timeline.owners(i), after = timeline.ownersAt(afterKey);
+  // The entries on the day the war starts, and those dated only by its year
+  // or month, are part of the war: start from the owners before its year and
+  // replay the year's other entries up to the start.
+  const onTheStart = new Set(keysWithin(startKey)), yearKey = keysWithin(startKey)[0];
+  let i = timeline.index(yearKey);
+  while (i >= 0 && timeline.keys[i] === yearKey) i--;
+  const before = timeline.owners(i).slice(), after = timeline.ownersAt(afterKey);
+  for (let j = i + 1; j < timeline.keys.length && timeline.keys[j] <= startKey; j++) {
+    if (onTheStart.has(timeline.keys[j])) continue;
+    const c = timeline.entry(j).c;
+    for (let n = 0; n < c.length; n += 2) before[c[n]] = c[n + 1];
+  }
   const theirs = new Set(sides.flatMap((s) => s.owners));
   const groups = new Map();
   for (let a = 0; a < after.length; a++) {
     const from = before[a], to = after[a];
-    if (from === to || !theirs.has(to) || !(theirs.has(from) || (from < 0 && takenFrom && near(a)))) continue;
+    if (from === to || !theirs.has(to) || !(theirs.has(from) || (from < 0 && takenFrom)) || ((from < 0 || onlyNear) && !near(a))) continue;
     const k = `${from}>${to}`;
     if (!groups.has(k)) {
       const side = winner(from, to), lost = from < 0 ? takenFrom : undefined;
@@ -39,7 +51,7 @@ export function landChanges(timeline, sides, startKey, afterKey, takenFrom, near
   return [...groups.values()].filter(Boolean).sort((a, b) => b.atoms.length - a.atoms.length);
 }
 
-/** How far from the fighting land taken from a side without land may lie, in km. */
+/** How far from the fighting the land an outcome shades may lie with `taken_from` or `land: near`, in km. */
 export const NEAR_KM = 300;
 
 /** Every [lon, lat] of a war's steps: their markers, arrows and areas drawn as lines (an area given as atoms adds none). */
@@ -87,8 +99,18 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const ll = new Map(store.atoms.map((a) => [a.id, a.ll])), points = warPoints(w);
   const number = new Map(timeline.polities.map((p, n) => [p.id, n]));
   console.log(`${w.name}: from just before ${w.start} to the end of ${writtenDate(afterKey)}`);
-  const changes = landChanges(timeline, sidesOf(w, (p) => number.get(p)), dateKey(w.start), afterKey, w.outcome?.taken_from, (a) => within(ll.get(timeline.atoms[a]), points));
+  const near = (a) => within(ll.get(timeline.atoms[a]), points);
+  const changes = landChanges(timeline, sidesOf(w, (p) => number.get(p)), dateKey(w.start), afterKey, w.outcome?.taken_from, near, w.outcome?.land === 'near');
   if (w.outcome?.land === false) console.log('the outcome has land: false, so the site shades none of this');
-  for (const c of changes) console.log(`${c.lost ? `no owner (side ${c.lost})` : timeline.polity(c.from).id} → ${timeline.polity(c.to).id}, side ${c.side} (${c.atoms.length}): ${c.atoms.map((a) => timeline.atoms[a]).join(' ')}`);
+  if (w.outcome?.land === 'near') {
+    const all = landChanges(timeline, sidesOf(w, (p) => number.get(p)), dateKey(w.start), afterKey, w.outcome?.taken_from, near);
+    const dropped = all.flatMap((c) => c.atoms).filter((a) => !near(a));
+    console.log(`the outcome has land: near, so the site leaves out ${dropped.length ? `these, far from the fighting: ${dropped.map((a) => timeline.atoms[a]).join(' ')}` : 'nothing here'}`);
+  }
+  for (const c of changes) {
+    const far = c.atoms.filter((a) => !near(a));
+    console.log(`${c.lost ? `no owner (side ${c.lost})` : timeline.polity(c.from).id} → ${timeline.polity(c.to).id}, side ${c.side} (${c.atoms.length}): ${c.atoms.map((a) => timeline.atoms[a]).join(' ')}`);
+    if (far.length) console.log(`  more than ${NEAR_KM} km from the fighting (${far.length}): ${far.map((a) => timeline.atoms[a]).join(' ')}`);
+  }
   if (!changes.length) console.log('no land changed hands between the sides');
 }

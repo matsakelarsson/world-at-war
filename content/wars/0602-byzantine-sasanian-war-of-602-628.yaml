@@ -8,7 +8,7 @@ countries: [tr, sy, lb, il, ps, jo, eg, iq, ir, am, az, ge]
 sides:
   - id: byz
     name: Byzantine Empire and the Western Turks
-    polities: [byzantium]
+    polities: [byzantium, western-gokturk-khaganate]
     ink: purple
     moves: Byzantine moves
     success: Byzantine success
@@ -348,3 +348,16 @@ steps:
         side: byz
         label: Returned to the empire, 628–630 (approximate)
         atoms: [SY-, LB-, IL-, PS-, JO-, EG-ALX, EG-BH, EG-KFS, EG-GH, EG-MNF, EG-DK, EG-DT, EG-SHR, EG-KB, EG-C, EG-GZ, EG-FYM, EG-BNS, EG-MN, EG-AST, EG-SHG, EG-KN, EG-LX, EG-ASN, EG-PTS, EG-IS, EG-SUZ, EG-SIN, TR-63, TR-47, TR-21, TR-02, TR-27, TR-79, TR-31, TR-80, TR-01, TR-33, TR-46, TR-44, TR-23, TR-12, TR-49, TR-72, TR-56, TR-13, TR-65, TR-04, TR-25]
+outcome:
+  title: A Byzantine victory that won back only what was lost
+  borders: "629-07"  # the Persian armies left the Roman provinces after the agreement of Arabissus
+  body:
+    - "Byzantium won the war in the field and gained nothing by it but its own provinces. Heraclius, his empire close to exhaustion, set no harsh terms; he received a war indemnity, whose size is not known."
+    - "The costs were heavy on both sides. To pay for the war Heraclius had halved officials’ pay, raised taxes, forced loans and debased the coinage, and the clergy had lent the gold and silver plate of the churches. Anatolia was devastated, the Balkans largely held by Slavs, and the government could hardly pay its veterans or raise new troops; Clive Foss called the war the “first stage in the process which marked the end of Antiquity in Asia Minor”. In Persia Khosrow’s heavy taxes had weakened the economy and strengthened the provincial landholders, and stability returned only when Yazdgerd III came to the throne in 632, too late to save the kingdom. The dead were never counted in all: for Jerusalem in 614 Sebeos gives 17,000 killed and 35,000 deported, while some versions of Antiochus Strategos’s account give 66,509 dead; Walter Kaegi puts the Persian dead at Nineveh at about 6,000."
+  facts:
+    - [Result, "Byzantine victory; the frontier of 602 restored"]
+    - [Land, "None changed hands in the end; Persia gave back Mesopotamia, Armenia, Syria, Palestine, Egypt and the occupied parts of Asia Minor"]
+    - [Indemnity, "A war indemnity to Byzantium, of unknown size"]
+    - [Prisoners, "The captured Byzantine soldiers released"]
+    - [Killed, "Never counted in all; at Jerusalem in 614, 17,000 by Sebeos or 66,509 by some versions of Antiochus Strategos, with 35,000 deported; at Nineveh about 6,000 Persians, by Kaegi"]
+    - [Treaties, "Peace with Kavad II, 628; agreement of Arabissus, July 629"]
