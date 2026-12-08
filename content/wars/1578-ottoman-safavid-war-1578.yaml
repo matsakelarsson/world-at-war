@@ -8,13 +8,13 @@ countries: [tr, ir, az, am, ge, ru]
 sides:
   - id: ot
     name: Ottoman Empire and the Crimean Khanate
-    polities: [ottoman]
+    polities: [ottoman, crimean-khanate]
     ink: teal
     moves: Ottoman and Crimean moves
     success: Ottoman success
   - id: saf
     name: Safavid Persia and its Georgian vassals
-    polities: [persia]
+    polities: [persia, georgia]
     ink: green
     moves: Safavid moves
     success: Safavid success
@@ -32,6 +32,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Capture_of_Tabriz_(1585)
   - title: Treaty of Constantinople (1590) (Wikipedia)
     url: https://en.wikipedia.org/wiki/Treaty_of_Constantinople_(1590)
+  - title: Treaty of Nasuh Pasha (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Treaty_of_Nasuh_Pasha
 steps:
   - title: Çıldır, Shirvan and the Battle of Torches
     date: 1578–1583
@@ -144,3 +146,15 @@ steps:
         side: ot
         label: Ceded to the Ottomans in 1590 (approximate)
         atoms: [IR-01, IR-02, AM-AG, AM-AR, AM-AV, AM-ER, AM-GR, AM-KT, AM-LO, AM-SH, AM-SU, AM-TV, AM-VD, GE-KK, GE-TB, GE-SK, GE-MM, GE-KA, AZ-ABS, AZ-AGA, AZ-AGC, AZ-AGM, AZ-AGS, AZ-AGU, AZ-BA, AZ-BAB, AZ-BAL, AZ-BAR, AZ-BEY, AZ-CAB, AZ-CUL, AZ-DAS, AZ-FUZ, AZ-GA, AZ-GAD, AZ-GOR, AZ-GOY, AZ-GYG, AZ-HAC, AZ-IMI, AZ-ISM, AZ-KAL, AZ-KAN, AZ-KUR, AZ-LAN, AZ-MI, AZ-NEF, AZ-NX, AZ-OGU, AZ-ORD, AZ-QAB, AZ-QAX, AZ-QAZ, AZ-QBA, AZ-QBI, AZ-QOB, AZ-QUS, AZ-SA, AZ-SAB, AZ-SAD, AZ-SAH, AZ-SAL, AZ-SAR, AZ-SAT, AZ-SBN, AZ-SIY, AZ-SKR, AZ-SM, AZ-SMI, AZ-SMX, AZ-SR, AZ-SUS, AZ-TAR, AZ-TOV, AZ-UCA, AZ-XA, AZ-XAC, AZ-XCI, AZ-XIZ, AZ-XVD, AZ-YEV, AZ-ZAN, AZ-ZAQ, AZ-ZAR, AZE-5564, AZE-5566, RU-DA~derbent, IR-20, IR-16]
+outcome:
+  title: The Ottomans win the Caucasus and Azerbaijan
+  body:
+    - "The Ottoman Empire won outright. Twelve years of war in the west, while the Uzbeks held Khorasan in the east and the Qizilbash chiefs fought each other at home, left Abbas I no choice but to accept Murad III’s terms."
+    - "Besides the land, the peace touched religion: the Safavids promised to stop the ritual cursing of the first three caliphs, practised since the Peace of Amasya in 1555, to show deference to Sunni religious leaders and to end Shiite propaganda in Ottoman lands. The hostage Haydar Mirza, son of the murdered Hamza Mirza, died in Constantinople in 1596."
+    - "The gains did not last. While the Ottomans were taken up with the Celali revolts, Abbas won back the lost provinces, and in the Treaty of Nasuh Pasha of 20 November 1612 the Ottomans gave up everything the peace of 1590 had given them, going back to the border of 1555; Persia promised a yearly tribute of 200 loads of silk."
+  facts:
+    - [Result, "Ottoman victory"]
+    - [Safavid Persia lost, "Tabriz and Azerbaijan except Ardabil, Karabakh, Ganja, Shirvan, Dagestan, Erivan, eastern Georgia, Luristan and most of Kurdistan"]
+    - [Hostage, "Haydar Mirza, the shah’s nephew, who died in Constantinople in 1596"]
+    - [Religion, "The cursing of the first three caliphs given up"]
+    - [Treaties, "Constantinople, 21 March 1590; undone by the Treaty of Nasuh Pasha, 1612"]
