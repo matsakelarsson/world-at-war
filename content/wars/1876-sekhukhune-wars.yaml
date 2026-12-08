@@ -12,18 +12,18 @@ sides:
     ink: red
     moves: Pedi moves
     success: Pedi success
+  - id: brit
+    name: British Empire
+    polities: [united-kingdom, transvaal]  # the Transvaal was British from 1877 to 1881
+    ink: navy
+    moves: British moves
+    success: British success
   - id: zar
     name: South African Republic
     polities: [transvaal]
     ink: purple
     moves: Republic’s moves
     success: Republic’s success
-  - id: brit
-    name: British Empire
-    polities: [united-kingdom]
-    ink: navy
-    moves: British moves
-    success: British success
   - id: swa
     name: Swazi kingdom (allied with the Republic in 1876 and Britain in 1879)
     polities: [eswatini]
@@ -177,3 +177,13 @@ steps:
         label: Swazi army
         phase: 1
         via: [[30.45, -24.35], [30.22, -24.42], [30.05, -24.49]]
+outcome:
+  title: The Pedi kingdom conquered
+  body:
+    - "The Pedi won the first war and lost the second. Sekhukhune held off the South African Republic and its Swazi allies in 1876–1877 and two British expeditions in 1878, and fell only to the far larger army, most of it Swazi, that Wolseley gathered after the Zulu war."
+    - "The Pedi lost their independence, and their land passed to the Transvaal, then under British rule. Their kingdom did not recover: with Sekhukhune's heir killed in the war and his grandson Sekhukhune II too young to rule, his half-brother Kgoloko took power as regent. In 1885 the restored Republic's Native Location Commission set aside about 1,000 km², the Geluk Location, for the Pedi, and most of them lived outside it."
+  facts:
+    - [Result, "Pedi success against the Republic in 1876–1877; British and Swazi victory in 1879"]
+    - [Pedi lost, "their kingdom around the Leolo mountains, joined to the Transvaal; about 1,000 km² set aside for them as the Geluk Location in 1885"]
+    - [Killed at Tsate, "about 1,000 Pedi in 1879, by South African History Online"]
+    - [Treaties, "Peace of Botshabelo, 16 February 1877"]
