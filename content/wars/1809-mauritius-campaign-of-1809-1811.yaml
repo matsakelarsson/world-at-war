@@ -8,7 +8,7 @@ countries: [mu, fr, gb, in, mg]
 sides:
   - id: gb
     name: Great Britain (with the East India Company’s Indian troops)
-    polities: [united-kingdom]
+    polities: [united-kingdom, mauritius, seychelles]
     ink: red
     moves: British moves
     success: British success
@@ -185,3 +185,16 @@ steps:
         side: gb
         label: Île de France, taken by Britain
         atoms: [MU-BL, MU-BR, MU-CU, MU-FL, MU-GP, MU-MO, MU-PA, MU-PL, MU-PW, MU-QB, MU-RR, MU-SA, MU-VP, MUS-5189]
+outcome:
+  title: Britain master of the Indian Ocean
+  borders: "1815-04-06"  # the peace came after the war: Réunion was handed back to France on this date, under the Treaty of Paris of 1814
+  body:
+    - "The campaign ended in the surrender of a colony that could no longer fight, not in a sea battle. For two years a powerful French frigate squadron had preyed on the convoys from India, taking seven East Indiamen between May 1809 and July 1810 and many smaller merchant ships and warships. But Île de France had no stores to repair the frigates damaged at Grand Port and in the September chases, its food ran short as British prisoners filled its gaols, and after Hamelin’s capture the last frigates stayed in harbour and their crews were put ashore to defend the capital."
+    - "Britain took the last French territory east of Africa. In the harbours of Île de France it seized six frigates, four of them French and two, Iphigenia and Néréide, British ships lost at Grand Port, together with a corvette, a brig, two avisos, 24 merchant ships and 209 heavy cannon. It recovered the East Indiamen Ceylon, Charlton and United Kingdom, which the French had used as prison ships, and freed hundreds of prisoners, among them the survivors of Grand Port and the crews and passengers of the Indiamen taken in the previous year. In all the French Navy lost ten frigates in the campaign, the British four."
+    - "It ended French hopes of seriously disrupting Britain’s trade with India. Bertie and Rowley were made baronets, and Bertie’s reward caused a scandal when Rear-Admiral William O’Bryen Drury accused him of taking the credit for the work of others, chiefly Drury’s own."
+  facts:
+    - [Result, "British victory; France lost its naval bases in the Indian Ocean"]
+    - [France lost, "Île de France (Mauritius), Rodrigues and the Seychelles, kept by Britain; Réunion, British from 1810, was handed back in 1815"]
+    - [Ships lost, "France: ten frigates; Britain: four frigates, all at Grand Port"]
+    - [Taken at Port Louis, "Six frigates, four smaller warships, 24 merchant ships and 209 heavy cannon"]
+    - [Treaties, "Capitulation of Île de France, 3 December 1810; Treaty of Paris, 30 May 1814"]

@@ -1381,8 +1381,11 @@ function renderLegend(war, step, commander) {
   }
   for (const [k, c] of (step.changes || []).slice(0, LEGEND_CHANGES).entries()) {
     const s = sideOf(c.side), rot = HATCH_ROT[k % 4], ink = s?.ink || 'none', to = polName(POL[c.to]);
-    // The old owner by its name before the war, unless the new owner now bears it.
-    const from = c.lost ? sideOf(c.lost)?.name : [polName(POL[c.from], step.before), polName(POL[c.from])].find((n) => n !== to) ?? to;
+    // The old owner by its name before the war, unless the new owner now bears it;
+    // then the side that lost it, picked as landChanges picks the winner
+    // (Spain's Kingdom of Sardinia → Savoy's).
+    const loser = war.sides.find((side) => side.polities.includes(c.from) && !side.polities.includes(c.to));
+    const from = c.lost ? sideOf(c.lost)?.name : [polName(POL[c.from], step.before), polName(POL[c.from]), loser?.name].find((n) => n && n !== to) ?? to;
     h.push(`<span><span class="side-${ink}" style="display:inline-flex">${swatch(hatch(`${ink}-${rot}`, rot, 'hatch', 1.8, 7), 'var(--mc)')}</span>${esc(t('landChange', { from, to }))}</span>`);
   }
   const arrowSides = [...new Set(step.arrows.map((a) => a.side))];
