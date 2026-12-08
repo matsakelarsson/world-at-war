@@ -370,8 +370,8 @@ steps:
     countries: [eg, gb, fr, tr]
     commanders: [horatio-nelson]
     view:
-      center: [30.15, 31.3]
-      size: [110, 80]
+      center: [30.1, 31.352]
+      size: [40, 27]
     body:
       - "Brueys had anchored his thirteen ships of the line in a line across Aboukir Bay, east of Alexandria, believing that the shoals on his landward side protected him. On the evening of 1 August Nelson, back from searching the eastern Mediterranean, attacked at once with fourteen ships of the line. Several of his captains, led by Thomas Foley in Goliath, rounded the head of the French line and sailed inside it, so that the leading French ships were fired on from both sides while the rear could not help. Brueys was killed on his quarterdeck, and at about ten at night his flagship L’Orient, of 120 guns, caught fire and blew up, killing most of her crew; the fighting went on through the night and the next day. Only two French ships of the line and two frigates escaped, under Rear-Admiral Pierre-Charles Villeneuve."
       - "The victory left Bonaparte’s army cut off in Egypt, with no way home and little hope of reinforcement. It brought the Ottoman Empire into the war: the Sultan declared war on France in early September, and Russia and the Ottomans, old enemies, sent a joint fleet to take the Ionian Islands from the French. Britain, Russia, Austria, Naples, Portugal and the Ottomans formed the Second Coalition. Nelson went to Naples a hero, and British ships blockaded the Egyptian coast and Malta, where the Maltese rose against the French garrison in September."
@@ -386,7 +386,22 @@ steps:
         name: Battle of the Nile
         date: 1–3 August 1798
         text: Nelson destroyed the French fleet at anchor in Aboukir Bay; L’Orient blew up at about 10 p.m. on the first night. French killed, wounded and captured numbered several thousand.
-        lonlat: [30.10, 31.35]
+        lonlat: [30.132, 31.337]
+        lp: r
+      - kind: held
+        side: fr
+        name: Aboukir Island
+        date: 1 August 1798
+        text: A small island off the Abu Qir headland, with a French battery that covered the head of the line. Its shoal reached far out, so the British had to stand well out before turning in.
+        lonlat: [30.106, 31.358]
+        lp: l
+      - kind: event
+        side: none
+        name: Culloden aground
+        date: evening of 1 August 1798
+        text: Troubridge, coming up in the dusk, kept too close to Aboukir Island and ran Culloden onto its shoal, where she stuck until two the next morning and took no part in the fight.
+        lonlat: [30.112, 31.372]
+        lp: t
       - kind: held
         side: fr
         name: Alexandria
@@ -401,9 +416,33 @@ steps:
         text: Today’s Rashid, at the mouth of the western branch of the Nile, held by a French garrison.
         lonlat: [30.42, 31.40]
     arrows:
+      # Along the coast from the west, round the shoal off Aboukir Island,
+      # then down the French line from its head: five ships inside it, the
+      # rest outside; Alexander and Swiftsure came up later, in the dark.
       - side: gb
-        label: Nelson
-        via: [[29.6, 31.75], [29.95, 31.55], [30.08, 31.39]]
+        label: Nelson’s fleet
+        phase: 1
+        via: [[29.86, 31.43], [29.98, 31.415], [30.07, 31.405], [30.11, 31.392], [30.124, 31.372], [30.124, 31.356]]
+      - side: gb
+        label: Goliath and four more, inside the line
+        label_at: [30.075, 31.322]
+        phase: 2
+        via: [[30.124, 31.356], [30.118, 31.346], [30.122, 31.337], [30.13, 31.329]]
+      - side: gb
+        label: Vanguard and the rest, outside
+        label_at: [30.178, 31.345]
+        phase: 2
+        via: [[30.124, 31.356], [30.13, 31.349], [30.138, 31.342], [30.146, 31.335]]
+      - side: gb
+        label: Alexander and Swiftsure
+        label_at: [30.17, 31.392]
+        phase: 3
+        via: [[30.07, 31.405], [30.12, 31.38], [30.138, 31.355], [30.137, 31.343]]
+    areas:
+      - style: front
+        side: fr
+        label: The French line at anchor, from Guerrier at its head to Timoléon
+        line: [[30.122, 31.344], [30.127, 31.339], [30.133, 31.335], [30.141, 31.328]]
   - title: Cairo’s revolt and Desaix in Upper Egypt
     date: August 1798 – March 1799
     when: "1798-08-22"
