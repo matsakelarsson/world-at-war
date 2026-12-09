@@ -8,7 +8,7 @@ countries: [ru, pl, ua, by, lt, lv, ee, fi, tr, am, ge, ro, de, at, fr, be, lu, 
 sides:
   - id: entente
     name: Entente powers
-    polities: [russia, france, united-kingdom, serbia, montenegro, belgium, italy, romania, greece]
+    polities: [russia, france, united-kingdom, serbia, montenegro, belgium, italy, romania, greece, yugoslavia]
     ink: green
     moves: Russian moves
     success: Russian success
@@ -20,7 +20,7 @@ sides:
     success: Central Powers’ success
   - id: sr
     name: Soviet Russia
-    polities: [ussr]
+    polities: [ussr, russia]  # Russia too, so its passing to the Soviets reads as a revolution, not a gain of the war
     ink: red
     moves: Soviet moves
     success: Soviet success
@@ -212,6 +212,14 @@ sources:
     url: https://memorial-verdun.fr/en/ressources/la-bataille-de-verdun
   - title: The Battle of Kobarid (Kobarid Museum)
     url: https://kobariski-muzej.si/en/exhibition/temporary-exhibitions/the-great-thunderstorm-the-90th-anniversary-of-the-battle-of-kobarid/
+  - title: World War I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/World_War_I
+  - title: World War I casualties (Wikipedia)
+    url: https://en.wikipedia.org/wiki/World_War_I_casualties
+  - title: Aftermath of World War I (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Aftermath_of_World_War_I
+  - title: Treaty of Lausanne (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Treaty_of_Lausanne
 steps:
   - title: The July Crisis and the invasion of Belgium
     date: June – August 1914
@@ -2206,3 +2214,17 @@ steps:
         side: entente
         label: Rhineland, occupied by the Allies from December 1918
         polygon: [[5.853, 51.043], [5.95, 51.04], [6.132, 51.14], [6.053, 51.189], [6.208, 51.388], [6.194, 51.51], [6.087, 51.596], [6.1, 51.644], [5.949, 51.729], [5.929, 51.807], [6.136, 51.859], [6.588, 51.627], [6.724, 51.413], [6.767, 51.21], [7.17, 51.174], [7.33, 51.075], [7.385, 50.94], [7.33, 50.805], [7.139, 50.71], [7.267, 50.569], [7.6, 50.63], [7.9, 50.55], [8.02, 50.36], [7.96, 50.225], [7.728, 50.127], [7.873, 50.121], [7.97, 50.19], [8.27, 50.27], [8.57, 50.19], [8.69, 50], [8.57, 49.81], [8.434, 49.76], [8.46, 49.744], [8.36, 49.664], [8.492, 49.413], [8.48, 49.296], [8.39, 49.234], [8.284, 49.01], [8.2, 48.958], [7.932, 49.034], [7.645, 49.036], [7.521, 49.084], [7.459, 49.156], [7.295, 49.205], [7.385, 49.37], [7.302, 49.385], [7.246, 49.446], [7.309, 49.485], [7.267, 49.579], [7.22, 49.563], [6.936, 49.627], [6.606, 49.531], [6.348, 49.525], [6.419, 49.669], [6.492, 49.701], [6.5, 49.795], [6.223, 49.887], [6.097, 50.048], [6.147, 50.214], [6.373, 50.323], [6.352, 50.434], [6.318, 50.482], [6.2, 50.491], [6.161, 50.543], [6.249, 50.614], [6.181, 50.616], [6.08, 50.713], [6.025, 50.708], [5.973, 50.782], [6.064, 50.908], [5.999, 50.929], [6.004, 50.974], [5.875, 50.965]]
+outcome:
+  title: An Allied victory, and four empires gone
+  borders: "1920-09-20"   # as on the last step: the treaties of Versailles, Saint-Germain and Neuilly in force, Eupen-Malmedy handed to Belgium
+  body:
+    - "The Allied and Associated Powers won. By the end the German, Austro-Hungarian, Russian and Ottoman empires had disappeared, and with them the Hohenzollern, Habsburg, Romanov and Ottoman dynasties. Austria-Hungary was divided, largely but not entirely along ethnic lines, and Czechoslovakia, Italy, Poland, Romania and Yugoslavia received its lands; Hungary lost 64 per cent of its people, its population falling from 20.9 to 7.6 million. Russia lost Finland, Estonia, Latvia, Lithuania and Poland, and Romania took Bessarabia. Poland was independent again after 123 years, and Serbia, which had suffered the most casualties for the size of its people, became the core of the Kingdom of Serbs, Croats and Slovenes. The war did not end everywhere at once: for Britain the state of war with Germany ended on 10 January 1920 and with Turkey only on 6 August 1924, and the United States, whose Senate never ratified the Treaty of Versailles, ended its war by the Knox–Porter Resolution of 2 July 1921."
+    - "The United States War Department’s figures of 1924 put the military dead at about 1,773,700 for Germany, 1,700,000 for Russia, 1,357,800 for France, 1,200,000 for Austria-Hungary and 650,000 for Italy; the British War Office counted 908,371 soldiers of the British Empire dead and missing, besides 32,237 of the Royal Navy, and Edward Erickson reckons 771,844 Ottoman dead, 466,759 of them from disease. The official German war history of 1934 gives 2,037,000 German military dead. Civilian deaths are less certain: the German Board of Public Health claimed 763,000 deaths from the blockade by the end of 1918, a German study of 1928 424,000, and the International Association of Genocide Scholars estimates that about 1.5 million Armenians were killed. Germany’s interned fleet was scuttled by its own crews at Scapa Flow. Of the reparations, Sally Marks writes, Germany had paid the equivalent of only 20.598 billion gold marks when payments were suspended in 1932."
+  facts:
+    - [Result, "Victory of the Allied and Associated Powers; armistices of Salonika, Mudros, Villa Giusti and Compiègne, 29 September – 11 November 1918"]
+    - [Germany lost, "Alsace-Lorraine, Posen and West Prussia, northern Schleswig, Eupen-Malmedy, Memel, Danzig and all its colonies"]
+    - [Austria-Hungary lost, "Its existence: its lands went to Austria, Hungary, Czechoslovakia, Poland, Romania, Yugoslavia and Italy"]
+    - [Russia lost, "Finland, Estonia, Latvia, Lithuania, Poland and Bessarabia"]
+    - [Military dead, "Germany 1,773,700, Russia 1,700,000, France 1,357,800, Austria-Hungary 1,200,000, Italy 650,000 (US War Department, 1924); British Empire 908,371 (War Office, 1922); Ottoman Empire 771,844 (Edward Erickson)"]
+    - [Reparations, "132 billion gold marks set in 1921; 20.598 billion paid by 1932 (Sally Marks)"]
+    - [Treaties, "Versailles (Germany), Saint-Germain (Austria), Neuilly (Bulgaria), Trianon (Hungary), 1919–1920; Lausanne (Turkey), 1923"]

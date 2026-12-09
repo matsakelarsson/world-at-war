@@ -8,7 +8,7 @@ countries: [eg, il, ps, jo, sy, lb, sa, tr, gb, au, nz, in, fr]
 sides:
   - id: al
     name: British Empire (with France and Italy)
-    polities: [united-kingdom, australia, new-zealand, british-india, egypt, france]
+    polities: [united-kingdom, australia, new-zealand, british-india, egypt, france, mandatory-palestine, syria-france]
     ink: red
     moves: British and Commonwealth moves
     success: British and Commonwealth success
@@ -47,6 +47,8 @@ sources:
     url: https://www.awm.gov.au/visit/exhibitions/anzac-voices/sinai-palestine
   - title: Warfare 1914–1918 (Ottoman Empire/Middle East) (International Encyclopedia of the First World War)
     url: https://encyclopedia.1914-1918-online.net/article/warfare-1914-1918-ottoman-empiremiddle-east/
+  - title: Treaty of Lausanne (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Treaty_of_Lausanne
 steps:
   - title: The raid on the Suez Canal
     date: January – February 1915
@@ -495,3 +497,16 @@ steps:
         label: Indian divisions
         phase: 2
         via: [[35.0, 32.85], [35.2, 33.27], [35.38, 33.56], [35.5, 33.88]]
+outcome:
+  title: The Levant conquered from the Ottomans
+  borders: "1923-07-24"   # the Treaty of Lausanne, in which Turkey ceded its claims on Syria and Iraq
+  land: near              # the Hejaz towns far to the south were taken in the Arab Revolt, and Alsace-Lorraine belongs to the war in Europe
+  body:
+    - "The British Empire and its Arab allies won. The Ottoman government was ready to give up these non-Turkish provinces rather than surrender, and signed the armistice only after Bulgaria’s collapse left it open to invasion. The Ottoman Empire lost Palestine, Transjordan, Lebanon and Syria, and in the Treaty of Lausanne of 1923 Turkey gave up all claim to them. The conquest of Palestine led directly to the British mandates over Palestine and Transjordan, and so to the states of Israel and Jordan."
+    - "T. J. Mitchell and G. M. Smith, in the British medical history, count 51,451 battle casualties for the British and Dominion troops, 12,873 killed or missing, 37,193 wounded and 1,385 captured, besides 503,377 admitted to hospital for sickness and other causes, of whom 5,981 died. The War Office statistics add 10,526 Indian battle casualties, 3,842 of them dead. Edward Erickson, working from the Ottoman archives, estimates Ottoman battle losses battle by battle: in the third battle of Gaza and the fall of Jerusalem, 3,540 killed, 8,982 badly wounded, 9,100 missing and 6,435 captured; at Megiddo and in Syria in 1918, 10,000 killed, 20,000 badly wounded and 71,300 captured."
+  facts:
+    - [Result, "British Empire and Arab victory; Armistice of Mudros, 30 October 1918"]
+    - [Ottoman Empire lost, "Palestine, Transjordan, Lebanon and Syria, to British and French mandates and Faisal’s short-lived kingdom; Aqaba to the Hejaz"]
+    - [British and Dominion losses, "12,873 killed or missing, 37,193 wounded (T. J. Mitchell and G. M. Smith)"]
+    - [Ottoman prisoners, "71,300 at Megiddo and in Syria alone (Edward Erickson)"]
+    - [Treaties, "Treaty of Sèvres, 1920 (never ratified); Treaty of Lausanne, 24 July 1923"]

@@ -14,13 +14,13 @@ sides:
     success: German success
   - id: gb
     name: British Empire
-    polities: [united-kingdom, kenya, uganda, malawi, zambia, south-africa, british-india]
+    polities: [united-kingdom, kenya, uganda, malawi, zambia, south-africa, british-india, tanzania]
     ink: red
     moves: British moves
     success: British success
   - id: be
     name: Belgium (Force Publique of the Belgian Congo)
-    polities: [belgium, belgian-congo]
+    polities: [belgium, belgian-congo, ruanda-urundi]
     ink: gold
     moves: Belgian moves
     success: Belgian success
@@ -413,3 +413,17 @@ steps:
         via: [[37.9, -11.2], [36.0, -10.4], [34.9, -9.5], [33.5, -9.3], [32.3, -9.6], [31.25, -10.15]]
       - side: de
         via: [[31.2, -10.1], [31.3, -9.4], [31.36, -8.9]]
+outcome:
+  title: Germany’s East African colony lost
+  borders: "1920-01-10"  # the Treaty of Versailles, which handed over the colony, came into force
+  body:
+    - "The Allies won, and Germany lost its colony. Richard Holmes writes that Lettow-Vorbeck tied down more than 200,000 Indian and South African troops but could draw no more men away from Europe after 1916, and Holmes and Hew Strachan stress that his strategy lost its effect once he was driven out of German East Africa in 1917. Bill Nasson and others describe his force as undefeated at the end; Uwe Schulte-Varendorff argues that this is a post-war myth, and Edward Paice shows how it was spread in Germany, not least by the Nazi Party."
+    - "The pursuit of a small force took enormous numbers: Garfield counts nearly 400,000 Allied soldiers and 600,000 African bearers, and Paice estimates that about a million Africans were conscripted as carriers. Lawrence Sondhaus puts the cost to Britain at about £70 million, close to its whole war budget of 1914."
+  facts:
+    - [Result, "Allied victory; Germany lost German East Africa"]
+    - [Germany lost, "German East Africa, under the Treaty of Versailles: Tanganyika to Britain, Ruanda-Urundi to Belgium, the Kionga triangle to Portugal"]
+    - [German losses, "2,029 killed, 4,512 missing, 7,122 captured and 2,849 deserted (figures from Morlang, Paice, Michels and Clodfelter)"]
+    - [British Empire losses, "3,443 killed in action, 6,558 dead of disease and about 90,000 African carriers dead (Hew Strachan)"]
+    - [Portuguese losses, "5,533 soldiers dead and 5,640 missing or captured (Portuguese statistics of 1920)"]
+    - [Cost to Britain, "About £70 million (Lawrence Sondhaus)"]
+    - [Treaty, "Treaty of Versailles, in force 10 January 1920"]

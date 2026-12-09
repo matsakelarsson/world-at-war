@@ -8,7 +8,7 @@ countries: [iq, ir, kw, gb, in, tr]
 sides:
   - id: br
     name: British Empire (Britain and India)
-    polities: [united-kingdom, british-india]
+    polities: [united-kingdom, british-india, iraq]
     ink: red
     moves: British and Indian moves
     success: British and Indian success
@@ -37,6 +37,8 @@ sources:
     url: https://encyclopedia.1914-1918-online.net/article/mesopotamian-front/
   - title: Mesopotamia campaign (National Army Museum)
     url: https://www.nam.ac.uk/explore/mesopotamia-campaign
+  - title: Treaty of Lausanne (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Treaty_of_Lausanne
 steps:
   - title: Fao, Basra and Qurna
     date: November – December 1914
@@ -377,3 +379,15 @@ steps:
         side: br
         label: Occupied after the armistice, November 1918 (approximate)
         atoms: [IQ-NI, IQ-TS, IQ-AR, IQ-DA, IQ-SU]
+outcome:
+  title: Mesopotamia taken from the Ottomans, at great cost
+  borders: "1923-07-24"   # the Treaty of Lausanne, in which Turkey ceded its claims on Iraq
+  body:
+    - "Britain won Mesopotamia from the Ottoman Empire. The British brought in civil servants from India to run it, and the Arabs who had hoped the Ottoman defeat would bring them independence were disappointed; secret societies against British rule formed in Najaf, Baghdad, Karbala and other towns in 1918 and 1919. The Ottoman parliament accepted the loss of the region but in its National Pact claimed the province of Mosul, with its oil, while Lord Curzon argued on 23 January 1923 that the oil there was no more than hypothetical. In the Treaty of Lausanne Turkey gave up its claims on Iraq."
+    - "Disease cost more lives than battle. The British medical history of T. J. Mitchell and G. M. Smith counts 85,197 battle casualties and 820,418 hospital admissions for sickness and other non-battle causes, of whom 16,712 died and 154,343 had to be sent out of the theatre. The British war statistics of 1922 give 38,842 British Empire military deaths in the campaign, 28,578 of them from sickness and other non-battle causes, prisoners included. Alexander Mikaberidze puts Ottoman casualties at 325,000; Edward Erickson counts 13,069 Ottoman soldiers killed in battle, 22,385 wounded beyond recovery and 20,404 taken prisoner. Civilians suffered too: in 1915, 300 people a day died of cholera in Baghdad, and by 1918 Mosul was starving."
+  facts:
+    - [Result, "British victory; the Ottoman Empire lost Mesopotamia"]
+    - [Ottoman Empire lost, "Basra, Baghdad and Mosul, the land that became Iraq under British mandate"]
+    - [British Empire deaths, "38,842, of them 28,578 from sickness and other causes (British war statistics, 1922)"]
+    - [Ottoman losses, "13,069 killed, 22,385 badly wounded, 20,404 prisoners in battle (Edward Erickson); 325,000 casualties in all (Alexander Mikaberidze)"]
+    - [Treaties, "Armistice of Mudros, 30 October 1918; Treaty of Lausanne, 24 July 1923"]

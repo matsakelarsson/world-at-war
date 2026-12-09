@@ -8,13 +8,13 @@ countries: [cm, ng, td, cf, cg, ga, gq]
 sides:
   - id: gb
     name: Britain (Nigeria Regiment and the West African Frontier Force)
-    polities: [united-kingdom, nigeria]
+    polities: [united-kingdom, nigeria, british-cameroons]
     ink: red
     moves: British moves
     success: British success
   - id: fr
     name: France (Equatorial Africa and Chad)
-    polities: [france, french-equatorial-africa]
+    polities: [france, french-equatorial-africa, cameroon]
     ink: navy
     moves: French moves
     success: French success
@@ -54,6 +54,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Neukamerun
   - title: "Equatorial Guinea and the German Schutztruppe during the First World War (LSE Africa at LSE blog)"
     url: https://blogs.lse.ac.uk/africaatlse/2014/08/11/greatwarinafrica-equatorial-guinea-and-the-german-schutztruppe-during-the-first-world-war/
+  - title: World War I casualties (Wikipedia)
+    url: https://en.wikipedia.org/wiki/World_War_I_casualties
 steps:
   - title: Invasion on every border
     date: August–September 1914
@@ -402,3 +404,16 @@ steps:
         date: "1922"
         text: Seat of the British administration of the Southern Cameroons, governed from Nigeria.
         lonlat: [9.233, 4.167]
+outcome:
+  title: Kamerun conquered and divided
+  borders: "1920-01-10"   # the Treaty of Versailles, which ended German rule, came into force
+  land: near              # Alsace-Lorraine, returned to France the same day, belongs to the war in Europe
+  body:
+    - "After eighteen months the Allies held the whole colony, but they had not destroyed the German force, which escaped to neutral territory. Germany lost Kamerun for good, and its two new rulers governed their shares in different ways: the French banned German books and spread French schooling, while the British ruled their part indirectly."
+    - "By the British official history of F. J. Moberly, the main British force lost at least 316 dead, 587 wounded and 34 missing, and Cunliffe’s northern force 541 more casualties; the French official history gives 1,004 French dead, 1,567 wounded and 37 missing. Among the 20,000 carriers recruited in the Allied colonies, Moberly records at least 102 killed or wounded and 472 dead of disease, and more than 10,000 men invalided. Edmund Gorges, who commanded a British column, put the Allied total at about 4,600 killed, wounded and dead of disease. German losses were not fully counted. For the whole war Vadim Erlikman estimates about 5,000 military and 50,000 civilian deaths in what is now Cameroon."
+  facts:
+    - [Result, "British, French and Belgian victory; the German force crossed into Spanish Guinea"]
+    - [Germany lost, "All of Kamerun: Neukamerun back to French Equatorial Africa, Duala, Yaoundé and most of the colony to France, two strips on the Nigerian border to Britain"]
+    - [Allied losses, "about 4,600 killed, wounded and dead of disease (Edmund Gorges)"]
+    - [French losses, "1,004 dead, 1,567 wounded, 37 missing (French official history)"]
+    - [Treaties, "Picot line, 1916; Treaty of Versailles, 1919; League of Nations mandates, 1922"]
