@@ -184,6 +184,11 @@ first.
 Every push to `main` runs `.github/workflows/pages.yml`, which builds the site
 and deploys `dist/` to GitHub Pages.
 
+The deployed site also serves `shared/v1/` (the dial, colours, chevrons and
+colour tokens) to the battle sites, `waw-battle-<id>`, which load them from
+here. That folder is a public interface: a change that would break a battle
+site goes into `shared/v2/`, and `v1` stays.
+
 ## Licence and data
 
 Code and content are licensed under the GNU GPL v3.0 or later (see `LICENSE`),

@@ -307,6 +307,27 @@ trips:                       # voyages, exiles and meetings that matter to their
   land the map draws (a port at either end may lie up to 10 km inland), and when a march
   by land runs over more than 25 km of sea.
 
+## Battles: `content/battles.yaml`
+
+A battle told at its own scale lives on a site of its own, one repository each,
+made from https://github.com/matsakelarsson/waw-battle-template (its
+`BATTLES.md` tells how). This file lists them; each opens from its war step in
+a full-screen overlay, behind a "Watch the battle" button, and from the step's
+address plus `/battle` (`#/war/thirty-years-war/10/battle`).
+
+```yaml
+- id: lutzen-1632            # the site is waw-battle-<id>
+  name: Battle of Lützen
+  war: thirty-years-war      # the war's id
+  step: 10                   # the step it opens from, counted from 1
+  url: https://matsakelarsson.github.io/waw-battle-lutzen-1632/   # optional; this is the default
+```
+
+The build checks the war and its step exist and that no step has two battles.
+The battle sites load their dial, colours and tokens from this site's
+`shared/v1/` (tools/build.mjs, `emitShared`): keep those files' interface, or
+put a changed copy in `shared/v2/`.
+
 ## Polities: `content/polities.yaml`
 
 A polity is anything that owns land on the map.

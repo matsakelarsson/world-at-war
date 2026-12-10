@@ -108,6 +108,18 @@ _Avoid_: hero, leader, person (in code)
 A step of a **Commander**'s own, told in their file rather than in a war: a voyage, exile or meeting that mattered to their story, read in their **Lens** with their war steps. Its **Journey** is drawn on the map.
 _Avoid_: journey step, travel (in code)
 
+**Battle**:
+One battle told at its own scale, minute by minute, on a site of its own (a repository `waw-battle-<id>` made from `waw-battle-template`), opened from its war's **Step** in a full-screen overlay. Listed in `content/battles.yaml`.
+_Avoid_: battle step, mini-site
+
+**Unit**:
+On a **Battle** site, one body of troops, one ship or one formation of aircraft, drawn to scale where it stood at each moment of **Battle time**.
+_Avoid_: counter, token, piece
+
+**Battle time**:
+The clock time of a **Battle**, which its dial turns through without stopping at steps.
+_Avoid_: timeline (that is the year view's)
+
 **Journey**:
 The way a **Commander** went on a **Trip**, **Leg** by leg, each a smooth line, not an arrow, for it was no move in a war: solid by land, dashed by sea or river, flowing the way they went.
 _Avoid_: trail, path, route (as names for it)

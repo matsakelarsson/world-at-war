@@ -1418,8 +1418,11 @@ function renderStory(i, war, step) {
     });
     h += '</div></div>';
   }
+  if (step.battle) h += `<p class="watch"><button type="button" class="watchbattle" id="watchBattle">${esc(t('watchBattle'))}: ${esc(step.battle.name)}</button></p>`;
   if (i === 0) h += `<p class="hint">${esc(t('keyboardTip'))}</p>`;
   storyEl.innerHTML = h;
+  $('watchBattle')?.addEventListener('click', () => openBattle(step.battle, i));
+  if (battleOnOpen && step.battle) { battleOnOpen = false; openBattle(step.battle, i, false); }
   for (const b of storyEl.querySelectorAll('.chip')) {
     b.addEventListener('click', (e) => {
       e.stopPropagation();
@@ -1432,6 +1435,23 @@ function renderStory(i, war, step) {
     });
   }
 }
+// A battle told on its own site (content/battles.yaml), in a full-screen
+// overlay over the story. Its own address is the step's, plus /battle.
+let battleOnOpen = false;
+const battleEl = $('battle'), battleFrame = $('battleFrame');
+function openBattle(battle, i, push = true) {
+  $('battleTitle').textContent = battle.name;
+  battleFrame.title = battle.name;
+  battleFrame.src = `${battle.url}?embed=1&theme=${themeRoot.dataset.theme === 'dark' ? 'dark' : 'light'}`;
+  battleEl.showModal();
+  if (push && story) history.pushState(null, '', `#/${story.kind}/${encodeURIComponent(story.id)}/${i + 1}/battle`);
+}
+battleEl.addEventListener('close', () => {
+  battleFrame.src = 'about:blank';
+  if (location.hash.endsWith('/battle')) history.replaceState(null, '', location.hash.replace(/\/battle$/, ''));
+  $('watchBattle')?.focus();
+});
+$('battleClose').addEventListener('click', () => battleEl.close());
 const sourceList = (sources) => `<ul>${sources.map((s) => `<li>${s.url ? `<a href="${esc(s.url)}">${esc(s.title)}</a>` : esc(s.title)}</li>`).join('')}</ul>`;
 function renderFooter(war, commander) {
   let h = '';
@@ -1627,6 +1647,8 @@ window.addEventListener('resize', () => {
 });
 function route() {
   const h = decodeURIComponent(location.hash.replace(/^#\/?/, '')).split('/');
+  if (h[3] === 'battle') battleOnOpen = true;
+  else if (battleEl.open) battleEl.close();
   if ((h[0] === 'war' || h[0] === 'country' || h[0] === 'commander') && h[1]) openStory(h[0], h[1], (parseInt(h[2], 10) || 1) - 1);
   else explore(h[0] === 'year' && h[1] ? parseInt(h[1], 10) : undefined);
 }

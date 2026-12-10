@@ -14,6 +14,7 @@
 //   dist/data/labels.json                          seas, regions, capitals
 //   dist/data/peoples.json                         peoples without a state (heat marks) and colonial treaty lines
 //   dist/data/commanders/<id>.json                 a commander's summary, sources and trips
+//   dist/shared/v1/…                               files the battle sites load (see emitShared)
 //
 // The site draws a globe, so everything it places is in [lon, lat]. Curves and
 // views are worked out here in the authoring projection's km (projection.mjs)
@@ -773,6 +774,46 @@ const emit = (f, data) => (CHECK ? null : writeFile(join(OUT, f), data));
  * (tools/dev-build.mjs); `quiet` prints nothing. Returns { errors, warnings,
  * translations: the compiled locales (tools/locales.mjs), or null when reused }.
  */
+
+/**
+ * content/battles.yaml: battles told on their own sites (CONTENT_GUIDE "Battles"),
+ * by war id. Each opens from its step in a full-screen overlay.
+ */
+async function readBattles() {
+  let list;
+  try { list = await readYAML(join(CONTENT, 'battles.yaml')); } catch (e) { if (e.code === 'ENOENT') return new Map(); throw e; }
+  const byWar = new Map(), ids = new Set();
+  for (const b of list || []) {
+    const where = `battles.yaml: ${b?.id ?? '?'}`;
+    if (!b?.id || !/^[a-z0-9-]+$/.test(b.id)) { err(`${where}: needs an id of lower-case letters, digits and hyphens`); continue; }
+    if (ids.has(b.id)) err(`${where}: duplicate id`);
+    ids.add(b.id);
+    if (!b.name || !b.war || !Number.isInteger(b.step) || b.step < 1) { err(`${where}: needs name, war and a step number`); continue; }
+    const url = b.url ?? `https://matsakelarsson.github.io/waw-battle-${b.id}/`;
+    if (!/^https:\/\/[^\s"'<>]+\/$/.test(url)) err(`${where}: url must be https and end in /`);
+    for (const k of Object.keys(b)) if (!['id', 'name', 'war', 'step', 'url'].includes(k)) err(`${where}: unknown key ${k}`);
+    if (!byWar.has(b.war)) byWar.set(b.war, []);
+    byWar.get(b.war).push({ id: b.id, name: b.name, war: b.war, step: b.step, url });
+  }
+  return byWar;
+}
+
+// The battle sites (waw-battle-<id>, see content/battles.yaml) load these from
+// world-at-war's Pages site, so they share one look and one dial. Each comes
+// from its single source in site/; tokens.css is the colour and font tokens at
+// the top of style.css. The folder is a public contract: a change that would
+// break a battle site goes into a new v2/ beside v1/.
+const SHARED = ['dial.js', 'colors.js', 'move-marks.js'];
+async function emitShared() {
+  const dir = join(OUT, 'shared/v1');
+  await mkdir(dir, { recursive: true });
+  for (const f of SHARED) await cp(join(ROOT, 'site', f), join(dir, f));
+  const css = await readFile(join(ROOT, 'site/style.css'), 'utf8');
+  const end = css.indexOf('\n* {');
+  if (end < 0) throw new Error('site/style.css: the tokens must come before the "* {" rule');
+  await writeFile(join(dir, 'tokens.css'), '/* World at War colour and font tokens, from site/style.css. */\n' + css.slice(0, end + 1));
+}
+
 export async function build({ check = false, dev = false, quiet = false } = {}) {
   CHECK = check;
   errors.length = 0; warnings.length = 0;
@@ -790,6 +831,7 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
     await mkdir(join(OUT, 'data/borders'), { recursive: true });
     await mkdir(join(OUT, 'data/commanders'), { recursive: true });
     await cp(join(ROOT, 'site'), OUT, { recursive: true });
+    await emitShared();
   }
 
   const topoText = await readFile(join(ROOT, 'site-data/atoms.topo.json'), 'utf8');
@@ -817,6 +859,8 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
   const locales = await loadLocales(err);
   const commanders = await buildCommanders();
   const commanderIds = new Set(commanders.map((c) => c.id));
+  const battles = await readBattles();
+  const battleSteps = new Set();
   if (!CHECK) await prepareLocaleOutput(locales, OUT);
   const wars = [];
   const catalogue = [];
@@ -831,6 +875,13 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
       if (seen.has(w.id)) err(`war ${f}: duplicate id ${w.id}`);
       seen.add(w.id);
       const { war, core, detail } = buildWar(w, f, { pol, borders, renumber, store, commanders: commanderIds });
+      for (const b of battles.get(war.id) || []) {
+        const step = war.steps[b.step - 1];
+        if (!step) { err(`battles.yaml: ${b.id}: ${war.id} has no step ${b.step}`); continue; }
+        if (step.battle) err(`battles.yaml: ${b.id}: step ${b.step} of ${war.id} already has a battle`);
+        step.battle = { id: b.id, name: b.name, url: b.url };
+        battleSteps.add(b.id);
+      }
       wars.push(core);
       catalogue.push({ id: core.id, sk: core.sk || BEFORE_ALL, detail });
       if (!warSources.has(war.id)) warSources.set(war.id, { ...warStrings(war), entry: { name: core.name, detail } });
@@ -838,6 +889,7 @@ export async function build({ check = false, dev = false, quiet = false } = {}) 
     });
     await Promise.all(outputs.map((war) => emit(`data/wars/${war.id}.json`, JSON.stringify(war))));
   }
+  for (const list of battles.values()) for (const b of list) if (!battleSteps.has(b.id)) err(`battles.yaml: ${b.id}: no war ${b.war}`);
   wars.sort((a, b) => (a.sk < b.sk ? -1 : a.sk > b.sk ? 1 : a.name.localeCompare(b.name)));
   const taggedSteps = new Map();
   for (const { detail } of catalogue) for (const s of detail.steps) for (const id of s.m || []) taggedSteps.set(id, (taggedSteps.get(id) || 0) + 1);

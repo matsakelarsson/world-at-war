@@ -25,6 +25,10 @@ the border timeline, the map at a date, the locale checks) lives in one module
 that the others import: `site/` for anything the site needs, `tools/` for the
 build only. A second copy, even a short one, is a defect.
 
+The battle sites load `shared/v1/` from the deployed site (README, Deploying);
+the files there are copied from their single sources in `site/` by the build.
+Keep their interface: a breaking change goes into `shared/v2/`.
+
 ## Behaviour-preserving changes say so
 
 A refactor states in its commit message that `dist/data/` and the rendered

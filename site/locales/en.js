@@ -83,6 +83,8 @@ export default {
   stepTooltip: '{number}. {title}',
   stepPosition: 'Step {number} of {total}',
   onTheMap: 'On the map',
+  watchBattle: 'Watch the battle',
+  closeBattle: 'Close the battle',
   keyboardTip: 'Tip: you can also use the left and right arrow keys, and drag or scroll to move the map.',
   sourcesFor: 'Sources for {war}',
   storyTitle: '{step} · {war} · {site}',

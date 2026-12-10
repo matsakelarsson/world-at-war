@@ -83,6 +83,8 @@ export default {
   stepTooltip: '{number}. {title}',
   stepPosition: 'Steg {number} av {total}',
   onTheMap: 'På kartan',
+  watchBattle: 'Watch the battle',   // not translated yet
+  closeBattle: 'Close the battle',   // not translated yet
   keyboardTip: 'Tips: du kan också använda vänster- och högerpilen och flytta kartan genom att dra eller rulla.',
   sourcesFor: 'Källor för {war}',
   storyTitle: '{step} · {war} · {site}',

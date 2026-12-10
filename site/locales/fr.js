@@ -83,6 +83,8 @@ export default {
   stepTooltip: '{number}. {title}',
   stepPosition: 'Étape {number} sur {total}',
   onTheMap: 'Sur la carte',
+  watchBattle: 'Watch the battle',   // not translated yet
+  closeBattle: 'Close the battle',   // not translated yet
   keyboardTip: 'Astuce : utilisez les flèches gauche et droite pour changer d’étape. Faites glisser la carte pour la déplacer et utilisez la molette pour zoomer.',
   sourcesFor: 'Sources · {war}',
   storyTitle: '{step} · {war} · {site}',
