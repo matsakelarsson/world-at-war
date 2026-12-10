@@ -1452,6 +1452,10 @@ battleEl.addEventListener('close', () => {
   $('watchBattle')?.focus();
 });
 $('battleClose').addEventListener('click', () => battleEl.close());
+// Escape pressed inside the battle's own page: it asks to be closed.
+window.addEventListener('message', (e) => {
+  if (battleEl.open && e.source === battleFrame.contentWindow && e.data?.type === 'waw-battle-close') battleEl.close();
+});
 const sourceList = (sources) => `<ul>${sources.map((s) => `<li>${s.url ? `<a href="${esc(s.url)}">${esc(s.title)}</a>` : esc(s.title)}</li>`).join('')}</ul>`;
 function renderFooter(war, commander) {
   let h = '';
