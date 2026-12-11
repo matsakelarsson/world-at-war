@@ -231,6 +231,9 @@ h1 a.home:hover { color: var(--accent); }
 
 .yearlabel { flex: 1; text-align: center; }
 #yearOut { font: 600 2rem/1 var(--display); font-variant-numeric: tabular-nums; }
+/* Holding a finger on the dial turns it; on a phone it would also select the
+   year and offer to copy it. */
+.yearbar { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
 .yeardial { margin: 0 0 2px; }
 .yeardial canvas { display: block; width: 100%; height: 120px; touch-action: pan-y; cursor: grab; border-radius: 8px; }
 .yeardial canvas.turning { cursor: grabbing; }

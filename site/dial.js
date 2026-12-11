@@ -177,7 +177,7 @@ export class Dial {
       if (!this.geo) return;
       this.stop();
       c.setPointerCapture(e.pointerId);
-      drag = { x: e.clientX, samples: [{ t: e.timeStamp, at: this.at }] };
+      drag = { x: e.clientX, touch: e.pointerType !== 'mouse', samples: [{ t: e.timeStamp, at: this.at }] };
       c.classList.add('turning');
     });
     c.addEventListener('pointermove', (e) => {
@@ -198,6 +198,8 @@ export class Dial {
     };
     c.addEventListener('pointerup', release);
     c.addEventListener('pointercancel', release);
+    // A finger held still while turning is a long-press to the phone: no menu.
+    c.addEventListener('contextmenu', (e) => { if (drag?.touch || e.pointerType === 'touch') e.preventDefault(); });
     // A sideways swipe turns the wheel; an up-and-down one scrolls the page as usual.
     c.addEventListener('wheel', (e) => {
       if (!this.geo || Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;

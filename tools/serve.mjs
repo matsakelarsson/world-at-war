@@ -22,7 +22,9 @@ export function serve(dist, { port = 0, site = null } = {}) {
     if (!file.startsWith(root + '/')) { res.writeHead(403).end(); return; }
     try {
       const body = await readFile(file);
-      res.writeHead(200, { 'Content-Type': TYPES[extname(file)] || 'application/octet-stream', 'Cache-Control': 'no-store' }).end(body);
+      // shared/ is loaded by the battle sites from another origin, as GitHub Pages allows.
+      const cors = p.startsWith('/shared/') ? { 'Access-Control-Allow-Origin': '*' } : {};
+      res.writeHead(200, { 'Content-Type': TYPES[extname(file)] || 'application/octet-stream', 'Cache-Control': 'no-store', ...cors }).end(body);
     } catch { res.writeHead(404).end('Not found'); }
   });
   return new Promise((resolve) => server.listen(port, '127.0.0.1', () => resolve(server)));
