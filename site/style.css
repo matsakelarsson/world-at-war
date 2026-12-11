@@ -46,7 +46,9 @@
 }
 
 * { box-sizing: border-box; }
-html, body { margin: 0; }
+/* A sideways two-finger swipe belongs to the dial and the map, never to the
+   browser's back and forward (the dial only cancels a swipe that starts sideways). */
+html, body { margin: 0; overscroll-behavior-x: none; }
 body { background: var(--bg); color: var(--ink); font: 16px/1.55 var(--body); -webkit-text-size-adjust: 100%; }
 button, select, input { font: inherit; color: inherit; }
 a { color: var(--accent); }
